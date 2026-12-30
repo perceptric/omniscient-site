@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Vendors' mobile and pricing pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' mobile and pricing pages, read December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "nutshell",
@@ -16,9 +16,9 @@
     },
     {
       "id": "zoho",
-      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "claim": "Free for 3 users with 5,000 records; Standard $14 a user a month billed annually with built-in calling, 100,000 records; Professional $23; Enterprise $40 with territories. US prices load in a browser",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/free-crm.html"
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (read December 30, 2026)"
     },
     {
       "id": "capsule",
@@ -28,9 +28,9 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users; Starter from $20 a seat, lower for new customers; Professional from $90 to $100 by how you pay, plus $1,500 onboarding, with sequences and forecast",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales"
+      "evidence": "https://www.hubspot.com/pricing/sales and https://www.hubspot.com/products/sales (read December 30, 2026)"
     },
     {
       "id": "salesforce",
@@ -100,19 +100,19 @@
     },
     {
       "id": "sf-mob",
-      "claim": "The Salesforce mobile app starts on Starter Suite",
+      "claim": "The Salesforce mobile app starts on Starter Suite; Full Offline Mobile Functionality starts on Pro Suite at $100; Salesforce Maps is included with Max at $550",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/sales/pricing/"
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026)"
     },
     {
       "id": "math",
-      "claim": "Six reps: Nutshell 6 x 13 = $78, 6 x 42 = $252; Capsule 6 x 18 = $108; HubSpot 6 x 20 = $120; Salesforce 6 x 25 = $150; Salesflare 6 x 29 = $174; Omniscient 6 x 39 = $234, 6 x 69 = $414; 6 reps x 40 minutes x 4 days = 16 hours",
+      "claim": "Six reps: Nutshell 6 x 13 = $78, 6 x 42 = $252; Zoho 6 x 14 = $84, RouteIQ 6 x 9 = $54, together $138; Capsule 6 x 18 = $108; HubSpot 6 x 20 = $120; Salesforce 6 x 25 = $150, 6 x 100 = $600; Salesflare 6 x 29 = $174; Omniscient 6 x 39 = $234, 6 x 139 = $834; 6 reps x 40 minutes x 4 days = 16 hours",
       "status": "math",
-      "evidence": "docs/blog-prices.md"
+      "evidence": "Prices in this log"
     },
     {
       "id": "example",
-      "claim": "The six reps with 900 shops, 2:15 p.m., 20 minutes, 40 rakes, the 14th, 60 reps and 20 visits are illustrations",
+      "claim": "The six reps with 900 shops, 40 blue rakes, 2 o'clock, eight shops between 11 and 12, 20 minutes, the 14th, 9 p.m., 60 reps and the 40-minute drive are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -139,6 +139,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-routeiq-price",
+      "claim": "RouteIQ is sold separately: Standard $9 with up to 25 stops a route, Professional $15 with up to 50 stops and mileage tracking, a user a month billed annually; 15-day free trial",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/routeiq/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "mb-nut-more",
+      "claim": "Nutshell's app: push notifications for hot leads and tasks; its mobile page doesn't mention offline use",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/mobile-crm (read December 30, 2026)"
+    },
+    {
+      "id": "mb-pd-more",
+      "claim": "Nearby shows addresses of contacts, organizations and deals, default radius 10km (10 km is about 6 miles), can search a wider area and open an address in a navigation app; the card scanner scans one contact at a time and asks you to review",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/the-nearby-feature and https://support.pipedrive.com/en/article/card-scanner-mobile (read December 30, 2026)"
+    },
+    {
+      "id": "mb-cap-more",
+      "claim": "Capsule's app takes text or audio notes and prompts for a note after a call; the app is on every plan",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/features/mobile-app/ (read December 30, 2026)"
+    },
+    {
+      "id": "mb-hs-more",
+      "claim": "HubSpot's app records a meeting with one tap and Breeze saves a summary to the CRM; Breeze answers questions about deals and contacts; the page doesn't mention a map or offline use",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/mobile (read December 30, 2026)"
+    },
+    {
+      "id": "badger",
+      "claim": "Badger Maps plans routes, tracks mileage and connects to CRMs; Business is $58 a user a month billed annually",
+      "status": "supported",
+      "evidence": "https://www.badgermapping.com/ and https://www.badgermapping.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "spotio",
+      "claim": "SPOTIO has territories, route planning, activity tracking and CRM sync, a door-to-door sales page, and a 5-user minimum on every plan",
+      "status": "supported",
+      "evidence": "https://spotio.com/ and https://spotio.com/plans/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Free help: live support, onboarding, and moving your data over; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Workflow automation: on every plan, including Free; Sales forecasting: from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Territory management: from Enterprise; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Accounting: connects to Xero and QuickBooks; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Mobile app: from Starter; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Sales, service, marketing, and commerce: all in one app on Starter; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Mobile apps: for iPhone and Android; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Relationship view: see who on your team knows whom; Email campaigns: personalized emails to a list, on every plan; No hidden limits: on contacts, custom fields, or pipelines; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro; Lead credits: 5 on Growth and 100 on Pro, for finding new people",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

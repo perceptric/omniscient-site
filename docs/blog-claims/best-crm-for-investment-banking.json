@@ -1,82 +1,82 @@
 {
-  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' pricing, product and help pages, read December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "affinity",
-      "claim": "Essential $2,000, Scale $2,300 and Advanced $2,700 a user a year, about $167 a month on Essential; contract minimum; automatic email and calendar capture; relationship scores; notetaker and AI chat, Gmail and Outlook add-ins and mobile app from Scale; workflow automation and PitchBook from Advanced; made for private capital",
+      "claim": "Essential $2,000, Scale $2,300 and Advanced $2,700 a user a year, about $167 a month on Essential, Enterprise custom price; contract minimum on every plan, size not given; automatic email and calendar capture, relationship scores, reminders, onboarding and data import on every plan; notetaker, AI chat, Ascend agents, MCP, Gmail and Outlook add-ins and mobile app from Scale; workflow automation, packaged integrations and PitchBook from Advanced; the table ticks restricted opportunities (a per-deal allow list), team and fund permissions and single sign-on only on Enterprise",
       "status": "supported",
-      "evidence": "https://www.affinity.co/pricing"
+      "evidence": "https://www.affinity.co/pricing (read December 30, 2026)"
     },
     {
       "id": "omniscient",
-      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra $0.04, $0.04 and $0.03; LinkedIn sending from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, skills on Pro, no free seats; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra $0.04, $0.04 and $0.03; LinkedIn sending from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, Ask Otto and skills on Pro; roles, field permissions, SSO and audit logs on Enterprise; about 100 apps; 14-day trial, no card; Gmail and Outlook sync up to a year back, and each person picks how much of their email the team sees; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing and https://tryomniscient.com/product/email-sync/ (read December 30, 2026)"
     },
     {
       "id": "salesforce",
-      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack; Pro Suite $100 with quotes and forecasting, 5 flows per org and API access for an extra $25 a user a month; Core $195; 30-day trial",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/sales/pricing/"
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026)"
     },
     {
       "id": "attio",
-      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
+      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats, with private lists and full email sharing; Pro $100 with one seat then $79, with sequences, call intelligence, custom objects and access by team or person; Ultra $1,000; MCP on every plan",
       "status": "supported",
-      "evidence": "https://attio.com/pricing"
+      "evidence": "https://attio.com/pricing (read December 30, 2026)"
     },
     {
       "id": "dynamics",
-      "claim": "Sales Professional $65, Enterprise $105 with Copilot, Premium $150; Copilot in Outlook creates and edits records and drafts emails",
+      "claim": "Sales Professional $65, Enterprise $105, Premium $150 a user a month, paid yearly; free trial; the comparison table lists Copilot in Dynamics, Outlook and Teams, forecasting and custom apps from Enterprise and not on Professional, and basic who knows whom from Enterprise (learn.microsoft.com/en-us/dynamics365/sales/digital-selling, read December 30, 2026), the enhanced version on Premium; Copilot in Outlook creates and edits records, sums up threads and drafts replies",
       "status": "supported",
-      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing (read December 30, 2026)"
     },
     {
       "id": "folk",
-      "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; MCP on every plan; 14-day trial, no card",
+      "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80 with group-level permissions; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; Follow-up Assistant says when a conversation goes quiet, on every plan; view-only share links; MCP on every plan; 14-day trial, no card",
       "status": "supported",
-      "evidence": "https://www.folk.app/pricing"
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     },
     {
       "id": "copper",
-      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation, reports and team permissions; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; free trial, no card",
       "status": "supported",
-      "evidence": "https://www.copper.com/pricing"
+      "evidence": "https://www.copper.com/pricing (read December 30, 2026) and https://support.copper.com/en/articles/9533612-working-with-new-pipelines (read December 30, 2026)"
     },
     {
       "id": "pipedrive",
-      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "claim": "Prices not readable (the page blocked curl and a browser again on December 30, 2026); email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing, LeadBooster and visibility groups from Premium, which has 25 sequences and 150 automations; no contact limit; 2,500 leads and deals a seat on Lite and 5,000 on Growth; Nova meeting briefings on every plan",
       "status": "supported",
-      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans, https://support.pipedrive.com/en/article/usage-limits-in-pipedrive, https://support.pipedrive.com/en/article/visibility-groups and https://support.pipedrive.com/en/article/nova (read December 30, 2026)"
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter $20 a seat, lower for new customers; Professional $100 a seat ($90 billed yearly) plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales"
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm and https://www.hubspot.com/pricing/sales (read December 30, 2026)"
     },
     {
       "id": "af-ib",
-      "claim": "Affinity scores relationships from email and calendar and shows the warmest path; buyer and lender lists, deal-level permissions for information barriers and access logs",
+      "claim": "Affinity scores relationships from email and calendar and shows the warmest path; buyer and lender lists inside the CRM, deal-level permission sets for information barriers and access logs",
       "status": "supported",
-      "evidence": "https://www.affinity.co/solutions/investment-banking"
+      "evidence": "https://www.affinity.co/solutions/investment-banking (read December 30, 2026)"
     },
     {
       "id": "sf-fin",
       "claim": "Salesforce's financial services product starts at $350 a user a month",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/financial-services/cloud/"
+      "evidence": "https://www.salesforce.com/financial-services/cloud/ (read December 30, 2026)"
     },
     {
       "id": "so-omni",
       "claim": "Omniscient's security page covers encryption, per-person sharing rules, change history and no training on customer data, and does not list a SOC 2 report",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/security/"
+      "evidence": "https://tryomniscient.com/security/ (read December 30, 2026)"
     },
     {
       "id": "math",
-      "claim": "Six people, 12 months: Affinity 6 x 2,000 = $12,000, 6 x 2,700 = $16,200; Omniscient 6 x 139 x 12 = $10,008; Salesforce 6 x 100 x 12 = $7,200, 6 x 350 x 12 = $25,200; Attio Plus (40 + 5 x 35) x 12 = $2,580, Pro (100 + 5 x 79) x 12 = $5,940; Dynamics 6 x 65 x 12 = $4,680; folk 6 x 48 x 12 = $3,456; Copper 6 x 59 x 12 = $4,248; HubSpot 6 x 20 x 12 = $1,440",
+      "claim": "Six people, 12 months: Affinity 6 x 2,000 = $12,000, 6 x 2,300 = $13,800; Omniscient 6 x 139 x 12 = $10,008; Salesforce 6 x 100 x 12 = $7,200, 6 x 350 x 12 = $25,200; Attio Plus (40 + 5 x 35) x 12 = $2,580, Pro (100 + 5 x 79) x 12 = $5,940; Dynamics 6 x 65 x 12 = $4,680, 6 x 105 x 12 = $7,560; folk 6 x 48 x 12 = $3,456; Copper 6 x 59 x 12 = $4,248; HubSpot 6 x 20 x 12 = $1,440",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "The boutique with 700 owners, 120 buyers, 200 owners, 30 small companies, 50 names and seven years of coffee are illustrations",
+      "claim": "The boutique with 700 owners, 120 buyers, 200 owners, 30 family shops, an $80 million car wash chain, 50 names, months of last contact and seven years of coffee are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -109,6 +109,54 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-affinity",
+      "claim": "Feature list: Automatic email and calendar capture: on every plan; Relationship scoring: shows who can make the warmest introduction, on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced; Slack and Salesforce integrations: from Advanced; PitchBook data: from Advanced, if you have your own PitchBook subscription; Single sign-on: on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Slack: included with Starter at no extra cost; Mobile app: from Starter; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Custom objects: from Pro; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Email sync: from Growth, with one account a user; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dynamics",
+      "claim": "Dynamics 365 Sales feature list: accounts, contacts, opportunities, Microsoft 365, reports with Excel export and mobile app on every plan; Copilot in Outlook, meeting preparation summaries, forecasting and custom apps with extra licenses from Enterprise; basic who knows whom from Enterprise (learn.microsoft.com/en-us/dynamics365/sales/digital-selling, read December 30, 2026), the enhanced version on Premium",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing (read December 30, 2026)",
+      "status": "supported"
     }
   ]
 }

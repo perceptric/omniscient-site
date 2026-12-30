@@ -11,13 +11,13 @@
     },
     {
       "id": "example",
-      "claim": "An 85-person company, a 400-person company as a guess, 2,000 contacts, a test of 50 records, top 30 accounts by hand, a size split at 50 people",
+      "claim": "Julie Moreau at Mirabel Routes, 85 people, in Lyon; a list of 140 industries; a split at 50 people; a baker with 60 customers; top 30 accounts by hand; 2,000 contacts; a test of 50 records; two minutes a person; 14 months in a role; 30 fields of which 25 go unused",
       "status": "example",
-      "evidence": "Sample sizes"
+      "evidence": "Sample sizes, worded as 'say'"
     },
     {
       "id": "test",
-      "claim": "41 of 50 = 82%; 37 of 41 = 90%; 2,000 x 82% = 1,640; about 10% of those, roughly 160, wrong",
+      "claim": "41 of 50 = 82%; 37 of 41 = 90%; 2,000 x 82% = 1,640; 1,640 x 90% = about 1,480 right and about 160 wrong",
       "status": "math",
       "evidence": "41/50, 37/41 = 90.2%, 1,640 x 9.8% = 160"
     },
@@ -29,9 +29,15 @@
     },
     {
       "id": "omniscient-clean",
-      "claim": "Omniscient fills in emails and company details, merges duplicates with full history, with undo",
+      "claim": "Omniscient fills in industry, size and location for a saved company and looks for a saved person's work email; every value shows its source and can be undone; duplicates merge with full history",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/clean-data/"
+      "evidence": "https://tryomniscient.com/product/clean-data/ (read December 30, 2026)"
+    },
+    {
+      "id": "hours",
+      "claim": "2,000 contacts x 2 minutes = 4,000 minutes = about 67 hours",
+      "status": "math",
+      "evidence": "4,000 / 60 = 66.7"
     }
   ]
 }

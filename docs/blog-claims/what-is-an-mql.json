@@ -17,27 +17,21 @@
     },
     {
       "id": "example",
-      "claim": "200 leads in a month, a builder with 60 staff, points of 20, 15, 10, 5 and -10 with a line at 60, 20 to 200 staff",
+      "claim": "140 downloads; vet clinic software; Priya with four locations, Tom, Zoe; points of 20, 15, 10, 5 and -10 with a line at 60; 2 to 20 locations; 90 days without a visit; one working day and four tries; a team of three; ten more points",
       "status": "example",
-      "evidence": "Sample rules"
+      "evidence": "Sample rules and people, worded as 'let's say'"
     },
     {
       "id": "manager",
-      "claim": "20 + 15 + 15 + 15 + 10 = 75",
+      "claim": "Priya: 20 + 15 + 15 + 15 + 10 = 75 (50 for fit, 25 for interest), before the webinar",
       "status": "math",
       "evidence": "Fit 50 plus interest 25"
     },
     {
-      "id": "painter",
-      "claim": "20 + 15 + 10 = 45",
-      "status": "math",
-      "evidence": "Industry, owner, guide"
-    },
-    {
       "id": "lookback",
-      "claim": "14 of 20 customers saw pricing and 5 came to a webinar; 10 or 12 points",
+      "claim": "14 of the last 20 customers saw pricing and 5 came to a webinar; 10 or 12 points",
       "status": "example",
-      "evidence": "Sample counts, worded as 'if'"
+      "evidence": "Sample counts, worded as 'let's say'"
     },
     {
       "id": "accepted",
@@ -47,15 +41,33 @@
     },
     {
       "id": "omniscient-score",
-      "claim": "Omniscient scores records and shows website visits, emails and calls",
+      "claim": "Omniscient gives each person a fit score based on your best customers, on every plan; website visitors are on Pro",
       "status": "supported",
-      "evidence": ".claude/skills/omniscient-positioning/SKILL.md, https://tryomniscient.com/pricing/"
+      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/pricing/"
     },
     {
       "id": "omniscient-route",
       "claim": "A workflow can set the owner of a new lead and alert them in Slack",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "tom",
+      "claim": "Tom: 20 + 15 + 10 = 45 (35 for fit)",
+      "status": "math",
+      "evidence": "Clinic, runs the schedule, guide"
+    },
+    {
+      "id": "zoe",
+      "claim": "Zoe: 10 + 5 - 10 = 5 (15 for the guide and the emails, minus 10)",
+      "status": "math",
+      "evidence": "10 + 5 = 15; 15 - 10 = 5"
+    },
+    {
+      "id": "visitors-picture",
+      "claim": "14 pages in 4 visits, in the picture's first row",
+      "status": "example",
+      "evidence": "Shown in assets/blog/product/website-visitors.webp"
     }
   ]
 }

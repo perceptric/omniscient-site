@@ -1,12 +1,12 @@
 {
-  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' pricing and product pages, read December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "dex",
-      "claim": "Premium $12 a month, Professional $20, Team $39 a seat with two seats minimum; LinkedIn sync up to 2,500 connections on Premium and 9,000 on Professional; 7-day trial with a card; Gmail, Outlook, calendar and WhatsApp; birthdays and reminders",
+      "claim": "Premium $12 a month billed yearly or $20 monthly, Professional $20 billed yearly, Team $39 a seat with two seats minimum; LinkedIn sync up to 2,500 connections on Premium and 9,000 on Professional; Outlook integration listed on Professional; 7-day trial with a card; no free plan; Gmail, calendar and WhatsApp; birthdays and keep-in-touch reminders; never sells data",
       "status": "supported",
-      "evidence": "https://getdex.com/pricing"
+      "evidence": "https://getdex.com/pricing (read in a browser December 30, 2026)"
     },
     {
       "id": "capsule",
@@ -34,15 +34,15 @@
     },
     {
       "id": "bigin",
-      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI; US prices don't load",
+      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone and card scanner; Express $7 a user a month billed yearly with 50,000 records and email; apps for iOS, iPadOS, Android and macOS",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+      "evidence": "https://www.bigin.com/pricing.html (read in a browser December 30, 2026)"
     },
     {
       "id": "lacrm",
-      "claim": "One plan at $15 a user plus tax; 30-day trial with no card; free phone and email support; best under 50,000 contacts and companies; daily agenda email; Google or Outlook",
+      "claim": "One plan at $15 a user plus tax; 30-day trial with no card; free phone and email support, also in the trial; an email every morning with everything due that day; Google or Outlook email and calendar sync",
       "status": "supported",
-      "evidence": "https://www.lessannoyingcrm.com/pricing"
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/ (read December 30, 2026)"
     },
     {
       "id": "twenty",
@@ -58,7 +58,7 @@
     },
     {
       "id": "example",
-      "claim": "380 contacts, the 15 and the 60, 45 days, 12 people, 20 seconds and Jun are illustrations",
+      "claim": "380 contacts, the 15 and the 60, 45 days, 12 people in Lisbon, about 150 friends in 500 records, 20 seconds, Jun, Maria, the wedding",
       "status": "example",
       "evidence": "In the text"
     },
@@ -79,6 +79,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "dex-jobs",
+      "claim": "Dex lets you know when your LinkedIn connections change their title",
+      "status": "supported",
+      "evidence": "https://getdex.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "folk Standard: one synced account a member, WhatsApp counts as one; last 30 interactions; business card scan in the mobile app; Follow-up Assistant shows when a conversation goes quiet and drafts a reply",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omni-private",
+      "claim": "Each person chooses what the team sees and can keep their email private; up to a year of email history",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/ (read December 30, 2026)"
+    },
+    {
+      "id": "omni-jobs",
+      "claim": "The Chrome extension shows when a title or company on LinkedIn differs from the record",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and docs/omniscient-description.md"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: Keep-in-touch reminders: so you don't lose touch with people; Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Birthday alerts: an easy reason to say hi; Apps everywhere: mobile, web, desktop, and a browser extension; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule-free-plan",
+      "claim": "Feature list: 250 contacts: for up to two users; One sales pipeline: with your own stages; Five custom fields: for the details you care about; Custom task types: to match how you work; Gmail or Outlook sending: send emails from your own account; On Growth: email sync, automations, project boards, and AI summaries",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio-free-plan",
+      "claim": "Feature list: Three seats and 50,000 records: a lot of room for free; Email and calendar sync: your team sees subject lines but not the full emails; Automatic records: contacts and companies get created from your inbox; Automatic enrichment: company details get filled in for you; Workflows: with 250 workspace credits a month; Ask Attio: 200 AI credits per user a month; MCP: connect Claude or ChatGPT to your CRM",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Stay-in-touch reminders: weekly, monthly, or whatever you choose; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; 25,000 contacts: plus deals, tasks, and pipelines; Tags and saved segments: group your contacts and find them again fast; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-bigin-free-plan",
+      "claim": "Feature list: 500 records: contacts, companies, deals, activities, and notes all count; Mobile apps: for iPhone, iPad, Android, and Mac; Business card scanner: turns a card into a contact; One pipeline: with stages you can rename; Built-in phone: make, receive, and record calls; Three automations: for simple repeating steps; Zapier and MCP: connect other apps and AI tools; On Express: email and WhatsApp, 50,000 records, and QuickBooks",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; File storage: 25GB for each user; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

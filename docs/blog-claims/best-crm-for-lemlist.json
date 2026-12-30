@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Vendors' lemlist integration and pricing pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "lemlist's, Smartlead's and the CRMs' integration and pricing pages, read December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "attio",
@@ -58,31 +58,31 @@
     },
     {
       "id": "le-at",
-      "claim": "Attio adds contacts to lemlist campaigns one by one or in bulk, skips people already in another campaign and tracks activity",
+      "claim": "Attio's lemlist app adds contacts to campaigns one by one or in bulk, skips people already in another campaign, finds emails and phone numbers, tracks activity and connects with a lemlist API key; lemlist triggers in Attio update statuses, create deals and alert owners in Slack",
       "status": "supported",
-      "evidence": "https://attio.com/apps/lemlist"
+      "evidence": "https://attio.com/apps/lemlist and https://www.lemlist.com/integrations/attio (read December 30, 2026)"
     },
     {
       "id": "le-cap",
-      "claim": "Capsule connects to lemlist and its database of prospects",
+      "claim": "Capsule's native lemlist integration records activity in the CRM and creates contacts and opportunities on set triggers, on Free, Starter, Growth, Advanced and Ultimate",
       "status": "supported",
-      "evidence": "https://capsulecrm.com/integrations/lemlist"
+      "evidence": "https://capsulecrm.com/integrations/lemlist (read December 30, 2026)"
     },
     {
       "id": "le-clar",
-      "claim": "Clarify adds leads to lemlist campaigns and shows opens and replies on the record",
+      "claim": "Clarify's Rep adds leads to lemlist campaigns, shows opens and replies on the record and can pause outreach when a deal moves forward",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/integrations/lemlist"
+      "evidence": "https://www.clarify.ai/integrations/lemlist (read December 30, 2026)"
     },
     {
       "id": "le-zap",
-      "claim": "Zapier connects lemlist with HubSpot, Pipedrive, Close, Salesforce and Zoho CRM",
+      "claim": "lemlist connects to Close and Zoho CRM via Zapier",
       "status": "supported",
-      "evidence": "https://zapier.com/apps/lemlist/integrations"
+      "evidence": "https://www.lemlist.com/integrations and https://zapier.com/apps/lemlist/integrations (read December 30, 2026)"
     },
     {
       "id": "example",
-      "claim": "The team of three with eight inboxes, 3,000 emails, 90 replies, 35 not-nows, 40 clinics, 11:52, 12 minutes and Thursday at 12:50 are illustrations",
+      "claim": "Dr. Novak and the clinic, the team of three with eight inboxes, 3,000 emails, 90 replies (four or five a working day), 35 not-nows, 40 clinics, 80 that didn't answer, 12 minutes and Thursday at 12:50",
       "status": "example",
       "evidence": "In the text"
     },
@@ -103,6 +103,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "le-hub",
+      "claim": "lemlist's own HubSpot sync: import from HubSpot lists, sent, opened, clicked, replied and bounced emails on the timeline, choose which activity syncs, leads leave a sequence when a deal is created or lifecycle stage changes",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/integrations/hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "le-pipe",
+      "claim": "lemlist's own two-way Pipedrive sync: emails, LinkedIn steps and calls logged on the person, replies as notes, rules for when people, organizations and deals are created, campaigns from Pipedrive filters",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/integrations/pipedrive (read December 30, 2026)"
+    },
+    {
+      "id": "le-sf",
+      "claim": "lemlist's own Salesforce sync: import from views and reports, duplicate check, emails, calls, clicks, replies and bounces logged, sync direction per field, past Salesforce activity shown in lemlist",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/integrations/salesforce (read December 30, 2026)"
+    },
+    {
+      "id": "le-price",
+      "claim": "lemlist Email from $55 a month billed yearly with unlimited users; HubSpot, Salesforce and Pipedrive connections on every plan; working in lemlist from your CRM on Enterprise; email, LinkedIn and calls",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "smartlead",
+      "claim": "Smartlead's integrations page lists HubSpot, Salesforce, Pipedrive, Attio and Zoho CRM and doesn't mention Clarify, Capsule or Close; its FAQ says Salesforce syncs through OutboundSync; API and webhooks; Base plan $39 a month",
+      "status": "supported",
+      "evidence": "https://www.smartlead.ai/integrations and https://www.smartlead.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Zoho CRM Standard $14 (US) a user a month billed yearly, with cadences from Standard; free for 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026) and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "three",
+      "claim": "Three people: Clarify $40 for the team; Capsule 3 x $18 = $54; HubSpot 3 x $20 = $60; Salesforce 3 x $25 = $75; Close 3 x $35 = $105; Omniscient 3 x $39 = $117 and 3 x 750 = 2,250 contacts",
+      "status": "math",
+      "evidence": "Sums from the plan prices in this log"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Sequences: automated outreach, from Pro; Automatic records: contacts and companies get created from your email and calendar; Workflows: automations that run on monthly credits, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: AI sales agent: on every plan, including Free; Email campaigns: one at a time on Free; Enrichment: fills in contact details without using credits; Unlimited seats: invite everyone, on every plan; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Email sync: from Growth, with one account a user; Email sequences: 5 per company on Growth and 25 on Premium; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Forecast view: your expected revenue by stage, from Growth; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Slack: included with Starter at no extra cost; Quotes and forecasting: from Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Texting: send texts from the CRM, also billed on top; Predictive Dialer: on Scale; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Workflow automation: on every plan, including Free; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

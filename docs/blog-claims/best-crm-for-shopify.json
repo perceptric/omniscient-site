@@ -76,15 +76,15 @@
     },
     {
       "id": "capsule-shopify",
-      "claim": "A sale creates a contact with order number, items and total value; cart activity; project boards",
+      "claim": "Through Zapier, on a Zapier plan with multi-step Zaps: a sale creates a contact with order number, items and total value; abandoned carts create contacts; orders can go to project boards; available on every Capsule plan, Free included",
       "status": "supported",
-      "evidence": "https://capsulecrm.com/integrations/shopify/"
+      "evidence": "https://capsulecrm.com/integrations/shopify/ (read December 30, 2026)"
     },
     {
       "id": "nutshell-shopify",
-      "claim": "Contacts from new paid orders, leads from abandoned carts; every plan at no extra cost; Nutshell sets up the connection",
+      "claim": "Contacts from new paid orders, leads from abandoned carts; every plan at no extra cost; Nutshell sets up, maintains and pays for the Zapier connection (AppConnect)",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/integrations/shopify"
+      "evidence": "https://www.nutshell.com/integrations/shopify (read December 30, 2026)"
     },
     {
       "id": "zapier-shopify",
@@ -106,9 +106,9 @@
     },
     {
       "id": "example",
-      "claim": "A candle shop with a hotel group order of four hundred, a $3,000 trade basket, 1,900 shoppers, a search for hotels in Vermont with 20 to 80 rooms, 11pm",
+      "claim": "Marco's one bottle at 11 PM, a $9 hot sauce, 14 delis, 10% off, a grocery order of 400 bottles, a $3,000 cart, 20 and forty bottles, 1,900 shoppers, 5,000 shoppers, 900 supermarkets in four countries, six bottles, six weeks and delis in Vermont are illustrations",
       "status": "example",
-      "evidence": "a sample shop"
+      "evidence": "A sample shop, in the text"
     },
     {
       "id": "omniscient-full",
@@ -121,6 +121,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "nutshell-email",
+      "claim": "Email marketing contacts from $5 a month for up to 100 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-klaviyo",
+      "claim": "Free: 250 active profiles, 500 emails a month, reviews for 50 orders a month, Customer Agent with 10 resolutions, Helpdesk with 10 tickets; Email $20 a month for 500 profiles and up to 5,000 emails; campaigns, flows and segmentation on every plan; A/B testing on paid plans; SMS and WhatsApp; Customer Hub; Composer; over 400 built-in integrations; guided Shopify setup with sign-up form, welcome email and abandoned-checkout flow",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing and https://apps.shopify.com/klaviyo-email-marketing (read December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot-free-plan",
+      "claim": "Feature list: Contact management: up to 1,000 contacts with their full history; Deal pipeline: see your sales on a board; Forms and chatbot builder: collect leads from your website; Email templates: reuse your best emails; Email tracking: find out when someone opens your email; Shared inbox and ticketing: keep customer questions in one place; Mobile app: for iPhone and Android; Over 2,000 app connections: through the HubSpot marketplace",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Project boards: manage the work after you win it, with five on Growth; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Accounting: connects to Xero and QuickBooks; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Email sync: on every plan; Sales automation: from Pro; Calendar sync: one-way or two-way, with Google and Office 365; AI chatbot: on every plan; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Unlimited users and leads: from Essentials; Power Dialer: calls through a list for you, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio-free-plan",
+      "claim": "Feature list: Three seats and 50,000 records: a lot of room for free; Automatic records: contacts and companies get created from your inbox; Automatic enrichment: company details get filled in for you; Email and calendar sync: your team sees subject lines but not the full emails; Workflows: with 250 workspace credits a month; Ask Attio: 200 AI credits per user a month; MCP: connect Claude or ChatGPT to your CRM; On Pro: sequences, call intelligence, and custom objects",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

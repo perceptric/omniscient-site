@@ -11,27 +11,33 @@
     },
     {
       "id": "example",
-      "claim": "Message at 4:40, hotel group with 220 staff, restaurant chain with 90 staff, 60 pages of fabric, a call at 11",
+      "claim": "Hotel group with 220 staff, café with 6, restaurant chain with 90, a call at 10 or 11, May 1, Tuesday at 2, five leads a week, twelve boxes, five hospitals, Dev and Chiara",
       "status": "example",
       "evidence": "Sample inquiries for a uniform supplier"
     },
     {
       "id": "slow",
-      "claim": "40 inquiries: 10 wins = 25%; 6 wins = 15%; 4 fewer x $2,000 = $8,000",
+      "claim": "40 leads: 10 wins = 25%, 10 x $2,000 = $20,000; 6 wins = 15%, 6 x $2,000 = $12,000; 4 fewer x $2,000 = $8,000",
       "status": "math",
-      "evidence": "Sample numbers, the text says they are there to show the sum"
+      "evidence": "Sample numbers, the text says they are there to show the math"
     },
     {
       "id": "omniscient-inbound",
-      "claim": "Workflows start when a lead comes in, set an owner, wait and send Slack messages",
+      "claim": "A form submission starts a workflow that sets the owner, alerts them in Slack and sends the first email from the owner's mailbox",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/workflows/"
+      "evidence": "https://tryomniscient.com/solutions/inbound/ and https://tryomniscient.com/product/workflows/ (read December 30, 2026)"
     },
     {
       "id": "omniscient-inbox",
       "claim": "Emails that need a reply come first",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "shoe",
+      "claim": "Boots in a size 39 and an answer by Friday",
+      "status": "example",
+      "evidence": "Opening picture"
     }
   ]
 }

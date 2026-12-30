@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "A list of 200 companies with 20 on top, companies with 50 to 500 staff, a 3,000-person firm, a company with 12 employees",
+      "claim": "A list of 200 companies with 20 on top; vet groups with 5 to 50 clinics; Priya's seven clinics; a 3,000-person company (2,999 others); three articles a week becoming twenty; 200 articles; ten won deals with seven or two flagged",
       "status": "example",
       "evidence": "Sample sizes, worded as 'say you sell'"
     },
@@ -23,9 +23,9 @@
     },
     {
       "id": "omniscient-visits",
-      "claim": "Omniscient shows companies that visited your site and job changes on saved leads",
+      "claim": "Omniscient shows companies that visited your site, on Pro, and job changes on saved leads; the picture shows Brightline Freight with 14 pages and 4 visits",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/pricing/ (read December 30, 2026)"
     }
   ]
 }

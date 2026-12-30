@@ -11,7 +11,7 @@
     },
     {
       "id": "list",
-      "claim": "A list of 20 signals, numbered 8 to 20 across the sections; slide 14; 40 accounts; the last 14 days; a page visit at 9:42",
+      "claim": "A list of 20 signals; slide 14; 40 accounts and time for three calls; the last 14 days; a page visit at 9:42; 20 minutes of arguing; four days and an hour to reply",
       "status": "example",
       "evidence": "Own list and sample sizes"
     },
@@ -23,9 +23,9 @@
     },
     {
       "id": "omniscient-signals",
-      "claim": "Job changes and new roles on saved leads; emails that need a reply rise to the top; website visitors",
+      "claim": "Job changes and new roles on saved leads; Market Signals shows companies hiring for roles that match what you sell, on every plan; website visitors and deal updates from calls and emails on Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/email-sync/"
+      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/pricing (read December 30, 2026)"
     },
     {
       "id": "omniscient-updates",

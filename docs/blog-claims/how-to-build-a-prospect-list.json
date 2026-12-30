@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "10,000 bought names, 50 kept from about 70 found, 60 staff, within 50 miles, 30 to 200 staff, a 40-person company, checked on January 8",
+      "claim": "10,000 bought names, 50 kept from about 70 found, 60 staff, within 50 miles, 20 minutes north, 30 to 200 people, a 40-person company, checked on January 8",
       "status": "example",
       "evidence": "Sample list for a forklift rental company"
     },
@@ -32,6 +32,12 @@
       "claim": "Describe who you want, get names with work emails, save the ones you tick; people already in your CRM are marked",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/prospecting/"
+    },
+    {
+      "id": "week",
+      "claim": "50 companies at ten a day is five working days, a full week",
+      "status": "math",
+      "evidence": "50 / 10 = 5"
     }
   ]
 }

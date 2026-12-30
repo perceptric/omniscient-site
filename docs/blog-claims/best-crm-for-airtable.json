@@ -76,9 +76,9 @@
     },
     {
       "id": "nutshell-airtable",
-      "claim": "New Nutshell contacts from new Airtable records; new Nutshell leads added to Airtable; Nutshell sets up, maintains and pays for the connection",
+      "claim": "New Nutshell contacts from new Airtable records; new Nutshell leads added to Airtable; Nutshell sets up, maintains and pays for the Zapier connection; later edits aren't mentioned",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/integrations/airtable"
+      "evidence": "https://www.nutshell.com/integrations/airtable (read December 30, 2026)"
     },
     {
       "id": "zapier-airtable",
@@ -88,13 +88,13 @@
     },
     {
       "id": "five",
-      "claim": "5 x $39 = $195; $40 + 4 x $35 = $180; 5 x $20 = $100; 5 x $25 = $125; 5 x $100 = $500; 5 x $35 = $175; 5 x $13 = $65; 5 x $42 = $210; 5 x $48 = $240",
+      "claim": "5 x $39 = $195; $40 + 4 x $35 = $180; 5 x $20 = $100 (HubSpot Starter, and Airtable Team); 5 x $25 = $125; 5 x $35 = $175; 5 x $13 = $65; 5 x $42 = $210; 5 x $48 = $240",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Automation number eleven, a list of thirty contacts, fifty rows, five thousand rows, the best ten and a hundred more",
+      "claim": "A packaging company with 5,000 boxes, 30 contacts, skincare brands with 10 to 50 people, 50 rows, 50 real contacts and ten favorite customers",
       "status": "example",
       "evidence": "sample numbers for a story"
     },
@@ -109,6 +109,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "airtable-prices",
+      "claim": "Airtable has a Free plan; Team is $20 a user a month and Business $45 billed yearly; Enterprise Scale is custom; users with edit permissions are charged on Team and Business and read-only collaborators aren't",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-airtable",
+      "claim": "Relational databases with linked records, automations, interfaces, views, reporting, AI agents, portals for guest users, and sales CRM and pipeline templates",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/pricing and https://www.airtable.com/solutions/sales (read December 30, 2026)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Workflows: automations that run on monthly credits, on every plan; Custom objects: from Pro; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Reporting dashboard: one place for your sales, marketing, and support numbers; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; API access: a paid extra on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Free data move: from HubSpot, Salesforce, Pipedrive, and others; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Free help: live support, onboarding, and moving your data over; Sales automation: from Pro; Calendar sync: one-way or two-way, with Google and Office 365; AI chatbot: on every plan; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Pipeline views: a board of your contacts, on every plan; Email, calendar, and WhatsApp sync: on every plan; Deals and custom objects: from Premium; Unlimited contacts: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-objects",
+      "claim": "HubSpot lists custom objects under Sales Hub Enterprise",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales (read December 30, 2026)"
     }
   ]
 }

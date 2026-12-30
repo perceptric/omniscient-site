@@ -5,146 +5,197 @@ target_keyword: "go to market strategy"
 meta_description: "A go-to-market strategy is your plan for reaching customers with something new. Answer six questions, copy a one-page example and plan your first 90 days."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Six questions a go-to-market strategy has to answer, a one-page example, and a plan for the first 90 days."
+updated: 2026-12-30
+summary: "What a go-to-market strategy is, six questions to answer, a one-page example to copy, and a plan for your first 90 days."
 ---
 
 # What Is a Go-to-Market Strategy? Steps and Examples
 
-You've built the thing. It works. Your cousin says it's brilliant.
+It's launch day. You press publish, you post about it, and you refresh the page every four minutes.
 
-Now what? Who hears about it first? What do they pay? Do you call them, or do they find you? And what will you do on the second Tuesday after launch, when the excitement has worn off and there are four customers?
+By dinner, you've got 41 likes and three sign-ups. One is your brother. One is you, testing the form. The third is a stranger from Portugal, and you're very excited about her.
 
-Answering those questions before launch day is your go-to-market strategy.
+Then it's Tuesday, and nobody signs up at all.
 
-**A go-to-market (GTM) strategy is a plan for how you'll bring a product to customers: who it's for, what you'll say, what it costs, how you'll reach them and how you'll know it's working.** You need one for a new product, and also when you take an old one to a new country or a new kind of customer.
+It happens to a lot of good products. People spend months building the thing and about an afternoon thinking about who's going to buy it. A go-to-market strategy is how you do that second part before launch day.
 
-It fits on one page. If it needs a 60-slide deck, it's a business plan wearing a hat.
+It sounds like something you'd need a consultant for, but it fits on one page. In this post, I'll show you what goes on that page, fill one in with you, and help you plan your first 90 days.
 
-## The six questions it has to answer
+## What is a go-to-market strategy?
+
+**A go-to-market strategy, or GTM strategy, is your plan for bringing a product to customers. It says who it's for, what problem it solves, what you'll say, what it costs, how you'll reach people, and how you'll know if it's working.**
+
+You'll want one when you launch something new. It's also useful when you take a product you already have to a new country, or to a new kind of customer.
+
+## What should a go-to-market strategy include?
+
+There are six questions to answer:
 
 ```graphic
 kind: cards
-# A go-to-market strategy on one card each
-team | Who is it for? | One kind of customer, described so you could find them
-search | What problem? | The thing that annoys them enough to pay
-doc | What do we say? | One sentence they'd repeat to a colleague
-money | What does it cost? | A price, and how they pay it
-call | How do we reach them? | Two channels, no more
-chart | How will we know? | A number, and a date
+# The six questions
+team | Who is it for? | One kind of customer, clear enough that you could go and find them
+search | What's the problem? | Something that bothers them enough to pay for a fix
+doc | What will you say? | One sentence they could repeat to a coworker
+money | What does it cost? | The price, and how they'll pay it
+call | How will you reach them? | One or two ways, and no more for now
+chart | How will you know it's working? | A number and a date
 ```
 
-They depend on each other, so answer them in order. The price tells you which channels you can afford. If a customer pays you $20 a month, you can't send a salesperson to meet them. If they pay $20,000, you can't expect them to buy it from a web page at midnight.
+I'd answer them in that order, because each one helps you with the next.
+
+The price is a good example. If someone pays you $20 a month, you can't really fly out to meet them. If they're paying $20,000, they'll probably want to talk to a person before they type in their card number at midnight.
 
 ## A go-to-market strategy example
 
-Say you've built an app that helps property managers handle repair requests. Tenants send a photo, the app picks a plumber, everyone can see when he's coming.
+Let's say you've built an app for property managers. When something breaks, the tenant sends a photo. The app picks a plumber, and everyone can see when he's coming.
 
-Your page might look like this:
+Here's what your page could look like:
 
-| Question | Answer |
+| Question | Your answer |
 |---|---|
-| Who | Property managers with 100 to 500 apartments, in Chicago |
-| Problem | Repair calls eat half the day, and tenants complain that nobody tells them anything |
-| What we say | "Tenants send a photo. You stop answering the phone." |
-| Price | $1.50 per apartment per month, no setup fee |
-| Channels | Phone calls to managers, and a talk at the local landlord association |
-| How we'll know | 10 paying customers and 2,000 apartments by the end of day 90 |
+| Who is it for? | Property managers in Chicago with 100 to 500 apartments |
+| What's the problem? | Repair calls take up half their day, and tenants are annoyed because nobody tells them anything |
+| What will you say? | "Your tenants send a photo, and your phone stops ringing." |
+| What does it cost? | $1.50 per apartment a month, with no setup fee |
+| How will you reach them? | Phone calls, and a talk at the local landlord association |
+| How will you know? | 10 paying customers with 2,000 apartments by day 90 |
 
-Look at what isn't there. Landlords with three apartments. Hotels. New York. The app would work for all of them, and choosing one is what makes the rest of the page possible. "In Chicago" means you can visit. "100 to 500 apartments" means there's one person whose whole day is repairs.
+That's a whole strategy. You could print it and stick it on the fridge.
 
-Check that the numbers hang together, too. Ten customers with 2,000 apartments is 200 each, which fits the range. At $1.50 an apartment that's $300 a month per customer, and $3,000 a month in total. Enough to prove it works. Not enough to hire on yet, and it's good to know that before you start.
+Look at who's missing, though. There's nothing about hotels, or New York, or your aunt who rents out three apartments. The app would probably work for all of them. But if you're only going after Chicago, you can visit people. And if they've got at least 100 apartments, there's usually someone there whose whole day is broken sinks.
 
-## How to build a go-to-market strategy
+It's also worth checking that your numbers fit together:
+
+- 2,000 apartments ÷ 10 customers = 200 apartments each
+- 200 apartments x $1.50 = $300 a month from each customer
+- $300 x 10 customers = $3,000 a month in total
+
+So by day 90, you'd be making $3,000 a month. That's enough to show that it works, but you can't hire anyone with it yet. You want to know that now, before you've told your boss where to put his spreadsheet.
+
+## How to create a go-to-market strategy in 7 steps
+
+Here's how you'd get to a page like that.
 
 ### Step 1: Talk to 15 people who have the problem
 
-Before you write anything. Ask how they deal with it today and what they've tried. Don't show them the product until the end.
+Do this before you write anything down. Ask how they deal with it today, and what they've already tried.
 
-You're listening for words. When three people say "I just want the phone to stop ringing", you've got your sentence.
+Try not to show them your app until the end. I know that's hard. But once you do, they'll start being nice about it, and you'll stop learning things.
 
-### Step 2: Choose one group
+And write down the exact words they use. If three of them say "I just want the phone to stop ringing", you've got your sentence, and you didn't even have to come up with it.
 
-From those 15, who cared most? Who could decide without asking anybody? Who could you find 200 more of?
+### Step 2: Pick one kind of customer
 
-Pick them, and write down who you're leaving for later. "Later" makes it easier to let go.
+Go back through your notes. Who was the most annoyed by the problem? Who could say yes without asking five other people? And who could you find 200 more of?
 
-### Step 3: Write the sentence
+That's your customer. Put everyone else on a list called "later". It's a lot easier to say no to hotels when you're only saying "later".
 
-Say what changes for them, in words they'd use. Then test it: tell five people and ask them the next day what your product does. Whatever they remember is your real message.
+### Step 3: Write your one sentence
 
-### Step 4: Set the price
+Say what gets better for them, in words they'd use. "AI-powered maintenance orchestration" might be true, but nobody's ever said that to their husband over dinner.
 
-Start from what the problem costs them today. If a property manager loses three hours a day to repair calls and that time is worth $25 an hour, that's $75 a day, or about $1,500 over a 20-day working month. Three hundred dollars looks reasonable next to that.
+Then test it. Tell five people your sentence, and ask them the next day what your product does. Whatever they remember is your real message. Sometimes it's better than the one you wrote.
 
-Then ask a few of your 15. Not "would you pay this?", because people are polite. Ask "what are you paying for now that this would replace?"
+### Step 4: Set your price
 
-### Step 5: Pick how you'll sell it
+Start with what the problem costs them now. Say a property manager spends three hours a day on repair calls, and that time is worth $25 an hour:
 
-There are three basic ways, and most companies start with one:
+- 3 hours x $25 = $75 a day
+- $75 x 20 working days = $1,500 a month
 
-| Motion | How it works | Suits |
-|---|---|---|
-| Sales-led | A person talks to each customer | Higher prices, several people deciding |
-| Product-led | People sign up and try it themselves | Low prices, easy to understand |
-| Partner-led | Someone else sells it with their product | Markets where trust is hard to earn |
+Next to that, $300 looks pretty good.
 
-The repair app is sales-led to begin with. Property managers are on the phone all day anyway, and you'll learn more from 50 calls than from 50,000 page views.
+Then go back to a few of your 15 people. If you ask "would you pay $300 for this?", they'll say yes, because they're nice. Ask them "what are you paying for today that this would replace?" You'll get a much more useful answer.
 
-### Step 6: Decide what happens after they say yes
+### Step 5: Choose how you'll sell it
 
-Who sets it up? What does the first week look like? When do you call to check? A launch plan that ends at the signature leaks customers out of the back door while you're busy at the front.
+There are three common ways to do it, and you'll hear people call them "motions":
+
+```graphic
+kind: cols
+# Three ways to sell something new
+col: Sales-led
++ You talk to each customer yourself
++ Good for higher prices, or when a few people have to agree
+- It takes a lot of your time
+col: Product-led
++ People sign up and try it on their own
++ Good for low prices and simple products
+- You find out less about why people leave
+col: Partner-led
++ Another company sells it along with their own product
++ Good when customers only buy from people they trust
+- You have to win over the partner first
+```
+
+I'd start the repair app as sales-led. Property managers are on the phone all day anyway. And 50 calls will teach you things that 50,000 page views won't, like the fact that they all hate the same plumber.
+
+### Step 6: Plan what happens after they say yes
+
+This one gets forgotten a lot. Someone signs up, everybody cheers, and then the customer sits there wondering what to do next.
+
+So decide a few things now. Who sets it up for them? What should they have done by the end of week one? When will you call to ask how it's going?
 
 ### Step 7: Put dates on it
 
-A rough 90-day plan:
+You don't need a big project plan. Something like this will do:
 
 ```steps
-1. Days 1 to 30: Five customers, by hand. Set everything up for them yourself and watch what goes wrong.
-2. Days 31 to 60: Fix the two things they all tripped over. Ask each for one introduction. Give the talk.
-3. Days 61 to 90: Get to ten. Write down what you say on every call, so someone else could do it.
-4. Day 90: Compare with the plan. Change one thing, or do more of the same.
+1. Days 1 to 30: Get five customers. Set everything up for them yourself, and watch where they get stuck.
+2. Days 31 to 60: Fix the two things that tripped everyone up. Give your talk, and ask each customer to introduce you to someone.
+3. Days 61 to 90: Get to ten customers. Write down what you say on your calls, so someone else could do it one day.
+4. Day 90: Look at your page again. Keep going, or change one thing.
 ```
 
-## Go-to-market strategy vs marketing plan
+Setting it up by hand for the first five won't feel very glamorous. But you'll be sitting right there when they click on the wrong thing, and you can't get that from a chart.
 
-People mix these up. A **marketing plan** covers how you'll get attention over a year, for everything you sell. A **go-to-market strategy** is about one product and one group of customers, and it includes the price, the sales approach and what happens after the sale. Marketing is one part of it.
+## What's the difference between a go-to-market strategy and a marketing plan?
 
-## Common mistakes
+People mix these up all the time, and it's easy to see why.
 
-**"It's for everyone."** Then nobody will think it's for them.
+- A **marketing plan** is about how you'll get people's attention, often for everything you sell and for the whole year.
+- A **go-to-market strategy** is about one product and one kind of customer. It also covers the price, how you'll sell, and what happens after someone buys.
 
-**Five channels at once.** You'll do each of them badly and learn nothing about any.
+So marketing is one part of your go-to-market strategy. In our example, it's the talk at the landlord association.
 
-**Launch day as the finish line.** The launch gets you a nice afternoon. The 89 days after it get you customers.
+## Common go-to-market mistakes
 
-**No number.** "Get some traction" can't fail, so it can't teach you anything either.
+If you've done a few of these, you're in good company:
 
-**Not writing down what you hear.** Your first 50 calls are the best market research you'll ever have, and most of it evaporates by the evening.
+- **Making it for everyone.** If your page says "any business that wants to save time", nobody will think you mean them.
+- **Trying five channels at once.** You'll do a bit of each and won't know which one worked. Start with one or two.
+- **Stopping at launch day.** You'll have a fun afternoon. The other 89 days are where the customers come from.
+- **Leaving out the number.** You can't tell if "get some traction" went well. You can tell if you've got ten customers.
+- **Not writing down what people tell you.** You'll have some great conversations in the first month, and you'll have forgotten most of them by the third.
 
-That last one is easy to fix with a tool. When calls, emails and deals are kept together from day one, you can go back in month three and ask what property managers actually complained about. [Omniscient](/for/founders/) is built for that stage: it finds people to talk to, keeps the notes, and answers questions like "what did people say about the price?" with the quotes.
+For that last one, a shared document will do at the start. If you'd like something that does the writing for you, we make [Omniscient](/for/founders/). It helps you find people to talk to and keeps your emails and deals together. On the Pro plan, it also takes notes from your calls and answers questions about them.
 
-![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Three months of calls, one question away")
+So in month three, you could ask it what a customer agreed to, and see where they said it:
 
-## Conclusion
+![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What they agreed to, and what's still open")
 
-A go-to-market strategy is six answers on a page and a date to check them. The hardest is the first, because it means telling yourself that hotels will have to wait.
+## Final thoughts
 
-Fill in the table tonight with your best guesses. Then call one person who has the problem tomorrow morning and find out which guess was wrong. You're on day one.
+A go-to-market strategy is six answers on one page, and a date when you'll check if you were right. Picking one kind of customer is usually the hardest part, because it feels like you're turning people away. You're really just getting to them later.
+
+So copy the table tonight and fill it in with your best guesses. Then call one person who has the problem tomorrow, and find out which guess was wrong. One of them will be, and that's what the calls are for.
+
+And write back to the lady from Portugal. She might have some ideas.
 
 ```faq
 Q: What does go-to-market strategy mean?
-A: It's a plan for bringing a product to customers. It says who the product is for, what problem it solves, what you'll say, what it costs, how you'll reach people and how you'll measure success.
+A: It's your plan for bringing a product to customers. It says who it's for, what problem it solves, what you'll say, what it costs, how you'll reach people and how you'll know if it's working.
 Q: What is an example of a go-to-market strategy?
-A: An app for repair requests goes after property managers with 100 to 500 apartments in Chicago, sells by phone and through a landlord association, charges per apartment, and aims for ten customers in 90 days.
+A: Say you have an app for repair requests. You could go after property managers in Chicago with 100 to 500 apartments, reach them by phone and through a landlord association, charge per apartment, and aim for ten customers in 90 days.
 Q: What are the main parts of a GTM strategy?
-A: The customer, the problem, the message, the price, the channels and the goal. Add a plan for the first weeks after someone buys.
+A: The customer, the problem, the message, the price, the channels and the goal. I'd also add a plan for the first few weeks after someone buys.
 Q: When do you need a go-to-market strategy?
-A: When you launch a product, enter a new country, or start selling to a new kind of customer. If everything about who you sell to stays the same, a marketing plan will do.
+A: When you launch a product, go into a new country or start selling to a new kind of customer. If you're selling the same thing to the same people, a marketing plan is probably enough.
 Q: Who is responsible for go-to-market strategy?
-A: In a startup, usually the founder. In larger companies it's shared by product, marketing and sales, with one person who owns the plan.
+A: In a startup, it's usually the founder. In a bigger company, product, marketing and sales work on it together, and one person should own the plan.
 ```
 
 ```cta
-Keep every early customer conversation, and ask it questions later.
+Keep every early customer conversation in one place, and ask it questions later.
 ```

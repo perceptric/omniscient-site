@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Vendors' Notion integration and pricing pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' Notion integration and pricing pages, read December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "attio",
@@ -58,37 +58,37 @@
     },
     {
       "id": "no-at",
-      "claim": "Attio workflows add rows to a Notion database, create pages and add text to a page",
+      "claim": "Attio's Notion app creates pages (for example a project page when a deal is won), adds rows to a database and adds text to an existing page, from Attio workflows",
       "status": "supported",
-      "evidence": "https://attio.com/apps/notion"
+      "evidence": "https://attio.com/apps/notion (read December 30, 2026)"
     },
     {
       "id": "no-clar",
-      "claim": "Clarify connects to Notion: search pages, pull context into deals and update docs",
+      "claim": "Clarify's Notion integration: Rep searches pages, pulls context into deals and updates docs; an account plan in Notion can be linked to the record",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/integrations/notion"
+      "evidence": "https://www.clarify.ai/integrations/notion (read December 30, 2026)"
     },
     {
       "id": "no-nut",
-      "claim": "Nutshell connects to Notion with Zapier on every plan at no extra cost",
+      "claim": "Nutshell connects to Notion with Zapier on every plan at no extra cost; Nutshell's team can build and maintain it through AppConnect and covers setup and Zapier fees; leads, contacts, companies and opportunities sync both ways",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/integrations/notion"
+      "evidence": "https://www.nutshell.com/integrations/notion (read December 30, 2026)"
     },
     {
       "id": "no-cop",
-      "claim": "Copper lists Notion among its integrations",
+      "claim": "Copper lists Notion among its integrations, through Zapier, available on all plans",
       "status": "supported",
-      "evidence": "https://www.copper.com/integrations/notion"
+      "evidence": "https://www.copper.com/integrations/notion (read December 30, 2026)"
     },
     {
       "id": "no-zap",
-      "claim": "Zapier connects Notion with HubSpot, Pipedrive, Salesforce and Zoho CRM",
+      "claim": "Zapier has templates that connect Notion with HubSpot (form submissions and deal stages to database items), Pipedrive (new deals to items, items to deals) and folk (new companies to items); Twenty and Zoho CRM are on Zapier too",
       "status": "supported",
-      "evidence": "https://zapier.com/apps/notion/integrations"
+      "evidence": "https://zapier.com/apps/notion/integrations/hubspot, https://zapier.com/apps/notion/integrations/pipedrive, https://zapier.com/apps/folk/integrations/notion, https://zapier.com/apps/twenty/integrations (read December 30, 2026)"
     },
     {
       "id": "example",
-      "claim": "The team of six, 143 days, 50 contacts, the 20-page plan, 20 minutes and 15-minute pieces are illustrations",
+      "claim": "The team of six, 143 days, 50 customers, ten minutes on Friday, the 20-page plan, six linked databases, two years, Femke and the 15-minute sessions",
       "status": "example",
       "evidence": "In the text"
     },
@@ -109,6 +109,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "no-omni",
+      "claim": "Notion is on Omniscient's list of about 100 apps, on every plan; MCP for Claude and ChatGPT. Notion has its own MCP server",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and https://www.notion.com/help/notion-mcp (read December 30, 2026)"
+    },
+    {
+      "id": "no-export",
+      "claim": "A Notion database can be exported as a CSV file from the menu at the upper right",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/export-your-content (read December 30, 2026)"
+    },
+    {
+      "id": "folk-quiet",
+      "claim": "folk's Follow-up Assistant shows when a conversation goes quiet and drafts a reply, on every plan; Zapier from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "pipe-fields",
+      "claim": "Pipedrive Lite: 30 custom fields a company; email sync from Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive (read December 30, 2026)"
+    },
+    {
+      "id": "copper-fields",
+      "claim": "Copper Basic: 25 custom fields and 2,500 contacts",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; Custom objects: from Pro; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Call recorder: on every plan, and recording doesn't use credits; Unlimited seats: invite everyone, on every plan; Meeting summaries: 30 credits each; Enrichment: fills in contact details without using credits; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Deals and custom objects: from Premium; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Email sync: on every plan; Free help: live support, onboarding, and moving your data over; Unlimited contacts and storage: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Meeting scheduler: from Pro",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Email templates: on every plan; Mobile apps: on every plan; Workflow automation: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

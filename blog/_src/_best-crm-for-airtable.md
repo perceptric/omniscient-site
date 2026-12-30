@@ -5,63 +5,105 @@ target_keyword: "crm for airtable"
 meta_description: "Compare 9 CRMs for Airtable users. See which ones read your base, which sync both ways, what each costs for five people, and when to stay in Airtable."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Your base can stay. We compare 9 CRMs by how they connect to Airtable, what five people pay, and who should keep their CRM in Airtable."
+updated: 2026-12-30
+summary: "The 9 best CRMs for Airtable, how each one connects to your base, what five people pay, and when to stay where you are."
 ---
 
 # 9 Best CRMs for Airtable Users (2027)
 
-Every Airtable CRM starts the same way. Somebody adds a tab called Leads. It gets a Status column, then a color for each status, then a view called "Follow up!!" with two exclamation marks. For a year or so it's the best CRM anyone in the office has used.
+You built your Airtable CRM on a rainy Sunday, and you're a little bit proud of it.
 
-Then you notice what the base can't see. The buyer replied on Thursday, and the row still says "Waiting". Two of you emailed the same person. The phone call that changed everything lives in one person's head.
+You should be! It has colors. It has a view for every person on the team. There's an emoji in front of each stage, and the one for "Won" is a tiny trophy.
 
-You don't have to throw the base away. Most teams we'd point to this list keep Airtable for projects, stock or content, and give the selling to a CRM that sits next to it. So we compared these 9 on the thing you'll care about most: what passes between the two, and in which direction.
+Then your team grew, and small things started going wrong. A customer replied days ago, but their row still says "Waiting". Two of you emailed the same buyer on the same morning, with different prices. And when you went on vacation, nobody dared to touch the automations.
 
-We make one of them, Omniscient. It's first, and we'll tell you where it falls short for you. Prices are for five people.
+The base is still good. It just can't see your emails or your calls, so somebody has to type everything in.
 
-## Is it time to move the CRM out of Airtable?
+You don't have to throw it away. Most of the CRMs here can sit next to Airtable and pass things back and forth. I'll go over the 9 best ones, how each connects to your base, and what five people would pay.
 
-Stay put if one or two people sell, the list is short, and the base is up to date. Really. A base people use beats a CRM they don't.
+You'll see Omniscient at the top. We make it, so I should tell you right away that it doesn't have a ready-made Airtable connection. I'll explain when that's fine and when you should pick something else.
 
-It's time when you catch yourself doing one of these:
+## Should you move your CRM out of Airtable?
 
-- **Pasting emails into a long text field.** A CRM pulls them in from Gmail or Outlook without you.
-- **Asking "did anyone get back to them?"** in chat, about a row you're both looking at.
-- **Building automation number eleven** to remind people to do what automation number four told them to do.
+Maybe not. If one or two people sell, the list is short, and everyone keeps it up to date, stay where you are. A simple base that people use is better than a fancy CRM that they avoid.
+
+I'd start looking when you notice things like these:
+
+- You're pasting emails into a long text field
+- Someone asks "did anyone get back to them?" at least once a day
+- You've built an automation that reminds people to check another automation
+- Only one person knows how it all works, and she just asked about parental leave
+
+And even then, you don't need to move everything. Here's a split that works well for a small team:
 
 ```graphic
 kind: cols
-# Who keeps what
-> A split that works for a small team
-col: Stays in Airtable
-+ Projects and deadlines
-+ Product lists and stock
-+ Content plans
-+ Anything with ten linked tables
-col: Moves to the CRM
+# What goes where
+> Say you sell custom packaging to small brands
+col: Keep in Airtable
++ Orders and deadlines
++ Boxes and stock
++ Designs waiting for approval
++ Anything with lots of linked tables
+col: Move to the CRM
 + People and companies
 + Emails and meetings
-+ Open deals and amounts
-+ The next step on each one
++ Open deals and prices
++ The next step for each buyer
 ```
 
-## The 9 best CRMs for Airtable users
+## What to look for in a CRM for Airtable
+
+Before you pick one, check these:
+
+- **Which way the data goes:** Some CRMs only read your base. Others can only send things to it. If you want both, look closely.
+- **New records or changes too:** A connection might copy a new row and then never look at it again. So if someone fixes a phone number, it stays wrong in the other place.
+- **Who keeps it running:** Zapier passes information between apps, and it's really handy. It's also one more thing to pay for and look after.
+- **How much you can change:** You're used to adding any field you want. See if you can do that here, and on which plan.
+- **Your Airtable plan:** One of the best connections on this list only works with Airtable's Enterprise tier.
+
+Okay, let's get into the list.
+
+## 9 best CRMs for Airtable in 2027
+
+These are the best CRMs for people who use Airtable:
+
+```tools
+Tool | Domain | Link to Airtable | Five people a month | Best for
+Omniscient | tryomniscient.com | File import, API, or webhooks | [$195](/pricing/) | Finding new buyers
+Attio | attio.com | Own app, reads only | [$180](https://attio.com/pricing) | People who like to build
+Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A simple deal board
+HubSpot | hubspot.com | Zapier, both ways | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
+Salesforce | salesforce.com | Native, on Airtable Enterprise | [$125](https://www.salesforce.com/sales/pricing/) | Larger companies
+Close | close.com | Two-way with Whalesync | [$175 plus calls and the sync](https://www.close.com/pricing) | Teams that call a lot
+Nutshell | nutshell.com | Set up for you by Nutshell | [$65](https://www.nutshell.com/pricing) | No setup work
+folk | folk.app | Zapier, into folk | [$240](https://www.folk.app/pricing) | Relationship lists
+Airtable | airtable.com | It's already there | [$100 on Team](https://www.airtable.com/pricing) | One or two sellers
+```
+
+And here are the same prices side by side. They're for the smallest plan that suits this setup, billed yearly where that's offered:
+
+![Monthly price for five people: Nutshell $65, HubSpot $100, Salesforce $125, Close $175, Attio $180, Omniscient $195, folk $240](/assets/blog/best-crm-for-airtable/five-people.svg)
 
 ### 1. Omniscient
 
-**Best for:** teams whose base is tidy but whose list of buyers is short
+- **Best for:** Teams with a tidy base and too few buyers in it
+- **Pricing:** $39 per seat a month billed yearly, with 750 verified contacts
+- **What I like:** It goes and finds new people for you
 
-Omniscient is an agentic CRM. It does the parts of selling a base can't: it finds people who match your buyer, writes the first emails, reads the replies, and suggests what to change on the deal after a call. The agent is called Otto, and you talk to it in normal sentences.
+A base can only show you the people you've already put in it. [Omniscient](/) can find new ones. You'd write something like "founders of skincare brands with 10 to 50 people", and Otto, our AI agent, gives you a list with work emails.
 
-The setup will feel familiar. You can add your own fields and your own types of records, so "Venue" or "Sample request" doesn't have to become a note at the bottom of a contact.
+It also does the typing. Emails and meetings from Gmail or Outlook land on the right customer, so nobody has to update a row that says "Waiting".
 
-![The Omniscient data model screen with a list of record types and their fields](/assets/blog/product/data-model.webp "Record types and fields, for people who like deciding what a table is called")
+If you like choosing your own fields, you'll feel at home. You can add custom fields and whole new types of records. A "Sample request" can be its own thing, with its own stages.
 
-Now the part you came for. We don't have an Airtable connection you can switch on. You export the base as a CSV and import it once, or a developer links the two with the API and webhooks. That's fine if sales is moving out of Airtable for good. If rows have to flow between the two every day, look at Attio, Close or Pipedrive.
+![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "Add a field, pick its type, and call it whatever you like")
 
-New rows can come from your browser. Save someone from LinkedIn with the Chrome extension, and the title, company, and work email are filled in.
+And when you find someone on LinkedIn, the Chrome extension saves them and looks up their job title, company, and work email:
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact without the typing")
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Save someone, and their details get filled in")
+
+Now, about Airtable. You can export your base as a CSV file and import it, which works well if you're moving sales out for good. A developer can also link the two with our API and webhooks. But if rows need to go back and forth every day and you don't have a developer, pick Close, Pipedrive, or HubSpot.
 
 Here are Omniscient's main features:
 
@@ -83,319 +125,356 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [You find new buyers](/product/find-leads/) and email them from the same place
+- [You can create your own fields and record types](/product/data-model/) on every plan
+- Your emails are saved without any typing
+
+Here are some cons:
+
+- There's no ready-made Airtable connection
+- There's no free plan, only a 14-day trial
+- Call notes and Ask Otto need Pro, at $139 a seat
+
+Overall, it's a good move if your base is in great shape and you need more names in it. If you only want your 30 contacts in a nicer place, it's more than you need.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-airtable&start=crm
 ```
 
-**Pros:**
-
-- [Finds new buyers from a sentence](/product/find-leads/)
-- [Your own fields and record types](/product/data-model/)
-- Emails land on the deal without typing, and calls do too on Pro
-
-**Cons:**
-
-- No ready-made Airtable connection
-- No free plan
-- Overkill for a list of thirty contacts
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Five people pay:** $195 a month on Email
-
 ### 2. Attio
 
-**Best for:** people who loved building the base in the first place
+- **Best for:** People who enjoyed building the base
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
+- **What I like:** Its agent can look things up in your base
 
-If you enjoy Airtable, you'll enjoy Attio. It has the same idea at its heart: you decide what the objects are and how they relate. The difference is that it fills in people and companies from your email and calendar.
+If building your base was the best part of that Sunday, you'll like Attio. You decide what you want to track and how it's connected. But unlike a base, it creates people and companies from your email and calendar.
 
-Attio also has its own Airtable app, released in November 2026. An agent inside an Attio workflow can find a base, search its records and read the comments, then use what it found. Say a deal is about to close, and the workflow checks your Airtable stock list first. Lovely.
+It has its own Airtable app too. Inside a workflow, an AI agent can find the right base, search the records, and read the comments. Say a buyer wants 5,000 boxes by March. The agent can check your stock table before anyone promises anything.
 
-It only reads, though. Attio's page is clear that the app never writes back to Airtable. For changes in both directions, the app store has Whalesync, which is a separate subscription, or you can use Zapier.
+The app only reads, though. It never changes anything in Airtable. If you want changes to go both ways, Attio's app store also has Whalesync, which is made by another company.
 
-**Pros:**
+Here are Attio's main features:
 
-- Reads your bases from inside a workflow
-- Same "build it your way" feeling
-- Free for three people
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Custom objects:** from Pro
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
 
-**Cons:**
+Here are some things I like about Attio:
 
-- The Airtable app can't write
-- Email sequences start on Pro
-- Easy to spend a week designing instead of selling
+- It can use your Airtable data in the middle of a workflow
+- You can shape it a lot like a base
+- Three people can use it for free
 
-**Pricing (billed yearly):**
+Here are some cons:
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+- The Airtable app can't write to your base
+- Custom objects and sequences need Pro
+- You could spend another Sunday on it
 
-**Five people pay:** $180 a month on Plus
+Overall, it's the one that feels most like Airtable to me. Pick it if you like deciding how things work, and if reading from the base is enough.
 
 ### 3. Pipedrive
 
-**Best for:** replacing the kanban view and nothing else
+- **Best for:** Replacing your kanban view
+- **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** Moving a deal can update your base
 
-Your base probably has a view with columns for each stage. Pipedrive is that view, with email, calls and reminders attached to every card.
+You probably have a view with cards that you drag from "New" to "Won". That's pretty much what Pipedrive is, with emails and reminders on each card.
 
-Zapier has ready-made recipes for the two in both directions. A new Pipedrive deal can create an Airtable record. When a deal changes stage, the matching record can update. And a new record in an Airtable view can add a note in Pipedrive.
+Zapier has ready-made templates for these two, and they go both ways. A new Pipedrive deal can create a record in Airtable. When the deal changes stage, that record can update. And a new Airtable record can add a note in Pipedrive.
 
-That covers the handover most teams need: deal won, project row created, delivery team starts work.
+So let's say a brand orders its first boxes. You drag the deal to "Won", the order shows up in your base, and the design team gets going. Nobody had to send a message with "please see below".
 
-**Pros:**
+Here are Pipedrive's main features:
 
-- Easy to explain in ten minutes
-- Stage changes can update your base
-- Unlimited contacts
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Forecast view:** your expected revenue by stage, from Growth
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-**Cons:**
+Here are some things I like about Pipedrive:
 
-- Zapier is one more account to look after
-- Email sync starts on Growth
-- Fewer ways to bend the structure than Airtable
+- Anyone who's used a kanban view will understand it
+- The Zapier templates cover the handover after a sale
+- You can store as many contacts as you want
 
-**Pricing:**
+Here are some cons:
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+- You need a Zapier account
+- Email sync and automations start on Growth
+- Growth stops at 50 automations for the whole company
 
-**Five people pay:** depends on the plan, so look at Growth first if you want email in it
+Overall, it's a good choice if you want the board and nothing complicated. Look at Growth first, so you get your email in there.
 
 ### 4. HubSpot
 
-**Best for:** when marketing wants in as well
+- **Best for:** Teams where marketing needs a home as well
+- **Pricing:** Free for two users, then Starter is from $20 a seat
+- **What I like:** It can replace your form and your leads table together
 
-HubSpot brings forms, email marketing, live chat and a CRM under one roof. If your base has a Leads tab fed by a website form, HubSpot replaces both halves.
+Maybe your base starts with a form on your website, and every answer becomes a row. HubSpot has forms, live chat, email marketing, and a CRM, so all of that can live in one place.
 
-It connects through Zapier. New HubSpot contacts can create Airtable records, new Airtable records can create contacts, and a deal that changes stage can update a row. The free version is good for two users and 1,000 contacts, which is a nice size for a trial with real data.
+With Zapier, a new HubSpot contact can create an Airtable record, and a new Airtable record can create a contact. When a deal moves to a new stage, your base can follow along.
 
-One warning for Airtable people. HubSpot has its own opinion about what a contact, a company and a deal are. You'll be adding fields, not redesigning the house.
+HubSpot comes with contacts, companies, and deals already set up. If you want to create your own types of records, that's on Enterprise. That's hard for some Airtable people, and a relief for others.
 
-**Pros:**
+Here are HubSpot's main features:
 
-- Free start for two people
-- Forms and chat included
-- Lots of help articles for everything
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-**Cons:**
+Here are some things I like about HubSpot:
 
-- No direct Airtable connection that we found
-- Sequences wait until Professional
-- Professional comes with a $1,500 onboarding fee
+- Two people can start for free, with up to 1,000 contacts
+- Your website form feeds straight into the CRM
+- Zapier templates work in both directions
 
-**Pricing (per seat):**
+Here are some cons:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- Sequences wait until Professional, at around $100 a seat
+- Professional has a $1,500 onboarding fee
+- It's less flexible than a base
 
-**Five people pay:** $100 a month on Starter
+Overall, go with HubSpot if marketing and sales both use your base today. Try the free version with 50 real contacts and see how it feels.
 
 ### 5. Salesforce
 
-**Best for:** larger companies already on Airtable Enterprise
+- **Best for:** Bigger companies that already have Airtable Enterprise
+- **Pricing:** Starter Suite is $25 a user, and Pro Suite is $100 billed yearly
+- **What I like:** Airtable built this connection itself
 
-Salesforce is the one CRM on Airtable's own list of integrations. Airtable can bring in a Salesforce report and keep it in sync, and an automation in your base can create or update Salesforce records.
+Salesforce is the only CRM on Airtable's own integrations page. You can bring a Salesforce report into your base and keep it in sync. Automations in the base can also create or update Salesforce records.
 
-Check your plan before you celebrate. Airtable lists the native connection as Enterprise only, and an admin has to turn it on. Everyone else goes through Zapier.
+The catch is that this is for Airtable's Enterprise tier, and an admin has to turn it on. Everyone else can use Zapier.
 
-If a company this size is asking you to "just put it in the base", this setup is how you say yes without copying anything by hand.
+This one's for a company where sales has used Salesforce for years, and the operations team lives in Airtable. They can finally look at the same numbers without exporting anything on a Monday.
 
-**Pros:**
+Here are Salesforce's main features:
 
-- Airtable built the connection itself
-- Reports show up in your base
-- Grows about as far as you'll ever need
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **API access:** a paid extra on Pro Suite
 
-**Cons:**
+Here are some things I like about Salesforce:
 
-- Needs Airtable Enterprise
-- Needs a Salesforce admin, or someone about to become one
+- Airtable looks after the connection
+- Reports can stay up to date in your base
+- There's plenty of room to grow
+
+Here are some cons:
+
+- The native connection needs Airtable Enterprise
+- Someone has to look after Salesforce
 - Starter Suite doesn't include API access
 
-**Pricing (per user):**
-
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
-
-**Five people pay:** $125 a month on Starter Suite, or $500 on Pro Suite
+Overall, it's right for a big team and a lot of work for a small one. With five people, I'd choose almost anything else here first.
 
 ### 6. Close
 
-**Best for:** teams that work the phone and want a true two-way sync
+- **Best for:** Sales teams that call, and want both tools to match
+- **Pricing:** Essentials is $35 a user, and Growth is $99, billed yearly
+- **What I like:** A real two-way sync is possible
 
-Close is a CRM with a phone, texting and email built in. It's for people who make calls all morning and want the next number to be ready.
+Close is a CRM with a phone, texts, and email built in. If your base has a "Phone" column and somebody works through it every morning, this is a nice upgrade for them.
 
-Its integrations page lists Whalesync, which keeps Close and Airtable matched in both directions. Change a phone number in the base and it changes in Close. It's made by another company and has its own bill after a 7-day trial, so put that in the budget.
+On its integrations page, you'll find Whalesync, which keeps Close and Airtable matched in both directions. Someone changes a phone number in the base, and it changes in Close as well. It comes from another company and has a 7-day free trial, so check its price before you count on it.
 
-There's also a lighter Zapier recipe that adds an activity in Close when a record in Airtable is new or updated.
+There's a lighter option with Zapier. It can add an activity in Close when a record in Airtable is new or updated.
 
-**Pros:**
+Here are Close's main features:
 
-- Two-way sync is possible today
-- Calling, texts and email in one window
-- Quick for high-volume follow-up
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
 
-**Cons:**
+Here are some things I like about Close:
 
-- The sync costs extra
-- Call minutes and numbers are billed on top
-- Automated workflows start on Growth
+- The sync covers changes, so old rows stay right too
+- You can call, text, and email from one screen
+- They'll help you move your data for free
 
-**Pricing (per user, billed yearly):**
+Here are some cons:
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+- The two-way sync is a separate product
+- Calls and texts are billed on top of your plan
+- Automated follow-ups start on Growth
 
-**Five people pay:** $175 a month on Essentials, plus calls and the sync
+Overall, choose Close if your base and your CRM have to match every day. If you rarely call anyone, it's probably not the one.
 
 ### 7. Nutshell
 
-**Best for:** people who never want to see Zapier's settings page
+- **Best for:** People who never want to set up a connection again
+- **Pricing:** From $13 a user billed yearly
+- **What I like:** Their team does the setup
 
-Nutshell is a friendly CRM for small teams, with a kind offer attached. You tell them what you want connected, and their team sets it up, maintains it and covers the cost.
+Nutshell connects to Airtable through Zapier, but you don't have to touch it. Their team sets it up, keeps it running, and pays for it. After a few years of being the person who fixes the automations, that might sound pretty good.
 
-For Airtable that means two things: a new record in your base can create a Nutshell contact, and a new Nutshell lead can be added to Airtable. It's a short list, but someone else fixes it when it breaks on a Friday.
+It does two things. A new record in Airtable can create a contact in Nutshell, and a new lead in Nutshell can be added to Airtable. Their page doesn't mention later edits, so ask about those.
 
-**Pros:**
+Here are Nutshell's main features:
 
-- They run the connection for you
-- Cheapest starting price here
-- Free live support
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Free help:** live support, onboarding, and moving your data over
+- **Sales automation:** from Pro
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-**Cons:**
+Here are some things I like about Nutshell:
 
-- Only new records travel, not later edits
-- 100 open leads on the smallest plan
-- Automation starts on Pro
+- You don't pay for the Zapier part
+- It has the lowest paid price here for five people
+- Real people help you, on every plan
 
-**Pricing (per user, billed yearly):**
+Here are some cons:
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+- The connection is about new records
+- The smallest plan stops at 100 open leads
+- Sales automation starts on Pro, at $42 a user
 
-**Five people pay:** $65 a month on Foundation, or $210 on Pro
+Overall, it's great value if you want a normal, friendly CRM and no homework. Five people on Pro would pay $210 a month, which is still fair.
 
 ### 8. folk
 
-**Best for:** agencies and partnerships, where it's all about who knows whom
+- **Best for:** Agencies and partnerships that run on who knows whom
+- **Pricing:** Standard is $24 a user, and Premium is $48, billed yearly
+- **What I like:** Groups feel a lot like views
 
-folk keeps people in groups, a bit like views. Press, partners, clients, that one list of people to invite to dinner. The Chrome extension saves someone from LinkedIn or Gmail in a click.
+In folk, you put people into groups. You could have one for clients, one for press, and one for designers you'd love to work with someday. You can see each group as a table or a board, so it'll feel familiar.
 
-On Zapier, a new Airtable record can create a person in folk, and a changed record can update them. We only saw ready-made recipes from Airtable to folk, so treat it as a one-way street.
+Zapier has templates that go from Airtable into folk. A new record can create a person, and a changed record can update them. I didn't see templates for the other direction, so think of it as a one-way street.
 
-**Pros:**
+You'll need Premium for Zapier. That's why folk costs $240 a month for five people in the chart above.
 
-- Pleasant to use from the first hour
-- Great at saving people from the web
-- Groups feel like Airtable views
+Here are folk's main features:
 
-**Cons:**
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Deals and custom objects:** from Premium
+- **Unlimited contacts:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **API, Zapier, and Make:** from Premium
 
-- Zapier needs the Premium plan
-- So do deals and email sequences
-- Not much for complicated sales
+Here are some things I like about folk:
 
-**Pricing (per user, billed yearly):**
+- Saving someone from LinkedIn or Gmail takes one click
+- Changes in your base can update people in folk
+- Contacts are unlimited
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Here are some cons:
 
-**Five people pay:** $240 a month on Premium
+- Zapier, deals, and sequences all need Premium
+- The ready-made templates only go one way
+- Standard shows the last 30 interactions per contact
+
+Overall, it's a nice home for relationships. If you track lots of deals with many steps, Attio or Pipedrive will suit you better.
 
 ### 9. Airtable
 
-**Best for:** one or two sellers and a base that already works
+- **Best for:** One or two sellers with a base that works
+- **Pricing:** There's a free plan, and Team is $20 a user billed yearly
+- **What I like:** You already know how to use it
 
-The base itself is number nine. We'd be bad guests if we left it out. Airtable sells itself as a CRM, too, and its sales page talks about pipelines, account plans and AI that takes the busywork out. If your process is odd in a way no CRM would forgive, that freedom is worth a lot.
+It would be a bit rude to leave out the tool you're already using. Airtable also sells itself as a CRM, with templates for tracking a pipeline and planning accounts.
 
-What you give up is everything a CRM arrives with. You build the email logging. You build the reminders. You are the support team, and you're on holiday in August.
+It's really good if your process is unusual. Say every order goes through a sample, a color check, and a visit from someone's mother-in-law who has opinions about cardboard. You can build exactly that.
 
-**Pros:**
+But you do have to build it, and look after it. That includes the reminders, the reports, and a way to get emails in there. And you're the support team, even on vacation.
 
-- You already pay for it
-- Fits any process you can draw
-- Sales sits beside projects and stock
+Here are Airtable's main features:
 
-**Cons:**
+- **Linked tables:** connect customers to orders, stock, or anything else
+- **Automations:** let the base do simple steps for you
+- **Interfaces:** make a clean screen for people who don't need every table
+- **Views:** see the same records in different ways
+- **Reporting:** charts from your own data
+- **AI agents:** put them to work inside your base
+- **Portals:** share parts of it with people outside your company
+- **Sales templates:** a ready-made CRM and pipeline to start from
+- **Free viewers:** read-only people don't cost anything on Team or Business
 
-- You maintain every automation
-- Someone has to log the emails
-- The one person who understands it might leave
+Here are some things I like about Airtable:
 
-**Pricing:**
+- Sales sits right next to orders and stock
+- It fits almost any process
+- There's nothing new to learn
 
-- Priced by plan and by person: [See Airtable's pricing](https://www.airtable.com/pricing)
+Here are some cons:
 
-**Five people pay:** nothing new, if they all have a seat already
+- You build and fix everything yourself
+- Everyone who can edit is a paid seat on Team and Business
+- If the person who built it leaves, so does the manual
 
-## The 9 side by side
+Overall, stay if it works. You can always come back to this list when somebody emails the wrong price.
 
-```tools
-Tool | Domain | Link to Airtable | Five people a month | Best for
-Omniscient | tryomniscient.com | CSV, API or webhooks | $195 | Finding new buyers
-Attio | attio.com | Own app, reads only | $180 | People who like to build
-Pipedrive | pipedrive.com | Zapier, both ways | See Pipedrive's site | A simple deal board
-HubSpot | hubspot.com | Zapier, both ways | $100 | Marketing and sales together
-Salesforce | salesforce.com | Native, on Airtable Enterprise | $125 | Larger companies
-Close | close.com | Two-way with Whalesync | $175 plus the sync | Phone teams
-Nutshell | nutshell.com | Run for you by Nutshell | $65 | No setup work
-folk | folk.app | Zapier, into folk | $240 | Relationship lists
-Airtable | airtable.com | It is Airtable | Nothing new | One or two sellers
-```
+## How do you move from Airtable to a CRM?
 
-![Monthly price for five people: Nutshell $65, HubSpot $100, Salesforce $125, Close $175, Attio $180, Omniscient $195, folk $240](/assets/blog/best-crm-for-airtable/five-people.svg)
-
-## How to move without losing a week
-
-Pick a quiet Tuesday and do it in this order.
+It takes less time than you'd think, as long as you don't move the mess with you. Here's how I'd do it:
 
 ```steps
-1. Clean before you copy: Delete the leads nobody has touched in a year. They won't miss you.
-2. Turn linked records into names: A linked company comes out of a CSV as text. Check that "Acme" and "ACME Ltd" are one company first.
-3. Import fifty rows, not five thousand: Look at them in the CRM. Fix the columns. Then bring in the rest.
-4. Lock the old tab: Make the Leads table read-only the same day, or you'll have two truths by Friday.
+1. Clean up first: Delete the leads nobody has touched in a year. You won't miss them.
+2. Check your linked records: In a CSV file, a linked company turns into plain text. Make sure "Acme" and "ACME Ltd" aren't both in there.
+3. Import 50 rows: Look at them in the CRM and fix the columns. Then bring in the rest.
+4. Lock the old table: Make it read-only on the same day, so nobody keeps using it.
 ```
 
-Step 4 is the one people skip. Two lists that are both "mostly right" are worse than one that's a bit wrong.
+Please don't skip the last one. If both lists stay open, half the team will update one and half will update the other. By Friday, you won't know which one to believe.
 
-## Conclusion
+## Which CRM is best for Airtable?
 
-Keep the CRM in Airtable if it's small and it works. Pick Attio if you want that building-block feeling and an agent that can read your base. Pick Close if the two have to match every day, and Nutshell if you'd like somebody else to do the plumbing.
+If you like building things, go with Attio. If the two need to match every day, go with Close and Whalesync. And if you'd love for somebody else to deal with the connection, Nutshell will do it for you.
 
-And if the base is in great shape but there aren't enough names in it, that's the job we built [Omniscient](/) for. Bring your CSV, and ask Otto to find a hundred more like your best ten.
+If your base is fine but you're running out of people to sell to, bring your CSV to [Omniscient](/). You can ask Otto to find more companies like your ten favorite customers.
 
-**Read more:** see how a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) works, or our [Attio review](/blog/attio-review/).
+And if it's just you and a tidy base with a tiny trophy in it, keep it. You did a good job on that Sunday.
+
+Here are a few more posts you might like:
+
+- [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
+- [Attio review](/blog/attio-review/)
 
 ```faq
 Q: Can Airtable be used as a CRM?
-A: Yes, and for one or two people it's often enough. You'll have to build email logging, reminders and reports yourself, and that's usually what sends growing teams to a CRM.
-
+A: Yes, and it works well for one or two people. You'll have to set up things like reminders, reports and email logging yourself, and that's often why growing teams switch.
 Q: Which CRM connects best with Airtable?
-A: Attio has its own Airtable app, though it only reads. Close can match Airtable in both directions through Whalesync. Salesforce has a native connection for Airtable Enterprise customers.
-
+A: It depends on what you need. Close can sync both ways through Whalesync. Attio has its own app that reads your base. Salesforce has a native connection for Airtable Enterprise customers.
 Q: Can I sync Airtable with HubSpot?
 A: Yes, with Zapier. It can create contacts from new records, create records from new contacts, and update a record when a deal changes stage.
-
 Q: How do I move from Airtable to a CRM?
-A: Export the table as a CSV, tidy up company names, import a small batch first, and make the old table read-only on the day you switch.
+A: Export your table as a CSV file, clean up the company names, and import a small batch first. Then make the old table read-only on the day you switch.
 ```
 
 ```cta
-Bring your base as a CSV. Otto will find the people who should have been in it, with 300 free contacts to start.
+Bring your base as a CSV, and let Otto find the people who are missing from it.
 ```
