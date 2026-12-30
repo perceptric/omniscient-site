@@ -11,7 +11,7 @@ summary: "Three ways to get call notes onto the right deal without typing them, 
 
 # How to Get Call Notes Into Your CRM Automatically? (2027)
 
-You can have every sales call written up and saved on the right deal without typing the notes yourself. Most meeting apps can already produce a transcript, so the main job is connecting it to your CRM and making sure each note is filed in the right place.
+You can have every sales call written up and saved on the right deal without typing the notes yourself. Zoom, Google Meet and Teams can already produce a transcript, so the main job is connecting it to your CRM and making sure each note is filed in the right place.
 
 This guide compares three ways to do that and takes you through the setup in five steps. You'll also get a note template to copy and a table of fixes for notes that go missing.
 
@@ -51,7 +51,7 @@ If you're not sure, start with whatever your CRM already includes. You can alway
 
 Every route needs a transcript to work from. In Google Meet on a computer, click Meeting tools, then Transcribe, then Start transcription. The file is saved in the organizer's Google Drive.
 
-It's safer to switch it on in advance, so nobody has to remember during the call. When you schedule the meeting in Google Calendar, open Video call options, choose Meeting records and tick the box for Gemini notes there. This needs a Google plan that includes the feature, and your admin may have turned it on for everyone already. Zoom and Teams have their own versions, usually managed by whoever runs your account.
+It's safer to switch it on in advance, so nobody has to remember during the call. When you schedule the meeting in Google Calendar, open Video call options, choose Meeting records and tick the box for Gemini notes there. This needs a Google plan that includes the feature, and your admin may have turned it on for everyone already. Zoom and Teams have their own versions, often managed by whoever runs your account.
 
 ### 2. Put the buyer on the invite
 
@@ -120,7 +120,7 @@ You can update the fields while you check the note, which takes about 20 seconds
 
 ## How It Works in Omniscient
 
-[Omniscient](/product/meetings/) handles both the note and the fields. You connect Zoom, Google Meet or Teams once. After a call, the summary, action items and the buyer's key quotes are on the deal. If you already use Fireflies, Fathom, Otter, tl;dv or Read.ai, it works with those, and you can upload a recording too.
+On the Pro plan, [Omniscient](/product/meetings/) handles both the note and the fields. You connect Zoom, Google Meet or Teams once. After a call, the summary, action items and the buyer's key quotes are on the deal. If you already use Fireflies, Fathom, Otter, tl;dv or Read.ai, it works with those, and you can upload a recording too.
 
 ![Call notes in Omniscient with what we learned, who signs, and next steps with names](/assets/blog/product/call-notes.webp "Call notes on the customer's record, with next steps and who owns them")
 
@@ -160,7 +160,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## When the Notes Don't Show Up
 
-| What you see | Usual reason |
+| What you see | Likely reason |
 |---|---|
 | No note at all | Transcription was off, or the call was too short |
 | Note on the wrong company | The buyer joined from a personal email address |
@@ -168,11 +168,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 | The same call twice | Two tools are logging it. Turn one off |
 | Names are wrong | Everyone dialed in from one room, so the transcript has one speaker |
 
-Duplicate notes are common after you switch tools, because the old notetaker is often still connected to your calendar. Disconnect it there as well as in the CRM.
+Duplicate notes can appear after you switch tools, because the old notetaker may still be connected to your calendar. Disconnect it there as well as in the CRM.
 
 ## Conclusion
 
-Three things get call notes into your CRM reliably: a transcript, the buyer's email on the invite and one tool that files the note. You can usually set this up in an afternoon.
+Three things get call notes into your CRM reliably: a transcript, the buyer's email on the invite and one tool that files the note. It helps to set aside an afternoon for the setup, so you have time to test it.
 
 Start with next week's calls. Add each buyer's email to the invite today, turn on transcripts, and check the notes on Friday. If you'd like more of your CRM to fill in on its own, our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares the options. Enjoy the extra hours with your customers.
 

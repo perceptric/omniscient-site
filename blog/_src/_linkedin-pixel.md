@@ -55,7 +55,7 @@ It helps to have these three things ready:
 1. Go to your ad account in Campaign Manager.
 2. Click **Measure** in the left menu, then **Signals manager**.
 3. Click **Insight Tag**. If you haven't made one yet, find it in the **Sources catalog** on the same page and create it.
-4. Open **I will install the tag myself**, and click the code to copy it.
+4. Open the option to install the tag yourself, and click the code to copy it.
 5. Paste it into your site's shared footer, right before the closing `</body>` tag. That puts it on every page at once.
 6. Save, and publish your site.
 
@@ -78,7 +78,7 @@ LinkedIn lists Google, Tealium, Adobe, Ensighten and Floodlight as tag managers 
 
 ### Option 3: Send it to your developer
 
-Next to the first option, there's also a choice to send the code to a developer. It's helpful to add a short note of your own: "Please add this to all pages except the login and the application form, and run it after cookie consent. Let me know when it's live so I can check it."
+Next to the first option, there's also a choice to send the code to a developer. It's helpful to add a short note of your own: "Please add this to all pages except the login and the application form, and run it after cookie consent. Let me know when it's live so we can check it."
 
 ## Check that it works
 

@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "prices",
-      "claim": "Pro $49, Pro+ $69, Enterprise $129 billed yearly; $59, $89, $159 monthly; free plan has tracking, snippets, 50 mail merges a day and thread splitter but no pipelines; 14-day trial of Pro+",
+      "claim": "Free $0, Pro $49, Pro+ $69, Enterprise $129 billed yearly; $59, $89, $159 monthly; free plan has tracking, snippets, 50 mail merges a day and thread splitter but no pipelines; 14-day trial of Pro+",
       "status": "supported",
-      "evidence": "https://www.streak.com/pricing"
+      "evidence": "https://www.streak.com/pricing (re-read December 30, 2026)"
     },
     {
       "id": "team",

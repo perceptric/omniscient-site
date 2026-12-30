@@ -88,7 +88,7 @@ Of the 40 who got nothing, 4 ordered anyway, which is 10%. Apply that 10% to the
 
 ![Share of customers who reordered within two weeks: 19% of those who got the reminder and 10% of those who got nothing](/assets/blog/ai-marketing-automation/control-group.svg)
 
-Thirty extra orders is a strong result for one short email. It's also about half of what a dashboard would credit to the campaign, because a dashboard usually counts all 63. Forty people is a small group, though, so treat the 10% as an early sign and check it again after three or four rounds.
+Thirty extra orders is a strong result for one short email. It's also about half of what a dashboard would credit to the campaign, because a dashboard that counts every order after the email would show all 63. Forty people is a small group, though, so treat the 10% as an early sign and check it again after three or four rounds.
 
 If you use only one idea from this guide, we'd suggest the control group. It's the simplest way to see which orders your messages created, and it takes a few minutes to set up.
 
@@ -123,7 +123,7 @@ These four all send email. They differ mainly in the type of business they were 
 | [Brevo](https://www.brevo.com/ai/) | Smaller budgets, email and text | Writes content, suggests groups, picks the send time | [Free plan](https://www.brevo.com/pricing), automation listed from Standard |
 | [HubSpot](https://www.hubspot.com/products/marketing/marketing-automation) | Marketing and sales on one database | Workflows and lead scoring next to the CRM | [Plans](https://www.hubspot.com/pricing/marketing) by tier and contacts |
 
-**ActiveCampaign** gives you the most detailed control over a journey. You can start one from 45 different triggers, including page visits, purchases and deal changes, and mix email, SMS and WhatsApp steps. That depth is helpful for a long sales cycle, and more than you need if you only send one reminder.
+**ActiveCampaign** gives you detailed control over a journey. You can start one from 45 different triggers, including page visits, purchases and deal changes, and mix email, SMS and WhatsApp steps. That depth is helpful for a long sales cycle, and more than you need if you only send one reminder.
 
 **Klaviyo** is the natural choice when your orders come through a web shop. Its free plan includes 500 emails a month, which is enough to test a small campaign. Several of the AI features are priced separately: Composer, which drafts campaigns, is $20 a month, and the Personalization add-on with AI timing and product suggestions is $100 a month.
 
@@ -147,7 +147,7 @@ You'd use it alongside one of the four tools above. If your orders are small and
 
 1. **Choose one moment that repeats.** A reorder, a renewal or an abandoned quote all work, because you'll have past examples to learn from.
 2. **Write the email yourself and send it by hand to 20 people.** If nobody answers, improve the offer or the message first. Automation sends more of what you already have.
-3. **Automate it with a control group.** You'll be able to tell from the first round whether it adds orders.
+3. **Automate it with a control group.** The first round gives you an early sign of whether it adds orders, and later rounds make it clearer.
 4. **Read every reply for the first month.** Replies show you quickly when the timing or the wording is wrong.
 
 Add a second campaign once the first one has run well for a month.

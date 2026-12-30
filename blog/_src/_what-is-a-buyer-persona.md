@@ -27,7 +27,7 @@ These two are easy to mix up because you use them together. One describes the co
 | Example | Hotels with 50 to 150 rooms, near an airport | The housekeeping manager |
 | Helps you | Choose who to contact | Know what to say |
 
-Start with the company, then look at the people in it. One type of company usually has two or three personas: somebody who uses the product, somebody who pays for it, and sometimes somebody who has to approve it.
+Start with the company, then look at the people in it. One type of company can have two or three personas: somebody who uses the product, somebody who pays for it, and sometimes somebody who has to approve it.
 
 ## A buyer persona example
 
@@ -57,7 +57,7 @@ Choose good customers who bought in the past year, because they still remember h
 
 ### 2. Talk to them for 15 minutes
 
-Call and ask whether they'd help you understand customers like them. Most people are happy to be asked. These questions work well:
+Call and ask whether they'd help you understand customers like them. Many people are happy to be asked. These questions work well:
 
 - What does a normal day look like?
 - What was going on when you started looking for something like this?
@@ -130,7 +130,7 @@ It's still worth talking with two or three people afterwards. On a sales call, b
 
 A good buyer persona fits on one page, describes one person and uses their own words. You'll know it's working when emails get quicker to write and calls start with better questions.
 
-To begin, call one customer today and ask what was going on when they first got in touch. Write down what they say, word for word, and use it as the first line of your page. Good luck with your five conversations. They're often the most useful hour or two you'll spend on sales this month.
+To begin, call one customer today and ask what was going on when they first got in touch. Write down what they say, word for word, and use it as the first line of your page. Good luck with your five conversations. They'll give you plenty to work with in your next emails and calls.
 
 ```faq
 Q: What is a buyer persona?
@@ -142,7 +142,7 @@ A: Talk to five good customers for 15 minutes each, write down their exact words
 Q: What is the difference between a buyer persona and an ideal customer profile?
 A: An ideal customer profile describes the type of company you want to sell to. A buyer persona describes a person who works there.
 Q: How many buyer personas do you need?
-A: Start with one and add others only when you notice you need to say different things. Two to four is enough for most companies.
+A: Start with one and add others only when you notice you need to say different things. A good rule is to stay at four or fewer.
 ```
 
 ```cta

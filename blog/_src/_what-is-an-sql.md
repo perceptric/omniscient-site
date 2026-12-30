@@ -23,7 +23,7 @@ The conversation is what separates an SQL from earlier stages. Before it, you're
 
 ## What makes a lead sales qualified?
 
-Every company draws the line in a slightly different place, but most want a yes to these four questions:
+Every company draws the line in a slightly different place, but these four questions are a good base:
 
 ```graphic
 kind: cards
@@ -80,7 +80,7 @@ Here's one month at the training software company from the example:
 | SQL | You've talked, and the need is real | 24 |
 | Customer | They've signed | 6 |
 
-Some teams add "opportunity" after SQL, usually once there's a price to discuss. Others create the opportunity as soon as a lead becomes an SQL, so check how your team does it.
+Some teams add "opportunity" after SQL, often once there's a price to discuss. Others create the opportunity as soon as a lead becomes an SQL, so check how your team does it.
 
 You don't have to use every stage. If two people handle all your sales, "new" and "qualified" may be enough. The extra labels start to help when one person finds the leads and another one sells to them.
 
@@ -124,7 +124,7 @@ Two habits make the handover smoother still:
 
 This is common on days with several calls in a row, and details are easy to lose by the afternoon. Software can help here.
 
-[Omniscient](/product/meetings/) is a CRM that can write up your calls from the transcript, including the next steps, on its Pro plan. Everything about a customer stays on one page, so whoever takes over can read it first or [ask a question about it](/product/ask-ai/):
+[Omniscient](/product/meetings/) is a CRM that can write up your calls from the transcript, including the next steps, on its Pro plan. Everything about a customer stays on one page, so whoever takes over can read it first or [ask a question about it](/product/ask-ai/), which is a Pro feature too:
 
 ![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations, each with the customer's own words](/assets/blog/product/company-record.webp "A company record in Omniscient, with a brief and what the customer said")
 
@@ -144,7 +144,7 @@ If your number drops, look at two things first. Marketing may be sending leads t
 
 Here it's 6 out of 24, or 25%.
 
-A very low rate usually means leads are being marked as SQLs too early. A very high one can mean you're too strict, and you may be turning down people who would have bought with a little more help.
+A very low rate can mean leads are being marked as SQLs too early. A very high one can mean you're too strict, and you may be turning down people who would have bought with a little more help.
 
 ### 3. How long it takes you to call
 

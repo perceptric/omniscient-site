@@ -11,6 +11,7 @@
     {"id": "pipedrive-forms", "claim": "Leads > Web Forms > New Web Form; LeadBooster add-on; Share and embed; Copy to clipboard", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/web-forms"},
     {"id": "attio", "claim": "Attio through Zapier with Create or Update Record matched by email; Fillout forms", "status": "supported", "evidence": "https://webflow.com/integrations/attio"},
     {"id": "omniscient", "claim": "Workflow starts from a form or webhook, round robin owner, Slack alert, first email from the owner's mailbox", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/"},
-    {"id": "example", "claim": "Padel court builder, Ana Duarte, 4 courts, nine days, four quote requests, Field 3 and Field 4", "status": "example", "evidence": "Sample business"}
+    {"id": "example", "claim": "Padel court builder, Ana Duarte, 4 courts, four quote requests, Field 3 and Field 4", "status": "example", "evidence": "Sample business"},
+    {"id": "pricing", "claim": "Omniscient starts at $39 per seat a month billed yearly; 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
   ]
 }

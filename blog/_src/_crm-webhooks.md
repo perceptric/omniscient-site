@@ -27,7 +27,7 @@ With a webhook, your tool waits, and the CRM contacts it when something changes.
 
 ![With an API your tool keeps asking the CRM; with a webhook the CRM tells your tool once, when the deal is won](/assets/blog/crm-webhooks/ask-or-tell.svg)
 
-Most setups use the two together. The webhook reports that deal 4417 was won. Your tool then uses the API to fetch the rest, such as the address, the order details and the contact person.
+Many setups use the two together. The webhook reports that deal 4417 was won. Your tool then uses the API to fetch the rest, such as the address, the order details and the contact person.
 
 ## What's in the message
 
@@ -66,7 +66,7 @@ The web address you give your CRM has to belong to a service that's always runni
 
 ### Without code
 
-Zapier, Make and n8n each give you an address to paste into your CRM. You then choose what should happen with each message in a visual editor. This is the better option for most small teams, and a simple one can be ready in under an hour.
+Zapier, Make and n8n each give you an address to paste into your CRM. You then choose what should happen with each message in a visual editor. We'd suggest this for small teams without a developer, since a simple one can be ready in under an hour.
 
 ### With code
 
@@ -128,7 +128,7 @@ This comparison is based on each vendor's own documentation, read in December 20
 | **HubSpot** | In a developer app. There's also a webhook action in workflows, on Professional and Enterprise | Up to 10 more tries over 24 hours | Signature header |
 | **Attio** | Developer settings, or through the API | Up to 10 more tries over about 3 days | Signature header |
 | **Twenty** | Settings, Developers, Webhooks | Logged as a failure | Signature header |
-| **Pipedrive** | Settings, Tools and apps, Webhooks | 3 more tries within minutes, then the event is lost | A username and password you set for your address |
+| **Pipedrive** | Settings, Tools and apps, Webhooks | 3 more tries within about 3 minutes | A username and password you set for your address |
 
 **HubSpot** waits 5 seconds for a reply. If yours takes longer, it counts as a failure and the message is sent again, even though you received it. HubSpot also groups events, so a large import can arrive in batches of up to 100. Your receiver should expect a list. It doesn't promise to deliver events in order, so use the time inside each one.
 
@@ -136,7 +136,7 @@ This comparison is based on each vendor's own documentation, read in December 20
 
 **Twenty** is simple to set up, with one address and a signature. Its documentation doesn't mention repeat attempts, so ask before you use it for anything that can't be missed. It sends every type of event to your address, and your receiver has to filter them.
 
-**Pipedrive** allows 10 seconds for a reply, then tries again after 3, 30 and 150 seconds. It's stricter about repeated problems: after 10 failed first attempts it pauses the webhook for 30 minutes, and it deletes one that hasn't succeeded for 3 days in a row. Set up an alert on your side if you depend on it.
+**Pipedrive** allows 10 seconds for a reply, then tries again after 3, 30 and 150 seconds. It's stricter about repeated problems: after 10 failed first attempts it pauses the webhook for 30 minutes, and events during that pause are lost. It also deletes one that hasn't succeeded for 3 days in a row. Set up an alert on your side if you depend on it.
 
 ## Five rules for reliable webhooks
 
@@ -204,9 +204,9 @@ A: With an API, your tool asks the CRM for data. With a webhook, the CRM tells y
 Q: Do you need a developer to use CRM webhooks?
 A: Not always. Zapier, Make and n8n can receive a webhook and act on it without code. A developer is a good idea for anything that involves payments or stock.
 Q: Are webhooks secure?
-A: They can be. Use an https address, check the signature on each message, and keep the secret out of shared documents.
+A: They can be. Use an https address, check the signature or login on each message, and keep the secret out of shared documents.
 Q: Why does a webhook fire twice?
-A: Usually because your side took too long to answer, so the CRM tried again. Reply straight away and skip messages whose ID you've already handled.
+A: Often because your side took too long to answer, so the CRM tried again. Reply straight away and skip messages whose ID you've already handled.
 ```
 
 ```cta

@@ -11,7 +11,7 @@ summary: "The three CRM alerts worth having in Slack, how to set them up in four
 
 # CRM Alerts in Slack: How to Set Them Up (2027)
 
-Slack alerts from your CRM can help your team answer new leads sooner and follow up on quotes before they go cold. They only work while people read them, though. When every small change gets posted, most teams mute the channel, and the urgent lead goes unseen along with the rest.
+Slack alerts from your CRM can help your team answer new leads sooner and follow up on quotes before they go cold. They only work while people read them, though. When every small change gets posted, people start to mute the channel, and an urgent lead can go unseen along with the rest.
 
 This guide shows you which alerts to start with, how to write messages that lead to action, and how to set everything up in HubSpot, Pipedrive, Attio and Omniscient. You'll also find templates to copy and fixes for the usual problems.
 
@@ -61,7 +61,7 @@ This version is much easier to act on:
 >
 > @Tom, worth a call today?
 
-It names the deal and the amount, says what happened last, and ends with a question for one person. Most CRMs let you insert fields like these into the message. Here are templates for the three alerts:
+It names the deal and the amount, says what happened last, and ends with a question for one person. Many CRMs let you insert fields like these into the message. Here are templates for the three alerts:
 
 ```
 NEW LEAD

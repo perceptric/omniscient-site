@@ -16,6 +16,6 @@
     {"id": "kommo", "claim": "Kommo brings messaging apps into one inbox", "status": "supported", "evidence": "https://www.kommo.com/whatsapp/"},
     {"id": "omniscient", "claim": "Business number, chats on the record, team can see and reply, new number becomes a person, no calls, no personal numbers", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
     {"id": "math", "claim": "320 + 40 + 90 = 450", "status": "math", "evidence": "Sum"},
-    {"id": "example", "claim": "Beatriz's driving school: 11%, 100%, nine answers a day, between 9 and 6, 4 pm, Reply 1, code 482 193, 10% off, 20 chats a day, 50 old chats", "status": "example", "evidence": "Sample business"}
+    {"id": "example", "claim": "Driving school: nine answers a day, between 9 and 6, 4 pm, Reply 1, code 482 193, 10% off, 20 chats a day, 50 old chats", "status": "example", "evidence": "Sample business"}
   ]
 }

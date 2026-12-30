@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Pricing and help pages of Mixmax and the eight tools",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "mixmax",
@@ -58,25 +58,25 @@
     },
     {
       "id": "hubspot-price",
-      "claim": "Sales Hub Professional $100 a seat a month, $1,500 onboarding",
+      "claim": "Sales Hub Professional $90 to $100 a seat a month by how you pay, $1,500 onboarding; free CRM for up to 2 users with tracking and templates; over 2,000 apps",
       "status": "supported",
-      "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026) and https://www.hubspot.com/products/crm"
     },
     {
       "id": "omniscient",
-      "claim": "Basic $39 yearly a seat; Pro $69 with opens, clicks and call notes; leads $0.04 or less; stops on reply or meeting; 14-day trial, no card",
+      "claim": "Email $39 yearly a seat; opens and clicks on Multichannel; call notes on Pro; stops on reply or meeting; 14-day trial, no card",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "math",
-      "claim": "4 x $29 = $116; 4 x $89 = $356; 4 x $10 = $40; 4 x $34 = $136; 4 x $39 = $156; 4 x $49 = $196; 4 x $100 = $400",
+      "claim": "4 x $29 = $116; 4 x $89 = $356; 4 x $10 = $40; 4 x $34 = $136; 4 x $39 = $156; 4 x $49 = $196; 4 x $90 = $360; 4 x $100 = $400",
       "status": "math",
       "evidence": "Arithmetic"
     },
     {
       "id": "example",
-      "claim": "Speakers bureau with four agents, 250 organizers each, 2028 conferences, three sample emails on day 0, 4 and 14, 20-minute intro, two minutes, 0:40, ten people",
+      "claim": "Speakers bureau with four people, 250 organizers each, 2028 conferences, three sample emails on day 0, 4 and 14, 20-minute intro",
       "status": "example",
       "evidence": "Sample workload and template"
     },
@@ -103,6 +103,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "mixmax-more",
+      "claim": "Recipients don't roll over and can't be pooled; all features on paid plans, AI meeting notes included; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "calendly-more",
+      "claim": "Up to 6 calendars, reminders, HubSpot and Mailchimp from Standard; Teams $16 with round robin and Salesforce; Notetaker on the Plus versions; one calendar on Free",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "streak-more",
+      "claim": "Pro+ $69 a user yearly with automations, Slack and Calendly; no view-only price; enrichment, MCP and setup help on paid plans",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "nethunt-more",
+      "claim": "Business $60 a user billed monthly, yearly on request; WhatsApp and mass email from Basic Plus; workflows, web forms, reports from Business; mobile apps; Outlook not listed; Basic $24 is about half of Streak Pro $49",
+      "status": "supported",
+      "evidence": "https://nethunt.com/pricing and https://nethunt.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "salesflare-more",
+      "claim": "Growth 5 and Pro 100 lead credits; campaigns on every plan; permissions and custom reports from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "apollo-more",
+      "claim": "Email, call and networking steps, AI Assistant, dialer with logging, Chrome extension, Salesforce and HubSpot sync; Free connects Gmail only; call recording under Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/sales-engagement and https://www.apollo.io/pricing (read December 30, 2026)"
     }
   ]
 }

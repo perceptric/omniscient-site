@@ -11,9 +11,9 @@ summary: "Three free CRM sheets for Google Sheets or Excel, two formulas that ma
 
 # CRM Templates: 3 Free Sheets and When to Switch (2027)
 
-A spreadsheet is a sensible place to start when you have a small team and a manageable number of customers. It's free, everyone knows how to use one, and you can set it up this afternoon.
+A spreadsheet is a sensible place to start when you have a small team and a manageable number of customers. It can cost nothing, your team probably knows how to use one already, and you can set it up this afternoon.
 
-The template on this page is small on purpose. The more columns a sheet has, the fewer people fill in, so we've kept only the ones that help you follow up. You'll also get two formulas that show what's due today, and a simple way to tell when you need something more.
+The template on this page is small on purpose. Extra columns take time to fill in and are often left empty, so we've kept only the ones that help you follow up. You'll also get two formulas, one for what's due today and one for the value of your open deals, and a simple way to tell when you need something more.
 
 **This free CRM template has three sheets: people, deals and a log of what was said. They're plain CSV files, so they open in Google Sheets, Excel and Numbers. There's nothing to sign up for.**
 
@@ -124,7 +124,7 @@ You can estimate what that typing costs you. Say Ray and Ines each spend 20 minu
 
 ## Moving to a real CRM
 
-A tidy sheet makes the move much easier, because most CRMs can import CSV files. Set aside an afternoon and work through these steps:
+A tidy sheet makes the move much easier, because many CRMs can import CSV files. Set aside an afternoon and work through these steps:
 
 1. **Remove old contacts.** Delete anyone you no longer expect to do business with, so you don't pay to store them or email them by accident.
 2. **Check the contact details.** Each row needs an email address or a phone number.
@@ -154,7 +154,7 @@ A: Yes. The three files on this page are free and need no sign-up. Import them i
 Q: Can you use Excel as a CRM?
 A: Yes, for one or two people and up to a few hundred contacts. Keep people, deals and conversations on separate sheets, and give each deal a next step with a date.
 Q: What should a CRM template include?
-A: Names and contact details, who owns the customer, the deals with their value and stage, a next step with a date, and a short log of what was said. More columns usually means fewer rows get filled in.
+A: Names and contact details, who owns the customer, the deals with their value and stage, a next step with a date, and a short log of what was said. Keep the number of columns small, so people have time to fill them in.
 Q: When should you switch from a spreadsheet to a CRM?
 A: When two people contact the same customer by accident, when nobody fills in the log anymore, or when important details are stuck in someone's inbox.
 Q: How do you move a CRM spreadsheet into a real CRM?

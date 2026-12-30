@@ -15,7 +15,7 @@ When you sell something expensive or important, you're rarely selling to one per
 
 This guide helps you work out who those people are and what each one needs from you. You'll see the seven common roles in a sample deal, followed by six steps for helping a group reach a decision.
 
-**A buying committee is the group of people in a company who together decide whether to buy something.** It's also called a "buying group". Most companies don't use either name themselves. It simply describes everyone who can move a purchase forward or stop it.
+**A buying committee is the group of people in a company who together decide whether to buy something.** It's also called a "buying group". Your customer may not use either name. It describes everyone who can move a purchase forward or stop it.
 
 The larger and riskier the purchase, the more people tend to join. Convincing one of them is often manageable. Helping them agree with each other takes more planning.
 
@@ -33,7 +33,7 @@ The larger and riskier the purchase, the more people tend to join. Convincing on
 
 One person can have several roles. In a 30-person company, three people might cover all seven.
 
-The **champion** deserves the most attention. This is someone who wants the purchase to happen, has some influence, and will argue for it in meetings you don't attend. If you haven't found a champion yet, make that your first goal, because the deal is unlikely to move without one.
+The **champion** deserves the most attention. This is someone who wants the purchase to happen, has some influence, and will argue for it in meetings you don't attend. If you haven't found a champion yet, make that your first goal, because the deal is much harder to move without one.
 
 ## A buying committee example
 
@@ -122,7 +122,7 @@ To put this into practice, take your largest open deal and list everyone who cou
 
 ```faq
 Q: What is a buying committee?
-A: It's the group of people in a company who together decide on a purchase. It usually includes someone with the problem, future users, a technical checker, a budget owner and whoever signs.
+A: It's the group of people in a company who together decide on a purchase. It can include someone with the problem, future users, a technical checker, a budget owner and whoever signs.
 Q: Who is on a B2B buying committee?
 A: Common roles are the starter, champion, user, technical checker, budget owner, signer and blocker. One person can have more than one role.
 Q: What is a champion in a buying committee?

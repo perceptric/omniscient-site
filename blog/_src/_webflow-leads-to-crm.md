@@ -5,44 +5,42 @@ target_keyword: "webflow crm"
 meta_description: "Four ways to send Webflow form leads to your CRM: an app, Zapier, your CRM's own form or a webhook. Steps for HubSpot, Pipedrive, Salesforce, Attio and others."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Four ways to get Webflow form entries into a CRM, the steps for each, and a ten-minute test before you trust it."
 ---
 
 # How to Send Webflow Form Leads to Your CRM? 4 Ways (2027)
 
-The new website is live. It's beautiful, there's a photo that moves when you scroll, and the form at the bottom says "Get a quote".
+Webflow saves your form entries and can email them to you, but it doesn't track who replied or what happens next. If nobody watches the inbox those emails go to, a good lead can wait for days.
 
-Nine days later somebody finds out that the form has been working perfectly. Every entry was saved in Webflow and emailed to the freelancer who built the site.
-
-Webflow collects your leads. It doesn't do anything with them, because that's a CRM's job. So the last step of any Webflow project is connecting the two, and it takes between ten minutes and an afternoon.
+Connecting your form to a CRM solves this, and it takes between ten minutes and an afternoon. This guide covers four ways to do it, with the steps for popular CRMs. You'll also find advice on preparing the form, handling each new lead and testing the connection.
 
 **If you use HubSpot, install its app from the Webflow Marketplace and map your form to it. For most other CRMs, use Zapier: choose "New Form Submission" in Webflow as the trigger and "create contact" in your CRM as the action. You can also paste your CRM's own form into Webflow, or have a developer connect both with a webhook.**
 
-## Which Way Is Yours?
+## Which way is right for you?
 
 | Way | Good for | You keep the Webflow form's design? | Effort |
 |---|---|---|---|
 | 1. An app from the Webflow Marketplace | HubSpot, Salesforce | Yes | Ten minutes to half an hour |
 | 2. Zapier or a similar tool | Pipedrive, Attio, most others | Yes | Half an hour |
-| 3. Your CRM's own form, pasted in | People who want no tool in between | No, it's the CRM's form | Half an hour, plus arguing about the font |
+| 3. Your CRM's own form, pasted in | Teams that want no tool in between | No, it's the CRM's form | Half an hour, plus time to match the style |
 | 4. A webhook and some code | Special rules, lots of leads | Yes | An afternoon, and a developer |
 
-Say you build padel courts. A club owner fills in the form with a name, an email, a phone number, the number of courts and a city. You want that to become a person, a company and a deal, with somebody's name on it, before the club owner fills in the next builder's form.
+Say you build padel courts. A club owner fills in your form with a name, an email, a phone number, the number of courts and a city. You want that entry to become a person, a company and a deal, with one colleague responsible for it, so the club hears from you quickly.
 
-## Before You Start: Tidy the Form
+## Prepare your form first
 
-Do this first, whichever way you pick. It saves the most trouble later.
+A few minutes here will prevent most problems later, whichever way you choose.
 
-- **Give every field a clear name in Webflow.** "Email", "Phone", "Courts". If they're called "Field 3" and "Field 4", you'll be guessing in every tool that follows.
-- **Ask only what you'll use.** Five fields is plenty for a quote request.
-- **Publish the site and send one test entry.** Zapier only shows Webflow forms that are [published and have at least one entry](https://webflow.com/integrations/zapier). If your form is missing from the list, start here.
+- **Give every field a clear name in Webflow.** Use names such as "Email", "Phone" and "Courts". If they're called "Field 3" and "Field 4", it's hard to match them correctly in the next tool.
+- **Ask only for what you'll use.** Five fields are plenty for a quote request.
+- **Publish the site and send one test entry.** Zapier only shows Webflow forms that are [published and have at least one entry](https://webflow.com/integrations/zapier), so this step also makes your form appear in its list.
 
-## 1. Use an App From the Webflow Marketplace
+## 1. Use an app from the Webflow Marketplace
 
 ### HubSpot
 
-This is the easy one. HubSpot's app is [listed in Webflow's marketplace](https://webflow.com/integrations/hubspot) and can send entries from a form you've already designed.
+HubSpot has the simplest setup of the CRMs in this guide. Its app is [listed in Webflow's marketplace](https://webflow.com/integrations/hubspot) and can send entries from a form you've already designed.
 
 ```steps
 1. Install the app: Find HubSpot in the Webflow Apps Marketplace and install it on your site.
@@ -52,22 +50,24 @@ This is the easy one. HubSpot's app is [listed in Webflow's marketplace](https:/
 5. Publish and test: Send yourself an entry and look for the new contact.
 ```
 
-HubSpot can also pick up forms it doesn't know through its tracking code. In HubSpot, go to the settings icon, then **Marketing > Forms > Non-HubSpot Forms**, and turn on **Collect data from website forms**. It works, with [some catches from HubSpot's own list](https://knowledge.hubspot.com/forms/use-non-hubspot-forms):
+HubSpot can also collect entries from other forms through its tracking code. In HubSpot, go to the settings icon, then **Marketing > Forms > Non-HubSpot Forms**, and turn on **Collect data from website forms**. HubSpot's help page [lists some limits](https://knowledge.hubspot.com/forms/use-non-hubspot-forms):
 
 - The form needs a real email field.
 - Hidden fields aren't collected.
-- If a visitor presses the button with a field missing and tries again, you'll get two entries.
-- Two people on the same browser can end up as one contact.
+- If a visitor submits the form with a required field missing and then tries again, you may get two entries.
+- Two people who use the same browser can end up as one contact.
 
-So I'd use the app and its mapping when I can, and the tracking code only as a safety net.
+Because of these limits, choose the app and its field mapping when you can. The tracking code works best as a backup.
 
 ### Salesforce
 
-For plain form entries, Webflow's page describes [Form Connector](https://webflow.com/integrations/salesforce), an app made by another company. You install it, connect Salesforce, choose the form, match the fields, publish and send a test. The entries stay in Webflow too, and it can tell somebody when one fails. Since a third party makes it, read its listing first.
+For plain form entries, Webflow's page describes [Form Connector](https://webflow.com/integrations/salesforce), an app made by another company. You install it, connect Salesforce, choose the form, match the fields, publish and send a test.
+
+The entries stay in Webflow too, and the app can notify someone when one fails. Since a third party makes it, read its listing and check its terms before you install it.
 
 ## 2. Use Zapier
 
-For Pipedrive, Attio and most other CRMs, this is the normal route. Zapier waits for a new entry in Webflow and creates something in your CRM. Webflow lists [the same kind of connection](https://webflow.com/integrations/pipedrive) for Make, n8n and viaSocket, if you already use one of those.
+Zapier is the usual route for Pipedrive, Attio and most other CRMs. It waits for a new entry in Webflow and then creates a record in your CRM. If you already use Make, n8n or viaSocket, Webflow lists [the same kind of connection](https://webflow.com/integrations/pipedrive) for those.
 
 ```steps
 1. Connect Webflow: In Zapier, add a connection, search for Webflow and approve access when it opens.
@@ -78,102 +78,104 @@ For Pipedrive, Attio and most other CRMs, this is the normal route. Zapier waits
 6. Test, then publish: Check that the new record looks right in the CRM, and switch the Zap on.
 ```
 
-Two things to get right here.
+Two choices affect how well this works.
 
-**Choose "create or update", not "create", if your CRM has it.** The club owner who asked in March asks again in June. With "create", you now have two of him. With "create or update", matched by email, you have one with a longer story.
+**Pick "create or update" if your CRM offers it.** Say a club owner asks for a quote in March and again in June. A "create" action gives you two contacts for the same person. "Create or update", matched by email, adds the second request to the record you already have.
 
-**Create things in the right order.** In Pipedrive, a lead has to belong to a person or an organization, so the Zap makes the person first and the lead second. That's three steps. Webflow's guide says two-step Zaps are in Zapier's free plan and longer ones need a paid one, so check that before you build.
+**Create the records in the right order.** In Pipedrive, a lead has to belong to a person or an organization, so the Zap needs to create the person first and the lead second. That makes three steps. Webflow's guide says two-step Zaps are in Zapier's free plan and longer ones need a paid plan, so check the cost before you build it.
 
-If the Zap stops one day, look for a renamed form or page. It's the usual reason, and you fix it by choosing the form again in the trigger.
+If the Zap stops working later, first check whether someone renamed the form or the page. You can fix that by choosing the form again in the trigger.
 
-## 3. Paste Your CRM's Own Form Into Webflow
+## 3. Paste your CRM's own form into Webflow
 
-Many CRMs can make a form. You build it there, copy a bit of code, and paste it into a Code Embed element in Webflow. The entry goes straight to the CRM with nothing in between to break.
+Many CRMs have a form builder. You create the form there, copy a short piece of code and paste it into a Code Embed element in Webflow. Entries go straight to the CRM, so there's no extra tool to maintain.
 
-In Pipedrive it goes like this, and [Pipedrive's help page](https://support.pipedrive.com/en/article/web-forms) covers each part:
+Here's how it works in Pipedrive. [Pipedrive's help page](https://support.pipedrive.com/en/article/web-forms) covers each part in more detail:
 
 ```steps
 1. Make the form: Go to Leads > Web Forms > New Web Form, pick a template and click Create form.
-2. Add your blocks: One for each question. The submit button comes last.
+2. Add your blocks: Use one for each question. The submit button comes last.
 3. Set the submit options: Decide how the entry is saved and what the thank-you message says.
 4. Copy the code: Under Share and embed, choose the option to embed it and click Copy to clipboard.
 5. Paste it in Webflow: Add a Code Embed element where the form should be, paste, and publish.
 ```
 
-Web Forms belong to Pipedrive's LeadBooster add-on, so look at your plan first. HubSpot, Attio (through form tools such as Fillout) and Salesforce (with Web-to-Lead) have versions of the same idea.
+Web Forms belong to Pipedrive's LeadBooster add-on, so check whether your plan includes it. Other CRMs offer something similar: HubSpot has its own forms, Salesforce has Web-to-Lead, and Attio works with form tools such as Fillout.
 
-The drawback is looks. You can choose colors and fonts, but it's still a guest in your design. Also, entries won't be stored in Webflow, since they never go through it.
+There are two drawbacks. You can change colors and fonts, but the form may not match your site's design exactly. Entries also won't be stored in Webflow, because they never pass through it, so your CRM holds the only copy.
 
-## 4. Use a Webhook
+## 4. Use a webhook
 
-A webhook is a message that Webflow sends to an address the moment someone submits the form. A developer writes a small program at that address, and it does whatever you like: check for an existing club, choose the salesperson by city, refuse the entries from "asdf@asdf".
+A webhook is a message that Webflow sends to an address you choose when someone submits a form. A developer writes a small program to receive it, and that program can follow your own rules. It could look for an existing customer, choose a salesperson by city or filter out spam entries.
 
-Hand your developer these three facts from [Webflow's page](https://webflow.com/integrations/pipedrive), and they'll be happy:
+These three details from [Webflow's page](https://webflow.com/integrations/pipedrive) will help your developer get started:
 
 - The event is called `form_submission`, and you register it for a site through Webflow's API.
-- Each message is signed, so check the signature before you trust it.
-- Search the CRM for the email before creating anything.
+- Each message is signed, so check the signature before you accept it.
+- Search the CRM for the email address before you create a contact.
 
-It's worth the afternoon if you get a lot of leads or have odd rules. With four quote requests a week, it's a hobby.
+A webhook makes sense if you receive a lot of leads or need rules that a ready-made app can't handle. With around four quote requests a week, Zapier or an app will cost you less time to set up and maintain.
 
-## What Should the CRM Do With It?
+## Decide what happens after the lead arrives
 
-Getting a name into the CRM is half the job. The other half is somebody calling the club.
+Getting the entry into your CRM is only useful if someone responds to it. This is the path a quote request should follow:
 
 ```graphic
 kind: flow
-# From "Get a quote" to a phone call
-> The whole thing should take minutes
+# From a quote request to a reply
+> The whole path should take minutes
 from: Webflow form | Ana Duarte, 4 courts, Porto, Wants to open in May
 person | A person and a deal | Source: website
 team | One owner, by name | The next in line. Sends the first email
 ```
 
-Decide these four things before you switch it on:
+Answer these four questions before you switch the connection on:
 
-1. **Who owns it?** One name. "The team" isn't one.
-2. **What does the client get, and when?** A short email from a real person, the same day.
-3. **What's the source called?** Write "website" into a field. In half a year you'll want to know where your customers come from.
-4. **What if nobody reacts?** Somebody gets a nudge after one working day.
+1. **Who owns each lead?** Assign one person by name, so nobody assumes a colleague has replied.
+2. **What does the buyer receive, and when?** A short email from a real person on the same day is a good standard.
+3. **How will you record the source?** Fill in a field with "website", so you can see later which channels bring in customers.
+4. **What happens if nobody responds?** Set a reminder for the owner after one working day.
 
-In [Omniscient](/), the CRM we make, one [workflow](/product/workflows/) takes care of the owner, the first email and the alert. It can start from a form or a webhook, gives the lead to the next person in line, posts in Slack and sends the first email from that person's own mailbox. We don't have an app in Webflow's marketplace, so you'd connect it with a webhook, and that takes somebody who isn't scared of one. If you want a one-click app inside Webflow, HubSpot has that and we don't.
+Some CRMs can handle most of this for you. In [Omniscient](/), one [workflow](/product/workflows/) can cover the owner, the first email and the alert. It starts from a form or a webhook, assigns the lead to the next person in line, posts in Slack and sends the first email from that person's own mailbox.
 
-![A workflow in Omniscient with a trigger, waits and emails](/assets/blog/product/workflow.webp "One workflow from the first trigger to the follow-up")
+Omniscient doesn't have an app in Webflow's marketplace, so you'd connect the two with a webhook and probably need a developer's help. Plans start at $39 per seat a month, billed yearly. If you want an app you can install inside Webflow, HubSpot is the easier choice.
 
-![A deal board in Omniscient](/assets/blog/product/pipeline-board.webp "Where a quote request should end up: in a column, with an owner")
+![A workflow in Omniscient with a trigger, waits and emails](/assets/blog/product/workflow.webp "A workflow in Omniscient, from the trigger to the follow-up")
 
-## Test It Like a Stranger
+![A deal board in Omniscient](/assets/blog/product/pipeline-board.webp "A pipeline board shows the stage and owner of each quote request")
 
-Before you tell anyone it's done, spend ten minutes on this:
+## Test the connection before you rely on it
 
-- Fill in the form on your phone, not on your laptop.
-- Use a private email address, so you see what a new person would see.
-- Enter a name with an accent, such as "Zoë". You'll find out if it survives the trip.
-- Send it twice. Do you get one contact or two?
+Set aside ten minutes and go through this list:
+
+- Fill in the form on your phone, since some of your visitors will use one.
+- Use a private email address, so you see what a new contact would see.
+- Enter a name with an accent, such as "Zoë", and check that it arrives correctly.
+- Send the form twice, and see if you get one contact or two.
 - Leave an optional field empty.
-- Check the time between pressing the button and the record showing up.
+- Check how long it takes for the record to show up in your CRM.
 
-Then put a reminder in your calendar to do it again on the first of each month. Forms break quietly. Someone renames a field, a password changes, and the only symptom is a nice calm week.
+Repeat the test once a month. A renamed field or a changed password can break the connection without any warning, and a drop in leads is easy to mistake for a slow week.
 
 ## Conclusion
 
-With HubSpot, install the app. With nearly anything else, build one Zap today and send yourself a test entry. Leave the webhook until you know which rule you're missing.
+If you use HubSpot, install its app. For most other CRMs, set up one Zap and send a test entry through it. You can move to a webhook later, once you know which rules a simpler setup can't handle.
 
-And go and look at the entries that are already sitting in Webflow. Somebody in there may still want a padel court.
+Before you finish, look through the entries that are already stored in Webflow. Someone there may still be waiting for a reply, and a friendly message today could be all it takes.
 
 ```faq
 Q: Does Webflow have a CRM?
 A: No. Webflow stores form entries and can email them to you, but it doesn't manage contacts, deals or follow-ups. You connect it to a CRM for that.
 Q: Which CRM works best with Webflow?
 A: For a direct connection without extra tools, HubSpot, because its app maps Webflow forms to contacts. Pipedrive, Attio, Salesforce and most others work well through Zapier or another connecting tool.
-Q: Can I send Webflow forms to my CRM for free?
+Q: Can you send Webflow forms to a CRM for free?
 A: Sometimes. HubSpot's basic form mapping is part of its lower plans, and Zapier's free plan covers simple two-step Zaps. Longer Zaps and some CRM forms cost extra.
-Q: Why doesn't my Webflow form show up in Zapier?
+Q: Why doesn't a Webflow form show up in Zapier?
 A: Publish the site and send at least one test entry. Zapier lists only forms that already have an entry.
-Q: How do I stop duplicate contacts?
+Q: How do you stop duplicate contacts?
 A: Use "create or update" and match by email address. If you use a webhook, search for the email first and only create a contact when nothing comes up.
 ```
 
 ```cta
-Give every website lead an owner within minutes. Try Omniscient free.
+Give every website lead an owner within minutes. Try Omniscient free for 14 days.
 ```

@@ -69,18 +69,6 @@
       "evidence": "https://www.zoho.com/crm/ and https://www.zoho.com/crm/comparison.html"
     },
     {
-      "id": "math",
-      "claim": "1,400 customers at 250, 500 and 1,000 a day take 6, 3 and 2 days",
-      "status": "math",
-      "evidence": "1400/250=5.6, 1400/500=2.8, 1400/1000=1.4, rounded up"
-    },
-    {
-      "id": "example",
-      "claim": "A wine importer with nine reps, 1,400 customers; import 200 first; thirty demos a week",
-      "status": "example",
-      "evidence": "Sample team for choosing an edition"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -91,6 +79,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "US prices per user a month: Standard $14 billed yearly or $20 monthly, Professional $23 or $35, Enterprise $40 or $50, Free $0 for 3 users; Ultimate edition through Zoho with no price shown; local taxes extra",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser with each billing toggle on, December 30, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "1,400 customers at 250, 500 and 1,000 a day take 6, 3 and 2 days; nine reps: 9 x $14 = $126, 9 x $23 = $207, 9 x $40 = $360, which is 2.9 times $126",
+      "status": "math",
+      "evidence": "1400/250=5.6, 1400/500=2.8, 1400/1000=1.4, rounded up; prices from Zoho's pricing page"
+    },
+    {
+      "id": "portals",
+      "claim": "Customer portals from Professional; custom reports and email integration from Standard; 100,000 records on Standard; built-in calling from Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "A wine importer with nine reps, four regions and 1,400 customers; import 200 first; a software team with thirty demos a week",
+      "status": "example",
+      "evidence": "Sample teams for choosing an edition"
     }
   ]
 }

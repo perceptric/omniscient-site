@@ -184,7 +184,7 @@
     },
     {
       "id": "features-apollo",
-      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Call recording: on every plan, with more minutes from Professional; Outlook and other email providers: on paid plans; AI notes on your calls: from Professional",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Call recording: from Professional; Outlook and other email providers: on paid plans; AI notes on your calls: from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     },

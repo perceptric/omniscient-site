@@ -158,7 +158,7 @@ With more deals than you can easily keep in mind, a CRM can help. [Omniscient](/
 
 ![Otto listing what a buyer agreed to on the last call and what is still open](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
 
-Founders who sell alongside other work can also [see which deals have gone quiet](/for/founders/) and choose one to follow up on.
+Pro also suits founders who sell alongside other work, because they can [see which deals have gone quiet](/for/founders/) and choose one to follow up on.
 
 ## Final thoughts
 

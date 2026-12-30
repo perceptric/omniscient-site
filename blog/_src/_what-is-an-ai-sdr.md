@@ -47,17 +47,17 @@ Choosing between those two ways of working is the biggest decision you'll make, 
 
 The software is strongest at work that has to be repeated 200 times. A person is strongest where someone has to be understood: reading hesitation, handling a complaint, or knowing when to stop asking.
 
-That's why it helps to look at the job one task at a time. Ask your SDR which parts they'd gladly hand over. Research and follow-ups usually come up first, and that leaves more time for the conversations.
+That's why it helps to look at the job one task at a time. Ask your SDR which parts they'd gladly hand over. Research and follow-ups are likely answers, and handing them over leaves more time for the conversations.
 
 ## An example: one week with and without an AI SDR
 
-Say you sell floor scales to small shipping companies, and you have one salesperson, Noor.
+Say you sell floor scales to small shipping companies, and you have one salesperson.
 
-**Without help:** Noor spends the morning looking up companies and finds 12 that fit. She writes 12 emails after lunch. Follow-ups slip, because she also has calls to make.
+**Without help:** Your salesperson spends the morning looking up companies and finds 12 that fit. She writes 12 emails in the afternoon. Follow-ups slip, because she also has calls to make.
 
 **With an AI SDR:** On Monday, it shows her a list of 60 companies with a reason for each. She removes 15, because some are already customers and the rest are too small. For the remaining 45, there's a draft each. She reads them all, edits nine and rejects four, and 41 go out during the week. By Friday there are three replies worth a call.
 
-Noor spent about two hours checking and got three conversations. Her review mattered: without it, existing customers would have received a cold email, and four weak drafts would have gone out under her name.
+She spent about two hours checking and got three conversations. Her review mattered: without it, existing customers would have received a cold email, and four weak drafts would have gone out under her name.
 
 ## What AI SDRs do well
 
@@ -135,6 +135,8 @@ The first group saves the most time and carries more risk if the targeting is of
 Its agent, Otto, can write the emails and follow-ups for your team to review, or you can use your own templates. Emails [go out from your own mailbox](/product/outreach/), and follow-ups stop when someone replies or books a meeting. LinkedIn messages can go out from your own account in the same workflow, or wait in your to-do list for you to send. When a buyer answers, their earlier emails are on the same record.
 
 ![Otto in Omniscient finding leads that match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+
+![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up in Omniscient that checks for a reply before it does anything")
 
 Plans start at $39 per seat a month, billed yearly, with 750 verified contacts a month. One LinkedIn account is included from the Multichannel plan at $79, and it's $25 a month per account on the Email plan.
 

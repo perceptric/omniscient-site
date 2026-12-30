@@ -423,22 +423,10 @@
       "evidence": "https://www.salesforce.com/agentforce/pricing/ (read December 30, 2026)"
     },
     {
-      "id": "sf-ci-addon",
-      "claim": "Conversation Insights is sold as an add-on at $50 a user a month, billed annually",
-      "status": "supported",
-      "evidence": "https://www.salesforce.com/sales/conversation-intelligence/pricing/ (read December 30, 2026)"
-    },
-    {
-      "id": "sf-storage",
-      "claim": "Advanced and Max include 1 GB of data storage per user",
-      "status": "supported",
-      "evidence": "https://www.salesforce.com/sales/pricing/ (comparison table read December 30, 2026)"
-    },
-    {
-      "id": "sf-max-vs-advanced",
-      "claim": "Eight Advanced seats with Agentforce for Sales cost $4,360 a month and eight Max seats $4,400",
+      "id": "sf-core-gap",
+      "claim": "Core costs $70 a user more than Pro Suite with API access",
       "status": "math",
-      "evidence": "8 x $545; 8 x $550"
+      "evidence": "$195 - ($100 + $25)"
     }
   ]
 }

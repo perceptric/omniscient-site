@@ -240,7 +240,7 @@ Here are Apollo's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** Salesforce and HubSpot
 - **Outlook and other providers:** on paid plans
-- **Call recording:** on every plan, with more minutes from Professional
+- **Call recording:** from Professional
 
 **Pros**
 

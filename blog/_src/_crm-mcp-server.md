@@ -11,7 +11,7 @@ summary: "How a CRM MCP server works, the addresses of eight servers, when to us
 
 # CRM MCP Servers: The Complete Guide (2027)
 
-A CRM MCP server lets AI apps such as Claude, ChatGPT and Cursor work with your CRM. It offers a set of tools, like "search deals" or "add a note", and checks your permissions each time one is used. Your CRM vendor usually runs the server, so there's nothing to install.
+A CRM MCP server lets AI apps such as Claude, ChatGPT and Cursor work with your CRM. It offers a set of tools, like "search deals" or "add a note", and checks your permissions each time one is used. When your CRM vendor runs the server, there's nothing for you to install.
 
 This guide will help you decide whether to turn one on, whether you're a founder, a sales operations manager or an IT admin. You'll see what happens to a request, the server addresses for eight CRMs and when an API is the better choice. There's also a security checklist you can take to your team.
 
@@ -55,19 +55,19 @@ Many CRMs are listed in the Claude or ChatGPT directory, so you can connect by n
 | Day AI | `https://day.ai/api/mcp` | With an agent, by tier |
 | Dex | `https://mcp.getdex.com/mcp` | Paid plans, with limits on Premium |
 
-HubSpot isn't in the table because most people use its connectors for [Claude](https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude) and [ChatGPT](https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt), which need no address. monday CRM, Nutshell, Streak and Twenty have MCP servers too, and their help pages explain the setup.
+HubSpot isn't in the table because you can use its connectors for [Claude](https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude) and [ChatGPT](https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt), which need no address. monday CRM, Nutshell, Streak and Twenty have MCP servers too, and their help pages explain the setup.
 
 Before you connect, check the address on the vendor's own page. A fake server that looks like your CRM could collect what you type, so it's worth the extra minute.
 
 ## What can a CRM MCP server do?
 
-Most servers cover the same basics: search, open a record, create, update and add a note. Beyond that, they differ in ways that can affect your choice.
+The servers here cover similar basics: search, open a record, create, update and add a note. Beyond that, they differ in ways that can affect your choice.
 
 ```graphic
 kind: rows
 # Where CRM servers differ
 Omniscient | [= Five tools] | Search, open, list, update and add a note. Read only if you prefer
-HubSpot | [= Widest reach] | Also marketing emails, landing pages and reports. No delete
+HubSpot | [= Marketing too] | Also marketing emails, landing pages and reports. No delete
 Attio | [= Your own data model] | Custom records, plus SQL on the Ultra plan
 Pipedrive | [= Named by action] | Get, add, update and search for each type of record
 Close | [= Three access levels] | Read, write safe, or write destructive
@@ -114,7 +114,7 @@ The steps are similar in every AI app:
 5. Test with a read: Ask which workspace you're connected to, then look up a customer you know well.
 ```
 
-Most servers use OAuth, which means you log in on the CRM's page and the AI app never sees your password. Some also accept an API key. Close and Omniscient do, and this helps in developer tools such as Cursor or VS Code. Store a key as carefully as a password, because anyone who has it gets the same access.
+Many servers use OAuth, which means you log in on the CRM's page and the AI app never sees your password. Some also accept an API key. Close and Omniscient do, and this helps in developer tools such as Cursor or VS Code. Store a key as carefully as a password, because anyone who has it gets the same access.
 
 ### If your CRM has no MCP server
 

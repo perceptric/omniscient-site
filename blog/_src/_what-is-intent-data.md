@@ -11,7 +11,7 @@ summary: "What intent data is, where it comes from, how much you can trust it, a
 
 # What Is Intent Data? Types and How to Use It
 
-Companies do a lot of research before they buy. They read articles, compare products and visit pricing pages, often weeks before they speak to a salesperson. Intent data gives you a view of that research while it's still going on.
+Companies do a lot of research before they buy. They read articles, compare products and visit pricing pages, sometimes weeks before they speak to a salesperson. Intent data gives you a view of that research while it's still going on.
 
 By the end of this guide, you'll know the three types of intent data and how far you can rely on each. You'll also have a weekly routine for using it, which starts with the data you already own for free, and a list of questions for any provider you're thinking of paying.
 

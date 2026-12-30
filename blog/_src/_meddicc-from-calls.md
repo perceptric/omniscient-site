@@ -139,7 +139,7 @@ A chat app and the prompt above are enough to get started. As your number of dea
 
 ### HubSpot
 
-HubSpot's [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression) feature reads calls, meetings and emails, takes your sales method into account and suggests updates to deal properties. It's available on the Professional and Enterprise subscriptions of Sales Hub and Service Hub.
+HubSpot's [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression) feature reads calls, meetings and emails, takes your sales method into account and suggests updates to deal properties. It's available on the Professional and Enterprise subscriptions of Sales Hub and Service Hub. Sales Hub Professional costs $90 to $100 a seat a month, depending on how you pay, plus a one-time $1,500 for onboarding.
 
 It's the natural option if your team already uses one of those plans, because your calls and deals are there. Keep in mind that the feature is in public beta, and that updates to methodology or custom properties use HubSpot Credits. Estimate that cost before you turn it on for the whole team.
 
@@ -149,7 +149,7 @@ It's the natural option if your team already uses one of those plans, because yo
 
 ![Facts on a record in Omniscient, each with the quote it came from: next step, timeline and an open question](/assets/blog/product/facts-with-quotes.webp "Facts on a record in Omniscient, each with its source quote")
 
-It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
+Pro costs $139 a seat a month billed yearly. It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record in Omniscient, beside its website")
 
@@ -181,7 +181,7 @@ To try it, choose a deal you feel confident about and run its transcripts throug
 Q: Can AI fill in MEDDICC from a call transcript?
 A: Yes, most of it. It's good at finding quotes about numbers, pain and criteria. It's weaker on champion and economic buyer, because it can confuse friendly or senior people with the ones who make the decision. Check those two yourself.
 Q: How many calls does it take to fill in MEDDICC?
-A: Usually three or more. The first call often gives you the pain and perhaps a number. Decision process and champion tend to come later, and often only when you ask.
+A: Plan on about three. The first call often gives you the pain and perhaps a number. Decision process and champion tend to come later, and often only when you ask.
 Q: What if the buyer contradicts themselves?
 A: Keep both quotes with their dates and give more weight to the later one. If it's about the date or the money, ask about it: "In October you said January. Is that still the plan?"
 Q: Should you tell buyers that their words go into your CRM?

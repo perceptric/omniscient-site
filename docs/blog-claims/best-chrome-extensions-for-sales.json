@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Product and pricing pages of HubSpot, Mixmax, Streak, Apollo, Lusha, Fireflies, Claude and Omniscient, read December 27, 2026",
+  "evidence_scope": "Pricing, extension and help pages of HubSpot, Mixmax, Streak, Apollo, Lusha, Fireflies, Claude and Omniscient, plus LinkedIn's help page on extensions, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "id": "fireflies-plans",
-      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "claim": "Free $0 with limited summaries and 400 minutes of storage a team; Pro $10 a seat billed yearly or $18 monthly with unlimited summaries; Business $19 or $29; Enterprise $39 yearly. Chrome extension records Google Meet without a bot; AskFred; CRM integrations on paid tiers; most languages beyond English in beta",
       "status": "supported",
-      "evidence": "https://fireflies.ai/pricing"
+      "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
     },
     {
       "id": "claude-plans",
@@ -46,15 +46,15 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly with 750 verified contacts; Multichannel $79 with 1,000 and one LinkedIn account; Pro $139 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "hubx",
-      "claim": "Free email tracking with the Sales extension for Gmail, Outlook and Office 365",
+      "claim": "Free tracking of opens and clicks with notifications, using the Sales extension for Gmail, Outlook and Office 365 on desktop; tick the Track box; activity on the contact record",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales/email-tracking"
+      "evidence": "https://www.hubspot.com/products/sales/email-tracking (read December 30, 2026)"
     },
     {
       "id": "mixx",
@@ -70,15 +70,15 @@
     },
     {
       "id": "apx",
-      "claim": "Free extension, 1M+ (more than a million) users, find emails, add to a sequence",
+      "claim": "Free extension on every plan, 1M+ (more than a million) installs, find emails, make calls, add to a list or sequence, on company websites, in Gmail and in the CRM",
       "status": "supported",
-      "evidence": "https://www.apollo.io/product/chrome-extension"
+      "evidence": "https://www.apollo.io/product/chrome-extension (read December 30, 2026)"
     },
     {
       "id": "lux",
-      "claim": "Contact data on professional networks, CRM and company sites",
+      "claim": "Contact data on professional networks, Sales Navigator, CRM and company sites; single or bulk export; 1 credit an email, 5 a phone number",
       "status": "supported",
-      "evidence": "https://www.lusha.com/lusha-extension/"
+      "evidence": "https://www.lusha.com/lusha-extension/ (read December 30, 2026)"
     },
     {
       "id": "firx",
@@ -88,7 +88,7 @@
     },
     {
       "id": "clx",
-      "claim": "Reads, clicks, types and fills forms; paid plans only; Anthropic calls it still risky",
+      "claim": "Reads, clicks, types and fills forms; several tabs in a tab group; scheduled tasks through Claude Desktop; admins can limit sites; Google Chrome only; paid plans only; Anthropic calls it still risky",
       "status": "supported",
       "evidence": "https://claude.com/claude-in-chrome and https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome"
     },
@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "Nineteen icons and eleven hidden, a day with 9:05, 9:40, 10:15, 11:00, 14:30 and 16:00, twelve supplier pages, Sara and Tom",
+      "claim": "A day with 9:05, 9:40, 10:15, 11:00, 14:30 and 16:00, twelve supplier pages, a colleague who met someone in May",
       "status": "example",
       "evidence": "the example day"
     },
@@ -127,6 +127,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "mixmax-features",
+      "claim": "Sequences until someone replies, tracking of opens, clicks and replies, polls, templates, snippets, one-click scheduling and CRM sync, all on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features",
+      "claim": "Streak: one plan per team, no view-only price, enrichment and MCP on paid plans, automations from Pro+. Apollo: unused credits expire, Free sends from Gmail only, AI notes from Professional",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md"
+    },
+    {
+      "id": "lusha-math",
+      "claim": "40 credits / 5 = 8 phone numbers; 400 / 5 = 80; Fireflies 5 x $10 = $50",
+      "status": "math",
+      "evidence": "arithmetic on the credit costs and prices above"
     }
   ]
 }

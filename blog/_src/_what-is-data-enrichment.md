@@ -92,7 +92,7 @@ This is a good approach for your 30 most important accounts, where accuracy matt
 
 ### All at once
 
-You upload your list to a data provider, and it comes back with the gaps filled in. This suits an old list that needs a lot of work. At two minutes each, 2,000 contacts would take about 67 hours by hand, which is more than most teams can spare.
+You upload your list to a data provider, and it comes back with the gaps filled in. This suits an old list that needs a lot of work. At two minutes each, 2,000 contacts would take about 67 hours by hand, which is a lot of time for a team to find.
 
 ### As people come in
 
@@ -116,7 +116,7 @@ For each field, finish this sentence: "If we knew this, we would..."
 
 If you knew the company size, you'd send the lead to the right colleague. That field earns its place. If you can't name anything you'd do with the year a company was founded, leave it out.
 
-For most small teams, five fields are enough: job title, company, industry, size and location.
+Five fields are a good start for a small team: job title, company, industry, size and location.
 
 ### 2. Clean up the list
 
@@ -139,7 +139,7 @@ About 1,480 | [+ Correct] | 90% of those are right
 About 160 | [- Wrong] | Nothing marks them as wrong, so plan for some errors
 ```
 
-Whether that's good enough depends on the job. For sorting leads into groups, it probably is. For anything costly or personal, such as printing names on 2,000 gift boxes, check the details by hand first.
+Whether that's good enough depends on the job. For sorting leads into groups, it probably is. For anything costly or personal, such as mailing 2,000 printed letters, check the details by hand first.
 
 ### 4. Decide which source wins
 
@@ -151,7 +151,7 @@ A simple rule works well to begin with: if a customer told you something, or a c
 
 People switch jobs, and companies move. A record you filled in last January might describe someone who has since left.
 
-For people you're talking to right now, check every few months. Once a year is usually enough for everyone else.
+For people you're talking to right now, check every few months. Once a year is a reasonable pace for everyone else.
 
 ## Is data enrichment legal?
 
@@ -192,7 +192,7 @@ A: Someone signs up with only a work email. Enrichment adds that she's the head 
 Q: What is the difference between data enrichment and data cleansing?
 A: Cleansing fixes what's wrong, like duplicates and typos. Enrichment adds what's missing. It's best to clean first.
 Q: How often should you enrich your CRM data?
-A: Do it when a new contact comes in, then every few months for the people you're talking to. Once a year is usually enough for everyone else.
+A: Do it when a new contact comes in, then every few months for the people you're talking to. Once a year is a reasonable pace for everyone else.
 Q: Can you enrich data for free?
 A: Yes, if you do it by hand. Company websites and LinkedIn have most of what you need. It works well for a short list, but it's slow for a long one.
 ```

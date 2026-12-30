@@ -21,7 +21,7 @@ This guide helps with both. You'll learn which tools to connect first, compare f
 
 There's no shortage of options. Zapier alone lists over 10,000 apps. We suggest starting with three connections and using them for a month before you add more.
 
-1. **Email and calendar.** Most of your customer history is here. Once it's connected, every email and meeting appears on the customer's record, so a colleague can take over when you're away. If you only connect one thing, choose this.
+1. **Email and calendar.** Much of your customer history is here. Once it's connected, every email and meeting appears on the customer's record, so a colleague can take over when you're away. If you only connect one thing, choose this.
 2. **The place where new customers arrive.** That's usually a form on your website, and for some companies it's ads, WhatsApp or a shared inbox. When an inquiry reaches the CRM right away with an owner's name on it, someone can answer the same day.
 3. **Billing or orders.** Anyone who calls a customer can then see an unpaid invoice or a recent order before they suggest something new.
 
@@ -66,7 +66,7 @@ With the CRM's API and webhooks, a developer can connect almost any system, incl
 
 ## Decide which tool owns each piece of information
 
-This step prevents most of the problems people have with integrations.
+This step prevents the most common kind of conflict, where two tools hold different versions of the same fact.
 
 Say you import tea and sell it to cafés. You have nine people, 400 customers and four tools: the CRM, an order system, an accounts package and a newsletter tool. Each of them stores the café's name, email and address. When a café moves and only the order system is updated, the next invoice goes to the old address.
 
@@ -115,13 +115,13 @@ The connection itself may be free, but look at these four costs before you decid
 - **The build:** Your own code takes a developer one to three days, plus a few hours whenever one side changes.
 - **The upkeep:** Someone has to notice when a connection stops, and fix it.
 
-A short calculation tells you whether it's worth it. The tea company copies 40 orders a week by hand, at about 3 minutes each, which is two hours a week. If a developer needs three days to build the link, that's 24 hours of work, and it pays for itself in 12 weeks. That's a good investment.
+A short calculation tells you whether it's worth it. The tea company copies 40 orders a week by hand, at about 3 minutes each, which is two hours a week. If a developer needs three days to build the link, that's 24 hours of work, and it pays for itself in 12 weeks if an hour of each person's time costs about the same. If the developer's time costs twice as much, allow 24 weeks.
 
 The newsletter tool gives a different answer. Ten new contacts a week at a minute each comes to under nine hours in a whole year. Exporting a file once a month is enough, and the developer's time is better spent elsewhere.
 
 ## How to notice when an integration stops
 
-Integrations often fail without a visible error. The usual causes are simple: the person whose login it used has left, a password changed, someone renamed a field, or a usage limit was reached.
+An integration can fail without a visible error. Check these causes first: the person whose login it used has left, a password changed, someone renamed a field, or a usage limit was reached.
 
 To catch this early, write a short note for each connection:
 
@@ -129,7 +129,7 @@ To catch this early, write a short note for each connection:
 
 The weekly check is the most valuable part. It looks for something that should be there, which is much easier than searching for a fault.
 
-If you can, set up connections with a shared company account. When they depend on one person's login, they stop working once that person leaves.
+If you can, set up connections with a shared company account. When they depend on one person's login, they can stop working once that person leaves.
 
 ## Could you use fewer tools instead?
 
@@ -159,7 +159,7 @@ Here are Omniscient's main features:
 
 Plans start at $39 per seat a month, billed yearly, and features that use meeting transcripts start on Pro, at $139. It's a good fit if you want sales outreach, email and deals in one system with few connections to maintain.
 
-Choose something else if your business depends on a specialized industry tool that already has a ready-made app for HubSpot or Salesforce. Both have been available for longer, and many more companies build for them. The CRM that works with your most important tool is usually the right one.
+Choose something else if your business depends on a specialized industry tool that already has a ready-made app for HubSpot or Salesforce. Both have been available for longer, and HubSpot's marketplace alone has over 2,000 apps, compared with about 100 for Omniscient. Choose the CRM that works with your most important tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-integrations&start=crm

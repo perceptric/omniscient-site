@@ -391,7 +391,7 @@ Here are Nutshell's main features:
 **Pros**
 
 - **Help with the import:** Nutshell moves your data for you at no charge.
-- **Unlimited contacts and storage:** Growth in your list doesn't change the price.
+- **Unlimited contacts and storage:** A longer contact list doesn't change the price.
 - **Lead capture from $13:** Forms and landing pages are on the first plan.
 
 **Cons**
@@ -651,7 +651,7 @@ This chart shows what ten people would pay each month for the first plan that ha
 
 ![Monthly cost for ten people on the first plan with automated follow-up: monday CRM Pro $280, Omniscient Email $390, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
 
-The step can be large. Freshsales goes from $90 to $390, and HubSpot goes from $200 to as much as $1,000 before onboarding. HubSpot's total is $900 if you pay at its lower Professional rate.
+The step can be large. Freshsales goes from $90 to $390, and HubSpot goes from $200 to as much as $1,000 before onboarding. HubSpot's total is $900 if you pay at its lower Professional rate. Zoho CRM isn't in the chart, but its Standard plan includes follow-up cadences for $140 a month.
 
 Look at costs outside the seat price too. With Close, that's your calls. With a CRM that doesn't include leads, it's the database you'd buy next to it. Omniscient's $390 includes 7,500 verified contacts a month, and extra ones are $0.04 each.
 
@@ -691,7 +691,7 @@ A: Pipedrive and Less Annoying CRM. Pipedrive is one drag-and-drop board, and Le
 Q: Is there good free CRM software?
 A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Check what each free plan leaves out, because automated follow-up usually needs a paid one.
 Q: How much does CRM software cost for ten people?
-A: If you want automated follow-up, it goes from about $280 a month for monday CRM to $1,000 for HubSpot or Salesforce, billed yearly. Omniscient Email is $390, and that includes 7,500 verified contacts a month.
+A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to $1,000 for HubSpot or Salesforce. Omniscient Email is $390, billed yearly, and that includes 7,500 verified contacts a month.
 Q: How long does it take to set up a CRM?
 A: A small team can connect email and add its live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up the fields, permissions and processes first.
 ```

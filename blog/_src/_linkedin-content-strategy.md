@@ -34,10 +34,10 @@ After one week, Femi's note might look like this:
 ```
 "Why is my container stuck?"
 Wrong product code on candles, third time this month
-"Can I just put the value lower?"
+"Can we just put the value lower?"
 Customer paid 9 days of storage because of one missing signature
 Cheapest forwarder ended up costing more
-"What's an EORI and do I need one?"
+"What's an EORI and do we need one?"
 ```
 
 That's six ideas, which is enough for three weeks of posts.
@@ -50,7 +50,7 @@ Most useful business posts fit one of these shapes. Rotating them keeps your pos
 
 Begin with the question as the customer asked it. Then answer it the way you would on the phone.
 
-> "Can I just put the value a bit lower?"
+> "Can we just put the value a bit lower?"
 >
 > Customers ask me this about twice a month, usually because the duty is higher than they expected.
 >
@@ -103,7 +103,7 @@ This plan has two posts a week, on Tuesday and Thursday. You can pick other days
 kind: table
 # Femi's four weeks
 Week | Tuesday | Thursday
-1 | [~ Question] "Can I put the value lower?" | [= Photo] The pallet with the wrong label
+1 | [~ Question] "Can we put the value lower?" | [= Photo] The pallet with the wrong label
 2 | [- Mistake] Nine days for one signature | [+ Checklist] Five things before the first container
 3 | [~ Question] "Why is my container stuck?" | [= Opinion] The cheapest quote
 4 | [- Mistake] Three candle shipments, one wrong code | [~ Video] How to read a customs letter, in two minutes
@@ -158,7 +158,7 @@ Open one of your posts to see its analytics. LinkedIn says the figures are estim
 
 Compare two of Femi's posts:
 
-| | Office barbecue photo | "Can I put the value lower?" |
+| | Office barbecue photo | "Can we put the value lower?" |
 |---|---|---|
 | Impressions | 3,100 | 1,240 |
 | Reactions | 88 | 19 |

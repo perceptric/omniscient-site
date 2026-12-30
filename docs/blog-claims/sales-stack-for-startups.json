@@ -79,6 +79,12 @@
    "claim": "Month to month, option A is $243 and option B is $358",
    "status": "math",
    "evidence": "50+44+69+20+2x18+2x12 = 243; 2x167+2x12 = 358"
+  },
+  {
+   "id": "close-plans",
+   "claim": "Close Solo is for 1 user; Essentials is $35 per user a month billed yearly; calls are billed on top",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md (https://www.close.com/pricing)"
   }
  ]
 }

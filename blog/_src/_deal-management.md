@@ -49,7 +49,7 @@ This short page already tells you a lot. One person supports the project, one ha
 
 ## Step 1: Decide if it's worth your time
 
-A deal like this takes about 60 hours of your team's time, so check that it deserves them. After the first call, you should be able to answer three questions:
+Suppose a deal like this takes about 60 hours of your team's time. Before you commit that time, check that the deal is worth it. After the first call, you should be able to answer three questions:
 
 1. **Is there a problem that costs real money?** Here, yes: the electricity bill.
 2. **Is there a date?** Yes: the new cold store opens in June.
@@ -142,7 +142,7 @@ This level of attention isn't necessary for every sale. A $900 order needs far l
 - **Medium:** the one-page summary
 - **Large, or more than three people involved:** the page, the steps with dates and a weekly review
 
-Eight to ten deals in the last group is a sensible upper limit for one person. If you have more, decide which ones matter most, or ask a colleague to share the work.
+As a rule of thumb, eight to ten deals in the last group is a sensible limit for one person. If you have more, decide which ones matter most, or ask a colleague to share the work.
 
 ## What to look for in deal management software
 
@@ -158,13 +158,13 @@ When you compare tools, check for these basics:
 
 ### Omniscient
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams, and it covers most of that list well. Emails, calls and meetings are saved on the deal's timeline, and you can add custom fields for whatever your business tracks. It also finds new leads and sends outreach, so the whole sale can stay in one system.
+[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams, and it covers most of that list. Emails and meetings are saved on the deal's timeline on every plan, and you can add custom fields for whatever your business tracks. It also finds new leads and sends outreach, so the whole sale can stay in one system.
 
-After a call, it suggests what to change on the deal, such as a new amount, date or next step, and shows the sentence each suggestion is based on. A deal review then tells you what's going well, what's missing and what to do next. In the example above, that could draw your attention to Marc before April.
+The Pro plan adds notes from your calls. After each one, it suggests what to change on the deal, such as a new amount, date or next step, and shows the sentence each suggestion is based on. A deal review then tells you what's going well, what's missing and what to do next. In the example above, that could draw your attention to Marc before April.
 
 ![A deal in Omniscient with its stages, a short summary of where it stands, the next meeting and the activity timeline](/assets/blog/product/deal-brief.webp "A deal page in Omniscient, with a summary built from emails and calls")
 
-The pipeline board and email sync are on every plan, from $39 per seat a month, billed yearly. Deal updates from calls and deal reviews are on Pro, at $139 per seat a month, billed yearly.
+The pipeline board and email sync are on every plan, from $39 per seat a month, billed yearly. Call notes, deal updates and deal reviews are on Pro, at $139 per seat a month, billed yearly.
 
 Some teams will need something different. If your quotes have hundreds of parts and discount rules, add quoting software beside your CRM. If your team sells by phone all day, look at a CRM with a built-in dialer, such as Close.
 

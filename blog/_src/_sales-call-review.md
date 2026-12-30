@@ -128,7 +128,7 @@ A half-hour review with Tom could follow this plan:
 2. Name one strength (5 to 10): Be specific. "At minute two you asked how she got into documentation, and she opened up."
 3. Look at the key moment (10 to 20): Play the 30 seconds, then ask what he notices before you share your view.
 4. Practice it (20 to 27): Take the buyer's role and let him try the new response twice. It can feel awkward at first, and it gets easier.
-5. Agree on one change (27 to 30): "On Thursday's call, when the buyer mentions a problem, I'll ask what happened."
+5. Agree on one change (27 to 30): For example, on Thursday's call, he'll ask what happened whenever the buyer mentions a problem.
 ```
 
 How you run the meeting matters as much as what you say in it. A few points will help people feel comfortable:
@@ -142,21 +142,15 @@ How you run the meeting matters as much as what you say in it. A few points will
 
 A review can also help the deal you've just discussed. Tom now knows what he missed, so he has a good reason to contact Annika again:
 
-```
-Subject: The nine-day delay in spring
-
-Hi Annika,
-
-I went back over our call and noticed that I
-didn't ask about something important. You said
-a machine stood still for nine days in spring
-because of the Polish manual.
-
-Could you tell me what happened? I'd like to
-understand it before I send you anything else.
-
-Tom
-```
+> **Subject:** The nine-day delay in spring
+>
+> Hi Annika,
+>
+> I went back over our call and noticed that I didn't ask about something important. You said a machine stood still for nine days in spring because of the Polish manual.
+>
+> Could you tell me what happened? I'd like to understand it before I send you anything else.
+>
+> Tom
 
 This message is about her problem, and it gives her an easy question to answer. That makes it more useful than a general check-in. Not every buyer will reply, but you'll have shown that you were paying attention.
 
@@ -183,6 +177,14 @@ AI is less reliable at judging how someone felt. For that, listen to the key mom
 ## Tools that can help
 
 A transcript and the sheet above are enough to begin. Zoom, Google Meet and Teams can create transcripts, so you may not need to buy anything. A dedicated tool becomes useful when finding the right call or the right quote starts to take too long.
+
+```graphic
+kind: rows
+# What to use, by situation
+You review a few calls a week | [+ Transcript] | Your meeting app and the review sheet are enough
+You want notes and quotes on each deal | [= CRM with call notes] | {tryomniscient.com} Omniscient covers this on its Pro plan
+You coach a large team with several reviewers | [= Coaching tool] | Look for scorecards, talk-time reports and shared call libraries
+```
 
 ### Omniscient
 

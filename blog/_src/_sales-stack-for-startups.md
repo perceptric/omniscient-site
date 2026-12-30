@@ -11,7 +11,7 @@ summary: "Which sales tools a startup needs at zero, ten and thirty customers, w
 
 # Startup Sales Stack: The Tools You Need (2027)
 
-Most startups can sell to their first customers with free tools, and need only a few paid ones after that. The harder question is when to start paying, and for what.
+Many startups can sell to their first customers with free tools and add a few paid ones later. The harder question is when to start paying, and for what.
 
 This guide answers it by stage. You'll see which free plans are enough for your first ten customers, two complete setups for the next twenty with every price added up, and what to prepare before you hire your first salesperson.
 
@@ -29,7 +29,7 @@ First sales hire | [= Per person] | Clear stages, reports and a shared way of wo
 
 Say you're four people making software for vet clinics. It manages appointments and reminds pet owners about vaccinations. Two founders sell and the other two build the product. A clinic pays $3,000 a year, and it takes about five weeks from the first call to a signed agreement.
 
-Those last two figures shape the whole stack. At $3,000 a year, phone and video calls make sense, while visiting each clinic usually costs too much. You'll have many short conversations at once, so the tools you need most are the ones that help you keep track of them.
+Those last two figures shape the whole stack. At $3,000 a year, phone and video calls make sense, while visiting each clinic may cost too much. You'll have many short conversations at once, so the tools you need most are the ones that help you keep track of them.
 
 ## Stage 1: up to ten customers, $0 a month
 
@@ -104,7 +104,7 @@ There are two sensible ways to set this up.
 
 - **Higher price for the full set:** Call notes, deal reviews and the forecast start on Pro.
 - **Less choice for each job:** If you prefer lemlist's way of running campaigns, you'd have to give it up or pay for both.
-- **No phone dialer:** If clinics mostly respond by phone, [Close](https://www.close.com/pricing) from $35 per user is a better center for your stack.
+- **No phone dialer:** If clinics mostly respond by phone, [Close](https://www.close.com/pricing) is a better center for your stack. Its Essentials plan, the first one for more than one user, is $35 per user a month, billed yearly, with calls charged on top.
 
 **Verdict:** Choose this if you need a steady supply of new contacts and don't want to spend time connecting tools.
 
@@ -149,13 +149,13 @@ Before you buy anything, ask which deal you lost last month because you didn't h
 
 ## Conclusion
 
-A good startup sales stack is small and matches the stage you're at. Free plans are enough while you learn who buys. After about ten customers, a paid CRM and a steady source of contacts start to earn back their cost.
+A good startup sales stack is small and matches the stage you're at. Free plans are enough while you learn who buys. After about ten customers, a paid CRM and a steady source of contacts can earn back their cost.
 
-If you have fewer than ten customers, set up a free CRM and a booking link today, then use the rest of the day to call five possible buyers. If you're past ten and follow-ups are slipping, try option A or B for a month. Our comparison of [CRMs for startups](/blog/best-crm-for-startups/) can help you choose the tool at the center. We wish you the best with your next ten customers.
+If you have fewer than ten customers, set up a free CRM and a booking link today, then use the rest of the day to call five possible buyers. If you're past ten and follow-ups are slipping, try option A or B for a month, using free trials or monthly billing where they're offered. Our comparison of [CRMs for startups](/blog/best-crm-for-startups/) can help you choose the tool at the center. We wish you the best with your next ten customers.
 
 ```faq
 Q: What is a startup sales stack?
-A: The set of tools a startup uses to find buyers, contact them, keep track of conversations and close deals. For most it's a CRM, a lead source, an email tool, a booking link and call notes.
+A: The set of tools a startup uses to find buyers, contact them, keep track of conversations and close deals. It often includes a CRM, a lead source, an email tool, a booking link and call notes.
 Q: How much should a startup spend on sales tools?
 A: Nothing until you have around ten customers. After that, two sellers can get a solid setup for under $190 a month with yearly billing. Compare it with what one extra customer brings in.
 Q: What sales tool should a startup buy first?

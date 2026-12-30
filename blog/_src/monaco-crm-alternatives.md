@@ -280,7 +280,7 @@ Here are Apollo.io's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **Call recording:** on every plan, with more minutes from Professional
+- **Call recording:** from Professional
 - **AI notes on your calls:** from Professional
 
 Here are some things I like about Apollo.io:

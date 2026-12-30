@@ -25,7 +25,7 @@ The HubSpot details in this guide come from its own help center and website, rea
 
 HubSpot runs the server, so there's nothing to host. It also powers HubSpot's own connectors. When you ask Claude about a deal, Claude calls the server, the server checks your HubSpot permissions, and the record comes back.
 
-For most people, a connector is all you need. Connecting to the server directly is for teams that build their own agents, or that use an AI app without a HubSpot connector. HubSpot explains that part in its developer documentation.
+If you use one of those AI apps, the connector is all you need. Connecting to the server directly is for teams that build their own agents, or that use an AI app without a HubSpot connector. HubSpot explains that part in its developer documentation.
 
 ## What can HubSpot MCP do in each AI app?
 
@@ -209,7 +209,7 @@ It's a good choice if your team wants a clear pipeline and doesn't need marketin
 
 ### 4. Close
 
-Close is a CRM for teams that sell by phone, with calling and texting built in. When you connect its MCP server, you choose one of three access levels: read, write safe or write destructive. That gives you more control at sign-in than most CRMs offer.
+Close is a CRM for teams that sell by phone, with calling and texting built in. When you connect its MCP server, you choose one of three access levels: read, write safe or write destructive. That lets you decide how much the AI app may do before it sees any data.
 
 **Pros**
 
@@ -241,7 +241,7 @@ Remember that the connector can only find what's in HubSpot. If answers are ofte
 
 ```faq
 Q: Does HubSpot have an MCP server?
-A: Yes. HubSpot runs an MCP server that also powers its connectors for AI apps. Most people use the ready-made connectors for Claude, ChatGPT and Gemini, or the agent for Copilot.
+A: Yes. HubSpot runs an MCP server that also powers its connectors for AI apps. You can use the ready-made connectors for Claude, ChatGPT and Gemini, or the agent for Copilot.
 Q: Is HubSpot MCP free?
 A: The connectors are available on every HubSpot plan, including the free one. You may need a paid plan for the AI app. HubSpot's guide asks for a paid Claude plan, for example.
 Q: Can Claude update HubSpot?

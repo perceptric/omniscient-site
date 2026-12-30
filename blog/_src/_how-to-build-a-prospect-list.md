@@ -11,7 +11,7 @@ summary: "How to build a prospect list of 50 good companies in six steps, with f
 
 # How to Build a Prospect List, Step by Step
 
-Starting a prospect list from an empty spreadsheet can feel like the hardest part of finding customers. Buying 10,000 names looks like a shortcut, but most of them won't fit what you sell, and you'll spend your time on calls that go nowhere.
+Starting a prospect list from an empty spreadsheet can feel like the hardest part of finding customers. Buying 10,000 names looks like a shortcut, but many of them may not fit what you sell, and you could spend your time on calls that go nowhere.
 
 A smaller list you've built yourself will serve you better. This guide takes you through six steps to a list of 50 companies you'd be glad to sell to. It includes free places to look, the columns to copy into your spreadsheet, and an estimate of how long each part takes.
 
@@ -58,9 +58,9 @@ Aim for about 70, because you'll remove some of them later. These places are fre
 kind: cards
 # Free places to find companies
 search | Google Maps | Search "beverage distributor" and move the map around
-person | Job boards | A company that's hiring forklift drivers has forklifts
+person | Job boards | Search for the job, and you'll see who needs what you rent out
 team | Trade associations | Many show their member list on their website
-doc | Trade shows | The list of exhibitors is usually public
+doc | Trade shows | The list of exhibitors is often public
 chart | Local news | A company opening a new warehouse will need equipment
 gear | LinkedIn | Search companies by industry, size, and place
 ```

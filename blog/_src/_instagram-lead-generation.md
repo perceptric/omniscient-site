@@ -56,7 +56,7 @@ Write down the last ten questions customers asked you by phone or email. Each on
 
 The last kind is especially valuable, since other people who work in restaurants may follow that customer.
 
-Two or three posts like these a week is enough. End each one with a small request that's easy to act on, such as "Send me a photo of your table and I'll tell you which size fits." It gives people a clearer first step than "contact us for more information".
+Two or three posts like these a week is enough. End each one with a small request that's easy to act on, such as "Send a photo of your table and get a suggestion for the right size." It gives people a clearer first step than "contact us for more information".
 
 ## Step 3: Start conversations
 
@@ -78,9 +78,9 @@ Instagram messages are good for a first contact, but it's hard to find an order 
 
 | They said | You could reply |
 |---|---|
-| "How much for 80?" | "It's around this much, depending on the size. Shall I send a proper quote by email?" |
+| "How much for 80?" | "It's around this much, depending on the size. Would you like a proper quote by email?" |
 | "Do you do samples?" | "Yes. What address should it go to?" |
-| "Nice, maybe in spring" | "Good, I'll write in the first week of March. Is email best?" |
+| "Nice, maybe in spring" | "Good, expect a message in the first week of March. Is email best?" |
 
 With one of those details, you have a lead you can follow up. Record it the same day, along with what they asked for.
 

@@ -79,7 +79,7 @@ Reading a few of your own transcripts can teach you a lot. These four questions 
 - **Who talks most?** If you talk for 80% of a first call, the buyer has only 20% of the time to tell you what they need.
 - **How long do you wait after a question?** Many people fill the silence after about a second. Waiting for three gives the buyer time to think.
 - **When does the buyer go quiet?** It often happens around the price, and the way the price was introduced can be part of the reason.
-- **What do they ask twice?** A repeated question usually means the first answer wasn't clear.
+- **What do they ask twice?** A repeated question can mean the first answer wasn't clear.
 
 Treat these numbers as clues, because no single talking ratio suits every call. If the customer asks for a detailed explanation, it's right that you do most of the talking.
 
@@ -101,7 +101,7 @@ It's good practice to ask every time, whatever the law says. A simple version wo
 
 > "I use a tool that takes notes so I can listen properly. Is that OK with you?"
 
-Most people are comfortable with this when you ask openly. If somebody says no, turn it off and take notes by hand.
+Many people are comfortable with this when you ask openly. If somebody says no, turn it off and take notes by hand.
 
 ## How to choose a conversation intelligence tool
 
@@ -113,11 +113,13 @@ These five questions will help you compare options:
 - **Does it include emails?** Customers often put important details in writing, so call notes alone give you part of the picture.
 - **Who can see what?** You may want some calls to stay with the people involved.
 
-You'll find two main types. **Dedicated tools** such as Gong focus on studying calls, and they suit larger teams with a manager who coaches full time. **CRMs with call notes built in** cover the basics and keep everything on the deal, which is usually enough for a small team.
+You'll find two main types. **Dedicated tools** such as Gong focus on studying calls, and they suit larger teams with a manager who coaches full time. **CRMs with call notes built in** cover the basics and keep everything on the deal, which may be all a small team needs.
 
 ### Omniscient
 
 [Omniscient](/product/meetings/) is a CRM of the second type. It reads the transcripts that Zoom, Google Meet and Teams already create, so no recording bot joins the call. Afterwards, the summary, action items and quotes appear on the deal, and it suggests changes such as a new stage or amount, each with the buyer's words beside it.
+
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested changes on a deal after a call")
 
 Emails are part of the same record. You can [ask](/product/ask-ai/) "what did the school say about safety?" and get an answer that draws on both, with the source.
 

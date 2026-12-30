@@ -109,7 +109,7 @@ Before each meeting, you get a page that shows who's coming, what was said last 
 
 **Products that do this:** monday CRM's Meeting Prep Agent delivers a brief with company information, talking points and attendees. Close's General Agents, still in beta, can prepare agendas on a schedule.
 
-**Where a person helps:** Read the page and correct it if something looks wrong. The agent only reads and summarizes, so a mistake is easy to catch and doesn't reach the customer. That makes it a good first agent.
+**Where a person helps:** Read the page and correct it if something looks wrong. The agent only reads and summarizes, so you can catch a mistake before it reaches the customer. That makes it a good first agent.
 
 ### 10. The quote explainer
 
@@ -199,7 +199,7 @@ Omniscient, for instance, lets you begin with questions about your pipeline. Its
 
 ## Conclusion
 
-The most useful AI agents take over a clear, repeated task and leave the decisions that affect customers to a person. All 15 examples here follow that pattern, whether they find leads, prepare meetings or track orders.
+Each of these 15 agents takes over one clear, repeated task. Some only prepare work for your team, while others speak to customers directly, and the closer an agent gets to the customer, the more checking it needs.
 
 To choose your first one, ask your team which routine task takes the most time each week. Pick one where a mistake stays inside the company, try it for two weeks and measure the results. If you'd like agents that come with the CRM they work in, our guide to [agentic CRMs](/blog/agentic-crm/) explains what to look for. We hope your first one gives your team back a few good hours.
 

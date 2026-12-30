@@ -35,7 +35,7 @@ search | What they do | Visits to your website, trial sign-ups, inviting a cowor
 team | What happens to them | A new boss, a new office, or a contract that's ending
 ```
 
-What people say is usually the strongest evidence, because you heard it from them directly. With actions, you have to work out the reason yourself. A second visit to your pricing page may show real interest, or it may be someone doing general research.
+What people say is often the strongest evidence, because you heard it from them directly. With actions, you have to work out the reason yourself. A second visit to your pricing page may show real interest, or it may be someone doing general research.
 
 The third group works differently. A company that has just moved to a bigger building might need you before it has started looking, so you have a chance to be the first to get in touch.
 
@@ -126,7 +126,7 @@ She gets an offer of help at a good moment, and nothing in the message makes her
 
 Mention the event, and connect it to something useful:
 
-> Hi Marek, I saw that you've opened an office in Denver. Well done to the whole team. When a company adds a second office, the meeting rooms are often one of the last things to get planned. Is someone looking after that already?
+> Hi Marek, I saw that you've opened an office in Denver. Well done to the whole team. With so much to set up in a new office, the meeting rooms can be easy to leave until last. Is someone looking after that already?
 
 If he says it's handled, you've still made a considerate first contact, and he knows what you do if his needs change.
 

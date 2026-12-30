@@ -11,7 +11,7 @@ summary: "The 9 best customer success CRMs, how each one helps you keep customer
 
 # 9 Best Customer Success CRMs in 2027
 
-When a customer decides not to renew, there were usually signs earlier in the year. The person who bought your product left the company. Check-in emails stopped getting replies. A question that sounded routine was really a complaint.
+When a customer decides not to renew, there were often signs earlier in the year. The person who bought your product left the company. Check-in emails stopped getting replies. A question that sounded routine was really a complaint.
 
 These signs are easy to miss when they're spread across inboxes, call notes and people's memories. A customer success CRM brings them together on one page, so you can act while there's still time to help.
 
@@ -330,7 +330,7 @@ Here are Day AI's main features:
 - **Sales comes first:** The pricing page focuses on selling, so ask how renewals would work.
 - **No health score listed:** Confirm this if you rely on one.
 
-Day AI is worth considering if your team is comfortable working with AI agents. If you want a clear list of renewals sorted by date, Omniscient, HubSpot or Attio will suit you better.
+Day AI is worth considering if your team is comfortable working with AI agents. If you want a clear list of renewals sorted by date, HubSpot or Attio will suit you better.
 
 ### 8. Capsule
 
@@ -367,7 +367,7 @@ Here are Capsule's main features:
 - **Email sync and automations need Growth:** That's $36 a user.
 - **Small free plan:** It stops at 250 contacts.
 
-Capsule is a nice option for a small service business. Three people on Growth pay $108 a month. Software companies with yearly contracts will probably want a tool that can flag risk, such as HubSpot or Omniscient.
+Capsule is a nice option for a small service business. Three people on Growth pay $108 a month. Software companies with yearly contracts will probably want a tool with health scores, such as HubSpot.
 
 ### 9. Copper
 

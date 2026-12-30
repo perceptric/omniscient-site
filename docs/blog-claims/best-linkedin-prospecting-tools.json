@@ -142,7 +142,7 @@
     },
     {
       "id": "features-apollo",
-      "claim": "Feature list: Contact database: search for people and companies to sell to; Shared credits: use them for emails and phone numbers, on every plan; Email campaigns: on every plan, though Free only sends from Gmail; CRM connections: works with Salesforce and HubSpot; Deal pipelines: track deals next to your outreach; Outlook and other email providers: on paid plans; Call recording: on every plan, with more minutes from Professional; AI notes on your calls: from Professional",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Shared credits: use them for emails and phone numbers, on every plan; Email campaigns: on every plan, though Free only sends from Gmail; CRM connections: works with Salesforce and HubSpot; Deal pipelines: track deals next to your outreach; Outlook and other email providers: on paid plans; Call recording: from Professional; AI notes on your calls: from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     },

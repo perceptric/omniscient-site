@@ -225,7 +225,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Proof behind deal changes:** [Deal updates](/product/meetings/) come with the customer's own words, on Pro.
-- **New customers as well as existing ones:** It can [find people](/product/find-leads/) who haven't been in touch with you yet, which most tools here leave to their higher plans or don't offer.
+- **New customers as well as existing ones:** It can [find people](/product/find-leads/) who haven't been in touch with you yet, on every plan.
 - **Use it from other AI apps:** You can [work from Claude, ChatGPT or Cursor](/product/mcp/) on every plan.
 - **AI on the first plan:** Lead lists, outreach drafts and sorted replies are [part of every seat](/pricing/).
 

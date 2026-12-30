@@ -25,7 +25,7 @@ It also differs from a value proposition. Your value proposition is the main rea
 
 ## What makes a good sales pitch?
 
-Most good pitches have four parts, in this order:
+A good pitch can follow four parts, in this order:
 
 ```graphic
 kind: rows

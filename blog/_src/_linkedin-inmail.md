@@ -112,7 +112,7 @@ Here's how that looks in five common situations.
 
 ### 4. Someone suggested you write
 
-> **Subject:** Marta suggested I ask you
+> **Subject:** Marta suggested writing to you
 >
 > Hi Joel, Marta Reyes mentioned that you handle packaging at Orchard. We made her gift boxes last winter and delivered them nine days early. Are you the right person to ask about next Christmas, or is there someone else?
 
@@ -134,7 +134,7 @@ Good subject lines are short and name something specific to the reader. A subjec
 |---|---|
 | Exciting partnership opportunity | Boxes for the pharmacy launch |
 | Quick question | Is the summer leak still happening? |
-| Introduction: PackRight Solutions Ltd | Marta suggested I ask you |
+| Introduction: PackRight Solutions Ltd | Marta suggested writing to you |
 | Reduce your packaging costs by 30% | Your price at 500 pieces |
 
 "Quick question" is very widely used, so it tells the reader little about why you're writing. Try putting the question itself in the subject.

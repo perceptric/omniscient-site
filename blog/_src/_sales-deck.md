@@ -5,44 +5,44 @@ target_keyword: "sales deck"
 meta_description: "Build a sales deck from what's already in your CRM: the eight slides, where each fact comes from, a prompt for Google Slides or PowerPoint, and checks to run."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Eight slides, each filled from something the buyer said or a customer did, with a brief and prompt to copy."
 ---
 
 # How to Build a Sales Deck From CRM Data (2027)
 
-Slide 1: our logo. Slide 2: our story, with a photo of the office. Slide 3: a world map with dots on it. By slide 4 we get to 30 customer logos, and in the second row the buyer's checking her email under the table.
+A sales deck holds a buyer's attention when it's about their situation. Many decks open with the seller's history, offices and customer logos instead, and use the same slides for everyone.
 
-You've probably sat through that deck. Quite possibly you've also presented it.
+You probably have what you need for a better one in your CRM: what the buyer told you, who else has a say, and what happened at similar customers. This guide shows you how to turn those records into eight slides, write a brief that Google Slides or PowerPoint can work from, and check the result before the meeting.
 
-The trouble is that it's about you, and it's the same for everybody. Meanwhile everything that would make it interesting to *this* buyer is sitting in your CRM: what she said in March, who else has a say, and what happened at three companies like hers.
+**A sales deck is a short set of slides you use to talk a buyer through their problem, what you'd do about it and what it costs. The best ones are built from your CRM: the buyer's own words, results from similar customers and the questions still open.** Plan on about an hour once you know where to look. AI tools can do the layout.
 
-**A sales deck is a short set of slides you use to talk a buyer through their problem, what you'd do about it and what it costs. The best ones are built from your CRM: the buyer's own words, results from similar customers and the questions still open.** That takes about an hour once you know where to look, and AI tools can do the layout.
+Three guidelines help throughout:
 
-- Eight slides. If you need more, you need a second meeting.
-- Every slide has a source you could point at.
+- Aim for eight slides. If you need many more, a second meeting may be a better plan.
+- Use facts you can trace to a source, such as a call note or a customer record.
 - Collect the facts first, and open the slide tool last.
 
-## The eight slides, and where each one comes from
+## The eight slides and where each one comes from
 
-Say you rent out e-bikes to hotels. You deliver them, repair them and take them away in winter, and the hotel rents them to guests. On Thursday you're meeting Carla, who runs operations for a group of six hotels around a lake.
+Say you rent out e-bikes to hotels. You deliver the bikes, repair them and collect them for the winter, and each hotel rents them to its guests. On Thursday you're meeting Carla, who runs operations for a group of six hotels around a lake.
 
 | Slide | What's on it | Where you'll find it |
 |---|---|---|
 | 1. What we heard | Three sentences she said, with dates | Call notes, emails |
-| 2. What it costs you today | One sum | Her numbers, from the first call |
+| 2. What it costs you today | One calculation or fact | Her answers from the first call |
 | 3. What we'd do | Six hotels, ten bikes each, from May | The deal: size, date |
-| 4. How it went elsewhere | Three hotels like hers | Won deals, customer records |
-| 5. What it would look like for you | The same sum, with their numbers | Slides 2 and 4 |
-| 6. What could go wrong | Two or three honest things | Notes from customers who had trouble |
+| 4. How it went elsewhere | Results from three other hotels | Won deals, customer records |
+| 5. What it would look like for you | A calculation with her numbers | Slides 2 and 4 |
+| 6. What could go wrong | Two or three real risks | Notes from customers who had trouble |
 | 7. Price | One table | Your price list |
 | 8. What happens next | Dates and names | Next step on the deal |
 
-There's no "about us". If she wants to know when you were founded, she'll ask, and you'll be glad to tell her.
+There's no "about us" slide, because the time is better spent on her hotels. Have a short answer ready in case someone asks about your company.
 
 ## Step 1: Collect what the buyer said
 
-Open the deal and read everything. All the notes, all the emails, both calls. Copy out sentences, word for word, that are about her problem. For Carla you'd find:
+Open the deal and read all the notes, emails and call transcripts. Copy out the sentences about the buyer's problem, word for word. For Carla, you'd find these:
 
 > "Guests ask for bikes every single day and we send them to a shop two miles away." (first call, March 4)
 >
@@ -50,41 +50,41 @@ Open the deal and read everything. All the notes, all the emails, both calls. Co
 >
 > "Whatever we do, reception can't have more work." (email, March 11)
 
-Slide 1 is done. It's those three, with "Did we get this right?" at the top.
+Those three sentences are your first slide, with "Did we get this right?" as the title.
 
-It's my favorite slide in any deck. The buyer nods, or she corrects you, and both are good. And everyone else in the room, the ones who weren't on the call, finds out why they're there.
+This slide gets the buyer talking early. She'll either confirm what you heard or correct it, and both help you. It also explains the reason for the meeting to colleagues who weren't on the first call.
 
-Ask her before you put her name next to a quote in front of her boss. "We sent them two miles away" may not be something she wants to see on a big screen.
+Ask her before you put her name next to a quote. Some comments are fine in a private call and uncomfortable in front of a manager.
 
-## Step 2: Find three customers like this one
+## Step 2: Find similar customers
 
-Now go to your won deals and filter. Same kind of business, similar size, been with you for at least one season. You want three.
+Next, filter your won deals for the same kind of business, of a similar size, that has been a customer for at least one season. Three examples are enough.
 
-You rent to lots of hotels, but look at how different they are:
+Results can differ a lot between customers, even in the same industry:
 
-![Rentals per bike per week from May to September: 5.2 at a lake hotel, 4.5 at an old town hotel and 1.5 at an airport hotel](rentals.svg "Three hotels, one season, and very different results")
+![Rentals per bike per week from May to September: 5.2 at a lake hotel, 4.5 at an old town hotel and 1.5 at an airport hotel](rentals.svg "Rentals per bike per week at three hotels over one season")
 
-The lake hotel is the one you'd love to show. The airport hotel is the one you'd love to forget. Put all three up, and say why: people at airports are leaving. Carla's hotels are by a lake, so she's nearer the top. She'll trust the 5.2 a lot more because she's seen the 1.5.
+It's tempting to show only the lake hotel. Show all three, and explain the difference: guests at an airport hotel usually leave the next day, so few of them rent a bike. Carla's hotels are by a lake, so her results are likely to be closer to the top. The weak result makes the strong ones easier to believe.
 
-Two rules here. Only use a customer's name if they've said yes. "A 40-room hotel on a lake" works fine without one. And never round up. Somebody will ask.
+Follow two rules here. Use a customer's name only if they've agreed to it, since "a 40-room hotel on a lake" works well without one. Also keep the figures exact, because a buyer may ask how you got them.
 
-If you don't have three similar customers, show one. If you've none, say so and offer a small trial. It's better than "leading hotels worldwide".
+If you don't have three similar customers, show one. If you have none, say so and offer a small trial. Buyers can plan around an honest gap, and it's better than a vague claim about your clients.
 
-## Step 3: Do one sum, with their numbers
+## Step 3: Do one calculation with their numbers
 
-One. Not a page of return on investment with nine assumptions. Take the lower of the two that look like her, 4.5 rentals per bike a week, and her own price for guests, $25 a day:
+One clear calculation is easier to discuss than a full page of assumptions. Use the lower of the two results that resemble Carla's hotels, 4.5 rentals per bike a week, along with the price she'd charge guests, $25 a day:
 
 - 10 bikes x 4.5 rentals x $25 = $1,125 a week for each hotel
 - May to September is about 22 weeks, so $24,750 a season
 - Your rent is $70 per bike a month. For ten bikes over five months, that's $3,500
 
-So each hotel would have about $21,250 left over from a season, before reception's time and the odd lost key.
+Each hotel would have about $21,250 left from a season, before staff time and lost keys.
 
-Write the sum out on the slide just like that, so she can change it. If Carla says "we'd charge 20", work it out with her, there and then: $19,800 a season. It's now her number, and she'll defend it upstairs.
+Write the calculation out on the slide, so she can change it. If Carla says she'd charge $20, work it out together: income would be $19,800 a season. A figure she helped to calculate is one she can explain to her manager with confidence.
 
 ## Step 4: Write the brief before the slides
 
-This is where the hour is saved. Put everything in one plain document first. You'll see what's missing, and both people and AI tools work better from it than from a CRM screen.
+Put everything in one plain document before you open a slide tool. You'll see what's missing, and both colleagues and AI tools can work from it more easily than from a CRM screen.
 
 ```
 DECK BRIEF
@@ -126,15 +126,15 @@ They should be able to decide:
    May 1: bikes arrive.
 ```
 
-## Step 5: Let a tool make the slides
+## Step 5: Turn the brief into slides
 
-You can paste this into your normal template by hand in half an hour. Or let AI do a first version. Two that you may already have:
+You can paste the brief into your normal template by hand in about half an hour, or have an AI tool create a first version. You may already have access to one of these two:
 
-**Google Slides.** With an eligible Google Workspace or Google AI plan, you can ask Gemini to make a whole presentation. In the start screen, click "Presentation", describe what you want, add your brief under Add sources, and pick an older deck under "Match presentation style" so that it looks like yours. It shows you a plan with each slide first, which you can edit and approve. Google says it's on desktop and in English only for now ([Google's help page](https://support.google.com/docs/answer/17111393)).
+**Google Slides.** With an eligible Google Workspace or Google AI plan, Gemini can create a whole presentation. In the start screen, click "Presentation", describe what you want and add your brief under Add sources. Pick an older deck under "Match presentation style" so that it looks like yours. You'll see a plan with each slide first, which you can edit and approve. Google says this works on desktop and in English only for now ([Google's help page](https://support.google.com/docs/answer/17111393)).
 
-**PowerPoint.** If your Microsoft 365 plan includes Copilot, open it from the icon at the bottom right, describe the presentation and answer its questions about audience and length. Microsoft recommends starting from your own template, and using heading styles if you begin with a Word document, because it helps Copilot to see where one slide ends ([Microsoft's help page](https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint)).
+**PowerPoint.** If your Microsoft 365 plan includes Copilot, open it from the icon at the bottom right, describe the presentation and answer its questions about audience and length. Microsoft recommends starting from your own template. If you begin with a Word document, use heading styles, because they help Copilot see where one slide ends ([Microsoft's help page](https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint)).
 
-Whichever you use, tell it what *not* to do. This prompt works as a start:
+Clear limits give you a better first version with either tool. Here's a prompt to start from:
 
 ```
 Make an 8-slide sales presentation from the
@@ -148,61 +148,58 @@ same order.
   that says the point.
 - No more than 30 words on a slide, plus the
   table or sum.
-- No "about us" slide, no stock photos of
-  people shaking hands.
+- No "about us" slide and no stock photos.
 ```
 
-The [MISSING] line matters. Without it, a helpful machine may fill the hole with something that sounds right, and you'll be the one explaining it to finance.
+The [MISSING] instruction is the most important one. Without it, the tool may fill a gap with something that sounds plausible, and you'd have to correct it in front of the buyer.
 
-## Step 6: Check it like a skeptic
+## Step 6: Check every fact
 
-Ten minutes, with the CRM open next to it:
+Set aside ten minutes, with your CRM open next to the slides:
 
 ```graphic
 kind: rows
-# Before you send it
-Every number | [= Trace it] | Can you point to where it came from? If not, out
-Every quote | [= Compare] | Word for word? AI tools like to tidy up
-Other customers | [= Permission] | No names, prices or details they haven't agreed to share
-This buyer | [= Search] | Look for the name of the last company you made a deck for
-Slide titles | [= Read only those] | Do the eight titles tell the story by themselves?
+# Before you send the deck
+Every number | [= Trace it] | Find where it came from. Remove it if you can't
+Every quote | [= Compare] | Check it word for word, since AI tools sometimes rephrase
+Other customers | [= Permission] | Leave out names, prices and details they haven't agreed to share
+This buyer | [= Search] | Look for the name of any other company left over from an earlier deck
+Slide titles | [= Read in order] | See if the eight titles tell the story by themselves
 ```
 
-The fourth one sounds silly until it happens to you. "Why this is perfect for Hotel Bergblick", shown to Carla.
-
-The last one's worth the time as well. "By August, half of your bikes had flat tires" is a title. "Challenges" isn't.
+The titles deserve a careful look, because some people will only read those. "By August, half of your bikes had flat tires" tells them the point right away. "Challenges" leaves them to work it out.
 
 ## Should every deal get its own deck?
 
-No. An hour per deck is fine for a group of six hotels, and too much for a guesthouse with four rooms.
+An hour of preparation makes sense for a group of six hotels. For a guesthouse with four rooms, it's more than the deal can support.
 
-Keep one good master with slides 3, 6 and 7 filled in. Change slide 1 for everyone, which takes five minutes. Do the full thing for the few deals that are big, or where someone you've never met will decide.
+Keep one master deck with slides 3, 6 and 7 filled in. Change slide 1 for every buyer, which takes about five minutes. Save the full version for larger deals, and for those where someone you haven't met will make the decision.
 
-And sometimes, leave the slides at home. If Carla's by herself, print the sum, put it on the table and give her a pen.
+You may not need slides at all for a small meeting. If you're only meeting Carla, a printed page with the calculation gives the two of you something to work through together.
 
-## Getting the facts out of your CRM faster
+## How to get the facts from your CRM faster
 
-The slow part is steps 1 and 2, and it depends on what's in your CRM. If the notes say "good call, likes bikes", there's no slide 1 to be had.
+Steps 1 and 2 take the most time, and how long depends on the quality of your records. A note such as "good call, likes bikes" won't give you a first slide. Encourage your team to write down what buyers say in their own words, or save call transcripts with the deal.
 
-[Omniscient](/product/omniscience/), our own CRM, keeps the emails and meeting transcripts on each deal, so you can ask "What has Carla said about bikes and reception, word for word?" and get the quotes with their dates. You can ask for a list too, such as the hotels that have been customers for more than a season, and [export it to CSV](/product/ask-ai/).
+[Omniscient](/product/omniscience/) can help with this part. It keeps emails and meeting transcripts on each deal, so you can ask "What has Carla said about bikes and reception, word for word?" and get the quotes with their dates. You can also ask for a list, such as hotels that have been customers for more than a season, and [export it to CSV](/product/ask-ai/).
 
-![A brief for a deal in Omniscient, with a short summary of where it stands and what's still open](/assets/blog/product/deal-brief.webp "Most of slides 1, 3 and 8 are in here already")
+![A brief for a deal in Omniscient, with a short summary of where it stands and what's still open](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, useful for slides 1, 3 and 8")
 
-It doesn't make slides. You take the facts out and use Google Slides, PowerPoint or whatever you like for the deck. If you want your CRM and your presentation tool to be the same thing, ours isn't that.
+Asking about deals starts on the Pro plan, at $139 per seat a month, billed yearly. Omniscient doesn't make slides, so you'd still build the deck in Google Slides, PowerPoint or a similar tool. If you only prepare a few decks a year, careful notes in your current CRM will be enough.
 
 ## Conclusion
 
-A good sales deck is mostly a good set of notes with pictures. Start with what the buyer said, show what happened at places like hers, do one sum together and put dates at the end.
+Start with what the buyer said and show what happened at similar customers. Work through one calculation together, then close with dates and names. When each of those comes from your CRM, the deck is easier to write and easier to defend.
 
-For your next meeting, try only the first slide: three things they said, and "Did we get this right?" If the conversation takes off from there and you never reach slide 2, count it as a win.
+If eight slides feel like too much for your next meeting, prepare only the first one: three things the buyer told you, and "Did we get this right?" It's a good way to begin the conversation. We hope it goes well.
 
 ```faq
 Q: What should a sales deck include?
-A: What the buyer told you, what the problem costs them, what you'd do, results from similar customers, one sum with their numbers, what could go wrong, the price and the next dates. That's about eight slides.
+A: What the buyer told you, what the problem costs them, what you'd do, results from similar customers, one calculation with their numbers, what could go wrong, the price and the next dates. That's about eight slides.
 Q: How long should a sales deck be?
-A: Around eight slides for a 45-minute meeting. It leaves half of the time for talking, which is where the deal gets decided.
+A: Around eight slides for a 45-minute meeting. That should leave plenty of time for questions and discussion.
 Q: How do you create a sales deck from CRM data?
-A: Copy the buyer's own sentences from call notes and emails, filter won deals for three similar customers, work out one sum, and write it all into a short brief. Then turn the brief into slides by hand or with an AI tool.
+A: Copy the buyer's own sentences from call notes and emails, filter won deals for three similar customers, work out one calculation, and write it all into a short brief. Then turn the brief into slides by hand or with an AI tool.
 Q: Can AI make a sales deck?
 A: Yes. Gemini in Google Slides and Copilot in PowerPoint can both draft a presentation from your description and files, if your plan includes them. Tell them to use only your facts, and check each number and quote before you show it.
 Q: What is the difference between a sales deck and a pitch deck?

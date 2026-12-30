@@ -84,7 +84,7 @@ These rates are estimates until you have your own results. Use figures you hones
 
 The table is useful because it tests your goal before you start. If only 200 roasters fit your description, cold email will bring about one or two customers at these rates, and you'll need a second channel beside it. That's valuable to know in January.
 
-An average of 29 emails a day is manageable for two mailboxes at about 15 each. If your own calculation comes to 300 a day, reconsider the goal or the group. Raising the volume that far would make personal emails impossible and increase the risk of spam complaints.
+An average of 29 emails a day is manageable for two mailboxes at about 15 each. If your own calculation comes to 300 a day, reconsider the goal or the group. Raising the volume that far would make personal emails very hard to keep up and increase the risk of spam complaints.
 
 ## Decision 5: Who will answer the replies?
 
@@ -165,11 +165,11 @@ Google's own guidelines for senders go further and advise against emailing peopl
 
 For the first 40 roasters, a spreadsheet and your own inbox are enough. Doing it by hand teaches you which details get a response.
 
-For the other 440, use a tool that sends follow-ups, stops when someone replies and reminds you to contact a roaster again in May.
+For the other 440, use a tool that sends follow-ups and stops when someone replies. You'll also need a place to note when to contact a roaster again, such as a date in your calendar or CRM.
 
 ### Omniscient
 
-[Omniscient](/product/outreach/) is an agentic CRM for B2B teams that covers these steps in one place. Its agent, Otto, helps you [find companies that fit](/product/find-leads/) your description. The emails go out from your own mailboxes within a daily limit, follow-ups stop when a person replies, and each reply is saved on that roaster's record.
+[Omniscient](/product/outreach/) is an agentic CRM for B2B teams that covers finding companies, sending emails and handling replies in one place. Its agent, Otto, helps you [find companies that fit](/product/find-leads/) your description. The emails go out from your own mailboxes within a daily limit, follow-ups stop when a person replies, and each reply is saved on that roaster's record.
 
 ![Otto in Omniscient finding companies that match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 

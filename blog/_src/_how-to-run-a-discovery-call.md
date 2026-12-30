@@ -11,7 +11,7 @@ summary: "How to run a discovery call in 30 minutes, with 15 questions to choose
 
 # How to Run a Discovery Call: Steps and Questions
 
-A sales call can feel friendly and still leave you unsure what the customer needs. That usually happens when the seller does most of the talking. A discovery call gives the time to the customer instead, so you both learn whether there's a problem worth solving together.
+A sales call can feel friendly and still leave you unsure what the customer needs. That can happen when the seller does most of the talking. A discovery call gives the time to the customer instead, so you both learn whether there's a problem worth solving together.
 
 This guide gives you a plan for 30 minutes, 15 questions to choose from, and a sample conversation that shows how a good call sounds. There's also a follow-up email you can copy.
 
@@ -72,7 +72,7 @@ The promise to say so if you can't help is the most valuable part. It lets the o
 
 ### How do you get past the polite answers?
 
-First answers are often mild, such as "it's a bit slow sometimes". Staying on the topic a little longer usually brings out the real issue.
+First answers are often mild, such as "it's a bit slow sometimes". Staying on the topic a little longer often brings out the real issue.
 
 Three short phrases will do most of the work:
 
@@ -189,7 +189,7 @@ The follow-up is easy to put off when you have three calls in a row. [Omniscient
 
 ## Common discovery call mistakes
 
-These happen to most people while they're learning, and each one has a simple fix:
+These are easy to make while you're learning, and each one has a simple fix:
 
 - **Asking what you could have looked up.** "What does your company do?" uses up time and suggests you haven't prepared. Start from what you already know.
 - **Reading questions off a list.** If the customer brings up the warehouse and you move on to budget, they'll feel unheard. Let the last answer lead to your next question.
@@ -207,7 +207,7 @@ If your next call is recorded, listen back and add up how long you talked. If it
 Q: What is a discovery call?
 A: It's the first proper conversation with a possible customer. You find out how they work today, what's going wrong, what it costs them and who decides, so you both know if it's worth continuing.
 Q: How long should a discovery call be?
-A: Thirty minutes is enough for most. If your product is small, 15 can do. For something complicated, plan 45 and invite the people who feel the problem.
+A: Thirty minutes is a good length to plan for. If your product is small, 15 can do. For something complicated, plan 45 and invite the people who feel the problem.
 Q: What questions should you ask on a discovery call?
 A: Start with how things work today. Then ask where it gets stuck, how often, what it costs and what they've tried. Finish with who needs to agree and if there's a date.
 Q: What is the difference between a discovery call and a demo?

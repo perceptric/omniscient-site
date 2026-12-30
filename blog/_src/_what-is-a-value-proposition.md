@@ -114,7 +114,7 @@ Your first few will probably sound like your current website, and that's normal.
 
 Go through your list and look for phrases such as "high quality", "great service", and "experienced team".
 
-They may well be true, but nearly every company says them, so they don't help a buyer choose between you and someone else.
+They may well be true, but many companies say them, so they don't help a buyer choose between you and someone else.
 
 If reliability matters to your customers, describe what you do about it. "If we're late, you don't pay for the visit" is specific, and it gives people a reason to believe you.
 

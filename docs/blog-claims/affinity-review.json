@@ -103,6 +103,12 @@
       "claim": "Scale and Advanced include 100,000 API calls a month, and MCP questions count toward it",
       "status": "supported",
       "evidence": "https://www.affinity.co/pricing, logged in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "affinity-industry-pages",
+      "claim": "Affinity has pages for private equity, private credit, investment banking, family offices, funds of funds and corporate venture capital",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/ menu, /industries/ pages (read December 30, 2026)"
     }
   ]
 }

@@ -2,11 +2,11 @@
 title: "How to Handle Sales Objections: Steps and Examples"
 slug: sales-objection-handling
 target_keyword: "sales objection handling"
-meta_description: "Sales objections are the reasons people give for not buying yet. Use a four-step way to answer any of them, with word-for-word replies to the eight most common."
+meta_description: "Sales objections are the reasons people give for not buying yet. Use a four-step way to answer any of them, with word-for-word replies to eight common ones."
 type: how-to
 topic: crm
 updated: 2026-12-30
-summary: "A calm, four-step way to handle sales objections, with something to say for each of the eight you'll hear most."
+summary: "A calm, four-step way to handle sales objections, with something to say for each of eight common ones."
 ---
 
 # How to Handle Sales Objections: Steps and Examples
@@ -64,7 +64,7 @@ Ask "Does that help, or is there something else?"
 
 It's easy to skip this step out of worry about the answer. If there is another concern, though, it's better to hear it while you're still talking. You can respond right away, and the customer doesn't have to raise it later by email.
 
-## The 8 most common sales objections, and what to say
+## 8 common sales objections, and what to say
 
 Treat these replies as a starting point. Read them aloud a few times and change the wording until it sounds like you.
 
@@ -188,7 +188,7 @@ Choose the objection you find most difficult and write down one question you cou
 Q: What is objection handling in sales?
 A: It's how you respond when someone gives you a reason for not buying. You find out what's behind it, answer the real worry and check that it's settled.
 Q: What are the most common sales objections?
-A: Price, already having a supplier, bad timing, asking for information, needing to talk to a boss, a bad experience in the past, not knowing your company and not needing it.
+A: Common ones include price, already having a supplier, bad timing, asking for information, needing to talk to a boss, a bad experience in the past, not knowing your company and not needing it.
 Q: How do you respond to "it's too expensive"?
 A: Ask if it's more than they'd planned or more than they think it's worth. If it's the budget, talk about payment or a smaller start. If it's the value, do the math together.
 Q: What are the steps of objection handling?

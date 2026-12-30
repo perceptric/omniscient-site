@@ -27,7 +27,7 @@ You'll often see "collaborative" listed beside two other types:
 | Analytical | What's going on overall? | Reports, forecasts |
 | Collaborative | What does everyone else know? | Shared timeline, mentions, access for other teams |
 
-Most products today do some of all three, so few vendors sell a CRM under the name "collaborative". When you compare tools, ask how well each one works for people outside sales. That tells you more than the label.
+Many products do some of all three, so you may not see the word "collaborative" on a vendor's page. When you compare tools, ask how well each one works for people outside sales. That tells you more than the label.
 
 ## What it looks like in practice
 
@@ -81,8 +81,8 @@ Tool | Domain | Best feature | Starting price | Best for
 Omniscient | tryomniscient.com | Emails and meetings saved on one timeline automatically | [$39/seat/month billed annually](/pricing/) | Small B2B teams that want less data entry
 HubSpot | hubspot.com | Mentions on any record, every plan | [Free plan](https://www.hubspot.com/pricing/sales) | Marketing, sales and service together
 Salesforce | salesforce.com | Slack working with the CRM | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies on Slack
-Streak | streak.com | Shared pipelines inside Gmail | [See pricing](https://www.streak.com/pricing) | Teams that work in Gmail
-Zoho CRM | zoho.com | Portals for outside people | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Customers and vendors who need a login
+Streak | streak.com | Shared pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing) | Teams that work in Gmail
+Zoho CRM | zoho.com | Portals for outside people | [Free plan](https://www.zoho.com/crm/zohocrm-pricing.html) | Companies whose customers or vendors need a login
 ```
 
 ### 1. Omniscient
@@ -135,7 +135,7 @@ For teamwork, the most useful feature is mentions. Type @ and a colleague's name
 ### 3. Salesforce
 
 - **Best for:** Larger companies that already work in Slack
-- **Pricing:** Starter Suite is $25 per user a month, billed monthly or yearly
+- **Pricing:** Starter Suite is $25 per user a month, billed monthly or yearly. There's also a Free Suite with fewer features
 
 Salesforce owns Slack, and the two connect closely. A Slack channel can be tied to one account or deal, so the team sees its details beside the conversation. People can also update a record from Slack by typing what changed and confirming it.
 
@@ -150,6 +150,7 @@ Starter Suite covers sales, service, marketing and commerce, and includes Slack 
 **Cons**
 
 - **Automation costs more:** Flow Builder starts on Pro Suite, at $100 per user a month, billed yearly.
+- **Slack features to confirm:** Salesforce's Slack page doesn't say which plans include each connection, so ask before you choose Starter Suite for this reason.
 - **It takes someone to run it:** A company of 24 without an administrator may find it demanding to set up and maintain.
 
 **Verdict:** It suits a company with several offices and a person responsible for the system. Starter Suite for 24 people would be $600 a month. Smaller teams that don't use Slack will find simpler options here.
@@ -157,7 +158,7 @@ Starter Suite covers sales, service, marketing and commerce, and includes Slack 
 ### 4. Streak
 
 - **Best for:** Teams that do nearly all their work in Gmail
-- **Pricing:** Pro is $49 per user a month, billed yearly ($59 billed monthly)
+- **Pricing:** Pro is $49 per user a month, billed yearly ($59 billed monthly). The free plan has email tools without pipelines
 
 Streak adds pipelines to Gmail and logs the whole team's emails to each deal. Because it sits inside the inbox, people don't have another app to learn or remember to open. You can also assign tasks to colleagues and set permissions for each pipeline.
 
@@ -171,7 +172,7 @@ Streak adds pipelines to Gmail and logs the whole team's emails to each deal. Be
 
 - **No view-only price:** Someone in finance who only checks the pipeline costs as much as a sales rep, so 24 people come to $1,176 a month on Pro.
 - **One plan for the whole team:** If one person needs automations, everyone moves to Pro+, at $69 per user a month, billed yearly.
-- **Gmail only in practice:** It isn't a fit if some of your teams use Outlook.
+- **Gmail only:** The pipelines live inside Gmail, so it isn't a fit if some of your teams use Outlook.
 
 **Verdict:** Choose Streak for a small team that uses Gmail for everything. For a wider company with occasional users, the cost per seat is hard to justify.
 
@@ -194,7 +195,7 @@ Zoho CRM extends sharing beyond your company. With its portals, customers, partn
 - **Guided processes start later:** Blueprint, which takes every record through the same steps, begins on Professional.
 - **Portal access to confirm:** Zoho's portal page doesn't say which plans include it, so ask before you buy.
 
-**Verdict:** It's worth a close look if many of your calls are status questions that customers could answer themselves. If sharing is only internal, one of the other four will be simpler.
+**Verdict:** It's worth a close look if many of your calls are status questions that customers could answer themselves. If you only need to share inside your company, compare it with the other four first, since the portals are its main advantage here.
 
 ## Common problems and how to avoid them
 
@@ -215,7 +216,7 @@ A: A CRM that every team dealing with a customer can see and add to. Sales, serv
 Q: What is an example of a collaborative CRM?
 A: A freight company where operations notes a delayed shipment, service notes a worried call and sales reads both before getting in touch. HubSpot, Salesforce, Zoho CRM, Streak and Omniscient can all be used this way.
 Q: What are the three types of CRM?
-A: Operational, analytical and collaborative. The first helps with daily work, the second with reports and the third with sharing information between teams. Most modern CRMs combine them.
+A: Operational, analytical and collaborative. The first helps with daily work, the second with reports and the third with sharing information between teams. Many CRMs combine them.
 Q: What are the benefits of a collaborative CRM?
 A: Customers don't have to repeat themselves, teams don't contact the same person at a bad moment, and nothing is lost when a colleague is away or leaves.
 Q: Should everyone in the company have access to the CRM?
