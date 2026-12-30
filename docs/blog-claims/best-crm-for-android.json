@@ -46,7 +46,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -58,21 +58,21 @@
     },
     {
       "id": "play-pd",
-      "claim": "AI business card reader, CallerID, map view, record meeting notes; updated Dec 9, 2026",
+      "claim": "AI business card reader, CallerID, map view, record meeting notes; updated Dec 10, 2026",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.pipedrive"
+      "evidence": "https://play.google.com/store/apps/details?id=com.pipedrive (read December 30, 2026)"
     },
     {
       "id": "play-bigin",
-      "claim": "Widgets, tablet app, caller ID, Wear OS app with tiles; updated Dec 16, 2026",
+      "claim": "Widgets, tablet app, caller ID, Wear OS app with tiles, tasks marked done on the wrist and a QR code with contact details; updated Dec 16, 2026",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.zoho.bigin"
+      "evidence": "https://play.google.com/store/apps/details?id=com.zoho.bigin (read December 30, 2026)"
     },
     {
       "id": "play-nut",
-      "claim": "Voice note logged by Nutshell AI, business card scan with duplicate check, call summaries on Pro and above; updated Nov 6, 2026",
+      "claim": "3.8 stars; voice note logged by Nutshell AI, business card scan, lead lists on a map, emails from the phone, call summaries on Pro and above; updated Nov 6, 2026. All-new app in September 2026",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.nutshell.crm"
+      "evidence": "https://play.google.com/store/apps/details?id=com.nutshell.crm and https://apps.apple.com/us/app/id337938121 (read December 30, 2026)"
     },
     {
       "id": "play-cap",
@@ -88,9 +88,9 @@
     },
     {
       "id": "play-hs",
-      "claim": "1M+ downloads; contacts, deals, email, leads as they come in; updated Dec 17, 2026",
+      "claim": "1M+ downloads, 4.5 stars; contacts, deals, email, leads as they come in; updated Dec 17, 2026",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.hubspot.android"
+      "evidence": "https://play.google.com/store/apps/details?id=com.hubspot.android (read December 30, 2026)"
     },
     {
       "id": "play-sf",
@@ -100,7 +100,7 @@
     },
     {
       "id": "five",
-      "claim": "5 x $13 = $65; 5 x $18 = $90; 5 x $9 = $45; 5 x $20 = $100; 5 x $29 = $145; 5 x $39 = $195",
+      "claim": "5 x $13 = $65; 5 x $18 = $90; 5 x $9 = $45; 5 x $20 = $100; 5 x $29 = $145; 5 x $39 = $195; 5 x $14 = $70; 5 x $7 = $35",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -121,6 +121,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "bigin-price",
+      "claim": "Free $0 for a single user; Express $7 and Premier $12 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Standard $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "A team selling irrigation equipment, Mr. Hollis, a phone at 11%, a call at 2 that shows at 4:30, a phone from 2019, 5 PM, ten seconds",
+      "status": "example",
+      "evidence": "a sample team of five on the road"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Built-in calling: from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Web forms: on every plan; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; Email sync: from Growth, with one account a user; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-bigin",
+      "claim": "Feature list: Mobile apps: for iPhone, iPad, Android, and Mac; Built-in phone: make, receive, and record calls, on every plan; Pipelines: one on Free, three on Express, and five on Premier; Records: 500 on Free, 50,000 on Express, and 100,000 on Premier; Business card scanner: on every plan; Automations: 3 on Free, 30 on Express, and 50 on Premier; Booking page: let clients pick a time, on every plan; Web forms: collect leads from your site without code, on every plan; Email and WhatsApp: connect Gmail, Outlook, or WhatsApp Business, from Express; QuickBooks and payment links: from Express; Sequences and AI writing: from Premier",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Email sync: on every plan; Unlimited contacts and storage: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Email templates: from Starter; Accounting: connects to Xero and QuickBooks; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Phone, chat, and email: built in, from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Basic workflows: from Growth; Sales sequences: automated follow-ups, from Pro; Contact scoring: see who to call first, from Pro; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Mobile app: for iPhone and Android; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Mobile apps: for iPhone and Android; Email campaigns: personalized emails to a list, on every plan; Relationship view: see who on your team knows whom; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; No hidden limits: on contacts, custom fields, or pipelines; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

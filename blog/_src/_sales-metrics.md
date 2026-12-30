@@ -5,23 +5,31 @@ target_keyword: "sales metrics"
 meta_description: "Sales metrics are the numbers that show how your selling is going. Here are 15 with formulas and one worked example, plus the four to start with this month."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "15 sales metrics with formulas, worked out for one small company, and the four worth starting with."
+updated: 2026-12-30
+summary: "15 sales metrics explained with formulas and one company's quarter, plus the four I'd start with."
 ---
 
 # What Are Sales Metrics? 15 to Track and How
 
-You can run a small business by feel for quite a while. You know it was a good month because you were tired and the bank balance went up.
+Your uncle asks how business is going. You say, "Good! Busy!"
 
-Then you have a bad month, and feel doesn't tell you why. Did fewer people call? Did you lose more deals? Are they all still thinking about it? You need to know which, because each has a different fix.
+And that's a perfectly good answer for an uncle. But then you have a slow month, and you're the one asking. Did fewer people get in touch? Did you lose more deals than usual? Or is everybody still thinking about it?
 
-**Sales metrics are numbers that show how your selling is going: how much you sell, how many deals you win, how long they take and what they cost.** A **sales KPI** (key performance indicator) is the same thing with a promotion. It's one of the few metrics you've decided to steer by.
+Those are three separate problems with three separate fixes, and "busy" doesn't tell you which one you have.
 
-Below are 15. Please don't track 15. Read them all, then pick four.
+That's what sales metrics are for. In this post, I'll go over 15 of them, with the math worked out for one small company so you can copy it. You don't need to be good at spreadsheets. If you can divide one number by another, you're set.
+
+And please don't track all 15. I'll show you the four I'd start with.
+
+## What are sales metrics?
+
+**Sales metrics are numbers that show how your selling is going: how much you sell, how many deals you win, how long they take, and what they cost you.**
+
+You'll also hear people say "sales KPI". That stands for key performance indicator, and it's a metric you've decided to pay special attention to. You might measure 15 things, but only three or four of them are your KPIs.
 
 ## The example we'll use
 
-A small company sells and installs water coolers for offices. Last quarter looked like this:
+Let's say you run a small company that sells and installs water coolers in offices. Here's what your last quarter looked like:
 
 | Last quarter | |
 |---|---|
@@ -34,49 +42,65 @@ A small company sells and installs water coolers for offices. Last quarter looke
 | Target | $100,000 |
 | Spent on sales and marketing | $27,000 |
 
-## Results: did we sell enough?
+A lead is anyone who might buy from you. An opportunity is a lead you've talked to who has a real need, so there's an actual deal to win or lose.
 
-**1. Revenue from new sales.** What it says. Here it's $90,000. Compare it with the same quarter last year, because many businesses have seasons.
+Okay, let's see what these numbers can tell you.
 
-**2. Quota attainment.** Sales ÷ target. $90,000 ÷ $100,000 = 90%. If the whole team is at 60%, look at the target before you look at the team.
+## Are you selling enough?
 
-**3. Average deal size.** Sales ÷ deals won. $90,000 ÷ 15 = $6,000. When it drops, someone may be giving discounts.
+These four look at your results. They're the ones your boss or your bank will ask about.
 
-**4. Revenue from existing customers.** Extra coolers, upgrades, refills. It's easier to sell to people who already like you, and lots of companies never count it.
+**1. Revenue from new sales.** This is what it sounds like, and yours is $90,000. Compare it with the same quarter last year if you can, because lots of businesses have seasons. I'd imagine water coolers do pretty well in June.
 
-## Pipeline: what's coming?
+**2. Quota attainment.** A quota is just a sales target. Divide what you sold by the target: $90,000 ÷ $100,000 = 90%. If your whole team is at 60%, I'd check whether the target makes sense before I worried about the team.
 
-**5. Pipeline value.** Add up all open deals. Ten deals at $6,000 is $60,000.
+**3. Average deal size.** Divide your sales by the deals you won: $90,000 ÷ 15 = $6,000. If this starts dropping, somebody might be giving out a lot of discounts.
 
-**6. Pipeline coverage.** Open pipeline ÷ what you still need to sell. If next quarter's target is $100,000 and you have $60,000 open, coverage is 0.6. You can't get there with what you've got, and you know it in week one.
+**4. Revenue from existing customers.** That's refills, upgrades, and the second cooler for the new floor. People who already like you are easier to sell to, and it's easy to forget to count them.
 
-**7. New opportunities created.** Here, 50 in the quarter. This one is the early warning. If it falls today, sales fall in two or three months.
+## What's coming up?
 
-**8. Sales cycle length.** Average days from first contact to signature. If five deals took 20, 30, 35, 45 and 70 days, the average is 200 ÷ 5 = 40.
+Results tell you about the past. These four give you an idea of what's next.
 
-## Conversion: where do people drop out?
+**5. Pipeline value.** Your pipeline is all the deals that are still open. Add them up. You have ten, and if each one is about $6,000, that's $60,000.
 
-**9. Lead-to-opportunity rate.** 50 ÷ 200 = 25%. A low rate often means you're attracting the wrong people.
+**6. Pipeline coverage.** Divide your open pipeline by what you need to sell. If next quarter's target is $100,000 and you've got $60,000 open, your coverage is 0.6. So even if you won every single deal, you'd fall short. That's not great news, but you're hearing it in week one, when you can still do something about it.
 
-**10. Win rate.** Deals won ÷ deals finished. 15 ÷ (15 + 25) = 37.5%. Leave out the ten that are still open, since they haven't had their chance yet. Some teams divide by all opportunities instead, which gives 15 ÷ 50 = 30%. Either is fine. Changing between them isn't.
+**7. New opportunities.** You had 50. I think of this one as the smoke alarm. If it drops today, your sales will probably drop a month or two later.
 
-**11. Stage conversion.** The same idea for each step in your pipeline. If 40 get a site visit, 38 get a quote and 15 sign, you know where the trouble is.
+**8. Sales cycle length.** This is the average number of days from first contact to signature. Say your last five deals took 20, 30, 35, 45, and 70 days. That's 200 ÷ 5 = 40 days.
 
-## Activity: are we doing the work?
+Number eight is useful for planning, too. If a deal takes you 40 days and the quarter ends in 30, a brand-new lead probably won't save it.
 
-**12. Conversations.** Calls and meetings where somebody actually talked. Count these rather than dials. A hundred dials with no one picking up is exercise.
+## Where do people drop out?
 
-**13. Response time.** How long new inquiries wait for an answer. It's cheap to improve, and few teams measure it.
+This group follows people on their way from "hello" to "where do I sign?"
 
-## Money: is it worth it?
+**9. Lead-to-opportunity rate.** 50 ÷ 200 = 25%. So one in four leads turns into a real deal. If yours is really low, your ads or your website might be bringing in the wrong people.
 
-**14. Customer acquisition cost (CAC).** Sales and marketing cost ÷ new customers. $27,000 ÷ 15 = $1,800 each. Include salaries, or the number will flatter you.
+**10. Win rate.** Divide the deals you won by all the deals that finished: 15 ÷ (15 + 25) = 37.5%. Leave out the ten that are still open, because they haven't been decided yet.
 
-**15. Churn rate.** Customers lost ÷ customers you had at the start. If you had 120 and 6 left, that's 5% for the quarter. It belongs here, because a full bucket with a hole in it is a sales problem too.
+Some teams divide by every opportunity instead, which gives you 15 ÷ 50 = 30%. Both are fine. Just pick one and stick with it, or your win rate will "improve" every time someone changes the formula.
+
+**11. Stage conversion.** This is the same idea for each step. Say 40 people got a site visit, 38 of them got a quote, and 15 signed. Your site visits are doing great. Something's going wrong after the quote, so that's where I'd look first.
+
+## Are you doing the work?
+
+**12. Conversations.** Count the calls and meetings where you really talked to somebody. You could count dials instead, but 100 dials with no answer is mostly good exercise for your finger.
+
+**13. Response time.** How long does a new inquiry wait before someone writes back? You can improve this one by next week, and it won't cost you anything.
+
+## Is it worth the money?
+
+**14. Customer acquisition cost.** You'll see this as CAC. It's what you spent on sales and marketing, divided by your new customers: $27,000 ÷ 15 = $1,800 each. Remember to include salaries. It's tempting to leave them out, because the number looks so much nicer.
+
+**15. Churn rate.** Churn means customers who leave. Divide the ones you lost by how many you had at the start. If you had 120 and six left, that's 5% for the quarter. It sounds like a customer service number, but every customer who leaves is one more you need to sell to.
+
+Here are the main ones in one place:
 
 ```graphic
 kind: table
-# The quarter on one card
+# Your quarter on one card
 Metric | Sum | Result
 Quota attainment | $90,000 ÷ $100,000 | 90%
 Average deal | $90,000 ÷ 15 | $6,000
@@ -87,56 +111,85 @@ Cost per customer | $27,000 ÷ 15 | $1,800
 
 ## Which sales metrics should you start with?
 
-Four of them, one for each question:
+I'd start with these four:
 
-1. **New opportunities**, because it tells you about the future
-2. **Win rate**, because it tells you about the quality
-3. **Average deal size**, because it tells you what a win is worth
-4. **Sales cycle length**, because it tells you when
+1. **New opportunities.** Do you have enough deals coming in?
+2. **Win rate.** Are you winning a fair share of them?
+3. **Average deal size.** How much is each win worth?
+4. **Sales cycle length.** How long do you have to wait for it?
 
-Together they explain nearly everything. If sales are down, one of those four has moved.
+They fit together really well. How much you sell comes down to how many deals you have, how many you win, how big they are, and how fast they close. So if sales are down, check these four first.
 
-See how that works. The water cooler company would like $108,000 next quarter instead of $90,000. That's 18 deals, three more. It can get there by winning more of its finished deals (18 of 40 is 45%), or with bigger deals ($7,200 on average for 15), or with more opportunities. Those are three separate plans, and now they can pick one.
+### How the four help you make a plan
 
-## How to track them without hating it
+Let's say you'd like to sell $108,000 next quarter instead of $90,000. At $6,000 a deal, that's 18 deals, so you need three more than last time.
 
-**Start with a list of deals.** Date it started, date it ended, won or lost, amount. Those columns give you all four numbers above.
+There are a few ways to get there:
 
-**Look once a week, think once a month.** Weekly numbers bounce. With 15 deals a quarter, one good Tuesday changes everything. A three-month average is calmer.
+```graphic
+kind: rows
+# Three ways to sell $108,000
+> Same company, same quarter, three different plans
+Win more often | [+ 45% win rate] | 18 wins out of 40. Call the last few people who said no and ask them why
+Make each deal bigger | [~ $7,200 a deal] | Still 15 wins. Offer a yearly refill plan with every cooler
+Find more opportunities | [= 48 finished deals] | Same win rate, more people to talk to. Ask happy customers for introductions
+```
 
-**Write down why.** "Win rate fell to 30%" is a fact. "Win rate fell to 30%, four of them went with the cheaper refill contract" is something you can act on.
+"Sell more" isn't much of a plan. "Get our win rate to 45%" is something you can work on this Monday.
 
-**Let the CRM count.** Anything you have to type in by Friday will be wrong by Friday. When the calls, emails and stage changes are recorded as they happen, the numbers look after themselves. In [Omniscient](/product/meetings/), the calls are saved with notes and the deal's stage and amount are suggested from what was said. Then you can simply [ask](/product/ask-ai/): "how many deals did we lose on price last quarter?"
+## How do you track sales metrics?
 
-![The pipeline board in Omniscient with deals in each stage and their values](/assets/blog/product/pipeline-board.webp "Pipeline value and stages, without a Friday spreadsheet")
+You can start today with a simple list. Here's what I'd do.
 
-## Three ways to misread them
+**Write down five things for each deal.** The date it started, the date it ended, the amount, whether you won, and why. The first four are enough to work out all four starter metrics.
 
-**Judging people on activity.** If you count dials, you'll get dials.
+**Look every week, decide every month.** With 15 deals in a quarter, one good Tuesday can make you look like a genius. A three-month average is a lot calmer.
 
-**Celebrating an average.** One $60,000 deal and nine $2,000 deals average $7,800, and not a single customer looks like that.
+**Add a sentence about why.** "Win rate fell to 30%" makes everyone nervous. "Win rate fell to 30%, and four of them went with a cheaper refill contract" gives you something to fix.
 
-**Comparing yourself with a benchmark from another industry.** Your own number from last quarter is a much better opponent.
+**Let your CRM do the counting.** A CRM is software that keeps your customers and deals in one place. If people have to fill in a form every Friday, you'll get Friday-quality data.
 
-## Conclusion
+We make a CRM called Omniscient. Your emails and [meetings](/product/meetings/) land on the right deal, and on the Pro plan it suggests a new stage or amount based on what the customer said on the call. You can [ask it questions](/product/ask-ai/) too, like "which deals did we lose on price last quarter?"
 
-Sales metrics turn "it feels slow" into "we're getting fewer opportunities, and it started in October". Once you know that, you know what to do on Monday.
+Here's what the pipeline looks like, with the total for each stage at the top:
 
-Take last quarter's finished deals and work out your win rate. It's one division. If you've never done it, the answer will probably surprise you.
+![The pipeline board in Omniscient with deals in each stage and their values](/assets/blog/product/pipeline-board.webp "Your pipeline value by stage, already added up")
+
+If you only have a handful of deals, a spreadsheet is fine. I'd switch once updating it starts to feel like a second job.
+
+## What mistakes should you watch out for?
+
+These are easy to make, and most teams run into at least one of them.
+
+**Judging people by how busy they are.** If you reward 100 dials a day, you'll get 100 dials a day. You might not get many conversations.
+
+**Trusting an average too much.** Say you win one deal for $60,000 and nine for $2,000. Your average is $7,800, and not one of your customers paid anything close to that. Look at the list of deals as well.
+
+**Comparing yourself with everybody else.** You'll find plenty of "average win rates" online. They might come from software companies, or from people who count open deals. Your own number from last quarter is a much fairer comparison.
+
+**Changing what a word means halfway through.** If "opportunity" meant a site visit in spring and a phone call in fall, you can't compare the two. Write down one sentence for each term and keep it somewhere everyone can see.
+
+## Final thoughts
+
+Sales metrics help you go from "it feels slow" to "we've had fewer new opportunities since October". The second one is a lot easier to do something about.
+
+If you only have ten minutes, work out your win rate for last quarter. Count the deals you won, count the deals you lost, and do one division. It might be better than you think. And if it isn't, at least now you know where to start.
+
+Plus, you'll have a much better answer for your uncle.
 
 ```faq
 Q: What are sales metrics?
 A: They're numbers that show how your sales are going, such as revenue, win rate, average deal size, sales cycle length and cost per customer.
 Q: What are the most important sales metrics?
-A: For most small teams, start with new opportunities, win rate, average deal size and sales cycle length. When sales change, at least one of those has changed.
+A: For most small teams, I'd start with new opportunities, win rate, average deal size and sales cycle length. When your sales go up or down, check those four first.
 Q: What is the difference between a sales metric and a KPI?
-A: A metric is any number you measure. A KPI is one of the few you've chosen to steer by. Every KPI is a metric, and most metrics aren't KPIs.
+A: A metric is any number you measure. A KPI is one of the few you've picked to focus on. Every KPI is a metric, but most metrics aren't KPIs.
 Q: How do you calculate win rate?
-A: Divide the deals you won by all deals that finished, won or lost. 15 won and 25 lost gives 15 ÷ 40 = 37.5%.
+A: Divide the deals you won by all the deals that finished, won or lost. If you won 15 and lost 25, that's 15 ÷ 40 = 37.5%.
 Q: How often should you review sales metrics?
-A: Glance at them every week and discuss them every month. Small teams have few deals, so weekly numbers jump around a lot.
+A: Have a quick look every week and a proper talk every month. Small teams don't have many deals, so the weekly numbers jump around a lot.
 ```
 
 ```cta
-Get your sales numbers from calls and deals that log themselves.
+See your pipeline and your numbers without the Friday spreadsheet. Try Omniscient free for 14 days.
 ```

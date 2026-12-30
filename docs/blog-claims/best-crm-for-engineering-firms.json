@@ -91,6 +91,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "insightly-plans",
+      "claim": "CRM Plus $29 a user a month, Professional $49, Enterprise $99, billed annually; guided onboarding $1,500, listed as required on all plans; 14-day trial of Plus and Professional, no card; 100,000 records on Plus, 250,000 on Professional",
+      "status": "supported",
+      "evidence": "https://www.insightly.com/pricing/ (read December 30, 2026), through a page reader because plain requests get a 403"
+    },
+    {
+      "id": "features-insightly",
+      "claim": "Kanban view, opportunities and leads, won opportunities to projects, project management with milestones, relationship linking, mobile app with card scanning and voice notes, Google and Microsoft 365, QuickBooks, Xero and PandaDoc; lead routing, custom objects and AI Copilot from Professional; quotes and price books on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.insightly.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "insightly-convert",
+      "claim": "Converting an opportunity copies emails, files and notes if you choose; custom field values copy only if the fields are cloned and mapped to projects",
+      "status": "supported",
+      "evidence": "https://support.insight.ly/en-US/Knowledge/article/1386/Converting_an_opportunity_into_a_project/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-unanet",
+      "claim": "Relationships in Outlook, pipeline, go/no-go criteria, searchable project experience and resumes, proposal templates, Champ Agents, forecasts, integrations with Unanet ERP, Deltek, Procore, Sage and Trimble; keeps who knows whom when senior staff retire",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-aec/crm-overview (read December 30, 2026)"
+    },
+    {
+      "id": "features-deltek",
+      "claim": "Dela scores pursuits on win patterns, flags go/no-go, surfaces client news (M&A, leadership changes, project awards), Ask Dela drafts messages; Outlook and Gmail add-in, business card capture, mobile access, resource management, project planning with Gantt charts, billing and accounting, GovWin IQ import",
+      "status": "supported",
+      "evidence": "https://www.deltek.com/products/erp/vantagepoint/crm-and-pipeline-management/ and https://www.deltek.com/products/erp/vantagepoint/ (read December 30, 2026)"
+    },
+    {
+      "id": "sums-new",
+      "claim": "4 x $29 = $116; 4 x $59 = $236; 5 x $17 = $85; 60 hours x $120 = $7,200",
+      "status": "math",
+      "evidence": "plan prices from the pricing pages; $120 an hour is an example rate"
+    },
+    {
+      "id": "hubspot-view",
+      "claim": "View-only seats are free and unlimited on Starter, Professional and Enterprise",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "example-2",
+      "claim": "Heads of facilities in Ohio, Dana in Dayton, a pumping station, Denver and Chicago offices, 30 people, 30 and 100 staff rules of thumb",
+      "status": "example",
+      "evidence": "worded as examples and our own advice"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Forecast view: your expected revenue by stage, from Growth; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Mobile app: from Starter; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Slack: included with Starter at no extra cost; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

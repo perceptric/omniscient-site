@@ -1,142 +1,210 @@
 ---
 title: "8 Best CRMs for Social Media Leads in 2027"
 slug: best-crm-for-social-media
-target_keyword: "social media crm"
-meta_description: "Compare 8 CRMs for leads from Instagram, Facebook and TikTok. See which ones answer DMs, which catch ad forms, and what a shop of three pays each month."
+target_keyword: "crm for social media"
+meta_description: "Compare 8 CRMs for social media leads. See which ones catch DMs, comments and ad forms, what a team of three pays, and what to write back when someone asks."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Somebody asks "price?" under your photo, and then what? We compare 8 CRMs that catch comments, DMs and ad forms before they scroll away."
+updated: 2026-12-30
+summary: "The 8 best CRMs for leads from social media, which ones catch DMs, comments, and ad forms, and what a team of three pays."
 ---
 
 # 8 Best CRMs for Social Media Leads in 2027
 
-You post a photo of a walnut table. By lunch there are forty hearts, six fire emojis, and one comment that says "price?"
+You make neon signs, and last night you posted a 12-second video of one lighting up for the first time.
 
-That comment is worth more than everything else on the page. It's also the one you'll find on Thursday, when they've bought a table from someone who answered on Monday.
+This morning it has 90,000 views. There are hundreds of comments. Most of them are flames and hearts, and one person would like to know if you've accepted their cousin's friend request.
 
-A social media CRM is there for the "price?" people. It takes the comment, the DM or the ad form and turns it into a person with a name and a next step.
+But 14 people wrote "how much?" Another nine sent you a DM. And a bar owner asked if you ship to Denver, then deleted the comment, so now you're not even sure you saw it.
 
-We compared 8 for a workshop of three: one builds, one answers messages, one does everything with a spreadsheet. We make Omniscient, and it's right for one kind of social lead and wrong for another. You'll see which.
+What a great problem to have! It's still a problem, though. By tomorrow those comments will be buried under new ones, and each "how much?" is somebody holding a credit card.
 
-## Where do your leads land?
+A CRM for social media helps you catch these people. It turns a comment, a DM, or an ad form into a person with a name, a conversation, and a next step.
 
-"Social" is three different doors. Most CRMs only guard one.
+I'll show you the 8 best ones, what they can and can't catch, and what they cost for a workshop of three. I'll also give you a few lines you can write back when someone asks for a price.
+
+We build one of these ourselves, called Omniscient. It doesn't read your DMs, so for a lot of you it won't be the right pick, and I'll tell you when it is.
+
+## Where do your social media leads come from?
+
+People can reach you in three ways, and very few CRMs handle all of them well. So work out which one is the busiest for you:
 
 ```graphic
 kind: cards
-# The three doors
-> Pick the tool by the door that's busiest
-mail | DMs | Minutes matter. You want one inbox for all of them. | [= Kommo, respond.io, HighLevel]
-person | Comments | Answer in public, sell in private. | [= Kommo]
-doc | Ad forms | They left a name and an email. Follow up like any other lead. | [= Almost any CRM]
+# Three ways in
+> Start with the one you get the most of
+mail | DMs | They want an answer now, while they're still looking at your post. | [= Kommo, HighLevel, respond.io]
+person | Comments | Everyone can see the question, so it's easy to miss the ones that matter. | [= Kommo]
+doc | Ad forms | They left their name and email in your ad. You've got a little more time. | [= Kommo, Zoho CRM, Omniscient]
 ```
 
-If all you get is ad forms, don't buy a chat tool. If all you get is DMs, don't buy a CRM that can't see them. It sounds obvious, and people do it every week.
+If you only run ads with a form, you don't need a chat tool. And if everybody writes to you on Instagram, a CRM that can't see Instagram won't help you much, however pretty it is.
 
-## The 8 best CRMs for social media leads
+## What to look for in a CRM for social media
+
+- **The networks you use:** "Social media" on a website can mean Facebook and nothing else. Look for the names of your networks.
+- **Comments as well as DMs:** Lots of tools do messages. Not many do comments.
+- **One place for all of it:** If three people answer messages, they need to see who's already replied.
+- **What happens after hello:** A chat is a start. You'll also want a stage, a price, and a date to follow up.
+- **How you pay:** Some charge per person, some have one price for everyone, and some charge by how many people you chat with. A video that takes off can change that last one quickly.
+
+## 8 best CRMs for social media leads in 2027
+
+Here's the list, with what each one catches:
+
+```tools
+Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
+Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/pricing/) | Selling in DMs
+HubSpot | hubspot.com | With its marketing plan | Through Zapier | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
+HighLevel | gohighlevel.com | DMs | Through Zapier | [$97](https://www.gohighlevel.com/pricing) | Local businesses
+Omniscient | tryomniscient.com | No | Facebook, Instagram | [$117](/pricing/) | Finding business buyers
+Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
+respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
+folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
+Pipedrive | pipedrive.com | Not listed | Through Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
+```
+
+![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $117](/assets/blog/best-crm-for-social-media/three-people.svg)
+
+Zapier is a separate tool that passes information between apps. It's easy to set up, but it may be an extra bill.
 
 ### 1. Kommo
 
-**Best for:** selling in DMs
+- **Best for:** Selling in DMs and comments
+- **Pricing:** Base is $25 per user a month, paid for at least six months
+- **What I like:** A comment can turn into a private chat by itself
 
-Kommo began with chat, and you can tell. Instagram DMs and comments, Messenger, TikTok, WhatsApp and Telegram all come into one inbox, and each person gets a card on your board.
+If you read about one tool on this list, make it this one.
 
-The part we like most is comment to DM. Someone writes "price?" under the table, and Kommo opens a private chat with the answer while you're still sanding. It can do the same for replies to a story.
+Someone writes "how much?" under your video. Kommo sees the comment and sends them a private message right away, so you can be asleep or have both hands in a glass tube. It can do the same when people reply to your story.
 
-**Pros:**
+Everyone who writes to you gets a card on a board. You can see that the bar owner from Denver wants a sign that's six feet wide, and that nobody's sent him a price yet. The chat and the sale are in the same place, so you never have to copy anything.
 
-- DMs, comments and story replies
-- Catches Meta, TikTok and LinkedIn ad forms
-- The board and the chat are one thing
+It covers Instagram, Messenger, TikTok, WhatsApp, and Telegram. Just check how many accounts you get. Base comes with one Instagram account and one WhatsApp number, plus one more for each person you add.
 
-**Cons:**
+Here are Kommo's main features:
 
-- You pay six months at once
-- Base has one Instagram account and one WhatsApp number
-- Email comes second here
+- **One inbox:** chats from all your channels, on every plan
+- **Sales pipeline:** every chat is linked to a card on your board
+- **Comment to DM:** answer a comment with a private message
+- **Story replies:** start a chat when somebody reacts to your story
+- **Keywords:** start a reply when someone uses a certain word
+- **Lead ads:** bring in forms from Meta, TikTok, and LinkedIn
+- **AI replies:** suggested answers and summaries, on every plan
+- **Bots without code:** build your own, from Advanced
+- **AI agents:** up to three on Advanced and 50 on Pro
+- **Group messages:** write to many chats at once, from Advanced
+- **Mobile apps:** for iPhone and Android
 
-**Pricing (per user):**
+Here are some things I like about Kommo:
 
-- Base: [$25/month](https://www.kommo.com/pricing/)
-- Advanced: $35/month
-- Pro: $45/month
-- You pay for at least six months at once
+- It handles comments, DMs, and stories
+- You can sell without leaving the chat
+- There's a 14-day trial, and you don't need a card
 
-**Three people pay:** $75 a month on Base
+Here are some cons:
+
+- You pay for six months at once, so it's $150 per person up front
+- Building your own bots starts on Advanced, at $35 a user
+- It's made for chat, so it's less handy if you sell by email
+
+Overall, if people buy from you on Instagram, start here. Use the trial in a week when you're posting something good, so you can see it working.
 
 ### 2. HubSpot
 
-**Best for:** knowing which post made the sale
+- **Best for:** Finding out which posts bring in money
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** You can connect a sale to the post it came from
 
-HubSpot ties posts and campaigns to the people who came from them. So when the boss asks whether Instagram "does anything", you have an answer with a number in it.
+90,000 views is a nice number to tell your parents about. But did anybody buy a sign?
 
-Mind the plan. Publishing and tracking social posts is in Marketing Hub Professional, which is a big step up from the cheap CRM. For a workshop of three, start with the free CRM and a good form on your site.
+HubSpot can answer that. It posts to Facebook, Instagram, LinkedIn, TikTok, Reddit, and X, and shows you the visits, leads, and customers that came out of it. If you spend a lot of time or money on social media, that's really useful to know.
 
-**Pros:**
+The catch is the plan. Those social tools are part of Marketing Hub Professional, which is a much bigger purchase than the CRM. On the free plan or Starter, you'd use HubSpot as a normal CRM, with a form on your website and a link to it in your bio.
 
-- Links a post to a sale
-- Posts to Facebook, Instagram, LinkedIn, TikTok and X
-- Free for two people
+Here are HubSpot's main features:
 
-**Cons:**
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-- Social tools need the big marketing plan
-- More than three people need
-- Costs grow with you
+Here are some things I like about HubSpot:
 
-**Pricing (sales plans, per seat):**
+- It shows which posts lead to sales
+- You can plan posts for six networks from one place
+- Two people can use the CRM for free
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Three people pay:** $60 a month on Starter, without the social tools
+- You need the big marketing plan for the social tools
+- Three people pay $60 a month before any of that
+- It's a lot of software for a small workshop
+
+Overall, it's a strong choice for a company with a marketing team. For three people and a phone, try Kommo or Zoho first.
 
 ### 3. HighLevel
 
-**Best for:** local businesses that want texts and DMs together
+- **Best for:** Local businesses that get texts, calls, and DMs
+- **Pricing:** Starter is $97 a month for the whole team
+- **What I like:** It texts people back when you miss their call
 
-HighLevel puts Messenger, Instagram DMs, WhatsApp, website chat and text messages in one stream. It also plans your posts. And if you miss a phone call, it texts the person back for you, which for a one-room workshop is a small miracle.
+Picture a Saturday. The phone is ringing, somebody's texting about a repair, and there are three new messages on Instagram.
 
-It costs $97 for everyone, not per person. It's also a lot of software. Give it a full weekend, or pay somebody who has already had theirs.
+HighLevel puts texts, Messenger, Instagram DMs, WhatsApp, and your website chat into one stream. If you can't pick up the phone, it can send a text that says you'll call back. Plenty of people would otherwise just call the next sign maker.
 
-**Pros:**
+It plans your social posts as well, and the price doesn't go up when you hire someone.
 
-- One price for the whole team
-- DMs, texts and calls in one place
-- Post planner included
+It's a big tool, though. It even has a plan for marketing agencies, so you'll see plenty of menus that have nothing to do with neon.
 
-**Cons:**
+Here are HighLevel's main features:
 
-- Long setup
-- Screens full of things you won't use
-- Messages billed on top
+- **One conversation stream:** texts, Messenger, Instagram DMs, WhatsApp, and live chat
+- **Missed call text-back:** sends a message when you can't answer
+- **Social planner:** write and schedule your posts
+- **CRM and pipelines:** keep track of each lead
+- **One price:** you don't pay per person
+- **Lead ads:** connect Facebook forms through Zapier
+- **Free trial:** 14 days
 
-**Pricing:**
+Here are some things I like about HighLevel:
 
-- Starter: [$97/month](https://www.gohighlevel.com/pricing) for the whole business
-- Unlimited: $297/month
-- Agency Pro: $497/month
+- Calls, texts, and DMs are together
+- It costs the same for three people or eight
+- Planning your posts is included
 
-**Three people pay:** $97 a month
+Here are some cons:
+
+- Setting it up will take a few days
+- You'll see many features you'll never need
+- $97 a month is a lot if you only wanted an inbox
+
+Overall, it's worth it if you're a local business with a busy phone. If all your leads come from Instagram, Kommo does that part for less.
 
 ### 4. Omniscient
 
-**Best for:** when the people you want aren't following you
+- **Best for:** Finding the businesses that don't follow you
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** It goes looking for bigger customers
 
-Your followers buy one table. A restaurant opening on Main Street buys thirty. That restaurant won't comment "price?", so somebody has to go and find it.
+Most people who write "how much?" want one sign for their bedroom. The bar owner from Denver has five bars. And I bet there are a few hundred others like him who will never see your video.
 
-That's our job. You describe who you'd love to sell to, and Omniscient finds the businesses and the owner, writes a first email and keeps following up. Forms from Facebook and Instagram ads come in too, so both kinds of lead sit in one list.
+That's what [Omniscient](/) is for. You ask Otto, our AI agent, for "owners of cocktail bars with more than one location in Colorado". You get a list of people with their work emails, and Otto can write to each of them and follow up:
 
-![Companies found by Otto in Omniscient, ready to save](/assets/blog/product/otto-find-leads.webp "The restaurants that will never comment on your post")
+![A list of people Otto found, with their job titles and companies, ready to save](/assets/blog/product/otto-find-leads.webp "Describe who you want to sell to, and save the ones you like")
 
-It doesn't read your Instagram DMs or comments. For those, take Kommo.
+It also helps on LinkedIn. If you or somebody in your industry posts about bar design, the people in the comments might be worth talking to. The Chrome extension can save them for you:
 
-If you use LinkedIn as well, the Chrome extension can save the people who comment on a post, up to 10 at a time, with their work emails looked up.
+![People who commented on a LinkedIn post, ready to save in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a LinkedIn post, ready to save")
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "From a comment to a new contact")
+And if you run ads on Facebook or Instagram, the forms people fill in can come straight into Omniscient.
+
+But it won't show you your Instagram DMs, your comments, or anything on TikTok. If that's where your customers are, Kommo is a much better choice.
 
 Here are Omniscient's main features:
 
@@ -158,198 +226,231 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [It finds businesses that match your description](/product/find-leads/)
+- [It writes the first email and the follow-ups](/product/outreach/)
+- Facebook and Instagram ad forms land in the same place
+
+Here are some cons:
+
+- It doesn't read or answer Instagram DMs and comments
+- It doesn't publish posts
+- It's made for selling to businesses, so it won't help with bedroom signs
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-social-media&start=crm
 ```
 
-**Pros:**
-
-- [Finds business buyers](/product/find-leads/) for you
-- Facebook and Instagram ad forms come in
-- [WhatsApp Business chats](/product/whatsapp/) next to emails
-
-**Cons:**
-
-- No Instagram DMs or comments
-- Doesn't post for you
-- Not for selling one table to one person
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Three people pay:** $117 a month on Email
+Overall, use it if you'd like more orders from bars, hotels, and shops. You could even have both, with Kommo for the comments and one $39 seat here for whoever goes after the big orders.
 
 ### 5. Zoho CRM
 
-**Best for:** ads on four networks and a small budget
+- **Best for:** Running ads on a small budget
+- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **What I like:** Its ad add-on covers a lot of networks
 
-Zoho can bring in lead forms from Facebook, Instagram, LinkedIn and TikTok ads. It also has a social tab for your company's Facebook and X pages. The Free plan covers three people, which is exactly how many you have.
+When you put a little money behind that video, you can add a form to the ad. People leave their name and email without leaving the app.
 
-The menus will test your patience. Once it's set up you'll rarely open them.
+Normally you'd have to download those names and copy them somewhere. Zoho has an add-on called LeadChain that does it for you. It brings in forms from Facebook, Instagram, LinkedIn, TikTok, and even Snapchat ads. It's free for up to 50 leads and updates a month, and there are bigger plans after that.
 
-**Pros:**
+There's also a social tab for your company's Facebook and X accounts, from the Standard plan. It doesn't cover Instagram DMs, as far as the feature list says. And you can message people on WhatsApp, but you have to buy credits for that.
 
-- Ad forms from four networks
-- Cheap for small teams
-- WhatsApp Business available
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Web forms:** on every plan
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Built-in calling:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- Social tab is only Facebook and X
-- Messages on WhatsApp need credits
-- Setup takes an evening
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- One add-on for all your ad forms
+- Free for a team of three
+- Even the paid plans are affordable
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Three people pay:** $0 on Free, though the ad connection may ask for a paid plan
+- The social tab isn't on the free plan, and it only covers Facebook and X
+- WhatsApp messages cost extra
+- There's a lot to set up
+
+Overall, it's great value if your leads fill in forms. Before you put money into ads, ask Zoho if LeadChain works with the free CRM plan, since I couldn't find that on its pages.
 
 ### 6. respond.io
 
-**Best for:** several people answering the same inbox
+- **Best for:** Several people answering the same messages
+- **Pricing:** Starter is $79 a month for five users, billed yearly
+- **What I like:** You can see who's talking to whom
 
-If all three of you answer messages, you'll sooner or later quote the walnut table twice, at two prices. respond.io shows who has which chat, and passes it on when someone goes home.
+Three of you share one Instagram login. You tell a customer the sign is $400. An hour later, your coworker tells her $350. She's very happy, and your coworker is buying lunch.
 
-It's an inbox more than a CRM. There are stages for each customer, but bigger deals with quotes and dates want a proper CRM beside it.
+With respond.io, all the messages arrive in one team inbox and every chat belongs to somebody. When you go home, you hand it over, and the next person can read what's been said.
 
-**Pros:**
+It works with WhatsApp, Instagram, Messenger, and phone calls. You can also give each customer a stage, like "new" or "paid". For quotes and delivery dates, you'd probably want a regular CRM next to it. It connects with HubSpot and Salesforce, and with others through Zapier from the Growth plan.
 
-- Five people in the first plan
-- WhatsApp, Instagram, Messenger and calls
-- Clear who's answering
+Here are respond.io's main features:
 
-**Cons:**
+- **Team inbox:** all your chats in one place, on every plan
+- **Customer stages:** see who's new and who's ready to buy
+- **AI Assist:** helps you write a reply, on every plan
+- **Mobile app:** on every plan
+- **AI agents:** they answer common questions, from Growth
+- **Workflows:** pass chats to the right person automatically, from Growth
+- **Group messages:** write to many people at once, from Growth
+- **Zapier and Make:** connect other apps, from Growth
+- **Five users:** included in Starter, and extra ones are $12 a month
 
-- Light on deals
-- Connecting other apps needs a higher plan
-- Price grows with active contacts
+Here are some things I like about respond.io:
 
-**Pricing (billed yearly):**
+- Five people are included in the first plan
+- Handing a chat to someone else is easy
+- You can try Growth for seven days without a card
 
-- Starter: [$79/month](https://respond.io/pricing) for five people
-- Growth: $159/month
-- Advanced: $279/month
+Here are some cons:
 
-**Three people pay:** $79 a month on Starter
+- The automatic parts start on Growth, at $159 a month
+- You pay by how many people you chat with, starting at 1,000 a month
+- It's light on deals and quotes
+
+Overall, it's a good fit if you've got a team and a lot of chats. If one person answers everything, you don't need it yet.
 
 ### 7. folk
 
-**Best for:** creators, and brands that work with them
+- **Best for:** Working with creators
+- **Pricing:** Standard is $24 per user a month, billed yearly
+- **What I like:** You can save someone straight from their Instagram profile
 
-Say you want ten home-decor creators to show your tables. folk lets you save a person from Instagram or X while you're looking at them, put them in a list called Creators, and write to them one by one with their name in it.
+Sometimes the best thing you can get from social media is a person with a big audience and an empty wall.
 
-This is about people *you* pick. It won't catch the ones who comment.
+Let's say you'd like ten creators to hang one of your signs behind them. With folk's browser extension, you save each one from Instagram or X while you're looking at their page. You put them in a group called "Creators", and write to all ten with their own name and a note about their last video.
 
-**Pros:**
+So this one's for the people you choose. It isn't made for catching the ones who comment.
 
-- Saves people from Instagram and X
-- Pretty, simple lists
-- Good for partnerships
+Here are folk's main features:
 
-**Cons:**
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-- Doesn't answer DMs
-- Series of emails need Premium
-- No free plan
+Here are some things I like about folk:
 
-**Pricing (per user, billed yearly):**
+- Saving people from Instagram takes a click or two
+- It's friendly and easy to look at
+- It's great for partnerships of any kind
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Here are some cons:
 
-**Three people pay:** $72 a month on Standard
+- It won't show you comments on your posts
+- Automatic follow-ups start on Premium, at $48 a user
+- You can't keep using it for free after the trial
+
+Overall, it's a lovely tool for building relationships. Use it for creators and press, and something else for the "how much?" crowd.
 
 ### 8. Pipedrive
 
-**Best for:** ad leads that take weeks to decide
+- **Best for:** Sales that take weeks
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** Nobody gets forgotten while they're thinking about it
 
-A custom kitchen isn't bought in a DM. People fill in the form, think, measure, ask their mother and come back in March. Pipedrive keeps them on a board so you don't forget the March ones.
+A $300 sign is a quick decision. A 20-foot one for the front of a hotel isn't. There are drawings, permits, a landlord, and somebody named Greg who has to approve the color.
 
-Facebook forms arrive through Zapier. Test it once with your own name, and then with a silly one.
+Pipedrive is good at Greg. Each order is a card, and you move it along as things happen. You can plan the next call, and cards that haven't moved for a while can turn red once you switch that on.
 
-**Pros:**
+Forms from your Facebook ads can come in through Zapier. For DMs, you'd have to copy the important ones over yourself, so ask Pipedrive about its options if you get a lot of them.
 
-- Easy board for slow sales
-- Facebook forms by Zapier
-- Nice phone app
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- Zapier is one more bill
-- No free plan
-- No DMs without an add-on
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- You see every open order on one board
+- It's easy to learn
+- The phone app is good for site visits
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Three people pay:** three seats on the plan you pick
+- You need Zapier for the ad forms
+- There's no free plan
+- Its price page doesn't open for automated readers, so I can't quote it here
 
-## All 8 next to each other
+Overall, choose it if your orders are big and slow. If most people pay within a day, it's more than you need.
 
-```tools
-Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
-Kommo | kommo.com | Yes, both | Meta, TikTok, LinkedIn | $75 | Selling in DMs
-HubSpot | hubspot.com | With the marketing plan | Zapier | $60 | Proving what works
-HighLevel | gohighlevel.com | DMs | Zapier | $97 | Local businesses
-Omniscient | tryomniscient.com | No | Facebook, Instagram | $117 | Finding business buyers
-Zoho CRM | zoho.com | Facebook and X pages | Four networks | $0 | Small budgets
-respond.io | respond.io | DMs | Not the point | $79 | Shared inbox
-folk | folk.app | No | Zapier | $72 | Creators
-Pipedrive | pipedrive.com | Add-on | Zapier | See Pipedrive's site | Slow sales
-```
+## What to write back when someone asks "how much?"
 
-![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $117](/assets/blog/best-crm-for-social-media/three-people.svg)
+Please don't write "DM us!" They've already asked you. Now they have to ask again, and some of them won't bother.
 
-## What to write back to "price?"
-
-Don't answer "DM us!" They already asked you. Making them ask twice is how you lose them.
+Here's what I'd say instead:
 
 ```graphic
 kind: rows
-# "Price?"
-> Four answers, from worst to best
+# "How much?"
+> The same question, answered four ways
 "DM sent!" | [- Weak] | Now they have to go and look for it
-"$1,800" | [~ Okay] | True, and the chat is over
-"From $1,800, depends on size" | [+ Better] | They'll tell you the size
-"From $1,800. How many people sit at yours?" | [+ Best] | A question they enjoy answering
+"$350" | [~ Okay] | It's an answer, but there's nothing left to talk about
+"From $350, depending on the size" | [+ Better] | They'll probably tell you the size
+"From $350! What would yours say?" | [+ Best] | Everybody wants to answer that one
 ```
 
-Once they've answered, get them out of the app. An email address or a phone number is yours to keep. A follower belongs to whoever runs the app this year.
+The last one works because it's fun. They've been thinking about what their sign would say since they saw the video.
 
-Then, on Friday, look at your board and count. How many asked, how many got an answer the same day, how many bought? Three numbers. If the second one is low, no CRM will help you until somebody has their phone out.
+Then move the chat somewhere safer. Ask for an email address so you can send a drawing. Apps change their rules and accounts get locked, but an email address stays with you.
 
-## Conclusion
+## What to do when a post takes off
 
-Do people talk to you in DMs? Take Kommo. Do they fill in ad forms and take their time? Pipedrive, or Zoho for free. More than one person answering? respond.io.
+You can't plan for it, but you can be ready:
 
-And for the restaurant with thirty tables, who'll never see your post, [ask Otto to find it](/product/ask-ai/).
+```steps
+1. Pin a comment: Write your starting price and how to order, so people see it first.
+2. Fix the link in your bio: Send it to a short form with three questions.
+3. Answer the buyers first: Look for "how much", "ship", and "custom". The hearts can wait.
+4. Put the big ones in your CRM the same day: Anyone who mentions a bar, a shop, or an event gets a card.
+5. Look back after a week: Count how many asked, how many got an answer, and how many bought.
+```
 
-**Read more:** [folk CRM review](/blog/folk-crm-review/), and [what an AI CRM is](/blog/what-is-an-ai-crm/).
+If lots of people asked and few got an answer, you need a faster way to reply. If they all got an answer and few bought, take another look at your price or your first message.
+
+## Which CRM is best for social media?
+
+If people write to you in DMs and comments, get Kommo. If they fill in ad forms, start with Zoho CRM, since it's free for three people.
+
+If several of you answer messages, look at respond.io. And if you have a busy phone too, HighLevel covers all of it for one price.
+
+For the bar owners who haven't seen your video, [ask Otto to find them](/product/ask-ai/).
+
+You might also like these posts:
+
+- [folk CRM review](/blog/folk-crm-review/)
+- [What is an AI CRM?](/blog/what-is-an-ai-crm/)
 
 ```faq
 Q: What is a social media CRM?
-A: A CRM that brings in comments, direct messages or ad forms from social media and connects them to a person, so you can follow up. Kommo and HighLevel are examples.
-
+A: It's a CRM that catches people who contact you on social media. It saves the DM, comment, or ad form next to the person's name, so you can follow up like you would with any other customer.
 Q: What is the best CRM for Instagram leads?
-A: Kommo, if they write to you in DMs or comments. If they come from an ad form, Zoho CRM, Pipedrive and Omniscient can catch them too.
-
+A: Kommo is a great one to start with, since it handles Instagram DMs, comments, and story replies. respond.io is good if a few people share the inbox.
 Q: Is there a free CRM for Facebook leads?
-A: HubSpot is free for two people and Zoho CRM for three. Check which plan includes the ad connection before you run the ad.
-
+A: Zoho CRM is free for three people, and its LeadChain add-on for lead ads has a free plan too. Ask Zoho if the two free plans work together before you count on it.
 Q: How fast should I answer a social media lead?
-A: The same hour if you can. They asked with their phone in their hand, and they have the next shop open already.
+A: As fast as you can, and the same day at the latest. If you can't be on your phone all day, let a tool like Kommo send the first reply.
 ```
 
 ```cta
-Followers buy one table. Find the restaurant that needs thirty, with 300 free contacts.
+Your followers are lovely. Now find the bars, hotels, and shops that don't follow you yet.
 ```

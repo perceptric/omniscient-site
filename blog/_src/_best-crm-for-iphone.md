@@ -5,247 +5,358 @@ target_keyword: "crm for iphone"
 meta_description: "Compare 8 CRMs with good iPhone and iPad apps. See which work offline, scan cards or take voice notes, which need a new iOS, and what a team of four pays."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Your CRM is only as good as what you put in it from the parking lot. We compare 8 iPhone apps by voice notes, offline use and iPad screens."
+updated: 2026-12-30
+summary: "The 8 best CRMs for iPhone and iPad, which iOS version each one needs, and what a team of four pays."
 ---
 
 # 8 Best CRMs for iPhone and iPad in 2027
 
-Gianna sells wine to restaurants. Between lunch and dinner she sees six of them, usually standing up, usually with a glass in one hand.
+Open the Notes app on your iPhone and scroll down a bit.
 
-So that leaves one thumb for the CRM.
+Somewhere between your gym locker code and a recipe for banana bread, I bet there's a note about a customer. Something like "Studio Amaro, loves the green, 40 sq m?, call after hols". You wrote it on the sidewalk right after a meeting, and it was perfectly clear at the time.
 
-That's a useful test for any iPhone CRM. Can you write down "Lucio's wants the Barolo, ask again after New Year's, new chef" with one thumb, before the light turns green? (Please don't do it *at* the light.)
+Now it's six weeks later. Which green? Which holidays?
 
-We went through the App Store pages of 7 CRMs, and compared them with our own, which has no iPhone app at all. We'll explain why it's on the list anyway. Prices are for a team of four.
+Apple Notes is a lovely app, but it won't remind you to call anyone. It also won't tell your coworker, who's about to visit the same studio with a completely different green. A CRM does both. And if you pick one with a good iPhone app, it'll be almost as quick as that note was.
 
-## What a phone CRM should do that a laptop can't
+I read the App Store pages of the CRMs on this list to find out what their apps can do on an iPhone, what they can do on an iPad, and which iOS version they need. That last one catches a lot of people out!
+
+Below are the 8 best CRMs for iPhone and iPad, with prices for a team of four. I'll use a tile company as my example, because they carry heavy samples around all day and never have two free hands.
+
+We're on the list ourselves with Omniscient. It doesn't have an iPhone app, so I've put it at the end and I'll tell you what you'd use it for.
+
+## What can a CRM do on an iPhone?
+
+A phone has a microphone, a camera, and a spot in your pocket. The best apps use all three.
 
 ```graphic
 kind: rows
-# From the App Store pages
-> Check yours before you pay for a year
-Voice notes | [+ 4 apps] | Pipedrive, Zoho CRM, Nutshell, folk
-Business card scan | [+ 3 apps] | Copper, Nutshell, folk
-Works offline | [+ 3 apps] | Pipedrive, Zoho CRM, parts of Copper
-Made for iPad too | [+ 5 apps] | HubSpot, Pipedrive, Zoho CRM, Nutshell, Copper
-iPhone only | [~ 2 apps] | Attio, folk
+# What the App Store pages say
+> The 7 apps on this list, December 2026
+Take notes by voice | [+ 5 apps] | Pipedrive, Nutshell, folk, Zoho CRM, Copper
+Scan a business card | [+ 3 apps] | Nutshell, folk, Copper
+Work offline | [+ 3 apps] | Pipedrive, Zoho CRM, and parts of Copper
+Made for iPad too | [+ 5 apps] | Pipedrive, HubSpot, Nutshell, Zoho CRM, Copper
+iPhone only | [~ 2 apps] | folk, Attio
 ```
 
-Wine cellars have no signal. Neither do elevators, basements or half of Vermont. If that's your life, take the offline row seriously.
+The other apps may do some of these as well. This is just what each company says about its own.
 
-## The 8 best CRMs for iPhone and iPad
+## What to look for in a CRM for iPhone
+
+- **The iOS version:** One app here needs iOS 26, and another runs on iOS 15. Check the oldest iPhone on your team first. (It's usually the boss's.)
+- **A real iPad app:** If you show things to customers on a big screen, make sure the app is made for iPad.
+- **How fast you can add a note:** Try it with one thumb. If it takes more than a few taps, you'll go right back to Apple Notes.
+- **Offline use:** Showrooms in basements, elevators, and concrete buildings are bad for your signal.
+- **Ratings, with a pinch of salt:** 4.7 stars from thousands of people tells you a lot. 5 stars from two people tells you that the founder has a mom and a dad.
+
+## 8 best CRMs for iPhone and iPad in 2027
+
+Here's the whole list in one place:
+
+```tools
+Tool | Domain | iPad app | Needs | Four people a month | Best for
+Pipedrive | pipedrive.com | Yes | iOS 18.6 | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Days full of visits
+HubSpot | hubspot.com | Yes | iOS 17 | [$80](https://www.hubspot.com/products/sales) | An app people already like
+Nutshell | nutshell.com | Yes | iOS 16.4 | [$52](https://www.nutshell.com/pricing) | Selling with an iPad
+folk | folk.app | iPhone only | iOS 16.4 | [$96](https://www.folk.app/pricing) | Events and new faces
+Zoho CRM | zoho.com | Yes | iOS 16 | [$56 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Field teams on a budget
+Copper | copper.com | Yes | iOS 15 | [$92](https://www.copper.com/pricing) | Gmail teams
+Attio | attio.com | iPhone only | iOS 26 | [$145](https://attio.com/pricing) | Asking questions out loud
+Omniscient | tryomniscient.com | In the browser | A browser | [$156](/pricing/) | Finding people to meet
+```
+
+![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $156](/assets/blog/best-crm-for-iphone/four-people.svg)
 
 ### 1. Pipedrive
 
-**Best for:** people who see customers all day
+- **Best for:** People who go from one visit to the next
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** It keeps working when your signal doesn't
 
-Open the app and you see who's next, on a map if you want. Talk into it after a visit and the note is saved. It also keeps working when the signal goes, and catches up later.
+You have five designers to see today, all in different parts of town. Pipedrive's app shows your day as an agenda and your customers on a map, so you know who's next and where to park.
 
-It needs iOS 18.6 or newer. If someone on your team has an older iPhone, check that first.
+After each visit you can record a note instead of typing one. "Studio Amaro wants the sage green, 40 square meters, back from Italy on the 12th." It lands in Pipedrive, and your coworker at the office can see it too.
 
-**Pros:**
+It also syncs offline changes later. The App Store page mentions long flights and metro rides, but it'll do for a tile showroom in a basement as well.
 
-- Voice notes and a map
-- Works offline, then syncs
-- iPad app as well
+Check your phones before you sign up, though. You need iOS 18.6 or newer.
 
-**Cons:**
+Here are Pipedrive's main features:
 
-- Needs a recent iOS
-- No free plan
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+
+Here are some things I like about Pipedrive:
+
+- Voice notes, a map, and offline sync in one app
+- It works on iPad too
+- The pipeline is easy to read on a small screen
+
+Here are some cons:
+
+- Older iPhones can't run it
+- The app has 3.8 stars in the App Store, so use the trial to see if it suits you
 - Email sync starts on Growth
 
-**Pricing:**
-
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
-
-**Four people pay:** four seats on the plan you pick
+Overall, it's my first choice if you're out seeing customers most days. If anyone on the team has an older phone, look at Zoho CRM or Copper.
 
 ### 2. HubSpot
 
-**Best for:** the most settled app of the bunch
+- **Best for:** Teams that want an app people already like
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** 4.7 stars from about 16,000 ratings
 
-HubSpot's app has 4.7 stars from about 16,000 ratings, and works on iPhone and iPad from iOS 17. You can call, write, look up a deal and log a call. Nothing in it surprises you, and that's a compliment.
+That's a lot of people being nice about a work app.
 
-It's free for two people, so you can carry it around for a week before anyone signs anything.
+HubSpot's app puts your contacts, deals, and emails on your phone, and lets you act on new leads as soon as they come in. If a designer asks for samples on your website, you could call them back from the parking lot of your last visit. They'll be impressed.
 
-**Pros:**
+It runs on iPhone and iPad from iOS 17. And because it's free for two people, two of you can try it for a few weeks before the other two get involved.
 
-- High rating from a lot of people
-- Good on iPad
-- Free for two
+Here are HubSpot's main features:
 
-**Cons:**
+- **Mobile app:** for iPhone and Android
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email tracking:** get a notification when someone opens your email
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- So many features on a small screen
-- Better plans cost a lot more
-- Series of emails need Professional
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- It's rated highly by lots of people
+- It works on iPad too
+- Two people can use it for free
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Four people pay:** $80 a month on Starter
+- Its App Store page doesn't mention voice notes, card scanning, or offline use
+- There's a lot in HubSpot, and you'll probably use a small part of it
+- Automated follow-ups need Professional, from $100 a seat plus $1,500 to set up
+
+Overall, it's the safe choice, and I mean that as a compliment. If you want something quicker for notes on the move, try Pipedrive or folk.
 
 ### 3. Nutshell
 
-**Best for:** selling from an iPad
+- **Best for:** Sitting next to a customer with an iPad
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+- **What I like:** The iPad app is brand new
 
-Nutshell brought out its iPad app in November 2026, so you can sit next to a customer, turn the screen around and go through the order together. In December it added calls, email and texts inside the app.
+Nutshell rebuilt its whole app in September 2026, and then brought it to iPad at the end of October. So you've got a big screen for looking things up, and your phone for everything else.
 
-It also takes voice notes and scans cards. The rating is only 3.3 stars, from fewer than a hundred people, so try your own three daily jobs in the trial.
+I like it for that moment when you're at a designer's table with samples everywhere. You can open their record, check which tiles they had last time, and change the order right there.
 
-**Pros:**
+On your way out, you say what happened, and Nutshell's AI logs the meeting for you. It also scans business cards, and you can now call, text, and email from inside the app.
 
-- New iPad app
-- Voice notes and card scan
-- Call, text and email from inside
+The rating is only 3.3 stars from 94 people, and several reviews on the page were written years before the new app. I'd judge it by your own trial.
 
-**Cons:**
+Here are Nutshell's main features:
 
-- Rated 3.3
-- Automation starts on Pro
-- Cheapest plan limits open leads
+- **Email sync:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Activity reports and sales quotas:** from Growth
+- **Sales automation:** from Pro
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Meeting scheduler:** from Pro
+- **Free help:** live support, onboarding, and moving your data over
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Nutshell:
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+- A fresh iPad app
+- You can log a meeting by talking
+- It's the lowest price here for a team of four
 
-**Four people pay:** $52 a month on Foundation
+Here are some cons:
+
+- Call summaries and sales automation start on Pro, at $42 a user
+- Foundation has room for 100 open leads
+- With an app this new, expect a few small bugs
+
+Overall, it's great value for $52 a month, and my pick for iPad. Try your three most common jobs in the trial, and see how it feels.
 
 ### 4. folk
 
-**Best for:** meeting lots of people in one evening
+- **Best for:** Events where you meet lots of new people
+- **Pricing:** Standard is $24 per user a month, billed yearly
+- **What I like:** Snap a photo of a card, and the contact is there
 
-At a tasting you collect twenty cards and remember four faces. folk scans the card and fills in the rest with AI, and takes a voice note about who they were. "Tall, hates oak, buys for three hotels."
+You go to the opening of a new showroom. There's sparkling wine, there are tiny olives, and you meet 15 designers in an hour. You'll remember four of them.
 
-It's a new app, made for iPhone only. On an iPad you'd use the website.
+With folk, you take a photo of each business card and its AI makes a contact out of it. Then you say something like "tall, redoing a hotel in Bath, hates terrazzo", and it turns that into a clean note without the "um"s.
 
-**Pros:**
+You can also call people from the app. If you want, folk records the call, writes it down, and sums it up for you. That's on every plan.
 
-- Card scan that fills in details
-- Voice notes
-- Works from iOS 16.4
+The app only came out in June, and it's just for iPhone. On your iPad you'd use the website.
 
-**Cons:**
+Here are folk's main features:
 
-- No iPad version
-- The app is young
-- Deals start on Premium
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about folk:
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+- Card scanning and voice notes feel made for events
+- Call summaries are included on Standard
+- It runs from iOS 16.4
 
-**Four people pay:** $96 a month on Standard
+Here are some cons:
+
+- There's no iPad app
+- It only has two ratings in the App Store so far
+- Deals and automated emails start on Premium, at $48 a user
+
+Overall, folk is lovely if your business runs on knowing people. If you need to follow orders through stages, you'll want Premium, and at that price I'd compare it with Pipedrive.
 
 ### 5. Zoho CRM
 
-**Best for:** teams on the road with older phones
+- **Best for:** Teams on the road with a small budget
+- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **What I like:** Caller ID, so you know which designer is calling
 
-Zoho's app does the full traveling-sales thing: check in when you arrive, see who's calling before you pick up, work offline, leave a voice note. It runs from iOS 16, so last decade's phone may still be fine.
+Your phone rings and it's a number you don't know. With Zoho CRM's caller ID, you'd see that it's Studio Amaro before you pick up. "Hi! How was Italy?" is a much better start than "Who's this?"
 
-Set it up on a laptop first. Decide the five fields people really need, and hide the rest.
+You can also check in when you get to a customer, find others nearby, work without a signal, and add voice notes to your calls. It's a lot of app, and it's made for iPad too.
 
-**Pros:**
+It needs iOS 16, so a phone that's a few years old should be fine.
 
-- Check-ins, offline, caller ID
-- Older iPhones welcome
-- Free for three people
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Built-in calling:** from Standard
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- Too many buttons at first
-- The fourth person needs a paid plan
-- Setup isn't fun on a phone
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- It's made for people who visit customers
+- 4.4 stars from about 2,700 ratings
+- It's $56 a month for four people
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Four people pay:** a paid plan, see its site
+- It has a lot of buttons, so set it up on a computer first
+- Free stops at three people, and you're four
+- Its page doesn't mention a card scanner
+
+Overall, it does nearly everything Pipedrive's app does, and I can tell you what it costs. Pick it if budget matters and someone on your team doesn't mind an afternoon of settings.
 
 ### 6. Copper
 
-**Best for:** teams on Gmail who carry an iPad
+- **Best for:** Teams that live in Gmail
+- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
+- **What I like:** Press and hold the icon, and the card scanner opens
 
-Copper has 4.7 stars, scans cards and runs on iPad. Since September, important parts of it work offline too. It shows the same people you write to in Gmail, so there's little to type in twice.
+Copper is made for Google Workspace. It works with your Gmail, Google Calendar, and Drive, so the people you email are already in there when you take out your phone.
 
-On Basic you get contacts and tasks. Boards for deals come one plan up.
+The little touches are nice. You can press and hold the app icon to get straight to the business card scanner. You can log a visit by speaking. And you can swipe to deal with your tasks, which is oddly satisfying.
 
-**Pros:**
+Since August, you can also view key parts of it offline. The release note says "view", so I wouldn't count on adding things without a signal.
 
-- Rated 4.7
-- Card scan and some offline use
-- Runs from iOS 15
+It has 4.7 stars, and it runs on iPhones and iPads from iOS 15. That's the oldest version on this list.
 
-**Cons:**
+Here are Copper's main features:
 
-- Best with Google only
-- Deals start on Professional
-- Not all of it works offline
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Mobile apps:** on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 
-**Pricing (per seat, billed yearly):**
+Here are some things I like about Copper:
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+- A well-liked app with 4.7 stars
+- It works on older iPhones and iPads
+- Card scanning and voice notes are both there
 
-**Four people pay:** $92 a month on Basic
+Here are some cons:
+
+- It's made for Google, so Outlook teams should skip it
+- You need Professional, at $59, to track what you've won and lost
+- Basic stops at 2,500 contacts
+
+Overall, if your team runs on Gmail, this will feel natural very quickly. Four people pay $92 a month on Basic, but look at Professional if you want proper sales tracking.
 
 ### 7. Attio
 
-**Best for:** asking your phone about a customer
+- **Best for:** Asking your phone about a customer
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat
+- **What I like:** You can use your voice to ask questions
 
-You can talk to Attio. Ask "what did we last send Lucio's?" on the way in and it answers. For a one-thumb job, that's lovely.
+You're walking to a meeting with a box of tiles under one arm. You ask, "What did we last send Studio Amaro?" and Attio tells you.
 
-It needs iOS 26 and only runs on iPhone. It has 3.5 stars from about thirty ratings, which is too few to judge either way.
+That's Ask Attio, and it came to the iPhone app in November. You can also ask it to update a record or draft a follow-up on your way out.
 
-**Pros:**
+There are two catches. The app needs iOS 26, so anyone with an older phone or an old iOS is out. And it's only for iPhone.
 
-- Ask it questions by voice
-- Good-looking
-- Free for three people
+Here are Attio's main features:
 
-**Cons:**
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Workflows:** automations that run on monthly credits, on every plan
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
 
-- Needs iOS 26
-- No iPad app
-- Few ratings so far
+Here are some things I like about Attio:
 
-**Pricing:**
+- Voice questions are great when your hands are full
+- Contacts and companies get created from your email and calendar
+- It's free for a team of three
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Four people pay:** $145 a month on Plus
+- It has the strictest iOS requirement on this list
+- There's no iPad app
+- 3.5 stars from 30 ratings, so it's hard to judge yet
+
+Overall, if everyone has a recent iPhone, it's a lot of fun. With four people you'll pay $145 a month on Plus, so try it for free with three of you first.
 
 ### 8. Omniscient
 
-**Best for:** knowing which six restaurants to visit
+- **Best for:** Finding the designers you haven't met yet
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** It gets you the meeting in the first place
 
-We don't have an iPhone app. You open it in Safari, and you can add it to your Home Screen, but it won't scan a card or work in a cellar.
+[Omniscient](/) has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or use it in a basement. If you came here for an app, one of the seven above will suit you better.
 
-What it does happens before you leave the house. You describe the restaurants you'd like, it finds them and the person who buys, and writes to them first. When you walk in, they've heard of you. Plenty of teams would be happy with that and a notes app.
+So where does it fit? It comes in before you pack the samples. You tell Otto, our AI agent, "interior design studios in Chicago that work on hotels". It gives you a list of people with their work emails, writes to them, and follows up if they don't answer. Then you've got somewhere to carry those tiles.
 
-![A meeting brief in Omniscient with who you're meeting and what was said](/assets/blog/product/meeting-prep.webp "Read this in the car, before you walk in")
+On the Pro plan you also get a one-page brief before each meeting. It's a nice thing to read before you walk in:
 
-Back at your computer, the Chrome extension shows a restaurant's record beside its website, so you can plan the visit.
+![A meeting brief in Omniscient with who you're meeting and what was said](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and what to ask")
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "See your history with a company while you read about it")
+Back at your computer, there's a Chrome extension. When you're on a studio's website, it shows you what you already know about them:
+
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The people and deals you have there, next to their website")
 
 Here are Omniscient's main features:
 
@@ -267,84 +378,74 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [It finds people who'd be a good fit](/product/find-leads/)
+- [You can ask about any customer in plain words](/product/ask-ai/), on Pro
+- Your emails and meetings are saved to the right person by themselves
+
+Here are some cons:
+
+- No iPhone or iPad app
+- No offline use and no card scanner
+- Briefs and questions need Pro, at $139 a seat
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-iphone&start=crm
 ```
 
-**Pros:**
+Overall, get it if your problem is too few meetings. If you've got plenty of meetings and forget what was said in them, get Pipedrive or folk.
 
-- [Finds who to visit](/product/find-leads/)
-- A short brief before each meeting, on Pro
-- [Ask Otto](/product/ask-ai/) in plain words, on Pro
+## How to set up your iPhone for your CRM
 
-**Cons:**
-
-- No iPhone or iPad app
-- Nothing offline
-- No card scan
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Four people pay:** $156 a month on Email
-
-## The 8 side by side
-
-```tools
-Tool | Domain | iPad app | Needs | Four people a month | Best for
-Pipedrive | pipedrive.com | Yes | iOS 18.6 | See Pipedrive's site | Days on the road
-HubSpot | hubspot.com | Yes | iOS 17 | $80 | A settled app
-Nutshell | nutshell.com | Yes | iOS 16.4 | $52 | Selling on iPad
-folk | folk.app | No | iOS 16.4 | $96 | Events
-Zoho CRM | zoho.com | Yes | iOS 16 | See Zoho's site | Older phones
-Copper | copper.com | Yes | iOS 15 | $92 | Gmail teams
-Attio | attio.com | No | iOS 26 | $145 | Voice questions
-Omniscient | tryomniscient.com | In the browser | A browser | $156 | Who to visit
-```
-
-![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $156](/assets/blog/best-crm-for-iphone/four-people.svg)
-
-## Set your iPhone up for one-thumb selling
-
-It takes ten minutes, and it matters more than which app you pick.
+Most people install the app, forget about it, and go back to Apple Notes by Thursday. Ten minutes of setup makes a big difference:
 
 ```steps
-1. Put the CRM in the dock: Swap it with something you open out of boredom.
-2. Add the widget or a shortcut: Fewer taps between you and today's list.
-3. Turn off all alerts but two: Someone replied, and someone's meeting is about to start.
-4. Learn the microphone: Say who, what they want and when to come back. In that order.
-5. Do it before you start the car: Every note you leave for tonight gets shorter by an hour of forgetting.
+1. Put it in your Dock: That's the row at the bottom of your screen. Swap it with an app you only open when you're bored.
+2. Turn off most notifications: Keep two. One for when a customer replies, and one for when a meeting is about to start.
+3. Say yes to the microphone and camera: You need them for voice notes and card scanning.
+4. Practice one voice note: Say who it was, what they want, and when you'll be in touch. That's enough.
+5. Do it before you drive off: You'll remember twice as much as you will tonight on the sofa.
 ```
 
-One rule for iPads: if you turn the screen toward a customer, turn off notifications first. Nobody at Lucio's should read what you wrote about Lucio.
+And if you'd like to use a CRM without an app, open it in Safari and add it to your Home Screen from the share menu. You'll get an icon that opens the page.
 
-## Conclusion
+## Before you show a customer your iPad
 
-If you're out all day, get Pipedrive. If you want something calm that works, HubSpot. For an iPad on the table between you and the customer, try Nutshell.
+An iPad on the table is a great way to sell. Everybody can see it, and nobody has to squint.
 
-If your problem is the six visits themselves, [let Otto find you better ones](/), and keep your notes wherever your thumb likes them.
+But remember that your CRM has your private notes in it. So before you turn the screen around:
 
-**Read more:** our [Pipedrive review](/blog/pipedrive-review/) and [Copper CRM review](/blog/copper-crm-review/).
+- **Switch on Do Not Disturb:** Nobody needs to see your group chat.
+- **Open the thing you want to show first:** Then you won't have to scroll past everyone else's deals.
+- **Write kind notes:** "Hates terrazzo" is useful. "Bit of a diva" will be read out loud by a very offended man in a linen jacket.
+
+That last one is a good rule for any CRM, by the way.
+
+## Which CRM is best for iPhone?
+
+If you visit customers all day, get Pipedrive. If you'd like something popular that two people can use for free, get HubSpot. And if you want to sell with an iPad on the table, Nutshell is a great deal at $52 a month for four.
+
+Go for folk if you meet a lot of people at events, and Copper if you're a Gmail team with a few older iPhones.
+
+And if you've got the perfect app but nobody to visit, [let Omniscient find you some new faces](/).
+
+You might also like these posts:
+
+- [Pipedrive review](/blog/pipedrive-review/)
+- [Copper CRM review](/blog/copper-crm-review/)
 
 ```faq
 Q: What is the best free CRM app for iPhone?
-A: HubSpot, free for two people, with 4.7 stars in the App Store. Attio and Zoho CRM are free for three.
-
+A: HubSpot is free for two people and has 4.7 stars in the App Store. Zoho CRM and Attio are both free for three.
 Q: Which CRMs have an iPad app?
-A: HubSpot, Pipedrive, Zoho CRM, Nutshell and Copper list the iPad on their App Store pages. Attio and folk only list the iPhone.
-
+A: Pipedrive, HubSpot, Nutshell, Zoho CRM, and Copper are all listed for iPad in the App Store. Attio and folk are listed for iPhone only.
 Q: Is there a CRM that works offline on iPhone?
-A: Pipedrive and Zoho CRM do, and Copper does for its main areas. Test it in airplane mode before you count on it.
-
-Q: Can I just use Apple Contacts as a CRM?
-A: For a while. You can add notes to a person, but there are no deals, no shared history and no reminder when somebody goes quiet.
+A: Yes. Pipedrive and Zoho CRM both say they do, and Copper lets you view key parts offline. Try it in airplane mode before you rely on it.
+Q: Can I use Apple Contacts as a CRM?
+A: It's fine for a handful of customers. You can add notes to a person, but you can't see your deals or share a history with your team.
 ```
 
 ```cta
-Six visits a day? Make them the right six. Your first 300 contacts are free.
+Your next favorite customer hasn't met you yet. Find them with 300 free contacts.
 ```

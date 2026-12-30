@@ -46,15 +46,15 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "ios-pd",
-      "claim": "iOS 18.6 or later, iPhone and iPad, map, voice notes, offline syncing",
+      "claim": "3.8 stars from 685 ratings; iOS 18.6 or later, iPhone and iPad, agenda, map, recorded notes, offline syncing for flights and metro rides",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/id921456160"
+      "evidence": "https://apps.apple.com/us/app/id921456160 (read December 30, 2026)"
     },
     {
       "id": "ios-hs",
@@ -64,33 +64,33 @@
     },
     {
       "id": "ios-nut",
-      "claim": "3.3 stars from 94 ratings, iOS 16.4; iPad app announced Nov 9; email, call and text in the app from December; voice notes and card scan",
+      "claim": "3.3 stars from 94 ratings, iOS 16.4; all-new app Sep 22, 2026; iPad version 4.3.0 on Oct 30, 2026; call, text and email in the app since October and November; voice notes and card scan",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/id337938121"
+      "evidence": "https://apps.apple.com/us/app/id337938121 (read December 30, 2026)"
     },
     {
       "id": "ios-folk",
-      "claim": "iPhone only, iOS 16.4; card scan with AI, voice notes",
+      "claim": "iPhone only, iOS 16.4; 2 ratings; first version Jun 18, 2026; card scan with AI, dictation that leaves out ums, calls with recording, transcript and summary",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/id6761423430"
+      "evidence": "https://apps.apple.com/us/app/id6761423430 (read December 30, 2026)"
     },
     {
       "id": "ios-zoho",
-      "claim": "iOS 16, iPhone and iPad; check-in, caller ID, offline, voice notes",
+      "claim": "iOS 16, iPhone and iPad; 4.4 stars from 2.7K ratings (about 2,700); check-in, nearby customers, caller ID, offline, voice notes",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/id444908810"
+      "evidence": "https://apps.apple.com/us/app/id444908810 (read December 30, 2026)"
     },
     {
       "id": "ios-copper",
-      "claim": "4.7 stars, iOS 15, iPad; offline support for key areas since Sep 29; card scan",
+      "claim": "4.7 stars from 446 ratings, iOS 15, iPad; offline support to view key areas since version 8.6.0 on Aug 28; card scan, also by pressing and holding the icon; activities logged by speaking; swipe actions",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/id941438829"
+      "evidence": "https://apps.apple.com/us/app/id941438829 (read December 30, 2026)"
     },
     {
       "id": "ios-attio",
-      "claim": "iPhone only, iOS 26, 3.5 stars from 30 ratings; Ask Attio by voice",
+      "claim": "iPhone only, iOS 26, 3.5 stars from 30 ratings; Ask Attio since Nov 17, by voice, can take action and draft follow-ups",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/id1511545395"
+      "evidence": "https://apps.apple.com/us/app/id1511545395 (read December 30, 2026)"
     },
     {
       "id": "copper-p",
@@ -100,15 +100,15 @@
     },
     {
       "id": "four",
-      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $24 = $96; 4 x $23 = $92; $40 + 3 x $35 = $145; 4 x $39 = $156",
+      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $24 = $96; 4 x $23 = $92; $40 + 3 x $35 = $145; 4 x $39 = $156; 4 x $14 = $56",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Gianna, six restaurants a day, twenty cards, Lucio's",
+      "claim": "Studio Amaro, 40 square meters of sage green, back on the 12th, 15 designers at an opening, a joke about 5 stars from two people",
       "status": "example",
-      "evidence": "a team of four selling wine, used as the example"
+      "evidence": "a team of four selling tiles, used as the example"
     },
     {
       "id": "omniscient-new-plans",
@@ -127,6 +127,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "safari-home",
+      "claim": "A website icon can be added to the iPhone Home Screen from Safari",
+      "status": "supported",
+      "evidence": "https://support.apple.com/guide/iphone/iph42ab2f3a7/ios (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Standard $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Mobile app: for iPhone and Android; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Email sync: on every plan; Unlimited contacts and storage: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Meeting scheduler: from Pro; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Call recording: from the mobile app, with a transcript and summary, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Built-in calling: from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Mobile apps: on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

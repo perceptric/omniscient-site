@@ -41,9 +41,33 @@
     },
     {
       "id": "omniscient",
-      "claim": "Custom fields on deals; suggested amount after a call, for approval",
+      "claim": "Custom fields on deals; a suggested amount after a call",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/data-model/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "hotel-gap",
+      "claim": "$33,000 - $26,000 = $7,000; $12,000 - $10,000 = $2,000 more a year; $10,000 - $8,000 = $2,000; $12,000 is more than twice $4,800",
+      "status": "math",
+      "evidence": "Sample contracts"
+    },
+    {
+      "id": "discount",
+      "claim": "$4,800 less 10% = $4,320; x 3 = $12,960",
+      "status": "math",
+      "evidence": "Sample contract"
+    },
+    {
+      "id": "example-2",
+      "claim": "Forty dentists; hourly cost of $60; a third of the first year; 15 minutes for ten customers",
+      "status": "example",
+      "evidence": "Worded as examples and our own advice"
+    },
+    {
+      "id": "omniscient-2",
+      "claim": "Suggested amounts from calls are on Pro, with the sentence they came from; custom fields on every plan; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md (read December 29, 2026)"
     }
   ]
 }

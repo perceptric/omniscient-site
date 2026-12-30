@@ -21,12 +21,6 @@
       "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
     },
     {
-      "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
-    },
-    {
       "id": "zoho-plans",
       "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
       "status": "supported",
@@ -81,12 +75,6 @@
       "evidence": "sum from monday CRM's prices"
     },
     {
-      "id": "example",
-      "claim": "The form took ten minutes; a cake for forty",
-      "status": "example",
-      "evidence": "a sample freelancer"
-    },
-    {
       "id": "omniscient-new-plans",
       "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
       "status": "supported",
@@ -103,6 +91,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Email $39 a seat a month billed yearly, Multichannel $79, Pro $139 with website visitors; Enterprise custom. 14-day trial of Pro with 300 verified contacts, no card, no Free plan. Website forms, API and webhooks on every plan. No ready-made Tally connection",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing, docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md (read December 30, 2026)"
+    },
+    {
+      "id": "tally-attio-more",
+      "claim": "Attio workflows can create a deal and assign a task from a Tally answer, and can be filtered by a field's value; new or renamed questions have to be pulled in by hand; only one Tally workspace can be connected",
+      "status": "supported",
+      "evidence": "https://tally.so/help/attio-integration (read December 30, 2026)"
+    },
+    {
+      "id": "attio-credits",
+      "claim": "Attio's free plan has 250 workspace credits a month, used by workflows",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly; inbox integration and cadences start on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, https://www.zoho.com/crm/comparison.html and docs/blog-prices.md"
+    },
+    {
+      "id": "nimble-enrich",
+      "claim": "Nimble adds details such as where people work and their social profiles",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "A mural painter and Bea's café; four minutes and twenty minutes on the form; a $2,000 budget, a $500 condition and a $4,000 school project; five or fifty answers a week; five questions",
+      "status": "example",
+      "evidence": "a sample mural painter"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Workflows: automations that run on monthly credits, on every plan; Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; Sales forecasting: from Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Stay-in-touch reminders: weekly, monthly, or whatever you choose; 25,000 contacts: plus deals, tasks, and pipelines; AI Sequences: automated follow-ups that still sound personal; Workflows: run any repeating process as a board or a list; Tags and saved segments: group your contacts and find them again fast",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Mail merge: 50 sends a day on the free plan, and more when you pay; Contact enrichment: fills in details about your contacts, on every paid plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

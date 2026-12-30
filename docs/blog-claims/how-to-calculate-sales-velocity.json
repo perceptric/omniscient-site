@@ -44,6 +44,24 @@
       "claim": "20% = 0.2 and 30% = 0.3",
       "status": "math",
       "evidence": "Same rates written as decimals"
+    },
+    {
+      "id": "barbecue",
+      "claim": "40 x $3,000 = $120,000; 25% is $30,000; $30,000 / 180 days = $167 a day; 180 days is six times 30",
+      "status": "math",
+      "evidence": "30,000 / 180 = 166.7"
+    },
+    {
+      "id": "example-2",
+      "claim": "A target of $25,000 or $45,000 a month; seven of ten losses under $500; typing 25 for 0.25 gives $100,000 a day (100 times $1,000); marked on the 24th; five deals",
+      "status": "example",
+      "evidence": "Sample numbers for the photo booth company"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Synced emails and meetings land on the customer's timeline on every plan; suggested stage and amount after a call on Pro",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing (read December 29, 2026)"
     }
   ]
 }

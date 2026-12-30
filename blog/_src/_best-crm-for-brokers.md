@@ -5,134 +5,197 @@ target_keyword: "crm for brokers"
 meta_description: "Compare 8 CRMs for brokers of businesses, property, freight and loans. See which match two sides of a deal, what six people pay, and how to spot a match."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "A broker has two customers in every deal and gets paid by one of them. We compare 8 CRMs that can hold both sides without mixing them up."
+updated: 2026-12-30
+summary: "The 8 best CRMs for brokers, which ones can match buyers to a listing, and what an office of six pays."
 ---
 
 # 8 Best CRMs for Brokers in 2027
 
-A dentist in Ohio wants to sell her practice and retire to a boat. You have, somewhere, a buyer who asked for exactly this. He called in spring. Nice man. Something with an M.
+A woman calls to say she's ready to sell her campground. It has forty pitches, a little shop, and a lake. It's lovely.
 
-You look through your email for "dental". 214 results.
+And you know who'd buy it! You met him in spring. He wanted something outdoors, he had the money, and he brought a very small dog to the meeting. You remember the dog's name. You don't remember his.
 
-This is the broker's problem in one small scene. Most CRMs were built for people who sell their own thing to one buyer. You sell somebody else's thing, to one of thirty people, half of whom are already in your phone. What you need isn't a pipeline. It's a matchmaker with a good memory.
+That's a broker's job in a nutshell. You've got two customers in every deal, and half the work is remembering who wanted what. Most CRMs are made for people who sell their own product to one buyer at a time, so they need a bit of help to keep up with you.
 
-It's the same whether you broker companies, warehouses, truckloads or loans. We compared 8 CRMs for a brokerage of six and asked one question above all: can it show us everyone who'd want this? One of them, Omniscient, is ours.
+Below are the 8 best CRMs for brokers. I looked at how each one handles the two sides of a deal, how it helps you spot a match, and what six people would pay. It works the same if you broker companies, buildings, truckloads, or loans.
 
-## A broker's CRM needs four lists, not one
+I should mention that Omniscient, number four, is made by us. It's great at finding buyers you haven't met yet, and it's the wrong tool for a couple of kinds of brokers. I'll tell you which.
+
+## What does a broker need from a CRM?
+
+You need four lists, and a normal CRM only gives you one or two of them on day one:
 
 ```graphic
 kind: cards
-# What to keep
+# The four lists every broker needs
 > Set these up first, whichever tool you pick
-person | Sellers | Who owns it, why they're selling, when they'd really go | [= People]
-search | Buyers | What they want, how much they can spend, by when | [= People]
-doc | Listings | The thing itself, with price, place and size | [= A record of its own]
-spark | Matches | One line for each buyer you showed it to, and what they said | [+ The one everyone forgets]
+person | Sellers | Who owns it, why they're selling, and when they'd really go | [= People]
+search | Buyers | What they want, what they can spend, and by when | [= People]
+doc | Listings | The campground itself, with a price, a place, and a size | [= A record of its own]
+spark | Matches | Every buyer you showed it to, and what they said | [+ The one people forget]
 ```
 
-The fourth is where the money is. When a buyer says "too small, but call me if you see one with four chairs", that's not a lost deal. That's your next one.
+That last list is where a lot of money hides. Say a buyer tells you, "It's too small, but call me if you see one with sixty pitches." In most CRMs, that gets marked as a lost deal. For you, it's the start of the next one.
 
-## The 8 best CRMs for brokers
+## What to look for in a CRM for brokers
+
+- **Listings as their own thing:** You want to open the campground and see the seller and all the buyers. Many tools call these custom objects. It just means you can add your own kind of record.
+- **Good filters:** "Outdoors, under $2 million, can close this year" should take you ten seconds.
+- **Notes you can find again:** What a buyer nearly bought last year tells you a lot about what they'll buy next.
+- **A phone app:** You're in the car, at a site, or walking around a warehouse.
+- **Privacy:** Sellers often don't want their staff to know. Check who in your office can see what.
+
+The prices below are for an office of six.
+
+## 8 best CRMs for brokers in 2027
+
+Here are the best CRMs for brokers:
+
+```tools
+Tool | Domain | Matching buyers to a listing | Best for | Price for 6 people
+Attio | attio.com | Linked records, on Pro | Your own setup | [$495/month](https://attio.com/pricing)
+Pipedrive | pipedrive.com | Labels and filters | Phone and car | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+Affinity | affinity.co | By who knows whom | Selling companies | [$1,000/month](https://www.affinity.co/pricing)
+Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$234/month](/pricing/)
+HubSpot | hubspot.com | Lists and emails | Lots of inquiries | [$120/month](https://www.hubspot.com/products/sales)
+Zoho CRM | zoho.com | Your own modules | Freight and loans | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
+Copper | copper.com | By hand, in Gmail | Small Gmail offices | [$138/month](https://www.copper.com/pricing)
+Salesforce | salesforce.com | Whatever you build | Big brokerages | [$600/month](https://www.salesforce.com/sales/pricing/)
+```
 
 ### 1. Attio
 
-**Best for:** building the four lists exactly like that
+- **Best for:** Building those four lists exactly the way you want
+- **Pricing:** Pro is $100 a month with one seat, then $79 per seat, billed yearly
+- **What I like:** One listing can be linked to thirty buyers
 
-In Attio, a listing can be its own thing, linked to one seller and to many buyers. Open the dental practice and see all eleven people you've shown it to. Open the man with an M and see everything he's looked at.
+In Attio, a listing can be a record of its own. You link it to one seller and to as many buyers as you like.
 
-You need the Pro plan for that, because the cheaper ones don't let you add your own kinds of record. And you do build it yourself. Allow an afternoon and draw it on paper first. After that, it fits your business like nothing off the shelf.
+So you'd open the campground and see all eleven people you've shown it to. Then you'd open the man with the tiny dog and see everything he's looked at since spring, including the marina he almost bought. It's a really good feeling when that works.
 
-**Pros:**
+You do have to build it yourself. I'd draw it on paper first: four boxes, with lines between them. Then set it up in an afternoon, and put in three real listings before you invite everybody else.
 
-- Listings, buyers and matches as real records
-- Filter buyers by size, place and price
-- Pleasant to live in
+Here are Attio's main features:
 
-**Cons:**
+- **Custom objects:** from Pro
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
 
-- Nothing is ready on day one
-- No contracts or commission tools
-- Own record types start on Pro
+Here are some things I like about Attio:
 
-**Pricing (billed yearly):**
+- Sellers, buyers, listings, and matches can all be real records
+- People get added from your email and calendar
+- You can change the setup when your business changes
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Six people pay:** $495 a month on Pro
+- Your own record types need Pro
+- Nothing about brokers is ready when you sign up
+- You'd need another tool for contracts and commission
+
+Overall, it's my favorite for keeping two sides straight. Six people on Pro pay $495 a month. There's a free plan for three seats too, but it doesn't have custom objects, so you'd be making do with labels.
 
 ### 2. Pipedrive
 
-**Best for:** brokers who live on the phone and in the car
+- **Best for:** Brokers who are always on the phone or in the car
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can be up and running before lunch
 
-Two boards. One for getting listings: met, valued, signed. One for selling them: sent, viewed, offered, closed. Pipedrive does that in ten minutes, and its app is good when you're standing outside a warehouse.
+Pipedrive is a board with cards on it. For a broker, I'd make two. The first is for winning listings, with stages like met, valued, and signed. The second is for selling them, with sent, viewed, offered, and closed.
 
-Matching is by hand. Give each buyer labels such as "dental" and "under 1M", and filter. It works better than it sounds.
+You do the matching with labels. Give each buyer a few, such as "outdoors" and "under $2 million", and filter when a new listing comes in. It sounds a bit basic, but it gets you a call list pretty fast.
 
-**Pros:**
+The mobile app also has a map of the contacts near you. So if a viewing gets canceled, you can see who's around the corner and drop by.
 
-- Two clear boards
-- Strong phone app
-- Labels do for matching
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-- Listings aren't a real thing in it
-- No free plan
-- Many buyers for one deal gets messy
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- Two boards are enough to get going
+- The nearby map is handy on viewing days
+- There's no cap on contacts, so you can keep every buyer you've ever met
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Six people pay:** depends on the plan you choose
+- With thirty buyers for one listing, the board gets crowded
+- Email sync and automations start on Growth
+
+Overall, it's the quickest start on this list. I'd go with it if your office has fewer than ten listings at a time. I couldn't read its prices because the page blocks automated readers, so check those before you count on it.
 
 ### 3. Affinity
 
-**Best for:** brokers of companies, where one introduction is worth a year
+- **Best for:** Brokers who sell whole companies
+- **Pricing:** Essential is $2,000 per user a year, billed yearly
+- **What I like:** It shows who can make the introduction
 
-If you sell businesses for eight figures, the question isn't "who's looking?" but "who in our office knows their finance director?" Affinity reads the whole team's email and calendars and tells you. It has a page for investment banks that talks about mandates and buyers, so you won't have to translate.
+When you sell companies for eight figures, there might only be twelve buyers in the world. You already know their names. What you need is somebody who can get you ten minutes with one of them.
 
-And it's priced for people with big fees.
+Affinity reads your whole team's email and calendar activity, and works out who knows whom and how well. Maybe your colleague in the next room had lunch with their finance director in June. He just didn't think to mention it.
 
-**Pros:**
+It has a page for investment banks as well, with mandates (deals you've been hired to run) and permissions for confidential information. So you won't need to translate much.
 
-- Shows who knows whom
-- Fills itself in from email
-- Understands mandates
+Here are Affinity's main features:
 
-**Cons:**
+- **Relationship scoring:** shows who can make the warmest introduction, on every plan
+- **Automatic email and calendar capture:** on every plan
+- **Deal pipelines:** on every plan
+- **Onboarding and data import:** included on every plan
+- **Notetaker and AI Chat:** from Scale
+- **Gmail, Outlook, and Chrome add-ins and the mobile app:** from Scale
+- **Workflow automations:** from Advanced
+- **Slack and Salesforce integrations:** from Advanced
+- **PitchBook data:** from Advanced, if you have your own PitchBook subscription
+- **Single sign-on:** on Enterprise
 
-- $2,000 a person, paid yearly
-- Phone app and add-ins from Scale
-- Too much for loans or freight
+Here are some things I like about Affinity:
 
-**Pricing (per person, billed yearly):**
+- You can find a warm introduction in seconds
+- Emails and meetings get saved for everyone
+- Onboarding and data import are included
 
-- Essential: [$2,000/year](https://www.affinity.co/pricing)
-- Scale: $2,300/year
-- Advanced: $2,700/year
+Here are some cons:
 
-**Six people pay:** $12,000 a year on Essential, so $1,000 a month
+- The mobile app and the Gmail and Outlook add-ins need Scale, at $2,300
+- Every plan has a contract minimum, so ask what it is
+- The price is hard to justify for loans or freight
+
+Overall, it's worth it if one introduction can pay your rent for a year. Six people on Essential come to $12,000 a year, which is $1,000 a month.
 
 ### 4. Omniscient
 
-**Best for:** finding the other half of the deal
+- **Best for:** Finding the buyer you don't know yet
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** You describe the buyer and get a list
 
-You've got the dentist. Now who buys dental practices? Groups with three to ten clinics, in three states, that have been growing. Tell Otto that, and you get a list of people with a reason beside each. It drafts the first email, chases politely, and writes down what they said they wanted.
+Okay, so let's say the man with the dog has bought a vineyard instead. Now who buys campgrounds?
 
-It works the other way, too. "Owners of machine shops in Ohio, running for more than thirty years" is a list of people who may be thinking about boats.
+Probably companies that already own three to ten of them and want one more. You tell Otto, the AI agent in [Omniscient](/), just that. It gives you a [list of people](/product/find-leads/) with verified work emails, and writes a first email with [follow-ups](/product/outreach/) that stop when they answer.
 
-![Otto finding 48 people who match a description, with six ready to save](/assets/blog/product/otto-find-leads.webp "Describe the buyer the way you'd describe them to a colleague")
+![Otto finding 48 people who match a description, with six ready to save](/assets/blog/product/otto-find-leads.webp "Describe the buyer the way you'd describe them to a coworker")
 
-What it isn't: a listing database. And if you place home loans for families, we're the wrong tool, since we find companies and the people in them.
+It works for the other side too. You could look for owners of small manufacturers in Ohio, and ask if they've ever thought about selling. Some of them have been thinking about it for years, and nobody's asked.
 
-When you're looking at a buyer's LinkedIn profile, the Chrome extension shows what they told you last time.
+You can set up your four lists here as well. Custom objects are on every plan, so a listing can have its own page with the seller and the buyers linked to it.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The record beside the page you're on")
+And when you're on a buyer's LinkedIn profile, the Chrome extension opens their record beside it. You can see your past emails, meetings, and notes before you write:
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "What you know about a buyer, next to their profile")
 
 Here are Omniscient's main features:
 
@@ -154,199 +217,228 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- It finds buyers and owners outside your phone book
+- Listings can be real records on the $39 plan
+- On Pro, you get [notes from your calls](/product/meetings/), so "call me if you see one with sixty pitches" is written down
+
+Here are some cons:
+
+- There are no public listing pages or data rooms
+- It finds people at companies, so it won't help you find families who need a home loan
+- There's no built-in phone dialer
+
+Overall, pick this if you've got good listings and not enough people to call. Six people pay $234 a month on Email or $834 on Pro. If you've already got plenty of buyers and only need to keep them organized, Attio or Pipedrive will do.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brokers&start=crm
 ```
 
-**Pros:**
-
-- [Finds buyers and owners](/product/find-leads/)
-- [Follows up](/product/outreach/) with thirty buyers without a spreadsheet
-- [Remembers what they said](/product/meetings/) on calls, on Pro
-
-**Cons:**
-
-- No listing pages or data rooms
-- Not for private borrowers
-- No free plan
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Six people pay:** $234 a month on Email or $834 on Pro
-
 ### 5. HubSpot
 
-**Best for:** brokers who advertise and get lots of buyer inquiries
+- **Best for:** Brokers who advertise and get lots of inquiries
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** Forms do the first round of questions for you
 
-Put a listing online and forty people fill in the form. Nine are serious. HubSpot catches all forty, asks the questions you'd ask, and lets you email the nine when something similar turns up.
+You put the campground online and forty people fill in the form. Some are serious. Some just like looking at lakes.
 
-Custom records, so real listings, are only on Enterprise. Before that you'll use deals and labels.
+HubSpot lets you ask a few questions right in the form, like how much they'd spend and when. Then you can start with the ones who answered properly. The rest stay on a list, so you can email them when something smaller turns up.
 
-**Pros:**
+There's one catch for brokers. Custom objects, which you'd want for real listing records, are only on Enterprise. On the other plans, you'd use a deal for each listing and add your own fields.
 
-- Forms, emails and booking pages
-- Good for a long list of buyers
-- Starts cheap
+Here are HubSpot's main features:
 
-**Cons:**
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- Proper listing records cost a lot
-- Buyer emails can cost extra by volume
-- More marketing than matching
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- Inquiries go from your website straight into the CRM
+- Buyers can book a viewing call on their own
+- It's easy to get used to
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Six people pay:** $120 a month on Starter
+- Real listing records need Enterprise, from $150 a seat plus $3,500 for onboarding
+- Automatic follow-ups need Professional, from $100 a seat plus $1,500
+
+Overall, it's great if your problem is too many inquiries. Six seats on Starter are $120 a month. I wouldn't buy Enterprise just to get listing records, because Attio does that for a lot less.
 
 ### 6. Zoho CRM
 
-**Best for:** brokers who count commission in cents
+- **Best for:** Freight and loan brokers who watch every dollar
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **What I like:** You can add your own modules on the cheapest paid plan
 
-Freight and loans are about volume, and every dollar per seat counts. Zoho is cheap for what's inside, you can build extra modules for listings or lanes, and it does calls and texts through add-ons.
+If you broker truckloads, you're not doing one big deal a quarter. You're doing lots of small ones, and each extra dollar per seat adds up.
 
-Bring patience for the first week.
+Zoho is good value here. A module is Zoho's word for a type of record, and Standard lets you make your own. You could have one called Lanes or Lenders and link it to your customers. Built-in calling starts on Standard as well.
 
-**Pros:**
+You'll need some patience in the first week. There are a lot of settings, and you'll wonder what half of them do. (It's fine to ignore them.)
 
-- Own modules for loads or listings
-- Low price
-- A rule for almost anything
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Built-in calling:** from Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Web forms:** on every plan
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
+- **Territory management:** from Enterprise
 
-- Someone has to set it up
-- Six people need a paid plan
-- Busy screens
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- Your own modules for loads, lanes, or listings
+- A low price for what you get
+- You can pay monthly and change plans when you like
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Six people pay:** a paid plan, see its site
+- Standard only has 10 custom fields per module
+- The free plan stops at three people
+- Somebody has to set it all up
+
+Overall, it's a smart choice for a busy office with small fees. Six people on Standard pay $84 a month, before tax.
 
 ### 7. Copper
 
-**Best for:** small offices in Gmail
+- **Best for:** Small offices that work from Gmail
+- **Pricing:** Basic is $23 per seat a month, Professional is $59, billed yearly
+- **What I like:** It's sitting right next to your email
 
-You open the man-with-an-M's email, and next to it is everything: what he wanted, what you sent, what he said. No other window. If you've failed to use three CRMs so far, this is the fourth one that might stick.
+Maybe you've bought a CRM before, and everyone used it for two weeks. Copper has a better chance, because there's no other window to open. A buyer writes to you, and their details and history are right there in Gmail.
 
-**Pros:**
+Once a deal closes, you can copy it into a project. That's useful for the closing, when you've got a survey, a lawyer, and a bank to chase.
 
-- Next to your email
-- Fills in contacts for you
-- Deals can turn into projects for the closing
+Two-sided deals take some improvising. You could keep a pipeline for buyers and one for sellers, and write the listing's name on both.
 
-**Cons:**
+Here are Copper's main features:
 
-- Google only
-- Two-sided deals need workarounds
-- Better reports on Business
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Copper:
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+- Nobody has to remember to open it
+- You can add a buyer from LinkedIn in one click
+- Closed deals can turn into projects
 
-**Six people pay:** $138 a month on Basic
+Here are some cons:
+
+- It's only for people on Google
+- Won and lost deals need Professional
+- Matching buyers to listings is up to you
+
+Overall, it's a good fit for a small office that wants less admin. Basic is $138 a month for six, but I'd want to see won deals, and that's $354 on Professional.
 
 ### 8. Salesforce
 
-**Best for:** brokerages with rules about who sees what
+- **Best for:** Bigger brokerages with rules about who sees what
+- **Pricing:** Starter is $25 per user a month, Pro Suite is $100
+- **What I like:** You can keep two sides of the same office apart
 
-One office represents the seller and another has the buyer. Salesforce can keep the two apart, record who looked at what, and split the commission four ways. There are also ready-made broker apps built on top of it.
+Let's say one of your teams represents the seller and another one brings the buyer. Those two shouldn't be reading each other's notes. Salesforce has roles and permissions for that, so you can decide who gets to see which deal.
 
-For six people it's too heavy. For sixty, it starts to make sense.
+You can also shape it into nearly anything, as long as there's someone to do the shaping. That's the part people forget to budget for. It's a bit like buying a boat. The boat is only the beginning.
 
-**Pros:**
+Here are Salesforce's main features:
 
-- Tight control over who sees what
-- Broker apps made for it
-- Reports your boss will like
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-**Cons:**
+Here are some things I like about Salesforce:
 
-- Needs someone to run it
-- $100 a person for a useful plan
-- Slow to set up
+- You can control who sees a confidential deal
+- It works for sixty people as well as for six
+- Starter has email sync at a fair price
 
-**Pricing (per user):**
+Here are some cons:
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+- Automations and forecasts need Pro Suite
+- You'll want someone to run it
+- It takes a while to set up
 
-**Six people pay:** $600 a month on Pro Suite
+Overall, I'd wait until you've got a few offices. Six people on Pro Suite pay $600 a month, plus the time it takes to build it.
 
-## Which one, for which broker?
+## How much does a CRM for brokers cost?
 
-```tools
-Tool | Domain | Matching buyers to a listing | Six people a month | Best for
-Attio | attio.com | Linked records | $495 | Your own setup
-Pipedrive | pipedrive.com | Labels and filters | See Pipedrive's site | Phone and car
-Affinity | affinity.co | By who knows whom | $1,000 | Selling companies
-Omniscient | tryomniscient.com | Finds new buyers | $234 | The missing half
-HubSpot | hubspot.com | Lists and emails | $120 | Many inquiries
-Zoho CRM | zoho.com | Own modules | See Zoho's site | Freight and loans
-Copper | copper.com | By hand, in Gmail | $138 | Small Gmail offices
-Salesforce | salesforce.com | Broker apps | $600 | Big brokerages
-```
+Here's what an office of six pays each month:
 
 ![Monthly price for six brokers: HubSpot $120, Copper $138, Omniscient $234, Attio $495, Salesforce $600, Affinity $1,000](/assets/blog/best-crm-for-brokers/six-brokers.svg)
 
-## Ask every buyer the same five things
+HubSpot, Copper, Omniscient, and Affinity are on their cheapest paid plan here. Attio is on Pro, since that's where you get listing records, and Salesforce is on Pro Suite.
 
-You can't match people on "he seemed keen". Ask these on the first call, and put each answer in its own field, not in the notes.
+Before you pick the lowest bar, think about what one deal pays you. If your average fee is $20,000, then the whole year of Attio costs you $5,940. One extra match pays for it, with some left over for a weekend at a campground.
+
+## How to match buyers to a listing
+
+You can't search for "he seemed keen". You can search for a number and a place. So ask every buyer the same five things on the first call, and put each answer in its own field:
 
 ```graphic
 kind: rows
 # The buyer card
-> Two minutes on the phone, useful for years
-What exactly would you buy tomorrow? | [+ A field] | Kind, size and place, picked from a list
-What's the most you'd pay? | [+ A number] | Not a range. Ranges are how people hide
-Cash, loan or investors? | [+ A field] | It tells you how long closing will take
-What did you nearly buy, and why not? | [+ Notes] | The best question here. People tell the truth about the past
-Can I call you when I see one? | [+ Yes or no] | And ask how: call, text or email
+> Two minutes on the phone, and useful for years
+What exactly would you buy tomorrow? | [+ A list] | Pick the kind, size, and place from a list, so everyone types it the same way
+What's the most you'd pay? | [+ A number] | Try to get one number. A range is hard to filter
+Cash, loan, or investors? | [+ A list] | It tells you how long the closing might take
+What did you nearly buy, and why didn't you? | [+ Notes] | My favorite one. People get very honest about the one that got away
+Can I call you when I see something? | [+ Yes or no] | Ask how, too: a call, a text, or an email
 ```
 
-Now when the dentist phones, you filter: dental, Ohio, over a million, cash. Three names. One starts with M.
+So now the campground comes in, and you filter for outdoors, more than $1 million, and cash. Three names come up. You call the first one, and there's a small dog barking in the background.
 
-It's Martin. He's thrilled.
+His name is Martin, by the way. He'd like to know how big the lake is.
 
-## Conclusion
+One more tip. When a buyer says no, ask what would've made it a yes, and update the card while you're still on the phone. After twenty calls like that, you'll know your market better than any report can tell you.
 
-Attio on Pro is our favorite for keeping two sides straight, and Pipedrive is the quickest start. Selling whole companies on relationships? Affinity, if the fees allow.
+## Which CRM is best for brokers?
 
-And when you have a great listing and nobody to call, [ask Otto who buys things like this](/). Three hundred names come free with the trial.
+If you want sellers, buyers, and listings properly linked, go with Attio on Pro. If you'd like to be working by this afternoon, go with Pipedrive. And if you sell companies and it's all about who knows whom, have a look at Affinity.
 
-**Read more:** [Attio alternatives](/blog/attio-alternatives/), or our [Pipedrive review](/blog/pipedrive-review/).
+If the listing is great and you've run out of people to call, try [Omniscient](/). Describe the buyer you'd love to find, and see who comes back.
+
+Here are a few more posts you might like:
+
+- [Attio alternatives](/blog/attio-alternatives/)
+- [Pipedrive review](/blog/pipedrive-review/)
 
 ```faq
 Q: What is the best CRM for a business broker?
-A: Attio if you want linked sellers, buyers and listings, or Affinity for larger deals won through relationships. Pipedrive is the easiest to start with.
-
-Q: Is a broker CRM different from a normal one?
-A: Yes. It has to hold two sides per deal and remember which buyers saw which listing. Many normal CRMs can do it with custom records or labels.
-
+A: Attio is a good choice if you want sellers, buyers and listings linked together. For larger deals that depend on relationships, look at Affinity. Pipedrive is the easiest one to start with.
+Q: How is a CRM for brokers different from a normal one?
+A: It has to hold two sides of a deal and remember which buyers saw which listing. Many general CRMs can do that with custom objects or labels, once you've set them up.
 Q: Can I use a general CRM as a mortgage or freight broker?
-A: You can for relationships and follow-ups. Loan applications, load boards and carrier checks need their own software beside it.
-
+A: Yes, for your relationships and follow-ups. You'll still want separate software for loan applications, load boards or carrier checks.
 Q: How many buyers should I send a listing to?
-A: Start with the ones who match on kind, size, place and money. Ten good calls beat a mass email that tells your whole market the thing is for sale.
+A: Start with the ones who match on type, size, place and budget. Ten good calls will usually get you further than one email to everybody, and the seller may prefer that too.
 ```
 
 ```cta
-You have the listing. Let Otto find the buyers, 300 of them free.
+Got a listing and nobody to call? Find buyers for it with Omniscient, free for 14 days.
 ```

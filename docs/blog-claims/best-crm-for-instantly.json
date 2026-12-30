@@ -133,6 +133,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-instantly-crm",
+      "claim": "Master inbox for email, calls, SMS and tasks; call and text from the browser; unlimited seats; AI lead insights; salesflows; pipeline and deals tracked with outreach; B2B lead finder; Hypergrowth $107 monthly billing with 125,000 emails and 25,000 uploaded contacts and built-in CRM; Growth $47 lists no CRM",
+      "status": "supported",
+      "evidence": "https://instantly.ai/crm and https://instantly.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "in-hubspot-replies",
+      "claim": "Replies, engagement and status changes can be synced back to HubSpot with native automation connectors or outside webhook sync tools",
+      "status": "supported",
+      "evidence": "https://instantly.ai/marketplace/hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "contacts-three",
+      "claim": "3 x 750 = 2,250 verified contacts a month on Email for three seats; $0 + $47 = $47 with a free CRM; 100 leads at 3 a month = 33 months, nearly three years",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example-2",
+      "claim": "Greg back on the 14th, a team writing to 300 people instead of 5,000, ten minutes",
+      "status": "example",
+      "evidence": "a sample month"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Forecast view: your expected revenue by stage, from Growth; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Workflows: automations that run on monthly credits, on every plan; Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Custom objects: from Pro; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Pipeline views: a board of your contacts, on every plan; Deals and custom objects: from Premium; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Mail merge: 50 sends a day on the free plan, and more when you pay; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

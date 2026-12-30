@@ -22,7 +22,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -82,27 +82,27 @@
     },
     {
       "id": "kl-capsule",
-      "claim": "New Klaviyo profiles become Capsule contacts through Zapier or Make",
+      "claim": "New Klaviyo profiles become Capsule contacts through Zapier or Make, on every Capsule plan including Free",
       "status": "supported",
-      "evidence": "https://capsulecrm.com/integrations/klaviyo/"
+      "evidence": "https://capsulecrm.com/integrations/klaviyo/ (read December 30, 2026)"
     },
     {
       "id": "kl-zoho",
-      "claim": "Zoho CRM pairs with Klaviyo on Zapier",
+      "claim": "Zapier recipes: new Zoho CRM leads to a Klaviyo list, Zoho CRM leads from new Klaviyo events",
       "status": "supported",
-      "evidence": "https://zapier.com/apps/klaviyo/integrations/zoho-crm"
+      "evidence": "https://zapier.com/apps/klaviyo/integrations/zoho-crm (read December 30, 2026)"
     },
     {
       "id": "three",
-      "claim": "3 x $20 = $60; 3 x $13 = $39; 3 x $39 = $117; 3 x $18 = $54; 250 / 40 = 6",
+      "claim": "3 x $20 = $60; 3 x $13 = $39; 3 x $39 = $117; 3 x $18 = $54. With Klaviyo Email at $20: $20, $20 + $39 = $59, $20 + $54 = $74, $20 + $60 = $80, $20 + $117 = $137",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "4,000 shoppers and 40 shops; Priya's 200 candles; 10% off your next order",
+      "claim": "A soap brand with 4,000 shoppers and 40 stockists; Ingrid's six hotels and 900 bars every three months; 30 shops from a fair; a creator with 80,000 followers; 10% off; a cart email at 3 AM",
       "status": "example",
-      "evidence": "a sample candle brand"
+      "evidence": "a sample soap brand"
     },
     {
       "id": "omniscient-full",
@@ -115,6 +115,54 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-klaviyo",
+      "claim": "Campaigns, flows and segmentation; A/B testing isn't on Free; SMS and WhatsApp are add-ons; Free has 50 review orders, 10 Helpdesk tickets and 10 Customer Agent resolutions a month and email support for the first 60 days; over 400 integrations",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Standard $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Email templates: save your best emails and share them with your team; App marketplace: connects to over 2,000 apps; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Email sync: on every plan; Unlimited contacts and storage: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Activity reports and sales quotas: from Growth; Free help: live support, onboarding, and moving your data over; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

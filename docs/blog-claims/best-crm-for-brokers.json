@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro, no card. Lead lists, outreach, custom objects, pipeline, email sync, MCP and API on every plan; call notes, deal updates and meeting briefs on Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 29, 2026)"
     },
     {
       "id": "hubspot-plans",
@@ -70,13 +70,13 @@
     },
     {
       "id": "six",
-      "claim": "$100 + 5 x $79 = $495; 6 x $2,000 = $12,000 a year, / 12 = $1,000; 6 x $39 = $234; 6 x $69 = $414; 6 x $20 = $120; 6 x $23 = $138; 6 x $100 = $600",
+      "claim": "$100 + 5 x $79 = $495; 6 x $2,000 = $12,000 a year, / 12 = $1,000; 6 x $39 = $234; 6 x $20 = $120; 6 x $23 = $138; 6 x $100 = $600",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "214 search results for dental; under 1M; 48 people in the screenshot; a dentist in Ohio",
+      "claim": "A brokerage of six and 48 people in the screenshot",
       "status": "example",
       "evidence": "a sample brokerage of six"
     },
@@ -103,6 +103,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-usd",
+      "claim": "Standard $14 a user a month billed yearly, Professional $23, Enterprise $40, before local taxes; custom modules and HIPAA compliance listed on Standard; free for 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read December 30, 2026) in a browser"
+    },
+    {
+      "id": "sums-more",
+      "claim": "6 x $14 = $84; 6 x $59 = $354; $495 x 12 = $5,940 against a $20,000 fee",
+      "status": "math",
+      "evidence": "plan prices from the pricing pages; the fee is an example"
+    },
+    {
+      "id": "pd-nearby",
+      "claim": "The Nearby feature in the mobile app shows nearby contacts on a map",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/the-nearby-feature (read December 30, 2026)"
+    },
+    {
+      "id": "copper-project",
+      "claim": "Closed deals can be duplicated into a project",
+      "status": "supported",
+      "evidence": "https://www.copper.com/ (also in docs/blog-claims/best-crm-for-engineering-firms.json)"
+    },
+    {
+      "id": "sf-roles",
+      "claim": "Roles and Permissions are listed on the pricing page",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "aff-perms",
+      "claim": "Permissions keep confidential data visible only to authorized people; mandates",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/industries/investment-banking (read December 30, 2026)"
+    },
+    {
+      "id": "example-2",
+      "claim": "A campground with forty pitches, a buyer with a small dog, eleven buyers shown, forty form entries, $2 million, twelve buyers for a company, ten listings, three to ten campgrounds",
+      "status": "example",
+      "evidence": "worded as examples"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Custom objects: from Pro; Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-affinity",
+      "claim": "Feature list: Relationship scoring: shows who can make the warmest introduction, on every plan; Automatic email and calendar capture: on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced; Slack and Salesforce integrations: from Advanced; PitchBook data: from Advanced, if you have your own PitchBook subscription; Single sign-on: on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Web forms: on every plan; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; LinkedIn: add someone as a contact in one click, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example-3",
+      "claim": "Buyers filtered above $1 million",
+      "status": "example",
+      "evidence": "worded as an example"
     }
   ]
 }

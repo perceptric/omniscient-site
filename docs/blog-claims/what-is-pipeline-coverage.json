@@ -10,12 +10,6 @@
       "evidence": "https://www.cognism.com/blog/b2b-sales-kpis"
     },
     {
-      "id": "intro",
-      "claim": "$120,000 / $80,000 = 1.5x; one in four of $120,000 = $30,000",
-      "status": "math",
-      "evidence": "Sample numbers"
-    },
-    {
       "id": "needed",
       "claim": "1 / 50% = 2x; 1 / 33% = 3x; 1 / 25% = 4x; 1 / 20% = 5x; 1 / 10% = 10x; 3x with one in five = 60% of target",
       "status": "math",
@@ -50,6 +44,30 @@
       "claim": "Ask questions about deals in plain words; stage and amount suggested for approval",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "intro",
+      "claim": "$300,000 / $100,000 = 3x; $120,000 / $80,000 = 1.5x; one in four of $120,000 = $30,000",
+      "status": "math",
+      "evidence": "Sample numbers"
+    },
+    {
+      "id": "barbecue",
+      "claim": "Ten invited, five guests (half), so twenty invitations for ten guests; three wins out of ten is 30%; ten deals in about six weeks is under two a week",
+      "status": "example",
+      "evidence": "A sample barbecue and sums"
+    },
+    {
+      "id": "advice",
+      "claim": "Aim for 4.5x when the sum says 4x; five deals fit a spreadsheet, fifty need a CRM; 20% off; ten minutes a week",
+      "status": "example",
+      "evidence": "Advice"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Deal updates and asking Otto about deals are on Pro; the pipeline board is on every plan; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
     }
   ]
 }

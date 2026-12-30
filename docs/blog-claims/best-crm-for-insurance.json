@@ -63,12 +63,6 @@
       "evidence": "https://www.pipedrive.com/en/crm/solutions/insurance-crm"
     },
     {
-      "id": "sf-fsc",
-      "claim": "Financial Services Cloud for Insurance Brokerages; Sales Core $325 a user a month billed annually",
-      "status": "supported",
-      "evidence": "https://www.salesforce.com/financial-services/cloud/"
-    },
-    {
       "id": "free",
       "claim": "A seat is a seat; no free teammate seats. Four on Pro is $556, two $278",
       "status": "supported",
@@ -76,13 +70,13 @@
     },
     {
       "id": "four",
-      "claim": "4 x $20 = $80; 4 x $100 = $400; 4 x $15 = $60; 4 x $139 = $556, or 2 x $139 = $278; 4 x $9 = $36; 4 x $325 = $1,300; 90, 75, 45 and 30 days before, and 365 - 90 = 275",
+      "claim": "4 x $20 = $80; 4 x $100 = $400; 4 x $15 = $60; 4 x $139 = $556, or 2 x $139 = $278; 4 x $9 = $36; 90, 75, 45 and 30 days before, and 365 - 90 = 275",
       "status": "math",
       "evidence": "sums from the pricing pages and the calendar"
     },
     {
       "id": "example",
-      "claim": "Mrs. Alvarez, eleven years; nineteen trucks; the renewal plan of 90, 75, 45 and 30 days",
+      "claim": "Mrs. Alvarez, a client for eleven years; the renewal plan of 90, 75, 45 and 30 days",
       "status": "example",
       "evidence": "a sample office of four and our own suggested plan"
     },
@@ -97,6 +91,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-usd",
+      "claim": "Standard $14 a user a month billed yearly, Professional $23, Enterprise $40, before local taxes; custom modules and HIPAA compliance listed on Standard; free for 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read December 30, 2026) in a browser"
+    },
+    {
+      "id": "features-agencybloc",
+      "claim": "AMS+ starts at $109 a month (Grow), $139 (Accelerate), $169 (Elevate), and the page does not say how many users that covers; health, senior and benefits CRM; electronic SOA, consent and attestations, email marketing and lead forms on every plan; premium workflows and automatic lead assignment from Accelerate; VoIP and call recording on Elevate; Connecture, Ease, SunFire integrations; Commissions+ is an add-on; Quote+ compares group plans and builds proposals",
+      "status": "supported",
+      "evidence": "https://www.agencybloc.com/pricing/ and https://www.agencybloc.com/products/ams-plus/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-fsc",
+      "claim": "Financial Services Cloud for Insurance Brokerages comes with the Advanced and Max editions; Sales Advanced is $500 a user a month billed annually; one view for producers and account managers, commission processing and policy servicing; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/financial-services/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "lacrm-more",
+      "claim": "Unlimited custom fields; signs a BAA included in the $15 price; health information only in the fields listed in the BAA; used by insurance agents",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/product-tour and https://www.lessannoyingcrm.com/hipaa (read December 30, 2026)"
+    },
+    {
+      "id": "sums-more",
+      "claim": "4 x $14 = $56; 4 x $39 = $156; 4 x $500 = $2,000; three families x $300 = $900 a year against $60 x 12 = $720",
+      "status": "math",
+      "evidence": "plan prices from the pricing pages; the commission is an example"
+    },
+    {
+      "id": "example-2",
+      "claim": "A bakery with two ovens and four employees; trucking companies with 10 to 50 people; forty quotes; sixty names; a hundred people; ten years; three months; two new trucks",
+      "status": "example",
+      "evidence": "worded as examples"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Deal pipelines: see your whole sales cycle on a board and assign tasks; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Workflow automation: on every plan, including Free; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; Web forms: on every plan; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Phone, chat, and email: built in, from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Basic workflows: from Growth; Sales sequences: automated follow-ups, from Pro; Contact scoring: see who to call first, from Pro; Deal insights and territories: from Pro",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

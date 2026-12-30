@@ -5,112 +5,171 @@ target_keyword: "crm for zoominfo"
 meta_description: "Compare 8 CRMs for ZoomInfo users. See which get the full connection, which remove duplicates, what ten people pay, and how to stop buying a record twice."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "ZoomInfo is only as good as the place you put it. We compare 8 CRMs by how much of the connection you get, from full app to simple export."
+updated: 2026-12-30
+summary: "The 8 best CRMs for ZoomInfo, how much of the connection each one gets, and what a team of ten pays."
 ---
 
 # 8 Best CRMs for ZoomInfo Users (2027)
 
-There's a company in your CRM called Baker & Sons. There's another called Baker and Sons Ltd. And one called "baker", all lower case, which a colleague made in a hurry in 2023.
+Your ZoomInfo renewal is on the desk. Someone from finance has circled the number and written "what do we get for this?" next to it.
 
-ZoomInfo has the right one, with 140 employees and the name of the person who runs purchasing. Now, which of the three Bakers gets it?
+It's a fair question, and a lot of the answer depends on your CRM. ZoomInfo can have the right company, the right person, and the right phone number. But if it all lands in a database where the same customer exists three times, your reps won't trust it. They'll go back to Google.
 
-If you pay thousands a year for good data, the CRM you pour it into matters more than you'd think. A few of them clean up as they go. A few just take what you send.
+Some CRMs get the full treatment from ZoomInfo, with an app inside and automatic clean-up. Others only get a button that sends contacts over. ZoomInfo has a page for each of them, and they're not the same at all.
 
-We compared 8 for a sales team of ten. One is ours: Omniscient finds its own leads, so it's here as an alternative to the pair, and we'll be straight about who shouldn't switch.
+So I read those pages for you. Below are the 8 best CRMs for ZoomInfo, how much of the connection you get with each one, and what it costs for a sales team of ten.
 
-## Not every CRM gets the same ZoomInfo
+I should mention that Omniscient, at number three, is ours. It's on the list as another way to get your contacts, and I'll be clear about which teams should stay with ZoomInfo.
+
+## Which CRMs work best with ZoomInfo?
+
+Here's what ZoomInfo's own pages list for each CRM:
 
 ```graphic
 kind: table
-# What each CRM gets
-> From ZoomInfo's own integration pages
-CRM | Send records over | Clean and merge | Work inside the CRM
-Salesforce | [+ Yes] | [+ Yes] | [+ ZoomInfo app]
-Dynamics 365 | [+ Yes] | [+ Yes] | [+ ZoomInfo app]
+# What each CRM gets from ZoomInfo
+> From ZoomInfo's integration pages
+CRM | Send records over | Clean up and merge | Work next to your CRM
+Salesforce | [+ Yes] | [+ Yes] | [+ App inside]
+Dynamics 365 | [+ Yes] | [+ Yes] | [+ App inside]
 HubSpot | [+ Yes] | [+ Yes] | [~ Browser extension]
-Pipedrive | [+ Yes] | [- Not listed] | [~ Browser extension]
-Zoho CRM | [+ Yes] | [- Not listed] | [- Not listed]
-Attio | [+ Yes] | [- Not listed] | [- Not yet]
-monday CRM | [- Reads only] | [- Not listed] | [- Not yet]
+Pipedrive | [+ Yes] | [= Not listed] | [~ Browser extension]
+Zoho CRM | [+ Yes] | [= Not listed] | [~ Browser extension]
+Attio | [+ Yes] | [= Not listed] | [= No matching yet]
+monday CRM | [~ Fills in records] | [= Not listed] | [= No matching yet]
 ```
 
-One more thing about how ZoomInfo charges. You pay for a contact or company once, and updates for the next 12 months are free. So a CRM that knows what you've already bought saves real money, and one that forgets sells you the same Baker twice.
+"Browser extension" means ZoomInfo's Chrome extension can match the page you're on to the people you already have in that CRM. That's handy, because you'll know if someone's a customer before you call them like a stranger.
 
-## The 8 best CRMs for ZoomInfo users
+## What to look for in a CRM for ZoomInfo
+
+If you're paying thousands a year for data, these are worth a careful look:
+
+- **Duplicate handling:** This is the most important one. A CRM that spots an existing company saves you from a big mess later.
+- **Updates for old records:** New contacts are nice, but the ones you bought two years ago need some love as well.
+- **Where your reps see it:** If they have to open another tab, half of them won't.
+- **Who's going to run it:** The deepest connections need an admin. Do you have one? Do they know yet?
+- **How it charges:** Some CRMs charge or limit you by the number of contacts, and ZoomInfo makes it easy to add a lot of them.
+
+You should also know how ZoomInfo counts. You pay for a contact or a company once, and updates are free for the next 12 months. So it pays to keep your records in one place, where you can see what you've already bought.
+
+Alright, here are the CRMs.
+
+## 8 best CRMs for ZoomInfo users in 2027
+
+These are the best CRMs to pair with ZoomInfo:
+
+```tools
+Tool | Domain | ZoomInfo connection | Ten people a month | Best for
+Salesforce | salesforce.com | Full, with an app inside | [$1,000](https://www.salesforce.com/sales/pricing/) | Using all of ZoomInfo
+HubSpot | hubspot.com | Full, with an extension | [$200 or $1,000](https://www.hubspot.com/products/sales) | Sales and marketing
+Omniscient | tryomniscient.com | None, finds its own leads | [$390](/pricing/) | Light use of ZoomInfo
+Microsoft Dynamics 365 | microsoft.com | Full, with an app inside | [$650](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Microsoft companies
+Pipedrive | pipedrive.com | Both ways, with an extension | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams without an admin
+Zoho CRM | zoho.com | Both ways, with an extension | [See Zoho](https://www.zoho.com/crm/zohocrm-pricing.html) | Saving on software
+Attio | attio.com | Sends contacts over | [$355](https://attio.com/pricing) | Young companies
+monday CRM | monday.com | Reads your boards, fills in records | [$120](https://mondaycrm.ai/pricing) | Occasional use
+```
 
 ### 1. Salesforce
 
-**Best for:** getting everything you pay ZoomInfo for
+- **Best for:** Getting everything you're paying ZoomInfo for
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
+- **What I like:** Your reps can use ZoomInfo without leaving Salesforce
 
-You get it all here. ZoomInfo sits inside Salesforce as an app, new records are enriched when they're made, and duplicates are caught on the way in. Sellers can ask ZoomInfo's agent a question in the chat and never leave the page.
+If finance wants to know what you get for the money, this is the CRM where the answer is longest.
 
-It asks for work in return. Someone has to decide which source wins when a phone number differs, and who owns a new account. Write it down. You'll be glad in March.
+ZoomInfo has an app that sits right inside Salesforce, so a rep can look someone up and update the record from one page. When records come over, it can fill in the gaps and take care of duplicates. There's also a ZoomInfo agent for Agentforce, which is Salesforce's own AI. You ask it a question in the chat, and it answers with ZoomInfo's data.
 
-**Pros:**
+All of that needs somebody to run it. You'll have to decide who owns a new account, and which source wins when two phone numbers don't match. It's a boring meeting, and you'll be so happy you had it.
 
-- The full ZoomInfo app
-- Enriches and merges records
-- Answers inside Salesforce's own agent
+Here are Salesforce's main features:
 
-**Cons:**
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **API access:** a paid extra on Pro Suite
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
 
-- Needs an administrator
-- API access costs extra on Pro Suite
-- The most expensive pair on this page
+Here are some things I like about Salesforce:
 
-**Pricing (per user):**
+- You get the full ZoomInfo app
+- Records can be filled in and merged
+- Quotes and forecasting come with Pro Suite
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+Here are some cons:
 
-**Ten people pay:** $1,000 a month on Pro Suite
+- You need an admin, or someone who's about to become one
+- API access costs extra on Pro Suite, and Starter Suite doesn't have it
+- Ten people pay $1,000 a month on Pro Suite, before ZoomInfo
+
+Overall, go with Salesforce if ZoomInfo is a big part of how you sell. If only a couple of people use it, this is a lot of machinery for a small job.
 
 ### 2. HubSpot
 
-**Best for:** teams where marketing uses the data, too
+- **Best for:** Teams where marketing uses the data too
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** You get most of the connection and hardly any of the admin work
 
-ZoomInfo fills in HubSpot records, handles duplicates and reads your HubSpot data back, so a search can leave out people you know. HubSpot's own prospecting agent can also draw contacts from ZoomInfo.
+HubSpot gets nearly everything Salesforce does. ZoomInfo can fill in your HubSpot records and handle duplicates. It can also read your HubSpot data, so a search in ZoomInfo knows who you already have.
 
-For ten people without an admin, it's the friendliest full connection.
+HubSpot's own prospecting agent, which is part of its Breeze AI, can pull new contacts from ZoomInfo as well.
 
-**Pros:**
+What makes it different is who can use it. Let's say your marketing team runs a webinar for hospital managers. They can use the same clean records your reps are calling from, and nobody has to email a spreadsheet named "FINAL_use_this_one".
 
-- Enrichment and duplicate checks
-- Feeds HubSpot's prospecting agent
-- Marketing can use the same records
+ZoomInfo's page doesn't list an app inside HubSpot, so your reps would use the browser extension.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- Marketing contacts cost extra as the list grows
-- $1,500 to set up Professional
-- Extension only, no app inside
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Email tracking:** get a notification when someone opens your email
+- **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- ZoomInfo can fill in records and handle duplicates
+- Sales and marketing work from the same data
+- You can run it without a full-time admin
 
-**Ten people pay:** $200 a month on Starter, or $1,000 on Professional
+Here are some cons:
+
+- Sequences and forecasting need Professional, which is $1,000 a month for ten people
+- There's a $1,500 onboarding fee on Professional
+- Your reps would use ZoomInfo through its extension, in a side panel
+
+Overall, this is the one I'd suggest to most teams of ten. You can begin on Starter for $200 a month and move up when you miss something.
 
 ### 3. Omniscient
 
-**Best for:** teams using a tenth of their ZoomInfo plan
+- **Best for:** Teams that only use a small part of ZoomInfo
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** The contacts come with the CRM
 
-Ask around the office how many people log in to ZoomInfo each week. If it's two, you're paying for a warehouse and using a shelf.
+Before you sign that renewal, ask how many people on your team opened ZoomInfo last week. If it's eight out of ten, great, sign it. If it's two, it's a bit like renting a warehouse to store a bike.
 
-Omniscient is the shelf, with the CRM attached. Otto looks for people who fit what you sell, gives a reason for each one, writes the email and keeps the deal. Each seat on Email includes 750 verified contacts a month, extra ones cost 4 cents, and a lead's in your pipeline the moment you save it. No matching, no three Bakers.
+[Omniscient](/) is for that second team. You tell Otto, our AI agent, [who you're looking for](/product/find-leads/) in a normal sentence. It finds the people and shows you why each one matches:
 
 ![Otto looking for heads of operations and finding 48 people in Omniscient](/assets/blog/product/otto-find-leads.webp "Say who you're looking for in a normal sentence")
 
-Who shouldn't switch? A team with thirty callers. An operations team that pushes data into six systems. Anyone who needs org charts and purchase signals at a large scale. ZoomInfo is made for you. We have no direct connection to it, but you can import a CSV.
+When you save them, they're in your CRM. There's no export and no matching to set up, because it's one tool. From there, you can write to them and keep track of the deal.
 
-Your reps can also start from a company's website. The Chrome extension helps them find people there and looks up their work emails.
+Your reps can also start from a company's website. The Chrome extension helps them find people who work there and looks up their work emails:
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Find the right person from a company's page")
+
+Ten seats on the Email plan are $390 a month, with 7,500 verified contacts a month between them. Extra ones are 4 cents each.
+
+Now for the teams that should stay with ZoomInfo. If you have 30 people on the phones, stay. If your operations team sends ZoomInfo's data into six other systems, stay. We don't have a direct connection to ZoomInfo, though you can bring your contacts over in a file.
 
 Here are Omniscient's main features:
 
@@ -132,221 +191,260 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- Verified contacts are part of every seat
+- Duplicates get merged, and you can undo it
+- It can suggest [deal updates after a call](/product/meetings/), on Pro
+
+Here are some cons:
+
+- There's no ZoomInfo connection
+- It isn't a data source for your other systems
+- There's no phone dialer
+- Call notes and the forecast need Pro, which is $1,390 a month for ten
+
+Overall, try it if ZoomInfo is mostly gathering dust. If your team really uses it, pair it with Salesforce or HubSpot and don't look back.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoominfo&start=crm
 ```
 
-**Pros:**
-
-- [Leads arrive with a reason](/product/find-leads/)
-- Contacts come with the seat, no yearly data bill
-- [Call notes and deal updates](/product/meetings/) on Pro
-
-**Cons:**
-
-- No ZoomInfo connection
-- Not a data feed for other systems
-- No dialer
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Ten people pay:** $390 a month on Email, with up to 7,500 contacts included, or $1,390 on Pro
-
 ### 4. Microsoft Dynamics 365
 
-**Best for:** companies that live in Outlook and Teams
+- **Best for:** Companies that run on Outlook and Teams
+- **Pricing:** From $65 per user a month on Sales Professional, paid yearly
+- **What I like:** It gets the full ZoomInfo app, and hardly anyone mentions it
 
-Few lists mention it, but Dynamics gets nearly the same treatment as Salesforce: an app inside, enrichment and duplicate handling. If your company runs on Microsoft anyway, look here before you look anywhere else.
+Dynamics doesn't show up on many lists like this one, which is a shame. ZoomInfo treats it almost the same as Salesforce. There's an app inside, it can fill in records, and it can handle duplicates.
 
-**Pros:**
+So if your whole company already lives in Microsoft, look here first. Your IT team will probably know the login screen, and they may even smile.
 
-- ZoomInfo app inside Dynamics
-- Cleans and merges
-- At home with the rest of Microsoft
+Do check the plan, though. Copilot, Microsoft's AI helper, starts on Sales Enterprise at $105 a user. The $65 plan is a more basic CRM.
 
-**Cons:**
+Here are Dynamics 365's main features:
 
-- You'll want a partner to set it up
-- Sellers rarely call it fun
-- Yearly payment
+- **Accounts and contacts:** with everything from the first lead to the order
+- **Marketing lists and campaigns:** reach a whole group of people at once
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
+- **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
+- **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
+- **Conversation intelligence:** insights from your sales calls, limited on Enterprise
+- **Who knows whom:** shows which coworker can introduce you, from Enterprise
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Dynamics 365:
 
-- Sales Professional: [$65/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
-- Sales Enterprise: $105/month
-- Sales Premium: $150/month
+- The ZoomInfo app works inside it
+- Records can be cleaned and merged
+- It fits in with the Microsoft tools you have
 
-**Ten people pay:** $650 a month on Sales Professional
+Here are some cons:
+
+- Copilot and forecasting aren't on the $65 plan
+- You pay for the year
+- You'll probably want a partner to help you set it up
+
+Overall, it's the best choice for a Microsoft company that's serious about ZoomInfo. Ten people start at $650 a month on Sales Professional, or $1,050 on Sales Enterprise.
 
 ### 5. Pipedrive
 
-**Best for:** ten sellers and no operations person
+- **Best for:** Ten sellers and nobody to run the CRM
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** Your reps will get it in a day
 
-Find someone in ZoomInfo, send them to Pipedrive, start working. The browser extension recognizes people you already have when you're looking at their website.
+There's no admin in this one. A rep finds somebody in ZoomInfo, sends them to Pipedrive, and starts working. The browser extension recognizes people and companies you already have, so nobody calls a customer with a sales pitch.
 
-Pipedrive isn't on the list for automatic cleaning. Agree on one rule: search first, then add.
+ZoomInfo's page for Pipedrive doesn't list automatic clean-up, and that's the trade. You'll need a house rule: search first, then add. Put it on a sticky note if you have to.
 
-**Pros:**
+Here are Pipedrive's main features:
 
-- Quick export to people and organizations
-- Extension knows your contacts
-- No limit on contacts
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Unlimited contacts:** no cap on any plan
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Email sync:** from Growth, with one account a user
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-**Cons:**
+Here are some things I like about Pipedrive:
 
-- No automatic clean-up listed
-- Automations start on Growth
-- Simple company structures only
+- It takes very little training
+- The ZoomInfo extension knows who's already in there
+- You can add as many contacts as you want
 
-**Pricing:**
+Here are some cons:
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+- Clean-up and merging aren't on ZoomInfo's page for it
+- Email sync and automations start on Growth
 
-**Ten people pay:** check the four plans on its site
+Overall, it's a great pick for a team that wants to sell and not think about software. I couldn't read the prices, because the page blocks automated readers.
 
 ### 6. Zoho CRM
 
-**Best for:** spending on data and saving on software
+- **Best for:** Spending on data and saving on the CRM
+- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** The connection goes both ways
 
-ZoomInfo connects to Zoho directly, both reading and sending. Zoho has its own duplicate check, which you should switch on before the first big export, not after.
+Perhaps you've looked at the ZoomInfo bill and decided the CRM has to be the cheap part. That's reasonable, and Zoho's a good place to look.
 
-**Pros:**
+Contacts can go from ZoomInfo to Zoho, and ZoomInfo can read what's in your CRM. The browser extension matches people you already have, too.
 
-- Direct, both ways
-- Costs much less than Salesforce
-- Own duplicate rules
+Automatic clean-up isn't on the page for Zoho, so look at how Zoho handles duplicates before you send your first big batch. Afterwards is so much worse.
 
-**Cons:**
+Here are Zoho CRM's main features:
 
-- No ZoomInfo app inside
-- Setup takes patience
-- Its AI starts on Professional
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **Territory management:** from Enterprise
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Built-in calling:** from Standard
+- **AI agents, call transcripts, and writing help:** from Professional
 
-**Pricing:**
+Here are some things I like about Zoho CRM:
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- Data can go in both directions
+- The ZoomInfo extension works with it
+- You can test it free with three people
 
-**Ten people pay:** a paid plan for all ten, see its site
+Here are some cons:
+
+- ZoomInfo doesn't list an app inside Zoho
+- The free plan stops at three users and 5,000 records, so ten people will pay
+- Its AI agents start on Professional
+
+Overall, choose Zoho if you've got a tight budget and someone patient to set it up. If nobody on the team fits that description, Pipedrive is easier.
 
 ### 7. Attio
 
-**Best for:** young companies that like a clean table
+- **Best for:** Young companies that want a clean, modern CRM
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
+- **What I like:** It fills in company details by itself
 
-Sellers can push records from ZoomInfo into Attio, and ZoomInfo's agents can, too. It's a newer connection. The extension doesn't recognize Attio's people yet, and it only goes in one direction.
+A rep can send people from ZoomInfo into Attio, and so can ZoomInfo's own AI agents. It's a newer connection, and you can tell. The browser extension doesn't match people in Attio yet. ZoomInfo's page asks you to write in if you'd like that, so go ahead and be the squeaky wheel.
 
-Attio enriches companies by itself, so compare what it finds with what you're buying. You may need ZoomInfo less than you thought.
+Attio also fills in company and contact details on every plan. So before your renewal, take 20 companies and compare what Attio finds with what you're paying for. You might be able to go down a size.
 
-**Pros:**
+Here are Attio's main features:
 
-- Records arrive in lists you design
-- Enriches by itself, too
-- Pleasant for sellers
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Custom objects:** from Pro
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-**Cons:**
+Here are some things I like about Attio:
 
-- One direction
-- Extension doesn't match yet
-- Plus is limited to ten seats, and you have ten
+- ZoomInfo's contacts land in a CRM you can shape yourself
+- Details get filled in without extra tools
+- Your team will probably like using it
 
-**Pricing (billed yearly):**
+Here are some cons:
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+- The extension can't match your Attio contacts yet
+- Clean-up isn't listed on ZoomInfo's page
+- Plus stops at ten seats, so hiring one more person means moving to Pro
 
-**Ten people pay:** $355 a month on Plus
+Overall, it's a good home for a growing team with modest ZoomInfo needs. Ten people pay $355 a month on Plus. Just look up the Pro price before you post that job ad.
 
 ### 8. monday CRM
 
-**Best for:** teams that only need a few contacts from ZoomInfo
+- **Best for:** Teams that need a few ZoomInfo contacts now and then
+- **Pricing:** Starts at $12 per seat a month billed yearly, with three seats at least
+- **What I like:** The rest of your company may be there already
 
-ZoomInfo can read your monday boards to build audiences. Sending contacts the other way isn't listed, so you'd use Zapier or a CSV.
+This connection works a little differently. ZoomInfo can read your monday boards and use them to build audiences. And there's a connector that fills in records you already have in monday with ZoomInfo's data.
 
-If data is central to how you sell, choose another. If monday is where your company works and ZoomInfo is a side dish, it's fine.
+What I didn't see is a way for a rep to find somebody in ZoomInfo and send them across. For that, you'd use a file.
 
-**Pros:**
+So it's fine if ZoomInfo is a side dish at your company. If it's the main course, go back up to numbers one and two.
 
-- Everyone knows how to use it
-- Low price for ten
-- Good for work after the sale
+Here are monday CRM's main features:
 
-**Cons:**
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
 
-- No export from ZoomInfo listed
-- 1,000 active contacts and deals on Basic
-- Duplicates are up to you
+Here are some things I like about monday CRM:
 
-**Pricing (per seat, billed yearly):**
+- It's $120 a month for ten people on Basic
+- Existing records can be filled in from ZoomInfo
+- Anyone can look at a board for free
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Every plan starts at three seats
+Here are some cons:
 
-**Ten people pay:** $120 a month on Basic
+- Sending new contacts from ZoomInfo isn't on its page
+- Basic holds 1,000 contacts and deals, which a ZoomInfo user can fill in a week
+- Email sequences start on Pro, at $28 a seat
 
-## Compare the 8
+Overall, stay with monday if you love it, and use ZoomInfo to keep your records complete. I wouldn't choose the two of them together from scratch.
 
-```tools
-Tool | Domain | ZoomInfo connection | Ten people a month | Best for
-Salesforce | salesforce.com | Full, with an app | $1,000 | Using all of it
-HubSpot | hubspot.com | Full, with an extension | $200 or $1,000 | Sales and marketing
-Omniscient | tryomniscient.com | None, finds its own leads | $390 | Small use of ZoomInfo
-Microsoft Dynamics 365 | microsoft.com | Full, with an app | $650 | Microsoft companies
-Pipedrive | pipedrive.com | Export and extension | See Pipedrive's site | No operations person
-Zoho CRM | zoho.com | Both ways | See Zoho's site | Saving on software
-Attio | attio.com | Export | $355 | Clean tables
-monday CRM | monday.com | Reads your boards | $120 | Occasional use
-```
+## What does ZoomInfo plus a CRM cost for ten people?
+
+Here's the CRM part, per month, for a team of ten:
 
 ![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Omniscient $390, Dynamics 365 $650, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
 
-ZoomInfo's Starter package begins at $3,000 a year, which is $250 a month before you add anything.
+ZoomInfo's Starter packages begin at $3,000 a year, which is $250 a month. Yours may well cost more, depending on what you've added.
 
-## Find the three Bakers first
+So HubSpot Starter with the smallest ZoomInfo package is around $450 a month, and Salesforce Pro Suite is around $1,250. If you'd like a number for finance, divide your total by the people who really use it. That'll either win the argument or end it.
 
-Spend one afternoon on your old records before you send in new ones.
+## How to clean your CRM before you connect ZoomInfo
+
+Let's say there's a company in your CRM called Baker & Sons. There's also Baker and Sons Ltd. And there's one called "baker", which somebody typed in a hurry in 2023.
+
+ZoomInfo has the real one, with 140 employees and the name of the woman who runs purchasing. So which of your three Bakers gets it?
+
+Sort that out before you connect anything. One afternoon is enough to make a real difference:
 
 ```steps
-1. Sort companies by website: Same website, same company. This finds most doubles in ten minutes.
-2. Merge, keep the oldest: It usually has the notes and the emails.
-3. Delete what nobody will call: Left the company, closed, never answered. Let them go.
-4. Mark where data came from: One field, "Source". When ZoomInfo and a seller disagree, you'll know who to believe.
-5. Choose the winner for each field: ZoomInfo for employee count. Your seller for the mobile number, because they called it.
+1. Sort your companies by website: If two have the same website, they're the same company. You'll find most of the doubles this way.
+2. Merge them, and keep the oldest: It usually has the notes and the old emails.
+3. Let some people go: If they've left the company or never answered in three years, you don't need them.
+4. Add a "Source" field: When ZoomInfo and a rep disagree, you'll know where each number came from.
+5. Pick a winner for each field: ZoomInfo is great for employee counts. For a cell number, trust the rep who called it last week.
 ```
 
-The fifth one stops the most common complaint we can think of: "I fixed that number yesterday and now it's wrong again."
+Step five prevents the argument that starts with "I fixed that number yesterday, and now it's wrong again."
 
-## Conclusion
+## Which CRM is best for ZoomInfo?
 
-Salesforce and Dynamics 365 give you the whole of ZoomInfo. HubSpot gives you most of it with less effort. Pipedrive and Zoho CRM take the contacts and leave the cleaning to you.
+If ZoomInfo is at the center of how you sell, get Salesforce, or Dynamics 365 if you're a Microsoft company. Those two get everything.
 
-And if two people use it on a good week, cancel nothing yet. [Try Omniscient](/) beside it for 14 days with 300 verified contacts, search for the same people in both, and see which ones answer.
+For most teams of ten, I'd go with HubSpot. You get the clean-up and the duplicates handled, and you won't need to hire someone to look after it. Pipedrive and Zoho CRM are good if you're happy to do the tidying yourself.
 
-**Read more:** our [Salesforce review](/blog/salesforce-review/), or [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
+And if two people use ZoomInfo in a good week, don't cancel anything yet. [Try Omniscient](/) next to it for 14 days. The trial has 300 verified contacts, so you can look for the same people in both, and then go and answer that question from finance.
+
+More posts you might find useful:
+
+- [Salesforce review](/blog/salesforce-review/)
+- [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/)
 
 ```faq
 Q: Which CRMs does ZoomInfo integrate with?
-A: Salesforce, HubSpot, Microsoft Dynamics 365, Zoho CRM, Pipedrive, Attio and monday.com all have a page in its directory. The features differ, so check the page for yours.
-
-Q: Does ZoomInfo have its own CRM?
-A: No, it's a data and prospecting platform that works beside one. Its app and extension bring the data into your CRM.
-
+A: Salesforce, HubSpot, Microsoft Dynamics 365, Zoho CRM, Pipedrive, Attio and monday.com each have a page on ZoomInfo's site. What you get is different for each one, so read the page for yours.
+Q: Is ZoomInfo a CRM?
+A: No, it's a place to find companies and people and keep their details fresh. You'd use it next to a CRM, where you keep your deals.
 Q: How much does ZoomInfo cost?
-A: Starter packages begin at $3,000 a year. You pay for a record once and get updates for 12 months. For more, you'd talk to sales.
-
-Q: Will ZoomInfo create duplicates?
-A: With Salesforce, HubSpot and Dynamics 365 it offers enrichment with duplicate handling. With other CRMs, search before you export.
+A: Starter packages begin at $3,000 a year. You pay for a contact or company once, and updates are free for 12 months. For a bigger package, you'd talk to their sales team.
+Q: Will ZoomInfo create duplicates in my CRM?
+A: With Salesforce, HubSpot and Dynamics 365, it offers tools to fill in records and handle duplicates. With other CRMs, search for the company before you send it over.
+Q: What is a good ZoomInfo alternative for a small team?
+A: If you only need a few hundred contacts a month, a CRM with lead finding built in can be enough. Omniscient's Email plan has 750 verified contacts a month for each seat, at $39 a seat billed yearly.
 ```
 
 ```cta
-Search for the people you'd have bought anyway. Your first 300 contacts in Omniscient are free with the trial.
+Search for the people you'd have bought anyway. Your first 300 verified contacts are free with the trial.
 ```

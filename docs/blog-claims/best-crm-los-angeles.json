@@ -85,6 +85,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-kommo",
+      "claim": "Kommo features by plan: Base has pipelines, unified inbox, AI reply suggestions, summaries and writing help, 1 WhatsApp number and 1 Instagram account; Advanced adds no-code bots, broadcasting, up to 3 AI agents, 3 WhatsApp numbers and 3 Instagram accounts; Pro adds booking page, ad audiences, campaign ROI, up to 50 AI agents, unlimited channels; comment keyword to DM, story mention replies. No monthly payment, minimum 6 months",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.kommo.com/instagram/ (read December 30, 2026)"
+    },
+    {
+      "id": "kommo-upfront",
+      "claim": "5 x $150 = $750 for six months on Base",
+      "status": "math",
+      "evidence": "5 x $150 (six months of Base per user) from https://www.kommo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "la-examples",
+      "claim": "40 comments, 31 about size, midnight; $1,500 a month on ads; a trailer in 2024; a dozen people called; forty and ninety minutes; ten-minute visit; 11 o'clock; six months; box of cards from 2019; five or six stages",
+      "status": "example",
+      "evidence": "sample situations and our own suggestions"
+    },
+    {
+      "id": "ccpa",
+      "claim": "The CCPA covers for-profit businesses by thresholds: gross annual revenue over $25 million, or buying, selling or sharing the personal information of 100,000 or more California residents or households, or share of revenue from selling it",
+      "status": "supported",
+      "evidence": "https://oag.ca.gov/privacy/ccpa (read December 30, 2026)"
+    },
+    {
+      "id": "pd-offline",
+      "claim": "Pipedrive's app works offline and syncs later",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id921456160"
+    },
+    {
+      "id": "pro-five",
+      "claim": "5 x $139 = $695",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Custom objects: from Pro; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Power Dialer: calls through a list for you, from Growth; Workflows: automated emails, texts, and next steps, from Growth; Predictive Dialer: on Scale; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Contact history: notes, follow-ups, meetings, and emails on one page; Tasks and reminders: each follow-up is linked to a contact; Free phone and email support: for everyone, even during the trial; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -5,79 +5,124 @@ target_keyword: "crm for lusha"
 meta_description: "Compare 9 CRMs for Lusha users. See which take a new contact in one click, which refresh old records, what two people pay, and how to save your credits."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "You paid credits for that phone number. We compare 9 CRMs by how well they keep it, refresh it and get somebody to call."
+updated: 2026-12-30
+summary: "The 9 best CRMs for Lusha, how a contact gets into each one, what two people pay, and how to make your credits last."
 ---
 
 # 9 Best CRMs for Lusha Users (2027)
 
-A phone number costs five credits in Lusha. An email costs one. So a complete person costs six, and the 600 credits in a month of Lusha Pro buy you 100 people.
+You know the bag of spinach you buy with the best intentions? You're going to make smoothies. You're going to be a new person. A week later it's a puddle at the bottom of the fridge, and you're back at the store buying spinach.
 
-A hundred is a nice number. You can call all of them. You can also lose half of them in a spreadsheet, forget you bought them, and buy them again in spring.
+Phone numbers from Lusha can go the same way. You pay for them on Monday, full of plans. Then they sit in a spreadsheet until half of those people have a new job, and in spring you pay for some of them again.
 
-The CRM is what stops that. A good one takes the contact in one click, tells you if you already have them, and puts them in front of somebody who'll call.
+A CRM is where you keep them so that somebody uses them. A good one takes the contact with one click, tells you when you already have that person, and reminds you to call this week.
 
-We compared 9 CRMs for a team of two, because Lusha Pro comes with two seats. One of them is Omniscient, which is ours. It finds people as well, so for some of you it replaces Lusha, and for others it doesn't. We'll say which.
+So I went through 9 CRMs and looked at how a Lusha contact gets into each one, what happens to it after that, and what it costs. The prices are for two people, since Lusha's Pro plan comes with two seats.
 
-## One click or one Zap?
+One of the nine is Omniscient, and we're the ones who build it. It finds contacts too, so it can take over from Lusha for some of you. For others it really can't, and I'll say who.
+
+## How does a Lusha contact get into your CRM?
+
+It depends on the CRM. Some have a direct connection, and with others you need Zapier, which is a tool that passes information between apps:
 
 ```graphic
 kind: rows
 # How a Lusha contact gets into each CRM
-> Lusha has its own connections for the ones at the top
-Push from Lusha, with field mapping | [+ HubSpot, Salesforce, Pipedrive, Zoho CRM] | An admin sets it up once
-Push from Lusha, connection made by the CRM | [+ Capsule] | On every Capsule plan
-Through Lusha and Zapier | [~ monday CRM] | Listed by Lusha
-Through Zapier only | [= Close, Salesflare] | You build it
-Not needed | [= Omniscient] | It finds the people itself
+Send it from Lusha, with your fields matched up | [+ HubSpot, Salesforce, Pipedrive, Zoho CRM] | An admin sets it up once
+Send it from Lusha, with a connection by the CRM | [+ Capsule] | On every Capsule plan
+Zapier | [~ monday CRM, Close, Salesflare] | Or import a file
+Nothing to send | [= Omniscient] | It finds the people itself
 ```
 
-Exporting to a CRM is part of every Lusha plan, the free one included. What costs more is the automatic part. A schedule that refreshes your CRM comes with Premium. The rest of us press the button.
+You can send contacts to a CRM on every Lusha plan, even the free one. The part that costs more is called CRM Auto-Sync, which updates your records on a schedule. That starts on Premium.
 
-## The 9 best CRMs for Lusha users
+## What to look for in a CRM for Lusha
+
+These are the things I'd check:
+
+- **A direct connection:** One button beats downloading a file, especially when you're adding people one at a time.
+- **A duplicate check:** Paying twice for the same person hurts a little more each time.
+- **Updates for old contacts:** People change jobs. It's nice when a new export can fix an old record.
+- **A phone, if you call:** You're paying five credits for a phone number. Pick a CRM that makes it easy to dial.
+- **Room for your list:** Some free plans fill up in a couple of months.
+- **A reason to call:** A few of these show you news about the person, which makes the first 10 seconds much less awkward.
+
+Alright, let's get into it.
+
+## 9 best CRMs for Lusha users in 2027
+
+Here are the best CRMs to go with Lusha:
+
+```tools
+Tool | Domain | Lusha connection | Two people a month | Best for
+HubSpot | hubspot.com | Direct | [$0](https://www.hubspot.com/products/sales) | Good reasons to call
+Omniscient | tryomniscient.com | Finds people itself | [$78](/pricing/) | One tool, email first
+Pipedrive | pipedrive.com | Direct, can update old records | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Refreshing old deals
+Salesforce | salesforce.com | Direct, updates in bulk | [$50](https://www.salesforce.com/sales/pricing/) | Large databases
+Zoho CRM | zoho.com | Direct, fills in new leads | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Website leads
+Capsule | capsulecrm.com | Direct, one click | [$0 or $36](https://capsulecrm.com/pricing/) | Small and tidy
+Close | close.com | Zapier or a file | [$70 plus calls](https://www.close.com/pricing) | Phoning
+monday CRM | monday.com | Zapier | [$36, three seats](https://mondaycrm.ai/pricing) | monday.com users
+Salesflare | salesflare.com | Zapier | [$58](https://salesflare.com/pricing) | Following up
+```
 
 ### 1. HubSpot
 
-**Best for:** knowing why to call today
+- **Best for:** Having something to say when they pick up
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** It can show you why today is a good day to call
 
-Pushing a contact into HubSpot is quick, and Lusha checks if they're already there before it spends anything. That's the basics done.
+Sending a contact from Lusha to HubSpot takes a click. Lusha checks if you already have that person or company first, so you don't spend credits on a duplicate.
 
-The nice extra is the Signals card. It sits on the contact's page and shows a new job, a promotion or a hiring spree at their company. "Congratulations on the new role" is a much better first line than "I hope this finds you well".
+Then there's the Lusha Signals card. It sits on the contact's page in HubSpot, and you can look up things like a new job, a promotion, or a company that's suddenly hiring. "Congrats on the new role, how's week two?" is a much nicer start than "Hi, do you have a minute?" Nobody has ever had a minute.
 
-**Pros:**
+You'll need a Lusha Signals subscription for that card, so ask about it before you get attached. The basic connection works without it.
 
-- Signals on the contact page
-- Checks for duplicates before spending
-- Free for two people
+Here are HubSpot's main features:
 
-**Cons:**
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Meeting links:** let people book a time on your calendar
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- Needs an admin on both sides
-- 1,000 contacts on the free plan
-- Sequences wait on Professional
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- Lusha checks for duplicates before it spends your credits
+- You can look up job changes and promotions on the contact's page
+- It costs nothing for two people
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Two people pay:** $0
+- You need to be an admin in both tools to connect them
+- The free plan stops at 1,000 contacts
+- Sequences wait until Professional, from $100 a seat plus $1,500 for onboarding
+
+Overall, it's where I'd start with two people. It's free, it's direct, and you'll fill it slowly enough to learn whether you like it.
 
 ### 2. Omniscient
 
-**Best for:** people who don't want a contacts tool and a CRM
+- **Best for:** People who'd like one tool in place of two
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** Every person on the list comes with a reason
 
-You describe who you sell to. Otto finds them, explains why each one fits, writes the first email and keeps the deal. The person goes straight from the search to your pipeline, because it's the same product.
+With [Omniscient](/), you don't bring contacts in from somewhere else. You type who you sell to, like "heads of operations at logistics companies in the Midwest", and Otto [finds them](/product/find-leads/). Otto is our AI agent, and each result tells you why the person matches what you asked for:
 
-![Companies found by Otto in Omniscient, each with a reason it fits](/assets/blog/product/otto-find-leads.webp "Every lead comes with a reason")
+![Otto looking for heads of operations and finding 48 people in Omniscient](/assets/blog/product/otto-find-leads.webp "Say who you're looking for, and Otto builds the list")
 
-For two people who write emails first, that can replace the pair. If you mostly phone, keep Lusha. Direct phone numbers are its strong side, and Omniscient has no dialer. You can bring a Lusha list in as a CSV.
+Then you can write to them from [your own mailbox](/product/outreach/), and the replies and deals stay in the same place.
 
-If you like Lusha's extension, you'll find ours familiar. Save someone from LinkedIn, and it fills in their title, company, and work email.
+If you like Lusha's browser extension, ours will feel familiar. Save someone from LinkedIn, and it fills in their title, company, and work email:
 
 ![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the details filled in")
+
+So can you cancel Lusha? If you mostly write emails, maybe. Two seats on the Email plan are $78 a month and come with 1,500 verified contacts between you.
+
+If you mostly phone people, keep Lusha. A mobile number uses 10 of your Omniscient contacts, and we don't have a dialer. You can still bring your Lusha list over as a file, but there's no direct connection.
 
 Here are Omniscient's main features:
 
@@ -99,284 +144,329 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- Finding people, writing to them, and tracking the deal all happen in one place
+- 750 verified contacts per seat each month on the first plan
+- If an email can't be verified, it doesn't count against your contacts
+
+Here are some cons:
+
+- There's no phone dialer
+- It doesn't connect to Lusha
+- Call notes and meeting briefs need Pro, at $139 a seat
+
+Overall, get Omniscient if email is how you meet people. If your best conversations start with a ringing phone, Lusha and Close will make you happier.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lusha&start=crm
 ```
 
-**Pros:**
-
-- [Finds the person and says why](/product/find-leads/)
-- 750 verified contacts a seat each month on Email
-- [Writes from your own mailbox](/product/outreach/)
-
-**Cons:**
-
-- No dialer
-- No direct Lusha connection
-- A mobile number uses 10 of your contacts
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Two people pay:** $78 a month on Email, with 1,500 verified contacts included
-
 ### 3. Pipedrive
 
-**Best for:** refreshing the contacts you already have
+- **Best for:** Freshening up the deals you already have
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** One switch lets Lusha update old records
 
-New people go from Lusha into Pipedrive with their company attached. But look at the switch called "Allow Override". Turn it on, and an export updates the old record as well as adding new ones.
+People and their companies go straight from Lusha into Pipedrive, and Lusha looks for a match first.
 
-So on a quiet Friday, open your ten biggest deals and refresh the main contact on each. One of them has changed jobs. There's always one.
+But the thing to look for is a switch called "Allow Override". When it's on, an export also updates people you already have. So on a slow Friday, open your ten biggest deals and refresh the main contact on each one. At least one of them will have left the company, and it's better to hear it from Lusha than from their voicemail.
 
-**Pros:**
+Be a little careful with it, though. If you typed in someone's personal cell because they gave it to you at lunch, an export could replace it. Put numbers like that in a field Lusha doesn't touch.
 
-- Can overwrite old details
-- Checks for matches first
-- A Zap can look for people similar to your best leads
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-- Admin access needed in both
-- No free plan
-- Override also replaces the good number you typed in by hand
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- Old contacts can get new details
+- You can see at a glance which deals have gone stale
+- You can keep as many contacts as you like
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Two people pay:** see the four plans on its site
+- You need admin access in Pipedrive to connect it
+- Email sync and automations start on Growth
+
+Overall, it's a great match if you already have a pipeline and want the people in it to be reachable. Its pricing page blocks automated readers, so I couldn't give you a number for two.
 
 ### 4. Salesforce
 
-**Best for:** big databases that have gone stale
+- **Best for:** Big databases with a lot of old records
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
+- **What I like:** Lusha can fix the records you already have
 
-You choose whether a contact arrives as a lead, a contact or an account. Lusha can go through the records you have and fill in missing titles, numbers and emails.
+If you've got 20,000 contacts in Salesforce and nobody knows how many still work there, this one's for you. Lusha can go through existing records and fill in job titles, phone numbers, and emails. New people can arrive as leads, contacts, or accounts, and you get to pick.
 
-Two features are still in beta and both are useful. One hides people who are already in Salesforce when you search. The other refreshes records on a schedule.
+Two more features are in beta, which means they're still being tested. One hides people you already have when you search in Lusha. The other updates your records on a schedule.
 
-**Pros:**
+You can also connect a sandbox first. That's a practice copy of your Salesforce, where mistakes don't count. I wish more things came with one.
 
-- Lead, contact or account, you pick
-- Search can skip people you own
-- Test it safely in a sandbox
+Here are Salesforce's main features:
 
-**Cons:**
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Slack:** included with Starter at no extra cost
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
 
-- Admin work, and the cheapest plan has no API, so ask if Lusha can connect to it
-- The best parts are in beta
-- Not for a company of two
+Here are some things I like about Salesforce:
 
-**Pricing (per user):**
+- Old records can be updated in bulk
+- You choose what a new person becomes
+- Everything can be tested safely
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+Here are some cons:
 
-**Two people pay:** $50 a month on Starter Suite
+- Starter Suite has no API access, which connections often need, so ask Lusha if it works on that plan
+- You need a Salesforce admin to approve the connection
+- For two people it's a lot of software
+
+Overall, it makes sense if you're already on Salesforce and the data has gone stale. Two people starting from zero would have more fun almost anywhere else on this list.
 
 ### 5. Zoho CRM
 
-**Best for:** filling in website leads by themselves
+- **Best for:** Filling in leads from your website
+- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** New leads can fill themselves in
 
-Someone types a name and an email in your form. That's all you get. With Lusha connected, new leads in Zoho can be filled in with the company, the size and a phone number, before you've even seen them.
+Say someone finds your site at 11 at night and types "Dana" and an email address into your form. That's all you know about Dana.
 
-Watch the credits. Every enquiry from a student or a supplier uses some, too.
+With Lusha connected, a new lead in Zoho can be filled in through a workflow. So by the time you've had your coffee, you know Dana runs a company of 80 people, and you have a number to call.
 
-**Pros:**
+Just remember that this uses credits, and it doesn't know who's worth it. Students, suppliers, and that one guy who fills in every form on the internet will all get looked up too.
 
-- New leads get filled in for you
-- Takes leads, contacts and accounts
-- Free for three people
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Web forms:** on every plan
+- **Workflow automation:** on every plan, including Free
+- **Built-in calling:** from Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- Spends credits on poor leads
-- Setup menus are deep
-- Free plan stops at 5,000 records
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- Website leads can be filled in for you
+- You can send it leads, contacts, or accounts
+- The free plan has room for a third person
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Two people pay:** $0
+- Automatic lookups can spend credits on people who'll never buy
+- The free plan stops at 5,000 records
+- There's a lot of setup, so give yourself a weekend
+
+Overall, go for Zoho if most of your leads come to you. If you find people one by one on LinkedIn, Capsule is quicker.
 
 ### 6. Capsule
 
-**Best for:** two people who want it tidy
+- **Best for:** Two people who like things tidy
+- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
+- **What I like:** It goes from LinkedIn to your CRM in one click
 
-Find someone on LinkedIn, open the Lusha extension, press the button. Name, email, phone and job title go to the person in Capsule. The address and website go to the company. Done.
+You're looking at someone on LinkedIn. You open the Lusha extension, press a button, and they're in Capsule with their name, email, phone, and job title. Their company gets its own record with the address and website.
 
-The free plan has room for 250 contacts. At a hundred new people a month, that's gone before the end of March.
+That's it. There's hardly anything to explain, and that's why I like it.
 
-**Pros:**
+It can update old records too. Capsule's Lusha connection has the same "Allow Override" switch as Pipedrive's.
 
-- Straight from the LinkedIn extension
-- Person and company together
-- The connection works on the free plan
+The free plan has room for 250 contacts, though. If you add 100 people a month, you'll run out in the third month.
 
-**Cons:**
+Here are Capsule's main features:
 
-- 250 contacts, then you pay
-- Email sync starts on Growth
-- No email sequences to speak of
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Email templates:** from Starter
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Capsule:
 
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
+- People and their companies arrive together
+- The Lusha connection works on every plan
+- It's calm, which you can't say about a lot of software
 
-**Two people pay:** $0, or $36 a month on Starter
+Here are some cons:
+
+- You only get 250 contacts for free
+- Email sync and automations need Growth, at $36 a user
+
+Overall, it's my pick for two people who want to be organized without making a hobby of it. When you outgrow the free plan, Starter is $36 a month for both of you.
 
 ### 7. Close
 
-**Best for:** calling everyone you bought
+- **Best for:** Calling everyone you paid for
+- **Pricing:** Essentials is $35 per user a month, billed yearly
+- **What I like:** The phone is built in
 
-You paid five credits for a number, so use it. Close lets you call from the lead page and, on Growth, dial a whole list one after another.
+You spent five credits on that phone number. Close is the CRM that'll make you use it.
 
-There's no push button from Lusha. Export a CSV and import it, or build a Zap. If you buy people in batches on Monday, a CSV is fine.
+You can call from the lead's page, and on Growth there's a Power Dialer that goes through a whole list for you. So you'd sit down at ten with 40 numbers and a coffee, and get up at noon with a few meetings and a sore ear.
 
-**Pros:**
+There's no button for it in Lusha. You'd import a file or connect the two with Zapier. I'd go with the file, and I'll explain why in the part about credits below.
 
-- Made for phoning
-- Power dialer on Growth
-- Texts and emails in the same place
+Here are Close's main features:
 
-**Cons:**
+- **Built-in calling:** on every plan, with calls billed on top
+- **Power Dialer:** calls through a list for you, from Growth
+- **Texting:** send texts from the CRM, also billed on top
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-- No direct Lusha link
-- Calls billed on top
-- The $9 plan is for one person
+Here are some things I like about Close:
 
-**Pricing (per user, billed yearly):**
+- You can call, text, and email from one page
+- The Power Dialer keeps you going
+- They'll move your data over for free
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+Here are some cons:
 
-**Two people pay:** $70 a month on Essentials, plus calls
+- There's no direct Lusha connection
+- Calls are billed on top
+- The Power Dialer starts on Growth, at $99 a user
+
+Overall, if you're buying phone numbers, this is where they'll get called. If they're mostly a backup for when an email doesn't work, you don't need Close.
 
 ### 8. monday CRM
 
-**Best for:** teams already on monday.com
+- **Best for:** Teams that already plan their work in monday.com
+- **Pricing:** Starts at $12 per seat a month billed yearly, with three seats at least
+- **What I like:** Everyone knows how it works already
 
-Lusha lists monday CRM among its connections, and it runs through Zapier. New contacts become items on your board, with the phone number in its own column.
+If your to-do list, your projects, and your holiday calendar are in monday.com, it's tempting to put your contacts there as well. And you can. Lusha lists monday CRM among its connections, and you can link the two with Zapier.
 
-Seats start at three. For two people, one chair stays empty and you pay for it.
+New people become items on a board. One column for the phone number, one for who's calling, one for how it went.
 
-**Pros:**
+The odd bit is that plans start at three seats. So two of you would pay for a third person who doesn't exist. On the bright side, they never miss a meeting.
 
-- Contacts as items on a board
-- Easy to share
-- Little to learn
+Here are monday CRM's main features:
 
-**Cons:**
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
 
-- Three seats at least
-- Zapier in between
-- 1,000 active contacts and deals on Basic
+Here are some things I like about monday CRM:
 
-**Pricing (per seat, billed yearly):**
+- Your contacts sit next to the rest of your work
+- Coworkers can look at the board for free
+- You get 24/7 support on every plan
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Every plan starts at three seats
+Here are some cons:
 
-**Two people pay:** $36 a month on Basic, for three seats
+- You pay for three seats, even with two people
+- Basic holds 1,000 contacts and deals
+- Two-way email starts on Standard
+
+Overall, choose it because you're on monday.com. If you aren't, a direct Lusha connection is worth more than a nice board.
 
 ### 9. Salesflare
 
-**Best for:** following up after the first answer
+- **Best for:** Staying in touch after the first call
+- **Pricing:** Growth is $29 per user a month, billed yearly
+- **What I like:** It fills in contact details from your inbox
 
-Salesflare fills in a lot by itself from your inbox: signatures, meetings, who wrote last. Lusha gives you the stranger. Salesflare remembers them once you've talked.
+Lusha is good with strangers. Salesflare is good with everyone you've already talked to.
 
-A Zap connects the two. It's the most hands-off way to keep a contact warm on this list, but you do have to build that Zap first.
+It reads contact details from your emails and signatures, so once someone has written back, you don't have to type a thing. No credits needed.
 
-**Pros:**
+You connect the two with a Zap. I'd only send people over after a first real conversation, and leave the rest in Lusha.
 
-- Fills in contacts from your email
-- Reminds you when it goes quiet
-- Simple for two
+Here are Salesflare's main features:
 
-**Cons:**
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **Custom dashboards and reports:** from Pro
 
-- Zapier needed
-- Email workflows with steps start on Pro
-- No phone built in
+Here are some things I like about Salesflare:
 
-**Pricing (per user, billed yearly):**
+- Contacts fill themselves in from your emails
+- There's a sidebar for Gmail, Outlook, and LinkedIn
+- You get 30 days to try it
 
-- Growth: [$29/month](https://salesflare.com/pricing)
-- Pro: $49/month
-- Enterprise: $99/month, from 5 users
+Here are some cons:
 
-**Two people pay:** $58 a month on Growth
+- You need Zapier in the middle
+- Automatic follow-ups in several steps start on Pro, at $49
+- Its pricing page doesn't mention a built-in phone
 
-## The short version
+Overall, it's lovely for small teams that hate typing. If you mainly want a place to send 100 new people a month, pick one with a direct connection.
 
-```tools
-Tool | Domain | Lusha connection | Two people a month | Best for
-HubSpot | hubspot.com | Direct, with signals | $0 | Good reasons to call
-Omniscient | tryomniscient.com | Finds people itself | $78 | One tool, email first
-Pipedrive | pipedrive.com | Direct, can overwrite | See Pipedrive's site | Refreshing old deals
-Salesforce | salesforce.com | Direct, bulk refresh | $50 | Large databases
-Zoho CRM | zoho.com | Direct, fills new leads | $0 | Website leads
-Capsule | capsulecrm.com | Direct, one click | $0 or $36 | Small and tidy
-Close | close.com | Zapier or CSV | $70 plus calls | Phoning
-monday CRM | monday.com | Zapier | $36, three seats | monday.com users
-Salesflare | salesflare.com | Zapier | $58 | Following up
-```
+## How to make 600 Lusha credits last a month
 
-## Make 600 credits last a month
+A verified email costs one credit and a phone number costs five. So one person with both is six credits. Here's what the 600 credits on Lusha's smallest Pro plan can get you:
+
+![What 600 Lusha credits buy: 600 emails, 120 phone numbers, 100 people with both, or 300 emails plus 60 phone numbers](/assets/blog/best-crm-for-lusha/credits.svg "Before the credits for exporting them")
+
+There's one more cost that's easy to miss. Lusha's price list also has exports on it. Sending one person to your CRM is listed at one credit, and a file with up to 25 people is one credit too.
+
+So 100 people with an email and a phone number is 600 credits, plus 100 more if you send each one to your CRM. As a file, it's only 4 more. That's why I'd import a file into Close, even though a button sounds nicer.
+
+Here's how I'd stretch them:
 
 ```steps
-1. Search your CRM first: You may own them already. It's free to look.
-2. Buy the email, wait with the phone: One credit now, five later if they open the door.
-3. Keep phones for people who match: If they'd never buy, their mobile number is no bargain.
-4. Call within the week: Numbers don't get fresher.
+1. Look in your CRM first: You might have them already, and looking is free.
+2. Get the email first: That's one credit. Spend the other five when they've shown some interest, or when you know they're a great fit.
+3. Export in files when you can: If you're adding 25 people at once, it's one credit instead of 25.
+4. Call within a week: You bought it fresh, so use it fresh. Remember the spinach.
 ```
 
-Here's what that second rule does to a month:
+On monthly billing, unused Pro credits roll over, up to twice your monthly amount. So a quiet month isn't wasted.
 
-![What 600 Lusha credits buy: 600 emails, 120 phone numbers, 100 people with both, or 300 emails plus 60 phone numbers](/assets/blog/best-crm-for-lusha/credits.svg)
+And please check the calling rules where your customers live before you start. Some countries have do-not-call lists, and having someone's number doesn't mean you're allowed to ring it. If a person asks you not to call again, write it in the CRM where your coworker will see it.
 
-Three hundred emails, and sixty calls to the people who looked interested. For two people that's a full month.
+## Which CRM is best for Lusha?
 
-One more thing. A number in Lusha isn't permission to call it. The rules depend on the country, and some have do-not-call lists. Check yours, write down when someone says no, and keep that note in the CRM where both of you will see it.
+For two people, I'd start with HubSpot's free plan. If you'd like something simpler, get Capsule. If you're going to call all of those numbers, Close is worth paying for. And if most of your leads come in through your website, let Zoho fill them in.
 
-## Conclusion
+If you mainly write emails, see if you need two tools at all. The [Omniscient](/) trial comes with 300 verified contacts, so you can look up a few people you'd normally pay Lusha for and compare.
 
-For two people, start with HubSpot's free plan. The connection is direct and the signals give you something to say. Capsule is the calmer choice, and Close is the one to pay for if you'll truly phone all hundred.
+A few more posts that might help:
 
-If you write first and call later, you might not need two tools. [Omniscient](/) gives you 300 verified contacts in the trial, so you can compare them with the people you'd have bought.
-
-**Read more:** our list of [CRMs for founders](/blog/best-crm-for-founders/), or [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
+- [Best CRMs for founders](/blog/best-crm-for-founders/)
+- [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/)
 
 ```faq
 Q: Which CRMs does Lusha integrate with?
-A: Lusha has its own connections for HubSpot, Salesforce, Pipedrive, Zoho CRM and Bullhorn. Capsule built one, too, and monday CRM and others work through Zapier.
-
+A: Lusha has its own connections for HubSpot, Salesforce, Pipedrive, Zoho CRM and Bullhorn. Capsule has a direct one too, and monday CRM, Close and Salesflare can be linked through Zapier.
 Q: Can I export to my CRM on Lusha's free plan?
-A: Yes. CRM export is listed on every plan. The scheduled refresh, called AutoSync, comes with Premium and up.
-
+A: Yes, CRM export is on every plan. Free comes with 40 credits a month. The scheduled updates, called CRM Auto-Sync, start on Premium.
 Q: How many credits does a phone number use?
-A: Five. A verified email uses one, so a person with both uses six.
-
+A: Five. A verified email uses one, so a person with both uses six. Exporting to a CRM is listed at one more credit for each person.
 Q: Will Lusha create duplicates in my CRM?
-A: It checks for existing contacts and companies before it exports to HubSpot and Pipedrive. With a CSV or a Zap, that check is up to you.
+A: It looks for existing people and companies before it exports to HubSpot and Pipedrive. If you import a file or use Zapier, check for duplicates yourself.
+Q: Does Lusha have a CRM?
+A: Lusha is made for finding contacts and keeping their details fresh. Most people use it next to a CRM, which keeps track of the deals.
 ```
 
 ```cta
-Describe who you sell to, and let Otto bring the first 300 free, each with a reason to write.
+Describe who you sell to, and get your first 300 verified contacts free, each with a reason to write.
 ```

@@ -22,7 +22,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -43,12 +43,6 @@
       "claim": "Essential $3,000 to $6,500 a year, Advanced $8,000 to $18,500 a year, Enterprise custom; billed annually; HubSpot integration; chapters",
       "status": "supported",
       "evidence": "https://www.glueup.com/pricing"
-    },
-    {
-      "id": "hs-np",
-      "claim": "40% discount for nonprofits",
-      "status": "supported",
-      "evidence": "https://www.hubspot.com/nonprofits"
     },
     {
       "id": "sf-np",
@@ -79,6 +73,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-wildapricot",
+      "claim": "WildApricot: 500 contacts $154 a month, or $138.60 a month pre-paid for 1 year; every plan has the same features: automatic renewals and reminders, online and recurring payments, donations, event registration and waitlists, directory, website builder, email sequences, online store with members-only prices, admin and member apps, free onboarding. Steps at 100, 250, 500, 2,000",
+      "status": "supported",
+      "evidence": "https://www.wildapricot.com/pricing (read December 30, 2026, sizes chosen in a browser)"
+    },
+    {
+      "id": "features-glue-up",
+      "claim": "Glue Up Essential: membership, events, CRM and email, payments and invoicing, newsletters; Advanced: automation and reporting; power-ups: chapters, certification credits, community, integrations with QuickBooks, Xero and Sage; HubSpot integration; training at onboarding",
+      "status": "supported",
+      "evidence": "https://www.glueup.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "hs-np",
+      "claim": "40% discount for registered nonprofits in North America, Australia or New Zealand that are new customers on a yearly contract; Professional and Enterprise only, Starter excluded",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/nonprofits (read December 30, 2026)"
+    },
+    {
+      "id": "sf-pou",
+      "claim": "Power of Us: each approved nonprofit receives 10 Nonprofit Cloud Core licenses at no cost; US applicants need a 501(c)(3) or 501(c)(4) IRS determination letter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/company/power-of-us/?bc=OTH (read December 30, 2026)"
+    },
+    {
+      "id": "irs-c6",
+      "claim": "Section 501(c)(6) covers business leagues and chambers of commerce",
+      "status": "supported",
+      "evidence": "https://www.irs.gov/charities-non-profits/other-non-profits/business-leagues (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Zoho CRM Standard $14 a user a month billed yearly; web forms on every plan",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "mem-examples",
+      "claim": "Eleven badges, 200 people at check-in, a site from 2014, 900 survey downloads, six people at a conference, eleven regions, 20 members as a test, fifty phone calls, ten volunteers, reminder number four",
+      "status": "example",
+      "evidence": "sample situations and our own suggestions"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Contact history: notes, follow-ups, meetings, and emails on one page; Team sharing: share your notes and choose who sees what; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Pipelines: track each lead from start to close; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Flow Builder: for automations, with 5 flows on Pro Suite; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; API access: a paid extra on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

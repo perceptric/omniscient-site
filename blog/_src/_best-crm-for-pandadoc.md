@@ -5,106 +5,165 @@ target_keyword: "crm for pandadoc"
 meta_description: "Compare 9 CRMs for PandaDoc users. See which build a quote from the deal, which show if it was opened, what four people pay, and which PandaDoc plan you need."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Your quote went out with last year's price on it. We compare 9 CRMs by how much of a PandaDoc document they fill in and what they tell you after."
+updated: 2026-12-30
+summary: "The 9 best CRMs for PandaDoc, what each connection fills in and tells you afterward, and what a team of four would pay."
 ---
 
 # 9 Best CRMs for PandaDoc Users (2027)
 
-Every company that sends quotes has a story about the wrong name. It usually goes like this: a beautiful document, twelve pages, a nice photo on the front, and "Prepared for Marcus" at the top. The client was called Diane.
+You've just sent a client a quote for $1,850. It looks fantastic. There's a photo on the front and everything.
 
-Marcus was last week's client. Somebody copied the file.
+It was supposed to say $18,500.
 
-When PandaDoc is connected to your CRM, the name, the company, the products and the price come from the deal. Nobody copies anything. And when Diane opens it at 9:40 at night, the CRM can tell you that, too.
+If you've done this, I'm sorry, and you're in good company. Prices get typed into the CRM, then typed again into the quote, and somewhere in between a zero wanders off. It's really hard to email somebody and explain that their bargain was a typo.
 
-We compared 9 CRMs for a team of four that sends quotes every week. Omniscient, which we make, is on the list, and it doesn't connect to PandaDoc. We'll explain where that matters, and where it doesn't.
+When PandaDoc is connected to your CRM, you skip the second round of typing. The client's name, the products, and the price come straight from the deal. And once the quote is out, the CRM can show you if it's been opened or signed.
 
-## The plan you need, before anything else
+Some connections do all of that, though, and some only do a small piece. So I'll go over 9 CRMs for PandaDoc users, what each one really does, and what a team of four would pay.
 
-PandaDoc keeps its CRM connections in the Business plan, which is $49 a seat each month on yearly billing. Starter, at $19, has the editor and signatures. So for four people the connection itself costs you $120 a month more. Salesforce is another paid add-on after that.
+We make Omniscient, which is number three here. It doesn't connect to PandaDoc, so if you send a lot of quotes, I'll be sending you to somebody else. I'll explain when it still makes sense.
 
-Do all four send documents? If two of you write the quotes and two only sell, buy two seats.
+## What to look for in a CRM for PandaDoc
+
+A good connection does three jobs:
 
 ```graphic
 kind: cards
-# What a good connection does
-> Look for all three
-doc | Fills in the document | Name, company, products and price come from the deal. | [= Before you send]
-search | Shows what happened to it | Sent, opened, signed, visible on the deal page. | [= While you wait]
-check | Moves the deal when it's signed | The stage changes and the next person hears about it. | [= After the yes]
+# What a good PandaDoc connection does
+> Before, during and after the quote
+doc | Fills in the document | The name, company, products and price come from the deal. | [= Before you send]
+search | Shows what happened to it | You can see if it's sent, opened or signed, right on the deal. | [= While you wait]
+check | Updates the deal when it's signed | The next person hears about it and can get started. | [= After the yes]
 ```
 
-## The 9 best CRMs for PandaDoc users
+There are three more things I'd ask about:
+
+- **Where do your prices live?** If you sell from a price list, you want products to come over as well as the client's name. If every job is priced by hand, a name and a total might be plenty.
+- **How many people send documents?** Everyone who sells needs the CRM. Only the ones who create documents need a PandaDoc seat.
+- **Who built the connection?** Some are made by PandaDoc, some by the CRM, and some run through Zapier, which is a tool that passes information between apps. It tells you who to ask when something's stuck.
+
+### Which PandaDoc plan do you need?
+
+Check this one first, because it can cost more than the CRM. PandaDoc lists CRM connections from its [Business plan](https://www.pandadoc.com/pricing/), at $49 per seat a month when you pay yearly. Starter is $19, and CRM connections aren't on its list. For Salesforce, there's a paid add-on on top.
+
+For four people, that's $120 a month more than Starter. So if only two of you write the quotes, ask if two seats will do.
+
+Throughout this post, let's say you run a company that builds playgrounds for schools. There are four of you, and every quote has a slide, some swings, a lot of rubber flooring, and a principal who needs to show it to the board.
+
+## 9 best CRMs for PandaDoc in 2027
+
+Here are the best CRMs for PandaDoc users:
+
+```tools
+Tool | Domain | PandaDoc connection | Four people a month | Best for
+HubSpot | hubspot.com | Inside HubSpot, syncs both ways | [$80](https://www.hubspot.com/products/sales) | Quotes with lots of products
+Pipedrive | pipedrive.com | Inside Pipedrive, with statuses | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Straightforward sales
+Omniscient | tryomniscient.com | None, you save the link | [$556](/pricing/) | The work around the quote
+Attio | attio.com | Editor and status on the deal | [$145](https://attio.com/pricing) | Startups
+Nutshell | nutshell.com | Built in, signing updates the lead | [$52](https://www.nutshell.com/pricing) | Help with the setup
+Salesforce | salesforce.com | Inside Salesforce, paid add-on | [$400](https://www.salesforce.com/sales/pricing/) | Approvals
+Zoho CRM | zoho.com | Inside Zoho, with statuses | [See Zoho](https://www.zoho.com/crm/zohocrm-pricing.html) | Zoho companies
+Freshsales | freshsales.io | Inside Freshsales, with statuses | [$36](https://www.freshworks.com/crm/pricing/) | Calling about the quote
+folk | folk.app | Create from a contact | [$192](https://www.folk.app/pricing) | Small studios
+```
+
+Those prices are for the CRM only. PandaDoc is extra.
+
+Okay, let's get into each one.
 
 ### 1. HubSpot
 
-**Best for:** quotes with lots of lines
+- **Best for:** Quotes with lots of products on them
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** Your products stay the same in both places
 
-PandaDoc sits inside HubSpot. You open the deal, press create, and the document is made there, with data flowing both ways. For companies with bundles, discounts and rules about who may give them, there's a bigger quoting product that also runs inside HubSpot.
+PandaDoc works right inside HubSpot. You open the deal, create a proposal from it, and the details fill in. The sync goes both ways, so the products on the deal and the products in the quote stay in step.
 
-It's one of the deepest connections PandaDoc has, and you notice.
+For our playground quote, that's a big help. If the school swaps the blue slide for the longer one, you don't have to remember to change it twice. And you can follow the document's progress on the contact, the company, or the deal.
 
-**Pros:**
+There's a bigger product called PandaDoc CPQ for HubSpot, too. CPQ stands for "configure, price, quote", and it means you can set rules, like which items go together and who's allowed to give a discount. You probably won't need it until your price list gets complicated.
 
-- Create the document from the deal
-- Data goes both ways
-- Room to grow into complex quoting
+Here are HubSpot's main features:
 
-**Cons:**
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email tracking:** get a notification when someone opens your email
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- HubSpot has quotes of its own, so choose one
-- Four people need paid seats
-- The advanced quoting is an extra
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- You can create and track a quote without leaving the deal
+- Data goes both ways, products included
+- There's room to grow into more complicated pricing
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Four people pay:** $80 a month on Starter
+- Four people need paid seats, since the free plan stops at two users
+- The CPQ product is separate
+- Sequences are on Professional, from $100 a seat plus $1,500 for onboarding
+
+Overall, it's my first pick for PandaDoc if your quotes have a lot of lines. Four people on Starter would pay $80 a month, plus PandaDoc.
 
 ### 2. Pipedrive
 
-**Best for:** sellers who want it simple
+- **Best for:** Sales teams that want to keep things easy
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can see who opened the quote, and when
 
-Pipedrive is one of the three CRMs PandaDoc is embedded in. The quote is made from the deal and stays with it. There's a new quoting add-on inside Pipedrive as well, for people with real price lists.
+Pipedrive is another one that PandaDoc is built into. You make the document from a deal, a contact, or a company. The contact details, products, and prices fill in on their own, and the client can sign on any device.
 
-We like it for trades, events and studios. Big board, big button, quote out before lunch.
+The tracking is really useful here. You can see when somebody opened it, looked at it, or left a comment. So if the principal opens your quote three times on Thursday, Friday is probably a good day to call.
 
-**Pros:**
+You'll add PandaDoc's browser add-on to get going, and its page says you can set it up in minutes without any coding. There's a CPQ version for Pipedrive as well.
 
-- Documents made from the deal
-- Easy to see what's waiting for an answer
-- Good on a phone
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
 
-- Two separate bills
-- Automations start on Growth
-- Product lists are basic
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- Quotes start from the deal
+- You can see which quotes are waiting for an answer
+- It's really easy to learn
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Four people pay:** compare its four plans with a trial
+- Automations and email sync start on Growth
+- It's a second bill next to PandaDoc
+- AI email writing starts on Premium
+
+Overall, if you want a sales board with quotes attached and not much else, this is it. I couldn't confirm its prices because the page blocks automated readers, but you can try it for 14 days without a card.
 
 ### 3. Omniscient
 
-**Best for:** everything that happens around the quote
+- **Best for:** Getting to the quote, and following up after it
+- **Pricing:** Pro is $139 per seat a month, billed yearly, and plans start at $39
+- **What I like:** You can look up what the client agreed to before you type a price
 
-Omniscient has no PandaDoc connection. You'd make the document in PandaDoc and paste the link on the deal. If you send thirty quotes a week, that gets old, and you should choose HubSpot or Pipedrive.
+[Omniscient](/) doesn't have a PandaDoc connection. You'd make the document in PandaDoc and save its link on the deal. If you send 30 quotes a week, please don't do that to yourself. Go with HubSpot or Pipedrive.
 
-If you send three, the quote isn't the hard part. Getting to it is, and so is the silence after. Otto reads the call, so the agreed price and date are on the deal, with the sentence next to it. And when a client goes quiet after you've sent the document, it shows you and drafts a friendly nudge.
+But if you send three a week, the quote itself may not be the slow part. It's everything around it. What did the school say about the budget? Did they want the swings or not? Who else has to approve it?
 
-![What the client agreed to in the call, found by Otto in Omniscient](/assets/blog/product/otto-what-they-agreed.webp "Check what was agreed before you type the price")
+On Pro, Otto (that's our AI agent) writes up your calls and suggests changes to the deal, with the client's own words beside each one. And you can ask it a question before you write the quote:
 
-When a client replies about the quote, the Chrome extension shows everyone in that Gmail thread, so you can see who else is part of the decision.
+![What the client agreed to in the call, found by Otto in Omniscient](/assets/blog/product/otto-what-they-agreed.webp "Check what was agreed before you put a price on it")
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The side panel, open next to Gmail")
+When the client writes back, the Chrome extension shows you everybody in that email thread. That's often how you find out there's a school board treasurer.
+
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "See everyone in the thread, right next to your email")
+
+You can also set up a [workflow](/product/workflows/) that waits a few days after you send a quote. If they haven't replied, it sends your team's own follow-up from your mailbox.
 
 Here are Omniscient's main features:
 
@@ -126,255 +185,285 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [Call notes](/product/meetings/) with the client's own words, on Pro
+- Follow-ups that stop when somebody replies
+- It [finds new clients](/product/find-leads/) to send quotes to
+
+Here are some cons:
+
+- There's no PandaDoc connection
+- You won't see opens and signatures on the deal
+- Four people on Pro is $556 a month, the highest total in our chart
+
+Overall, try this one if you'd like more people to quote for and a better handle on what they said. If typing up documents is what's eating your week, one of the others will help you more.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-pandadoc&start=crm
 ```
 
-**Pros:**
-
-- [Finds what was agreed in the call](/product/meetings/)
-- Writes the follow-up for you
-- [Fills the pipeline as well](/product/find-leads/)
-
-**Cons:**
-
-- No PandaDoc connection
-- You paste the link yourself
-- The highest total in our price chart
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Four people pay:** $556 a month on Pro, for the call notes and nudges
-
 ### 4. Attio
 
-**Best for:** startups that want the status on the page
+- **Best for:** Startups that want everything on one page
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
+- **What I like:** A small widget tells you where the document is
 
-Attio built its PandaDoc app itself. Open a deal, choose a template and the people who'll receive it, change what you need, send. A small widget on the deal says where the document is right now.
+Attio built its PandaDoc app itself. You open a deal, choose a template, pick who gets it, and edit the document right there in Attio. You don't have to go over to PandaDoc at all.
 
-There's no opening another tab to check. That's a small thing you'll do forty times a month.
+Then you can add a widget to your deal page that shows the document's status. It sounds like a small thing, but I think it's the part you'd use the most. You glance at the deal, you see where the quote is, and you get on with your day.
 
-**Pros:**
+Here are Attio's main features:
 
-- Editor inside the deal
-- Status widget
-- App made and kept up by Attio
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-**Cons:**
+Here are some things I like about Attio:
 
-- Four people is just past the free plan
-- You set up your own fields
-- Works from deals, so you need to keep them
+- The PandaDoc editor opens inside the deal
+- The status is always on the page
+- Attio makes the app itself
 
-**Pricing (billed yearly):**
+Here are some cons:
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+- Four people is one too many for the free plan
+- The app works from deals, so you'll want to keep those up to date
+- Sequences and call notes need Pro, at $100 a month with one seat
 
-**Four people pay:** $145 a month on Plus
+Overall, it's a lovely setup for a young company with a few good templates. Four people on Plus would pay $145 a month.
 
 ### 5. Nutshell
 
-**Best for:** getting it set up by someone else
+- **Best for:** Teams that would like somebody else to set it up
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+- **What I like:** Nutshell pays for the Zapier part
 
-Products, value, name, address and phone go from Nutshell into the document. When it's signed, the lead is updated and the signature is logged. And here's the kind part: Nutshell sets up the automatic bits for you and pays for the Zapier account behind them.
+You can create, send, and track quotes from inside Nutshell. The name, address, phone number, products, and value go from your lead into the document. When it's signed, the lead gets updated and the signature is logged.
 
-It works on every Nutshell plan. For a small team that sends normal quotes, that's a lot for $13 a person.
+Some of that runs on Zapier behind the scenes. But Nutshell sets it up, looks after it, and covers the cost, so you just connect your two accounts. That's really kind of them, and you don't see it often.
 
-**Pros:**
+It works on every Nutshell plan. One thing to ask about is the PandaDoc side. Nutshell's page mentions PandaDoc's $19 plan, while PandaDoc lists CRM connections from Business at $49. I'd get that answered before you pay for four seats.
 
-- Signed documents update the lead
+Here are Nutshell's main features:
+
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+- **Free help:** live support, onboarding, and moving your data over
+
+Here are some things I like about Nutshell:
+
+- A signed document updates the lead for you
 - They do the setup
-- Included on every plan
+- The PandaDoc connection is on every plan
 
-**Cons:**
+Here are some cons:
 
-- 100 open leads on Foundation
-- Design from another decade
-- Sales automation starts on Pro
+- Foundation only holds 100 open leads
+- Sales automation starts on Pro, at $42
+- Activity reports start on Growth
 
-**Pricing (per user, billed yearly):**
-
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
-
-**Four people pay:** $52 a month on Foundation
+Overall, it's great value if your quotes are pretty normal and nobody on your team wants to be "the integrations person". Four people pay $52 a month on Foundation.
 
 ### 6. Salesforce
 
-**Best for:** companies where three people approve a discount
+- **Best for:** Companies where a discount needs three signatures
+- **Pricing:** Starter is $25 per user a month, Pro Suite is $100, billed yearly
+- **What I like:** Changes in either tool show up in the other
 
-PandaDoc runs inside Salesforce, though you pay PandaDoc extra for it. In return your documents follow the same approvals and permissions as everything else.
+PandaDoc works inside Salesforce too. You can create, send, and track documents there, and the two keep each other up to date. PandaDoc's own quoting product for Salesforce adds pricing rules and approvals.
 
-If you don't have approvals, you don't need this one.
+You'll pay a bit extra for it, though. The Salesforce connection is a paid add-on on PandaDoc's side, even on Business. So get a quote for the quote software.
 
-**Pros:**
+If your playground company has regional managers and a legal team, it's a good fit. If it's four people and a van, you'll spend more time looking after Salesforce than building slides.
 
-- Fits strict approval rules
-- Deals of any size
-- Everything reportable
+Here are Salesforce's main features:
 
-**Cons:**
+- **Quotes and forecasting:** from Pro Suite
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-- A paid add-on from PandaDoc
+Here are some things I like about Salesforce:
+
+- It suits companies with strict approval rules
+- The data syncs in both directions
+- You can see who's looking at your documents, and when
+
+Here are some cons:
+
+- The connection costs extra
 - Quotes in Salesforce itself start on Pro Suite
-- Needs somebody to run it
+- Somebody has to run it
 
-**Pricing (per user):**
-
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
-
-**Four people pay:** $400 a month on Pro Suite
+Overall, get it if you already have Salesforce, or if you're big enough to need the rules. Four people on Pro Suite would pay $400 a month before PandaDoc.
 
 ### 7. Zoho CRM
 
-**Best for:** companies already using Zoho for the books
+- **Best for:** Companies that already use other Zoho apps
+- **Pricing:** Free for up to three users, and [see Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **What I like:** Your contacts get added as signers for you
 
-PandaDoc lists Zoho among its own connections, and Zapier has one, too. You can make, send and follow documents from the deal.
+PandaDoc has its own connection for Zoho CRM. You create the document from a deal or an account, and the customer, product, and price details fill in. It even works with your custom fields. The people on the deal are added as signers, so you don't have to look them up.
 
-Check Zoho's own signing and invoice apps before you pay for both. They're plainer, and they might be enough.
+You'll get a notification when the document is opened, viewed, or completed, and you can see that in Zoho.
 
-**Pros:**
+Zoho makes a lot of apps. Before you pay for PandaDoc and Zoho, take a look at what's in the Zoho plan you already have. You might not need both.
 
-- A connection from PandaDoc itself
-- Close to the invoice in Zoho
-- Lots of features for the money
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Sales forecasting:** from Standard
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- Zoho has a rival for every PandaDoc feature
-- The fourth person needs a paid plan
-- Takes patience to set up
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- The connection fills in products and prices
+- Signers are added automatically
+- The free plan covers three people
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Four people pay:** the free plan ends at three
+- Your fourth person needs a paid plan
+- The AI features start on Professional
+- There's a lot to set up at the beginning
+
+Overall, it's a solid choice if Zoho is already part of your day. If it isn't, HubSpot or Pipedrive will feel friendlier.
 
 ### 8. Freshsales
 
-**Best for:** sellers who phone about the quote
+- **Best for:** People who'd rather call about the quote
+- **Pricing:** Growth is $9 per user a month, billed yearly
+- **What I like:** The phone is built in
 
-PandaDoc has a Freshsales connection, and Freshsales has a phone built in. Quote out on Monday, call on Wednesday, all from one page.
+You send the quote on Monday. You see that it's been opened on Tuesday. On Wednesday you call, and you don't need another app for it, because Freshsales has a phone, chat, and email built in.
 
-At $9 a person it's also the cheapest paid plan here.
+The PandaDoc connection fills your template with details from Freshsales and lets you know when somebody opens or approves the document. You can follow the status from your CRM.
 
-**Pros:**
+It's also the lowest price in this list. For $36 a month, all four of our playground builders get a seat.
 
-- Phone, chat and email included
-- Low price
-- Connection from PandaDoc
+Here are Freshsales' main features:
 
-**Cons:**
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** see who to call first, from Pro
+- **Deal insights and territories:** from Pro
+- **Forecasting insights:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-- Sequences and scoring wait on Pro
-- Fewer add-ons than HubSpot
-- Reports are average
+Here are some things I like about Freshsales:
 
-**Pricing (per user, billed yearly):**
+- Phone, chat, and email from the first plan
+- You can track documents without leaving the CRM
+- It costs less than most team lunches
 
-- Growth: [$9/month](https://www.freshworks.com/crm/pricing/)
-- Pro: $39/month
-- Enterprise: $59/month
+Here are some cons:
 
-**Four people pay:** $36 a month on Growth
+- Sequences and contact scoring start on Pro, at $39
+- Forecasting insights are on Enterprise
+- Bot sessions cost extra once you've used the first 500
+
+Overall, it's the budget pick, and a good one if your quotes tend to get signed after a phone call.
 
 ### 9. folk
 
-**Best for:** studios that send one lovely document a week
+- **Best for:** Studios that send one careful proposal at a time
+- **Pricing:** Premium is $48 per user a month, billed yearly
+- **What I like:** It's good at remembering people
 
-folk can start a PandaDoc document with the details of the person you picked. It suits work that comes from relationships: an architect, a photographer, a small agency.
+With folk, you can create a PandaDoc document filled with a contact's or company's details. It's a small connection. You get the right name, company, and address on the page, and PandaDoc does the rest.
 
-You won't get product lists or discount rules. You will get Diane's name right.
+That's enough for a lot of businesses. If you're an architect or a photographer, you might send one proposal a week, and it's different every time. You don't need a price list. You need to spell the client's name right.
 
-**Pros:**
+You connect it with a folk API key, which is a kind of password that lets two apps talk. API access starts on Premium, so plan for that one and not the $24 Standard plan.
 
-- Documents from the person's page
-- Friendly and quick
-- Good memory for people
+Here are folk's main features:
 
-**Cons:**
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-- Deals start on Premium
-- Not for long price lists
-- Light on reports
+Here are some things I like about folk:
 
-**Pricing (per user, billed yearly):**
+- Contacts and companies fill in your templates
+- It's friendly and quick to pick up
+- It syncs with WhatsApp as well as email
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Here are some cons:
 
-**Four people pay:** $192 a month on Premium
+- Deals and the API need Premium
+- Its page doesn't mention products or signed statuses coming back
+- There's a 14-day trial, but no free plan
 
-## Next to each other
+Overall, it's a nice match for a small studio that runs on relationships. For quotes with 20 lines, go with one of the first two.
 
-```tools
-Tool | Domain | PandaDoc connection | Four people a month | Best for
-HubSpot | hubspot.com | Embedded, both ways | $80 | Bigger quotes
-Pipedrive | pipedrive.com | Embedded | See Pipedrive's site | Simple sales
-Omniscient | tryomniscient.com | None, paste the link | $556 | Before and after the quote
-Attio | attio.com | Editor and status on the deal | $145 | Startups
-Nutshell | nutshell.com | Built in, signing updates the lead | $52 | Help with setup
-Salesforce | salesforce.com | Embedded, paid add-on | $400 | Approvals
-Zoho CRM | zoho.com | PandaDoc's own | See Zoho's site | Zoho companies
-Freshsales | freshsales.io | PandaDoc's own | $36 | Phoning after
-folk | folk.app | Create from a person | $192 | Small studios
-```
+## How much does a CRM for PandaDoc cost?
+
+Here's the CRM bill for our four playground builders each month:
 
 ![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-pandadoc/four-people.svg)
 
-Add PandaDoc Business on top, at $49 for each person who sends.
+These are the plans I'd look at first: Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio, and Premium for folk. Omniscient is on Pro, because that's where the call notes are. On our Email plan it'd be $156.
 
-## Clean these up before you connect
+Then add PandaDoc Business, at $49 for each person who makes documents. For two people, that's $98.
 
-A connection copies what's there. If the deal says "Acme test 2", so will the front page.
+## How to connect PandaDoc to your CRM
+
+The connection will copy whatever's in your CRM. If a deal is called "school thing TEST 2", that's what'll be on the front page. So I'd tidy up a little first:
 
 ```steps
-1. Company names: Write them the way the client does. They'll be in large letters.
-2. Products and prices: One list, one owner, old prices deleted.
-3. The person who signs: Often not the one you talk to. Give them their own contact.
-4. The close date: If it's in the past, the document may say so.
+1. Fix your company names: Write them the way the client writes them. They'll be in big letters.
+2. Clean up your price list: Keep one list, give it one owner and delete last year's prices.
+3. Add the person who signs: It's often not the person you've been talking to, so give them their own contact.
+4. Match the fields: Connect your deal fields to the blanks in one template. Start with your most common one.
+5. Send one to yourself: Open it on your phone, sign it and check what happens on the deal.
 ```
 
-Then make a quote for yourself. Read it on your phone, because that's where Diane will.
+That last step is where you'll catch the missing zero. I'd do it again every time you change a template.
 
-## Conclusion
+## Which CRM is best for PandaDoc?
 
-For most teams of four, HubSpot or Pipedrive is the easy answer, because PandaDoc lives inside both. Attio is lovely if you're a startup, and Nutshell is a bargain with a helping hand.
+For most small teams, I'd go with HubSpot or Pipedrive. PandaDoc works inside both of them, and you can go from a deal to a sent quote without copying anything. Attio is a great option for startups, and Nutshell is hard to beat if you'd like help with the setup. If you're on a tight budget, have a look at Freshsales.
 
-If you send only a few documents and lose them in the silence afterwards, the connection isn't your problem. [Try Omniscient](/) and see who's been quiet since your last quote.
+And if you only send a few quotes and you'd like more people to send them to, try [Omniscient](/). You'll still make the document in PandaDoc, but you'll know what to put in it.
 
-**Read more:** our [Pipedrive review](/blog/pipedrive-review/), or [Attio's pricing](/blog/attio-pricing/).
+Here are a few more posts you might like:
+
+- [Pipedrive review](/blog/pipedrive-review/)
+- [Attio pricing](/blog/attio-pricing/)
 
 ```faq
 Q: Which CRMs does PandaDoc integrate with?
-A: It's embedded in HubSpot, Salesforce and Pipedrive, and lists Zoho, Freshsales, Insightly, Nutshell, ActiveCampaign and Brevo. Attio and folk have built their own connections.
-
+A: It works inside HubSpot, Salesforce and Pipedrive, and it also lists Zoho, Freshsales, Insightly, Nutshell, ActiveCampaign and Brevo. Attio and folk have PandaDoc connections too.
 Q: Do I need PandaDoc Business for a CRM connection?
-A: PandaDoc lists CRM integrations from the Business plan, at $49 a seat a month billed yearly. Salesforce is a paid add-on.
-
-Q: Can a signed document move my deal?
-A: In Nutshell a signed document updates the lead. In other CRMs you can build it with an automation or Zapier.
-
+A: PandaDoc lists CRM integrations from the Business plan, at $49 a seat a month billed yearly. The Salesforce connection is a paid add-on on top of that.
+Q: Can a signed document update my deal?
+A: Yes, in some CRMs. In Nutshell, a signed document updates the lead and logs an activity. In others, you can set up an automation or use Zapier.
 Q: Does Omniscient work with PandaDoc?
-A: There's no connection today. You can keep the document's link on the deal, and Otto helps with the call before it and the follow-up after.
+A: There's no connection today. You can save the document's link on the deal, and Otto helps with the call before the quote and the follow-up after it.
 ```
 
 ```cta
-See which clients went quiet after your last quote, and send a good follow-up today. Free for 14 days.
+Know what every client asked for before you write the quote. Try everything in Omniscient Pro free for 14 days.
 ```

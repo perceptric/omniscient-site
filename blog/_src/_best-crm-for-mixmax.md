@@ -5,187 +5,282 @@ target_keyword: "crm for mixmax"
 meta_description: "Compare 8 CRMs for Mixmax users. See which show the record beside your Gmail, which log every email for you, and what a team of three would pay a month."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "If your day happens in Gmail, the CRM should come to you. We compare 8 CRMs by how little you have to leave your inbox."
+updated: 2026-12-30
+summary: "The 8 best CRMs for Mixmax, which ones log your emails for you, and what three people would pay for both."
 ---
 
 # 8 Best CRMs for Mixmax Users (2027)
 
-Mixmax people have a type. They have 40 tabs open, 39 of them are Gmail, and the last one is the CRM their boss asked them to update on Friday.
+It's Friday, 4:40 in the afternoon. A reminder pops up on your screen: "Update CRM".
 
-We like these people. We also think the boss has a point. If the only record of a customer is in your inbox, then nobody can help them while you're on a beach.
+You snooze it. You've been in Gmail since breakfast, you've sent 60 emails with Mixmax, and you know exactly where every deal stands. It's all in your head. Why would you type it out for a piece of software?
 
-The good news is that Mixmax can do most of the updating. In the right CRM, your emails are logged, the contact's details sit next to the message, and moving a deal can start a sequence. In the wrong one you'll keep that 40th tab.
+Then you go on vacation, and a customer writes to your coworker. She searches the CRM and finds one note from you. It says "good call!!"
 
-We compared 8 CRMs for three people who work in Gmail all day. One is Omniscient, which we make.
+So yes, your boss has a point about the CRM. But you have a point as well, because nobody should spend Friday afternoon copying emails from one tab to another. Mixmax can do a lot of that for you if you pair it with the right CRM.
 
-## What you want from the pair
+I'll go over the 8 best CRMs for people who work in Gmail with Mixmax all day. You'll see which ones show the customer's details next to your email, which ones log things for you, and what it all costs for three people.
+
+And since you'll notice it anyway: number six, Omniscient, is made by us. It does much of what Mixmax does, so there's a real choice to make there, and I'll help you make it.
+
+## What should Mixmax and your CRM do together?
+
+Mixmax sends, tracks, and schedules your emails from Gmail. The CRM remembers who everyone is and where the deals are. Between them, there are four things you might want:
 
 ```graphic
 kind: rows
-# Four things, from must to nice
-> All possible today, though not in every CRM
-Emails and replies log themselves | [+ Must] | HubSpot, Salesforce, Pipedrive, Copper, monday CRM, Insightly
-You see the record beside the email | [+ Must] | HubSpot and Salesforce
+# Four things to look for
+> From the most useful to the nice-to-have
+Your emails log themselves | [+ Must have] | HubSpot and Salesforce directly, others with Zapier
+You see the customer beside the email | [+ Must have] | HubSpot and Salesforce
 CRM contacts can join a sequence | [~ Useful] | All seven that connect
-A deal moves and a sequence starts | [= Nice] | Salesforce rules, Attio automations
+A deal moves and a sequence starts | [= Nice] | Attio's workflows
 ```
 
-## The 8 best CRMs for Mixmax users
+A sequence, by the way, is a series of emails that goes out on its own until someone answers.
+
+There's one detail I'd look at closely. On Mixmax's integrations page, only HubSpot and Salesforce have a connection of their own. Copper, Pipedrive, monday, and Insightly are all marked "With Zapier". Zapier passes information from one app to another, and it works fine, but it's one more thing to set up and maybe one more bill.
+
+## What to look for in a CRM for Mixmax
+
+Before you go shopping, think about these:
+
+- **How much you'll have to leave Gmail:** This is the big one. If you never open the CRM, it's the same as not having one.
+- **What gets logged:** Sent emails are good. Replies are better. Opens for every single newsletter are a bit much.
+- **Whose account it uses:** Some connections run on one person's Mixmax login. Find out what happens when that person leaves.
+- **Google and Microsoft:** Mixmax is made for Gmail. If half your team is on Outlook, that changes the list.
+- **The total bill:** You'll be paying for two tools per person.
+
+Here we go.
+
+## 8 best CRMs for Mixmax users in 2027
+
+These are the best CRMs to use with Mixmax:
+
+```tools
+Tool | Domain | With Mixmax | Three people a month | Best for
+HubSpot | hubspot.com | Sidebar, logging, and lists | [$60](https://www.hubspot.com/products/sales) | Most Gmail teams
+Salesforce | salesforce.com | Sidebar, edits, and rules | [$300](https://www.salesforce.com/sales/pricing/) | People who avoid Salesforce
+Copper | copper.com | Sequences and logging, by Zapier | [$177](https://www.copper.com/pricing) | Google Workspace
+Pipedrive | pipedrive.com | Sequences and logging, by Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Watching deals
+Attio | attio.com | Deal changes start sequences | [$0](https://attio.com/pricing) | Startups
+Omniscient | tryomniscient.com | Does both jobs itself | [$117](/pricing/) | One tool for both
+monday CRM | monday.com | Sequences and logging, by Zapier | [$36](https://mondaycrm.ai/pricing) | Projects
+Insightly | insightly.com | Sequences and logging, by Zapier | [From $29 a user](https://www.insightly.com/pricing/) | Service companies
+```
 
 ### 1. HubSpot
 
-**Best for:** getting out of the 40th tab
+- **Best for:** Most teams that live in Gmail
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** That Friday reminder can go away
 
-Open an email and HubSpot's details are in the sidebar, last activity included. Send, and it's logged on the contact, the company and the deal. HubSpot lists can go straight into a Mixmax sequence, with your fields filled in.
+Open an email from a customer, and the Mixmax sidebar shows you what HubSpot knows about them, including when you last talked. Hit send, and the email gets logged on the contact, their company, and the deal.
 
-HubSpot has email tools of its own. They cost $100 a seat once you want sequences, so for three people who already like Mixmax, the free or Starter plan is plenty.
+You didn't do anything. You wrote an email, which you were going to do anyway.
 
-**Pros:**
+You can also open your HubSpot lists in Mixmax and put people into a sequence, with details from HubSpot filled into the message.
 
-- Record beside the email
-- Logs to contact, company and deal
-- Lists into sequences
+HubSpot has its own sequences, but they're on Professional. You've already got those in Mixmax, so three people can stay on Starter for $60 a month.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- The third person needs a paid plan
-- Two tools that can both track opens, so turn one off
-- Upgrade reminders
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- You see the customer's details right beside the email
+- Emails are logged on the contact, the company, and the deal
+- Your HubSpot lists can go into Mixmax sequences
 
-**Three people pay:** $60 a month on Starter
+Here are some cons:
+
+- Your third person needs a paid plan
+- Both tools can track opens, so switch one of them off
+- Its own sequences and forecast cost from $100 a seat plus $1,500 for onboarding
+
+Overall, start here unless you have a good reason not to. It asks the least of you, and on a Friday that's worth a lot.
 
 ### 2. Salesforce
 
-**Best for:** people who have Salesforce and avoid it
+- **Best for:** People who have Salesforce and avoid it
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
+- **What I like:** You can update it without opening it
 
-This is where Mixmax goes deepest. You can change fields and statuses from the sidebar. Someone new writes to you, and Mixmax can create the lead. Small rules do the boring parts: when they reply, change the status and tell the account manager.
+Plenty of companies have Salesforce because someone upstairs needs it. The people who write the emails mostly just hear about it.
 
-There are also more than 30 ready reports, for the day someone asks what you did all quarter.
+If that's you, Mixmax makes it a lot easier to live with. You see the Salesforce record next to the email, and you can change fields and statuses right there. When someone new writes to you, Mixmax can create them as a lead or a contact.
 
-**Pros:**
+You can set up small rules too. Say a prospect replies: the status changes, and the account manager gets a message. And if someone asks what you did all quarter, there are more than 30 ready-made reports to hand over.
 
-- Change records without leaving Gmail
-- Creates leads from new people
-- Rules and reports
+Here are Salesforce's main features:
 
-**Cons:**
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Slack:** included with Starter at no extra cost
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-- You still need somebody to run Salesforce
-- Pro Suite is $100 a person
-- Extra Salesforce reporting may cost more in Mixmax
+Here are some things I like about Salesforce:
 
-**Pricing (per user):**
+- You can edit records from Gmail
+- New people become leads or contacts for you
+- Rules can take care of the boring updates
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+Here are some cons:
 
-**Three people pay:** $300 a month on Pro Suite
+- Three people on Pro Suite pay $300 a month
+- API access is an extra on Pro Suite and isn't on Starter, so ask Mixmax which plan you need
+- Somebody still has to look after Salesforce itself
+
+Overall, if your company's on Salesforce, get Mixmax connected this week. If you're choosing a CRM from scratch for three people, I'd go for something smaller.
 
 ### 3. Copper
 
-**Best for:** Google people through and through
+- **Best for:** Teams that use Google for everything
+- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
+- **What I like:** It feels like Google made it
 
-Copper is a CRM made for Google Workspace, and it lives in Gmail like Mixmax does. Your Copper contacts can join a sequence by themselves, and what happens is written back.
+Copper lives inside Gmail and Google Calendar, a bit like Mixmax does. So neither of them asks you to go anywhere.
 
-Two sidebars in one inbox can feel crowded. Give each a job: Copper for who they are, Mixmax for what you send.
+With Zapier in between, your Copper contacts can join a Mixmax sequence, and what you send goes back to Copper.
 
-**Pros:**
+You will end up with two helpers in one inbox, though, and that can feel like two people talking to you at once. I'd give each a job. Copper tells you who this is, and Mixmax handles what you send them.
 
-- Feels like part of Google
-- Contacts join sequences on their own
-- Activity comes back
+Here are Copper's main features:
 
-**Cons:**
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Task automation:** creates your to-dos for you, on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
 
-- Sales features start on Professional
-- Two sidebars
-- 2,500 contacts on Basic
+Here are some things I like about Copper:
 
-**Pricing (per seat, billed yearly):**
+- You can see and update the CRM from Gmail
+- Files and contacts from Google stay connected
+- LinkedIn contacts are one click away
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+Here are some cons:
 
-**Three people pay:** $177 a month on Professional
+- The Mixmax connection needs Zapier
+- Sales tracking and reports start on Professional, so three people pay $177 a month
+- Basic stops at 2,500 contacts
+
+Overall, it's a really comfortable CRM for Google people. HubSpot has the better Mixmax connection, so pick Copper for how it feels to work in.
 
 ### 4. Pipedrive
 
-**Best for:** keeping an eye on deals
+- **Best for:** Keeping an eye on your deals
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can see which deals got attention and which got good intentions
 
-Mixmax adds Pipedrive people to sequences and writes the activity back. So the board tells you which deals got an email this week, and which only got good intentions.
+Pipedrive shows your deals on a board, and it can turn one red when it's been standing still too long. Put that together with your Mixmax activity, and you'll know pretty quickly who you forgot to write back to. We've all got one.
 
-**Pros:**
+Zapier connects the two. It can add Pipedrive people to a sequence and send what you've done back to Pipedrive.
 
-- Activity on the deal
-- Very clear stages
-- Any number of contacts
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Gmail add-on:** see someone's deals in a side panel, with email sync from Growth
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- No record beside the email that we could find
-- Email sync costs more if you want both
-- No free plan
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- Red deals are hard to ignore
+- It has its own side panel for Gmail
+- There's no limit on contacts
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Three people pay:** depends on the plan, with two weeks to try
+- You need Zapier to connect it to Mixmax
+- Email sync starts on Growth, if you want that as well
+- It has a trial, but I didn't find a free plan
+
+Overall, pick Pipedrive if you're a visual person and you've lost a deal or two by forgetting about it. I couldn't read its prices, since the page blocks automated readers, so check those before you decide.
 
 ### 5. Attio
 
-**Best for:** startups that like things to happen by themselves
+- **Best for:** Startups that like things to happen on their own
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
+- **What I like:** Moving a deal can start a sequence
 
-Attio made the Mixmax app itself. A deal moves to "Trial", and the person joins your trial sequence. A contact changes, another sequence. You build it in Attio's automations. An admin adds the key of one Mixmax account, and everyone in Attio can use that account's sequences.
+Let's say you sell software for vets, and a clinic starts a trial. You drag the deal to "Trial" in Attio. That puts the vet into your Mixmax sequence with a welcome email today, a tip on Wednesday, and a "how's it going?" next week.
 
-It goes one way. Attio tells Mixmax what to do, and your own email history comes from Attio's Gmail sync.
+Attio built this app itself, and you set it up in Attio's workflows.
 
-**Pros:**
+An admin connects it with the key from one Mixmax account. After that, everyone in your Attio workspace can use that account's sequences. So choose the account with care. If it belongs to the intern, you'll have an interesting September.
 
-- Deal changes start sequences
-- App kept up by Attio
-- Free for three people
+It mostly goes in one direction, from Attio to Mixmax. Your email history comes from Attio's own Gmail sync.
 
-**Cons:**
+Here are Attio's main features:
 
-- Runs on one person's Mixmax account
-- One direction only
-- Takes a free afternoon to set up
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-**Pricing (billed yearly):**
+Here are some things I like about Attio:
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+- Deals and contacts can start a sequence
+- The app comes from Attio, so there's no Zapier to pay for
+- It's free for exactly three people
 
-**Three people pay:** $0
+Here are some cons:
+
+- It all runs on one person's Mixmax account
+- On the Free plan, your team only sees the subject lines of synced emails
+- You'll want a free afternoon to set it up
+
+Overall, it's the best free option for a team of three, and it's fun if you like building things. If you want the customer's details inside Gmail, go with HubSpot.
 
 ### 6. Omniscient
 
-**Best for:** making one tool out of two
+- **Best for:** Teams that would like one tool to do both jobs
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** The emails and the deals never have to be connected
 
-Omniscient has the CRM, the sequences and the inbox together, and it works with Gmail and Outlook. Otto reads the thread, drafts the answer in your tone, and tells you which deals have gone quiet.
+[Omniscient](/) has the CRM, the sequences, and your inbox in one place. You connect Gmail or Outlook, and your emails land next to the right company. There's no logging, because they're already there:
 
 ![Emails in Omniscient, each next to the company it belongs to](/assets/blog/product/emails-list.webp "Every email sits with its company")
 
-There's a catch, and it's the reason you chose Mixmax. Omniscient doesn't put polls in your emails. Its Chrome extension shows who's in an email and adds your templates to Gmail, but your deals and campaigns live in Omniscient. Some people love that. Others will miss their 39 tabs.
+Otto, our AI agent, can also write a reply for you. On Pro, it drafts the follow-up in your tone right after a call. So when you're on the beach, your coworker has the whole story and doesn't need to decode "good call!!".
 
-There's no Mixmax connection, since it does the same work.
-
-Here's how your team's templates look while you're writing in Gmail:
+And you can use your team's templates while you're writing in Gmail:
 
 ![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
+
+But here's the honest part. If you picked Mixmax for the polls and clickable buttons inside your emails, Omniscient doesn't have those. And while the Chrome extension shows you who's in an email, your campaigns and your pipeline live in Omniscient. You'd work in two tabs, where Mixmax lets you stay in one.
+
+There's no connection between the two, since you'd be paying twice for the same thing.
 
 Here are Omniscient's main features:
 
@@ -207,143 +302,158 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [Sequences](/product/outreach/) and deals are in one place
+- It works for a team that's half on Gmail and half on Outlook
+- You get [notes from your calls](/product/meetings/) too, on Pro
+
+Here are some cons:
+
+- You can't put polls in your emails
+- Seeing opens and clicks starts on Multichannel, at $237 a month for three
+- There's a trial, but no free plan
+
+Overall, get Omniscient if you're tired of paying for two tools and keeping them on speaking terms. If you love how Mixmax works inside Gmail, keep it and add HubSpot.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mixmax&start=crm
 ```
 
-**Pros:**
-
-- [Sequences and deals in one place](/product/outreach/)
-- Drafts replies from the whole history
-- [Call notes too](/product/meetings/), on Pro
-
-**Cons:**
-
-- No polls or fancy email widgets
-- Opens and clicks start on Multichannel, at $237 a month for three
-- No free plan
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Three people pay:** $117 a month on Email
-
 ### 7. monday CRM
 
-**Best for:** account managers with projects to run
+- **Best for:** Account managers with projects to run
+- **Pricing:** Starts at $12 per seat a month billed yearly, with three seats at least
+- **What I like:** The customer and the work are on the same board
 
-monday contacts can join a sequence, and activity goes back to the board. Handy when the email is "your order ships Thursday" and not "do you have 15 minutes?"
+Not every email is about selling. Some of them are "your order ships Thursday" and "yes, we did get the logo, and it's still too small".
 
-**Pros:**
+If that's your day, monday CRM makes a lot of sense. You keep the customer on the same board as the work you're doing for them. With Zapier, contacts can join a Mixmax sequence, and what you send goes back to monday.
 
-- Customer and project on one board
-- Activity comes back
-- Exactly three seats to start
+Here are monday CRM's main features:
 
-**Cons:**
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **AI credits:** 6,000 one-time credits to try the AI features
 
-- monday's own sequences need Pro
-- 1,000 active contacts and deals on Basic
-- Not made for people who live in email
+Here are some things I like about monday CRM:
 
-**Pricing (per seat, billed yearly):**
+- Your clients and your projects are in one place
+- Three seats at least is exactly how many you need
+- It's $36 a month for the three of you
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Every plan starts at three seats
+Here are some cons:
 
-**Three people pay:** $36 a month on Basic
+- You'll need Zapier for the Mixmax part
+- Basic holds 1,000 contacts and deals
+- Two-way email with Gmail starts on Standard, at $17 a seat
+
+Overall, it's a good pick when the work after the sale is most of the work. If you mostly send sales emails, look further up the list.
 
 ### 8. Insightly
 
-**Best for:** service companies that deliver after the sale
+- **Best for:** Service companies that deliver a project after each sale
+- **Pricing:** Plus is $29 per user a month, billed yearly
+- **What I like:** A won deal can turn into a project
 
-Insightly keeps projects behind the deals, which suits engineers, consultants and installers. Mixmax adds its contacts to sequences and logs what you send.
+Say you install solar panels. The customer signs, everyone cheers, and then the real work starts: permits, a crew, a date, and a roof with an opinion.
 
-**Pros:**
+In Insightly, you turn the won deal into a project, and the details, tasks, and records come along. So the crew knows what was promised, and they didn't have to ask you.
 
-- Projects behind each deal
-- Contacts join sequences
-- Activity logged for you
+Zapier connects it to Mixmax, so contacts can join your sequences and your activity gets saved in Insightly.
 
-**Cons:**
+Here are Insightly's main features:
 
-- Older design
-- Less fun in the inbox
-- Fewer people to ask for help
+- **Projects:** turn a won deal into a project, with milestones and tasks, on every CRM plan
+- **Lead and contact management:** from Plus
+- **Email sync:** your emails sync both ways with your connected account
+- **Reports and dashboards:** ready-made dashboards from Plus, and up to 100 shareable ones on Professional
+- **Workflow automation:** emails, updates, and reminders, from Professional
+- **Lead routing:** sends new leads to the right person, from Professional
+- **AI Copilot:** answers, email summaries, and updates by chat, from Professional
+- **Quotes and price books:** on Enterprise
+- **Mobile apps:** for iPhone and Android
 
-**Pricing:**
+Here are some things I like about Insightly:
 
-- [See Insightly's pricing](https://www.insightly.com/pricing/)
+- Projects are included from the first plan
+- What you promised in the sale goes along to the people doing the work
+- Emails sync in both directions
 
-**Three people pay:** see its site
+Here are some cons:
 
-## One table
+- The Mixmax connection goes through Zapier
+- Automation starts on Professional, at $49 a user
+- Quotes are only on Enterprise, at $99
 
-```tools
-Tool | Domain | With Mixmax | Three people a month | Best for
-HubSpot | hubspot.com | Sidebar, logging, lists | $60 | Most Gmail teams
-Salesforce | salesforce.com | Sidebar, edits, rules | $300 | Salesforce avoiders
-Copper | copper.com | Sequences and logging | $177 | Google Workspace
-Pipedrive | pipedrive.com | Sequences and logging | See Pipedrive's site | Watching deals
-Attio | attio.com | Deal changes start sequences | $0 | Startups
-Omniscient | tryomniscient.com | Does both jobs itself | $117 | One tool
-monday CRM | monday.com | Sequences and logging | $36 | Projects
-Insightly | insightly.com | Sequences and logging | See its site | Service companies
-```
+Overall, Insightly is a good match if you sell something you then have to go and build. If your job ends at the signature, you won't need half of it.
 
-And here's the full bill. Mixmax costs $29 a person if each of you starts sequences with about 100 people a month:
+## What does Mixmax plus a CRM cost for three people?
+
+Mixmax charges by how many people you add to sequences each month. It's $29 a person for 100 of them, and $89 a person for 1,500. There's a free version for 50, with fewer features.
+
+Here's the total for three people who each write to about 100 new people a month:
 
 ![Mixmax and the CRM for three people: Attio $87, Omniscient alone $117, monday CRM $123, HubSpot $147, Copper $264, Salesforce $387](/assets/blog/best-crm-for-mixmax/with-mixmax.svg)
 
-If you write to more people, that $29 grows. The plan for 1,500 is $89 a person.
+If you need Zapier in between, check if its free plan covers you, or add that as well.
 
-## Keep the CRM quiet
+And if all three of you are on the $89 plan, Mixmax alone is $267 a month. At that point, it's worth asking which of your tools is doing the most work.
 
-Connected inboxes have a problem: they log everything. Your lunch plans, too.
+## How to keep your CRM from logging everything
+
+Once your inbox is connected, there's a new problem. It logs a lot. Your dentist is in there now.
 
 ```graphic
 kind: cols
 # What should be saved?
-> Set this up on day one
+> Sort this out on the first day
 col: Save it | [+ On the deal]
 + Replies from customers
-+ Prices, dates and promises
++ Prices, dates, and promises
 + The first email of a sequence
 col: Leave it out | [- Block the domain]
 - Your accountant and your landlord
 - Newsletters you answered by accident
-- Colleagues talking about lunch
+- Coworkers talking about lunch
 ```
 
-Add your own company's domain and a few private ones to the blocklist, in whichever tool does the logging. Then only let one tool do it. Two tools logging the same email is how a customer ends up with 80 activities by Tuesday.
+Here's what I'd do before you connect the whole team:
 
-## Conclusion
+1. Look for a blocklist in whichever tool does the logging. Add your own company's domain and a few private ones.
+2. Let only one tool do the logging. If Mixmax and your CRM both save the same email, one customer can end up with 80 activities by Tuesday, and nobody will scroll through that.
+3. Send a test email to a coworker, reply to it, and see what shows up.
 
-HubSpot is the best fit for most Gmail teams: the record is beside the email and it all logs itself. If your company is on Salesforce, Mixmax makes it bearable. Attio costs nothing for three and is great when deals should start sequences.
+You're after a history that somebody else can read in two minutes. That's the vacation test. If your coworker can take over a deal while you're away, and doesn't need to text you, it works.
 
-And if you've ever wished the CRM would write the reply as well, [have a look at Omniscient](/). Bring one real thread and see what Otto makes of it.
+## Which CRM is best for Mixmax?
 
-**Read more:** [Copper CRM alternatives](/blog/copper-crm-alternatives/), or [the best CRMs for startups](/blog/best-crm-for-startups/).
+HubSpot is my answer for most of you. The customer's details are beside the email, everything logs itself, and Friday at 4:40 is yours again.
+
+If your company uses Salesforce, connect Mixmax to it and enjoy never opening it. If you're a small startup, Attio is free for three and can start your sequences. And if you run projects after the sale, compare monday CRM and Insightly.
+
+If you'd like the CRM to write some of those emails for you as well, [take a look at Omniscient](/). Bring one real email thread to the trial and see what Otto does with it.
+
+You might also want to read these:
+
+- [Copper CRM alternatives](/blog/copper-crm-alternatives/)
+- [Best CRMs for startups](/blog/best-crm-for-startups/)
 
 ```faq
 Q: Which CRMs does Mixmax integrate with?
-A: HubSpot, Salesforce, Pipedrive, Copper, Insightly, Microsoft Dynamics 365 and monday.com are on its integrations page. Attio has built a Mixmax app of its own.
-
+A: HubSpot and Salesforce have their own connections. Pipedrive, Copper, Insightly, monday.com and Microsoft Dynamics 365 are on its integrations page through Zapier, and Attio built a Mixmax app of its own.
 Q: Does Mixmax work with Outlook?
-A: Mixmax is made for Gmail. If half of your team uses Outlook, choose a CRM with its own sequences.
-
+A: Mixmax is made for Gmail. If part of your team uses Outlook, look for a CRM that has its own sequences and works with both.
 Q: Does Mixmax replace a CRM?
-A: No. It sends, tracks and schedules. Deals, stages and forecasts belong in a CRM.
-
+A: It sends, tracks and schedules your emails. For deals, stages and a forecast, you'd want a CRM next to it.
 Q: How much does Mixmax cost?
-A: It's free for up to 50 recipients a month. Paid plans start at $29 a person a month, billed yearly, and grow with the number of people you add to sequences.
+A: It's free for up to 50 recipients a month, with limited features. Paid plans start at $29 a person a month, billed yearly, for 100 recipients, and there's a 14-day trial.
+Q: What is the best free CRM for Mixmax?
+A: Attio for three people, since it's free for three seats. HubSpot has the deeper connection and is free for two.
 ```
 
 ```cta

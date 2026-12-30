@@ -34,9 +34,9 @@
     },
     {
       "id": "respond-plans",
-      "claim": "Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199), Advanced $279 ($349). 1,000 active contacts to start from Growth. Extra users $12 to $30. Zapier and Make on Advanced. WhatsApp, Messenger, Instagram, calls",
+      "claim": "Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199), Advanced $279 ($349). Monthly active contacts start at 1,000. Extra users $12 on Starter, $20 on Growth, $24 on Advanced. Zapier, Make, broadcasts, workflows and AI agents from Growth. 7-day trial of Growth, no card. WhatsApp, Messenger, Instagram, calls",
       "status": "supported",
-      "evidence": "https://respond.io/pricing"
+      "evidence": "https://respond.io/pricing (read December 30, 2026)"
     },
     {
       "id": "folk-plans",
@@ -58,9 +58,9 @@
     },
     {
       "id": "zoho-social",
-      "claim": "Facebook, Instagram, LinkedIn and TikTok lead ads; social tab for the company's Facebook and X accounts; WhatsApp messages need credits",
+      "claim": "LeadChain, Zoho's add-on for Zoho CRM, syncs lead ads from Meta (Facebook and Instagram), LinkedIn, TikTok, Google, WhatsApp and Snapchat; its Free plan has 50 lead data syncs a month (new leads and updates). Social tab for the company's Facebook and X accounts; WhatsApp messages need credits. The four-network line on the Zoho pricing page is about Bigin",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/complete-feature-list.html"
+      "evidence": "https://www.zoho.com/leadchain/, https://www.zoho.com/leadchain/pricing.html and https://www.zoho.com/crm/comparison.html (read December 30, 2026)"
     },
     {
       "id": "hl",
@@ -94,9 +94,9 @@
     },
     {
       "id": "example",
-      "claim": "A walnut table from $1,800, thirty tables for a restaurant, forty hearts",
+      "claim": "A 12-second video with 90,000 views, 14 comments and nine DMs; signs at $300, $350 and $400, six feet or 20 feet wide; a bar owner with five bars",
       "status": "example",
-      "evidence": "a workshop of three used as the example"
+      "evidence": "a sample neon sign workshop of three"
     },
     {
       "id": "omniscient-full",
@@ -109,6 +109,54 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-kommo",
+      "claim": "Every plan: unified inbox, pipelines, AI reply suggestions and summaries. No-code bots, broadcasting and up to 3 AI agents on Advanced, up to 50 on Pro. Comment to DM, story reply automation, keyword triggers, lead forms from Meta, TikTok and LinkedIn, iOS and Android apps. Base includes 1 WhatsApp number and 1 Instagram account, plus one for each user added",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-highlevel",
+      "claim": "One stream for SMS, Messenger, Instagram DMs, WhatsApp and live chat; missed call text-back; social planner; CRM and pipelines; one price; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/ (read December 27, 2026; blocked by a security check on December 30, 2026)"
+    },
+    {
+      "id": "features-respond",
+      "claim": "Team inbox, lifecycle stages, AI Assist and mobile app on Starter; AI agents, workflows, broadcasts, Zapier and Make from Growth; HubSpot and Salesforce connections; Meta and TikTok ads",
+      "status": "supported",
+      "evidence": "https://respond.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Standard $14 a user a month billed yearly; the social tab is on Standard and up, not on Free",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (read December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Email, calendar, and WhatsApp sync: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

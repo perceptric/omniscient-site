@@ -15,12 +15,6 @@
       "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
     },
     {
-      "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
-    },
-    {
       "id": "pipedrive-plans",
       "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
       "status": "supported",
@@ -75,24 +69,6 @@
       "evidence": "https://www.zoominfo.com/integrations/pipedrive"
     },
     {
-      "id": "zi-zoho",
-      "claim": "Import and export",
-      "status": "supported",
-      "evidence": "https://www.zoominfo.com/integrations/zoho-crm"
-    },
-    {
-      "id": "zi-attio",
-      "claim": "Export by seller or agents; extension doesn't match Attio yet",
-      "status": "supported",
-      "evidence": "https://www.zoominfo.com/integrations/attio"
-    },
-    {
-      "id": "zi-monday",
-      "claim": "Import for audiences and chat; extension doesn't match yet",
-      "status": "supported",
-      "evidence": "https://www.zoominfo.com/integrations/monday"
-    },
-    {
       "id": "dyn-price",
       "claim": "Dynamics 365: Sales Professional $65 a user a month, Enterprise $105, Premium $150, paid yearly",
       "status": "supported",
@@ -103,12 +79,6 @@
       "claim": "10 x $100 = $1,000; 10 x $20 = $200; 10 x $39 = $390, 10 x $139 = $1,390; 10 x $65 = $650; $40 + 9 x $35 = $355; 10 x $12 = $120; $3,000 / 12 = $250",
       "status": "math",
       "evidence": "sums from the pricing pages"
-    },
-    {
-      "id": "example",
-      "claim": "Baker & Sons with 140 employees; 48 people in the screenshot",
-      "status": "example",
-      "evidence": "a sample company"
     },
     {
       "id": "omniscient-new-sums",
@@ -127,6 +97,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "zi-zoho",
+      "claim": "Import and export; the Chrome extension matches prospects and customers within Zoho CRM; no data management (clean-up) line",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/zoho-crm (read December 30, 2026)"
+    },
+    {
+      "id": "zi-monday",
+      "claim": "Import for audiences and chat; an API connector enriches records in monday CRM; the extension doesn't match yet; no export line",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/monday (read December 30, 2026)"
+    },
+    {
+      "id": "zi-attio",
+      "claim": "Export by seller or Agent Teams; connector for Audiences; the extension doesn't match Attio yet and the page asks people to request it",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/attio (read December 30, 2026)"
+    },
+    {
+      "id": "zi-math",
+      "claim": "$250 + $200 = $450; $250 + $1,000 = $1,250; 10 x $105 = $1,050",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "find-leads-reason",
+      "claim": "Each result shows why the person matches",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "Baker & Sons with 140 employees and a record from 2023; 48 people in the screenshot; eight or two of ten people using ZoomInfo; 30 callers; 20 companies to compare",
+      "status": "example",
+      "evidence": "a sample company and team"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Agentforce: AI agents for sales, sold as an add-on for the bigger plans; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; API access: a paid extra on Pro Suite; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Reporting dashboard: one place for your sales, marketing, and support numbers; Email tracking: get a notification when someone opens your email; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dynamics-365",
+      "claim": "Feature list: Accounts and contacts: with everything from the first lead to the order; Marketing lists and campaigns: reach a whole group of people at once; Copilot in Outlook: create and edit records, sum up threads, and draft replies from your inbox, from Enterprise; Copilot in Teams: the same help where your team already chats, from Enterprise; Lead and deal scoring: 1,500 records a month on Enterprise, and no limit on Premium; Sales accelerator: tells reps what to do next, with 1,500 records a month on Enterprise; Conversation intelligence: insights from your sales calls, limited on Enterprise; Who knows whom: shows which coworker can introduce you, from Enterprise",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Unlimited contacts: no cap on any plan; Forecast view: your expected revenue by stage, from Growth; Automations: 50 per company on Growth and 150 on Premium; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Email sync: from Growth, with one account a user; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional; Territory management: from Enterprise; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic enrichment: company and contact details filled in, on every plan; Automatic records: contacts and companies get created from your email and calendar; Custom objects: from Pro; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -35,7 +35,7 @@
     },
     {
       "id": "goal",
-      "claim": "$108,000 / $6,000 = 18 deals; 18 / 40 = 45%; $108,000 / 15 = $7,200",
+      "claim": "$108,000 / $6,000 = 18 deals; 18 / 40 = 45%; $108,000 / 15 = $7,200; 18 / 37.5% = 48 finished deals",
       "status": "math",
       "evidence": "From the sample quarter"
     },
@@ -47,15 +47,21 @@
     },
     {
       "id": "omniscient",
-      "claim": "Calls saved with notes, stage and amount suggested for approval; ask questions in plain words",
+      "claim": "Emails and meetings land on the right deal; on Pro, call notes are saved and a new stage or amount is suggested with the buyer's words; ask questions in plain words on Pro; the board shows the value of each stage",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+      "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing (read December 30, 2026)"
     },
     {
       "id": "numbering",
       "claim": "List numbers 10, 11, 12, 13, 14, 15",
       "status": "math",
       "evidence": "Count of the metrics in the list: 11, 12, 13, 14"
+    },
+    {
+      "id": "omniscient-trial",
+      "claim": "14-day free trial of everything in Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
     }
   ]
 }
