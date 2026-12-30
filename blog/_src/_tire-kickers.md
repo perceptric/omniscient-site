@@ -21,13 +21,13 @@ There's usually no bad intent behind it. People may be curious, gathering ideas 
 
 ## Tire kicker or slow buyer?
 
-This is the most important distinction to get right. If you treat a slow buyer as a tire kicker, you lose a sale. If you do the opposite, you lose weeks of work.
+This is the most important distinction to get right. If you treat a slow buyer as a tire kicker, you may lose a sale. If you do the opposite, you may lose weeks of work.
 
 | | Tire kicker | Slow buyer |
 |---|---|---|
 | The problem | Has trouble naming one | Can describe it clearly |
 | The timing | "No rush" | "Our contract ends in June" |
-| Your questions | Gets vague answers | Gets real answers, even uncomfortable ones |
+| Your questions | Answered vaguely | Answered properly, even the uncomfortable ones |
 | Small requests | Aren't done | Are done, sometimes late |
 | Other people involved | Never mentioned | Join at some point |
 | After three conversations | In the same place | At least one step further |

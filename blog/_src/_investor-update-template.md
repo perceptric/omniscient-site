@@ -2,7 +2,7 @@
 title: "Investor Update Template: 3 Examples for Founders (2027)"
 slug: investor-update-template
 target_keyword: "investor update template"
-meta_description: "Copy an investor update template that takes 45 minutes a month, with filled-in examples for a good month, a bad month and a fundraise, and asks that get answers."
+meta_description: "Copy an investor update template that takes 45 minutes a month, with filled-in examples for a good month, a bad month and a raise, and asks that get answers."
 type: how-to
 topic: crm
 updated: 2026-12-30
@@ -189,7 +189,15 @@ Name the kind of person you're looking for, and say what you'll do with the answ
 
 ## How often to send it, when and to whom
 
-**How often:** Monthly suits most early companies, and any company with less than a year of runway. Quarterly works once things are steady. Your investment documents may also require certain reports, so check them, because an email update may not meet those terms.
+```graphic
+kind: rows
+# How often to send an investor update
+You're early, or have under a year of runway | [+ Monthly] | Things change quickly, and investors can help sooner
+The company is steady | [= Quarterly] | Three months gives you clearer trends to report
+You plan to raise in two to three months | [+ Monthly] | Add a short section on your fundraising plans
+```
+
+Your investment documents may also require certain reports, so check them, because an email update may not meet those terms.
 
 **When:** Choose a fixed date. The fifth of the month works well, since last month's numbers are usually ready by then. A fixed date also removes the temptation to wait for better news.
 

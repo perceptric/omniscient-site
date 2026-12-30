@@ -88,9 +88,10 @@ Here are Nutshell's main features:
 
 - **Offline use isn't mentioned:** Its mobile page doesn't say what happens without a signal, so test this first.
 - **A low lead limit on Foundation:** The plan holds 100 open leads for the whole account.
+- **AI use is limited:** Foundation has a shared allowance of 10 AI tasks a month. Ask whether voice notes count toward it.
 - **Automation starts on Pro:** At $42 per user, that's more than three times the entry price.
 
-Nutshell is the best first choice for most field teams, because the app features they need are on the cheapest plan. If your reps often work without reception, compare it with Pipedrive before you decide.
+Nutshell is the best first choice for most field teams, because the map, card scanner and voice notes are on the cheapest plan. If your reps often work without reception, compare it with Pipedrive before you decide.
 
 ### 2. Pipedrive
 
@@ -155,7 +156,7 @@ Here are Zoho CRM's main features:
 
 **Pros**
 
-- **Real route planning:** It's the only tool here that lists optimized routes at a small-team price.
+- **Real route planning:** RouteIQ works out the order of up to 25 stops, which saves reps planning it by hand.
 - **Good value for two products:** The CRM and RouteIQ together cost $23 per user.
 - **Time to test it:** RouteIQ has a 15-day free trial.
 
@@ -194,7 +195,7 @@ Here are Capsule's main features:
 
 **Pros**
 
-- **Offline on every plan:** Salesforce charges $100 per user for its full offline mode, and Capsule includes offline use for free.
+- **Offline on every plan:** Even the free plan lets a rep keep working without a signal.
 - **Little to learn:** That matters for reps who aren't comfortable with new software.
 - **Connects to accounting:** Xero and QuickBooks links help when customers ask about an invoice.
 
@@ -231,7 +232,7 @@ Here are HubSpot's main features:
 **Pros**
 
 - **Useful caller ID:** You know who's calling and can open their record.
-- **In-person meetings are summarized:** Most note takers only cover online calls.
+- **In-person meetings are summarized:** A rep gets notes from a face-to-face visit without typing them.
 - **One record for everyone:** Marketing, support and field sales see the same history.
 
 **Cons**
@@ -410,7 +411,7 @@ Unplanned visits often mean crossing the same area twice. Giving each day its ow
 
 Say this saves each of your six reps one 40-minute drive a day, four days a week. That's 16 hours a week for the team, which is enough time for many more visits.
 
-Part of that desk day can go toward finding new customers. In Omniscient, for instance, you describe the kind of customer you want and get a list to work from next month:
+Part of that desk day can go toward finding new customers. In Omniscient, for instance, you describe the kind of customer you want and get a list of new shops to contact:
 
 ![New shops found by Omniscient that match the best customers](/assets/blog/product/otto-find-leads.webp "Ask for who you want to meet, and get a list of names")
 

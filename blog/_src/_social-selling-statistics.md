@@ -11,9 +11,9 @@ summary: "Twenty-one social selling numbers, each with its source, its date wher
 
 # Social Selling Statistics: 21 Numbers to Know (2027)
 
-If you're deciding how much time to spend on social selling, the numbers can help, as long as you know who published them and when. The best-known figures come from LinkedIn, which also sells social selling software, and they're often repeated without either detail.
+If you're deciding how much time to spend on social selling, the numbers can help, as long as you know who published them and when. Many well-known figures come from LinkedIn, which also sells social selling software, and they're often repeated without either detail.
 
-This page gives you the source of every figure, a date where the publisher provides one, and a short explanation of how to use it. You'll also find a simple way to measure your own results, which will tell you more than any industry average.
+This page gives you the source of every figure, a date where the publisher provides one, and a short explanation of how to use it. You'll also find a simple way to measure your own results, which will be more relevant to you than an industry average.
 
 **The 21 social selling statistics below were read on the pages of the companies that published them: LinkedIn, HubSpot and Salesforce.** Popular figures without a traceable original aren't included. Where a company is reporting on its own product, the note says so.
 
@@ -54,7 +54,7 @@ This uses the same groups as number 4. It shows a link, but good salespeople may
 
 ### 6. 78% of social sellers outsell peers who don't use social media
 
-This is probably the most quoted figure in the field. LinkedIn's page doesn't say when it was measured, so mention that if you use it in a presentation.
+You may have seen this figure quoted elsewhere. LinkedIn's page doesn't say when it was measured, so mention that if you use it in a presentation.
 
 ### 7. 53% of top sellers grew their LinkedIn network in the past year, against 25% of average ones
 
@@ -84,7 +84,7 @@ Timing makes a clear difference here. Someone who has just changed jobs or comme
 
 ### 12. More than 1 billion people are on LinkedIn
 
-The figure is from LinkedIn's [Sales Navigator page](https://business.linkedin.com/sell/sales-navigator). It shows that your buyers are probably there, but your own market is far smaller. A well-chosen list of a few hundred people will serve you better than a very broad search.
+The figure is from LinkedIn's [Sales Navigator page](https://business.linkedin.com/sell/sales-navigator). It suggests that many of your buyers are there, but your own market is far smaller. A well-chosen list of a few hundred people will serve you better than a very broad search.
 
 ### 13. An average sale means dealing with up to 11 people at a company
 
@@ -119,7 +119,7 @@ Since nearly everyone is present, a profile alone won't set you apart. Helpful p
 
 ### 17. 42% of marketers use LinkedIn as part of their strategy
 
-HubSpot reports an increase of 11% on the year before. The survey covers marketers of all kinds, including those who sell to consumers, so the share among B2B companies may be different.
+HubSpot reports an increase of 11% on the year before. The figure is for marketers in general, so the share among B2B companies may be different.
 
 ### 18. 70% of marketers use Instagram, more than any other platform
 

@@ -132,7 +132,7 @@ Here are Attio's main features:
 
 - **Free for a three-person fund:** You can run early deal flow on it before spending anything.
 - **Adapts as you do:** Fields, views and lists can change when your process does.
-- **Inbound decks create records:** Founders who email you appear in the CRM automatically.
+- **Founders are added for you:** Anyone who emails you a deck can appear in the CRM without data entry.
 
 **Cons**
 
@@ -370,7 +370,7 @@ Choose HubSpot if applications, events or a newsletter bring you founders. Five 
 ### 9. Twenty
 
 - **Best for:** Funds with an engineer on the team
-- **Pricing:** $9 per user a month in the cloud, billed yearly, or free if you host the basic version yourself
+- **Pricing:** $9 per user a month in the cloud, billed yearly, or free if you host the Pro version yourself
 
 Twenty is an open source CRM, so anyone can read its code, run it on their own server and change it. You can add as many custom objects as you like, including funds, rounds and co-investors.
 
@@ -396,7 +396,7 @@ Here are Twenty's main features:
 
 **Cons**
 
-- **Permissions cost more:** Detailed access rules start on Organization, at $19.
+- **Permissions cost more:** Detailed access rules start on Organization, at $19 per user, even if you host it yourself.
 - **Self-hosting is your responsibility:** Someone has to handle updates, backups and problems.
 - **Nothing made for funds:** You'll design the fields, stages and views yourself.
 

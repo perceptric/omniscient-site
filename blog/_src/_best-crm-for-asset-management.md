@@ -70,7 +70,7 @@ Pipedrive | pipedrive.com | From Growth | Simple | [See Pipedrive](https://www.p
 - **Best for:** Firms that raise money through introductions
 - **Pricing:** Starts at $2,000 per user a year, with a contract minimum
 
-Affinity is the only CRM on this list built specifically for private capital, so investors, funds and deals fit into it without much translation.
+Affinity is built specifically for private capital firms, so investors, funds and deals fit into it without much adjustment.
 
 It captures your email and calendar automatically, then scores how strong each relationship is. Say you'd like to meet the CIO of a family office. Affinity can show that your head of operations has been in touch with her for years, so you can ask for an introduction.
 
@@ -393,7 +393,7 @@ Here are Copper's main features:
 
 - **Reports and automation start on Professional:** Basic is too limited for a fundraising team.
 - **Custom reports cost more:** They need Business, at $99.
-- **Google only in practice:** Firms on Outlook should choose another CRM.
+- **Made for Google:** It works inside Gmail and Google Calendar, so firms on Outlook should choose another CRM.
 
 Copper is a simple, dependable choice for a small firm that uses Google for everything. Eleven people pay $649 a month on Professional. It has no features made for fund structures, so choose Attio if you need to model those.
 
@@ -435,7 +435,7 @@ Here are Pipedrive's main features:
 - **One synced account per user on Growth:** That's a problem if you use separate addresses for each fund.
 - **Built around closing:** Investors stay with you for years after they commit, and you'd need to set up a second process for that.
 
-Pipedrive works well for a single raise with a clear start and finish. Its prices aren't listed here, so check the vendor's page for your team size. For long-term investor relations, choose one of the relationship-focused tools above.
+Pipedrive works well for a single raise with a clear start and finish. Check the price of Growth, since that's the first plan with email sync and the forecast. For long-term investor relations, choose one of the relationship-focused tools above.
 
 ## What about DealCloud, Dynamo, and Backstop?
 

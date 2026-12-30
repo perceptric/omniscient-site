@@ -73,7 +73,7 @@ Less Annoying CRM is a contact manager made for small businesses. Every customer
 
 You can set a reminder on any contact, however far ahead it is. After a visit in May, you add "call about the next tuning" for the following spring. When the day comes, that customer appears in the list the CRM emails you every morning.
 
-For repeat work, those yearly reminders can be worth more than any other feature, because they bring back customers who already know you. Your Wix form connects through Zapier.
+For repeat work, those yearly reminders are especially useful, because they prompt you to call customers who already know you. Your Wix form connects through Zapier.
 
 Here are Less Annoying CRM's main features:
 
@@ -99,7 +99,7 @@ Here are Less Annoying CRM's main features:
 
 - **No free plan:** You get 30 days to try it, and then it's $15 a person.
 - **Zapier is needed for your Wix form:** That's a second service to set up.
-- **A dated look:** The interface is clear, but it feels older than the other tools here.
+- **No cheaper seat for helpers:** Someone who only checks the job list still costs $15 a month.
 
 This is the best match for most small service teams. Three people pay $45 a month plus tax. If you win most jobs by phone and want calling inside the CRM, look at Freshsales.
 
@@ -170,7 +170,7 @@ Here are Zoho CRM's main features:
 
 **Cons**
 
-- **Setup takes a weekend:** You'll need to simplify it before it's comfortable to use.
+- **Setup takes time:** You'll need to simplify it before it's comfortable to use.
 - **Inbox connection is a paid feature:** It starts on Standard, at $14 a user billed yearly.
 - **A limit of three users:** A fourth person means everyone moves to a paid plan.
 
@@ -240,7 +240,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **A third login costs a lot:** You go from $0 to $60 a month, because everyone moves to Starter.
-- **Automated follow-ups are out of reach for most small teams:** They cost $100 a seat, plus $1,500 for onboarding.
+- **Automated follow-ups are out of reach for most small teams:** They're on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **More software than you need:** Much of HubSpot is for marketing and sales departments.
 
 HubSpot is worth trying with two logins, since the booking link alone can save you hours of messages. Two people pay $0 and three pay $60 a month. If all three of you need access and price matters, choose Zoho CRM or Freshsales.

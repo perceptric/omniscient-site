@@ -86,7 +86,7 @@ Privacy is set by each person. You can share full threads, only the fact that yo
 Here are Omniscient's main features:
 
 - **Gmail sync:** up to a year of past emails, matched to the right people and companies, on every plan
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves, on every plan
+- **Calendar sync:** your meetings are saved to the right person and deal automatically, on every plan
 - **Chrome extension:** see and save people from Gmail, LinkedIn, Sales Navigator, and company websites, on every plan
 - **Email templates:** your team's own messages, ready to use while you write in Gmail, on every plan
 - **Inbox privacy:** each person picks what the team can see, on every plan
@@ -139,7 +139,7 @@ Here are Streak's main features:
 - **Unlimited contacts, pipelines, and records:** on every paid plan
 - **Email and link tracking:** see who opened and clicked, even on the free plan
 - **Mail merge:** 50 sends a day on the free plan, and more when you pay
-- **Snippets:** reusable bits of text for emails you write a lot
+- **Snippets:** reusable text for emails you write often
 - **Contact enrichment:** fills in details about your contacts, on every paid plan
 - **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
 - **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
@@ -175,7 +175,7 @@ Here are Copper's main features:
 
 - **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
 - **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
+- **Task automation:** creates tasks for you automatically, on every plan
 - **Email templates:** on every plan
 - **LinkedIn:** add someone as a contact in one click, on every plan
 - **Mobile apps:** on every plan
@@ -190,7 +190,7 @@ Here are Copper's main features:
 
 - **Works across Google:** Calendar, Contacts and Drive are connected on every plan, as well as Gmail.
 - **Leads from an email:** You can add a new person from the message they sent you.
-- **Task automation on Basic:** To-dos are created for you even on the lowest price.
+- **Task automation on Basic:** Tasks are created for you even on the lowest-priced plan.
 - **Familiar screens:** If your team knows Gmail, there's little new to learn.
 
 **Cons**
@@ -406,9 +406,9 @@ Here are Nimble's main features:
 - **25,000 contacts:** plus deals, tasks, and pipelines
 - **AI Sequences:** automated follow-ups, personalized for each contact
 - **Workflows:** run any repeating process as a board or a list
-- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Stay-in-touch reminders:** weekly, monthly, or on your own schedule
 - **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
-- **Tags and saved segments:** group your contacts and find them again fast
+- **Tags and saved segments:** group your contacts and filter them quickly
 - **MCP:** use Nimble from Claude and ChatGPT
 - **Live support:** from real people by chat and email, plus daily live Q&A sessions
 

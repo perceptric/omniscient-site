@@ -234,7 +234,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automatic follow-ups cost a lot more:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automatic follow-ups cost a lot more:** They're part of Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **Trips are planned elsewhere:** Its site doesn't list an itinerary builder.
 - **Many features you may not use:** A small agency will only need a part of it, and the menus take some learning.
 
@@ -313,7 +313,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **A way to fill slower months:** You can look for group business yourself, where most travel tools wait for inquiries.
+- **A way to fill slower months:** You can contact companies about group trips yourself when fewer inquiries are coming in.
 - **Outreach is included:** Follow-ups go out from your mailbox and stop when someone replies, from the first plan.
 - **Remembers what companies said:** On Pro, you can [ask it](/product/ask-ai/) which ones wanted to travel in June.
 

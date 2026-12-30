@@ -98,7 +98,7 @@ check | Day 21 | A useful tip and a goodbye | [= New thread]
 
 ## Sequence 2: when there's a date in it
 
-Sometimes there's a real deadline, such as a trade fair, a busy season or a rule change. In that case, shorten the gaps, because your offer loses its value once the date has passed.
+Sometimes there's a real deadline, such as a trade fair, a busy season or a rule change. In that case, plan a shorter sequence, because your offer loses its value once the date has passed.
 
 Say the regional home show opens on March 12, and exhibitors park their vans right outside. You write to a company that has booked a stand.
 

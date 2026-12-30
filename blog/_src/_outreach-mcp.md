@@ -27,7 +27,7 @@ Outreach lists more than 60 tools. The most useful way to look at them is by wha
 kind: rows
 # Outreach's tools, grouped by what they can change
 Calls | [+ Read] | Search calls and Kaia meetings by keyword or topic, and pull transcripts, summaries and scorecards
-Accounts and deals | [~ Read and write] | Look up, ask questions about, create and update
+Accounts and deals | [~ Read and write] | Look up, ask questions about and create. Check your app for updates
 Sequences | [~ Read and write] | Find, build, edit, switch on and off, see who's in which step
 Prospects in sequences | [~ Read and write] | Add people in bulk, or remove them
 Deleting | [- Off by default] | Sequences, prospects, accounts and deals, with a confirmation each time
@@ -52,7 +52,7 @@ Deleting | [- Off by default] | Sequences, prospects, accounts and deals, with a
 
 If the switch is gray, your organization probably doesn't have Amplify enabled.
 
-For step 4, consider turning create off for the first two weeks. Your team can get used to asking questions, and nobody can enroll prospects by accident. Turn it back on once people know how the tools behave.
+For step 4, consider turning create off for the first two weeks. Your team can get used to asking questions first. Outreach's help page doesn't say whether that switch also covers adding prospects or turning sequences on, so set those to ask every time in your AI app as well.
 
 ### Connect Claude
 
@@ -114,10 +114,10 @@ In Claude, open Customize, Connectors, Outreach, Tool permissions, and set both 
 
 ## Limits to know about
 
-- **Drafts need your input.** Without details about your buyers, the AI tends to write generic emails. Quotes from your own calls improve them a lot.
+- **Drafts need your input.** Without details about your buyers, the AI tends to write generic emails. Quotes from your own calls make them more specific.
 - **It isn't a data sync.** Outreach says the server is for fetching what you need in the moment, and it isn't meant for moving large sets of data.
 - **It needs a licensed user.** Even an automatic agent has to run under an active Outreach user.
-- **API limits apply.** One question can turn into five or more calls behind the scenes, which count toward your limits.
+- **API limits apply.** One question can turn into several calls behind the scenes. Outreach says it can't predict how many, and they count toward your limits.
 
 ## Similar tools to Outreach MCP
 
@@ -136,7 +136,7 @@ Salesloft | Looks up deals, people and call transcripts | A Salesloft team that 
 ### Apollo
 
 - **Best for:** teams that need contacts as well as sequences
-- **Pricing:** free plan available, then from $49 a seat a month billed annually
+- **Pricing:** free plan available, then about $49 a seat a month billed annually on Basic. Check [Apollo's pricing page](https://www.apollo.io/pricing) for the current price
 
 Apollo combines a contact database with email sequences. Through MCP, the AI can find warehouse managers, get their email addresses and add them to an Apollo sequence in the same conversation. That suits a team whose main problem is finding people to contact.
 

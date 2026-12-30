@@ -11,7 +11,7 @@ summary: "Eight ways to turn interested visitors into people you can talk to, ho
 
 # What Is Lead Capture? Methods and Examples
 
-Most people who visit a business website leave without saying who they are. Some of them were interested in what you sell and would have liked an answer to a question, a price or a useful guide. Lead capture gives those visitors an easy way to tell you.
+Many people who visit a business website leave without saying who they are. Some of them were interested in what you sell and would have liked an answer to a question, a price or a useful guide. Lead capture gives those visitors an easy way to tell you.
 
 In this guide, you'll compare eight ways to do it, see what makes a form easy to complete and learn how to handle a new lead in the first hour. There's also a worked example, so you can estimate what a shorter form might bring you.
 
@@ -51,7 +51,7 @@ Every field asks for a little more effort, so each one needs a reason to be ther
 ```graphic
 kind: rows
 # Improving a sauna builder's form
-Number of fields, before | [- 11 fields] | Asks for job title, fax number and how they heard about you
+Number of fields, before | [- 11 fields] | Includes job title, fax number and how they heard about you
 Number of fields, after | [+ 3 fields] | Name, email and "What are you planning?"
 Button, before | [- Submit] | Doesn't tell visitors what they'll get
 Button, after | [+ Get my price] | Names the result
@@ -75,7 +75,7 @@ Form | People who fill it in | Share of visitors
 3 fields | 50 | 2.5%
 ```
 
-That would give you 30 more inquiries a month from the same number of visitors. Your own result could be larger, smaller or close to zero, so test it. Run each version for a month and compare the two.
+That would give you 30 more inquiries a month from the same number of visitors. Your own change could be larger, smaller or close to zero, so test it. Run each version for a month and compare the two.
 
 Look at the quality of the leads as well as the number, because a shorter form may also attract people who are only curious. If your team is spending too much time on them, add one question that helps you sort, such as "When would you like to start?"
 
@@ -117,7 +117,7 @@ Privacy rules vary by country, so check the ones that apply where your customers
 
 Copying leads by hand takes time and leads to missed messages. Ideally, your form creates the contact record, gives it an owner and tells that person, all without anyone retyping anything.
 
-Many CRMs can do this. In [Omniscient](/solutions/inbound/), an agentic CRM for B2B teams, leads from website forms and from Facebook and Instagram ads create the contact automatically. It fills in company details and merges duplicates. A workflow can then assign an owner, alert them in Slack and send a first email from the owner's own mailbox. The source stays on the record, so you can compare channels later.
+Check whether your CRM can do this. In [Omniscient](/solutions/inbound/), an agentic CRM for B2B teams, leads from website forms and from Facebook and Instagram ads create the contact automatically. It fills in company details and merges duplicates. A workflow can then assign an owner, alert them in Slack and send a first email from the owner's own mailbox. The source stays on the record, so you can compare channels later.
 
 For people you find on LinkedIn, the [Chrome extension](/product/chrome-extension/) saves them with a click.
 

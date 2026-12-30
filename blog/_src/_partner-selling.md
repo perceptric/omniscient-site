@@ -37,9 +37,18 @@ That's a strong match, for three reasons you can check in your own case:
 
 - **You share a buyer and a moment.** The gym owner buys both products when opening a new location.
 - **Each product is better with the other.** Members book on their phone, and the gate lets them in.
-- **Neither of you plans to make the other's product.** That makes it safe to share information about customers.
+- **Neither of you plans to make the other's product.** That makes it safer to share information about customers.
 
 If only the first point is true, a referral arrangement is probably enough. If the third isn't true, be careful, because you'd be sharing a customer list with a possible competitor.
+
+```graphic
+kind: rows
+# Which kind of partnership fits?
+You only share a buyer | [= Referral] | Introduce customers to each other and see how it goes
+All three points are true | [+ Co-selling] | Work the same accounts together and each sell your own part
+The partner sells your product as part of theirs | [= Reselling] | It takes more work up front, and the partner earns a margin
+The partner may build what you sell | [~ Be careful] | You could be sharing a customer list with a competitor
+```
 
 Then compare deal sizes. If your sale is $4,000 a year and theirs is a $9,000 gate, both salespeople have a reason to put time in. If theirs were $900,000, your part would be too small to get much of their attention.
 
@@ -134,7 +143,7 @@ A: It's when two companies work on the same customer together, each selling its 
 Q: What is the difference between co-selling and reselling?
 A: In co-selling, the customer buys from both companies. In reselling, the customer buys everything from the partner, who bought your product or earns a margin on it.
 Q: Do co-selling partners pay each other?
-A: Not always. If both make a sale, many agree on no fee. A fee makes sense when one partner introduces a customer and gets no sale out of it.
+A: Not always. If both make a sale, you can agree on no fee. A fee makes sense when one partner introduces a customer and gets no sale out of it.
 Q: How do you find a co-selling partner?
 A: Ask your best customers what they bought just before and just after your product. The companies they name have the same buyers, and probably hear the same questions about products like yours.
 Q: What is a PRM?

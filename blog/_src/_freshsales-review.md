@@ -5,109 +5,174 @@ target_keyword: "freshsales crm review"
 meta_description: "Freshsales puts phone, chat and email in a CRM from $9 a user. This review covers what that plan leaves out, what Pro and Enterprise add and who should buy it."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "Freshsales is a lot of CRM for $9, and a different conversation at $39. Here's what sits on each side of that step."
+updated: 2026-12-30
+summary: "Freshsales includes phone, chat and email from $9 a user a month. Here's what each plan adds, where the costs rise, and which teams it suits."
 ---
 
 # Freshsales Review (2027): Is It a Good CRM?
 
-Freshsales has a feature called "rotten deals".
+Freshsales has one of the lowest starting prices of any CRM with a built-in phone. At $9 a user, it looks like an easy decision. The harder question is whether the $9 plan does everything you need, because sales sequences and lead scoring cost $39.
 
-You tell it how old a deal is allowed to get, and when one goes past that age, it's marked as rotting. No "at-risk opportunity", no "stalled engagement". Rotten. I like a company that calls the thing what it is.
+This review will help you work out which plan you'd really be on and whether it's worth the money. It covers the main features, the pricing in detail, the pros and cons, and three alternatives.
 
-It fits the whole product, too. Freshsales is a practical CRM from Freshworks, the people behind the Freshdesk help desk. It has a phone, a chat box for your website, email and a pipeline, and it starts at $9 a person.
+It's based on Freshworks' pricing, sales, features and Freddy AI pages, read in December 2026.
 
-You should know two things before I go on. This review comes from Freshworks' own pages, not from running a sales team on it. And we sell a CRM, Omniscient, which shows up near the end.
+## Is Freshsales a good CRM?
 
-**Freshsales is a good CRM for small sales teams who call, chat and email from one screen and want to keep the bill down. $9 is a fair price for the basics. The features many teams come for, such as follow-up sequences and lead scores, start at $39, and forecasting insights at $59. Choose it for the plan you'll be on next year, not for the one in the ad.**
+**Yes. Freshsales is a good choice for small sales teams that call, chat and email customers from one screen and want to keep costs low.** Growth covers the basics well at $9 a user a month, billed yearly.
 
-## The Three Plans
+Many of the features that save the most time sit higher up. Follow-up sequences and contact scoring start on Pro at $39, and forecasting insights start on Enterprise at $59. Choose Freshsales based on the plan you expect to need next year, since that's the price you'll end up paying.
 
-![What each Freshsales plan adds: Growth has phone, chat, email, a kanban view and basic workflows for $9; Pro adds sales sequences, contact scoring, deal insights and territories for $39; Enterprise adds forecasting insights, custom modules, field permissions and audit logs for $59](plans.svg "Prices are per user a month, billed yearly")
+## What is Freshsales?
 
-Simple enough. But look at what's *not* on the first line, because it's the bit that surprises people.
-
-Say you rent out scaffolding. Five people sell. They phone builders all day, send quotes, and forget to follow up on about a third of them. (They'd say a tenth.) They sign up to Growth for $45 a month, and it's great: click to call, notes on the record, a board with all the quotes on it.
-
-Then they want the CRM to do the remembering for them, with a second email after four days and a third after ten. That's a sales sequence, and that's Pro. The bill goes from $45 to $195.
-
-| Five people | A month | What changed |
-|---|---|---|
-| Growth | $45 | Calls and quotes in one place |
-| Pro | $195 | Quotes get chased |
-| Enterprise | $295 | Forecast insights, and a "scaffold" record of its own |
-
-$195 is still a normal price for what's in it. It's just not $9.
-
-## What You Get Day to Day
-
-**A phone in the CRM.** Click a number, talk, and the call is logged, with a recording if you want it. For the scaffolding team, this is the reason to buy. They'd stop writing "called, will call back" in three different places.
-
-**Chat for your website.** Visitors ask a question, and the answer comes from the same place where their record will be.
-
-**Email in both directions.** Connect your inbox, send from the CRM and see the history on the contact. There are add-ons for Gmail and Outlook.
-
-**An app that knows about bad signal.** The mobile app lets you save records for offline use, check in at a visit and add a voice note. If your people work on building sites, you'll see why I mention it.
-
-**Freddy.** That's the AI. It scores contacts, spots duplicates, writes emails, notices out-of-office replies and points at deals that need attention. A friendly helper. It's less the type that runs your follow-ups by itself.
+Freshsales is a sales CRM from Freshworks, the company behind the Freshdesk help desk. It keeps your contacts, deals and conversations together, and it lets reps call, email and chat without switching to another tool.
 
 ![Freshsales homepage](tool:freshsales.io)
 
-## The Good
+There are two versions with similar names. Freshsales is the sales CRM covered here. Freshsales Suite adds marketing tools such as campaigns, landing pages and segments. Freshworks describes both on some of its feature pages, so confirm that a feature is in the version and plan you're buying.
 
-The price of entry, first of all. I looked at a lot of CRMs for these posts, and very few put a phone, chat and email on a $9 plan.
+## Who is Freshsales for?
 
-Then the family. If your support team uses Freshdesk, sellers can see a customer's tickets. Calling someone to sell them more while they have an angry ticket open is a mistake you only make once, and this stops it.
+Freshsales works best for:
 
-And you get two full weeks with the entire product, no card needed. Use them on Pro features, so you know if you want them.
+- **Teams that sell by phone,** since calls are made and logged in the CRM
+- **Businesses that get questions through their website,** where a chat can become a sales lead
+- **Companies already using Freshdesk,** because sales and support can see the same customer
+- **Field sales teams,** who can use the mobile app without a signal
 
-## The Not So Good
+If you want a CRM that builds records from your meetings, or you need your own record types on a small budget, another tool will fit better.
 
-**The step from $9 to $39.** It's more than four times the price, and there's nothing in between. A team that needs one Pro feature pays for all of them.
+## Freshsales's main features
 
-**Custom modules at the top.** The scaffolding firm would love a record for each site, with its own dates and equipment. On Growth and Pro they'll have to squeeze it into custom fields on the deal. A record type of your own is Enterprise.
+Here are Freshsales's main features:
 
-**The chatbot has a meter.** You get 500 AI agent sessions, once. After that it's $49 for every 100. If 300 visitors a month talk to the bot, the free ones are gone before the end of month two, and then you pay $147 a month. That's more than three times the five Growth seats. Sessions you buy also expire with your billing period.
+- **Built-in phone, chat, and email:** from Growth
+- **Kanban view:** see and move your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** shows who to call first, from Pro
+- **Deal insights and territory management:** from Pro
+- **Forecasting insights:** on Enterprise
+- **Custom modules, field permissions and audit logs:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-**Branded documents cost extra.** They're $19 per user a month on every plan. On Growth, the add-on costs twice as much as the CRM.
+### Phone, email and chat
 
-**A family of similar names.** There's Freshsales, and Freshsales Suite, which adds marketing. Some of Freshworks' own feature pages describe the Suite. The rotten deals I liked so much are described on a page like that. Before you buy, make sure the feature you want is in the plan you're paying for.
+Reps click a number to call it, and the call is logged on the contact, with a recording if you want one. That saves the most time for teams that currently use a separate phone and type up their calls afterwards.
 
-## Should You Buy It?
+You can connect your inbox to send and track emails from the CRM, and there are add-ons for Gmail and Outlook. The chat box on your website sends visitors' questions to the same place, so a rep can reply and keep the conversation on the record.
+
+### Pipeline and deals
+
+Deals appear on a board, and you can drag them between stages. You can set up more than one pipeline, attach products to a deal so its value is calculated for you, and set goals for revenue or closed deals.
+
+One helpful detail is the deal age setting, which Freshsales calls "rotten deals." You decide how long a deal should stay open, and the CRM marks any that pass that age. It's a simple way to find quotes that nobody has followed up.
+
+### Sales sequences and scoring
+
+A sequence sends a set of emails, calls and texts on a schedule, so a rep doesn't have to remember each follow-up. Contact scoring uses your past data to rank people by how likely they are to buy. Both start on Pro, and together they're the main reason to pay for it.
+
+### Freddy AI
+
+Freddy is Freshworks' AI. It scores contacts, finds duplicates, helps write emails, detects out-of-office replies and points out deals that need attention. It works as an assistant to the rep, and the sales pages describe much less about it running whole tasks alone.
+
+The Freddy AI Agent is a separate chatbot for your website visitors. It's charged by the session, as covered in the pricing section below.
+
+### Mobile app
+
+The app can store records for offline use, which helps on building sites or in areas with poor reception. Reps can also check in when they arrive at a visit and record a voice note while the details are fresh.
+
+### Integrations and reports
+
+Freshsales has a two-way contact sync with Freshdesk, and sales reps can see a customer's support tickets. That's useful before a renewal or upgrade call, because the rep will know about any open problem. Freshworks also lists a marketplace of over 100 apps, webhooks and an API.
+
+For reporting, there are standard reports, custom reports and win-loss analysis. Freshworks' features page doesn't say which plan each report needs, so check that during your trial.
+
+## How much does Freshsales cost?
+
+Freshsales has three paid plans, all priced per user a month and billed yearly. Paying monthly costs more.
+
+![What each Freshsales plan adds: Growth has phone, chat, email, a kanban view and basic workflows for $9; Pro adds sales sequences, contact scoring, deal insights and territories for $39; Enterprise adds forecasting insights, custom modules, field permissions and audit logs for $59](plans.svg "Prices are per user a month, billed yearly")
+
+The step from Growth to Pro is the one to plan for. Say you rent out scaffolding, and five people sell by phone. Growth costs them $45 a month, and it gives them calling, notes on each record and a board with every quote.
+
+Later, they want a second email to go out after four days and a third after ten, without anyone having to remember. That's a sales sequence, so they'd need Pro at $195 a month.
+
+| Five people | A month, billed yearly | What it adds |
+|---|---|---|
+| Growth | $45 | Calls, emails and quotes in one place |
+| Pro | $195 | Automatic follow-ups and contact scoring |
+| Enterprise | $295 | Forecasting insights and custom modules, such as a record for each site |
+
+$195 is a reasonable price for what Pro includes. It's still more than four times the cost of Growth, and there's no plan between them.
+
+### Extra costs
+
+- **AI chatbot:** Every paid plan includes 500 sessions, given once per account. After that, it's $49 for every 100. If 300 visitors a month use the bot, the free sessions run out before the end of the second month, and you'd then pay $147 a month.
+- **Expiring sessions:** Any sessions you buy expire at the end of your payment cycle, so buy only what you expect to use.
+- **Branded documents:** This add-on costs $19 per user a month on every plan. On Growth, that's about twice the price of the CRM itself.
+
+There's a 14-day free trial of the full product, and you don't need a card to start.
+
+## Freshsales pros and cons
+
+### Pros
+
+- **Low starting price:** Growth gives a five-person team a phone, chat and email for $45 a month.
+- **Calling is built in:** Calls are logged automatically, and there's no separate phone tool to connect.
+- **Works closely with Freshdesk:** Reps can check a customer's open tickets before they call.
+- **Useful for field sales:** Offline access, check-ins and voice notes help people who work away from a desk.
+- **A full trial:** You can use every feature for 14 days, which makes it easier to judge whether you need Pro.
+
+### Cons
+
+- **A large step to Pro:** A team that only needs sequences goes from $9 to $39 a user.
+- **Custom modules are on Enterprise:** On Growth and Pro, anything unusual has to fit into custom fields on a contact or deal.
+- **Forecasting insights cost $59:** Managers who rely on a forecast need the top plan to get them.
+- **The chatbot is charged by use:** A busy website can cost more than the CRM seats.
+- **Product names overlap:** Freshsales and Freshsales Suite share feature pages, so it takes some checking to see what your plan includes.
+
+## Freshsales alternatives
 
 ```graphic
 kind: rows
-# Is Freshsales for you?
-You call and chat with customers all day | [+ Yes] | Growth has both
-Your support team is on Freshdesk | [+ Yes] | Sales and tickets see each other
-You need follow-ups to send themselves | [~ Yes, on Pro] | Budget $39 a person
-You need a serious forecast | [~ Compare] | It starts at $59 here, and earlier elsewhere
-You sell something with its own record type | [~ Compare] | Custom modules are Enterprise
-You want the CRM to write itself from calls | [- Look elsewhere] | Try an AI-first CRM
+# Does Freshsales fit your team?
+You call and chat with customers all day | [+ Yes] | Growth includes both
+Your support team uses Freshdesk | [+ Yes] | Sales can see support tickets
+You need automatic follow-ups | [~ Yes, on Pro] | Budget $39 a person
+You need a detailed forecast | [~ Compare first] | Forecasting insights start at $59
+You need your own record types | [~ Compare first] | Custom modules are on Enterprise
+You want records built from your calls | [- Look elsewhere] | Consider an AI-first CRM
 ```
 
-If you're comparing, keep these open:
+These are the tools most worth comparing with it:
 
 ```tools
-Freshsales | freshsales.io | A CRM with phone, chat and email inside | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Small teams who call
+Freshsales | freshsales.io | A CRM with phone, chat and email inside | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Small teams that call
 Zoho CRM | zoho.com | A wide CRM with early forecasts and cadences | [Free for 3, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams with someone to set it up
-Close | close.com | A CRM made around the phone | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams who dial from lists
+Close | close.com | A CRM made around the phone | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that dial from lists
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B sales by email and meetings
 ```
 
-We've written about the third one in more depth in our [Close review](/blog/close-crm-review/).
+**Zoho CRM** has forecasting and automatic follow-ups from Standard, its first paid plan, so it can cost less if those are what you need. It takes more time to set up.
 
-## Freshsales or Omniscient?
+**Close** is stronger for high-volume calling, because its Power Dialer works through a list for you. Team plans start at $35 a user, the dialer needs Growth at $99, and calls are charged on top. Our [Close review](/blog/close-crm-review/) explains how that adds up.
 
-If the phone is your main tool, Freshsales. [Omniscient](/) doesn't have a dialer, and I won't suggest you glue one on.
+### Freshsales vs Omniscient
 
-It's a closer call at $39, where Freshsales Pro and Omniscient Email cost the same. For that money, Freshsales gives you phone, scoring and sequences. Omniscient gives you outreach from your own mailboxes, 750 verified contacts a month to write to, workflows and your own record types. On our Pro plan at $139, notes from video calls turn into suggested updates on the deal.
+If the phone is your main sales tool, choose Freshsales. [Omniscient](/) doesn't have a dialer.
 
-![Notes from a customer call in Omniscient with the main points and the next step](/assets/blog/product/call-notes.webp "Call notes in Omniscient, made from the transcript of your video call")
+The choice is closer at $39 a user, where Freshsales Pro and Omniscient Email cost the same. Freshsales gives you the phone, contact scoring and sequences. Omniscient gives you outreach from your own mailboxes, 750 verified contacts a month for each seat, workflows and your own record types.
 
-So: builders on the phone, Freshsales. Software buyers on Zoom, Omniscient. Most of the time it's really that simple.
+On Omniscient Pro, at $139 a seat billed yearly, notes from video calls also become suggested updates to the deal.
 
-To find those people, there's also a Chrome extension. It saves up to 10 at a time from a LinkedIn search and looks up their work emails.
+![Notes from a customer call in Omniscient with the main points and the next step](/assets/blog/product/call-notes.webp "Call notes in Omniscient, made from the transcript of a video call")
+
+As a rule, teams that phone their customers will get more from Freshsales, and B2B teams that sell through email and video meetings will get more from Omniscient.
+
+Omniscient also has a Chrome extension for finding buyers. It saves up to 10 people at a time from a LinkedIn search and looks up their work emails.
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want and save them together")
 
@@ -135,23 +200,27 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=freshsales-review&start=crm
 ```
 
-## Set the Rot Date
+## How to test Freshsales in 14 days
 
-If you do go for it, check in the trial that your plan marks rotten deals, then try this in the first week. Look at your last 20 won deals and count the days from first call to yes. Take the longest normal one, ignoring the weird customer who took a year.
+Use the trial to answer the pricing question, because you'll have access to everything:
 
-That's your number. Set it as the age at which a deal goes rotten. For the scaffolding firm it might be 21 days.
+1. **Add your open deals and connect your inbox.** Real deals show you more than sample data.
+2. **Make a few days of calls from the CRM.** Check the sound, the call log and the recording.
+3. **Set the deal age.** Look at your last 20 won deals and count the days from first call to sale. Use the longest typical one, such as 21 days, as the point where a deal gets marked.
+4. **Build one sequence.** If your team would use it every week, budget for Pro.
+5. **Ask which plan includes each feature you liked.** The trial covers the full product, so some of them may not be on Growth.
 
-Then every Monday, go through the rotten ones and do one of two things: call, or close it as lost. No third option. "Let's leave it for now" is how they got rotten.
+Once it's running, review the marked deals every Monday. Call each one or close it as lost, and your pipeline will stay accurate.
 
-## The Verdict
+## Final verdict
 
-Freshsales is honest, handy and cheap to begin with. It won't change how you think about selling, and if you've got a phone to pick up, you may not want it to.
+Freshsales is a practical, affordable CRM for small teams that work by phone, chat and email. A team of five can start for $45 a month, and the link with Freshdesk is a real benefit if your support team already uses it.
 
-Just write the $39 in your budget from the start. If it turns out you never need it, that's a nice surprise, and those are rare in software.
+It's a weaker choice for teams that need custom record types or forecasting insights, since both require Enterprise. If you expect to use sequences, put $39 a user in your budget from the start. That way, the price won't surprise you later, and you can decide with the full cost in view.
 
 ```faq
 Q: Is Freshsales a good CRM?
-A: Yes, especially for small teams who sell by phone, chat and email. It's low-cost to start with. Teams who need sequences, custom record types or forecasting insights should price Pro or Enterprise.
+A: Yes, especially for small teams that sell by phone, chat and email. It's low-cost to start with. Teams that need sequences, custom record types or forecasting insights should price Pro or Enterprise.
 Q: How much does Freshsales cost?
 A: Growth is $9, Pro $39 and Enterprise $59 per user a month, billed yearly. Monthly billing costs more.
 Q: Is Freshsales free?
@@ -163,5 +232,5 @@ A: Yes, called Freddy. It scores contacts, finds duplicates, writes emails and h
 ```
 
 ```cta
-Do your deals happen on Zoom and email? Try Omniscient free for 14 days.
+If your deals happen over email and video calls, try Omniscient free for 14 days.
 ```

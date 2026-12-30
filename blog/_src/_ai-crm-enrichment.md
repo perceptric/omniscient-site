@@ -15,7 +15,7 @@ Most CRM records start with a name and a lot of empty fields. This guide will he
 
 The example throughout is a company that rents out work uniforms. One of its prospects is a bakery whose record has no industry, no headcount, no current supplier and no contract end date.
 
-A data provider can supply some of that. It knows this is a bakery with 85 people. It can't tell you that about 60 of them wear a uniform, or that their current contract runs until October. The bakery mentioned both on a call in March, and the details are still sitting in the transcript. AI can now read that transcript and fill in the fields, which opens up details that no database holds.
+A data provider can supply some of that. It knows this is a bakery with 85 people. It can't tell you that about 60 of them wear a uniform, or that their current contract probably ends in October. The bakery mentioned both on a call in March, and the details are still sitting in the transcript. AI can now read that transcript and fill in the fields, which opens up details that no database holds.
 
 **AI CRM enrichment uses AI to fill in missing details on the people and companies in your CRM. It draws on three places: data providers for basic facts like size and industry, public web pages for things a company says about itself, and your own emails and calls for what customers told you. The last one is often the most valuable, because competitors can't buy it.**
 
@@ -128,7 +128,7 @@ HubSpot is a sensible choice if your team already works there and wants control 
 
 Attio enriches records [automatically](https://attio.com/help/reference/managing-your-data/enriched-data), with details such as description, location and social profiles. Enriched cells are marked in lilac, so you can tell them apart from what your team entered, and values you type yourself aren't overwritten.
 
-The main limit is that enriched data can't be exported. If you may move to another CRM later, or you build reports outside Attio, keep the fields you depend on in your own columns.
+The main limit is that enriched data can't be exported. If you may move to another CRM later, or you build reports outside Attio, have someone enter the values you depend on by hand, since typed values can be exported.
 
 Attio suits teams that want basic company facts filled in with no setup.
 
@@ -168,7 +168,7 @@ People change jobs, companies move and businesses open new sites, so a one-time 
 
 - **Company facts:** refresh every few months, or let your CRM do it.
 - **Job titles and emails:** check these before each campaign. Old addresses bounce, and an email that mentions a role someone has left tells them you didn't check.
-- **What customers told you:** this updates itself as long as calls and emails keep syncing. A new answer should replace the old one, with both still visible.
+- **What customers told you:** a CRM that reads your emails and calls can pick up changes as they happen. A new answer should replace the old one, with both still visible.
 
 You can skip companies you don't plan to contact. Data often costs money per record, and many CRMs hold a large number of people from old events who were never a fit.
 
@@ -184,7 +184,7 @@ One question helps with the unclear cases: would you be comfortable showing this
 
 Open the records of five customers you know well, and write down the three facts about each that helped you win the deal. Those fifteen answers will show you which fields matter to your team. You may find that "industry" barely appears.
 
-Then check how many of those facts are already in your emails and calls. Start with those, test them on 25 records and add more once the results hold up. A small set of fields you can trust will serve you better than a full record you can't, and you can have the first ones working this week.
+Then check how many of those facts are already in your emails and calls. Start with those, test them on 25 records and add more once the results hold up. A small set of fields you can trust will serve you better than a full record you can't, and two or three are enough to begin with.
 
 ```faq
 Q: What is AI CRM enrichment?

@@ -197,7 +197,7 @@ An extension can see the pages it works on, and for one that sits in Gmail, that
 
 If your company uses HubSpot, install its extension today, connect your inbox and tick **Log** for a week. It's included in every HubSpot plan, so it's a simple way to see how much a fuller record helps.
 
-If emails still go unlogged after that week, consider a CRM that logs them automatically. For more options, including ones for prospecting and scheduling, XX. We hope this makes your day in the inbox a little easier.
+If emails still go unlogged after that week, consider a CRM that logs them automatically. Our guide to the [best CRM software](/blog/best-crm-software/) compares the options, with prices. We hope this makes your day in the inbox a little easier.
 
 ```faq
 Q: Is the HubSpot Chrome extension free?

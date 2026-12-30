@@ -32,7 +32,7 @@ Look at something | [~ 5 minutes] | They may save it for later and forget
 A meeting | [- 30 minutes] | They also have to check a calendar and prepare for the call
 ```
 
-The examples below run from the smallest request to the largest. They all come from one sample business, so you can see how the same offer sounds at different sizes. Say your company, Skylark, uses drones to inspect the roofs of schools, warehouses and housing blocks.
+The examples below start with quick questions and work up to a meeting, and the last group asks for nothing. They're all for one business, so you can see how the same offer sounds at different sizes. Say your company, Skylark, uses drones to inspect the roofs of schools, warehouses and housing blocks.
 
 ## Yes or no questions
 
@@ -134,6 +134,18 @@ The sentence before a CTA matters as much as the CTA. It gives the reader a reas
 ## How to choose the right CTA
 
 Start with the reply you'd like to receive and work backward. If the ideal answer is "yes, please send them", your CTA is "Would you like the photos?" If you find it hard to picture someone typing the answer, make the question simpler.
+
+This comparison shows how a small change can make a question easier to answer:
+
+```graphic
+kind: table
+# Make the question easier to answer
+Harder | Easier | Why
+"What was your maintenance spend last year?" | "How many of your roofs are flat?" | They can answer from memory
+"Can we send more information?" | "Shall we send the checklist we use for flat roofs?" | They know exactly what they'll get
+"Could you forward this to the relevant person?" | "If it isn't you, could you share a first name?" | A name takes less effort
+"Let me know your thoughts" | "Is the roof at Kelso Street one of yours?" | One word is enough
+```
 
 Then check your line against these points:
 

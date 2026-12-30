@@ -37,7 +37,7 @@ You may also see timeline called timing. The meaning is the same.
 
 ## The best order for BANT questions
 
-The acronym is easy to remember, but it puts the most sensitive question first. If you open with "What's your budget, and can you approve it?", many buyers will hold back or ask you to send something by email.
+The acronym is easy to remember, but it puts the most sensitive question first. If you open with "What's your budget, and can you approve it?", some buyers will hold back or ask you to send something by email.
 
 A different order feels more natural:
 
@@ -87,7 +87,7 @@ This is enough to write a relevant quote, send it to the right people and set a 
 
 ## BANT questions for your next call
 
-Choose one or two from each group. The left column shows wording that tends to be easier for buyers to answer.
+Choose one or two from each group. The middle column shows wording that tends to be easier for buyers to answer.
 
 | Letter | Try asking | Instead of |
 |---|---|---|
@@ -97,7 +97,7 @@ Choose one or two from each group. The left column shows wording that tends to b
 | Timeline | "What happens on that date?" | "Is that flexible?" |
 | Authority | "Who else will have an opinion on this?" | "Are you the decision maker?" |
 | Authority | "How did you buy the last big thing like this?" | "What's your approval process?" |
-| Budget | "What does he expect it to cost?" | "What's your budget?" |
+| Budget | "What do they expect it to cost?" | "What's your budget?" |
 | Budget | "Most offices your size spend X to Y. Is that what you had in mind?" | "Can you afford this?" |
 
 Be careful with "Are you the decision maker?" It can put people on the spot, so they may say yes even when someone else has to approve the purchase. Asking who else will have an opinion gets you a fuller answer.

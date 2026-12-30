@@ -67,7 +67,7 @@ Set the spacing by what's happening on the reader's side. Each email should arri
 
 Emails 2 to 5 count from the lesson, and only the first counts from the booking. It's easiest to set this up as two pieces: email 1 when she books, and the other four once the lesson is done.
 
-Splitting it solves another problem too. Email 1 asks Bea to reply, and most sales tools end a sequence when somebody replies. With two pieces, her reply won't cancel the emails that come after the lesson.
+Splitting it solves another problem too. Email 1 asks Bea to reply, and many sales tools end a sequence when somebody replies. With two pieces, her reply won't cancel the emails that come after the lesson.
 
 ## Step 4: Write one answer per email
 
@@ -149,7 +149,7 @@ Send all the emails to yourself on one afternoon and read them in a row. Repeate
 
 Then test how it behaves:
 
-- **Replies:** Answer email 2 from a test address, and check whether email 3 still arrives.
+- **Replies:** Answer email 2 from a test address, and make sure email 3 doesn't arrive, since a reply is one of the exits.
 - **The goal:** Do the thing you want readers to do, and confirm the sequence stops.
 - **Missing details:** Sign up without a first name, and make sure the email doesn't open with "Hi ,".
 - **Unsubscribing:** Try the unsubscribe link if it's marketing email. Many countries require one by law.
@@ -160,11 +160,11 @@ Once enough people have gone through, compare what happened after each message. 
 
 | Email | Started the course | Unsubscribed |
 |---|---|---|
-| 1. What to expect | 19 | 3 |
+| 1. What happens in the lesson | 19 | 3 |
 | 2. How did it go | 9 | 2 |
-| 3. The shift problem | 24 | 4 |
-| 4. When somebody leaves | 4 | 14 |
-| 5. Starting on the 15th | 13 | 5 |
+| 3. Fitting it around shifts | 24 | 4 |
+| 4. If somebody drops out | 4 | 14 |
+| 5. How to start | 13 | 5 |
 | **Total** | **69** | **28** |
 
 In total, 69 of the 300 started the course, or 23%. The rows show where you could do better.
@@ -173,9 +173,9 @@ Email 4 brought in four people and lost fourteen, which is half of everyone who 
 
 ![People who started the course after each email: 19 after the first, 9 after the second, 24 after the third, 4 after the fourth and 13 after the fifth](/assets/blog/email-sequences/starts.svg "The email about shifts was followed by the most course starts")
 
-Email 3, about fitting lessons around shifts, did best. It suggests that practical obstacles matter most to these readers, so that's the kind of question to answer in your other sequences too.
+Email 3, about fitting lessons around shifts, did best. It suggests that practical obstacles matter a lot to these readers, so that's the kind of question to answer in your other sequences too.
 
-Keep in mind that a person who starts after email 3 has also read the first two. The table tells you where to look, and changing one email at a time tells you whether you were right.
+Keep in mind that a person who starts after email 3 has also read the first two. The table tells you where to look, and changing one email at a time helps you see whether you were right.
 
 ## Other sequences to build
 

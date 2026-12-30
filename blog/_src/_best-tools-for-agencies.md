@@ -181,7 +181,7 @@ Here are Copper's main features:
 **Cons**
 
 - **Full deal tracking needs Professional:** That raises the price from $23 to $59 a seat.
-- **Made for Google:** Agencies on Microsoft 365 should look elsewhere.
+- **Made for Google:** Agencies that use Outlook should look elsewhere.
 - **Limited contacts on Basic:** The cap is 2,500.
 
 Copper suits agencies that value a tidy client history in Gmail. Three people who manage clients pay $177 a month on Professional. For detailed project planning, you may still want a dedicated board.
@@ -276,7 +276,7 @@ Here are Slack's main features:
 
 - **Easy to search:** Anyone can look up a past discussion, even if they weren't part of it.
 - **Closer contact with clients:** Shared channels cut down on long email threads.
-- **Connects to most tools:** Including Notion, Calendly and Zapier from this list.
+- **Connects to most tools:** It works with more than 2,600 apps, so updates can arrive where the team already talks.
 
 **Cons**
 
@@ -341,7 +341,7 @@ Here are Granola's main features:
 **Pros**
 
 - **No extra participant:** Clients see only the people they expect.
-- **You stay in control of the notes:** Your own points guide what it writes.
+- **Notes follow your focus:** The points you type guide what it writes, so the summary covers what matters to you.
 - **Works on phones too:** It has apps for iPhone and Android.
 
 **Cons**

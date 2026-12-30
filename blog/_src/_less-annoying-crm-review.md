@@ -5,27 +5,52 @@ target_keyword: "less annoying crm review"
 meta_description: "Less Annoying CRM costs $15 a user a month for everything. This review covers what you get, how email logging and automations work, and when you'll outgrow it."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "What $15 a month buys in Less Annoying CRM, the small print in its help center, and the point where a growing team needs something else."
+updated: 2026-12-30
+summary: "What $15 a month buys in Less Annoying CRM, the limits listed in its help center, and when a growing team needs something else."
 ---
 
 # Less Annoying CRM Review (2027): Is It a Good CRM?
 
-Most CRM pricing pages need a calculator and a quiet room. Less Annoying CRM has one price, $15 per user a month, and a sentence that says "No calculator needed." It's hard not to like them already.
+Less Annoying CRM is one of the easiest CRMs to price: $15 per user a month, with every feature included. The harder question is whether something this simple will still suit your business in a year.
 
-The company is two brothers who started in 2009, never took investor money, and named the product after their whole strategy. More than 10,000 small businesses use it, by their own count.
+This review will help you answer that. It covers what you get, how email logging and automations work in practice, the limits to know about, and the point where another CRM makes more sense.
 
-So the question isn't whether it's nice. It is. The question is whether a CRM this simple will still fit you in a year. I went through its product pages and help center to find out where the edges are. To be clear about what this is: a review of what the company publishes, so you won't find any "after three months with the tool" stories below. We also make a CRM, Omniscient, and I'll tell you when it's the wrong choice.
+It's based on Less Annoying CRM's pricing, tour, integration and comparison pages and its help center, read in December 2026.
+
+## Is Less Annoying CRM worth it?
 
 **Less Annoying CRM is a good CRM for a small business that wants contacts, follow-ups and a simple pipeline in one place, with a person to call when you're stuck. It's the wrong one if you want AI, a sales forecast, or emails that send themselves.**
 
-## What You Get for $15
+The low price and free phone support make it especially good for teams leaving a spreadsheet. The trade-off is that there's no higher plan to move to, so if you need more, you'll have to switch tools.
 
-One plan, everything in it. There's no annual discount and no volume discount either, and the help center explains why: they'd have to overcharge the small customers to pay for it.
+## What is Less Annoying CRM?
 
-| What | How it works |
+Less Annoying CRM is a contact and sales tracker for small businesses. Two brothers started it in 2009. The company is self-funded and says more than 10,000 small businesses use it.
+
+![Less Annoying CRM homepage](tool:lessannoyingcrm.com)
+
+Each contact has a page with notes, emails, meetings, files and tasks. You can add people to a pipeline, which is a set of stages such as "Quoted" and "Won", and see everyone as a list or on a drag-and-drop board.
+
+## Who is Less Annoying CRM for?
+
+It suits teams of one to about ten people whose main problem is forgotten follow-ups. The site has setups for insurance agents, consultants, real estate agents, nonprofits and several other fields.
+
+Health practices are a good match too. It's HIPAA-compliant, and the company will sign a business associate agreement (the contract US health privacy law asks for) at the same $15 price.
+
+It's a weaker fit if any of these describe you:
+
+- You sell mostly by phone and want to call through a list
+- You send a lot of marketing email and want it in the same system as sales
+- You manage several reps and need a forecast
+- You spend as much time finding new customers as looking after current ones
+
+## Less Annoying CRM's main features
+
+Here are Less Annoying CRM's main features. All of them come with the one plan.
+
+| Feature | How it works |
 |---|---|
-| Contacts and companies | No hard limit, though they suggest staying under 50,000 in total |
+| Contacts and companies | No hard limit, though the company suggests staying under 50,000 in total |
 | Pipelines and custom fields | Unlimited, with a list view or a drag-and-drop board |
 | Tasks | Linked to the contact, with a morning email of what's due |
 | Email logging | Gmail, Microsoft or any IMAP mailbox, up to 3 per user |
@@ -36,106 +61,121 @@ One plan, everything in it. There's no annual discount and no volume discount ei
 | Permissions | Read-only, full or no access, person by person |
 | Support | Email and phone, free, during the trial too |
 
-You pay by the month, plus tax, and you can leave whenever you like. If you do leave, they keep your data for a year in case you change your mind.
+### Tasks and the daily email
 
-The trial is 30 days and doesn't ask for a card.
+Every task is linked to a contact, so you can see why you need to call someone. Each morning, the CRM emails you a list of what's due that day.
 
-![Less Annoying CRM homepage](tool:lessannoyingcrm.com)
+This is one of its most useful features for a small team. A CRM only helps if people check it, and the email brings the day's work to a place they already look.
 
-## What a Week in It Looks Like
+### Pipelines and reports
 
-Picture a commercial cleaning company with three people in the office. Dana quotes the jobs, Rob runs the crews and Mina does the invoices. They have about 180 clients, 40 open quotes and a spreadsheet with a tab called "NEW new list".
+You can set up as many pipelines as you like and choose the stages yourself. The board shows the total value in each stage, which gives you a quick view of what's open.
 
-In Less Annoying CRM, their week would go like this.
+Take a commercial cleaning company with three people in the office, about 180 clients and 40 open quotes. When a site visit is done, they move the client to "Quoted", and that change can start an automation that adds a follow-up task. At the end of the week, an activity report shows how many quotes went out, and it exports to a spreadsheet.
 
-**Monday, 7 AM.** Dana gets an email with everything due today: four quotes to chase, two site visits. This morning email is the feature I'd point to first. Small teams rarely lose work because their CRM lacks something. They lose it because nobody opened the CRM.
+What you won't find is a sales forecast. You can see today's totals, but a manager who needs to predict the quarter will have to build that elsewhere.
 
-**Tuesday.** She visits a dental office and moves the quote from "Site visit" to "Quoted" on the board. Moving it starts an automation, which adds a task to call him back. The board also shows the total value sitting in each stage.
+### Email logging
 
-**Thursday.** The dentist replies by email. Because he's already a contact, the reply shows up in his history, and Rob can read it before he sends a crew.
+Once you connect a mailbox, emails with your contacts appear on their pages. Anyone on your team with access can read the history before they reply.
 
-**Friday.** Mina wants to know how many quotes went out this week. There's a report for that, and it exports to a spreadsheet.
+There are three limits to plan around:
 
-For the three of them it's $45 a month, or $540 a year before tax. I doubt anyone would need training. If somebody does get stuck, the phone line is open from 9 AM to 4:30 PM Central time on weekdays, and the people answering are staff who do this for a living.
+- **Only new emails are logged:** Logging starts the day you connect, so older conversations don't come in. You can forward the important ones by hand.
+- **Only existing contacts are logged:** If a new prospect writes to you, someone has to add them as a contact first.
+- **Group emails log to five people:** If you write to twelve contacts at once, the email is saved on the first five.
 
-## The Small Print Worth Knowing
+For most small teams these are manageable once everyone knows about them. The second one matters most, because a new lead who isn't added leaves no record.
 
-None of this is hidden. It's all in the help center. But it's the kind of thing you find out in week two.
+### Automations
 
-**Email logging starts the day you connect it.** Older emails don't come in. So if you've been emailing a client for four years, their page starts out empty. You can forward the important ones by hand.
+An automation can assign a contact, add a note, add a task, add a group or add someone to a pipeline. You start it by hand, or it starts when a status changes or a form is submitted.
 
-**It only logs people you've already added.** A new prospect who emails you won't appear on their own. Somebody has to create the contact first. For our cleaning company that means Dana adds the dentist after his first email, and if she forgets, there's no trace of him.
+That covers simple reminders well. It doesn't include sending an email, waiting three days and sending another, so automated follow-up emails need a separate tool.
 
-**Group emails log to five people.** Send one message to twelve contacts and it lands on the first five.
+### Bulk email, calling and other connections
 
-**You can't send a bulk email from it.** The help center puts it plainly: "LACRM doesn't handle email directly." You connect Mailchimp or a tool called Tarvent, and pay for that separately.
+Less Annoying CRM doesn't send bulk email itself. You connect Mailchimp or a tool called Tarvent, and pay for that separately. Calling works the same way, through phone systems such as JustCall and CallHippo.
 
-**Automations are short.** An automation can assign the contact, add a note, add a task, add a group or add a pipeline item. You start it by hand, or it starts when a status changes or a form comes in. "Send this email, wait three days, then send another" isn't in there.
-
-## Where Does It Run Out?
-
-Here's how I'd sort the common wishes.
+Zapier and an open API cover other apps. This table sums up what's built in:
 
 ```graphic
 kind: rows
-# Can Less Annoying CRM do it?
+# What can Less Annoying CRM do?
 Remember every follow-up | [+ Yes] | Tasks on the contact, plus the morning email
 Track quotes by stage | [+ Yes] | Any stages you like, with a total for each
 Connect to other apps | [+ Yes] | Google, Outlook, Mailchimp, Zapier and an open API
 Send newsletters | [~ With another tool] | Mailchimp or Tarvent
 Make calls | [~ With another tool] | JustCall, CallHippo and other phone systems
 Use Claude or ChatGPT on your data | [~ With another tool] | A third-party connector called AppConnect
-Forecast revenue | [- No] | Its own comparison page marks this with a cross
+Forecast revenue | [- No] | Marked with a cross on its own comparison page
 Take notes in your meetings | [- No] | There's no built-in AI
 ```
 
-The last one deserves a word. The company says it openly: "LACRM doesn't currently have any built-in AI." Its help article on the subject opens with a warning that AI tools can change your data in ways that are hard to undo.
+### AI
 
-You can read that as behind the times or as honest. If your week is four quotes and two site visits, you probably don't need a robot to summarize it. If your week is fifteen video calls, writing them up by hand is most of your evening, and then it matters a lot.
+The help center says it directly: "LACRM doesn't currently have any built-in AI." You can connect an assistant such as Claude or ChatGPT through AppConnect or Zapier, and the company warns that AI tools can change your data in ways that are hard to undo.
 
-## Who Should Pick It (and Who Shouldn't)
+How much this matters depends on your week. If you handle a few quotes and site visits, typing a short note is quick. If you have fifteen video calls, writing them all up takes hours, and a CRM with call notes will save you real time.
 
-**Pick it if** you're coming from a spreadsheet, you have one to maybe ten people, and your problem is forgotten follow-ups. Insurance agents, consultants, real estate agents, contractors and nonprofits are the people it's built for, and the site has setups for several of them. Health practices get something extra: it's HIPAA-compliant and they'll sign the agreement you need, at the same $15.
+### Support
 
-**Skip it if** any of these sound like you:
+Phone and email support are free, including during the trial. The phone line is open from 9 AM to 4:30 PM Central time on weekdays. The team will also help with your first 3 imports at no charge, which is helpful if your spreadsheet needs some care.
 
-- You sell mostly by phone and want to dial through a list.
-- You send a lot of marketing email and want it on the same contacts as your sales.
-- You manage several reps and need a forecast.
-- You spend as much time searching for new customers as looking after old ones.
+## How much does Less Annoying CRM cost?
 
-Each of those has a better home:
+Less Annoying CRM costs [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax. There's one plan, no contract, and no discount for paying yearly or buying more seats. The help center explains that offering discounts would mean charging small customers more.
+
+| Team size | Per month | Per year |
+|---|---|---|
+| 1 person | $15 | $180 |
+| 3 people | $45 | $540 |
+| 10 people | $150 | $1,800 |
+
+The trial lasts 30 days and doesn't ask for a card. If you cancel, the company keeps your data for a year in case you return, and you can export it at any time.
+
+Remember to add the cost of any extra tools. If you need Mailchimp for newsletters or a phone system for calls, compare that total with a CRM that includes them.
+
+## Less Annoying CRM pros and cons
+
+### Pros
+
+- **One low price:** Every feature is included for $15, so nobody has to compare plans or upgrade for a missing setting.
+- **Free phone support:** You can call a person during the trial, and they'll help with your first 3 imports.
+- **A helpful daily email:** Tasks reach your team each morning, even if they haven't opened the CRM.
+- **No contract:** You pay by the month and can export your data whenever you want.
+- **HIPAA at no extra cost:** Small health practices don't need a higher plan.
+
+### Cons
+
+- **Past emails aren't imported:** A client you've written to for four years starts with an empty history.
+- **New contacts are added by hand:** Emails from people who aren't in the CRM aren't logged.
+- **No email sequences or bulk email:** Both need another tool with its own bill.
+- **No forecast:** Managers can see pipeline totals but not a prediction.
+- **No built-in AI:** Meeting notes and record updates are up to your team.
+
+## Less Annoying CRM alternatives
+
+If one of those cons is a problem for you, these CRMs cover the gap:
 
 ```tools
+Tool | Domain | What it is | Price | Best for
 Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines for small businesses, at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Leaving a spreadsheet
-Close | close.com | A sales CRM with calling on every plan | [See pricing](https://www.close.com/pricing) | Selling by phone
-HubSpot | hubspot.com | Sales and marketing on one database | [See pricing](https://www.hubspot.com/pricing/sales) | Newsletters and sales together
+Close | close.com | A sales CRM with calling on every plan | [From $35 a user a month for teams, billed yearly](https://www.close.com/pricing) | Selling by phone
+HubSpot | hubspot.com | Sales and marketing on one database | [From $20 a seat a month](https://www.hubspot.com/pricing/sales) | Newsletters and sales together
 Pipedrive | pipedrive.com | Drag-and-drop pipelines with a forecast view | [See pricing](https://www.pipedrive.com/en/pricing) | A small team with a sales manager
-Omniscient | tryomniscient.com | An agentic CRM that finds leads and writes up calls (ours) | [from $39 per seat a month, billed yearly](/pricing/) | Finding customers and running demos
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals | [from $39 per seat a month, billed yearly](/pricing/) | Finding customers and selling in meetings
 ```
 
-We've written longer reviews of [Close](/blog/close-crm-review/), [HubSpot](/blog/hubspot-crm-review/) and [Pipedrive](/blog/pipedrive-review/) if one of those is you.
+You can read more in the full reviews of [Close](/blog/close-crm-review/), [HubSpot](/blog/hubspot-crm-review/) and [Pipedrive](/blog/pipedrive-review/).
 
-### A quick test
+### Omniscient
 
-Answer these about last month, without looking anything up:
-
-1. Did a deal go cold because nobody wrote down what was said on a call?
-2. Did you spend more than an hour a week copying things from email into your CRM or spreadsheet?
-3. Did you run out of people to contact?
-4. Did somebody ask "what will we close this quarter?" and get a shrug?
-
-No to all four, and Less Annoying CRM will do nicely. One yes, try it anyway, since the trial is free and long. Two or more, and you'd be moving again within the year. Start with something bigger.
-
-## If You Said Yes Twice
-
-That's roughly where our own product, [Omniscient](/), comes in. It's an agentic CRM, which means there's an assistant inside that does part of the work. It finds leads from a sentence you type, brings in your past emails as well as new ones, and writes up your Zoom, Google Meet and Teams calls. Then it suggests what to change on the deal.
+[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent called Otto does part of the work. It finds leads from a sentence you type, brings in up to a year of past emails, and writes up your Zoom, Google Meet and Teams calls. Then it suggests what to change on the deal.
 
 ![Otto, the assistant in Omniscient, answers which deals need attention this week and offers to update an amount](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals to look at first")
 
-It costs more: [from $39 a seat a month](/pricing/), billed yearly, and call notes start on Pro, at $139. For the cleaning company that's $117 or $417 a month in place of $45, a big step either way. Dana, with her 40 quotes and no video calls, should keep her $45. A software company with three people doing demos all week could get that money back in saved typing and saved deals.
-
-It also comes with a Chrome extension that saves people from LinkedIn and looks up their work emails, so there's less to type.
+It also has a Chrome extension that saves people from LinkedIn and looks up their work emails, so there's less to type.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "A LinkedIn profile, ready to save")
 
@@ -158,42 +198,55 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
+It costs more, [from $39 a seat a month](/pricing/) billed yearly, and call notes start on Pro, at $139. For three people that's $117 or $417 a month, compared with $45 for Less Annoying CRM. It also has no phone dialer and no free plan.
+
+For the cleaning company above, Less Annoying CRM is the better choice. The higher price makes more sense for a B2B team that needs new leads each week or spends its days on video calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-review&start=crm
 ```
+## How to decide if it fits your team
 
-## How to Try It Properly
+Think about last month and answer these four questions:
 
-Thirty days goes fast if you spend the first two weeks "meaning to set it up". This order works:
+1. Did you lose a deal because nobody wrote down what was said on a call?
+2. Did you spend more than an hour a week copying details from email into your CRM or spreadsheet?
+3. Did you run out of people to contact?
+4. Did you need a sales forecast and have no easy way to get one?
 
-1. **Day 1:** Clean your spreadsheet down to people you'd actually call. Import it, or send it over. Their team helps with your first 3 imports for free.
-2. **Day 1:** Connect your email and calendar. Remember that logging starts now, so earlier is better.
-3. **Day 2:** Make one pipeline with five or six stages. You can always add more. You won't.
-4. **Day 3:** Put a task on every open deal. Every single one. This is what feeds the morning email.
-5. **Week 3:** Ask your least technical colleague whether they've opened it without being told to.
+If you answered no to all four, Less Annoying CRM should suit you well. With one yes, the free trial is still worth your time. With two or more, look at the alternatives first, because you may need to move again within a year.
 
-If the answer to number five is yes, you've found your CRM.
+## How to get the most from the 30-day trial
 
-## The Verdict
+A little setup on the first day will give you a fair picture by the end of the month.
 
-Less Annoying CRM does a small job, says so, and charges a fair price for it. Being able to phone someone, for free, on day one of a trial is rare enough to mention twice. I'd happily send a three-person business there, even though we sell a CRM ourselves.
+```steps
+1. Import a clean list on day 1: Keep only the people you'd really contact. You can ask the support team to help with the import.
+2. Connect email and calendar the same day: Logging only covers new emails, so an early start gives you more history to look at.
+3. Build one pipeline on day 2: Five or six stages is enough to begin with, and you can add more later.
+4. Add a task to every open deal on day 3: The morning email is built from these tasks, so it's only useful if they're there.
+5. Ask your team in week 3: Find out whether they open it without a reminder. That's the best sign that they'll keep using it.
+```
 
-Just go in knowing that the simplicity is permanent. They aren't planning to become a big platform, and that's rather the point.
+## Final verdict
+
+Less Annoying CRM does a small set of jobs well at a fair price. For a team of up to about ten people that needs to remember follow-ups and track quotes, it's one of the easiest choices to recommend, and free phone support makes the move less stressful.
+
+Choose something else if you need automated emails, a forecast or AI notes, since there's no higher plan that adds them. If you're not sure, start the trial with your real contacts. A month is enough to see whether simple is what your team needs, and we hope it makes your follow-ups easier.
 
 ```faq
 Q: How much does Less Annoying CRM cost?
-A: $15 per user a month plus tax, or £14 if you're billed in pounds. There's one plan with every feature, no contract and no discount for paying yearly.
+A: It costs $15 per user a month plus tax, or £14 if you're billed in pounds. There's one plan with every feature, no contract and no discount for paying yearly.
 Q: Is Less Annoying CRM free?
 A: No, there's no free plan. You get a 30-day trial with everything included, and you don't need a credit card to start it.
 Q: Does Less Annoying CRM have AI?
 A: Not built in. You can connect it to an assistant such as Claude or ChatGPT through a third-party tool called AppConnect, or through Zapier.
 Q: Does Less Annoying CRM work with Gmail and Outlook?
 A: Yes. It logs emails from Gmail, Microsoft and other IMAP mailboxes, and syncs both ways with Google and Outlook calendars. It logs new emails only, and only for people who are already contacts.
-Q: Can I send mass emails from Less Annoying CRM?
+Q: Can you send mass emails from Less Annoying CRM?
 A: Not from the CRM itself. It connects to Mailchimp and Tarvent, or you can export a list to the email tool you already use.
 ```
 
 ```cta
-Doing more demos than site visits? Try Omniscient free for 14 days.
+Find new customers and keep every call written up. Try Omniscient free for 14 days.
 ```

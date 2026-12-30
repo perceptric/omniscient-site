@@ -11,7 +11,7 @@ summary: "All 40 apps Attio makes itself, the useful ones made by others, and th
 
 # Attio Integrations: The Complete List by Job (2027)
 
-Before you move to Attio, it helps to know whether it connects to the tools your team already uses. Its marketplace lists 346 apps, and a small team usually needs only about five of them.
+Before you move to Attio, it helps to know whether it connects to the tools your team already uses. Its marketplace lists 346 apps, and a small team can usually start with about five of them.
 
 This guide sorts the marketplace by job. You'll find all 40 apps that Attio builds and looks after itself, a shortlist of useful apps from other companies, and a suggested order for connecting your first five. It also covers the limits that are easy to miss, such as steps that use credits.
 
@@ -137,7 +137,7 @@ Attio also has sequences of its own, starting on Pro. If you're on Free or Plus,
 
 ## Useful apps made by other companies
 
-The other 306 apps come from outside companies and vary in size and support. This shortlist gives you a starting point for the jobs small teams ask about most. It's based on what each maker says in its marketplace listing, so run a short trial with your own data before you depend on one.
+The other 306 apps come from outside companies and vary in size and support. This shortlist gives you a starting point for some common jobs. It's based on what each maker says in its marketplace listing, so run a short trial with your own data before you depend on one.
 
 ```graphic
 kind: rows
@@ -182,7 +182,7 @@ You need to be an admin of the workspace.
 
 If you aren't an admin, you'll see **Request to install** instead, and your admins get a message.
 
-The fourth step is the one people most often miss. If you install Typeform, send a test answer and see nothing in Attio, the connection is probably fine. You still need a workflow that says what a new answer should create.
+The fourth step is easy to miss. If you install Typeform, send a test answer and see nothing in Attio, the connection is probably fine. You still need a workflow that says what a new answer should create.
 
 ## Limits and common problems
 
@@ -233,7 +233,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
-There are trade-offs here too. Omniscient has about 100 apps against Attio's 346, it has no phone dialer, and it's a newer product with a shorter track record. Choose Attio if you depend on a specialist app from its marketplace, or if your process is built on its own Stripe, Notion and Linear apps. Omniscient makes more sense if prospecting and deals are the parts you want in one place.
+There are trade-offs here too. Omniscient has about 100 apps against Attio's 346, it has no phone dialer, and it's a newer product with a shorter track record. Choose Attio if you depend on a specialist app from its marketplace, or if your process is built on Attio's own Stripe, Notion and Linear apps. Omniscient connects to Stripe and Notion too, so if you're comparing the two, check during a trial that each connection does what you need. Omniscient makes more sense if prospecting and deals are the parts you want in one place.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-integrations&start=crm

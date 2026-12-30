@@ -221,7 +221,7 @@ Here are Nimble's main features:
 - **Built for business:** Deals, pipelines and sales sequences are part of every account.
 - **No free plan:** There's a 14-day trial with no card.
 
-Nimble makes sense if you earn your living through your network and use both Google and Microsoft. For family and friends, it offers far more than you'd use.
+Nimble makes sense if you earn your living through your network and use both Google and Microsoft. For family and friends, $29.90 a month pays for a lot of features you wouldn't use.
 
 ### 6. Bigin
 
@@ -249,13 +249,13 @@ Here are Bigin's main features:
 
 - **Free for one person:** The card scanner and mobile apps are included.
 - **Affordable upgrade:** Express costs $7 a month and raises the limit to 50,000 records.
-- **Works across devices:** The Mac, iPad and phone apps cover most setups.
+- **Works across devices:** There are apps for iPhone, iPad, Android and Mac.
 
 **Cons**
 
 - **No email connection on Free:** You'll need Express to link your inbox or WhatsApp.
 - **Notes use up your space:** The more you write about people, the sooner you reach 500 records.
-- **Designed around deals:** The main screen is a sales pipeline.
+- **Designed around deals:** It's built on sales pipelines, which you won't need for personal contacts.
 
 Bigin is a practical choice if you collect a lot of business cards. If you don't, Capsule gives you a simpler free address book and Attio a more automatic one.
 

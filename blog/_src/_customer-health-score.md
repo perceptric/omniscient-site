@@ -17,7 +17,7 @@ A customer health score brings them together. This guide shows you how to build 
 
 **A customer health score is one number or color that says how likely a customer is to stay, built from signals such as how much they use you, who you know there and whether problems are getting solved.** It tells you who to call this week, while a call can still change something.
 
-- Five signals are enough to start. With ten or more, the score gets hard to explain and people stop trusting it.
+- Five signals are enough to start. With ten or more, the score gets hard to explain, and people may stop trusting it.
 - Test it on customers you've already lost before you use it on the ones you have.
 - Decide what your team will do at each score, so the number leads to action.
 
@@ -61,7 +61,7 @@ Result | 2 | 1 | 0
 Score | [+ 9 healthy] | [~ 6 watch] | [- 3 call]
 ```
 
-Elm Street needs a call first, with low use and no recent contact. Notice that it has no open problems, which is probably because the clinic has stopped using the software enough to run into any. **A customer who never complains may simply have stopped using you.**
+Elm Street needs a call first, with low use and no recent contact. Notice that it has no open problems, which is probably because the clinic has stopped using the software enough to run into any. **A customer who never complains may have stopped using your product.**
 
 Hill Farm is easier to overlook. The clinic uses the software all day, so a usage chart alone would show a strong account. But the person who bought it has left, and the new practice manager has never spoken to you. The next time she reviews the clinic's subscriptions, she may not know why this one matters.
 
@@ -71,7 +71,7 @@ That's why it helps to read the rows as well as the total. The total tells you w
 
 This step takes an afternoon, and it shows you whether your signals would have warned you in time.
 
-Take the customers you lost in the last year. For the vet software, that's 8 clinics. For each one, work out what the score would have been **three months before they left**. Then do the same for 40 clinics that stayed, picked at random.
+Take the customers you lost in the last year. Say 8 of the 120 clinics left. For each one, work out what the score would have been **three months before they left**. Then do the same for 40 clinics that stayed, picked at random.
 
 | | Scored 0 to 4 | Scored 5 or more |
 |---|---|---|
@@ -80,7 +80,7 @@ Take the customers you lost in the last year. For the vet software, that's 8 cli
 
 ![Of 8 clinics that left, 6 had a low score three months earlier; of 40 that stayed, 4 did](test.svg "The share with a low score, three months earlier")
 
-In this example, the score would have caught six of the eight. It would also have flagged 4 of the 40 that were fine. Across all 112 clinics that stayed, that's about 11 calls that weren't strictly needed, spread over a year. For most teams that's a small cost for reaching six customers in time.
+In this example, the score would have caught six of the eight. It would also have flagged 4 of the 40 that were fine. If the same rate held across all 112 clinics that stayed, you'd call about 11 that were fine. For most teams that's a small cost for reaching six customers earlier.
 
 If the clinics that left and the clinics that stayed get similar scores, change the signals. Ask what the lost customers had in common, and score that. For one business it's unpaid invoices. For another, it's that they never finished setting up.
 
@@ -107,7 +107,7 @@ Dropped 3 points or more since last month:
 Who updates it:               When:
 ```
 
-The "dropped 3 points" rule catches changes that the total can hide. A clinic that goes from 9 to 6 is still in the "watch" group, but something happened there this month, and it's easier to fix while it's recent.
+The "dropped 3 points" rule catches changes that the total can hide. A clinic that goes from 9 to 6 only lands in the "watch" group, but something happened there this month, and it's easier to fix while it's recent.
 
 When you call, start with a question and leave any offer for later. "You've had fewer bookings through us this month. Is everything all right?" gives the customer room to explain. A discount offered too early can miss the real cause, which is often a small problem nobody reported.
 
@@ -134,7 +134,7 @@ The right tool depends on where your signals already are.
 
 ### A spreadsheet
 
-A spreadsheet is the best place to begin. Use one row per customer, five columns for the signals and one for the total. Within two months you'll know whether the score helps and which signals matter, before you've paid for any software.
+A spreadsheet is the best place to begin. Use one row per customer, five columns for the signals and one for the total. After a couple of months you should see whether the score helps and which signals matter, before you've paid for any software.
 
 **The drawback** is the manual work. Once filling it in takes longer than the calls it leads to, move to a tool that updates itself.
 
@@ -146,7 +146,7 @@ It also flags accounts that have gone quiet or lost a key contact, which covers 
 
 ![The fields on a company in Omniscient, including Health as a select field next to ARR and Plan](/assets/blog/product/data-model.webp "Health is a field you set up yourself, with the words your team uses")
 
-**The drawback** is that it doesn't work out points from product logins. If use of your product is your main signal, you'd have to send that data in through the [API](/developers/), or pick a tool with a points-based score builder.
+**The drawback** is that it doesn't work out points from product logins. If use of your product is your main signal, you'd have to send that data in through the [API](/developers/), or pick a tool with a points-based score builder. Asking Otto and suggested updates also start on the Pro plan.
 
 ### HubSpot Service Hub
 

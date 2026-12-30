@@ -107,7 +107,7 @@ Those two requests cover the quote form, and most other projects use the same pa
 
 They're in a suggested order, with the ones that give back the most for the work at the top.
 
-![Six Attio API projects from an afternoon to a week: web form, product usage, order history, won deals, Friday export and a nightly check](/assets/blog/attio-api/builds.svg)
+![Six Attio API projects in a suggested order: web form, product usage, order history, won deals, Friday export and a nightly check](/assets/blog/attio-api/builds.svg)
 
 ### 1. A website form
 

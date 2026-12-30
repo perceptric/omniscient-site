@@ -11,7 +11,7 @@ summary: "How to leave Pipedrive in about a week: the exports to take, the open 
 
 # Pipedrive Migration Guide: How to Move Your CRM (2027)
 
-A small team can move from Pipedrive to another CRM in about a week. Deals, people and organizations usually transfer without much trouble. Open activities are where teams tend to lose something, because many importers leave them out.
+A small team can move from Pipedrive to another CRM in about a week. Deals, people and organizations usually transfer without much trouble. Open activities are where teams tend to lose something, because some importers leave them out.
 
 That matters more in Pipedrive than in most CRMs, since it encourages you to keep a next activity on every deal. If those calls and visits don't come along, your new board can look complete while the promises you've made to customers are missing.
 
@@ -23,11 +23,11 @@ This guide shows you what to clean up, which exports to take, how to carry your 
 
 Say you run a commercial roofing company with nine people. You've used Pipedrive for six years and have 143 open deals.
 
-Go through them with your salespeople and ask one question for each: when did we last hear from this customer? In this example, 57 turn out to be lost, and the review takes about an hour. That leaves 86 active deals to move, and a forecast you can rely on.
+Go through them with your salespeople and ask one question for each: when did we last hear from this customer? In this example, 57 turn out to be lost, and the review takes about an hour. That leaves 86 active deals to move, and a more realistic forecast.
 
 Pipedrive's Rotting feature can speed this up. When it's switched on, deals that have been idle for too long turn red, so you can start with those.
 
-## Step 2: Carry over your open activities
+## Step 2: Sort your open activities
 
 Open the activities list and filter for everything that isn't done. The roofing company has 214:
 
@@ -37,7 +37,7 @@ Open the activities list and filter for everything that isn't done. The roofing 
 - **36 are internal tasks,** such as ordering brochures. Move these to whatever your team uses for its own to-dos.
 - **58 are commitments to customers.** These need to come with you.
 
-The most dependable way to move the last group is by hand. Create two fields on deals in the new CRM, "Next step" and "Next step date", and have each salesperson fill them in for their own deals:
+The most dependable way to move the last group is by hand, once your deals are in the new CRM. That's Thursday in the plan below. Create two fields on deals in the new CRM, "Next step" and "Next step date", and have each salesperson fill them in for their own deals:
 
 | Pipedrive activity | Next step | Date |
 |---|---|---|
@@ -155,7 +155,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## One last check
 
-At the end of the first week, ask each salesperson which commitments they made to customers and where those are written down. If the answer is the new CRM, you're ready to cancel. If some are still in Pipedrive, carry them over while you have access.
+After your first full week in the new CRM, ask each salesperson which commitments they made to customers and where those are written down. If the answer is the new CRM, you're ready to cancel. If some are still in Pipedrive, carry them over while you have access.
 
 To get started, open your list of deals and close the ones you know are lost. It's a quick job, it helps your forecast whether or not you move, and it makes every later step lighter.
 
@@ -165,7 +165,7 @@ A: As a global admin, open the account menu, then Tools and apps, then Export da
 Q: How long does a Pipedrive migration take?
 A: About a week for a team of up to fifteen with one or two pipelines. The import takes an hour or so. Tidying deals and moving open activities takes the rest.
 Q: Do Pipedrive activities transfer to a new CRM?
-A: It depends on the importer, and many leave them out. Export them as a file, close the overdue ones and carry over the open commitments as a next step and a date on each deal.
+A: It depends on the importer, and some leave them out. Export them as a file, close the overdue ones and carry over the open commitments as a next step and a date on each deal.
 Q: What happens to your data when you cancel Pipedrive?
 A: You have access until the end of your billing period. Pipedrive permanently deletes canceled accounts after six months. Export everything before you cancel.
 Q: Can you run Pipedrive and a new CRM at the same time?

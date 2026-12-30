@@ -105,7 +105,7 @@ Here are HubSpot's main features:
 
 - **The free plan covers two people:** A team of three has to move to Starter.
 - **Custom field matching costs extra:** Linking your own fields between the two systems needs a paid Data Hub plan.
-- **Automatic follow-ups are on Professional:** That's from $100 a seat, plus $1,500 for onboarding.
+- **Automatic follow-ups are on Professional:** That plan is $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 
 HubSpot is the best pick if you want sales and accounts to work from the same page. Three people pay $60 a month on Starter. If you only need to know who has paid, Capsule is simpler and costs a little less.
 
@@ -255,7 +255,7 @@ Here are Copper's main features:
 
 **Cons**
 
-- **The most expensive option here:** With Xero, three people pay $177 a month.
+- **The highest price in the chart:** With Xero, three people pay $177 a month.
 - **Made for Google:** It's a poor fit if you use Outlook.
 - **A contact limit on Professional:** It stops at 15,000 contacts.
 
@@ -268,7 +268,7 @@ Copper is a strong choice for teams that work in Gmail all day and have the budg
 
 Zoho CRM has a free plan that fits a team of exactly three. It includes contacts, deals, web forms and simple automations.
 
-It connects to Xero through Zapier. You could set up a rule such as "when a deal is won, add this customer to Xero", which saves some typing. You won't see unpaid invoices on a customer's page unless you build that yourself. A simple alternative is to ask your bookkeeper for a list of late payers each week and add a note to those customers.
+It connects to Xero through Zapier. You could set up a rule such as "when a deal is won, add this customer to Xero", which saves some typing. The pages read for this guide don't mention seeing unpaid invoices on a customer's page, so plan to check those in Xero. A simple habit that helps is to ask your bookkeeper for a list of late payers each week and add a note to those customers.
 
 Here are Zoho CRM's main features:
 
@@ -374,7 +374,7 @@ Once you can see invoices, you'll sometimes find one that's 60 days late just be
 
 There's often a simple reason. The invoice may have gone to someone who's left, or the delivery had a fault and the customer is waiting for a reply. If you can fix that, you'll usually get paid, and the customer will remember that you handled it well.
 
-A small team rule helps here: check the invoice status before every call, and have whoever speaks to the customer next bring it up. That way, chasing payments doesn't always fall on the person who does the books.
+A small team rule helps here: check the invoice status before every call, and have whoever speaks to the customer next bring it up. That way, following up on payments doesn't always fall on the person who does the books.
 
 ## Which CRM is best for Xero?
 

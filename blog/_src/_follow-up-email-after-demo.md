@@ -110,7 +110,7 @@ Then write on June 8. Keeping a small promise like this shows the buyer how you'
 
 ### Someone in the meeting had doubts
 
-Write to that person directly. They'll be more open in a private message than in front of their colleagues.
+Write to that person directly. They may be more open in a private message than in front of their colleagues.
 
 > Hi Dev,
 >

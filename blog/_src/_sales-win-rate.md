@@ -121,7 +121,7 @@ That leaves 12 tenders a year instead of 34. Suppose it still wins the same 3:
 | **Win rate** | **25%** | **34%** |
 | Hours on tenders | 306 | 108 |
 
-The win rate rises by nine points, but the number of new contracts is the same. The real gain is **198 hours**, about five working weeks, that the team can now spend on referrals and website inquiries.
+The win rate rises by about nine points, but the number of new contracts is the same. The real gain is **198 hours**, about five working weeks, that the team can now spend on referrals and website inquiries.
 
 Whenever your win rate goes up, check that your total sales are holding steady or growing as well.
 

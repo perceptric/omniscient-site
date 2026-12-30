@@ -2,7 +2,7 @@
 title: "Salesforce Migration Guide: How to Move Your CRM (2027)"
 slug: salesforce-migration
 target_keyword: "migrate from salesforce"
-meta_description: "Migrate from Salesforce in a sane order: the 30-day notice in the contract, which custom fields to keep, what to do with leads, and a twelve-week plan."
+meta_description: "Migrate from Salesforce in a clear order: the 30-day notice in the contract, which custom fields to keep, what to do with leads, and a twelve-week plan."
 type: how-to
 topic: crm
 updated: 2026-12-30
@@ -11,7 +11,7 @@ summary: "How to leave Salesforce after years of customizing it: the contract de
 
 # Salesforce Migration Guide: How to Move Your CRM (2027)
 
-Salesforce gives you several ways to export your data, so getting it out is rarely the hardest part of a move. Most of the effort goes into deciding what's worth taking. After years of use, a typical account has custom fields nobody remembers creating, thousands of old leads and automations that no longer match how the team works.
+Salesforce gives you several ways to export your data, so getting it out is rarely the hardest part of a move. Most of the effort goes into deciding what's worth taking. After years of use, an account can hold custom fields nobody remembers creating, thousands of old leads and automations that no longer match how the team works.
 
 This guide helps you make those decisions in a sensible order. It starts with the notice date in your contract, then covers custom fields, leads, the two ways to move data and a twelve-week plan you can shorten for a smaller team.
 
@@ -40,7 +40,7 @@ For each field, the team asked two questions:
 
 ![Of 340 custom fields, 212 were nearly empty, 71 were filled in but nobody used them, and 57 were in use](fields.svg)
 
-Only 57 of the 340 passed both. A result like that is common after many years of small additions, and it makes the rest of the migration much easier.
+Only 57 of the 340 passed both. It's easy to reach that point through years of small additions, and a shorter list makes the rest of the migration much easier.
 
 To do the same, ask your admin for the list of fields in a spreadsheet and add these columns:
 
@@ -126,7 +126,7 @@ If you're short of time, protect the rehearsal in week 7. A missing phone number
 
 Compare these figures between the two systems:
 
-- Number of accounts, contacts and open opportunities
+- Number of accounts, contacts and open opportunities, allowing for the leads and duplicates you chose to leave behind
 - Total value of open opportunities, by stage
 - Total won last year, by month, which should match exactly
 - Twenty records, chosen by the people who know them best

@@ -15,7 +15,7 @@ Good CRM statistics can help you make the case for a new system, or show you how
 
 **Every number on this page comes from the company that did the research and was read on that company's own website.** Each section links to its source, and each statistic comes with a short note on what it means for you. Popular numbers that couldn't be traced back to an original study have been left out.
 
-Please keep the publishers in mind as you read. Most of this research was done by Salesforce and HubSpot, which both sell CRM software. Their surveys are useful, but both companies benefit when the results show that businesses need a CRM.
+Please keep the publishers in mind as you read. All of this research was published by Salesforce and HubSpot, which both sell CRM software. Their surveys are useful, but both companies benefit when the results show that businesses need a CRM.
 
 ## Five key CRM statistics
 
@@ -39,7 +39,7 @@ That equals three days in a five-day week. For a team of five salespeople, it me
 
 ### 2. Sellers use an average of 8 tools to close deals
 
-Each tool holds part of the customer's story. Before you add another one, check whether a product you already pay for can do the job.
+With that many tools, a customer's details can easily end up in several places. Before you add another one, check whether a product you already pay for can do the job.
 
 ### 3. 42% of sales reps feel overwhelmed by too many tools
 
@@ -79,15 +79,17 @@ An average this high is shaped by large companies, so your own number is probabl
 
 ### 11. Only 2% of organizations have more than half of their apps connected
 
-Full integration is rare, so you don't need to aim for it. Connecting your email, calendar and CRM covers most of what a small sales team needs.
+Full integration is rare, so you don't need to aim for it. For a small sales team, connecting email, calendar and CRM is a practical place to start.
 
 ## CRM statistics about AI
 
-Numbers 12 to 14 and 17 to 20 are from [the 2026 State of Sales page](https://www.salesforce.com/sales/state-of-sales/sales-statistics/). Numbers 15 and 16 are also State of Sales results, quoted by Salesforce in its [conversation intelligence guide](https://www.salesforce.com/sales/conversation-intelligence/guide/).
+Numbers 12 to 14 and 17 to 20 are from [the 2026 State of Sales page](https://www.salesforce.com/sales/state-of-sales/sales-statistics/). Numbers 15 and 16 come from Salesforce's [conversation intelligence guide](https://www.salesforce.com/sales/conversation-intelligence/guide/), which credits its State of Sales report without giving a year.
+
+Those two are probably from an earlier edition. The same guide says reps spend 70% of their week on non-selling tasks, while the 2026 page puts it at 60%.
 
 ```graphic
 kind: table
-# Sales teams with and without AI, according to Salesforce
+# Sales teams with and without AI, according to Salesforce (year not stated)
 Survey question | With AI | Without AI
 Saw revenue grow in the past year | 83% | 66%
 Easy to get the customer insights to close deals | 80% | 54%
@@ -95,7 +97,7 @@ Easy to get the customer insights to close deals | 80% | 54%
 
 ### 12. 74% of sales teams with AI are prioritizing data hygiene
 
-Teams that use AI see how much it depends on accurate records. If you haven't started yet, tidying your data first will make the rollout smoother.
+AI tools depend on accurate records, so this is a sensible priority. If you haven't started yet, tidying your data first will make the rollout smoother.
 
 ### 13. 51% of sales leaders with AI say tech silos delay or limit it
 
@@ -107,7 +109,7 @@ This is a reasonable concern. Ask each vendor who can see your data, where it's 
 
 ### 15. 83% of sales teams with AI saw revenue growth, against 66% without
 
-There's a clear link here, but it doesn't prove that AI caused the growth. Companies that are already growing may also have more money to spend on new tools. Quote this one with that caution.
+There's a clear link here, but it doesn't prove that AI caused the growth. Companies that are already growing may also have more money to spend on new tools. If you quote this one, mention that the source gives no year.
 
 ### 16. 80% of reps with AI say it's easy to get the customer insights they need, against 54% without
 
@@ -135,7 +137,7 @@ Number 21 is from Salesforce's page on [CRM strategy](https://www.salesforce.com
 
 ### 21. 73% of customers say companies treat them like an individual, up from 39% in 2023
 
-Expectations have risen quickly. A generic greeting or a question the customer has already answered is now more likely to stand out.
+More customers now say they get personal treatment. A generic greeting or a question the customer has already answered may therefore stand out more.
 
 ### 22. 96% of prospects do their own research before speaking with a salesperson
 
@@ -151,15 +153,15 @@ Many teams see the problem, and far fewer plan to work on it. A short monthly me
 
 ### 25. 52% of marketers without a CRM felt their marketing was effective in 2024, against 87% of marketers who use HubSpot
 
-HubSpot is comparing its own customers with people who have no CRM at all, so treat the gap with care. It's also worth noting that about half of those without a CRM were satisfied with their results.
+HubSpot is comparing its own customers with people who have no CRM at all, so treat the gap with care. It's also worth noting that about half of those without a CRM felt their marketing was working.
 
 ## What do these CRM statistics tell you?
 
-Taken together, the numbers point to one problem: information is scattered.
+Taken together, many of these numbers point to the same problem: information is scattered.
 
 Salespeople spend more than half of their time on work other than selling (1). They use eight tools (2), and in most companies the majority of apps aren't connected (10, 11). Data leaders say the most valuable information sits in formats that are hard to search (7), and sales leaders say some of it can't be reached at all (6). AI users report good results (16, 17), but the tools depend on having access to accurate data (9, 13).
 
-For most teams, that makes better access to existing information a higher priority than collecting more of it.
+That suggests making the information you already have easier to reach before you collect more of it.
 
 ### What you can do about it
 
@@ -169,7 +171,7 @@ For most teams, that makes better access to existing information a higher priori
 
 ### Where Omniscient fits
 
-[Omniscient](/) is an agentic CRM built around this problem. Emails, calls and meetings are [logged on the customer's record](/product/email-sync/) automatically. Your team can then [ask questions about them](/product/ask-ai/) in plain words and get answers with the quote and the date.
+[Omniscient](/) is an agentic CRM built around this problem. Emails, calls and meetings are [logged on the customer's record](/product/email-sync/) automatically. Your team can then [ask questions about them](/product/ask-ai/) in plain words and get answers with the quote and the date, which is part of the Pro plan.
 
 ![Otto in Omniscient answering a question about what a customer agreed to](/assets/blog/product/otto-what-they-agreed.webp "Omniscient's agent, Otto, answering a question about what a customer agreed to")
 
@@ -186,7 +188,7 @@ If you quote one of these statistics, please link to the original source. It hel
 
 ## Conclusion
 
-Three figures sum up the picture: 60% of reps' time goes to non-selling tasks, sellers use 8 tools on average, and 19% of company data is thought to be out of reach. All three improve when customer information is in one place and easy to find.
+Three figures sum up the picture: 60% of reps' time goes to non-selling tasks, sellers use 8 tools on average, and 19% of company data is thought to be out of reach. Keeping customer information in one place, where it's easy to find, can help with all three.
 
 To see where you stand, ask one salesperson what they looked for this week and couldn't find. Their answer will show you which gap to close first, and we hope these numbers help you make the case for it.
 
@@ -196,7 +198,7 @@ A: According to Salesforce research, sales reps spend 60% of their time on non-s
 Q: How much time do sales reps spend selling?
 A: Salesforce's 2026 State of Sales research says reps spend 60% of their time on non-selling tasks, which leaves about 40% for selling.
 Q: Does AI in a CRM increase sales?
-A: In Salesforce's survey, 83% of sales teams with AI saw revenue growth against 66% without. That shows a link, and doesn't prove that AI was the cause.
+A: In a Salesforce State of Sales survey, 83% of sales teams with AI saw revenue growth against 66% without. The page that quotes it doesn't state the year. It shows a link, and doesn't prove that AI was the cause.
 Q: How many apps does the average company use?
 A: Salesforce puts it at 897, of which only 29% are integrated. The figure is an average, so a small company will probably use far fewer.
 Q: Where do these CRM statistics come from?

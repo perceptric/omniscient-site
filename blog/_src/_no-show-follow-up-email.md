@@ -27,7 +27,7 @@ kind: rows
 Minute 5 | [= Template 1] | A text, in case they're looking for the link
 Minute 15 | [= Templates 2 and 3] | The call isn't happening. Offer new times
 Next day | [= Templates 4 and 5] | Something useful, with or without a call
-Day 4 | [= Template 6] | One question
+Day 4 | [= Template 6] | One question, if you'd like an extra step
 Day 10 | [= Template 12] | A friendly last note
 Special cases | [= Templates 7 to 11] | They apologized, it happened twice, the decision maker was missing, it was you, or they're a customer
 ```
@@ -193,13 +193,13 @@ Send this about ten days after the missed call. Close the conversation politely 
 >
 > Ruben
 
-The last sentence matters because some people don't reply simply because they feel awkward about the silence. Telling them it's fine makes it easier to come back.
+The last sentence matters because some people don't reply because they feel awkward about the silence. Telling them it's fine makes it easier to come back.
 
 ## How to have fewer no-shows
 
 A few small changes to how you book calls can prevent some of them:
 
-- **Book it soon.** Interest is strongest right after someone asks for a call, and plans are more likely to change over three weeks than overnight.
+- **Book it soon.** Interest is often strongest right after someone asks for a call, and plans are more likely to change over three weeks than overnight.
 - **Say what they'll get.** "Payroll demo" is vague. "See your tips split and checked" gives them a reason to turn up.
 - **Ask a question in your reminder.** Answering it takes a moment, and it reminds them why they booked.
 - **Check the time zone in the invite.** It's an easy mistake to make, and an easy one to fix before the call.
@@ -230,7 +230,7 @@ Templates 2 and 12 are the safest ones to automate, since they change very littl
 
 Reply quickly, assume a good reason and offer two new times. If you don't hear back, send something useful the next day so your second message gives them a new reason to answer.
 
-For your next call, try sending the reminder with a question in it. It takes about a minute, and it may save you from needing the other 12 emails. We hope your next call is a full one.
+For your next call, try sending the reminder with a question in it. It takes about a minute, and it may mean you don't need a follow-up at all. We hope everyone makes it to your next call.
 
 ```faq
 Q: How long should you wait for someone who doesn't show up?

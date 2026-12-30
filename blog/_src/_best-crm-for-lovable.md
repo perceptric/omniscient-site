@@ -118,7 +118,7 @@ Attio is the best starting point for most new apps. A founder pays $0, and your 
 - **Best for:** Finding your next users at companies
 - **Pricing:** Email is $39 per seat a month, billed yearly
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. The other tools here organize the people who've already signed up. This one also looks for new ones, which helps when the first wave from a launch post slows down.
+[Omniscient](/) is an agentic CRM for selling to other businesses. Most of a CRM's work is organizing the people who've already signed up. Omniscient also looks for new ones, which helps when the first wave from a launch post slows down.
 
 You describe who the app is for, like "owners and managers of escape rooms with more than one location." Otto, its AI agent, finds matching people with their work emails. It writes to them, follows up, and sorts the replies, so you can start with the ones who are interested.
 
@@ -200,7 +200,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automated follow-ups are costly:** They're $100 a seat a month, plus $1,500 for onboarding.
+- **Automated follow-ups are costly:** They need Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **Two users at most on Free:** A third person means paying for seats.
 - **More to learn:** The menus cover marketing, sales and support, even if you only want a list of signups.
 
@@ -285,7 +285,7 @@ folk is a good choice if you win users through conversations, and adding them by
 - **Best for:** Founders who are happy to call their users
 - **Pricing:** Solo is $9 a month for one user, billed yearly
 
-Close is a CRM with calling, texting and email built in. Phoning new users takes some courage, but it's one of the quickest ways to learn why people signed up and what they expected.
+Close is a CRM with calling, texting and email built in. A short call with a new user is one of the quickest ways to learn why they signed up and what they expected.
 
 Your app can send each signup to Close through its API, which has no published daily limit. You then get a list of people to call, with your notes and emails next to each one. A simple opening is enough: say you made the app, thank them for signing up, and ask what made them try it.
 

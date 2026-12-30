@@ -50,7 +50,7 @@ These are the best AI SDR tools:
 
 ```tools
 Tool | Domain | How much it does alone | Starting price | Best for
-Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank | Handing over the whole job
+Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank from $499 | Handing over the whole job
 11x | 11x.ai | Research and writing. Your reps call | [Ask for a price](https://www.11x.ai/) | Larger teams
 Instantly | instantly.ai | Finds people and drafts | [$47/month](https://instantly.ai/pricing) | Trying cold email
 Apollo | apollo.io | Shows you lists and drafts | [$0](https://www.apollo.io/pricing) | Checking each step
@@ -63,13 +63,13 @@ Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | Cust
 ### 1. Salesforge's Agent Frank
 
 - **Best for:** Companies that want to hand over the whole job
-- **Pricing:** Salesforge starts at $48 a month, billed monthly. Agent Frank costs extra, and you'll need a demo to get a price
+- **Pricing:** Salesforge starts at $48 a month, billed monthly. Agent Frank is sold separately, from $499 a month billed every three months
 
 Salesforge is a cold email platform, and Agent Frank is the AI SDR you can add to it. Frank finds people who fit, writes to them, follows up and books meetings.
 
 It has two settings. In co-pilot, it works with you. In auto-pilot, it runs by itself. Starting in co-pilot makes sense, because you'll see how it describes your product before many people read it.
 
-Salesforge says Frank suits deals worth $5,000 to $100,000. It's billed every three months, and contacts above 2,000 a month cost $0.25 each. You also get an account manager.
+Salesforge says Frank suits deals worth $5,000 to $100,000. Contacts above 2,000 a month cost $0.25 each, and an account manager is included.
 
 Here are the main features you get with Salesforge and Agent Frank:
 
@@ -88,7 +88,7 @@ Here are the main features you get with Salesforge and Agent Frank:
 **Cons**
 
 - **No self-serve trial:** You need a demo before you can see Frank at work.
-- **Three months at a time:** Quarterly billing makes a short test more expensive.
+- **A high starting cost:** Three months at $499 comes to $1,497 before you know if it works.
 - **Contacts can add up:** Above 2,000 a month, another 1,000 people cost $250.
 
 Look at Frank if one new customer is worth thousands to you and nobody has time to prospect. If your product costs $50 a month, the numbers are unlikely to work, and Instantly or Apollo is a better place to begin.
@@ -433,7 +433,7 @@ Q: What is an AI SDR?
 A: It's software that does the first part of selling. It finds people, writes to them, follows up, and books meetings, so your team can start with the conversation.
 
 Q: How much does an AI SDR cost?
-A: Tools you run yourself start at about $39 to $55 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, need a demo or a quote.
+A: Tools you run yourself start at about $39 to $55 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, start at $499 a month or need a quote.
 
 Q: Will AI replace SDRs?
 A: It can take over research, first drafts, and follow-ups. People are still better at replies, phone calls, and noticing that the offer isn't working.

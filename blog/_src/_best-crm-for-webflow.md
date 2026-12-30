@@ -106,9 +106,9 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automated sales follow-ups are expensive:** They start on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automated sales follow-ups are expensive:** They start on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **Styling its forms costs more:** You need a bigger marketing plan to match HubSpot's forms to your site.
-- **The price can grow quickly:** Moving five people from Starter to Professional takes you from $100 to as much as $500 a month.
+- **The price can grow quickly:** Moving five people from Starter to Professional takes you from $100 a month to between $450 and $500.
 
 HubSpot is the best place to start for most Webflow teams. Five people pay $100 a month on Starter and get a proper connection with very little work. If you know you'll need automated follow-ups, compare the cost of Professional with the other tools first.
 
@@ -191,7 +191,7 @@ Choose Pipedrive if salespeople will be the main users and you want a clear proc
 - **Best for:** Finding out which companies visited your site and left
 - **Pricing:** Pro is $139 per seat a month, billed yearly, and Email is $39
 
-[Omniscient](/) is an agentic CRM for business-to-business sales. The other CRMs in this list start when someone fills in your form. If 100 people look at your demo page in a week and two of them fill it in, Omniscient helps with the other 98.
+[Omniscient](/) is an agentic CRM for business-to-business sales. Most CRMs begin their work when someone fills in your form. If 100 people look at your demo page in a week and two of them fill it in, Omniscient can help you see which companies were among the other 98.
 
 On Pro, you can see which companies visited, how many pages they viewed, and how often they came back:
 
@@ -234,7 +234,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No Webflow app:** Connecting your native form takes a developer.
-- **Website visitors need Pro:** That's $695 a month for five people, the highest price here.
+- **Website visitors need Pro:** That's $695 a month for five people, the highest price in the chart.
 - **No newsletters:** For bulk marketing email, you'd add a tool such as ActiveCampaign.
 
 ```try
@@ -314,7 +314,7 @@ Here are Copper's main features:
 **Cons**
 
 - **Google only:** Teams on Outlook should look elsewhere.
-- **Campaign results need Professional:** Without won and lost deals or reports, you can't tell which ads led to sales.
+- **Campaign results need Professional:** Without won and lost deals or reports, it's hard to tell which ads led to sales.
 - **Limited control over form design:** An embedded form won't fully match the rest of your page.
 
 Copper is a comfortable choice for a Google team that sells mainly by email. Five people pay $115 a month on Basic or $295 on Professional. If you plan to measure your campaigns, budget for Professional or choose HubSpot.
@@ -404,10 +404,10 @@ Hidden fields solve this. They're form fields that visitors don't see. If you're
 2. Fill them from the link: Ads add tags to the end of a link, like utm_campaign=stock-guide. A small script copies those into your hidden fields.
 3. Keep them while people look around: Someone may land on one page and fill in the form on another, so the script should remember the tags.
 4. Make the same three fields in your CRM: Plain text is fine. Then match them, the way you matched name and email.
-5. Test it with a made-up campaign: Use a name such as "test-1" and fill in the form. If the CRM shows "test-1", everything is connected.
+5. Test it before you run an ad: Use a campaign name such as "test-1" and fill in the form. If the CRM shows "test-1", everything is connected.
 ```
 
-After a couple of months, look at the deals you've won, sorted by campaign. The results can be surprising. An ad that brought in 60 downloads may have led to no customers, while a quieter one paid for the whole budget.
+After a couple of months, look at the deals you've won, sorted by campaign. The results can be surprising. An ad that brought in 60 downloads may have led to no customers, while a smaller one brought in several.
 
 ## Who should answer the form?
 

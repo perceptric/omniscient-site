@@ -78,7 +78,7 @@ Klaviyo is a marketing platform for consumer brands that also works as a custome
 
 Each profile shows what a shopper bought, which emails they received and what they wrote in a review. Klaviyo also has a small helpdesk for customer questions, so basic support can happen in the same place.
 
-Its limits appear when a sale has several steps. There's no clear way to see that a hotel has received its samples, is waiting for a price and expects an answer by Friday.
+Its limits appear when a sale has several steps. Klaviyo is organized around shoppers and orders, so it's hard to track that a hotel has received its samples, is waiting for a price and expects an answer by Friday.
 
 Here are Klaviyo's main features:
 
@@ -143,7 +143,7 @@ Here are HubSpot's main features:
 
 - **Third person needs Starter:** The free plan stops at two users.
 - **Overlaps with Klaviyo:** Both send marketing emails, so you'll need a clear rule for each.
-- **Large step to Professional:** Automated follow-ups cost about $100 a seat plus a $1,500 setup fee.
+- **Large step to Professional:** Automated follow-ups cost about $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best choice if you expect wholesale to become a major part of your business. Three people pay $60 a month on Starter. With only a handful of stockists, Nutshell or Attio will do the job for less.
 
@@ -170,7 +170,7 @@ Here are Pipedrive's main features:
 
 - **Sign-ups become deals:** A trade inquiry goes straight into your sales process.
 - **Clear stages:** Anyone can see which shops have samples and which are ready to order.
-- **Reminders on slow deals:** Color changes show you who needs a follow-up.
+- **Slow deals stand out:** Once you switch it on, a card turns red when a shop has waited too long for a follow-up.
 - **No contact limit:** Every shop you meet can stay on file.
 
 **Cons**
@@ -328,7 +328,7 @@ Here are Capsule's main features:
 
 **Pros**
 
-- **Quick to learn:** The limited feature set makes it approachable for people new to CRMs.
+- **Quick to learn:** It keeps to contacts, sales and tasks, so there's less to take in if this is your first CRM.
 - **Klaviyo link on the free plan:** You can test the connection before paying.
 - **Accounting connections:** It works with Xero and QuickBooks, which helps with wholesale invoices.
 - **Projects on Growth:** You can manage an order after you've won it.
@@ -372,7 +372,7 @@ Here are Zoho CRM's main features:
 - **5,000 records on Free:** Keep shoppers out, because they'd use up the limit.
 - **AI starts on Professional:** You won't get it on Free or Standard.
 
-Zoho CRM offers the most features at no cost for three people. Choose it if you may want other Zoho apps later. If a clean, simple workspace matters more, Attio is also free for three.
+Zoho CRM is a good choice for three people who want workflow automation and web forms at no cost, especially if you may want other Zoho apps later. If a clean, simple workspace matters more, Attio is also free for three.
 
 ## How to keep shoppers out of your CRM
 

@@ -23,7 +23,7 @@ You can keep it to four short lists:
 
 - **Current clients:** What you've promised them and when the contract ends.
 - **Open proposals:** Who's deciding, and when you'll follow up.
-- **People who send you work:** This is often only about five names, and they deserve regular contact.
+- **People who send you work:** This is often only about five names, so it's easy to give each one regular attention.
 - **People to stay in touch with:** Past clients and former colleagues, each with a date for your next message.
 
 If a CRM handles those four without asking you to fill in 20 fields, it will do the job. It also helps to have a fair price for one person, automatic email logging, and a mobile app or inbox panel you'll check during the day.
@@ -36,7 +36,7 @@ This table shows what one person pays each month, on yearly billing where it's o
 Tool | Domain | Best for | One person pays | Watch out for
 Omniscient | tryomniscient.com | Finding new clients | [$39/month](/pricing/) | No free plan
 folk | folk.app | Consultants with a big network | [$24/month](https://www.folk.app/pricing) | Deals need Premium
-HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Lots of menus
+HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Many features to navigate
 Less Annoying CRM | lessannoyingcrm.com | Keeping it simple | [$15/month](https://www.lessannoyingcrm.com/pricing) | No lead finding
 Capsule | capsulecrm.com | Proposals that turn into projects | [$18/month](https://capsulecrm.com/pricing/) | Email logging on Growth
 Bigin by Zoho CRM | zoho.com | A free first CRM | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | 500 records
@@ -108,7 +108,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Consultants with a big network
 - **Pricing:** Standard is $24 a month and Premium is $48, billed yearly
 
-folk lets you sort people into groups, such as "sends me work" or "former colleagues". When you write to a group, each message is addressed to the person by name, so you can keep in touch with many people without sending a generic note.
+folk lets you sort people into groups, such as "sends me work" or "former colleagues". You can write to a whole group at once, with each email personalized, so keeping in touch with many people takes less time.
 
 It also brings in contacts from LinkedIn and WhatsApp, where many consultants keep up with clients.
 
@@ -128,7 +128,7 @@ Here are folk's main features:
 **Pros**
 
 - **Groups that match how you think:** You can organize people by how you know them.
-- **LinkedIn and WhatsApp included:** Conversations and contacts from both can be kept in one place.
+- **LinkedIn and WhatsApp included:** You can save people from LinkedIn and sync your WhatsApp chats to the same contact.
 - **No contact limit:** You can add your full network on the first plan.
 
 **Cons**
@@ -200,17 +200,17 @@ Here are Less Annoying CRM's main features:
 
 **Pros**
 
-- **Quick to learn:** You can set it up between client calls.
+- **Quick to learn:** There's one plan and a short list of features, so setup doesn't take much time.
 - **Reminders in your inbox:** The daily email works well for people who are often away from their desk.
 - **Low, predictable price:** There's no higher plan to be moved to.
 
 **Cons**
 
-- **Won't find clients for you:** It manages the people you add.
-- **No automated follow-ups:** You write and send each message.
+- **No lead finding:** It manages the people you add, so new clients have to come from somewhere else.
+- **No automated follow-ups listed:** Plan to write and send each message yourself.
 - **No project or billing features:** You'd run client work somewhere else.
 
-It's a safe pick if you've been putting off getting a CRM. If you'd like proposals to turn into projects, Capsule costs only a little more to start.
+It's a safe pick if you've been putting off getting a CRM. If you'd like proposals to turn into projects, compare Capsule's Growth plan, which costs $36 a month.
 
 ### 5. Capsule
 
@@ -219,7 +219,7 @@ It's a safe pick if you've been putting off getting a CRM. If you'd like proposa
 
 Capsule combines a sales pipeline with project boards. When a client accepts a proposal, you can turn it into a project with its own steps, and the history of the sale stays with it.
 
-It also connects to Xero and QuickBooks, so your client records and your accounting are linked.
+It also connects to Xero and QuickBooks if you use either one for your accounting.
 
 Here are Capsule's main features:
 
@@ -238,21 +238,21 @@ Here are Capsule's main features:
 **Pros**
 
 - **Proposals and delivery in one tool:** You can see what's been sold and what's left to do.
-- **Accounting connections:** It works with Xero and QuickBooks, which many consultants already use.
-- **Easy to look at:** The layout is clean, with few settings.
+- **Accounting connections:** It works with Xero and QuickBooks, so client records and billing stay linked.
+- **Room for a large network:** Starter holds 30,000 contacts for $18 a month.
 
 **Cons**
 
 - **The free plan holds 250 contacts:** It suits a new practice more than an established one.
-- **The best features are on Growth:** Email logging and project boards both need it.
+- **Key features are on Growth:** Email logging and project boards both need it.
 - **No client finding:** You'll have to bring in leads another way.
 
-Capsule is a great fit if you want to manage work from proposal to final invoice. It's sensible to [start with Growth](https://capsulecrm.com/pricing/), at $36 a month. If you don't run projects with several steps, a cheaper CRM will be enough.
+Capsule is a great fit if you want to follow work from proposal to finished project. It's sensible to [start with Growth](https://capsulecrm.com/pricing/), at $36 a month. If you don't run projects with several steps, a cheaper CRM will be enough.
 
 ### 6. Bigin by Zoho CRM
 
 - **Best for:** Getting your first CRM for free
-- **Pricing:** Free for one user. See [Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for one user. [Express is $7 a month](https://www.bigin.com/pricing.html) and Premier is $12, billed yearly
 
 Bigin's free plan is made for someone who works alone. You get a pipeline, a booking page, web forms and a built-in phone, so a prospect can find a time with you and you can call them from the same tool.
 
@@ -272,7 +272,7 @@ Here are Bigin's main features:
 
 **Pros**
 
-- **Free for a solo consultant:** The features cover everyday selling.
+- **Free for a solo consultant:** A pipeline, web forms and three automations are included at no cost.
 - **A booking page:** Clients can choose a time without several emails back and forth.
 - **A phone in the CRM:** You can make, receive and record calls.
 
@@ -282,7 +282,7 @@ Here are Bigin's main features:
 - **Notes and tasks count too:** Active client histories use up space quickly.
 - **Email connects on paid plans:** Gmail and Outlook need Express.
 
-Bigin is a good place to begin while your client list is short. Import only the people you're in touch with, so you stay under the limit. If you have several hundred contacts already, HubSpot's free plan gives you more room.
+Bigin is a good place to begin while your client list is short. Import only the people you're in touch with, so you stay under the limit. When you want Gmail or Outlook connected, Express costs $7 a month and holds 50,000 records. If you have several hundred contacts already and want to stay free, HubSpot gives you more room.
 
 ### 7. Dex
 
@@ -308,9 +308,9 @@ Here are Dex's main features:
 
 **Pros**
 
-- **Built around keeping in touch:** Reminders are the main feature, so they work well.
+- **Built around keeping in touch:** Reminders are the main feature, which suits work that depends on referrals.
 - **Contacts from several places:** Your list fills up from the accounts you already use.
-- **The [lowest paid price](https://getdex.com/pricing) here:** It costs $12 a month.
+- **A [low price](https://getdex.com/pricing) for one person:** It costs $12 a month, and only Bigin's Express plan is cheaper here.
 
 **Cons**
 
@@ -333,7 +333,7 @@ Here are Streak's main features:
 - **Unlimited contacts, pipelines, and records:** on every paid plan
 - **Email and link tracking:** see who opened and clicked, even on the free plan
 - **Mail merge:** 50 sends a day on the free plan, and more when you pay
-- **Snippets:** reusable bits of text for emails you write a lot
+- **Snippets:** reusable text for emails you write often
 - **Contact enrichment:** fills in details about your contacts, on every paid plan
 - **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
 - **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
@@ -391,7 +391,7 @@ Try Clarify first if your days are full of calls, since you can test it properly
 
 ## How to get more consulting clients with a CRM
 
-A CRM works best as part of a routine. One hour a week is enough for most consultants, and it helps to block the time in your calendar. Friday afternoon is a good slot, since it's usually quiet.
+A CRM works best as part of a routine. One hour a week is enough for most consultants, and it helps to block the time in your calendar. Friday afternoon can work well if your week tends to slow down by then.
 
 Here's one way to divide it:
 
@@ -401,9 +401,9 @@ Writing to past clients is the step people tend to put off, and it's often the m
 
 > Hi Tom, I was in a warehouse this week with the same problem you solved in 2024, and I told them about your trick with the dock schedule. How has it held up?
 
-There's no pitch in that message. It shows you remember their work and opens the door to a conversation, and people will often tell you what they need help with now.
+There's no pitch in that message. It shows you remember their work and opens the door to a conversation, and it gives them an easy chance to mention what they need help with now.
 
-It also helps to book the next call before you send a proposal. If you plan to send it on Tuesday, for example, ask for 15 minutes on Thursday to go through it together. You'll get an answer sooner, and you can deal with questions while the proposal is fresh.
+It also helps to book the next call before you send a proposal. If you plan to send it on Tuesday, for example, ask for 15 minutes on Thursday to go through it together. That way, you can answer questions while the proposal is fresh and agree on the next step.
 
 ## Which CRM should a consultant choose?
 
@@ -430,7 +430,7 @@ A: HubSpot if clients find you online, Bigin if you want a simple pipeline and C
 Q: What is the best CRM for a consulting firm with several partners?
 A: Look for shared history and a clear owner for each client. Omniscient and Attio both work well for small firms.
 Q: Can a CRM help you get consulting clients?
-A: Most CRMs only store the people you already know. Omniscient also finds people who match your ideal client and drafts the first email. Referrals usually close faster, so it's worth doing both.
+A: Most CRMs only store the people you already know. Omniscient also finds people who match your ideal client and drafts the first email. Referrals are still valuable, so it's worth doing both.
 ```
 
 ```cta

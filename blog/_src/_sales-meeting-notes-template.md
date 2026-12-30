@@ -11,7 +11,7 @@ summary: "How to take notes when six people are in the room, with a template, a 
 
 # Sales Meeting Notes Template: Examples and Templates (2027)
 
-A meeting with several people is harder to write up than a call with one. Each person has their own priorities, some of them say very little, and the quietest one may have the final say. If your notes simply list the topics in order, those details are easy to lose.
+A meeting with several people is harder to write up than a call with one. Each person has their own priorities, some of them say very little, and the quietest one may have the final say. If your notes only list the topics in order, those details are easy to lose.
 
 This guide gives you a template built for group meetings, a filled-in example, a recap email to send afterward and three shorter versions. By the end, you'll be able to leave a meeting knowing who supports the project, what was agreed and what happens next.
 
@@ -108,7 +108,7 @@ The product tour isn't in the notes, because it doesn't affect what anyone has t
 
 ### Bring a second person if you can
 
-It's hard to lead a conversation with six people and also notice how each of them reacts. A colleague who writes can catch what you miss. If you're on your own, pause halfway through and say, "Let me read back what we have so far." This gives people a chance to correct them.
+It's hard to lead a conversation with six people and also notice how each of them reacts. A colleague who writes can catch what you miss. If you're on your own, pause halfway through and say, "Let me read back what we have so far." This gives people a chance to correct your notes.
 
 ### Draw the table
 

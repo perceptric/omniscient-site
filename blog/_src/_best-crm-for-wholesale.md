@@ -25,7 +25,7 @@ Many sales tools treat the first order as the finish line. In wholesale, most of
 kind: rows
 # Four moments that matter with every shop
 You send a sample | [+ Track it] | Who has it, since when, and who's calling them
-They place a first order | [+ Track it] | And you set a date to ask about the second one
+They place a first order | [+ Track it] | Set a date to ask about the second one
 They go quiet | [~ Catch it] | A shop that orders every 6 weeks has gone 10
 The buyer leaves | [~ Catch it] | You need to introduce yourself to someone new
 ```
@@ -119,12 +119,12 @@ Here are Omniscient's main features:
 - **Finds shops like your best ones:** You can start a search from an existing stockist, which is quicker than building a list by hand.
 - **Outreach from your own mailbox:** Follow-ups stop when a buyer replies, on every plan.
 - **Fields for wholesale details:** You can add sample dates, reorder cycles and stocked products on the $39 plan.
-- **Quiet accounts are flagged:** You get a prompt to contact a regular before they switch to another supplier.
+- **Quiet accounts are flagged:** You can see which regulars have stopped writing and get in touch sooner.
 
 **Cons**
 
 - **No stock, order forms or invoices:** You'll keep a separate tool for operations.
-- **Small independents can be hard to find:** Business databases have less information on tiny shops, so check coverage for your market.
+- **Small independents can be hard to find:** Business databases often have less information on very small shops, so check coverage for your market.
 - **Asking about customers needs Pro:** That's $100 more per seat than the Email plan.
 - **No free plan:** There's a 14-day trial, and then each seat is paid.
 
@@ -216,11 +216,11 @@ Capsule is a sensible first CRM for a small brand moving on from paper or a spre
 ### 4. Zoho CRM
 
 - **Best for:** Brands that want sales, stock and accounting from one company
-- **Pricing:** Free for three users. [See Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for three users. [Paid plans](https://www.zoho.com/crm/zohocrm-pricing.html) are $14 per user a month for Standard, $23 for Professional and $40 for Enterprise, billed yearly
 
 Zoho CRM manages leads, contacts and deals, and it's part of a much larger group of business apps. Zoho also makes Zoho Inventory for stock, Zoho Books for accounting and Zoho Commerce for selling online.
 
-That range matters if a buyer asks for 12 cases and you only have nine. With the apps connected, sales and stock information can come from the same supplier.
+That range matters if a buyer asks for 12 cases and you only have nine. One vendor covers both sides, so you don't have to link a CRM from one company to a stock tool from another.
 
 These are separate products, so you'll need to set each one up. Begin with the CRM, and add the next app once your team is comfortable with the first.
 
@@ -245,11 +245,11 @@ Here are Zoho CRM's main features:
 
 **Cons**
 
-- **No inbox connection on Free:** You'll need a paid plan to bring your emails in.
+- **No inbox connection on Free:** Bringing your emails in starts on Standard, at $14 a user.
 - **Setup takes time:** Connecting several Zoho apps is a project in itself.
-- **Few custom fields on Standard:** The limit is 10 for each type of record, which fills quickly with samples, products and order dates.
+- **Few custom fields on Standard:** The limit is 10 for each type of record, which fills quickly with samples, products and order dates. Professional allows many more, at $23.
 
-Choose Zoho if stock and orders cause you more trouble than finding customers. Two people can start for free and check the price of Standard once they need email sync. If a CRM is all you need, Capsule or Nutshell will take less time to set up.
+Choose Zoho if stock and orders cause you more trouble than finding customers. Two people can start for free, then pay $28 a month on Standard once they need email sync, or $46 on Professional for more custom fields. If a CRM is all you need, Capsule or Nutshell will take less time to set up.
 
 ### 5. Brevo
 
@@ -351,7 +351,7 @@ Here are Copper's main features:
 
 - **Basic doesn't track won and lost deals:** You can't see which samples turned into orders until Professional.
 - **Reports cost more:** Activity and pipeline reports also start at $59.
-- **Contact limit:** Basic stops at 2,500 contacts.
+- **Contact limit on Basic:** It stops at 2,500 contacts. That's plenty for 140 shops, though lists from trade shows can fill it over time.
 
 Copper is a good choice if your shops order by email and your business runs on Google. Two seats cost $46 a month on Basic or $118 on Professional, and most brands that want sales reports will need the second. If you use Outlook, look at another tool on this list.
 
@@ -362,7 +362,7 @@ Copper is a good choice if your shops order by email and your business runs on G
 
 Nutshell is a sales CRM with web forms, chat and landing pages on every plan. That's useful for shops that find you first. You can add a "Become a stockist" form to your website, and each request arrives as a lead with the details you asked for.
 
-Nutshell also moves your data for free. If your list is spread across a few spreadsheets with different spellings and formats, that help can save you a day or more.
+Nutshell also moves your data for free. If your list is spread across a few spreadsheets with different spellings and formats, that help is a good reason to consider it.
 
 Here are Nutshell's main features:
 
@@ -420,7 +420,7 @@ Here are HubSpot's main features:
 
 - **One system for both audiences:** Wholesale buyers and online customers can be kept apart and still managed together.
 - **Free for two people:** The free plan covers a small team's first pipeline.
-- **Many connections:** It works with over 2,000 apps, so your online store and email tools are probably supported.
+- **Many connections:** It works with over 2,000 apps, so there's a good chance your online store and email tools are supported.
 
 **Cons**
 

@@ -23,9 +23,9 @@ Say you sell safety and care training to nursing homes: short online courses, wi
 
 ![Renewal timeline: at 120 days check the facts, at 90 talk about results, at 60 agree what next year looks like, at 30 get the signature](timeline.svg "Four moments, a month or so apart")
 
-Starting early gives you time to fix things. If a home only got half its staff through the courses, 120 days is enough to change that, and 30 days usually isn't. Larger customers also set their budgets months before they spend them.
+Starting early gives you time to fix things. If a home only got half its staff through the courses, 120 days gives you a fair chance to change that, and 30 days usually doesn't. Larger customers also set their budgets months before they spend them.
 
-Check your contracts for **the notice period** too. If a customer has to tell you 60 days ahead that they're leaving, that's your real deadline, and your conversations need to happen before it. Remind them of the date yourself. A customer who renews only because they missed the deadline is unlikely to stay long or recommend you.
+Check your contracts for **the notice period** too. If a customer has to tell you 60 days ahead that they're leaving, that's your real deadline, and your conversations need to happen before it. Remind them of the date yourself. A customer who renews only because they missed the deadline may not stay long or recommend you.
 
 ### 120 days: check the facts on your own
 
@@ -56,7 +56,7 @@ Ask for half an hour to look at how things are going. Leave the word "renewal" o
 >
 > You've been using the courses for about nine months now. When we started, you said you wanted to be ready for an inspection without a week of paperwork first.
 >
-> Could we take half an hour to look at whether that's happened? I'll bring the numbers for Maple House, and I'd like to hear what hasn't worked as well.
+> Could we take half an hour to look at whether that's happened? I'll bring the numbers for Maple House, and I'd also like to hear what hasn't worked.
 >
 > Would Tuesday or Wednesday morning suit you?
 
@@ -98,7 +98,7 @@ If you're only having the first real conversation at this point, say so openly:
 
 > I should have been in touch sooner. Can we talk about whether this is still right for you?
 
-An honest message like this gives the customer a chance to raise problems. A standard reminder doesn't.
+An honest message like this gives the customer a chance to raise problems. A standard reminder is less likely to.
 
 ## How to handle a price increase
 
@@ -161,7 +161,7 @@ You need four fields on each customer: renewal date, yearly value, notice period
 
 A spreadsheet won't show you what customers have said, though. A comment such as "we're looking at our suppliers in the autumn" can sit in the middle of an email about passwords, where only one person sees it.
 
-[Omniscient](/for/customer-success/) is built for that part. It's an agentic CRM that keeps emails, meetings and notes on the right customer. You add the renewal date to the company, and you can see what renews in the next 90 days with a brief for each account. Accounts that have gone quiet or lost a key contact are flagged. While you prepare for the 90-day conversation, you can ask, "What did Maple House say about inspections?" and get the line with a name and a date.
+[Omniscient](/for/customer-success/) is built for that part. It's an agentic CRM that keeps emails, meetings and notes on the right customer. You add the renewal date to the company, and you can see what renews in the next 90 days with a brief for each account. Accounts that have gone quiet or lost a key contact are flagged. While you prepare for the 90-day conversation, you can ask, "What did Maple House say about inspections?" and get the line with a name and a date. Asking questions like this starts on the Pro plan.
 
 ![A customer's record in Omniscient with a short brief, and three facts each with the email line it came from](/assets/blog/product/company-record.webp "What the customer needs, when they need it, and the sentence behind each fact")
 

@@ -47,7 +47,7 @@ A script or a dashboard | Read | It runs without anyone checking each step
 
 Each person signs in with their own Close login, so the AI only sees what that person can see in Close.
 
-Put everyone on Read for the first week. People learn how to ask good questions, and there's no risk to your data. To change the level later, disconnect and connect again.
+Put everyone on Read for the first week. People learn how to ask good questions, and the AI can't change your data. To change the level later, disconnect and connect again.
 
 ## How to set up Close MCP
 
@@ -88,7 +88,7 @@ Phone conversations are where Close has more to offer than many CRMs, so start w
 
 **Before the first call of the day:**
 
-> Which leads did I talk to last week and promise to call back? Check the call notes, not only the tasks. Give me the promise in their words and the date.
+> Which leads did I talk to last week and promise to call back? Check the call notes, not only the tasks. Quote what I promised and give me the date.
 
 **To find leads that have gone quiet:**
 

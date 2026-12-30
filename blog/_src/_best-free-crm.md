@@ -37,10 +37,10 @@ This table shows the first limit you'll probably reach on each one, and the pric
 ```tools
 Tool | Domain | Free for | First limit you'll reach | Next plan
 HubSpot | hubspot.com | [2 users](https://www.hubspot.com/products/sales) | Third user | From $20/seat/month
-Zoho CRM | zoho.com | [3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | No inbox connection | See Zoho's page
+Zoho CRM | zoho.com | [3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | No inbox connection | $14/user/month
 Attio | attio.com | [3 seats](https://attio.com/pricing) | Email text isn't shared | $40/month with 1 seat
 Clarify | clarify.ai | [Unlimited seats](https://www.clarify.ai/pricing) | 1,000 credits a month | $40/month for the team
-Bigin by Zoho CRM | zoho.com | [1 user](https://www.zoho.com/crm/zohocrm-pricing.html) | 500 records | See Zoho's page
+Bigin by Zoho CRM | zoho.com | [1 user](https://www.zoho.com/crm/zohocrm-pricing.html) | 500 records | $7/user/month
 Capsule | capsulecrm.com | [2 users](https://capsulecrm.com/pricing/) | 250 contacts | $18/user/month
 Apollo | apollo.io | [No time limit](https://www.apollo.io/pricing) | Monthly credits | $49/seat/month
 Freshsales | freshsales.io | [3 users](https://www.freshworks.com/crm/pricing-compare/) | Fourth user | $9/user/month
@@ -62,7 +62,7 @@ Here are HubSpot's main features:
 
 - **Contact management:** up to 1,000 contacts with their full history
 - **Deal pipeline:** see your sales on a board
-- **Tasks and activities:** keep your to-dos next to your customers
+- **Tasks and activities:** keep your tasks next to your customers
 - **Reporting dashboard:** see how sales are going
 - **Email tracking:** find out when someone opens your email
 - **Email templates:** reuse your best emails
@@ -90,9 +90,9 @@ HubSpot is the best free CRM for a team of two. When you outgrow it, Starter is 
 ### 2. Zoho CRM
 
 - **Best for:** Teams of three who want some automation
-- **Pricing:** Free for three users and 5,000 records. See [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html) for Standard, the next plan
+- **Pricing:** Free for three users and 5,000 records. [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40, billed yearly
 
-Zoho CRM is one of the few free plans here with workflow automation, so it can handle simple repeating steps for you. It also includes leads, contacts, deals and web forms. Zoho says it won't push you to upgrade, so you can stay on the free plan as long as it fits.
+Zoho CRM includes workflow automation on its free plan, so it can handle simple repeating steps for you. It also includes leads, contacts, deals and web forms. Zoho says it won't push you to upgrade, so you can stay on the free plan as long as it fits.
 
 The main gap is your inbox. It doesn't connect on the free plan, so replies from customers stay in Gmail or Outlook unless you copy them over.
 
@@ -118,7 +118,7 @@ Here are Zoho CRM's main features:
 - **A daily email limit:** Each person can send 50 individual emails a day.
 - **Calls and forecasts are on paid plans:** Both start on Standard.
 
-Zoho CRM is good value for three people who want automation and don't mind keeping email separate. The US price for Standard couldn't be read for this guide, so check Zoho's page. If having your emails in the CRM matters more, choose Attio.
+Zoho CRM is good value for three people who want automation and don't mind keeping email separate. When you're ready to connect your inbox, three people pay $42 a month on Standard. If you'd rather have email sync from the start at no cost, choose Attio.
 
 ### 3. Attio
 
@@ -194,7 +194,7 @@ Clarify is the one to look at if you're about to hire, because Starter stays at 
 ### 5. Bigin by Zoho CRM
 
 - **Best for:** People who work alone
-- **Pricing:** Free for one user and 500 records. See [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html) for paid plans
+- **Pricing:** Free for one user and 500 records. [Express is $7 per user a month](https://www.bigin.com/pricing.html) and Premier is $12, billed yearly
 
 Bigin is Zoho's smaller CRM, made for very small businesses. One person gets a pipeline, a booking page, web forms, three automations and a built-in phone, so you can take a lead from first inquiry to booked meeting without another tool.
 
@@ -208,7 +208,7 @@ Here are Bigin's main features:
 - **Booking page:** let clients pick a time
 - **Web forms:** collect leads from your site without code
 - **Three automations:** for simple repeating steps
-- **Dashboard:** ready-made charts of how you're doing
+- **Dashboard:** ready-made charts of your sales
 - **Business card scanner:** turns a card into a contact
 - **Mobile apps:** for iPhone, iPad, Android, and Mac
 - **Zapier and MCP:** connect other apps and AI tools
@@ -222,11 +222,11 @@ Here are Bigin's main features:
 
 **Cons**
 
-- **One user only:** It won't work for even a pair.
+- **One user only:** If you work with anyone else, you'll both need a paid plan.
 - **Notes use up your records:** The limit arrives sooner than the number suggests.
 - **No email connection on Free:** Linking Gmail or Outlook starts on Express.
 
-Bigin is an excellent free CRM for freelancers and solo owners. If you'll be adding a second person soon, HubSpot or Capsule will save you from switching.
+Bigin is an excellent free CRM for freelancers and solo owners. Two people pay $14 a month on Express, which also connects your email. If you'd rather stay free with a second person, HubSpot and Capsule both allow it.
 
 ### 6. Capsule
 
@@ -281,7 +281,7 @@ Here are Apollo's main features:
 
 **Pros**
 
-- **Finds new people:** Most free CRMs only store the contacts you add yourself.
+- **Finds new people:** The other free plans here mostly manage people you already know.
 - **Outreach in the same place:** You can email the people you find without exporting a list.
 - **No time limit:** You can keep using the free plan as long as you like.
 
@@ -315,7 +315,7 @@ Here are Freshsales' main features:
 **Pros**
 
 - **Three free users:** A small team can start together.
-- **The lowest price to upgrade:** Twenty's cloud version is the only other one here at $9 a user.
+- **A low price to upgrade:** Growth is $9 a user, the same as Twenty's cloud version. Only Bigin's Express plan costs less, at $7.
 - **Phone and chat on Growth:** You won't need to add separate tools for either.
 
 **Cons**
@@ -369,7 +369,7 @@ Here are Brevo's main features:
 
 - **Custom sales pipeline:** track your deals at every stage, on the free plan
 - **Email campaigns:** up to 300 emails a day
-- **Transactional emails:** receipts, password resets, and the like, on every plan
+- **Transactional emails:** such as receipts and password resets, on every plan
 - **More sales tools:** phone calls, meeting booking, a shared inbox, sales reports, and an AI sales assistant, but check which plan you need for each
 - **On Standard:** marketing automation, A/B testing, and landing pages
 
@@ -385,7 +385,7 @@ Here are Brevo's main features:
 - **A lighter CRM:** It has less depth for long sales conversations with several people involved.
 - **Automation needs Standard:** Marketing automation and A/B tests aren't on the free plan.
 
-Brevo is a strong choice if email campaigns bring in most of your sales. The price starts [from $9 a month](https://www.brevo.com/pricing/) as your sending grows. If your sales depend on calls and one-to-one emails, HubSpot or Attio will suit you better.
+Brevo is a strong choice if email campaigns bring in most of your sales. Paid plans start [from $9 a month](https://www.brevo.com/pricing/), which covers 5,000 emails. If your sales depend on calls and one-to-one emails, HubSpot or Attio will suit you better.
 
 ### 11. Twenty
 
@@ -420,13 +420,15 @@ Here are Twenty's main features:
 - **You handle the upkeep:** Backups, updates and security are your responsibility.
 - **Server costs:** The software is free, but you'll still pay to host it.
 
-Twenty gives you more for free than any other CRM here if you have someone to run it. If you like the product but don't want to host it, the cloud version is [$9 a user](https://twenty.com/pricing).
+Twenty gives you a great deal for free if you have someone to run it. If you like the product but don't want to host it, the cloud version is [$9 a user](https://twenty.com/pricing).
 
 ## How much will it cost when you outgrow the free plan?
 
 It's worth looking at this before you choose, because moving to a new CRM takes time. Here's what a team of four would pay each month on the first paid plan of each one:
 
 ![Monthly bill for four people on the first paid plan: Freshsales $36, Twenty $36, Clarify $40, Capsule $72, HubSpot $80, Salesforce $100, Attio $145 and Apollo $196](/assets/blog/best-free-crm/four-people.svg)
+
+Three CRMs aren't in the chart. Zoho CRM would cost four people $56 a month on Standard, and Bigin would cost $28 on Express. Brevo charges by the number of emails you send, so its price doesn't depend on your team size.
 
 Clarify's price stays the same when you hire. With the others, every new person adds a seat.
 
@@ -436,7 +438,7 @@ Before you commit to any of them, test the export as well. Add three contacts an
 
 A free CRM does a good job of storing the customers you already have. It usually won't find new ones for you, or take care of the data entry.
 
-To decide whether you need more, count the hours you spend each week copying emails, updating deals and looking for people to contact. If it's more than two, a paid tool will probably pay for itself.
+To decide whether you need more, count the hours you spend each week copying emails, updating deals and looking for people to contact. If that time adds up every week, a paid tool may be worth more to you than it costs.
 
 [Omniscient](/) is one to consider if you need more business customers. It costs $39 a seat a month, billed yearly, and includes 750 verified contacts a month. You describe who you want to sell to, and Otto, its AI agent, finds them, emails them from your address and keeps your records updated.
 

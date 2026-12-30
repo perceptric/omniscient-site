@@ -105,7 +105,7 @@ Most people you write to won't buy, so it helps to know what a normal result loo
 - 5 try it
 - 3 pay
 
-Three customers from a hundred messages is a good start. Those three each know other people with the same problem, and your message will be better for the next hundred. If the second hundred brings four more and introductions bring three, you've reached ten.
+Three customers from a hundred messages is a good start. Those three may know other people with the same problem, and what you've learned can improve your message for the next hundred. If the second hundred brings four more and introductions bring three, you've reached ten. Your own mix may look different, since some customers will come through events or find you on their own.
 
 If you've written to a hundred people and nobody has answered, look at the message and the group. Change one at a time, so you can tell which one made the difference.
 
@@ -141,7 +141,7 @@ You could have around 100 conversations in three months, and by number 30 the de
 
 After 20 calls, read all your notes in one sitting. The same phrases tend to come up again and again. Use them on your website, because they describe the problem the way your buyers do.
 
-A spreadsheet will do for this stage. If you'd prefer to have it done automatically, [Omniscient](/for/founders/) is an agentic CRM that keeps the emails and calls for each person, along with what they said. You can ask "what do museums complain about most?" and get an answer with quotes. It can also [find the next hundred people](/product/prospecting/) and keep track of [your follow-ups](/product/outreach/).
+A spreadsheet will do for this stage. If you'd prefer to have it done automatically, [Omniscient](/for/founders/) is an agentic CRM that keeps the emails and calls for each person, along with what they said. On the Pro plan, you can ask "what do museums complain about most?" and get an answer with quotes. It can also [find the next hundred people](/product/prospecting/) and keep track of [your follow-ups](/product/outreach/).
 
 ![Otto in Omniscient drafting an email to a customer](/assets/blog/product/otto-email-draft.webp "Otto, Omniscient's built-in agent, drafting an email to a customer")
 
@@ -159,7 +159,7 @@ Your time is limited, so it helps to know what you can safely postpone:
 
 ## Conclusion
 
-Your first ten customers come from about two hundred personal messages, plus the introductions that follow. Choose a narrow group, write honestly, make a small paid offer and look after the people who say yes.
+In the example above, ten customers took two hundred personal messages, plus the introductions that followed. Your numbers will differ, but the approach stays the same. Choose a narrow group, write honestly, make a small paid offer and look after the people who say yes.
 
 You can begin today with ten names: people who might have the problem and would answer if you wrote. Send the first message this evening and build the rest of the list from there. The first few are the hardest, and it gets easier with each conversation. Good luck with number one.
 

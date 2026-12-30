@@ -27,7 +27,7 @@ Squarespace has a Contacts panel. It lists the people who bought something, sign
 
 If you get a few messages a month, that and a calendar may be all you need.
 
-You'll outgrow it when there's a long gap between the first message and the sale. A stained glass window can take months to agree on, with a sketch, a visit, and a second sketch. A CRM shows you where each of those conversations stands and what you owe each person next.
+You'll outgrow it when there's a long gap between the first message and the sale. A stained glass window can take months to agree on, with a sketch, a visit, and a second sketch. A CRM shows you where each of those conversations stands and what each person is waiting for.
 
 ## How to get a Squarespace form into a CRM
 
@@ -180,7 +180,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **A big step up for automation:** Follow-up sequences start on Professional, from $100 a seat plus $1,500 for onboarding.
+- **A big step up for automation:** Follow-up sequences start on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **A third person means paying:** The free plan stops at two users.
 - **A crowded interface:** It's designed for larger companies, so you'll see many options you won't use.
 
@@ -248,7 +248,7 @@ Here are Pipedrive's main features:
 
 **Pros**
 
-- **Shows what needs attention:** Red cards point you to quotes that have gone cold.
+- **Shows what needs attention:** Red cards point you to quotes that haven't moved in a while.
 - **No limit on contacts:** You can keep every past customer without paying for space.
 - **Site visits are easy to arrange:** Customers can pick a time from your booking link.
 
@@ -258,7 +258,7 @@ Here are Pipedrive's main features:
 - **Lite leaves out two basics:** Email sync and automations start on Growth.
 - **No free plan:** You have 14 days to decide.
 
-Pipedrive is a strong choice if you have many quotes open and find it hard to chase them all. Compare the Growth price for two seats, since that's the plan with email sync. With only a handful of open jobs, HubSpot's free board will do.
+Pipedrive is a strong choice if you have many quotes open and find it hard to follow up on them all. Compare the Growth price for two seats, since that's the plan with email sync. With only a handful of open jobs, HubSpot's free board will do.
 
 ### 6. Less Annoying CRM
 
@@ -294,10 +294,10 @@ Here are Less Annoying CRM's main features:
 **Cons**
 
 - **Zapier is needed for your form:** Its site lists Zapier and Mailchimp as its integrations.
-- **A plain design:** It's practical, and it won't look as polished as your website.
-- **No higher plan:** If you want advanced automation later, you'd have to switch tools.
+- **Tax is added:** The final bill will be a little higher than $15 a person.
+- **Only one plan:** There's nothing to upgrade to, so use the trial to check that it covers everything you need.
 
-Pick this one if one of you is reluctant to use a CRM, because a simple tool that you both open is worth more than an advanced one that only one of you uses. Two people pay $30 a month plus tax. If you expect to add automation soon, start with Capsule or Nutshell.
+Pick this one if one of you is reluctant to use a CRM, because a simple tool that you both open is worth more than an advanced one that only one of you uses. Two people pay $30 a month plus tax. If automated steps matter to you, Capsule and Nutshell both list them on their higher plans.
 
 ### 7. Omniscient
 

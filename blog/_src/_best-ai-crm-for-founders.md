@@ -190,7 +190,7 @@ Here are Day AI's main features:
 
 **Cons**
 
-- **Paid a year ahead:** The $60 rate means $720 at the start of the year.
+- **Paid a year ahead:** The $60 rate is billed for the full year upfront, so you pay $720 when you start.
 - **Finding new companies costs much more:** Prospecting is only on Super, at $800 a month.
 - **Your own lists need a higher plan:** Creating a campaign from an existing list starts on Executive, at $200 a month.
 
@@ -201,7 +201,7 @@ Day AI is a good choice for founders who already use ChatGPT or Claude every day
 - **Best for:** Funded startups that sell over email and Slack
 - **Pricing:** Sold through its sales team and billed yearly, with no public price
 
-Many startups that sell to other startups share a Slack channel with each customer, and requests made there are easy to lose. Lightfield captures Slack messages alongside your email, so both end up in the customer's history.
+If you share a Slack channel with each customer, it's easy for a request made there to get lost. Lightfield captures Slack messages alongside your email, so both end up in the customer's history.
 
 It records meetings as well, and suggests updates to each record afterwards. The Growth plan adds prospecting, enrichment, and email and LinkedIn sequences, so it can take the place of several separate tools.
 
@@ -305,7 +305,7 @@ Here are HubSpot's main features:
 
 - **Automated follow-ups are expensive:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Tight free limits:** The free plan stops at two users and 1,000 contacts.
-- **More than a founder needs:** Expect to spend some time learning which parts to ignore.
+- **Built for larger teams too:** There are many tools and settings, so finding your way around takes longer than in a smaller CRM.
 
 HubSpot is a sensible long-term choice, especially if you get leads through your website. One founder can run on Free or pay $20 a month for Starter. If you want automatic follow-ups in your first year, several tools here include them for less.
 
@@ -316,7 +316,7 @@ HubSpot is a sensible long-term choice, especially if you get leads through your
 
 Many founders get their first customers from former colleagues, introductions and events. folk is built around those relationships. You organize people into groups, and a message to a group can be personal to each reader.
 
-For example, after a trade show you could save 25 salon owners into one group and write to all of them in a single session. The folkX extension adds people from LinkedIn as you browse. folk also syncs WhatsApp. Its mobile app can record calls and give you a transcript and summary.
+For example, after a trade show you could save 25 salon owners into one group and write to all of them in a single session. The folkX extension adds people from LinkedIn as you browse, and WhatsApp messages can sync too. You can also record calls in the mobile app and get a transcript and summary.
 
 Here are folk's main features:
 
@@ -417,9 +417,9 @@ Here are Twenty's main features:
 
 - **Call recording needs Organization:** The free recording hours start on the $19 plan.
 - **Few AI credits on Pro:** You get 1 credit per user a month, and extra packs start at $20 a month.
-- **Self-hosting is your responsibility:** There's no one else to fix a failed update.
+- **Self-hosting is your responsibility:** Updates, backups and repairs are yours to handle.
 
-Choose Twenty if you can write code and want a CRM you can build on. One person pays $9 or $19 a month in the cloud. If you aren't technical, any of the other tools here will take less effort to run.
+Choose Twenty if you can write code and want a CRM you can build on. One person pays $9 or $19 a month in the cloud. If you aren't technical, another tool here will probably suit you better, because Twenty's main advantage is that you can change how it works.
 
 ## How to test an AI CRM in one week
 
@@ -433,7 +433,7 @@ You don't need to move all your data to find out whether a CRM suits you. Pick o
 5. Next Monday: Look back over the week and check whether anyone was missed.
 ```
 
-If the records are right and nobody was missed, you have a good match. Comparing four more tools is unlikely to tell you much that's new.
+If the records are right and nobody was missed, you have a good match. You can stop comparing and move the rest of your contacts over.
 
 ## What founders shouldn't hand over to AI
 

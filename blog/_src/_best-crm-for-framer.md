@@ -183,7 +183,7 @@ Here are Omniscient's main features:
 - **Finds buyers beyond your waitlist:** You [describe your customer](/product/find-leads/) and get people with verified work emails, on the first plan.
 - **Outreach in the same place:** The first email, the follow-ups and the replies are all handled in the CRM.
 - **Fit scores with reasons:** You can see who to contact first and why.
-- **No limit on emails sent:** You pay per seat, and sending from your own mailboxes doesn't add to the price.
+- **Unlimited emails:** You send from your own mailboxes and don't pay per message.
 
 **Cons**
 

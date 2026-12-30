@@ -23,7 +23,7 @@ These details are easy to miss during a trial, so check them before you sign up:
 
 - **Past meetings:** Some CRMs only sync meetings from the day you connect, and everything earlier stays in Google.
 - **New contacts:** If a CRM only logs meetings with people it already knows, first calls with new leads can be left out.
-- **Which calendars it reads:** Many read only your main one. Client calls on a second calendar wouldn't show up.
+- **Which calendars it reads:** Some read only your main one, so client calls on a second calendar wouldn't show up.
 - **Private events:** Personal appointments should stay off customer records.
 - **Meeting notes:** Some CRMs record or sum up your Google Meet calls. With others, you'd need a separate tool.
 
@@ -35,7 +35,7 @@ Here's how they compare, including whether each one writes notes after a Google 
 Tool | Domain | Best for | Starting price | Notes after a Meet call
 Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$39/seat/month](/pricing/) | Yes, on Pro, no bot
 Attio | attio.com | Importing your past meetings | [$0 for 3 seats](https://attio.com/pricing) | Yes, on Pro
-HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, with its notetaker
+HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on Professional
 Copper | copper.com | Working inside Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Not listed
 Less Annoying CRM | lessannoyingcrm.com | A simple two-way sync | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | No
 Nimble | nimble.com | Several calendars at once | [$29.90/user/month](https://www.nimble.com/pricing/) | Not listed
@@ -51,7 +51,7 @@ Pipedrive | pipedrive.com | Meetings and deals on one board | [See Pipedrive](ht
 
 [Omniscient](/) is an agentic CRM that connects your calendar, emails and calls. Calendar sync is on every plan and goes back up to a year. On Pro, you also get a one-page brief before each call, with who's coming, what they said last time and what's still open.
 
-![A meeting brief in Omniscient showing who's coming, what they said last time and the open questions](/assets/blog/product/meeting-prep.webp "What you'd read right before the call")
+![A meeting brief in Omniscient showing who's coming, what they said last time and the open questions](/assets/blog/product/meeting-prep.webp "A one-page brief before the call")
 
 For notes, it uses the transcript that Google Meet already creates, so no bot joins the call. When the meeting ends, the summary and action items are saved to the deal. Otto, its AI agent, also drafts your follow-up email and suggests updates to the deal.
 
@@ -83,7 +83,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Briefs written for you:** You can prepare for a call in a minute or two, without searching old threads.
+- **Briefs written for you:** The guests, past conversations and open questions are on one page, so you don't have to search old threads.
 - **No bot in the meeting:** Customers don't see an extra participant join.
 - **Follow-ups drafted right away:** The email is ready while the conversation is still fresh.
 - **Works beyond Google Meet:** Notes also come from Zoom and Teams calls.
@@ -164,13 +164,14 @@ Here are HubSpot's main features:
 
 - **Free booking links:** You can share your availability without another scheduling tool.
 - **Bookings become contacts:** New leads are saved as soon as they pick a time.
-- **Records Google Meet calls:** Its notetaker can join and add the transcript to the record.
+- **Call transcripts on Professional:** Its notetaker can record Google Meet calls and add the transcript to the record.
 
 **Cons**
 
 - **Past meetings aren't imported:** Your history begins on the day you connect.
 - **One calendar only:** Events on a second calendar won't sync.
 - **New people can be missed:** A meeting isn't logged if the guest isn't a contact yet.
+- **Meeting transcripts cost more:** The [notetaker's transcripts](https://knowledge.hubspot.com/calling/set-up-conversation-recording-and-transcription) need Sales Hub Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot works very well if leads book calls with you through your website. You can check [its plans here](https://www.hubspot.com/products/sales). If you want your older meetings in the CRM, choose Attio.
 
@@ -185,7 +186,7 @@ Here are Copper's main features:
 
 - **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
 - **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
+- **Task automation:** creates tasks for you automatically, on every plan
 - **Email templates:** on every plan
 - **LinkedIn:** add someone as a contact in one click, on every plan
 - **Mobile apps:** on every plan
@@ -242,7 +243,7 @@ Here are Less Annoying CRM's main features:
 **Cons**
 
 - **No call notes:** You write up meetings yourself.
-- **Basic by design:** There are no AI features or automated follow-ups.
+- **Basic by design:** Its site doesn't list AI features or automated follow-ups.
 
 This is the best simple option here. It suits small teams that want reliable records and don't need help writing them. If you hold many calls each week, a CRM with notes will save you more time than the lower price does.
 
@@ -251,7 +252,7 @@ This is the best simple option here. It suits small teams that want reliable rec
 - **Best for:** People who use more than one calendar
 - **Pricing:** $29.90 per user a month, billed yearly
 
-Nimble syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. Many CRMs read only your main calendar.
+Nimble syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. That's useful because some CRMs, such as HubSpot, read only your main calendar.
 
 It also shows a contact card with background on the person you're about to meet, so you can remind yourself who they are.
 
@@ -262,9 +263,9 @@ Here are Nimble's main features:
 - **25,000 contacts:** plus deals, tasks, and pipelines
 - **AI Sequences:** automated follow-ups, personalized for each contact
 - **Workflows:** run any repeating process as a board or a list
-- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Stay-in-touch reminders:** weekly, monthly, or on your own schedule
 - **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
-- **Tags and saved segments:** group your contacts and find them again fast
+- **Tags and saved segments:** group your contacts and filter them quickly
 - **MCP:** use Nimble from Claude and ChatGPT
 - **Live support:** from real people by chat and email, plus daily live Q&A sessions
 
@@ -395,11 +396,11 @@ Pipedrive is a good combination of meeting notes and a sales board. It suits tea
 
 ## How to set up your calendar so your CRM can read it
 
-Ten minutes of setup makes any of these CRMs more accurate, because most of them match meetings by email address:
+Ten minutes of setup can make any of these CRMs more accurate, because a guest's email address is what links a meeting to a contact:
 
 ```steps
 1. Invite people by email: If an event has no guest, your CRM can't match it to anyone.
-2. Use one calendar for customers: Make it your main one, since that's the one most CRMs read.
+2. Use one calendar for customers: Make it your main one, since some CRMs read only that one.
 3. Mark personal events as private: Then check that your CRM leaves them out.
 4. Choose event names with care: Your customer can see them too, so leave out internal labels.
 5. Turn on transcripts in Meet: Your admin may have to allow it. Always tell people when a call is being transcribed.
@@ -426,11 +427,11 @@ You can read more in these posts:
 
 ```faq
 Q: Does Google Calendar have a CRM?
-A: No, but you can connect one. Copper and Clarify show customer records inside Google Calendar, and most other CRMs sync your events to the customer's record.
+A: No, but you can connect one. Copper and Clarify show customer records inside Google Calendar, and the others in this guide sync your events to the customer's record.
 Q: Which free CRM syncs with Google Calendar?
 A: Attio, HubSpot and Clarify all sync with Google Calendar on their free plans. Attio brings in past events, while HubSpot starts from the day you connect.
 Q: Can a CRM take notes in Google Meet?
-A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot. Attio, Clarify and HubSpot can record the call themselves.
+A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot. Attio, Clarify and HubSpot can record the call themselves, though Attio and HubSpot need a Pro or Professional plan for it.
 Q: Why are Google Calendar meetings missing from a CRM?
 A: Usually because the event has no guest email, it's on a second calendar, it's private, or the person isn't a contact yet. Check those four first.
 ```

@@ -13,7 +13,7 @@ summary: "The seven letters of MEDDICC followed through one six-month deal, with
 
 Large deals often fail for reasons the salesperson didn't know about. The person with the final say was never in a meeting, or the money went to another project. MEDDICC helps you find those risks while there's still time to act on them.
 
-This guide explains all seven letters by following one deal from the first call to the board's approval. For each letter, you'll get a question to ask and an example of a useful answer. There's also a sheet to copy, a way to test whether you have a real champion, and advice on when a simpler method is enough.
+This guide explains all seven letters by following one deal from the first call to the board meeting. For each letter, you'll get a question to ask and an example of a useful answer. There's also a sheet to copy, a way to test whether you have a real champion, and advice on when a simpler method is enough.
 
 **MEDDICC is a method for qualifying and managing large B2B deals. The letters stand for metrics, economic buyer, decision criteria, decision process, identify pain, champion and competition. For each deal, you keep track of what you know about all seven, and use the gaps to decide what to do next. It's most useful when a sale takes months and several people have a say.**
 
@@ -42,7 +42,7 @@ Ruth | Finance | [~ Checks the numbers]
 Cole | Shift leader | [= Will use it every day]
 ```
 
-The sections below follow the order in which you'd usually learn each letter, which differs from the order in the acronym.
+The sections below begin with the letters you'd usually learn first, so the order differs from the acronym. Competition comes last because it needs the longest view, although you'll often hear about it early.
 
 ## I: Identify the pain
 
@@ -108,7 +108,7 @@ Your contacts may not know every step themselves. Bea first says that Hollis onl
 
 ![Five steps from a yes to an order: visit, IT check, finance, board, signature](process.svg)
 
-The board meets four times a year. The next meeting is on September 15, and the one after that is in December. If the finance check isn't finished in time, the deal slips by three months, so you plan the whole summer around that date.
+The board meets four times a year. The next meeting is on September 15, and the one after that is in December. If the finance check isn't finished in time, the deal slips by about three months. The earlier you learn a date like this, the more time you have to prepare for it.
 
 **Ask:** "Last time you bought something this big, what happened, step by step?"
 
@@ -145,7 +145,7 @@ DEAL: Car parts distributor, $410,000
 Pain:        Late orders. Lost two large garages.
 Metrics:     5 temps x $38,000 = $190,000 a year
 Champion:    Bea. Tested: sent data, brought IT
-Econ. buyer: Hollis. Met once, Aug 4
+Econ. buyer: Hollis. Met once, July 7
 Criteria:    Connects to warehouse software. Weekend
              support. No long downtime (Cole)
 Process:     Visit, IT, finance, board Sept 15, sign

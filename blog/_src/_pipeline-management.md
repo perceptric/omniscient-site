@@ -11,7 +11,7 @@ summary: "A weekly pipeline routine for small sales teams, with the sums and a r
 
 # Pipeline Management: A Practical Guide (2027)
 
-A good pipeline tells you two things: whether you'll reach your target, and what to work on today. It can only do that if the deals in it are real, and most pipelines carry a few that stopped being real months ago.
+A good pipeline tells you two things: whether you'll reach your target, and what to work on today. It can only do that if the deals in it are real, and it's easy for a pipeline to collect a few that stopped being real months ago.
 
 This guide gives you a routine to fix that and keep it fixed. You'll learn how to spot deals that should come off, how to work out how much pipeline you need, and how to run a 30-minute review with your team. One example runs through the whole guide so you can follow the sums.
 
@@ -67,7 +67,7 @@ Here's a message that works well for this:
 >
 > Either way, thank you for your time and for coming to the tasting.
 
-This email is easy to answer, because the buyer can reply in two words. Some deals you were about to remove will turn out to be alive.
+This email is easy to answer, because the buyer can reply in two words. You may find that a deal you were about to remove is still alive.
 
 Now do the same with the other stages. In our example, 6 first visits and 2 tastings come off as well, which leaves this:
 
@@ -156,13 +156,13 @@ Let each seller choose the deal they'd like to discuss. People are more willing 
 
 ## Common pipeline mistakes
 
-**Stages that describe your actions instead of the buyer's.** "Quote sent" is a good example. It's in our sample pipeline because so many teams use it, but it says nothing about the buyer's interest. Add a condition such as "and they've told us when they'll decide" to keep out quotes nobody is reading.
+**Stages that describe your actions instead of the buyer's.** "Quote sent" is a good example. It's in our sample pipeline because it's a common stage name, but it says nothing about the buyer's interest. Add a condition such as "and they've told us when they'll decide" to keep out quotes nobody is reading.
 
 **Close dates on the last day of the month.** If eight deals all close on March 31, the dates are probably guesses. Ask each buyer when they need to have this in place, and use their answer.
 
 **Criticizing people for a small pipeline.** They may respond by keeping dead deals on the board. Thank the person who closed four of them this week, because their numbers are now ones you can plan with.
 
-**Never marking deals as lost.** Your win rate then looks higher than it is, and the sum in job 3 gives you a target that's too low.
+**Never marking deals as lost.** Your win rate then looks higher than it is, so the sum in job 3 tells you that you need less pipeline than you do.
 
 ## Tools for managing a pipeline
 

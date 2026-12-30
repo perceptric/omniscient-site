@@ -56,7 +56,7 @@ HubSpot | hubspot.com | EU data center | [$120](https://www.hubspot.com/products
 Zoho CRM | zoho.com | Data in London | [$84](https://www.zoho.com/crm/zohocrm-pricing.html) | Keeping data in the UK
 Salesforce | salesforce.com | Priced in pounds | [£120](https://www.salesforce.com/uk/sales/pricing/) | Bigger companies
 Omniscient | tryomniscient.com | Finds UK companies | [$234](/pricing/) | Finding new customers
-Pipedrive | pipedrive.com | Easy for everyone | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams new to CRMs
+Pipedrive | pipedrive.com | Easy to learn | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams new to CRMs
 Attio | attio.com | Began in London | [$215](https://attio.com/pricing) | Startups
 monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pricing) | Fitting and installs
 ```
@@ -131,7 +131,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **A steep second step:** Professional starts at $100 a seat, plus $1,500 for onboarding.
+- **A steep second step:** Professional is $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **Follow-ups and forecasts sit on that plan:** On Starter, you'd send each reminder by hand.
 - **Easy to overbuy:** The bigger plans include a lot that a small firm won't use, so list what you need before you talk to sales.
 
@@ -181,7 +181,7 @@ Pick Zoho CRM if customers regularly ask about data location, or if you want mor
 
 Salesforce is one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
 
-Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. Many companies also bring in a consultant to set up the bigger plans, so allow for that in your budget.
+Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. You may also want outside help to set up the bigger plans, so allow for that in your budget.
 
 Here are Salesforce's main features:
 

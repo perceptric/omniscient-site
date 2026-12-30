@@ -59,7 +59,7 @@ If you're deciding between Plus and Pro for reporting alone, think about the que
 6. Save: Until you click Save, only you can see your changes.
 ```
 
-A new dashboard is private at first. Nobody else can open it until you click **Share** and give them access, so check this first if a colleague can't see it.
+A new dashboard is private at first. Other people can open it once you click **Share** and give them access, so check this first if a colleague can't see it. The Free plan doesn't include these access controls.
 
 ## Five reports for a sales dashboard
 
@@ -141,7 +141,7 @@ Add 36 as the target line. If the bars fall below it for a month or two, you sti
 
 A report is only as accurate as the fields behind it. Before you share a dashboard, create a list view of open deals that have no value, no close date or no owner.
 
-If 3 deals are on that list, you can fix them in a few minutes. If there are 40, clean those up first, because the totals and dates in your charts will be wrong until you do.
+If 3 deals are on that list, you can fix them in a few minutes. If there are 40, clean those up first, because the totals and dates in your charts may be wrong until you do.
 
 ```callout
 Once a week, open five deals at random and ask the owner of each one whether the details are right. If two of the five are wrong, improve how the data gets in before you build another chart.
@@ -149,7 +149,7 @@ Once a week, open five deals at random and ask the owner of each one whether the
 
 ## When a question works better than a report
 
-A dashboard suits numbers you check every week. For a one-time question, such as which quotes over 5,000 haven't had a reply, asking an AI assistant is quicker. In Attio you can use Ask Attio, or connect Claude or ChatGPT. On Ultra they can also run SQL over your data, which helps when the answer has to be exact.
+A dashboard suits numbers you check every week. For a one-time question, such as which quotes over 5,000 haven't had a reply, asking an AI assistant can be quicker. In Attio you can use Ask Attio, or connect Claude or ChatGPT. On Ultra they can also run SQL over your data, which helps when the answer has to be exact.
 
 [Omniscient](/) is another CRM to consider if you prefer asking questions. It's an agentic CRM, which means an AI agent called Otto does part of the work for you. You can [ask Otto](/product/ask-ai/) about your deals in plain words and get an answer with the email or call behind each fact. Otto also suggests the next step and the close date from your conversations, which helps keep those fields up to date.
 
@@ -179,7 +179,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Conclusion
 
-Attio's reporting covers what most small sales teams need, as long as you know what your plan includes. Free is enough for simple totals, Plus shows where deals drop out, and Pro adds the time and history reports that help explain why.
+Attio's reporting covers what many small sales teams need, as long as you know what your plan includes. Free is enough for simple totals, Plus shows where deals drop out, and Pro adds the time and history reports that help explain why.
 
 Begin with the list of deals that are missing details, and fix those. Then build the first two reports and use them in one meeting before you add more. It also helps to write down what you'd do if each number fell, because that shows you which charts are worth keeping. We hope your next sales meeting is easier for it.
 

@@ -62,7 +62,7 @@ You won't always remember a full name. If you recall that a hotel with "Bay" in 
 
 ### 6. A clean import
 
-Most teams start from a spreadsheet, and it often contains duplicates or phone numbers in the wrong column. A good import shows where each column will go, finds duplicates and lets you undo the result if something looks wrong.
+Many teams start from a spreadsheet, and it often contains duplicates or phone numbers in the wrong column. A good import shows where each column will go, finds duplicates and lets you undo the result if something looks wrong.
 
 **Ask in the demo:** "Can we try the import with our spreadsheet today?"
 
@@ -177,9 +177,9 @@ Give each feature 2 points if you can't work without it, 1 if it would be nice t
 | Would be nice | 4, 7, 9, 11, 12, 13, 14, 20 | 1 |
 | Don't need | 15, 17, 18, 19 | 0 |
 
-That's 24 points at most. Try two or three CRMs with your own data, and give points only for features you've seen working. A feature that's planned for later scores 0 for now.
+Permissions score 2 here because four salespeople would share the same 600 customers. That's 24 points at most. Try two or three CRMs with your own data, and give points only for features you've seen working. A feature that's planned for later scores 0 for now.
 
-Then find the plan that includes all your 2-point features and compare those prices. The lowest price on a pricing page often belongs to a plan that leaves out something you need, such as automation.
+Then find the plan that includes all your 2-point features and compare those prices. The lowest price on a pricing page often belongs to a plan that leaves out something you need, such as permissions.
 
 ### How Omniscient measures up
 

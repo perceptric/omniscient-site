@@ -74,7 +74,7 @@ Avoid "replied to an email" as your outcome, because many replies are a no.
 
 ### 2. Clean up your past results
 
-A predictive score learns from how your old leads turned out. If your team marks most lost deals as "no contact" because it's the first option in the menu, the model learns from the wrong reasons. An hour spent correcting last year's closed leads will improve any tool you choose later.
+A predictive score learns from how your old leads turned out. If your team marks most lost deals as "no contact" because it's the first option in the menu, the model learns from the wrong reasons. An hour spent correcting last year's closed leads can improve the results of any predictive tool you choose later.
 
 ### 3. Pick rules, a model or a description
 
@@ -234,7 +234,7 @@ ActiveCampaign uses rules. You add or take away points for email opens, clicks, 
 
 **Pros**
 
-- **Points can expire:** You can remove points after a month or three, so a guide downloaded in March doesn't still count in summer.
+- **Points can expire:** You can set points to expire after one to three months, so a guide downloaded in March doesn't still count in summer.
 - **Scores trigger actions:** Reaching 75 points, for example, can create a deal and assign it to someone.
 
 **Cons**
@@ -245,13 +245,13 @@ ActiveCampaign uses rules. You add or take away points for email opens, clicks, 
 ### Zoho CRM
 
 - **Best for:** companies already using Zoho apps
-- **Pricing:** scoring rules start on Standard and Zia scores on Professional. For current rates in your currency, see [Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** scoring rules start on Standard and Zia scores on Professional. Standard is $14 a user a month and Professional is $23, both billed yearly ($20 and $35 billed monthly). See [Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the other plans
 
 Zoho CRM can score leads by engagement and by who they are, using rules you write. You can also let Zia, its AI, do the scoring. Assignment rules can then share leads out between your salespeople.
 
 **Pros**
 
-- **Rules on the lowest paid plan:** You can start with a simple score on Standard and add AI later.
+- **Rules on the lowest paid plan:** You can start with a simple score on Standard, at $14 a user a month billed yearly, and move to Professional for AI.
 - **Scoring and assignment together:** Leads can go to people in turn, so nobody has to hand them out.
 
 **Cons**
@@ -280,7 +280,7 @@ This comparison is based on each vendor's own product, help and pricing pages, r
 
 ## When you don't need lead scoring
 
-If you get 40 leads a month and have time to call them all, call them all. Scoring helps when you have more leads than hours, and setting it up takes time you could spend talking to buyers.
+If you get 40 leads a month and have time for all of them, you can call each one without a score. Scoring helps when you have more leads than hours, and setting it up takes time you could spend talking to buyers.
 
 Scoring also can't improve the leads themselves. If even your A leads buy at 2%, look at where your leads come from and what your ads or website promise.
 
@@ -294,7 +294,7 @@ Start with the test. Take six months of old leads, grade them A, B or C by hand 
 Q: What is the difference between AI lead scoring and traditional lead scoring?
 A: In traditional scoring, you decide what earns points. In AI lead scoring, a model works it out from your past leads, or a language model compares each lead with your description of a good customer. Many tools let you combine both.
 Q: How much data do you need for AI lead scoring?
-A: A predictive model works best with hundreds of leads with a known ending, and each vendor sets its own minimum. HubSpot's AI score needs at least 50 contacts, half of them converted. If you have fewer, score against a written ideal customer profile, which needs no history at all.
+A: A predictive model works best with hundreds of leads with a known ending, and each vendor sets its own minimum. HubSpot's AI score needs at least 50 contacts, including 25 that converted and 25 that didn't. If you have fewer, score against a written ideal customer profile, which needs no history at all.
 Q: How accurate is AI lead scoring?
 A: It depends on your data, so test it. Score six months of old leads with only what you knew on day one, then compare how often each grade became a customer. If top grades don't buy far more often than average, the score isn't working.
 Q: Can ChatGPT score leads?

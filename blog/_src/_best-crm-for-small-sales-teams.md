@@ -40,7 +40,7 @@ Tool | Domain | Best for | First plan with follow-up | Five sellers pay
 Omniscient | tryomniscient.com | Finding leads and closing them in one tool | [Email, $39](/pricing/) | $195
 Pipedrive | pipedrive.com | Running your team from a board | [Growth](https://www.pipedrive.com/en/pricing) | Check Growth
 Close | close.com | Phone sales | [Growth, $99](https://www.close.com/pricing) | $495 plus calls
-HubSpot | hubspot.com | Website leads | [Professional, $100](https://www.hubspot.com/products/sales) | $500
+HubSpot | hubspot.com | Website leads | [Professional, $90 to $100](https://www.hubspot.com/products/sales) | $450 to $500
 Attio | attio.com | Custom sales processes | [Pro, $100 with 1 seat](https://attio.com/pricing) | $416
 folk | folk.app | Selling through relationships | [Premium, $48](https://www.folk.app/pricing) | $240
 Salesflare | salesflare.com | Teams with little time for data entry | [Pro, $49](https://salesflare.com/pricing) | $245
@@ -141,7 +141,7 @@ Here are Pipedrive's main features:
 
 **Pros**
 
-- **Quick for reps to learn:** The board explains itself, so training is light.
+- **Quick for reps to learn:** Each column is a stage, so new reps can follow the board with little training.
 - **A forecast from Growth:** You can see expected revenue by stage without the top plan.
 - **Unlimited contacts:** Your prospect list won't push you to upgrade.
 
@@ -199,7 +199,7 @@ Close is the best option here for phone-based teams. Five people [pay $495 a mon
 
 HubSpot keeps website visits, form submissions and deals on the same contact. When a lead asks for a call, your rep can see which pages they read first and prepare around that.
 
-The step between plans needs planning. Starter covers contacts and deals for five people, while sequences and forecasting are on Professional.
+It's worth planning for the step between plans. Starter covers contacts and deals for five people, while sequences and forecasting are on Professional.
 
 Here are HubSpot's main features:
 
@@ -228,7 +228,7 @@ Here are HubSpot's main features:
 - **A one-time fee:** Professional adds $1,500 for onboarding.
 - **Seats are fixed until renewal:** If a rep leaves, you keep paying until then.
 
-HubSpot is worth it when marketing brings in most of your leads. Five people [pay up to $500 a month](https://www.hubspot.com/products/sales) on Professional. If sales is the only team using it, that money goes further on another tool here.
+HubSpot is worth it when marketing brings in most of your leads. Five people [pay $450 to $500 a month](https://www.hubspot.com/products/sales) on Professional. If sales is the only team using it, that money goes further on another tool here.
 
 ### 5. Attio
 
@@ -298,9 +298,9 @@ Here are folk's main features:
 
 - **Selling features need Premium:** Deals and sequences aren't on Standard.
 - **A short view of the past on Standard:** It shows the last 30 interactions per contact.
-- **Light on forecasting:** Managers who report on revenue each week will want more.
+- **Dashboards need Premium too:** A manager who wants pipeline charts has to put the team on that plan.
 
-Choose folk if most of your deals start with a warm introduction. Five people [pay $240 a month](https://www.folk.app/pricing) on Premium. If your manager needs a detailed forecast, HubSpot or Salesforce will serve you better.
+Choose folk if most of your deals start with a warm introduction. Five people [pay $240 a month](https://www.folk.app/pricing) on Premium. If your manager needs a built-in forecast, look at HubSpot or Salesforce.
 
 ### 7. Salesflare
 
@@ -441,7 +441,7 @@ Here are Freshsales' main features:
 - **Pro costs over four times as much as Growth:** Plan for $39 if you need sequences.
 - **Branded quotes are extra:** The add-on is $19 per user a month.
 
-Freshsales gives you a lot for the money. Five people [pay $195 a month](https://www.freshworks.com/crm/pricing/) on Pro. If you need a forecast, compare Pipedrive, which has one from its second plan.
+Freshsales is good value for a team that calls and emails every day. Five people [pay $195 a month](https://www.freshworks.com/crm/pricing/) on Pro. If you need a forecast, compare Pipedrive, which has one from its second plan.
 
 ### 11. Salesforce
 
@@ -485,6 +485,8 @@ Here's the monthly price for the first plan with automated follow-up, billed yea
 
 ![Monthly cost of automated follow-up for five sellers: monday CRM $140, Freshsales $195, Omniscient $195, Nutshell $210, folk $240, Salesflare $245, Attio $416, Close $495 plus calls, HubSpot $500](/assets/blog/best-crm-for-small-sales-teams/follow-up.svg)
 
+HubSpot is shown at the top of its price range, and at $90 a seat it would be $450. Two CRMs aren't in the chart. Pipedrive's prices couldn't be read, and Salesforce's pricing page doesn't make clear which plan includes automated follow-up.
+
 When you compare these, remember where your leads will come from. With most of them, you'd pay for a contact database as well. Omniscient's price includes 3,750 verified contacts a month for a team of five.
 
 ## How to run your weekly sales meeting with a CRM
@@ -512,7 +514,7 @@ Your main source of business should decide it:
 
 If you'd also like call notes and forecasting from Omniscient, Pro is $695 for five people, the highest price in this guide. It's sensible to start on Email and upgrade once you know you'd use them.
 
-Most of these tools have a free trial of 14 days or more. Load ten real deals into your top two, run one weekly meeting from each, and ask your reps which they'd rather keep.
+Most of these tools have a free trial of at least 14 days. Load ten real deals into your top two, run one weekly meeting from each, and ask your reps which they'd rather keep.
 
 You might also find these helpful:
 

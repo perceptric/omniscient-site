@@ -98,7 +98,7 @@ Send both on the same days, at the same hours and from the same mailbox. If A go
 
 Send a small number each day and alternate between versions. If you use two mailboxes, let each one send half of each version, because email providers may trust one of them more than the other.
 
-Once the test is running, wait until both versions have reached the number you planned. You can look at the results along the way, but don't stop early because one version is ahead. The lead often changes in the first weeks.
+Once the test is running, wait until both versions have reached the number you planned. You can look at the results along the way, but don't stop early because one version is ahead. The lead can change several times in the first weeks.
 
 ## Step 6: Count interested replies
 
@@ -127,7 +127,7 @@ Version A got 9.1% interested replies and version B got 4.7%. Luck alone would p
 
 Compare that with a test of 150 people each that ends 9 to 6. It's tempting to report "50% more replies", but luck alone gives a gap like that about half the time. The right conclusion there is that you don't know yet.
 
-You don't need to do this math by hand. Search for an A/B test calculator or a two-proportion calculator, enter the four numbers and look at the p-value, which tells you how likely such a gap is if both versions work equally well. Under 0.05 is the usual line. An AI chat app can help too, if you ask it to run the calculation and show each step.
+You don't need to do this math by hand. Search for an A/B test calculator or a two-proportion calculator, enter the four numbers and look at the p-value, which tells you how likely a gap at least that large is if both versions work equally well. Under 0.05 is the usual line. An AI chat app can help too, if you ask it to run the calculation and show each step.
 
 Once you have a clear answer, use the better version for everyone. Write down what you learned about your customers, then choose the next idea to test.
 

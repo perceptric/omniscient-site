@@ -64,7 +64,7 @@ Many purchases need approval from someone you haven't met. Finding out early giv
 
 ## Questions that bring out concerns
 
-You can only help with a concern once you know about it. If a buyer keeps one to themselves, you may simply hear that they've decided to wait.
+You can only help with a concern once you know about it. If a buyer keeps one to themselves, you may only hear that they've decided to wait.
 
 17. "What's the one thing that could stop this?"
 18. "If you decide not to do it, what will the reason be?"

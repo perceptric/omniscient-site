@@ -21,7 +21,7 @@ All the prompts use one example, so you can see how they fit together. Say you s
 
 ## Set up a project first
 
-In a new chat, ChatGPT knows nothing about your business, so you'd have to explain it each time. A *project* solves that. It's a folder in ChatGPT that keeps files, chats and standing instructions together.
+In a new chat, ChatGPT may know little about your business, so you'd have to explain it again. A *project* solves that. It's a folder in ChatGPT that keeps files, chats and standing instructions together.
 
 On the web, hover over **Projects** in the sidebar and click the plus. Then open the three dots, choose **Project settings**, and paste something like this:
 
@@ -43,7 +43,7 @@ For an important deal, use **Deep research**. You'll find it under the plus butt
 
 > Research Millbrook Academy Trust. I sell bike shelters. Find: how many schools they run, any building work or travel plans published in the last 18 months, who looks after facilities, and where their money for sites comes from. For each fact give the link and the date. Finish with three reasons they might want a shelter this year, and one reason they won't.
 
-Keep the request for a reason they won't buy. If you only ask for reasons to buy, you'll get a report that makes every account look promising. Then open the links behind any fact you plan to mention.
+Keep the request for a reason they won't buy. If you only ask for reasons to buy, you may get a report that makes every account look promising. Then open the links behind any fact you plan to mention.
 
 ### 2. Sort a long list
 
@@ -161,11 +161,11 @@ Think about privacy too. On personal plans (Free, Plus and Pro), OpenAI may use 
 
 ## Three jobs to keep for yourself
 
-**Sending emails without a review.** An email with the wrong price or the wrong school's details is hard to take back. A quick read before you send prevents most of these mistakes.
+**Sending emails without a review.** An email with the wrong price or the wrong school's details is hard to take back. A quick read before you send helps you catch these mistakes.
 
 **Deciding the forecast.** ChatGPT can add up your deals, but it only knows what you've given it. If a budget holder is about to leave, you may know that before it's written down anywhere.
 
-**Keeping your customer records.** A chat is hard to search months later, and your colleagues can't see it. Save decisions, dates and promises in your CRM.
+**Keeping your customer records.** A chat is hard to search months later, and your colleagues may not have access to it. Save decisions, dates and promises in your CRM.
 
 ## How to use ChatGPT with your CRM
 
@@ -209,7 +209,7 @@ Next, choose one use case. Account research is a good place to start if you want
 Q: Can ChatGPT find leads?
 A: It can research companies you name and suggest some from the web. It isn't a contact database, so check any email address it gives you before you use it.
 Q: Is ChatGPT free for sales use?
-A: The free plan covers most of these jobs with lower limits. For customer data, look at a business plan and your company's rules first.
+A: There's a free plan you can start with, and it includes 3 active scheduled tasks. Limits differ by plan, so check them before you depend on it. For customer data, look at a business plan and your company's rules first.
 Q: Can ChatGPT connect to a CRM?
 A: Yes, if your CRM offers an app for it. Look in Settings under Plugins. What it can read and change depends on the app and your own access.
 Q: Will customers notice an email written by ChatGPT?

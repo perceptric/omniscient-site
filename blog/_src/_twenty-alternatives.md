@@ -488,9 +488,9 @@ Q: Is there anything cheaper than Twenty?
 A: Clarify can be, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty yourself, the software is free.
 Q: Which alternatives include custom objects?
 A: Omniscient has them on every plan, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
-Q: Can I export everything from Twenty?
+Q: Can you export everything from Twenty?
 A: You can export each record type to CSV, or use the API for very large workspaces. The export includes only visible columns and filtered records, so check your view first.
-Q: Should I self-host or use Twenty's cloud?
+Q: Is it better to self-host Twenty or use its cloud?
 A: Use the cloud unless you already look after servers or must keep the data yourself. The cloud Pro plan is $9 per user a month billed yearly.
 ```
 

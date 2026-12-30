@@ -61,7 +61,7 @@ Twenty | twenty.com | Agents, on your own server | What you pay for | [$9/user/m
 - **Best for:** Small teams with a lot of calls
 - **Pricing:** Free for any number of people, then $40 a month for the whole team, billed yearly
 
-Clarify includes more AI on its free plan than any other CRM here. It records your calls, summarizes them, and keeps your deals up to date from what was said.
+Clarify is an AI CRM, and most of its AI is part of the free plan. It records your calls, summarizes them, and keeps your deals up to date from what was said.
 
 The limit is easy to understand. The whole team shares 1,000 credits a month, and a call summary uses 30. If you use credits for nothing else, that covers 33 calls a month, or about eight a week. When credits run out, calls are still recorded, but AI features pause until the next month. Filling in contact details never uses credits.
 
@@ -166,7 +166,7 @@ Here are the main features of HubSpot's free plan:
 - **Paid plans rise steeply:** Automated follow-ups are on Professional, from $100 a seat plus $1,500 for onboarding.
 - **Takes time to learn:** There are many tools, so expect to spend a few days finding your way around.
 
-HubSpot is an excellent first CRM for two people who get leads through their website. Check the Professional price before you build everything on it, because that's the plan many sales teams eventually need.
+HubSpot is an excellent first CRM for two people who get leads through their website. Check the Professional price before you build everything on it, because that's where automated follow-ups start.
 
 ### 4. Salesforce Free Suite
 
@@ -422,7 +422,7 @@ Here are a few more posts you might like:
 Q: Is there a completely free AI CRM?
 A: Yes. Clarify, Attio, HubSpot, Salesforce Free Suite, Apollo and Brevo all include some AI on free plans, and Twenty is free if you host it yourself. Most have a monthly limit or a limit on users.
 Q: What is the best free AI CRM?
-A: Clarify gives you the most, with call notes and a sales agent for any number of people. Attio is better if you want to connect Claude or ChatGPT and ask questions there.
+A: Clarify is the best choice for most teams, with call notes and a sales agent for any number of people. Attio is better if you want to connect Claude or ChatGPT and ask questions there.
 Q: Does HubSpot's free CRM include AI?
 A: Yes. HubSpot says its Breeze assistant is included in the free CRM. It can research companies, prepare you for sales calls and sum up records. The customer agent and other advanced AI are on paid plans.
 Q: Can you use ChatGPT as a free CRM?

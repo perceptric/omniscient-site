@@ -52,8 +52,8 @@ Attio | attio.com | Studios that want a clean, flexible design | You build it | 
 folk | folk.app | Work that comes through referrals | No | [$72/month](https://www.folk.app/pricing)
 monday CRM | monday.com | Video teams and photo shoots | Yes | [$36/month](https://monday.com/crm/pricing)
 Copper | copper.com | Studios on Google Workspace | Yes | [$69/month](https://www.copper.com/pricing)
-Streak | streak.com | Studios that work from Gmail | Basic | [$147/month](https://www.streak.com/pricing)
-Less Annoying CRM | lessannoyingcrm.com | Very simple contact tracking | Basic | [$45/month](https://www.lessannoyingcrm.com/pricing)
+Streak | streak.com | Studios that work from Gmail | Through pipelines | [$147/month](https://www.streak.com/pricing)
+Less Annoying CRM | lessannoyingcrm.com | Very simple contact tracking | Through pipelines | [$45/month](https://www.lessannoyingcrm.com/pricing)
 HubSpot | hubspot.com | Enquiries from your website | No | [$60/month](https://www.hubspot.com/products/sales)
 ```
 
@@ -85,7 +85,7 @@ Here are Capsule's main features:
 **Pros**
 
 - **Follows a job from enquiry to delivery:** Sales and project boards are part of the same CRM.
-- **Uncluttered design:** There are few menus, so it's quick to learn.
+- **Focused on the basics:** It covers contacts, sales and projects, so there's less to set up than in a large platform.
 - **Free for two people:** A small studio can start without any cost.
 
 **Cons**
@@ -103,7 +103,7 @@ Capsule is the best all-round choice for a small studio. Budget $108 a month for
 
 [Omniscient](/) is an agentic CRM that finds potential clients, writes to them and keeps the history of each relationship. You describe who you'd like to work with in a sentence, such as "marketing managers at small hotels in Portugal", and get a list of people with verified work emails.
 
-Otto, its AI agent, writes the first email and the follow-ups. They're sent from your own mailbox and stop when someone replies. That keeps your outreach going while you're busy with a project.
+Otto, its AI agent, writes the first email and the follow-ups. You look them over before the first one goes out. They're sent from your own mailbox and stop when someone replies. That keeps your outreach going while you're busy with a project.
 
 You can also start from a company you've noticed yourself. Open its website, click the Chrome extension, and it looks for people who work there:
 
@@ -180,7 +180,7 @@ Here are Attio's main features:
 
 - **Free for three people:** A small studio can use it for real work at no cost.
 - **Adapts to your process:** Fields and views can follow your own stages and project types.
-- **Pleasant to use:** The layout is clear, which makes daily use easier.
+- **Clear layout:** Records are easy to scan, which helps if the look of a tool affects how often you open it.
 
 **Cons**
 
@@ -338,7 +338,7 @@ Here are Streak's main features:
 - **One plan for the whole team:** If one person needs automations, everyone moves up.
 - **Gmail only:** It isn't an option for Outlook users.
 
-Streak is the easiest CRM here to get used to, and one of the more expensive for a small studio. Three people pay $147 a month on Pro. If the inbox approach appeals to you but the price doesn't, look at Copper Basic for $69.
+Streak is easy to adopt if you already work in Gmail, and it's the most expensive starting price on this list for three people. Three people pay $147 a month on Pro. If the inbox approach appeals to you but the price doesn't, look at Copper Basic for $69.
 
 ### 8. Less Annoying CRM
 
@@ -375,9 +375,9 @@ Here are Less Annoying CRM's main features:
 
 - **No higher plan:** If you outgrow it, you'll have to move to another CRM.
 - **Limited file space:** At 25GB per user, large video files need to be stored elsewhere.
-- **No outreach or lead finding:** You write every message and find every contact yourself.
+- **No lead finding listed:** It keeps track of people you already know, so you'll need another way to find new clients.
 
-Choose Less Annoying CRM if other tools have felt too complicated to keep using. Three people pay $45 a month plus tax. If the look of the software matters to you, Attio is more polished and free for the same team size.
+Choose Less Annoying CRM if other tools have felt too complicated to keep using. Three people pay $45 a month plus tax. If the look of the software matters to you, Attio has a more modern design and is free for the same team size.
 
 ### 9. HubSpot
 
@@ -450,7 +450,7 @@ Then add a stage called "not now". A restaurant that can't afford you before it 
 
 ## Which CRM is best for designers?
 
-Capsule is the best choice for most small studios, because it covers both clients and projects. Attio is free for three people and has the most refined design. For video work, monday CRM can handle your crew and equipment as well.
+Capsule is the best choice for most small studios, because it covers both clients and projects. Attio is free for three people and has a clean, modern design. For video work, monday CRM can handle your crew and equipment as well.
 
 If you're happy with your work but unsure where the next project will come from, try [Omniscient](/). It finds potential clients and keeps in touch with them while you're working.
 

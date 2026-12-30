@@ -11,9 +11,9 @@ summary: "Fifteen follow-up emails for common sales situations, from the unanswe
 
 # 15 Sales Follow-Up Email Templates (2027)
 
-It's hard to know what to write when a buyer has gone quiet. "Just checking in" is the usual choice, but it gives the buyer nothing new and no clear question to answer.
+It's hard to know what to write when a buyer has gone quiet. "Just checking in" is an easy choice, but it gives the buyer nothing new and no clear question to answer.
 
-These 15 templates cover the situations salespeople meet most often, from the first call to a lost deal. Each one comes with a short note on why it works, so you can adapt it with confidence. Find the one that matches your situation, change the details, and remove anything that isn't true for you.
+These 15 templates cover common sales situations, from the first call to a lost deal. Each one comes with a short note on why it works, so you can adapt it with confidence. Find the one that matches your situation, change the details, and remove anything that isn't true for you.
 
 **A good sales follow-up email reminds the buyer of one thing they said, adds something new, and asks a question they can answer in a line.** If you have nothing new to add yet, look for something useful before you write.
 

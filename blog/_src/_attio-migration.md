@@ -2,7 +2,7 @@
 title: "Attio Migration Guide: How to Move Your CRM (2027)"
 slug: attio-migration
 target_keyword: "migrate from attio"
-meta_description: "Migrate from Attio with nothing left behind: the full workspace export, the enriched columns that come out blank, custom objects, lists and a two-week plan."
+meta_description: "Migrate from Attio step by step: the full workspace export, the enriched columns that come out blank, custom objects, lists, emails and a two-week plan."
 type: how-to
 topic: crm
 updated: 2026-12-30
@@ -36,7 +36,7 @@ Three of these rows need some preparation before you leave.
 
 ### Enriched columns come out blank
 
-Attio fills in details such as industry, headcount and location for you, and enriched data can't be exported. Open the companies file and you may find those columns empty for all 2,000 rows. That's expected, so there's no need to run the export again.
+Attio fills in details such as industry, headcount and location for you, and enriched data can't be exported. Open the companies file and you may find those columns empty for most of its 2,000 rows. That's expected, so there's no need to run the export again.
 
 Values that a person typed are included. If your team corrected a headcount by hand, that number comes with you. For the rest, check whether your new CRM has its own enrichment, which can refill common fields such as industry and size.
 
@@ -73,7 +73,7 @@ Ask a similar question about custom objects: has anyone opened one in the last m
 
 ## How to export your data from Attio
 
-It's worth doing both of the exports below. The first gives you a complete copy, and the second gives you files that match what your team sees on screen.
+It's worth doing both of the exports below. The first gives you the fullest copy available, and the second gives you files that match what your team sees on screen.
 
 ### Export the whole workspace
 
@@ -105,7 +105,7 @@ Four points will help it go smoothly:
 - **Import in order.** Start with companies, then people, deals, notes and custom objects. A show has to link to an advertiser, so the advertiser needs to exist first.
 - **Match records by domain and email.** The new CRM uses these to connect people to their companies. Review any rows that have neither by hand.
 - **Check the links as well as the row counts.** All 180 shows can arrive without their advertisers attached. Open five and confirm that the connections are there.
-- **Rebuild automations last.** Attio workflows aren't in the export. Go through them, keep the ones your team relies on and recreate those once the records are in place.
+- **Rebuild automations last.** Attio's backup page doesn't list workflows as part of the export. Go through them, keep the ones your team relies on and recreate those once the records are in place.
 
 ## Before you cancel Attio
 
@@ -131,7 +131,7 @@ Go through this list first:
 
 The importer doesn't bring custom objects. You create them again under [your data model](/product/data-model/), using the exported CSV as your reference. The podcast agency would set up one object, Shows, linked to companies.
 
-Industry, size and location are filled in for you, which covers the columns that Attio leaves blank. Connecting Gmail or Outlook brings back up to a year of email.
+Industry, size and location are filled in for you, which covers three common columns that Attio's export leaves blank. Connecting Gmail or Outlook brings back up to a year of email.
 
 The main reason to switch is the work Omniscient takes on around the records, such as finding leads, writing call notes and suggesting deal updates. Your team can also use a Chrome extension that shows a person's record next to LinkedIn, Gmail or a company's website.
 

@@ -33,7 +33,7 @@ Then check these five points on every CRM you consider:
 
 - **How information gets in:** The more that's captured from email, calendar and calls, the less your reports depend on someone's memory.
 - **Which plan has the forecast:** It's often missing from the entry plan, so the advertised price may not be the one you pay.
-- **Which plan has automatic follow-ups:** These save reps the most time, and they usually start in the middle of the price list.
+- **Which plan has automatic follow-ups:** These can save reps a lot of time, and on many CRMs they start in the middle of the price list.
 - **How a manager spots trouble:** A deal with no activity for two weeks should be easy to find without asking the rep.
 - **How seats are sold:** Some CRMs sell them in packs, so 12 people could mean paying for 15.
 
@@ -54,7 +54,7 @@ Nutshell | nutshell.com | Teams that hire often | Shared AI limits | [$504/month
 monday CRM | monday.com | Sales and delivery together | Seats come in packs | [$420/month for 15 seats](https://mondaycrm.ai/pricing)
 ```
 
-Each price is for the plan that suits a team this size. For most tools, that's the plan where automatic follow-ups start.
+Each price is for the plan that suits a team this size. For most tools, that's the plan where automatic follow-ups start. Omniscient includes follow-ups from $39, but it's priced on Pro here because call notes and the forecast start there.
 
 ### 1. Omniscient
 
@@ -99,7 +99,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Highest price here for 12 people:** At $1,668 a month on Pro, it's the most expensive of the eight prices listed above.
+- **Highest price here for 12 people:** At $1,668 a month on Pro, it's the most expensive of the eight prices listed above. Email comes to $468, without the forecast or call notes.
 - **No phone dialer:** Reps who call through lists all day will be better served by Close.
 - **The meeting tools are on Pro only:** Email and Multichannel don't include call notes, the forecast or deal updates.
 
@@ -143,7 +143,7 @@ Here are HubSpot's main features:
 - **A steep step up from Starter:** The price goes from $20 to as much as $100 a seat when you need sequences or a forecast.
 - **Seats are fixed until renewal:** If a rep leaves partway through the contract, you keep paying for that seat.
 
-HubSpot makes the most sense when marketing brings in a large share of your leads. Twelve people pay $1,200 a month on Professional. If your reps find their own customers, you'd be paying for a shared platform that only one team uses.
+HubSpot makes the most sense when marketing brings in a large share of your leads. Twelve people pay $1,200 a month on Professional, or $1,080 if you pay for the year. If your reps find their own customers, you'd be paying for a shared platform that only one team uses.
 
 ### 3. Pipedrive
 
@@ -215,7 +215,7 @@ Here are Salesforce's main features:
 - **Deal scoring is a big step up:** It starts on Core, at $195 per user, along with call insights.
 - **Ongoing admin work:** Someone needs regular time to look after it.
 
-Salesforce suits a team that's growing quickly and has an admin. At $1,200 a month for 12 people on Pro Suite, it costs the same as HubSpot Professional. A smaller team without an admin will get started faster with Pipedrive or Nutshell.
+Salesforce suits a team that's growing quickly and has an admin. At $1,200 a month for 12 people on Pro Suite, it costs the same as HubSpot Professional at its $100 rate. A smaller team without an admin will get started faster with Pipedrive or Nutshell.
 
 ### 5. Close
 
@@ -356,7 +356,7 @@ Here are Nutshell's main features:
 
 - **Free live support:** Everyone can get help, including new hires on the lowest plan.
 - **Unlimited contacts:** Your bill won't rise because your customer list did.
-- **Predictable cost:** There are no setup fees, and most teams only pay for seats.
+- **Predictable cost:** There are no setup fees, and onboarding is free.
 
 **Cons**
 

@@ -13,7 +13,7 @@ summary: "Why deals miss their close date, how to measure it, and how to build a
 
 When a deal you were counting on moves into next quarter, your forecast is wrong and you have little time left to replace the revenue. If it happens often, planning anything else, such as hiring or stock, becomes difficult.
 
-The good news is that many slipped deals show signs weeks in advance. This guide explains how to measure slippage, find what's causing it on your team, and agree on close dates that are more likely to hold. You'll also find a close plan to copy and a comparison of three tools.
+A deal that's about to slip often shows signs in advance. This guide explains how to measure slippage, find what's causing it on your team, and agree on close dates that are more likely to hold. You'll also find a close plan to copy and a comparison of three tools.
 
 **Deal slippage is when a deal doesn't close by the date you expected and moves into a later month or quarter.** The deal is still open, which makes it harder to manage than a lost one. It stays in the forecast and keeps taking up your time.
 
@@ -181,7 +181,7 @@ Any CRM (customer relationship management software) can store a close date. Thes
 
 **HubSpot** is the strongest of the three for measuring slippage. Its deal push rate report shows how many deals had their close date changed, by owner, team or stage. You need a Sales Hub subscription (Starter, Professional or Enterprise) to use it. The report counts the changes, so you'll still need to ask people for the reasons.
 
-**Pipedrive** helps you notice deals that have gone still. You choose how many days without activity is too long for each stage, and deals past that limit show in red on the board. It's quick to set up and easy to understand. It tracks inactivity, though, so a busy deal with an unrealistic date won't turn red.
+**Pipedrive** helps you notice deals that have gone still. You choose how many days without activity is too long for each stage, and deals past that limit show in red on the board. You switch it on from the pipeline view, one stage at a time. It tracks inactivity, though, so a busy deal with an unrealistic date won't turn red.
 
 **Omniscient** works from what buyers say. If someone mentions on a call that the order "might be after the holidays", its agent, Otto, suggests a new close date and shows the sentence it came from. You can also ask questions such as "which deals closing this month haven't replied in two weeks?" These features start on the [Pro plan](/pricing/). It doesn't list a ready-made slippage report, so choose HubSpot if you want a regular chart of push rate per rep.
 
@@ -209,5 +209,5 @@ A: Rarely. If the delay is caused by an approval or paperwork, a discount won't 
 ```
 
 ```cta
-Catch a change of date while the buyer is still on the call, and keep your forecast accurate.
+See when a buyer mentions a new date, and keep your forecast accurate.
 ```

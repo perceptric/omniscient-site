@@ -13,7 +13,7 @@ summary: "When to ask a customer for a referral, what to say, and six templates 
 
 A referral is one of the warmest introductions you can get, because the new buyer already trusts the person who sent them. Asking for one can still feel uncomfortable, and many companies settle for a line at the bottom of an invoice: "If you know anyone who might need us, let us know."
 
-That line rarely works, because "anyone" is too broad to bring a face to mind. A narrower question does. "Is there another clinic owner you know who still does the books on weekends?" gives your customer something specific to search their memory for.
+That line is easy to pass over, because "anyone" is too broad to bring a face to mind. A narrower question helps. "Is there another clinic owner you know who still does the books on weekends?" gives your customer something specific to search their memory for.
 
 This guide covers the best moments to ask, a five-step method, and six templates for email, phone and LinkedIn. You'll also find help with rewards and a simple way to estimate how many new customers to expect.
 
@@ -39,7 +39,7 @@ Try to ask within a few days of the good news. If you wait months for a perfect 
 
 ## How to ask in five steps
 
-Say you do bookkeeping for veterinary clinics. One of your customers, Dr. Osei, has just told you she had her first free weekend in months because the books were done.
+Say you do bookkeeping for veterinary clinics. One of your customers, Dr. Ama Osei, has just told you she had her first free weekend in months because the books were done.
 
 ### 1. Decide who you want to meet
 
@@ -65,13 +65,13 @@ Writing an introduction is the part customers tend to postpone, even when they'r
 
 Let her know the outcome, whether or not it led to a sale:
 
-> "I talked to Dr. Lam. She's happy with her current setup, but we had a good conversation. Thank you for introducing us."
+> "I talked to Dr. Patel. She's happy with her current setup, but we had a good conversation. Thank you for introducing us."
 
 She put her name behind you, so it's considerate to close the loop. It also shows her that you treated her contact well, which makes a second introduction easier to give.
 
 ## Six referral templates
 
-Change the details to match your own customer. Keep each message short enough to answer from a phone.
+These continue the same example. Ama is the customer, and Kit is the bookkeeper. Change the details to match your own situation. Keep each message short enough to answer from a phone.
 
 ### 1. Email after a success
 
@@ -153,7 +153,7 @@ The number you control most directly is the first one, how many customers you as
 
 ## Make it a habit
 
-A small weekly routine works better than a once-a-year campaign, because you can reach each customer while their good news is recent. Keep a list of positive moments. When a customer says something encouraging, write down who said it, what they said and the date. Every Friday, choose two people from the list and ask.
+A small weekly routine is usually easier to keep up than a once-a-year campaign, and it lets you reach each customer while their good news is recent. Keep a list of positive moments. When a customer says something encouraging, write down who said it, what they said and the date. Every Friday, choose two people from the list and ask.
 
 Your CRM can help you keep that list. In [Omniscient](/product/ask-ai/), an agentic CRM, you can ask "which customers said something positive this month?" and get names with the quote and the date. You can then open your email with the customer's own words. When their contact replies, note who introduced them on the record, so you can see over time where your referrals come from.
 

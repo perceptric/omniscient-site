@@ -129,7 +129,7 @@ Your AE has free time most weeks | [= SDR] | There's room to sell, and too few c
 Customers leave in their first year | [= CSM] | Keeping them protects the sales you've already made
 ```
 
-Simple math helps you keep the roles balanced. Suppose one AE can handle 12 new meetings a month and one SDR books 15. One SDR is then enough for one AE, with three meetings to spare. A second SDR would bring the total to 30, which is more than two AEs could handle well.
+Simple math helps you keep the roles balanced. Suppose one AE can handle 12 new meetings a month and one SDR books 15. One SDR is then enough for one AE, with three meetings to spare. A second SDR would bring the total to 30, which is more than two AEs could handle at that rate.
 
 ## How to manage the handovers
 

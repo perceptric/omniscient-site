@@ -53,7 +53,7 @@ A stage such as "Negotiation" is open to interpretation. "They asked us to chang
 | Verbal yes | They gave us a start date | They said it looks good |
 | Won | They signed | They told us they plan to sign |
 
-The right-hand column is worth the extra effort, because it covers the cases people disagree about. With these rules written down, two reps will put the same deal in the same stage, and your forecast becomes more reliable.
+The right-hand column is worth the extra effort, because it covers the cases people disagree about. With these rules written down, two reps should put the same deal in the same stage, which makes your forecast more reliable.
 
 ### 5. Give each deal one owner
 
@@ -73,11 +73,11 @@ Connect everyone's inbox on day one, and the history builds itself without copyi
 
 ### 8. Write the note right after the meeting
 
-A note written five minutes after a site visit might say, "Wants it up before the school holidays, worried about the neighbor's hedge." By Friday, most of that detail is gone. Dictating it on your phone works well. So does AI that writes the note from the call, as long as someone reads it for mistakes.
+A note written five minutes after a site visit might say, "Wants it up before the school holidays, worried about the neighbor's hedge." By Friday, much of that detail may be forgotten. Dictating it on your phone works well. So does AI that writes the note from the call, as long as someone reads it for mistakes.
 
 ### 9. Put a next step and a date on every open deal
 
-If you adopt only one habit from this list, choose this one. A deal with no next step has nobody working on it, so it tends to go quiet.
+If you adopt only one habit from this list, choose this one. A deal with no next step is easy to forget, so it tends to go quiet.
 
 Be specific. "Follow up" doesn't say what to do or when. "Call Dave on Thursday about the hedge" does.
 
@@ -97,7 +97,7 @@ Choose one person who can add fields and change stages, and ask them to question
 
 Give people access to what they need for their work. When someone leaves, move their deals to a named person the same day and turn off their login. That way no customer is left waiting for a reply.
 
-If you sell to people in Europe or California, check what the law says about keeping personal data and about deleting it when someone asks. Contacts you no longer need are a legal risk as well as extra clutter.
+If you sell to people in Europe or California, check what the law says about keeping personal data and about deleting it when someone asks. Contacts you no longer need can be a legal risk as well as extra clutter.
 
 ## A five-number health check
 
@@ -107,9 +107,9 @@ Do this on the last Friday of each month. It takes about ten minutes.
 kind: table
 # CRM health check for 60 open deals
 Question | This month | Good | Verdict
-Open deals with a dated next step | 47 of 60 | 9 in 10 | [~ Close]
+Open deals with a dated next step | 47 of 60 | 9 in 10 | [~ Needs work]
 Close dates already in the past | 14 | Under 5 | [- Fix this week]
-Deals untouched for 30 days | 6 | Under 6 | [~ Close]
+Deals untouched for 30 days | 6 | Under 6 | [~ Nearly there]
 Duplicate companies found | 2 | Under 5 | [+ Fine]
 People who logged in this week | 5 of 6 | Everyone | [- Talk to them]
 ```

@@ -27,7 +27,7 @@ You probably do if companies or sponsors pay you. Event software looks after the
 | Agenda and seating | Yes | No |
 | Who might book you next year | No | Yes |
 | What you promised a sponsor | Rarely | Yes |
-| Which lighting company was late | No | Yes |
+| Which suppliers you'd hire again | No | Yes |
 
 Supplier notes like that last one are easy to overlook, and they're very useful when you're hiring for the next event.
 
@@ -48,7 +48,7 @@ This table shows how each CRM helps before and after an event, with the starting
 ```tools
 Tool | Domain | Before the event | After the event | Starting price
 Omniscient | tryomniscient.com | Finds sponsors and clients | Drafts follow-ups from what was said | [$39/seat/month](/pricing/)
-monday CRM | monday.com | Boards you shape yourself | Basic | [$36/month for 3 seats](https://monday.com/crm/pricing)
+monday CRM | monday.com | Boards you shape yourself | Boards for follow-up tasks | [$36/month for 3 seats](https://monday.com/crm/pricing)
 HubSpot | hubspot.com | Pages, forms, and chat | Email templates and tracking | [$0 for 2 users](https://www.hubspot.com/products/sales)
 folk | folk.app | Personal invitations | Personal thank-yous | [$24/user/month](https://www.folk.app/pricing)
 Capsule | capsulecrm.com | Pipeline and projects | Invoices through Xero or QuickBooks | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -295,12 +295,12 @@ Here are Copper's main features:
 **Pros**
 
 - **Deals become projects:** Details from the sale carry over into the planning.
-- **Drive files stay with the client:** You can find the latest document from their record.
+- **Drive files stay with the client:** Budgets, menus and guest lists stay linked to the right record.
 - **Familiar workspace:** Teams that already use Gmail have little to learn.
 
 **Cons**
 
-- **Professional is needed for won deals:** Automations start there as well.
+- **Professional is needed for won deals:** Workflow automation starts there as well.
 - **Email series cost more:** They're only on Business, at $99.
 - **Made for Google:** It isn't a good match for Outlook users.
 
@@ -344,14 +344,14 @@ Here are Pipedrive's main features:
 - **Web forms need LeadBooster:** That's included from Premium.
 - **Focused on the sale:** You'll need another tool to plan the event itself.
 
-Pipedrive is a strong option for a venue that wants to answer inquiries faster. Its prices aren't listed here, so check the Growth plan for your team size. If most inquiries come through your website, Nutshell includes forms and chat from its first plan.
+Pipedrive is a strong option for a venue that wants to answer inquiries faster. When you check its prices, look at Growth, because that's where email sync and automations begin. If most inquiries come through your website, Nutshell includes forms and chat from its first plan.
 
 ### 8. Nutshell
 
 - **Best for:** Venues that get inquiries through their website
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell gives you forms, landing pages, web chat and an AI chatbot on every plan. Many people compare several venues in the evening, and a quick reply gives you a better chance of being chosen. A visitor could ask about space for 120 people and leave their details, and you'd have a new lead in the morning.
+Nutshell gives you forms, landing pages, web chat and an AI chatbot on every plan. That helps when people look at venues outside your office hours. A visitor could ask about space for 120 people and leave their details, and you'd have a new lead in the morning.
 
 From Growth, new leads can go to the right person automatically. Weddings might go to one colleague and company events to another.
 
@@ -386,11 +386,11 @@ Nutshell offers excellent value for a venue. Five people pay $65 a month on Foun
 ### 9. Zoho CRM
 
 - **Best for:** Teams that want event software and a CRM from one company
-- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for three users. [Paid plans](https://www.zoho.com/crm/zohocrm-pricing.html) run from $14 per user a month for Standard to $23 for Professional and $40 for Enterprise, billed yearly
 
 Zoho makes event software as well as a CRM. Its event product, Zoho Backstage, handles the agenda, tickets, badges and check-in, along with an app for attendees, and it can pass leads to your CRM. There's a survey app too, for feedback after the event.
 
-Zoho CRM itself covers leads, contacts and deals, with automation on every plan. Each Zoho product has to be learned and set up separately, so allow a quiet month or two before your next big date.
+Zoho CRM itself covers leads, contacts and deals, with automation on every plan. Each Zoho product has to be learned and set up separately, so start well before your next big date.
 
 Here are Zoho CRM's main features:
 
@@ -414,10 +414,10 @@ Here are Zoho CRM's main features:
 **Cons**
 
 - **Backstage is a separate product:** Include its price when you compare costs.
-- **No inbox connection on Free:** Your emails won't appear until you upgrade.
+- **No inbox connection on Free:** Your emails won't appear until you move to Standard.
 - **Longer setup:** Several apps take more time to configure than one.
 
-Zoho CRM is worth considering if you're replacing your event software and your CRM together. A team of five needs a paid plan, and the US prices aren't listed in this guide, so check both products on Zoho's site. If you're happy with your ticketing tool, one of the simpler CRMs above will be quicker to adopt.
+Zoho CRM is worth considering if you're replacing your event software and your CRM together. Five people pay $70 a month on Standard or $115 on Professional for the CRM, and Backstage is priced separately. If you're happy with your ticketing tool, one of the simpler CRMs above will be quicker to adopt.
 
 ## How to follow up after an event
 

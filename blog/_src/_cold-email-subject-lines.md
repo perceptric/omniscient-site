@@ -23,6 +23,19 @@ To keep the examples concrete, they all come from one small business. Say you ru
 
 Each line only works if it's true. "Your Maple Street branch" needs a reader with a Maple Street branch, and that's what makes it feel personal. If you can't fill in the detail for someone, spend a few more minutes on research before you write to them.
 
+```graphic
+kind: rows
+# Choose a group by what you know
+You've seen something specific at their business | [+ 1 to 10] | Start here if you can, because it shows you looked
+You have a real question for them | [= 11 to 18] | It's easy to answer or pass on
+You know a problem they deal with | [= 19 to 25] | Use the words a customer would use
+You share a contact or a location | [+ 26 to 31] | Ask before you use someone's name
+You have something useful to send | [= 32 to 37] | Put it in the email itself
+There's a real date coming up | [= 38 to 42] | It gives them a reason to deal with it now
+You've written to them before | [= 43 to 46] | For a new thread after an earlier email
+You're a small local business | [~ 47 to 50] | An informal line can work if it sounds like you
+```
+
 The examples are in lowercase because that's how many people type a subject to a colleague. Starting with a capital letter is fine too, so use whichever matches the way you normally write.
 
 ## Something you noticed about them
@@ -40,7 +53,7 @@ This is the best group to start with, because each line shows that you looked at
 9. **30 new desks**
 10. **the photo of your waiting room**
 
-Number 8 is a particularly useful reason to write. A job ad tells you the company has a need and money set aside for it. If the ad has been up for several months, they may be glad to hear about another option.
+Number 8 is a particularly useful reason to write. A job ad tells you the company has a need, and usually money set aside for it. If the ad has been up for several months, they may be glad to hear about another option.
 
 ## A question they can answer
 
@@ -69,7 +82,7 @@ Use the words a customer would say out loud. You'll find them in your sales call
 24. **limescale**
 25. **paying for five nights, getting three**
 
-"Limescale" is only one word, but a facilities manager who deals with it will recognize it straight away. A precise word usually tells the reader more than a clever phrase.
+"Limescale" is shorter than the usual two to six words, but a facilities manager who deals with it will recognize it straight away. A precise word usually tells the reader more than a clever phrase.
 
 ## Somebody you both know
 
@@ -79,7 +92,7 @@ Ask the person before you use their name. If Yusuf at the bakery hasn't agreed, 
 27. **we clean next door to you**
 28. **Tom Reyes mentioned your move**
 29. **met at the dental fair**
-30. **we look after the floor above yours**
+30. **we clean the floor above yours**
 31. **from another gym on Dock Road**
 
 Numbers 27 and 30 are easy to overlook. Being nearby is a real reason to get in touch, because the reader can see that you know the building and could start without much travel.
@@ -121,8 +134,8 @@ If you say it's your last email, make that true and stop writing after that emai
 An informal subject can suit a small local business. It should still say what the email is about, and it should sound like the way you'd speak to the reader in person.
 
 47. **hello from across the road**
-48. **a cleaner who starts at 5 AM**
-49. **yes, we clean the microwave too**
+48. **a cleaner from 5 AM**
+49. **yes, we clean the kitchen too**
 50. **a short note about your grout**
 
 ## Subject lines to avoid
@@ -140,7 +153,7 @@ kind: rows
 
 The fake "Re:" does the most damage. The reader soon sees that there's no earlier email, and it's hard to build trust after that.
 
-Google also asks senders to keep subject lines accurate and to use "Re:" only for a real reply. Following those rules protects your reputation and helps your emails get delivered.
+Google also asks senders to keep subject lines accurate and to use "Re:" only for a real reply. Following those rules protects your reputation, and it can help your emails get delivered.
 
 ## How to write your own in a minute
 

@@ -22,7 +22,7 @@ kind: rows
 # 15 ways, by how soon you'd notice
 This week | [+ Ways 1 to 5] | Follow up on open quotes, new leads and past customers
 This month | [= Ways 6 to 11] | Improve who you sell to, your first calls and your quotes
-This quarter | [~ Ways 12 to 15] | Build steady outreach, useful content and repeat sales
+This quarter | [~ Ways 12 to 15] | Build steady outreach, useful content and repeat sales, and cut data entry
 ```
 
 ## First, find where you'd gain the most
@@ -46,17 +46,17 @@ Win 30% of quotes, up from 20% | 15 | $120,000 | [+ $40,000]
 10% bigger orders, $8,800 | 10 | $88,000 | [+ $8,000]
 ```
 
-For this company, winning more of its quotes adds the most, so follow-up deserves attention before advertising. Your result may be different. Put in your own figures and use changes that seem realistic for your business. It takes about ten minutes, and it tells you which of the methods below to read first.
+For this company, winning more of its quotes adds the most, so follow-up deserves attention before advertising. Your result may be different, and moving from 20% to 30% is a bigger jump than the other two changes. Put in your own figures and use changes that seem realistic for your business. It takes about ten minutes, and it tells you which of the methods below to read first.
 
 ## What you can do this week
 
 ### 1. Follow up on every open quote
 
-Go through the quotes from the past three months and write to each customer. Mention the project by name and ask a simple question, such as "Is the Elm Street job still planned for March?" Some of these deals are delayed rather than lost, and a short message is often enough to restart the conversation.
+Go through the quotes from the past three months and write to each customer. Mention the project by name and ask a simple question, such as "Is the Elm Street job still planned for March?" Some of these deals are delayed rather than lost, and a short message can be enough to restart the conversation.
 
 ### 2. Answer new leads the same day
 
-A buyer who contacts several suppliers at once is likely to spend more time with the first one that replies. Check the last ten leads you received and note how long each one waited. The real figure is often longer than people expect, and it's one of the easiest things on this list to improve.
+A buyer who contacts several suppliers at once is likely to spend more time with the first one that replies. Check the last ten leads you received and note how long each one waited. The real figure may be longer than you'd guess, and a simple rule about who replies first can shorten it.
 
 ### 3. Call five past customers
 
@@ -154,7 +154,7 @@ It doesn't have a phone dialer or bulk marketing email, so a team that relies on
 
 The fastest way to increase B2B sales is often to do more with the conversations you already have. Work through the calculation, find the change that adds the most and give it a month of steady effort.
 
-If you'd like to begin today, start with your open quotes. It costs nothing, it takes about an afternoon, and there's a good chance someone on that list has been meaning to get back to you.
+If you'd like to begin today, start with your open quotes. It costs nothing, it takes about an afternoon, and someone on that list may have been meaning to get back to you.
 
 ```faq
 Q: How can you increase B2B sales quickly?

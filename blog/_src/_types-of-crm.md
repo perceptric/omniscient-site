@@ -79,7 +79,7 @@ The last row is worth noting when you compare products. All three types stop wor
 
 ## Newer types of CRM
 
-The three classic types date from a time when people entered most of the data by hand. Several newer labels describe how a CRM works or who it's for:
+The three classic types describe what a CRM is used for. Several newer labels describe how a CRM works or who it's for:
 
 - **AI CRM:** uses AI to log activity, summarize it, suggest updates and answer questions. [What is an AI CRM?](/blog/what-is-an-ai-crm/) explains it in more depth.
 - **Agentic CRM:** an AI CRM that also carries out tasks, such as researching a lead or drafting a follow-up. See the [guide to agentic CRMs](/blog/agentic-crm/).
@@ -110,8 +110,8 @@ Many small teams start with operational and collaborative needs. Analytical feat
 [Omniscient](/) is an agentic CRM for B2B teams that covers all three types:
 
 - **Operational:** it has a pipeline for your deals, [email outreach](/product/outreach/) and [workflows](/product/workflows/) that handle repeated steps.
-- **Analytical:** you [ask a question](/product/ask-ai/) in plain words and get an answer with the customer quotes behind it.
-- **Collaborative:** emails, calls and meetings are added to the customer's record automatically, so everyone reads the same history. In the chair rental example, the locked gate would be on record because the hotel mentioned it.
+- **Analytical:** you [ask a question](/product/ask-ai/) in plain words and get an answer with the customer quotes behind it, on the Pro plan.
+- **Collaborative:** emails and calendar meetings are added to the customer's record automatically, and call notes are too on Pro, so everyone reads the same history. In the chair rental example, the locked gate could be on record without anyone typing it in.
 
 ![The pipeline board in Omniscient, with deals in each stage](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient, showing the deals in each stage")
 
@@ -119,7 +119,7 @@ It suits teams whose sales happen over email and meetings. If you sell mostly by
 
 ## Conclusion
 
-Operational CRM helps you do the work, analytical CRM helps you understand it and collaborative CRM helps you share it. Since most products cover all three to some extent, ask which one your team needs most, then check how well each CRM handles it.
+Operational CRM helps you do the work, analytical CRM helps you understand your customers and collaborative CRM helps your team share what it knows. Since most products cover all three to some extent, ask which one your team needs most, then check how well each CRM handles it.
 
 If you're not sure, keep a short list for a week of every customer problem that comes up. Count which type would have helped most often, and you'll have a clear requirement to bring to your first demo.
 

@@ -171,7 +171,7 @@ Close | close.com | A CRM with calling inside | Every plan | A team on the phone
 - **Best for:** teams that want custom data without running a server
 - **Pricing:** free for up to 3 people, then from $40 a month for the workspace and first user, billed yearly
 
-Attio is the closest to Twenty in approach. You can design your own objects and connect them to each other, and its MCP server is on every plan. Attio hosts everything for you, so there's no maintenance.
+Attio is the closest to Twenty in approach. You can design your own objects and connect them to each other, and its MCP server is on every plan. Attio hosts everything for you, so there's no server to look after.
 
 **The drawback** is that you can't host it yourself, and custom objects start on Pro, at $100 a month for the workspace and first user, billed yearly. Our [Attio review](/blog/attio-review/) covers the plans in detail.
 
@@ -189,7 +189,7 @@ HubSpot keeps sales, marketing and customer service on one database. Its AI conn
 - **Best for:** sales teams that work mainly by phone
 - **Pricing:** from $9 a month for one user, or $35 per user a month for a team, both billed annually
 
-Close has calling built into every plan. Its MCP server offers three levels of access when you sign in: read only, safe changes, and changes that include deleting. That makes it simple to give a new user limited access.
+Close has calling built into every plan. Its MCP server offers three levels of access when you sign in: read only, adding new items, and editing or deleting. That makes it simple to give a new user limited access.
 
 **The drawback** is the cost of phone use, because calls, texts and numbers are billed on top of the plan. See [our Close review](/blog/close-crm-review/) for examples.
 

@@ -54,8 +54,8 @@ This table compares how each CRM handles phone calls, with the lowest price that
 
 ```tools
 Tool | Domain | Logs phone calls | AI summary of phone calls | Starting price
-Nutshell | nutshell.com | Yes | Yes | [$13/user/month](https://www.nutshell.com/pricing)
-Close | close.com | Yes, own phone | As a paid extra | [$35/user/month plus calls](https://www.close.com/pricing)
+Nutshell | nutshell.com | Yes | Yes, with a monthly limit | [$13/user/month](https://www.nutshell.com/pricing)
+Close | close.com | Yes, own phone | As a paid extra | [$35/user/month for teams, plus calls](https://www.close.com/pricing)
 Copper | copper.com | Yes | Not listed | [$59/seat/month](https://www.copper.com/pricing)
 Capsule | capsulecrm.com | Yes | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Attio | attio.com | A note after the call | Not listed for phones | [$0 for 3 seats](https://attio.com/pricing)
@@ -70,7 +70,7 @@ Omniscient | tryomniscient.com | No, online meetings only | Online meetings only
 - **Best for:** Small sales teams on Aircall or RingCentral
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM that connects to both Aircall and RingCentral and writes an AI summary for calls on each. It has the fullest support for the two phone systems of any tool on this list.
+Nutshell is a sales CRM that connects to both Aircall and RingCentral and writes AI summaries for calls on each. No other tool on this list has summaries confirmed for both.
 
 Its Aircall page says a call appears within seconds, along with the main topics, the length and the outcome. A colleague can then see what was discussed without asking the person who took the call. RingCentral calls are logged and summarized on every plan at no extra cost.
 
@@ -93,17 +93,17 @@ Here are Nutshell's main features:
 **Pros**
 
 - **Supports both phone systems:** You can keep Aircall or RingCentral and still get automatic logging.
-- **Call summaries included:** They show topics and outcomes, so you don't have to replay recordings.
+- **Call summaries on every plan:** They show topics and outcomes, so you don't have to replay every recording.
 - **Free migration and support:** The team helps you move your existing contacts.
 
 **Cons**
 
-- **Shared AI allowance:** AI work comes from a monthly amount that starts at 10 on Foundation, so ask how many of your calls that covers.
+- **Low AI allowance:** AI work comes from a shared monthly amount, which is 10 on Foundation and 40 on Pro. A busy phone team could use that quickly, so ask how many call summaries it covers.
 - **Shared numbers aren't logged:** Two contacts with the same number need fixing by hand.
 - **Low lead limit on Foundation:** The $13 plan holds 100 open leads.
 - **Its own click-to-call costs more:** That starts on Pro, at $42.
 
-Nutshell is the best starting point if you want to keep your phone system. Six people pay $78 a month on Foundation or $252 on Pro. If your reps make outbound calls all day and need a dialer, look at Close.
+Nutshell is the best starting point if you want to keep your phone system. Six people pay $78 a month on Foundation or $252 on Pro. Confirm the limit on summaries first if you want one for every call. If your reps make outbound calls all day and need a dialer, look at Close.
 
 ### 2. Close
 
@@ -194,7 +194,7 @@ Capsule is a light CRM with a detailed Aircall connection. You can make and answ
 
 It also has project boards. For the coffee machine company, a repair request could become a project with its own steps, such as collecting the machine, ordering a part and returning it.
 
-The connection needs a Zapier plan with multi-step Zaps, meaning automations that perform more than one action. Check that cost before you treat Capsule's free plan as free.
+The connection needs a Zapier plan with multi-step Zaps, meaning automations that perform more than one action. Include that cost when you compare prices, even if you're on Capsule's free plan.
 
 Here are Capsule's main features:
 
@@ -330,7 +330,7 @@ Here are Pipedrive's main features:
 
 **Pros**
 
-- **Quick to update between calls:** Moving a card takes a second or two.
+- **Quick to update between calls:** You drag the deal to its next stage and carry on with your list.
 - **Highlights inactive deals:** The red marker helps you plan your next calls.
 - **No contact limit:** Long call lists don't push you to a higher plan.
 
@@ -338,7 +338,7 @@ Here are Pipedrive's main features:
 
 - **No direct phone connection confirmed:** You'll rely on Zapier or your phone company's app.
 - **Email sync starts on Growth:** Automations start there too.
-- **Prices need checking:** They aren't listed in this guide because the pricing page couldn't be read.
+- **Prices need checking:** They aren't listed in this guide, so look them up for your team size.
 
 Pipedrive is a good fit if tracking deals matters more to you than detailed call notes. Use the 14-day trial to test the phone connection with real calls. If it saves too little, compare it with Nutshell or Close.
 
@@ -487,7 +487,7 @@ If you record calls, check the rules on telling people first. They vary by count
 
 ## Which CRM is best for Aircall and RingCentral?
 
-Nutshell is the best choice for most small teams. It works with both systems, writes a summary of each call and starts at $13 a user.
+Nutshell is the best choice for most small teams. It works with both systems, logs calls and starts at $13 a user. It writes AI summaries too, within a monthly limit.
 
 Copper is a good option for companies on Google Workspace with RingCentral or Ringover. If your team makes outbound calls all day, Close could replace your phone system.
 

@@ -39,7 +39,7 @@ Tool | Domain | Start an envelope from the deal | Signed copy in the CRM | Start
 Omniscient | tryomniscient.com | No | By hand | [$39/seat/month](/pricing/)
 Pipedrive | pipedrive.com | Yes | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Yes, with templates | Activity only | [$0 for 3 seats](https://attio.com/pricing)
-Copper | copper.com | Yes, with templates | Yes | [$23/seat/month](https://www.copper.com/pricing)
+Copper | copper.com | Yes, with templates | Yes | [$23/seat/month, DocuSign from $59](https://www.copper.com/pricing)
 Nutshell | nutshell.com | No | No, stays in DocuSign | [$13/user/month](https://www.nutshell.com/pricing)
 Capsule | capsulecrm.com | With Zapier | No | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Day AI | day.ai | Yes, by asking | Not listed | [$60/agent/month](https://day.ai/pricing)
@@ -54,9 +54,9 @@ Salesforce | salesforce.com | Yes, with DocuSign's apps | Data written back | [$
 
 [Omniscient](/) is an agentic CRM that covers finding customers, outreach and managing deals. It doesn't have a ready-made DocuSign connection. You'd send envelopes from DocuSign as you do today, or have a developer link the two with the [API and webhooks](/developers/).
 
-Where it helps is the stage before the contract. Many delays come from an approver nobody knew about, such as someone in finance. On Pro, Omniscient reads your emails and call transcripts and shows who decides, when they need it, and which questions are still open:
+Where it helps is the stage before the contract. A contract can stall when there's an approver you didn't know about, such as someone in finance. On Pro, Omniscient reads your emails and call transcripts and shows who decides, when they need it, and which questions are still open:
 
-![A deal brief in Omniscient with the decision maker, the timing and the questions that are still open](/assets/blog/product/deal-brief.webp "Know who signs before you send anything to sign")
+![A deal brief in Omniscient with the decision maker, the timing and the questions that are still open](/assets/blog/product/deal-brief.webp "Who decides, when they need it and what's still open")
 
 It also helps you find your next customers. You describe who you sell to, get a list of people with verified work emails, and send your outreach from your own mailbox.
 
@@ -189,7 +189,7 @@ Here are Copper's main features:
 
 - **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
 - **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
+- **Task automation:** creates tasks for you automatically, on every plan
 - **Email templates:** on every plan
 - **LinkedIn:** add someone as a contact in one click, on every plan
 - **Mobile apps:** on every plan
@@ -327,7 +327,7 @@ Day AI is worth a look if you already use AI for much of your work. If your cont
 - **Best for:** Teams that already have HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot's DocuSign connection works on every plan. You can create an envelope on a contact, company or deal, and your template is filled in with details from HubSpot. The record then shows the status of each envelope, and a workflow can send one for you.
+HubSpot's DocuSign connection works on every plan. You can create an envelope on a contact, company or deal, and your template is filled in with details from HubSpot. The record then shows the status of each envelope. On Professional, a workflow can also send one for you.
 
 Its help page mentions two requirements. You need a paid DocuSign plan, and your template needs a place for every signer, because anyone extra is left out.
 
@@ -351,13 +351,13 @@ Here are HubSpot's main features:
 - **Available on every plan:** Free users can connect DocuSign too.
 - **Templates filled in for you:** Details come from the contact, company or deal.
 - **Status on the record:** You can see what's been sent and signed without leaving HubSpot.
-- **Can be automated:** A workflow can send the envelope at the right stage.
+- **Can be automated:** On Professional, a workflow can send the envelope at the right stage.
 
 **Cons**
 
 - **Needs a paid DocuSign plan:** Include that in your budget.
 - **The signed PDF is a download:** You fetch it from the record when you need it.
-- **Follow-up emails cost more:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Automation costs more:** Workflows and sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 If your team already uses HubSpot, connect DocuSign and keep the CRM you have. It's also a strong option for new customers who want sales and marketing together. If you only need a sales pipeline with contracts, Pipedrive is simpler.
 
@@ -411,9 +411,9 @@ Once that has worked for two weeks, add the next template.
 
 ## How to get contracts signed faster
 
-A good integration saves you a few minutes on each contract. These habits can save days.
+A good integration saves you a few minutes on each contract. These habits can shorten the wait for a signature.
 
-**Ask who signs before you prepare the price.** You could say, "If we go ahead, whose name goes on it, and does anyone need to approve it first?" Many delays come from a person you didn't know about.
+**Ask who signs before you prepare the price.** You could say, "If we go ahead, whose name goes on it, and does anyone need to approve it first?" That way, you won't find out about another approver after the contract is ready.
 
 **Agree on a date with a reason behind it.** "Can you sign by Friday?" is easy to put off. "To deliver on the 1st, we need it back by the 20th" gives the customer a reason to act.
 
@@ -423,7 +423,7 @@ If a contract has been waiting for a few days, offer to help with whatever is ho
 
 > Hi Lena, the lease has been with you since Monday, so I wanted to check whether finance has any questions about the maintenance clause. I'd be happy to go through it with them. Would ten minutes this week help?
 
-This usually gets a better response than a general check-in, because it gives the customer an easy next step. It also helps to keep the people involved and the next step on the deal, as in this example:
+This is more useful than a general check-in, because it gives the customer an easy next step. It also helps to keep the people involved and the next step on the deal, as in this example:
 
 ![A deal record in Omniscient with its stage, amount, next step and the people involved](/assets/blog/product/deal-record.webp "The next step and the people involved, on one page")
 
@@ -437,7 +437,7 @@ Your current tools and the number of contracts you send should guide the decisio
 - **Google Workspace and Drive:** Copper, on Professional.
 - **You need more customers first:** [Omniscient](/). You'd still send the envelope from DocuSign.
 
-Whichever one you choose, send yourself a test contract during the trial and follow it all the way to signed. Ten minutes of testing will tell you more than any feature page.
+Whichever one you choose, send yourself a test contract during the trial and follow it all the way to signed. It only takes about ten minutes, and you'll see exactly what your customers and your team will see.
 
 To compare a few of them in more detail, see:
 
@@ -453,7 +453,7 @@ A: Pipedrive, HubSpot and Attio all let you start an envelope from a deal or rec
 Q: Can you connect DocuSign to a CRM for free?
 A: The CRM can be free. Attio has a free plan for three seats, HubSpot has one for two users, and so does Capsule. HubSpot's connection needs a paid DocuSign plan, and Capsule needs Zapier.
 Q: Can a signed contract mark a deal as won automatically?
-A: Yes. In most CRMs you set a rule that moves the deal to won when the envelope is completed. Test it with a contract to yourself first.
+A: Often, yes. In CRMs such as HubSpot and Capsule, you can set a rule that updates the deal when the envelope is completed. HubSpot needs a Professional plan for this. Test it with a contract to yourself first.
 ```
 
 ```cta

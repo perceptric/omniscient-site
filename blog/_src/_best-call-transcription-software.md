@@ -2,35 +2,27 @@
 title: "8 Best Call Transcription Software Tools in 2027"
 slug: best-call-transcription-software
 target_keyword: "call transcription software"
-meta_description: "Compare 8 call transcription tools for phone calls and video meetings. See which work with your number, what they cost, and how to test their hearing."
+meta_description: "Compare 8 call transcription tools for phone calls and video meetings. See which work with your number, what they cost, and how to test their accuracy."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: ""Did she say fifteen or fifty?" Call transcription settles it. We compare 8 tools for phone calls and video meetings, and a test with awful audio."
+updated: 2026-12-30
+summary: "The 8 best call transcription tools for phone calls and video meetings, with features, prices, pros and cons, and a short accuracy test."
 ---
 
 # 8 Best Call Transcription Software Tools in 2027
 
-"So that's fifteen units by the fifteenth."
+Call transcription software turns a conversation into text you can search. That's useful whenever a detail matters. If you can't remember whether a customer ordered fifteen chairs or fifty, you can look it up and avoid sending the wrong number.
 
-"Fifty by the fifteenth, yes."
+The hard part is choosing, because a tool that works well for video meetings often can't hear a phone call at all. This guide compares 8 options, four for phone calls and four for meetings. You'll see what each one does, which plan includes transcripts and what a small team would pay. There's also a test you can run during a free trial to check accuracy with your own calls.
 
-"...Fifteen?"
+## Do you talk by phone or video?
 
-This is how wars start. Or at least how a van turns up with the wrong number of chairs.
-
-If the call was written down, you'd look. That's all call transcription is. Someone talks, software types, and afterwards you can search for "chairs". It used to be terrible. It's now good enough that you'll stop scribbling, and just a bit wrong often enough that you should keep reading.
-
-We compared 8. We're not on the list this time, because we don't record or transcribe phone calls. We do something with the text afterwards, and we'll get to that at the end, briefly.
-
-## Phone or video?
-
-It's the first question, because hardly any tool is good at both.
+Answer this first, since it rules out half the list:
 
 ```graphic
 kind: cols
-# Where do you talk?
-col: On the phone | [= A number]
+# Where do your calls happen?
+col: On the phone | [= A business number]
 + Quo
 + Dialpad
 + Aircall
@@ -42,256 +34,374 @@ col: On video | [= A meeting link]
 + tl;dv
 ```
 
-For phone tools, the call has to go through *their* number, or your number moved over to them. That surprises people. An app can't simply listen in on your normal mobile calls, not reliably and not on every phone.
+Phone tools transcribe calls that go through *their* number, so you'd take a new number or move your current one over. Many buyers don't expect this. An ordinary app can't reliably listen to the normal calls on your mobile, and what's possible varies from phone to phone.
 
 ## The 8 best call transcription tools
 
 ### 1. Quo
 
-**Works with:** phone calls
+- **Best for:** Small businesses that call and text customers from one number
+- **Pricing:** [From $15 per user a month](https://www.quo.com/pricing), billed yearly. Transcripts of every call start on Business, at $23
 
-Quo gives your small business a number on an app. From the Business plan, each call comes back as text with a short summary and what you promised. Texts from the same customer sit in the same thread, so the whole story's in one scroll. It used to be called OpenPhone, if you're wondering where you've seen it.
+Quo, formerly called OpenPhone, is a business phone system that runs as an app on your phone and computer. Each customer has one thread with their calls and texts, so a colleague can read the whole history before replying.
 
-**Pros:**
+On Business, calls are recorded automatically and come back with a transcript and a short summary. Starter lets you record by hand, and it only transcribes the calls that Sona, Quo's AI answering agent, handles for you.
 
-- Texts and calls in one thread
-- Records by itself on Business
-- Easy enough for the van
+Here are Quo's main features:
 
-**Cons:**
+- **Automatic call recording:** from Business. Recording is manual on Starter
+- **AI summaries and transcripts:** for all calls, from Business
+- **Shared numbers:** several people answer the same line, with up to 10 users on Starter
+- **Phone menus and ring orders:** from Business
+- **Sona AI agent:** answers calls when you can't, with credits for 10 calls included
+- **HubSpot and Salesforce integrations:** from Business
 
-- Transcripts aren't on the $15 plan
-- Calls and texts to the US and Canada, others cost extra
-- One number each
+**Pros**
+
+- **Calls and texts together:** You can follow a customer's request from a text to the call that settled it.
+- **Easy for people who work outside the office:** The app covers calling, texting and notes on a mobile.
+- **Low cost for full transcripts:** $23 a user includes recording and summaries, with no add-on.
+
+**Cons**
+
+- **Starter isn't enough:** The $15 plan doesn't transcribe the calls you take yourself.
+- **Calls abroad cost extra:** The plans cover calls and texts to the US and Canada.
+- **One number per user:** Each extra number is $5 a month.
 
 **Pricing (per user, billed yearly):**
 
-- Starter: [$15/month](https://www.quo.com/pricing)
+- Starter: $15/month
 - Business: $23/month
 - Scale: $35/month
 - 7-day trial
 
+Quo is a good fit for a small service business that talks to customers in the US or Canada. Five people pay $115 a month on Business. If you want to read the text while you're still on the call, look at Dialpad.
+
 ### 2. Dialpad
 
-**Works with:** phone calls, live
+- **Best for:** Reading the transcript during the call
+- **Pricing:** [From $15 per user a month](https://www.dialpad.com/pricing/), billed yearly, with transcripts included
 
-Dialpad types *while* you talk. You can look up in the middle of a call and read what they said about chairs. Afterwards you get a recap with the to-dos. It's in the cheapest plan too, and that's rare.
+Dialpad is a phone and meeting system with AI built in. It transcribes while people talk, so if you miss a figure, you can check the screen without asking the customer to repeat it. A summary with action items is ready when you hang up.
 
-**Pros:**
+It also has the lowest price here for phone transcripts, because they come with the cheapest plan. For recordings and sales coaching, there's a separate product called Dialpad Sell.
 
-- Text appears during the call
-- From $15
-- On phones, laptops and desk phones
+Here are Dialpad's main features:
 
-**Cons:**
+- **Real-time transcripts:** on every plan, including Connect Standard
+- **Instant call summaries:** also on every plan
+- **HD calls and meetings:** on phones, computers and desk phones
+- **CRM integrations:** from Connect Pro
+- **Call recording:** on Sell
+- **Live coaching tools:** managers can listen in or join a call, on Sell
 
-- CRM links and recordings are on Sell, $39
-- Several products with similar names
-- More office than corner shop
+**Pros**
+
+- **Transcripts on the entry plan:** You don't need to upgrade to get the feature you came for.
+- **Helpful in the moment:** Live text makes names, prices and addresses easier to catch.
+- **Works on desk phones too:** An office can keep its existing habits.
+
+**Cons**
+
+- **Recordings cost more:** The audio itself is listed on Sell, from $39 a user, and not on Connect.
+- **The product names take some sorting out:** Connect, Sell and Support have separate plans, so check which one you're buying.
+- **CRM links need an upgrade:** Connect Standard doesn't include them.
 
 **Pricing (per user, billed yearly):**
 
-- Connect Standard: [$15/month](https://www.dialpad.com/pricing/)
+- Connect Standard: $15/month
 - Connect Pro: $25/month
 - Sell: from $39/month
 
+Dialpad is the best value here if text is all you need. A team of 5 pays $75 a month on Connect Standard, or $195 on Sell with recordings. If your team shares one inbox of customer texts, Quo is easier to live with.
+
 ### 3. Aircall
 
-**Works with:** phone calls, for teams
+- **Best for:** Teams that share a phone number and use a CRM
+- **Pricing:** [From $30 per license a month](https://aircall.io/pricing/), billed yearly, with at least three licenses
 
-Every plan has recordings and transcripts, and they go straight onto the customer in your CRM. It's for a team that shares a number, such as a clinic's front desk or five people selling kitchens.
+Aircall is a phone system for sales and support teams. Incoming calls can go to a group, such as a clinic's front desk, and every call is recorded and transcribed on all plans.
 
-**Pros:**
+Its strength is integrations. Aircall connects with more than 250 apps, and in many CRMs the call and its recording are added to the customer's record.
 
-- Transcripts on every plan
-- Lands in your CRM
-- Good for shared numbers
+Here are Aircall's main features:
 
-**Cons:**
+- **Recording and transcription:** on every plan
+- **AI summaries and key topics:** included from Professional, and an add-on for Essentials
+- **250+ integrations:** including most popular CRMs. Salesforce needs Professional
+- **Phone menus:** on every plan
+- **Power Dialer:** from Professional
+- **Call coaching and whispering:** from Professional
 
-- Three people at least
-- Summaries on Professional, $50
-- Too big for one person
+**Pros**
+
+- **Transcripts for everyone:** You don't need a higher plan or an add-on.
+- **Connects to the tools you have:** Calls reach the CRM without anyone copying notes.
+- **Made for shared numbers:** A group can answer one line and see who took each call.
+
+**Cons**
+
+- **A three-license minimum:** The smallest bill is $90 a month, even for one person.
+- **Summaries are extra on Essentials:** You'd need Professional, at $50, or the add-on.
+- **Older recordings:** Essentials keeps access for up to a year.
 
 **Pricing (per license, billed yearly):**
 
-- Essentials: [$30/month](https://aircall.io/pricing/)
+- Essentials: $30/month
 - Professional: $50/month
-- At least three people
+- Three licenses at least
+
+Aircall suits a team of three or more with a shared line and a CRM. Five people pay $150 a month on Essentials and $250 on Professional. One or two people will do better with Quo or Dialpad.
 
 ### 4. Close
 
-**Works with:** phone calls, inside a CRM
+- **Best for:** Sales teams that call all day and want their phone inside the CRM
+- **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Transcripts cost $50 a month plus $0.02 a minute
 
-Close *is* the CRM, so there's nothing to connect. You call from the lead's page, and the words end up on the lead's page. The part that writes and sums up is an extra called Call Assistant: $50 a month, and two cents a minute.
+Close is a CRM with calling built in. You call from a lead's page, and the recording, notes and transcript stay on that page, so there's no separate phone system to connect.
 
-**Pros:**
+Transcripts come from an add-on called Call Assistant, which also writes a summary. It's priced for the whole account, with a small charge for each minute. Call minutes are billed separately on every plan.
 
-- Nothing to copy
-- Search what customers said
-- Very good for calling
+Here are Close's main features:
 
-**Cons:**
+- **Built-in calling and texting:** on every plan, with usage billed on top
+- **Call Assistant:** transcripts and summaries, as an add-on for any plan
+- **Power Dialer:** works through a list for you, from Growth
+- **Workflows:** automated emails, texts and next steps, from Growth
+- **Unlimited users and leads:** from Essentials
+- **MCP:** use Close from ChatGPT or Claude, on every plan
 
-- Pay extra for transcripts
-- Only makes sense as your CRM
-- Minutes cost too
+**Pros**
+
+- **Nothing to transfer:** The call and the customer record are in the same place from the start.
+- **Searchable conversations:** You can find what a customer said without replaying the call.
+- **One add-on for the team:** Call Assistant's $50 fee covers the whole account.
+
+**Cons**
+
+- **Transcripts always cost extra:** They aren't included even on Scale, at $139 a user.
+- **You'd need to use it as your CRM:** It isn't worth buying only to transcribe calls.
+- **The bill varies:** Minutes, texts and numbers are charged by use.
 
 **Pricing (per user, billed yearly):**
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
+- Solo: $9/month for one person
 - Essentials: $35/month
 - Growth: $99/month
 - Scale: $139/month
 
+Choose Close if you're looking for a CRM and a phone system together. A team of 5 on Essentials pays $175 a month, plus $50 for Call Assistant and the minutes they use. If you already have a CRM you like, Aircall is the simpler addition.
+
 ### 5. Fireflies
 
-**Works with:** video meetings, and files
+- **Best for:** Meetings in several languages, and audio files you already have
+- **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month billed yearly, or $18 billed monthly
 
-A little helper called Fred joins your Zoom, Meet or Teams call and types it all, in more than 100 languages. Already have a recording? Drop the file in. That's a neat way to deal with a phone call, too, if your phone made a recording.
+Fireflies sends a notetaker to your Zoom, Google Meet or Teams call, then gives you a transcript and a summary. It works in more than 100 languages, although Fireflies says English is its main one and many others are still in beta.
 
-**Pros:**
+You can also upload audio and video files. That makes it one way to transcribe a phone call, provided your phone saved a recording.
 
-- 100+ languages
-- Takes audio and video files
-- Unlimited transcripts from $10
+Here are Fireflies' main features:
 
-**Cons:**
+- **Transcription in 100+ languages:** on every plan
+- **File uploads:** audio and video
+- **AskFred:** an AI assistant that answers questions about your meetings
+- **Chrome extension:** records Google Meet without a bot
+- **Unlimited summaries:** from Pro. Free has a limited number
+- **Conversation intelligence:** talk time and other team insights, from Business
 
-- Fred is visible in the call
-- Video only on Business
-- It'll join things you forgot to cancel
+**Pros**
+
+- **Strong language support:** International teams can use one tool for every call.
+- **Handles past recordings:** You can bring in interviews or calls made before you signed up.
+- **An affordable paid plan:** Pro includes unlimited transcripts and summaries.
+
+**Cons**
+
+- **The notetaker is visible:** Guests will see it join, so tell them beforehand.
+- **Limited storage on Free:** The team shares 400 minutes.
+- **It can join more than you want:** Check which calendar events it's set to attend.
 
 **Pricing (per seat, billed yearly):**
 
-- Free: [$0](https://fireflies.ai/pricing)
+- Free: $0
 - Pro: $10/month
 - Business: $19/month
 - Enterprise: $39/month
 
+Fireflies is a safe choice for a team with regular video meetings. Five people pay $50 a month on Pro or $95 on Business. If guests are uneasy about a bot, Granola and tl;dv can record without one.
+
 ### 6. Otter
 
-**Works with:** meetings, and the room you're in
+- **Best for:** In-person conversations and interviews
+- **Pricing:** [Free for 300 minutes a month](https://otter.ai/pricing). Pro is $16.99 and Business $30 billed monthly, with lower yearly prices
 
-Put your phone on the table, press record, and Otter types the conversation. Interviews, site visits, your aunt's stories. It's been around a long time and it's comfy. You see the words come up live.
+Otter started with live transcription, and it's still good at it. Open the app on your phone, press record, and the words appear as people speak. That works well for interviews, site visits and meetings around a table.
 
-**Pros:**
+It also joins Zoom, Google Meet and Teams calls. Otter transcribes 17 languages, which is fewer than Fireflies or tl;dv.
 
-- Good in person
-- 300 minutes free each month
-- Apps for iPhone and Android
+Here are Otter's main features:
 
-**Cons:**
+- **Live transcription:** in person and in online meetings
+- **iPhone and Android apps:** record wherever you are
+- **AI Chat:** ask questions about a conversation, with 20 questions a month on Free
+- **File imports:** three in total on Free and 10 a month on Pro
+- **Zapier, HubSpot and Salesforce:** from Pro
+- **Longer recordings:** 30 minutes each on Free, 90 on Pro and 4 hours on Business
 
-- Files are limited: three, ever, for free
-- Fewer languages than Fireflies
-- Doesn't record your phone calls
+**Pros**
+
+- **Works away from a computer:** You only need your phone to record a conversation.
+- **A generous free plan:** 300 minutes covers several short meetings each month.
+- **Text you can follow live:** It's easy to spot a mistake while the person is still there.
+
+**Cons**
+
+- **Short sessions on Free:** Each recording stops at 30 minutes.
+- **Few imports:** Three files is the lifetime limit on the free plan.
+- **No phone calls:** Otter doesn't record the calls you make on your mobile.
 
 **Pricing:**
 
-- Free: [$0](https://otter.ai/pricing) with 300 minutes a month
-- Pro: $16.99/month, less if you pay yearly
-- Business: $30/month, less if you pay yearly
+- Free: $0 with 300 minutes a month
+- Pro: $16.99/month billed monthly, with 1,200 minutes
+- Business: $30/month billed monthly
+
+Otter is the one to pick for researchers, journalists and anyone who meets customers in person. Five people on Business pay $150 a month, or less with yearly billing. For mostly online meetings, Fireflies gives you more languages and longer free recordings.
 
 ### 7. Granola
 
-**Works with:** anything you hear on your computer
+- **Best for:** People who take their own notes and don't want a bot in the call
+- **Pricing:** [Free with 30 days of history](https://www.granola.ai/pricing). Business is $14 per user a month
 
-No bot. Granola listens to the sound on your laptop, so it doesn't care whether it's Zoom or a call you've put through your computer. You jot three words, it makes proper notes around them. If you read notes more than transcripts, take this one.
+Granola listens to the sound on your device, so it works with any meeting app and nobody extra joins the call. You type a few words as you go, and it writes full notes around them once the meeting ends.
 
-**Pros:**
+The notes are the main result here. Granola deletes the audio after it has been transcribed, which is good for privacy but means you can't replay a sentence.
 
-- Nobody extra in the call
-- Your notes, made neater
-- Free to begin
+Here are Granola's main features:
 
-**Cons:**
+- **Recording without a bot:** works with any meeting app
+- **AI notes:** built around what you typed yourself
+- **Desktop and mobile apps:** including iPhone, Android and Apple Watch
+- **Unlimited history:** from Business
+- **Integrations:** Slack on Basic, with Notion, Zapier and HubSpot on Business
+- **MCP:** lets AI assistants read your notes
 
-- Doesn't keep the sound for you to play back
-- Limited history for free
-- Tell people anyway
+**Pros**
+
+- **Discreet in meetings:** Guests don't see a notetaker in the list of participants.
+- **Notes that reflect your priorities:** What you jot down shapes the summary.
+- **Any meeting app:** You won't need another tool if a customer prefers a different one.
+
+**Cons**
+
+- **No audio to replay:** If the text is wrong, you can't check it against the recording.
+- **Short history on Basic:** Notes older than 30 days need the paid plan.
+- **You still have to tell people:** Because there's no visible bot, it's up to you to mention it.
 
 **Pricing (per user):**
 
-- Basic: [$0](https://www.granola.ai/pricing), with a limited history
+- Basic: $0, with 30 days of history
 - Business: $14/month
 - Enterprise: from $35/month
 
+Granola is ideal if you read notes more often than transcripts. A team of 5 pays $70 a month on Business. Teams that settle details by replaying a call should choose tl;dv.
+
 ### 8. tl;dv
 
-**Works with:** video meetings, clips, and lunches
+- **Best for:** Jumping from the transcript to the exact moment in a recording
+- **Pricing:** Free plan, then Pro at $18 per seat a month, billed yearly. [See tl;dv's pricing](https://tldv.io/app/pricing/)
 
-tl;dv records and types, with a bot or without. Click on a line of the text and you're at that second of the video. "Fifty by the fifteenth, yes." There. Its phone app does in-person talks, and works with no signal.
+tl;dv records and transcribes meetings on Zoom, Google Meet and Teams. Click a line in the transcript and the video starts at that point, so checking a number takes a few seconds.
 
-**Pros:**
+You can record with a bot or without one, using the desktop app. The mobile app covers in-person conversations and keeps working without a signal.
 
-- From a sentence to the second it was said
-- Bot or no bot, you choose
-- Records in person
+Here are tl;dv's main features:
 
-**Cons:**
+- **Transcripts linked to video:** click any line to play it
+- **Bot and no-bot recording:** choose for each situation
+- **100+ languages:** detected automatically
+- **Shareable clips:** on every plan
+- **Offline mobile recording:** for site visits and lunches
+- **CRM integrations:** personal connections from Pro and team-wide ones on Business
 
-- Not for normal phone calls
-- The best bits are paid
-- You'll make more clips than you watch
+**Pros**
 
-**Pricing:**
+- **Fast to verify:** You can hear the original sentence, which settles most questions.
+- **Flexible recording:** It covers online calls, computer audio and face-to-face meetings.
+- **Unlimited free recordings:** You can try it properly before paying.
 
-- Free plan, then [see tl;dv's pricing](https://tldv.io/app/pricing/)
+**Cons**
 
-## All 8 compared
+- **AI notes are limited on Free:** You get them for up to 10 meetings.
+- **CRM links need a paid plan:** Free doesn't connect to a CRM or Zapier.
+- **Not for normal phone calls:** Calls on your mobile number aren't covered.
+
+**Pricing (per seat, billed yearly):**
+
+- Free: $0
+- Pro: $18/month
+- Business: $29/month
+
+Pick tl;dv if you often go back to check what was said, or share clips with colleagues. Five Pro seats cost $90 a month. If you'd rather read a clean summary and move on, Granola is lighter.
+
+## The 8 tools compared
 
 ```tools
 Tool | Domain | Phone or video? | Starts at | Best for
 Quo | quo.com | Phone | $23 with transcripts | Small businesses
-Dialpad | dialpad.com | Phone | $15 | Reading live
+Dialpad | dialpad.com | Phone | $15 | Reading along live
 Aircall | aircall.io | Phone | $30, three people | Shared numbers
 Close | close.com | Phone | $35 plus $50 a month | Calling from a CRM
 Fireflies | fireflies.ai | Video and files | $0 | Many languages
 Otter | otter.ai | Video and in person | $0 | Interviews
-Granola | granola.ai | Your computer | $0 | No bots
-tl;dv | tldv.io | Video and in person | $0 | Finding the moment
+Granola | granola.ai | Your device's sound | $0 | Meetings without a bot
+tl;dv | tldv.io | Video and in person | $0 | Replaying a moment
 ```
+
+For phone calls, this is the lowest price per person that includes transcripts:
 
 ![Cheapest plan with phone transcripts, one person: Dialpad $15, Quo $23](/assets/blog/best-call-transcription-software/phone-start.svg)
 
-## Give it the chair test
+## How to test transcription accuracy
 
-Every tool looks good with a clear voice in a quiet room. You don't work there. So do this in the free trial.
+Most tools do well with clear voices in a quiet room. Your own calls are probably harder than that, so use the free trial to test difficult conditions:
 
 ```steps
-1. Call from somewhere horrible: A car, a café, next to the coffee grinder.
-2. Say the hard things: Fifteen and fifty. A price. A postcode. Your colleague Siobhan's name.
-3. Talk over each other: Once or twice, like real people.
-4. Read it without listening: Circle what's wrong.
-5. Count only the ones that cost money: "Umm" doesn't matter. Fifty does.
+1. Call from a noisy place: Try a car, a café or a busy workshop.
+2. Include hard words: Say fifteen and fifty, a price, a postcode and a surname.
+3. Talk over each other: Do it once or twice, as people do in real calls.
+4. Read the text without the audio: Mark everything that looks wrong.
+5. Count the mistakes that matter: A missed "um" is harmless, but a wrong quantity costs money.
 ```
 
-Then write a list of your odd words, such as product names and surnames, and see if the tool lets you teach it. Many do.
+Next, make a list of your product names and unusual surnames, and check whether the tool lets you add them. Many do, and it can improve results quickly.
 
-## The habit that beats all software
+## How to avoid mistakes in any transcript
 
-At the end of every call, say it back.
+Before the call ends, repeat the key details. It takes about ten seconds:
 
-> "Right, so that's fifty chairs, five-zero, on the fifteenth of May, to the side door. Anything I've got wrong?"
+> "So that's fifty chairs, five-zero, delivered on the fifteenth of May to the side door. Did I get anything wrong?"
 
-It takes ten seconds. The customer can correct you. And the transcript now has one perfect, clear sentence in it that anybody can find. "Five-zero" is the whole trick.
+The customer can correct you on the spot, and the transcript now holds one clear sentence with the whole order. Saying "five-zero" helps most, because fifteen and fifty sound alike on a poor line.
 
-## Ask first
+## Do you need permission to record a call?
 
-Some places let you record if one person knows about it. Others need everybody to say yes, and it can depend on where *they* are, not you. Look up yours, and theirs. "I'm recording this so I get the details right, is that okay?" People nearly always say yes. If someone says no, pick up a pen. Pens are excellent.
+In some places, one person's consent is enough. Others require everyone on the call to agree, and the rules can depend on where the other person is. Check the law for both locations before you start.
 
-## And then what?
+A simple question works well: "Is it okay to record this, so the details are right?" Most people agree. If someone would rather you didn't, take notes by hand for that call.
 
-A transcript of a 40-minute call is about as much fun as reading a parking ticket. Nobody opens it again. What you want from it is small: what did we promise, by when, and what's worrying them?
+## What to do with the transcript afterwards
 
-That's where we come in. Omniscient doesn't have a phone line and doesn't record. But bring it your calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto pulls out those three things, with the sentence each came from, and writes the follow-up. It's on [our Pro plan](/product/calls-email-intelligence/).
+A transcript of a 40-minute call is long, and few people read one twice. What you usually need is much shorter: what was promised, by when, and what's still worrying the customer.
+
+A CRM can pull that out for you. Omniscient isn't in the list above because it has no phone line and doesn't record calls. It works with the text afterwards. You can bring in calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto, its AI agent, picks out those points with the sentence behind each one. It then drafts the follow-up email. This is part of [the Pro plan](/product/calls-email-intelligence/), at $139 per seat a month billed yearly:
 
 ![Notes from a call in Omniscient](/assets/blog/product/call-notes.webp "What was promised and what's next, with the quotes")
 
-Before the next call, the Chrome extension shows what you talked about last time, right beside the person's LinkedIn profile.
+Before your next call, the Chrome extension shows your past conversations beside the person's LinkedIn profile:
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "What you've talked about so far")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with one person, in the side panel")
 
 Here are Omniscient's main features:
 
@@ -317,26 +427,30 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-call-transcription-software&start=crm
 ```
 
-## Conclusion
+## Which call transcription software should you choose?
 
-On the phone: Dialpad to read along, Quo for a small business, Aircall for a team. On video: Fireflies for languages, Granola for quiet, tl;dv for finding the moment. For a talk across a table, Otter.
+For phone calls, Dialpad is the most affordable way to get live transcripts. Quo is a better match for a small business that also texts, Aircall works well for teams with a shared line, and Close makes sense if you need a CRM too.
+
+For video meetings, choose Fireflies for language support, Granola for notes without a bot, or tl;dv if you like to replay the original. Otter is the strongest option for conversations in person.
+
+Try your top two with the noisy-room test this week. You'll soon see which one gets your customers' names and numbers right, and you can go into the next call with your attention on the person instead of your notepad.
 
 **Read more:** [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) and [Close review](/blog/close-crm-review/).
 
 ```faq
 Q: What is call transcription software?
-A: Software that turns a phone call or meeting into text you can read and search, often with a short summary.
+A: It's software that turns a phone call or meeting into text you can read and search, often with a short summary.
 
-Q: Can I transcribe phone calls for free?
-A: Fireflies and Otter have free plans that take a limited number of recordings. For automatic transcripts of phone calls, you'll need a business phone app such as Dialpad or Quo.
+Q: Can you transcribe phone calls for free?
+A: Fireflies and Otter have free plans that accept a limited number of recordings. For automatic transcripts of phone calls, you'll need a business phone app such as Dialpad or Quo.
 
 Q: How accurate is call transcription?
-A: Good with clear sound, worse with noise, accents and people talking at once. Check numbers and names every time.
+A: It's good when the sound is clear, and less reliable with noise, strong accents or people talking at once. Always check numbers and names.
 
 Q: Is it legal to transcribe calls?
-A: It depends on where you and the other person are. Some places need everyone's permission. Ask at the start of the call, and check your local rules.
+A: It depends on where you and the other person are. Some places need everyone's permission, so ask at the start of the call and check your local rules.
 ```
 
 ```cta
-Fifty chairs, five-zero. Now send the follow-up.
+Bring in your call transcripts, and Otto drafts the follow-up. Try Omniscient free for 14 days.
 ```

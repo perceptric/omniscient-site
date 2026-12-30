@@ -5,117 +5,182 @@ target_keyword: "lead routing"
 meta_description: "Lead routing sends each new lead to the right salesperson within minutes. Copy five rules in the right order, see how to test them and compare the tools."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How lead routing works, five rules in the order they should run, a way to test them on last month's leads and the tools that do it."
 ---
 
 # What Is Lead Routing? Definition, Rules and Best Tools
 
-A lead arrives in the shared inbox on Tuesday at 4:52 PM. Three people see it. Each one assumes it's for one of the other two. On Thursday someone writes "did anybody take this?" and all three answer within a minute.
+When new leads arrive in a shared inbox, it's often unclear who should reply. Everyone assumes a colleague has it, and the buyer waits. Lead routing solves this by giving each lead one owner as soon as it comes in.
 
-Speed was never the problem.
+In this guide, you'll see the common ways to route leads, copy a set of five rules, and learn how to test them before they go live. You'll also find a review of four tools that can do the routing for you.
 
-**Lead routing is sending each new lead to one particular salesperson automatically, based on rules such as region, company size, language or whose turn it is.** Its whole purpose is that every lead has exactly one owner within a few minutes, and that the owner knows it.
+**Lead routing is sending each new lead to one particular salesperson automatically, based on rules such as region, company size, language or whose turn it is.** The goal is for every lead to have exactly one owner within a few minutes, and for that owner to know about it.
 
-You need it once there are three or more people who could take a lead. With two, you can look across the desk.
+It becomes useful once three or more people could take the same lead. With two, a quick message between you is usually enough.
 
 ## The common ways to route leads
 
-| Method | How it works | Good when | Trouble when |
+| Method | How it works | Works well when | Watch out for |
 |---|---|---|---|
-| Existing owner | The lead goes to whoever already has that company | Always. This should come first | Nobody checks, and a customer gets a cold call |
-| Territory | By country, state or postal code | You visit customers or have local rules | One region gets everything |
-| Size or type | Big ones to senior people | Deals differ a lot | The form doesn't ask |
-| Round robin | Each person in turn | Everyone sells the same thing | Someone's on vacation |
-| Load | Whoever has the fewest open leads | People work at different speeds | Slow reps get rewarded |
+| Existing owner | The lead goes to whoever already has that company | Always. Check this first | Customers get a cold call if nobody looks them up |
+| Territory | By country, state or postal code | You visit customers or have local rules | One region may get most of the leads |
+| Size or type | Larger companies go to senior people | Deals differ a lot | Your form has to ask for the size |
+| Round robin | Each person in turn | Everyone sells the same thing | People on vacation need to be skipped |
+| Load | Whoever has the fewest open leads | People work at different speeds | Slower reps can end up with more new leads |
 
-Nobody uses just one. They're layered, and the order matters more than the methods.
+Most teams combine several of these. The order you apply them in makes a big difference, as the next example shows.
 
 ## Lead routing example: five rules, in order
 
-Say you run a payroll service for small and mid-size companies. You have seven salespeople in three regions, and about 130 leads a month. Everything goes through these five rules, top to bottom, and stops at the first one that fits:
+Say you run a payroll service for small and mid-size companies. You have seven salespeople in three regions, and about 130 leads a month. Each lead goes through these rules from top to bottom and stops at the first one that fits:
 
 ```steps
-1. Do we know this company?: Send it to whoever owns the account. If they have an open deal, it goes to that rep, even if the lead came from a different office.
-2. Is it a partner or a job applicant?: Send it out of sales. About one in ten "leads" isn't one.
-3. Over 200 employees?: Send it to Nadia. She handles the large ones, in all regions.
+1. Do we know this company?: Send it to whoever owns the account. If there's an open deal, it goes to the rep on that deal, even if the lead came from a different office.
+2. Is it a partner or a job applicant?: Send it out of sales. In this example, one in ten form entries isn't a sales lead.
+3. Over 200 employees?: Send it to Nadia, who handles larger companies in all regions.
 4. Which region?: North, South or West, by the state in the form. Within the region, take turns.
-5. None of the above?: Send it to Gustavo, the sales manager. By name. Never to a shared inbox.
+5. None of the above?: Send it to Gustavo, the sales manager. Always name a person here, because leads in a shared inbox are easy to miss.
 ```
 
-Rule 1 is first for a reason. The most embarrassing email in sales is "Hi, I'd love to introduce our company", sent to a customer of six years.
+Rule 1 comes first because it protects your existing relationships. Without it, a customer of six years could receive an introduction email from a rep who's never heard of them.
 
-Rule 5 is the one people forget. There will always be a lead with "Other" as the state and a Gmail address. If no rule catches it, it falls on the floor quietly, and you'll find it in a report next spring.
+Rule 5 is easy to leave out. Some leads will arrive with "Other" as the state and a personal email address, so they won't match any earlier rule. A named person at the end makes sure someone still replies.
 
 ![130 leads a month pass through five rules: 18 go to an existing owner, 13 aren't sales leads, 9 go to Nadia, 84 are shared by the regions and 6 go to the manager](/assets/blog/lead-routing/five-rules.svg)
 
-Look at the biggest bar. The regions share 84 leads between six people, so 14 each. If South turned out to get 50 of them, the rules would be working perfectly and the plan would be wrong. Look at this chart every month.
+The regions share 84 leads between six people, which is 14 each. Check this split every month. If South alone received 50 of those leads, the rules would still be working as written, but you'd need to move people or redraw the regions.
 
-## What happens after a lead is assigned
+## What should happen after a lead is assigned?
 
-Assigning is half of it. The lead also needs a clock.
+Assigning the lead is only the first half. You also need to agree on how quickly the owner responds, and what happens if they can't.
 
 ```graphic
 kind: rows
-# The clock on a new lead
-1 minute | [+ Alert] | The owner is told, in chat or on their phone. Not in another email
-1 hour | [+ First reply] | A real one, from a person, in working hours
-2 hours | [~ Moves on] | No reply yet? It goes to the next person, and the manager hears about it
-Owner away | [= Skipped] | The rules need to know about vacations
+# Response times for a new lead
+1 minute | [+ Alert] | Tell the owner in chat or on their phone, where they'll see it sooner than an email
+1 hour | [+ First reply] | A personal reply, during working hours
+2 hours | [~ Reassign] | If there's no reply yet, pass the lead to the next person and tell the manager
+Owner away | [= Skip] | Leave people on vacation out of the rotation
 ```
 
-That last line is usually discovered in August.
-
-"Moves to the next person" sounds harsh. Agree on it in advance, call it a safety net, and make it two-way: everybody gives some and gets some.
+Reassigning a lead can be a sensitive topic, so agree on it as a team beforehand. It helps to explain that it works in both directions: everyone will sometimes pass on a lead, and sometimes receive one.
 
 ## Which form fields do you need?
 
-You can only route on what you know. For the rules above that's a work email, the state and the number of employees. The email's domain tells you the company, so you don't need to ask for its name.
+You can only route on information you have. The rules above need a work email, the state and the number of employees. You can leave out the company name, since the domain in the email address usually tells you.
 
-That's three fields. Every extra one costs you leads, so if a field doesn't decide who gets it, or change what they'd say on the call, take it out.
+Keep the form to fields like these. Longer forms tend to put people off, so only add a question if the answer decides who gets the lead or changes what they'd say on the first call.
 
-## Test it on last month
+## How to test your rules
 
-Before you turn anything on, run last month's leads through the rules on paper. It takes an hour with a spreadsheet:
+Before you turn anything on, run last month's leads through the rules in a spreadsheet. It takes about an hour:
 
 1. Export last month's leads.
-2. Add a column, and write who each would have gone to under the new rules.
-3. Count per person. Is it roughly fair?
-4. Look at ten odd ones. Did they land somewhere sensible?
-5. Show it to the team before it's live. They'll find the hole in four minutes, because it's their commission.
+2. Add a column with the person each lead would have gone to under the new rules.
+3. Count the leads per person, and check that the split is reasonably fair.
+4. Look closely at ten unusual ones to see whether they ended up with the right person.
+5. Show the result to the team before launch. The rules affect their commission, so they're likely to spot problems you've missed.
 
-Then switch it on, send three test leads from your own phone, and time them.
+When you're happy with the result, switch the rules on and send three test leads from your own phone. Time how long each one takes to reach its owner.
 
-## What goes wrong
+## Common lead routing problems
 
-**Too many rules.** Five is good. At 25, nobody can say why a lead went where it did, and new hires think it's the weather.
-
-**Cherry-picking.** If people can hand leads back without a reason, the difficult ones go around in circles. Ask for a reason in one word.
-
-**Fair but silly.** Perfect turns can send a hospital to the new guy on his second day. Fair for the reps isn't the same as good for the customer.
-
-**Reps who keep their leads forever.** Set a limit. No contact in 30 days, and it goes back in the pot.
+- **Too many rules:** Five is a good number to start with. At 25, it's hard to explain why a lead went where it did, and difficult to fix mistakes.
+- **Leads handed back without a reason:** If reps can return any lead, the difficult ones may keep moving between people. Ask for a short reason each time, so you can see patterns.
+- **Fair for reps, poor for the buyer:** Strict turn-taking could send a hospital to someone in their first week. Add a rule for complex accounts so they reach an experienced rep.
+- **Leads that never get contacted:** Set a time limit. After 30 days without contact, return the lead to the shared pool.
 
 ## The best lead routing tools
 
-Your CRM can probably do this already, though often not on the cheapest plan. Dedicated routing software exists as well, and it's aimed at large teams with hundreds of rules.
+Your current CRM may already do this, though often on a middle or higher plan. These four tools handle most of what a small or mid-size team needs. Prices and features come from each company's own pages, read in December 2026.
 
-| Tool | How it routes | Good to know |
+| Tool | How it routes | Price for routing |
 |---|---|---|
-| [Omniscient](/product/workflows/) | Sets the owner in turn or by territory, then alerts them and can send a first email | Made for simple rules in small and mid-size teams |
-| [Pipedrive](https://support.pipedrive.com/en/article/automatic-assignment) | Rules send leads or deals to a person, a team in turn, or the existing owner | On Professional and up. 50 rules per type |
-| [HubSpot](https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows) | A workflow action rotates records between people or a team, by turn or by load | Professional and up, and each person needs a paid seat |
-| [Calendly](https://calendly.com/pricing) | Qualifies people in a form, then shows the right person's calendar | On Teams. Best when every lead should book a call |
+| [Omniscient](/product/workflows/) | Sets the owner in turn or by territory, then alerts them and can send a first email | From $39 per seat a month, billed yearly |
+| [Pipedrive](https://support.pipedrive.com/en/article/automatic-assignment) | Rules send leads or deals to a person, a team in turn, or the existing owner | Professional and higher plans. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) |
+| [HubSpot](https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows) | A workflow action rotates records between people or a team | $90 to $100 per seat a month on Professional, plus $1,500 for onboarding |
+| [Calendly](https://calendly.com/pricing) | Qualifies people in a form, then shows the right person's calendar | $16 per seat a month on Teams, billed yearly |
 
-**[Omniscient](/)** is ours. A website form or a Facebook or Instagram lead ad starts a workflow, the owner is set, they get a Slack message, and a first email goes out from their own mailbox. If the company's already in the CRM, the lead is added to it. What it isn't is a routing engine for 300 reps with twelve product lines. For that, look at dedicated software or have an administrator build it in a bigger CRM.
+```graphic
+kind: rows
+# Where to start
+You use Pipedrive on a higher plan | [+ Pipedrive] | {pipedrive.com} Automatic assignment is already included
+You use HubSpot Professional | [+ HubSpot] | {hubspot.com} Add the rotation step to a workflow
+Every good lead should book a call | [+ Calendly] | {calendly.com} Send people straight to the right calendar
+You're also choosing a CRM | [= Omniscient] | {tryomniscient.com} Routing, outreach and deals in one place
+```
 
-If you're happy in Pipedrive or HubSpot, use what's there. Changing CRMs to get round robin would be a lot of moving for a small sofa.
+### Omniscient
+
+[Omniscient](/) is an agentic CRM where routing is part of a workflow. A website form, a webhook, or a Facebook or Instagram lead ad starts it. The workflow then sets the owner in turn or by territory, sends them a Slack alert, and can send a first email from their own mailbox. If the company is already in the CRM, the new lead is matched to it and duplicates are merged.
+
+**Pros**
+
+- **The first reply is included:** One workflow assigns the lead, alerts the owner and emails the buyer.
+- **Available on the lowest plan:** Workflows and website forms are included from the Email plan.
+
+**Cons**
+
+- **Made for simpler rules:** A large team with many product lines will need a more advanced routing engine.
+- **Shorter track record:** It's newer than Pipedrive and HubSpot.
+
+Choose it if you're looking for a CRM and want inbound leads, outreach and deals together. If you're happy with your current CRM, routing alone isn't a good reason to switch.
+
+### Pipedrive
+
+Pipedrive has an automatic assignment tool for leads and deals. Each rule has conditions, and the lead goes to a single user, a team in turn, or the person who already owns the contact or company. Rules run in the order you set and stop at the first match, so you could build the five-rule example above almost directly. A history tab shows which rule assigned each lead.
+
+**Pros**
+
+- **Clear order of rules:** You can set the priority and add up to 50 rules for each type of event.
+- **Handles existing owners:** Leads from known companies can go to their current owner automatically.
+
+**Cons**
+
+- **Not on the lower plans:** It requires Professional or higher. Pipedrive has since replaced Professional with Premium, so check that plan if you're a new customer.
+- **Short history:** The assignment log only goes back seven days.
+
+It's a strong choice if your team already uses Pipedrive on a plan that includes it.
+
+### HubSpot
+
+HubSpot routes leads through a workflow action called "Rotate record to owner". You choose the people or the team, decide whether to replace an existing owner, and pick a distribution method for leads and deals: round robin, random or load balanced.
+
+**Pros**
+
+- **Flexible workflows:** Routing can be combined with other steps in the same workflow.
+- **Protects current owners:** You can choose to leave records that already have an owner as they are.
+
+**Cons**
+
+- **Higher starting cost:** It needs Professional, at $90 to $100 per seat a month plus $1,500 for onboarding. For seven reps, that's at least $630 a month.
+- **Every recipient needs a paid seat:** People with view-only or core seats can't be assigned leads this way.
+- **Load balancing is based on tickets:** HubSpot's help page describes it as counting open tickets, so test it before you rely on it for sales leads.
+
+Consider it if you already use HubSpot for marketing and sales, since your forms and contacts are in the same system.
+
+### Calendly
+
+Calendly takes a different approach. A form asks a few questions, and people who qualify see the calendar of the right rep and can book a call immediately. The Teams plan adds this routing, along with round-robin scheduling.
+
+**Pros**
+
+- **Buyers book right away:** Nobody has to wait for a rep to reply before a call is on the calendar.
+- **Lower price:** Seven seats on Teams cost $112 a month, billed yearly.
+
+**Cons**
+
+- **Only suits leads who want a call:** People who'd like a quote or an email reply need another route.
+- **Ownership checks can cost more:** Routing by Salesforce assignment is only on Enterprise, which starts at $15,000 a year. Routing by HubSpot owner is included in Teams.
+
+It's a good fit if every qualified lead should book a meeting. You'll still need a CRM to manage the deal afterward.
 
 ## Conclusion
 
-Good lead routing is dull. A lead comes in, one phone buzzes, somebody calls.
+Effective lead routing gives every lead one clear owner and a quick first reply. Five well-ordered rules are enough for most teams, as long as the last one names a person who catches everything else.
 
-Write your five rules on a sheet of paper tonight, with a name at the bottom for everything that doesn't fit. Test them on last month. If they hold up, an hour in your CRM's settings will do the rest. And if your CRM can't do it, our list of [the best AI CRMs](/blog/best-ai-crm/) is a place to start looking.
+A helpful first step is to write your rules on one page and test them on last month's leads. If they work, set them up in the CRM you already have. If yours can't do it, our list of [the best AI CRMs](/blog/best-ai-crm/) can help you compare alternatives. We hope your next lead gets a reply within the hour.
 
 ```faq
 Q: What is lead routing?
@@ -123,7 +188,7 @@ A: Automatically sending each new lead to one salesperson based on rules, such a
 Q: What is round robin lead routing?
 A: Leads are handed out in turn: the first to Ana, the second to Ben, the third to Carl, then back to Ana. It's fair and simple, and works best when everyone sells the same thing and people who are away get skipped.
 Q: What is the difference between lead routing and lead scoring?
-A: Scoring says how good a lead is. Routing says who gets it. They're often combined, for example by sending leads with a high score to the most experienced rep.
+A: Scoring estimates how good a lead is. Routing decides who gets it. They're often combined, for example by sending leads with a high score to the most experienced rep.
 Q: How fast should a lead be routed?
 A: Within a minute or so, since software does it. The first personal reply should follow within an hour during working hours.
 Q: Do you need special software for lead routing?

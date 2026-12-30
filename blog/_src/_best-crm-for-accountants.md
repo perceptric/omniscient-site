@@ -58,7 +58,7 @@ This table shows how each CRM links to accounting software, along with the price
 Tool | Domain | Accounting link | Best for | Price for 6 people
 Capsule | capsulecrm.com | QuickBooks and Xero | A small firm that wants invoices beside contacts | [$108/month](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | QuickBooks, as a connected app | Email history and new clients | [$234/month](/pricing/)
-Zoho CRM | zoho.com | Zoho Books | Getting everything from one company | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Zoho Books | Getting everything from one company | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Lists a QuickBooks sync | Teams that want very simple software | [$90/month](https://www.lessannoyingcrm.com/pricing)
 HubSpot | hubspot.com | QuickBooks Online, US accounts | Being found online | [$120/month](https://www.hubspot.com/products/sales)
 monday CRM | monday.com | Mentions QuickBooks | Seeing all 80 clients at once | [$120/month for 10 seats](https://monday.com/crm/pricing)
@@ -165,13 +165,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 3. Zoho CRM
 
 - **Best for:** New firms that want most of their software from one company
-- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for three users. [After that](https://www.zoho.com/crm/zohocrm-pricing.html), Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly
 
 Zoho CRM is part of a large group of business apps that also includes Zoho Books for accounting. If you're starting a firm from scratch, using one vendor for both can keep things simple.
 
 The benefit is smaller if your clients are on QuickBooks and you already have tools you like. In that case, you'd be using Zoho as a standalone CRM.
 
-Blueprint is worth a look for accounting work. It guides everyone through the same steps, so you could require a signed engagement letter before a client moves to the next stage. It starts on Professional.
+Blueprint is worth a look for accounting work. It guides everyone through the same steps, so you could require a signed engagement letter before a client moves to the next stage. It starts on Professional, at $23 a user.
 
 Here are Zoho CRM's main features:
 
@@ -195,10 +195,10 @@ Here are Zoho CRM's main features:
 **Cons**
 
 - **Free doesn't connect to your inbox:** Client emails won't appear until you upgrade.
-- **Six people need a paid plan:** The free plan stops at three users.
+- **Guided steps cost more:** Blueprint isn't on Standard, so a firm that wants it pays the Professional price for everyone.
 - **Setup takes effort:** There are many options to work through before it matches your process.
 
-Zoho CRM is a good low-cost start for a new firm. Its US prices aren't listed in this guide, so check them for six users before you commit. An established QuickBooks firm will get more from Capsule or HubSpot.
+Zoho CRM is a good low-cost start for a new firm. Six people pay $84 a month on Standard or $138 on Professional. An established QuickBooks firm will get more from Capsule or HubSpot.
 
 ### 4. Less Annoying CRM
 
@@ -221,7 +221,7 @@ Here are Less Annoying CRM's main features:
 - **Pipelines:** track each lead from start to close
 - **Team sharing:** share your notes and choose who sees what
 - **File storage:** 25GB for each user
-- **Integrations:** Mailchimp and Zapier
+- **Integrations:** Mailchimp, Zapier and a QuickBooks sync
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
@@ -320,7 +320,7 @@ monday CRM is a good fit for firms that like to manage work visually. Six people
 
 Nimble brings your email, calendar and contacts together, and works in both Outlook and Gmail. Its most relevant feature for accountants is the stay-in-touch reminder, which tells you when it's been too long since you spoke to someone.
 
-Many clients only hear from their accountant when something is due. A call each quarter can change that. A client might mention that she's thinking of buying her building, and you'd have the chance to advise her before the decision is made.
+It's easy for clients to hear from you only when something is due. A call each quarter can change that. A client might mention that she's thinking of buying her building, and you'd have the chance to advise her before the decision is made.
 
 Here are Nimble's main features:
 
@@ -426,7 +426,7 @@ Nutshell is excellent value for a small firm that wants support during the move.
 
 ## How much does a CRM cost for an accounting firm?
 
-Here's what each one costs a month for six people:
+This chart shows the monthly cost of eight of them for six people, on yearly billing where it's offered. Zoho CRM isn't in the chart, and it comes to $84 a month on Standard.
 
 ![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient Email $234 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
 
@@ -464,7 +464,7 @@ That's the type of client to focus on. Ask your best ones for an introduction, w
 
 ## Which CRM is best for accountants?
 
-Capsule is the best choice for most small firms. It works with QuickBooks and Xero, it's affordable, and it's quick to learn. Nutshell has the lowest price for six people and includes free setup help. Less Annoying CRM is the simplest of the nine.
+Capsule is the best choice for most small firms. It works with QuickBooks and Xero, it's affordable, and its project boards help with onboarding. Nutshell has the lowest price for six people and includes free setup help. Less Annoying CRM is the simplest of the nine.
 
 If your client history is buried in email, or you'd like to grow in one field, try [Omniscient](/). Start with one inbox and check whether any inquiries are still waiting for a reply.
 

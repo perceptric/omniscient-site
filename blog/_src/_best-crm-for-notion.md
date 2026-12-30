@@ -90,7 +90,7 @@ Here are Attio's main features:
 - **Limited email sharing on Free:** Teammates see subject lines but can't read the emails.
 - **Setup can take time:** With so many options, it helps to agree on a few views first and add more later.
 
-Attio is the first one to try if you want to keep the flexibility of Notion and stop entering data by hand. Three people can start for free. If you'd prefer a CRM with the structure already decided, look at Nutshell or Pipedrive.
+Attio is the first one to try if you want to keep the flexibility of Notion and stop entering data by hand. Three people can start for free, and a team of six pays $215 a month on Plus. If you'd prefer a CRM with the structure already decided, look at Nutshell or Pipedrive.
 
 ### 2. Clarify
 
@@ -124,7 +124,7 @@ Here are Clarify's main features:
 - **Less room to build:** Starter allows 2 custom objects, which may be too few to copy a detailed Notion setup.
 - **Workflows are expensive:** They start on Growth, from $1,000 a month.
 
-Clarify is a good choice if your account plans and research live in Notion and you want them to help you sell. If you mainly want flexible tables, Attio is the better fit.
+Clarify is a good choice if your account plans and research live in Notion and you want them to help you sell. A team of six pays the same $40 a month on Starter as a team of two. If you mainly want flexible tables, Attio is the better fit.
 
 ### 3. Omniscient
 
@@ -246,7 +246,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **No direct Notion link here:** The connection depends on Zapier, which you'll need to set up and maintain.
+- **The Notion link depends on Zapier:** You'll need to set it up and keep it running yourself.
 - **Professional is a big jump:** It's $100 a seat, plus $1,500 once for onboarding.
 - **More than a small team may need:** You could end up with many menus and features you don't use.
 
@@ -411,7 +411,7 @@ col: Move to the CRM
 
 A good rule is to keep every fact in one place. If a customer's phone number is in both tools, one copy will go out of date, and you won't know which one to trust.
 
-Then add a link to the Notion page on the customer's record. It's a simple step, and it works with all nine CRMs.
+Then add a link to the Notion page on the customer's record. It takes a few seconds, and it's useful even if you never set up a direct connection.
 
 ## How to move your CRM out of Notion
 

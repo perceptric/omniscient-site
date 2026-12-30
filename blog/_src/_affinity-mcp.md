@@ -91,7 +91,7 @@ Start with something a partner can confirm from memory, so you know the connecti
 
 ## How to use it around a weekly partner meeting
 
-Say you're a seven-person fund that backs food companies. You have forty names on the active list, and an associate prepares the partner meeting every Sunday. These four prompts can shorten that work:
+Say you're a seven-person fund that backs food companies. You have forty names on the active list, and an associate spends every Sunday preparing the Monday partner meeting. These four prompts can shorten that work:
 
 ![Four questions to ask Affinity MCP around a Monday partner meeting: before, during, after and mid-week](/assets/blog/affinity-mcp/monday.svg)
 

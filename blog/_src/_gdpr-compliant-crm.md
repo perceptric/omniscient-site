@@ -153,7 +153,7 @@ Pipedrive is a good choice for a sales team of five or ten that wants to get sta
 ### 3. Zoho CRM
 
 - **Best for:** Companies that want many tools from one supplier
-- **Pricing:** Free for three users, with paid plans from Standard
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
 
 Zoho gives the most specific answer in this guide. Its main EU data center is in Amsterdam, and the second one is in Dublin.
 
@@ -184,7 +184,7 @@ Here are Zoho CRM's main features:
 - **A record limit on Free:** 5,000 records covers contacts, companies and everything else you store.
 - **Many settings to configure:** Allow time to simplify it for your team.
 
-Zoho CRM suits a company that would like its CRM and other business tools from one supplier with named EU locations. Confirm the country field when you sign up. If you want less to configure, Pipedrive is simpler to use.
+Zoho CRM suits a company that would like its CRM and other business tools from one supplier with named EU locations. A team of five pays $70 a month on Standard. Confirm the country field when you sign up. If you want less to configure, Pipedrive is simpler to use.
 
 ### 4. Brevo
 
@@ -257,10 +257,10 @@ Here are Twenty's main features:
 **Cons**
 
 - **Security is your job:** A missed update or failed backup is your responsibility.
-- **Permissions cost extra:** Detailed access rules start on Organization, at $19 in the cloud.
+- **Permissions cost extra:** Detailed access rules start on Organization, at $19 per user, even if you host it yourself.
 - **You depend on technical staff:** If your developer leaves, someone else has to be able to take over.
 
-Twenty gives you the strongest answer for a strict customer, as long as you have someone to run it. Without a developer, HubSpot or Zoho gives you a named EU location with no servers to manage.
+Twenty gives you the strongest answer for a strict customer, as long as you have someone to run it. There's no license cost for the self-hosted Pro version, so your main costs are the server and your team's time. Without a developer, HubSpot or Zoho gives you a named EU location with no servers to manage.
 
 ### 6. Salesforce
 
@@ -296,7 +296,7 @@ Here are Salesforce's main features:
 - **Not every product is covered:** Some have parts that run in other countries.
 - **Complex to set up:** Most organizations will need an admin or a partner.
 
-Salesforce is a strong choice for an organization with a legal team, an IT department and detailed data requirements. A small company will find HubSpot or Pipedrive much easier to buy and run.
+Salesforce is a strong choice for an organization with a legal team, an IT department and detailed data requirements. Five people pay $125 a month on Starter, before the EU Operating Zone. A small company will find HubSpot or Pipedrive much easier to buy and run.
 
 ### 7. Dynamics 365 Sales
 

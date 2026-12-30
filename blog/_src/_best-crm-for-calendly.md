@@ -26,8 +26,8 @@ kind: rows
 # What your CRM should do with a booking
 Someone new books | [+ Must have] | You get a contact with the answers they typed in
 Someone you know books | [+ Must have] | The meeting goes on their existing record, with no duplicate
-They move or cancel | [~ Often missing] | The CRM changes too, so your pipeline stays accurate
-They don't show up | [~ Often missing] | You find out in time to offer a new date
+They move or cancel | [~ Ask about it] | The CRM changes too, so your pipeline stays accurate
+They don't show up | [~ Ask about it] | You find out in time to offer a new date
 ```
 
 Most integration pages describe only the first one. Ask about the other three before you pay, because they decide how much tidying up you'll do each week.
@@ -49,7 +49,7 @@ This table shows what each CRM creates from a booking and how it connects. Price
 Tool | Domain | What a booking creates | Connection | Starting price
 HubSpot | hubspot.com | Contact and activity | Built by Calendly | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Omniscient | tryomniscient.com | Meeting, then what your workflow does | Through your calendar | [$39/seat/month](/pricing/)
-Close | close.com | Contact and lead | Built in | [$35/user/month](https://www.close.com/pricing)
+Close | close.com | Contact and lead | Built in | [$35/user/month for teams](https://www.close.com/pricing)
 Salesforce | salesforce.com | Lead, contact or opportunity | Built by Calendly | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Nutshell | nutshell.com | Lead | Zapier, paid by Nutshell | [$13/user/month](https://www.nutshell.com/pricing)
 Clarify | clarify.ai | Contact and meeting | Built in | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
@@ -86,7 +86,7 @@ Here are HubSpot's main features:
 
 **Pros**
 
-- **Covers changes and cancellations:** The meeting is updated in the CRM when a buyer reschedules, which most connections here leave to you.
+- **Covers changes and cancellations:** When a buyer reschedules, the meeting is updated in the CRM, so nobody prepares for the wrong day.
 - **No duplicates for known contacts:** Repeat bookings go on the existing record.
 - **Free to start:** Two people can use the CRM for $0 and pay only for Calendly Standard.
 - **Forms and bookings work together:** Website leads can book straight after they fill in a form.
@@ -162,7 +162,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 3. Close
 
 - **Best for:** Teams that sell by phone and text
-- **Pricing:** Essentials is $35 per user a month, billed yearly
+- **Pricing:** Solo is $9 a month for one person, and Essentials is $35 per user a month, both billed yearly
 
 Close is a sales CRM with calling, texting and email built in. With Calendly connected, your booking links appear while you're writing an email or a text, so you can send the right one in a click.
 
@@ -228,7 +228,7 @@ Here are Salesforce's main features:
 
 - **Customers reach their own rep:** Known accounts are matched to their owner when they book.
 - **You decide what a booking creates:** Leads, contacts and opportunities are all supported.
-- **Slack is included with Starter:** Your team can use it at no extra cost.
+- **Slack is included with Starter:** Your team chat and your CRM come in one subscription.
 
 **Cons**
 
@@ -342,7 +342,7 @@ Here are Capsule's main features:
 **Pros**
 
 - **Bookings enter the pipeline:** Each one becomes an opportunity, so you can see how many calls turn into sales.
-- **Easy to learn:** There are few settings to work through before you can use it.
+- **Works with the free plan:** The Calendly connection is listed for every Capsule plan, so you can test it before you pay for Capsule.
 - **Covers the work after the sale:** Project boards help you manage delivery in the same tool.
 
 **Cons**
@@ -430,7 +430,7 @@ Here are Pipedrive's main features:
 - **No scheduler on Lite:** The booking link starts on Growth.
 - **One general link on Growth:** Teams with several meeting types will need a higher plan.
 
-Pipedrive is a strong sales CRM, and it makes the most sense here if you're happy to move to its scheduler. Its prices aren't listed in this guide, so check the vendor's page for your team size. If you want to keep Calendly, HubSpot or Nutshell takes less setup.
+Pipedrive is a strong sales CRM, and it makes the most sense here if you're happy to move to its scheduler. Compare the price of Growth with what you pay for Calendly today, since that's the first plan with a booking link. If you want to keep Calendly, HubSpot or Nutshell takes less setup.
 
 ## What should you ask on your Calendly page?
 

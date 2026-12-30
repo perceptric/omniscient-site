@@ -310,7 +310,7 @@ Here are monday CRM's main features:
 - **Few details about sequences:** The pricing page doesn't explain how they work, so try them in the 14-day trial.
 - **Not on Basic or Standard:** You'll need Pro even if you want nothing else from it.
 
-monday CRM is the best value on this list for a team of exactly three. If you work alone, Nimble costs less, because you'd only pay for one seat.
+monday CRM costs the least on this list for a team of three, as long as its sequences do what you need in the trial. If you work alone, Nimble costs less, because you'd only pay for one seat.
 
 ### 8. Freshsales
 
@@ -356,7 +356,7 @@ It works with both Google Workspace and Microsoft 365, and its Prospector extens
 
 Here are Nimble's main features:
 
-- **AI Sequences:** automated follow-ups that still sound personal
+- **AI Sequences:** automated follow-ups that you write yourself or draft with AI
 - **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
 - **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
 - **Stay-in-touch reminders:** weekly, monthly, or whatever you choose

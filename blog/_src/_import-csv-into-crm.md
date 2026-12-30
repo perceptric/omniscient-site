@@ -6,7 +6,7 @@ meta_description: "Import a CSV into your CRM without duplicates or broken dates
 type: how-to
 topic: crm
 updated: 2026-12-30
-summary: "How to get a spreadsheet into your CRM: the ten-minute clean-up, the five-row test, the steps in four CRMs and how to undo a bad import."
+summary: "How to get a spreadsheet into your CRM: the clean-up, the five-row test, the steps in four CRMs and how to undo a bad import."
 ---
 
 # How to Import a CSV Into a CRM? Step-by-Step Guide (2027)
@@ -103,7 +103,7 @@ Import that small file, open all five records and check:
 - Is the person linked to the company?
 - Was the existing contact updated, or do you now have two?
 
-If something is off, you only have five records to delete before you correct the file. Finding the same mistake after the full import means repairing 324.
+If something is off, you only have five records to put right before you correct the file. Finding the same mistake after the full import means repairing 324.
 
 ## How to import a CSV in four CRMs
 
@@ -158,7 +158,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
-If you need to load a million rows or update records every night, a file import is the wrong method. Use an API or a data pipeline for that.
+Omniscient suits a B2B team that wants its imported contacts, outreach and deals in one CRM. If you need to load a million rows or update records every night, use an API or a data pipeline instead of a file import.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=import-csv-into-crm&start=crm
@@ -190,7 +190,7 @@ Contact new leads while they still remember meeting you. On the same day, write 
 
 Then set aside half an hour for the "needs a look" file. Some of those rows are worth the effort: Harlow & Sons has a phone number and a note asking for a call back, so one call could fill in the rest.
 
-Once you've cleaned one file this way, save your column layout as a template. The next import will take much less time.
+Once you've cleaned one file this way, save your column layout as a template. The next import should take less time.
 
 ```faq
 Q: What format should a CSV file be in for a CRM?

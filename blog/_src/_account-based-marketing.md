@@ -26,7 +26,7 @@ This guide will help you decide whether it suits your business. It follows one s
 | | Regular B2B marketing | Account-based marketing |
 |---|---|---|
 | First question | How do we reach more people? | Which companies do we want? |
-| Who you talk to | Anyone who fits and fills in the form | Five to ten people at each company |
+| Who you talk to | Anyone who fits and fills in the form | Several people at each company |
 | What you make | One guide for everyone | A page about their situation |
 | Sales gets involved | When a lead is handed over | On day one, when the list is made |
 | A good result looks like | 300 downloads | The head of nursing replied, and copied in IT |
@@ -141,7 +141,7 @@ Count companies and how far along they are. Here's how the first year might look
 | Asked for a proposal | 8 |
 | Became customers | 3 |
 
-Three customers at $60,000 is $180,000 a year. If your team's time, travel and content came to $45,000, the program has paid for itself, and any customer who renews adds to that next year.
+Three customers at $60,000 is $180,000 a year. If your team's time, travel and content came to $45,000, that's four times what you spent, and customers who renew add to it next year.
 
 Watch the second row most closely, because it's an early sign of what's coming. One friendly contact can leave the company or lose interest. When two or more people are talking with you, the deal has a better chance of moving forward.
 
@@ -158,7 +158,7 @@ A shared spreadsheet is enough for your first list. Once two people are writing 
 
 ### HubSpot
 
-HubSpot has dedicated ABM tools. You can mark target accounts, sort them into three tiers, record who has which buying role, and sync the list to LinkedIn for ads. It's a strong choice if marketing runs campaigns and wants reporting in the same system.
+HubSpot has dedicated ABM tools. You can mark target accounts, sort them into three tiers, record who has which buying role, and sync the list to LinkedIn for ads. It's a strong choice if your marketing team already works in HubSpot.
 
 **The drawback** is that these tools come with the Professional and Enterprise plans, which cost far more than the entry plan. For a list of 30 companies, check that you'd use enough of the rest to justify it.
 
@@ -166,7 +166,7 @@ HubSpot has dedicated ABM tools. You can mark target accounts, sort them into th
 
 [Omniscient](/) is an agentic CRM that suits the research and conversation side of ABM. You can ask for [companies that look like your best customers](/product/find-leads/) and then find the right people at each one. Emails and calls are filed under the right company. [Omniscience](/product/omniscience/), its shared memory of customer conversations, shows who supports you, who signs off and whether anyone from finance has been involved yet.
 
-**The drawback** is that Omniscient doesn't run ads. If ads are a big part of your plan, HubSpot is the better choice.
+**The drawback** is that Omniscient doesn't run ads. If ads are a big part of your plan, HubSpot is the better choice. Call notes also start on Omniscient's Pro plan, so price that one if your team sells mainly on calls.
 
 ![A company page in Omniscient with a short brief at the top and facts from past conversations, each with the quote it came from](/assets/blog/product/company-record.webp "One page per account, with what each person said")
 

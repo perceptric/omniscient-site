@@ -77,7 +77,7 @@ Your buyers probably have a similar step, such as a budget meeting, a legal revi
 
 ## How to shorten your sales cycle
 
-These seven changes start with the ones most likely to save you whole weeks.
+Here are seven changes to try. Pick the ones that match the longest wait in your own deals.
 
 ### 1. Learn how they buy at the start
 
@@ -91,7 +91,7 @@ A call that ends with "let's talk again soon" can easily lose a week while you b
 
 The playground company takes 11 days to produce a drawing and a price. The drawing itself might take a day, and the rest is time spent in a queue.
 
-Start here, because these are the days you control. You could send a rough price on the same day, clearly marked as an estimate, so the school can begin its own discussions while you prepare the full version.
+This is a good change to make early, because these are days you control. You could send a rough price on the same day, clearly marked as an estimate, so the school can begin its own discussions while you prepare the full version.
 
 ### 4. Do steps at the same time
 

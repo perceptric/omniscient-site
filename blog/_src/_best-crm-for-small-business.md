@@ -21,7 +21,7 @@ To make the choice easier, this guide compares the 13 best CRMs for small busine
 
 **A small business CRM is one shared place for your customers and leads, along with every email, call and note that goes with them. It also reminds you when it's time to follow up.**
 
-The reminder is often what pays for the software. Sales are usually lost because a quote went out, the week got busy and no one checked back in.
+The reminder is often what pays for the software. It's easy to send a quote, have a busy week and forget to check back in, and that can cost you the sale.
 
 Some CRMs now use AI for this. Here's the morning message Omniscient sends, with the day's meetings and the people waiting for an answer:
 
@@ -49,7 +49,7 @@ Tool | Domain | Best for | Starting price | Team of four pays
 Omniscient | tryomniscient.com | Finding new business customers | [$39/seat/month](/pricing/) | $156
 HubSpot | hubspot.com | Getting leads from your website | [$0 for two users](https://www.hubspot.com/products/sales) | $80
 Less Annoying CRM | lessannoyingcrm.com | Keeping things simple | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | $60
-Bigin by Zoho CRM | zoho.com | Solo business owners | [$0 for one user](https://www.zoho.com/crm/zohocrm-pricing.html) | Ask Zoho
+Bigin by Zoho CRM | zoho.com | Solo business owners | [$0 for one user](https://www.zoho.com/crm/zohocrm-pricing.html) | $28 on Express
 Pipedrive | pipedrive.com | Seeing deals on a board | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Check Growth
 Capsule | capsulecrm.com | Sales and projects together | [$0 for two users](https://capsulecrm.com/pricing/) | $144
 Nutshell | nutshell.com | Help with setup | [$13/user/month](https://www.nutshell.com/pricing) | $100
@@ -216,7 +216,7 @@ Less Annoying CRM is the best choice here if ease of use comes first. A team of 
 ### 4. Bigin by Zoho CRM
 
 - **Best for:** One-person businesses
-- **Pricing:** Free for one user. See [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for one user. [Express is $7 per user a month](https://www.bigin.com/pricing.html) and Premier is $12, billed yearly
 
 Bigin is Zoho's smaller, simpler CRM. The free plan is for a single user and includes 500 records, three automations, a booking page and a built-in phone, which covers most of what a new business needs to look organized.
 
@@ -248,7 +248,7 @@ Here are Bigin's main features:
 - **Email needs a paid plan:** Connecting Gmail or Outlook starts on Express.
 - **AI is on the higher plan:** AI writing and sequences start on Premier.
 
-Bigin is a good first CRM if you work alone. The US prices couldn't be read for this guide, so check Zoho's page before you add a team. If two of you need free access, HubSpot and Capsule both allow it.
+Bigin is a good first CRM if you work alone, and it stays affordable when you hire. Four people pay $28 a month on Express, the lowest bill in this guide. If two of you need free access, HubSpot and Capsule both allow it.
 
 ### 5. Pipedrive
 
@@ -257,7 +257,7 @@ Bigin is a good first CRM if you work alone. The US prices couldn't be read for 
 
 Pipedrive shows your sales as cards in columns, such as new, quoted, waiting and won. You drag a card to the next column as the deal moves forward.
 
-That makes it one of the easier CRMs to understand if you've never used one. It can also turn a deal red when it has been sitting in one stage too long, so you know which quotes to chase.
+That makes it one of the easier CRMs to understand if you've never used one. It can also turn a deal red when it has been sitting in one stage too long, so you know which quotes need a follow-up.
 
 Here are Pipedrive's main features:
 
@@ -341,7 +341,7 @@ A team of four pays $144 a month on Growth, or $72 on Starter if you're happy to
 - **Best for:** Teams that would like help getting set up
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell covers contacts, pipelines and email sync, and it includes help with the hardest part of starting a CRM. Onboarding and data migration are free, and every plan comes with live support. If your customer list is spread over several spreadsheets, that help can save you days.
+Nutshell covers contacts, pipelines and email sync, and it includes help with the hardest part of starting a CRM. Onboarding and data migration are free, and every plan comes with live support. If your customer list is spread over several spreadsheets, that help can save you a lot of work.
 
 Each plan also includes forms, landing pages and web chat, so new leads from your website go straight into the CRM.
 
@@ -412,7 +412,7 @@ monday CRM is a good pick if your team enjoys building its own system or already
 - **Best for:** Getting phone, chat and email for a low price
 - **Pricing:** Starts at $9 per user a month, billed yearly
 
-Freshsales has the lowest price per user among the paid team plans here, and it still includes phone, chat and email. Whoever answers a customer can see that person's history, whichever way they got in touch.
+Freshsales has one of the lowest prices per user here, and it still includes phone, chat and email. Whoever answers a customer can see that person's history, whichever way they got in touch.
 
 Deals appear on a board, and lifecycle stages show who's a lead and who's already a customer.
 
@@ -457,7 +457,7 @@ Here are Copper's main features:
 - **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
 - **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
 - **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
+- **Task automation:** creates tasks for you automatically, on every plan
 - **Email templates:** on every plan
 - **LinkedIn:** add someone as a contact in one click, on every plan
 - **Mobile apps:** on every plan
@@ -551,7 +551,7 @@ Here are Salesforce's main features:
 
 - **Quotes and forecasts cost four times as much:** They start on Pro Suite, at $100 a user.
 - **No automation builder on Starter:** Flow Builder isn't included until Pro Suite.
-- **Larger plans need an administrator:** As you add features, someone has to look after the setup.
+- **Larger plans need an administrator:** As you add features, you'll usually want someone to look after the setup.
 
 Starter Suite suits a business with firm plans to grow. A team of four [pays $100 a month](https://www.salesforce.com/sales/pricing/). If you'd need quotes soon, include the Pro Suite price in your decision.
 
@@ -599,7 +599,7 @@ Here's the monthly bill for a team of four on each CRM, from lowest to highest:
 
 ![Monthly bill for a four-person company: Freshsales $36, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $156, and Copper $236](/assets/blog/best-crm-for-small-business/bills.svg)
 
-Bigin and Pipedrive aren't in the chart because their US prices couldn't be read.
+Two CRMs aren't in the chart. Bigin would come to $28 a month on Express, and Pipedrive's US prices couldn't be read, so check its page.
 
 The lowest bill isn't always the best value, so compare what each price includes. Freshsales is $36 a month and gives you a phone, chat and email for the customers you have. Omniscient is $156 and comes with up to 3,000 new contacts a month to reach out to. Which one is worth more depends on whether you need more customers or a better way to look after them.
 
@@ -636,7 +636,7 @@ These guides go into more detail:
 Q: What is the best CRM for a small business?
 A: It depends on what you need. Omniscient is a strong choice if you sell to other businesses, because it finds customers as well as storing them. HubSpot is a good free start for two people, and Less Annoying CRM is the simplest paid option.
 Q: How much should a small business pay for a CRM?
-A: A team of four pays between $36 and $236 a month on the plans compared here. For a CRM with email sync, expect around $15 to $40 per person.
+A: A team of four pays between $28 and $236 a month on the plans compared here. Plans that save your emails start at $7 per person, though most cost between $15 and $40.
 Q: Is there a free CRM for small business?
 A: Yes. HubSpot is free for two users, Zoho CRM for three, Capsule for two and Bigin for one. They're a good way to start, though automated follow-up usually needs a paid plan.
 Q: What is the easiest CRM for a small business?

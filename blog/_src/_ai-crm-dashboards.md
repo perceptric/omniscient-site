@@ -33,7 +33,7 @@ Split by what | "...**by industry**..." | You get one total with no comparison
 What counts as yes | "...and became an **order**?" | It chooses its own meaning of "won"
 ```
 
-The last part causes the most mistakes. "Active customer" could mean someone who ordered in the past year or someone with an open deal, and the AI may choose one without telling you. Write the definition into the question: "customers with at least one order in the last 12 months".
+The last part is the easiest to leave out. "Active customer" could mean someone who ordered in the past year or someone with an open deal, and the AI may choose one without telling you. Write the definition into the question: "customers with at least one order in the last 12 months".
 
 Dates need the same care. A quote has a date when it was created, one when it was sent and one when it closed, so "quotes in May" could mean any of them. Name the one you want.
 
@@ -87,7 +87,7 @@ Be careful about reading too much into a result like this. Fast quotes may win m
 Before you share a number, go through these four checks:
 
 1. **Read the filters it used.** Many tools show them next to the report. Confirm that it used the right date, the right pipeline and the right deal statuses.
-2. **Count a small sample by hand.** Ask for one industry in one month and compare it with the list in your CRM. If the counts differ, find out why before you use the larger number.
+2. **Count a small sample by hand.** Ask for one industry in one month and compare it with the list in your CRM. If the counts differ, find out why before you rely on the full report.
 3. **Look for missing values.** If 25 of the 84 quotes have no industry, a chart by industry leaves out almost a third of them.
 4. **Ask for the records behind the number.** "Show me the 30" should give you a list you can open. If you can't see the records, you can't confirm the total.
 
@@ -135,7 +135,7 @@ The number of reports you can create depends on your plan. Attio suits teams tha
 
 ### Omniscient
 
-In [Omniscient](/), an agentic CRM for the whole sales motion, you ask Otto, its built-in agent, in a chat. Lists come back as a table that you can save as a view or export. From the [Pro plan](/pricing/), you can also ask for charts and spreadsheets, and you get a sales forecast.
+In [Omniscient](/), an agentic CRM for the whole sales motion, you ask Otto, its built-in agent, in a chat. Lists come back as a table that you can save as a view or export, and you can ask for charts and spreadsheets too. Reports by asking, questions about your deals and the sales forecast start on the [Pro plan](/pricing/), at $139 a seat a month billed yearly.
 
 Its answers can draw on what customers wrote and said, as well as on the fields in the CRM. Ask "Which deals need my attention this week?" and each deal comes with a reason:
 
@@ -159,7 +159,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
-Choose Omniscient if you want the reasons behind your pipeline numbers. It doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
+Choose Omniscient if you want the reasons behind your pipeline numbers and will use enough of Pro to justify its price. It doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-crm-dashboards&start=crm
@@ -177,7 +177,7 @@ A: Yes. Several CRMs let you type a question and get a report or chart back, whi
 Q: What should a CRM dashboard include?
 A: Open deals by stage, results against target, quotes waiting for an answer, the share of quotes you win and where leads come from. Five or six reports are enough for most teams.
 Q: Why does an AI report show the wrong number?
-A: Usually it used a different date, counted a different kind of record or skipped records with an empty field. Ask for the list behind the number and compare a few with your CRM.
+A: Often it used a different date, counted a different kind of record or skipped records with an empty field. Ask for the list behind the number and compare a few with your CRM.
 Q: Do you need clean data for AI reports?
 A: You need the few fields in your question to be filled in. Check how many records have the field empty before you trust a chart that's split by it.
 Q: What's the difference between a report and a dashboard?

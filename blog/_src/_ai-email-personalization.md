@@ -27,10 +27,24 @@ Emails can be personal to different degrees. This table shows what each level so
 |---|---|---|
 | Name and company | "Hi Sam, hope all is well at Olive & Thyme" | Fine as a basic mail merge, but the reader won't see it as personal |
 | Role or industry | "As a restaurant owner, you know how hard staffing is" | Only a little, because it's true of everyone on the list |
-| A fact about them | "Your Friday evenings seem to be very busy lately" | Yes. It shows you looked at their business |
-| A fact linked to your offer | "...and with bare brick walls, a full room can get loud" | Yes, this is the strongest. It gives them a reason to reply |
+| A fact about them | "Your Friday evenings sound lively" | Yes. It shows you looked at their business |
+| A fact linked to your offer | "...and bare brick walls can make it harder to talk" | Yes, this is the strongest. It gives them a reason to reply |
 
 AI can take a whole list from the second level to the third in an afternoon. The fourth usually needs you, because you know how your product relates to what you found.
+
+Here's how the work is shared in the steps that follow:
+
+```graphic
+kind: table
+# Who does what
+Job | Who | Why
+Choose the fact to look for | [+ You] | You know what makes someone a good prospect
+Read the pages and copy the quote and link | [= AI] | It can read many pages quickly
+Open each link | [+ You] | AI can produce a quote that doesn't exist
+Write one opening line | [= AI] | It has a clear fact and rules to follow
+Approve, fix or skip each line | [+ You] | You can tell how it would feel to receive it
+Write the rest of the email | [+ You] | Everyone on the list gets this part
+```
 
 ## Step 1: Decide which fact to look for
 
@@ -97,8 +111,8 @@ Here's what the AI might return, and what to do with each line:
 ```graphic
 kind: rows
 # Four opening lines, reviewed
-"Friday evenings at Olive & Thyme are clearly popular, and a full room gets loud." | [+ Send] | It's true, polite and specific to Sam
-"Guests find your evenings deafening." | [- Rewrite] | It's true but reads as criticism. Try "Your evenings are clearly popular"
+"Friday evenings at Olive & Thyme sound lively, which can make conversation harder at the tables." | [+ Send] | It's based on the review, polite and specific to Sam
+"Guests find your evenings deafening." | [- Rewrite] | It's true but reads as criticism. Try "Evenings at Casa Norte sound lively"
 "Great to hear about your successful expansion." | [~ Fix] | It's too vague. Mention the second room
 "SKIP" | [= Plain email] | Greta gets the version without an opener
 ```
@@ -115,7 +129,7 @@ This is the full email to Sam. The subject and the first line were written for h
 >
 > Hi Sam,
 >
-> Friday evenings at Olive & Thyme are clearly popular, and a full room gets loud.
+> Friday evenings at Olive & Thyme sound lively, which can make conversation harder at the tables.
 >
 > Brick, glass and hard floors reflect sound, so people raise their voices and the room gets louder still. A few soft panels on the ceiling absorb some of that sound, and guests can talk more comfortably.
 >
@@ -138,13 +152,13 @@ With AI doing the reading and the first draft, it looks like this:
 | Reading and fixing 60 openers at a minute each | 60 min |
 | **Total** | **2 h 10 min** |
 
-That saves you roughly four hours. Most of the time that's left goes into checking, and it's worth keeping. A wrong fact in the first line does more harm than having no personal line at all.
+That saves you roughly four hours. Most of the time that's left goes into checking, and it's worth keeping. A wrong fact in the first line can do more harm than having no personal line at all.
 
 ## Which tools can you use?
 
 **A chat app and a spreadsheet.** You can paste the sheet into ChatGPT, Claude or Gemini and copy the opening lines back. For a list under a hundred, this is usually enough, and it's the simplest way to test your prompt.
 
-**Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. Add a column called Opener, then insert @opener where the first line goes. Tags don't work in the subject line, so everyone gets the same subject. Gmail also adds an unsubscribe link at the bottom automatically.
+**Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. Add a column called Opener, then insert @opener where the first line goes. Tags don't work in the subject line, so choose one subject that suits the whole list. Gmail also adds an unsubscribe link at the bottom automatically.
 
 **Your CRM.** A CRM already holds what people have told you, which suits follow-ups especially well. In [Omniscient](/product/outreach/), an agentic CRM, you describe who you want to reach, and its AI agent Otto writes the emails. For people you've already talked to, Otto drafts from [the history on their record](/product/email-sync/). Outreach is on every plan, and drafted follow-ups after a call start on Pro.
 

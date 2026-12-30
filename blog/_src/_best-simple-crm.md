@@ -35,9 +35,9 @@ Here's each CRM with its starting price, billed yearly where there's a choice, a
 ```tools
 Tool | Domain | Best for | Starting price | You'll miss
 Omniscient | tryomniscient.com | Asking instead of clicking | [$39/seat/month](/pricing/) | A free plan
-Less Annoying CRM | lessannoyingcrm.com | The easiest setup | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | Automation
+Less Annoying CRM | lessannoyingcrm.com | The easiest setup | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | Automated follow-ups
 Pipedrive | pipedrive.com | Seeing deals on one board | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Email sync on Lite
-Capsule | capsulecrm.com | A clean, quiet interface | [$0 for 2 users](https://capsulecrm.com/pricing/) | Email logging on Starter
+Capsule | capsulecrm.com | An uncluttered layout | [$0 for 2 users](https://capsulecrm.com/pricing/) | Email logging on Starter
 folk | folk.app | Managing your network | [$24/user/month](https://www.folk.app/pricing) | Deals on Standard
 Bigin by Zoho CRM | zoho.com | People who work alone | [$0 for 1 user](https://www.zoho.com/crm/zohocrm-pricing.html) | A free second user
 Streak | streak.com | Staying inside Gmail | [$49/user/month](https://www.streak.com/pricing) | Outlook support
@@ -56,13 +56,13 @@ Clarify | clarify.ai | Not paying per person | [$0 with 1,000 credits](https://w
 
 On Pro, you can ask for an email as well. Otto writes a draft based on your past conversations, and you edit it before it goes out:
 
-![A follow-up email drafted by Otto in Omniscient after a short request, ready to edit and send](/assets/blog/product/otto-email-draft.webp "You ask, you read it, you send it")
+![A follow-up email drafted by Otto in Omniscient after a short request, ready to edit and send](/assets/blog/product/otto-email-draft.webp "A follow-up draft, ready to edit")
 
 Pro also lets you ask questions about any customer or deal, such as "who haven't we answered this week?".
 
 Adding people from LinkedIn takes one step. You open their profile, press save in the Chrome extension, and Omniscient looks up their work email.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One button, and they're in your CRM")
+![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone from LinkedIn in one click")
 
 Here are Omniscient's main features:
 
@@ -136,8 +136,8 @@ Here are Less Annoying CRM's main features:
 
 **Cons**
 
-- **No automatic sequences:** You send each follow-up yourself.
-- **No AI agents:** It won't draft emails or sum up calls for you.
+- **No automatic sequences listed:** Plan to send each follow-up yourself.
+- **No AI listed:** Its site doesn't mention help with drafting emails or summing up calls.
 - **No way to find leads:** You add new people one by one or import a list.
 
 This is the simplest CRM in the guide, and it's a safe recommendation for a small team that wants to get organized. Three people [pay $45 a month](https://www.lessannoyingcrm.com/pricing). If you already know you'll want automated follow-ups, start with Nimble or Salesflare.
@@ -185,7 +185,7 @@ Pipedrive is the best simple CRM for tracking deals. Choose Growth so your email
 - **Best for:** People who like an uncluttered layout
 - **Pricing:** Free for two users, then $18 per user a month, billed yearly
 
-Capsule gives you contacts, a pipeline, tasks and a calendar in a tidy layout that shows only the basics. You can add more as you need it. Project boards, automations and AI summaries are on Growth.
+Capsule gives you contacts, a pipeline, tasks and a calendar in a tidy layout. The free plan has one pipeline, so there's very little to set up on the first day. When you need more, project boards, automations and AI summaries are on Growth.
 
 Here are Capsule's main features:
 
@@ -203,7 +203,7 @@ Here are Capsule's main features:
 
 **Pros**
 
-- **Clean screens:** There's little on the page that you won't use.
+- **Clean screens:** The basics come first, so there's less for a new user to take in.
 - **Free for two people:** You can start without a budget.
 - **Projects when you need them:** Work you've won can be managed in the same tool later on.
 
@@ -252,9 +252,9 @@ Choose folk if you think about your work in terms of people. Three users pay $72
 ### 6. Bigin by Zoho CRM
 
 - **Best for:** People who work alone
-- **Pricing:** Free for one user and 500 records. See [Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for one user and 500 records. [Express is $7 per user a month](https://www.bigin.com/pricing.html) and Premier is $12, billed yearly
 
-Zoho CRM has a very long list of features, and Bigin is its smaller alternative for tiny businesses. One person gets a pipeline, a booking page, web forms and a built-in phone for free.
+Zoho CRM has a very long list of features, and Bigin is its smaller alternative for very small businesses. One person gets a pipeline, a booking page, web forms and a built-in phone for free.
 
 It also has mobile apps and a business card scanner, which is convenient if you meet customers in person.
 
@@ -282,9 +282,9 @@ Here are Bigin's main features:
 
 - **No second user for free:** Two people have to pay or choose another tool.
 - **AI starts on Premier:** That's the second paid plan.
-- **US prices need checking:** They couldn't be read for this guide, so confirm them with Zoho.
+- **500 records on Free:** Contacts, companies, deals and notes all count, so the space can fill up quickly.
 
-Bigin is the best free option for a business of one. If you expect to hire soon, look at Capsule, which is free for two, or Clarify, which has no seat limit.
+Bigin is the best free option for a business of one. If you hire, three people pay $21 a month on Express, the lowest bill in this guide. To stay free with a colleague, look at Capsule, which covers two people, or Clarify, which has no seat limit.
 
 ### 7. Streak
 
@@ -299,7 +299,7 @@ Here are Streak's main features:
 - **Unlimited contacts, pipelines, and records:** on every paid plan
 - **Email and link tracking:** see who opened and clicked, even on the free plan
 - **Mail merge:** 50 sends a day on the free plan, and more when you pay
-- **Snippets:** reusable bits of text for emails you write a lot
+- **Snippets:** reusable text for emails you write often
 - **Contact enrichment:** fills in details about your contacts, on every paid plan
 - **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
 - **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
@@ -333,7 +333,7 @@ Here are Copper's main features:
 
 - **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
 - **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
+- **Task automation:** creates tasks for you automatically, on every plan
 - **Email templates:** on every plan
 - **LinkedIn:** add someone as a contact in one click, on every plan
 - **Mobile apps:** on every plan
@@ -363,7 +363,7 @@ Copper is a good choice for Google teams that can work within the Basic plan. Th
 - **Best for:** People who don't have time for data entry
 - **Pricing:** Growth is $29 per user a month, billed yearly
 
-Salesflare reads your email and calendar, then fills in the people, companies and history. If you get busy and don't open it for two weeks, your customer records will still be up to date when you return.
+Salesflare reads your email and calendar, then fills in the people, companies and history. If you get busy and don't open it for two weeks, your emails and meetings will still be on the right records when you return.
 
 That makes it the clearest example here of a CRM that's simple because it does the work.
 
@@ -410,9 +410,9 @@ Here are Nimble's main features:
 - **25,000 contacts:** plus deals, tasks, and pipelines
 - **AI Sequences:** automated follow-ups, personalized for each contact
 - **Workflows:** run any repeating process as a board or a list
-- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Stay-in-touch reminders:** weekly, monthly, or on your own schedule
 - **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
-- **Tags and saved segments:** group your contacts and find them again fast
+- **Tags and saved segments:** group your contacts and filter them quickly
 - **MCP:** use Nimble from Claude and ChatGPT
 - **Live support:** from real people by chat and email, plus daily live Q&A sessions
 
@@ -465,7 +465,7 @@ Here are Clarify's main features:
 - **Automation is expensive:** Workflows are on Growth, from $1,000 a month.
 - **More to look after than a contact list:** Someone should keep an eye on credit use.
 
-Clarify costs nothing to start, so it's [worth an hour of your time](https://www.clarify.ai/pricing) if your team has a lot of meetings. If you rarely hold calls, a simpler tool such as Capsule will do just as much for you.
+Clarify costs nothing to start, so it's [well worth testing](https://www.clarify.ai/pricing) if your team has a lot of meetings. If you rarely hold calls, a simpler tool such as Capsule will do just as much for you.
 
 ## How much does a simple CRM cost?
 
@@ -473,7 +473,7 @@ A simple CRM isn't always a cheap one. Here's what three people would pay each m
 
 ![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Omniscient $117, Streak $147](/assets/blog/best-simple-crm/three-people.svg)
 
-Pipedrive and Bigin aren't in the chart because their US prices couldn't be read. Check too that the first paid plan has what you need. On Capsule and Copper, for example, some teams will have to move up.
+Two CRMs aren't in the chart. Bigin would be $21 a month on Express, and Pipedrive's US prices couldn't be read, so check its page. Make sure too that the first paid plan has what you need. On Capsule and Copper, for example, some teams will have to move up.
 
 ## How to test if a CRM is really simple
 
