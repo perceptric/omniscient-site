@@ -122,7 +122,9 @@ In [Omniscient](/integrations/), click Add to Slack in Settings, under Apps. The
 
 The team also receives a digest each weekday morning, which suits updates that can wait a day.
 
-![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The weekday digest, with meetings, emails to answer and deals that need attention") On the Pro plan, you can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
+![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The weekday digest, with meetings, emails to answer and deals that need attention")
+
+On the Pro plan, you can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
 
 Plans start at $39 per seat a month, billed yearly, and Pro is $139. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
 

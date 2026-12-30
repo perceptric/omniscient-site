@@ -139,7 +139,7 @@ Close has calling built in, and its Scale plan adds live coaching. A manager can
 
 **Best for:** larger teams with a manager whose main job is coaching.
 
-These products are built around studying sales conversations. Gong captures calls, emails and meetings, and it has AI agents for coaching and pipeline reviews. It charges per user plus a platform fee, and it doesn't publish its prices, so you'll need to ask for a quote. Request a trial with your own calls, because a demo uses examples chosen to look good.
+These products are built around studying sales conversations. Gong captures calls, emails and meetings, and it has AI agents for coaching and pipeline reviews. It charges per user plus a platform fee, and it doesn't publish its prices, so you'll need to ask for a quote. Request a trial with your own calls, so you can see how it handles conversations with your buyers.
 
 ### Omniscient
 
@@ -173,7 +173,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## How to tell whether coaching is working
 
-Look for three changes, which usually appear in this order:
+Look for three changes, roughly in this order:
 
 1. **The behavior changes.** More calls end with a date, and you can count that after two weeks.
 2. **The deals change.** Fewer of them stall after the first call. Allow about a quarter before you judge this.

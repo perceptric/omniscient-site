@@ -91,7 +91,7 @@ It works because it starts with something specific to Dana's building, and she c
 >
 > Under 60 words.
 
-A follow-up is more likely to get a reply when it gives the buyer something useful. The middle sentence also lets Claude tell you when you have nothing new to offer yet, so you can find something before you write again.
+A follow-up gives the buyer a reason to reply when it contains something useful. The middle sentence also lets Claude tell you when you have nothing new to offer yet, so you can find something before you write again.
 
 ## Before, During and After the Call
 
@@ -229,7 +229,7 @@ The second is a CRM that prepares some of this for you. [Omniscient](/) is an ag
 
 ![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, ready before the call")
 
-You can save your own prompts as [skills](/product/skills/), which the whole team can pick by typing a slash. The Chrome extension shows past emails and meetings next to someone's LinkedIn profile, so you have the history when you write to them.
+On Pro, you can also save your own prompts as [skills](/product/skills/), which the whole team can pick by typing a slash. The Chrome extension shows past emails and meetings next to someone's LinkedIn profile, so you have the history when you write to them.
 
 ![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
 
@@ -277,7 +277,7 @@ A: Yes. They're plain English, so any good AI chat can use them. Put the context
 Q: How do you stop Claude from inventing facts?
 A: Tell it what to write when something is missing, such as [CHECK], and ask it to link or quote its sources. Then check the ones you plan to say to a customer.
 Q: How long should a sales prompt be?
-A: As long as it takes to give the situation and the material. The instructions themselves are usually three to five lines. The notes you paste underneath can be as long as you like.
+A: As long as it takes to give the situation and the material. The instructions in this guide run to a few short lines. The notes you paste underneath can be as long as you like.
 Q: Can Claude send the emails for you?
 A: It can work with your mailbox if you connect it, and it asks before each action unless you let it run in Auto mode. For first emails and follow-ups, keep a person reading before anything goes out.
 ```

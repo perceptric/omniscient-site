@@ -15,7 +15,7 @@ When your day is full of sessions, new enquiries can easily wait too long for a 
 
 A CRM helps you avoid that. It keeps your enquiries, clients and past clients in one place, and reminds you who to write to next.
 
-This guide will help you choose one that suits the way you find clients. It covers 9 CRMs, with their main features, strengths and drawbacks. Since most coaches work alone, the prices are for one person.
+This guide will help you choose one that suits the way you find clients. It covers 9 CRMs, with their main features, strengths and drawbacks. Many coaches work alone, so the prices are for one person.
 
 ## Do you need a CRM or a coaching platform?
 
@@ -97,7 +97,7 @@ Here are Capsule's main features:
 - **Manual email logging:** Capsule only records your emails for you from Growth, at $36.
 - **A cap on Free:** You'll need a paid plan after 250 contacts.
 
-Capsule is a good place to begin if you've never used a CRM. Many solo coaches can stay on the free plan for a long time. If you'd like people to book their own calls, choose Bigin.
+Capsule is a good place to begin if you've never used a CRM. If you work alone, the free plan can last you a long time. If you'd like people to book their own calls, choose Bigin.
 
 ### 2. Omniscient
 
@@ -206,7 +206,7 @@ HubSpot connects your content to your client list. Say you give a talk and offer
 
 It also tells you when someone opens your email. That's a helpful sign of who may still be interested, so you know where a second message is worth sending.
 
-The product is built for whole sales and marketing teams, so a solo coach will use a small part of it. Expect to ignore a good number of menus.
+The product is built for whole sales and marketing teams, so a solo coach will use a small part of it. Plan a little time to learn which menus you need.
 
 Here are HubSpot's main features:
 
@@ -231,11 +231,11 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automated follow-ups are expensive:** They need Professional, from $100 a month plus $1,500 for onboarding.
+- **Automated follow-ups are expensive:** They need Professional, at $90 to $100 a month depending on how you pay, plus $1,500 for onboarding.
 - **More than one person needs:** The number of tools and settings can slow you down at first.
 - **Discounts end:** Starter's lower price is for new customers, so check the renewal cost.
 
-HubSpot is a strong choice if people find you through talks, articles or webinars. Most solo coaches can stay on Free. If your clients come by word of mouth, the forms won't matter much, and folk or Dex will be more useful.
+HubSpot is a strong choice if people find you through talks, articles or webinars. Start on Free, since it already has the forms and booking links you'd need. If your clients come by word of mouth, the forms won't matter much, and folk or Dex will be more useful.
 
 ### 5. folk
 
@@ -431,7 +431,7 @@ Copper makes sense once you start working with other coaches and use Google Work
 
 ## How to follow up after a first coaching call
 
-Many coaches send a price list after the first call. It usually works better to begin with what the person told you, because it shows you were listening:
+Many coaches send a price list after the first call. Try beginning with what the person told you, because it shows you were listening:
 
 > Hi Mei, you said this morning that you're "running the team by apology". That line stayed with me.
 >
@@ -447,7 +447,7 @@ If you use AI for your drafts, be specific about what you want: "Use one thing t
 
 ## How to stay in touch with past clients
 
-People usually finish coaching when things are going well. Later, a new boss or a bigger team can bring new challenges, and it helps if they've heard from you recently.
+People often finish coaching when things are going well. Later, a new boss or a bigger team can bring new challenges, and it helps if they've heard from you recently.
 
 On the day you finish with someone, set four reminders:
 
@@ -458,7 +458,7 @@ On the day you finish with someone, set four reminders:
 4. After a year: Suggest a single session to look back on their progress.
 ```
 
-With 40 past clients, four short notes each come to 160 a year, or about three a week. That's a manageable amount of writing for most solo coaches.
+With 40 past clients, four short notes each come to 160 a year, or about three a week. That's a manageable amount of writing alongside your sessions.
 
 If you don't have a CRM yet, your calendar works well for this. You can move the reminders over later.
 

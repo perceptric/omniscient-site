@@ -43,7 +43,7 @@ Everything depends on the email address. A contact without one can't be matched,
 
 ## Who can see your emails?
 
-Most CRMs offer some version of three levels, though the names vary:
+Many CRMs offer some version of three levels, though the names vary:
 
 ```graphic
 kind: table
@@ -207,7 +207,7 @@ A: That depends on the sharing setting in your CRM. Many let you share only the 
 Q: What's the difference between email sync and BCC?
 A: With BCC you add a special address to each email you want saved, so it only works when you remember. Sync covers incoming and outgoing mail without you doing anything.
 Q: Does CRM email sync work with Outlook?
-A: Yes, most CRMs support Microsoft 365. An IT admin may need to approve the app once, and older Exchange servers and shared mailboxes aren't always supported.
+A: Yes, many CRMs support Microsoft 365, including HubSpot, Attio and Omniscient. An IT admin may need to approve the app once, and older Exchange servers and shared mailboxes aren't always supported.
 Q: Will disconnecting your inbox delete the synced emails?
 A: It varies by CRM. Some keep what's already there and some remove it. Look it up in the help pages before someone leaves the company, because that's when it matters.
 ```

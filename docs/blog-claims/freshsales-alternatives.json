@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "A solar installer with seven people in sales; 10 or 80 calls a day; property managers in Arizona with 50 to 200 people",
+      "claim": "A solar installer with seven people in sales; 10 or 80 calls a day; property managers in Arizona with 50 to 200 people; checking ten imported customers",
       "status": "example",
       "evidence": "Sample team for the math"
     },
@@ -127,6 +127,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "feature-lists",
+      "claim": "Pipedrive: 50 automations and 5 sequences a company on Growth, 150 and 25 on Premium, Nova on every plan; Close Call Assistant $50 a month plus $0.02 a recorded minute; Capsule Growth 60,000 contacts, automations can send a template email; Copper email series on Business at $99; Zoho built-in calling and forecasts from Standard; monday two-way email from Standard and 24/7 support; Salesflare data import on Enterprise; HubSpot forms and live chat, 2,000 apps",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026); https://capsulecrm.com/support/workflow-automation/getting-started-with-workflow-automation/"
+    },
+    {
+      "id": "steps",
+      "claim": "Freshsales goes up $30 from Growth to Pro; Nutshell goes up $12 from Foundation to Growth",
+      "status": "math",
+      "evidence": "39-9=30; 25-13=12"
     }
   ]
 }

@@ -175,6 +175,12 @@
       "claim": "A year for one person: Dex 12 x 12 = $144, Less Annoying CRM 12 x 15 = $180, Streak 12 x 49 = $588; three seats of Copper: 3 x 23 = $69, 3 x 59 = $177; HubSpot's 1,000 free contacts are 4 x Capsule's 250",
       "status": "math",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

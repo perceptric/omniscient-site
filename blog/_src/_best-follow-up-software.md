@@ -5,225 +5,273 @@ target_keyword: "follow up software"
 meta_description: "Compare 8 follow-up tools that remind you, or write to people for you, when a quote goes quiet. See prices for one person and five short emails to borrow."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "You sent the quote. They said they'd think about it. That was three weeks ago. We compare 8 tools that make sure somebody asks."
+updated: 2026-12-30
+summary: "Compare 8 follow-up tools, from a free Gmail feature to a full CRM, with prices, pros and cons, a schedule for quotes and five short emails you can use."
 ---
 
 # 8 Best Sales Follow-Up Software Tools in 2027
 
-"I'll have a think and let you know."
+When a customer says they'll think about your quote, they usually mean it. Then other things come up, your email moves down their inbox, and the decision waits. A short, friendly follow-up is often all it takes to start the conversation again.
 
-They mean it. They really do. Then the dog's ill, the boss is back, the quote slides down under forty newer emails, and that's that. They haven't said no. They've just stopped thinking about you.
+Doing that for every quote is hard when you're busy. Follow-up software helps by reminding you who to contact, or by sending the next email for you and stopping when the person replies.
 
-And you? You noticed. You thought, "I should give them a nudge." You didn't want to be a pain. Then it had been so long that it'd be awkward. So you let go of a job that was half yours.
+This guide compares eight options for someone who sends about ten quotes a week. You'll see the features, prices, pros and cons of each, along with a follow-up schedule and five short emails you can adapt.
 
-Follow-up software takes the awkward out. It either tells you "ask Karen about the fence today", or it asks Karen for you, and stops the second she answers.
+## Reminders or automatic emails?
 
-We compared 8, for someone who sends about ten quotes a week. Ours is the last one.
-
-## A nudge for you, or an email for them?
-
-There are two kinds, and it's worth knowing which one you are.
+Follow-up tools work in one of two ways. Knowing which one suits you will cut your list in half.
 
 ```graphic
 kind: cols
-# Two kinds of help
-col: It reminds you | [= You write]
-+ Better for big, personal jobs
-+ You decide each time
-- You can still ignore it
-- Doesn't work on holiday
-col: It writes for you | [= You approve once]
-+ Better for lots of small quotes
-+ Never forgets, never sulks
-- Can feel cold if you're lazy
-- Must stop when they answer
+# Two kinds of follow-up tools
+col: It reminds you | [= You write each one]
++ Best for large or personal jobs
++ You decide what to say each time
+- It only works if you act on it
+- Nothing is sent while you're away
+col: It sends for you | [= You write once]
++ Best for many smaller quotes
++ Each email goes out on time
+- Messages can feel general without some editing
+- You need to check that it stops after a reply
 ```
 
-If you've ignored reminders before, be honest and go for the second.
+If you've set reminders before and often skipped them, choose a tool that sends for you.
 
 ## The 8 best follow-up tools
 
 ### 1. Gmail
 
-**It reminds you.** For nothing.
+- **Best for:** Three or four quotes a week, at no cost
+- **Pricing:** [Free](https://support.google.com/mail/answer/7622010) with a Google account
 
-Before you buy anything: point at the email you sent and press Snooze. Choose Thursday. On Thursday it jumps to the top of your inbox like it just arrived. For three or four quotes a week, that's all you need. Really.
+Gmail has a simple follow-up feature called Snooze. Point to an email, select the clock icon and choose a day. The message leaves your inbox and returns to the top at the time you picked, with the whole conversation attached.
 
-**Pros:**
+After you send a quote, snooze the thread for three days. When it comes back, check whether they've answered and write if they haven't.
 
-- You've got it already
-- Two clicks
-- The whole conversation's right there
+Here are Gmail's main features for follow-ups:
 
-**Cons:**
+- **Snooze:** brings an email back on the day and time you choose
+- **Several at once:** select a group of emails and snooze them together
+- **Snoozed folder:** shows everything that's waiting
+- **Search:** type "in:snoozed" to find those messages
 
-- It returns even if they've answered elsewhere
-- You can snooze it forever
-- No list of who's waiting
+**Pros**
 
-**Pricing:**
+- **Nothing to buy or install:** You can use it on the next quote you send.
+- **Takes a few seconds:** Two clicks set the reminder.
+- **Keeps the context:** The original email and any replies are in the same thread.
 
-- [$0](https://support.google.com/mail/answer/7622010)
+**Cons**
+
+- **It only knows about email:** If they called you instead, the message still comes back.
+- **You write every follow-up:** Snooze reminds you and does nothing more.
+- **No view of your deals:** You can't see the value or stage of each quote.
+
+Start with Gmail if you send only a few quotes a week. If you find yourself snoozing the same email again and again, a tool that sends for you will be more help.
 
 ### 2. Less Annoying CRM
 
-**It reminds you.** Every morning, by email.
+- **Best for:** People who want one clear list of follow-ups every morning
+- **Pricing:** [One plan at $15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax, with a 30-day trial and no card
 
-You write "ring Karen, Thursday" on Karen's page. On Thursday morning there's one email with everyone you should talk to today. That's the product, more or less, and people adore it. One price, and a human on the phone when you're lost.
+Less Annoying CRM is a simple CRM for small businesses. Each customer has one page with their notes, emails, meetings and tasks. You add a task such as "Call about the fence quote on Thursday", and it appears in your daily email that morning.
 
-**Pros:**
+The company keeps the product small on purpose. There's one plan, and everyone can call or email the support team, even during the trial.
 
-- One email a day, one list
-- $15 and nothing else to choose
-- 30 days to try
+Here are Less Annoying CRM's main features:
 
-**Cons:**
+- **Daily email:** a list of the people to contact that day
+- **Tasks and reminders:** linked to each customer
+- **Email and calendar sync:** with Google and Outlook
+- **Pipelines:** follow each quote from start to finish
+- **Contact history:** notes, emails and meetings on one page
+- **Mobile app:** for iPhone and Android
 
-- Won't write to anybody for you
-- You type everything
-- Plain to look at
+**Pros**
 
-**Pricing (per user):**
+- **The daily list is easy to act on:** You don't have to open the CRM to know what's due.
+- **Simple pricing:** Every feature is included at $15.
+- **Support by phone:** Helpful if you haven't used a CRM before.
 
-- One plan: [$15/month](https://www.lessannoyingcrm.com/pricing), plus tax
-- 30-day trial, no card
+**Cons**
+
+- **It relies on your input:** You create each task yourself.
+- **Automatic sequences aren't listed:** Its pricing page only mentions email logging, so ask if you need more.
+- **Few reasons to stay if you grow quickly:** Larger teams may miss automation and detailed reports.
+
+Less Annoying CRM is a good fit for a small business that wants order without much setup. One person pays $15 a month. If you'd like follow-ups sent for you, look at Mixmax or Streak.
 
 ### 3. Streak
 
-**It writes for you,** from Gmail.
+- **Best for:** Gmail users who want automatic follow-ups and a list of open quotes
+- **Pricing:** [Free for email tools](https://www.streak.com/pricing). Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
 
-Send the quote, and tell Streak to follow up on day three and day ten if nobody replies. You can also see that Karen opened the quote four times on Sunday. Four times! Ring Karen.
+Streak adds a CRM to Gmail. Its mail merge can send your quote and then follow up on the days you choose, such as day 3 and day 10. By default, it stops when the person replies.
 
-**Pros:**
+It also tracks opens. If a customer returns to your quote several times over a weekend, Monday is a good day to call.
 
-- Inside Gmail
-- Shows who's reading
-- Free for tracking and small mail merges
+Here are Streak's main features:
 
-**Cons:**
+- **Mail merge:** 50 sends a day on Free and 1,500 on paid plans
+- **Automatic follow-ups:** included with mail merge on paid plans
+- **Email and link tracking:** on every plan
+- **Pipelines in Gmail:** from Pro
+- **Tasks and reminders:** from Pro
+- **Snippets:** reusable text, on every plan
 
-- Pipelines from $49
-- Gmail only
-- "Opened" isn't always a person
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Stays inside Gmail:** Quotes, replies and follow-ups are in one place.
+- **Shows interest:** Tracking helps you decide who to contact first.
+- **A helpful free plan:** You can use tracking and snippets without paying.
 
-- Free: [$0](https://www.streak.com/pricing) for Gmail tools, no pipelines
-- Pro: $49/month
-- Pro+: $69/month
-- Enterprise: $129/month
+**Cons**
+
+- **Paid plans start at $49:** That's a lot if you only need follow-ups.
+- **Gmail only:** Outlook users need another option.
+- **Opens can mislead:** Some email apps load messages automatically, so treat an open as a hint.
+
+Streak is worth $49 a month if you want follow-ups and a pipeline together. If you just need the emails, Mixmax starts at $29.
 
 ### 4. Mixmax
 
-**It writes for you,** and makes answering easy.
+- **Best for:** Making it easy for customers to answer
+- **Pricing:** [Free for 50 people a month](https://www.mixmax.com/pricing), then $29 per user a month for 100 people or $89 for 1,500, billed yearly, with a 14-day trial
 
-People don't answer because answering is work. So Mixmax lets you put the answer in the email: "Go ahead / Not yet / No thanks". Three buttons. Karen can do that with one thumb, while holding the dog.
+Mixmax also works in Gmail and sends a series of follow-ups until someone replies. What makes it useful for quotes is that customers can respond inside the email.
 
-**Pros:**
+You can add a poll with choices such as "Go ahead", "Not yet" and "No thanks". Selecting one takes a second on a phone, so you're more likely to get a clear answer.
 
-- One-tap answers
-- Follows up until they do
-- Free for 50 people a month
+Here are Mixmax's main features:
 
-**Cons:**
+- **Email sequences:** run until the person replies
+- **Polls:** collect an answer inside the email
+- **Booking times:** let customers choose a slot
+- **Tracking:** opens, clicks and replies
+- **Reminders:** when you haven't heard back
+- **CRM sync:** with Salesforce and HubSpot
 
-- Gmail only
-- Not a CRM
-- Costs by the number of people
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **One-click answers:** A busy customer can respond without writing anything.
+- **Every feature on every paid plan:** The price depends only on how many people you contact.
+- **Free to test:** 50 people a month covers about ten quotes a week.
 
-- Free: [$0](https://www.mixmax.com/pricing) for 50 people a month
-- $29/month for 100 people
-- $89/month for 1,500 people
-- 14-day trial
+**Cons**
+
+- **Free has limited features:** Check that it includes the ones you need before relying on it.
+- **It isn't a CRM:** You'll still need somewhere to keep customer details.
+- **Works in Gmail only:** That includes the sequences.
+
+Mixmax is the most affordable way here to automate follow-ups from Gmail. Many people sending ten quotes a week will fit in the free plan or pay $29 a month.
 
 ### 5. Salesflare
 
-**It notices for you.**
+- **Best for:** People who forget to set reminders
+- **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, billed yearly
 
-You don't have to remember to remember. Salesflare sees that you wrote, that Karen didn't answer, and that it's been a while, and puts her on your list. You never told it to. That's the part people pay for.
+Salesflare is a CRM that watches your conversations and tells you who to follow up with. It connects to your email and calendar, so it can see when you wrote to a customer and haven't heard back.
 
-**Pros:**
+You don't need to create a reminder for each quote, which is its main advantage over Gmail or Less Annoying CRM.
 
-- Works without setting reminders
-- Fills in contacts by itself
-- 30-day trial
+Here are Salesflare's main features:
 
-**Cons:**
+- **Automated reminders:** suggest who to contact next
+- **Automatic contact details:** from emails and signatures, on every plan
+- **Email and website tracking:** see when customers return
+- **Sidebar:** for Gmail, Outlook and LinkedIn, on every plan
+- **Pipelines:** with no hidden limits
+- **Multi-step email workflows:** from Pro
 
-- Email steps on Pro, $49
-- No free plan
-- One more app to check
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Reminders without setup:** Silent conversations come to your attention by themselves.
+- **Less typing:** Customer records mostly fill themselves in.
+- **30 days to try it:** That's long enough to follow several quotes to the end.
 
-- Growth: [$29/month](https://salesflare.com/pricing)
-- Pro: $49/month
-- Enterprise: $99/month, from 5 users
+**Cons**
+
+- **Automatic sequences need Pro:** They raise the price to $49.
+- **No free plan:** After the trial, the lowest price is $29.
+- **More than a reminder tool:** If you don't need a CRM, a simpler option costs less.
+
+Salesflare is a good choice if quotes slip by because you're busy. One person pays $29 a month for reminders, or $49 to have follow-ups sent automatically.
 
 ### 6. HubSpot
 
-**It reminds you for free, and writes for you at $100.**
+- **Best for:** Free follow-up tasks, with room for a larger team later
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional from $100 and Enterprise from $150
 
-The free version is a good list of people and tasks for two. Automatic follow-ups ("sequences") are on Professional. If you're only here for those, you'll find them cheaper above.
+HubSpot's free CRM gives you contacts, deals and tasks. You can add a follow-up task to each quote and see when someone opens your email.
 
-**Pros:**
+Automatic follow-ups, called sequences, are on Professional. They stop when a customer replies or books a meeting.
 
-- Free tasks and contacts
-- Sequences stop when they reply
-- Room for the whole company
+Here are HubSpot's main features for follow-ups:
 
-**Cons:**
+- **Tasks and deals:** on the free plan
+- **Email tracking:** a notification when someone opens your message
+- **Email templates:** save your best follow-ups
+- **Meeting links:** let customers choose a time
+- **Breeze:** an AI assistant that sums up a customer's history
+- **Sequences:** automatic emails and tasks, on Professional
 
-- A steep step up to Professional
-- A setup fee with it
-- Heavy for ten quotes a week
+**Pros**
 
-**Pricing (per seat):**
+- **A capable free plan:** Two people can manage quotes without paying.
+- **Sequences stop at the right time:** A reply or a booked meeting ends them.
+- **Grows with the company:** Marketing and support can join later.
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+**Cons**
+
+- **Automation is expensive:** The step from Starter to Professional is about $80 a seat.
+- **Onboarding fee:** Professional adds $1,500, paid once.
+- **Too large for this one job:** Ten quotes a week don't need a full platform.
+
+HubSpot's free plan is a good step up from Gmail Snooze if you also want a record of each deal. For automatic follow-ups alone, Mixmax and Streak cost less.
 
 ### 7. Close
 
-**It lines up your calls.**
+- **Best for:** Following up by phone
+- **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
 
-If your best follow-up is a phone call, Close makes the list: "Quoted, not spoken to for five days." You press call. You talk. The next one comes up. Ten quotes chased before the kettle's cold.
+Close is a CRM with a built-in phone. You create a list, such as customers who have a quote and haven't had a call for five days, and it updates itself as things change. Then you call through it one by one.
 
-**Pros:**
+If your customers respond better to a conversation, this can work faster than writing emails.
 
-- A list that fills itself
-- Call and text from the page
-- Good for people who hate typing
+Here are Close's main features:
 
-**Cons:**
+- **Calling and texting:** on every plan, billed by use
+- **Lead lists:** update as calls and replies come in
+- **Customer history:** every call, text and email on one page
+- **Workflows:** automatic emails, texts and tasks, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Chloe and AI agents:** AI help on every plan
 
-- Automatic emails on Growth, $99
-- Minutes on top
-- Too much for email people
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **A ready-made call list:** You always know who's next.
+- **Calls are recorded in the customer's history:** You can check what you agreed last time.
+- **Low cost for one person:** Solo includes calling for $9 a month plus usage.
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+**Cons**
+
+- **Automatic emails need Growth:** That's $99 a user.
+- **Usage charges:** Minutes and phone numbers are added to the bill.
+- **Less useful for email sellers:** You'd pay for a phone system you rarely use.
+
+Close is the best choice if a call is how you usually win the job. One person can start on Solo at $9, and two or more pay $35 each on Essentials.
 
 ### 8. Omniscient
 
-**It remembers *why*, and then writes for you.**
+- **Best for:** B2B sellers who want follow-ups based on the real conversation
+- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
 
-Most follow-ups are bad because they've got nothing to say. "Just checking in!" On what?
+[Omniscient](/) is an agentic CRM for companies that sell to other businesses. On every plan, workflows send follow-ups from your own mailbox and stop when someone replies.
 
-Otto's read the emails and the call notes. So he knows Karen liked the oak but was worried about her neighbor. His draft says: "Did you get a chance to talk to Tom next door? If he's worried about the height, we can go 20 cm lower on his side." A follow-up like that helps the customer.
+On Pro, its agent, Otto, also reads your emails and call notes and drafts follow-ups from them. Say a facilities manager liked your proposal but was worried about noise during installation. Otto's draft can answer that concern, which gives them a real reason to write back.
 
-He keeps going until there's an answer, and if it's "after Easter", he comes back after Easter. In truth, he's better with businesses than with fences. If you sell to companies, though, he's hard to beat.
-
-![Otto writes a follow-up in Omniscient](/assets/blog/product/otto-email-draft.webp "A follow-up with something in it")
+![Otto writes a follow-up in Omniscient](/assets/blog/product/otto-email-draft.webp "A follow-up based on what the customer asked")
 
 For quick follow-ups you write yourself, the Chrome extension puts your team's templates inside Gmail.
 
@@ -249,100 +297,97 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Specific drafts:** [Otto works from past conversations](/product/ask-ai/), so a follow-up can mention what matters to that customer, on Pro.
+- **Automatic follow-ups on the first plan:** [Outreach](/product/outreach/) is included from $39 and ends when someone answers.
+- **Dates are kept:** If a customer asks you to return after Easter, it's on their record for the team to see.
+- **Finds new customers too:** Lead lists are part of every plan.
+
+**Cons**
+
+- **Made for B2B:** If your customers are homeowners, a simpler tool is a better match.
+- **Drafts from call notes need Pro:** That's $139 a seat, with 1,500 contacts.
+- **No phone dialer:** Choose Close if you follow up by phone.
+- **No free plan:** There's a 14-day trial of Pro with 300 verified contacts and no card.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-follow-up-software&start=crm
 ```
 
-**Pros:**
-
-- [Writes from what was really said](/product/ask-ai/)
-- [Stops when they answer](/product/outreach/)
-- Comes back on the date they gave you
-
-**Cons:**
-
-- Made for selling to companies
-- Drafts from call notes need Pro, at $139
-- No phone dialer
-- No free plan
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
+Choose Omniscient if your deals involve several emails and meetings before a decision. One person pays $39 a month on Email, $79 on Multichannel with 1,000 contacts and LinkedIn, or $139 on Pro with call notes. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
 
 ## All 8 compared
 
 ```tools
-Tool | Domain | Reminds or writes? | Starts at | Best for
+Tool | Domain | Reminds or sends? | Starts at | Best for
 Gmail | gmail.com | Reminds | $0 | A few quotes a week
 Less Annoying CRM | lessannoyingcrm.com | Reminds | $15 | One list each morning
-Streak | streak.com | Writes | $0 | Seeing who's reading
-Mixmax | mixmax.com | Writes | $0 | One-tap answers
-Salesflare | salesflare.com | Notices | $29 | Forgetful people
-HubSpot | hubspot.com | Both, on Professional | $0 | Growing companies
-Close | close.com | Lines up calls | $35 | Phone people
-Omniscient | tryomniscient.com | Writes, with a reason | $39 | Selling to companies
+Streak | streak.com | Sends, from Pro at $49 | $0 | Follow-ups and a pipeline in Gmail
+Mixmax | mixmax.com | Sends | $0 | One-click answers
+Salesflare | salesflare.com | Reminds, and sends on Pro | $29 | Automatic reminders
+HubSpot | hubspot.com | Reminds, and sends on Professional | $0 | Growing companies
+Close | close.com | Lines up calls | $9 for one person | Phone follow-ups
+Omniscient | tryomniscient.com | Sends, with drafts from calls on Pro | $39 | B2B sales
 ```
 
-## When to follow up
+## When to follow up on a quote
 
-Nobody has a magic number. This is what we'd do with a quote.
+There's no perfect schedule, but this one is a reasonable starting point for most quotes. Adjust it when you see how your own customers respond.
 
 ```graphic
 kind: table
-# After the quote
-Day | Do this | Why
-Same day | Send it with one question | [+ A question gets an answer]
-Day 3 | Ring, or write something useful | [+ They've read it by now]
-Day 10 | Offer a smaller first step | [~ It may be too much money]
-Day 21 | Say goodbye, kindly | [+ This one often wakes people up]
-On their date | "You said after Easter" | [+ They'll be impressed]
+# A follow-up schedule for quotes
+Day | What to do | Why it helps
+Same day | Send the quote with one question | [+ A question is easier to answer than a price]
+Day 3 | Call, or email something useful | [+ They've probably read it by now]
+Day 10 | Offer a smaller first step | [~ The full price may be too much at once]
+Day 21 | Say you'll close the quote for now | [+ A clear ending often gets a reply]
+On their date | Mention what they told you | [+ It shows you listened]
 ```
 
-## Five to borrow
+## Five follow-up emails you can adapt
 
-Change the fence to whatever you sell.
+These examples are for a company that installs fences. Change the details to fit your work, and keep them about this short.
 
-1. **The useful one.** "I drew it with the gate on the left, as you'd said. Better?"
-2. **The easy one.** "Shall I keep the week of the 12th for you? Yes or no is fine."
-3. **The smaller one.** "If it's a lot at once, we could do the back this year and the side next."
-4. **The honest one.** "I can't tell if you're busy or if it's a no. Both are okay! Which is it?"
-5. **The goodbye.** "I'll put this away for now. If the fence falls over in a storm, you've got my number."
+1. **Add something useful.** "Here's an updated drawing with the gate on the left, as you asked. Does that work better?"
+2. **Ask an easy question.** "Would you like us to hold the week of the 12th for you? Yes or no is fine."
+3. **Offer a smaller step.** "If the full project is a lot at once, we could do the back this year and the side next year."
+4. **Ask for an honest answer.** "If you've decided to go another way, that's completely fine. Could you let us know either way?"
+5. **Close the quote politely.** "We'll close this quote for now. If you'd like to pick it up later, reply to this email and we'll update the price."
 
-Notice what's missing. No "just". No "circling back". No "per my last email", which has never once made a friend.
+Each one gives the customer something to respond to. A message that only says "checking in" is harder to answer, because it doesn't ask for anything.
 
-## When it's time to stop
+## When to stop following up
 
-When they say no. When they've had four from you with no answer. When you're only writing because the software told you to.
+Stop when someone says no, and after about four messages without a reply. Tell them you're closing the quote, as in the last example. It's considerate, and it leaves the door open if their plans change.
 
-And tell them you're stopping! It's polite, and it's a strange fact of life that people miss you the moment you leave.
+If someone gives you a later date, respect it. Set a reminder for that day and leave them in peace until then.
 
-## Conclusion
+## Which follow-up tool should you choose?
 
-Try Gmail's Snooze this week. It's free and it might be enough. If you ignore it, let something write for you: Mixmax or Streak in Gmail, and Close if you phone.
+Try Gmail Snooze this week, because it's free and may be all you need. If you want a clear daily list, choose Less Annoying CRM. Mixmax is the simplest way to send follow-ups automatically, and Streak adds a pipeline. Salesflare notices silent conversations for you, and Close is the best fit for phone calls.
 
-If you sell to companies and you'd like your follow-ups to have something to say, [Otto's good at that](/product/outreach/).
+If you sell to businesses and want each follow-up to reflect the conversation, see how [outreach works in Omniscient](/product/outreach/).
+
+Whichever tool you pick, start with the quotes you've already sent. Choose five that have gone silent and send each one a short, helpful message today. There's a good chance someone has been meaning to get back to you.
 
 **Read more:** [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) and [HubSpot review](/blog/hubspot-crm-review/).
 
 ```faq
 Q: What is follow-up software?
-A: Software that reminds you to contact people who haven't answered, or contacts them for you with emails that stop when they reply.
+A: It's software that reminds you to contact people who haven't answered, or contacts them for you with emails that stop when they reply.
 
-Q: How do I follow up without being annoying?
-A: Bring something new each time, ask one easy question, leave a few days between, and stop after about four.
+Q: How do you follow up without being annoying?
+A: Bring something useful each time, ask one easy question, leave a few days between messages and stop after about four.
 
 Q: Can Gmail follow up automatically?
-A: Gmail can bring an email back to you with Snooze. To send follow-ups by itself, it needs an add-on such as Mixmax or Streak.
+A: Gmail's Snooze can bring an email back to your inbox as a reminder. To send follow-ups automatically, add a tool such as Mixmax or Streak.
 
-Q: How long should I wait before following up on a quote?
-A: About three days. It's enough time to read it and not enough to forget you.
+Q: How long should you wait before following up on a quote?
+A: About three days works well for most quotes. It gives the customer time to read it while the conversation is still fresh.
 ```
 
 ```cta
-Karen's still thinking about the fence. Go on, ask her.
+Give every customer a follow-up that fits the conversation. Try Omniscient free for 14 days.
 ```

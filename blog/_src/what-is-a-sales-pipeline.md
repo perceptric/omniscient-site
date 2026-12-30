@@ -7,39 +7,35 @@ type: how-to
 topic: crm
 summary: "What a sales pipeline is, the stages most teams use, an example with real sums, and how to build your own in an afternoon."
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 # What Is a Sales Pipeline? Stages, Examples and How to Build One
 
-Ask someone in sales how things are going and they'll say "good, lots of interest".
+When your open deals are spread across an inbox, a notebook and a few chats, it's hard to know which one needs you today. A sales pipeline brings them together, so you can see where each deal stands and plan your next step.
 
-Ask them which deal they should call today, and it gets very quiet.
-
-It's not that they don't know. The answer is just spread across an inbox, a notebook, and that one chat at a trade show. A sales pipeline puts it all in one place, so you can look at it on a Tuesday morning and know what to do.
-
-In this post, I'll explain what a sales pipeline is, which stages to use, and how to build your own. You can have one by the end of the day.
+This guide explains what a sales pipeline is, which stages to use and how to work out what your open deals are likely to bring in. Then you'll build your own in five steps, which you can do in an afternoon.
 
 ## What is a sales pipeline?
 
-**A sales pipeline is a list of all your open deals, sorted by the step each one has reached, from first contact to signed.** It shows you how many deals you have, what they're worth, and which ones need you next.
+**A sales pipeline is a list of all your open deals, sorted by the step each one has reached, from first contact to signed.** It shows you how many deals you have, what they're worth, and which ones need attention next.
 
-Most of the time, it's a board. Every column is a stage and every card is a deal. As things move along, you drag the card to the right:
+Most pipelines are shown as a board. Each column is a stage and each card is a deal. As a deal moves forward, you drag its card to the right:
 
 ![A pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "A pipeline board in Omniscient: one card per deal, one column per stage")
 
-It doesn't have to be fancy. A spreadsheet works, and so do sticky notes on a wall. You just need four things for each deal:
+You can start with a spreadsheet or even a whiteboard. Whatever you use, record four things for each deal:
 
 - **Who** the buyer is
 - **How much** it's worth
-- **When** you think it'll close
+- **When** you expect it to close
 - **What happens next**, with a date
 
-Most people skip the last one, and it's the one that matters most. "Follow up" isn't a next step, by the way. "Call them on Thursday about the start date" is.
+The last one is easy to skip, and it does the most to keep a deal moving. It helps to be specific. "Follow up" doesn't tell you what to do, while "Call them on Thursday about the start date" does.
 
 ## What are the stages of a sales pipeline?
 
-Every company has its own names for these. But for most teams that sell to other businesses, it comes down to six:
+Companies use different names, but most teams that sell to other businesses follow these six stages:
 
 ![Six sales pipeline stages: lead, qualified, demo, proposal, negotiation and won, each with the thing the buyer has done to get there](stages.svg "What the buyer has done at each stage")
 
@@ -47,22 +43,22 @@ Every company has its own names for these. But for most teams that sell to other
 |---|---|---|
 | Lead | Shown some interest, or looks like someone you'd sell to | Get a first conversation |
 | Qualified | Told you about a problem you can solve | Find out who decides, and when |
-| Demo | Seen what you sell | Show them the two things they care about |
+| Demo | Seen what you sell | Show them the features that solve their problem |
 | Proposal | Asked for a price and got it | Answer their questions |
-| Negotiation | Said yes, more or less | Sort out the terms and the paperwork |
-| Won or lost | Signed, or said no | Hand over nicely, or write down why |
+| Negotiation | Agreed in principle | Settle the terms and the paperwork |
+| Won or lost | Signed, or said no | Hand over to the delivery team, or record the reason |
 
-Take another look at the middle column. Every stage is something the **buyer** did.
+Notice that the middle column describes something the **buyer** did at every stage.
 
-This is where a lot of pipelines go wrong. People make stages like "emailed" and "called twice", which are things the seller did. And you can call someone twice who has zero plans to buy anything.
+A common slip is to name stages after the seller's work, such as "emailed" or "called twice". You can call someone twice without them having any plan to buy, so those stages say little about how close a deal is. Stages based on the buyer's actions give you a more accurate picture.
 
-You don't need all six either. Four is fine if your sales are simple.
+You may not need all six. If your sales are simple, four stages can be enough.
 
 ## Sales pipeline example
 
-Let's do some math, but the easy kind. Say you sell scheduling software to dentists. A customer pays you $6,000 a year, and you have 28 open deals.
+Say you sell scheduling software to dentists. A customer pays you $6,000 a year, and you have 28 open deals.
 
-You look at last year and see how often deals from each stage ended up closing. Then you multiply that by what's sitting in each stage now:
+You look at last year's records to see how often deals from each stage ended in a sale. Then you multiply that rate by the value sitting in each stage now:
 
 | Stage | Deals | Value | Usually close | Likely sales |
 |---|---|---|---|---|
@@ -72,112 +68,100 @@ You look at last year and see how often deals from each stage ended up closing. 
 | Proposal | 3 | $18,000 | 60% | $10,800 |
 | **Total** | **28** | **$168,000** | | **$36,000** |
 
-So your pipeline is "worth" $168,000, but you should probably expect about $36,000. That's six customers.
+The deals add up to $168,000, but based on last year, you can expect about $36,000. That's six customers.
 
-If you were hoping for ten, you now know that you're short. And you know it early, while there's still time to go find more leads. That's really the whole point.
+If your goal was ten, you now know you're short, and you know it early enough to find more leads. That early warning is one of the most useful things a pipeline gives you.
 
-That last column is called a **weighted pipeline**, in case someone brings it up in a meeting. If you're new and don't have last year's numbers, skip it. Count how many deals leave each stage for three months and you'll have your own.
+The total in the last column is called a **weighted pipeline**, because each deal's value is weighted by its chance of closing. If you don't have last year's numbers yet, leave this step out. Count how many deals leave each stage for three months, and you'll have your own rates to use.
 
 ## Sales pipeline vs sales funnel
 
-People mix these up all the time, and honestly, nobody's going to correct you. But there's a small difference.
+The two terms are often used for the same thing, but they answer different questions.
 
-A **pipeline** is about single deals. What should I do about this customer today?
+A **pipeline** is about individual deals. It answers "What should we do about this customer today?"
 
-A **funnel** is about the whole crowd. Out of 100 people who visit our website, how many end up buying?
+A **funnel** is about the whole group. It answers "Out of 100 people who visit our website, how many end up buying?"
 
-You'd look at your pipeline every morning and your funnel maybe once a month.
+You'd usually check the pipeline every day to plan your work, and the funnel about once a month to see where people drop out.
 
 ## How to build a sales pipeline
 
-Okay, let's build one. You already have most of what you need.
+You already have most of what you need in your inbox and your recent sales. These five steps turn it into a pipeline.
 
 ### 1. Write down your last five sales
 
-What happened between the first hello and the signature? Go through five customers and write down the steps. You'll see the same few moments every time. Maybe they always want to talk to one of your other customers before they sign. If so, that should be a stage.
+Take five recent customers and list what happened between the first conversation and the signature. You'll usually see the same few moments each time. If buyers often ask to speak to one of your other customers before they sign, for example, that could be a stage of its own.
 
 ### 2. Turn those into stages
 
-Aim for four to six. For each one, finish this sentence: "A deal is here when the buyer has..."
+Aim for four to six stages. For each one, finish this sentence: "A deal is here when the buyer has..."
 
-If you and your coworker would finish it differently, keep working on it until you don't.
+Ask a colleague to finish the same sentence. If your answers differ, adjust the wording until you agree, so that everyone moves deals in the same way.
 
 ### 3. Add every open deal
 
-Yes, even the awkward ones. Go through your sent emails from the last 60 days, because that's where the forgotten deals are hiding.
+Go through your sent emails from the last 60 days, because that's where you're most likely to find deals that have slipped out of sight.
 
-Give each one an amount, a close date, and a next step. Rough numbers are fine. You can fix a rough number, but you can't do much with a blank.
+Give each deal an amount, a close date and a next step. Estimates are fine at this point. You can correct a rough number later, and it's more useful than an empty field.
 
-### 4. Take out the ones that aren't real
+### 4. Remove the deals that aren't active
 
-We all have these. The nice person who says "maybe next year" every single year. The big company that never answered your third email.
+Some deals on your list have probably stopped. Examples are a contact who has said "maybe next year" for several years, or a company that never answered your third email.
 
-Mark them as lost, or put them on a list for six months from now. It stings a little to see your total drop, but at least now you can trust it.
+Mark these as lost, or put them on a list to revisit in six months. Your total will drop, and that can feel discouraging at first. The number you're left with is one you can plan around.
 
 ### 5. Check it once a week
 
-Block 20 minutes. For each deal, ask yourself:
+Set aside 20 minutes and ask three questions about each deal:
 
 - Did anything happen since last week?
 - Is there a next step with a date?
-- Do I still believe the close date?
+- Is the close date still realistic?
 
-If nothing has moved in two weeks, pick up the phone.
+If a deal hasn't moved in two weeks, try calling. A short conversation often tells you more than another email.
 
-Then take a step back and look at the shape of the whole thing. It tells you a lot:
+Then look at how your deals are spread across the stages. The shape can point to where you need to put your effort:
 
 ```graphic
 kind: rows
 # What the shape of your pipeline is telling you
 Lots of leads, few demos | [~ Check your leads] | You may be talking to companies that don't need you yet
-Lots of demos, few proposals | [~ Check the demo] | People like it, but they don't see it fixing their problem
-Lots of proposals, few wins | [~ Check who decides] | The person who signs may not have been in the room
+Lots of demos, few proposals | [~ Check the demo] | Buyers may not see how it fixes their problem
+Lots of proposals, few wins | [~ Check who decides] | The person who signs may not have been in the meeting
 Busy on the right, empty on the left | [- Prospect now] | A quiet month is one sales cycle away
 Steady at every stage | [+ Carry on] | Keep adding leads at the same pace
 ```
 
-The one to watch out for is "busy on the right, empty on the left". It feels amazing right now. Next month won't.
+"Busy on the right, empty on the left" is the easiest pattern to miss, because sales look strong while it's happening. Keep a little time for finding new leads even in a busy month, and you'll avoid a gap later.
 
 ## Which numbers should you track?
 
-You don't need a big dashboard. I'd look at these four once a month:
+Four numbers, checked once a month, are enough for most small teams:
 
-1. **Open deals:** Is it going up or down?
-2. **Average deal size:** If it's shrinking, find out why.
-3. **Win rate:** Deals you won, divided by all the deals that ended. If you won 6 and lost 18, that's 6 ÷ 24, so 25%.
-4. **Days to close:** From the first conversation to the signature. If a deal is taking twice as long as usual, another email probably won't fix it.
+1. **Open deals:** Is the count going up or down? A falling count is an early sign that you need more leads.
+2. **Average deal size:** If it's shrinking, look at whether you're giving more discounts or attracting smaller buyers.
+3. **Win rate:** Divide the deals you won by all the deals that ended. If you won 6 and lost 18, that's 6 ÷ 24, or 25%.
+4. **Days to close:** Count from the first conversation to the signature. If a deal is taking twice as long as usual, ask the buyer what's holding it up.
 
 ## How to keep it up to date
 
-This is the hard part. Everyone starts out motivated, and by week three the board is half wrong. Nobody likes updating it.
+Keeping a pipeline current is harder than building one, because updates are easy to put off on a busy day. Two habits help. Write down the next step while you're still on the call, when the details are fresh. And keep everything in one place, so you never have to work out which version is right.
 
-Two things help. Write down the next step while you're still on the call. And use one place for everything, not a spreadsheet plus a notebook plus your memory.
-
-You can also let software do it. That's a big part of what we built [Omniscient](/product/agentic-crm/) for (it's our own CRM, so I'm a little biased). On the Pro plan, it reads your call notes and suggests the new stage, amount, or next step. You can also see what the buyer said. Here are two suggestions on a deal:
+Software can take on some of this work. Many CRMs show your deals on a board, and some suggest updates from your conversations. [Omniscient](/product/agentic-crm/), an agentic CRM for B2B teams, is one of them. On its Pro plan, it reads your call notes and suggests the new stage, amount or next step, with the buyer's words next to it. Here are two suggestions on a deal:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
-If it's just you and ten deals, stick with a spreadsheet for now. It's free and it works. When a second person joins or things start slipping, check out our list of the [best CRMs for startups](/blog/best-crm-for-startups/).
+If you sell alone and have about ten deals, a spreadsheet will do the job at no cost. Once a second person joins, or deals start to slip, compare the [best CRMs for startups](/blog/best-crm-for-startups/).
 
-## So, where do you start?
+## Where to start
 
-With your sent folder. Go back 60 days and write down every conversation that never got an ending. I'd bet you'll find two or three deals you completely forgot about.
+Start with your sent folder. Go back 60 days and write down every conversation that didn't reach a clear yes or no. You may well find a few deals that are still worth a call.
 
-Put those on a board, give each one a next step, and you have a sales pipeline. The rest is just looking at it every week and being honest about what you see.
+Put them on a board, give each one a next step and a date, and you have a working sales pipeline. From there, a short weekly check keeps it accurate. We hope it makes your next Monday morning easier to plan.
 
 ```faq
 Q: What are the stages of a sales pipeline?
 A: Most teams use lead, qualified, demo, proposal, negotiation, and won or lost. Four to six is plenty. Name each one after something the buyer did, so everyone on your team moves deals the same way.
 Q: What is the difference between a sales pipeline and a sales funnel?
 A: A pipeline shows single deals and what to do next with each one. A funnel shows how many people make it from one step to the next. Use the pipeline to plan your day and the funnel to plan your marketing.
-Q: How many deals should be in a sales pipeline?
-A: Work backward from your goal. If you need 5 new customers and you win one deal out of four, you need about 20 real deals. Add a few more if yours tend to slip.
-Q: How often should you update your sales pipeline?
-A: Update a deal whenever something happens, and go through all of them once a week. If a deal hasn't changed in two weeks, call them or be honest about whether it's still alive.
-Q: Do I need a CRM to manage a sales pipeline?
-A: No. A spreadsheet is fine while you have a few deals and one person selling. A CRM starts to help when the emails and calls pile up, or when a second person talks to the same customers.
-```
-
-```cta
-Put your open deals on one board and see what needs you next.
-```
+@@REST@@
