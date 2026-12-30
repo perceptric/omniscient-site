@@ -88,6 +88,17 @@ With one of those details, you have a lead you can follow up. Record it the same
 
 A lead ad has a short form inside the app. People tap the ad, check their details, which are often filled in already, and send the form. You don't need a website for it.
 
+```tree
+# Is it time to pay for a lead ad?
+Has a post already brought real inquiries?
+  No: Keep posting answers to buyers' questions
+  Yes: Have you run an ad for two weeks yet?
+    No: Start with one small ad
+    Yes: Did the orders cover its cost?
+      Yes: Raise the budget
+      No: Change the offer or the question
+```
+
 Lead ads can bring in names quickly. The risk is that a form this easy also attracts people who aren't serious buyers. These steps improve the quality:
 
 ```steps

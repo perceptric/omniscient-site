@@ -109,6 +109,19 @@ Say your searches give you eleven possible speakers. Pick the best four and find
 
 Then use the best route you have: a shared contact, a group you're both in, an email address on the hospital's website, or a connection request with a short note. A free account only includes three of those notes a month, so save them for people you can't reach any other way.
 
+```tree
+# Find the best way to reach someone
+Do you share a contact?
+  Yes: Ask for an introduction
+  No: Are you in the same group?
+    Yes: Mention the group when you write
+    No: Is their email on the company website?
+      Yes: Send a short email
+      No: Connection request with a note
+```
+
+Whichever route you choose, a message like this works well:
+
 > Hello Marie, I'm putting together a day for hospital engineers in Lyon in June. I read your article on ventilator spares and would love to have you speak about it. May I send you the details?
 
 The message is short, it mentions her work, and she can answer in one word.

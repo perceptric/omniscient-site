@@ -123,6 +123,16 @@ These habits make a reply more likely:
 
 Some people don't accept messages from accounts they don't follow, so tell them in public that you've sent one.
 
+Later, some conversations will need more room than X offers. This is a simple way to decide where to continue:
+
+```graphic
+kind: rows
+# Where to continue the conversation
+Someone asks a question you can answer | [= Public reply] | Give the full answer, so others can read it too
+You've each written two or three replies | [= Private message] | Mention the public conversation and ask one question
+They need details, a file or a price | [+ Email or a call] | Offer it in your message and let them choose
+```
+
 It's best to write each message yourself. A tool that sends the same text to 500 people is likely to annoy them, and it can put your account at risk. Read X's current rules on automation before you connect any tool to it.
 
 ## A 20-minute daily routine

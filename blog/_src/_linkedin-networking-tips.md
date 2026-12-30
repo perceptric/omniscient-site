@@ -122,6 +122,18 @@ Ask each person first, so nobody feels put on the spot.
 
 ## Keep in touch
 
+Most lasting contacts grow through a few small steps. Here's how the tips fit together after you meet someone at an event:
+
+```graphic
+kind: rows
+# From a first meeting to regular contact
+Within a day or two | [= Connect] | Add a note that says where you met
+When they accept | [= Say thanks] | Send one line and one easy question
+When they post | [= Comment] | Add a detail or a question, if you have one
+When they have news | [= Write] | Send a personal sentence about it
+When you meet someone they should know | [+ Introduce] | Ask both people first
+```
+
 ### 14. Check the Catch up tab once a week
 
 Go to **My Network** and open **Catch up**. It shows job changes, hiring, work anniversaries and birthdays. New jobs are often the most useful, because the person may be building a team or choosing new suppliers.

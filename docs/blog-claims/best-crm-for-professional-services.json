@@ -175,6 +175,12 @@
       "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Forecast view: your expected revenue by stage, from Growth; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

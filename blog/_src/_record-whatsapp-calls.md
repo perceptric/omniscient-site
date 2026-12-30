@@ -27,15 +27,21 @@ The simplest approach is to ask every time, wherever the other person is. It onl
 
 > "Do you mind if I record this? I want to get the measurements right, and I'll send you the summary."
 
-Wait for a yes. Once the recording is running, ask again so the answer is on it: "Thanks. I've started recording. Is that still okay with you?"
+Wait for a yes. Once the recording is running, ask again so the answer is on it: "Thanks. The recording is on now. Is that still okay with you?"
 
 If they say no, don't record, even for your own notes. You can use the fourth method below, which works without a recording.
 
-Businesses should also settle three things in advance:
+If you record for a business, settle three things in advance:
 
-- **What the recording is for.** Tell the customer, and keep to it. If you said it's to get the order right, you'd need to ask again before you use it for training.
-- **How long you'll keep it.** Choose a date, and delete the file on that day.
-- **Which rules apply to your industry.** For banks, insurance, health or anything involving employees, talk to a lawyer before you record anyone. This page isn't legal advice.
+```graphic
+kind: rows
+# Decide this before your first recording
+What the recording is for | [= Purpose] | Tell the customer and keep to it. Ask again before you use it for something else, such as training
+How long you'll keep it | [= End date] | Choose a date, and delete the file on that day
+Which rules apply to your industry | [= Legal check] | Talk to a lawyer first if you work in banking, insurance or health, or if employees are involved
+```
+
+This page isn't legal advice, so look up the official rules for the places you call.
 
 ## 4 Ways, Side by Side
 
@@ -58,7 +64,7 @@ WhatsApp has a calling service for businesses that works inside other companies'
 ```steps
 1. Turn on calls: In respond.io, open Workspace Settings, then Channels. Click Manage next to your WhatsApp channel, go to WhatsApp Calls and switch it on.
 2. Take the call: It shows up in the inbox, where one person answers.
-3. Ask for permission: "Is it okay if I record this?"
+3. Ask for permission: "Is it okay to record this call?"
 4. Record: If call recording is on in your account, a record button appears once the call is answered.
 ```
 
@@ -137,6 +143,8 @@ If a recording stays on one person's phone, nobody else can use it when they're 
 - Delete it on the date you chose.
 
 A CRM is a good place for the summary. [Omniscient](/), for example, keeps [WhatsApp chats](/product/whatsapp/) from your WhatsApp Business number on the customer's record. A written summary like the one above then sits next to your emails and [meeting notes](/product/meetings/), where the whole team can see it. Omniscient doesn't record WhatsApp calls and has no phone built in, so if you need the recording itself, choose a tool like respond.io.
+
+![A company record in Omniscient](/assets/blog/product/company-record.webp "A company record in Omniscient, where the team can find what was agreed")
 
 ## Conclusion
 

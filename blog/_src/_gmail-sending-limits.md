@@ -81,6 +81,17 @@ Write down the last person who received it before you do anything else. That way
 
 Start with the first option and move down the list as your needs grow.
 
+```tree
+# Which way of sending fits your list?
+Who are you writing to?
+  The same club or team each time: A Google Group
+  Customers: How often do you write to all of them?
+    Every month: A newsletter tool
+    Now and then: Do you have a paid plan with mail merge?
+      Yes: Gmail mail merge
+      No: Separate emails over several days
+```
+
 ### 1. Spread the emails over several days
 
 Sending to 620 customers over three days comes to about 207 a day, which fits a free account. The replies arrive over three days too, so you have more time to answer them.

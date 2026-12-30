@@ -175,6 +175,12 @@
       "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-three",
+      "claim": "Three Omniscient Email seats cost $117 a month billed yearly",
+      "status": "math",
+      "evidence": "3 x $39 = $117, https://tryomniscient.com/pricing/"
     }
   ]
 }

@@ -202,6 +202,17 @@ One short apology is enough. Then the message can move straight to the thing the
 
 Two follow-ups are usually enough for someone you don't know. Leave about a week between them, and add something new each time so there's a reason to read it.
 
+Here's how the messages could fit together after someone accepts your request:
+
+```graphic
+kind: rows
+# A simple schedule after they accept
+First message | [= Day 1] | Choose one of templates 6 to 9
+Follow-up | [= About a week later] | Template 14 if you have something new to add, or 15 for a quick answer
+Last message | [= A week after that] | Template 16, then stop
+A fresh start | [+ When there's news] | Templates 10 to 12, once they change jobs, grow or post about a problem
+```
+
 ### 14. Add a new piece of information
 
 **Template**

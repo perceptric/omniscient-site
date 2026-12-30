@@ -73,6 +73,12 @@
       "claim": "The $10,000 is one payment, due at signature",
       "status": "supported",
       "evidence": "https://www.monaco.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-batch",
+      "claim": "Otto returns leads in batches of up to 50, and you choose who to add",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
     }
   ]
 }

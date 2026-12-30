@@ -43,6 +43,19 @@ kind: rows
 5. A merged contact | [= Everywhere] | Two people combined into one, under the other name
 ```
 
+If you know what happened, this shows you where to start:
+
+```tree
+# Match what you see to the place to check
+What do you notice?
+  Their address appears as you type in Gmail: Other contacts
+  They're on your phone but not on your computer: Phone or SIM card
+  They were in your contacts and now they're gone: Did you merge duplicates recently?
+    Yes: Look for the merged contact
+    No: Check the Trash
+  They've never been in this account: Your other Google account
+```
+
 ### 1. Other contacts
 
 Google saves the addresses of people you email and keeps them apart from the contacts you've added yourself. On a computer, open Google Contacts and click **Other contacts** on the left. Phones don't show this list, so someone you've seen on your computer can seem to be missing on your phone.

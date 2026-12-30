@@ -147,6 +147,19 @@ If customers have already placed orders and you need money for equipment or stoc
 
 Think about your long-term plan too. Angels earn their return when a company is sold or grows a lot. If you'd like to build a profitable business that stays small, say so early. It's a good plan, but an angel's money probably won't suit it.
 
+This guide can help you choose where to look for money first:
+
+```tree
+# Which kind of funding fits your plan?
+What do you need the money for?
+  Equipment or stock for orders you already have: Bank loan or customer deposit
+  Building the company: How large do you want it to become?
+    Profitable and small: Keep your ownership
+    Much larger, with a possible sale: What would help you most?
+      Industry contacts and advice: B2B angel
+      More money in later rounds: Venture fund
+```
+
 ## Conclusion
 
 Start by naming the one thing your team is missing, whether that's sales experience, industry knowledge or someone who has built a company before. Then ask your three best customers who they'd want on your side.

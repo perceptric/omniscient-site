@@ -31,6 +31,19 @@ Import a CSV file | [+ Yes] | [+ Yes] | [+ Yes]
 
 "Use classic" means that Microsoft's guide for the task is written for classic Outlook. If your company has moved you to new Outlook, classic may still be installed. Press Start, type Outlook and look for **Outlook (classic)**, or ask your IT team.
 
+If you're not sure which method you need, start with what your coworker will do with the contacts:
+
+```tree
+# Choose how to share your contacts
+Do they need a list that stays current?
+  Yes: Do you both have Exchange accounts?
+    Yes: Share a folder from classic Outlook
+    No: Export a CSV file
+  No: How many contacts do they need?
+    A few: Send contact cards
+    The whole list: Export a CSV file
+```
+
 ## Share a Contacts Folder in Classic Outlook
 
 Say you work in a property management office with six people. Most of the contractor, tenant and owner contacts are in one colleague's Outlook, and she retires in May. If she shares her folder now, everyone sees the same list, including any corrections she makes.

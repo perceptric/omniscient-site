@@ -25,15 +25,15 @@ These are the best places to start:
 
 ## Where do your social media leads come from?
 
-People can reach you in three ways, and few CRMs handle all of them well. Work out which one is busiest for you before you compare tools:
+People can reach you in three ways, and many CRMs handle only one or two of them. Work out which one is busiest for you before you compare tools:
 
 ```graphic
 kind: cards
 # Three ways social media leads arrive
 > Start with the one you get the most of
 mail | DMs | People expect a quick answer, while they're still looking at your post. | [= Kommo, HighLevel, respond.io]
-person | Comments | The question is public and easy to miss among the others. | [= Kommo]
-doc | Ad forms | You have a name and an email, so there's a little more time to reply. | [= Kommo, Zoho CRM, Omniscient]
+person | Comments | The question is public and easy to miss among the others. | [= Kommo, HighLevel]
+doc | Ad forms | You have a name and an email, so there's a little more time to reply. | [= Kommo, Zoho CRM, HubSpot, HighLevel, Omniscient]
 ```
 
 If you only run ads with a form, you can skip the chat tools. If most people write to you on Instagram, make sure the CRM can read Instagram messages before you look at anything else.
@@ -41,7 +41,7 @@ If you only run ads with a form, you can skip the chat tools. If most people wri
 ## What to look for in a CRM for social media
 
 - **The networks you use:** Some products say "social media" and only mean Facebook. Look for each of your networks by name.
-- **Comments as well as DMs:** Many tools handle messages, and far fewer handle comments.
+- **Comments as well as DMs:** Check for each one separately, because a tool can handle messages and leave out comments.
 - **A shared view:** When several people answer, everyone needs to see who has already replied.
 - **What happens after the chat:** You'll need a stage, a price and a follow-up date to turn a conversation into an order.
 - **How you're charged:** The price may be per person, one flat fee, or based on how many people you chat with. With the last kind, a popular post can raise your bill.
@@ -53,18 +53,18 @@ The table shows what each tool catches, and what three people would pay:
 ```tools
 Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
 Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/pricing/) | Selling in DMs
-HubSpot | hubspot.com | With its marketing plan | Through Zapier | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
-HighLevel | gohighlevel.com | DMs | Through Zapier | [$97](https://www.gohighlevel.com/pricing) | Local businesses
+HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
+HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
 Omniscient | tryomniscient.com | No | Facebook, Instagram | [$117](/pricing/) | Finding business buyers
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
 folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
-Pipedrive | pipedrive.com | Not listed | Through Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
+Pipedrive | pipedrive.com | Not listed | Through Zapier or Outfunnel | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
 ![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $117](/assets/blog/best-crm-for-social-media/three-people.svg)
 
-Zapier, which appears several times above, is a separate tool that passes information between apps. It's easy to set up, but it may be an extra bill.
+Zapier and Outfunnel, which appear in the table, are separate tools that pass information between apps. They may be an extra bill.
 
 ### 1. Kommo
 
@@ -73,7 +73,7 @@ Zapier, which appears several times above, is a separate tool that passes inform
 
 Kommo is a CRM built around chat. Every conversation is linked to a card on a sales board, so the messages, the customer's details and the stage of the order stay together.
 
-It's also the strongest tool here for comments. When someone asks "how much?" under your video, Kommo can send them a private message automatically. It can do the same when people reply to your story.
+Comments are a particular strength. When someone asks "how much?" under your video, Kommo can send them a private message automatically. It can do the same when people reply to your story.
 
 It covers Instagram, Messenger, TikTok, WhatsApp and Telegram. Check how many accounts you need, because Base includes one Instagram account and one WhatsApp number, plus one more channel for each person you add.
 
@@ -113,7 +113,7 @@ Kommo is the first tool to try if people buy from you on Instagram or TikTok. Th
 
 HubSpot is a CRM with separate marketing software on top, and its social tools are in the marketing part. They publish to Facebook, Instagram, LinkedIn, TikTok, Reddit and X, then show the visits, leads and customers each post produced. That's valuable if you invest a lot in social media and need to see what it returns.
 
-The plan makes a big difference here. The social tools need Marketing Hub Professional, which is a much larger purchase than the CRM. On Free or Starter, you'd use HubSpot as a regular CRM, with a website form that you link to from your bio.
+The plan makes a big difference here. The social tools need Marketing Hub Professional, which is a much larger purchase than the CRM. On Free or Starter, you'd use HubSpot as a regular CRM, with a website form that you link to from your bio. Every plan can also connect to your Facebook ad account and bring in the people who fill in a lead form.
 
 Here are HubSpot's main features:
 
@@ -131,12 +131,13 @@ Here are HubSpot's main features:
 
 - **Connects posts to customers:** You can see which content brought in sales, as well as views and likes.
 - **Six networks in one planner:** Your team can publish to all of them from the same screen.
+- **Facebook lead forms on every plan:** Leads from your ads sync to the CRM without a connector.
 - **Free CRM for two:** You can organize contacts and deals before you commit to the marketing plan.
 
 **Cons**
 
 - **Social tools need a bigger plan:** They start on Marketing Hub Professional, and aren't part of Free or Starter.
-- **Lead ads need a connector:** The free and Starter CRM can receive Facebook lead forms through Zapier, which may be another cost.
+- **Automatic follow-ups cost more:** Sequences need Sales Hub Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **More software than a small shop needs:** Much of its value comes when a marketing team uses it daily.
 
 HubSpot is a strong choice for a company with a marketing team and a budget to match. Three people pay $60 a month on Starter, before any social tools. A small business that sells through messages should look at Kommo or Zoho first.
@@ -150,6 +151,8 @@ HighLevel brings texts, Messenger, Instagram DMs, WhatsApp and website chat into
 
 If you miss a call, it can text the person to say you'll call back, which gives them a reason to wait for you. You can also schedule social posts, and the price stays the same when you hire someone.
 
+Comments are covered too. A workflow can start when someone comments on your Facebook or Instagram post and answer them by DM. HighLevel's help pages say that DM has to go out within 7 days of the comment.
+
 It's a broad product that's also sold to marketing agencies, so expect menus and settings that don't apply to a small business.
 
 Here are HighLevel's main features:
@@ -159,7 +162,8 @@ Here are HighLevel's main features:
 - **Social planner:** write and schedule your posts
 - **CRM and pipelines:** keep track of each lead
 - **One price:** you don't pay per person
-- **Lead ads:** connect Facebook forms through Zapier
+- **Lead ads:** connect your Facebook page, and new form entries go into the CRM
+- **Comment automation:** answer Facebook and Instagram comments from a workflow
 - **Free trial:** 14 days
 
 **Pros**
@@ -171,18 +175,18 @@ Here are HighLevel's main features:
 
 **Cons**
 
-- **Setup takes a few days:** Channels, pipelines and automatic messages all need configuring.
+- **Setup takes time:** Channels, pipelines and automatic messages all need configuring.
 - **Extra features to work around:** Many of its tools are meant for agencies.
-- **Facebook forms need Zapier:** Lead ads don't come in without that connection.
+- **Form fields need matching:** You have to map each Facebook form to the CRM first, or lead details may not arrive correctly.
 
-HighLevel is worth $97 a month for a local business with a busy phone and a growing team. If all your leads come from Instagram, Kommo handles that for less and also covers comments.
+HighLevel is worth $97 a month for a local business with a busy phone and a growing team. If all your leads come from Instagram, Kommo covers DMs and comments for less.
 
 ### 4. Omniscient
 
 - **Best for:** Finding business customers who don't follow you yet
 - **Pricing:** Email is $39 per seat a month, billed yearly
 
-[Omniscient](/) is an agentic CRM for selling to businesses. The other tools here wait for people to contact you, while this one goes out and finds them. In the sign workshop example, a bar owner with five locations could be worth far more than a single order, and there may be hundreds of similar owners who never see your posts.
+[Omniscient](/) is an agentic CRM for selling to businesses. It helps you find buyers who haven't contacted you yet. In the sign workshop example, a bar owner with five locations could be worth far more than a single order, and there may be hundreds of similar owners who never see your posts.
 
 You ask Otto, the AI agent, for "owners of cocktail bars with more than one location in Colorado". It returns a list of people with their work emails, and it can write to each one and follow up:
 
@@ -348,7 +352,7 @@ Pipedrive is a sales CRM built around a visual board. It suits orders with sever
 
 Each order is a card that you move along as things happen. You can schedule the next call, and cards that haven't moved for a while can turn red once you switch that on.
 
-Forms from your Facebook ads can come in through Zapier. DMs aren't listed among its features, so you'd copy the important ones over by hand.
+Forms from your Facebook ads can come in through Zapier or Outfunnel, an app that syncs marketing tools with Pipedrive. DMs aren't listed among its features, so you'd copy the important ones over by hand.
 
 Here are Pipedrive's main features:
 
@@ -370,11 +374,11 @@ Here are Pipedrive's main features:
 
 **Cons**
 
-- **Ad forms need Zapier:** That adds a connection to maintain, and possibly a bill.
+- **Ad forms need a connector:** That adds a connection to maintain, and possibly a bill.
 - **No free plan:** You'll need to choose a paid plan after the trial.
 - **Email sync isn't on Lite:** It starts on Growth, along with automations.
 
-Pipedrive is worth considering if your orders are large and slow to close. If most customers decide within a day, a chat-based tool such as Kommo will save you more time.
+Pipedrive is worth considering if your orders are large and slow to close. If your customers decide within a day, a chat-based tool such as Kommo will save you more time.
 
 ## What to write back when someone asks "how much?"
 
@@ -429,7 +433,7 @@ A: It's a CRM that catches people who contact you on social media. It saves the 
 Q: What is the best CRM for Instagram leads?
 A: Kommo is a good place to start, since it handles Instagram DMs, comments, and story replies. respond.io is good if a few people share the inbox.
 Q: Is there a free CRM for Facebook leads?
-A: Zoho CRM is free for three people, and its LeadChain add-on for lead ads has a free plan too. Ask Zoho if the two free plans work together before you count on it.
+A: Zoho CRM is free for three people, and its LeadChain add-on for lead ads has a free plan too. Ask Zoho if the two free plans work together before you count on it. HubSpot's free plan covers two people and can sync Facebook lead ads itself.
 Q: How fast should you answer a social media lead?
 A: As fast as you can, and the same day at the latest. If you can't be on your phone all day, let a tool like Kommo send the first reply.
 ```

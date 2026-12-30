@@ -30,6 +30,20 @@ If there's a question mark next to your name, or one of those doesn't say pass, 
 
 If your email landed in Spam, open it there. Gmail explains the reason in a line at the top.
 
+Your result tells you which fix to start with:
+
+```tree
+# Which fix should you start with?
+Do SPF and DKIM both pass?
+  No: Fix 1: verify your domain
+  Yes: Which emails go to spam?
+    Only those from another tool: Fix 1: allow that service
+    Large mailings: Do many of them bounce?
+      Yes: Fix 3: clean your list
+      No: Fix 2: check who expects it | Then slow down with Fix 4
+    One particular email: Fix 5: check the email itself
+```
+
 ## Fix 1: Set up SPF, DKIM and DMARC
 
 Anyone can put your address in the "From" field of an email. Three records on your domain let mailboxes tell your real emails from fake ones.

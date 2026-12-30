@@ -97,7 +97,15 @@ Of 24 chats, 15 turned into leads. The other nine asked for a price and didn't r
 
 Look at the last row first. Those three people want something from you and are waiting, so answer them before you finish for the week.
 
-The other rows show you where to improve. If few chats become leads, look again at your three questions. If few leads become visits, check how long you take to answer.
+The other rows show you where to improve:
+
+```graphic
+kind: rows
+# What your weekly numbers tell you
+Few chats become leads | [= Your questions] | Check that you ask what, where and when, one at a time
+Few leads get a visit or an offer | [= Your speed] | Check how long people wait for an answer
+Several people are still waiting | [- Your time] | Answer them first, then agree who covers the inbox
+```
 
 ## When to Move From a Table to a CRM
 

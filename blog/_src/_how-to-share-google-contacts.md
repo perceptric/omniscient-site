@@ -34,6 +34,19 @@ Take an architecture studio with four people. Marta runs it and has 900 contacts
 - **A structural engineer** at another company needs six people for one project, so a CSV file fits.
 - **Her daughter** needs the number of a good roofer, so sharing one contact from the phone is enough.
 
+If your own case is less clear, these questions lead to the right method:
+
+```tree
+# How to choose a way to share
+How much do you want to share?
+  One contact: Share it from your phone
+  Several people or a whole list: Does it need to stay current?
+    No: Send a CSV file
+    Yes: Whose list is it?
+      Yours, for a coworker: Delegate access
+      The whole team's: A shared CRM
+```
+
 The steps below use these three requests as examples.
 
 ## Way 1: Give a coworker access to your contacts

@@ -157,6 +157,18 @@
       "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "hs-leadads",
+      "claim": "HubSpot's ads tool connects to a Facebook ad account and syncs Facebook lead ads on all products and plans, Free and Starter included",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/ads/manage-facebook-pages-syncing-leads-to-hubspot and https://knowledge.hubspot.com/ads/connect-your-facebook-ads-account-to-hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "hl-leadads",
+      "claim": "HighLevel takes in Facebook and Instagram lead ads directly once the page is connected and the form fields are mapped; without proper mapping lead data may not sync correctly",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000003095-workflow-trigger-facebook-lead-form-submitted and https://help.gohighlevel.com/support/solutions/articles/155000005064-getting-started-setup-facebook-and-instagram-lead-ads (read December 30, 2026)"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Craft advice and a worked example; Google, Microsoft and Close help pages; Omniscient product pages. No law is stated: every official legal site tried was blocked, so the post sends readers to the official rules.",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "c1",
@@ -56,6 +56,12 @@
       "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Meeting notes start on Omniscient Pro, $139 a seat a month billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
     }
   ]
 }

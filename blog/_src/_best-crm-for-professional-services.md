@@ -23,9 +23,9 @@ Three questions will narrow your list quickly:
 
 1. **Does it record activity automatically?** If partners have to log every call, the data will soon be incomplete.
 2. **Can it tell you who knows whom?** This helps you find a personal introduction before a bid goes in.
-3. **Can some things stay private?** Partners usually ask about this first, so have each vendor show you the settings.
+3. **Can some things stay private?** Partners may well ask about this first, so have each vendor show you the settings.
 
-Check what each tool leaves out as well. Time tracking and invoices usually belong in practice management software, and a CRM won't replace that.
+Check what each tool leaves out as well. Time tracking and invoices often belong in practice management software, and a CRM won't replace that.
 
 For the prices, say you run a structural engineering firm where ten people deal with clients, including two partners.
 
@@ -140,7 +140,7 @@ Here are Affinity's main features:
 - **Yearly contract:** You pay for the year, and there's a contract minimum.
 - **Designed for investors:** Some features, such as PitchBook data, won't matter to an engineering or law firm.
 
-Affinity is the strongest tool here for finding out who knows whom. It suits firms with high fees and a business built on introductions. Smaller practices can get similar history from Omniscient, or relationship suggestions from Dynamics 365, for less.
+Affinity is the strongest tool here for finding out who knows whom. It suits firms with high fees and a business built on introductions. Smaller practices can get relationship suggestions from Dynamics 365 for less.
 
 ### 3. Salesforce
 
@@ -149,7 +149,7 @@ Affinity is the strongest tool here for finding out who knows whom. It suits fir
 
 Salesforce can match almost any structure. A firm with 300 people, five practice groups and strict rules about who sees which client can model all of that in it.
 
-Someone has to build that system and keep it running. This is usually a dedicated job, so include it in your budget along with the licenses.
+Someone has to build that system and keep it running. In a large firm this can be a dedicated job, so include it in your budget along with the licenses.
 
 Here are Salesforce's main features:
 
@@ -176,11 +176,11 @@ Here are Salesforce's main features:
 - **Quotes and forecasts cost more:** Pro Suite comes to $1,000 a month for ten people.
 - **More fields to complete:** A detailed setup asks more of partners who have little time for data entry.
 
-Salesforce is a natural choice for a large firm with its own IT team. Ten people pay $250 a month on Starter, but a firm that size will rarely use what makes Salesforce worthwhile. Copper or Attio would be quicker to adopt.
+Salesforce is a natural choice for a large firm with its own IT team. Ten people pay $250 a month on Starter, but a firm that size may not need what makes Salesforce worthwhile. Copper or Attio would be quicker to adopt.
 
 ### 4. Dynamics 365 Sales
 
-- **Best for:** Firms that work in Outlook, Word and Teams
+- **Best for:** Firms that work in Outlook and Teams
 - **Pricing:** Professional is $65 per user a month, paid yearly
 
 Dynamics 365 Sales is Microsoft's CRM, and its advantage is that partners can use it from tools they already have open. With Copilot, Microsoft's AI, they can create or update a client record from Outlook.
@@ -319,11 +319,11 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Follow-ups and forecasts are expensive:** Both need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Follow-ups and forecasts are expensive:** Both need Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 - **Aimed at marketing and sales teams:** A firm without either may leave much of it unused.
 - **No relationship mapping listed:** Its main features don't cover which partner knows a contact.
 
-HubSpot is a good fit if your firm writes and speaks often. Ten people pay $200 a month on Starter. If most of your work comes from long-standing relationships, start with Omniscient or Affinity.
+HubSpot is a good fit if your firm writes and speaks often. Ten people pay $200 a month on Starter. If most of your work comes from long-standing relationships, start with a tool that maps them, such as Affinity.
 
 ### 8. Capsule
 
@@ -360,7 +360,7 @@ Here are Capsule's main features:
 - **More than one pipeline needs Growth too:** You'd want it to track tenders and referrals separately.
 - **No relationship mapping listed:** You'd still ask around the office to find an introduction.
 
-Capsule is very good value for a small firm with straightforward needs. Growth is the better plan for most, at $360 a month for ten, because email sync keeps the records current. If finding introductions matters most, Affinity or Omniscient will do more.
+Capsule is very good value for a small firm with straightforward needs. Growth is the better plan for this kind of firm, at $360 a month for ten, because email sync keeps the records current. If finding introductions matters most, Affinity will do more.
 
 ### 9. Pipedrive
 
@@ -404,7 +404,7 @@ Pipedrive is a practical choice for busy firms with lots of small jobs. Check th
 
 ## How to get partners to use a CRM
 
-CRMs often fail in professional firms because senior people don't have time to update them. It helps to ask for ten minutes once, and then show a useful result:
+A CRM can fail in a professional firm when senior people don't have time to update it. It helps to ask for ten minutes once, and then show a useful result:
 
 ```steps
 1. Start with the privacy settings: Show them before you're asked, and mark personal contacts as private together.
@@ -414,7 +414,7 @@ CRMs often fail in professional firms because senior people don't have time to u
 5. Don't ask for manual updates: If the tool records activity itself, they never have to log a call.
 ```
 
-The fourth step usually makes the difference. Once partners see that it can help them win work, they have a reason to look at it again.
+The fourth step often makes the difference. Once partners see that it can help them win work, they have a reason to look at it again.
 
 A one-page brief before a client meeting is another good way to show the benefit:
 
@@ -422,7 +422,7 @@ A one-page brief before a client meeting is another good way to show the benefit
 
 ## How to keep track of referrals
 
-Much of your work probably comes from people who recommend you. Architects send work to engineers, and accountants send work to lawyers. Few firms keep a list of those people, and it's quick to create one. You need four columns:
+Much of your work probably comes from people who recommend you. Architects send work to engineers, and accountants send work to lawyers. If you don't keep a list of those people yet, it's quick to create one. You need four columns:
 
 - Who sent it
 - What they sent
@@ -457,9 +457,9 @@ You may also find these posts useful:
 Q: What is a professional services CRM?
 A: It's a CRM for firms that sell what they know, such as law, engineering, architecture and consulting. It's more about relationships, referrals and tenders than about handling lots of leads.
 Q: Why do CRMs fail in professional services firms?
-A: Usually because the senior people don't enter anything. A tool that saves emails and meetings by itself has a much better chance.
+A: Often because the senior people don't have time to enter anything. A tool that saves emails and meetings by itself has a much better chance.
 Q: Does a professional services CRM include time tracking?
-A: Usually not. Time, projects and billing are handled by practice management or PSA software. You can connect the two, or pass over the key details when you win a job.
+A: Often not. Time, projects and billing are handled by practice management or PSA software. You can connect the two, or pass over the key details when you win a job.
 Q: Can partners keep some contacts private?
 A: In many CRMs, yes. In Omniscient, each person chooses what the team can see from their inbox. Whichever one you choose, look at the settings before you start and show them to the partners on day one.
 ```

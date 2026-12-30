@@ -17,6 +17,21 @@ This guide walks you through adding, importing, syncing and exporting contacts o
 
 **To add a Google contact on a computer, open Google Contacts, click Create contact at the top left, enter the details and click Save. To add many at once, fill in Google's CSV template and click Import. To export, tick the contacts you want, then click More actions > Export and choose Google CSV.**
 
+## Which method should you use?
+
+The best method depends on where the contacts are now and how many you have.
+
+```tree
+# How to get your contacts into Google
+Where are the contacts now?
+  On your phone or SIM card: Turn on Google Contacts sync
+  In another program: Export a CSV or vCard and import it
+  On paper or business cards: How many are there?
+    One: Create contact
+    Up to about ten: Create multiple contacts
+    More than ten: Google's CSV template
+```
+
 ## Add one contact
 
 **On a computer:**

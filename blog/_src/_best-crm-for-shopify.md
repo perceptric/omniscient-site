@@ -47,7 +47,7 @@ If you aren't sure which side matters most, look at the question you ask most of
 - **What comes across:** Some tools receive orders and abandoned carts, while others only receive new orders.
 - **How you pay:** You'll either pay for each person on your team or for the size of your customer list. With 5,000 shoppers and a team of three, those two models give very different bills.
 - **Filters:** You'll want a way to keep one-time shoppers out of your wholesale pipeline, so the important conversations are easy to find.
-- **Finding new stores:** Few CRMs can do this. If you want to approach new stockists, check for it before you choose.
+- **Finding new stores:** Not every CRM can do this. If you want to approach new stockists, check for it before you choose.
 
 ## 9 best CRMs for Shopify in 2027
 
@@ -116,7 +116,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-shopify&start=crm
 ```
 
-Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. That's usually one seat, or $39 a month. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
+Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. That may be only one seat, at $39 a month. If all three people need a login, it's $117. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
 
 ### 2. HubSpot
 
@@ -149,7 +149,7 @@ Here are HubSpot's main features on the free plan:
 **Cons**
 
 - **Custom field matching costs extra:** You need a Data Hub Starter subscription to change which Shopify field goes where.
-- **Sequences are on a higher plan:** Automatic follow-ups start on Professional, from $100 a seat.
+- **Sequences are on a higher plan:** Automatic follow-ups start on Professional, from $90 a seat.
 - **The free plan can fill up quickly:** It stops at 1,000 contacts, and a busy store may reach that soon.
 
 HubSpot is the safest choice if you sell to shoppers and to stores. Try the free plan with two people first, then expect to pay $60 a month for three on Starter. If you have no wholesale business, Klaviyo is a more focused tool for the money.
@@ -161,7 +161,7 @@ HubSpot is the safest choice if you sell to shoppers and to stores. Try the free
 
 Klaviyo is a CRM and marketing platform for consumer brands. It keeps a profile for each shopper with what they've bought, and uses that information to send emails, texts and WhatsApp messages.
 
-Most stores begin with a few automatic messages, which Klaviyo calls flows. A new subscriber gets a welcome email, someone who leaves a cart gets a reminder, and a past customer hears from you around the time they might need to reorder.
+A good place to begin is a few automatic messages, which Klaviyo calls flows. A new subscriber gets a welcome email, someone who leaves a cart gets a reminder, and a past customer hears from you around the time they might need to reorder.
 
 You pay for active profiles, the people you can market to, and your whole team can share the account. The $20 plan covers up to 500 profiles and 5,000 emails a month.
 
@@ -298,7 +298,7 @@ Here are Pipedrive's main features:
 **Cons**
 
 - **Depends on Zapier:** There's another service to manage, and you may need a paid plan for it.
-- **The lowest plan is basic:** Email sync and automations both start on Growth.
+- **Lite is basic:** Email sync and automations both start on Growth.
 - **Little shopper data:** It's designed for deals, so you won't learn much about how retail customers buy.
 
 Pipedrive is a strong fit when a single person manages your wholesale accounts, because you may only need one seat. Its price page couldn't be read for this guide, so check the current cost of Growth. For repeat sales to shoppers, you'd still want a marketing tool.
@@ -402,7 +402,7 @@ Here are Salesforce's main features:
 
 **Cons**
 
-- **More than a small shop needs:** A team of three will spend a lot of its time on setup and upkeep.
+- **More than a small shop needs:** A team of three may spend a lot of its time on setup and upkeep.
 - **No API access on Starter Suite:** Ask what your Shopify connection requires before you buy.
 - **Automation is limited at first:** Starter has no Flow Builder, and Pro Suite allows 5 flows.
 
@@ -446,7 +446,7 @@ Start with who you're selling to:
 - **Large carts that don't check out:** Nutshell turns them into leads and sets up the connection for you.
 - **New stores to sell to:** [Omniscient](/) helps you find buyers and contact them.
 
-Many brands end up with two tools, one for each kind of customer. If that sounds like you, begin with the side that brings in the most revenue and add the second once the first is running well. We hope this makes the choice a little easier.
+You may end up with two tools, one for each kind of customer. If that sounds like you, begin with the side that brings in the most revenue and add the second once the first is running well. We hope this makes the choice a little easier.
 
 ```faq
 Q: Does Shopify have a CRM?

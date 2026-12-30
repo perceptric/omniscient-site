@@ -411,7 +411,7 @@ Here are Nutshell's main features:
 - **A small first plan:** Foundation is limited to 100 open leads.
 - **Automation needs Pro:** At $42 a user, it costs more than three times the starting price.
 - **Newsletter costs grow with your list:** The add-on is priced by the number of contacts.
-- **Limited AI:** Pro includes 40 AI outcomes a month, shared across the team, for jobs such as call summaries.
+- **Limited AI:** Jobs such as call summaries draw on a shared monthly allowance, which is 40 on Pro.
 
 Nutshell suits small teams that value personal support and still send a newsletter. If you need more advanced marketing, such as automated campaigns and landing page tests, look at EngageBay.
 
@@ -447,6 +447,7 @@ Here are Close's main features:
 - **Built for call volume:** The Power Dialer goes through a list, so reps don't dial each number.
 - **Free data transfer:** Close moves your standard HubSpot data at no charge.
 - **AI on every plan:** The Chloe assistant is included from Solo.
+- **An easy trial:** You get 14 days with no credit card, and some calling and AI credits to use.
 
 **Cons**
 
