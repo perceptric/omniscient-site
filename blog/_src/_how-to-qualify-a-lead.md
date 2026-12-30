@@ -5,21 +5,33 @@ target_keyword: "how to qualify a lead"
 meta_description: "Qualify a lead by checking five things: fit, problem, money, people and timing. Get the questions to ask, a scoring table to copy and a kind way to say no."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "The five things to find out about a lead, the questions that get you there, and which framework to use when."
+updated: 2026-12-30
+summary: "How to qualify a lead in one short call, with questions to ask, a sample call, a scoring table and BANT, CHAMP and MEDDIC explained."
 ---
 
 # How to Qualify a Lead: Questions and Frameworks
 
-The nicest person you'll talk to this month might also be the worst use of your time.
+You've had this call before. The person loves your product. They laugh at your jokes, they ask great questions, and they even bring a coworker to the next one.
 
-They loved the demo. They had wonderful questions. They introduced you to a colleague. Four calls later you find out they have no budget, no deadline, and a boss who's never heard of the project. You had a lovely time, and somebody else who needed help this week got your voicemail.
+Then, four calls in, you find out there's no budget. Or deadline. And their boss has never heard of any of this.
 
-Qualifying is how you find that out on call one.
+It's nobody's fault, and they really were nice. But you spent hours on it, and someone who needed help this week got your voicemail.
 
-**To qualify a lead, check five things before you invest real time: whether they fit, whether they have a problem you solve, whether there's money for it, who decides, and when they need it.** You do it by asking, usually in a 15-minute call. The answer can be yes, no or not yet, and all three are good results.
+Qualifying a lead is how you find all of that out on the first call. It's mostly just asking a few normal questions and listening to the answers.
 
-## The five things to find out
+In this post, I'll show you what to ask, how a good call sounds, and how to score your leads when you've got too many. I'll also explain BANT, CHAMP, and MEDDIC, because someone will bring them up at some point.
+
+## What does it mean to qualify a lead?
+
+A lead is anyone who might buy from you. Qualifying them means finding out if they're likely to, before you put a lot of time in.
+
+**To qualify a lead, check five things: if they're a good fit, if they have a problem you can solve, if there's money for it, who decides, and when they need it.** You can usually do it in a 15-minute call.
+
+You'll end up with a yes, a no, or a "not yet". All three are useful. The only bad result is a "maybe" that sits in your pipeline until next Christmas.
+
+## What should you find out about a lead?
+
+Here are the five things again, with what you're really asking:
 
 ```graphic
 kind: cards
@@ -31,128 +43,174 @@ person | People | Who decides, and who else has a say?
 clock | Timing | Is there a date, and what happens if they miss it?
 ```
 
-You can check the first before you even talk. Two minutes on their website tells you the industry and the size. The other four have to come from them.
+You can check the first one before you talk. Spend two minutes on their website and you'll know what they do and roughly how big they are.
 
-If I could only ask about one, I'd ask about the last. "What happens if this isn't sorted by summer?" is a small question with a lot behind it. If the answer is "nothing, really", you've learned about the problem, the money and the priority all at once.
+You'll need to hear the other four from them. And if I could only ask about one, I'd go with timing. Try "What happens if this isn't sorted by summer?"
 
-## Lead qualification questions that don't sound like a form
+It sounds like a question about dates, but you'll learn a lot more than that. If they say "nothing, really", then the problem isn't that painful and nobody's going to fight for the budget. If they say "we lose our biggest customer", well, get your calendar out.
 
-"What is your budget and who is the decision maker?" gets you a polite, useless answer. People don't like being processed. Ask the same things the way you'd ask a friend about a house move.
+## What questions should you ask to qualify a lead?
 
-**About the problem**
+You could ask "What's your budget, and are you the decision maker?" You'd get an answer. It just wouldn't be a very honest one, because people can tell when they're being put through a form.
+
+So ask like you'd ask a friend who's thinking about moving house.
+
+**About the problem:**
 
 - What made you start looking now?
 - How are you handling it today?
-- What does that cost you, in time or in money?
+- What does that cost you, in time or money?
 
-**About the money**
+**About the money:**
 
-- Have you set something aside for this, or would you need to make the case?
+- Have you set something aside for this, or would you need to make a case for it?
 - What did you expect something like this to cost?
 
-**About the people**
+**About the people:**
 
 - Who else will want a say in this?
-- When you bought your last tool like this, how did that go?
+- When you bought your last tool like this, how did it go?
 
-That last one is my favorite. It gets you the whole process, in order, with the difficult person included.
-
-**About the timing**
+**About the timing:**
 
 - Is there a date you're working toward?
-- What needs to happen before then?
+- What has to happen before then?
 
-Pick five, not all nine. Then listen. If they're telling you a story, let them finish, because your next three answers are probably in it.
+My favorite is the one about their last purchase. People will tell you the whole story, including who slowed it down and why. That's your sales process, explained by the customer, for free.
 
-## A lead qualification example
+You don't need all nine. Pick five, and then let them talk. If they go off on a story, don't cut them off, because the answers to your next three questions are probably in there.
 
-Say you sell a booking system for physical therapy clinics. Ravi fills in your form, and you call him the same afternoon.
+## What does a good qualifying call sound like?
+
+Let's say you sell a booking system for physical therapy clinics. A guy named Ravi fills in the form on your website, and you call him that afternoon:
 
 > **You:** What made you start looking now?
 >
-> **Ravi:** We're opening a second clinic in March and the receptionist is already losing her mind.
+> **Ravi:** We're opening a second clinic in March, and our receptionist is already losing her mind.
 >
 > **You:** How do bookings work today?
 >
-> **Ravi:** Paper diary and a shared calendar. We double-booked twice last week.
+> **Ravi:** A paper diary and a shared calendar. We double-booked twice last week.
 >
-> **You:** Who else would want a say?
+> **You:** Ouch. Who else would want a say in this?
 >
-> **Ravi:** My business partner. She does the money. And the receptionist, honestly, because if she hates it we're done.
+> **Ravi:** My business partner, she does the money. And the receptionist, honestly. If she hates it, we're done.
 >
 > **You:** Have the two of you talked about what you'd spend?
 >
-> **Ravi:** Not a number. But she was the one who said to look.
+> **Ravi:** Not a number. But she's the one who told me to look.
 
-Four questions, two minutes. He fits, there's a real problem, there's a date in March, and you know the names of the three people who matter. The budget is open, so that's what you take into the next call, with his partner on it.
+That's four questions and maybe two minutes. Look at what you've got:
 
-Here's the same call with someone else: "Oh, I'm just seeing what's out there. We're quite happy with what we have." That's fine as well. Send her something useful, ask if you may check in after the summer, and call the next person.
+```graphic
+kind: rows
+# What you know about Ravi after two minutes
+Fit | [+ Yes] | He runs clinics, and that's who you sell to
+Problem | [+ Yes] | Double bookings, and an unhappy receptionist
+Money | [~ Not yet] | Nobody has said a number, but the person with the money wants this
+People | [+ Yes] | Ravi, his partner, and the receptionist
+Timing | [+ Yes] | The new clinic opens in March
+```
 
-## A simple way to score leads
+So the budget is the only open question. Now you know exactly what the next call is for, and that his partner should be on it.
 
-When there are more leads than hours, give each one 0, 1 or 2 points per question:
+Now let's say the next person on your list tells you, "Oh, I'm just seeing what's out there. We're pretty happy with what we have."
 
-| | 0 | 1 | 2 | Ravi |
+That's okay too! Send her something useful, ask if you can check in after the summer, and move on. It took two minutes and you're still friends.
+
+## How do you score a lead?
+
+If you get three leads a week, you don't need a score. Just call them all.
+
+But if you've got more leads than hours, give each one 0, 1, or 2 points for every question. Here's how that works, with Ravi in the last column:
+
+| | 0 points | 1 point | 2 points | Ravi |
 |---|---|---|---|---|
-| Fit | Wrong kind of company | Close | Just like our best ones | 2 |
-| Problem | "Just looking" | Annoying | Costing them now | 2 |
+| Fit | Wrong kind of company | Close | Just like our best customers | 2 |
+| Problem | "Just looking" | Annoying | Costing them right now | 2 |
 | Money | None | Not discussed | Set aside | 1 |
-| People | Won't say | One name | All of them, and we can meet | 2 |
-| Timing | Someday | This year | A date | 2 |
+| People | Won't say | One name | We know everyone and can meet them | 2 |
+| Timing | Someday | This year | A real date | 2 |
 
-Ravi gets 9 out of 10. You might decide that 7 and up gets a demo this week, 4 to 6 gets another short call, and anything below gets a friendly email. Where you draw the lines depends on how busy you are.
+Ravi gets 9 out of 10. Then you decide what the numbers mean for you. For example:
 
-Don't let the table do your thinking, though. A 6 who's a perfect fit with nothing in the diary until fall is worth keeping warm. A 7 who's rude to you on the first call will be rude for years.
+- **7 to 10:** Book a demo this week.
+- **4 to 6:** Have one more short call.
+- **0 to 3:** Send a friendly email and leave it there for now.
 
-## Frameworks: BANT, CHAMP and MEDDIC
+If you're quiet this month, lower the bar. If you're drowning, raise it.
 
-These are ready-made lists of what to find out. They overlap a lot, so choose by the size of the sale.
+Also, please don't let the table make every decision. A 6 who's perfect for you and can't start until fall is worth keeping in touch with. And a 7 who's rude on the first call isn't going to get nicer once they've paid.
 
-| Framework | Letters | Good for |
+## What are BANT, CHAMP, and MEDDIC?
+
+These are lead qualification frameworks, which is a fancy way of saying "lists of things to find out". Each letter is one thing:
+
+| Framework | What it stands for | Good for |
 |---|---|---|
-| BANT | Budget, authority, need, timing | Smaller, quicker sales. It's the oldest and the easiest to remember |
-| CHAMP | Challenges, authority, money, prioritization | The same job, but it starts with the problem |
-| MEDDIC | Metrics, economic buyer, decision criteria, decision process, identify pain, champion | Big sales with a committee and a long process |
+| BANT | Budget, authority, need, timing | Smaller and quicker sales. It's one of the oldest, and it's easy to remember |
+| CHAMP | Challenges, authority, money, prioritization | The same kind of sale, but you start with their problem |
+| MEDDIC | Metrics, economic buyer, decision criteria, decision process, identify pain, champion | Big sales with lots of people and a long process |
 
-For a clinic with two owners, BANT is plenty. Bringing MEDDIC to that call would be like asking for a passport at a birthday party. For a hospital group with a purchasing department, you'll be glad of all six letters.
+A few of the MEDDIC words need translating. The economic buyer is whoever can approve the money. The champion is the person inside the company who wants you to win and will argue for you when you're not in the room.
 
-Whichever you use, treat it as a list of things to know by the end, and not as an order to ask them in.
+So which one should you use? For Ravi's two clinics, BANT is plenty. If you ran the full MEDDIC on him, he'd feel like he was applying for a mortgage.
 
-## How to say no nicely
+But if you're selling to a hospital group with a purchasing department, you'll be happy to have all six letters.
 
-Turning someone down feels wrong when you're counting every lead. It's kinder than four pleasant calls that go nowhere.
+Whichever one you pick, use it as a list of what you want to know by the end of the call. You don't have to ask in that order. If you open with the B in BANT, you're asking a stranger about their money before you've asked about their problem.
 
-> "Thanks for being so open. From what you've told me, I don't think we're the right thing for you at the moment, because you've only got one person taking bookings. Have a look at a shared calendar with reminders first. If you open a second place, call me."
+## How do you say no to a lead?
 
-You've been honest, you've helped, and she'll remember it.
+This one feels wrong, especially if you don't have many leads. But a clear no is a lot kinder than four friendly calls that go nowhere.
 
-## Write down what you learned
+Tell them why, and point them to something that'll help:
 
-You'll have forgotten half of it by Thursday. Put the answers on the lead's record, in their words if you can. "Opening second clinic in March, partner does the money, receptionist must like it" is better than any score.
+> "Thanks for being so open about this. I don't think we're the right fit for you yet, since you've only got one person taking bookings. I'd try a shared calendar with reminders first. If you open a second place, give me a call."
 
-If you'd rather not type during a call, that part can be done for you. [Omniscient](/product/meetings/) writes the notes from Zoom, Google Meet and Teams calls, and can fill in things like budget, decision maker and timing from what was said, with the quote next to each one. You check them and accept.
+You were honest, and she got some good advice out of it. When she does open that second place, she'll probably remember who told her to save her money.
+
+## Common mistakes when qualifying leads
+
+Everyone does these, so don't feel bad if you spot yourself:
+
+- **Pitching too early.** They mention a problem and you jump in with your solution. Ask one more question first.
+- **Confusing nice with interested.** Some people are just lovely on the phone. Look for a date or a next step.
+- **Talking to only one person.** Your contact can be completely sold and still not be able to sign.
+- **Being scared of the money question.** You can make it easier with a range. "Most clinics your size pay between this and this. Is that roughly what you had in mind?"
+- **Qualifying once.** Things change. If the March opening moves to September, Ravi isn't a 9 anymore.
+
+## Where should you write down what you learned?
+
+Put it on the lead's record in your CRM, right after the call. By Thursday you'll have forgotten half of it.
+
+Use their words if you can. "Second clinic opens in March, partner does the money, receptionist has to like it" will help you a lot more in three weeks than "9/10, hot".
+
+If you hate typing during calls, you can have that part done for you. We make [Omniscient](/product/meetings/), and on the Pro plan it writes your notes from Zoom, Google Meet, and Teams calls. It also fills in the budget, the decision maker, and the timing, and shows you the quote each one came from:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "What you learned on the call, written down while you were listening")
 
-## Conclusion
+A notebook works too. It just doesn't remind you.
 
-Qualifying a lead is a short, friendly conversation that saves you from long, pointless ones. Five things to find out, five questions to get there, and the courage to say "not yet".
+## Final thoughts
 
-For your next call, prepare just two: "What made you start looking now?" and "What happens if this isn't sorted by then?" You'll be surprised how much of the rest comes by itself.
+Qualifying a lead is really just a short, honest chat about whether you can help someone. You find out five things, you ask about five questions, and you're okay with hearing "not yet".
+
+For your next call, I'd write down only two: "What made you start looking now?" and "What happens if this isn't sorted by then?" See how much of the rest comes out without you asking.
 
 ```faq
 Q: What does it mean to qualify a lead?
-A: It means finding out whether a person or company is likely to buy and worth your time. You check fit, the problem, the money, who decides and the timing, usually in a short first call.
+A: It means finding out if a person or company is likely to buy and worth your time. You check the fit, the problem, the money, who decides and the timing, usually in a short first call.
 Q: What are the best questions to qualify a lead?
-A: "What made you start looking now?", "How are you handling it today?", "Who else will want a say?", "Have you set something aside for this?" and "Is there a date you're working toward?"
+A: Start with "What made you start looking now?" Then ask how they handle it today, who else will want a say, if they've set money aside and if there's a date they're working toward.
 Q: What is BANT?
-A: BANT stands for budget, authority, need and timing. It's a short checklist of what to learn about a lead, and it suits smaller sales with one or two people deciding.
+A: BANT stands for budget, authority, need and timing. It's a short list of what to learn about a lead, and it works well for smaller sales with one or two people deciding.
 Q: When should you disqualify a lead?
-A: When there's no problem to solve, when you're clearly the wrong fit, or when nobody will tell you who decides. If only the timing is off, keep in touch instead.
+A: When they don't have a problem you can solve, when they're clearly the wrong fit, or when nobody will tell you who decides. If it's only the timing that's off, stay in touch.
 Q: Who should qualify leads?
-A: In a small team, whoever answers first. In larger teams, a sales development rep usually does it and passes good leads to an account executive with notes.
+A: On a small team, whoever picks up first. Bigger teams often have a sales development rep, or SDR, who does it and passes the good leads to a salesperson along with their notes.
 ```
 
 ```cta
-Get your call notes written, with budget, decision maker and timing pulled out for you.
+Get your call notes written for you, with the budget, decision maker and timing filled in.
 ```

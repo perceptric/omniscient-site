@@ -121,6 +121,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "fsc",
+      "claim": "Salesforce Financial Services Cloud gives a view of every client and household and starts at $325 a user a month billed annually; five people = $1,625 a month; $325 / $25 Starter = 13 times",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/financial-services/cloud/ and https://www.salesforce.com/financial-services/pricing/ (read December 30, 2026); 5 x 325 = 1,625; 325 / 25 = 13"
+    },
+    {
+      "id": "redtail",
+      "claim": "Redtail says it connects with 100+ tools and names Orion, Schwab and eMoney; built for financial advisors",
+      "status": "supported",
+      "evidence": "https://redtailtechnology.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "copper-fin",
+      "claim": "Copper has a page for financial services firms; files and Google Docs sync and customer files show on company and deal records",
+      "status": "supported",
+      "evidence": "https://www.copper.com/industries/financial-services-crm (read December 30, 2026)"
+    },
+    {
+      "id": "omni-train",
+      "claim": "Omniscient never uses emails and calls to train AI models",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-blueprint",
+      "claim": "Zoho's Blueprint guided process and AI agents start on Professional; no inbox connection on Free",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "lac-data",
+      "claim": "Less Annoying CRM hosts data in the United States and lets you export all your data at any time",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "example-2",
+      "claim": "The 8:55 review, 40 newsletters and the 20-year client are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Blueprint: guides every deal through the same steps, from Professional; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dynamics-365",
+      "claim": "Feature list: Copilot in Outlook: create and edit records, sum up threads, and draft replies from your inbox; Copilot in Teams: the same help where your team already chats; Accounts and contacts: with everything from the first lead to the order; Who knows whom: shows which coworker can introduce you, from Enterprise; Copilot chat: ask for customer updates, meeting prep, and news about your accounts; Marketing lists and campaigns: reach a whole group of people at once; Lead and deal scoring: 1,500 records a month on Enterprise, and no limit on Premium; Conversation intelligence: insights from your sales calls, limited on Enterprise; Custom apps: built with Power Apps, if you have someone technical",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Team sharing: share your notes and choose who sees what; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Pipelines: track each lead from start to close; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Workflow automation: from Professional; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

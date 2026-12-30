@@ -58,21 +58,21 @@
     },
     {
       "id": "as-at",
-      "claim": "Attio workflows create Asana tasks, projects and projects from a template",
+      "claim": "Attio workflows create Asana tasks, projects and projects from a template, with dates set from a chosen day and template roles assigned to people",
       "status": "supported",
-      "evidence": "https://attio.com/apps/asana"
+      "evidence": "https://attio.com/apps/asana (read December 30, 2026)"
     },
     {
       "id": "as-pd",
-      "claim": "Pipedrive creates an Asana task or project when a deal reaches a chosen stage or is won, and fills in chosen details",
+      "claim": "Pipedrive's Asana integration creates a task or project when a deal is won, lost or moved to a stage; you can send deal value, contact details, pinned notes and attachments (attachments only for tasks); one rule per admin user; one way, from Pipedrive to Asana",
       "status": "supported",
-      "evidence": "https://support.pipedrive.com/en/article/asana-integration"
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-integration-asana (read December 30, 2026)"
     },
     {
       "id": "as-nut",
-      "claim": "Nutshell connects to Asana with Zapier and creates a new project",
+      "claim": "Nutshell connects to Asana with Zapier and creates a new project when a new lead is created",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/integrations/asana"
+      "evidence": "https://www.nutshell.com/integrations/asana (read December 30, 2026)"
     },
     {
       "id": "as-cop",
@@ -115,6 +115,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "as-hs",
+      "claim": "Asana makes a HubSpot app: rules create and assign Asana tasks when a deal is created or changes stage, and deal amount, owner and email campaign metrics show in a task",
+      "status": "supported",
+      "evidence": "https://asana.com/apps/hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "as-sf",
+      "claim": "Asana makes a Salesforce app: rules create tasks when opportunities are closed or won and add comments when they're updated; needs Asana Advanced, Enterprise or Enterprise+; Asana recommends working with your Salesforce admin",
+      "status": "supported",
+      "evidence": "https://asana.com/apps/salesforce (read December 30, 2026)"
+    },
+    {
+      "id": "copper-projects",
+      "claim": "Copper can kick off a project directly from a closed opportunity, with the customer's emails and Drive files connected",
+      "status": "supported",
+      "evidence": "https://www.copper.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-projects",
+      "claim": "Zoho makes Zoho Projects, a project management tool with Gantt charts and timesheets",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/projects/ (read December 30, 2026)"
+    },
+    {
+      "id": "monday-delivery",
+      "claim": "monday CRM describes one platform for marketing, sales and delivery; Basic allows 5 columns a board",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/ (read December 30, 2026) and https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "example-2",
+      "claim": "Twenty minutes, 20 steps, 50 steps, 5 steps, twelve emojis and three weeks are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Workflows: automations that run on monthly credits, on every plan; Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Deal pipelines: see your whole sales cycle on a board and assign tasks; Contact management: every contact with their full history of emails, calls, and notes; App marketplace: connects to over 2,000 apps; Forms and live chat: leads from your website go straight into the CRM; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Sales automation: from Pro; Free help: live support, onboarding, and moving your data over; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Mobile app: from Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Blueprint: guides every deal through the same steps, from Professional; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Automations: 250 a month on Standard and 25,000 on Pro; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }
