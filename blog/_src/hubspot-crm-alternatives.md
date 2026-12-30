@@ -168,7 +168,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Sequences on the first plan:** Automated follow-ups, lead lists and the pipeline board all start at $39 a seat.
-- **AI in the seat price:** [There are no credits to track](/pricing/), so a busy month costs the same as a slow one.
+- **AI is included:** [It's part of the seat price](/pricing/), so you don't need to add a separate AI plan.
 - **No onboarding fee:** You can start without the $1,500 that HubSpot adds on Professional.
 - **Direct import from HubSpot:** Companies, contacts, deals and notes come over in one import.
 
@@ -257,7 +257,7 @@ Here are Zoho CRM's main features:
 - **Very good value:** Cadences, forecasting and calling are all on the $14 plan.
 - **A useful free plan:** It covers three users and includes workflow automation, where HubSpot's covers two.
 - **Flexible billing:** You can pay monthly and there's no contract.
-- **Plenty of storage for records:** Standard holds 100,000, which is enough for most HubSpot imports.
+- **Room for more records:** Standard holds 100,000, up from 5,000 on Free, so your list has space to grow.
 
 **Cons**
 
@@ -300,7 +300,7 @@ Here are monday CRM's main features:
 - **A small limit on Basic:** It holds 1,000 contacts and deals combined, so a larger HubSpot list won't fit.
 - **AI credits are given once:** After the first 6,000, you need the paid add-on.
 
-monday CRM makes sense if your company already uses monday.com, because your team knows the boards. If you're new to the product and mainly want sales features, Zoho CRM or Freshsales will take less setting up.
+monday CRM makes sense if your company already uses monday.com, because your team knows the boards. If you're new to the product and mainly want sales features, Zoho CRM and Freshsales both have sequences without the seat packs.
 
 ### 5. Freshsales
 
@@ -328,7 +328,7 @@ Here are Freshsales's main features:
 
 **Pros**
 
-- **The lowest team price here:** Growth is $9 a user, with a pipeline board included.
+- **A low price to begin:** Growth is $9 a user, with a pipeline board included.
 - **Calling without another tool:** The phone is part of every plan.
 - **Scores show who to call first:** Contact scoring and sequences are both on Pro.
 - **A full trial:** You can use the whole CRM for 14 days.
@@ -504,7 +504,7 @@ Workflows come with every plan, including Free. This one adds new records to a l
 
 ![An Attio workflow run that starts when a record is created, passes through a Switch step and adds the record to a list, with the run history showing 1 credit used](/assets/blog/attio-pricing/attio-workflow.webp "A workflow run and its credit cost. Image: Attio help center")
 
-Price isn't the reason to choose it. Custom record types and sequences are on Pro, where six people pay $495 a month. That's $45 less than HubSpot Professional, though you also avoid the onboarding fee.
+Price isn't the reason to choose it. Custom record types and sequences are on Pro, where six people pay $495 a month. That's $45 less than HubSpot Professional, and there's no $1,500 onboarding fee to add.
 
 Here are Attio's main features:
 
@@ -582,7 +582,7 @@ Copper is a good choice for service teams that work in Gmail all day and keep lo
 
 folk is a contact manager and light CRM for relationship selling. It suits businesses whose first customers come from introductions more than from marketing.
 
-Its browser extension works on LinkedIn. After an event, you could go through the profiles of people you met, save the ones that matter, and add a note while the conversation is fresh:
+Its browser extension works on LinkedIn. After an event, you could go through the profiles of people you met, save the ones you want to stay in touch with, and add a note while the conversation is fresh:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
@@ -736,9 +736,11 @@ These are the best starting points for common situations:
 - **You work in Gmail:** Copper
 - **You want something small and simple:** Less Annoying CRM
 
-Choose your top two and run a few real deals through both. After a week, keep the one your team opens without being asked.
+Choose your top two and run a few real deals through both. After a week, ask your team which one was easier to keep up to date, because a CRM only helps when people use it.
 
 If Omniscient is one of them, [the trial is free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm), and you can use it beside HubSpot while you decide. New companies may also like this guide to the [best CRMs for startups](/blog/best-crm-for-startups/).
+
+Take your time with the trial, and good luck with the move.
 
 ```faq
 Q: What is a HubSpot CRM alternative?

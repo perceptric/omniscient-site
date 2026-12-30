@@ -41,7 +41,7 @@ Finding customers near a cancelled meeting | Sometimes | [+ Yes]
 Staying available day and night | [+ Yes] | You'd be responsible for it
 ```
 
-If you're unsure about a feature, ask whether another company would want it to work exactly the same way. If so, it's usually cheaper to buy it.
+If you're unsure about a feature, ask whether another company would want it to work exactly the same way. If so, look for a CRM that already has it before you build your own.
 
 ## What to look for in a CRM for Replit
 
@@ -152,7 +152,7 @@ Attio is a strong choice when your data structure is central to how you sell. Pr
 ### 3. Twenty
 
 - **Best for:** Teams with someone who can read code
-- **Pricing:** Free if you host it, or $9 per user a month in the cloud, billed yearly
+- **Pricing:** Pro is free if you host it, or $9 per user a month in the cloud, billed yearly
 
 Twenty is an open source CRM, so you can see how it's made and change it. Custom records are included on every plan, which sets it apart from HubSpot and Attio.
 
@@ -185,7 +185,7 @@ Here are Twenty's main features:
 **Cons**
 
 - **Low request limit:** 100 a minute is easy to reach with a busy app.
-- **Record permissions cost more:** Control over who sees what starts on Organization, at $19 a user billed yearly.
+- **Record permissions cost more:** Control over who sees what starts on Organization, at $19 a user billed yearly, even if you host Twenty yourself.
 - **Needs technical confidence:** You'll get the most from it if someone on the team is comfortable with code.
 
 Twenty is very good value for a team with a developer who'll be around to look after it. If the person building your apps might move on, a CRM that needs less technical care, such as HubSpot, is safer.
@@ -285,12 +285,12 @@ Here are Zoho CRM's main features:
 - **Ten custom fields per record type on Standard:** That's tight if your apps store extra information.
 - **Takes time to learn:** The number of modules and settings means reps will need some training.
 
-Zoho CRM offers the most sales features here for the price. It's a good choice when cost is the main reason you were thinking of building your own. If you need many custom fields, look at Twenty.
+Zoho CRM includes a lot of sales features at a low price. It's a good choice when cost is the main reason you were thinking of building your own. If you need many custom fields, look at Twenty.
 
 ### 6. Close
 
 - **Best for:** Teams that spend the day on the phone
-- **Pricing:** Essentials is $35 per user a month, billed yearly
+- **Pricing:** Essentials is $35 per user a month, billed yearly. Solo is $9, for one person
 
 Close is a sales CRM with calls, texts and email in one window. Its API has no daily limit and no fee per request, although there are limits on how quickly you can send them.
 
@@ -388,7 +388,7 @@ An app that can change your customer list can also damage it by mistake. These s
 
 HubSpot is the best place to start for most teams. The API is on the free plan, Replit has a connector, and ten people pay $200 a month on Starter.
 
-If you need custom records, choose Twenty for the lowest price or Attio for a more polished product with a higher bill. Zoho CRM suits a tight budget, and Close is best for a calling team. If you already use Salesforce, it's usually easier to build a simple app on top than to move.
+If you need custom records, choose Twenty for the lowest price or Attio if you want a structure that's closer to a database and can pay more. Zoho CRM suits a tight budget, and Close is best for a calling team. If you already use Salesforce, try building a simple app on top before you consider moving.
 
 If your apps need complete customer data from the first day, [you can try Omniscient free for 14 days](/) and connect it through the API.
 
@@ -401,7 +401,7 @@ Start with a single read-only app and ask your reps what they'd like next. Their
 
 ```faq
 Q: Can you build a CRM in Replit?
-A: Yes, you can build a simple one. The hard parts are saving every email, managing who sees what, and keeping it running. Most teams are better off connecting an app to a CRM and building only the parts that are special to their company.
+A: Yes, you can build a simple one. The hard parts are saving every email, managing who sees what, and keeping it running. A more practical route is to connect an app to a CRM and build only the parts that are special to your company.
 Q: Which CRM is best to build on with Replit?
 A: HubSpot is the easiest to start with, because its API is on the free plan and Replit has a connector for it. Twenty is a good choice if you want custom records at a low price.
 Q: Does Replit connect to CRMs?

@@ -54,6 +54,8 @@ Sources: https://support.pipedrive.com/en/article/email-sync, https://support.pi
 
 ## Salesforce Sales Cloud
 
+- Salesforce (its own pages, December 30, 2026): Starter Suite ($25) includes the Agentforce Coworker assistant and AI transcripts and summaries of video calls. Free Suite covers up to 2 users. Custom objects start on Pro Suite. Approval processes, deal scoring and call insights start on Core ($195). So never write that Salesforce AI or call summaries start on Core. Sources: https://www.salesforce.com/small-business/starter/, https://www.salesforce.com/crm/free-crm/, https://www.salesforce.com/sales/pricing/
+
 - **Free Suite:** $0/user/month (comparison table, no billing label)
 - **Starter Suite:** $25/user/month, billed monthly or annually
 - **Pro Suite:** $100/user/month billed annually
@@ -262,7 +264,7 @@ Sources: https://mondaycrm.ai/pricing
 ## Zoho CRM
 
 - **Free:** $0/month, up to 3 users
-- **Standard, Professional, Enterprise, Ultimate:** US prices don't load for our reader, so link "See Zoho's pricing"
+- **Standard, Professional, Enterprise, Ultimate:** US prices were read in a browser: Standard $14, Professional $23, Enterprise $40, billed yearly (docs/blog-prices.md)
 - **Trial:** Free trial on Standard, Professional and Enterprise. The saved page doesn't give its length.
 
 Limits:

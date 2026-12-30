@@ -274,8 +274,8 @@ Here are HubSpot's main features:
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 - **App marketplace:** connects to over 2,000 apps
 - **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Forecasting:** also on Professional
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Sales Hub Professional
+- **Forecasting:** also on Sales Hub Professional
 
 **Pros**
 
@@ -363,7 +363,7 @@ Here are ActiveCampaign's main features:
 
 - **The pipeline is extra:** You need Plus and an add-on to track deals.
 - **A large step to Plus:** It costs $49 a month, up from $15.
-- **One user on Starter:** A second person means a higher plan.
+- **One user on Starter:** If more people send campaigns, check how many users each higher plan includes.
 
 Choose ActiveCampaign if email is your main sales channel and you want each reader to get relevant messages. If most of your selling happens by phone and in meetings, one of the first four tools will serve you better.
 
@@ -467,7 +467,7 @@ It takes a little time, and it means you can answer clearly if someone asks why 
 
 ## Which CRM is best for Mailchimp?
 
-If you want to keep Mailchimp and see what your readers do, choose Copper, or Pipedrive if you don't use Google. Nutshell has the lowest-cost connection that still follows your pipeline. If you'd like to use one tool for everything, try Brevo first, or HubSpot if you have the budget.
+If you want to keep Mailchimp and see what your readers do, choose Copper, or Pipedrive if you don't use Google. Nutshell's connection follows your pipeline stages and is included from $13 a user. If you'd like to use one tool for everything, try Brevo first, or HubSpot if you have the budget.
 
 If the newsletter is doing well and the selling is harder, try [Omniscient](/) alongside it.
 

@@ -2,220 +2,300 @@
 title: "8 Best Prospecting Tools in 2027"
 slug: best-prospecting-tools
 target_keyword: "prospecting tools"
-meta_description: "Compare 8 prospecting tools for people who'd rather do anything else on a Tuesday morning. Find who to contact, why now, and what a first list really costs."
+meta_description: "Compare 8 prospecting tools on main features, pros, cons and price. See who to contact and why now, what a list of 500 costs, and a two-hour weekly plan."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Everybody plans to prospect on Tuesday mornings. Hardly anybody does. We compare 8 tools that take the worst part away, and give you a morning plan."
+updated: 2026-12-30
+summary: "8 prospecting tools compared by the part of the job each one does, with features, pros and cons, prices, and a two-hour plan for each week."
 ---
 
 # 8 Best Prospecting Tools in 2027
 
-It's Tuesday, 9 o'clock. You've blocked two hours for prospecting. It's in the calendar, in green.
+Prospecting means finding people who might buy and starting a conversation with them. It's really four jobs: find the right company, find the right person there, find a way to contact them, and find a good reason to write.
 
-By 9:10 you've made coffee. By 9:25 you've answered three emails that could've waited. At 9:40 you open LinkedIn, find one good company, and spend twenty minutes reading about their founder's marathon. At 11, the green block's over. You've got one name.
+The first three are repetitive, and they often use up the time you'd set aside for talking to people. Prospecting tools take over that part.
 
-We don't think you're lazy. We think prospecting is four jobs, and three of them are dull: find the company, find the person, find their address, find something to say. By the time you get to the fun one, talking, you're worn out.
+This guide compares the 8 best prospecting tools for people who find their own customers. You'll see which part of the job each one handles, its main features, the pros and cons, and the price. It ends with a two-hour weekly plan you can use with any of them.
 
-So let's give away the dull three. Here are 8 tools that take them, compared for someone who sells and has to find their own customers. One of them is ours.
+## Which part of prospecting takes you the longest?
 
-## Which part do you get stuck on?
+Start with the step that slows you down, because the tools are good at different ones:
 
 ```graphic
 kind: rows
-# Where does your Tuesday go wrong?
-"I don't know who to look for" | [+ Omniscient] | Say it in a sentence, get a list
-"I know the companies, not the people" | [+ Sales Navigator] | Titles, teams, who's new
-"I've got a name and no phone number" | [+ Lusha] | Click on their profile
-"I've got the list and nothing to say" | [+ Clay] | It reads their website for you
-"I've got it all and I don't send" | [+ lemlist] | Set it going, once
+# Match the problem to a tool
+You're not sure who to look for | [+ Omniscient] | Describe the buyer in a sentence and get a list
+You know the companies but not the people | [+ Sales Navigator] | Search by title, team and recent job changes
+You have a name but no phone number | [+ Lusha] | Look it up from their profile
+You have a list but nothing specific to say | [+ Clay] | Research each company for a reason to write
+You have everything but rarely send | [+ lemlist] | Set up the sequence once
 ```
 
-## The 8 best prospecting tools
+## What to look for in a prospecting tool
+
+- **Data for your market:** Search for 20 companies you already know and check how many it finds.
+- **Contact details:** Some tools only show names, so you'd need another one for emails and phone numbers.
+- **Reasons to get in touch:** Alerts about job changes, hiring or funding help you write something relevant.
+- **Outreach:** Sending from the same tool saves you from exporting lists.
+- **Cost per contact:** Many plans use credits, and phone numbers usually cost more than emails.
+
+## The 8 best prospecting tools compared
+
+```tools
+Tool | Domain | What it handles | Starts at | Best for
+LinkedIn Sales Navigator | sales.linkedin.com | Finding the person | $119.99 a month | Current job titles
+Apollo | apollo.io | Finding, contact details and email | $0 | Your first tool
+Lusha | lusha.com | Contact details | $0 | Callers
+lemlist | lemlist.com | Finding and sending | $55 a month billed yearly | Regular outreach
+Cognism | cognism.com | Contact details | By quote | Europe
+Clay | clay.com | Research | $0 | Small, specific lists
+HubSpot | hubspot.com | Choosing from your own contacts | $0 | Lots of website visitors
+Omniscient | tryomniscient.com | Finding, checking, writing | $39/seat/month billed yearly | Small B2B teams
+```
 
 ### 1. LinkedIn Sales Navigator
 
-**Best for:** finding the person inside the company
+- **Best for:** Finding the right person inside a company
+- **Pricing:** Core is [$119.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) or $1,079.88 a year. Advanced is $159.99 a month or $1,799.88 a year, and Advanced Plus is by quote
 
-You want the head of facilities at hospitals in Ohio who started in the last 90 days. That's three filters, and Sales Navigator has more than 50. Why the last 90 days? Because new people change things. Old hands have already picked their supplier and they're friends with him.
+Sales Navigator is LinkedIn's paid tool for salespeople. It has more than 50 filters, so you can search for something as exact as heads of facilities at hospitals in Ohio who started in the last 90 days.
 
-You won't get emails or phone numbers. You get names, and a very good reason to say hello.
+Recent job changes are a useful filter. Someone new in a role is often reviewing suppliers, while a person who's been there for years may already be settled with one.
 
-**Pros:**
+It doesn't give you email addresses or phone numbers. You contact people through LinkedIn or find their details elsewhere.
 
-- The freshest job titles anywhere
-- Tells you when someone moves
-- Shows who you both know
+Here are Sales Navigator's main features:
 
-**Cons:**
+- **50+ search filters:** title, seniority, company size, location and more
+- **Alerts:** job changes and new posts from people you follow
+- **InMail:** 50 messages a month to people you aren't connected to
+- **TeamLink:** shows which coworker can introduce you
+- **Relationship Explorer:** suggests people to contact at an account
+- **Account IQ and Lead IQ:** AI summaries of companies and people
+- **CRM integrations:** on Advanced Plus
 
-- No emails, no phone numbers
-- $119.99 a month if you pay monthly
-- Copying names out by hand is slow, and tools that do it for you can break LinkedIn's rules
+**Pros**
 
-**Pricing:**
+- **Current job titles:** Members keep their own profiles up to date.
+- **Good timing signals:** You find out when someone changes jobs.
+- **Shared connections:** You can see who might introduce you.
 
-- Core: [$119.99/month](https://business.linkedin.com/sell/sales-navigator/compare-plans), or $1,079.88 a year
-- Advanced: $159.99/month, or $1,799.88 a year
-- Advanced Plus: ask
+**Cons**
+
+- **No contact details:** You'll need a second tool for emails and phone numbers.
+- **Expensive for one part of the job:** Core costs $119.99 a month if you pay monthly.
+- **Slow to export:** Copying names by hand takes time, and LinkedIn [doesn't allow tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that copy or automate activity on its site without permission.
+
+Choose Sales Navigator if you sell to larger companies where finding the right person is the hard part. One seat costs $1,079.88 a year. If you mainly need emails for a wide list, Apollo does more for less.
 
 ### 2. Apollo
 
-**Best for:** the whole morning in one tab
+- **Best for:** Doing most of your prospecting in one place
+- **Pricing:** Free is [$0](https://www.apollo.io/pricing) and sends from Gmail. Basic is $49 per seat a month and Professional is $79, both billed yearly
 
-Filters, emails, phone numbers, sequences. It's all there, and you can start for nothing. If you've never used a prospecting tool, take this one for a month and learn what you actually need. It's a bit like a first car.
+Apollo combines a database of 240 million contacts with email campaigns. You filter for the people you want, get their emails and phone numbers with credits, and add them to a sequence.
 
-**Pros:**
+The free plan has no time limit, so it's a low-risk way to learn which filters and messages work for you.
 
-- Finds and writes in the same place
-- 240 million contacts
-- Free plan
+Here are Apollo's main features:
 
-**Cons:**
+- **Contact database:** search for people and companies to sell to
+- **Shared credits:** use them for emails and phone numbers, on every plan
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **AI agents:** research companies, build lists and draft emails
+- **Deal pipelines:** track deals next to your outreach
+- **CRM connections:** works with Salesforce and HubSpot
+- **Outlook and other email providers:** on paid plans
+- **Call recording:** on every plan, with more minutes from Professional
 
-- Credits run out mid-month
-- A busy screen
-- Your rivals search the same list
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Covers most steps:** You can go from a search to a sent email without another tool.
+- **Free to learn on:** You don't have to choose a plan before you know what you need.
+- **Large coverage:** 240 million contacts is enough for most business markets.
 
-- Free: [$0](https://www.apollo.io/pricing), sending from Gmail
-- Basic: $49/month
-- Professional: $79/month
+**Cons**
+
+- **Credits expire:** Unused ones are lost at the end of each billing cycle.
+- **Popular data:** Other sellers use the same database, so buyers may already get similar emails.
+- **One plan for the team:** Everyone has to be on the same one.
+
+Apollo is the best first prospecting tool for most people. A solo seller can start free and pay $49 a month on Basic, billed yearly, when credits run short. If your buyers are mostly in Europe and you call them, compare it with Cognism.
 
 ### 3. Lusha
 
-**Best for:** the phone number, now
+- **Best for:** Getting a phone number while you're on someone's profile
+- **Pricing:** Free is [$0](https://www.lusha.com/pricing/) with 40 credits a month. Billed yearly, Starter is $37.45 a month with 400 credits, Pro is $52.45 with 600 and Premium is $299.95 with 3,400
 
-You're looking at someone's profile. You click. There's the number, and how sure Lusha is about it. You ring. That's it. It's the shortest distance between "who's she?" and "Hello, is that Priya?"
+Lusha is a contact database with a browser extension. When you're looking at a LinkedIn profile or a company website, you click the extension and it shows the person's email and phone number.
 
-**Pros:**
+Each email comes with a confidence score, which helps you avoid bounces. An email costs 1 credit and a phone number costs 5, so callers should plan around the higher figure.
 
-- Works while you browse
-- A score on every email
-- 40 credits a month for free
+Here are Lusha's main features:
 
-**Cons:**
+- **Browser extension:** on LinkedIn, Gmail and any website, on every plan
+- **Confidence score:** on every email
+- **515M+ contacts:** and 29M+ companies
+- **CRM and CSV export:** on every plan
+- **Buying signals:** on every plan
+- **Waterfall enrichment:** checks other sources for missing details, from Starter
+- **Website visitors:** from Pro
 
-- 400 credits on Starter go quickly
-- For lists of hundreds, look elsewhere
-- Doesn't help with what to say
+**Pros**
 
-**Pricing (billed yearly):**
+- **Quick lookups:** You get the details without leaving the page.
+- **Honest about accuracy:** The score tells you how sure it is.
+- **A free allowance:** 40 credits a month covers 8 phone numbers.
 
-- Free: [$0](https://www.lusha.com/pricing/) with 40 credits a month
-- Starter: $37.45/month with 400 credits
-- Pro: $52.45/month with 600 credits
-- Premium: $299.95/month with 3,400 credits
+**Cons**
+
+- **Phone numbers use credits fast:** Starter's 400 credits give you 80 numbers.
+- **Less suited to big lists:** Hundreds of contacts a month will need a larger plan.
+- **No outreach:** You'll need another tool to send emails or make calls.
+
+Lusha is a good fit for one or two people who research a few prospects a day and call them. Starter costs $37.45 a month. If you want to send campaigns from the same tool, choose Apollo or lemlist.
 
 ### 4. lemlist
 
-**Best for:** people who make the list and never send it
+- **Best for:** Making outreach a regular habit
+- **Pricing:** Billed yearly, Email is [$55 a month](https://www.lemlist.com/pricing) for the whole team and Multichannel is $87 per user. Enterprise is by quote
 
-You know who you are. lemlist finds leads, suggests a set of messages, and then it goes, with or without your mood. Email first, then a call reminder, then a text if you'd like.
+lemlist is an outreach platform with its own lead database. It finds contacts, suggests messages and sends them in a sequence, so follow-ups go out on schedule even in a busy week.
 
-**Pros:**
+The Email plan covers email only. With Multichannel, a sequence can also include calls, texts and LinkedIn steps.
 
-- List and sending together
-- Suggests what to write and when
-- The Email plan covers the whole team
+Here are lemlist's main features:
 
-**Cons:**
+- **650M+ contacts:** with an email and phone finder
+- **AI agents:** for signals, contact details and messages
+- **Email sequences:** up to 50,000 emails a month on Email
+- **Warm-up:** gets new email addresses ready, on every plan
+- **Calls, texts, and LinkedIn:** on Multichannel
+- **CRM connections:** HubSpot, Salesforce and Pipedrive
 
-- $87 a person for more than email
-- You can overdo it
-- Takes an afternoon to learn
+**Pros**
 
-**Pricing (billed yearly):**
+- **Finding and sending together:** A new list can go straight into a sequence.
+- **Suggests messages:** That helps if writing the first line is what holds you back.
+- **Team pricing on Email:** Unlimited users share one plan.
 
-- Email: [$55/month](https://www.lemlist.com/pricing) for the whole team
-- Multichannel: $87/user/month
-- Enterprise: ask
+**Cons**
+
+- **Extra channels are charged per person:** Multichannel costs $87 a user.
+- **Contact details use credits:** Large lists will need more of them.
+- **Easy to send too much:** Set a daily limit so your messages stay relevant.
+
+lemlist is a strong option if you already know who to contact and struggle to do it every week. A team pays $55 a month in total on Email. If your problem is choosing who to contact, begin with Sales Navigator or Omniscient.
 
 ### 5. Cognism
 
-**Best for:** calling people in Europe
+- **Best for:** Calling prospects in Europe
+- **Pricing:** [By quote](https://www.cognism.com/pricing). One credit reveals one contact
 
-A mobile number that rings, in Hamburg or Lyon, is hard to come by. Cognism's are checked with more than software. It also lets you know when a company's hiring or has just raised money, which is usually when they've got problems and a budget.
+Cognism is a contact database that focuses on Europe and on mobile numbers verified by phone. If you call buyers in Germany or France, that checking saves time you'd otherwise lose on wrong numbers.
 
-**Pros:**
+It also shows signals such as hiring, funding and new jobs. A company that has just raised money or opened several roles is more likely to be buying.
 
-- Checked mobile numbers
-- Good coverage across Europe
-- Hiring and funding news
+Here are Cognism's main features:
 
-**Cons:**
+- **Phone-verified mobiles:** with a premium filter on Pro
+- **On-demand verification:** ask for a number to be checked, on Pro
+- **Signals:** hiring, funding, job changes and buying intent
+- **AI account research:** background on each company
+- **CSV export and enrichment:** complete a list you already have
+- **5 seats:** included in both plans
 
-- You ask for the price
-- More than one person needs
-- Best if you phone
+**Pros**
 
-**Pricing:**
+- **Numbers that have been checked:** Reps reach more people per hour of calling.
+- **Strong European focus:** Many databases are built around the United States.
+- **Credits last:** Viewing a contact again is free, and you only pay again after a job change.
 
-- [You ask for a quote](https://www.cognism.com/pricing)
-- One credit shows one contact
+**Cons**
+
+- **No public pricing:** You'll need a sales call to get a figure.
+- **Sized for teams:** Both plans include 5 seats.
+- **Main benefit is for callers:** For email alone, cheaper tools will do.
+
+Cognism is worth a quote if several people on your team call European buyers every day. Ask for a sample from your own market first. A solo seller should start with Lusha.
 
 ### 6. Clay
 
-**Best for:** having something to say
+- **Best for:** Finding a specific reason to write
+- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is by quote
 
-"Which of these 200 gyms has a complaint about its booking system in the reviews?" You can't filter for that. But you can ask Clay's research agent, and it'll go and look at all 200. Then you write to the eleven who do. Eleven emails, and every one is about a problem they really have.
+Clay is a research table with an AI agent. You can ask questions that no filter covers, and the agent looks up the answer for every company on your list.
 
-**Pros:**
+Say you sell booking software to gyms. You could ask which of 200 gyms have reviews that complain about booking. If eleven do, you'd write to those eleven about a problem they really have.
 
-- Answers questions no filter can
-- Lists nobody else has
-- Free plan to learn on
+Here are Clay's main features:
 
-**Cons:**
+- **Claygent:** an AI agent that researches each company
+- **150+ data providers:** for emails and company details
+- **Reasoning trace:** shows how it reached an answer
+- **Unlimited seats:** on every plan
+- **Email campaigns:** on paid plans
+- **Job change signals:** from Launch
+- **CRM sync:** from Growth
 
-- You'll need a few evenings
-- Bills by credits and by actions
-- $185 a month when you get serious
+**Pros**
 
-**Pricing:**
+- **Research no database has:** Your list can be based on details that fit your product.
+- **Better first lines:** Each email can mention something true and recent.
+- **A free plan to practice on:** You can build a small table before you pay.
 
-- Free: [$0](https://www.clay.com/pricing), up to 200 rows a table
-- Launch: from $185/month
-- Growth: from $495/month
-- Enterprise: ask
+**Cons**
+
+- **Takes practice:** Plan a few sessions to learn how tables and columns work.
+- **Two things to track:** It counts data credits and actions separately.
+- **A big step from free:** Launch starts at $185 a month.
+
+Clay is best for people who'd rather send eleven precise emails than 500 general ones. If you want a list with no setup, Apollo or Omniscient will get you there sooner.
 
 ### 7. HubSpot
 
-**Best for:** people who've been on your website already
+- **Best for:** Companies that already have many contacts
+- **Pricing:** Free is [$0 for two users](https://www.hubspot.com/products/sales). Starter is from $20 per seat a month, Professional from $100 and Enterprise from $150
 
-If you've got visitors and a newsletter, your best prospects aren't strangers. HubSpot's prospecting agent looks through the contacts you've already got, does the research, and suggests who to write to. You can read each email first, or let it run.
+HubSpot is a CRM, and its prospecting agent works with the contacts you already have. It watches for signals such as website visits and funding, scores accounts, researches them and drafts an email for each.
 
-**Pros:**
+You can review every email or let it send by itself. It costs $1 for each lead it recommends for outreach, paid with HubSpot Credits, and it's available from Starter.
 
-- Starts with people who know you
-- Research and email in one go
-- You pay when it recommends a lead
+Here are HubSpot's main features for prospecting:
 
-**Cons:**
+- **Prospecting agent:** research, scoring and draft emails, from Starter
+- **Contact sourcing:** finds buyers through partners such as ZoomInfo and Apollo
+- **Forms and live chat:** collect new leads from your website
+- **Email tracking:** see who opens your messages
+- **Contact history:** every email, call and note in one place
+- **Sequences:** automatic follow-ups, on Professional
 
-- Not much use with an empty CRM
-- Regular sequences from Professional, $100
-- Costs climb
+**Pros**
 
-**Pricing (per seat):**
+- **Starts with people who know you:** They're more likely to answer than strangers.
+- **Pay per recommendation:** You aren't charged for research that leads nowhere.
+- **Review or automatic mode:** You can begin with checks and loosen them later.
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+**Cons**
+
+- **Needs an active database:** It has less to work with if your CRM is nearly empty.
+- **Sequences are on Professional:** That's about $100 a seat, plus $1,500 for onboarding.
+- **The total can grow:** 200 recommended leads cost $200 on top of your seats.
+
+HubSpot makes sense if you have website visitors, newsletter readers or old leads you haven't contacted. If you're starting from nothing, choose Apollo or Omniscient and build a list first.
 
 ### 8. Omniscient
 
-**Best for:** saying who you want, then going to make coffee
+- **Best for:** Small B2B teams that want finding, writing and tracking in one tool
+- **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and adds LinkedIn, and Pro is $139 with 1,500 and adds call notes and Ask Otto. Enterprise is a custom price
 
-"Dental practices in Texas with two or more locations that opened a new one this year." Type that. Otto goes off, and comes back with the companies, the right person at each, a checked email, and a line on why they fit. You drink your coffee. You throw out the four that are silly. It writes to the rest from your mailbox.
-
-Then the bit we like. Next Tuesday it already knows who answered, who said no, and who asked you to come back in the fall. So it doesn't send you the same dentist twice.
+[Omniscient](/) is an agentic CRM that starts with prospecting. You [describe your buyer in a sentence](/product/prospecting/), such as "dental practices in Texas with two or more locations", and Otto, its AI agent, returns a list of people with verified work emails:
 
 ![Otto finds a list of companies in Omniscient](/assets/blog/product/otto-find-leads.webp "One sentence in, a list out")
 
-If you'd rather look yourself, search LinkedIn or Sales Navigator, and the Chrome extension saves up to 10 people per click.
+You remove anyone who doesn't fit, then write to the rest from your own mailbox. Follow-ups stop when someone replies. Because it's also a CRM, the next time you prospect, you can see who answered, who declined and who asked you to come back later.
+
+If you prefer to search LinkedIn or Sales Navigator yourself, the Chrome extension saves up to 10 people per click:
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want and save them together")
 
@@ -239,47 +319,28 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **[A list from one sentence](/product/prospecting/):** You don't have to learn a set of filters.
+- **Verified emails included:** 750 a month on the first plan covers most small teams.
+- **[A shared memory of every conversation](/product/omniscience/):** You're less likely to contact the same person twice by mistake.
+
+**Cons**
+
+- **Extra contacts cost more:** After 750 in a month, they're 4 cents each on Email.
+- **No phone dialer:** Callers should compare Lusha or Cognism with a calling tool.
+- **More than a list:** You'd be paying for a CRM, so it's a poor fit if you're keeping the one you have.
+- **No free plan:** There's a 14-day trial of Pro with 300 verified contacts, and no card is needed.
+
+Omniscient is a good match for a founder or a small team that sells to companies by email. One seat costs $39 a month on Email. If you only need contact data for another CRM, Apollo's free plan is a better place to begin.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-prospecting-tools&start=crm
 ```
 
-**Pros:**
+## What does a list of 500 people cost?
 
-- [A list from one sentence](/product/prospecting/)
-- Emails checked before you get them
-- [Remembers who said what](/product/omniscience/)
-
-**Cons:**
-
-- Past the 750 contacts a month, more cost 4 cents each
-- No phone dialer
-- It's a CRM too, so it's more than a list
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-## All 8 compared
-
-```tools
-Tool | Domain | Takes away | Starts at | Best for
-LinkedIn Sales Navigator | sales.linkedin.com | Finding the person | $119.99 | New job titles
-Apollo | apollo.io | All of it, roughly | $0 | Your first tool
-Lusha | lusha.com | Finding the number | $0 | Callers
-lemlist | lemlist.com | Sending | $55 | People who put it off
-Cognism | cognism.com | Finding the number | Ask | Europe
-Clay | clay.com | Finding what to say | $0 | Clever small lists
-HubSpot | hubspot.com | Picking from your list | $0 | Lots of website visitors
-Omniscient | tryomniscient.com | Finding, checking, writing | $39 | One-person sales teams
-```
-
-## What does a list of 500 cost?
-
-It depends how you pay. In this example, you want 500 people with an email address in one month.
+The answer depends on how each tool charges. In this example, you want 500 people with an email address in one month:
 
 ```graphic
 kind: table
@@ -290,57 +351,65 @@ Clay | Launch, or your own data accounts | [~ From $185]
 Sales Navigator | Core, and you find the emails yourself | [~ $119.99]
 ```
 
-Before you buy 500 of anything: do you need 500? If you can call eight people a day, 500 is three months of work. Buy 100. See who answers. Buy better the second time.
+Check that you can use that many before you buy them. If you contact eight people a day, 500 will last about three months, and some details will be out of date by then. Start with 100, see who answers, and use what you learn to choose the next group.
 
-## A Tuesday that works
+## A two-hour prospecting plan for each week
+
+A fixed time each week works better than waiting for a quiet moment. Here's a plan for a Tuesday morning:
 
 ```steps
-1. 9:00, one sentence: Who bought last and was a pleasure? Describe them. That's your search.
-2. 9:10, get 25 names: Not 250. Twenty-five.
-3. 9:20, throw out ten: Too big, too small, your cousin's firm. Be quick about it.
-4. 9:30, find one reason each: A new shop, a job ad, a grumpy review. Two minutes per company, then move on.
-5. 10:00, write or ring: Fifteen people. Short. About them.
-6. 10:50, book next Tuesday: And put the "not now" people in it.
+1. 9:00, describe your buyer: Think of a recent customer who was a good fit, and use their details as your search.
+2. 9:10, collect 25 names: A short list keeps you focused on quality.
+3. 9:20, remove ten: Drop companies that are too big, too small or already in contact with you.
+4. 9:30, find one reason for each: Look for a new location, a job ad or a recurring complaint in reviews, and spend about two minutes on each.
+5. 10:00, write or call: Contact the 15 who are left with a short message about their situation.
+6. 10:50, plan next week: Block the time, and add the people who said "not now" with a date.
 ```
 
-Fifteen a week doesn't sound like much. It's more than 700 a year. Most people who "do prospecting" would be thrilled with that.
+Fifteen people a week adds up to more than 700 a year. That's plenty for one person, and each message can still be written with care.
 
-## Three reasons to say hello
+## Three good reasons to contact someone
 
-"I came across your company" isn't a reason. These are.
+A line such as "Your company came up in a search" gives the reader no reason to answer. These openings do:
 
 ```graphic
 kind: cards
-# Look for these
-person | Somebody new | The new head of operations wants to change something in month two | [= Best one]
-chart | Something growing | A second location, a hiring spree, a bigger van | [= Easy to spot]
-search | Something annoying | It's in their reviews, and often it's the same thing three times | [= Hardly anyone looks]
+# Reasons worth looking for
+person | Someone new | A new head of operations often reviews suppliers in the first months | [= Strong timing]
+chart | Signs of growth | A second location or several job ads at once | [= Easy to find]
+search | A recurring complaint | The same problem in several customer reviews | [= Often overlooked]
 ```
 
-The third one's our favorite. People will tell you exactly what's wrong with a company, for free, with stars.
+The third takes the most effort and is often the most convincing, because it shows that you understand a problem the company already has. Mention it politely, and offer something that helps.
 
-## Conclusion
+## Which prospecting tool should you choose?
 
-Start with Apollo if this is all new. Take Lusha if you phone, and Sales Navigator if you sell to big companies where the hard part is finding Janet.
+- **You're new to prospecting:** Apollo's free plan
+- **You call people:** Lusha, or Cognism for a team in Europe
+- **You sell to large companies:** Sales Navigator
+- **You need a specific reason to write:** Clay
+- **You don't follow up regularly:** lemlist
+- **You have lots of old contacts:** HubSpot
+- **You want the list, the emails and the CRM together:** [Omniscient](/product/find-leads/)
 
-If you'd like to say one sentence and get your Tuesday back, [try ours with 300 contacts on the house](/product/find-leads/).
+Pick one tool and try the two-hour plan with it next week. Fifteen careful messages will show you if the data is good and if your reason to write is a strong one. It gets easier after the first few weeks, and we hope your first replies come quickly.
 
 **Read more:** [CRMs for founders](/blog/best-crm-for-founders/) and [CRMs for startups](/blog/best-crm-for-startups/).
 
 ```faq
 Q: What is a prospecting tool?
-A: Software that helps you find people who might buy: which companies fit, who to talk to there, how to reach them, and why now.
+A: It's software that helps you find people who might buy: which companies fit, who to talk to there, how to reach them, and why now.
 
 Q: What is the best free prospecting tool?
 A: Apollo's free plan does the most. Lusha gives you 40 credits a month, and Clay's free plan is good for research.
 
 Q: Is LinkedIn Sales Navigator enough on its own?
-A: It's enough to find people. You'll still need a way to get their email or phone number, and somewhere to remember what they said.
+A: It's enough to find people. You'll still need a way to get their email or phone number, and somewhere to record what they said.
 
-Q: How many prospects should I contact a week?
-A: As many as you can write to properly. For one person who also has other work, 15 to 25 is a good start.
+Q: How many prospects should you contact a week?
+A: Contact as many as you can write to properly. For one person who also has other work, 15 to 25 is a good start.
 ```
 
 ```cta
-One sentence at 9:00. Fifteen good names by 9:30.
+Describe your buyer in a sentence and get a list you can email today. Try Omniscient free for 14 days.
 ```

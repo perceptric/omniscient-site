@@ -38,7 +38,7 @@ col: Phone calls | [= You dial a number]
 col: Video meetings | [= You share a link]
 + Clarify, on every plan
 + Attio, on Pro
-+ Twenty, on Organization
++ Twenty, with free hours on Organization
 + Close has a notetaker for these too
 ```
 
@@ -79,7 +79,7 @@ Zoho CRM isn't in the chart, because recording depends on a phone provider you'd
 ### 1. Close
 
 - **Best for:** Teams that sell over the phone
-- **Pricing:** Essentials is $35 per user a month, billed yearly, plus $50 a month for call transcripts
+- **Pricing:** Solo is $9 a month for one person, and Essentials is $35 per user, both billed yearly. Call transcripts add $50 a month
 
 Close is a sales CRM with a phone system built in. You call someone from their record, and the recording is saved there when you hang up.
 
@@ -154,7 +154,7 @@ Here are Clarify's main features:
 - **A large jump between plans:** After Starter, the next plan is from $1,000 a month, billed yearly.
 - **Dialer plan isn't stated:** Its page doesn't say which plans include it, so ask before you move your phones over.
 
-Clarify is the easiest way to find out whether recording helps your team, because it costs nothing to try. Many small teams will be comfortable on Starter at $40 a month. If calling is your main activity, Close is clearer about which calling tools come with each plan.
+Clarify is the easiest way to find out whether recording helps your team, because it costs nothing to try. If you need more summaries, Starter is $40 a month for the whole workspace. If calling is your main activity, Close is clearer about which calling tools come with each plan.
 
 ### 3. Attio
 
@@ -214,12 +214,13 @@ Here are folk's main features:
 - **Recording on every plan:** You also get the transcript and summary without an add-on.
 - **Useful for field sales:** Calls made on the road are saved without typing.
 - **Voice notes become text:** You can add your thoughts right after a visit.
-- **WhatsApp and email too:** Other conversations sync to the same person.
+- **Contact history in one place:** Calls are saved next to your synced messages with that person.
 
 **Cons**
 
 - **Only calls made in the app:** Calls from your phone's own dialer or a desk phone aren't recorded.
 - **Deals need Premium:** Deals and dashboards start at $48 a user, billed yearly.
+- **One synced account each on Standard:** A person has to choose between syncing email and syncing WhatsApp.
 - **Short history on Standard:** You only see the last 30 interactions with each person.
 
 folk is a good fit for founders and account managers who are often out of the office. Five people pay $120 a month on Standard. A team that dials from a list all day will be better off with Close.
@@ -264,16 +265,16 @@ And here's what Aircall adds:
 
 - **Two subscriptions:** Together they cost five people $215 a month.
 - **Three-user minimum:** Aircall isn't available to teams of one or two.
-- **Few AI summaries on low plans:** You may need a higher Nutshell plan, or Aircall Professional.
+- **Few AI summaries on low plans:** The $215 total doesn't cover a summary of every call. For that, you'd need a higher Nutshell plan or Aircall Professional.
 
-This pair suits offices where customers call you as often as you call them. If you only make outgoing calls and don't need phone menus, Close is simpler and puts everything on one bill.
+This pair suits offices where customers call you as often as you call them. Expect recordings and transcripts for every call at this price, and AI summaries for only a few. If you only make outgoing calls and don't need phone menus, Close is simpler and puts everything on one bill.
 
 ### 6. Twenty
 
 - **Best for:** Teams that prefer open source software
 - **Pricing:** Organization is $19 per user a month, billed yearly
 
-Twenty is an open source CRM. You can run it on your own server or use the cloud version, which is easier for most teams.
+Twenty is an open source CRM. You can run the Pro version on your own server for free, or use the cloud version and leave the updates and backups to Twenty.
 
 The Organization plan includes 10 free hours of call recording per person each month, shared across the workspace. A team of five gets 50 hours, so someone with many meetings can use hours that a colleague doesn't need.
 
@@ -384,7 +385,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No recorder:** You'll need Zoom, Google Meet, Teams or a notetaker to create the transcript.
-- **Highest total in this comparison:** Call notes need Pro, which is $695 a month for five people.
+- **Highest monthly total in the table:** Call notes need Pro, which is $695 a month for five people.
 - **No phone line or dialer:** Phone calls have to come from another tool.
 
 ```try
@@ -412,7 +413,7 @@ In a meeting | [+ Friendly] | "We'd like to record this for our notes. Is that a
 If they hesitate | [~ Respect it] | "No problem at all, we'll turn it off." Then turn it off
 ```
 
-Most people are comfortable with it when you explain why and ask politely.
+People are more likely to be comfortable with it when you explain why and ask politely.
 
 ## Which calls should you listen to again?
 
@@ -430,13 +431,13 @@ money | One with "that's expensive" | What did you say next, and did it work?
 
 Reviewing them together is a good way to learn, especially if a manager goes first with a call that could have gone better. That makes it easier for everyone else to share theirs.
 
-Decide how long you'll keep recordings too. A year is enough for most teams. Old calls contain personal information, and it's best not to store it for longer than you need.
+Decide how long you'll keep recordings too. A year is a reasonable starting point. Old calls contain personal information, and it's best not to store it for longer than you need.
 
 ## Which CRM is best for call recording?
 
 Close is the best choice if you sell by phone, as long as you check how long each plan keeps recordings.
 
-For video meetings, start with Clarify, because it's free. Attio is worth paying for if you want a sales template filled in automatically, folk is best for mobile calls, and Twenty offers the most recording time at a low price. Nutshell with Aircall and Zoho CRM both suit teams that need or already have a full phone system.
+For video meetings, start with Clarify, because it's free. Attio is worth paying for if you want a sales template filled in automatically, folk is best for mobile calls, and Twenty includes 10 hours of recording per person at a low price. Nutshell with Aircall and Zoho CRM both suit teams that need or already have a full phone system.
 
 If you have plenty of recordings but nobody has time to review them, [Omniscient can read them](/product/meetings/) and point you to what matters.
 

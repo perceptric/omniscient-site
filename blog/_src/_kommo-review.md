@@ -2,32 +2,38 @@
 title: "Kommo Review (2027): Is It a Good CRM?"
 slug: kommo-review
 target_keyword: "kommo crm"
-meta_description: "Is Kommo a good CRM? We read its pricing, terms and product pages. See who it suits, what the plans cost for five people and what to know before you pay."
+meta_description: "Is Kommo a good CRM? This review covers its main features, plans and terms, who it suits, what it costs for five people and what to know before you pay."
 type: review
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Kommo is a CRM built around WhatsApp and Instagram chats. Who it suits, what it costs and what the small print says."
 ---
 
 # Kommo Review (2027): Is It a Good CRM?
 
-"How much for ten lessons?"
+If most of your customers contact you on WhatsApp or Instagram, an ordinary CRM can feel like the wrong shape. It's built around emails and calls, while your sales happen in chats. Kommo is designed the other way around, with messaging apps at the center.
 
-If you run a driving school, that's how most of your customers begin. It comes by WhatsApp at 9:40 in the evening, from a number with no name, and whoever answers first usually gets the student. By Friday there are sixty of these on the office phone, and somebody has to remember which ones said "I'll ask my mom."
+This review will help you decide whether Kommo CRM fits your business, and which plan you'd need. It covers the main features, the full cost for a team of five, the billing terms, the pros and cons, and the alternatives.
 
-Kommo is a CRM for exactly that business. It isn't one for everybody, and its pricing has a catch or two that you should hear about before the trial ends.
+It's based on Kommo's product, pricing, WhatsApp cost and refund pages, read in December 2026.
 
-This review is based on Kommo's own pages: product, pricing, WhatsApp costs and refund policy, all read in December 2026. We make a CRM ourselves, called Omniscient, so we know this kind of page well. We also have a horse in the race, and near the end I'll say which races it shouldn't run in.
+## Is Kommo a good CRM?
 
-## The Short Answer
+**Yes, Kommo is a good CRM if customers write to you on WhatsApp, Instagram or TikTok, and you want each chat to become a lead with a next step.** Its shared inbox, pipelines and no-code bots work well together, and it supports several WhatsApp numbers.
 
-Yes, Kommo is a good CRM if your customers write to you on WhatsApp, Instagram or TikTok and you want those chats to turn into a list of people with a next step. That's rarer than it sounds. Most CRMs were built around email and had chat bolted on later.
-
-It's the wrong one if you sell by email and meetings to other companies.
+It's a weaker choice for teams that sell to other businesses by email and meetings. It also isn't for you if you want to pay month by month, because the shortest term is 6 months.
 
 ```tools
 Kommo | kommo.com | A CRM built around messaging apps, with bots and AI agents | $25 per user a month, paid for 6 months or more | Small businesses that sell in WhatsApp and Instagram chats
 ```
+
+## What is Kommo?
+
+Kommo is a CRM for businesses that sell through chat. It connects your messaging apps to one inbox and adds each person who writes to you to a sales pipeline.
+
+Say you run a driving school with two branches and get about 60 new chats a week. In Kommo, every "How much for ten lessons?" becomes a card you can follow from the first question to a paid booking, whichever app it came from.
+
+## Who is Kommo for?
 
 ```graphic
 kind: rows
@@ -38,59 +44,50 @@ You want to pay month by month | [- No] | The shortest term is 6 months
 You find companies and write to them first | [- No] | It's built for people who write to you
 ```
 
-## What Kommo Does Well
+Good examples are schools, clinics, travel agencies and shops, where people ask a few questions before they buy and a quick answer matters.
 
-### All the chats in one place
+## Kommo's main features
 
-Kommo's [inbox](https://www.kommo.com/unified-inbox/) takes WhatsApp, Instagram, Facebook, TikTok, Telegram, email and the chat on your website. Each conversation can be given to a person, so two instructors don't answer the same student with two prices. That has happened at every driving school ever.
+Here are Kommo's main features, with the plan each one starts on:
 
-Every chat also becomes a card in a pipeline. For our school, the columns could be *asked for a price*, *trial lesson booked*, *trial done*, *paid for ten*. On Friday, you look at the second column and you know who's coming.
+- **Unified inbox:** WhatsApp, Instagram, Facebook, TikTok, Telegram, email and website chat, on every plan
+- **Sales pipelines:** a card for each lead, on every plan
+- **AI writing help:** suggested replies, summaries and tasks, on every plan
+- **Salesbot:** no-code bots that ask questions and move leads, from Advanced
+- **Broadcasts:** WhatsApp messages to a group of contacts, from Advanced
+- **AI agents:** up to 3 on Advanced and up to 50 on Pro
+- **Booking pages:** with AI appointment booking, on Pro
+- **Ad and campaign results:** what each campaign earned, on Pro
+- **Integrations:** more than 100 in the marketplace, on every plan
+- **Single sign-on:** on Enterprise
 
-The team can also discuss a customer privately inside the chat before anyone replies. It's a small thing, and it beats shouting across the office.
+### Shared inbox and pipelines
 
-### Proper WhatsApp, with several numbers
+Kommo's [inbox](https://www.kommo.com/unified-inbox/) brings your channels into one list. You can assign a conversation to a person, so two teammates don't reply to the same customer with different prices. The team can also discuss a customer privately inside the chat before anyone answers.
 
-It connects to the [official WhatsApp platform](https://www.kommo.com/whatsapp/), so the whole team can work from one number, or each branch can have its own. Templates, buttons, lists and catalogs are on the price list too.
+Each chat is linked to a card in a pipeline, and you choose the stages. The driving school might use "asked for a price", "trial lesson booked", "trial done" and "paid for ten". A quick look at the second stage shows who has a trial coming up.
 
-### Bots that do the boring half
+### WhatsApp
 
-[Salesbot](https://www.kommo.com/salesbot/) is a bot you build in a visual editor, without code. When someone writes for the first time, it can ask "manual or automatic?" and "which town?", fill in the answers and move the card along.
+Kommo connects to the [official WhatsApp platform](https://www.kommo.com/whatsapp/). Your whole team can answer from one number, or each branch can have its own number tied to its own pipeline. Message templates, buttons, lists and catalogs are supported too.
 
-Then there are the [AI agents](https://www.kommo.com/ai/ai-agent/), which answer in their own words from the information you give them, book appointments, and handle voice notes. Kommo sells these hard. I'd start with the plain bot. Two questions asked every time, at any hour, will do more for a driving school than a clever conversation will.
+This is one of Kommo's strongest areas. Base starts with one number, Advanced with three, and Pro has no limit.
 
-### Ads that lead to a chat
+### Salesbot and AI agents
 
-You can see which ad or link a chat came from, and on Pro, what the ad earned. If you spend money on Instagram, that's the number to look at on the first of the month.
+[Salesbot](https://www.kommo.com/salesbot/) is a bot you build in a visual editor, without code. When someone writes for the first time, it can ask "manual or automatic?" and "which town?", save the answers and move the lead to the next stage.
 
-## What to Know Before You Pay
+The [AI agents](https://www.kommo.com/ai/ai-agent/) go further. They answer in their own words using the information you give them, book appointments, and handle voice messages.
 
-### You pay for six months, at least
+Start with Salesbot if you're new to this. A bot with two fixed questions is easier to check, and it already saves your team from asking them in every chat. Add an AI agent later, once you know which questions come up most.
 
-This is the big one. Kommo's [pricing page](https://www.kommo.com/buy/tariff/) shows $25 a user a month, and then, in smaller type, "Billed $150/user for 6 months". Monthly payment isn't available.
+### Ad tracking
 
-And its [refund policy](https://www.kommo.com/refund-policy/) says fees are non-refundable. Cancel in month two and you keep your access until the end of the term. You don't get the rest back.
+Kommo shows which ad or link a chat came from. On Pro, you can also see what each campaign earned. If you spend money on Instagram ads, that tells you which ones bring in paying customers and which only bring in questions.
 
-So use the 14 days. They're free, and no card is needed.
+## How much does Kommo cost?
 
-### The cheapest plan has no bots
-
-Salesbot, pipeline automation and broadcasts all start on Advanced. Base gives you the inbox, the pipeline and some AI help with writing. For many people the bot is the reason to come, so think of $35 as the real starting price.
-
-### Everybody has to be on the same plan
-
-If one person needs the booking page, which is a Pro feature, all five pay for Pro. There's one kindness: up to 10 people who only need their calendar, such as the instructors, can have a free calendar profile on Pro. For a driving school, that could be most of the staff.
-
-### AI runs on credits
-
-Each seat brings 750, 1,250 or 2,250 AI credits a month, depending on the plan. They're shared across the account and don't roll over. You can buy more.
-
-### WhatsApp itself isn't free
-
-Meta charges for messages, whatever CRM you use. Kommo explains it on its [WhatsApp price calculator](https://www.kommo.com/whatsapp-pricing-calculator/): the first 1,000 service messages a month for each number are free, and templates are charged by type and country. You also need the customer's permission before you write first.
-
-Sixty chats a week with a few replies each could pass 1,000 before the month is out. Put your own numbers in the calculator.
-
-## What Kommo Costs
+Kommo costs $25, $35 or $45 per user a month, and you pay for at least 6 months at once. There's also an Enterprise plan with a custom price.
 
 ```graphic
 kind: table
@@ -106,78 +103,95 @@ Booking page | [- No] | [- No] | [+ Yes]
 Active leads per user | 2,500 | 5,000 | 10,000
 ```
 
-On Base and Advanced, extra users unlock extra channels. There's an Enterprise plan too, with single sign-on and a custom price.
+On Base and Advanced, each extra user also unlocks extra channels.
 
-Now the driving school. Two branches, and five people in the office who answer chats:
+If the driving school has five people answering chats, its first payment would look like this:
 
 ![What five people pay Kommo for the first 6 months: Base $750, Advanced $1,050, Pro $1,350](/assets/blog/kommo-review/five-people.svg "The first payment for five users, on the shortest term")
 
-I'd choose Advanced for them. $1,050 for half a year is $175 a month, and it takes about one extra student who buys the ten lessons each month to cover it. If the bot can't find you one of those among sixty weekly chats, something else is wrong.
+Advanced is the plan most small teams should compare, because Salesbot, automation and broadcasts all start there. For five people, $1,050 for half a year works out at $175 a month.
 
-## Is Kommo Hard to Set Up?
+### Billing terms to know before you pay
 
-Connecting the channels looks like the easy part. Deciding what happens to a chat is the work, and no software does it for you. This is the order I'd do it in, during the trial:
+- **Six months is the minimum:** The [pricing page](https://www.kommo.com/buy/tariff/) shows a monthly price, but monthly payment isn't available.
+- **Fees are non-refundable:** According to the [refund policy](https://www.kommo.com/refund-policy/), if you cancel in month two you keep access until the end of the term, and you don't get the rest back. Exceptions are decided case by case.
+- **Everyone is on the same plan:** If one person needs a Pro feature, all five move to Pro. Up to 10 people who only need a calendar, such as the driving instructors, can have a free calendar profile on Pro.
+- **AI uses credits:** Each seat comes with 750, 1,250 or 2,250 a month, depending on the plan. They're shared across the account and don't roll over, though you can buy more.
+
+### WhatsApp message fees
+
+Meta, which owns WhatsApp, charges for business messages whichever CRM you use. Kommo explains the rates on its [WhatsApp price calculator](https://www.kommo.com/whatsapp-pricing-calculator/). The first 1,000 service messages a month for each number are free, and template messages are charged by type and country. You also need a customer's permission before you message them first.
+
+With 60 chats a week and several replies in each, you could pass 1,000 messages in a month. It's worth entering your own numbers in the calculator, so you know the full cost.
+
+## Kommo pros and cons
+
+### Pros
+
+- **Every chat app in one inbox:** WhatsApp, Instagram, TikTok, Facebook and Telegram messages reach the same team, with an owner for each.
+- **Strong WhatsApp support:** Several numbers, pipelines for each branch, and templates are all covered.
+- **Bots you can build yourself:** Salesbot has a visual editor, so you don't need a developer.
+- **Free calendar profiles:** On Pro, up to 10 staff who only need a schedule don't take a paid seat.
+- **A full trial:** You get 14 days with every feature, and no card is needed.
+
+### Cons
+
+- **A long first commitment:** Five people pay at least $750 before the first month is over, and it's non-refundable.
+- **No bots on the first plan:** Salesbot and automation start on Advanced, so the practical starting price is $35.
+- **One plan for the whole team:** A single Pro feature raises the price of every seat.
+- **AI credits expire:** You can't save a slow month's credits for a busy one.
+- **Limited fit for B2B sales:** It's designed for customers who message you, so finding new companies needs another tool.
+
+## How to test Kommo in 14 days
+
+Connecting your channels is only the first step. The harder part is deciding what should happen to each chat, so give yourself time for that during the trial. This order works well:
 
 ```steps
-1. Write your stages on paper: Five or fewer. If nobody can say how a chat gets from one to the next, drop that stage.
-2. Connect one number: The busiest one. Leave Instagram for next week.
-3. Write four saved replies: Price, location, opening hours, "are you still interested?" That's most of your week.
-4. Build one bot with two questions: Then send it a message yourself from a friend's phone, and answer like a teenager would.
-5. Run it for a week with everybody: Including the person who says the old phone is fine. Especially them.
-6. Count on day 12: How many chats came in, how many got an answer within the hour, how many paid. Then decide.
+1. Write down your stages: Keep it to five or fewer, and make sure everyone agrees what moves a chat from one to the next.
+2. Connect your busiest number: Leave Instagram for the second week, so you only fix one channel at a time.
+3. Write four saved replies: Price, location, opening hours and a polite follow-up cover many of the messages you'll get.
+4. Build one bot with two questions: Test it from another phone and give it a few unclear answers to see what happens.
+5. Use it as a team for a week: Include the people who prefer the old way, because their questions will show you what's missing.
+6. Check the results on day 12: Count the chats, how many got an answer within an hour, and how many led to a sale.
 ```
 
-That leaves two days before the trial ends, which is about right for an argument over it.
+You'll then have two days left to decide, before you commit to 6 months.
 
-## Who Should Choose Something Else
+## Kommo alternatives
 
-**You sell to other businesses.** If your day is email, calls and proposals, Kommo's best parts stand idle. This is where [Omniscient](/) fits. It finds the companies and people you want, writes to them from your own mailbox, and keeps each deal up to date from your emails and calls.
+### Omniscient
+
+[Omniscient](/) is an agentic CRM for teams that sell to other businesses. It finds companies and people who match your buyer, writes to them from your own mailbox, and keeps their emails, meetings and deals on one record.
 
 ![A company record in Omniscient with a brief at the top and the facts from emails and calls](/assets/blog/product/company-record.webp "For B2B, the history is in emails and meetings")
 
-It does [WhatsApp](/product/whatsapp/) as well: one WhatsApp Business number for the team, with each chat on the right person's record next to the emails. If WhatsApp is your side channel, that's plenty. If it's your shop window, with four numbers and a bot at the door, choose Kommo. We don't do Instagram or TikTok messages, and we don't have a chat bot.
-
-For five people, Omniscient starts at $195 a month on [Email, billed yearly](/pricing/). Deal updates from your emails and calls are on Pro, which is $695. Kommo's Base would be $125 and Advanced $175.
-
-**You're alone, with ten chats a week.** You may not need a CRM yet. Your phone and a list on paper will do until you start losing people.
-
-It also has a Chrome extension. Open a company's website, and it helps you find the right person there with their work email.
+Its Chrome extension also helps you find the right person when you're on a company's website:
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's page to the person to email")
 
-Here are Omniscient's main features:
+It supports [WhatsApp](/product/whatsapp/) with one WhatsApp Business number for the team, and each chat is saved next to that person's emails. It doesn't handle Instagram or TikTok messages, and it has no chatbot. If chat is your main sales channel, Kommo is the better choice.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
-
-**You want to pay monthly.** Then Kommo's out, whatever you think of it. [HubSpot](/blog/hubspot-crm-review/) and [Pipedrive](/blog/pipedrive-review/) are worth a look, though neither thinks in chats the way Kommo does.
+For five people, Omniscient costs $195 a month on [Email, billed yearly](/pricing/), or $695 on Pro, which adds deal updates from your emails and calls. Kommo costs the same team $125 on Base or $175 on Advanced.
 
 ```try
 Selling to businesses? Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=kommo-review&start=crm
 ```
 
-## The Verdict
+### HubSpot and Pipedrive
 
-Kommo has made up its mind about who it's for, and I like that in a product. A driving school, a clinic, a travel agent or a furniture shop with a busy Instagram can put a messy phone in order with it.
+If you'd like to avoid a 6-month payment, look at [HubSpot](/blog/hubspot-crm-review/) or [Pipedrive](/blog/pipedrive-review/). HubSpot has a free plan and works well when marketing shares the CRM. Pipedrive gives a sales team a clear visual pipeline. Neither one is built around messaging apps the way Kommo is.
 
-Go in with your eyes open about two things. The plan you want is probably Advanced, and the first bill covers half a year. Use all 14 days, count the chats, and let that decide.
+### A shared list
 
-And answer the one from 9:40. She's probably written to two other schools.
+If you work alone and get around ten chats a week, you may not need a CRM yet. Your phone and a simple list will do until you start losing track of people.
+
+## Final verdict
+
+Kommo is a strong CRM for small businesses that sell through chat. A school, clinic, travel agency or shop with a busy WhatsApp or Instagram account can use it to answer faster, share the work and see where every lead stands.
+
+Choose it if most of your leads begin as messages and you're comfortable paying for 6 months. Plan for Advanced, at $175 a month for five people, because that's where the bots start. Choose something else if you sell to businesses by email, or if you need to pay monthly.
+
+Use the full 14 days first, with your real number and your whole team. By the end, you'll know how many more chats you're answering, and whether that's worth the cost. Good luck with the trial!
 
 ```faq
 Q: What is Kommo CRM used for?

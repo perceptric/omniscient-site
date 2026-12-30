@@ -119,9 +119,9 @@ It's about 70 words, so anyone in the company can read it in under a minute. Tha
 
 With the page finished, you can judge any CRM by a few practical questions. For the espresso company, they'd be: Can it show the repair history when a customer calls? Can it tell Ines which contracts end soon? If your current CRM can do both, keep it. If it can't, you now have a clear list of what to look for.
 
-Two requirements apply to almost every team:
+Two requirements are worth adding to any list:
 
-- **Records should stay up to date with little effort.** If your plan depends on seven people typing notes every evening, it will probably slip in the first busy week. Look for a CRM that saves emails and meetings by itself.
+- **Records should stay up to date with little effort.** If your plan depends on seven people typing notes every evening, it can easily slip in a busy week. Look for a CRM that saves emails and meetings by itself.
 - **Everyone should see the same history.** Otherwise a customer still has to repeat the story to each person they speak with.
 
 ### Omniscient

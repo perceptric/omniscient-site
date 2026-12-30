@@ -79,7 +79,7 @@ Pipedrive | pipedrive.com | As an organization | Brokers and lenders | [See Pipe
 - **Best for:** Larger firms with someone to manage the CRM
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
 
-Salesforce can be shaped to fit almost any process, including households, accounts, approvals and detailed access rules. That flexibility is why large firms choose it, and it's also why they usually pay a specialist to set it up.
+Salesforce can be shaped to fit almost any process, including households, accounts, approvals and detailed access rules. That flexibility is why large firms choose it, and it's also why they often pay a specialist to set it up.
 
 There's a separate product called Financial Services Cloud, which gives you a view of each client and household. It starts at $325 per user a month, billed yearly. For five people that's $1,625 a month, so it's aimed at bigger firms.
 
@@ -163,7 +163,7 @@ Here are Omniscient's main features:
 - **No built-in households:** You have to add the field and link family members yourself.
 - **Access controls cost more:** Roles, permissions and audit logs are on Enterprise.
 - **No SOC 2 report listed:** Its security page doesn't mention one, so ask if your compliance team requires it.
-- **Highest price in the table:** Five people on Pro pay $695 a month.
+- **Highest price shown in the table:** Five people on Pro pay $695 a month.
 
 Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, Pro comes to $417 a month. If you need portfolio data next to the client, a specialist CRM is the better choice.
 
@@ -203,7 +203,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automated follow-ups are costly:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups are costly:** They need Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 - **Contact limit on Free:** It stops at 1,000 contacts.
 - **Households need setup:** You'd create that structure yourself.
 
@@ -317,10 +317,10 @@ Here are Less Annoying CRM's main features:
 **Cons**
 
 - **US data storage only:** That may be a problem if your clients or regulator are elsewhere.
-- **No meeting notes:** You write up each conversation yourself.
+- **No automatic call notes listed:** Its site doesn't mention them, so plan to write up each conversation yourself.
 - **Basic household support:** You'd group a family under a company record.
 
-It's a very good first CRM for a planner moving on from a paper diary. Five people pay $75 a month plus tax, the lowest paid price in the table. If you need automation or detailed access rules, consider Zoho CRM.
+It's a very good first CRM for a planner moving on from a paper diary. Five people pay $75 a month plus tax, the lowest paid price shown in the table. If you need automation or detailed access rules, consider Zoho CRM.
 
 ### 7. Capsule
 
@@ -329,7 +329,7 @@ It's a very good first CRM for a planner moving on from a paper diary. Five peop
 
 Capsule is a light CRM with contacts, sales pipelines and project boards.
 
-The boards are useful for client onboarding, which is where many simple CRMs stop. Once someone signs, you open a board with every step on it. Anyone in the office can see, for example, that you're still waiting for ID documents.
+The boards are useful for client onboarding. Once someone signs, you open a board with every step on it. Anyone in the office can see, for example, that you're still waiting for ID documents.
 
 Here are Capsule's main features:
 
@@ -357,7 +357,7 @@ Here are Capsule's main features:
 - **Small free plan:** It holds 250 contacts, so 260 households won't fit.
 - **Boards need Growth as well:** The onboarding feature isn't on Starter.
 
-Capsule sits between a spreadsheet and a large system such as Salesforce. Growth is the better plan for most advisors, at $180 a month for five, because it includes both email sync and boards. If your firm works in Gmail, compare it with Copper.
+Capsule sits between a spreadsheet and a large system such as Salesforce. Growth is the better plan for an advisory practice, at $180 a month for five, because it includes both email sync and boards. If your firm works in Gmail, compare it with Copper.
 
 ### 8. Copper
 
@@ -435,7 +435,7 @@ Here are Pipedrive's main features:
 - **Built around deals:** It's less suited to a client relationship that lasts 20 years.
 - **AI writing needs Premium:** Help with emails isn't on the lower plans.
 
-Pipedrive is the best choice here for brokers. Check the current price of Growth, since most teams will want email sync. Advisors who see the same families every year will get more from Omniscient, Capsule or Less Annoying CRM.
+Pipedrive is the best choice here for brokers. Check the current price of Growth, since that's where email sync begins. Advisors who see the same families every year will get more from Capsule or Less Annoying CRM.
 
 ## What to ask your compliance team before you buy a CRM
 

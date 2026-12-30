@@ -174,7 +174,7 @@ After a month, count your chats and look at how long people wait for an answer. 
 
 Start with the free app and a separate number, since that covers what most small businesses need. Move to the platform when more people have to answer, and ask first what happens to your app and your old chats.
 
-If you're ready to begin, the easiest first step is to arrange the new number today, so you can set up the profile tomorrow. For help with the messages themselves, see our [WhatsApp tips for sales teams](/blog/whatsapp-tips/). We hope your customers enjoy the faster answers.
+If you're ready to begin, the easiest first step is to arrange the new number today, so you can set up the profile tomorrow. We hope your customers enjoy the faster answers.
 
 ```faq
 Q: Is WhatsApp Business free?

@@ -20,18 +20,18 @@ There's one important date to know before you start. Zendesk is retiring its own
 If you want a short answer:
 
 - **Nutshell** is the best fit for most small teams, with tickets on the customer's timeline on every plan
-- **Copper** has the most detailed ticket view for teams that use Gmail
+- **Copper** has the most flexible ticket view, and it's made for teams that use Gmail
 - **HubSpot** is a good choice if marketing and sales share one CRM
 
 ## What should sales see from Zendesk?
 
-Salespeople rarely need the full thread of a support ticket. Before a call, four facts are usually enough:
+Salespeople may not need the full thread of a support ticket. Before a call, these four facts are the most helpful:
 
 ```graphic
 kind: cards
 # Four things sales should know before a call
 clock | Is a ticket open? | And how long has it been open?
-mail | Is the customer upset? | The last message usually tells you
+mail | Is the customer upset? | Check the last message
 team | Who's helping them? | A name you can ask before you call
 spark | Do they want more? | "Can we add people?" is a sales question
 ```
@@ -192,7 +192,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Highest price in this comparison:** Asking Otto needs Pro, which is $695 a month for five.
+- **A high price for asking questions:** Otto needs Pro, which is $695 a month for five people.
 - **Less detail about tickets:** Its Zendesk connection isn't documented as clearly as Nutshell's or Copper's.
 - **Doesn't replace a help desk:** Your support team will still need Zendesk.
 - **Shorter track record:** It's newer than most tools here.
@@ -229,7 +229,7 @@ Here are Capsule's main features:
 
 - **Zendesk from the first paid plan:** Copper needs its $59 plan for this, while Capsule includes it at $18.
 - **Shared sales mailbox:** Anyone on the team can answer a buying question.
-- **Plenty of contacts:** Starter holds 30,000, which is enough for most small companies.
+- **Plenty of contacts:** Starter holds 30,000, so a small company has a lot of room to grow.
 - **Simple to look after:** The feature list is short, so there's less to set up and maintain.
 
 **Cons**

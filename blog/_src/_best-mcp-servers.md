@@ -19,7 +19,7 @@ There are thousands of MCP servers, and many are made for programmers. This guid
 
 If you want to connect just one or two today:
 
-- **Your own CRM's server** should come first, because that's where most sales questions start
+- **Your own CRM's server** should come first, because it holds your customers and deals
 - **Granola or Slack** adds what people said in meetings and messages
 - **Zapier** covers apps that don't have an MCP server yet
 
@@ -47,7 +47,7 @@ You don't need all 13. One from each of these columns is a good start:
 ```graphic
 kind: cols
 # Pick three to start with
-> One from each column covers most of a sales day
+> Start with the column you'd use most often
 col: Who are they? | [= Your CRM]
 + HubSpot, Attio, Close
 + Omniscient, folk
@@ -137,7 +137,7 @@ Here are the main features of Zapier's MCP server:
 
 **Pros**
 
-- **The widest coverage here:** It reaches many specialist apps that no other server on this list does.
+- **Very wide coverage:** One connection reaches more than 10,000 apps, including older and specialist ones.
 - **Precise control:** You decide which actions are allowed in each app.
 - **Your logins stay private:** The AI app doesn't see your passwords or keys.
 
@@ -167,7 +167,7 @@ Ask it: "Which of my deals have gone two weeks without a reply?"
 
 There's also an agent inside the CRM, called Otto. On Pro, you can ask what a customer agreed to on your last call and what's still open:
 
-![A question to Otto answered with a quote from a call](/assets/blog/product/otto-what-they-agreed.webp "What they agreed to, and what you still owe them")
+![A question to Otto answered with a quote from a call](/assets/blog/product/otto-what-they-agreed.webp "What they agreed to, and what's still open")
 
 On LinkedIn, the Chrome extension shows what you already know about the person you're viewing:
 
@@ -242,7 +242,7 @@ Attio has one of the most complete servers on this list, and it's a strong choic
 - **Best for:** Sales teams that work mainly by phone
 - **Pricing:** From $9 a month billed yearly for one user, then $35 per user for a team
 
-Close is a CRM with calling, email and texting built in. When you connect its server, your AI can read call transcripts, emails and texts along with deal details, so it can answer questions about what was said as well as what stage a deal is in.
+Close is a CRM with calling, email and texting built in. When you connect its server, your AI can read emails, texts and calls along with deal details, so it can answer questions about what was said as well as what stage a deal is in.
 
 You choose one of three access levels: read only, read and write, or read, write and delete.
 
@@ -265,7 +265,7 @@ Here are the main features of Close's MCP server:
 **Cons**
 
 - **Usage is billed separately:** Calls and texts cost extra on every plan.
-- **Transcripts are an add-on:** Call Assistant is $50 a month plus $0.02 a minute.
+- **Transcripts are an add-on:** To have call transcripts for your AI to read, you need Call Assistant, at $50 a month plus $0.02 a minute.
 - **Completing a task needs full access:** Checking one off in the chat requires the level that can also delete data.
 
 Close is the best option here for phone teams. Begin with read only, and leave the delete level off unless you have a specific need for it. If your team rarely calls, another CRM will be better value.
@@ -570,7 +570,7 @@ The last risk is called prompt injection. An email from a stranger might include
 
 ## Which MCP server is best for you?
 
-Start with the server for the CRM you already use, because it answers the most sales questions. Then add Granola or Slack, so your AI also knows what people have said.
+Start with the server for the CRM you already use, because your customers and deals are there. Then add Granola or Slack, so your AI also knows what people have said.
 
 If you don't have a CRM yet, Attio is free for three people and HubSpot is free for two. If you also need help finding new customers and emailing them, [Omniscient](/) covers that with MCP on every plan.
 

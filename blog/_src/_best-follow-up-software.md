@@ -98,7 +98,7 @@ Here are Less Annoying CRM's main features:
 
 - **It relies on your input:** You create each task yourself.
 - **Automatic sequences aren't listed:** Its pricing page only mentions email logging, so ask if you need more.
-- **Few reasons to stay if you grow quickly:** Larger teams may miss automation and detailed reports.
+- **Basic for larger teams:** With a single plan, there's no higher level to move to when you want more automation.
 
 Less Annoying CRM is a good fit for a small business that wants order without much setup. One person pays $15 a month. If you'd like follow-ups sent for you, look at Mixmax or Streak.
 

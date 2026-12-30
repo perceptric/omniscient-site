@@ -51,7 +51,7 @@ kind: table
 Before | After
 Hi | Hi Agnieszka, Tomasz from the forklift yard. The 2.5-ton Toyota you asked about is back in stock. Do you want photos?
 Just checking in | You were waiting for your new hall. Is it finished?
-Did you see my offer? | The offer I sent on Monday has two machines in it. Would one be enough to start?
+Did you see my offer? | Monday's offer has two machines in it. Would one be enough to start?
 Can we talk? | Do you have 5 minutes at 2 pm? It's about the delivery date
 ```
 
@@ -79,15 +79,15 @@ Always put prices, dates and addresses in text, so the customer can find them ag
 
 A quick answer shows that you're reliable, and there's also a rule to know about. Once your number runs through WhatsApp's business platform, you can write freely for [24 hours after the customer's last message](https://respond.io/help/whatsapp/whatsapp-pricing). After that, you may only send a message that WhatsApp approved in advance.
 
-If you don't have the answer yet, tell the customer when you will: "I'll know the delivery date by noon tomorrow." That way they know you're working on it.
+If you don't have the answer yet, tell the customer when you will: "We'll know the delivery date by noon tomorrow." That way they know you're working on it.
 
 ### 9. Agree on the next step before the chat ends
 
 It's easy for a chat to stop without a decision. To avoid that, close each one with a next step that includes a day:
 
-- "I'll send the offer by email today. Shall I call on Thursday?"
-- "I'm holding it for you until Friday at 5."
-- "You'll check with your manager, and I'll message you on Tuesday. Does that work?"
+- "You'll get the offer by email today. Is Thursday good for a call?"
+- "We're holding it for you until Friday at 5."
+- "You'll check with your manager, and we'll talk again on Tuesday. Does that work?"
 
 A short "okay" is enough to confirm it.
 
@@ -98,7 +98,7 @@ Here's a simple plan for someone who hasn't replied:
 | When | What to write |
 |---|---|
 | Day 2 | "Agnieszka, are you still interested in the 2.5-ton, or have you found one?" |
-| Day 7 | "Another customer would like the Toyota this week. Shall I keep it for you, or let it go? Either is fine." (Only send this if it's true) |
+| Day 7 | "Another customer would like the Toyota this week. Would you like us to keep it for you, or let it go? Either is fine." (Only send this if it's true) |
 | After that | No more messages on WhatsApp. Send an email in three months |
 
 Two messages are usually enough to find out if someone is interested. If you send more, they may block your number, and then you can't reach them about the next machine either.
@@ -126,15 +126,21 @@ If you work alone, the phone is enough. From two people on, connect your busines
 
 ## Which Tips to Start With
 
-- **If you work alone,** start with 4 and 9. They cost nothing, and you can use them in your next message.
-- **If you're on a team,** start with 12, and with 2 if you don't have a business number yet.
-- **If customers have stopped answering,** look at 1 and 10. Check that they agreed to WhatsApp, and how often you wrote.
+You don't need to change everything at once. Pick the row that's closest to your situation:
+
+```graphic
+kind: rows
+# Where to begin, by situation
+You work alone | [= Tips 4 and 9] | They cost nothing, and you can use them in your next message
+You're on a team | [= Tips 12 and 2] | Share the chats first, then move everyone to a business number
+Customers have stopped answering | [= Tips 1 and 10] | Check that they agreed to WhatsApp, and how often you wrote
+```
 
 ## Conclusion
 
 Good WhatsApp selling comes down to asking first, making each message easy to answer, and agreeing on what happens next.
 
-To put this into practice today, open your last ten sales chats and look at the final message in each one. If it's yours and it doesn't include a question or a date, that's a good customer to write to this afternoon. For more on numbers, templates and costs, read our guide to [WhatsApp for business](/blog/whatsapp-for-business/). We hope a few of those chats turn into sales.
+To put this into practice today, open your last ten sales chats and look at the final message in each one. If it's yours and it doesn't include a question or a date, that's a good customer to write to this afternoon. We hope a few of those chats turn into sales.
 
 ```faq
 Q: Is it okay to sell on WhatsApp?

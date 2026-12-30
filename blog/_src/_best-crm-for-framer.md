@@ -225,7 +225,7 @@ Here are folk's main features:
 
 - **Personal emails to a group:** Each message includes the person's own details and comes from your address.
 - **Quick to add people:** The folkX extension saves contacts from LinkedIn, Gmail and websites on every plan.
-- **WhatsApp included:** Conversations can sync along with email and calendar, which helps if your customers prefer chat.
+- **WhatsApp or email sync:** On Standard, each person can sync one account, so you can choose the channel your customers use most.
 - **Unlimited contacts:** A growing waitlist won't push you to a higher plan.
 
 **Cons**
@@ -243,7 +243,7 @@ folk is a good fit for founders who win customers through personal contact with 
 
 Nutshell is a sales CRM for small teams, and it includes its own forms and landing pages on every plan. You could keep Framer for your public site and use a Nutshell form for "Book a demo". Replies go into the CRM directly, so there's no webhook to maintain.
 
-It also comes with more help than most low-cost CRMs. Onboarding, moving your data and live support are free, which is reassuring if neither founder has used a CRM before.
+It also comes with plenty of help. Onboarding, moving your data and live support are free, which is reassuring if neither founder has used a CRM before.
 
 The limit to watch is open leads. Foundation allows 100 at a time, so a 400-person waitlist won't fit as leads. It's better suited to the steady flow of demo requests that comes after a launch.
 
@@ -284,7 +284,7 @@ Twenty is an open source CRM, which means the code is public and you can change 
 
 Each new record type gets its own API endpoints as soon as you create it. Your form's webhook can feed them with a small script in between, which is why it helps to have a developer.
 
-You can host Twenty yourself for free, but you'd be responsible for updates and downtime. For most two-person teams, $9 a user for the cloud version is worth it.
+You can host Twenty's Pro version yourself for free, but you'd be responsible for updates and downtime. If you'd rather spend that time on your product, the cloud version is $9 a user.
 
 Here are Twenty's main features:
 
@@ -309,7 +309,7 @@ Here are Twenty's main features:
 
 - **More setup:** You'll need a script or another tool to connect your form.
 - **A limit on the API:** It accepts 100 requests a minute, so a large import has to run slowly.
-- **LinkedIn messages and call recording cost more:** Both start on Organization, at $19 a user billed yearly.
+- **LinkedIn messages and free recording hours cost more:** Both start on Organization, at $19 a user billed yearly.
 
 Choose Twenty if one of you can write code and you know your data won't fit a standard CRM. If you'd rather spend that time with customers, pick one that's ready to use, such as Attio.
 

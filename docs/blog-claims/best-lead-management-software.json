@@ -142,7 +142,7 @@
     },
     {
       "id": "features-nutshell",
-      "claim": "Nutshell: chatbot, unlimited contacts and email sync on every plan; assignment rules, activity reports and quotas from Growth; automation and scheduler from Pro; free onboarding and data migration",
+      "claim": "Nutshell: chatbot, unlimited contacts and email sync on every plan; assignment rules, activity reports and quotas from Growth; automation and scheduler from Pro; free onboarding and data migration; calendar sync with Google and Office 365",
       "status": "supported",
       "evidence": "https://www.nutshell.com/pricing (and docs/blog-features.md, docs/blog-tool-facts.md)"
     },

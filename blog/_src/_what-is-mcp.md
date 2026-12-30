@@ -48,7 +48,7 @@ Say you ask: "Which deals haven't had a reply for two weeks?"
 
 The AI can only use the actions on that list. If a connector doesn't offer "Delete a deal", the AI has no way to do it through that connection. This is why the list of actions is worth reading before you connect anything.
 
-You may also see the word "server". For you as a user, an MCP server is usually just a web address that you paste into your AI app once.
+You may also see the word "server". For you as a user, an MCP server is often just a web address that you paste into your AI app once.
 
 ## MCP examples from a normal workday
 
@@ -124,7 +124,7 @@ The answers can only be as good as the data in the CRM. If your team rarely logs
 
 [Omniscient has an MCP connector](/product/mcp/) that works with Claude, ChatGPT, Cursor and other apps that support the standard. You paste in one address, and an owner or admin signs in and approves it. You can choose read only, or read and write, and turn the connection off at any time. After that, you can look up deals and customers, add notes and update deals from the chat.
 
-Emails and calls are [saved to each customer's record](/product/omniscience/) automatically, which gives the AI more to work with. If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the same kinds of questions on the Pro plan.
+Emails and meetings are [saved to each customer's record](/product/omniscience/) automatically, and call notes are added on the Pro plan, which gives the AI more to work with. If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the same kinds of questions, also on Pro.
 
 ![Asking Otto in Omniscient about this week's deals and getting an answer with details](/assets/blog/product/otto-deals-this-week.webp "A question about this week's deals, answered by Otto in Omniscient")
 
@@ -132,7 +132,7 @@ The connector is included on every plan, from $39 per seat a month, billed yearl
 
 ## Conclusion
 
-MCP lets the AI app you already use work with the tools that hold your information. For most people, setting it up means pasting in an address, signing in and deciding what the app may do.
+MCP lets the AI app you already use work with the tools that hold your information. Setting it up means pasting in an address, signing in and deciding what the app may do.
 
 A good first step is to think of one question you ask a colleague at least twice a week, such as "When did we last talk to them?" Connect the tool that has the answer, give it read-only access and try that question. It's a small test, and it will show you quickly whether MCP is useful for your day.
 

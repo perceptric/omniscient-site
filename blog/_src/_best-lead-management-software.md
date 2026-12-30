@@ -340,7 +340,7 @@ Here are Omniscient's main features:
 - **Made for selling to companies:** Its lead lists won't help you reach homeowners.
 - **No phone dialer:** Reps call from their own phones.
 - **No free plan:** You get a 14-day trial of Pro with 300 verified contacts, and no card is needed.
-- **The highest price for four here:** You're paying for lead finding and outreach as well as lead management.
+- **The highest listed price for four here:** You're paying for lead finding and outreach as well as lead management.
 
 Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $156 a month on Email. If your customers are homeowners, choose Close or Freshsales.
 
@@ -379,7 +379,7 @@ Software works best when the team has agreed on how to use it. These rules cost 
 ```steps
 1. Keep one list: Every lead goes there, whether it came from a form, a call, Instagram or a neighbor.
 2. Give each lead one owner: Do it within ten minutes, even if you assign them by hand.
-3. Answer the same day: A short "Thanks, I'll call you at four" is enough to hold their interest.
+3. Answer the same day: A short "Thanks, we'll call you at four" is enough to hold their interest.
 4. Try six times over three weeks: Mix calls, emails and texts at different times of day.
 5. Set a date for every "not now": Without one, nobody will remember to go back.
 ```

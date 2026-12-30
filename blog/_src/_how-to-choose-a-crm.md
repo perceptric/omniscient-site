@@ -2,7 +2,7 @@
 title: "How to Choose a CRM: A Step-by-Step Guide"
 slug: how-to-choose-a-crm
 target_keyword: "how to choose a crm"
-meta_description: "Choose a CRM in seven steps: write down what goes wrong today, shortlist three, test each one with real customers and pick the one your team uses."
+meta_description: "Choose a CRM in seven steps: write down what goes wrong today, shortlist three, test each one with real customers, score them and pick the one your team uses."
 type: how-to
 topic: crm
 updated: 2026-12-30

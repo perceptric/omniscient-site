@@ -81,7 +81,7 @@ Here are Notion's main features:
 
 - **Databases:** with a page for every contact
 - **Several views:** table, board and calendar
-- **CRM templates:** free and paid ones in the gallery
+- **CRM templates:** more than 2,000 in the gallery
 - **Comments and guests:** work on a pitch with others
 - **Forms:** collect replies or applications, with basic ones on Free
 - **Notion Agent:** answers questions and updates pages, on Business
@@ -236,7 +236,7 @@ monday CRM suits a team with a deadline and several kinds of work. Three people 
 
 HubSpot's free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
 
-It's designed for sales, so you'll see words like "deal" and "lead" even if you're contacting podcasts. You can rename the pipeline stages to match your project.
+It's designed for sales, so you'll see words like "deal" and "lead" even if you're contacting podcasts. That takes a little getting used to, but the tracking works the same way.
 
 Here are HubSpot's main features for outreach:
 
@@ -339,7 +339,7 @@ kind: table
 Shop | Person | Contacted | What they said | Next step | When
 Corner Deli | Ben | 3 March | "After our renovation" | Send a sample | [~ 10 June]
 Green's | Amira | 3 March | No reply yet | Visit the shop | [+ 12 March]
-Mill Street | Jo | 5 March | "We make our own" | None | [- Closed]
+Mill Street | Jo | 5 March | "We have a supplier" | None | [- Closed]
 ```
 
 The seventh column is the person responsible, which you'll need when more than one of you is writing. Sort the sheet by "When" each morning and start with today's date.

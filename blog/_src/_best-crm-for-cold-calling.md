@@ -53,7 +53,7 @@ col: Predictive dialer | [~ Big teams]
 - They may hear a short pause before you say hello
 ```
 
-For a team of three, a power dialer is usually the best fit. A predictive dialer is faster, but the pause at the start of a call can lead people to hang up before you've introduced yourself.
+For a team of three that calls every day, a power dialer is a good place to start. A predictive dialer is faster, but the pause at the start of a call can lead people to hang up before you've introduced yourself.
 
 ## 7 best CRMs for cold calling in 2027
 
@@ -183,7 +183,7 @@ Here are HighLevel's main features:
 
 - **One price for the team:** Adding callers doesn't raise the subscription.
 - **Missed calls are followed up:** People get a text even when nobody is free to answer.
-- **All messages in one view:** Texts, WhatsApp, Instagram, Messenger and live chat are together.
+- **All messages in one view:** Texts, Instagram, Messenger and live chat are together, and you can add WhatsApp from $10 a month plus usage.
 - **More than a phone tool:** It can also run your website and booking page.
 
 **Cons**
@@ -319,7 +319,7 @@ Zoho CRM is a sensible choice if your phones are already paid for and you want s
 - **Best for:** Building a call list and researching the people on it
 - **Pricing:** Starts at $39 per seat a month, billed yearly
 
-[Omniscient](/) is an agentic CRM that finds buyers, emails them and tracks the deals that follow. It has no dialer or phone line, so it isn't a replacement for Close. It's on this list because a poor list causes many of the problems in cold calling, including wrong numbers and people who were never likely to buy.
+[Omniscient](/) is an agentic CRM that finds buyers, emails them and tracks the deals that follow. It has no dialer or phone line, so it isn't a replacement for Close. It's on this list because a poor list can cause problems before the first call, including wrong numbers and people who were never likely to buy.
 
 You [describe who you want to reach](/product/find-leads/) in a sentence, such as "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so one seat on the Email plan covers up to 75 numbers a month.
 

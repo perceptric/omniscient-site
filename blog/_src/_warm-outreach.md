@@ -15,9 +15,9 @@ When you need new business soon, the people who already know you are the best pl
 
 By the end of this guide, you'll know who belongs on your warm list, how to contact them in five steps and what to write. There are five messages to adapt, an example with numbers, and advice for turning a cold contact into a warm one.
 
-**Warm outreach is contacting people who already have some connection with you or your business, such as past customers, people who've visited your site, or someone a mutual friend introduced.** It usually gets more answers than writing to strangers, since you don't have to explain who you are first.
+**Warm outreach is contacting people who already have some connection with you or your business, such as past customers, people who've visited your site, or someone a mutual friend introduced.** It tends to get more answers than writing to strangers, since you don't have to explain who you are first.
 
-Most businesses have more warm contacts than they realize. The names are just spread over several inboxes and a few years of email.
+You may have more warm contacts than you realize, because the names are spread over several inboxes and a few years of email.
 
 ## Warm vs cold outreach
 
@@ -53,7 +53,7 @@ Start at the top and work down. Writing to a past customer can feel more persona
 
 ### 1. Make the list
 
-Look in three places: your sent mail from the past two years, your old quotes and your phone contacts. Write down everybody who'd recognize your name. An hour is usually enough for a good first list.
+Look in three places: your sent mail from the past two years, your old quotes and your phone contacts. Write down everybody who'd recognize your name. Set aside an hour, which is enough for a good first list.
 
 ### 2. Write down the connection
 
@@ -153,7 +153,7 @@ You can then add a small group to an [outreach workflow](/product/outreach/) tha
 
 ![Emails in Omniscient sorted by who is waiting for an answer](/assets/blog/product/emails-list.webp "Customer emails in Omniscient, each with its company")
 
-Email outreach starts at $39 per seat a month, billed yearly. Asking questions about your customers is on the Pro plan, at $139. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
+Email outreach starts at $39 per seat a month, billed yearly. Asking questions about your customers is on the Pro plan, at $139. It has no built-in phone dialer, so a team that mostly calls its warm contacts will need another tool for that. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
 
 ## Conclusion
 
@@ -169,7 +169,7 @@ A: In cold outreach, the person has never heard of you. In warm outreach, they k
 Q: What is an example of warm outreach?
 A: "Hi Lena, in May we sent you a price for the bakery sign. Did you find someone, or is it still open?"
 Q: Does warm outreach work better than cold outreach?
-A: It usually gets more replies per message because there's some trust already. The number of warm contacts is limited, so most businesses use both.
+A: It tends to get more replies per message because there's some trust already. The number of warm contacts is limited, so it makes sense to use both.
 Q: How do you turn a cold lead into a warm one?
 A: Comment on what they post, get introduced by someone you both know, meet them at an event, or send something useful before you ask for anything.
 ```

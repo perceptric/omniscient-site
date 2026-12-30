@@ -15,7 +15,7 @@ If you often paste stack traces, table names or documentation into Claude Code, 
 
 There are far more servers available than you need. This guide covers 12 that solve common development problems. For each one, you'll get the command to add it, the main features, the pros and cons, what it costs, and when you can do without it. You'll also learn how scopes work and how to keep secrets and production data safe.
 
-These three are the most useful for most projects:
+These three are good places to start:
 
 - **Context7** for current library documentation
 - **Sentry** for errors in a live app
@@ -47,11 +47,11 @@ Context use is less of a concern than it might seem. Claude Code has tool search
 
 ## What to look for in an MCP server for Claude Code
 
-- **Who runs it:** Choose the vendor's own server where there is one. It's more likely to be maintained, and you already trust that company with your data.
+- **Who runs it:** Choose the vendor's own server where there is one. The company that makes the tool is responsible for it, and you already trust them with your data.
 - **Remote or local:** A remote (HTTP) server is just a URL. A local (stdio) one runs on your machine, usually through `npx`, with your permissions.
 - **How you sign in:** OAuth through your browser is the simplest. If a server needs a token, you'll have to store that safely.
 - **How far you can limit it:** Look for read-only modes, access to one project at a time, and restricted tokens.
-- **Whether it's still maintained:** Several well-known packages have been retired, and older tutorials may still recommend them.
+- **Whether it's still maintained:** Some packages have been retired, such as Stripe's and Notion's older ones, and tutorials may still recommend them.
 
 ## 12 best MCP servers for Claude Code in 2027
 
@@ -141,7 +141,7 @@ Here are Context7's main features:
 
 - **Docs for your version:** Claude is less likely to write code for an old release.
 - **No account to start:** One command is enough to try it.
-- **Useful in most projects:** Every public library is included on Free.
+- **Public libraries are free:** You only pay if you need private repositories or more calls.
 - **A CLI option:** You can use it without MCP if you prefer.
 
 **Cons**
@@ -150,7 +150,7 @@ Here are Context7's main features:
 - **Limited to indexed libraries:** It can't help with documentation it doesn't have.
 - **Private code costs extra:** Private repositories need Pro and cost $1 per 100 pages.
 
-Context7 is the best first server for most developers, because outdated API calls are such a common problem. If your project uses older, stable libraries that rarely change, you may not need it.
+Context7 is the best first server if you use libraries that change often, because it helps Claude avoid outdated API calls. If your project uses older, stable libraries that rarely change, you may not need it.
 
 ### 3. Playwright
 
@@ -212,7 +212,7 @@ Here are Chrome DevTools' main features:
 **Pros**
 
 - **Made by the Chrome team:** It uses the same performance tools you'd open yourself.
-- **Speed, errors and network in one place:** You can investigate most front-end problems with a single server.
+- **Speed, errors and network in one place:** You can investigate slow pages, failed requests and error messages with a single server.
 - **Readable stack traces:** Source maps point Claude to your original code.
 
 **Cons**
@@ -399,7 +399,7 @@ Here are Exa's main features:
 - **Overlaps with Firecrawl:** Both can search and read pages.
 - **Rate limit without an account:** You'll need to sign in for regular use.
 
-Choose Exa if you mainly search, and Firecrawl if you mainly read known sites. Most projects only need one of them.
+Choose Exa if you mainly search, and Firecrawl if you mainly read known sites. Since they overlap, start with one.
 
 ### 10. Notion
 
@@ -441,7 +441,7 @@ Notion is an easy addition if your specs are already there. Use this hosted vers
 - **Best for:** Finding out why something was built a certain way
 - **Pricing:** Free plan available, and Pro is $7.25 per user a month billed yearly
 
-The reason for an unusual line of code is often in an old Slack thread. With this server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
+The reason for an unusual line of code may be in an old Slack thread. With this server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
 
 Slack comes as a plugin for Claude Code:
 
@@ -487,7 +487,7 @@ claude mcp add --transport http omniscient https://app.tryomniscient.com/api/mcp
 
 An owner or admin has to approve the connection. Ask for read-only access, since you only need to look things up.
 
-In the CRM itself, your team can see each fact with the customer's own words. It's useful to read before you start a large feature:
+In the CRM itself, on Pro, your team can see facts from calls with the customer's own words. It's useful to read before you start a large feature:
 
 ![Quotes from a customer's calls and emails in Omniscient](/assets/blog/product/facts-with-quotes.webp "What the customer said, in their own words")
 
@@ -583,7 +583,7 @@ An MCP server gives an agent real access to your tools, so a few habits are wort
 
 ## Which MCP server is best for Claude Code?
 
-Context7 is the best first choice for most developers. Add Sentry once you have an app in production, and Playwright if you build user interfaces. Those three cover most of the information you'd otherwise paste in by hand.
+Context7 is the best first choice if you work with libraries that change often. Add Sentry once you have an app in production, and Playwright if you build user interfaces. Together, they cover documentation, errors and what happens in the browser.
 
 After that, choose by task: DBHub for databases, Stripe for payments, Chrome DevTools for speed, and Notion or Slack for team knowledge.
 
@@ -602,7 +602,7 @@ A: Run `claude mcp add` in your terminal with a name and an address, or a name a
 Q: Do MCP servers use up context in Claude Code?
 A: Less than you might expect. Tool search is on by default, so Claude Code loads tools when it needs them. The answers still take up room, so ask narrow questions.
 Q: How many MCP servers should you use?
-A: Three to five is plenty for most projects. With more than that, access is harder to review and keep safe.
+A: There's no fixed number. Start with one, and add another when you have a clear use for it. A short list is easier to review and keep safe.
 Q: What's the difference between an MCP server and a skill?
 A: A server gives Claude access to something, such as your database. A skill tells it how to do something, such as your release steps. You can use both together.
 Q: Are MCP servers for Claude Code free?
