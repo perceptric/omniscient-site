@@ -25,7 +25,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 - Headline: "AI agents for revenue & GTM teams". Talk about what the reader gets (more buyers, more meetings, more closed deals) before features, and skip sales jargon such as ICP, sales stack or carrying a number. "Agentic CRM" still names the category in comparison posts and on /product/agentic-crm/.
 - Pick line: "Pick Omniscient if you want one agentic CRM for your whole sales motion, from finding leads to closing deals, with Otto doing the busy work."
-- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
+- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
 - "What you want next" table cell: "One CRM for the whole sales motion, from the first lead to the closed deal".
 
 ## Facts you may state
@@ -44,20 +44,20 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-Read on /pricing/ on December 29, 2026. The table and every feature's plan are in `docs/omniscient-description.md`. 14-day free trial of everything in Pro, no credit card, with 300 verified contacts. No Free plan. Your team shares the contacts, and unused ones stay with you.
+There's one plan since December 30, 2026. The older Email, Multichannel, Pro and Enterprise plans aren't sold, so never name them in a post. 14-day free trial of everything, no credit card, with 300 verified contacts and 1,000 AI credits. No free plan.
 
-- **Email:** $39 a seat a month billed yearly ($47 monthly), 750 verified contacts a month, extra ones $0.04. LinkedIn is $25 a month per account.
-- **Multichannel:** $79 a seat a month billed yearly ($95 monthly), 1,000 verified contacts, extra ones $0.04. One LinkedIn account included, plus email opens and clicks and A/B/C testing.
-- **Pro:** $139 a seat a month billed yearly ($167 monthly), 1,500 verified contacts, extra ones $0.03. Adds call notes, meeting briefs, follow-up drafts, deal updates, deal reviews, forecast, asking Otto about any customer, skills, website visitors and 2 prospecting agents per seat.
-- **Enterprise:** custom price. Adds 5 prospecting agents per seat, roles and field permissions, SSO and SCIM, and audit logs.
+- **Omniscient:** $59 a seat a month billed yearly ($71 monthly), with every feature. Each seat comes with 500 verified contacts a month, 1,000 AI credits a month, one LinkedIn account and 2 prospecting agents.
+- **More contacts:** 4 cents each. **More AI credits:** 1 cent each. A slider on /pricing/ goes up to 25,000 of each. The team shares them, and unused ones stay with you.
+- **What takes AI credits:** a quick question to Otto 1, an AI step in a workflow 10, a deep answer such as company research or slides 20, Think harder 40. Finding leads, sorting email, call notes and meeting briefs take none.
+- **LinkedIn accounts:** one comes with each seat, and more are $25 a month each.
 - **Extra mailboxes:** $5 a month each. A mobile number counts as 10 contacts.
 - **Not built, so never list them:** a call recording bot, manager mode, rep scorecards or a coaching view.
 
-For a team of 5, seats cost $195 a month on Email, $395 on Multichannel and $695 on Pro, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
+For a team of 5, it's $295 a month billed yearly, with 2,500 contacts and 5,000 AI credits. For 10 it's $590. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding, email outreach and the pipeline board start on Email; call notes, asking about deals, the forecast and deal reviews start on Pro. LinkedIn costs $25 a month per account on Email. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). There's no cheaper plan for a team that only wants a simple CRM, and a team that asks Otto a lot all day may need extra AI credits. Newer product with a shorter track record.
 
 ## Never say
 
