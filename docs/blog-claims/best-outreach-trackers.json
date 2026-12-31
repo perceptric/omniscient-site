@@ -133,6 +133,54 @@
       "claim": "Google Sheets is an online spreadsheet app that several people can edit together",
       "status": "supported",
       "evidence": "https://workspace.google.com/products/sheets/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 11 trackers",
+      "status": "math",
+      "evidence": "8 reviews plus Airtable, BuzzStream and Yesware = 11"
+    },
+    {
+      "id": "airtable",
+      "claim": "Airtable: Free for up to 5 editors, 1,000 records a base, 100 automation runs, Interface Designer; Team $20 a user a month billed yearly, 50,000 records and 25,000 runs; Business $45; Enterprise Scale custom; only people with edit permissions are charged on Team and Business; calendar, gallery and form views",
+      "status": "supported",
+      "evidence": "https://airtable.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "airtable-templates",
+      "claim": "Airtable has a business development CRM template for partnerships and a simple sales CRM template; Gmail connects through tools such as Zapier",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/templates (read December 31, 2026) and https://www.airtable.com/integrations/gmail"
+    },
+    {
+      "id": "airtable-five",
+      "claim": "Five editors on Team pay $100 a month",
+      "status": "math",
+      "evidence": "5 x $20 = $100"
+    },
+    {
+      "id": "buzzstream",
+      "claim": "BuzzStream: Starter $49 a month for 1 user, 500 contacts, 1,000 monitored links; Growth $174 for 3 users, 25,000 contacts and links, with bulk send, automated follow-ups, team templates and project reports; Professional $424 for 6 users, 100,000 contacts; contact discovery, open, click and reply tracking, templates and Chrome extension on Starter; monthly plans, cancel any time; free trial",
+      "status": "supported",
+      "evidence": "https://www.buzzstream.com/plans-pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "buzzstream-use",
+      "claim": "BuzzStream is an outreach platform for digital PR and link building, with conversation history, notes and placements for journalists and bloggers, and research on uploaded lists of sites",
+      "status": "supported",
+      "evidence": "https://www.buzzstream.com/, https://www.buzzstream.com/outreach/research/ and https://www.buzzstream.com/outreach/public-relations/ (read December 31, 2026)"
+    },
+    {
+      "id": "yesware",
+      "claim": "Yesware billed yearly: Free $0 with tracking limited to emails sent less than 24 hours ago and 10 campaign recipients a month; Pro $15 a seat a month, unlimited tracking and 20 recipients; Premium $35, unlimited campaigns, shared templates and team reporting; Enterprise $65 with Salesforce sync; works in Gmail and Outlook; reminders and send later marked Gmail; attachment presentation reports; recipients removed automatically",
+      "status": "supported",
+      "evidence": "https://www.yesware.com/pricing/, https://www.yesware.com/feature/campaigns and https://www.yesware.com/feature/attachment-tracking (read December 31, 2026)"
+    },
+    {
+      "id": "new-example",
+      "claim": "A shop owner opens a price list on Tuesday; an announcement to 40 journalists",
+      "status": "example",
+      "evidence": "Sample situations"
     }
   ]
 }

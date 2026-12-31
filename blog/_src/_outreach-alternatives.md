@@ -1,19 +1,19 @@
 ---
-title: "9 Best Outreach Alternatives in 2027"
+title: "14 Best Outreach Alternatives in 2027"
 slug: outreach-alternatives
 target_keyword: "outreach alternatives"
-meta_description: "Compare 9 Outreach alternatives by the part of Outreach you use most, with prices for 12 reps, honest pros and cons, and what you can and can't export."
+meta_description: "Compare 14 Outreach alternatives by the part of Outreach you use most, with prices for 12 reps, honest pros and cons, and what you can and can't export."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "Nine alternatives to Outreach, the sales engagement platform, matched to the reason you're leaving, with prices for 12 reps and a plan for moving your sequences."
+summary: "14 alternatives to Outreach, the sales engagement platform, matched to the reason you're leaving, with prices for 12 reps and a plan for moving your sequences."
 ---
 
-# 9 Best Outreach Alternatives in 2027
+# 14 Best Outreach Alternatives in 2027
 
 If your Outreach renewal is coming up, you may be asking whether your team still needs all of it. Some companies have outgrown the way they set it up. Others use the sequences every day and rarely open the rest.
 
-This guide compares nine Outreach alternatives, including full platforms and smaller tools that cover the sequences and little else. You'll see what each one replaces, what it leaves out, and what 12 reps would pay where prices are public. There's also a section on moving out, because a few things in Outreach can't be exported and it's much easier to know that early.
+This guide compares 14 Outreach alternatives, including full platforms and smaller tools that cover the sequences and little else. You'll see what each one replaces, what it leaves out, and what 12 reps would pay where prices are public. There's also a section on moving out, because a few things in Outreach can't be exported and it's much easier to know that early.
 
 (This is about Outreach the company, at outreach.io, which now sends visitors to outreach.ai. If you're looking for outreach software in general, see the guide to [the best sales tools](/blog/best-sales-tools/).)
 
@@ -49,12 +49,13 @@ You mostly use | Look at first
 Sequences, calls and coaching together | [+ Salesloft] or Gong Engage
 Sequences, plus a separate contact database | [+ Apollo] or Amplemarket
 Sequences, on a budget for 10 to 30 reps | [+ Outplay]
-Sequences that never sync properly with the CRM | [+ Omniscient] or HubSpot
-The dialer | [+ Nooks]
-Email, LinkedIn and texts for a few reps | [+ Reply.io]
+Sequences that never sync properly with the CRM | [+ Omniscient], HubSpot or Salesforce Sales Engagement
+The dialer | [+ Nooks], Klenty or Close
+Email, LinkedIn and texts for a few reps | [+ Reply.io] or lemlist
+Email follow-ups from Gmail | [+ Mixmax]
 ```
 
-## The 9 best Outreach alternatives
+## The 14 best Outreach alternatives
 
 ```tools
 Omniscient | tryomniscient.com | Agentic CRM with outreach | [$59 per seat a month](/pricing/) | Dropping the CRM sync altogether
@@ -62,10 +63,15 @@ Salesloft | salesloft.com | The closest like-for-like platform | [Custom, throug
 Apollo | apollo.io | Contact data with sequences and calls | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Paying less, with data included
 Gong Engage | gong.io | Sequences on top of call recordings | [Custom, through sales](https://www.gong.io/pricing) | Teams led by call coaching
 Outplay | outplay.ai | Multichannel sequences and a dialer | [$4,999 a year for up to 10 users](https://outplay.ai/pricing) | A fixed yearly price
+Klenty | klenty.com | Phone-first sequences with unlimited users | [$100 a month in total](https://www.klenty.com/sales-engagement-platform/pricing/) | Calling teams that are hiring
 HubSpot | hubspot.com | CRM with sequences | [$90 to $100 per seat a month](https://www.hubspot.com/pricing/sales) | Teams close to marketing
+Salesforce Sales Engagement | salesforce.com | Cadences inside Salesforce | [$50 per user a month, on top of Sales Cloud](https://www.salesforce.com/sales/engagement-platform/pricing/) | Companies staying on Salesforce
 Nooks | nooks.ai | Dialer-led sales platform | [Custom, through sales](https://www.nooks.ai/pricing) | Phone teams
 Reply.io | reply.io | Email, LinkedIn, calls and texts | [$89 per user a month](https://reply.io/pricing/) | Small teams using several channels
+lemlist | lemlist.com | Email, LinkedIn and texts with a lead database | [$87 per user a month](https://www.lemlist.com/pricing) | Personal emails and LinkedIn
 Amplemarket | amplemarket.com | Contact data, signals and sequences | [$600 a month for 2 users](https://www.amplemarket.com/pricing) | Combining two contracts
+Close | close.com | CRM with calling, texting and workflows | [$99 per user a month](https://www.close.com/pricing) | Replacing the CRM and dialer too
+Mixmax | mixmax.com | Sequences and booking inside Gmail | [$29 per user a month for 100 recipients](https://www.mixmax.com/pricing) | Gmail teams with moderate volume
 ```
 
 Monthly figures are with yearly billing.
@@ -245,7 +251,41 @@ Here are Outplay's main features:
 
 Outplay is excellent value for 20 to 30 reps who need sequences and a phone. A team of 11 or 12 should compare it closely with Apollo, since they'd be paying for empty seats.
 
-### 6. HubSpot
+### 6. Klenty
+
+- **Best for:** Calling teams that want to add users without paying per seat
+- **Pricing:** [Multi-Channel starts at $100 a month](https://www.klenty.com/sales-engagement-platform/pricing/) billed yearly, with unlimited users
+
+Klenty is a sales engagement platform for teams that contact leads by phone, email, LinkedIn, text and WhatsApp. Outreach charges for each seat, and Klenty charges for the number of prospects you're working on.
+
+The first size covers 8,000 active prospects, 40,000 emails and 1,000 dials. Your reps can work in Klenty or start outreach from inside the CRM, and field updates travel both ways between the two.
+
+Managers get part of what they had in Outreach, for an extra fee. The dialer add-on brings call scorecards, notes and prompts that appear during a live call when a buyer raises an objection.
+
+Here are Klenty's main features:
+
+- **Five channels:** all included in the Multi-Channel plan
+- **SmartLists:** moves the people most likely to answer up the call list
+- **Voicemail detection:** passes only real conversations to the rep
+- **Power and parallel dialer with coaching:** an add-on, at $100 a month
+- **Dynamic Presence:** local numbers across the US, at $200 a month
+- **CRM sync:** Salesforce, HubSpot, Pipedrive, Zoho CRM and Dynamics 365
+
+**Pros**
+
+- **Hiring doesn't raise the price:** You can bring in new reps and stay on the same plan while the volume fits.
+- **Prices are public:** You can work out the cost of each size and add-on without a call.
+- **Coaching is available:** The add-on brings scorecards and live prompts, so managers keep a way to review calls.
+
+**Cons**
+
+- **Five email addresses on the first size:** Twelve reps who each send from their own address would need to ask about more.
+- **A thousand dials go quickly:** That's about 83 calls a month for each of 12 reps.
+- **No monthly contract:** Billing is quarterly or yearly.
+
+Klenty suits a phone-led team on a budget that still wants its managers to coach. Expect $200 a month with the dialer, and more as your prospect list grows. If your reps write more than they call, Outplay or Apollo will give you more for email.
+
+### 7. HubSpot
 
 - **Best for:** Companies where sales and marketing share the same contacts
 - **Pricing:** [Professional is $90 to $100 a seat a month](https://www.hubspot.com/pricing/sales), with a $1,500 onboarding fee
@@ -277,7 +317,41 @@ Here are HubSpot's main features:
 
 HubSpot is an easy win if you have Professional and use Outreach lightly. If you'd have to move from Salesforce to get it, choose a tool that works with Salesforce instead. The [HubSpot review](/blog/hubspot-crm-review/) looks at the whole product.
 
-### 7. Nooks
+### 8. Salesforce Sales Engagement
+
+- **Best for:** Companies that run everything in Salesforce
+- **Pricing:** [$50 a user a month](https://www.salesforce.com/sales/engagement-platform/pricing/) billed yearly, on top of Sales Cloud. Unlimited Edition and Agentforce 1 Sales already include it
+
+Salesforce Sales Engagement is an add-on for Sales Cloud that gives reps sequences and a daily work queue inside the CRM. Salesforce calls the sequences cadences, and the product used to be named High Velocity Sales.
+
+The main attraction is that nothing has to sync. A cadence runs on the same lead and contact records your managers report on, so there's no second database to compare when the numbers differ.
+
+Before you ask anyone for a quote, check which Salesforce edition you have. You may already be paying for cadences without using them.
+
+Here are Sales Engagement's main features:
+
+- **Sales Cadences:** planned steps by email, phone and other tasks
+- **Quick Cadences:** shorter sequences for simple follow-ups
+- **Einstein Activity Capture:** adds emails and meetings to the record
+- **Einstein Conversation Insights:** call transcripts, with mentions of pricing and competitors
+- **Email templates and tracking:** from the inbox extension
+- **Call playlists:** good examples for new reps to learn from
+
+**Pros**
+
+- **You may already have it:** Two editions include it at no extra charge.
+- **One set of records:** Reps, managers and reports all use the same data.
+- **Call insights for coaching:** Managers can comment on a recording where it matters.
+
+**Cons**
+
+- **It needs Sales Cloud:** The $50 only makes sense if you're a Salesforce customer.
+- **No trial licenses:** Salesforce offers workshops and guided walkthroughs in their place.
+- **You'll want an administrator:** Changes to cadences and permissions happen in Salesforce, which takes some training.
+
+This is the first option to price if Salesforce is staying and Outreach is not. Twelve reps would add $600 a month to the Salesforce bill. Teams on any other CRM should skip it.
+
+### 9. Nooks
 
 - **Best for:** Teams that book most meetings by phone
 - **Pricing:** [Custom, through sales](https://www.nooks.ai/pricing)
@@ -309,7 +383,7 @@ Here are Nooks's main features:
 
 Choose Nooks if your reps call for hours at a time. If phone is one step in seven, Apollo's or Reply.io's dialer will do.
 
-### 8. Reply.io
+### 10. Reply.io
 
 - **Best for:** Small teams that want Outreach's channels without the suite
 - **Pricing:** [Multichannel is $89 a user a month](https://reply.io/pricing/) billed yearly, or $99 monthly
@@ -341,7 +415,42 @@ Here are Reply.io's main features:
 
 Reply.io fits teams of two to ten that never needed the coaching and forecasting. With 25 people and several managers, you'd miss them.
 
-### 9. Amplemarket
+### 11. lemlist
+
+- **Best for:** Teams that depend on personal emails and LinkedIn
+- **Pricing:** [Multichannel is $87 a user a month](https://www.lemlist.com/pricing) billed yearly, or $109 monthly. An email-only plan is $55 a month with unlimited users
+
+lemlist is a sales outreach platform for email, LinkedIn, texts and calls, with its own lead database. It's designed for the person writing the campaign, and it leaves out most of the management layer that Outreach has.
+
+A rep can find people, have an AI agent help with the first draft, and follow up across channels from one sequence. Warm-up is included, which slowly builds a mailbox's reputation so more of your emails arrive.
+
+LinkedIn steps are automated here too, so the caution about LinkedIn's rules in the Reply.io section applies.
+
+Here are lemlist's main features:
+
+- **Lead database:** included in both plans, while contact details use credits
+- **Multichannel sequences:** LinkedIn and texts, with calls through phone integrations
+- **AI agents:** for signals, contact details and messages
+- **Warm-up and delivery reports:** on every plan
+- **Five sending addresses per user:** on Multichannel
+- **Power and parallel dialers:** paid add-ons
+- **CRM connections:** HubSpot, Salesforce and Pipedrive, on every plan
+
+**Pros**
+
+- **An email plan for the whole team:** If you only used Outreach for email, $55 a month covers everyone and 50,000 emails.
+- **Contacts and campaigns together:** You can build a list without a separate data contract.
+- **Works where reps already are:** It can be used from Gmail and LinkedIn.
+
+**Cons**
+
+- **Single sign-on needs Enterprise:** Custom roles and use from inside the CRM are on that plan as well.
+- **Dialers cost extra:** Calling teams should ask for the full price first.
+- **No deal or forecast tools listed:** Those jobs stay in your CRM.
+
+Choose lemlist if your team books meetings with careful writing and LinkedIn conversations. On Multichannel, 12 reps pay $1,044 a month. A team that calls all day will be happier with Nooks or Klenty.
+
+### 12. Amplemarket
 
 - **Best for:** Replacing Outreach and a data provider at the same time
 - **Pricing:** [Startup is $600 a month for 2 users](https://www.amplemarket.com/pricing), on an annual term. Larger plans are by quote
@@ -373,11 +482,81 @@ Here are Amplemarket's main features:
 
 Amplemarket is worth a call if you spend a lot on data. If your lists come from your own events or website, a cheaper sequence tool covers what you need.
 
+### 13. Close
+
+- **Best for:** Small teams that would like to replace the CRM and the dialer too
+- **Pricing:** [Growth is $99 a user a month](https://www.close.com/pricing) billed yearly, or $109 monthly. Calls and texts are billed on top
+
+Close is a sales CRM with calling, email and texting built in. Reps contact a lead and update the deal on the same page, so there's no sales engagement tool to connect.
+
+Its workflows do the job of Outreach's sequences. They send emails and texts, create call tasks and pause when the lead replies. The Power Dialer then takes a rep through a call list without typing in numbers.
+
+It's a larger change than swapping one sequence tool for another, because your customer records move as well. Close's team helps with that part for free.
+
+Here are Close's main features:
+
+- **Calling, email and texting:** on every plan
+- **Workflows:** automatic follow-ups, from Growth
+- **Power Dialer:** from Growth
+- **Predictive Dialer and live call coaching:** on Scale, at $139 a user
+- **Team activity reports:** from Essentials
+- **Chloe:** an AI assistant that answers questions and takes actions, on every plan
+
+**Pros**
+
+- **Two contracts become one:** The CRM, the phone and the follow-ups are in one product.
+- **Live coaching has a public price:** Managers can listen in and join calls on Scale.
+- **Room to change your mind:** There's a 14-day trial, and new customers can get their first payment back within 30 days.
+
+**Cons**
+
+- **No LinkedIn steps:** Reps would handle that channel by themselves.
+- **Everyone shares one plan:** If one manager needs live coaching, every seat moves to Scale.
+- **Phone costs vary:** Minutes and texts depend on use, so set aside a budget for them.
+
+Close is a strong candidate for a phone-first team that isn't tied to Salesforce or HubSpot. Twelve reps on Growth pay $1,188 a month plus calls. If your company's CRM has to stay, pick a tool that connects to it.
+
+### 14. Mixmax
+
+- **Best for:** Teams that live in Gmail and send moderate numbers
+- **Pricing:** [$29 a user a month for 100 recipients, or $89 for 1,500](https://www.mixmax.com/pricing), billed yearly
+
+Mixmax is a sales engagement tool that works inside Gmail. Reps start sequences, share booking times and see who opened an email without leaving the inbox, so it asks for much less training than Outreach.
+
+The price depends on how many new people each rep adds to sequences in a month. An account manager who contacts 80 people needs only the $29 size. A rep who starts 50 new conversations a week would pass 100 quickly and need the $89 one.
+
+All features come with every paid plan, so moving up only buys more recipients.
+
+Here are Mixmax's main features:
+
+- **Sequences:** emails, calls, tasks and LinkedIn steps, until someone replies
+- **Booking links:** send times inside an email, with reminders
+- **Polls and templates:** buyers can answer from the message
+- **AI meeting notes:** a brief before the call and a recap after it
+- **CRM sync:** with Salesforce and HubSpot
+- **Dialer:** an add-on at $9 a member a month, plus usage
+
+**Pros**
+
+- **Easy for reps to accept:** They keep working in the inbox they know.
+- **No feature tiers:** The lowest paid price includes the same tools as the highest.
+- **Security reports on every plan:** It has SOC 2 Type II, which your IT team will probably ask about.
+
+**Cons**
+
+- **A limit on new recipients:** Heavy prospecting gets expensive, at $129 a user for 3,000.
+- **Made for Gmail:** It isn't a natural choice for a company on Outlook.
+- **Light on management:** The plan list has reports, and no live coaching or forecasting.
+
+Mixmax works well for account managers and small sales teams on Google Workspace who used only a small part of Outreach. The 12 reps in the example below would need the $89 size, or $1,068 a month. For more volume at a similar price, look at Reply.io.
+
 ## What 12 reps would pay
 
-Say you sell warehouse equipment, and 12 reps each contact about 50 new people a week. Five of the alternatives publish enough to work out a monthly cost:
+Say you sell warehouse equipment, and 12 reps each contact about 50 new people a week. This chart compares five of the alternatives with a public price:
 
 ![Monthly cost for 12 reps: Outplay Premium $667, Omniscient $708, Apollo Professional $948, Reply.io Multichannel $1,068, HubSpot Professional $1,080](/assets/blog/outreach-alternatives/twelve-reps.svg "With yearly billing. HubSpot adds $1,500 once, and Outplay's price covers up to 30 users")
+
+For the same 12 reps, lemlist Multichannel would be $1,044 a month, Mixmax $1,068 and Close Growth $1,188 before call charges.
 
 To compare your Outreach quote, divide the yearly total by 12 and include the AI credits. Then add anything the alternative would make you buy, such as a dialer next to Omniscient or a contact database next to Outplay.
 
@@ -406,9 +585,11 @@ If you connected Outreach to an AI app such as Claude, remember to remove that c
 
 - **You need the whole platform:** Salesloft, or Gong Engage if you already pay for Gong.
 - **You need sequences at a lower price:** Apollo, or Outplay for 20 to 30 people.
+- **Your company runs on Salesforce:** Salesforce Sales Engagement, especially if your edition includes it.
 - **You want one system for outreach and customers:** Omniscient for writing, or HubSpot if marketing shares it.
-- **You need more conversations by phone:** Nooks.
-- **You're a small team on several channels:** Reply.io.
+- **You need more conversations by phone:** Nooks, Klenty for a public price, or Close if you'd change the CRM as well.
+- **You're a small team on several channels:** Reply.io, or lemlist if LinkedIn and writing matter most.
+- **You work in Gmail and send modest numbers:** Mixmax.
 - **Your data contract is ending too:** Amplemarket.
 
 For the 12 reps selling warehouse equipment, Apollo Professional is a good place to start, since they need contacts and make some calls. If they were writing far more than calling, Omniscient would cost less and remove the CRM bill as well.
@@ -425,7 +606,7 @@ Q: How much does Outreach cost?
 A: Outreach doesn't publish a price. It charges per seat plus AI credits, with no platform fee, and its packages come with 10,000 to 100,000 credits.
 
 Q: Is there a free alternative to Outreach?
-A: Apollo has a free plan with two sequences for the team, and Outplay has one for a single user. Both are enough to learn the product, and too small for a full team.
+A: Apollo has a free plan with two sequences for the team, Outplay has one for a single user, and Mixmax has one for 50 recipients a month. All of them are enough to learn the product, and too small for a full team.
 
 Q: Can sequences be exported from Outreach?
 A: You can export sequence stats, the prospects in a sequence and their replies. Templates and snippets can't be exported, so copy the ones you want to keep.

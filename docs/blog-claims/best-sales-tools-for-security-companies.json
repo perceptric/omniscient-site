@@ -1,0 +1,198 @@
+{
+  "evidence_scope": "Vendor pricing and product pages listed below, dol.gov, sam.gov, bsis.ca.gov, law.cornell.edu, tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "screens",
+      "claim": "Names, amounts, dates and counts described in the picture text come from the sample workspace shown in the screenshots, such as 48 leads",
+      "status": "example",
+      "evidence": "The screenshots in assets/blog/product, looked at December 31, 2026"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "convex",
+      "claim": "Convex (now part of ServiceTitan): security and access control edition; property type, square footage, location, permit history; contacts for property managers, owners, building engineers, facilities directors; signals; AI email and call drafts; customer upload on a map; mobile app and route optimization; demo only, no price shown",
+      "status": "supported",
+      "evidence": "https://www.convex.com/solutions-security-access-control-industry"
+    },
+    {
+      "id": "wesuite",
+      "claim": "WeSuite QuoteAnywhere: web-based lead to quote to close for security companies, commercial and residential, teams of 3 to 3,000; lead creation, chargeable items, recurring revenue (RMR), site survey in packages; test and inspection by device count and frequency; approvals; commission module; Selena AI notes and scopes; 30-day trial; e-signature services priced separately",
+      "status": "supported",
+      "evidence": "https://www.wesuite.com/quoteanywhere/"
+    },
+    {
+      "id": "wesuite-price",
+      "claim": "WeSuite packages are quoted on contact, with a one-time professional service charge and a la carte modules",
+      "status": "supported",
+      "evidence": "https://www.wesuite.com/packages/"
+    },
+    {
+      "id": "syssurv",
+      "claim": "System Surveyor: Starter $0 with up to 10 surveys, Essentials from $50 a seat a month billed $600 a year, Scale from $70 billed $840 a year, Enterprise 15 seats or more; drag and drop, areas of coverage, automatic bill of materials, Camera Advisor on every plan; sample PDF on Starter, branded from Essentials; Excel, cable length and AI Notetaker from Scale",
+      "status": "supported",
+      "evidence": "https://systemsurveyor.com/customize-your-plan/system-integrators"
+    },
+    {
+      "id": "syssurv2",
+      "claim": "System Surveyor works on a tablet with floor plans or Google Maps, offline with later sync; installers can use the phone app; Notetaker automates a statement of work",
+      "status": "supported",
+      "evidence": "https://systemsurveyor.com/"
+    },
+    {
+      "id": "therms",
+      "claim": "THERMS: $45 a month for 1 to 5 users, $105 for 6 to 15, $215 for 31 to 50; every feature in every plan; month to month; 14-day trial; client portal, guard tours with NFC or QR, scheduled reports, live map, scheduling and time clock with payroll export; billed on active users",
+      "status": "supported",
+      "evidence": "https://www.therms.io/pricing/ and https://www.therms.io/"
+    },
+    {
+      "id": "belfry",
+      "claim": "Belfry: guard management software with scheduling, payroll, field activity and billing in one system; demo only",
+      "status": "supported",
+      "evidence": "https://www.belfrysoftware.com/"
+    },
+    {
+      "id": "dtools",
+      "claim": "D-Tools Cloud: from $99 a month (1 office user), Duo $179, Team $349 with 4 office users, Company $649, Enterprise $1,199; 10% off yearly billing; one-time setup $250 to $2,500; accounting integration $50 a month; optional support charges",
+      "status": "supported",
+      "evidence": "https://www.d-tools.com/cloud-pricing"
+    },
+    {
+      "id": "dtools2",
+      "claim": "D-Tools Cloud: 1.6 million products from more than 1,800 brands; pipeline, multimedia proposals with options and e-signatures, purchase orders from proposals, service plans, QuickBooks and Xero",
+      "status": "supported",
+      "evidence": "https://www.d-tools.com/cloud"
+    },
+    {
+      "id": "salesrabbit",
+      "claim": "SalesRabbit: Team $59 a user billed monthly, Pro $49 yearly or $75 monthly; lead tracking, territories, routes on Team; scheduling and gamification on Pro",
+      "status": "supported",
+      "evidence": "https://www.salesrabbit.com/pricing (facts-best-sales-tools-for-field-sales, read December 31, 2026)"
+    },
+    {
+      "id": "salesrabbit2",
+      "claim": "SalesRabbit for home security: bulk lead import and assignment, proximity indicators, Digital Contracts add-on, FillQuick integration for installs, scheduling and payroll",
+      "status": "supported",
+      "evidence": "https://www.salesrabbit.com/industries/home-security"
+    },
+    {
+      "id": "ftc",
+      "claim": "FTC cooling-off rule for door-to-door sales: cancel until midnight of the third business day, notice required, some sales exempt",
+      "status": "supported",
+      "evidence": "https://www.law.cornell.edu/cfr/text/16/429.1 and https://www.law.cornell.edu/cfr/text/16/429.0 (shared facts, read December 31, 2026)"
+    },
+    {
+      "id": "openbids",
+      "claim": "Euna OpenBids (DemandStar until recently): free for one agency, county from $60 a year, state $100 to $1,499, documents $5 each; alerts; search completed bids",
+      "status": "supported",
+      "evidence": "https://network.demandstar.com/pricing-suppliers/ (facts-best-commercial-cleaning-sales-tools, read December 31, 2026)"
+    },
+    {
+      "id": "sca",
+      "claim": "The Service Contract Act requires contractors on prime contracts above $2,500 to pay prevailing wages and fringe benefits for the locality",
+      "status": "supported",
+      "evidence": "https://www.dol.gov/agencies/whd/government-contracts/service-contracts"
+    },
+    {
+      "id": "sam",
+      "claim": "Federal opportunities are searchable on SAM.gov",
+      "status": "supported",
+      "evidence": "https://sam.gov/opportunities"
+    },
+    {
+      "id": "ppo",
+      "claim": "California licenses companies that protect persons or property as Private Patrol Operators",
+      "status": "supported",
+      "evidence": "https://www.bsis.ca.gov/forms_pubs/ppo_fact.shtml"
+    },
+    {
+      "id": "gbp",
+      "claim": "Google Business Profile is free, on Search and Maps, with reviews, photos and performance figures",
+      "status": "supported",
+      "evidence": "https://business.google.com/us/business-profile/ and https://support.google.com/business/answer/7091"
+    },
+    {
+      "id": "quo",
+      "claim": "Quo (formerly OpenPhone): Starter $15 yearly or $19 monthly, Business $23 or $33; calls and texts in the US and Canada; Sona with 1,000 credits, 100 a call; recording, summaries, phone menus from Business; shared numbers up to 10 users on Starter; port a number",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "quo-math",
+      "claim": "1,000 credits is about 10 calls",
+      "status": "math",
+      "evidence": "1,000 / 100 = 10"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "PandaDoc: free for 5 documents a month, Starter $19 and Business $49 a seat a month billed yearly; e-signatures and tracking on every plan; 5 templates on Starter, unlimited on Business; pricing tables; branding and CRM connections from Business",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing/"
+    },
+    {
+      "id": "posts",
+      "claim": "A post at $30 an hour: 20 hours a week is $31,200 a year, 56 hours is $87,360 and 168 hours is $262,080; 168 hours is a little more than four full-time guards",
+      "status": "math",
+      "evidence": "20 x 52 x 30; 56 x 52 x 30; 168 x 52 x 30; 168 / 40 = 4.2. $30 is a sample rate"
+    },
+    {
+      "id": "plan",
+      "claim": "The six-step site walk plan, two-day proposal and sample email, 1 a.m. visit and sample searches (Phoenix, more than 100 employees, two warehouses)",
+      "status": "example",
+      "evidence": "Advice and sample details, worded as suggestions"
+    },
+    {
+      "id": "start",
+      "claim": "Google Business Profile, THERMS and PandaDoc's free plan start at $45 a month",
+      "status": "math",
+      "evidence": "0 + 45 + 0 = 45"
+    },
+    {
+      "id": "sizes",
+      "claim": "Team size suggestions: three or more quoting, one to ten people, up to about ten on the phones",
+      "status": "example",
+      "evidence": "Advice on fit"
+    },
+    {
+      "id": "lead5",
+      "claim": "A lead sold to five companies",
+      "status": "example",
+      "evidence": "A sample number"
+    }
+  ]
+}

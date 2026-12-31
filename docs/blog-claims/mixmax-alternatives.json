@@ -145,6 +145,84 @@
       "claim": "Gmail and Google Calendar are the email and calendar apps in Google Workspace",
       "status": "supported",
       "evidence": "https://workspace.google.com/products/gmail/ and https://workspace.google.com/products/calendar/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The guide covers 14 alternatives; the chart shows seven of them",
+      "status": "math",
+      "evidence": "14 numbered reviews; seven tools plus two Mixmax bars"
+    },
+    {
+      "id": "yesware",
+      "claim": "Yesware billed yearly: Free $0 with 10 campaign recipients, Pro $15 with 20, Premium $35 with unlimited campaigns, Enterprise $65 with Salesforce sync; Gmail and Outlook (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.yesware.com/plans-and-pricing and https://www.yesware.com/"
+    },
+    {
+      "id": "yesware-math",
+      "claim": "Four people: Premium $140, Enterprise $260; 1,000 organizers",
+      "status": "math",
+      "evidence": "4 x $35, 4 x $65, 4 x 250"
+    },
+    {
+      "id": "gmass",
+      "claim": "GMass billed yearly: Standard $249, Premium $349 with follow-ups, Professional $599 with MultiSend; polls; unlimited contacts and follow-up stages (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.gmass.co/pricing and https://www.gmass.co/"
+    },
+    {
+      "id": "gmass-math",
+      "claim": "About $20 and $29 a month; four Premium plans about $116 a month",
+      "status": "math",
+      "evidence": "$249 / 12 = $20.75, shown as $20 by GMass; $349 / 12 = $29.08; x 4 = $116.33"
+    },
+    {
+      "id": "mailsuite",
+      "claim": "Mailsuite: Free tracking with signature and 5 PDFs; Mailsuite plan $9.99 billed yearly with campaigns up to 60,000 recipients a month, polls, templates, video, eSignature; no-reply alerts (read in a browser December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://mailsuite.com/en/pricing"
+    },
+    {
+      "id": "mailsuite-math",
+      "claim": "Four people about $40",
+      "status": "math",
+      "evidence": "4 x $9.99 = $39.96"
+    },
+    {
+      "id": "mailsuite-example",
+      "claim": "An organizer spends four minutes on the fee page",
+      "status": "example",
+      "evidence": "Made-up example"
+    },
+    {
+      "id": "mailmeteor",
+      "claim": "Mailmeteor: Free 50 emails a day, 500 a month, 3 campaigns; Premium $13.49 billed yearly with 30,000 emails, 5 follow-ups, reply and bounce detection, warm-up; Professional $26.99 with Pipelines and shared templates (read in a browser December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://mailmeteor.com/pricing and https://mailmeteor.com/"
+    },
+    {
+      "id": "mailmeteor-math",
+      "claim": "Four people about $54",
+      "status": "math",
+      "evidence": "4 x $13.49 = $53.96"
+    },
+    {
+      "id": "savvycal",
+      "claim": "SavvyCal: Basic $10 and Premium $17 per user billed yearly; 30-day money-back; free setup, pay to share links; overlay, polls, team scheduling (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://savvycal.com/pricing and https://savvycal.com/features"
+    },
+    {
+      "id": "savvycal-math",
+      "claim": "Four people on Basic: $40",
+      "status": "math",
+      "evidence": "4 x $10"
+    },
+    {
+      "id": "quickmail",
+      "claim": "QuickMail: Starter $49 a month with 1,000 contacts and 5,000 emails, unlimited senders, LinkedIn accounts and members; Growth $99 with Zapier and API; 14-day trial, card not charged automatically; company-wide stop; out-of-office detection (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://quickmail.com/pricing and https://quickmail.com/"
     }
   ]
 }

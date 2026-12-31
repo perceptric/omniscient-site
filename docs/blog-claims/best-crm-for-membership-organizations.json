@@ -157,6 +157,72 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 1 x $59 = $59; 3 x $59 = $177; HubSpot Starter 3 x $20 = $60",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "membershipworks",
+      "claim": "MembershipWorks: free up to 50 accounts, $35 a month up to 300, $59 up to 600, $95 up to 1,200; no transaction fee of its own; public event registrants and donors don't count as accounts; new sign-ups stop at the limit; paid functionality needs an upgrade; premium Mailchimp integration $9 a month; phone, email and one-on-one support included; 30-day money back",
+      "status": "supported",
+      "evidence": "https://membershipworks.com/pricing/ and https://membershipworks.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "membershipworks-features",
+      "claim": "Works with WordPress, Squarespace and Weebly; automatic, online, offline and lifetime billing; renewal and past-due notices; directory with map, distance and category search and quote requests from several members; folders for expired, prospective members and sponsors; QuickBooks export; job board, announcements and classified ads",
+      "status": "supported",
+      "evidence": "https://membershipworks.com/features/ and https://membershipworks.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "joinit",
+      "claim": "Join It: for up to 250 members, Starter $29 a month and Total $99; for up to 500 members Starter is $35.10 a month billed yearly; yearly billing takes 10% off; service fee 3% on Starter, 2% on Total, 1.5% on Extra, plus Stripe fees; 3 admin seats on Starter; unlimited membership types, reminders, event registration, emails and Joy on every plan; cards, check-in, API and directory from Total; multi-chapter on Enterprise; no setup cost, free import, free trial with no card",
+      "status": "supported",
+      "evidence": "https://joinit.com/pricing, read in a browser (read December 31, 2026)"
+    },
+    {
+      "id": "growthzone",
+      "claim": "GrowthZone makes ChamberMaster (chambers), GrowthZone AMS (mid-sized) and MemberSuite (larger, complex); pricing through a demo; features of each as listed",
+      "status": "supported",
+      "evidence": "https://www.growthzone.com/pricing, https://www.growthzone.com/ and https://www.growthzone.com/chambermaster (read December 31, 2026)"
+    },
+    {
+      "id": "memberclicks",
+      "claim": "MemberClicks: MC Professional from $4,500 a year for individual members, MC Trade from $3,500 a year for organizations; committees, events, website, portal and directory on both; call for papers on Professional; sales management, store and company links on Trade; extra products CommUnity, Member App, Classroom, Job Board",
+      "status": "supported",
+      "evidence": "https://memberclicks.com/membership-software-pricing/ and https://memberclicks.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "springly",
+      "claim": "Springly billed yearly: Essential from $39 and Serenity from $48 a month for 1 to 50 contacts; $93 and $117 for 301 to 400 contacts; free payment forms with no time limit; unlimited admins and support; automatic renewal, installments, approval, emailing, accrual accounting and chapters on Serenity; cash accounting and member database from Essential; 14-day trial; add-ons sold one by one",
+      "status": "supported",
+      "evidence": "https://www.springly.org/en-us/pricing/, read in a browser (read December 31, 2026)"
+    },
+    {
+      "id": "raklet",
+      "claim": "Raklet billed yearly: Free ($0) for 100 contacts, Essentials $49 a month for 500, Professional $99 for 1,000, Premium $399; payment fees 4%, 3%, 2% and 1% plus $0.60; extra admin seat $19 a month; community feed, digital cards, apps, corporate memberships, events and donations on every plan; email designer and check-in from Essentials; automated reminder customization and Zapier from Professional; domain and API on Premium or as add-ons",
+      "status": "supported",
+      "evidence": "https://www.raklet.com/pricing/ and https://www.raklet.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "neon",
+      "claim": "Neon CRM: from $99 a month, priced by the nonprofit's revenue; unlimited users and records; memberships add-on +10%, events +25%, volunteers +10% of the CRM price; phone, chat and email support included; QuickBooks sync; member portal, levels, renewals and directories in the add-on",
+      "status": "supported",
+      "evidence": "https://neonone.com/solutions/neon-crm-overview/neon-crm-pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "Join It 500 members $35.10 / 0.9 = $39 billed monthly; 3% of $40,000 = $1,200; MemberClicks $3,500 / 12 = $292; Neon CRM $99 + 10% = $108.90, about $109; Raklet 3% of $50 + $0.60 = $2.10; the other membership systems run from $39 to $292 a month for 400 members (WildApricot $154, MembershipWorks $59, Springly $93, Raklet $49)",
+      "status": "math",
+      "evidence": "sums from the pricing pages above"
+    },
+    {
+      "id": "added-example",
+      "claim": "An association that collects $40,000 a year in dues; a $50 membership",
+      "status": "example",
+      "evidence": "Sample amounts used for the fee math"
+    },
+    {
+      "id": "list-count",
+      "claim": "The post compares 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews"
     }
   ]
 }

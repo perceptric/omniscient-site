@@ -113,6 +113,7 @@ Here are Fathom's main features:
 **Cons**
 
 - **CRM access is capped at first:** three connected users per company until you reach Business.
+- **A new owner:** Fathom [joined Superhuman](https://www.fathom.ai/superhuman) in September 2026. The app and login stay the same, so check for news before you pay for a year.
 - **Smart summaries are limited on Free:** you'll notice it if you have calls all day.
 
 Fathom is the first one to try when money is tight. A team that needs detailed CRM updates for everyone should compare its Business plan with Omniscient and Avoma.

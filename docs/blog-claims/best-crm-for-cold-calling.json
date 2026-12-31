@@ -1,222 +1,294 @@
 {
-  "evidence_scope": "The pricing and calling pages of Close, Freshsales, HighLevel, HubSpot, Zoho CRM, Pipedrive and Aircall, and the JustCall and Kixie pricing pages, read December 27, 2026",
-  "checked": "2026-12-27",
-  "claims": [
-    {
-      "id": "close-plans",
-      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
-      "status": "supported",
-      "evidence": "https://www.close.com/pricing"
-    },
-    {
-      "id": "freshsales-plans",
-      "claim": "Growth $9 a user billed yearly, Pro $39, Enterprise $59. Sequences, contact scoring and deal insights from Pro. Phone, chat and email built in. 14-day trial",
-      "status": "supported",
-      "evidence": "https://www.freshworks.com/crm/pricing/"
-    },
-    {
-      "id": "highlevel-plans",
-      "claim": "Starter $97 a month, Unlimited $297 and a top plan at $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
-      "status": "supported",
-      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
-    },
-    {
-      "id": "pipedrive-plans",
-      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
-      "status": "supported",
-      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
-    },
-    {
-      "id": "hubspot-plans",
-      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
-      "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
-    },
-    {
-      "id": "zoho-plans",
-      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/comparison.html"
-    },
-    {
-      "id": "omniscient-plans",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; no free seats; no phone dialer; a mobile number counts as 10 contacts",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
-      "id": "cl-call",
-      "claim": "Power Dialer on Growth, Predictive Dialer and live call coaching on Scale, Local Presence Calling, voicemail drop",
-      "status": "supported",
-      "evidence": "https://close.com/calling and https://close.com/pricing"
-    },
-    {
-      "id": "cl-extra",
-      "claim": "Calls, texts and numbers billed on top; Call Assistant costs extra",
-      "status": "supported",
-      "evidence": "https://help.close.com/account-management/plans-and-billing"
-    },
-    {
-      "id": "fs-phone",
-      "claim": "Chat, email and phone on Growth",
-      "status": "supported",
-      "evidence": "https://www.freshworks.com/crm/pricing/"
-    },
-    {
-      "id": "hl-text",
-      "claim": "Missed call text-back, automated outbound call connect, call tracking",
-      "status": "supported",
-      "evidence": "https://www.gohighlevel.com/"
-    },
-    {
-      "id": "air",
-      "claim": "Essentials $30 and Professional $50 a license a month, minimum 3 users; Power Dialer takes up to 1,000 numbers; Pipedrive integration",
-      "status": "supported",
-      "evidence": "https://aircall.io/pricing/ and https://aircall.io/integrations/"
-    },
-    {
-      "id": "hs-call",
-      "claim": "Calling minutes depend on the subscription and reset on the first of the month",
-      "status": "supported",
-      "evidence": "https://knowledge.hubspot.com/calling/make-calls-in-the-hubspot-browser"
-    },
-    {
-      "id": "jk",
-      "claim": "JustCall and Kixie list power dialers",
-      "status": "supported",
-      "evidence": "https://justcall.io/pricing/ and https://www.kixie.com/pricing/"
-    },
-    {
-      "id": "zo-call",
-      "claim": "One-click calls with multiple telephony providers, logged automatically",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/lead-management/omnichannel.html"
-    },
-    {
-      "id": "own-mob",
-      "claim": "A mobile number costs 10 leads",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
-    },
-    {
-      "id": "three",
-      "claim": "3 x $99 = $297; 3 x $9 = $27; 3 x $50 = $150; 3 x $20 = $60",
-      "status": "math",
-      "evidence": "sums from the pricing pages"
-    },
-    {
-      "id": "example",
-      "claim": "Three callers who sell warehouse shelving, 60 calls each, 180 numbers a day; 20 packers, a warehouse with more than 50 people; a call to Dana, 20 seconds; 10 and 4:50; best 10 a day; 50 numbers in a trial; 20, 30, 40 and 100 calls a day as a rough guide",
-      "status": "example",
-      "evidence": "the example team and our own rough guide"
-    },
-    {
-      "id": "omniscient-new-sums",
-      "claim": "500 contacts on one seat / 10 per mobile number = 50 numbers a month; an extra mobile number is 10 x $0.04 = 40 cents; one seat is $59",
-      "status": "math",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
-      "id": "omniscient-extension",
-      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
-    },
-    {
-      "id": "features-highlevel",
-      "claim": "Missed call text-back; one conversation stream; social planner; calendars and forms; funnels and websites; workflows; phone and email systems on every plan, billed by use; WhatsApp add-on from $10 a month plus usage; one price per business",
-      "status": "supported",
-      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide and https://help.gohighlevel.com/support/solutions (read December 30, 2026), and https://www.gohighlevel.com/ (read December 27, 2026; blocked by a security check on December 30)"
-    },
-    {
-      "id": "features-aircall",
-      "claim": "Power Dialer for up to 1,000 numbers, outbound campaigns with automated retries, AI call summaries, whispering and barge on Professional at $50; unlimited calls within the US and Canada, recordings and AI transcripts from Essentials at $30; 3 users minimum",
-      "status": "supported",
-      "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
-    },
-    {
-      "id": "aircall-pipedrive",
-      "claim": "Insight Cards show contact details during a call; calls and notes log to the right Pipedrive record; power dial after loading a list from Pipedrive",
-      "status": "supported",
-      "evidence": "https://aircall.io/integrations/pipedrive/ (read December 30, 2026)"
-    },
-    {
-      "id": "close-growth",
-      "claim": "Voicemail Drop starts on Growth; Local Presence from Essentials; most outbound calls cost about $0.02 (2 cents) a minute",
-      "status": "supported",
-      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
-    },
-    {
-      "id": "zoho-calling",
-      "claim": "Built-in calling is listed from Standard, and Free doesn't list it",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/comparison.html and docs/blog-tool-facts.md"
-    },
-    {
-      "id": "dnc",
-      "claim": "The US has a National Do Not Call Registry; recording rules differ between states",
-      "status": "supported",
-      "evidence": "https://www.donotcall.gov/ and https://www.rcfp.org/introduction-to-reporters-recording-guide/ (read December 30, 2026)"
-    },
-    {
-      "id": "omniscient-hiring",
-      "claim": "Market Signals shows which companies are hiring; follow-ups go out from your own mailbox and stop on a reply",
-      "status": "supported",
-      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing"
-    },
-    {
-      "id": "features-close",
-      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
-      "status": "supported",
-      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
-    },
-    {
-      "id": "features-freshsales",
-      "claim": "Feature list: Phone, chat, and email: built in, from Growth; Contact scoring: see who to call first, from Pro; Sales sequences: automated follow-ups, from Pro; Basic workflows: from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
-      "status": "supported",
-      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
-    },
-    {
-      "id": "features-pipedrive",
-      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
-      "status": "supported",
-      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
-    },
-    {
-      "id": "features-hubspot",
-      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Meeting links: let people book a time on your calendar; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android",
-      "status": "supported",
-      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
-    },
-    {
-      "id": "features-zoho-crm",
-      "claim": "Feature list: Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Sales forecasting: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
-    },
-    {
-      "id": "fresh-click",
-      "claim": "Make calls from the CRM with a single click, with call logs and recordings; the pricing page lists phone on Growth and gives no call rates",
-      "status": "supported",
-      "evidence": "https://www.freshworks.com/crm/features/ and https://www.freshworks.com/crm/pricing/ (read December 30, 2026)"
-    },
-    {
-      "id": "zoho-standard",
-      "claim": "Zoho CRM Standard is $14 a user a month billed yearly; 3 x $14 = $42",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md (read in a browser December 2026) and docs/blog-claims/best-whatsapp-crm.json"
-    },
-    {
-      "id": "zoho-paid-plans",
-      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
-    }
-  ]
+ "evidence_scope": "The pricing and calling pages of Close, Freshsales, HighLevel, HubSpot, Zoho CRM, Pipedrive and Aircall, and the JustCall and Kixie pricing pages, read December 27, 2026",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "close-plans",
+   "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "freshsales-plans",
+   "claim": "Growth $9 a user billed yearly, Pro $39, Enterprise $59. Sequences, contact scoring and deal insights from Pro. Phone, chat and email built in. 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/pricing/"
+  },
+  {
+   "id": "highlevel-plans",
+   "claim": "Starter $97 a month, Unlimited $297 and a top plan at $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+  },
+  {
+   "id": "pipedrive-plans",
+   "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+   "status": "supported",
+   "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+  },
+  {
+   "id": "hubspot-plans",
+   "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+  },
+  {
+   "id": "zoho-plans",
+   "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "omniscient-plans",
+   "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; no free seats; no phone dialer; a mobile number counts as 10 contacts",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "cl-call",
+   "claim": "Power Dialer on Growth, Predictive Dialer and live call coaching on Scale, Local Presence Calling, voicemail drop",
+   "status": "supported",
+   "evidence": "https://close.com/calling and https://close.com/pricing"
+  },
+  {
+   "id": "cl-extra",
+   "claim": "Calls, texts and numbers billed on top; Call Assistant costs extra",
+   "status": "supported",
+   "evidence": "https://help.close.com/account-management/plans-and-billing"
+  },
+  {
+   "id": "fs-phone",
+   "claim": "Chat, email and phone on Growth",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/pricing/"
+  },
+  {
+   "id": "hl-text",
+   "claim": "Missed call text-back, automated outbound call connect, call tracking",
+   "status": "supported",
+   "evidence": "https://www.gohighlevel.com/"
+  },
+  {
+   "id": "air",
+   "claim": "Essentials $30 and Professional $50 a license a month, minimum 3 users; Power Dialer takes up to 1,000 numbers; Pipedrive integration",
+   "status": "supported",
+   "evidence": "https://aircall.io/pricing/ and https://aircall.io/integrations/"
+  },
+  {
+   "id": "hs-call",
+   "claim": "Calling minutes depend on the subscription and reset on the first of the month",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/calling/make-calls-in-the-hubspot-browser"
+  },
+  {
+   "id": "jk",
+   "claim": "JustCall and Kixie list power dialers",
+   "status": "supported",
+   "evidence": "https://justcall.io/pricing/ and https://www.kixie.com/pricing/"
+  },
+  {
+   "id": "zo-call",
+   "claim": "One-click calls with multiple telephony providers, logged automatically",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/lead-management/omnichannel.html"
+  },
+  {
+   "id": "own-mob",
+   "claim": "A mobile number costs 10 leads",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/"
+  },
+  {
+   "id": "three",
+   "claim": "3 x $99 = $297; 3 x $9 = $27; 3 x $50 = $150; 3 x $20 = $60",
+   "status": "math",
+   "evidence": "sums from the pricing pages"
+  },
+  {
+   "id": "example",
+   "claim": "Three callers who sell warehouse shelving, 60 calls each, 180 numbers a day; 20 packers, a warehouse with more than 50 people; a call to Dana, 20 seconds; 10 and 4:50; best 10 a day; 50 numbers in a trial; 20, 30, 40 and 100 calls a day as a rough guide",
+   "status": "example",
+   "evidence": "the example team and our own rough guide"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "500 contacts on one seat / 10 per mobile number = 50 numbers a month; an extra mobile number is 10 x $0.04 = 40 cents; one seat is $59",
+   "status": "math",
+   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "omniscient-full",
+   "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "omniscient-extension",
+   "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+  },
+  {
+   "id": "features-highlevel",
+   "claim": "Missed call text-back; one conversation stream; social planner; calendars and forms; funnels and websites; workflows; phone and email systems on every plan, billed by use; WhatsApp add-on from $10 a month plus usage; one price per business",
+   "status": "supported",
+   "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide and https://help.gohighlevel.com/support/solutions (read December 30, 2026), and https://www.gohighlevel.com/ (read December 27, 2026; blocked by a security check on December 30)"
+  },
+  {
+   "id": "features-aircall",
+   "claim": "Power Dialer for up to 1,000 numbers, outbound campaigns with automated retries, AI call summaries, whispering and barge on Professional at $50; unlimited calls within the US and Canada, recordings and AI transcripts from Essentials at $30; 3 users minimum",
+   "status": "supported",
+   "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
+  },
+  {
+   "id": "aircall-pipedrive",
+   "claim": "Insight Cards show contact details during a call; calls and notes log to the right Pipedrive record; power dial after loading a list from Pipedrive",
+   "status": "supported",
+   "evidence": "https://aircall.io/integrations/pipedrive/ (read December 30, 2026)"
+  },
+  {
+   "id": "close-growth",
+   "claim": "Voicemail Drop starts on Growth; Local Presence from Essentials; most outbound calls cost about $0.02 (2 cents) a minute",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+  },
+  {
+   "id": "zoho-calling",
+   "claim": "Built-in calling is listed from Standard, and Free doesn't list it",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html and docs/blog-tool-facts.md"
+  },
+  {
+   "id": "dnc",
+   "claim": "The US has a National Do Not Call Registry; recording rules differ between states",
+   "status": "supported",
+   "evidence": "https://www.donotcall.gov/ and https://www.rcfp.org/introduction-to-reporters-recording-guide/ (read December 30, 2026)"
+  },
+  {
+   "id": "omniscient-hiring",
+   "claim": "Market Signals shows which companies are hiring; follow-ups go out from your own mailbox and stop on a reply",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing"
+  },
+  {
+   "id": "features-close",
+   "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+  },
+  {
+   "id": "features-freshsales",
+   "claim": "Feature list: Phone, chat, and email: built in, from Growth; Contact scoring: see who to call first, from Pro; Sales sequences: automated follow-ups, from Pro; Basic workflows: from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+  },
+  {
+   "id": "features-pipedrive",
+   "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+   "status": "supported",
+   "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+  },
+  {
+   "id": "features-hubspot",
+   "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Meeting links: let people book a time on your calendar; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+  },
+  {
+   "id": "features-zoho-crm",
+   "claim": "Feature list: Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Sales forecasting: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+  },
+  {
+   "id": "fresh-click",
+   "claim": "Make calls from the CRM with a single click, with call logs and recordings; the pricing page lists phone on Growth and gives no call rates",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/features/ and https://www.freshworks.com/crm/pricing/ (read December 30, 2026)"
+  },
+  {
+   "id": "zoho-standard",
+   "claim": "Zoho CRM Standard is $14 a user a month billed yearly; 3 x $14 = $42",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md (read in a browser December 2026) and docs/blog-claims/best-whatsapp-crm.json"
+  },
+  {
+   "id": "zoho-paid-plans",
+   "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+  },
+  {
+   "id": "myphoner-plans",
+   "claim": "Myphoner billed monthly: Basic 27 (EUR 27, or $27 on a US account), Plus EUR 38, Premium EUR 59 a seat a month; power dialer on every plan with per-minute rates; unlimited lists; recordings kept 60, 90 and 180 days; 5 automations on Basic, unlimited on Plus; DNC lists and email and SMS templates on every plan; time-zone queueing from Plus; live monitoring on Premium; 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.myphoner.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "myphoner-dialer",
+   "claim": "Shared queue without double calls, callbacks at a set time, auto-dial can be off, voicemail drop needs Plus or Premium and activation by the Myphoner team; third-party VoIP or a mobile app with your own cell plan; unused calling credit can be refunded",
+   "status": "supported",
+   "evidence": "https://www.myphoner.com/power-dialer/ and https://www.myphoner.com/, read December 31, 2026"
+  },
+  {
+   "id": "phoneburner-plans",
+   "claim": "PhoneBurner billed yearly: Standard $140, Professional $165, Premium $183 a user a month; unlimited dialing minutes, CRM, workflow automation and 1-click voicemails on every plan; imports 10,000, 20,000 and 50,000 a month; softphone, live monitoring and coaching from Professional; transcription, AI notes and 1,000 SMS a month on Premium with carrier approval; ARMOR number protection is an add-on; free non-dialing team admin account; Salesforce, HubSpot and Zoho integrations",
+   "status": "supported",
+   "evidence": "https://www.phoneburner.com/pricing, read December 31, 2026"
+  },
+  {
+   "id": "phoneburner-parallel",
+   "claim": "PhoneBurner dials one line at a time or up to 4 lines in parallel, for older leads and big lists",
+   "status": "supported",
+   "evidence": "https://www.phoneburner.com/, read December 31, 2026"
+  },
+  {
+   "id": "salesmate-plans",
+   "claim": "Salesmate billed yearly: Basic $23, Pro $39, Business $63 a user a month; power dialer and voicemail drop on Business; sequences, quotes and team inbox from Pro; pipelines, email sync, scheduler, web forms and automation credits on Basic; calling and texting listed as an add-on; mobile apps; 15-day trial",
+   "status": "supported",
+   "evidence": "https://www.salesmate.io/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "salesmate-dialer",
+   "claim": "Salesmate Power Dialer dials contacts one by one, with a wait time you set, pause, skip and reschedule; you pay for call minutes",
+   "status": "supported",
+   "evidence": "https://www.salesmate.io/power-dialer/ and https://www.salesmate.io/call-rates/, read December 31, 2026"
+  },
+  {
+   "id": "ringy-plans",
+   "claim": "Ringy: $119 a month with softphone, click-to-call, recording, local caller ID, lead distribution, drip campaigns and reports; 1,000 minutes and 1,000 texts a month, unused ones roll over; then $0.01 a minute or text; local numbers $1 a month; Power Dialer add-on $70 a month with unlimited minutes, voicemail drops and call scripting; AI tools add-on $10; the page gives no number of users",
+   "status": "supported",
+   "evidence": "https://www.ringy.com/pricing, read December 31, 2026"
+  },
+  {
+   "id": "vanillasoft-plans",
+   "claim": "Vanillasoft: annual bundles with the first five seats, setup and support, no price shown; Core has preview or progressive dialer, email and SMS automation, recording, transcription and reporting; Advantage adds SmartCaller tools and an appointment scheduler; the next bundle adds API access and single sign-on",
+   "status": "supported",
+   "evidence": "https://vanillasoft.com/pricing, read December 31, 2026"
+  },
+  {
+   "id": "vanillasoft-queue",
+   "claim": "Vanillasoft routes the next best lead to each agent by rules instead of a list; single line, progressive, preview and parallel dialers; aimed at teams of 5 or more agents",
+   "status": "supported",
+   "evidence": "https://vanillasoft.com/ and https://vanillasoft.com/platform/lead-management, read December 31, 2026"
+  },
+  {
+   "id": "three-new",
+   "claim": "Three callers a month: Myphoner 3 x $27 = $81; PhoneBurner 3 x $140 = $420; Salesmate Business 3 x $63 = $189; Ringy $119 + $70 = $189; Zoho CRM Standard 3 x $14 = $42",
+   "status": "math",
+   "evidence": "sums from the pricing pages"
+  },
+  {
+   "id": "new-examples",
+   "claim": "A callback on Thursday at 10; a thirty second wait between calls; warehouses with more than 50 people",
+   "status": "example",
+   "evidence": "the example team"
+  },
+  {
+   "id": "list-count",
+   "claim": "The guide compares 12 CRMs",
+   "status": "math",
+   "evidence": "12 numbered reviews and 12 table rows"
+  }
+ ]
 }

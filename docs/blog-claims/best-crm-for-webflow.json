@@ -169,6 +169,114 @@
       "claim": "Five people on Omniscient: 5 x 59 = $295, the highest in the chart after monday CRM $60, HubSpot $100, Copper $115, Salesforce $125 and Attio $180",
       "status": "math",
       "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "count",
+      "claim": "The guide covers 14 CRMs; the chart compares six of them",
+      "status": "math",
+      "evidence": "14 numbered reviews; six bars"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Nutshell: Foundation $13, Growth $25, Pro $42 per user billed yearly; 14-day trial; forms, chat and landing pages on every plan; email marketing add-on $25 for 1,000 contacts; assignment from Growth; automation from Pro",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (read December 2026)"
+    },
+    {
+      "id": "nutshell-webflow",
+      "claim": "Nutshell connects native Webflow forms on every plan, covers Zapier fees, and creates or updates contacts and creates leads (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/webflow"
+    },
+    {
+      "id": "nutshell-math",
+      "claim": "Five people: $65, $125, $210",
+      "status": "math",
+      "evidence": "5 x $13, 5 x $25, 5 x $42"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Essentials $35 and Growth $99 per user billed yearly; 14-day trial; calling usage on top; workflows and Power Dialer from Growth",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 2026)"
+    },
+    {
+      "id": "close-forms",
+      "claim": "Close forms are free on every plan, embed by code, track URL parameters, send email alerts, style colors and corners, and cannot restrict to business emails (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://close.com/forms and https://help.close.com/feature-guide/forms"
+    },
+    {
+      "id": "close-math",
+      "claim": "Five people: $175 and $495",
+      "status": "math",
+      "evidence": "5 x $35, 5 x $99"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: Free for 3 users, Standard $14 billed yearly; web forms and workflows on every plan",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (read December 2026)"
+    },
+    {
+      "id": "zoho-forms",
+      "claim": "Zoho CRM web forms: approval, round-robin assignment, automatic replies, field drop analytics and A/B tests (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/web-forms.html"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "Five people on Standard: $70",
+      "status": "math",
+      "evidence": "5 x $14"
+    },
+    {
+      "id": "highlevel",
+      "claim": "HighLevel: Starter $97 a month for one business or a few clients, Unlimited $297; unlimited users and contacts; usage on top (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing"
+    },
+    {
+      "id": "highlevel-webflow",
+      "claim": "HighLevel tracking script captures native Webflow forms; needs named fields and a visible email field; iframe forms are missed (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/highlevel"
+    },
+    {
+      "id": "brevo",
+      "claim": "Brevo: Free 300 emails a day and 100,000 contacts; Starter from $9 a month (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "brevo-webflow",
+      "claim": "Brevo connects by embedded form or by QuillJet, Outfunnel and FormRelay apps (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/brevo"
+    },
+    {
+      "id": "brevo-math",
+      "claim": "1,000 emails at 300 a day take four days",
+      "status": "math",
+      "evidence": "1,000 / 300 = 3.33, so 4 days"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin: Free 1 user and 500 records; Express $7 and Premier $12 billed yearly; pipelines 1/3/5; automations 3/30/50",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "bigin-webflow",
+      "claim": "Bigin has no Webflow app; its forms embed, choose pipeline and stage, have an approval step, and skip Webflow form limits; made for teams of 1 to 20 (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/bigin"
+    },
+    {
+      "id": "bigin-math",
+      "claim": "Five people on Express: $35",
+      "status": "math",
+      "evidence": "5 x $7"
     }
   ]
 }

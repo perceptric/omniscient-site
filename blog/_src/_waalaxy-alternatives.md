@@ -1,19 +1,19 @@
 ---
-title: "9 Best Waalaxy Alternatives in 2027"
+title: "14 Best Waalaxy Alternatives in 2027"
 slug: waalaxy-alternatives
 target_keyword: "waalaxy alternatives"
-meta_description: "Nine Waalaxy alternatives for freelancers, founders and small teams, with prices with and without email, and a simple way to work out the plan size you need."
+meta_description: "14 Waalaxy alternatives for freelancers, founders and small teams, with prices with and without email, and a simple way to work out the plan size you need."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "Nine Waalaxy alternatives for freelancers and small teams, what each costs with and without email, and how to work out how many invitations you need."
+summary: "14 Waalaxy alternatives for freelancers and small teams, what each costs with and without email, and how to work out how many invitations you need."
 ---
 
-# 9 Best Waalaxy Alternatives in 2027
+# 14 Best Waalaxy Alternatives in 2027
 
 Waalaxy is where a lot of people send their first LinkedIn campaign. It's friendly, and $19 a month is easy to say yes to. Then the campaign works, and you start wanting things around it, such as an inbox for the replies, emails for the people who didn't connect, and a place to track who's interested.
 
-Those extras are why the bill grows, and they're a good reason to look at what else is out there. This guide covers nine Waalaxy alternatives for freelancers, founders and small teams. It shows what each costs with and without email, and it helps you work out how many invitations you need before you choose a plan.
+Those extras are why the bill grows, and they're a good reason to look at what else is out there. This guide covers 14 Waalaxy alternatives for freelancers, founders and small teams. It shows what each costs with and without email, and it helps you work out how many invitations you need before you choose a plan.
 
 ## What Waalaxy does well
 
@@ -61,29 +61,39 @@ Tool | LinkedIn steps | LinkedIn and email | Good to know
 {waalaxy.com} Waalaxy | $19 | [= $69] | Inbox costs extra
 {tryomniscient.com} Omniscient | $71 | [+ $71] | CRM and 500 contacts included
 {kanbox.io} Kanbox | $20 | [- Not listed] | Inbox and pipelines included
+{closelyhq.com} Closely | $49 | [+ $49] | Bring your own email addresses
 {lagrowthmachine.com} La Growth Machine | $69 | [+ $69] | Finds 250 emails a month
 {linkedhelper.com} Linked Helper | $15 | [- Separate tool] | Your computer stays on
 {dripify.com} Dripify | $79 | [+ $79] | 100 email credits
+{salesrobot.co} SalesRobot | $59 | [= $74] | Sends voice and video messages
 {meetalfred.com} Meet Alfred | $59 | [+ $69] | Also reaches people on X
 {dux-soup.com} Dux-Soup | $55 | [- Not listed] | $99 for the cloud version
+{expandi.io} Expandi | $99 | [+ $99] | Every feature on one plan
 {lemlist.com} lemlist | $109 | [+ $109] | Calls and texts too
+{skylead.io} Skylead | $100 | [+ $100] | Up to 100,000 emails a month
+{botdog.co} Botdog | $79 | [- Not listed] | Inbox and voice notes included
 {heyreach.io} HeyReach | $79 | [~ Separate tool] | Works with Instantly or Smartlead
 ```
 
-Two groups appear here. If you only want LinkedIn, Linked Helper, Waalaxy and Kanbox cost the least. If you want email as well, the difference between Waalaxy Business and most of the others is $10 or less, so you can choose the one that helps you most after the reply.
+Two groups appear here. If you only want LinkedIn, Linked Helper, Waalaxy and Kanbox cost the least. If you want email as well, Closely costs $20 less than Waalaxy Business. Five others are within $10 of it, so you can choose the one that helps you most after the reply.
 
-## The 9 best Waalaxy alternatives
+## The 14 best Waalaxy alternatives
 
 ```tools
 Tool | Domain | What it is | Price, monthly | Best for
 Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$71, or $59 yearly](/pricing/) | Outreach and deals in one tool
 Kanbox | kanbox.io | LinkedIn outreach with an inbox and pipelines | [$20, or $12 yearly](https://www.kanbox.io/pricing) | A small LinkedIn-only setup
+Closely | closelyhq.com | LinkedIn and email from the cloud | [$49, or $29 yearly](https://closelyhq.com/pricing) | Email steps at a low price
 La Growth Machine | lagrowthmachine.com | LinkedIn, email and voice messages | [$69, or $58 yearly](https://lagrowthmachine.com/pricing/) | Finding emails for a campaign
 Linked Helper | linkedhelper.com | Desktop app for LinkedIn | [$15, or $99 a year](https://www.linkedhelper.com/pricing) | The lowest price
 Dripify | dripify.com | LinkedIn and email from the cloud | [$79, or $59 yearly](https://dripify.com/pricing) | Building your own sequences
+SalesRobot | salesrobot.co | LinkedIn automation with voice and video | [$59, or $39 yearly](https://www.salesrobot.co/pricing) | Voice notes and short videos
 Meet Alfred | meetalfred.com | LinkedIn, email and X | [$59, or $39 yearly](https://meetalfred.com/pricing) | Posting and outreach together
 Dux-Soup | dux-soup.com | LinkedIn automation, local or cloud | [$55, or $41.25 yearly](https://www.dux-soup.com/pricing) | Warming people up before you write
+Expandi | expandi.io | LinkedIn and email from the cloud | [$99, or $79 yearly](https://expandi.io/pricing/) | Fine control of sequences
 lemlist | lemlist.com | Email-first outreach with LinkedIn | [$109, or $87 yearly](https://www.lemlist.com/pricing) | Email and calls as main channels
+Skylead | skylead.io | LinkedIn and cold email on one plan | [$100](https://skylead.io/pricing/) | Heavy use of both channels
+Botdog | botdog.co | LinkedIn automation with a short setup | [$79](https://www.botdog.co/pricing) | A quick start on LinkedIn
 HeyReach | heyreach.io | LinkedIn across many accounts | [$79, or $64 yearly](https://www.heyreach.io/pricing) | Teams adding more senders
 ```
 
@@ -164,7 +174,41 @@ Here are Kanbox's main features:
 
 Choose Kanbox if you run one campaign at a time and live in your LinkedIn messages. If you're testing several audiences at once, Essential gives you three campaigns for $45, or you can stay with Waalaxy.
 
-### 3. La Growth Machine
+### 3. Closely
+
+- **Best for:** Adding email to LinkedIn on a small budget
+- **Pricing:** Starter is $49 a month for one LinkedIn account. Paid yearly, it starts at $29 a month
+
+[Closely](https://closelyhq.com/) is an outreach tool that runs LinkedIn and email steps from the cloud. Both channels are on its first plan, so you'd pay $20 less a month than on Waalaxy Business.
+
+The steps can depend on what each person does. You might send an invitation, wait five days, then send a message to people who accepted and an email to people who didn't. When someone answers, the sequence stops for them.
+
+One thing to know first is that Starter doesn't find email addresses. If you already have a list with emails, such as past inquiries or event contacts, that won't matter. If you need addresses, the plan that finds them is Growth, which covers three LinkedIn accounts.
+
+Here are Closely's main features:
+
+- **LinkedIn and email in one sequence:** on every plan, with conditions
+- **Unlimited campaigns and email accounts:** on every plan
+- **One inbox:** for the replies to your campaigns
+- **Requests, messages, InMail and post likes:** on every plan
+- **Gradual warm-up and daily limits:** for each LinkedIn account
+- **CRM connections:** HubSpot, Salesforce and Pipedrive
+
+**Pros**
+
+- **The lowest price here with email:** That's true whether you pay monthly or yearly.
+- **The inbox is included:** On Waalaxy, it's an add-on.
+- **A 14-day trial without a card:** It's long enough to see a sequence through.
+
+**Cons**
+
+- **No email finder on Starter:** You bring the addresses yourself.
+- **A big step to the next plan:** Growth is $119 a month, which is a lot for one person.
+- **Payments aren't usually refunded:** Set a reminder before each renewal.
+
+Closely is one of the first tools to try if email is your reason for leaving Waalaxy and you already have addresses. If you need them found for you, Waalaxy Business includes 500 a month.
+
+### 4. La Growth Machine
 
 - **Best for:** People who sell by LinkedIn and email, and like to add a personal touch
 - **Pricing:** Basic is $69 a month, or $58 billed yearly. Pro is $138 or $115. Invoices are in euros
@@ -196,7 +240,7 @@ Here are La Growth Machine's main features:
 
 La Growth Machine is worth trying if Waalaxy Business is your next step anyway. If you mostly want more email addresses, Waalaxy Business or Omniscient gives you more each month.
 
-### 4. Linked Helper
+### 5. Linked Helper
 
 - **Best for:** Careful spenders who don't mind leaving a computer on
 - **Pricing:** Standard is $15 a month or $99 a year. Pro is $45 a month or $297 a year
@@ -228,7 +272,7 @@ Here are Linked Helper's main features:
 
 Linked Helper is a good fit if you have a spare computer and enjoy arranging things yourself. If you chose Waalaxy because it was simple, Kanbox will feel more comfortable.
 
-### 5. Dripify
+### 6. Dripify
 
 - **Best for:** People who've outgrown templates
 - **Pricing:** Pro is $79 a month or $59 billed yearly. Advanced is $99 or $79
@@ -260,7 +304,39 @@ Here are Dripify's main features:
 
 Pick Dripify if you keep wishing you could change the order of a Waalaxy template. If templates suit you, there's no need to pay more for a builder.
 
-### 6. Meet Alfred
+### 7. SalesRobot
+
+- **Best for:** Sending voice notes and short videos
+- **Pricing:** Basic is $59 a month for one LinkedIn account, Advanced $79 and Professional $99. Billed yearly, they're $39, $59 and $79. Email is $15 a month for each email account
+
+[SalesRobot](https://www.salesrobot.co/) is a LinkedIn and cold email automation tool that can also send voice notes and videos. A short video that greets someone by name shows that a real person is behind the message.
+
+Basic is enough to test the idea. It runs one campaign and sends up to 20 requests a day, which leaves room for the 12 a day in the example further down. Advanced removes the campaign limit and raises requests to 75 a day, though we'd stay well below that number on any account you care about.
+
+Here are SalesRobot's main features:
+
+- **LinkedIn steps:** requests, messages, InMail, likes and endorsements
+- **Voice and video messages:** up to 20 of each a day on Basic
+- **Ready-made sequences:** that you can change
+- **Email steps:** paid for by email account
+- **A/B tests and Zapier:** from Advanced
+- **AI Appointment Setter:** an agent that answers replies and suggests a meeting
+
+**Pros**
+
+- **More personal messages:** Voice and video are part of the tool.
+- **Room for one steady campaign:** Basic's daily limit suits a freelancer.
+- **It's open about the rules:** A line on its site says using it may not comply with LinkedIn's User Agreement.
+
+**Cons**
+
+- **One campaign on Basic:** You can't test two audiences together.
+- **Email is an extra:** With it, the first plan comes to $74 a month.
+- **Costs more than Waalaxy Pro:** LinkedIn alone is $40 more a month.
+
+SalesRobot suits a coach or consultant who comes across well on camera. If you'd only send typed messages, Kanbox does that for $20.
+
+### 8. Meet Alfred
 
 - **Best for:** People who post on LinkedIn as well as message
 - **Pricing:** LinkedIn Only is $59 a month, or $39 billed yearly. Multi-Channel, with email and X, is $69 or $49
@@ -279,7 +355,7 @@ Here are Meet Alfred's main features:
 
 **Pros**
 
-- **The lowest yearly price here with email:** $49 a month for one person.
+- **A good yearly price with email:** $49 a month for one person.
 - **Two jobs in one tool:** Posting and outreach support each other.
 - **A 7-day trial without a card:** You won't be charged if you forget about it.
 
@@ -291,7 +367,7 @@ Here are Meet Alfred's main features:
 
 Meet Alfred is a nice match if you want to be more visible while you sell. If you never post, you'd be paying for something you won't use.
 
-### 7. Dux-Soup
+### 9. Dux-Soup
 
 - **Best for:** People who want to be noticed before they write
 - **Pricing:** The local version is $55 a month, or $41.25 billed yearly. The cloud version is $99 or $74.17
@@ -323,7 +399,39 @@ Here are Dux-Soup's main features:
 
 Dux-Soup works well for a consultant with a short list of valuable prospects. For simple invitations in larger numbers, Waalaxy or Kanbox costs less.
 
-### 8. lemlist
+### 10. Expandi
+
+- **Best for:** Detailed sequences and close control of your limits
+- **Pricing:** Solo is $99 a month for one LinkedIn account, or $79 billed yearly
+
+[Expandi](https://expandi.io/) is a cloud-based tool for LinkedIn and email outreach. Many agencies use it, and one person can use it too, with every feature on the single-account plan.
+
+You set each daily limit as a range, such as 8 to 12 invitations, and Expandi stays inside it. A new account starts with a few actions and builds up slowly. It can also invite people to an event or ask them to follow your company page.
+
+Here are Expandi's main features:
+
+- **Sequence builder:** LinkedIn and email follow-ups in one campaign
+- **Limit ranges and warm-up:** for requests, messages and InMail
+- **Event and company page invitations:** as campaign types
+- **A/B testing:** two versions of a message
+- **AI messages:** written for each person, with a preview
+- **CRM connections:** HubSpot, Salesforce and Pipedrive
+
+**Pros**
+
+- **Nothing is kept for a higher plan:** The features are the same for one account or ten.
+- **Careful pacing:** The slow start is set up for you.
+- **Help with moving:** Expandi says it can bring your campaigns over within 48 hours.
+
+**Cons**
+
+- **A high price for one person:** It's $30 more a month than Waalaxy Business.
+- **The trial renews:** After 7 days it becomes a paid plan unless you cancel.
+- **Pictures in messages cost extra:** Personalized images and GIFs are add-ons.
+
+Expandi is worth the price if outreach is your main job and you like adjusting the details. If you run one basic campaign, you'll pay for a lot that you don't use.
+
+### 11. lemlist
 
 - **Best for:** People whose clients answer emails more than LinkedIn messages
 - **Pricing:** Multichannel is $109 a user a month, or $87 billed yearly. The email plan is $69 and has no LinkedIn automation
@@ -351,9 +459,73 @@ Here are lemlist's main features:
 - **LinkedIn isn't on the cheaper plan:** The $69 plan won't replace Waalaxy.
 - **More than a beginner needs:** You'd be paying for calls and texts from the first day.
 
-lemlist is right when you've seen that email brings your best clients. If LinkedIn brings them, one of the first five tools will serve you better. The guide to [writing a cold email](/blog/how-to-write-a-cold-email/) has examples.
+lemlist is right when you've seen that email brings your best clients. If LinkedIn brings them, Kanbox or Dripify will serve you better. The guide to [writing a cold email](/blog/how-to-write-a-cold-email/) has examples.
 
-### 9. HeyReach
+### 12. Skylead
+
+- **Best for:** Sending plenty of email next to LinkedIn
+- **Pricing:** $100 a seat a month for the All-in-one plan, with every feature. Paid yearly, you get 12 months for the price of 10
+
+[Skylead](https://skylead.io/) is a LinkedIn automation and cold email tool with a single plan. You can connect as many email accounts as you like and send up to 100,000 emails a month.
+
+Its sequences follow what people do. If someone doesn't accept your request, Skylead can look for their email address and write there. If they accept, they get a message on LinkedIn, and you decide what happens after that.
+
+Here are Skylead's main features:
+
+- **Smart sequences:** LinkedIn and email steps with if-this-then-that choices
+- **Email finder and checker:** included
+- **Unlimited email accounts and warm-up:** included
+- **Personalized images and GIFs:** included
+- **AI SDR:** an agent that handles replies, included
+- **B2B database:** to look for people and companies
+
+**Pros**
+
+- **One plan with everything:** You don't need to compare tiers or buy an inbox.
+- **Complete email tools:** Finding, checking and warm-up are all in the price.
+- **A trial without a card:** You have 7 days to try it.
+
+**Cons**
+
+- **There's no small plan:** One person pays $100 from the first month.
+- **LinkedIn-only users pay for email:** You can't leave it out.
+- **It takes time to learn:** Branching sequences need more planning than a template.
+
+Skylead makes sense when you'd use both channels every day. If you send a few dozen emails a week, Closely or Waalaxy Business is enough and costs less.
+
+### 13. Botdog
+
+- **Best for:** A quick start with LinkedIn alone
+- **Pricing:** Solo is $79 a month for one LinkedIn account, billed monthly
+
+[Botdog](https://www.botdog.co/) is a LinkedIn automation tool that keeps the setup short. You bring in people from a search, a post or an event, choose a template and start.
+
+It feels familiar if you like Waalaxy. The inbox is included here, along with voice notes, and you can test up to four versions of a message. Botdog also checks each person against your ideal customer before it spends an invitation on them.
+
+Here are Botdog's main features:
+
+- **Unlimited campaigns:** on Solo
+- **Invitations, messages, InMail and voice notes:** in one sequence
+- **AI inbox:** replies sorted by how interested people are
+- **AI lead review:** checks who fits before you invite them
+- **Imports from posts and events:** as well as searches and CSV files
+- **API and MCP:** to connect your other tools
+
+**Pros**
+
+- **AI tools on the one-person plan:** They don't cost more.
+- **Good use of your invitations:** The lead review helps you avoid wasting them.
+- **Runs in the cloud:** Your laptop can be closed.
+
+**Cons**
+
+- **Four times the price of Waalaxy Pro:** That's a lot for LinkedIn alone.
+- **No email steps listed:** You'd add another tool for them.
+- **No refunds:** You can cancel and use the time you've paid for.
+
+Botdog is a comfortable choice if you want something as easy as Waalaxy with the inbox included. Kanbox covers the basics for $59 less, so try that first if the budget is tight.
+
+### 14. HeyReach
 
 - **Best for:** Small teams that will soon send from several LinkedIn accounts
 - **Pricing:** $79 a month for each LinkedIn account, or $64 billed yearly. From ten accounts it's $59 or $48
@@ -383,7 +555,7 @@ Here are HeyReach's main features:
 - **Email is separate:** You'd pay for another tool and connect it.
 - **Its best feature needs company:** With one account, there's nothing to divide.
 
-HeyReach suits a team of three or more that sells mainly on LinkedIn. If you work alone, any of the first five will give you more for the money.
+HeyReach suits a team of three or more that sells mainly on LinkedIn. If you work alone, Kanbox or Closely will give you more for the money.
 
 ## Work out how many invitations you need
 
@@ -421,7 +593,7 @@ What would help you most?
   A lower bill for LinkedIn only: Can a computer stay on?
     Yes: Linked Helper
     No: Kanbox
-  Email in the same sequence: Omniscient, La Growth Machine, Dripify
+  Email in the same sequence: Omniscient, Closely, La Growth Machine
   More people sending: HeyReach
 ```
 
@@ -431,7 +603,7 @@ Try two tools with 20 people each and compare the replies. You can also read abo
 
 ```faq
 Q: What is the best Waalaxy alternative?
-A: Omniscient is the best choice if you want outreach, replies and deals in one tool. Kanbox is a good low-cost option for LinkedIn only, and La Growth Machine is worth a look for LinkedIn, email and voice messages.
+A: Omniscient is the best choice if you want outreach, replies and deals in one tool. Kanbox is a good low-cost option for LinkedIn only, and La Growth Machine is worth a look for LinkedIn, email and voice messages. If you have your own email addresses, Closely covers both channels for $49 a month.
 Q: Is there a cheaper tool than Waalaxy?
 A: Linked Helper starts at $15 a month, or $99 for a year. Kanbox Starter is $20 a month, and it drops to $12 when you pay yearly.
 Q: How much does Waalaxy cost with email?

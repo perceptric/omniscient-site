@@ -139,6 +139,54 @@
       "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 11 tools, five for phone and six for meetings",
+      "status": "math",
+      "evidence": "8 reviews plus JustCall, Fathom and Avoma = 11; Quo, Dialpad, Aircall, JustCall and Close = 5; Fireflies, Fathom, Otter, Granola, tl;dv and Avoma = 6"
+    },
+    {
+      "id": "justcall",
+      "claim": "JustCall: Team $29 a user a month billed yearly, 2 users minimum, unlimited AI transcription under a fair usage policy, 500 SMS segments, 100+ integrations, local numbers in 70+ countries; Pro $49 with power dialer and bulk SMS; Pro Plus $89 with AI call scoring; AI Review Assist is an add-on on Team and Pro; 14-day trial",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "justcall-record",
+      "claim": "JustCall records automatically by number, team or account, adds recording and transcript to the CRM contact, applies consent rules by state, and has pause and resume from Pro; summaries need the AI Review Assist add-on or a higher plan; WhatsApp messaging",
+      "status": "supported",
+      "evidence": "https://justcall.io/product/record-phone-calls/ and https://justcall.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "fathom",
+      "claim": "Fathom: Free $0 with unlimited recordings and transcripts, instant summaries, clips and search; Premium $16 a month billed yearly; Team $15 a user, 2 users minimum, with action items and shared folders; Business $25, 2 users minimum, with CRM field sync and AI scorecards; Enterprise $35; CRM sync for up to 3 users a domain below Business; bot-free capture in beta",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "fathom-languages",
+      "claim": "Fathom transcribes in seven languages: English, Spanish, French, German, Italian, Dutch and Portuguese; an iPhone app records in-person meetings; bot-free on Mac",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/features/language-support and https://www.fathom.ai/use-case/in-person-meetings (read December 31, 2026)"
+    },
+    {
+      "id": "fathom-owner",
+      "claim": "Fathom became part of Superhuman on September 14, 2026; same app and login",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/superhuman (read December 31, 2026)"
+    },
+    {
+      "id": "avoma",
+      "claim": "Avoma: Startup $19 a recording seat a month billed yearly, up to 25 seats; Organization $29; Enterprise $39 from 10 seats; Conversation Intelligence add-on $29; viewers free; 14-day trial with add-ons, no card; 70+ languages; live transcription, custom vocabulary, import of audio and video files, bot or botless; dialers Aircall, Dialpad, RingCentral and Zoom Phone",
+      "status": "supported",
+      "evidence": "https://www.avoma.com/pricing and https://www.avoma.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "JustCall 5 x 29 = $145, minimum 2 x 29 = $58; Fathom Team 5 x 15 = $75; Avoma 5 x 19 = $95",
+      "status": "math",
+      "evidence": "arithmetic on the prices above"
     }
   ]
 }

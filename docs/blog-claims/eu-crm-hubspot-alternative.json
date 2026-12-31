@@ -211,6 +211,126 @@
       "claim": "Twenty: detailed permissions need Organization at $19, even when self-hosted",
       "status": "supported",
       "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "odoo-legal",
+      "claim": "Odoo S.A. (Odoo SA), Grand-Rosière, Belgium; the agreement is subject to Belgian law",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/privacy, https://www.odoo.com/contactus and https://www.odoo.com/documentation/20.0/legal/terms/enterprise.html (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-data",
+      "claim": "Odoo Europe region: production in France and Belgium; backups in France, the Netherlands and Sweden for new customers, other EU customers still have an additional Canada backup until the transition completes; backup locations can't be chosen",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/privacy (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-price",
+      "claim": "Odoo: one app free ($0) with unlimited users; Standard $31.10 and Custom $61 a user a month billed yearly at list price, all apps; Custom adds external API, Studio and on-premise hosting; Standard is on Odoo Online",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-features",
+      "claim": "Odoo CRM: drag and drop pipeline, scheduled activities, AI lead scoring, quotes from the catalog, forecasts and dashboards; suite of open source business apps",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/app/crm (read December 31, 2026)"
+    },
+    {
+      "id": "teamleader-legal",
+      "claim": "Teamleader NV, 9000 Ghent, Belgium",
+      "status": "supported",
+      "evidence": "https://www.teamleader.eu/legal and https://www.teamleader.eu/about/office-directions (read December 31, 2026)"
+    },
+    {
+      "id": "teamleader-data",
+      "claim": "Customer data on AWS servers in Dublin; some sub-processors are US-based, so data can leave the EEA to a very limited extent for specific purposes",
+      "status": "supported",
+      "evidence": "https://www.teamleader.eu/legal/gdpr (read December 31, 2026)"
+    },
+    {
+      "id": "teamleader-plans",
+      "claim": "Teamleader plans Smart, Grow and Flow priced per user in euros by a calculator; 14-day trial; sending Peppol invoices, time tracking and timeline on every plan; receiving Peppol invoices and payment reminders from Grow; multiple pipelines and financial forecasts on Flow; boosters sold per account; more than 230 integrations; Focus AI credits",
+      "status": "supported",
+      "evidence": "https://www.teamleader.eu/pricing (read December 31, 2026); the page showed a first-year price, so no figure is given"
+    },
+    {
+      "id": "livespace-legal",
+      "claim": "Livespace S.A., registered seat in Warsaw, Poland",
+      "status": "supported",
+      "evidence": "https://livespace.io/en/privacy-policy/ (read December 31, 2026)"
+    },
+    {
+      "id": "livespace-data",
+      "claim": "Livespace app and data kept in AWS facilities in Ireland, near Dublin",
+      "status": "supported",
+      "evidence": "https://livespace.io/en/security/ (read December 31, 2026)"
+    },
+    {
+      "id": "livespace-price",
+      "claim": "Livespace net a user a month billed yearly: Base €17 for up to 3 users, Automation €34, Growth €52, Professional+ €87; prices in EUR, USD or PLN; 14-day trial, no card, no free plan; two-level process on every plan; calendar sync, sequences, custom reports and API from Automation; phone support and custom roles from Growth; AI company research 1 on Base and 20 on Automation a user a month; site in Polish, English and Romanian",
+      "status": "supported",
+      "evidence": "https://livespace.io/en/pricing/ and https://livespace.io/en/ (read December 31, 2026)"
+    },
+    {
+      "id": "nocrm-legal",
+      "claim": "noCRM is published by SAS Positive Group Sales Solutions, Hem, near Lille, France",
+      "status": "supported",
+      "evidence": "https://www.nocrm.io/en/legal and https://assets.positivegroup-cdn.com/legal/nocrm/EN_LegalNotices.pdf (read December 31, 2026)"
+    },
+    {
+      "id": "nocrm-data",
+      "claim": "Sub-processor list dated April 30, 2026: AWS application and data hosting in Paris, France and Ireland; Sentry error tracking in the United States",
+      "status": "supported",
+      "evidence": "https://assets.positivegroup-cdn.com/legal/nocrm/EN_Subprocessors.pdf (read December 31, 2026)"
+    },
+    {
+      "id": "nocrm-price",
+      "claim": "noCRM a user a month: Starter $13 yearly or $22 monthly, Expert $26 or $34, Dream $39 or $46; Starter for new customers with 500 leads and one pipeline; unlimited leads and pipelines, quotes and invoices from Expert; two-way email sync, VoIP, WhatsApp on Dream; BCC only below it; AI assistant integration on every plan",
+      "status": "supported",
+      "evidence": "https://www.nocrm.io/en/pricing, read in a browser (read December 31, 2026)"
+    },
+    {
+      "id": "centralstation-legal",
+      "claim": "42he GmbH, Cologne (50931 Köln)",
+      "status": "supported",
+      "evidence": "https://centralstationcrm.com/imprint (read December 31, 2026)"
+    },
+    {
+      "id": "centralstation",
+      "claim": "CentralStationCRM: Free for 3 users and 200 contacts, €25 a month for 3 users, €79 for 10 users, plus VAT; same features on every package; storage of customer data and attachments in Germany on its own servers; charges stop the next day after cancelling; free webinars in German; made for teams of 1 to 30; no performance control; full export; Outlook, Apple Mail and Gmail; newsletter tools connect separately",
+      "status": "supported",
+      "evidence": "https://centralstationcrm.com/plans, https://centralstationcrm.com/faq and https://centralstationcrm.com/tour (read December 31, 2026)"
+    },
+    {
+      "id": "centralstation-2027",
+      "claim": "A new version was announced for 2027; the current one keeps running for many years with no mandatory switch",
+      "status": "supported",
+      "evidence": "https://centralstationcrm.com/blog/2027-the-journey-to-a-new-easy-crm (read December 31, 2026)"
+    },
+    {
+      "id": "sellsy-legal",
+      "claim": "Sellsy is published by SELLSY SAS",
+      "status": "supported",
+      "evidence": "https://go.sellsy.com/informations-legales/mentions-legales (read December 31, 2026)"
+    },
+    {
+      "id": "sellsy-data",
+      "claim": "Sellsy data hosted in France",
+      "status": "supported",
+      "evidence": "https://go.sellsy.com/informations-legales/securite-des-donnees and https://go.sellsy.com/en/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "sellsy-price",
+      "claim": "Sellsy Sales €29, €49, €79 a user a month excl. tax billed yearly; Sales & Invoicing €49, €89, €119; 12-month commitment on yearly and monthly payment; SIRENE company data; 50 and 200 e-signatures a year; 3 custom fields on Standard; email and SMS campaigns, landing pages, forms and surveys, automatic follow-up on Standard; map view from Evolution",
+      "status": "supported",
+      "evidence": "https://go.sellsy.com/en/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "Five people: Odoo Standard 5 x $31.10 = $155.50; Livespace Automation 5 x €34 = €170; noCRM Expert 5 x $26 = $130, Dream 5 x $39 = $195; Sellsy Sales 5 x €29 = €145; Livespace €34 is 2 x €17",
+      "status": "math",
+      "evidence": "sums from the pricing pages above"
     }
   ]
 }

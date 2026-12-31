@@ -235,6 +235,66 @@
       "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "servicem8",
+      "claim": "ServiceM8, in AUD including GST: Free A$0 with 1 user and 30 jobs a month, Starter A$29 with 50 jobs and 100 texts, Growing A$79 with 150 jobs and 300 texts, Premium A$149, Premium Plus A$349; unlimited users on paid plans; extra jobs 20 cents (20c); a quote uses a job credit; job cards, scheduling, quotes, quote follow-up, online bookings, two-way SMS and accounting integrations on all plans; forms and proposals from Growing; job costing from Premium; 14-day trial, no card; paid setup partners around Australia",
+      "status": "supported",
+      "evidence": "https://www.servicem8.com/au/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "servicem8-xero",
+      "claim": "ServiceM8 syncs customers, items, invoices and payments with Xero, MYOB and QuickBooks Online; customer changes in one account update the other",
+      "status": "supported",
+      "evidence": "https://www.servicem8.com/xero-integration and https://www.servicem8.com/au/features-integrations (read December 31, 2026)"
+    },
+    {
+      "id": "servicem8-data",
+      "claim": "ServiceM8 stores data in multiple locations, including the United States, Australia, Ireland, Singapore and Tokyo",
+      "status": "supported",
+      "evidence": "https://www.servicem8.com/au/features-security (read December 31, 2026)"
+    },
+    {
+      "id": "tradify",
+      "claim": "Tradify, in AUD per user a month before GST: Lite A$48, Pro A$52, Plus A$62, Custom by request; Xero, MYOB and QuickBooks Online sync on every plan; inquiry form, communications history, quote and invoice reminders, subcontractor scheduling, safety forms and certificates from Pro; SmartRead for Bills, purchase orders and service reminders on Plus; month to month, 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.tradifyhq.com/au/pricing and https://www.tradifyhq.com/au/features (read December 31, 2026)"
+    },
+    {
+      "id": "onepagecrm",
+      "claim": "OnePageCRM billed yearly a user a month: Professional $9.95 (US$9.95), Business $19.95, Max $29.95; 21-day trial, no card; unlimited contacts and deals; pipelines 1, 10, unlimited; web forms 5, 20, unlimited; bulk email 250, 450, 1,000 a day; open tracking, scheduling, sequences and delivery pipelines from Business; forecast view on every plan; no paid add-ons; MCP",
+      "status": "supported",
+      "evidence": "https://www.onepagecrm.com/crm-pricing/ and https://www.onepagecrm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "onepagecrm-xero",
+      "claim": "OnePageCRM's own Xero integration is on all plans; creates draft invoices from deals and lists a contact's invoices and quotes",
+      "status": "supported",
+      "evidence": "https://www.onepagecrm.com/marketplace/apps/xero/ (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Nutshell billed yearly a user a month: Foundation $13 (US$13) with up to 100 open leads, Growth $25 (US$25), Pro $42 (US$42), Business $59, Enterprise $79; 14-day trial, no card; unlimited contacts and storage, email sync, forms, landing pages and AI chatbot on every plan; activity reports and quotas from Growth; automation and meeting scheduler from Pro; email marketing $25 (US$25) a month for 1,000 contacts; free migration, onboarding and live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing, https://www.nutshell.com/ and docs/blog-tool-facts.md (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-xero",
+      "claim": "Nutshell's Xero integration is on all plans at no extra cost and Nutshell covers Zapier costs; order updates and invoices from won leads",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/xero (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-data",
+      "claim": "Nutshell's infrastructure is primarily in the United States on AWS",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/security (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "Four people: OnePageCRM 4 x US$9.95 = US$39.80 (about US$40, $40), 4 x US$19.95 = US$79.80; Nutshell 4 x US$13 = US$52 ($52), 4 x US$25 = US$100; Tradify 4 x A$48 = A$192, 4 x A$52 = A$208; ServiceM8 A$29 or A$79 for the whole team",
+      "status": "math",
+      "evidence": "sums from the pricing pages above"
     }
   ]
 }

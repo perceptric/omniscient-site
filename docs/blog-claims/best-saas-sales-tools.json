@@ -127,6 +127,12 @@
       "claim": "Sample sizes: 1 to 20 people, 50 to 300 employees, a team of 20, 48 leads in the screenshot, 50 people saved, ten reps, ten customers, 100 to 200 companies, 200 people then 5,000, 300 possible customers, ten demo requests, ten minutes, $8 million raised",
       "status": "example",
       "evidence": "Workloads and sizes used as 'say' or 'if' examples; 48 is in the product screenshot"
+    },
+    {
+      "id": "fathom-superhuman",
+      "claim": "Fathom became part of Superhuman on September 14, 2026; same app and login",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/superhuman (read December 31, 2026)"
     }
   ]
 }

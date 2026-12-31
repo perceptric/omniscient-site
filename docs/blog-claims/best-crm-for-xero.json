@@ -181,6 +181,78 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "onepage",
+      "claim": "OnePageCRM: Professional $9.95, Business $19.95, Max $29.95 a user a month billed yearly; unlimited contacts and deals; pipelines 1, 10, unlimited; automations 15, 30, unlimited; bulk email 250 a day on Professional; two-way email sync, quotes, forecast view and custom reports on every plan; open tracking and sequences from Business; 21-day trial",
+      "status": "supported",
+      "evidence": "https://www.onepagecrm.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "onepage-x",
+      "claim": "OnePageCRM's own Xero integration is on all plans: draft invoices from deals, contacts created in Xero if missing, invoices and quotes listed on contact pages",
+      "status": "supported",
+      "evidence": "https://www.onepagecrm.com/marketplace/apps/xero/ (read December 31, 2026)"
+    },
+    {
+      "id": "prospect",
+      "claim": "Prospect CRM: Start-Up $243 a month, fixed at 4 users, for turnover under £2M (2 million); Professional $482 with 4 users; annual contract paid monthly; 14-day trial; onboarding included; Unleashed, Cin7 Core, Katana and Xero; missing order alerts, RFM, quotes and orders, special prices",
+      "status": "supported",
+      "evidence": "https://www.prospectsoft.com/en-us/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "prospect-x",
+      "claim": "Prospect CRM and Xero: two-way sync, quotes become orders and invoices, sales teams see orders, invoices and payment status",
+      "status": "supported",
+      "evidence": "https://www.prospectsoft.com/integrations/xero/ (read December 31, 2026)"
+    },
+    {
+      "id": "method",
+      "claim": "Method CRM: Quick Start $35, CRM Pro $59, CRM Enterprise $97 a user a month; 10% off annual prepay; plans can be mixed; pipeline not on Quick Start, partial on Pro, full on Enterprise; page written for QuickBooks",
+      "status": "supported",
+      "evidence": "https://www.method.me/crm-quickbooks/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "method-x",
+      "claim": "Method CRM for Xero: two-way sync, invoice history per customer, overdue balances from Gmail or Outlook, estimates to invoices in one click, portals for approvals and payments that sync with Xero, leads kept in Method until they buy, email campaigns",
+      "status": "supported",
+      "evidence": "https://www.method.me/xero-crm/, https://www.method.me/xero-crm/invoice-software/, https://www.method.me/xero-crm/customer-management-software/ and https://www.method.me/xero-crm/lead-management-software/ (read December 31, 2026)"
+    },
+    {
+      "id": "scoro",
+      "claim": "Scoro: End-to-end bundle with all eight core apps, CRM included, $57 a user a month, at least 5 users; add-ons and integrations priced separately, some free; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.scoro.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "scoro-x",
+      "claim": "Scoro exchanges invoices, bills and payments with Xero",
+      "status": "supported",
+      "evidence": "https://www.scoro.com/integrations/xero/ (read December 31, 2026)"
+    },
+    {
+      "id": "accelo",
+      "claim": "Accelo: custom quote by team size; pipeline, quotes with versions, projects, retainers, client portal, Gmail and Microsoft 365, capacity planning",
+      "status": "supported",
+      "evidence": "https://www.accelo.com/pricing and https://www.accelo.com/solution/client-management (read December 31, 2026)"
+    },
+    {
+      "id": "accelo-x",
+      "claim": "Accelo imports current and past customers and invoices from Xero, with tax codes and tracking categories, and syncs invoices, bills and payments",
+      "status": "supported",
+      "evidence": "https://apps.xero.com/us/app/accelo (read December 31, 2026)"
+    },
+    {
+      "id": "new-three",
+      "claim": "OnePageCRM 3 x $9.95 = $29.85; Method CRM Pro 3 x $59 = $177; Scoro 5 x $57 = $285",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-size",
+      "claim": "12 CRMs in the list",
+      "status": "example",
+      "evidence": "count of the tools reviewed"
     }
   ]
 }

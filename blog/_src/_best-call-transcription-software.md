@@ -1,19 +1,19 @@
 ---
-title: "8 Best Call Transcription Software Tools in 2027"
+title: "11 Best Call Transcription Software Tools in 2027"
 slug: best-call-transcription-software
 target_keyword: "call transcription software"
-meta_description: "Compare 8 call transcription tools for phone calls and video meetings. See which work with your number, what they cost, and how to test their accuracy."
+meta_description: "Compare 11 call transcription tools for phone calls and video meetings. See which work with your number, what they cost, and how to test their accuracy."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best call transcription tools for phone calls and video meetings, with features, prices, pros and cons, and a short accuracy test."
+updated: 2026-12-31
+summary: "The 11 best call transcription tools for phone calls and video meetings, with features, prices, pros and cons, and a short accuracy test."
 ---
 
-# 8 Best Call Transcription Software Tools in 2027
+# 11 Best Call Transcription Software Tools in 2027
 
 Call transcription software turns a conversation into text you can search. That's useful whenever a detail matters. If you can't remember whether a customer ordered fifteen chairs or fifty, you can look it up and avoid sending the wrong number.
 
-The hard part is choosing, because a tool that works well for video meetings often can't hear a phone call at all. This guide compares 8 options, four for phone calls and four for meetings. You'll see what each one does, which plan includes transcripts and what a small team would pay. There's also a test you can run during a free trial to check accuracy with your own calls.
+The hard part is choosing, because a tool that works well for video meetings often can't hear a phone call at all. This guide compares 11 options, five for phone calls and six for meetings. You'll see what each one does, which plan includes transcripts and what a small team would pay. There's also a test you can run during a free trial to check accuracy with your own calls.
 
 ## Do you talk by phone or video?
 
@@ -26,17 +26,20 @@ col: On the phone | [= A business number]
 + Quo
 + Dialpad
 + Aircall
++ JustCall
 + Close
 col: On video | [= A meeting link]
 + Fireflies
++ Fathom
 + Otter
 + Granola
 + tl;dv
++ Avoma
 ```
 
 Phone tools transcribe calls that go through *their* number, so you'd take a new number or move your current one over. Many buyers don't expect this. An ordinary app can't reliably listen to the normal calls on your mobile, and what's possible varies from phone to phone.
 
-## The 8 best call transcription tools
+## The 11 best call transcription tools
 
 ### 1. Quo
 
@@ -153,7 +156,47 @@ Here are Aircall's main features:
 
 Aircall suits a team of three or more with a shared line and a CRM. Five people pay $150 a month on Essentials and $250 on Professional. One or two people will do better with Quo or Dialpad.
 
-### 4. Close
+### 4. JustCall
+
+- **Best for:** Teams that call and text customers in several countries
+- **Pricing:** [From $29 per user a month](https://justcall.io/pricing/), billed yearly, with at least two users. AI transcripts are included
+
+JustCall is a business phone system for sales and support teams. It puts calls, texts and WhatsApp messages in one place, and you can get a local number in more than 70 countries. A customer in Spain, for instance, can call a Spanish number that rings in your office.
+
+Calls are recorded and transcribed on the entry plan. Each recording is attached to the right contact in your CRM, next to its transcript. You can also set different recording rules for each number, and have the system ask for permission in places where everyone has to agree.
+
+Here are JustCall's main features:
+
+- **AI transcription:** unlimited on every listed plan, under a fair use policy
+- **Automatic recording:** set by phone number, team or account
+- **Consent rules by state:** ask first, or skip the recording
+- **Texts and WhatsApp:** with 500 text segments a user on Team
+- **100+ integrations:** including CRMs and help desks
+- **Power Dialer and bulk texts:** from Pro
+- **AI call scoring:** on Pro Plus
+
+**Pros**
+
+- **Transcripts from the first plan:** Both recording and text are included on Team.
+- **Local numbers abroad:** Customers can reach you at a number from their own country.
+- **Help with recording rules:** Consent settings save your team from remembering each state's law.
+
+**Cons**
+
+- **Two users at least:** The smallest bill is $58 a month.
+- **Summaries cost more on lower plans:** They need the AI Review Assist add-on on Team and Pro.
+- **Pausing a recording needs Pro:** This matters if customers read out card numbers.
+
+**Pricing (per user, billed yearly):**
+
+- Team: $29/month
+- Pro: $49/month
+- Pro Plus: $89/month
+- 14-day trial
+
+JustCall is worth a look if your customers are spread across countries, or if they text as often as they call. Five people pay $145 a month on Team. If you only need calls within the US and want the summary included, Quo costs less.
+
+### 5. Close
 
 - **Best for:** Sales teams that call all day and want their phone inside the CRM
 - **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Transcripts cost $50 a month plus $0.02 a minute
@@ -192,7 +235,7 @@ Here are Close's main features:
 
 Choose Close if you're looking for a CRM and a phone system together. A team of 5 on Essentials pays $175 a month, plus $50 for Call Assistant and the minutes they use. If you already have a CRM you like, Aircall is the simpler addition.
 
-### 5. Fireflies
+### 6. Fireflies
 
 - **Best for:** Meetings in several languages, and audio files you already have
 - **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month billed yearly, or $18 billed monthly
@@ -231,7 +274,50 @@ Here are Fireflies' main features:
 
 Fireflies is a safe choice for a team with regular video meetings. Five people pay $50 a month on Pro or $95 on Business. If guests are uneasy about a bot, Granola and tl;dv can record without one.
 
-### 6. Otter
+### 7. Fathom
+
+- **Best for:** Free transcripts of every online meeting
+- **Pricing:** [Free for unlimited recordings and transcripts](https://www.fathom.ai/pricing). Premium is $16 a month for one person, and Team is $15 per user from two users, billed yearly
+
+Fathom is an AI notetaker for Zoom, Google Meet and Teams. It records the meeting, writes the transcript and has a short summary ready when you leave.
+
+Its free plan is the main attraction. There's no monthly limit on minutes, and you can search across your past calls. If you have four customer calls a day, that can save you from paying for a tool at all.
+
+There's an iPhone app for conversations in person, too. On a Mac, you can record without a bot, though Fathom still calls this a beta, which means it's being tested and may have faults.
+
+Here are Fathom's main features:
+
+- **Recordings and transcripts:** unlimited on every plan
+- **Instant summaries:** on every plan
+- **Clips and search:** find and share one part of a call
+- **Seven languages:** English, Spanish, French, German, Italian, Dutch and Portuguese
+- **AI action items:** from Premium and Team
+- **Shared folders and comments:** on Team
+- **CRM field updates and call scoring:** on Business
+
+**Pros**
+
+- **A free plan you can keep using:** Minutes and recordings aren't limited.
+- **Fast results:** The summary arrives right after the call.
+- **Low team price:** Team is $15 a user, with action items included.
+
+**Cons**
+
+- **Fewer languages than most:** Seven are transcribed, compared with 17 on Otter.
+- **CRM sync is limited below Business:** Up to three people in a company can use it.
+- **A new owner:** Fathom joined Superhuman in September 2026. The app and login stay the same for now, so check for news before you sign a yearly plan.
+
+**Pricing (billed yearly):**
+
+- Free: $0
+- Premium: $16/month for one person
+- Team: $15/month per user, from two users
+- Business: $25/month per user, from two users
+- Enterprise: $35/month per user
+
+Fathom is the first one to try if your calls are online and in one of its seven languages. Five people pay $75 a month on Team, and each of them can start free. For Polish, Japanese or other languages, go with Fireflies or tl;dv.
+
+### 8. Otter
 
 - **Best for:** In-person conversations and interviews
 - **Pricing:** [Free for 300 minutes a month](https://otter.ai/pricing). Pro is $16.99 and Business $30 billed monthly, with lower yearly prices
@@ -269,7 +355,7 @@ Here are Otter's main features:
 
 Otter is the one to pick for researchers, journalists and anyone who meets customers in person. Five people on Business pay $150 a month, or less with yearly billing. For mostly online meetings, Fireflies gives you more languages.
 
-### 7. Granola
+### 9. Granola
 
 - **Best for:** People who take their own notes and don't want a bot in the call
 - **Pricing:** [Free with 30 days of history](https://www.granola.ai/pricing). Business is $14 per user a month
@@ -307,7 +393,7 @@ Here are Granola's main features:
 
 Granola is ideal if you read notes more often than transcripts. A team of 5 pays $70 a month on Business. Teams that settle details by replaying a call should choose tl;dv.
 
-### 8. tl;dv
+### 10. tl;dv
 
 - **Best for:** Jumping from the transcript to the exact moment in a recording
 - **Pricing:** Free plan, then Pro at $18 per seat a month, billed yearly. [See tl;dv's pricing](https://tldv.io/app/pricing/)
@@ -345,23 +431,67 @@ Here are tl;dv's main features:
 
 Pick tl;dv if you often go back to check what was said, or share clips with colleagues. Five Pro seats cost $90 a month. If you'd rather read a clean summary and move on, Granola is lighter.
 
-## The 8 tools compared
+### 11. Avoma
+
+- **Best for:** One tool for video meetings and calls from your business phone
+- **Pricing:** [From $19 per recording seat a month](https://www.avoma.com/pricing), billed yearly. People who only read or listen are free
+
+Avoma is a meeting assistant for sales and customer teams. It records and transcribes online meetings, and it can also collect calls from phone systems such as Aircall, Dialpad, RingCentral and Zoom Phone.
+
+That helps if your team sells both ways. Someone might speak with a customer by phone on Monday and by video on Thursday, and both transcripts end up in the same library.
+
+You can teach it your own words as well. Add product names, surnames and abbreviations to its custom vocabulary, and it has a better chance of spelling them correctly.
+
+Here are Avoma's main features:
+
+- **Live transcripts:** in more than 70 languages, with each speaker named
+- **Phone system connections:** brings in recorded calls
+- **Custom vocabulary:** for names and special terms
+- **File import:** add audio or video you already have
+- **AI notes:** sorted by topic and saved to your CRM
+- **Recording with or without a bot:** you choose
+- **Call scoring and coaching:** as an add-on
+
+**Pros**
+
+- **Covers phone and video:** You can search both kinds of call together.
+- **Free seats for readers:** A manager who only checks transcripts doesn't add to the bill.
+- **A full trial:** You get 14 days with the add-ons included, and no card is needed.
+
+**Cons**
+
+- **No phone line of its own:** You need a supported phone system for calls.
+- **Coaching raises the price:** The Conversation Intelligence add-on is $29 more a seat.
+- **No free plan for recording:** Fathom or tl;dv is cheaper for one person.
+
+**Pricing (per recording seat, billed yearly):**
+
+- Startup: $19/month, up to 25 seats
+- Organization: $29/month
+- Enterprise: $39/month, from 10 seats
+
+Avoma suits a customer-facing team that already has a phone system and also meets by video. Five recording seats cost $95 a month on Startup. If all your calls are on the phone, Aircall or Dialpad already includes the transcript.
+
+## The 11 tools compared
 
 ```tools
 Tool | Domain | Phone or video? | Starts at | Best for
 Quo | quo.com | Phone | $23 with transcripts | Small businesses
 Dialpad | dialpad.com | Phone | $15 | Reading along live
 Aircall | aircall.io | Phone | $30, three people | Shared numbers
+JustCall | justcall.io | Phone | $29, two people | Customers in several countries
 Close | close.com | Phone | $9 for one person, plus $50 a month | Calling from a CRM
 Fireflies | fireflies.ai | Video and files | $0 | Many languages
+Fathom | fathom.ai | Video and in person | $0 | Free unlimited transcripts
 Otter | otter.ai | Video and in person | $0 | Interviews
 Granola | granola.ai | Your device's sound | $0 | Meetings without a bot
 tl;dv | tldv.io | Video and in person | $0 | Replaying a moment
+Avoma | avoma.com | Video, plus your phone system | $19 | Teams that use both
 ```
 
 For phone calls, this is the lowest price per person that includes transcripts:
 
-![Cheapest plan with phone transcripts, one person: Dialpad $15, Quo $23](/assets/blog/best-call-transcription-software/phone-start.svg)
+![Cheapest plan with phone transcripts, one person: Dialpad $15, Quo $23, JustCall $29, Aircall $30](/assets/blog/best-call-transcription-software/phone-start.svg)
 
 ## How to test transcription accuracy
 
@@ -429,9 +559,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Which call transcription software should you choose?
 
-For phone calls, Dialpad is the most affordable way to get live transcripts. Quo is a better match for a small business that also texts, Aircall works well for teams with a shared line, and Close makes sense if you need a CRM too.
+For phone calls, Dialpad is the most affordable way to get live transcripts. Quo is a better match for a small business that also texts, Aircall works well for teams with a shared line, and Close makes sense if you need a CRM too. JustCall is a good choice when your customers live in several countries.
 
-For video meetings, choose Fireflies for language support, Granola for notes without a bot, or tl;dv if you like to replay the original. Otter is the strongest option for conversations in person.
+For video meetings, Fathom is the best place to start for free. Choose Fireflies for language support, Granola for notes without a bot, or tl;dv if you like to replay the original. Otter is the strongest option for conversations in person, and Avoma keeps phone and video calls together if you already have a phone system.
 
 Try your top two with the noisy-room test this week. You'll soon see which one gets your customers' names and numbers right, and you can go into the next call with your attention on the person instead of your notepad.
 

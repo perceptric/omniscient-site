@@ -157,6 +157,66 @@
       "claim": "An AI step in a workflow takes 10 AI credits; each seat includes 1,000 a month and extra ones are $0.01 each",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 12 tools",
+      "status": "math",
+      "evidence": "8 reviews plus Asana, ClickUp, Process Street and Pipefy = 12"
+    },
+    {
+      "id": "asana",
+      "claim": "Asana: Personal $0 for 2 users with list, board and calendar views; Starter $10.99 a user a month billed yearly with unlimited automations, forms, timeline and Gantt, unlimited free guests; Advanced $24.99 with approvals; Enterprise through sales; AI requests $0.50 each prepaid",
+      "status": "supported",
+      "evidence": "https://asana.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "asana-rules",
+      "claim": "Asana rules have triggers and actions, start from Starter, and work with Slack, Gmail and Outlook; forms create tasks; 270+ app integrations",
+      "status": "supported",
+      "evidence": "https://asana.com/features/workflow-automation/rules and https://asana.com/features/workflow-automation (read December 31, 2026)"
+    },
+    {
+      "id": "clickup",
+      "claim": "ClickUp: Free Forever $0 with unlimited members, 60 MB storage, 1 form, docs, boards and calendar; Core $9 a user a month billed yearly with 1,000 automations a month, unlimited forms and Email in ClickUp; Business $17 with 10,000 automations, resource management and timesheets; Enterprise custom",
+      "status": "supported",
+      "evidence": "https://clickup.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "clickup-auto",
+      "claim": "ClickUp has 100+ prebuilt automations, an AI builder from a description, and Gmail and Outlook emails as triggers",
+      "status": "supported",
+      "evidence": "https://clickup.com/features/automations (read December 31, 2026)"
+    },
+    {
+      "id": "process-street",
+      "claim": "Process Street: Startup, Pro and Enterprise through sales; 14-day Pro trial, no card; unlimited workflows and tasks; Startup has 5 users and 100 automation actions a month; conditional logic, approvals, enforced task order and scheduled workflows; Slack, Microsoft Teams and Zapier",
+      "status": "supported",
+      "evidence": "https://www.process.st/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "process-street-auto",
+      "claim": "Process Street pauses the process at stop tasks until data is captured, sends emails on completion, has dynamic due dates and an audit trail",
+      "status": "supported",
+      "evidence": "https://www.process.st/platform/automations/ and https://www.process.st/product/ops/ (read December 31, 2026)"
+    },
+    {
+      "id": "pipefy",
+      "claim": "Pipefy: Starter $0 for up to 90 days with up to 10 users, 5 processes and 50 cards a month, basic automations, request tracker for non-users and templates; Business and Enterprise through sales; private processes and electronic signature from Business; public forms, email templates",
+      "status": "supported",
+      "evidence": "https://www.pipefy.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "pipefy-use",
+      "claim": "Pipefy covers purchasing, HR, onboarding and customer requests with no-code rules for emails and records, and AI agents",
+      "status": "supported",
+      "evidence": "https://www.pipefy.com/platform/ and https://www.pipefy.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Asana 5 x 10.99 = $54.95, about $55, and 24.99 is more than twice 10.99; ClickUp 5 x 9 = $45 and 5 x 17 = $85",
+      "status": "math",
+      "evidence": "arithmetic on the prices above"
     }
   ]
 }

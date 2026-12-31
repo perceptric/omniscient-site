@@ -32,6 +32,7 @@ Its Business plan is a proper sales product, with CRM field sync, a page for eac
 - **More than three people need the CRM.** On Free, Premium and Team, CRM sync is for up to three people from the same company. Everyone can connect on Business.
 - **You want CRM fields filled in on a cheaper plan.** Fathom's field sync is on Business, at $25 a user a month billed yearly.
 - **You'd like recording without a bot on any computer.** Fathom's bot-free mode is still in beta, for Mac.
+- **Fathom has a new owner.** It [joined Superhuman](https://www.fathom.ai/superhuman), a company that makes email and writing tools, in September 2026. Fathom says the app and login stay the same, so there's no rush to move.
 - **You want more than notes.** A recorder can tell you what was agreed. Someone still has to update the deal and write back.
 
 ### When it's better to stay with Fathom

@@ -1,324 +1,360 @@
 {
- "evidence_scope": "Vendor pricing and product pages, and the law texts linked in the post, read December 31, 2026; Omniscient facts from docs/omniscient-description.md and /pricing/",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "cognism-1",
-   "claim": "Cognism Standard and Pro include 5 (five) seats each, price through sales; 1 credit = 1 contact with email and phone, a second credit only if they change jobs",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-2",
-   "claim": "Cognism Pro: intent data from Bombora up to 12 topics of 11,000+, mobile checks on request, premium mobile filter; both plans: signals, CSV enrichment, MCP and API",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-3",
-   "claim": "Cognism says teams with at least 5 (five) salespeople often see the most value, especially prospecting into Europe; director-level and above refreshed every 30 days; phone-verified mobiles; North America and APAC covered; Salesforce, HubSpot, Pipedrive, Dynamics, Outreach, Salesloft",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-4",
-   "claim": "Cognism screens numbers against Do Not Call lists in 12 countries including the UK, Germany, France, Ireland, Spain, Portugal, Sweden, Belgium, US; ISO 27001, SOC 2; notifies people; each party an independent controller responsible for its own use",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/compliance (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-5",
-   "claim": "Cognism does not usually give coverage figures and asks buyers to check their target market with a rep",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/faq (read Dec 31, 2026)"
-  },
-  {
-   "id": "kaspr-1",
-   "claim": "Kaspr: Free 15 work emails, 5 phone, 5 direct email credits a month; Starter $49 per user yearly or $65 monthly, 100 phone credits a month, unlimited work emails under fair use; Business $79 or $99, 200 phone credits; Enterprise custom, at least 5 users",
-   "status": "supported",
-   "evidence": "https://www.kaspr.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "kaspr-2",
-   "claim": "Kaspr: Sales Navigator on Starter, Recruiter Lite on Business; HubSpot, Salesforce, Pipedrive, lemlist, Brevo, Zoho, Aircall, Ringover",
-   "status": "supported",
-   "evidence": "https://www.kaspr.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "kaspr-3",
-   "claim": "Kaspr: 200M+ (200 million) European contacts, 120+ data sources",
-   "status": "supported",
-   "evidence": "https://www.kaspr.io/our-data (read Dec 31, 2026)"
-  },
-  {
-   "id": "kaspr-4",
-   "claim": "Kaspr is part of Cognism since 2022",
-   "status": "supported",
-   "evidence": "https://www.kaspr.io/about-us (read Dec 31, 2026)"
-  },
-  {
-   "id": "kaspr-5",
-   "claim": "CNIL, the French regulator, fined Kaspr €240,000 in December 2024 over contact details collected from LinkedIn, including people who limited who could see them",
-   "status": "supported",
-   "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en (read Dec 31, 2026)"
-  },
-  {
-   "id": "fullenrich-1",
-   "claim": "FullEnrich: Pro from $29 a month for 500 credits or $26 yearly; 1,000 credits $55 or $49; 1,500 $79.50 or $71; 2,000 $104 or $94; 5,000 $255 or $232; unlimited users; work email 1 credit, mobile 10, personal email 3; credits roll over 3 (three) months monthly and 12 months yearly; 50 free credits, no card",
-   "status": "supported",
-   "evidence": "https://fullenrich.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "fullenrich-2",
-   "claim": "FullEnrich: 20+ vendors, picked by the lead location; pays only for verified; landlines free; HubSpot, Salesforce, API, MCP; name match on phone owners in the US and Canada only",
-   "status": "supported",
-   "evidence": "https://fullenrich.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "fullenrich-3",
-   "claim": "FullEnrich searches 800 million people",
-   "status": "supported",
-   "evidence": "https://fullenrich.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-1",
-   "claim": "Lusha: Free 40 credits a month; Starter $37.45 yearly or $49.90 monthly, 400 credits, 1 user; Pro $52.45 or $69.90, 600 credits, 2 (two) users, up to 10; Premium $299.95 or $399.90, 3,400 credits, 5 users; Scale custom",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-2",
-   "claim": "Lusha: email 1 credit, phone 5; extra user $37.45 a month yearly on Pro; monthly Pro and Premium credits roll over up to twice the monthly amount; annual credits reset at year end",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-3",
-   "claim": "Lusha: extension, CRM export, CSV export and email sequences on every plan; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call checks only on Scale",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-4",
-   "claim": "Lusha lists 515M+ (515 million) contacts, 132M+ (132 million) in the US, 32 buying signal types",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-5",
-   "claim": "Lusha gets data from community members, other companies and public information",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/our-data/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "surfe-1",
-   "claim": "Surfe: Free 20 emails, 5 mobiles a month per user; Essential $39 yearly or $49 monthly, 150 emails and 50 mobiles; Pro $79 or $89, 1,000 emails and 100 mobiles; Enterprise custom; nothing found is not charged; landlines free; 20+ (more than 20) providers",
-   "status": "supported",
-   "evidence": "https://www.surfe.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "surfe-2",
-   "claim": "Surfe: CRM sync with HubSpot, Salesforce, Pipedrive and Copper; signals, API and MCP from Essential",
-   "status": "supported",
-   "evidence": "https://www.surfe.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "surfe-3",
-   "claim": "Surfe has offices in Paris, Barcelona and New York",
-   "status": "supported",
-   "evidence": "https://www.surfe.com/about/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-1",
-   "claim": "Apollo: Free $0 with 75 credits a month; Basic $49 yearly or $65 monthly with 2,500; Professional $79 or $99 with 4,000, per seat",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-2",
-   "claim": "Apollo: an email costs 1 credit, a phone number 8; unused credits expire each cycle; one plan for all seats; free plan has no end date; Free sends only from Gmail",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-3",
-   "claim": "Apollo: 2 (two) sequences on Free, unlimited from Basic; intent topics 1 on Free and 6 on Basic and Professional; call recording 150 minutes on Free and Basic, 4,000 on Professional; dialer; Salesforce and HubSpot; annual plans paid upfront, no refunds for unused time",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-4",
-   "claim": "Apollo has 240M+ (240 million) contacts and 30M+ (30 million) companies, waterfall over 20+ data partners",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-1",
-   "claim": "Omniscient: $59 a seat a month billed yearly, $71 monthly, one plan; 500 verified contacts and 1,000 AI credits per seat; extra contacts 4 cents, extra AI credits 1 cent",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-2",
-   "claim": "Omniscient: searches 808 million professionals; only a verified work email counts; a mobile number counts as 10 contacts; unused contacts stay",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-3",
-   "claim": "Omniscient: 2 (two) prospecting agents per seat, hiring signals, website visitors, Chrome extension, email and LinkedIn outreach, 14-day trial with 300 verified contacts and no card; about 100 apps, MCP and API; no dialer or third-party intent feed; imports from HubSpot, Salesforce, Attio, Pipedrive and CSV",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-4",
-   "claim": "LinkedIn does not allow unauthorized automation",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read Dec 31, 2026)"
-  },
-  {
-   "id": "leadfeeder-1",
-   "claim": "Leadfeeder (formerly Dealfront): Lite free, last 100 companies over 7 days; Discover from €79 a month yearly or €113 monthly; Activate from €369 yearly or €527 monthly with contacts, phones and lists; Scale from €599; unlimited users; 14-day trial, no card; 100+ filters",
-   "status": "supported",
-   "evidence": "https://www.dealfront.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "leadfeeder-2",
-   "claim": "Leadfeeder: 60M (60 million) companies, 400M (400 million) contacts, hosted in the EU, its own page says it has fewer mobiles and direct dials than some others; checks Do Not Call lists",
-   "status": "supported",
-   "evidence": "https://www.leadfeeder.com/gdpr/ and https://www.dealfront.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "dropcontact-1",
-   "claim": "Dropcontact: Starter €29 a month for 500 credits; Growth €35 a month for 500 credits, credits carry over, job-change detection, company data; Enterprise; 50 free credits; CRM suite by quote for HubSpot, Pipedrive, Salesforce; mobiles only there, from signatures",
-   "status": "supported",
-   "evidence": "https://www.dropcontact.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "dropcontact-2",
-   "claim": "Dropcontact is French, keeps no contact database, uses algorithms and servers in the EU",
-   "status": "supported",
-   "evidence": "https://www.dropcontact.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-1",
-   "claim": "ZoomInfo packages start at $3K ($3,000) a year; Enterprise through sales; Starter package named on the page",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-2",
-   "claim": "ZoomInfo: unlimited users, pay once per record with updates and re-pulls free for 12 months, tasks pause when credits run out",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-3",
-   "claim": "ZoomInfo: intent, WebSights visitors, Chorus call recording, enrichment and Do Not Call lists in every package; 3 (three) custom intent topics, SCIM and priority onboarding on Enterprise",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-4",
-   "claim": "ZoomInfo lists 420M+ (420 million) contacts and 145M+ (145 million) companies",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-5",
-   "claim": "ZoomInfo tracks more than 4,500 intent topics",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/data (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-6",
-   "claim": "ZoomInfo free trial needs no credit card",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/free-trial (read Dec 31, 2026)"
-  },
-  {
-   "id": "ziterm-1",
-   "claim": "The licence terms say the agreement is not cancellable and stays in effect until it expires or is terminated under its terms; access ends and data uploaded is destroyed at the end, and records obtained during the term may still be used subject to the agreement (section 3)",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/legal/ltc (read Dec 31, 2026)"
-  },
-  {
-   "id": "privacy-1",
-   "claim": "GDPR Article 14: tell people who you are, why and the source within 1 month at most, and at the latest at the first communication",
-   "status": "supported",
-   "evidence": "https://gdpr-info.eu/art-14-gdpr/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "privacy-2",
-   "claim": "GDPR Article 21: people can object to direct marketing at any time",
-   "status": "supported",
-   "evidence": "https://gdpr-info.eu/art-21-gdpr/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "privacy-3",
-   "claim": "CNIL: business email outreach can rely on legitimate interest if related to the job, with information and a way to refuse",
-   "status": "supported",
-   "evidence": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique (read Dec 31, 2026)"
-  },
-  {
-   "id": "privacy-4",
-   "claim": "German UWG section 7: prior express consent for advertising by email with a narrow existing-customer exception; at least presumed consent for calls to businesses",
-   "status": "supported",
-   "evidence": "https://www.gesetze-im-internet.de/englisch_uwg/englisch_uwg.html (read Dec 31, 2026)"
-  },
-  {
-   "id": "uk-1",
-   "claim": "UK PECR regulation 21: no unsolicited sales calls to a number on the register unless the subscriber has told the caller they do not object",
-   "status": "supported",
-   "evidence": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/21 (read Dec 31, 2026)"
-  },
-  {
-   "id": "uk-2",
-   "claim": "UK PECR regulation 22: the email consent rule covers individual subscribers; regulation 2 defines individual to include an unincorporated body of individuals",
-   "status": "supported",
-   "evidence": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22 and https://www.legislation.gov.uk/uksi/2003/2426/regulation/2 (read Dec 31, 2026)"
-  },
-  {
-   "id": "tps-1",
-   "claim": "People and businesses in the UK can register with TPS or CTPS to opt out of live sales calls",
-   "status": "supported",
-   "evidence": "https://www.tpsonline.org.uk/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "math-1",
-   "claim": "100 mobiles a month, billed yearly: Kaspr Starter 100 credits $49; FullEnrich 1,000 credits $49; Apollo 800 of 2,500 credits $49; Lusha 500 of 600 credits $52.45; Omniscient $59 + 500 extra contacts at 4 cents ($20) = $79; Surfe Pro $79",
-   "status": "math",
-   "evidence": "100x10; 100x8; 100x5; 100x10 - 500 = 500 x $0.04"
-  },
-  {
-   "id": "math-2",
-   "claim": "FullEnrich 500 credits is 50 mobiles; Lusha Pro 600 credits is 120 phones; Omniscient 500 contacts is 50 mobiles",
-   "status": "math",
-   "evidence": "500/10; 600/5; 500/10"
-  },
-  {
-   "id": "math-3",
-   "claim": "Five Surfe Pro users $395; two Omniscient seats $118 with 1,000 contacts; Surfe 50 mobiles is about two (2) a working day",
-   "status": "math",
-   "evidence": "5x79; 2x59; 79/500; 50/21"
-  },
-  {
-   "id": "example-4",
-   "claim": "200 calls a week, one in ten answers: 70% right gives 14 conversations, 45% gives 9, five more; a $30 price difference",
-   "status": "example",
-   "evidence": "200x.7x.1; 200x.45x.1; the $30 gap is $79 against $49"
-  },
-  {
-   "id": "example-5",
-   "claim": "A test on 60 people, or 50 for ZoomInfo; a site with 200 visits a month; teams of one to four or one to ten",
-   "status": "example",
-   "evidence": "Sample sizes chosen for the reader"
-  },
-  {
-   "id": "example-6",
-   "claim": "Screenshots show a saved LinkedIn profile and a title change",
-   "status": "example",
-   "evidence": "assets/blog/product/extension-save-profile.webp and extension-changed.webp, sample data"
-  }
- ]
+  "evidence_scope": "Vendor pricing and product pages, and the law texts linked in the post, read December 31, 2026; Omniscient facts from docs/omniscient-description.md and /pricing/",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "cognism-1",
+      "claim": "Cognism Standard and Pro include 5 (five) seats each, price through sales; 1 credit = 1 contact with email and phone, a second credit only if they change jobs",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-2",
+      "claim": "Cognism Pro: intent data from Bombora up to 12 topics of 11,000+, mobile checks on request, premium mobile filter; both plans: signals, CSV enrichment, MCP and API",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-3",
+      "claim": "Cognism says teams with at least 5 (five) salespeople often see the most value, especially prospecting into Europe; director-level and above refreshed every 30 days; phone-verified mobiles; North America and APAC covered; Salesforce, HubSpot, Pipedrive, Dynamics, Outreach, Salesloft",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-4",
+      "claim": "Cognism screens numbers against Do Not Call lists in 12 countries including the UK, Germany, France, Ireland, Spain, Portugal, Sweden, Belgium, US; ISO 27001, SOC 2; notifies people; each party an independent controller responsible for its own use",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/compliance (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-5",
+      "claim": "Cognism does not usually give coverage figures and asks buyers to check their target market with a rep",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/faq (read Dec 31, 2026)"
+    },
+    {
+      "id": "kaspr-1",
+      "claim": "Kaspr: Free 15 work emails, 5 phone, 5 direct email credits a month; Starter $49 per user yearly or $65 monthly, 100 phone credits a month, unlimited work emails under fair use; Business $79 or $99, 200 phone credits; Enterprise custom, at least 5 users",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "kaspr-2",
+      "claim": "Kaspr: Sales Navigator on Starter, Recruiter Lite on Business; HubSpot, Salesforce, Pipedrive, lemlist, Brevo, Zoho, Aircall, Ringover",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "kaspr-3",
+      "claim": "Kaspr: 200M+ (200 million) European contacts, 120+ data sources",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/our-data (read Dec 31, 2026)"
+    },
+    {
+      "id": "kaspr-4",
+      "claim": "Kaspr is part of Cognism since 2022",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/about-us (read Dec 31, 2026)"
+    },
+    {
+      "id": "kaspr-5",
+      "claim": "CNIL, the French regulator, fined Kaspr €240,000 in December 2024 over contact details collected from LinkedIn, including people who limited who could see them",
+      "status": "supported",
+      "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en (read Dec 31, 2026)"
+    },
+    {
+      "id": "fullenrich-1",
+      "claim": "FullEnrich: Pro from $29 a month for 500 credits or $26 yearly; 1,000 credits $55 or $49; 1,500 $79.50 or $71; 2,000 $104 or $94; 5,000 $255 or $232; unlimited users; work email 1 credit, mobile 10, personal email 3; credits roll over 3 (three) months monthly and 12 months yearly; 50 free credits, no card",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "fullenrich-2",
+      "claim": "FullEnrich: 20+ vendors, picked by the lead location; pays only for verified; landlines free; HubSpot, Salesforce, API, MCP; name match on phone owners in the US and Canada only",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "fullenrich-3",
+      "claim": "FullEnrich searches 800 million people",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-1",
+      "claim": "Lusha: Free 40 credits a month; Starter $37.45 yearly or $49.90 monthly, 400 credits, 1 user; Pro $52.45 or $69.90, 600 credits, 2 (two) users, up to 10; Premium $299.95 or $399.90, 3,400 credits, 5 users; Scale custom",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-2",
+      "claim": "Lusha: email 1 credit, phone 5; extra user $37.45 a month yearly on Pro; monthly Pro and Premium credits roll over up to twice the monthly amount; annual credits reset at year end",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-3",
+      "claim": "Lusha: extension, CRM export, CSV export and email sequences on every plan; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call checks only on Scale",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-4",
+      "claim": "Lusha lists 515M+ (515 million) contacts, 132M+ (132 million) in the US, 32 buying signal types",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-5",
+      "claim": "Lusha gets data from community members, other companies and public information",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/our-data/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "surfe-1",
+      "claim": "Surfe: Free 20 emails, 5 mobiles a month per user; Essential $39 yearly or $49 monthly, 150 emails and 50 mobiles; Pro $79 or $89, 1,000 emails and 100 mobiles; Enterprise custom; nothing found is not charged; landlines free; 20+ (more than 20) providers",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "surfe-2",
+      "claim": "Surfe: CRM sync with HubSpot, Salesforce, Pipedrive and Copper; signals, API and MCP from Essential",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "surfe-3",
+      "claim": "Surfe has offices in Paris, Barcelona and New York",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/about/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-1",
+      "claim": "Apollo: Free $0 with 75 credits a month; Basic $49 yearly or $65 monthly with 2,500; Professional $79 or $99 with 4,000, per seat",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-2",
+      "claim": "Apollo: an email costs 1 credit, a phone number 8; unused credits expire each cycle; one plan for all seats; free plan has no end date; Free sends only from Gmail",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-3",
+      "claim": "Apollo: 2 (two) sequences on Free, unlimited from Basic; intent topics 1 on Free and 6 on Basic and Professional; call recording 150 minutes on Free and Basic, 4,000 on Professional; dialer; Salesforce and HubSpot; annual plans paid upfront, no refunds for unused time",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-4",
+      "claim": "Apollo has 240M+ (240 million) contacts and 30M+ (30 million) companies, waterfall over 20+ data partners",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-1",
+      "claim": "Omniscient: $59 a seat a month billed yearly, $71 monthly, one plan; 500 verified contacts and 1,000 AI credits per seat; extra contacts 4 cents, extra AI credits 1 cent",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-2",
+      "claim": "Omniscient: searches 808 million professionals; only a verified work email counts; a mobile number counts as 10 contacts; unused contacts stay",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-3",
+      "claim": "Omniscient: 2 (two) prospecting agents per seat, hiring signals, website visitors, Chrome extension, email and LinkedIn outreach, 14-day trial with 300 verified contacts and no card; about 100 apps, MCP and API; no dialer or third-party intent feed; imports from HubSpot, Salesforce, Attio, Pipedrive and CSV",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-4",
+      "claim": "LinkedIn does not allow unauthorized automation",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read Dec 31, 2026)"
+    },
+    {
+      "id": "leadfeeder-1",
+      "claim": "Leadfeeder (formerly Dealfront): Lite free, last 100 companies over 7 days; Discover from €79 a month yearly or €113 monthly; Activate from €369 yearly or €527 monthly with contacts, phones and lists; Scale from €599; unlimited users; 14-day trial, no card; 100+ filters",
+      "status": "supported",
+      "evidence": "https://www.dealfront.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "leadfeeder-2",
+      "claim": "Leadfeeder: 60M (60 million) companies, 400M (400 million) contacts, hosted in the EU, its own page says it has fewer mobiles and direct dials than some others; checks Do Not Call lists",
+      "status": "supported",
+      "evidence": "https://www.leadfeeder.com/gdpr/ and https://www.dealfront.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "dropcontact-1",
+      "claim": "Dropcontact: Starter €29 a month for 500 credits; Growth €35 a month for 500 credits, credits carry over, job-change detection, company data; Enterprise; 50 free credits; CRM suite by quote for HubSpot, Pipedrive, Salesforce; mobiles only there, from signatures",
+      "status": "supported",
+      "evidence": "https://www.dropcontact.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "dropcontact-2",
+      "claim": "Dropcontact is French, keeps no contact database, uses algorithms and servers in the EU",
+      "status": "supported",
+      "evidence": "https://www.dropcontact.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-1",
+      "claim": "ZoomInfo packages start at $3K ($3,000) a year; Enterprise through sales; Starter package named on the page",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-2",
+      "claim": "ZoomInfo: unlimited users, pay once per record with updates and re-pulls free for 12 months, tasks pause when credits run out",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-3",
+      "claim": "ZoomInfo: intent, WebSights visitors, Chorus call recording, enrichment and Do Not Call lists in every package; 3 (three) custom intent topics, SCIM and priority onboarding on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-4",
+      "claim": "ZoomInfo lists 420M+ (420 million) contacts and 145M+ (145 million) companies",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-5",
+      "claim": "ZoomInfo tracks more than 4,500 intent topics",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/data (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-6",
+      "claim": "ZoomInfo free trial needs no credit card",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/free-trial (read Dec 31, 2026)"
+    },
+    {
+      "id": "ziterm-1",
+      "claim": "The licence terms say the agreement is not cancellable and stays in effect until it expires or is terminated under its terms; access ends and data uploaded is destroyed at the end, and records obtained during the term may still be used subject to the agreement (section 3)",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/legal/ltc (read Dec 31, 2026)"
+    },
+    {
+      "id": "privacy-1",
+      "claim": "GDPR Article 14: tell people who you are, why and the source within 1 month at most, and at the latest at the first communication",
+      "status": "supported",
+      "evidence": "https://gdpr-info.eu/art-14-gdpr/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "privacy-2",
+      "claim": "GDPR Article 21: people can object to direct marketing at any time",
+      "status": "supported",
+      "evidence": "https://gdpr-info.eu/art-21-gdpr/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "privacy-3",
+      "claim": "CNIL: business email outreach can rely on legitimate interest if related to the job, with information and a way to refuse",
+      "status": "supported",
+      "evidence": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique (read Dec 31, 2026)"
+    },
+    {
+      "id": "privacy-4",
+      "claim": "German UWG section 7: prior express consent for advertising by email with a narrow existing-customer exception; at least presumed consent for calls to businesses",
+      "status": "supported",
+      "evidence": "https://www.gesetze-im-internet.de/englisch_uwg/englisch_uwg.html (read Dec 31, 2026)"
+    },
+    {
+      "id": "uk-1",
+      "claim": "UK PECR regulation 21: no unsolicited sales calls to a number on the register unless the subscriber has told the caller they do not object",
+      "status": "supported",
+      "evidence": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/21 (read Dec 31, 2026)"
+    },
+    {
+      "id": "uk-2",
+      "claim": "UK PECR regulation 22: the email consent rule covers individual subscribers; regulation 2 defines individual to include an unincorporated body of individuals",
+      "status": "supported",
+      "evidence": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22 and https://www.legislation.gov.uk/uksi/2003/2426/regulation/2 (read Dec 31, 2026)"
+    },
+    {
+      "id": "tps-1",
+      "claim": "People and businesses in the UK can register with TPS or CTPS to opt out of live sales calls",
+      "status": "supported",
+      "evidence": "https://www.tpsonline.org.uk/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "math-1",
+      "claim": "100 mobiles a month, billed yearly: Kaspr Starter 100 credits $49; FullEnrich 1,000 credits $49; Apollo 800 of 2,500 credits $49; Lusha 500 of 600 credits $52.45; Omniscient $59 + 500 extra contacts at 4 cents ($20) = $79; Surfe Pro $79",
+      "status": "math",
+      "evidence": "100x10; 100x8; 100x5; 100x10 - 500 = 500 x $0.04"
+    },
+    {
+      "id": "math-2",
+      "claim": "FullEnrich 500 credits is 50 mobiles; Lusha Pro 600 credits is 120 phones; Omniscient 500 contacts is 50 mobiles",
+      "status": "math",
+      "evidence": "500/10; 600/5; 500/10"
+    },
+    {
+      "id": "math-3",
+      "claim": "Five Surfe Pro users $395; two Omniscient seats $118 with 1,000 contacts; Surfe 50 mobiles is about two (2) a working day",
+      "status": "math",
+      "evidence": "5x79; 2x59; 79/500; 50/21"
+    },
+    {
+      "id": "example-4",
+      "claim": "200 calls a week, one in ten answers: 70% right gives 14 conversations, 45% gives 9, five more; a $30 price difference",
+      "status": "example",
+      "evidence": "200x.7x.1; 200x.45x.1; the $30 gap is $79 against $49"
+    },
+    {
+      "id": "example-5",
+      "claim": "A test on 60 people, or 50 for ZoomInfo; a site with 200 visits a month; teams of one to four or one to ten",
+      "status": "example",
+      "evidence": "Sample sizes chosen for the reader"
+    },
+    {
+      "id": "example-6",
+      "claim": "Screenshots show a saved LinkedIn profile and a title change",
+      "status": "example",
+      "evidence": "assets/blog/product/extension-save-profile.webp and extension-changed.webp, sample data"
+    },
+    {
+      "id": "bettercontact",
+      "claim": "BetterContact: Starter $15 a month with 200 credits (20 mobiles); Pro $49 a month with 1,000 credits, or $490 a year, about $41 a month; 50 free credits; mobile 10 credits, email 1; 20+ providers; likelihood scores, phone verification, catch-all checks, Clay and Zapier from Pro; charged only for P1 numbers; HubSpot, Google Sheets, Make and API on every plan; rollover capped at the monthly amount; lead finder over 7+ databases",
+      "status": "supported",
+      "evidence": "https://bettercontact.rocks/pricing/, read in a browser, and https://bettercontact.rocks/connect-intelligence/ (read December 31, 2026)"
+    },
+    {
+      "id": "bettercontact-fr",
+      "claim": "BETTERCONTACT is a French simplified joint stock company; provider order is based on geography, industry and seniority",
+      "status": "supported",
+      "evidence": "https://bettercontact.rocks/terms/ and https://bettercontact.rocks/ (read December 31, 2026)"
+    },
+    {
+      "id": "vainu-price",
+      "claim": "Vainu monthly on an annual licence, excluding VAT: Reach €250, Data Sync €417, Discover €583; every licence has one country database and one to two seats; Premium data +€83, Full +€167; extra countries and seats priced on a call",
+      "status": "supported",
+      "evidence": "https://www.vainu.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "vainu-data",
+      "claim": "More than 5.1 million companies and 10.5 million contacts in Finland, Sweden, Norway and Denmark; 550+ data fields; from registers, financial statements and websites; contact email and phone fields; decision makers in Finland and Sweden reviewed by hand about every six months; export up to 10,000 rows; dynamic lists; hosted in Ireland; Finnish company",
+      "status": "supported",
+      "evidence": "https://www.vainu.com/, https://www.vainu.com/product/reach, https://www.vainu.com/our-data/ and https://www.vainu.com/our-data/structured (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "BetterContact: 1,000 credits / 10 = 100 mobiles, 200 / 10 = 20, 50 free credits / 10 = five (5) mobiles; $490 / 12 = $40.83, about $41",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "list-count",
+      "claim": "The post compares 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews"
+    }
+  ]
 }

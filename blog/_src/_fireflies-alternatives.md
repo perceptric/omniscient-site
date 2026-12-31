@@ -89,6 +89,7 @@ Here are Fathom's main features:
 **Cons**
 
 - **Fewer connections:** check that your CRM and project tool are on the list.
+- **A new owner:** Fathom [joined Superhuman](https://www.fathom.ai/superhuman) in September 2026. The app stays the same for now, so check for news before you move your archive.
 - **CRM seats are limited below Business:** three people per company can connect.
 
 If storage is your only complaint, try Fathom and stop there. If you use a less common CRM, make sure it's supported first.

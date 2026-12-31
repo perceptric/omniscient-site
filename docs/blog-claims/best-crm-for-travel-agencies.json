@@ -139,6 +139,66 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "tern",
+      "claim": "Tern per seat, billed yearly: from $35 a month for 1 to 2 advisors and from $25 for 3 to 24; for 3 to 24, $33 a seat billed monthly; included AI usage has limits; Notetaker on every plan",
+      "status": "supported",
+      "evidence": "https://tern.travel/pricing, read in a browser, and https://tern.travel/ (read December 31, 2026)"
+    },
+    {
+      "id": "tern-product",
+      "claim": "Forms become trips; proposals with options clients pick and timestamped approvals; AI Assist from supplier PDFs; insurance quotes and waivers; Hotels by Tern; commission reconciliation; email campaigns by trip history, travel dates and birthdays; tasks and reminders by trip stage",
+      "status": "supported",
+      "evidence": "https://tern.travel/ and https://tern.travel/advisors (read December 31, 2026)"
+    },
+    {
+      "id": "traveljoy",
+      "claim": "TravelJoy: Starter $19 a month, 12 trips a year, no AI, automations, group bookings or team members; Pro $39 a month or $32 billed yearly, unlimited trips, add-on team members; card fee 5% + 30c on Starter and 3.5% + 30c on Pro; virtual cards to pay suppliers; 7-day trial, no card; 30-day money-back guarantee",
+      "status": "supported",
+      "evidence": "https://traveljoy.com/pricing.html, read in a browser with both billing options, and https://traveljoy.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "traveljoy-addons",
+      "claim": "Add-ons to Pro: unlimited email campaigns $29 a month, Zapier $29, SMS $49; also part of Premium",
+      "status": "supported",
+      "evidence": "https://traveljoy.com/premium.html (read December 31, 2026)"
+    },
+    {
+      "id": "safari-portal",
+      "claim": "Safari Portal billed yearly: Essentials $274 a month with 1 user, Pro $366 with 3 users, $50 for each extra user, plus taxes; Travel Dashboards, live flight updates and insurance on Pro; platform fee on payments; lower supported rate for advisors with a host agency and businesses in their first years; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.safariportal.app/pricing, read in a browser (read December 31, 2026)"
+    },
+    {
+      "id": "safari-portal-crm",
+      "claim": "Contact profiles with passport, dietary, loyalty and seat fields for travelers, suppliers and agents; form answers sync to profiles; Essentials includes CRM, pipeline, tasks, forms, invoices and Magic Import",
+      "status": "supported",
+      "evidence": "https://www.safariportal.app/features/travel-crm-contact-management-custom-forms and https://www.safariportal.app/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "tourwriter",
+      "claim": "Tourwriter: Starter US$99 and Pro US$149 per user a month, billed yearly, plus a one-off set-up fee, from $1,399 on Pro with suppliers loaded; 25 and 50 itineraries per user a year; supplier rates database, automatic pricing, payment links; Pro adds five languages, brands, enquiry forms, Xero and QuickBooks export",
+      "status": "supported",
+      "evidence": "https://www.tourwriter.com/software-pricing-plans/ and https://www.tourwriter.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "sembark",
+      "claim": "Sembark: monthly subscription per user with no figure on the pricing page and no annual lock-in; lead capture and distribution, three-way reminders, quotes with markup, 2 to 6 options, partner emails, payment tracking, tour calendar, tourist profiles; WhatsApp automation and AI Itinerary Importer are add-ons, Meta leads billed separately",
+      "status": "supported",
+      "evidence": "https://sembark.com/pricing, https://sembark.com/solutions-for/global-travel-agents/ and https://sembark.com/travel-software/features/lead-management/ (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "3 x $25 = $75; 3 x $99 = $297; 3 x $149 = $447; $366 / $79 = 4.6 and $366 / $75 = 4.9, over four times",
+      "status": "math",
+      "evidence": "sums from the pricing pages above"
+    },
+    {
+      "id": "list-count",
+      "claim": "The post compares 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews"
     }
   ]
 }

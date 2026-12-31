@@ -1,24 +1,25 @@
 ---
-title: "7 Best CRMs for Cold Calling in 2027"
+title: "12 Best CRMs for Cold Calling in 2027"
 slug: best-crm-for-cold-calling
 target_keyword: "crm for cold calling"
-meta_description: "Compare 7 CRMs for cold calling teams. See which have a power dialer built in, which need a phone add-on, and what three callers pay once calls count."
+meta_description: "Compare 12 CRMs for cold calling teams. See which have a power dialer built in, which need a phone add-on, and what three callers pay once calls count."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 7 best CRMs for cold calling, which ones dial through a list for you, and what three callers pay a month."
+updated: 2026-12-31
+summary: "The 12 best CRMs for cold calling, which ones dial through a list for you, and what three callers pay a month."
 ---
 
-# 7 Best CRMs for Cold Calling in 2027
+# 12 Best CRMs for Cold Calling in 2027
 
 Much of a cold calling day goes on small tasks between conversations. You log the last call, find the next number, dial it and wait. Each step is short, but repeated 60 times a day, they take up hours that could be spent talking to buyers.
 
-The right CRM handles most of that work, and some will dial through your whole list for you. This guide compares the 7 best options, so you can choose one that suits how many calls you make and what you can spend. For each, you'll find its main features, its pros and cons, and the cost for a team of three.
+The right CRM handles most of that work, and some will dial through your whole list for you. This guide compares the 12 best options, so you can choose one that suits how many calls you make and what you can spend. For each, you'll find its main features, its pros and cons, and the cost for a team of three.
 
 The short version:
 
 - **Close** is the best choice for teams that call all day, because it has a power dialer built in
 - **Freshsales** is a low-cost start for 20 to 30 calls a day
+- **Myphoner** gives a small team a power dialer for $27 a seat, plus calls
 - **HighLevel** suits teams that text as much as they call
 
 ## What to look for in a CRM for cold calling
@@ -55,26 +56,31 @@ col: Predictive dialer | [~ Big teams]
 
 For a team of three that calls every day, a power dialer is a good place to start. A predictive dialer is faster, but the pause at the start of a call can lead people to hang up before you've introduced yourself.
 
-## 7 best CRMs for cold calling in 2027
+## 12 best CRMs for cold calling in 2027
 
-The table shows what three people would pay for the plan that suits cold calling best. Prices are per month, before call charges:
+The table shows what three people would pay for the plan that suits cold calling best. Prices are per month, before call charges. PhoneBurner includes unlimited calls:
 
 ```tools
 Tool | Domain | Dialer | Three callers a month | Best for
 Close | close.com | Power dialer, built in | $297 plus calls | Calling all day
 Freshsales | freshsales.io | Click to call | $27, and ask about call costs | Starting small
 Omniscient | tryomniscient.com | None | $59 for one person | Finding people to call
+Myphoner | myphoner.com | Power dialer, built in | [$81 plus calls](https://www.myphoner.com/pricing/) | One shared call list
+PhoneBurner | phoneburner.com | Power dialer, built in | [$420, calls included](https://www.phoneburner.com/pricing) | Unlimited calling
 HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, then texting
 Pipedrive with Aircall | pipedrive.com | Power dialer, in Aircall | $150 plus Pipedrive | A full phone system
+Salesmate | salesmate.io | Power dialer, on Business | [$189 plus calls](https://www.salesmate.io/pricing/) | A full CRM with a dialer
 HubSpot | hubspot.com | Click to call | $60 | Warmer calls
+Ringy | ringy.com | Power dialer, as an add-on | [$189, ask about seats](https://www.ringy.com/pricing) | Calling and texting individuals
 Zoho CRM | zoho.com | Click to call | [$42](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
+Vanillasoft | vanillasoft.com | Preview and progressive | [Through sales](https://vanillasoft.com/pricing) | Five or more callers
 ```
 
 Here are the same prices side by side:
 
-![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $59, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
+![Monthly price for three callers before call charges: Freshsales $27, Zoho CRM $42, Omniscient for one $59, HubSpot $60, Myphoner $81, HighLevel $97, Aircall $150, Salesmate $189, Close $297, PhoneBurner $420](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
 
-Zoho CRM isn't in the chart. On Standard, it would sit between Freshsales and Omniscient.
+Two tools aren't in the chart. Vanillasoft gives prices through its sales team, and Ringy's page doesn't say how many people its $119 plan covers.
 
 ### 1. Close
 
@@ -217,7 +223,83 @@ Omniscient fits teams whose calls are going well but whose lists are weak. One p
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-cold-calling&start=crm
 ```
 
-### 4. HighLevel
+### 4. Myphoner
+
+- **Best for:** Small teams that only need a call list and a dialer
+- **Pricing:** Basic is $27 per seat a month on a US account, billed monthly, plus call charges. Prices are €27 in euros
+
+Myphoner is a cold calling CRM for small teams, built around shared calling lists. You upload a file of numbers, everyone calls from the same list, and Myphoner makes sure two people don't ring the same company.
+
+After each call, you choose an outcome and write a note, and the next person appears. If someone asks you to try again on Thursday at 10, you set a callback and they come up at that time. You can leave auto-dial off when you want to read the notes first.
+
+The power dialer is on every plan. You can call through Myphoner's own phone service and pay by the minute, use another phone provider, or call from your mobile plan with its app.
+
+Here are Myphoner's main features:
+
+- **Power dialer:** on every plan, with calls billed by the minute
+- **Shared calling lists:** unlimited lists, on every plan
+- **Call recordings:** kept for 60 days on Basic, 90 on Plus, and 180 on Premium
+- **Do-not-call lists:** block numbers you mustn't ring, on every plan
+- **Email and text templates:** on every plan
+- **Pipeline automations:** 5 on Basic, and unlimited on Plus
+- **Time-zone queueing:** calls people during their working hours, from Plus
+- **Voicemail drop:** from Plus, once Myphoner's team turns it on
+- **Live monitoring:** listen to calls for training, on Premium
+
+**Pros**
+
+- **A power dialer on the lowest plan:** Close asks for Growth before you get one, at $99 a user.
+- **Made for repeat attempts:** Callbacks and retries are part of the main screen, so people aren't forgotten.
+- **Choice of phone service:** You aren't tied to one provider's rates.
+- **Pay for calls as you go:** If you cancel, you can ask for unused calling credit back.
+
+**Cons**
+
+- **Little help after the call:** Its focus is finding interested people, so larger deals may need another CRM.
+- **Voicemail drop isn't on Basic:** You need Plus and a request to the support team.
+- **Calls are extra:** Each minute is charged on top of the seats when you use Myphoner's phone service.
+
+Myphoner is a very good fit for a team like our example, where three people work through one list. It costs $81 a month before calls. If you also want texting, email sequences and deals in one product, Close does more.
+
+### 5. PhoneBurner
+
+- **Best for:** Heavy callers in the US and Canada who want calls included
+- **Pricing:** Standard is $140 per user a month, billed yearly, with unlimited calling. Professional is $165 and Premium is $183
+
+PhoneBurner is a power dialer with its own simple CRM. You start a session, and it calls one person after another. If you reach a voicemail, one click leaves your recording and you move on while it plays.
+
+There's also a parallel dialer that rings up to four numbers together. It gets through an old list faster, but it suits careful first calls less well. For a list you've researched, stay with one line.
+
+You can use PhoneBurner's CRM or connect Salesforce, HubSpot or Zoho. On Standard, you join your calling session from a phone. Calling from your browser starts on Professional.
+
+Here are PhoneBurner's main features:
+
+- **Unlimited calling:** on every plan
+- **CRM and workflow automation:** on every plan
+- **One-click voicemails:** on every plan
+- **Contact imports:** 10,000 a month on Standard and 20,000 on Professional
+- **Browser calling:** from Professional
+- **Live monitoring and coaching:** from Professional
+- **Call transcripts and AI notes:** on Premium
+- **Text messages:** 1,000 a month on Premium, after your phone carrier approves you
+- **Number protection:** an add-on that checks whether your numbers are marked as spam
+
+**Pros**
+
+- **A bill that's easy to predict:** Heavy calling doesn't raise the price.
+- **Voicemail drop on every plan:** This saves time on all the calls nobody answers.
+- **Works with the CRM you have:** Calls and notes are saved back to it.
+- **Free manager login:** One admin who doesn't dial can use the account at no charge.
+
+**Cons**
+
+- **The highest price here for three people:** Standard comes to $420 a month.
+- **Browser calling costs more:** On Standard, you'll need a phone to join each session.
+- **A basic CRM:** Teams with long sales will probably want another system for their deals.
+
+PhoneBurner makes sense if you spend hours on the phone each day and don't want to watch the minutes. Three people pay $420 a month. At 60 calls a day each, work out your call charges in Close first, because $297 plus usage may still come to less.
+
+### 6. HighLevel
 
 - **Best for:** Teams that call and then follow up by text
 - **Pricing:** Starter is $97 a month for the whole business, plus phone use
@@ -255,7 +337,7 @@ Here are HighLevel's main features:
 
 HighLevel is good value for a team that calls, texts and runs its own marketing. If you only make calls, Close is more focused, and Freshsales costs less.
 
-### 5. Pipedrive with Aircall
+### 7. Pipedrive with Aircall
 
 - **Best for:** Teams that want a full phone system next to a simple CRM
 - **Pricing:** Aircall Professional is $50 per user a month, and [Pipedrive's plans](https://www.pipedrive.com/en/pricing) are on top
@@ -301,7 +383,44 @@ And here's what Aircall adds:
 
 This pair is a good choice if your team already uses Pipedrive and wants a proper phone system. Aircall costs three people $150 a month. Add the Pipedrive seats before you compare the total with Close, which includes both parts.
 
-### 6. HubSpot
+### 8. Salesmate
+
+- **Best for:** Teams that want a full CRM with a dialer inside
+- **Pricing:** Basic is $23 per user a month and Business, which has the power dialer, is $63, both billed yearly. Calls are extra
+
+Salesmate is a CRM for sales, marketing and customer support, with calling and texting built in. You pick the people to call today, press start, and the power dialer rings each one in turn.
+
+You can set a waiting time between calls. Thirty seconds is enough to finish a note about one warehouse and glance at the next. You can also pause, skip a person or move the call to another day.
+
+Because it's a full CRM, the work continues after a good call. You can add a deal, send a quote and start an email sequence from the same record.
+
+Here are Salesmate's main features:
+
+- **Calling and texting:** from your browser, with minutes billed separately
+- **Power dialer:** on Business
+- **Voicemail drop:** on Business
+- **Deal pipelines and email sync:** on every plan
+- **Meeting scheduler and web forms:** on every plan
+- **Sequences:** from Pro, at $39 a user
+- **Quotes and team inbox:** from Pro
+- **Automations:** on every plan, with a monthly allowance of credits
+- **Mobile apps:** for iPhone, iPad, and Android
+
+**Pros**
+
+- **A dialer for less than Close's:** Business is $63 a user, while Close's Growth plan is $99.
+- **Time to prepare:** You choose how long it waits before the next call.
+- **Quotes and deals included:** You can take a sale from first call to signed quote in one place.
+
+**Cons**
+
+- **The dialer is on the third plan:** Basic and Pro callers dial each number by hand.
+- **Many features beyond calling:** Support tickets and marketing tools may go unused.
+- **Usage is billed separately:** Check Salesmate's call rates for the countries you ring.
+
+Salesmate is a good middle choice when you want a power dialer and a complete CRM on one bill. Three people pay $189 a month on Business, plus calls. If calling is nearly all you do, Close and Myphoner are more focused on it.
+
+### 9. HubSpot
 
 - **Best for:** Calling people who already know your company
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
@@ -337,7 +456,44 @@ Here are HubSpot's main features:
 
 Choose HubSpot if your calls usually start with a form or an email. For lists of people who haven't heard of you, Close or Pipedrive with Aircall is a better tool for the job.
 
-### 7. Zoho CRM
+### 10. Ringy
+
+- **Best for:** Selling to individuals by phone and text
+- **Pricing:** $119 a month, plus $70 a month for the Power Dialer
+
+Ringy is a sales CRM with a phone line, texting and email built in. Many of its customers sell insurance, where people fill in a form online and expect a quick call.
+
+The main plan includes click-to-call, recordings and a local number on the other person's screen. You also get 1,000 outbound minutes and 1,000 texts a month, and any you don't use carry over to the next month. To dial through a list automatically, you add the Power Dialer, which comes with unlimited minutes, voicemail drop and call scripts.
+
+Drip campaigns are the other strong point. When someone doesn't answer, Ringy can send a planned series of texts and emails until they reply.
+
+Here are Ringy's main features:
+
+- **Click-to-call phone:** included in the main plan
+- **Power Dialer:** a $70 add-on with unlimited minutes and voicemail drop
+- **Included usage:** 1,000 minutes and 1,000 texts a month, then 1 cent for each extra minute or text
+- **Local caller ID:** included, with extra local numbers at $1 a month
+- **Drip campaigns:** automatic texts and emails
+- **Lead distribution:** share new leads among callers
+- **Call recording and reports:** included
+- **AI reply suggestions:** a $10 add-on
+- **Mobile app:** call and text from your phone
+
+**Pros**
+
+- **Usage included in the price:** Small teams may not need to buy extra minutes.
+- **Unused minutes carry over:** A quiet month isn't wasted.
+- **Texting built into the follow-up:** People who ignore calls still hear from you.
+
+**Cons**
+
+- **The price page doesn't say how many users it covers:** Ask what three callers would pay before you compare it.
+- **The dialer is an add-on:** With it, the total is $189 a month.
+- **Less suited to selling to companies:** Its strengths are quick calls and texts to individual buyers.
+
+Ringy is worth a look if you sell something like insurance and rely on texts between calls. Budget $189 a month with the dialer and confirm the number of logins. For calling businesses such as warehouses, Close or Myphoner is a more natural choice.
+
+### 11. Zoho CRM
 
 - **Best for:** Teams that already pay for a phone system
 - **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html). Professional is $23 and Enterprise is $40, all billed yearly
@@ -375,6 +531,42 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is a sensible choice if your phones are already paid for and you want structured follow-up. Three people pay $42 a month on Standard, billed yearly. If you're starting with no phone system, Freshsales or Close is simpler.
 
+### 12. Vanillasoft
+
+- **Best for:** Call teams of five or more with a manager
+- **Pricing:** Custom pricing through sales. [Yearly bundles include the first five seats](https://vanillasoft.com/pricing)
+
+Vanillasoft is a sales engagement platform with a dialer and lead management. It doesn't show callers a list to choose from. It decides who should be called next, based on rules you set, and puts that person on the screen.
+
+A manager might say that new inquiries come first, then warehouses with more than 50 people, then everyone who asked for a call back. Each caller gets the next person in that order, so nobody can skip the difficult ones.
+
+You can choose how fast it dials. A preview dialer shows the record first, a progressive dialer rings the next person when the last call ends, and a parallel dialer rings several at once.
+
+Here are Vanillasoft's main features:
+
+- **Next-best lead routing:** the system picks who to call, in every bundle
+- **Preview and progressive dialing:** from the Core bundle
+- **Email and text automation:** from Core
+- **Call recording and transcription:** from Core
+- **Reports and dashboards:** from Core
+- **Caller ID tools:** help show that your calls are genuine, from Advantage
+- **Appointment scheduler:** from Advantage
+- **API access and single sign-on:** in the top business bundle
+
+**Pros**
+
+- **Callers don't pick and choose:** Your best leads are called first, whoever is on shift.
+- **Several dialing speeds:** You can match the pace to the list.
+- **Setup and support included:** Each bundle covers the first setup and ongoing help.
+
+**Cons**
+
+- **No public price:** You'll need a sales call to get a figure.
+- **Sold by the year:** You can't pay for a single month to see how it goes.
+- **Built for larger teams:** With three callers, you'd be paying for five seats.
+
+Vanillasoft suits a call center or a sales team with a manager who wants every lead handled the same way. A team of three should start with Close or Myphoner, which have trials and public prices.
+
 ## How to start a cold call
 
 Once someone answers, you have about 20 seconds to give them a reason to stay on the line. A clear, honest opening works well, and it has five parts:
@@ -410,7 +602,9 @@ Before you load a large list, check the calling rules that apply to you. They di
 
 Close is the best choice for teams that call all day, since the power dialer, texts and customer records are in one product.
 
-For 20 or 30 calls a day, Freshsales covers the basics for $9 a person. HighLevel suits teams that text as much as they call, and Pipedrive with Aircall gives you a complete phone system beside a simple CRM. HubSpot works well for warm calls, and Zoho CRM lets you keep the phones you have.
+For a small team that mainly works through one list, Myphoner costs much less and still has a power dialer. PhoneBurner is worth pricing if you'd like unlimited calls included, and Salesmate puts a dialer inside a full CRM.
+
+For 20 or 30 calls a day, Freshsales covers the basics for $9 a person. HighLevel suits teams that text as much as they call, and Pipedrive with Aircall gives you a complete phone system beside a simple CRM. HubSpot works well for warm calls, and Zoho CRM lets you keep the phones you have. Ringy is for selling to individuals by phone and text, and Vanillasoft is for managed teams of five or more.
 
 If the calling is fine but the list needs work, [Omniscient can help you build a better one](/) alongside the phone tool you use now.
 
@@ -424,7 +618,7 @@ Pick two tools, load the same 50 numbers into each trial, and see which one give
 
 ```faq
 Q: What's the best CRM for cold calling?
-A: Close, for most teams that call all day. It has calling, texting and email built in, and its Power Dialer goes through your list one person at a time. The dialer starts on the Growth plan.
+A: Close, for most teams that call all day. It has calling, texting and email built in, and its Power Dialer goes through your list one person at a time. The dialer starts on the Growth plan. For a smaller budget, Myphoner includes a power dialer from its first plan.
 Q: What's a power dialer?
 A: It calls the next person on your list as soon as you're done with the last one. A predictive dialer rings several people at once and connects you to whoever answers first.
 Q: Can you cold call with a free CRM?

@@ -133,6 +133,132 @@
       "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Workflows: automate steps without code, on shared credits; Email and calendar sync: with Google and Microsoft, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; AI agents: score leads and draft follow-ups, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "clarify-plans",
+      "claim": "Clarify: Free $0 with unlimited seats, 1,000 credits a month, 20,000 records, 1 campaign, call recorder, enrichment and AI sales agent; Starter $40 a month for the workspace billed yearly with 5,000 credits and up to 2 custom objects; Growth from $1,000 a month billed yearly adds workflow automation; 30 credits a meeting summary; recording and enrichment use no credits; MCP server",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing and https://www.clarify.ai/, read December 31, 2026"
+    },
+    {
+      "id": "clarify-summaries",
+      "claim": "About 33 meeting summaries on Free",
+      "status": "math",
+      "evidence": "1,000 / 30 = 33.3"
+    },
+    {
+      "id": "clarify-zapier",
+      "claim": "Zapier has a Create Record action for Clarify",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/clarify/integrations, read December 31, 2026"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Brevo: Free with 300 emails a day and a single user; Starter $9 a month (or $97 a year) from 5,000 emails a month, single user; Standard $18 a month (or $194 a year) adds A/B testing, one landing page and removes the Sent with Brevo footer; automation up to 2,000 contacts on Free and Starter; signup forms, Zapier and MCP on every plan; Sales Free has 1 pipeline, 50 open deals, booking pages and live chat, with no sales automation",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/pricing/see-all-features/, read December 31, 2026"
+    },
+    {
+      "id": "brevo-two-days",
+      "claim": "400 emails take two days at 300 a day",
+      "status": "math",
+      "evidence": "400 / 300 = 1.33"
+    },
+    {
+      "id": "forms-connect",
+      "claim": "Framer Forms Connect, a plugin in the Framer marketplace by another maker, sends a Framer form to HubSpot, Brevo, Salesforce and others with no Zapier or webhook; $29 one payment for a single site",
+      "status": "supported",
+      "evidence": "https://www.framer.com/marketplace/plugins/framer-forms-connect/, read December 31, 2026"
+    },
+    {
+      "id": "notion-plans",
+      "claim": "Notion: Free $0, Plus $10 a seat and Business $20 a seat a month billed yearly; databases, forms and charts; Notion Agent, Notetaker and row-level access on Business; forms on every plan are connected to databases; CRM templates in the marketplace",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing, https://www.notion.com/help/forms and https://www.notion.com/templates/category/crm, read December 31, 2026"
+    },
+    {
+      "id": "notion-zapier",
+      "claim": "Zapier template: create database items in Notion with new caught webhooks",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/notion/integrations/webhook, read December 31, 2026"
+    },
+    {
+      "id": "notion-framer-plugin",
+      "claim": "Framer's Notion plugin syncs Notion databases to the Framer CMS",
+      "status": "supported",
+      "evidence": "https://www.framer.com/marketplace/plugins/notion/, read December 31, 2026"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Salesflare: Growth $29 a user billed yearly, Pro $49; 30-day trial with no card; email, link and website tracking with a script, campaigns and 5 lead credits on Growth; multi-step workflows, custom dashboards and 100 lead credits on Pro; no hidden limit on contacts",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "salesflare-zapier",
+      "claim": "Zapier pairs Salesflare with webhooks and has a Create Contact action",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/salesflare/integrations, read December 31, 2026"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Bigin: Free for one user with 500 records, 1 pipeline, 3 automations, web forms, phone, one booking page and Zapier; Express $7 a user billed yearly with 50,000 records, 3 pipelines, 30 automations, 10 custom fields a module, email, WhatsApp and mass email; Premier $12 with 100,000 records, 5 pipelines, 50 automations, enrichment and sequences",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html, read December 31, 2026"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Capsule: Free for 2 users, 250 contacts, 5 custom fields, 1 pipeline; Starter $18 a user billed yearly with 30,000 contacts, templates and shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, email sync, automations, AI enrichment and connectors",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "capsule-zapier",
+      "claim": "Zapier can find and create Capsule contacts; the person who sets it up must be a Capsule admin",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/support/integrations/zapier-integration/ and https://zapier.com/apps/capsulecrm/integrations, read December 31, 2026"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Close: Solo $9 a month for 1 user and up to 10,000 leads, Essentials $35 a user, Growth $99 a user, billed yearly; website forms, calling, SMS, Chloe and AI Agents (beta) and MCP on every plan; Workflows and Power Dialer from Growth; US and Canada calls from $0.014 a minute",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing, read December 31, 2026; https://www.close.com/rates (docs/blog-prices.md)"
+    },
+    {
+      "id": "close-forms",
+      "claim": "Close forms give an HTML embed code, map fields, create or update leads, can trigger workflows, and let you set colors, borders and corner radius",
+      "status": "supported",
+      "evidence": "https://help.close.com/feature-guide/forms, read December 31, 2026"
+    },
+    {
+      "id": "two-new",
+      "claim": "Two people a month: Notion 2 x $10 = $20; Salesflare 2 x $29 = $58; Bigin 2 x $7 = $14; Capsule 2 x $18 = $36; Close 2 x $35 = $70",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "waitlist-new",
+      "claim": "A waitlist of 400 florists and hotels, 40 good fits, ten calls",
+      "status": "example",
+      "evidence": "the example startup"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: Free $0 for 3 users and 5,000 records; Standard $14 a user billed yearly with 100,000 records, 10 custom fields a module, inbox integration, cadences, calling and forecasting; Professional $23 with AI agents and writing help; web forms and workflow automation on every plan; 50 individual emails a user a day on Free",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html (docs/blog-tool-facts.md and docs/blog-prices.md, read December 26, 2026)"
+    },
+    {
+      "id": "zoho-zapier",
+      "claim": "Zapier template: create Zoho CRM leads using Zapier webhooks",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/webhook/integrations/zoho-crm, read December 31, 2026"
+    },
+    {
+      "id": "zoho-two",
+      "claim": "Two people on Zoho CRM Standard pay $28 a month",
+      "status": "math",
+      "evidence": "2 x $14 = $28"
     }
   ]
 }

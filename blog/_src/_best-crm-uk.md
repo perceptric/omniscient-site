@@ -1,19 +1,19 @@
 ---
-title: "8 Best CRMs for UK Businesses in 2027"
+title: "11 Best CRMs for UK Businesses in 2027"
 slug: best-crm-uk
 target_keyword: "crm uk"
-meta_description: "Compare 8 CRMs for UK businesses. See which are British, which keep data in London or the EU, who shows prices in pounds, and what a team of six would pay."
+meta_description: "Compare 11 CRMs for UK businesses. See which are British, which keep data in London or the EU, who charges in pounds, and what a team of six would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for UK businesses, including which are British, where your data sits, who charges in pounds, and what six people pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for UK businesses, including which are British, where your data sits, who charges in pounds, and what six people pay."
 ---
 
-# 8 Best CRMs for UK Businesses in 2027
+# 11 Best CRMs for UK Businesses in 2027
 
 Most CRMs do the same core job: they keep your customers and quotes in one place and remind you when to follow up. Choosing one in the UK raises a few extra questions. Where is your customer data stored? Can you pay in pounds? Will it work with Xero?
 
-This guide compares the 8 best CRMs for UK businesses and answers those questions for each one, as far as the companies publish the details. You'll also find the main features, pros and cons, and what a team of six would pay.
+This guide compares the 11 best CRMs for UK businesses and answers those questions for each one, as far as the companies publish the details. You'll also find the main features, pros and cons, and what a team of six would pay.
 
 The examples use a six-person company in Leeds that designs and fits commercial kitchens. Two people sell, two fit, one runs the office, and one owns the business. If you sell something else, the points to check are much the same.
 
@@ -27,48 +27,54 @@ Start with whether your team will find it easy to use every day, because an empt
 - **VAT:** Prices on software websites usually come before tax, so check the total at the end of the checkout.
 - **Your accounts software:** If you use Xero, it helps when your sales team can see which customers have paid.
 
-Here's how the 8 compare on the first few:
+Here's how the 11 compare on the first few:
 
 ```graphic
 kind: table
 # Where they're from, where your data goes, and what you pay in
 CRM | British? | Data center nearby | Published prices
-Capsule | [+ Manchester] | Not listed | US dollars
+Capsule | [+ Manchester] | Not listed | [+ Pounds]
 HubSpot | No | Germany | US dollars
+OpenCRM | [+ North Yorkshire] | [+ London] | [+ Pounds]
 Zoho CRM | No | [+ London and Manchester] | US dollars
 Salesforce | No | Not listed | [+ Pounds]
 Omniscient | No | Not listed | US dollars
+Workbooks | [+ Reading] | [+ United Kingdom] | [+ Pounds]
 Pipedrive | No | Not listed | See its site
+Gold-Vision | [+ Northampton] | Not listed | See its site
 Attio | [+ Started in London] | Not listed | US dollars
 monday CRM | No | Not listed | US dollars
 ```
 
-"Not listed" means the pages read for this guide don't say. If it matters to you, ask the company by email before you sign up. Keep the reply, because you can reuse it in the next security form.
+"Not listed" means the pages read for this guide don't say. If it matters to you, ask the company by email before you sign up. Keep the reply, because you can reuse it in the next security form. Some of the companies with dollar prices may show pounds once you sign up from the UK, so look at the currency before you pay.
 
-## 8 best CRMs for UK businesses in 2027
+## 11 best CRMs for UK businesses in 2027
 
 These are the best CRMs for UK businesses:
 
 ```tools
 Tool | Domain | Why from the UK | Six people a month | Best for
-Capsule | capsulecrm.com | Based in Manchester | [$108](https://capsulecrm.com/pricing/) | Small firms that like it simple
+Capsule | capsulecrm.com | Based in Manchester | [£84](https://capsulecrm.com/pricing/) | Small firms that like it simple
 HubSpot | hubspot.com | EU data center | [$120](https://www.hubspot.com/products/sales) | Website inquiries
 Omniscient | tryomniscient.com | Finds UK companies | [$354](/pricing/) | Finding new customers
+OpenCRM | opencrm.co.uk | Data in London, priced in pounds | [£264](https://opencrm.co.uk/pricing/) | One British system for everything
 Zoho CRM | zoho.com | Data in London | [$84](https://www.zoho.com/crm/zohocrm-pricing.html) | Keeping data in the UK
 Salesforce | salesforce.com | Priced in pounds | [£120](https://www.salesforce.com/uk/sales/pricing/) | Bigger companies
+Workbooks | workbooks.com | Data in the UK, priced in pounds | [£192](https://www.workbooks.com/crm-packages-pricing/) | Orders and invoices
 Pipedrive | pipedrive.com | Easy to learn | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams new to CRMs
+Gold-Vision | gold-vision.com | Based in Northampton | [See Gold-Vision](https://www.gold-vision.com/pricing-plans/) | Tenders
 Attio | attio.com | Began in London | [$215](https://attio.com/pricing) | Startups
 monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pricing) | Fitting and installs
 ```
 
-![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Attio $215, Omniscient $354](/assets/blog/best-crm-uk/team-of-six.svg)
+![Monthly price in US dollars for a UK team of six: Zoho CRM $84, HubSpot $120, monday CRM $120, Attio $215, Omniscient $354](/assets/blog/best-crm-uk/team-of-six.svg)
 
-Zoho CRM isn't in the chart. Six people pay $84 a month on Standard, which is less than any total shown.
+The chart covers the tools with prices in dollars. Capsule, OpenCRM, Salesforce and Workbooks publish prices in pounds, so you'll find their totals in the table.
 
 ### 1. Capsule
 
 - **Best for:** Small British firms that want something simple
-- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
+- **Pricing:** Free for two users, then from £14 per user a month, billed yearly
 
 Capsule is a CRM from Manchester made for small businesses. It focuses on the essentials: your customers, your quotes, and a list of what to do next. That makes it a comfortable step up from a spreadsheet, even for people who haven't used a CRM before.
 
@@ -93,15 +99,16 @@ Here are Capsule's main features:
 
 - **A UK company:** It's based in Manchester, and it publishes a GDPR page you can send to customers who ask.
 - **Invoices next to the customer:** With Xero connected, sales can see what's been paid before they call.
+- **Prices in pounds:** Pick UK & Europe at the bottom of Capsule's website, and the pricing page changes from dollars.
 - **Easy to test:** The trial is 14 days and doesn't need a card.
 
 **Cons**
 
-- **Prices are in dollars:** Your bill will move with the exchange rate, even though the company is British.
-- **Email sync starts on Growth:** So do automations, and that plan is $36 a user, twice the price of Starter.
+- **Small free plan:** It holds 250 contacts, which a busy sales team can fill in a few months.
+- **Email sync starts on Growth:** So do automations, and that plan is £27 a user, nearly twice the price of Starter.
 - **No tools for finding customers:** You'll need another way to build a list of new prospects.
 
-Capsule is the best first choice for a small firm that wants to move on from a spreadsheet. Six people pay $108 a month on Starter, or $216 if you need email sync. If you have to prove that your data stays in the UK, Zoho gives a clearer answer.
+Capsule is the best first choice for a small firm that wants to move on from a spreadsheet. Six people pay £84 a month on Starter, or £162 if you need email sync. If you have to prove that your data stays in the UK, Zoho and OpenCRM give a clearer answer.
 
 ### 2. HubSpot
 
@@ -195,14 +202,51 @@ Omniscient is a good choice if you need more companies to quote for. Six seats a
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm
 ```
 
-### 4. Zoho CRM
+### 4. OpenCRM
+
+- **Best for:** UK storage, UK support and a price in pounds
+- **Pricing:** £44 per user a month plus VAT, with every feature
+
+OpenCRM is a British CRM from North Yorkshire that covers sales, projects, customer support and invoicing in one system. The company launched it in 2005, and the people who started it still run it.
+
+It answers all three questions from the start of this guide on its own site. Your data and backups are kept in Amazon's London data centers, you pay in pounds, and invoices go across to Xero. When a customer pays, the payment shows up on their record in the CRM.
+
+For the kitchen company, a won quote could become an order and then a project with dates and hours. The fitters can check the details in the phone app, which uses the same login as the main system.
+
+Here are OpenCRM's main features:
+
+- **Leads and opportunities:** follow each inquiry through to a quote and an order
+- **Projects:** linked to the sale they came from, with chargeable time you can turn into an invoice
+- **Helpdesk:** support tickets and a customer portal
+- **Email campaigns:** build and send them, and see who responds
+- **Xero integration:** sends invoices to Xero and brings payments back
+- **Microsoft 365 and Google Workspace:** keep contacts, calendars and tasks matched
+- **Custom fields:** as many as you need, on any type of record
+- **Mobile app:** for iPhone and Android, included in the price
+- **File storage:** 2 TB
+
+**Pros**
+
+- **Clear on data location:** Its security page says that both your live system and your backups stay in the UK, which you can quote in a security form.
+- **One plan to understand:** You won't find out later that a feature needs an upgrade.
+- **Help from the UK:** The support team works in your time zone, and support is part of the subscription.
+
+**Cons**
+
+- **Costs more than Capsule:** £44 a user is three times Capsule's Starter price, which is a lot if you mainly want contacts and reminders.
+- **60 days' notice to leave:** You pay monthly and can cancel at any time, but the notice period still applies.
+- **Sage 50 is a paid extra:** The Xero connection is the better fit if you're choosing accounts software now.
+
+Choose OpenCRM if you want a British supplier and one system for the sale, the job and the invoice. Six people pay £264 a month before VAT. If you only need the sales part, Capsule is simpler and costs less.
+
+### 5. Zoho CRM
 
 - **Best for:** Keeping your data in Britain
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a broad sales CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
 
-That's helpful when you bid for public work. If a hospital asks where you keep its information, you can point to that page, where most other tools here would need a written answer from support. Your location depends on the country you choose at sign-up, so check that field carefully.
+That's helpful when you bid for public work. If a hospital asks where you keep its information, you can point to that page. OpenCRM and Workbooks publish theirs too, but most other tools here would need to send you a written answer. Your location depends on the country you choose at sign-up, so check that field carefully.
 
 The range of features also means more to set up. It works best if one person spends a couple of days turning off what you don't need before everyone else joins.
 
@@ -232,12 +276,12 @@ Here are Zoho CRM's main features:
 
 Pick Zoho CRM if customers regularly ask about data location, or if you want more automation for less. Six people pay $84 a month on Standard. That's the US price, so check what the page shows in the UK, and add VAT.
 
-### 5. Salesforce
+### 6. Salesforce
 
 - **Best for:** Bigger companies, and businesses that want to pay in pounds
 - **Pricing:** Starter Suite is £20 per user a month, and Pro Suite is £80, billed yearly
 
-Salesforce is a customizable CRM platform used for sales, service and marketing. It's one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
+Salesforce is a customizable CRM platform used for sales, service and marketing. It's one of the largest CRMs, with room to grow from a small team to a company of hundreds. It also publishes its UK prices in pounds, as Capsule, OpenCRM and Workbooks do. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
 
 Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. You may also want outside help to set up the bigger plans, so allow for that in your budget.
 
@@ -266,7 +310,43 @@ Here are Salesforce's main features:
 
 Salesforce makes sense if you're growing quickly, or if a large customer expects you to use it. Six people pay £120 a month on Starter Suite, or £480 on Pro Suite. A small firm that needs quotes and reminders will get started faster with Capsule or Pipedrive.
 
-### 6. Pipedrive
+### 7. Workbooks
+
+- **Best for:** Mid-sized firms that handle orders and invoices
+- **Pricing:** From £32 per user a month on CRM and £67 on Business, billed yearly
+
+Workbooks is a CRM from Reading for mid-sized companies. The CRM edition covers customers, quotes and support cases. The Business edition adds orders, invoices, credit notes and purchase orders to suppliers.
+
+That second edition is the reason to look at it. You can turn an accepted quote into an order with one click and follow it until it's invoiced. If you order ovens and worktops from suppliers for each job, those purchases can sit in the same system as the customer.
+
+Workbooks publishes its prices in pounds, along with a calculator that adds up the options you pick. Use it before you talk to sales, because several useful parts cost extra. Its public list of suppliers shows that its data center is in the UK, though some optional services store data elsewhere.
+
+Here are Workbooks' main features:
+
+- **Contacts and sales pipeline:** on both editions
+- **Quotes:** on both editions
+- **Lead scoring and forecasting:** see which opportunities are most likely to close
+- **Support cases:** record and follow customer problems
+- **Orders and invoices:** from the Business edition
+- **Accounting connections:** works with Xero and QuickBooks
+- **Outlook and Gmail sync:** an extra £7.50 per user a month
+- **Project management:** an extra £16 per user a month
+
+**Pros**
+
+- **Covers the paperwork after a sale:** Orders, invoices and supplier purchases can live beside the customer record.
+- **Fixed prices in pounds:** You can work out your yearly budget from the website.
+- **30-day trial without a card:** It's long enough to follow a few jobs from quote to order.
+
+**Cons**
+
+- **Yearly contracts only:** You sign up for one, two or three years, and pay each year up front.
+- **Email sync is extra:** With it, six people on the CRM edition pay £237 a month, up from £192.
+- **Plan for some setup:** Its guided launch takes up to 28 days, which is longer than you'd need for Capsule.
+
+Workbooks suits a company of 20 or more that has outgrown separate tools for sales and orders. For a team of six, it's worth a look if order handling is your main problem, at £402 a month on the Business edition. Otherwise, OpenCRM includes projects and invoices in one price, with no yearly commitment.
+
+### 8. Pipedrive
 
 - **Best for:** Teams that have struggled to stick with a CRM
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). We couldn't confirm the current figures for this guide
@@ -301,9 +381,45 @@ Here are Pipedrive's main features:
 - **No free plan:** After the trial, every user needs a paid seat.
 - **Limits are shared:** Growth allows 5 email sequences and 50 automations for the whole company.
 
-Pipedrive is a safe choice if you've bought a CRM before and the team stopped using it. You'd pay for six seats on whichever plan you pick, so compare Growth with Capsule's $36. If you also need to manage the installation work, look at monday CRM.
+Pipedrive is a safe choice if you've bought a CRM before and the team stopped using it. You'd pay for six seats on whichever plan you pick, so compare Growth with Capsule's £27. If you also need to manage the installation work, look at monday CRM.
 
-### 7. Attio
+### 9. Gold-Vision
+
+- **Best for:** Companies that win work through tenders
+- **Pricing:** [Check Gold-Vision's pricing page](https://www.gold-vision.com/pricing-plans/). Its pages show different starting prices, so ask for a quote
+
+Gold-Vision is a CRM from Northampton that combines sales, marketing, projects and customer support. It has a version for construction, which makes it a natural option for firms that bid for building and fit-out work.
+
+You keep each tender in one place, with the people involved, the documents and the deadlines. When you win, the project stays linked to the sale, and Gold-Vision can alert the project manager when a due date is near.
+
+You start with a demo, and the company's own staff set the system up with you. That's helpful if nobody on your team has time to do it, though it means you can't be up and running the same afternoon.
+
+Here are Gold-Vision's main features:
+
+- **Accounts, contacts and pipeline:** with no limit on records, on every plan
+- **Outlook and Gmail sync:** emails, contacts and appointments
+- **Email marketing:** send to a chosen list and see who responds
+- **Service desk:** log customer problems as tickets
+- **Quotes and invoices:** built from your own products and prices, from Professional
+- **Projects and time tracking:** from Professional
+- **Process automation:** from Professional
+- **Finance integrations:** connects to Xero and Sage
+
+**Pros**
+
+- **Made with bids in mind:** Tender details, contacts and documents stay together from the first inquiry to the finished job.
+- **Security certificates:** It holds ISO 27001 and Cyber Essentials, which often come up in public sector forms.
+- **Works with Sage as well as Xero:** You can keep the accounts software you have.
+
+**Cons**
+
+- **The price needs a conversation:** You can't work out your bill from the website with confidence.
+- **Quotes and projects need Professional:** The Core plan won't be enough for most contractors.
+- **More setup than a small team may want:** The onboarding packages run from 1 to 7 days of work.
+
+Gold-Vision is worth a demo if tenders are a regular part of your work and you want a UK team to set things up. Ask for the price of six Professional seats and the onboarding together. If your jobs come from phone calls and referrals, a simpler tool such as Capsule will do.
+
+### 10. Attio
 
 - **Best for:** Startups
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one, billed yearly
@@ -338,7 +454,7 @@ Here are Attio's main features:
 
 Attio is the one to choose for a young tech company with someone who enjoys setting up software. Six people pay $215 a month on Plus. More traditional businesses will be up and running sooner with Capsule or Pipedrive.
 
-### 8. monday CRM
+### 11. monday CRM
 
 - **Best for:** Businesses with a lot of work after the sale
 - **Pricing:** Basic is $12 per seat a month, billed yearly
@@ -405,7 +521,7 @@ GDPR still applies when there's a person's name in the address, even at a big co
 
 ## Which CRM is best for UK businesses?
 
-For most small firms, Capsule is the best place to start. It's simple, it's based in the UK, and it works with Xero. If people find you through your website, choose HubSpot. If your customers want their data kept in the UK, Zoho has the clearest answer.
+For most small firms, Capsule is the best place to start. It's simple, it's based in the UK, and it works with Xero. If people find you through your website, choose HubSpot. If your customers want their data kept in the UK, look at Zoho for its low price, or at OpenCRM if you'd also like a British company and a bill in pounds.
 
 If you need more companies to sell to, [Omniscient can help you find them](/).
 
@@ -418,11 +534,11 @@ You may also find these reviews useful:
 
 ```faq
 Q: What is the best CRM for a small UK business?
-A: Capsule is a good first choice if you want something simple. HubSpot suits you better if you get inquiries online, and Pipedrive is easy to learn if your team is new to CRMs.
+A: Capsule is a good first choice if you want something simple. OpenCRM is worth a look if you'd like projects and invoices in the same system. HubSpot suits you better if you get inquiries online, and Pipedrive is easy to learn if your team is new to CRMs.
 Q: Which CRMs are British?
-A: Capsule is based in Manchester. Attio began in London and still has a team there. Both of them sell all over the world.
+A: Capsule is based in Manchester, OpenCRM in North Yorkshire, Workbooks in Reading and Gold-Vision in Northampton. Attio began in London and still has a team there.
 Q: Which CRM stores data in the UK?
-A: Zoho lists data centers in London and Manchester. HubSpot has one in Germany for European customers. For the others, ask in writing before you sign up.
+A: OpenCRM keeps its data in London, Workbooks lists a UK data center, and Zoho lists data centers in London and Manchester. HubSpot has one in Germany for European customers. For the others, ask in writing before you sign up.
 Q: Do you need a GDPR-compliant CRM?
 A: You need one that lets you find, export, and delete a person's data. Following the rules is still your job, so write down what you keep about people and why.
 ```

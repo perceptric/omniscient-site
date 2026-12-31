@@ -187,6 +187,54 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 3 x $59 = $177; 3 x 500 = 1,500 contacts; Streak Pro 3 x $49 = $147; Nimble 3 x $29.90 = $89.70",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "brevo-automation",
+      "claim": "Brevo marketing automation is on every plan: limited to 2,000 contacts on Free and Starter, unlimited from Standard",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ read 2026-12-31"
+    },
+    {
+      "id": "mailmeteor",
+      "claim": "Mailmeteor: Hobby free, 50 emails a day and 500 a month, 3 campaigns; Starter $5.99 a user a month or $4.49 billed yearly ($53.99), 5,000 emails a month and 250 a day; Premium $17.99 or $13.49, 30,000 a month and 1,000 a day, 5 senders, follow-ups; Professional $35.99 or $26.99, 60,000 a month, 10 senders, shared templates and Zapier; tracking, schedule send, attachments and unsubscribe on every plan; Autopilot and email verification from Starter; Gmail, Outlook, Sheets, Docs and Excel; tags in subject, body, CC and BCC",
+      "status": "supported",
+      "evidence": "https://mailmeteor.com/pricing and https://mailmeteor.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "mailmeteor-days",
+      "claim": "200 customers in one day on Starter (250 a day), four days on the free plan",
+      "status": "math",
+      "evidence": "200 / 50 = 4 days; 200 is under 250"
+    },
+    {
+      "id": "yamm",
+      "claim": "YAMM: free for 20 recipients a day with tracking, follow-ups and personal attachments, no scheduling; Pro $72 a year ($6 a month) with gmail.com for 400 recipients a day, $144 a year ($12) with Google Workspace for up to 1,500 a day (US prices); billed once a year; results shown in the Google Sheet; filtered follow-ups in the same thread; Google Forms emails; MCP for Claude and ChatGPT on every plan; no YAMM branding on emails",
+      "status": "supported",
+      "evidence": "https://yamm.com/pricing/ and https://yamm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "yamm-math",
+      "claim": "200 people at 20 a day takes ten days; three Workspace users pay $432 a year",
+      "status": "math",
+      "evidence": "200 / 20 = 10; 3 x $144 = $432"
+    },
+    {
+      "id": "gmass",
+      "claim": "GMass: Standard $29.95 a month or $249 a year, no follow-ups; Premium $39.95 or $349 a year ($29 a month shown) adds sequences, A/B testing, API and Zapier; Professional $59.95 or $599 a year adds inbox rotation; unlimited emails, contacts and campaigns, address verification and Spam Solver on every plan; unlimited follow-up stages; conditional logic; sheet changes picked up before a scheduled send; third-party SMTP for larger sends; the homepage says it may feel like too much for people who want a wizard",
+      "status": "supported",
+      "evidence": "https://www.gmass.co/pricing and https://www.gmass.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "gmass-trial",
+      "claim": "GMass has a 7-day free trial with 50 emails a day",
+      "status": "supported",
+      "evidence": "https://www.gmass.co/faq (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The article reviews 11 tools",
+      "status": "math",
+      "evidence": "8 reviews plus Mailmeteor, YAMM and GMass = 11"
     }
   ]
 }

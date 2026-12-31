@@ -1,21 +1,21 @@
 ---
-title: "7 Best CRMs for Personal Trainers in 2027"
+title: "12 Best CRMs for Personal Trainers in 2027"
 slug: best-crm-for-personal-trainers
 target_keyword: "crm personal trainers"
-meta_description: "Compare 7 CRMs for personal trainers. See which plan workouts, which answer Instagram messages, which book sessions, and what one trainer pays each month."
+meta_description: "Compare 12 CRMs for personal trainers. See which plan workouts, which answer Instagram messages, which book sessions, and what one trainer pays a month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 7 best CRMs for personal trainers, from workout apps to simple client lists, with what one trainer with 25 clients pays."
+updated: 2026-12-31
+summary: "The 12 best CRMs for personal trainers, from workout apps to simple client lists, with what one trainer with 25 clients pays."
 ---
 
-# 7 Best CRMs for Personal Trainers in 2027
+# 12 Best CRMs for Personal Trainers in 2027
 
 With eight clients, you can remember who's coming in and who hasn't booked. At 25 clients, plus a few new people asking about prices each week, that gets much harder. Clients who miss a session can drift away before anyone notices, and new inquiries can go unanswered.
 
 A CRM (short for customer relationship management) helps with both. It's one place that shows who your clients are, who you haven't seen lately, and who still needs a reply.
 
-This guide compares the 7 best CRMs for personal trainers. For each one, you'll see what it does, its pros and cons, and what you'd pay as a single trainer. The prices assume you work alone and have about 25 clients.
+This guide compares the 12 best CRMs for personal trainers. For each one, you'll see what it does, its pros and cons, and what you'd pay as a single trainer. The prices assume you work alone and have about 25 clients.
 
 Most of these tools are for training private clients. One of them, Omniscient, is a sales CRM, and it only makes sense if you want to sell training to companies.
 
@@ -27,9 +27,9 @@ Trainers usually need help with four jobs outside the gym, and no single tool co
 kind: cards
 # Which job takes the most time?
 > Start with the tool that handles it
-check | Writing programs | Workouts, meals, and check-ins, in an app your clients open. | [= Trainerize]
+check | Writing programs | Workouts, meals, and check-ins, in an app your clients open. | [= Trainerize, Everfit]
 mail | Answering messages | Price questions and trial requests from Instagram. | [= Kommo, HighLevel]
-clock | Booking and payments | Classes, session packs, and no-shows. | [= Mindbody]
+clock | Booking and payments | Classes, session packs, and no-shows. | [= Acuity, Mindbody]
 person | Remembering people | Injuries, goals, and who hasn't been in lately. | [= Less Annoying CRM, HubSpot]
 ```
 
@@ -40,7 +40,7 @@ These points are also worth checking before you sign up:
 - **What your clients see:** If they need an app, it should be free for them and easy to open.
 - **How many tools you need:** One coaching app and one simple client list are enough for most trainers, which keeps your monthly cost down.
 
-## 7 best CRMs for personal trainers in 2027
+## 12 best CRMs for personal trainers in 2027
 
 Here are the best CRMs for personal trainers:
 
@@ -49,15 +49,20 @@ Tool | Domain | What it does | One trainer a month | Best for
 ABC Trainerize | trainerize.com | Programs, meals, chat | [$79](https://www.trainerize.com/pricing/) | Coaching between sessions
 Kommo | kommo.com | Instagram and WhatsApp messages | [$25](https://www.kommo.com/pricing/) | Clients from Instagram
 Omniscient | tryomniscient.com | Finds companies | [$59](/pricing/) | Training company teams
+My PT Hub | mypthub.net | Coaching, bookings, payments | [$59](https://www.mypthub.net/pricing/) | Unlimited clients
+Everfit | everfit.io | Workouts, habits, forums | [$75](https://everfit.io/pricing/) | Your first five clients
+PT Distinction | ptdistinction.com | Programs in your own app | [$59.90](https://www.ptdistinction.com/pricing) | A branded app
+TrueCoach | truecoach.co | Detailed workout programs | [$164.98](https://truecoach.co/pricing/) | Strength coaches
 Less Annoying CRM | lessannoyingcrm.com | Notes and reminders | [$15](https://www.lessannoyingcrm.com/pricing) | Remembering people
 HubSpot | hubspot.com | Forms and booking links | [$0](https://www.hubspot.com/products/sales) | Starting free
+Acuity Scheduling | acuityscheduling.com | Online booking and payment | [$20](https://acuityscheduling.com/pricing) | In-person sessions
 Mindbody | mindbodyonline.com | Classes and payments | [From $79](https://www.mindbodyonline.com/business/pricing) | Opening a studio
 HighLevel | gohighlevel.com | Ads, texts, and pages | [$97](https://www.gohighlevel.com/pricing) | Running ads
 ```
 
-![Monthly price for one trainer: HubSpot $0, Less Annoying CRM $15, Kommo $25, Omniscient $59, Mindbody $79, HighLevel $97, Trainerize up to $135](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
+![Monthly price for one trainer with 25 clients: HubSpot $0, Less Annoying CRM $15, Acuity $20, Kommo $25, Omniscient $59, My PT Hub $59, PT Distinction $59.90, Everfit $75, Trainerize $79, Mindbody from $79, HighLevel $97, TrueCoach $164.98](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
 
-In the chart, Trainerize is shown at its price for 50 clients. With 25 clients, you'd be on the 30-client size, at $79.
+These are the prices with 25 clients. Trainerize, Everfit, PT Distinction and TrueCoach charge by the number of clients, so check the next size up if your list is growing. Omniscient's price is with yearly billing, and the coaching apps are shown with monthly billing.
 
 ### 1. ABC Trainerize
 
@@ -195,7 +200,158 @@ Omniscient is worth trying if you want corporate clients and don't have contacts
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-personal-trainers&start=crm
 ```
 
-### 4. Less Annoying CRM
+### 4. My PT Hub
+
+- **Best for:** Unlimited clients at one price
+- **Pricing:** Free for one client. Premium, with unlimited clients, is $59 a month, or $52 a month on an annual plan
+
+My PT Hub is a personal training platform that combines workout plans, nutrition coaching, bookings and client payments. Premium has no limit on clients, so your bill stays the same whether you coach 25 people or 60.
+
+You plan the training and meals, and your client follows them in an app on iPhone or Android. You can take bookings for one-to-one sessions and for group classes in the same account, and they sync with the calendar you already use.
+
+It also shows how closely each client is keeping to their program across your whole list. That view helps you decide who to message first when you have a spare ten minutes.
+
+Here are My PT Hub's main features:
+
+- **Client app:** for iPhone and Android, on every plan including Lite
+- **Payment processing:** on every plan
+- **One-to-one bookings:** from Starter
+- **Habits, metrics, and progress photos:** from Starter
+- **Group bookings, classes, and live streams:** from Premium
+- **AI workout builder:** from Premium
+- **Automated check-ins and scheduled messages:** from Premium
+- **Program compliance tracking:** from Premium
+- **Zapier connection:** an add-on, at $19 a month
+- **Your own branded app:** an add-on, for a one-time $95
+
+**Pros**
+
+- **Growth doesn't raise the bill:** Premium covers any number of clients, which helps if you add online coaching to your in-person work.
+- **Bookings and payments are included:** You can schedule a session and charge for it without a second tool.
+- **A long trial:** You get 30 days, and no card is needed.
+- **Low cost for a second trainer:** Each additional trainer on Premium is $10 a month.
+
+**Cons**
+
+- **Starter is very small:** It costs $25 a month and stops at three clients, so most working trainers will need Premium.
+- **Useful extras are sold separately:** AI check-ins add $12 a month and the Zapier connection adds $19.
+- **Built around current clients:** The plan page lists no sales pipeline, so keep people who are still deciding in a separate list.
+
+Choose My PT Hub if you have a full client list, or expect one, and want coaching and bookings together. One trainer with 25 clients pays $59 a month. With only a handful of clients, Everfit's free plan is a cheaper way to begin.
+
+### 5. Everfit
+
+- **Best for:** Coaching your first five clients for free
+- **Pricing:** Free for up to 5 clients. Pro starts at $19 a month, and the 35-client size is $75
+
+Everfit is a coaching platform for fitness and nutrition coaches. You build workouts from a library of over 1,000 exercises or add your own videos, and clients log everything in a free app.
+
+The free plan is generous enough for real work. It covers the workout builder, progress photos, tasks with reminders and messages with clients, so a new trainer can run a small online service on it.
+
+Pro adds the parts that keep people involved between sessions, such as habits, a food journal, check-in forms and a community forum. If you answer a lot of messages, its AI can also draft replies in your coaching style for you to check.
+
+Here are Everfit's main features:
+
+- **Workout builder and exercise library:** on every plan
+- **Metrics and progress photos:** on every plan
+- **Messaging:** with images and videos, on every plan
+- **Marketplace listing:** a page that promotes your services, in select countries
+- **Booking and scheduling:** from Pro
+- **Habits, forms, and food journal:** from Pro
+- **AI reply drafts:** from Pro
+- **Group chat and broadcast messages:** on Studio
+- **Payments and packages:** an add-on, from $9 a month
+- **Autoflow:** automated onboarding and scheduled messages, an add-on from $29 a month
+
+**Pros**
+
+- **Free for five clients:** You can coach several people for as long as you like before you pay.
+- **Strong on client involvement:** Forums, habits and check-in forms are all part of Pro.
+- **Team tools on Pro:** You can add other trainers and see how the team is doing without moving to Studio.
+
+**Cons**
+
+- **Add-ons raise the total:** At 25 clients, Pro with payments starts at $84 a month, and automation or full meal planning costs more.
+- **You pay by client count:** The next size after 20 clients is 35, which takes Pro from $49 to $75 a month.
+- **Booking needs a paid plan:** The free plan doesn't list scheduling, so you'd use your own calendar.
+
+Everfit is a good choice for a new online coach who wants room to grow. It's free until your sixth client, and with 25 clients you'd pay $75 a month on monthly billing or $63 with yearly billing. If you know you'll want payments and automation from the start, compare the full total with My PT Hub first.
+
+### 6. PT Distinction
+
+- **Best for:** Your own branded app
+- **Pricing:** $19.90 a month with 3 clients, or $59.90 with 25 clients
+
+PT Distinction is an online coaching platform for personal trainers. The Pro plan includes your own branded iPhone and Android apps, so clients see your name and logo when they open their workouts.
+
+Every plan has the same coaching tools, and the price depends mainly on how many clients you have. You can build programs, plan meals, run group training and set up automatic messages by email, text or in the app.
+
+Clients can also film themselves during an exercise and send the video to you for feedback. That's helpful with remote clients, because you can correct their technique without being in the room.
+
+Here are PT Distinction's main features:
+
+- **Program builder:** with an AI version that drafts programs for you to adjust
+- **Nutrition coaching:** with an AI meal planner
+- **Exercise technique reviews:** clients send you a video from the app
+- **Assessments and habits:** built-in assessments, or your own
+- **Scheduled messages:** by email, text, and in the app
+- **Automated workflows:** for tasks you repeat with every client
+- **Packages and payments:** sell coaching on your own website
+- **Zapier:** connects booking software and other apps
+- **Branded apps:** on Pro and Master
+
+**Pros**
+
+- **No feature add-ons:** Meal planning, automation and payments come with every plan, including the cheapest.
+- **The 25-client size fits many trainers:** Pro costs $59.90 and already includes your branded apps.
+- **A month to try it:** The trial lasts one month, and you can cancel at any time.
+
+**Cons**
+
+- **Extra clients add up on Basic:** Each one after the third costs $6 a month, so Pro is cheaper from about ten clients.
+- **Session booking isn't in the plan list:** The site suggests linking your own booking software through Zapier.
+- **Mostly for remote coaching:** If your work is all face to face, you'd be paying for tools your clients won't open.
+
+PT Distinction suits a trainer who sells online programs and wants them to carry their own brand. With 25 clients you'd pay $59.90 a month, and each client after that adds $2.40. If filling a session calendar is your main job, Acuity will help more.
+
+### 7. TrueCoach
+
+- **Best for:** Strength coaches who write detailed programs
+- **Pricing:** From $29.98 a month for 5 clients, or $26.34 with yearly billing
+
+TrueCoach is a personal training app built around writing workouts and following how clients do them. You can save a workout as a template, copy it for several people and adjust it for each one.
+
+Clients open the day's training on their phone, watch the exercise videos and leave comments or a video of a lift. You get a notification when someone finishes a workout or sends feedback, so you can answer while it's fresh.
+
+It has a few tools for finding clients as well. A public profile lets people read about your services and apply to train with you, and a business planner keeps your leads and tasks in order.
+
+Here are TrueCoach's main features:
+
+- **Workout builder:** with templates you can reuse, on every plan
+- **Exercise videos:** a library of over 3,000, and you can add your own
+- **Messaging:** text, photos, and videos inside the app
+- **MyFitnessPal link:** follow calories and macros, on every plan
+- **Client payments:** automatic billing through Stripe, on every plan
+- **Public coach profile:** from Standard
+- **Watches and wearables:** Apple, Garmin, and WHOOP, from Standard
+- **Custom-branded app:** from Standard
+- **Zapier automations:** from Standard
+
+**Pros**
+
+- **Quick program writing:** Templates save you from building the same training block again for each person.
+- **Collects inquiries:** Your public profile lets a prospect apply directly, so new names arrive in the tool you already use.
+- **Payments are part of each plan:** There's no monthly add-on for billing clients.
+
+**Cons**
+
+- **Expensive at 25 clients:** Standard stops at 20, so you'd need Pro at $164.98 a month, or $136.99 with yearly billing.
+- **Wide gaps between sizes:** The plans hold 5, 20 or 50 active clients, so one new person can move you up a plan.
+- **No free plan:** You can use the 14-day trial, and then you choose a paid size.
+
+TrueCoach makes sense for a strength coach with up to 20 clients who spends a lot of time on programming. At that size, Standard is $69.98 a month. With 25 clients, My PT Hub and PT Distinction cost far less, so be sure you want TrueCoach's way of building workouts before you pay the difference.
+
+### 8. Less Annoying CRM
 
 - **Best for:** Remembering people
 - **Pricing:** $15 per user a month, plus tax
@@ -231,9 +387,9 @@ Here are Less Annoying CRM's main features:
 - **Every login costs the same:** An assistant who only checks your calendar would be another $15 a month.
 - **Notes are manual:** Emails and meetings are logged for you, but anything a client tells you in the gym has to be typed in.
 
-This is the best low-cost way to keep track of people. It works well next to Trainerize, or by itself if you only train clients in person. You'd pay $15 a month plus tax. If you mainly need booking or payments, look at Mindbody.
+This is the best low-cost way to keep track of people. It works well next to Trainerize, or by itself if you only train clients in person. You'd pay $15 a month plus tax. If you mainly need booking or payments, look at Acuity.
 
-### 5. HubSpot
+### 9. HubSpot
 
 - **Best for:** Starting for free
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -268,7 +424,45 @@ Here are HubSpot's main features:
 
 HubSpot is the right choice if you want a form, a booking link and a client list without a monthly bill. Expect to pay $0 while you work alone. If you'd rather have something ready to use on the first day, Less Annoying CRM is simpler.
 
-### 6. Mindbody
+### 10. Acuity Scheduling
+
+- **Best for:** Letting clients book and pay online
+- **Pricing:** $20 a month for one calendar, or $16 with yearly billing
+
+Acuity Scheduling is an online booking tool for people who work by appointment. Clients choose a time on your booking page, fill in a form and pay, and the session appears in your calendar.
+
+That form is useful for a first session. You can ask about injuries, goals and training history, so you have the answers before the person arrives. Each client then has a record with their past appointments and your notes.
+
+The Standard plan adds two things trainers often need. You can sell a pack of sessions or a membership, and clients get a text before each session, which makes a no-show less likely.
+
+Here are Acuity's main features:
+
+- **Client self-booking:** for unlimited services and appointments, on every plan
+- **Payments and deposits:** through Stripe, Square, PayPal, or Venmo, on every plan
+- **Intake forms:** on every plan
+- **Email reminders and follow-ups:** on every plan
+- **Group classes:** one-time or repeating
+- **Online sessions:** links for Zoom and Google Meet, on every plan
+- **Session packs, memberships, and gift certificates:** from Standard
+- **Text reminders:** from Standard, in the countries it supports
+- **Waitlist:** from Standard
+- **AI Booking Assistant:** on Premium
+
+**Pros**
+
+- **Low cost for a full booking page:** Payments, forms and email reminders are all in the $20 plan.
+- **Deposits protect your time:** You can ask for part of the price upfront, so people are more likely to come.
+- **Your client count doesn't matter:** The price depends on calendars, and a solo trainer needs only one.
+
+**Cons**
+
+- **Session packs need Standard:** Packages, memberships and text reminders start at $34 a month.
+- **No workouts or meal plans:** You'd send programs from another app, or on paper.
+- **Little help with new leads:** It takes over once someone is ready to book, so price questions stay in your messages.
+
+Acuity works well for trainers who see clients in person and spend too long arranging times. Expect $20 a month, or $34 if you sell packs. If you run a studio with several trainers and a front desk, Mindbody covers more of that work.
+
+### 11. Mindbody
 
 - **Best for:** Trainers opening a studio
 - **Pricing:** Starts at $79 a month for each location
@@ -305,7 +499,7 @@ Here are Mindbody's main features:
 
 Choose Mindbody when you open your own studio and need classes, staff and payments in one system. Budget at least $79 a month for each location. Until then, a free booking link from HubSpot will do.
 
-### 7. HighLevel
+### 12. HighLevel
 
 - **Best for:** Trainers who pay for ads
 - **Pricing:** Starter is $97 a month for the whole business
@@ -335,7 +529,7 @@ Here are HighLevel's main features:
 
 **Cons**
 
-- **Expensive for one person:** At $97 a month, it has the highest starting price in the table.
+- **Expensive for one person:** At $97 a month, it costs more than every other tool in the table except TrueCoach at 25 clients.
 - **Takes time to learn:** You'll build the pages and automations yourself.
 - **Usage is billed on top:** Texts and calls cost extra, and WhatsApp is a paid add-on.
 
@@ -370,9 +564,9 @@ For a lot of trainers, that starts at around 15 clients. You can begin with a fr
 
 ## Which CRM is best for personal trainers?
 
-If you coach people between sessions, start with Trainerize. Add Less Annoying CRM for $15, or HubSpot for free, so you also have a place for people who haven't signed up yet.
+If you coach people between sessions, start with Trainerize. My PT Hub is worth comparing if you have a long client list, because its price stays the same as you add people. Everfit is the one to try with your first five clients. Add Less Annoying CRM for $15, or HubSpot for free, so you also have a place for people who haven't signed up yet.
 
-If most of your clients come from Instagram, choose Kommo. Mindbody makes sense when you're opening a studio, and HighLevel when you're already paying for ads. If you'd like to train company teams, try [Omniscient](/).
+If most of your clients come from Instagram, choose Kommo. If arranging sessions takes up your evenings, Acuity lets clients book and pay on their own. Mindbody makes sense when you're opening a studio, and HighLevel when you're already paying for ads. If you'd like to train company teams, try [Omniscient](/).
 
 Whichever tool you pick, a good first step is to add your current clients and send a short message to anyone you haven't seen in two weeks. We hope a few of them are back in the gym soon.
 
@@ -385,7 +579,7 @@ These guides may also help:
 Q: Do personal trainers need a CRM?
 A: Once you have more than about 15 clients, it really helps. A simple one is enough, as long as it shows who has missed sessions and who asked about training but never started.
 Q: What's the best free CRM for personal trainers?
-A: HubSpot is free for up to two users and 1,000 contacts, with a form and a booking link. Trainerize is also free with one client, if you'd like to try the coaching side.
+A: HubSpot is free for up to two users and 1,000 contacts, with a form and a booking link. For the coaching side, Everfit is free for up to 5 clients and Trainerize is free with one.
 Q: Is Trainerize a CRM?
 A: Partly. It's made for coaching the clients you already have, with workouts, meals and messages. For people who are still deciding, use a simple CRM next to it.
 Q: How do personal trainers find corporate clients?

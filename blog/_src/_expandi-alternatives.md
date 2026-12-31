@@ -1,19 +1,19 @@
 ---
-title: "8 Best Expandi Alternatives in 2027"
+title: "11 Best Expandi Alternatives in 2027"
 slug: expandi-alternatives
 target_keyword: "expandi alternatives"
-meta_description: "Eight Expandi alternatives for agencies and sales teams, with the monthly bill for twelve LinkedIn accounts and a careful way to set up a new client's account."
+meta_description: "11 Expandi alternatives for agencies and sales teams, with the monthly bill for twelve LinkedIn accounts and a careful way to set up a new client's account."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "Eight Expandi alternatives for agencies and sales teams, what twelve LinkedIn accounts cost on each, and how to set up a new client's account with care."
+summary: "11 Expandi alternatives for agencies and sales teams, what twelve LinkedIn accounts cost on each, and how to set up a new client's account with care."
 ---
 
-# 8 Best Expandi Alternatives in 2027
+# 11 Best Expandi Alternatives in 2027
 
 Running LinkedIn outreach for one person is a small job. Running it for twelve clients is a business, with twelve inboxes to watch, twelve people who want results, and a software bill that grows each time you sign someone new.
 
-Expandi is built for that kind of work, and so are most of the tools in this guide. It compares eight Expandi alternatives for agencies and for sales teams that manage several LinkedIn accounts. You'll find the monthly cost for twelve accounts, what your clients can see in each tool, and a careful way to bring a new client's account on board.
+Expandi is built for that kind of work, and so are most of the tools in this guide. It compares 11 Expandi alternatives for agencies and for sales teams that manage several LinkedIn accounts. You'll find the monthly cost for twelve accounts, what your clients can see in each tool, and a careful way to bring a new client's account on board.
 
 ## What Expandi does well
 
@@ -56,27 +56,32 @@ For an agency, the account at risk belongs to someone else. It may hold ten year
 
 Say your agency books meetings for IT support companies. You have twelve clients, with one LinkedIn account each. This chart shows the list price for a month, without yearly discounts.
 
-![Monthly cost for twelve LinkedIn accounts: Omniscient $346, HeyReach Growth $708, Kanbox Agency 30 $749, Botdog 20 senders $799, La Growth Machine Basic $828, GetSales Agency $847, Expandi Launch $948, Skylead Agency $999, SalesRobot Professional $1,188](twelve-accounts.svg "Twelve LinkedIn accounts, billed monthly at list price")
+![Monthly cost for twelve LinkedIn accounts: Linked Helper $323, Omniscient $346, HeyReach Growth $708, Kanbox Agency 30 $749, Botdog 20 senders $799, La Growth Machine Basic $828, GetSales Agency $847, Expandi Launch $948, Meet Alfred Agency $948, Closely Unlimited $999, Skylead Agency $999, SalesRobot Professional $1,188](twelve-accounts.svg "Twelve LinkedIn accounts, billed monthly at list price")
 
 The numbers need a little explaining, because the tools count differently:
 
 - **Omniscient** is one seat at $71 plus eleven extra LinkedIn accounts at $25. Your own team runs the outreach, and each extra seat is $71.
 - **Kanbox, Botdog and Skylead** sell packages. You'd have room for 30, 20 and 25 accounts, so the price stays the same while you grow.
+- **Closely** has a $329 plan for ten accounts. Above that, the listed plan is $999 and starts with 100.
+- **Linked Helper** is $29.90 for each account with cloud storage, less 10% for buying at least ten. You also need computers that stay on.
 - **GetSales** is $499 for the Agency plan plus $29 for each account.
 - **Skylead's** price is a promotion for your first year.
-- **Email** is part of the price on Omniscient, La Growth Machine, Expandi and Skylead. HeyReach, GetSales and SalesRobot charge for it separately.
+- **Email** is part of the price on Omniscient, La Growth Machine, Expandi, Skylead, Closely and Meet Alfred. HeyReach, GetSales and SalesRobot charge for it separately.
 
-## The 8 best Expandi alternatives
+## The 11 best Expandi alternatives
 
 ```tools
 Tool | Domain | What it is | Twelve accounts a month | Best for
 Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$346](/pricing/) | Outreach, replies and deals together
 HeyReach | heyreach.io | LinkedIn automation across many accounts | [$708](https://www.heyreach.io/pricing) | Agencies that focus on LinkedIn
 GetSales | getsales.io | LinkedIn and email platform for agencies | [$847](https://getsales.io/pricing) | Clients who sign in under your brand
+Closely | closelyhq.com | LinkedIn and email with client logins | [$999, or $329 for ten](https://closelyhq.com/pricing) | Your own branding at a small size
 Skylead | skylead.io | LinkedIn and email with one agency price | [$999](https://skylead.io/pricing/) | Agencies growing toward 25 accounts
 Kanbox | kanbox.io | LinkedIn outreach with inbox and pipelines | [$749](https://www.kanbox.io/pricing) | Tracking leads on a board per client
+Linked Helper | linkedhelper.com | Desktop app with shared workspaces | [About $323](https://www.linkedhelper.com/pricing) | The lowest bill
 Botdog | botdog.co | LinkedIn automation for teams | [$799](https://www.botdog.co/pricing) | Getting started quickly
 La Growth Machine | lagrowthmachine.com | LinkedIn, email and calls | [$828](https://lagrowthmachine.com/pricing/) | Teams that write for several senders
+Meet Alfred | meetalfred.com | LinkedIn, email, X and social posts | [$948](https://meetalfred.com/pricing) | Posting and outreach together
 SalesRobot | salesrobot.co | LinkedIn and cold email automation | [$1,188](https://www.salesrobot.co/pricing) | Offering it under your own name
 ```
 
@@ -110,7 +115,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **The lowest total for twelve accounts:** One seat and eleven extra accounts come to $346 a month.
+- **A low total for twelve accounts:** One seat and eleven extra accounts come to $346 a month, with the CRM included.
 - **It covers the work around outreach:** Lists, sending, replies and deals don't need four tools.
 - **Email doesn't cost more:** You can offer clients email campaigns without another subscription.
 
@@ -120,7 +125,7 @@ Here are Omniscient's main features:
 - **LinkedIn steps are requests and messages:** InMail and voice notes aren't listed.
 - **No client workspaces listed:** You'd use lists and custom fields to keep clients apart.
 
-Choose Omniscient if your team does the work and clients care about the meetings. It's also a natural fit for an in-house sales team that manages a few accounts, because the CRM comes with it. Agencies that sell access to a branded dashboard will be happier with one of the next three.
+Choose Omniscient if your team does the work and clients care about the meetings. It's also a natural fit for an in-house sales team that manages a few accounts, because the CRM comes with it. Agencies that sell access to a branded dashboard will be happier with GetSales, Closely or Skylead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=expandi-alternatives&start=crm
@@ -190,7 +195,41 @@ Here are GetSales's main features:
 
 GetSales is a strong choice for an agency with ten or more clients who like to look inside. If your clients only want a report, you'd be paying for access they won't use.
 
-### 4. Skylead
+### 4. Closely
+
+- **Best for:** Agencies with up to ten accounts that want their own branding
+- **Pricing:** Team is $329 a month for 10 LinkedIn accounts, and Essential is $194 for 5. Above ten, Unlimited is $999 a month and starts with 100 accounts
+
+[Closely](https://closelyhq.com/) is a cloud tool for LinkedIn and email outreach with a separate login for each client. You open a client from a list in your main account, check their replies and go on to the next one.
+
+White label is included from Essential, and you set it up yourself. You add your logo and colors, connect an address such as app.youragency.com, and clients see that when they log in. You decide how many LinkedIn accounts and how much contact data each client gets, and you can take them back when the work ends.
+
+The gap between plans matters for our example. Ten accounts cost $329, and there's no listed plan for twelve, so you'd be looking at $999. Ask Closely whether it can add two accounts to Team before you decide.
+
+Here are Closely's main features:
+
+- **Client access:** a login, campaigns and an inbox for each client
+- **White label:** your domain, logo and colors, from Essential
+- **LinkedIn and email in one sequence:** on every plan
+- **Contact data:** 10,000 credits a month on Team, at 2 for an email and 20 for a phone number
+- **Reports to export:** invitations, messages and replies by account
+- **A proxy for each LinkedIn account:** included on every plan
+
+**Pros**
+
+- **Branding at a small size:** You can offer it from $194 a month.
+- **Email is included:** You can connect as many email accounts as you need.
+- **You can pause a client:** All of their campaigns stop together.
+
+**Cons**
+
+- **An awkward size at twelve:** You'd pay for 100 accounts and use a small part of them.
+- **Credits can run out:** Finding emails and phone numbers for several clients uses them quickly.
+- **Refunds are limited:** Payments for a period that has begun usually aren't returned.
+
+Closely is a very good fit at five to ten accounts, or once you're well past thirty. In between, compare it with GetSales, where you pay for the number of accounts you have.
+
+### 5. Skylead
 
 - **Best for:** Agencies that expect to pass twenty accounts
 - **Pricing:** $100 a seat a month. The agency offer is $999 for 25 seats or $1,999 for unlimited seats, for the first year
@@ -222,7 +261,7 @@ Here are Skylead's main features:
 
 Skylead is worth it if new clients are already waiting. If you've had twelve for two years and like it that way, HeyReach or Kanbox costs less.
 
-### 5. Kanbox
+### 6. Kanbox
 
 - **Best for:** Agencies that like to see every lead on a board
 - **Pricing:** Agency 10 is $399 a month for 5 to 10 accounts. Agency 30 is $749 for 11 to 30. Billed yearly, they're $279 and $499
@@ -254,14 +293,46 @@ Here are Kanbox's main features:
 
 Kanbox gives you good value from about eleven accounts upward. If your clients pay you for email too, Omniscient or Skylead has both in the price.
 
-### 6. Botdog
+### 7. Linked Helper
+
+- **Best for:** Careful budgets and teams that are comfortable with desktop software
+- **Pricing:** Standard with cloud storage is $29.90 a month for each account, and Pro is $59.90. You get 10% off when you buy 10 to 19 licenses together
+
+[Linked Helper](https://www.linkedhelper.com/) is a desktop app for LinkedIn outreach that agencies can share through workspaces. Twelve Standard licenses with cloud storage come to about $323 a month, which is the lowest total in this guide.
+
+The word "cloud" needs care here. Your leads and campaigns are stored online, so colleagues can open them from their own computers. The sending still happens on a computer that you or the client keeps switched on. For twelve accounts, some agencies would rent a remote computer for this, so add that to your budget.
+
+Access is well organized. An operator can run a client's campaigns without knowing the LinkedIn password, and a client can be invited as a guest who sees results and can't change them.
+
+Here are Linked Helper's main features:
+
+- **Workspaces:** one for the agency, or a separate one for each client
+- **Roles for each account:** from full control to view only
+- **Campaign cloning:** copy a setup that works into another client's account
+- **Over 30 types of action:** requests, messages, InMail, event invitations and more
+- **Dashboard:** acceptance and reply rates you can download for a client report
+- **CRM connections:** HubSpot, Salesforce, Pipedrive and others
+
+**Pros**
+
+- **A small bill for many accounts:** Twelve cost about a third of what they would on Expandi.
+- **Passwords stay private:** You give people access to an account and keep the login out of it.
+- **Your name on the app:** Its white label option changes the name and logo your clients see.
+
+**Cons**
+
+- **Computers have to stay on:** Expandi runs in the cloud, so this is a real change in how you work.
+- **Email isn't part of the sequences:** It finds addresses, and you'd send from another tool.
+- **More to look after:** Someone on your team should be happy to handle updates and restarts.
+
+Linked Helper is worth the effort if you have a technical colleague and want to keep costs down. If nobody wants to look after computers, Kanbox gives you a fixed price and runs in the cloud.
+
+### 8. Botdog
 
 - **Best for:** Small agencies that want to begin this week
 - **Pricing:** $79 a month for one account. Agency packages are $299 for 5, $499 for 10, $799 for 20 and $1,199 for 30
 
 [Botdog](https://www.botdog.co/) is a LinkedIn automation tool with a short setup and few settings. Expandi lets you build long branching sequences. Botdog keeps things simpler, which helps when a junior colleague runs the campaigns.
-
-Those are list prices. A holiday sale was running when this guide was written, with 10% off monthly plans and 50% off yearly ones. If you see a sale, check how long the lower price lasts.
 
 Here are Botdog's main features:
 
@@ -286,7 +357,7 @@ Here are Botdog's main features:
 
 Botdog is a good first agency tool, and at ten accounts it costs $499, less than HeyReach. If your clients need complicated sequences, Expandi or GetSales gives you more control.
 
-### 7. La Growth Machine
+### 9. La Growth Machine
 
 - **Best for:** Teams where a few people write for many senders
 - **Pricing:** Basic is $69 a month for each identity, Pro $138 and Ultimate $207. Yearly prices are $58, $115 and $173, and you're invoiced in euros
@@ -318,7 +389,39 @@ Here are La Growth Machine's main features:
 
 La Growth Machine is better for a sales team of three to six than for an agency with a long client list. Look through the templates in the trial, since they decide whether Basic is enough.
 
-### 8. SalesRobot
+### 10. Meet Alfred
+
+- **Best for:** Agencies that also look after clients' social posts
+- **Pricing:** Agency is $79 a seat a month, or $59 billed yearly, with at least three seats. Each seat covers one LinkedIn account
+
+[Meet Alfred](https://meetalfred.com/) is an outreach tool for LinkedIn, email and X that can also schedule social posts. Its Agency plan costs the same for twelve accounts as Expandi, so look at what you'd do with the extras.
+
+Posting is the main one. If a client pays you to run their LinkedIn profile, you can plan their posts and their outreach together. Someone who gets a request from your client may look at the profile first, and recent posts help them decide.
+
+Here are Meet Alfred's main features:
+
+- **LinkedIn, email and X steps:** in one sequence
+- **Client workspaces:** with their own leads and campaigns
+- **White label:** your logo, colors and domain, on Agency
+- **Shared inbox:** assign a conversation and leave notes for colleagues
+- **Scheduled reports:** as PDF or CSV files
+- **Post scheduling:** for clients who also want content
+
+**Pros**
+
+- **White label has a public price:** It's listed on the $79 plan, while Expandi arranges it through sales.
+- **Three channels included:** Email and X don't need another subscription.
+- **A 7-day trial without a card:** You can look around before you pay.
+
+**Cons**
+
+- **No saving on monthly billing:** Twelve seats cost $948, the same as Expandi.
+- **Three seats at least:** With one or two clients, you'd pay for a seat you don't use.
+- **The price per seat stays the same:** GetSales and HeyReach charge less for each account as you grow.
+
+Meet Alfred suits an agency that sells posting and outreach as one service. If you only do outreach, HeyReach or Omniscient will cost you less.
+
+### 11. SalesRobot
 
 - **Best for:** Agencies that want to resell outreach software under their own name
 - **Pricing:** Basic is $59 a month for each LinkedIn account, Advanced $79 and Professional $99. Billed yearly, they're $39, $59 and $79. Email is $15 for each email account
@@ -377,13 +480,14 @@ If you're moving from Expandi, begin with your smallest client. Let their curren
 What do your clients want from you?
   Meetings, and a short update: Omniscient, HeyReach
   A login with your brand on it: How many accounts?
-    Up to about 20: GetSales
+    Up to 10: Closely
+    11 to 24: GetSales
     25 or more: Skylead
   Software to use themselves: SalesRobot
   LinkedIn only, at a fixed price: Kanbox, Botdog
 ```
 
-For the agency with twelve IT support clients, Omniscient costs $346 a month and covers the lists, outreach, replies and the agency's own deals. If three or four of those clients insist on their own branded login, GetSales is the one to see in a demo.
+For the agency with twelve IT support clients, Omniscient costs $346 a month and covers the lists, outreach, replies and the agency's own deals. If three or four of those clients insist on their own branded login, GetSales is the one to see in a demo. If the budget is tight and someone can look after the computers, Linked Helper costs about $323.
 
 Start with a trial and your own LinkedIn account, so you know how it feels before a client asks. For more ideas, read about [CRMs for agencies](/blog/best-crm-for-agencies/), [the best sales tools](/blog/best-sales-tools/), or [how to qualify a lead](/blog/how-to-qualify-a-lead/).
 
@@ -393,7 +497,7 @@ A: Omniscient is the best choice if you want LinkedIn, email and text outreach t
 Q: How much does Expandi cost for an agency?
 A: With 11 to 24 LinkedIn accounts, each one is $79 a month, or $59 billed yearly. From 25 to 50 accounts, it's $69 or $49.
 Q: Which Expandi alternatives have white label?
-A: GetSales, Skylead, HeyReach and SalesRobot all offer it, each on its own terms. Kanbox offers it on request.
+A: GetSales, Skylead, HeyReach, SalesRobot, Closely, Meet Alfred and Linked Helper all offer it, each on its own terms. Kanbox offers it on request.
 Q: Is it safe to automate a client's LinkedIn account?
 A: There's always some risk, because LinkedIn doesn't permit unauthorized automation and may restrict the account. Get the client's written agreement first, or prepare the messages and let the client send them.
 Q: Can one person manage several LinkedIn accounts in one tool?

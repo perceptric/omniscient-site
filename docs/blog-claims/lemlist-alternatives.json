@@ -169,6 +169,54 @@
       "claim": "Mailshake is sales engagement and automation software",
       "status": "supported",
       "evidence": "https://mailshake.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "replyio",
+      "claim": "Reply.io: Multichannel $99 a user monthly or $89 yearly with email, LinkedIn, calls and SMS, 5 mailboxes a user monthly and 10 yearly, unlimited active contacts, WhatsApp semi-automated, team and channel reports; Email Volume from $59 monthly for 1,000 active contacts with unlimited users; LinkedIn $69 an account, calls and SMS $29 an account; 50 live data credits; Jason AI SDR from $500; LinkedIn and calls need a paid subscription; conditional sequences; Salesforce, HubSpot, Pipedrive, Copper, Close",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ and https://reply.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "lgm",
+      "claim": "La Growth Machine per identity: Basic $69 monthly, Pro $138, Ultimate $207; invoiced in euros; LinkedIn, email, voice messages and AI messages on Basic; 1,250 credits, about 250 emails, only used when data is found; calls, multichannel inbox, A/B tests and custom sequences from Pro; call steps are tasks; HubSpot and Pipedrive sync on Ultimate or as an add-on; 25 teammates free",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/ and https://lagrowthmachine.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "smartlead",
+      "claim": "Smartlead: Base $39 a month, 6,000 emails, 2,000 contacts; Pro $94, 90,000 emails, 30,000 contacts; unlimited mailboxes and warm-up, no per-seat fees; client workspaces $29 from Pro, white label; SmartServers $39; verified prospects $59 on Base and Pro; describes itself as email, LinkedIn and calling but plan cards show no LinkedIn price; SmartDialer has its own voice plans; HubSpot, Salesforce, Pipedrive, Attio, Zoho CRM",
+      "status": "supported",
+      "evidence": "https://www.smartlead.ai/pricing, https://www.smartlead.ai/llms.txt and https://www.smartlead.ai/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "woodpecker",
+      "claim": "Woodpecker billed monthly: Email $39 for 5,000 emails; Multichannel $68 with 1 LinkedIn account; LinkedIn only $29; unlimited team members and email accounts; free verification; 3 warm-ups, extra $5; 100 Lead Finder credits; integrations and API $20 a month; condition-based campaigns; A/B tests with 5 versions; interest detection and out-of-office filter; trial 14 days or 500 emails, no card. The page also shows a year-end offer, left out of the post",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/ and https://woodpecker.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "snovio",
+      "claim": "Snov.io Starter $49 monthly or $36.75 billed yearly: 1,500 credits, 5,000 recipients counted once a billing period, unlimited team seats, senders, warm-ups and follow-ups; LinkedIn slot $69 a month; CRM with tasks and Google Calendar sync; HubSpot and Pipedrive two-way; email finder and LinkedIn extensions; A/B testing and reply sentiment",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty Multi-Channel $100 a month billed yearly: 8,000 prospects, 40,000 emails, 1,000 dials, 5 email IDs, 2 US numbers, unlimited users; email, LinkedIn, calls, SMS and WhatsApp; parallel and power dialer with coaching +$100 a month, up to 5 at once; annual or quarterly billing; voicemail and IVR detection; SmartLists; mobile app; Salesforce, HubSpot, Pipedrive, Zoho, Dynamics 365",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Reply.io two reps $198 and $10 less a user than lemlist; La Growth Machine two reps $138 or $276; Smartlead $30 less than lemlist Email; Woodpecker with integrations $88; Snov.io with one LinkedIn slot $118, two slots $138; Klenty with dialer $200",
+      "status": "math",
+      "evidence": "2 x $99; $109 - $99; 2 x $69; 2 x $138; $69 - $39; $68 + $20; $49 + $69; 2 x $69; $100 + $100"
+    },
+    {
+      "id": "list-size",
+      "claim": "14 tools in the list",
+      "status": "example",
+      "evidence": "count of the tools reviewed"
     }
   ]
 }

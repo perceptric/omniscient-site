@@ -1,21 +1,21 @@
 ---
-title: "8 Best Recruiting Tools in 2027"
+title: "14 Best Recruiting Tools in 2027"
 slug: best-recruiting-tools
 target_keyword: "recruiting tools"
-meta_description: "Compare 8 recruiting tools for small teams and recruitment agencies. Find people, book interviews, keep fair notes and win clients, with prices and limits."
+meta_description: "Compare 14 recruiting tools for small teams and agencies. Find people, sort applications, book interviews and keep fair notes, with prices, pros and cons."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 recruiting tools for small teams and agencies: what each one does, what it costs, and a simple set for ten hires a year."
+updated: 2026-12-31
+summary: "14 recruiting tools for small teams and agencies: what each one does, what it costs, and a simple set for ten hires a year."
 ---
 
-# 8 Best Recruiting Tools in 2027
+# 14 Best Recruiting Tools in 2027
 
 Small teams often lose good candidates to delay. Say you run an animal clinic and post a job for a vet nurse on Friday. By Monday there are 63 replies, and by the time you've read them all and written back on Thursday, the strongest applicant may have accepted another offer.
 
-The right recruiting tools shorten each of those steps, so you can reach people while they're still interested. This guide covers 8 of them. For each one, you'll see what it does, its main features, its pros and cons, and what it costs.
+The right recruiting tools shorten each of those steps, so you can reach people while they're still interested. This guide covers 14 of them. For each one, you'll see what it does, its main features, its pros and cons, and what it costs.
 
-It's written for two kinds of reader: a small company that hires about ten people a year, and a small agency that hires for others. Seven of the tools suit both. The eighth, Omniscient, is for agencies that want to win more clients, so you can skip it if you only hire for your own company.
+It's written for two kinds of reader: a small company that hires about ten people a year, and a small agency that hires for others. Most of the tools suit both. Two are for agencies: Omniscient helps you win more clients, and Recruit CRM runs an agency's placements. You can skip those if you only hire for your own company.
 
 ## What to look for in recruiting tools
 
@@ -24,7 +24,7 @@ It's written for two kinds of reader: a small company that hires about ten peopl
 ```graphic
 kind: rows
 # Where does your hiring get stuck?
-Too few people apply | [+ LinkedIn] | Search for people and contact them yourself
+Too few people apply | [+ LinkedIn or Juicebox] | Search for people and contact them yourself
 Applications in five inboxes | [+ Zoho Recruit] | One list, with a stage for each person
 A week to find an interview slot | [+ Calendly] | They pick a time from a link
 Everyone asks different questions | [+ Notion] | One page, the same five questions
@@ -40,9 +40,9 @@ Then check four things about the tool itself:
 - **Who can read the notes:** Interview notes are personal information, so check that you can limit who opens them.
 - **The price for everyone who interviews:** A tool that costs $16 a seat is $96 a month when six people need one.
 
-If you hire hundreds of people a year, look at a larger applicant tracking system such as Greenhouse, Ashby or Workable. (An applicant tracking system, or ATS, is software that keeps every application in one place.) Those aren't compared here.
+If you hire hundreds of people a year, look at a larger applicant tracking system such as Greenhouse or Ashby. (An applicant tracking system, or ATS, is software that keeps every application in one place.) Those aren't compared here.
 
-## 8 best recruiting tools in 2027
+## 14 best recruiting tools in 2027
 
 Here's what each tool helps with and where its price starts:
 
@@ -52,9 +52,15 @@ LinkedIn Recruiter | linkedin.com | Find people | [Ask LinkedIn](https://busines
 LinkedIn Recruiter Lite | linkedin.com | Find people | [See LinkedIn](https://business.linkedin.com/hire/recruiter-lite) | A few hires a year
 Omniscient | tryomniscient.com | Win clients | [$59 per seat a month](/pricing/) | Recruitment agencies
 Zoho Recruit | zoho.com | Sort applications | [$0](https://www.zoho.com/recruit/pricing.html) | Keeping everyone in one list
+Workable | workable.com | Sort applications | [$299 a month](https://www.workable.com/pricing) | Hiring and HR together
+Breezy HR | breezy.hr | Sort applications | [$157 a month](https://breezy.hr/pricing) | Many managers, one price
+Manatal | manatal.com | Sort applications | [$15 per user a month](https://www.manatal.com/pricing) | A low price per person
+Recruit CRM | recruitcrm.io | Run an agency | [$135 per user a month](https://recruitcrm.io/pricing/) | Agencies with steady placements
+Juicebox | juicebox.ai | Find people | [$0](https://juicebox.ai/pricing) | Hard-to-find candidates
 Calendly | calendly.com | Book interviews | [$0](https://calendly.com/pricing) | Faster scheduling
 Notion | notion.com | Interview fairly | [$0](https://www.notion.com/pricing) | Shared questions and notes
 Granola | granola.ai | Take notes | [$0](https://www.granola.ai/pricing) | Notes without a bot in the call
+Metaview | metaview.ai | Take notes | [$0](https://www.metaview.ai/pricing) | Notes that fill in your scorecard
 folk | folk.app | Stay in touch | [$24 per user a month](https://www.folk.app/pricing) | People you'd like to hire later
 ```
 
@@ -91,7 +97,7 @@ Here are LinkedIn Recruiter's main features:
 - **Crowded inboxes:** Good candidates hear from many recruiters, so your message has to be specific to get a reply.
 - **Weak for some jobs:** It's less useful in fields where people don't keep a LinkedIn profile.
 
-LinkedIn Recruiter is the strongest search on this list, and it suits companies where finding people is someone's full-time job. Ask whether Hiring Assistant is included in your quote. If you only hire a few times a year, the Lite version below is likely enough.
+LinkedIn Recruiter has the widest search on this list, and it suits companies where finding people is someone's full-time job. Ask whether Hiring Assistant is included in your quote. If you only hire a few times a year, the Lite version below is likely enough.
 
 ### 2. LinkedIn Recruiter Lite
 
@@ -207,7 +213,7 @@ Here are Zoho Recruit's main features:
 **Pros**
 
 - **One post, many job boards:** Publishing a role everywhere at once saves you from copying the ad into each site.
-- **Works for companies and agencies:** Most tools here only suit one of them.
+- **Works for companies and agencies:** You can use it for your own hiring or to fill roles for clients.
 - **Low-risk trial:** After 15 days you move to a free plan and keep your data, and paid plans have a 45-day money-back guarantee.
 
 **Cons**
@@ -218,7 +224,182 @@ Here are Zoho Recruit's main features:
 
 Zoho Recruit is a good first purchase for a small company with applications scattered around. Two users on Standard pay $50 a month, billed yearly. If you only hire once or twice a year, a shared spreadsheet may be enough.
 
-### 5. Calendly
+### 5. Workable
+
+- **Best for:** Small companies that want hiring and HR in one system
+- **Pricing:** $299 a month for up to 20 employees, billed yearly, or $360 billed monthly
+
+Workable is an applicant tracking system with HR software attached. You write a job once, send it to more than 200 job boards, and work through the replies on a shared board. After someone accepts, the same system holds their contract, their time off and their first-week tasks.
+
+It can also look for people who haven't applied. Workable searches more than 400 million profiles, and its AI agent can message the ones who seem to fit. The agent uses credits: 1 to screen a candidate and 2 to find one. Each paid account starts with 3,000.
+
+The price depends on how many people you employ, so your hiring managers don't each add a fee. Check the figure for your own headcount, because it rises as the company grows.
+
+Here are Workable's main features:
+
+- **Job posting:** 200+ job boards, plus a careers page you can build yourself, on every plan
+- **Interview kits and scorecards:** the same questions and ratings for each candidate, on every plan
+- **Self-scheduled interviews:** with two-way sync to Google and Microsoft calendars, on every plan
+- **Offer letters and e-signatures:** on every plan
+- **HR records:** onboarding, time off and an employee directory, on every plan
+- **Texting, video interviews and assessments:** paid add-ons on Standard, included from Premier
+- **Workable Agent:** AI that finds, screens and messages candidates, paid for with credits
+
+**Pros**
+
+- **Covers the whole hire:** Posting, interviews, the offer and onboarding all sit in one account.
+- **Room for every role:** Active jobs are unlimited, within a fair use policy.
+- **Easy to try:** The 15-day trial has the full Enterprise feature set and needs no card.
+
+**Cons**
+
+- **High price for a few hires:** $3,588 a year works out at about $359 a hire if you make ten.
+- **Extras add up on Standard:** Texting is $89 a month and video interviews are $109.
+- **The agent isn't in the trial:** You can't see how well it screens before you pay.
+
+Choose Workable if you hire most months and don't have an HR system yet, since you'd be replacing two tools. If you already pay for HR software, or you only fill a couple of roles a year, Zoho Recruit costs far less.
+
+### 6. Breezy HR
+
+- **Best for:** Teams where many managers take part in hiring
+- **Pricing:** Startup is $157 a month billed yearly, or $189 billed monthly
+
+Breezy HR is an applicant tracking system for growing companies. Each job has a board with columns for your stages, and you drag candidates across as they progress. Moving someone can trigger a message or an invitation to book an interview, which cuts down on small tasks.
+
+Every plan has unlimited users and unlimited open jobs. That matters when a shop manager, a team lead and the owner all want to read applications, because none of them costs extra.
+
+You can also ask for a one-way video, where applicants record short answers in their own time. It's helpful when you have many applicants for one job, though some people dislike it, so keep it to two or three questions.
+
+Here are Breezy HR's main features:
+
+- **Job posting:** 50+ job boards and a branded careers site, on every plan
+- **Stage actions:** automatic messages and scheduling when a candidate moves, on every plan
+- **Interview self-scheduling:** candidates pick a time from your calendar, on every plan
+- **Video interviews:** live or one-way, on every plan
+- **Interview guides and scorecards:** from Growth, at $273 a month
+- **Reference checks and e-signatures:** from Growth
+- **Breezy Intelligence:** AI scoring and summaries, as an add-on from $30 for 100,000 credits
+
+**Pros**
+
+- **One price for the whole team:** The cost stays the same however many people join in.
+- **Scheduling is built in:** You may not need a separate booking tool.
+- **Generous trial:** You get every feature for 14 days, with no card.
+
+**Cons**
+
+- **No free plan:** The lowest plan comes to $1,884 a year once the trial ends.
+- **Scorecards aren't on Startup:** You'd need Growth to rate candidates in the same way each time.
+- **One hiring process on Startup:** Different stages for different roles also start on Growth.
+
+Breezy HR suits a company that hires steadily and wants its managers involved. With fewer than about five people in the process, a tool priced per user, such as Zoho Recruit or Manatal, will usually be cheaper.
+
+### 7. Manatal
+
+- **Best for:** A low price per person, for companies and agencies
+- **Pricing:** Professional is $15 per user a month billed yearly, or $19 billed monthly
+
+Manatal is a recruiting platform that combines applicant tracking with a CRM for clients. A company can use the first part alone. An agency can keep its clients in the same place as the candidates it's putting forward.
+
+When you add a job, Manatal compares the description with the people already in your account and suggests who might fit, with a summary of why. It also fills in candidate profiles from public sources such as LinkedIn, so a thin CV gets more detail.
+
+Treat the scores as a reading order. Someone near the bottom may have written a poor CV for a job they'd do well.
+
+Here are Manatal's main features:
+
+- **Job limits:** 15 jobs and 10,000 candidates on Professional, unlimited from Enterprise
+- **AI recommendations:** candidates for a job, and jobs for a candidate
+- **Client CRM:** companies, contacts and a sales pipeline, on every plan
+- **Chrome extension:** save people from LinkedIn and other sites, on every plan
+- **Hiring managers:** invite as many as you like, on every plan
+- **Workflow automation:** from Enterprise, at $35 a user billed yearly
+- **Claude and ChatGPT connection:** on Enterprise Plus, at $55 a user billed yearly
+- **AI Interviewer:** automated video screening, as an add-on
+
+**Pros**
+
+- **Lowest paid price among the applicant trackers here:** $15 a user is under Zoho Recruit's $25.
+- **Free seats for managers:** People who only review candidates don't need a paid user.
+- **Works for agencies too:** Clients and candidates share one account.
+
+**Cons**
+
+- **Automation costs more than double:** You go from $15 to $35 a user to get it.
+- **15 jobs is a firm limit on Professional:** A busy agency could reach that quickly.
+- **Some extras are add-ons:** The AI notetaker and the AI Interviewer are both charged separately.
+
+Manatal makes sense for a small team or a new agency that's watching costs. Two recruiters on Professional pay $30 a month, billed yearly. If you only hire now and then, Zoho Recruit's free plan is a gentler start.
+
+### 8. Recruit CRM
+
+- **Best for:** Recruitment agencies that want candidates and clients in one system
+- **Pricing:** Business is $135 per user a month billed yearly, or $159 billed monthly
+
+Recruit CRM is an applicant tracking system and CRM made for recruitment agencies and executive search firms. Each role is linked to the client who gave it to you, so you can see who you've sent, what the client thought and what the placement is worth.
+
+It covers the paperwork around a placement as well. An AI agent can turn a CV into a clean profile with your logo on it, clients review people in their own portal, and you can raise the invoice from the placement.
+
+Some features run on credits, which your team shares. Business includes 200 a user each month. Posting one job to the job boards uses 25, so check how fast you'd get through them.
+
+Here are Recruit CRM's main features:
+
+- **Jobs, candidates and contacts:** unlimited on every plan
+- **Hiring manager portal:** clients give feedback and send new jobs, on every plan
+- **AI agents:** for screening, CV formatting, pitches and outreach, on every plan
+- **Outreach sequences:** by email and other channels, with up to 500 people in a sequence
+- **Job posting:** 3,000+ job boards, for 25 credits a job
+- **Candidate search:** 800 million outside profiles, for 3 credits per 100
+- **Invoices and deal pipelines:** follow the money from the first call to payment
+
+**Pros**
+
+- **Built for agency work:** Client portals, branded CVs and invoices come as standard.
+- **Your own mailbox inside:** Emails from Gmail, Outlook or IMAP are saved to the right person.
+- **A full month to try it:** The free trial lasts 30 days.
+
+**Cons**
+
+- **Expensive for a new agency:** Three recruiters pay $405 a month, billed yearly.
+- **Credits are easy to use up:** LinkedIn messaging takes 150 per user a month, which is most of the 200 on Business.
+- **More than a company needs:** The client features have no use if you hire for yourself.
+
+Recruit CRM is worth its price once an agency has steady placements and is tired of keeping clients in one tool and candidates in another. A one-person agency can start with Manatal for much less. If your problem is finding clients in the first place, look at Omniscient above.
+
+### 9. Juicebox
+
+- **Best for:** Finding people who aren't applying, without LinkedIn's hiring products
+- **Pricing:** Free to try, then Starter is $99 per seat a month billed yearly, or $119 billed monthly
+
+Juicebox is an AI search tool for finding candidates. You describe the person in a normal sentence, such as "vet nurses in Dayton with emergency experience", and it returns a ranked list from more than 800 million profiles and over 30 sources.
+
+It explains why each person matches, so you can tell a real fit from someone who only shares a job title. You then write to them by email from your own mailbox, with follow-ups if they don't answer.
+
+You can also hand a role to an agent. You approve or reject its first few suggestions, and it keeps looking for similar people while you work on something else.
+
+Here are Juicebox's main features:
+
+- **Plain-language search:** unlimited from Starter
+- **Agents:** about 150 new people a month on Starter, and 300 per seat on Growth
+- **Contact lookups:** 500 a month on Starter, and 1,500 per seat on Growth
+- **Email sequences:** from Gmail or Outlook, from Starter
+- **Team projects:** up to 5 seats on Growth, at $179 a seat billed yearly
+- **ATS connections:** Workable, Breezy and many others, on Business
+
+**Pros**
+
+- **Easy to search:** You don't need to learn search codes or build long lists of job titles.
+- **Reaches beyond LinkedIn:** It combines dozens of sources, which helps with people whose profiles are thin.
+- **No surprise charges:** Agents pause when your credits run out, and unused credits roll over up to a point.
+
+**Cons**
+
+- **Connecting your ATS needs Business:** That plan has custom pricing, and smaller plans export a CSV file.
+- **Starter is for one person:** You need Growth to share projects.
+- **Sourcing only:** It won't collect applications or run your interviews.
+
+Juicebox suits agencies and startups that search for hard-to-find people every month. Try the free plan with a role you've already filled and see whether it finds people like the one you hired. For one search a year, LinkedIn Recruiter Lite or a referral from your team will probably do.
+
+### 10. Calendly
 
 - **Best for:** Getting to the interview while the candidate is still interested
 - **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
@@ -255,7 +436,7 @@ Here are Calendly's main features:
 
 Calendly makes sense for any team that loses days to finding an interview time. Start on Free, and move to Standard when you want a short call and a longer interview as separate links. Six interviewers on Teams cost $96 a month. If one person books everything and has few interviews, email may be all you need.
 
-### 6. Notion
+### 11. Notion
 
 - **Best for:** Asking every candidate the same questions
 - **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
@@ -290,7 +471,7 @@ Here are Notion's main features:
 
 Notion works well next to an applicant tracker such as Zoho Recruit, with one holding applications and the other your interview notes. Five people on Business pay $100 a month, billed yearly. If your team doesn't already use Notion, a shared document can do the same job for your first few hires.
 
-### 7. Granola
+### 12. Granola
 
 - **Best for:** Keeping your attention on the candidate during an interview
 - **Pricing:** Free, then Business is $14 per user a month
@@ -327,7 +508,41 @@ Here are Granola's main features:
 
 Granola is a good match for managers who find it hard to take notes and hold a conversation together. Try Free for one round of interviews. Three interviewers on Business pay $42 a month, which makes sense once you need the older notes.
 
-### 8. folk
+### 13. Metaview
+
+- **Best for:** Interview notes that end up in your ATS
+- **Pricing:** Free for 25 calls a month, then Pro is $60 per user a month
+
+Metaview is an AI notetaker made for interviews. It records and transcribes the conversation, then writes notes based on the job description and your scorecard. With a general notetaker, you'd usually copy the main points into the scorecard yourself.
+
+It works on Zoom, Google Meet, Teams and Webex, on phone calls and in person. A bot can join the call, or you can use the desktop app without one. Either way, tell the candidate first. Metaview lets you set the consent wording for each region.
+
+The company also sells AI agents that find candidates and review applications. Each is priced separately, so you can take the notetaker alone.
+
+Here are Metaview's main features:
+
+- **Interview notes:** set out as questions and answers, by topic or in your own format
+- **Free plan:** 25 calls a month, with the last 14 days of calls to look back on
+- **Unlimited calls:** on Pro
+- **Scorecards:** fills them in and sends them to systems such as Greenhouse, Ashby and Workable
+- **Short clips:** share a candidate's answer with someone who missed the interview
+- **Reports:** which questions were asked and who did the talking, as an add-on
+
+**Pros**
+
+- **Notes follow your scorecard:** Interviewers can compare candidates on the points you agreed.
+- **Phone and in-person interviews count too:** You aren't limited to video calls.
+- **Data rules are covered:** You can set how long recordings stay and prove one was deleted.
+
+**Cons**
+
+- **Four times Granola's price:** Pro is $60 a user, against $14.
+- **Best with an ATS:** If you don't use one, you lose the scorecard link that sets it apart. Zoho Recruit, Workable, Breezy and Manatal are all on its list.
+- **Short free history:** 14 days is less than most hiring rounds take.
+
+Metaview is worth paying for when interviews fill most of your week, as they do for agency recruiters and in-house hiring teams. For a manager who interviews ten people a year, the free plan or Granola is enough.
+
+### 14. folk
 
 - **Best for:** Staying in touch with people you'd like to hire later
 - **Pricing:** Standard is $24 per user a month, billed yearly
@@ -406,9 +621,11 @@ AI learns from past hiring decisions, and those weren't always fair. Some places
 
 For about ten hires a year, start with Zoho Recruit for applications, Calendly for scheduling and a Notion page with your five questions. All three have free plans. Add LinkedIn Recruiter Lite when a role gets too few applicants.
 
-Companies that recruit all year should ask LinkedIn for a price on the full Recruiter. If taking notes gets in the way of your interviews, try Granola, and use folk to keep up with the people you couldn't hire this time.
+When you hire most months, a fuller system starts to pay off. Pick Breezy HR if many managers take part, Workable if you need HR software too, or Manatal if two or three people do all the hiring.
 
-Agencies that need more clients can try [Omniscient](/product/prospecting/) free for 14 days without a card.
+Companies that recruit all year should ask LinkedIn for a price on the full Recruiter, and compare it with Juicebox. If taking notes gets in the way of your interviews, try Granola, or Metaview if you want scorecards filled in. Use folk to keep up with the people you couldn't hire this time.
+
+Agencies with steady work should look at Recruit CRM, or Manatal on a smaller budget. Those that need more clients can try [Omniscient](/product/prospecting/) free for 14 days without a card.
 
 These guides may help with the next step:
 
@@ -420,11 +637,11 @@ Start with the one step that slows you down most, and the rest will get easier. 
 
 ```faq
 Q: What tools do recruiters use?
-A: A common set is one tool to find people, like LinkedIn Recruiter, one to track applications, like Zoho Recruit, and one to book interviews, like Calendly. Agencies also need a CRM for their clients.
+A: A common set is one tool to find people, like LinkedIn Recruiter, one to track applications, like Zoho Recruit, and one to book interviews, like Calendly. Agencies also need a CRM for their clients, and Recruit CRM and Manatal include one.
 Q: What is the best recruiting tool for a small business?
 A: Zoho Recruit is a good place to start, because it keeps every application in one list and has a free plan. Add LinkedIn Recruiter Lite when you need to go and find people yourself.
 Q: Are there free recruiting tools?
-A: Yes. Zoho Recruit, Calendly, Notion and Granola all have a free plan. Together they cover applications, booking, questions and notes.
+A: Yes. Zoho Recruit, Calendly, Notion, Granola and Metaview all have a free plan. Together they cover applications, booking, questions and notes. Juicebox also lets you run a few searches for free.
 Q: What's the difference between an ATS and a recruiting CRM?
 A: An ATS, or applicant tracking system, follows people who've applied for a job. A recruiting CRM helps you stay in touch with people who might apply one day, or with clients if you run an agency.
 ```

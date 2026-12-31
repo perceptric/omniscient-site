@@ -2,7 +2,7 @@
  {
   "file": "three-callers.svg",
   "svgTitle": "What three cold callers pay for software",
-  "desc": "Monthly price for three callers before call charges: Freshsales Growth $27, Omniscient for one person $59, HubSpot Starter $60, HighLevel Starter $97, Aircall Professional $150 without Pipedrive, Close Growth $297. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for three callers before call charges: Freshsales Growth $27, Zoho CRM Standard $42, Omniscient for one person $59, HubSpot Starter $60, Myphoner Basic $81, HighLevel Starter $97, Aircall Professional $150 without Pipedrive, Salesmate Business $189, Close Growth $297, PhoneBurner Standard $420 with calls included. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Three callers, a month",
   "title": "Before call charges",
@@ -12,6 +12,12 @@
     "logo": "freshworks.com",
     "value": 27,
     "display": "$27"
+   },
+   {
+    "label": "Zoho CRM",
+    "logo": "zoho.com",
+    "value": 42,
+    "display": "$42"
    },
    {
     "label": "Omniscient",
@@ -27,6 +33,12 @@
     "display": "$60"
    },
    {
+    "label": "Myphoner",
+    "logo": "myphoner.com",
+    "value": 81,
+    "display": "$81"
+   },
+   {
     "label": "HighLevel",
     "logo": "gohighlevel.com",
     "value": 97,
@@ -39,12 +51,24 @@
     "display": "$150"
    },
    {
+    "label": "Salesmate",
+    "logo": "salesmate.io",
+    "value": 189,
+    "display": "$189"
+   },
+   {
     "label": "Close",
     "logo": "close.com",
     "value": 297,
     "display": "$297"
+   },
+   {
+    "label": "PhoneBurner",
+    "logo": "phoneburner.com",
+    "value": 420,
+    "display": "$420"
    }
   ],
-  "foot": "Omniscient is one person. Pipedrive comes on top of Aircall."
+  "foot": "Omniscient is one person. Pipedrive comes on top of Aircall. PhoneBurner includes calls."
  }
 ]

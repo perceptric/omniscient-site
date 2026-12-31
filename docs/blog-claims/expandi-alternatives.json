@@ -1,114 +1,150 @@
 {
- "evidence_scope": "Pricing and agency pages of Expandi and the eight tools, LinkedIn help pages; Omniscient's own pages",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "expandi",
-   "claim": "Read December 31, 2026. Solo $99; 2 to 10 accounts $89; Launch 11 to 24 $79 or $59 yearly; Growth 25 to 50 $69 or $49; 7-day trial renews; email steps on every plan, while a banner asks for early access to Expandi Email; Signals Center and MCP in beta; HubSpot, Salesforce, Pipedrive",
-   "status": "supported",
-   "evidence": "https://expandi.io/pricing/"
-  },
-  {
-   "id": "expandi-agency",
-   "claim": "Workspace per client, free client logins, seats move between clients, white label through sales, country IP, warm-up",
-   "status": "supported",
-   "evidence": "https://expandi.io/for-agencies/"
-  },
-  {
-   "id": "rules",
-   "claim": "LinkedIn does not permit unauthorized automation tools and may restrict accounts",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
-  },
-  {
-   "id": "invites",
-   "claim": "No invitation limit published; ignored or reported invitations can lead to a block",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"
-  },
-  {
-   "id": "omni",
-   "claim": "Omniscient $71 monthly or $59 yearly; extra LinkedIn accounts $25 a month; 500 verified contacts; unlimited outreach emails; smart stop; sorted replies; LinkedIn automatic or by hand; imports; 14-day trial",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ https://tryomniscient.com/product/outreach/ docs/omniscient-description.md"
-  },
-  {
-   "id": "omni-agency",
-   "claim": "New business from first call to signed, clients and pitches in one place, recap drafted after a call",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/for/agencies/"
-  },
-  {
-   "id": "heyreach",
-   "claim": "$79 a sender for 1 to 9, $59 from ten with a proxy; Agency $999 for 25 with white label and own proxies; users free; 14-day trial, no card; email through Instantly or Smartlead",
-   "status": "supported",
-   "evidence": "https://www.heyreach.io/pricing https://www.heyreach.io/multichannel-outreach"
-  },
-  {
-   "id": "getsales",
-   "claim": "Startup $29; Agency $499 with unlimited workspaces and AI SDR; accounts $59 for one, $39 from five, $29 from ten, $25 from twenty; email from $59; prices changed November 30, 2026",
-   "status": "supported",
-   "evidence": "https://getsales.io/pricing"
-  },
-  {
-   "id": "getsales-agency",
-   "claim": "Clients sign in by link; no fee per client workspace; separate stoplists; white label with own address, logo, colors, set up on a call; client monitoring",
-   "status": "supported",
-   "evidence": "https://getsales.io/agencies/"
-  },
-  {
-   "id": "skylead",
-   "claim": "$100 a seat; agency $999 for 25 seats or $1,999 unlimited, first year; 100,000 emails a month; unlimited email accounts; AI SDR included",
-   "status": "supported",
-   "evidence": "https://skylead.io/pricing/"
-  },
-  {
-   "id": "skylead-agency",
-   "claim": "Agency dashboard, client roles, alerts, white label option",
-   "status": "supported",
-   "evidence": "https://skylead.io/agencies/"
-  },
-  {
-   "id": "kanbox",
-   "claim": "Agency 10 $399 or $279 for 5 to 10 accounts; Agency 30 $749 or $499 for 11 to 30; 5 campaigns per account; proxies included; managers free; email packs from $15 for 1,000 credits; no email steps listed; statement on restrictions; white label on request",
-   "status": "supported",
-   "evidence": "https://www.kanbox.io/pricing https://www.kanbox.io/"
-  },
-  {
-   "id": "botdog",
-   "claim": "List prices: $79 for one; $299 for 5, $499 for 10, $799 for 20, $1,199 for 30; sale 10% off monthly and 50% off yearly; migration done for you on Agency; 14-day trial, no card; no refunds; four message versions; client organizations, PDF reports",
-   "status": "supported",
-   "evidence": "https://www.botdog.co/pricing https://www.botdog.co/"
-  },
-  {
-   "id": "lgm",
-   "claim": "Basic $69 or $58, Pro $138 or $115, Ultimate $207 or $173 per identity; 25 free teammates; euros; LinkedIn activity reduced for 24 hours after a restriction; CRM sync on Ultimate or add-on",
-   "status": "supported",
-   "evidence": "https://lagrowthmachine.com/pricing/"
-  },
-  {
-   "id": "salesrobot",
-   "claim": "Basic $59 or $39, Advanced $79 or $59, Professional $99 or $79; email $15 an email account; 14-day trial; footer says use may not comply with LinkedIn User Agreement",
-   "status": "supported",
-   "evidence": "https://www.salesrobot.co/pricing"
-  },
-  {
-   "id": "salesrobot-wl",
-   "claim": "White label with no setup cost, live in a week, lower price as clients grow",
-   "status": "supported",
-   "evidence": "https://www.salesrobot.co/whitelabel"
-  },
-  {
-   "id": "math",
-   "claim": "$71 + 11 x $25 = $346; 12 x $59 = $708; 12 x $69 = $828; $499 + 12 x $29 = $847; 12 x $79 = $948; 12 x $99 = $1,188; 12 x $138 = $1,656; 5 x $39 = $195; $999 / 12 = $83; $999 / 25 = $40; $999 - $948 = $51; 12 x $20 = $240; $79 - $59 = $20; $79 - $69 = $10; 25 - 12 = 13",
-   "status": "math",
-   "evidence": "sums from the prices above"
-  },
-  {
-   "id": "example",
-   "claim": "Agency with twelve IT support clients; operations managers at firms with 20 to 200 staff; 5 to 10 requests a day; ten years of contacts",
-   "status": "example",
-   "evidence": "worked example and advice"
-  }
- ]
+  "evidence_scope": "Pricing and agency pages of Expandi and the eight tools, LinkedIn help pages; Omniscient's own pages",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "expandi",
+      "claim": "Read December 31, 2026. Solo $99; 2 to 10 accounts $89; Launch 11 to 24 $79 or $59 yearly; Growth 25 to 50 $69 or $49; 7-day trial renews; email steps on every plan, while a banner asks for early access to Expandi Email; Signals Center and MCP in beta; HubSpot, Salesforce, Pipedrive",
+      "status": "supported",
+      "evidence": "https://expandi.io/pricing/"
+    },
+    {
+      "id": "expandi-agency",
+      "claim": "Workspace per client, free client logins, seats move between clients, white label through sales, country IP, warm-up",
+      "status": "supported",
+      "evidence": "https://expandi.io/for-agencies/"
+    },
+    {
+      "id": "rules",
+      "claim": "LinkedIn does not permit unauthorized automation tools and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "invites",
+      "claim": "No invitation limit published; ignored or reported invitations can lead to a block",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"
+    },
+    {
+      "id": "omni",
+      "claim": "Omniscient $71 monthly or $59 yearly; extra LinkedIn accounts $25 a month; 500 verified contacts; unlimited outreach emails; smart stop; sorted replies; LinkedIn automatic or by hand; imports; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ https://tryomniscient.com/product/outreach/ docs/omniscient-description.md"
+    },
+    {
+      "id": "omni-agency",
+      "claim": "New business from first call to signed, clients and pitches in one place, recap drafted after a call",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/agencies/"
+    },
+    {
+      "id": "heyreach",
+      "claim": "$79 a sender for 1 to 9, $59 from ten with a proxy; Agency $999 for 25 with white label and own proxies; users free; 14-day trial, no card; email through Instantly or Smartlead",
+      "status": "supported",
+      "evidence": "https://www.heyreach.io/pricing https://www.heyreach.io/multichannel-outreach"
+    },
+    {
+      "id": "getsales",
+      "claim": "Startup $29; Agency $499 with unlimited workspaces and AI SDR; accounts $59 for one, $39 from five, $29 from ten, $25 from twenty; email from $59; prices changed November 30, 2026",
+      "status": "supported",
+      "evidence": "https://getsales.io/pricing"
+    },
+    {
+      "id": "getsales-agency",
+      "claim": "Clients sign in by link; no fee per client workspace; separate stoplists; white label with own address, logo, colors, set up on a call; client monitoring",
+      "status": "supported",
+      "evidence": "https://getsales.io/agencies/"
+    },
+    {
+      "id": "skylead",
+      "claim": "$100 a seat; agency $999 for 25 seats or $1,999 unlimited, first year; 100,000 emails a month; unlimited email accounts; AI SDR included",
+      "status": "supported",
+      "evidence": "https://skylead.io/pricing/"
+    },
+    {
+      "id": "skylead-agency",
+      "claim": "Agency dashboard, client roles, alerts, white label option",
+      "status": "supported",
+      "evidence": "https://skylead.io/agencies/"
+    },
+    {
+      "id": "kanbox",
+      "claim": "Agency 10 $399 or $279 for 5 to 10 accounts; Agency 30 $749 or $499 for 11 to 30; 5 campaigns per account; proxies included; managers free; email packs from $15 for 1,000 credits; no email steps listed; statement on restrictions; white label on request",
+      "status": "supported",
+      "evidence": "https://www.kanbox.io/pricing https://www.kanbox.io/"
+    },
+    {
+      "id": "botdog",
+      "claim": "List prices: $79 for one; $299 for 5, $499 for 10, $799 for 20, $1,199 for 30; migration done for you on Agency; 14-day trial, no card; no refunds; four message versions; client organizations, PDF reports",
+      "status": "supported",
+      "evidence": "https://www.botdog.co/pricing https://www.botdog.co/"
+    },
+    {
+      "id": "lgm",
+      "claim": "Basic $69 or $58, Pro $138 or $115, Ultimate $207 or $173 per identity; 25 free teammates; euros; LinkedIn activity reduced for 24 hours after a restriction; CRM sync on Ultimate or add-on",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/"
+    },
+    {
+      "id": "salesrobot",
+      "claim": "Basic $59 or $39, Advanced $79 or $59, Professional $99 or $79; email $15 an email account; 14-day trial; footer says use may not comply with LinkedIn User Agreement",
+      "status": "supported",
+      "evidence": "https://www.salesrobot.co/pricing"
+    },
+    {
+      "id": "salesrobot-wl",
+      "claim": "White label with no setup cost, live in a week, lower price as clients grow",
+      "status": "supported",
+      "evidence": "https://www.salesrobot.co/whitelabel"
+    },
+    {
+      "id": "math",
+      "claim": "$71 + 11 x $25 = $346; 12 x $59 = $708; 12 x $69 = $828; $499 + 12 x $29 = $847; 12 x $79 = $948; 12 x $99 = $1,188; 12 x $138 = $1,656; 5 x $39 = $195; $999 / 12 = $83; $999 / 25 = $40; $999 - $948 = $51; 12 x $20 = $240; $79 - $59 = $20; $79 - $69 = $10; 25 - 12 = 13",
+      "status": "math",
+      "evidence": "sums from the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "Agency with twelve IT support clients; operations managers at firms with 20 to 200 staff; 5 to 10 requests a day; ten years of contacts",
+      "status": "example",
+      "evidence": "worked example and advice"
+    },
+    {
+      "id": "closely",
+      "claim": "Closely: Essential $194 for 5 LinkedIn accounts, Team $329 for 10 with 10,000 data credits, Unlimited $999 and starts with 100 accounts; 2 credits an email, 20 a phone number; unlimited email accounts, LinkedIn and email in one sequence and a proxy for each account on every plan; white label on Essential and Team; payments for a started period are not refunded except as listed in its policy",
+      "status": "supported",
+      "evidence": "https://closelyhq.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "closely-agency",
+      "claim": "Closely client access: separate login, campaigns and inbox for each client, accounts and credits given and taken back, pause a client; white label with own domain, logo and colors set up by the agency; reports exported to CSV or Google Docs",
+      "status": "supported",
+      "evidence": "https://closelyhq.com/for-agencies and https://closelyhq.com/white-label, read December 31, 2026"
+    },
+    {
+      "id": "linkedhelper",
+      "claim": "Linked Helper monthly: Standard $29.90 and Pro $59.90 with cloud storage; desktop software on both versions, computer has to be on; volume discount 10% for 10 to 19 licenses bought together; 30+ action types; HubSpot, Salesforce, Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "linkedhelper-agency",
+      "claim": "Linked Helper for agencies: workspaces, account roles from Owner to Viewer, clients as view-only guests, no shared login, campaign cloning, dashboard to download, white label option for the app interface",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/solutions/agencies, read December 31, 2026"
+    },
+    {
+      "id": "alfred",
+      "claim": "Meet Alfred Agency $79 a seat monthly or $59 yearly, 3 seats minimum, one LinkedIn account a seat; white label with logo, colors and domain; workspaces per client; collaborative inbox with notes; scheduled CSV and PDF exports; LinkedIn, email and X; social post scheduling; 7-day trial, no card",
+      "status": "supported",
+      "evidence": "https://meetalfred.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "three-new",
+      "claim": "12 x $29.90 x 0.9 = $322.92, about $323; $323 / $948 = about a third; 12 x $79 = $948; 11 reviews in the guide",
+      "status": "math",
+      "evidence": "sums from the prices above"
+    }
+  ]
 }

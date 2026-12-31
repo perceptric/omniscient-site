@@ -198,6 +198,7 @@ Here are Fathom's main features:
 **Cons**
 
 - **Free playlists are for one person:** Sharing a library well means paying for Team.
+- **A new owner:** Fathom [joined Superhuman](https://www.fathom.ai/superhuman) in September 2026. It says nothing changes for users today.
 - **CRM syncing has a limit:** Below Business, it's for up to 3 people per company.
 
 Start using Fathom before you think you need it. In six months, you'll be glad to have the calls.

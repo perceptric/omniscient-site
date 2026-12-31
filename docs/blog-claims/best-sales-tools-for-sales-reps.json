@@ -1,0 +1,150 @@
+{
+  "evidence_scope": "Vendor pricing and product pages listed below, tryomniscient.com/pricing, and the shared fact sheets",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "screens",
+      "claim": "Names, amounts, dates and counts described in the picture text come from the sample workspace shown in the screenshots, such as 48 leads",
+      "status": "example",
+      "evidence": "The screenshots in assets/blog/product, looked at December 31, 2026"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "claude",
+      "claim": "Claude: Free $0; Pro $17 a month with a yearly plan ($200 up front) or $20 monthly; web search and connectors on Free; Projects up to 5 on Free; Research, Chrome and Microsoft 365 from Pro; usage limits",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 a year or $159.99 monthly; more than 50 filters; 50 InMails a month; job change alerts; CRM connection on Advanced Plus; no email addresses or phone numbers",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (shared fact sheets, read December 31, 2026)"
+    },
+    {
+      "id": "salesnav-round",
+      "claim": "About $90 a month",
+      "status": "math",
+      "evidence": "1,079.88 / 12 = 89.99"
+    },
+    {
+      "id": "granola",
+      "claim": "Granola: Basic $0 with 30 days of history, Business $14 a user a month, Enterprise from $35; no bot, device audio, audio deleted after transcription; desktop, phone and watch apps; HubSpot, Attio, Pipedrive and Salesforce, follow-up emails and pre-meeting briefs from Business",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "hyperbound",
+      "claim": "Hyperbound: Free with 45 prebuilt AI roleplays, outbound, inbound and objection packs and example scorecards; buyer bot builder on Practice; real call scoring on Perform; both sold through a demo",
+      "status": "supported",
+      "evidence": "https://www.hyperbound.ai/pricing"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free $0 with 900 credits on the yearly view (about 75 a month), Basic $49, Professional $79 a seat billed yearly; 2 sequences on Free, unlimited from Basic; US dialer from Basic with credits; recording 150 minutes on Free and Basic, 4,000 on Professional; extensions for prospecting and Gmail; meeting events",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "apollo-credits",
+      "claim": "An email uses 1 credit and a phone number 8; Free 75 credits a month",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (shared fact sheets, read December 31, 2026)"
+    },
+    {
+      "id": "mixmax",
+      "claim": "Mixmax: free for 50 recipients a month, $29 for 100, $89 for 1,500, per user a month billed yearly; all features on every paid plan; reminders, tracking, sequences with email, calls, tasks and LinkedIn, booking, CRM sync; works in Gmail; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "kondo",
+      "claim": "Kondo: Basic $28, Business $36, Enterprise $52 a user a month billed annually; 14-day refund guarantee; LinkedIn, WhatsApp, iMessage; labels, snippets, reminders, notes, voice notes and transcripts; Sales Navigator inbox and CRM integrations from Business",
+      "status": "supported",
+      "evidence": "https://www.trykondo.com/pricing"
+    },
+    {
+      "id": "kondo2",
+      "claim": "Kondo keeps messages on the user's computer, stores labels, reminders, snippets and notes, never sees the password, and AI agents write drafts that the user sends",
+      "status": "supported",
+      "evidence": "https://www.trykondo.com/"
+    },
+    {
+      "id": "wispr",
+      "claim": "Wispr Flow: Free with a weekly word limit, Pro $12 a person a month billed yearly; dictation in any app on Mac, Windows, Linux, iPhone, iPad and Android; more than 100 languages; dictionary and snippets; meeting notes with 30 days of history on Free",
+      "status": "supported",
+      "evidence": "https://wisprflow.ai/pricing"
+    },
+    {
+      "id": "sendspark",
+      "claim": "Sendspark: Solo $49 a month billed monthly with 1 seat and 100 dynamic video minutes; Growth $99 with 3 seats, advanced integrations such as Salesforce, custom domain; 7-day trial without a card; voice cloning, website backgrounds, thumbnails; HubSpot and Gmail on all plans; a one-minute video uses 1 minute",
+      "status": "supported",
+      "evidence": "https://www.sendspark.com/pricing"
+    },
+    {
+      "id": "calendly",
+      "claim": "Calendly: Free with one event type; Standard $10 yearly or $12 monthly with reminders, HubSpot, Zapier; Teams $16 yearly with Salesforce",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (shared fact sheets, read December 31, 2026)"
+    },
+    {
+      "id": "quota",
+      "claim": "$150,000 a quarter at $15,000 a deal is 10 deals; 25% win rate (one in four) needs 40 opportunities; half of first meetings going further makes 80; over 13 weeks about 6 a week",
+      "status": "math",
+      "evidence": "150,000/15,000=10; 10/0.25=40; 40/0.5=80; 80/13=6.15. Sample inputs, worded as a sample"
+    },
+    {
+      "id": "quota30",
+      "claim": "At a 30% win rate, about 67 first meetings, one fewer a week",
+      "status": "math",
+      "evidence": "10/0.3=33.3; 33.3/0.5=66.7; 66.7/13=5.1"
+    },
+    {
+      "id": "habits",
+      "claim": "Two-week trials, 60 calls a day, 90 days, top ten accounts, 40 seconds, 20 active chats, three or four tools and other sample amounts",
+      "status": "example",
+      "evidence": "Advice and sample amounts, worded as suggestions"
+    },
+    {
+      "id": "coffee",
+      "claim": "Pro costs about as much as two coffees",
+      "status": "example",
+      "evidence": "$12, a plain comparison"
+    }
+  ]
+}

@@ -133,6 +133,36 @@
       "claim": "Call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The article compares 11 tools",
+      "status": "math",
+      "evidence": "8 reviews plus Woodpecker, Klenty and Salesmate = 11"
+    },
+    {
+      "id": "woodpecker",
+      "claim": "Woodpecker, billed monthly: Email $39 for 5,000 emails, Multichannel $68 with 1 LinkedIn account; unlimited team members, email accounts and email verification; 3 warm-ups and 100 Lead Finder credits included; condition-based campaigns; replies sorted by interest; manual call, SMS and LinkedIn tasks; HubSpot and Pipedrive sync in a paid add-on; trial of 14 days or 500 emails, no card. A year-end offer on annual plans is left out",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/ (read December 31, 2026), monthly prices read in a browser"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty Multi-Channel from $100 a month billed annually for 8,000 prospects, 40,000 emails, 1,000 dials, 5 email IDs, 2 US numbers and unlimited users; email, LinkedIn, calls, SMS and WhatsApp; annual or quarterly billing; power and parallel dialer +$100 a month; SmartLists; two-way CRM field mapping with HubSpot, Pipedrive, Zoho CRM, Salesforce and Dynamics 365; iOS and Android app; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesmate",
+      "claim": "Salesmate billed yearly: Basic $23, Pro $39, Business $63 a user a month, Enterprise by quote; pipeline, email sync, templates and tracking, web forms, meeting scheduler and Smart Flows (5,000 credits a user a month) on Basic; Sequences, quotes, team inbox and 10,000 credits on Pro; power dialer on Business; calling and texting as an add-on; 15-day trial with as many users as you like",
+      "status": "supported",
+      "evidence": "https://www.salesmate.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-three",
+      "claim": "Three people a month: Woodpecker $39, Klenty $100, Salesmate Pro $117",
+      "status": "math",
+      "evidence": "Woodpecker and Klenty are priced for the whole team; 3 x $39 = $117"
     }
   ]
 }

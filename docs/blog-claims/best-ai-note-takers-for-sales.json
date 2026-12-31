@@ -1,156 +1,162 @@
 {
- "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026; Sybill, Grain and Circleback pricing pages and home pages, read December 31, 2026",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "omni-price",
-   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-notes",
-   "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-outreach",
-   "claim": "Omniscient runs email, text and LinkedIn steps in one workflow, emails go from your own mailboxes, follow-ups stop on a reply, meeting or unsubscribe, replies are sorted, LinkedIn steps go out automatically or wait in your To do; it finds leads with verified work emails; AI agents find leads",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-ask",
-   "claim": "Ask Otto answers questions about any customer or deal and shows the email or call the answer came from; call notes and briefs use no AI credits; CRM with pipeline board, imports from HubSpot, Salesforce, Attio, Pipedrive or a file; Claude and ChatGPT access through MCP",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-limits",
-   "claim": "Omniscient has no recorder, no phone dialer and no call scoring",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md, read December 31, 2026"
-  },
-  {
-   "id": "omni-shots",
-   "claim": "Product screenshots: Lumen Health growing from 120 to 200 seats, 80 more seats, board on the 16th, $36,000 and $48,000; Brightline Freight, $96,000, Chicago 40 drivers, close date Dec 18 and Dec 22, security answers by Friday; a workflow that waits 3 days",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md; screenshots in assets/blog/product viewed December 31, 2026, read December 31, 2026"
-  },
-  {
-   "id": "fathom",
-   "claim": "Fathom: Free with unlimited recordings and transcriptions; Premium $20 monthly or $16 yearly; Team $19 or $15 per user, 2-user minimum; Business $34 or $25, 2-user minimum, unlimited CRM connected users, CRM field sync, Deal View, coaching metrics and AI scorecards; Enterprise $35 billed yearly. CRM sync on Free, Premium and Team is for up to 3 users per domain. 90-day guarantee. Business free through your contract when switching from Gong. SOC 2 Type II, GDPR, HIPAA.",
-   "status": "supported",
-   "evidence": "https://www.fathom.ai/pricing, read December 31, 2026"
-  },
-  {
-   "id": "fathom-bot",
-   "claim": "Fathom's bot-free capture offers video, audio and transcript, or transcript only; bot-free is in beta on Mac",
-   "status": "supported",
-   "evidence": "https://www.fathom.ai/features/bot-free-capture and https://www.fathom.ai/pricing, read December 31, 2026"
-  },
-  {
-   "id": "fireflies",
-   "claim": "Fireflies prices per seat: Free $0 (400 minutes storage a team, 20 AI credits, limited summaries), Pro $18 monthly or $10 yearly (8,000 minutes storage, unlimited transcription and summaries), Business $29 or $19 (unlimited storage, 30 credits, conversation intelligence, team analytics), Enterprise $39 yearly only (50 credits, SSO, HIPAA). Recording limit 2 hours on Free and Pro, 3 on Business, 4 on Enterprise. 240+ apps, 25+ CRMs, 100+ languages (others than English in beta). Botless on Google Meet through Chrome extension, desktop app. AI skills use credits.",
-   "status": "supported",
-   "evidence": "https://fireflies.ai/pricing and https://fireflies.ai/conversation-intelligence, read December 31, 2026"
-  },
-  {
-   "id": "granola",
-   "claim": "Granola: Basic $0 with 30-day history; Business $14 a user a month billed monthly with unlimited history, HubSpot, Attio, Pipedrive, Salesforce; Enterprise from $35. No bot, uses device audio, audio deleted after transcription; macOS, Windows, iOS, Android",
-   "status": "supported",
-   "evidence": "https://www.granola.ai/pricing and https://www.granola.ai/, read December 31, 2026"
-  },
-  {
-   "id": "tldv",
-   "claim": "tl;dv: Free with unlimited recordings and transcripts in 100+ languages, AI notes for 10 meetings, up to 3 months retention; Pro $18 a seat billed yearly with unlimited AI notes and 5,000+ integrations; Business $29 billed yearly with multi-meeting insights and playbook monitoring; Enterprise custom. 3-hour recordings. Data stored in Germany; consent mode asks everyone and records nothing if anyone declines; SOC 2 Type II",
-   "status": "supported",
-   "evidence": "https://tldv.io/app/pricing/ and https://tldv.io/, read December 31, 2026"
-  },
-  {
-   "id": "avoma",
-   "claim": "Avoma: Startup $29 monthly or $19 yearly per recorder seat (up to 25 seats), Organization $39 or $29 (up to 100), Enterprise $39 yearly (min 10 seats). Add-ons per seat: Conversation Intelligence $35 or $29, Revenue Intelligence $35 or $29, Lead Router $25 or $19. View-only seats free. 14-day trial, no card. 70+ languages. Salesforce, HubSpot, Zoho, Pipedrive, Copper; Zoom, Teams, Meet, Webex, GoToMeeting; dialers Aircall, Dialpad, RingCentral, Zoom Phone; bot or botless",
-   "status": "supported",
-   "evidence": "https://www.avoma.com/pricing , https://www.avoma.com/conversation-intelligence and https://www.avoma.com/revenue-intelligence, read December 31, 2026"
-  },
-  {
-   "id": "otter",
-   "claim": "Otter: Basic free, 300 minutes a month, 30 minutes per conversation, 25 most recent conversations, 3 lifetime imports; Pro $16.99 monthly or $8.33 yearly, 1,200 minutes, 90 minutes per conversation, CRM sync for 1 user; Business $30 or $19.99, unlimited meetings, 4 hours, CRM sync for 5 users; Enterprise custom with the Sales Notetaker, custom CRM, live coaching. 25 languages",
-   "status": "supported",
-   "evidence": "https://otter.ai/pricing, read December 31, 2026"
-  },
-  {
-   "id": "read",
-   "claim": "Read AI: Free 5 meeting transcripts a month, up to 1 hour; Pro $15 yearly or $19.75 monthly, unlimited transcripts, HubSpot and Salesforce, 4 hours; Enterprise $22.50 or $29.75 with audio and video playback; Enterprise+ $29.75 or $39.75, 5+ licenses; coaching on talk speed and filler words; search across meetings, email and messages",
-   "status": "supported",
-   "evidence": "https://www.read.ai/plans-pricing, read December 31, 2026"
-  },
-  {
-   "id": "fellow",
-   "claim": "Fellow: Free 5 AI notes lifetime per user, up to 5 seats; Team $7 yearly or $11 monthly, 10 notes a month, max 20 seats; Business $15 or $23, unlimited, HubSpot and Salesforce, max 50 seats; Enterprise $25 yearly from 10 users with AI-powered CRM field updates, HIPAA. Bot-free desktop, agendas, consent page",
-   "status": "supported",
-   "evidence": "https://fellow.ai/pricing, read December 31, 2026"
-  },
-  {
-   "id": "consent",
-   "claim": "US federal law lets a person on a call record it, or record with one party's consent, unless it's for a crime; California Penal Code 632 needs the consent of all parties to a confidential communication",
-   "status": "supported",
-   "evidence": "https://www.law.cornell.edu/uscode/text/18/2511 and https://california.public.law/codes/penal_code_section_632, read December 31, 2026"
-  },
-  {
-   "id": "avoma-sum",
-   "claim": "Avoma Startup with both add-ons is $77 a seat a month billed yearly",
-   "status": "math",
-   "evidence": "19 + 29 + 29 = 77"
-  },
-  {
-   "id": "time",
-   "claim": "Six calls a week at 15 minutes each is an hour and a half; at 5 minutes each it's 30 minutes, so an hour is saved",
-   "status": "example",
-   "evidence": "Worded as 'say': 6 x 15 = 90 minutes, 6 x 5 = 30 minutes"
-  },
-  {
-   "id": "quote16",
-   "claim": "A buyer who says the budget meeting is on the 16th",
-   "status": "example",
-   "evidence": "Worded as 'if the buyer said'"
-  },
-  {
-   "id": "sybill",
-   "claim": "Sybill: Free with 500 credits a week, unlimited recordings and transcripts, 20 AI summaries and briefs a month per team, follow-up emails, mobile app with in-person capture; Pro $30 a user a month billed yearly with 2,500 credits a week, unlimited summaries, summaries pushed to the CRM; Business $90 with CRM Autofill for 10 fields and a deal workspace; Enterprise custom with unlimited autofill and credits; invisible recorder; MEDDPICC summaries; summaries, briefs, follow-up emails and CRM Autofill use no credits, Ask Sybill threads do",
-   "status": "supported",
-   "evidence": "https://www.sybill.ai/pricing and https://www.sybill.ai/ (read December 31, 2026)"
-  },
-  {
-   "id": "grain",
-   "claim": "Grain: Free with unlimited meetings up to 45 minutes, unlimited AI notes and 30-day history; Pro $15 a month billed yearly for individuals, 4 hours, unlimited history; Business $29 a seat billed yearly, 2-seat minimum, HubSpot and Salesforce, AI coaching, topic trackers, talk time, free Lite seats; bot or bot-free desktop; capture rules; clips, playlists and highlight reels; Zapier; Claude and ChatGPT on every plan",
-   "status": "supported",
-   "evidence": "https://grain.com/pricing and https://grain.com/ (read December 31, 2026)"
-  },
-  {
-   "id": "circleback",
-   "claim": "Circleback: Free with 30-day history; Pro $15, Business $25 and Enterprise $35 a seat a month at the yearly rate; HubSpot, Salesforce, Attio and Notion automations and custom insights from Pro; 1 year of recording storage on Pro and 2 on Business; unlimited free viewers on Business; bot or bot-free desktop app; mobile and Apple Watch apps; 100+ languages",
-   "status": "supported",
-   "evidence": "https://circleback.ai/pricing and https://circleback.ai/ (read December 31, 2026)"
-  },
-  {
-   "id": "new-math",
-   "claim": "Grain Business starts at $58 a month for two seats; Sybill Business is three times the price of Pro",
-   "status": "math",
-   "evidence": "2 x $29 = $58; $90 / $30 = 3"
-  },
-  {
-   "id": "new-examples",
-   "claim": "A 40-second clip, call five and call one, a case study by Thursday",
-   "status": "example",
-   "evidence": "Invented examples to explain a feature"
-  },
-  {
-   "id": "count",
-   "claim": "The list covers 12 tools",
-   "status": "math",
-   "evidence": "12 numbered reviews and 12 rows in the tools table"
-  }
- ]
+  "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026; Sybill, Grain and Circleback pricing pages and home pages, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omni-price",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-notes",
+      "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-outreach",
+      "claim": "Omniscient runs email, text and LinkedIn steps in one workflow, emails go from your own mailboxes, follow-ups stop on a reply, meeting or unsubscribe, replies are sorted, LinkedIn steps go out automatically or wait in your To do; it finds leads with verified work emails; AI agents find leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-ask",
+      "claim": "Ask Otto answers questions about any customer or deal and shows the email or call the answer came from; call notes and briefs use no AI credits; CRM with pipeline board, imports from HubSpot, Salesforce, Attio, Pipedrive or a file; Claude and ChatGPT access through MCP",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-limits",
+      "claim": "Omniscient has no recorder, no phone dialer and no call scoring",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md, read December 31, 2026"
+    },
+    {
+      "id": "omni-shots",
+      "claim": "Product screenshots: Lumen Health growing from 120 to 200 seats, 80 more seats, board on the 16th, $36,000 and $48,000; Brightline Freight, $96,000, Chicago 40 drivers, close date Dec 18 and Dec 22, security answers by Friday; a workflow that waits 3 days",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md; screenshots in assets/blog/product viewed December 31, 2026, read December 31, 2026"
+    },
+    {
+      "id": "fathom",
+      "claim": "Fathom: Free with unlimited recordings and transcriptions; Premium $20 monthly or $16 yearly; Team $19 or $15 per user, 2-user minimum; Business $34 or $25, 2-user minimum, unlimited CRM connected users, CRM field sync, Deal View, coaching metrics and AI scorecards; Enterprise $35 billed yearly. CRM sync on Free, Premium and Team is for up to 3 users per domain. 90-day guarantee. Business free through your contract when switching from Gong. SOC 2 Type II, GDPR, HIPAA.",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing, read December 31, 2026"
+    },
+    {
+      "id": "fathom-bot",
+      "claim": "Fathom's bot-free capture offers video, audio and transcript, or transcript only; bot-free is in beta on Mac",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/features/bot-free-capture and https://www.fathom.ai/pricing, read December 31, 2026"
+    },
+    {
+      "id": "fireflies",
+      "claim": "Fireflies prices per seat: Free $0 (400 minutes storage a team, 20 AI credits, limited summaries), Pro $18 monthly or $10 yearly (8,000 minutes storage, unlimited transcription and summaries), Business $29 or $19 (unlimited storage, 30 credits, conversation intelligence, team analytics), Enterprise $39 yearly only (50 credits, SSO, HIPAA). Recording limit 2 hours on Free and Pro, 3 on Business, 4 on Enterprise. 240+ apps, 25+ CRMs, 100+ languages (others than English in beta). Botless on Google Meet through Chrome extension, desktop app. AI skills use credits.",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing and https://fireflies.ai/conversation-intelligence, read December 31, 2026"
+    },
+    {
+      "id": "granola",
+      "claim": "Granola: Basic $0 with 30-day history; Business $14 a user a month billed monthly with unlimited history, HubSpot, Attio, Pipedrive, Salesforce; Enterprise from $35. No bot, uses device audio, audio deleted after transcription; macOS, Windows, iOS, Android",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing and https://www.granola.ai/, read December 31, 2026"
+    },
+    {
+      "id": "tldv",
+      "claim": "tl;dv: Free with unlimited recordings and transcripts in 100+ languages, AI notes for 10 meetings, up to 3 months retention; Pro $18 a seat billed yearly with unlimited AI notes and 5,000+ integrations; Business $29 billed yearly with multi-meeting insights and playbook monitoring; Enterprise custom. 3-hour recordings. Data stored in Germany; consent mode asks everyone and records nothing if anyone declines; SOC 2 Type II",
+      "status": "supported",
+      "evidence": "https://tldv.io/app/pricing/ and https://tldv.io/, read December 31, 2026"
+    },
+    {
+      "id": "avoma",
+      "claim": "Avoma: Startup $29 monthly or $19 yearly per recorder seat (up to 25 seats), Organization $39 or $29 (up to 100), Enterprise $39 yearly (min 10 seats). Add-ons per seat: Conversation Intelligence $35 or $29, Revenue Intelligence $35 or $29, Lead Router $25 or $19. View-only seats free. 14-day trial, no card. 70+ languages. Salesforce, HubSpot, Zoho, Pipedrive, Copper; Zoom, Teams, Meet, Webex, GoToMeeting; dialers Aircall, Dialpad, RingCentral, Zoom Phone; bot or botless",
+      "status": "supported",
+      "evidence": "https://www.avoma.com/pricing , https://www.avoma.com/conversation-intelligence and https://www.avoma.com/revenue-intelligence, read December 31, 2026"
+    },
+    {
+      "id": "otter",
+      "claim": "Otter: Basic free, 300 minutes a month, 30 minutes per conversation, 25 most recent conversations, 3 lifetime imports; Pro $16.99 monthly or $8.33 yearly, 1,200 minutes, 90 minutes per conversation, CRM sync for 1 user; Business $30 or $19.99, unlimited meetings, 4 hours, CRM sync for 5 users; Enterprise custom with the Sales Notetaker, custom CRM, live coaching. 25 languages",
+      "status": "supported",
+      "evidence": "https://otter.ai/pricing, read December 31, 2026"
+    },
+    {
+      "id": "read",
+      "claim": "Read AI: Free 5 meeting transcripts a month, up to 1 hour; Pro $15 yearly or $19.75 monthly, unlimited transcripts, HubSpot and Salesforce, 4 hours; Enterprise $22.50 or $29.75 with audio and video playback; Enterprise+ $29.75 or $39.75, 5+ licenses; coaching on talk speed and filler words; search across meetings, email and messages",
+      "status": "supported",
+      "evidence": "https://www.read.ai/plans-pricing, read December 31, 2026"
+    },
+    {
+      "id": "fellow",
+      "claim": "Fellow: Free 5 AI notes lifetime per user, up to 5 seats; Team $7 yearly or $11 monthly, 10 notes a month, max 20 seats; Business $15 or $23, unlimited, HubSpot and Salesforce, max 50 seats; Enterprise $25 yearly from 10 users with AI-powered CRM field updates, HIPAA. Bot-free desktop, agendas, consent page",
+      "status": "supported",
+      "evidence": "https://fellow.ai/pricing, read December 31, 2026"
+    },
+    {
+      "id": "consent",
+      "claim": "US federal law lets a person on a call record it, or record with one party's consent, unless it's for a crime; California Penal Code 632 needs the consent of all parties to a confidential communication",
+      "status": "supported",
+      "evidence": "https://www.law.cornell.edu/uscode/text/18/2511 and https://california.public.law/codes/penal_code_section_632, read December 31, 2026"
+    },
+    {
+      "id": "avoma-sum",
+      "claim": "Avoma Startup with both add-ons is $77 a seat a month billed yearly",
+      "status": "math",
+      "evidence": "19 + 29 + 29 = 77"
+    },
+    {
+      "id": "time",
+      "claim": "Six calls a week at 15 minutes each is an hour and a half; at 5 minutes each it's 30 minutes, so an hour is saved",
+      "status": "example",
+      "evidence": "Worded as 'say': 6 x 15 = 90 minutes, 6 x 5 = 30 minutes"
+    },
+    {
+      "id": "quote16",
+      "claim": "A buyer who says the budget meeting is on the 16th",
+      "status": "example",
+      "evidence": "Worded as 'if the buyer said'"
+    },
+    {
+      "id": "sybill",
+      "claim": "Sybill: Free with 500 credits a week, unlimited recordings and transcripts, 20 AI summaries and briefs a month per team, follow-up emails, mobile app with in-person capture; Pro $30 a user a month billed yearly with 2,500 credits a week, unlimited summaries, summaries pushed to the CRM; Business $90 with CRM Autofill for 10 fields and a deal workspace; Enterprise custom with unlimited autofill and credits; invisible recorder; MEDDPICC summaries; summaries, briefs, follow-up emails and CRM Autofill use no credits, Ask Sybill threads do",
+      "status": "supported",
+      "evidence": "https://www.sybill.ai/pricing and https://www.sybill.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "grain",
+      "claim": "Grain: Free with unlimited meetings up to 45 minutes, unlimited AI notes and 30-day history; Pro $15 a month billed yearly for individuals, 4 hours, unlimited history; Business $29 a seat billed yearly, 2-seat minimum, HubSpot and Salesforce, AI coaching, topic trackers, talk time, free Lite seats; bot or bot-free desktop; capture rules; clips, playlists and highlight reels; Zapier; Claude and ChatGPT on every plan",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing and https://grain.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "circleback",
+      "claim": "Circleback: Free with 30-day history; Pro $15, Business $25 and Enterprise $35 a seat a month at the yearly rate; HubSpot, Salesforce, Attio and Notion automations and custom insights from Pro; 1 year of recording storage on Pro and 2 on Business; unlimited free viewers on Business; bot or bot-free desktop app; mobile and Apple Watch apps; 100+ languages",
+      "status": "supported",
+      "evidence": "https://circleback.ai/pricing and https://circleback.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Grain Business starts at $58 a month for two seats; Sybill Business is three times the price of Pro",
+      "status": "math",
+      "evidence": "2 x $29 = $58; $90 / $30 = 3"
+    },
+    {
+      "id": "new-examples",
+      "claim": "A 40-second clip, call five and call one, a case study by Thursday",
+      "status": "example",
+      "evidence": "Invented examples to explain a feature"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews and 12 rows in the tools table"
+    },
+    {
+      "id": "fathom-superhuman",
+      "claim": "Fathom became part of Superhuman on September 14, 2026; same app and login",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/superhuman (read December 31, 2026)"
+    }
+  ]
 }

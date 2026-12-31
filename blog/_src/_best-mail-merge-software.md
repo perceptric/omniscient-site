@@ -1,21 +1,21 @@
 ---
-title: "8 Best Mail Merge Software Tools in 2027"
+title: "11 Best Mail Merge Software Tools in 2027"
 slug: best-mail-merge-software
 target_keyword: "mail merge software"
-meta_description: "Compare 8 mail merge tools for Gmail, Outlook and your CRM. See how many people you can write to in a day, what's free and how to avoid "Hi FirstName"."
+meta_description: "Compare 11 mail merge tools for Gmail, Outlook and your CRM. See how many people you can write to in a day, what's free and how to avoid "Hi FirstName"."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 mail merge tools for Gmail, Outlook and your CRM: how many people you can write to, what's free, and which ones follow up for you."
+updated: 2026-12-31
+summary: "11 mail merge tools for Gmail, Outlook and your CRM: how many people you can write to, what's free, and which ones follow up for you."
 ---
 
-# 8 Best Mail Merge Software Tools in 2027
+# 11 Best Mail Merge Software Tools in 2027
 
 Mail merge lets you write one email and send a personal copy to everyone on a list. The software fills in each person's name and any other details you choose, and nobody sees who else received it.
 
 You may already have a tool that does this, since Gmail and Microsoft 365 both include one on some plans. Others go further, with open tracking, polls or follow-ups that continue until someone replies.
 
-This guide reviews 8 mail merge tools, with their main features, sending limits, pros and cons, and prices. The examples use a garden center writing to 200 customers, so you can compare how each tool would handle the same job. After the reviews, there's a short checklist to help you avoid mistakes such as an email that opens with "Hi FirstName".
+This guide reviews 11 mail merge tools, with their main features, sending limits, pros and cons, and prices. The examples use a garden center writing to 200 customers, so you can compare how each tool would handle the same job. After the reviews, there's a short checklist to help you avoid mistakes such as an email that opens with "Hi FirstName".
 
 ## What to look for in mail merge software
 
@@ -43,18 +43,21 @@ Then check these points:
 - **An unsubscribe option:** If you're writing to a large list, people need a simple way to stop hearing from you.
 - **How you pay:** Some tools charge per person on your team, and others by how many people you write to.
 
-## 8 best mail merge software tools in 2027
+## 11 best mail merge software tools in 2027
 
-Here's how the 8 tools compare on inboxes and follow-ups:
+Here's how the 11 tools compare on inboxes and follow-ups:
 
 ```tools
 Tool | Domain | Works with | Follows up? | Best for
 Gmail | gmail.com | Gmail | Not listed | [One message to a few hundred people](https://support.google.com/mail/answer/12921167)
 Word and Outlook | microsoft.com | Outlook | Not listed | [Letters, labels and envelopes](https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes)
 Omniscient | tryomniscient.com | Gmail and Outlook | Yes | [Sales emails](/pricing/)
+Mailmeteor | mailmeteor.com | Gmail and Outlook | On Premium | [A low-cost merge](https://mailmeteor.com/pricing)
+YAMM | yamm.com | Gmail | You start them | [Lists in Google Sheets](https://yamm.com/pricing/)
 Streak | streak.com | Gmail | Yes | [Seeing who opened it](https://www.streak.com/pricing)
+GMass | gmass.co | Gmail | On Premium | [Large sends from Gmail](https://www.gmass.co/pricing)
 Mixmax | mixmax.com | Gmail | Yes | [Polls and picking a date](https://www.mixmax.com/pricing)
-Brevo | brevo.com | Its own servers | With automation, on Standard | [Newsletters](https://www.brevo.com/pricing/)
+Brevo | brevo.com | Its own servers | With automation | [Newsletters](https://www.brevo.com/pricing/)
 folk | folk.app | Gmail and Outlook | On Premium | [People you already know](https://www.folk.app/pricing)
 Nimble | nimble.com | Outlook and Gmail | Yes | [Outlook users](https://www.nimble.com/pricing/)
 ```
@@ -92,7 +95,7 @@ Here are Gmail's main features for mail merge:
 - **No scheduling:** It doesn't work with "schedule send", so you have to send it yourself at the right time.
 - **No follow-ups listed:** Google's guide doesn't mention any automatic second email.
 
-Gmail is the best place to start if your Workspace plan includes it, and it would suit the 200-customer announcement well. Three users on Business Standard pay $42 a month on a yearly plan. If you need to see who opened the email or send reminders, choose Streak or Mixmax.
+Gmail is the best place to start if your Workspace plan includes it, and it would suit the 200-customer announcement well. Three users on Business Standard pay $42 a month on a yearly plan. If you need to see who opened the email or send reminders, choose Mailmeteor, Streak or Mixmax.
 
 ### 2. Word and Outlook
 
@@ -126,7 +129,7 @@ Here are the main features of Word's mail merge:
 - **Desktop app only:** Word for the web can't run a mail merge.
 - **Depends on classic Outlook:** Teams that have moved to the new Outlook lose personalized emails.
 
-Use Word for anything you plan to print, especially if you already have Microsoft 365. For email, most of the other tools here take fewer steps and show you more about who responded. Outlook users who send often should look at Nimble.
+Use Word for anything you plan to print, especially if you already have Microsoft 365. For email, most of the other tools here take fewer steps and show you more about who responded. Outlook users who send often should look at Mailmeteor or Nimble.
 
 ### 3. Omniscient
 
@@ -184,7 +187,78 @@ Omniscient is worth it if your emails are meant to win new business customers an
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mail-merge-software&start=crm
 ```
 
-### 4. Streak
+### 4. Mailmeteor
+
+- **Best for:** A low-cost mail merge in either Gmail or Outlook
+- **Pricing:** Free for 50 emails a day, then Starter is $4.49 per user a month billed yearly, or $5.99 billed monthly
+
+Mailmeteor is a mail merge tool that sends personalized emails from your own Gmail or Outlook account. You can run it from a web dashboard, a Gmail extension, Google Sheets, Google Docs or Excel, so you start from wherever your list already is.
+
+You put your contacts in a sheet, write the email and add a placeholder for each detail. Placeholders work in the subject line too, so the garden center could send "Marta, your climbing rose" where Gmail's own merge would need the same subject for everyone.
+
+Autopilot spreads a mailing over several hours or days. You choose how many emails go out each day and the gap between them, which protects a mailbox that doesn't usually send much.
+
+Here are Mailmeteor's main features:
+
+- **Merge tags:** in the subject, body, CC and BCC, with personal attachments
+- **Open and click tracking:** on every plan
+- **Schedule send:** on every plan
+- **Unsubscribe link:** on every plan
+- **Autopilot and email address checks:** from Starter, with 250 emails a day
+- **Follow-ups if there's no reply:** from Premium, with 1,000 emails a day
+- **Several senders:** 5 mailboxes per user on Premium and 10 on Professional
+- **Shared templates and Zapier:** on Professional
+
+**Pros**
+
+- **Works for Outlook users:** Most small mail merge add-ons only support Gmail.
+- **The lowest paid price here for a mail merge:** Starter costs $53.99 for a whole year.
+- **Free scheduling:** You can pick the sending time without paying.
+
+**Cons**
+
+- **Follow-ups cost more:** They start on Premium, at $13.49 per user a month billed yearly.
+- **Three campaigns on the free plan:** It's also limited to 500 emails a month.
+- **No place to track deals:** You'd need a CRM once replies turn into sales.
+
+Mailmeteor suits a small business that sends invitations, reminders and news to a few hundred people. The garden center could reach its 200 customers in one day on Starter, or in four days for free. If you want to manage sales from the same inbox, look at Streak or Nimble.
+
+### 5. YAMM
+
+- **Best for:** People who keep their lists in Google Sheets
+- **Pricing:** Free for 20 people a day, then $72 a year with a gmail.com address or $144 a year with Google Workspace
+
+YAMM, short for Yet Another Mail Merge, is an add-on for Google Sheets that sends personalized emails through Gmail. You write a draft in Gmail, open your sheet and press send. The sheet then fills in a status for each row, such as opened, clicked, replied or bounced.
+
+That makes the next step easy. You can filter the sheet to the people who haven't answered and send only them a second email, which arrives in the same thread as the first.
+
+You start each follow-up yourself. If you'd like the second email to go out without you, choose Mailmeteor Premium or GMass Premium.
+
+Here are YAMM's main features:
+
+- **Daily limit:** 20 people on Free, 400 with a paid gmail.com account and up to 1,500 with Workspace
+- **Tracking in your sheet:** opens, clicks, replies, bounces and unsubscribes, on every plan
+- **Personal attachments:** a different file for each person, on every plan
+- **Follow-ups:** sent to a filtered part of your list, on every plan
+- **Scheduling:** on paid plans
+- **Google Forms emails:** a confirmation goes out when someone fills in your form
+- **Claude and ChatGPT:** ask either one to send your merge, on every plan
+
+**Pros**
+
+- **Results sit beside the names:** There's no separate report to open.
+- **Merge for a free Gmail address:** Google's built-in version needs a paid plan, and YAMM doesn't.
+- **No YAMM logo on your emails:** That includes the free plan.
+
+**Cons**
+
+- **Small free limit:** At 20 people a day, a list of 200 takes ten days.
+- **Yearly billing only:** You can't pay for the one month when you need it.
+- **Google only:** It has no version for Outlook or Excel.
+
+YAMM is a good match for schools, clubs and small teams that already organize everything in Google Sheets. Three Workspace users pay $432 a year. If you send one mailing a year, Mailmeteor's monthly plan would cost less.
+
+### 6. Streak
 
 - **Best for:** Gmail users who want to see opens and clicks
 - **Pricing:** Free for 50 emails a day, then Pro is $49 per user a month, billed yearly
@@ -217,9 +291,44 @@ Here are Streak's main features:
 - **Large step to paid:** The first paid plan is $49, with nothing between that and free.
 - **Connections need Pro+:** Zapier and Slack start at $69 per user a month, billed yearly.
 
-Streak is the best free option here for a small list. Pro makes sense once you also want to track customers in Gmail, and three users would pay $147 a month, billed yearly. If you only need more sends a day, Gmail's own mail merge costs much less.
+Streak's free plan works well for a small list, especially if you may want a CRM later. Pro makes sense once you also want to track customers in Gmail, and three users would pay $147 a month, billed yearly. If you only need more sends a day, Gmail's own mail merge, Mailmeteor and YAMM all cost much less.
 
-### 5. Mixmax
+### 7. GMass
+
+- **Best for:** Large sends from Gmail, with follow-ups that run by themselves
+- **Pricing:** Standard is $249 a year or $29.95 a month. Premium, with follow-ups, is $349 a year or $39.95 a month
+
+GMass is a Chrome extension that adds mass email to Gmail. A second send button appears beside the normal one. You write the email as usual, connect a Google Sheet, choose your settings and press it.
+
+Its automatic follow-ups continue until a person replies, with as many steps as you want. You can also set conditions, so the email changes depending on what's in your sheet. A customer who bought roses would read a different paragraph from one who bought herbs.
+
+GMass doesn't put its own cap on emails, though Google's daily limit still applies to your account. For bigger lists, it can pass the extra to a separate mail server. Only use that for people who asked to hear from you.
+
+Here are GMass's main features:
+
+- **Mail merge from Google Sheets:** with personal details and conditions, on every plan
+- **Unlimited contacts and campaigns:** on every plan
+- **Email address checks:** find bad addresses before you send, on every plan
+- **Spam Solver:** shows whether a test email reaches the inbox, on every plan
+- **Automatic follow-ups:** from Premium
+- **A/B testing and Zapier:** from Premium
+- **Sending from several mailboxes in turn:** on Professional, at $599 a year
+
+**Pros**
+
+- **Any length of follow-up:** You aren't held to two or three steps.
+- **Address checks at no extra cost:** Fewer emails bounce, which protects your mailbox.
+- **Late fixes are possible:** If you edit your sheet just before a scheduled send, GMass uses the new details.
+
+**Cons**
+
+- **Many settings at once:** GMass says itself that it may feel like too much if you prefer step-by-step guidance.
+- **Follow-ups aren't on Standard:** You need Premium for the feature most people want.
+- **Short trial:** You get 7 days, with up to 50 emails a day.
+
+GMass is worth it for one person who sends big mailings from Gmail every week. On the yearly plan, Premium comes to about $29 a month. For a yearly announcement to 200 customers, Gmail, Mailmeteor or YAMM is easier to learn and costs less.
+
+### 8. Mixmax
 
 - **Best for:** Emails that ask people to choose or book something
 - **Pricing:** Free for 50 people a month, then from $29 per user a month, billed yearly
@@ -256,7 +365,7 @@ Here are Mixmax's main features:
 
 Choose Mixmax if your emails usually end with a question or a meeting request. One person writing to 100 people a month pays $29, billed yearly. For announcements that don't need an answer, Gmail or Brevo is better value.
 
-### 6. Brevo
+### 9. Brevo
 
 - **Best for:** Newsletters and long lists
 - **Pricing:** Free, then Starter is from $9 a month
@@ -265,7 +374,7 @@ Brevo is an email marketing service. It sends from its own servers, so it can ha
 
 You design emails with a drag and drop editor and can still include each person's name. The result looks like a newsletter, which suits news and offers better than a personal note.
 
-Standard adds automation, such as a welcome email when somebody joins your list.
+Automation can send a welcome email when somebody joins your list.
 
 Here are Brevo's main features:
 
@@ -275,7 +384,7 @@ Here are Brevo's main features:
 - **Templates and AI writing:** for subject lines and copy, from Starter
 - **Groups:** sort your contacts by where they live, what they clicked, and more
 - **Signup forms:** let people join your list from your website
-- **Automation:** emails that send themselves, from Standard
+- **Automation:** emails that send themselves, [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, unlimited from Standard
 - **A/B testing:** try two subject lines and see which wins, from Standard
 - **Text messages:** available for an extra cost
 
@@ -289,11 +398,11 @@ Here are Brevo's main features:
 
 - **Less personal:** Designed emails read as marketing, so fewer people may reply.
 - **Logo removal costs extra:** On Starter, you pay more to take Brevo's logo off.
-- **Automation needs Standard:** That starts at $18 a month.
+- **Automation has a limit:** Past 2,000 contacts, you'll need Standard, from $18 a month.
 
-Brevo is the best choice here once your list passes about a thousand people. A small business can start on the $9 plan and move up for automation. For a note to 40 regular customers, your normal inbox will feel more personal.
+Brevo is the best choice here once your list passes about a thousand people. A small business can start on the $9 plan, which includes automation for up to 2,000 contacts. For a note to 40 regular customers, your normal inbox will feel more personal.
 
-### 7. folk
+### 10. folk
 
 - **Best for:** Writing to people you know
 - **Pricing:** Standard is $24 per user a month, billed yearly
@@ -327,7 +436,7 @@ Here are folk's main features:
 
 folk is a good fit if you write to the same groups regularly and want to remember each relationship. Three users on Standard pay $72 a month, billed yearly. For a single mailing, Gmail's built-in tool is simpler.
 
-### 8. Nimble
+### 11. Nimble
 
 - **Best for:** Outlook users who want tracking and follow-ups
 - **Pricing:** $29.90 per user a month, billed yearly
@@ -404,7 +513,9 @@ Write to people who'd expect to hear from you, and always include a way to unsub
 
 ## Which mail merge software is best?
 
-For a single email to people you know, use Gmail if your plan includes mail merge. Word is the right choice for printed mail. Streak is the best free tool for tracking opens, and Brevo is the one to pick when your list runs into the thousands.
+For a single email to people you know, use Gmail if your plan includes mail merge. Word is the right choice for printed mail. If your plan doesn't include Gmail's merge, Mailmeteor is a low-cost way to get one, and YAMM suits lists that live in Google Sheets.
+
+Streak and Mailmeteor both track opens for free. GMass is built for large sends with follow-ups, and Brevo is the one to pick when your list runs into the thousands.
 
 If you're writing to win new business customers, [Omniscient's outreach](/product/outreach/) is free to try for 14 days without a card.
 
@@ -420,7 +531,7 @@ Good luck with your next mailing. We hope plenty of people write back.
 Q: What is mail merge software?
 A: It's a tool that takes one message and a list of people, fills in each person's details, and sends everybody their own copy.
 Q: Is there a free mail merge tool?
-A: Yes. Streak sends up to 50 emails a day for free in Gmail, and Mixmax is free for 50 people a month. If you already pay for Microsoft 365 or the right Google Workspace plan, you have one there too.
+A: Yes. Streak and Mailmeteor each send up to 50 emails a day for free, YAMM reaches 20 people a day, and Mixmax is free for 50 people a month. If you already pay for Microsoft 365 or the right Google Workspace plan, you have one there too.
 Q: Does Gmail have mail merge?
 A: Yes, if you're on a plan such as Business Standard, Business Plus or Workspace Individual. Start a new email, click the mail merge icon next to the "To:" line and add a Google Sheet. You can write to up to 1,500 people a day.
 Q: What's the difference between mail merge and email marketing?

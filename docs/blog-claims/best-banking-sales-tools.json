@@ -1,0 +1,150 @@
+{
+  "evidence_scope": "Vendor pages, fdic.gov, sba.gov, law.cornell.edu, tryomniscient.com/pricing and the shared fact sheets",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "screens",
+      "claim": "Names, amounts, dates and counts described in the picture text come from the sample workspace shown in the screenshots, such as 48 leads and a change to 48,000",
+      "status": "example",
+      "evidence": "The screenshots in assets/blog/product, looked at December 31, 2026"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 a year or $159.99 monthly; more than 50 filters; 50 InMails a month; job change alerts; CRM connection on Advanced Plus; no email addresses or phone numbers",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (shared fact sheets, read December 31, 2026)"
+    },
+    {
+      "id": "relpro",
+      "claim": "RelPro: Professional, Premium and Custom, priced by number of users through a demo; 7+ million (7 million) US companies, 150+ million (150 million) decision makers, 25+ (25) sources; UCC filings, PPP/SBA loans, CRE title and mortgages, intent and wealth insights on Premium; CRM integration, Vertical IQ and IBISWorld integration on Custom; map feature",
+      "status": "supported",
+      "evidence": "https://www.relpro.com/pricing, https://www.relpro.com/ and https://www.relpro.com/customers/commercial-business-banking"
+    },
+    {
+      "id": "ibisworld",
+      "claim": "IBISWorld: industry research on thousands of industries, five-year forecasts, financial ratios, call-ready insights, API, integrations with Claude and ChatGPT, analyst verified; tour on the site; no price shown",
+      "status": "supported",
+      "evidence": "https://www.ibisworld.com/ and https://www.ibisworld.com/solutions/commercial-banking/"
+    },
+    {
+      "id": "360view",
+      "claim": "360 View CRM by Abrigo: for community banks and credit unions; more than 15 cores including FIS, Fiserv and Jack Henry; priced by asset size; referral tracking with automatic close-out; Outlook sync; incidents; more than 150 standard reports; three to six months to implement; administrator and committee recommended; training included",
+      "status": "supported",
+      "evidence": "https://www.abrigo.com/software/banking-crm/360-view/ (opened today) and https://www.abrigo.com/software/banking-crm/ (facts-best-crm-for-banks)"
+    },
+    {
+      "id": "fiworks",
+      "claim": "FI Works: customer data platform for community banks and credit unions; any core system, daily; fuzzy matching; questions in plain English; predictions; campaigns and onboarding; setup in as little as 8 weeks; request a demo",
+      "status": "supported",
+      "evidence": "https://www.fiworks.com/ and https://www.fiworks.com/data-platform-for-banks-and-credit-unions"
+    },
+    {
+      "id": "q2",
+      "claim": "Q2 Relationship Insights: commercial credit pricing, treasury and deposit pricing, Q2 Assistant, tracking of promised deposits and fees, Market Insights, Small Business Package with rate sheets; login at precisionlender.com; schedule a demo",
+      "status": "supported",
+      "evidence": "https://www.q2.com/products/relationship-insights/commercial-credit-pricing, /treasury-and-deposit-pricing, /market-insights and /small-business-package"
+    },
+    {
+      "id": "bakerhill",
+      "claim": "Baker Hill: commercial, small business and consumer loan origination; guided pre-filled applications, automated decisions, document AI, anti-fraud, BKR assistant; 40+ (40) years",
+      "status": "supported",
+      "evidence": "https://bakerhill.com/ and https://bakerhill.com/digital_smb"
+    },
+    {
+      "id": "totalexpert",
+      "claim": "Total Expert: engagement platform for banks, credit unions and mortgage lenders; Journeys, Customer IQ signals, consent records, SMS, lead routing, co-marketing, AI Sales Assistant; no price",
+      "status": "supported",
+      "evidence": "https://www.totalexpert.com/industry/banking, /products/sales-productivity and /products/customer-iq (facts-best-crm-for-banks, read December 31, 2026)"
+    },
+    {
+      "id": "monitorbase",
+      "claim": "MonitorBase: part of MMI; listing, credit score, refinance, equity and inquiry alerts; SoftPull prequalification that doesn't affect the score; price after a demo",
+      "status": "supported",
+      "evidence": "https://www.monitorbase.com/ and https://www.monitorbase.com/pricing"
+    },
+    {
+      "id": "trigger",
+      "claim": "A credit agency may not furnish a consumer report because of another party's residential mortgage request unless it's a firm offer and the recipient has the consumer's authorization, holds or services the current mortgage, or is a bank or credit union with a current account",
+      "status": "supported",
+      "evidence": "https://www.law.cornell.edu/uscode/text/15/1681b (subsection (c)(4))"
+    },
+    {
+      "id": "coconut",
+      "claim": "Coconut Software: booking online, from Google Search or with staff; branch, phone or video; matching by expertise and language; SMS and email reminders; lobby and workforce management; Salesforce, Outlook, Q2, Alkami",
+      "status": "supported",
+      "evidence": "https://www.coconutsoftware.com/appointment-scheduling/, https://www.coconutsoftware.com/ and https://www.coconutsoftware.com/integrations-and-partnerships/"
+    },
+    {
+      "id": "fdic",
+      "claim": "FDIC BankFind Suite, Summary of Deposits: annual survey, as reported by institutions; summary tables, market share reports, branch office deposits, custom downloads; API",
+      "status": "supported",
+      "evidence": "https://banks.data.fdic.gov/bankfind-suite/SOD and https://api.fdic.gov/banks/docs/"
+    },
+    {
+      "id": "sba",
+      "claim": "SBA's 7(a) and 504 lender report summarizes loan approvals by state and lender",
+      "status": "supported",
+      "evidence": "https://www.sba.gov/partners/lenders/7a-loan-program (opens the SBA lenders page)"
+    },
+    {
+      "id": "relationship",
+      "claim": "A $900,000 loan at 2.5%, $300,000 in deposits at 2% and $250 a month of treasury services bring $22,500 + $6,000 + $3,000 = $31,500, of which $9,000 isn't the loan",
+      "status": "math",
+      "evidence": "900000 x 0.025; 300000 x 0.02; 250 x 12; sum 31,500"
+    },
+    {
+      "id": "team5",
+      "claim": "Five bankers cost $295 a month on Omniscient",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "snround",
+      "claim": "Sales Navigator Core is about $90 a month billed yearly",
+      "status": "math",
+      "evidence": "$1,079.88 / 12 = $89.99"
+    },
+    {
+      "id": "examples",
+      "claim": "Example amounts and habits: $60,000 truck loan, 20 to 100 employees, 40 trucks, 60 companies, eight a week, 50 clients and 50 prospects, 800 past clients, ten loans a year, 20 minutes",
+      "status": "example",
+      "evidence": "Advice worded with if, could or might"
+    }
+  ]
+}

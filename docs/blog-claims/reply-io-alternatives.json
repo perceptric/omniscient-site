@@ -109,6 +109,78 @@
       "claim": "Three reps, 600 new people a month; report with 4,200 emails, 38 replies, 9 meetings, 900 calls, 21 replies, 11 meetings, 1,100 LinkedIn steps, 9 replies, 2 meetings; test with 60 people over 10 days; 80 open tasks and time for 30; 50 calls a day; 12 reps; 20 or more reps",
       "status": "example",
       "evidence": "Sample team"
+    },
+    {
+      "id": "count",
+      "claim": "The guide covers 12 alternatives",
+      "status": "math",
+      "evidence": "12 numbered reviews"
+    },
+    {
+      "id": "quickmail",
+      "claim": "QuickMail: Starter $49 with 1,000 contacts and 5,000 emails; Growth $99 with Zapier and API; unlimited senders, LinkedIn accounts and members; 14-day trial of every feature (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://quickmail.com/pricing"
+    },
+    {
+      "id": "quickmail-linkedin",
+      "claim": "QuickMail automates profile views, connection requests, messages, InMails and voice messages; replies on either channel stop both; 12 requests a day to start; company-wide stop; MCP (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://quickmail.com/email-linkedin-outreach and https://quickmail.com/"
+    },
+    {
+      "id": "quickmail-math",
+      "claim": "600 new people a month passes 1,000 in the second month",
+      "status": "math",
+      "evidence": "2 x 600 = 1,200"
+    },
+    {
+      "id": "saleshandy",
+      "claim": "Saleshandy: Starter $41 for 1 user; Pro $99 monthly or $76 yearly for 10 users with 4,000 credits; 1 credit an email, 6 a phone; 852M+ contacts; unlimited mailboxes (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/pricing"
+    },
+    {
+      "id": "saleshandy-channels",
+      "claim": "Saleshandy sends emails automatically; call and WhatsApp steps land in the task list. The pricing page also names LinkedIn (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/outreach and https://www.saleshandy.com/pricing"
+    },
+    {
+      "id": "saleshandy-dialer",
+      "claim": "Saleshandy Dialer from $23 a month billed yearly with 1,000 calling credits; numbers billed separately (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/dialer"
+    },
+    {
+      "id": "saleshandy-math",
+      "claim": "200 people with email and phone use 1,400 credits",
+      "status": "math",
+      "evidence": "200 x (1 + 6)"
+    },
+    {
+      "id": "mailshake",
+      "claim": "Mailshake Sales Engagement: $99 monthly or $85 yearly, unlimited users, 10 addresses, 5 phone numbers, free minutes to North American numbers, 2,500 data credits, no free trial (read in a browser December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://mailshake.com/pricing/"
+    },
+    {
+      "id": "mailshake-linkedin",
+      "claim": "Mailshake's LinkedIn automation isn't available yet; cadences mix social, email and call tasks (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://mailshake.com/linkedin-automation/ and https://mailshake.com/features/dialer/"
+    },
+    {
+      "id": "mailshake-math",
+      "claim": "A third of three Multichannel users",
+      "status": "math",
+      "evidence": "$99 / (3 x $99)"
+    },
+    {
+      "id": "saleshandy-852",
+      "claim": "Saleshandy lists 852M+ verified contacts, so more than 852 million people",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/pricing (read December 31, 2026)"
     }
   ]
 }

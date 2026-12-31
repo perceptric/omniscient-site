@@ -1,0 +1,174 @@
+{
+  "evidence_scope": "Vendor pricing and product pages listed below, law.cornell.edu (16 CFR 310), tryomniscient.com/pricing and the shared fact sheets",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "screens",
+      "claim": "Names, amounts, dates and counts described in the picture text come from the sample workspace shown in the screenshots, such as 48 leads and a change to 48,000",
+      "status": "example",
+      "evidence": "The screenshots in assets/blog/product, looked at December 31, 2026"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "team5",
+      "claim": "A team of 5 pays $295 on Omniscient",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Essentials $35, Growth $99, Scale $139 a user a month billed yearly; Power Dialer and workflows from Growth, Predictive Dialer on Scale; calls and texts billed on top; one plan for everyone; unlimited leads from Essentials; Call Assistant $50 a month plus $0.02 a minute; free move from HubSpot, Salesforce and Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing and https://help.close.com/account-management/plans-and-billing (docs/blog-prices.md, re-read December 26, 2026; pricing page opened again December 31, 2026)"
+    },
+    {
+      "id": "close-ratio",
+      "claim": "Growth is almost three times the price of Essentials",
+      "status": "math",
+      "evidence": "99 / 35 = 2.83"
+    },
+    {
+      "id": "vanillasoft",
+      "claim": "VanillaSoft: yearly bundles by quote, each with the first five seats, setup and support; Core has queue-based routing, preview and progressive dialer, email, SMS, recording and transcription; Advantage adds SmartCaller and scheduling; Enterprise adds API, SSO, compliance integrations; for teams of 5 or more agents in insurance, mortgage, fundraising and outsourced sales",
+      "status": "supported",
+      "evidence": "https://vanillasoft.com/pricing and https://vanillasoft.com/"
+    },
+    {
+      "id": "trellus",
+      "claim": "Trellus: Power $99.99 and Power + Parallel $149.99 a seat a month, bought online with no seat minimum; Business custom; parallel up to 5 lines; voicemail drop; 5 or 8 numbers with spam remediation; AI practice calls on Power + Parallel; coaching and analytics on Business; works with Google Sheets and CRMs",
+      "status": "supported",
+      "evidence": "https://www.trellus.ai/pricing and https://www.trellus.ai/"
+    },
+    {
+      "id": "orum",
+      "claim": "Orum: 9-seat minimum, price by request; parallel, power and click-to-call, unlimited dials on paid plans, enrichment, AI summaries, call library, Salesfloor rooms with live listen and chat included; AI coaching with roleplay and scorecards as an add-on; Salesforce, HubSpot, Outreach, Salesloft",
+      "status": "supported",
+      "evidence": "https://www.orum.com/pricing and https://www.orum.com/"
+    },
+    {
+      "id": "justcall",
+      "claim": "JustCall: Team $29, Pro $49, Pro Plus $89 a user a month billed annually, 2 licenses minimum; unlimited minutes in the region under fair use; unlimited AI transcription; 500 and 1,000 SMS segments; numbers in 70+ (70) countries; 100+ (100) integrations; power dialer and Salesforce CTI from Pro; call scoring and agent assist from Pro Plus; a separate Sales Suite with sales dialers",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/"
+    },
+    {
+      "id": "combo",
+      "claim": "Five seats of Omniscient and JustCall Pro cost $540 a month",
+      "status": "math",
+      "evidence": "5 x $59 + 5 x $49 = $295 + $245 = $540"
+    },
+    {
+      "id": "lusha",
+      "claim": "Lusha: Free 40 credits a month; Starter $37.45 a month billed yearly with 4,800 credits a year (400 a month), 5 buying intent topics; team management on Premium",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/"
+    },
+    {
+      "id": "lusha2",
+      "claim": "Lusha: an email uses 1 credit and a phone 5; CRM export 1 credit; confidence score and last-updated date; extension on every plan",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (facts-best-email-finder-tools, read December 31, 2026)"
+    },
+    {
+      "id": "lusha-math",
+      "claim": "40 credits is 8 phone numbers and 400 is up to 80; 50 mobile numbers on Omniscient use 500 contacts",
+      "status": "math",
+      "evidence": "40/5=8; 400/5=80; 50 x 10 = 500"
+    },
+    {
+      "id": "revenuehero",
+      "claim": "RevenueHero: Essentials $79 a month plus $25 a seat, Advanced $159 plus $35, billed yearly; no seat minimum; booking from forms, round robin, domain matching, backup reps, routing log; property matching and fuzzy matching on Advanced; handoff seats, spam prevention and enrichment as add-ons on Advanced; onboarding included",
+      "status": "supported",
+      "evidence": "https://www.revenuehero.io/pricing"
+    },
+    {
+      "id": "rh-math",
+      "claim": "Five reps on Essentials cost $204 a month",
+      "status": "math",
+      "evidence": "79 + 5 x 25 = 204"
+    },
+    {
+      "id": "supademo",
+      "claim": "Supademo: Free with 5 guided demos and 50 videos; Scale $38 a creator a month billed yearly or $50 monthly; Business $199 a month yearly with HTML editing; tracking links and analytics and Supademo AI from Scale; Chrome extension",
+      "status": "supported",
+      "evidence": "https://supademo.com/pricing"
+    },
+    {
+      "id": "avoma",
+      "claim": "Avoma: Startup $19 a recorder seat a month yearly or $29 monthly; Conversation Intelligence $29 yearly; free viewer seats; more than 70 languages; Salesforce, HubSpot, Zoho, Pipedrive, Copper; dialers Aircall, Dialpad, RingCentral; AI scoring and trackers",
+      "status": "supported",
+      "evidence": "https://www.avoma.com/pricing (facts-best-sales-tools-for-sales-managers, read December 31, 2026; page opened again today)"
+    },
+    {
+      "id": "avoma-math",
+      "claim": "About $48 a seat with coaching",
+      "status": "math",
+      "evidence": "19 + 29 = 48"
+    },
+    {
+      "id": "salesscreen",
+      "claim": "SalesScreen: Essentials with a 30-day trial, no card; Scale $30 a user a month for at least 10; Pro $45 for at least 15; unlimited TV screens; standard competitions on Scale, all types on Pro; 10 achievements on Essentials; reward shop; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.salesscreen.com/pricing"
+    },
+    {
+      "id": "tsr-abandon",
+      "claim": "A call is abandoned if the telemarketer doesn't connect it to a representative within two seconds of the person's completed greeting",
+      "status": "supported",
+      "evidence": "https://www.law.cornell.edu/cfr/text/16/310.4"
+    },
+    {
+      "id": "tsr-b2b",
+      "claim": "Calls to a business to sell goods or services are exempt from most of the rule, except sales of nondurable office or cleaning supplies",
+      "status": "supported",
+      "evidence": "https://www.law.cornell.edu/cfr/text/16/310.6"
+    },
+    {
+      "id": "block",
+      "claim": "Two hours at 3 minutes a call is 40 calls and 2 conversations at 1 in 20; at 2 minutes, 60 calls and 3; at 1 in 12, 5",
+      "status": "math",
+      "evidence": "120/3=40; 40/20=2; 120/2=60; 60/20=3; 60/12=5. Sample inputs, worded as a sample"
+    },
+    {
+      "id": "samples",
+      "claim": "Team sizes, list sizes, sample call opening and habits, such as 60 named accounts, 3,000 names, 500 people, eight reps, 20 and 80 calls a day, 50 to 60 people a block",
+      "status": "example",
+      "evidence": "Advice and sample amounts, worded as suggestions"
+    }
+  ]
+}

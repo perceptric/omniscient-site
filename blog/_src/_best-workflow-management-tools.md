@@ -1,35 +1,35 @@
 ---
-title: "8 Best Workflow Management Tools in 2027"
+title: "12 Best Workflow Management Tools in 2027"
 slug: best-workflow-management-tools
 target_keyword: "workflow management tools"
-meta_description: "Compare 8 workflow management tools that move work along by themselves. See what each one is good at, what it costs and the first workflow worth building."
+meta_description: "Compare 12 workflow management tools that move work along by themselves. See what each one is good at, what it costs and the first workflow worth building."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best workflow management tools, what each one automates, what it costs, and how to plan your first workflow."
+updated: 2026-12-31
+summary: "The 12 best workflow management tools, what each one automates, what it costs, and how to plan your first workflow."
 ---
 
-# 8 Best Workflow Management Tools in 2027
+# 12 Best Workflow Management Tools in 2027
 
 Most work gets delayed in the gap between two people. A customer signs on Monday, sales passes the news to a colleague who's on holiday, and by Thursday the customer is writing to ask what happens next.
 
 A workflow management tool closes that gap. You set the rule once, such as "when a deal is won, assign the setup and email the customer", and the software carries it out every time.
 
-The tools do this in quite different ways, so the right choice depends on where your work gets stuck. This guide covers what 8 of them automate, what they cost and who they suit. At the end, you'll find a short method for planning your first workflow.
+The tools do this in quite different ways, so the right choice depends on where your work gets stuck. This guide covers what 12 of them automate, what they cost and who they suit. At the end, you'll find a short method for planning your first workflow.
 
 ## Three kinds of workflow tool
 
 ```graphic
 kind: cards
 # Which kind do you need?
-team | A shared board | People do the work, and the board shows where it is. monday, Notion | [= Projects]
+team | A shared board or checklist | People do the work, and the tool shows where it is. monday, Notion, Asana, ClickUp, Process Street, Pipefy | [= Projects]
 gear | An app connector | It passes information between the apps you already use. Zapier, n8n, Slack | [= Integrations]
 person | A customer follow-up tool | It makes sure every lead and customer gets an answer. HubSpot, Kommo, Omniscient | [= Sales]
 ```
 
 To choose, look at your last few delays. If they happened between *people*, start with a board. If someone was copying data between *apps*, you need a connector. If a *customer* was waiting for you, look at the third group.
 
-## The 8 best workflow management tools
+## The 12 best workflow management tools
 
 ### 1. monday CRM
 
@@ -169,7 +169,48 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $295 a month, which is more than Kommo Advanced and less than HubSpot Professional. For general office workflows, pick one of the project tools here.
 
-### 4. Zapier
+### 4. Asana
+
+- **Best for:** Projects with deadlines that affect other people's work
+- **Pricing:** [Free for two people](https://asana.com/pricing), then Starter at $10.99 per user a month and Advanced at $24.99, billed yearly
+
+Asana is a project management tool that organizes work into tasks with an owner and a due date. Its workflow features are called rules. Each one has a trigger and an action, so when a task is marked as ready, Asana can assign the next person and post a note in Slack.
+
+It suits work where the order matters. If the photos for a brochure are late, the timeline shows which tasks will move as well, and you can warn the printer early.
+
+Requests can start with a form. A colleague fills in what they need, and Asana makes a task with the details already in place.
+
+Here are Asana's main features:
+
+- **Rules:** unlimited automations, from Starter
+- **Forms:** turn a request into a task, from Starter
+- **Timeline and Gantt views:** see how dates depend on each other, from Starter
+- **List, board and calendar views:** on every plan
+- **Approvals:** from Advanced
+- **270+ app connections:** including Slack, Gmail and Outlook
+
+**Pros**
+
+- **No monthly limit on rules:** You won't have to count how often an automation runs.
+- **Clear ownership:** Every task has one person and one date, which makes delays easy to trace.
+- **Free guests:** Clients and suppliers can join from Starter without a paid seat.
+
+**Cons**
+
+- **A small free plan:** It's for two people and doesn't include rules.
+- **Approvals cost more:** They're on Advanced, at more than twice the price of Starter.
+- **AI requests are charged separately:** They cost $0.50 each when paid in advance.
+
+**Pricing (per user, billed yearly):**
+
+- Personal: $0 for two users
+- Starter: $10.99/month
+- Advanced: $24.99/month
+- Enterprise: by quote
+
+Choose Asana if your team runs several projects at once and dates often slip. Five people pay about $55 a month on Starter. If your workflow is a short request with a yes or no, Slack handles it with less setup.
+
+### 5. Zapier
 
 - **Best for:** Connecting apps that don't work together
 - **Pricing:** [Free for 100 tasks a month](https://zapier.com/pricing). Professional starts at $19.99 a month, billed yearly
@@ -207,7 +248,7 @@ Here are Zapier's main features:
 
 Choose Zapier if the delay comes from copying information between apps. One person can start on Professional, while a group that builds automations together needs Team. If you have a developer and expect a high volume, compare the cost with n8n first.
 
-### 5. n8n
+### 6. n8n
 
 - **Best for:** Technical teams that want control over complex workflows
 - **Pricing:** [Free on your own server](https://docs.n8n.io/deploy/host-n8n/community-edition-features). Cloud plans [start at €20 a month](https://n8n.io/pricing/), billed yearly
@@ -244,7 +285,48 @@ Here are n8n's main features:
 
 Choose n8n if someone technical will own it for the long term, and make sure they write down how each workflow works. A small team can start on Cloud for €20 a month. Without that person, Zapier is much easier to run.
 
-### 6. Slack
+### 7. ClickUp
+
+- **Best for:** Tasks, documents and chat in one tool
+- **Pricing:** [Free with unlimited members](https://clickup.com/pricing). Core is $9 per user a month and Business is $17, billed yearly
+
+ClickUp is a work platform that combines tasks, documents, forms and team chat. If your process is spread over a to-do app, a shared document and a chat group, you can bring the pieces together here.
+
+Its automations can assign a task, change a status, add a comment or send an email. There are more than 100 ready-made ones to copy, and you can also describe what you want and let ClickUp's AI build the steps for you to check.
+
+New emails in Gmail or Outlook can start an automation too. A message from a supplier, for example, can become a task for whoever handles orders.
+
+Here are ClickUp's main features:
+
+- **Automations:** 1,000 a month on Core and 10,000 on Business
+- **AI builder:** creates an automation from your description
+- **Boards, calendar and documents:** on every plan
+- **Forms:** one on Free and unlimited from Core
+- **Email inside tasks:** from Core
+- **Workload and time reports:** on Business
+
+**Pros**
+
+- **A free plan for the whole team:** You can add as many members as you like.
+- **More automations for less:** Core gives you 1,000 a month for $9, while monday CRM Standard has 250 for $17.
+- **Several tools in one:** Notes and conversations stay next to the task.
+
+**Cons**
+
+- **A lot to set up:** With so many options, decide on a simple layout first, or people will each use it differently.
+- **Little storage on Free:** You get 60 MB, which a few photos can fill.
+- **A limit that can be reached:** A busy team may need Business for the 10,000 automations.
+
+**Pricing (per user, billed yearly):**
+
+- Free Forever: $0
+- Core: $9/month
+- Business: $17/month
+- Enterprise: by quote
+
+Choose ClickUp if you'd like to replace several small tools and someone on your team enjoys organizing. Five people pay $45 a month on Core or $85 on Business. For a calmer place to write down how things are done, Notion is easier to learn.
+
+### 8. Slack
 
 - **Best for:** Small internal requests and approvals
 - **Pricing:** [Pro is $7.25 per user a month](https://slack.com/pricing), billed yearly. The free plan doesn't include Workflow Builder
@@ -282,7 +364,87 @@ Here are the main features for workflows in Slack:
 
 Choose Slack if your team already works there and the workflow ends in a yes or no. Five people pay about $36 a month on Pro. For jobs with many stages, use a board such as monday next to it.
 
-### 7. HubSpot
+### 9. Process Street
+
+- **Best for:** Checklists that must be done the same way each time
+- **Pricing:** Through sales for every plan, with a 14-day trial of Pro and no card. [See Process Street's plans](https://www.process.st/pricing/)
+
+Process Street is a checklist and workflow tool for repeated processes. You write the steps once, then start a fresh copy each time the job comes up, such as when a new employee joins.
+
+The steps can check themselves. You can stop people from moving on until a document is uploaded, send the job to a manager for approval, or show extra steps only when they apply. A new driver would see the license check, while an office worker wouldn't.
+
+Afterwards, you have a record of who did what and when. That's helpful if you have to show an inspector or a client that the process was followed.
+
+Here are Process Street's main features:
+
+- **Repeatable checklists:** unlimited workflows and tasks on every plan
+- **Required order:** pause the process until a step is complete
+- **Approvals and conditions:** on every plan
+- **Automatic emails and due dates:** when a step is finished or a date changes
+- **Scheduled starts:** run a checklist every week or month
+- **Connections:** Slack, Microsoft Teams, Zapier and others
+
+**Pros**
+
+- **Steps are hard to skip:** The process waits for the information you've marked as required.
+- **Instructions sit inside the task:** You can add text, pictures and files where people need them.
+- **A trail for audits:** Finished checklists show what happened each time.
+
+**Cons**
+
+- **No public prices:** You have to speak with sales to learn the cost.
+- **Startup is limited:** It has 5 users and 100 automation actions a month.
+- **Made for repeated work:** A one-time project fits better in Asana or ClickUp.
+
+**Pricing:**
+
+- Startup: by quote, with 5 users
+- Pro: by quote, with a 14-day trial
+- Enterprise: by quote
+
+Choose Process Street if a missed step could cause real trouble, for example in payroll, safety checks or client setup. If your checklists are short and nobody audits them, a Notion page does the job for free.
+
+### 10. Pipefy
+
+- **Best for:** Purchase requests, hiring and other office processes
+- **Pricing:** [Free for up to 90 days](https://www.pipefy.com/pricing/) with 10 users. Business and Enterprise are priced through sales
+
+Pipefy is a process automation platform for requests that move through fixed stages. Each request becomes a card, and the card travels from one column to the next until it's finished.
+
+Take a purchase request. Someone fills in a form, the card goes to their manager, and finance sees it once it's approved. The person who asked can follow the progress without having a Pipefy account, so they don't need to write and ask.
+
+There are templates for purchasing, hiring, employee onboarding and customer requests, which gives you something to adjust.
+
+Here are Pipefy's main features:
+
+- **Forms that start a process:** you can share them publicly
+- **Request tracker:** shows people outside the tool where their request is
+- **Automation rules:** send emails and update records without code
+- **Email templates:** for replies you send often
+- **AI agents:** take over some of the routine steps
+- **Electronic signatures and private processes:** from Business
+
+**Pros**
+
+- **Made for internal requests:** It covers the purchasing and hiring work that sales tools leave out.
+- **Everyone can see progress:** The tracker saves your team from answering "Any news?"
+- **Templates for common processes:** You can start from one and change the stages.
+
+**Cons**
+
+- **The free plan ends:** It expires after 90 days, so have a plan for what comes next.
+- **Free is small:** You can create 50 cards a month in up to 5 processes.
+- **No public price for paid plans:** You'll need a call with sales before you can compare the cost.
+
+**Pricing:**
+
+- Starter: $0 for up to 90 days
+- Business: by quote
+- Enterprise: by quote
+
+Choose Pipefy if your finance or HR team handles many similar requests every week. Ask for the Business price early in the trial, before you build everything in it. For a handful of requests a month, Slack's Workflow Builder is enough.
+
+### 11. HubSpot
 
 - **Best for:** Following up with leads who come from your website
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales). Workflows start on Professional, at $90 to $100 per seat a month
@@ -321,7 +483,7 @@ Here are HubSpot's main features:
 
 Choose HubSpot if your website brings in steady leads and marketing shares the work. Five Professional seats cost up to $500 a month, plus the onboarding fee. If you only send sales follow-ups, a lighter tool will cost far less.
 
-### 8. Kommo
+### 12. Kommo
 
 - **Best for:** Businesses that sell through chat
 - **Pricing:** [From $25 per user a month](https://www.kommo.com/pricing/), paid 6 months at a time. Automation starts on Advanced, at $35
@@ -359,16 +521,20 @@ Here are Kommo's main features:
 
 Choose Kommo if most of your customers write to you on WhatsApp or Instagram. A team of 5 on Advanced pays $175 a month, billed as $1,050 every 6 months. Whichever bot you build, give people an easy way to reach a person. If you sell mainly by email, HubSpot or Omniscient fits better.
 
-## The 8 tools compared
+## The 12 tools compared
 
 ```tools
 Tool | Domain | Type | Starts at | Best for
 monday CRM | monday.com | Board | $12 | Work with several owners
 Notion | notion.com | Board | $0 | Steps that need instructions
 Omniscient | tryomniscient.com | Customer follow-up | $59, with deal updates | B2B sales
+Asana | asana.com | Board | $0, or $10.99 with rules | Projects with deadlines
 Zapier | zapier.com | App connector | $0 | Joining apps
 n8n | n8n.io | App connector | $0, on your server | Technical teams
+ClickUp | clickup.com | Board | $0, or $9 with 1,000 automations | Replacing several tools
 Slack | slack.com | App connector | $0, or $7.25 with workflows | Small requests
+Process Street | process.st | Checklist | By quote | Repeated processes
+Pipefy | pipefy.com | Board | $0 for 90 days, then by quote | Office requests
 HubSpot | hubspot.com | Customer follow-up | $90 to $100 with workflows | Website leads
 Kommo | kommo.com | Customer follow-up | $25, or $35 with bots | Chat sales
 ```
@@ -415,6 +581,8 @@ Workflows go out of date. People leave, prices change, and an automated email ca
 
 Go with monday CRM when work passes between people, and Notion when each step needs explaining. Zapier is the simplest way to connect apps, and n8n does the same job with more control if you have technical help. Slack covers quick internal requests.
 
+For projects with firm dates, choose Asana, and look at ClickUp if you want to replace several tools at once. Process Street is the safest option for steps that nobody may skip, and Pipefy suits finance and HR teams with many similar requests.
+
 For customer follow-up, HubSpot suits website leads and Kommo suits chat. If you sell to other businesses by email and meetings, you can [describe your workflow to Otto](/product/workflows/) in Omniscient and see how it's built.
 
 Whichever you pick, start with the one step where work waits the longest. Fixing it gives your team a quick, visible improvement, and the next workflow will be easier to plan.
@@ -429,7 +597,7 @@ Q: What's the difference between workflow and project management?
 A: A project happens once, such as moving to a new office. A workflow repeats, such as welcoming each new customer.
 
 Q: What is the best free workflow tool?
-A: Notion is a good free choice for a shared board, and Zapier is free for up to 100 tasks a month. n8n is also free if you can run it on your own server.
+A: Notion is a good free choice for a shared board, ClickUp lets you add unlimited members for free, and Zapier is free for up to 100 tasks a month. n8n is also free if you can run it on your own server.
 
 Q: Which workflow should you automate first?
 A: Start with the step where work most often waits between two people. Automate only that one, then check whether things really move faster.

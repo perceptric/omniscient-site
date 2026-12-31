@@ -163,6 +163,12 @@
       "claim": "The list has 12 tools",
       "status": "math",
       "evidence": "count of the numbered reviews in this post"
+    },
+    {
+      "id": "fathom-superhuman",
+      "claim": "Fathom became part of Superhuman on September 14, 2026; same app and login",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/superhuman (read December 31, 2026)"
     }
   ]
 }

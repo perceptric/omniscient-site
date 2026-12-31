@@ -1,21 +1,21 @@
 ---
-title: "6 Best CRMs for Lovable Users in 2027"
+title: "14 Best CRMs for Lovable Users in 2027"
 slug: best-crm-for-lovable
 target_keyword: "crm for lovable"
-meta_description: "Compare 6 CRMs for apps built with Lovable. See which ones your app can write to, what each plan charges for API access, and what one founder would pay."
+meta_description: "Compare 14 CRMs for apps built with Lovable. See which have a ready connector, which need an API key, and what one founder would pay for each one a month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 6 best CRMs for Lovable apps, which ones have a ready connector, and what a founder working alone would pay."
+updated: 2026-12-31
+summary: "The 14 best CRMs for Lovable apps, which ones have a ready connector, and what a founder working alone would pay."
 ---
 
-# 6 Best CRMs for Lovable Users in 2027
+# 14 Best CRMs for Lovable Users in 2027
 
 Once people start signing up for the app you built with Lovable, you need to know more than their email address. Which signups are bigger companies? Who has asked for the same feature twice? Who should you talk to next?
 
 A CRM answers those questions. It's a list of people with everything you know about them, what they've said, and when to get in touch again.
 
-This post compares the 6 best CRMs for Lovable, explains how your app can send signups to each one, and shows what a founder working alone would pay. It also includes a prompt you can paste into Lovable to connect the two.
+This post compares the 14 best CRMs for Lovable, explains how your app can send signups to each one, and shows what a founder working alone would pay. It also includes a prompt you can paste into Lovable to connect the two.
 
 The examples use a small app that helps escape rooms plan their staff shifts, with one founder and 60 signups. The steps are the same for any app you sell to businesses.
 
@@ -46,19 +46,19 @@ There's one good reason to build something, and that's a small tool on top of a 
 
 There are two ways:
 
-- **A connector:** Lovable has ready-made ones for several CRMs. From this list, that's Attio, HubSpot, and Twenty. You connect your account once, and then you can ask for things in the chat, like "save each signup in Attio".
-- **An API:** This is a way for one app to talk to another. For the other three CRMs, you give Lovable an API key and it writes the code. Lovable stores the key as a secret and uses it on the server, so your visitors can't see it.
+- **A connector:** Lovable has ready-made ones for nine of the tools here: Attio, HubSpot, Twenty, Zoho CRM, Notion, Airtable, Pipedrive, Brevo, and ActiveCampaign. You connect your account once, and then you can ask for things in the chat, like "save each signup in Attio".
+- **An API:** This is a way for one app to talk to another. For the other five, which are Omniscient, Clarify, folk, Close, and Capsule, you give Lovable an API key and it writes the code. Lovable stores the key as a secret and uses it on the server, so your visitors can't see it.
 
 You don't have to write code for either one. A connector is the safer choice if your CRM has it, because there are fewer steps that can go wrong.
 
 ## What to look for in a CRM for Lovable
 
-- **API access on a plan you can afford:** Some CRMs include it for free. With two of these, your app needs a plan that costs $48 a month or more.
+- **API access on a plan you can afford:** Some CRMs include it for free. With folk and Omniscient, your app needs a plan that costs $48 a month or more.
 - **It handles someone who signs up twice:** You want one page for each person, however many times they register.
 - **It tells you who they are:** A CRM that looks up someone's company saves you from researching each signup by hand.
 - **It's simple for one person:** Approval steps and team permissions only slow you down when you work alone.
 
-## 6 best CRMs for Lovable in 2027
+## 14 best CRMs for Lovable in 2027
 
 Here they are:
 
@@ -68,11 +68,19 @@ Attio | attio.com | Lovable connector or API | [$0](https://attio.com/pricing) |
 Omniscient | tryomniscient.com | API, included | [$59](/pricing/) | Getting more users
 HubSpot | hubspot.com | Lovable connector or API | [$0](https://www.hubspot.com/products/sales) | Forms and email tools
 Twenty | twenty.com | Lovable connector or API | [$9](https://twenty.com/pricing) | Owning the code
+Zoho CRM | zoho.com | Lovable connector or API | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | A full sales process
+Clarify | clarify.ai | API | [$0](https://www.clarify.ai/pricing) | Notes from calls
 folk | folk.app | API, on Premium | [$48](https://www.folk.app/pricing) | People you meet online
+Notion | notion.com | Lovable connector or API | [$0](https://www.notion.com/pricing) | A list next to your notes
+Airtable | airtable.com | Lovable connector or API | [$0](https://airtable.com/pricing) | Custom admin tools
+Pipedrive | pipedrive.com | Lovable connector or API | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Demos and quotes
+Brevo | brevo.com | Lovable connector or API | [$0](https://www.brevo.com/pricing/) | Emails to your users
 Close | close.com | API | [$9](https://www.close.com/pricing) | Calling your users
+Capsule | capsulecrm.com | API | [$0](https://capsulecrm.com/pricing/) | A small, tidy list
+ActiveCampaign | activecampaign.com | Lovable connector or API | [$15](https://www.activecampaign.com/pricing) | Detailed email journeys
 ```
 
-This is what each one costs on a plan that your app can write to:
+Several of these cost nothing to start. This chart compares six of them on a plan that your app can write to:
 
 ![Monthly price for one founder with API access: Attio $0, HubSpot $0, Twenty $9, Close $9, folk $48, Omniscient $59](/assets/blog/best-crm-for-lovable/one-founder.svg)
 
@@ -159,7 +167,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **The highest price here for one founder:** You pay $59 a month after the 14-day trial, and there's no free or smaller plan.
+- **The highest price in the chart:** You pay $59 a month after the 14-day trial, and there's no free or smaller plan.
 - **No ready connector in Lovable:** You connect through the API, which takes a little more setup than Attio or HubSpot.
 - **Only for apps you sell to companies:** It finds work contacts, so it won't help with a game or a recipe app.
 - **No app emails:** You'll need another service for password resets and receipts.
@@ -243,7 +251,78 @@ Here are Twenty's main features:
 
 Twenty is a great match if you enjoy building and want full control of your data. One founder pays $9 a month, or nothing with self-hosting. If you'd prefer a CRM that's ready to use when you open it, Attio is easier.
 
-### 5. folk
+### 5. Zoho CRM
+
+- **Best for:** A full sales CRM at no cost
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+
+Zoho CRM is a sales CRM with separate records for leads, contacts, companies and deals. It has more tools for managing a sales process than most free CRMs, including web forms and basic automations.
+
+Lovable has a connector for it. Your app can create a lead for each signup, look someone up before adding them, and update records you've customized. The Free plan allows 5,000 API credits in 24 hours, and most requests use one, so 60 signups barely touch the limit.
+
+Setup takes longer than with Attio or HubSpot. You register your app in Zoho's developer console, copy two codes and paste them into Lovable. Set aside about half an hour, and pick the same data center as your Zoho account when you're asked.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free
+- **Web forms:** on every plan
+- **Workflow automation:** on every plan, including Free
+- **Inbox connection:** from Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Forecasting and built-in calling:** from Standard
+- **AI agents and writing help:** from Professional, at $23 a user
+
+**Pros**
+
+- **Three free users:** A cofounder and a first salesperson can join you without a bill.
+- **Automations for free:** You could create a task whenever a signup comes from a company domain.
+- **Follow-ups at a low price:** Cadences cost $14 a user, where Attio asks for its $100 Pro plan.
+
+**Cons**
+
+- **A longer connection process:** You need to be an owner or admin of your Lovable workspace, and the developer console can look unfamiliar.
+- **No inbox connection on Free:** You'd move to Standard to see your email next to each person.
+- **A lot of settings:** It's built for sales teams, so a solo founder will leave much of it unused.
+
+Zoho CRM is worth it if you expect to build a proper sales process and want to keep the cost low. A founder pays $0, or $14 a month with email included. If you only need to know who signed up, Attio takes less work.
+
+### 6. Clarify
+
+- **Best for:** Founders who talk to users on video calls
+- **Pricing:** Free with 1,000 credits a month, then Starter is $40 a month for the whole workspace, billed yearly
+
+Clarify is an AI CRM that builds records from your email, calendar and recorded meetings. If you run a demo for each new customer, it can take the notes and update the deal afterwards.
+
+There's no Clarify connector in Lovable, so your app uses the API. It has a feature that fits signups well: when you create a person, you can ask it to match on their email address. If they're already there, Clarify updates the record and doesn't add a second one. You make the key under Settings, and admins can create one that isn't tied to a single person.
+
+Keep that key in Lovable's secrets, because Clarify's keys can both read and change your data.
+
+Here are Clarify's main features:
+
+- **Unlimited seats:** invite everyone, on every plan
+- **Automatic capture:** from your inbox, your calendar, Google Meet, and Zoom
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Meeting summaries:** 30 credits each
+- **Enrichment:** fills in contact details without using credits
+- **MCP:** use it from Claude or ChatGPT
+- **Email campaigns:** one at a time on Free
+- **Custom objects:** up to 2, from Starter
+
+**Pros**
+
+- **Call notes for free:** 1,000 credits cover about 33 meeting summaries a month, if you use them for nothing else.
+- **No price per person:** Your bill stays the same when a cofounder joins.
+- **Avoids duplicate signups:** Matching by email address is part of its API.
+
+**Cons**
+
+- **Automations are far off:** Workflows start on Growth, from $1,000 a month.
+- **AI stops when credits run out:** Summaries and deal updates wait until the next billing cycle, unless you pay for extra credits.
+- **Less useful without meetings:** If people sign up and never talk to you, much of what it does won't apply.
+
+Clarify is a strong free choice when calls are how you learn and sell. You'd pay $0 until you need more than one campaign or your own record types. If your app sells itself without calls, Attio's enrichment and ready connector are more useful.
+
+### 7. folk
 
 - **Best for:** Founders who find users in DMs and comments
 - **Pricing:** Premium is $48 per user a month, and Standard is $24, both billed yearly
@@ -280,7 +359,149 @@ Here are folk's main features:
 
 folk is a good choice if you win users through conversations, and adding them by hand on the $24 plan suits you. If your signups arrive by themselves, you'd pay $48 a month for something Attio does for free.
 
-### 6. Close
+### 8. Notion
+
+- **Best for:** People who already plan their app in Notion
+- **Pricing:** Free for one person, then Plus is $10 per seat a month
+
+Notion is a workspace for notes, documents and databases, which many founders turn into a simple CRM. You start from a template or make a table with a row for each user, and add columns for their company, plan and last conversation.
+
+Lovable's Notion connector lets your app add rows and update them. You choose which pages it can see when you connect, so the rest of your workspace stays private.
+
+One limit matters here. A new free workspace with one member can create 5,000 blocks in total, and blocks added by your app count. A block is any piece of content, such as a line of text or a table row. Deleting old ones doesn't give you room back, so a growing app will need Plus.
+
+Here are Notion's main features for a CRM:
+
+- **Databases:** see your users as a table, a board, or a calendar
+- **CRM templates:** thousands to choose from
+- **Notes with each person:** every row opens as a full page
+- **Forms:** collect answers into a database
+- **Notion Calendar:** keep your meetings beside your work
+- **API:** 180 requests a minute on Free and Plus
+- **Unlimited blocks:** from Plus
+- **Notion Agent and meeting notes:** from Business, at $20 a seat
+
+**Pros**
+
+- **Nothing new to learn:** If your roadmap is in Notion, your user list can sit next to it.
+- **Freedom to change it:** You can add a column for escape room size in a few seconds.
+- **Easy to connect:** You sign in and pick the pages, with no key to copy.
+
+**Cons**
+
+- **No email history:** You'd have to paste in what people wrote to you.
+- **Reminders and follow-ups are your job:** Notion doesn't know when a user has gone silent.
+- **The free block limit is permanent:** Once you reach it, your app can't add more signups until you pay.
+
+Notion works well for your first few dozen users if you already open it every day. One founder pays $0 to start and $10 a month on Plus. When you begin losing track of who you owe a reply, move to a CRM that reads your inbox.
+
+### 9. Airtable
+
+- **Best for:** Building your own admin tool on top of your CRM
+- **Pricing:** Free for up to five editors, then Team is $20 per seat a month, billed yearly
+
+Airtable is an online database that looks like a spreadsheet. Its free sales CRM template gives you linked tables for accounts, contacts, deals and conversations, which you can change to suit your app.
+
+It's a natural partner for Lovable, because one can store the data while the other shows it. Lovable's connector can read, create, update and delete records in any table you allow. You could build a private page that lists new signups, with a button to mark who you've called.
+
+You connect with a personal access token, which is a key you create in Airtable. Give it access to the CRM base only, so a mistake in your app can't touch anything else.
+
+Here are Airtable's main features for a CRM:
+
+- **Sales CRM template:** accounts, contacts, interactions, and opportunities, for free
+- **Linked records:** connect people to companies and deals
+- **Records:** up to 1,000 per base on Free
+- **Automations:** 100 runs a month on Free
+- **Interface Designer:** build simple screens without code, on every plan
+- **AI credits:** 500 per editor a month on Free
+- **Mobile apps:** for iPhone and Android
+
+**Pros**
+
+- **You decide the structure:** Venues, staff and signups can each have their own linked table.
+- **Works well with a custom front end:** Your Lovable app and Airtable share the same live records.
+- **Room for five editors:** A small founding team can share it for free.
+
+**Cons**
+
+- **1,000 records fill up:** People, companies and notes all count, so a busy launch could use much of the free space.
+- **Nothing is filled in for you:** You'd enter company details and log emails yourself, or build a way to do it.
+- **You look after it:** When a table changes, you may need to update the app that uses it.
+
+Choose Airtable if you enjoy building tools and your customer data has an unusual shape. A solo founder starts at $0. If you'd like the same freedom with a sales pipeline and email already in place, Twenty is a better fit.
+
+### 10. Pipedrive
+
+- **Best for:** Apps sold through demos and quotes
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), since it doesn't have a free plan
+
+Pipedrive is a sales CRM that shows each deal as a card on a board. It becomes useful once you're selling yearly contracts to larger customers, where a sale takes several weeks and a few conversations.
+
+Lovable connects to it with a sign-in, so there's no key to copy. Your app can create a lead when someone asks for a quote, move deals between stages, and read the pipeline for a dashboard. It can also react when something changes in Pipedrive. When a deal is won, for example, your app could switch that customer to a paid account.
+
+Deals that sit too long can turn red, which helps when you're coding all day and sales slips your mind.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Unlimited contacts:** no cap on any plan
+- **Rotting deals:** marks the ones that haven't moved
+- **Scheduler:** let people book a time with you
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **Email sync:** from Growth
+- **Automations:** 50 per company on Growth
+- **Email sequences:** 5 per company on Growth
+
+**Pros**
+
+- **A clear next step for each sale:** You can see in seconds which customers are waiting for you.
+- **Two-way connection:** Your app can write to Pipedrive and respond to changes in it.
+- **Try it without a card:** The trial lasts 14 days.
+
+**Cons**
+
+- **No free plan:** You'd pay from the third week, even with a handful of users.
+- **Email sync needs Growth:** On Lite, you'd add emails by hand.
+- **Built around deals:** If people sign up and pay by themselves, a board of sales stages doesn't tell you much.
+
+Pipedrive makes sense when you have ten or more open sales conversations at once. Before that, a free CRM with a connector, such as HubSpot, will hold your users just as well.
+
+### 11. Brevo
+
+- **Best for:** Welcome emails and newsletters to your users
+- **Pricing:** Free for 300 emails a day, then Starter from $9 a month
+
+Brevo is an email marketing platform with SMS, live chat and a sales CRM. It looks after what happens after a signup, such as a welcome email, a tip on day three and a note about a new feature.
+
+Through Lovable's connector, your app can add someone to a list, record what they've done and start a series of emails. For password resets and receipts, Lovable suggests its own built-in email, so you'd use Brevo for the messages that keep people coming back.
+
+The sales tools are a separate package. The free one has a single pipeline and up to 50 open deals, so check which email plan you need next to it before you rely on both.
+
+Here are Brevo's main features:
+
+- **Email campaigns:** 300 emails a day on Free
+- **Marketing automation:** for up to 2,000 contacts on Free and Starter
+- **Transactional email:** messages your app sends one at a time
+- **Signup forms and custom fields:** on every plan
+- **SMS and WhatsApp:** with paid credits
+- **Sales pipeline:** one pipeline with 50 open deals in the free sales package
+- **MCP:** manage contacts and campaigns from ChatGPT or Claude
+
+**Pros**
+
+- **Emails start from what users do:** Someone who hasn't planned a shift yet could get a short guide.
+- **Plenty of free contacts:** The Free plan stores up to 100,000 people.
+- **One connector for lists and messages:** Your app doesn't need a second email service for marketing.
+
+**Cons**
+
+- **Light on sales features:** Stage rules and sales automation aren't in the free sales package.
+- **One user on Free and Starter:** A cofounder needs a higher plan and an add-on.
+- **A daily limit:** With 300 emails a day, an announcement to 900 users would take three days.
+
+Brevo is the right choice when most of your contact with users happens by email to groups. A founder can start at $0. For one-to-one conversations with companies, keep a CRM such as Attio next to it.
+
+### 12. Close
 
 - **Best for:** Founders who are happy to call their users
 - **Pricing:** Solo is $9 a month for one user, billed yearly
@@ -315,6 +536,76 @@ Here are Close's main features:
 - **Solo is limited to one person:** The price per person nearly quadruples when your team becomes two.
 
 Choose Close if you learn best by talking to people. A founder pays $9 a month plus calls. If you'd rather keep in touch by email or chat, folk or Attio will suit you better.
+
+### 13. Capsule
+
+- **Best for:** A small, tidy list of customers
+- **Pricing:** Free for two users, then Starter is $18 per user a month, billed yearly
+
+Capsule is a simple CRM for small businesses that keeps contacts, tasks and sales in one place. It has fewer moving parts than HubSpot or Zoho, so you can set it up in one evening and get back to your app.
+
+Your Lovable app connects through the API. You create a token in your Capsule preferences and give it to Lovable as a secret. Each user can make up to 4,000 requests an hour, which leaves plenty of room. Capsule's API pages don't say which plans include it, so test the connection on your plan first.
+
+With 250 contacts on Free, the 60 users in the example fit easily. Past that point, Starter raises the limit to 30,000.
+
+Here are Capsule's main features:
+
+- **Contacts:** 250 on Free and 30,000 on Starter
+- **Sales pipeline:** one on Free, with your own stages
+- **Tasks and calendar:** plan who to call and when
+- **Custom fields:** five on Free
+- **Email templates and shared mailbox:** from Starter
+- **Email sync and automations:** from Growth, at $36 a user
+- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
+
+**Pros**
+
+- **Quick to understand:** Contacts, tasks and one pipeline cover the daily work of a small app.
+- **Free for two people:** You and a cofounder can share it.
+- **Generous API limit:** You won't need to slow down when you import your existing users.
+
+**Cons**
+
+- **Five custom fields on Free:** Plan, company size, signup source and two more, and you're at the limit.
+- **Email isn't logged until Growth:** On the first two plans, you'd save important messages yourself.
+- **No ready connector in Lovable:** You'll need the API and a short test.
+
+Capsule is a sensible pick if bigger CRMs feel like too much and you know your customers by name. One founder pays $0 or $18 a month. If you want company details filled in for each signup, go with Attio.
+
+### 14. ActiveCampaign
+
+- **Best for:** Detailed email journeys for a larger user base
+- **Pricing:** Starter is $15 a month for 1,000 contacts, billed yearly
+
+ActiveCampaign is an email marketing and automation platform that you can extend with CRM tools. You draw a path for your users, and each one gets different messages depending on what they do.
+
+Lovable's connector can add contacts, put them on lists, prepare campaigns and build groups of similar users. One detail is easy to miss: creating a contact doesn't subscribe them to anything. Ask Lovable to add people to a list only after they've ticked a box to receive emails.
+
+To track sales, you need the pipelines add-on, which is available from Plus. That makes it a second step for most founders, after a simpler CRM.
+
+Here are ActiveCampaign's main features:
+
+- **Multi-step automations:** on every plan, with 5 actions in each one on Starter
+- **Email campaigns:** with ready-made templates, on every plan
+- **Site tracking:** see which pages your contacts visit
+- **Audience segments:** group people by what they've done
+- **Landing pages:** from Plus, at $49 a month
+- **Pipelines and sales engagement:** paid add-ons, from Plus
+- **Users:** 1 on Starter and Plus, and 3 on Pro
+
+**Pros**
+
+- **Flexible journeys:** Trial users, paying customers and people who left can each get their own series.
+- **A Lovable connector:** Your app can manage lists and segments directly.
+- **Low starting price:** $15 covers 1,000 contacts, which is more than most new apps have.
+
+**Cons**
+
+- **Short automations on Starter:** Five actions cover a welcome series, and longer ones need Plus.
+- **The sales pipeline costs extra:** You'd pay for Plus and the add-on before you can track a deal.
+- **The bill grows with your list:** Inactive users count too, so remove the ones who left.
+
+ActiveCampaign suits apps with several hundred users or more, where good emails make a clear difference to how many stay. If you have 60 users, write to them yourself and learn more. Brevo is the cheaper place to begin with automatic emails.
 
 ## The prompt that connects your app to a CRM
 
@@ -357,7 +648,9 @@ Keep the last one up to date too. When you release a feature, you can look up th
 
 For most new apps, it's Attio. It's free, it has a Lovable connector, and it tells you which companies are behind those email addresses.
 
-Choose HubSpot if you want forms and a booking link in the same place, and Twenty if you'd like to change the code. If you grow by talking to people, folk is best for messages and Close is best for calls.
+Choose HubSpot if you want forms and a booking link in the same place, and Twenty if you'd like to change the code. If you grow by talking to people, folk is best for messages, Close is best for phone calls, and Clarify takes notes on video calls.
+
+Zoho CRM and Pipedrive suit apps with a longer sales process. Notion, Airtable and Capsule are good for a short list you manage by hand. If your main job is emailing your users, start with Brevo and move to ActiveCampaign when you need longer automations.
 
 When you're ready to look for more users, [Omniscient can find them](/). You can try it for 14 days without a card.
 
@@ -372,9 +665,9 @@ You might also like these posts:
 Q: Does Lovable have a CRM?
 A: No, but it can build a simple one for you. If you want email history, reminders, and company details, it's quicker to connect one that already has them.
 Q: Which CRMs connect to Lovable?
-A: Lovable has connectors for Attio, HubSpot, Twenty, Pipedrive, Salesforce, and Zoho CRM. You can also use the API of others, like Close, Omniscient, and folk on its Premium plan.
+A: Lovable has connectors for Attio, HubSpot, Twenty, Pipedrive, Salesforce, and Zoho CRM. It also connects to Airtable and Notion, which people often use as a CRM. You can use the API of others, like Clarify, Close, Omniscient, and folk on its Premium plan.
 Q: Can you connect a free CRM to a Lovable app?
-A: Yes. Attio is free for three people, and HubSpot is free for two. Both have a connector in Lovable.
+A: Yes. Attio and Zoho CRM are free for three people, and HubSpot is free for two. All three have a connector in Lovable.
 Q: Is it safe to connect a Lovable app to a CRM?
 A: Yes, as long as the API key stays on the server and never shows up in the page. Use a connector or Lovable's secrets for that, and give the key only the permissions your app needs.
 ```

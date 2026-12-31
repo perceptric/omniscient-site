@@ -1,21 +1,21 @@
 ---
-title: "7 Best CRMs for Travel Agencies in 2027"
+title: "12 Best CRMs for Travel Agencies in 2027"
 slug: best-crm-for-travel-agencies
 target_keyword: "travel agency crm"
-meta_description: "Compare 7 CRMs for travel agencies. See which build itineraries, which keep WhatsApp chats with travelers, and what an agency of three advisors would pay."
+meta_description: "Compare 12 CRMs for travel agencies. See which build itineraries, which keep WhatsApp chats with travelers, and what an agency of three advisors would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 7 best CRMs for travel agencies, which one makes itineraries, and what three advisors pay for each."
+updated: 2026-12-31
+summary: "The 12 best CRMs for travel agencies, which ones make itineraries, and what three advisors pay for each."
 ---
 
-# 7 Best CRMs for Travel Agencies in 2027
+# 12 Best CRMs for Travel Agencies in 2027
 
 Clients come back to a travel advisor who remembers what they like: the quiet room, the shellfish allergy, the city they've already seen twice. Once you look after a couple hundred clients, you can't hold all of that in your head.
 
 A travel agency CRM keeps it for you. It's one place for your clients, their trips and everything they've told you, and some CRMs made for travel also build the itinerary.
 
-Below, you'll find the 7 best CRMs for travel agencies, with their main features, pros and cons, and what an agency of three advisors would pay. After the reviews, there's a follow-up plan for the weeks after a trip, which is a good time to start planning the next one.
+Below, you'll find the 12 best CRMs for travel agencies, with their main features, pros and cons, and what an agency of three advisors would pay. After the reviews, there's a follow-up plan for the weeks after a trip, which is a good time to start planning the next one.
 
 One note before you start. Omniscient is for agencies that sell retreats and group trips to companies. If you only plan vacations for families and couples, one of the other tools will suit you better.
 
@@ -35,11 +35,11 @@ Commissions | [~ Handy] | Which suppliers have paid you, and which are late
 Chat | [~ Handy] | Travelers often message while they're on the move
 ```
 
-There's one decision to make before you compare prices. You can get a **travel tool with a CRM inside**, like Travefy. Or you can get a **regular CRM** and keep making itineraries the way you do now.
+There's one decision to make before you compare prices. You can get a **travel tool with a CRM inside**, like Travefy, Tern or TravelJoy. Or you can get a **regular CRM** and keep making itineraries the way you do now.
 
 If building itineraries takes too much of your week, choose the first kind. If you're happy with how you make them, a regular CRM is simpler and often cheaper.
 
-## 7 best CRMs for travel agencies in 2027
+## 12 best CRMs for travel agencies in 2027
 
 Here are the best CRMs for travel agencies:
 
@@ -48,13 +48,18 @@ Tool | Domain | Builds itineraries | Three advisors a month | Best for
 Travefy | travefy.com | Yes | [$79](https://travefy.com/plans/pricing) | The whole trip in one tool
 Less Annoying CRM | lessannoyingcrm.com | Not listed | [$45](https://www.lessannoyingcrm.com/pricing) | Remembering your regulars
 Omniscient | tryomniscient.com | No | [$177](/pricing/) | Company retreats and groups
+Tern | tern.travel | Yes | [$75](https://tern.travel/pricing) | Advisors who work as a team
+TravelJoy | traveljoy.com | Yes | [$32 for one, extra seats cost more](https://traveljoy.com/pricing.html) | New and solo advisors
 Kommo | kommo.com | Not listed | [$75](https://www.kommo.com/pricing/) | WhatsApp and Instagram
+Safari Portal | safariportal.app | Yes | [$366](https://www.safariportal.app/pricing) | Beautiful proposals
 Pipedrive | pipedrive.com | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Big trips with many versions
 HubSpot | hubspot.com | Not listed | [$60](https://www.hubspot.com/products/sales) | Getting inquiries online
+Tourwriter | tourwriter.com | Yes | [$297 plus setup](https://www.tourwriter.com/software-pricing-plans/) | Designing your own tours
 Zoho CRM | zoho.com | Not listed | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Starting for free
+Sembark | sembark.com | Yes | [See pricing](https://sembark.com/pricing) | Reselling packages
 ```
 
-![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Travefy $79, Omniscient $177](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
+![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Tern $75, Travefy $79, Omniscient $177, Tourwriter $297, Safari Portal $366](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
 
 ### 1. Travefy
 
@@ -178,7 +183,7 @@ Here are Omniscient's main features:
 
 - **Doesn't find leisure travelers:** It looks for people at companies, so it won't bring you honeymooners.
 - **No travel tools:** It doesn't make itineraries, take bookings or track commissions.
-- **The highest price in the chart:** Three advisors pay $177 a month, compared with $79 for Travefy, and there's no cheaper plan for simple client records.
+- **The highest price among the regular CRMs here:** Three advisors pay $177 a month, compared with $45 for Less Annoying CRM, and there's no cheaper plan for simple client records.
 
 Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. Three seats cost $177 a month, though you may only need one, at $59, for the advisor who handles groups. For families and couples, Travefy is a much better choice.
 
@@ -186,7 +191,80 @@ Omniscient is worth it if company travel is a real part of your business, or you
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-travel-agencies&start=crm
 ```
 
-### 4. Kommo
+### 4. Tern
+
+- **Best for:** Agencies where several advisors share clients and commissions
+- **Pricing:** $35 a month for one or two advisors, or $25 each for 3 to 24, billed yearly
+
+Tern is a travel agency platform that keeps clients, itineraries and commissions together. A new inquiry fills in your form, and Tern turns the answers into a trip with the client's details already in place.
+
+From there, you build a proposal that clients can open on their phone. They choose a room, add an excursion and approve the total, and each choice is saved with the time. That record is useful if someone later remembers the conversation differently.
+
+Tern also takes care of the office side. As a trip moves from one stage to the next, it can set tasks and send reminders, and the owner can see what each advisor has sold and which commissions are still open.
+
+Here are Tern's main features:
+
+- **Client profiles:** contact history, notes and every trip linked together
+- **Interactive proposals:** clients pick options and the price updates
+- **AI Assist:** turns a supplier's email or PDF into an itinerary
+- **AI Notetaker:** saves the details from client calls, on every plan
+- **Forms and card authorizations:** for collecting details and permission to charge
+- **Hotels by Tern:** live hotel rates you can book from the itinerary
+- **Insurance quotes:** with a waiver if the client declines
+- **Commission reconciliation:** matches what you expected with what arrived
+- **Email campaigns:** choose people by past trips, travel dates or birthdays
+
+**Pros**
+
+- **The price per advisor falls as you grow:** Three advisors pay less for each seat than one does.
+- **Newsletters included:** You can write to everyone who traveled last spring without a second tool.
+- **Clear records of decisions:** Approvals and declined insurance are kept with the trip.
+
+**Cons**
+
+- **AI use has a limit:** Each plan includes a set amount, so ask what happens when you go over it.
+- **Monthly billing costs more:** For three advisors, it's $33 each a month.
+- **A lot to move in at once:** Replacing your CRM, forms and itineraries together takes some planning.
+
+Tern is a strong rival to Travefy for an agency with several advisors. Three of you would pay $75 a month with yearly billing, compared with $79 for Travefy. Build the same trip in both, and see which one your clients find easier to use.
+
+### 5. TravelJoy
+
+- **Best for:** New and independent advisors
+- **Pricing:** Starter is $19 a month for up to 12 trips a year. Pro is $39 a month, or $32 billed yearly, with unlimited trips
+
+TravelJoy is a client management and itinerary tool for travel advisors. It follows a trip from the first form to the final payment, so a person who works alone always has a list of what comes next.
+
+Payments are a large part of it. Clients can pay an invoice by card or bank transfer. TravelJoy gives you a virtual card, and you use that to pay the hotel or tour company.
+
+If you're just starting, the $19 plan keeps your costs low while you find your first clients. It leaves out automations, so you'd send the reminders yourself.
+
+Here are TravelJoy's main features:
+
+- **Clients, forms and invoices:** unlimited on both plans
+- **Proposals and itineraries:** with your own branding
+- **Payments and card authorizations:** by card or bank transfer
+- **Messages:** keep each client's conversation in one place
+- **Automations and AI:** reminders, recurring emails and writing help, on Pro
+- **Group bookings:** for weddings, cruises and family trips, on Pro
+- **Travel insurance:** offer it from the platform
+- **Premium extras:** text messages, newsletters and Zapier
+
+**Pros**
+
+- **Low cost for a first year:** Starter is enough for one trip a month.
+- **Payments and trips together:** You can see who has paid without opening your bank's website.
+- **Time to change your mind:** There's a 30-day money-back guarantee after the 7-day trial.
+
+**Cons**
+
+- **Card fees are higher on Starter:** You pay 5% plus 30 cents, compared with 3.5% plus 30 cents on Pro.
+- **Extras add up:** Newsletters and Zapier are $29 a month each, and text messages are $49.
+- **Team seats cost extra:** They need Pro, and the pricing page doesn't give the price of a seat.
+
+TravelJoy is a lovely fit for one advisor who wants to look professional from the first client. On your own, plan on $32 a month for Pro with yearly billing. With three advisors, ask for the price of the extra seats and compare the total with Tern.
+
+### 6. Kommo
 
 - **Best for:** Agencies whose clients message them all day
 - **Pricing:** Base is $25 per user a month, and you pay for six months at once
@@ -223,7 +301,43 @@ Here are Kommo's main features:
 
 Kommo makes sense if most clients would rather message than call. Three advisors pay $75 a month on Base, billed for six months. Agencies that work mostly by phone and email won't get enough from it to justify the prepayment.
 
-### 5. Pipedrive
+### 7. Safari Portal
+
+- **Best for:** Advisors who sell high-end trips and care how a proposal looks
+- **Pricing:** Essentials is $274 a month with one user, and Pro is $366 with three. Both are billed yearly, plus tax
+
+Safari Portal is an itinerary and client management platform with a strong focus on design. Despite the name, it works for any kind of trip. Your proposals can be interactive web pages or printed booklets, in your own colors and fonts.
+
+The CRM side is made for travel. A client's page has fields for passport details, food needs, loyalty numbers and even the seat they like. When they fill in a form, the answers go straight to that page, so you don't have to copy them.
+
+Hotels, guides and partner agents get their own pages too. That's helpful if you put each trip together from many small suppliers.
+
+Here are Safari Portal's main features:
+
+- **Unlimited itineraries and templates:** on every plan
+- **Content library:** save your descriptions and photos for the next trip
+- **Magic Import:** turns supplier PDFs and emails into itineraries
+- **Custom forms and signatures:** with answers saved to the client's page
+- **Pipeline and tasks:** from the first inquiry until the client travels
+- **Invoices and payments:** including what you owe suppliers
+- **Travel Dashboards:** one page for a client's documents, forms and payments, on Pro
+- **Live flight updates and insurance:** on Pro
+
+**Pros**
+
+- **Proposals with your own style:** They can help you win clients who are comparing several agencies.
+- **Detailed client pages:** Travel preferences have their own place from the first day.
+- **Suppliers and clients in one address book:** You can see everyone who's involved in a trip.
+
+**Cons**
+
+- **Far more expensive than Travefy or Tern:** Three advisors pay over four times as much.
+- **A fee on payments:** Safari Portal takes a platform fee when clients pay through it.
+- **Some client features need Pro:** The dashboards and flight updates aren't in Essentials.
+
+Safari Portal is worth a look if one luxury trip pays for months of software. Three advisors pay $366 a month on Pro, billed yearly. New businesses and advisors who work with a host agency can ask about a lower rate. For simpler vacations, Travefy does the job for much less.
+
+### 8. Pipedrive
 
 - **Best for:** Honeymoons, safaris, and other trips with several versions
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). We couldn't confirm the current figures for this guide
@@ -259,7 +373,7 @@ Here are Pipedrive's main features:
 
 Choose Pipedrive if you plan complex trips and proposals often go quiet. Plan on Growth, since you'll want email sync, and check the seat price on its site for your three advisors. For simple package vacations, Less Annoying CRM is enough.
 
-### 6. HubSpot
+### 9. HubSpot
 
 - **Best for:** Agencies that get clients through a website
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -295,7 +409,41 @@ Here are HubSpot's main features:
 
 HubSpot is a good choice if your website already brings in inquiries or you plan to work on that. Three advisors pay $60 a month on Starter. If most of your business comes from referrals and repeat clients, a simpler contact manager costs less.
 
-### 7. Zoho CRM
+### 10. Tourwriter
+
+- **Best for:** Agencies that design their own multi-day tours
+- **Pricing:** Starter is $99 per user a month and Pro is $149, billed yearly, plus a one-time setup fee
+
+Tourwriter is a tour design tool that also stores your traveler and agency contacts. It's meant for travel designers and for destination management companies, the local firms that organize a trip on the ground.
+
+Its main strength is pricing. You store each supplier's rates once, and when you add a hotel or a guide to an itinerary, Tourwriter works out the cost and your selling price. If the group grows from four to six people, you don't have to redo a spreadsheet.
+
+Here are Tourwriter's main features:
+
+- **Itinerary builder:** with templates, maps and your branding
+- **Supplier and rates database:** every price in one place
+- **Automatic pricing:** costs and selling prices worked out for you
+- **Supplier bookings:** requests and their status in one view
+- **Contacts:** profiles for travelers and agencies
+- **Payment links:** for deposits and balances
+- **Inquiry forms, several languages and several brands:** from Pro
+- **Export to Xero or QuickBooks:** from Pro
+
+**Pros**
+
+- **Fewer pricing mistakes:** Everyone quotes from the same supplier rates.
+- **You can sell in other languages:** Pro makes itineraries in English, French, Spanish, German and Dutch.
+- **Help with setup on Pro:** The team loads your suppliers for you as part of the setup fee.
+
+**Cons**
+
+- **Itineraries are limited:** Starter allows 25 a year for each user and Pro allows 50.
+- **Setup is a real expense:** On Pro, it starts at $1,399.
+- **Too much for package vacations:** If a tour company sets the price, you don't need a rates database.
+
+Choose Tourwriter if you build tours from separate hotels, drivers and guides. Three advisors pay $297 a month on Starter, or $447 on Pro, before the setup fee. If you mostly resell trips that other companies put together, Tern or Travefy is a better match.
+
+### 11. Zoho CRM
 
 - **Best for:** Three people and no budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -328,6 +476,42 @@ Here are Zoho CRM's main features:
 - **More complex than a contact list:** If you only want names, notes and reminders, the interface can feel busy.
 
 Zoho CRM is a sensible start if you have more time than budget. Three advisors pay $0 on Free, or $42 a month on Standard. If nobody in the agency enjoys setting up software, Less Annoying CRM will be ready much sooner for about the same price as Standard.
+
+### 12. Sembark
+
+- **Best for:** Agencies that buy their trips from local partners and resell them
+- **Pricing:** [See Sembark's pricing page](https://sembark.com/pricing). You pay monthly for each user, and the page doesn't show a figure
+
+Sembark is a travel CRM for agencies and tour operators, with quotes, bookings and payments built in. It's made for companies that handle many inquiries and need to answer quickly.
+
+New inquiries from your website, a form or an ad go to one screen and are shared out among your advisors. Each one has a stage, such as new, on hold or converted, with reminders so that nobody waits for days.
+
+If a local partner prepares the trip, you can email them from Sembark, add your markup to their quote and send it under your own name. You can offer the client from 2 to 6 options at once.
+
+Here are Sembark's main features:
+
+- **Automatic lead capture:** from forms, websites and Meta ads
+- **Lead sharing:** gives each inquiry to an advisor
+- **Follow-up reminders:** on your phone, by email and in the app
+- **Quotes and itineraries:** with costs, markup and your branding
+- **Payment tracking:** what clients owe you and what you owe partners
+- **Tour calendar:** trips, pickups and team schedules
+- **Traveler profiles and documents:** kept for the next booking
+- **WhatsApp updates:** automatic messages, as an add-on
+
+**Pros**
+
+- **Quick answers to inquiries:** Sharing leads out automatically helps when you get dozens a week.
+- **Both sides of the money:** You can follow client payments and partner payments for the same trip.
+- **No yearly contract:** You pay by the month, for the people you invite.
+
+**Cons**
+
+- **No public figure:** You need to contact the company for a quote.
+- **Useful parts are extras:** WhatsApp automation and the AI itinerary importer are add-ons, and Meta ads are billed separately.
+- **More process than a small agency needs:** Two advisors with loyal clients won't need leads assigned to them.
+
+Sembark is a practical choice for a busy agency that resells packages and loses inquiries in email or WhatsApp. Ask for a price for three users, with any add-ons included. If your clients come back year after year and you plan each trip personally, choose Less Annoying CRM or Travefy.
 
 ## What to write down about every client
 
@@ -367,6 +551,8 @@ Set up all five reminders in your CRM as soon as a trip is paid for. That way, t
 
 For most small agencies, it's Travefy, because the itineraries and the client notes are in one place. If you're happy with your itinerary tool, Less Annoying CRM is a low-cost way to stay on top of clients. If most of them write to you on WhatsApp, go with Kommo.
 
+Tern is the one to compare with Travefy if several advisors share the work, and TravelJoy is a gentle start if you're on your own. For high-end trips, look at Safari Portal. Tourwriter suits agencies that design and price their own tours, and Sembark suits those that resell packages in larger numbers.
+
 And if you'd like to plan more company retreats, [Omniscient can find the companies](/).
 
 Whichever you choose, try it with one real client and one real trip before you move everyone over. You'll know within a week whether it fits the way you work, and your clients will feel the difference.
@@ -378,11 +564,11 @@ You might also find these useful:
 
 ```faq
 Q: What is a travel agency CRM?
-A: It's one place for your clients, their past trips, what they like and when you should contact them next. Some of them, like Travefy, also build itineraries and track commissions.
+A: It's one place for your clients, their past trips, what they like and when you should contact them next. Some of them, like Travefy and Tern, also build itineraries and track commissions.
 Q: What CRM do travel agents use?
-A: Some use a travel tool with a CRM inside, such as Travefy. Others use a regular CRM, such as Less Annoying CRM or Pipedrive, next to their itinerary software.
+A: Some use a travel tool with a CRM inside, such as Travefy, Tern or TravelJoy. Others use a regular CRM, such as Less Annoying CRM or Pipedrive, next to their itinerary software.
 Q: Is there a free CRM for travel agents?
-A: Zoho CRM is free for three people, and HubSpot is free for two. You'd make your itineraries in another tool.
+A: Zoho CRM is free for three people, and HubSpot is free for two. You'd make your itineraries in another tool. If you want both in one place, TravelJoy starts at $19 a month.
 Q: How do travel agencies get repeat clients?
 A: Call them three days after they're home and ask what they loved. Then send one idea that fits it about three weeks later. Most people are pleased that you remembered.
 ```

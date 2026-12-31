@@ -289,6 +289,7 @@ Here are Fathom's main features:
 **Cons**
 
 - **CRM sync is limited on cheaper plans:** a team of four or more needs Business for everyone to have it.
+- **A new owner:** Fathom [joined Superhuman](https://www.fathom.ai/superhuman) in September 2026. It says nothing changes for users today, so ask about its plans before you sign for a team.
 - **No forecast or outreach product:** you'd need other tools if you used Gong Forecast or Engage.
 
 Fathom is a sensible move for a team of five to thirty that wants recordings, notes and simple scoring. Ask what "data migration" includes, and whether your audio and video come across along with the transcripts.

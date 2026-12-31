@@ -1,23 +1,23 @@
 ---
-title: "7 Best CRMs for Squarespace Users in 2027"
+title: "11 Best CRMs for Squarespace Users in 2027"
 slug: best-crm-for-squarespace
 target_keyword: "crm for squarespace"
-meta_description: "Compare 7 CRMs for Squarespace websites. See which catch your form without Zapier, what happens to each inquiry after that, and what two people would pay."
+meta_description: "Compare 11 CRMs for Squarespace websites. See which catch your form without Zapier, what happens to each inquiry after that, and what two people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 7 best CRMs for Squarespace, how each one picks up your form, and what a business of two would pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Squarespace, how each one picks up your form, and what a business of two would pay."
 ---
 
-# 7 Best CRMs for Squarespace Users in 2027
+# 11 Best CRMs for Squarespace Users in 2027
 
 Your Squarespace site can bring in inquiries, but it won't remind you to follow up on them. Someone fills in your form, you reply, they say they'll think about it, and a few weeks later it's hard to remember what they wanted and what you quoted.
 
 A CRM keeps track of that. Each person has a page with what they asked for, what you told them, and when to get in touch again.
 
-This guide covers the 7 best CRMs for Squarespace, how each one picks up your form, and what it costs for two people. The examples use a studio of two partners who make stained glass windows for homes, restaurants and hotels. The same advice applies to any small business that quotes for custom work.
+This guide covers the 11 best CRMs for Squarespace, how each one picks up your form, and what it costs for two people. The examples use a studio of two partners who make stained glass windows for homes, restaurants and hotels. The same advice applies to any small business that quotes for custom work.
 
-Six of the tools help you manage the people who fill in your form. The seventh, Omniscient, is mainly for finding business customers who haven't visited your site.
+Ten of the tools help you manage the people who fill in your form. The other one, Omniscient, is mainly for finding business customers who haven't visited your site.
 
 ## Doesn't Squarespace already have contacts?
 
@@ -37,9 +37,9 @@ There are three good ways to do it, and one to avoid:
 kind: rows
 # From your form to your CRM
 > The first three all work, so pick the one you'll keep up
-The CRM has a Squarespace page | [+ Easiest] | Nutshell and Capsule tell you exactly how to connect it
+The CRM has a Squarespace page | [+ Easiest] | Nutshell, Capsule and HoneyBook tell you exactly how to connect it
 You connect them with Zapier | [~ Fine] | Works with most of the tools here
-You put the CRM's own form on your page | [~ Fine] | HubSpot and Copper have one. It may not match your fonts
+You put the CRM's own form on your page | [~ Fine] | HubSpot, Copper, Bigin and Dubsado have one. It may not match your fonts
 You copy and paste | [- Avoid] | It's hard to keep up in a busy week
 ```
 
@@ -50,9 +50,9 @@ If you haven't used Zapier, it's a service that passes information from one app 
 - **The whole message comes with it:** A name and an email aren't enough. You also want the details, such as "a north-facing stairwell, about two meters tall", so you can reply with something useful.
 - **Someone gets told:** Make sure a new contact triggers an alert, or it can go unnoticed.
 - **A place for the next step:** You should be able to write "send second sketch on Thursday" and be reminded on Thursday.
-- **A price that works for two:** Most of these charge per person, so the prices below are worked out for a team of two.
+- **A price that works for two:** Many of these charge per person, so the prices below are worked out for a team of two.
 
-## 7 best CRMs for Squarespace in 2027
+## 11 best CRMs for Squarespace in 2027
 
 Here they are next to each other:
 
@@ -62,14 +62,18 @@ Capsule | capsulecrm.com | Squarespace link, using Zapier | [$36](https://capsul
 Nutshell | nutshell.com | Squarespace link, on every plan | [$26](https://www.nutshell.com/pricing) | Help with the setup
 Omniscient | tryomniscient.com | Its own form | [$118](/pricing/) | Finding business customers
 HubSpot | hubspot.com | Its own form or Zapier | [$0](https://www.hubspot.com/products/sales) | Starting for free
+HoneyBook | honeybook.com | Its own form, with a Squarespace guide | [$49](https://www.honeybook.com/pricing) | Contracts and deposits
+Dubsado | dubsado.com | Its own form | [$28](https://www.dubsado.com/pricing) | Branded paperwork
 Copper | copper.com | Its own form or Zapier | [$46](https://www.copper.com/pricing) | Gmail
+Bigin | bigin.com | Its own form | [$14](https://www.bigin.com/pricing.html) | The lowest cost for two
 Pipedrive | pipedrive.com | Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
+monday CRM | monday.com | Zapier | [$36](https://mondaycrm.ai/pricing) | Planning the work too
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$30](https://www.lessannoyingcrm.com/pricing) | People new to CRMs
 ```
 
 This chart shows what two people would pay each month, with yearly billing where a tool has it:
 
-![Monthly price for two people: HubSpot $0, Nutshell $26, Less Annoying CRM $30, Capsule $36, Copper $46, Omniscient $118](/assets/blog/best-crm-for-squarespace/two-people.svg)
+![Monthly price for two people: HubSpot $0, Bigin $14, Nutshell $26, Dubsado $28, Less Annoying CRM $30, Capsule $36, monday CRM $36, Copper $46, HoneyBook $49, Omniscient $118](/assets/blog/best-crm-for-squarespace/two-people.svg)
 
 ### 1. Capsule
 
@@ -147,7 +151,7 @@ Here are Nutshell's main features:
 - **Automatic follow-ups cost more:** They need Pro, at $42 a user.
 - **Newsletters are an add-on:** Email marketing starts at $25 a month.
 
-Choose Nutshell if you'd like the connection to work without having to learn how. Two people pay $26 a month on Foundation, which is the lowest paid price in the chart. If you get large batches of leads from events, budget for Growth instead.
+Choose Nutshell if you'd like the connection to work without having to learn how. Two people pay $26 a month on Foundation, which is one of the lowest paid prices in the chart. If you get large batches of leads from events, budget for Growth instead.
 
 ### 3. Omniscient
 
@@ -243,7 +247,79 @@ Here are HubSpot's main features:
 
 HubSpot is the easiest way to find out whether a CRM helps you, because two people pay $0. Move on if you find yourself needing automated follow-ups, since other tools include them for far less.
 
-### 5. Copper
+### 5. HoneyBook
+
+- **Best for:** Creative businesses that send contracts and take deposits
+- **Pricing:** Essentials, for two people, is $49 a month billed yearly or $59 monthly. Starter, for one person, is $30 or $36
+
+HoneyBook is a client management platform for independent businesses such as designers, photographers and makers. It covers the inquiry, the proposal, the contract and the payment, so a customer can choose, sign and pay a deposit from one file.
+
+It has a step-by-step guide for Squarespace. You build a lead form in HoneyBook, copy its code and paste it into an embed block on your page. Each new inquiry then opens a project with the customer's answers in it. HoneyBook says you need Squarespace's Business plan for this, so check yours first.
+
+For the studio, that project would hold everything about one window. The partners could send a price guide after the first call, then a contract with a payment plan, and see when the customer opens each file.
+
+Here are HoneyBook's main features:
+
+- **Lead forms:** 2 live forms on Starter and 10 on Essentials
+- **Proposals and contracts:** with online signatures, on every plan
+- **Invoices and payment plans:** with automatic reminders, on every plan
+- **Project pipeline:** stages you can rename, on every plan
+- **Client portal:** one page where customers find their files
+- **Scheduler:** let people book a call or a visit, from Essentials
+- **Text reminders:** from Essentials
+- **QuickBooks Online:** from Essentials
+
+**Pros**
+
+- **Goes from form to deposit:** You don't need a separate app for contracts or invoices.
+- **A guide written for Squarespace:** The steps show where to copy the code and where to paste it.
+- **Any number of clients:** Every plan has unlimited clients and projects.
+
+**Cons**
+
+- **Two people need the second plan:** Starter doesn't list team members, and Essentials includes two.
+- **Four countries only:** It works for businesses in the US, Canada, the UK and Australia.
+- **Fees on payments:** Cards start at 2.9% plus 25 cents, and bank transfers cost 1.5%.
+
+HoneyBook is a great match for custom work where the customer signs and pays online. Two people pay $49 a month with yearly billing. If you already have invoicing you like and only want to track inquiries, Capsule costs less.
+
+### 6. Dubsado
+
+- **Best for:** Small studios that want paperwork in their own style
+- **Pricing:** Starter is $335 a year and Premier is $525 a year, for up to four people
+
+Dubsado is a client management platform for service businesses, with forms, proposals, contracts, invoices and a portal for each customer. The price covers the whole business, so the second partner doesn't cost extra.
+
+To connect it, you put Dubsado's lead form on your page with a code block. Every reply creates a contact and a project by itself. You can also share the same form as a link, for example in your email signature or on Instagram.
+
+The details are easy to adapt. You can change the look of your forms and documents, use your own web address for the client portal, and add the questions that matter for your kind of work.
+
+Here are Dubsado's main features:
+
+- **Lead forms:** one active form on Starter and unlimited on Premier
+- **Contracts and invoices:** with payment plans, on both plans
+- **Client portals:** protected by a password, on both plans
+- **Email connection and templates:** on both plans
+- **Mobile app:** on both plans
+- **Scheduling:** on Premier
+- **Automated workflows:** on Premier
+- **Zapier and bookkeeping connections:** on Premier
+
+**Pros**
+
+- **One price for the partnership:** Three extra users are included, so you can hire help before it costs more.
+- **Your own look throughout:** Customers see your name and web address on the forms and portal.
+- **A long trial of everything:** You get 21 days on Premier, without a card.
+
+**Cons**
+
+- **Automation needs Premier:** Starter has no automated workflows, so you'd send each follow-up yourself.
+- **One form on Starter:** A second form for restaurants would need the higher plan.
+- **Made for work after the inquiry:** Dubsado says itself that it isn't a sales CRM, so don't expect tools for finding new customers.
+
+Dubsado suits a studio that cares how its proposals and contracts look, and that has a little time to set them up. Starter works out at about $28 a month for both partners, and Premier at about $44. If you'd prefer something ready to use sooner, try HoneyBook's trial alongside it and compare.
+
+### 7. Copper
 
 - **Best for:** Businesses that do everything in Gmail
 - **Pricing:** Basic is $23 per seat a month, billed yearly
@@ -280,7 +356,43 @@ Here are Copper's main features:
 
 Copper suits businesses that agree most of their work over long email threads in Gmail. Two people pay $46 a month on Basic or $118 on Professional. If you want to see the value of all your open jobs on a small budget, choose one of the others.
 
-### 6. Pipedrive
+### 8. Bigin
+
+- **Best for:** The lowest monthly cost for two
+- **Pricing:** Free for one user and 500 records. Express is $7 per user a month billed yearly, or $9 monthly
+
+Bigin is a small-business CRM from Zoho, built around simple pipelines. Every inquiry becomes a card that you move from first message to finished job, and the parts you'd use each day fit on one screen.
+
+It includes its own web forms, even on the free plan. You build the form without code and embed it in your Squarespace page. New replies go straight to the right pipeline, and Bigin can notify you both when one arrives.
+
+One thing to know before you start is how it counts. Contacts, companies, jobs, tasks and notes are all records, so the 500 on the free plan cover fewer customers than the number suggests.
+
+Here are Bigin's main features:
+
+- **Web forms:** on every plan
+- **Pipelines:** one on Free, three on Express and five on Premier
+- **Booking page:** customers pick a time for a visit, on every plan
+- **Built-in phone:** make and record calls, on every plan
+- **Automations:** 3 on Free, 30 on Express and 50 on Premier
+- **Gmail, Outlook and WhatsApp:** from Express
+- **QuickBooks and payment links:** from Express
+- **Mobile apps:** for iPhone, iPad and Android
+
+**Pros**
+
+- **Very low cost:** Two people pay $14 a month on Express with yearly billing.
+- **No Zapier for your form:** The CRM's own form does the job.
+- **Room for separate jobs:** Three pipelines let you keep homes, restaurants and repairs apart.
+
+**Cons**
+
+- **The free plan is for one person:** Your partner would need a login on Express.
+- **Email starts on Express:** On Free, your conversations stay in your inbox.
+- **You replace your current form:** Bigin's looks may not match your Squarespace design exactly.
+
+Bigin is a good choice if you want a complete CRM and need to keep the monthly cost low. Start free with one login, then move to Express when you both need access. If you'd rather keep your Squarespace form as it is, Nutshell or Capsule will connect to it.
+
+### 9. Pipedrive
 
 - **Best for:** Keeping up with a lot of open quotes
 - **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial. We couldn't confirm the current figures for this guide
@@ -317,7 +429,42 @@ Here are Pipedrive's main features:
 
 Pipedrive is a strong choice if you have many quotes open and find it hard to follow up on them all. Compare the Growth price for two seats, since that's the plan with email sync. With only a handful of open jobs, HubSpot's free board will do.
 
-### 7. Less Annoying CRM
+### 10. monday CRM
+
+- **Best for:** Planning the work as well as the sale
+- **Pricing:** Basic is $12 per seat a month, billed yearly. The smallest team size is three seats, so it starts at $36
+
+monday CRM is a customizable CRM built on colorful boards with columns you choose yourself. One board can hold your inquiries, with a column for the type of window, the rough price and the date the customer wants it by.
+
+When a job is agreed, a second board can carry it through drawing, cutting and fitting. That makes it useful for custom work, because the sale is often the shorter part of the project.
+
+Your Squarespace form connects through Zapier, which adds a new row to your board for each message.
+
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Contacts and deals:** 1,000 active ones on Basic and 10,000 on Standard
+- **Quotes and invoices:** 20 a month on Basic and 50 on Standard
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month, from Standard
+- **Email sequences:** from Pro
+- **Free viewers:** let someone look at a board without a paid seat
+
+**Pros**
+
+- **Adapts to your process:** You decide the columns and stages, so the board can use your own words.
+- **Quotes are built in:** Twenty a month on Basic is plenty for a small studio.
+- **Sales and production together:** You can see what's sold and what still has to be made.
+
+**Cons**
+
+- **You pay for three seats:** A partnership of two has one seat it doesn't need.
+- **Email and automations cost more:** They start on Standard, which is $51 a month for three seats.
+- **More to set up:** You choose the columns and stages yourself, so plan some time for that before you add customers.
+
+Choose monday CRM if planning the work gives you more trouble than following up. The two partners would pay $36 a month on Basic, or $51 to have email and automations. If you only need reminders and notes, Less Annoying CRM is quicker to learn.
+
+### 11. Less Annoying CRM
 
 - **Best for:** People who don't want to learn complicated software
 - **Pricing:** $15 per user a month, plus tax
@@ -396,7 +543,9 @@ It takes a minute, and it lets your partner pick up the conversation when you're
 
 For most small businesses, it's Capsule. It saves the whole message, it can open a new job from it, and it's simple to use every day.
 
-If you don't want to pay yet, start with HubSpot. If you'd like someone to set up the connection for you, choose Nutshell. And if one of you finds software hard work, go with Less Annoying CRM.
+If you don't want to pay yet, start with HubSpot. If you'd like someone to set up the connection for you, choose Nutshell. If one of you finds software hard work, go with Less Annoying CRM.
+
+Studios that send a contract and take a deposit should look at HoneyBook or Dubsado, since the paperwork is part of the tool. Bigin costs the least once two of you need a login.
 
 When you'd like to work with more restaurants and hotels, [Omniscient can find them for you](/). The trial is 14 days with 300 verified contacts, and it doesn't ask for a card.
 
@@ -411,7 +560,7 @@ You might also like these posts:
 Q: Does Squarespace have a CRM?
 A: It has a Contacts panel with people from your forms, your shop, and your email list. You can open a profile and see their form replies and activity. If your sales take weeks or months, a separate CRM gives you a board for open jobs and a place for next steps.
 Q: How do you connect a Squarespace form to a CRM?
-A: Choose a CRM that has a Squarespace connection, like Nutshell or Capsule, or link the two with Zapier. You can also put the CRM's own form on your page, which HubSpot and Copper let you do.
+A: Choose a CRM that has a Squarespace connection, like Nutshell or Capsule, or link the two with Zapier. You can also put the CRM's own form on your page, which HubSpot, Copper, Bigin, HoneyBook and Dubsado let you do.
 Q: What is the best free CRM for Squarespace?
 A: HubSpot, which is free for two people. You can put its form on your page, so you don't need Zapier either.
 Q: Will a CRM slow down my Squarespace site?

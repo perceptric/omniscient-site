@@ -169,6 +169,30 @@
       "claim": "Granola is an AI notepad for meetings",
       "status": "supported",
       "evidence": "https://www.granola.ai/ (page title read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The article covers 14 tools",
+      "status": "math",
+      "evidence": "13 reviews plus Teamwork.com = 14"
+    },
+    {
+      "id": "teamwork",
+      "claim": "Teamwork.com, billed yearly: Free for up to 5 users; Basics $9.99 a user a month, minimum 3 users, with billable time tracking, client users and unlimited templates; Accelerate $24.99, minimum 5 users, with time budgets, retainers, workload planning, invoices from logged time, HubSpot and QuickBooks; Optimize and Enterprise by quote, with quotes and profitability; list, board, Gantt and table views on Free; proofs limited by plan; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.teamwork.com/pricing/ (read December 31, 2026), prices read in a browser"
+    },
+    {
+      "id": "teamwork-eight",
+      "claim": "Eight people pay about $80 a month on Basics and about $200 on Accelerate",
+      "status": "math",
+      "evidence": "8 x $9.99 = $79.92; 8 x $24.99 = $199.92"
+    },
+    {
+      "id": "teamwork-example",
+      "claim": "A retainer of 30 hours that takes 45",
+      "status": "example",
+      "evidence": "Worded as \"if one covers 30 hours\""
     }
   ]
 }

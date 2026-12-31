@@ -145,6 +145,48 @@
       "claim": "The company page shows a $36,000 proposal",
       "status": "supported",
       "evidence": "assets/blog/product/company-record.webp, docs/omniscient-description.md"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty Multi-Channel $100 a month billed yearly for 8,000 active prospects, 40,000 emails, 1,000 dials, 5 email IDs, unlimited users; email, LinkedIn, calls, SMS, WhatsApp; parallel and power dialer with coaching, scorecards and battlecards during live calls +$100 a month; Dynamic Presence +$200; quarterly or annual billing; CRM plugin and two-way field mapping; Salesforce, HubSpot, Pipedrive, Zoho, Dynamics 365",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "sfse",
+      "claim": "Salesforce Sales Engagement: $50 a user a month billed annually as an add-on; included in Unlimited Edition and Agentforce 1 Sales; no trial licenses, workshops and guided walkthroughs instead; formerly High Velocity Sales; Sales Cadences, Quick Cadences, Einstein Activity Capture, Conversation Insights, call playlists, email templates",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/engagement-platform/pricing/ and https://www.salesforce.com/sales/engagement-platform/ (read December 31, 2026)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist: Multichannel $87 a user yearly or $109 monthly, 5 senders a user, LinkedIn and SMS automation, calls and VoIP integrations; Email $55 a month yearly with unlimited users and 50,000 emails; 650M+ leads; power and parallel dialer add-ons; warm-up, CRM integrations on every plan; custom roles, SSO and use from the CRM on Enterprise; works from Gmail and LinkedIn; HubSpot, Salesforce, Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Growth $99 a user yearly or $109 monthly; Scale $139 yearly with Predictive Dialer and live call coaching; Workflows and Power Dialer from Growth; calls and SMS billed by use; team reporting from Essentials; Chloe on every plan; everyone on one plan; free migration help; 14-day trial; first payment back within 30 days for new customers",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 31, 2026), https://help.close.com/docs/workflows and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "mixmax",
+      "claim": "Mixmax per user a month billed yearly: $29 for 100 recipients, $89 for 1,500, $129 for 3,000; free plan for 50 recipients with limited features; a recipient is a person added to a sequence; all features on every paid plan; sequences with emails, calls, tasks and LinkedIn steps; dialer $9 a member plus usage; Salesforce and HubSpot; SOC 2 Type II; works in Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "new-twelve",
+      "claim": "12 reps a month: lemlist $1,044, Mixmax $1,068, Close Growth $1,188, Salesforce Sales Engagement $600; Klenty with the dialer $200, and about 83 dials a rep",
+      "status": "math",
+      "evidence": "12 x $87; 12 x $89; 12 x $99; 12 x $50; $100 + $100; 1,000 / 12 = 83.3"
+    },
+    {
+      "id": "list-size",
+      "claim": "14 tools in the list; an account manager who contacts 80 people a month; 50 new conversations a week",
+      "status": "example",
+      "evidence": "count of the tools reviewed, and sample workloads"
     }
   ]
 }

@@ -139,6 +139,48 @@
       "claim": "Booking software for conference venues, 1,000 venue managers a month; 100 venues from a directory; tests on 20 venues or rows and on 50 rows; a workflow with 20 steps",
       "status": "example",
       "evidence": "Sample workload, worded as 'say', 'suppose' or 'if'"
+    },
+    {
+      "id": "count",
+      "claim": "The guide covers 12 alternatives",
+      "status": "math",
+      "evidence": "12 numbered reviews"
+    },
+    {
+      "id": "octoparse",
+      "claim": "Octoparse: Free 2,000 template rows and 10 tasks; Basic $19 with 20 tasks; Standard from $69 with unlimited rows, 100 tasks, cloud and scheduled runs and 10,000 free pay-per-result rows; 5-day refund; desktop tasks do not count; hundreds of templates; AI Assistant; API and MCP (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.octoparse.com/pricing and https://www.octoparse.com/"
+    },
+    {
+      "id": "outscraper",
+      "claim": "Outscraper: first 500 businesses free, then $3 per 1,000; first 500 domains free for Emails & Contacts, then $3 per 1,000; tiers reset every 30 days; no monthly fee; 50+ sources; CSV, Excel, Parquet, JSON; reviews; email verifier; API and MCP (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://outscraper.com/pricing/, https://outscraper.com/google-maps-scraper/ and https://outscraper.com/"
+    },
+    {
+      "id": "outscraper-math",
+      "claim": "1,000 businesses and 1,000 websites after the free rows",
+      "status": "math",
+      "evidence": "500 x $3/1,000 + 500 x $3/1,000 = $1.50 + $1.50 = $3"
+    },
+    {
+      "id": "zapier",
+      "claim": "Zapier: Free 100 tasks and two-step Zaps; Professional from $19.99 billed yearly with 750 tasks and multi-step Zaps, email and chat support; Team from $69 with 25 users; 10,000+ apps; MCP (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing and https://zapier.com/"
+    },
+    {
+      "id": "zapier-math",
+      "claim": "1,000 rows through two actions use 2,000 tasks; a sheet, a CRM and Slack use three",
+      "status": "math",
+      "evidence": "1,000 x 2 = 2,000; one task for each action"
+    },
+    {
+      "id": "octoparse-billing",
+      "claim": "Octoparse Standard: from $83 billed monthly, from $69 billed yearly; Basic $19, monthly only (read in a browser December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.octoparse.com/pricing"
     }
   ]
 }

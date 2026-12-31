@@ -115,6 +115,60 @@
       "claim": "One trainer with 25 clients; 8 clients; an office with 90 people",
       "status": "example",
       "evidence": "the example trainer used in the post"
+    },
+    {
+      "id": "mypthub",
+      "claim": "My PT Hub: Lite free with 1 client; Starter $25 a month, 3 clients; Premium $59 a month billed monthly or $52 a month on the annual plan, unlimited clients; add-ons on Premium: additional trainers $10 a month each, AI check-ins $12, Zapier $19, branded app $95 one-time; 30-day trial, no card. Payments and client app on every plan; 1-to-1 bookings, habits, metrics and photos from Starter; group bookings, classes, live streams, AI workout builder, automated check-ins, scheduled messages and compliance tracking from Premium; external calendar sync. The page also shows a discount for the first months, left out of the post",
+      "status": "supported",
+      "evidence": "https://www.mypthub.net/pricing/ and https://www.mypthub.net/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "everfit",
+      "claim": "Everfit: Starter free up to 5 clients; Pro billed monthly $19 for 5 clients, $49 for 20, $75 for 35 ($63 billed yearly); Studio from $105; add-ons Payments & Packages from $9, Autoflow from $29, Meal Plans from $39; library of 1000+ exercises; booking, habits, forms, food journal, forums, AI replies and team members from Pro; group chat and broadcast on Studio; marketplace in select countries",
+      "status": "supported",
+      "evidence": "https://everfit.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "everfit-25",
+      "claim": "Everfit Pro with payments starts at $84 a month at 25 clients, because 25 clients need the 35-client size; the sixth client needs a paid plan",
+      "status": "math",
+      "evidence": "$75 + $9 = $84"
+    },
+    {
+      "id": "ptdistinction",
+      "claim": "PT Distinction: Basic $19.90 a month with 3 clients, extra clients $6 each; Pro $59.90 with 25 clients, extra $2.40, branded iOS and Android apps; Master $89.90 with 50 clients, extra $1.60; all features on every plan; 1-month trial, cancel any time; video technique reviews; booking software linked through Zapier",
+      "status": "supported",
+      "evidence": "https://www.ptdistinction.com/pricing and https://www.ptdistinction.com/features (read December 31, 2026)"
+    },
+    {
+      "id": "ptdistinction-switch",
+      "claim": "Pro is cheaper than Basic from about ten clients",
+      "status": "math",
+      "evidence": "Basic with 10 clients: $19.90 + 7 x $6 = $61.90, more than $59.90"
+    },
+    {
+      "id": "truecoach",
+      "claim": "TrueCoach: Starter $29.98 a month billed monthly or $26.34 billed yearly for 5 active clients; Standard $69.98 or $57.99 for 20; Pro $164.98 or $136.99 for 50 (monthly figures are in the page's monthly toggle); 14-day trial, no card; payments, MyFitnessPal, messaging and 3,000+ videos on every plan; public profile, wearables, custom-branded app and Zapier from Standard; profile lets prospects apply; business planner for leads and tasks",
+      "status": "supported",
+      "evidence": "https://truecoach.co/pricing/, https://truecoach.co/ and https://truecoach.co/features/public-profiles/ (read December 31, 2026)"
+    },
+    {
+      "id": "acuity",
+      "claim": "Acuity Scheduling: Starter $20 a month or $16 billed yearly, 1 calendar; Standard $34 or $27, 6 calendars, text reminders, packages, memberships, gift certificates, waitlist; Premium $69 or $55, AI Booking Assistant; payments, forms and email reminders on every plan; no free plan; group classes one-time or recurring; client history and notes; deposits",
+      "status": "supported",
+      "evidence": "https://acuityscheduling.com/pricing, https://acuityscheduling.com/features/client-management and https://acuityscheduling.com/features/class-scheduling (read December 31, 2026)"
+    },
+    {
+      "id": "new-tool-examples",
+      "claim": "25 people or 60, a spare ten minutes",
+      "status": "example",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "list-size",
+      "claim": "12 tools in the list",
+      "status": "example",
+      "evidence": "count of the tools reviewed"
     }
   ]
 }

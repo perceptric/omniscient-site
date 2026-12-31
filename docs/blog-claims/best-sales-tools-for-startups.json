@@ -121,6 +121,12 @@
       "claim": "The sample playbook and plan: 3 to 15 locations, 6 locations, a 20-minute setup, ten calls, a 20-step workflow, a 30-minute meeting, a $50-a-month customer; the setup screen says about two minutes",
       "status": "example",
       "evidence": "Examples, and the setup screenshot"
+    },
+    {
+      "id": "fathom-superhuman",
+      "claim": "Fathom became part of Superhuman on September 14, 2026; same app and login",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/superhuman (read December 31, 2026)"
     }
   ]
 }

@@ -1,25 +1,27 @@
 ---
-title: "8 Best CRMs for Small Business in Australia (2027)"
+title: "12 Best CRMs for Small Business in Australia (2027)"
 slug: best-crm-australia
 target_keyword: "crm australia"
-meta_description: "Compare 8 CRMs for small businesses in Australia. See which store data in Sydney, which talk to Xero, who bills in Australian dollars and what four pay."
+meta_description: "Compare 12 CRMs for small businesses in Australia. See which store data in Sydney, which talk to Xero, who bills in Australian dollars and what four pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for small businesses in Australia, with where your data sits, how each one connects to Xero and what four people pay."
+updated: 2026-12-31
+summary: "The 12 best CRMs for small businesses in Australia, with where your data sits, how each one connects to Xero and what four people pay."
 ---
 
-# 8 Best CRMs for Small Business in Australia (2027)
+# 12 Best CRMs for Small Business in Australia (2027)
 
 Many CRMs are made overseas, so an Australian business has a few extra questions to answer before it signs up. Is the price in US dollars? Can the data stay here? Does it work with Xero? The answers aren't always easy to find on a vendor's website.
 
-This guide brings them together for 8 CRMs that suit small businesses in Australia. For each one, you'll find its data location, how it connects to Xero, the main features, the pros and cons, and the monthly price for a team of four.
+This guide brings them together for 12 tools that suit small businesses in Australia. Most are sales CRMs, and two are job management apps for trades that keep customer records too. For each one, you'll find its data location, how it connects to Xero, the main features, the pros and cons, and the monthly price for a team of four.
 
 Three good places to start:
 
 - **HubSpot** for online inquiries, with a Sydney data center and a Xero connection
 - **Capsule** for a simple CRM that shows Xero invoices beside each customer
 - **Zoho CRM** for a low price and data centers in Sydney and Melbourne
+
+If you run a trade, start with **ServiceM8** instead. It charges in Australian dollars and covers the whole team in one price.
 
 If the term is new to you, a CRM is software that keeps your customers, your quotes and your conversations with them in one place.
 
@@ -41,10 +43,14 @@ CRM | Data in Australia | Xero | Prices we found
 HubSpot | Sydney | Yes | US dollars
 Zoho CRM | Sydney and Melbourne | By Zapier | US dollars
 Capsule | Not listed | Yes | US dollars
+ServiceM8 | One of several locations | Yes | Australian dollars
 Salesforce | Some products, so ask | By Zapier | Australian dollars
 Omniscient | Not listed | No | US dollars
 Pipedrive | Not listed | By an add-on or Zapier | See its site
+OnePageCRM | Not listed | Yes | US dollars
 monday CRM | Has a Sydney data region | By Zapier | US dollars
+Tradify | Not listed | Yes | Australian dollars
+Nutshell | Mainly in the US | Yes | US dollars
 Attio | Not listed | By Zapier | US dollars
 ```
 
@@ -52,7 +58,7 @@ Attio | Not listed | By Zapier | US dollars
 
 The examples use a pool builder near Geelong with a team of four: two people who quote, one who runs the jobs and one who does the books.
 
-## 8 best CRMs for Australian small businesses in 2027
+## 12 best CRMs for Australian small businesses in 2027
 
 Here are the best CRMs for small businesses in Australia:
 
@@ -62,15 +68,19 @@ HubSpot | hubspot.com | Data in Sydney, Xero | [US$80](https://www.hubspot.com/p
 Zoho CRM | zoho.com | Sydney and Melbourne | [US$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 Omniscient | tryomniscient.com | Finds companies here | [US$236](/pricing/) | Selling to businesses
 Capsule | capsulecrm.com | Its own Xero link | [US$72](https://capsulecrm.com/pricing/) | Simple teams
+ServiceM8 | servicem8.com | Prices in A$ with GST | [A$29](https://www.servicem8.com/au/pricing) | Trades and home services
 Salesforce | salesforce.com | Priced in A$ | [A$140](https://www.salesforce.com/au/sales/pricing/) | Growing fast
 Pipedrive | pipedrive.com | Phone app works offline | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Quotes on the road
+OnePageCRM | onepagecrm.com | Xero on every plan | [US$40](https://www.onepagecrm.com/crm-pricing/) | Following up
 monday CRM | monday.com | Sydney data region | [US$60](https://mondaycrm.ai/pricing) | Running the job too
+Tradify | tradifyhq.com | Xero and MYOB, in A$ | [A$192](https://www.tradifyhq.com/au/pricing) | Costing trade jobs
+Nutshell | nutshell.com | Its own Xero link | [US$52](https://www.nutshell.com/pricing) | Sales and newsletters
 Attio | attio.com | Free for three seats | [US$145](https://attio.com/pricing) | Startups
 ```
 
-![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $236](/assets/blog/best-crm-australia/four-people.svg)
+![Monthly price in US dollars for a team of four: OnePageCRM $40, Nutshell $52, monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $236](/assets/blog/best-crm-australia/four-people.svg)
 
-The chart covers the tools with a US dollar price for this team, apart from Zoho CRM, which is US$56 on Standard.
+The chart covers the tools with a US dollar price for this team, apart from Zoho CRM, which is US$56 on Standard. ServiceM8, Tradify and Salesforce charge in Australian dollars, so they're in the table only.
 
 ### 1. HubSpot
 
@@ -240,7 +250,46 @@ Here are Capsule's main features:
 
 Capsule is the easiest match for a small business that runs on Xero. Four people pay US$72 a month on Starter or US$144 on Growth. Teams that need detailed automation will get more from Zoho CRM.
 
-### 5. Salesforce
+### 5. ServiceM8
+
+- **Best for:** Trades and home services that want one bill for the whole team
+- **Pricing:** Free for one user and 30 jobs a month, then from A$29 a month with unlimited users, GST included
+
+ServiceM8 is a job management app for trade and service businesses. It keeps your client list, but everything is organized around the job: the inquiry, the quote, the booking, the photos and the invoice sit together on one job card.
+
+You can write a quote at the customer's house, get a signature on your phone and send the invoice before you drive away. If a quote goes unanswered, ServiceM8 can follow it up by email or text.
+
+It connects directly to Xero, MYOB and QuickBooks Online. With Xero, customers and items stay matched in both places, so an address you change in one is updated in the other.
+
+The security page lists Australia among several countries where data is stored, including the United States and Ireland. If your data has to stay here, ask whether that can be arranged.
+
+Here are ServiceM8's main features:
+
+- **Job cards:** notes, photos, messages, and client history, on every plan
+- **Quoting and invoicing:** from the phone app or online, on every plan
+- **Scheduling and staff locations:** on every plan
+- **Quote follow-ups:** automatic emails and texts, on every plan
+- **Online bookings:** clients choose a time themselves, on every plan
+- **Two-way texting:** with 100 texts a month on Starter and 300 on Growing
+- **Recurring jobs:** for regular services such as pool cleaning
+- **Forms, certificates, and proposals:** from Growing
+- **Job costing:** from Premium
+
+**Pros**
+
+- **You don't pay per person:** Every paid plan has unlimited users, so a new apprentice doesn't add to the bill.
+- **Prices in Australian dollars with GST:** The figure on the page is what you pay.
+- **Local setup help:** ServiceM8 has a network of partners around Australia who can set it up and train your team, for a fee.
+
+**Cons**
+
+- **Plans are limited by jobs:** Starter covers 50 new jobs a month, and each quote counts as one. Extra jobs cost 20 cents each.
+- **Light on selling:** It follows up quotes, but it isn't built for a long sales process with several decision makers.
+- **Proposals start on Growing:** The more detailed, multiple-choice kind needs the A$79 plan.
+
+ServiceM8 is the one to try first if you run a trade with lots of small and medium jobs. A team of four pays A$29 a month on Starter, or A$79 on Growing for up to 150 new jobs. If you sell software or advice, a sales CRM such as Capsule will suit you better.
+
+### 6. Salesforce
 
 - **Best for:** Companies that plan to grow a lot
 - **Pricing:** Starter Suite is A$35 per user a month, and Pro Suite is A$140, billed yearly
@@ -276,7 +325,7 @@ Here are Salesforce's main features:
 
 Salesforce is worth considering if you expect to have around 50 people in a few years. Four people pay A$140 a month on Starter Suite, or A$560 on Pro Suite. A business that plans to stay small will be better off with Capsule or HubSpot.
 
-### 6. Pipedrive
+### 7. Pipedrive
 
 - **Best for:** Businesses that quote on the road
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -313,7 +362,45 @@ Here are Pipedrive's main features:
 
 Pipedrive is a very good fit for trades and field sales teams. Check the total for four people on Growth before you start the trial. If quoting is quick and managing the job is harder, monday CRM will help more.
 
-### 7. monday CRM
+### 8. OnePageCRM
+
+- **Best for:** Owners who forget to follow up
+- **Pricing:** From US$9.95 per user a month, billed yearly, with a 21-day free trial
+
+OnePageCRM is a sales CRM that works like a to-do list. Each contact has a next action with a date, such as "call about the quote on Tuesday". When you log in, you see the people who are due today at the top and the overdue ones marked in red.
+
+This suits a small business where the owner does the selling between other tasks. You finish one action, choose the next, and nobody drops off the list by accident.
+
+Its Xero connection is made by OnePageCRM and comes with every plan. You can turn a deal into a draft Xero invoice without retyping the details, and each contact's page lists their past invoices and quotes.
+
+Here are OnePageCRM's main features:
+
+- **Action Stream:** your contacts sorted by who needs attention first, on every plan
+- **Contacts and deals:** unlimited on every plan
+- **Sales pipelines:** 1 on Professional, 10 on Business, and unlimited on Max
+- **Web forms:** 5 on Professional and 20 on Business
+- **Bulk email:** up to 250 personalized messages a day on Professional
+- **Sales forecast view:** on every plan
+- **Email open tracking and scheduling:** from Business
+- **Email sequences:** from Business
+- **Delivery pipelines:** track the work after you win it, from Business
+- **MCP:** use your CRM from Claude or ChatGPT
+
+**Pros**
+
+- **Xero on the cheapest plan:** Capsule includes it from US$18 a user, and OnePageCRM from US$9.95.
+- **A clear start to each day:** You don't have to build a report to find out who to call.
+- **No paid add-ons:** Extras such as web forms and quick quotes are part of the price.
+
+**Cons**
+
+- **One pipeline on Professional:** If you sell both new pools and renovations, you may want Business for separate boards.
+- **No free plan:** You'll need to decide within the 21-day trial.
+- **US dollars again:** The pricing page doesn't show an Australian price, and we didn't find local data storage on it either.
+
+OnePageCRM is a strong low-cost option when follow-up is your weak spot. Four people pay US$39.80 a month on Professional, or US$79.80 on Business. If you want website chat and marketing tools in the same place, HubSpot covers more.
+
+### 9. monday CRM
 
 - **Best for:** Teams that manage a complex job after each sale
 - **Pricing:** Basic is US$12 per seat a month, billed yearly
@@ -336,7 +423,7 @@ Here are monday CRM's main features:
 
 - **Sales and delivery together:** The job keeps the customer's details from quote to completion.
 - **Free viewers:** Contractors or staff who only need to check progress don't need a seat.
-- **Low entry price:** Of the US dollar totals in the table, only Zoho CRM's is lower for this team.
+- **Low entry price:** At US$60 a month, it costs this team less than Capsule or HubSpot.
 
 **Cons**
 
@@ -346,7 +433,79 @@ Here are monday CRM's main features:
 
 Choose monday CRM if coordinating the work is your biggest challenge. Five seats on Basic cost US$60 a month, or US$85 on Standard. Businesses with simple jobs will find Capsule or Pipedrive quicker to run.
 
-### 8. Attio
+### 10. Tradify
+
+- **Best for:** Tradies who price jobs from materials and labor
+- **Pricing:** Lite is A$48 per user a month, Pro is A$52 and Plus is A$62, all before GST
+
+Tradify is a job management app for trade businesses such as electricians, plumbers and builders. It takes an inquiry through to a quote, a scheduled job and an invoice. It's closer to an office system for tradies than to a sales CRM.
+
+Its strength is the money side of each job. You can add a markup to materials, track the hours your team spends and compare the bills against what you quoted. On Plus, it can read a supplier's bill and fill in the costs for you.
+
+Tradify connects to Xero, MYOB and QuickBooks Online on every plan, so your bookkeeper can carry on as before.
+
+Here are Tradify's main features:
+
+- **Quotes and invoices:** with materials and markups, on every plan
+- **Scheduling:** with Google Calendar sync, on every plan
+- **Online payments:** by card, on every plan
+- **Inquiry form and inbox:** new requests arrive in Tradify, from Pro
+- **Customer message history:** from Pro
+- **Quote and invoice reminders:** from Pro
+- **Subcontractor scheduling:** from Pro
+- **Safety forms and compliance certificates:** from Pro
+- **Purchase orders and service reminders:** from Plus
+
+**Pros**
+
+- **Made for trades:** Certificates, subcontractors and progress payments are there without any customizing.
+- **Priced in Australian dollars:** You can plan the cost without checking the exchange rate.
+- **Month to month:** There's no contract, and the 14-day trial needs no card.
+
+**Cons**
+
+- **You pay for each user:** Four people cost more here than on ServiceM8's Starter or Growing plans.
+- **Follow-up tools start on Pro:** Lite doesn't list reminders for unanswered quotes.
+- **Not for other industries:** A consultant or a shop would pay for tools they'd never open.
+
+Tradify fits a trade business where getting the costs right matters more than chasing leads. Four users pay A$208 a month on Pro, before GST. If most of your jobs are quick visits, compare it with ServiceM8, which charges by jobs and leaves the number of users open.
+
+### 11. Nutshell
+
+- **Best for:** Teams that want a sales CRM and a newsletter tool from one company
+- **Pricing:** From US$13 per user a month, billed yearly, with a 14-day free trial
+
+Nutshell is a CRM for small and medium-sized businesses, with email marketing and website chat available alongside the sales tools. You move leads through a board, and forms on your site can add new ones for you.
+
+It has its own Xero connection, which updates a contact's profile with their orders and can create an invoice when you win a deal. Nutshell says it's included on every plan, and its team will help set it up.
+
+Data location is the main thing to check. Nutshell's security page says its systems are mainly in the United States, so it may not suit you if a client insists on Australian storage.
+
+Here are Nutshell's main features:
+
+- **Contacts and storage:** unlimited on every plan
+- **Email and calendar sync:** with Gmail and Outlook, on every plan
+- **Forms, landing pages, and an AI chatbot:** on every plan
+- **Quotes and contracts:** create them and collect signatures in the CRM
+- **Activity reports and sales quotas:** from Growth
+- **Sales automation and meeting scheduler:** from Pro
+- **Email marketing:** from US$25 a month for 1,000 contacts, on top of your seats
+
+**Pros**
+
+- **Email sync from the first plan:** Capsule and Pipedrive both keep it for a higher tier.
+- **Free help to move in:** Data migration, onboarding and live support cost nothing extra.
+- **Xero without a second subscription:** Nutshell covers any Zapier cost the connection needs.
+
+**Cons**
+
+- **Foundation is small:** It allows 100 open leads, which a busy season could use up.
+- **Automation costs more:** It starts on Pro, at US$42 a user.
+- **Data sits mainly in the US:** That rules it out for some government and health work.
+
+Nutshell is a good match for an office-based team that sends newsletters and wants help getting started. Four people pay US$52 a month on Foundation, or US$100 on Growth. If you need local data at a similar price, choose Zoho CRM.
+
+### 12. Attio
 
 - **Best for:** Startups in Sydney and Melbourne
 - **Pricing:** Free for three seats, then Plus is US$40 a month with one seat and US$35 for each extra one, billed yearly
@@ -415,7 +574,9 @@ Your CRM can help with both. Add a field for marketing consent with the date it 
 
 HubSpot is the best choice if customers find you online. It's free for two people, your data can stay in Sydney, and it connects to Xero. Capsule is the better choice if you want something simpler, and Zoho CRM has the lowest price with an Australian data center.
 
-For quoting on the road, look at Pipedrive. For managing the job afterwards, choose monday CRM.
+OnePageCRM is a good low-cost choice when follow-up is the problem, and Nutshell suits a team that also sends newsletters.
+
+For quoting on the road, look at Pipedrive. For managing the job afterwards, choose monday CRM. Trades should compare ServiceM8, which charges by jobs, with Tradify, which charges by user and goes deeper on costs.
 
 To reach architects, retirement villages and other businesses in your state, try [Omniscient](/) alongside your accounting software.
 
@@ -430,11 +591,11 @@ You may also want to read:
 Q: What is the best CRM for small business in Australia?
 A: HubSpot suits a lot of them. It has a data center in Sydney, connects to Xero and is free for two people. Capsule is simpler, and Zoho CRM is a good choice on a small budget.
 Q: Which CRMs store data in Australia?
-A: Zoho lists data centers in Sydney and Melbourne, and HubSpot lists Sydney. monday.com has a Sydney data region, so ask if your account would be in it. For any other CRM, ask before you sign up, and ask about backups too.
+A: Zoho lists data centers in Sydney and Melbourne, and HubSpot lists Sydney. monday.com has a Sydney data region, so ask if your account would be in it. ServiceM8 names Australia as one of several storage locations. For any other CRM, ask before you sign up, and ask about backups too.
 Q: Which CRM works best with Xero?
-A: Capsule and HubSpot each have their own Xero connection. Pipedrive has an add-on from another company in its marketplace. Salesforce, Attio, Zoho CRM and monday CRM can connect through Zapier.
+A: Capsule, HubSpot, OnePageCRM and Nutshell each have their own Xero connection, and so do the job apps ServiceM8 and Tradify. Pipedrive has an add-on from another company in its marketplace. Salesforce, Attio, Zoho CRM and monday CRM can connect through Zapier.
 Q: Do CRMs charge GST in Australia?
-A: Some overseas companies add it at the end, and Zoho's pricing page says local taxes such as GST are extra. Look at the last step of the checkout before you pay for a year.
+A: Some overseas companies add it at the end, and Zoho's pricing page says local taxes such as GST are extra. ServiceM8's Australian prices include GST, and Tradify's are before GST. Look at the last step of the checkout before you pay for a year.
 ```
 
 ```cta

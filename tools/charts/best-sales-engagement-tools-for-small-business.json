@@ -2,7 +2,7 @@
  {
   "file": "three-people.svg",
   "svgTitle": "What three people pay a month for sales engagement",
-  "desc": "Monthly price for three people: Freshsales Growth $27, lemlist Email $55, Mixmax $87, JustCall Team $87, Close Essentials $105 before minutes, Nutshell Pro $126, Apollo Basic $147, Omniscient $177. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for three people: Freshsales Growth $27, Woodpecker Email $39 billed monthly, lemlist Email $55, Mixmax $87, JustCall Team $87, Klenty Multi-Channel $100, Close Essentials $105 before minutes, Salesmate Pro $117, Nutshell Pro $126, Apollo Basic $147, Omniscient $177. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Three people, a month",
   "title": "Monthly price for a team of three",
@@ -12,6 +12,12 @@
     "logo": "freshsales.io",
     "value": 27,
     "display": "$27"
+   },
+   {
+    "label": "Woodpecker",
+    "logo": "woodpecker.co",
+    "value": 39,
+    "display": "$39"
    },
    {
     "label": "lemlist",
@@ -32,10 +38,22 @@
     "display": "$87"
    },
    {
+    "label": "Klenty",
+    "logo": "klenty.com",
+    "value": 100,
+    "display": "$100"
+   },
+   {
     "label": "Close",
     "logo": "close.com",
     "value": 105,
     "display": "$105"
+   },
+   {
+    "label": "Salesmate",
+    "logo": "salesmate.io",
+    "value": 117,
+    "display": "$117"
    },
    {
     "label": "Nutshell",

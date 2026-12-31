@@ -1,19 +1,19 @@
 ---
-title: "8 Best Social Selling Tools in 2027"
+title: "11 Best Social Selling Tools in 2027"
 slug: best-social-selling-tools
 target_keyword: "social selling tools"
-meta_description: "Compare 8 social selling tools that help you find the right people, remember what you talked about and reply on time, with features, prices, pros and cons."
+meta_description: "Compare 11 social selling tools that help you find the right people, remember what you talked about and reply on time, with features, prices, pros and cons."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "Compare 8 social selling tools for LinkedIn, Instagram and beyond, with prices, pros and cons, and a routine that takes fifteen minutes a day."
+updated: 2026-12-31
+summary: "Compare 11 social selling tools for LinkedIn, Instagram and beyond, with prices, pros and cons, and a routine that takes fifteen minutes a day."
 ---
 
-# 8 Best Social Selling Tools in 2027
+# 11 Best Social Selling Tools in 2027
 
 Social selling works slowly, one helpful comment or conversation at a time. The hard part is keeping it going. You need to know who's worth your time, notice when something changes for them and remember what you talked about three months ago.
 
-The right tool takes care of those parts, so you can put your energy into the conversations. This guide compares eight social selling tools by what they do, what they cost and who they suit. You'll also find a daily routine that takes fifteen minutes, and an example of a comment that starts a real conversation.
+The right tool takes care of those parts, so you can put your energy into the conversations. This guide compares 11 social selling tools by what they do, what they cost and who they suit. You'll also find a daily routine that takes fifteen minutes, and an example of a comment that starts a real conversation.
 
 ## What is social selling?
 
@@ -42,7 +42,7 @@ col: Do this yourself | [= Your part]
 
 One rule matters before you choose. [LinkedIn doesn't allow](https://www.linkedin.com/help/linkedin/answer/a1341387) third-party software that automates activity on its site, and it can restrict accounts that use it. For that reason, this list leaves out tools whose main purpose is automatic likes, comments or connection requests. One CRM here, Omniscient, offers LinkedIn automation as an option, and its review explains how that works.
 
-## The 8 best social selling tools
+## The 11 best social selling tools
 
 ### 1. Omniscient
 
@@ -219,7 +219,7 @@ Here are Dex's main features:
 
 **Pros**
 
-- **Low price:** $12 a month is the least in this list.
+- **Low price:** $12 a month is the least you can pay here for a tool that reminds you to stay in touch.
 - **Focused on relationships:** The reminders fit the pace of social selling.
 - **Works on every device:** You can add a note right after a conversation.
 
@@ -231,7 +231,41 @@ Here are Dex's main features:
 
 Dex is ideal if you work alone and your business comes from people you know. When several colleagues share the same contacts, folk is a better fit.
 
-### 6. Salesflare
+### 6. Surfe
+
+- **Best for:** Adding LinkedIn contacts to a CRM you already use
+- **Pricing:** [Free for 20 work emails a month](https://www.surfe.com/pricing/), then Essential at $39 per user a month and Pro at $79, billed yearly. Enterprise is by quote
+
+Surfe is a Chrome extension and contact finder that connects LinkedIn with your CRM. Open somebody's profile and its panel tells you whether they're already in HubSpot, Salesforce, Pipedrive or Copper. If they aren't, you can add them with one click.
+
+This is handy when your team already has a CRM that people forget to update. You can write a note about the conversation or set a task while the profile is still open, so the details reach your colleagues too.
+
+Surfe also looks for a work email in more than 20 sources, for when a chat is ready to move off LinkedIn.
+
+Here are Surfe's main features:
+
+- **CRM panel on LinkedIn:** see and add contacts from the profile
+- **Notes, tasks and deals:** create them without changing tabs
+- **Email and phone finder:** 150 emails and 50 mobile numbers a month on Essential
+- **Similar profiles:** suggestions for other people to meet
+- **Signals:** news about companies, from Essential
+- **CRM sync:** from Essential
+
+**Pros**
+
+- **Keeps your current CRM:** You don't have to move your contacts to a new system.
+- **Shows who's already known:** You can check for past contact before you say hello.
+- **No charge for a miss:** If Surfe can't find an email, it doesn't use a credit.
+
+**Cons**
+
+- **Works with four CRMs:** If yours isn't one of them, you lose most of the benefit.
+- **You pay for two tools:** The $39 comes on top of your CRM.
+- **No keep-in-touch reminders by interval:** Dex and Nimble are better at telling you who you've neglected.
+
+Surfe makes sense if your company already works in HubSpot, Salesforce, Pipedrive or Copper and wants LinkedIn contacts recorded properly. Three people pay $117 a month on Essential. If you don't have a CRM yet, choose one with its own extension, such as folk or Salesflare.
+
+### 7. Salesflare
 
 - **Best for:** Small B2B teams that turn conversations into deals
 - **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, billed yearly
@@ -264,7 +298,42 @@ Here are Salesflare's main features:
 
 Choose Salesflare if you already get leads from LinkedIn and lose track of them later. Three people pay $87 a month on Growth. For lighter networking, folk or Dex is easier.
 
-### 7. Kommo
+### 8. AuthoredUp
+
+- **Best for:** Writing LinkedIn posts that people want to read
+- **Pricing:** [Individual is $19.95 a month](https://authoredup.com/pricing), or $199.50 a year. Business starts at three profiles for $44.85 a month. The 14-day trial doesn't need a card
+
+AuthoredUp is a writing and analytics tool for LinkedIn posts. You draft in its editor, see how the post will look on a phone or computer, and schedule it for later.
+
+Posting regularly gives people a reason to remember you between conversations. AuthoredUp helps you keep that up by storing half-finished ideas as drafts and showing what's planned on a calendar. It can also remind you to come back and answer the comments on a post, which is where many conversations begin.
+
+After a few weeks, the reports show which subjects and post types got the most response, so you can write more of those.
+
+Here are AuthoredUp's main features:
+
+- **Editor with preview:** formatting, a readability score and the "See more" cut-off
+- **Unlimited drafts:** plus short pieces of text you can reuse
+- **Calendar and scheduling:** for profiles, company pages and groups
+- **Post analytics:** views, comments, saves and new followers
+- **Saved posts:** everything you've saved on LinkedIn, in one searchable place
+- **AI writing help:** 50 credits included, and 200 more cost $15
+- **Shared calendar and team reports:** on Business
+
+**Pros**
+
+- **Made for one job:** The whole tool is about planning and improving posts.
+- **You see the post first:** The preview shows where LinkedIn will cut your text.
+- **Teams pay less per person:** Business comes to about $15 a profile.
+
+**Cons**
+
+- **No contact records:** You'll need somewhere else to note who replied and what they said.
+- **LinkedIn only:** It doesn't help with Instagram or other networks.
+- **Uses a browser extension:** LinkedIn has rules on extensions that change its pages or copy data, so read them first.
+
+AuthoredUp is a good fit if posts are how people find you and you publish at least once a week. One person pays $199.50 for the year. If you mostly comment and send messages, spend the money on Dex or folk.
+
+### 9. Kommo
 
 - **Best for:** Selling through Instagram comments and direct messages
 - **Pricing:** [Base is $25 per user a month](https://www.kommo.com/pricing/), Advanced $35 and Pro $45. You pay for at least six months at a time
@@ -297,7 +366,41 @@ Here are Kommo's main features:
 
 Kommo is the best choice here if customers find you on Instagram. Two people on Base pay $50 a month, or $300 for the first six months. If you sell to businesses on LinkedIn, look at the other tools in this guide.
 
-### 8. HighLevel
+### 10. Buffer
+
+- **Best for:** Posting and answering comments on several networks
+- **Pricing:** [Free for up to 3 channels](https://buffer.com/pricing), then Essentials at $5 a month and Team at $10, each for one channel and billed yearly
+
+Buffer is a social media scheduling tool. You write your posts in one place, choose the networks and times, and it publishes them for you. It supports LinkedIn, Instagram, Facebook, TikTok, YouTube, X and others.
+
+For social selling, the Community area is just as useful. It gathers the comments on your posts from 10 networks, so you can answer them from one screen. If someone asks about sizes under Tuesday's photo, you won't have to find that photo again to reply.
+
+Buffer calls each connected account a channel. A shop with Instagram, Facebook and LinkedIn has three.
+
+Here are Buffer's main features:
+
+- **Scheduling:** 10 waiting posts for each channel on Free and no limit on paid plans
+- **Community inbox:** comments on your posts, on every plan
+- **AI Assistant:** helps you rewrite a post for another network, on every plan
+- **Ideas board:** 100 saved ideas on Free
+- **Detailed analytics:** from Essentials
+- **Unlimited team members and approvals:** on Team
+
+**Pros**
+
+- **A free plan that's enough to begin:** You can plan three channels and answer comments at no cost.
+- **Easy to work out the price:** You pay for the accounts you connect.
+- **Colleagues are included on Team:** The price doesn't change with the number of people.
+
+**Cons**
+
+- **No sales records:** You can't follow a person from a comment to an order.
+- **Comments only:** The Community area is for replies on your posts, so private messages stay in each app.
+- **Many channels add up:** Eight channels on Team cost $80 a month.
+
+Buffer is a sensible start for a small business that wants to post regularly and reply to everyone. Three channels on Essentials cost $15 a month. When customers begin ordering through Instagram messages, look at Kommo.
+
+### 11. HighLevel
 
 - **Best for:** Local businesses that want to schedule posts and answer messages in one place
 - **Pricing:** [Starter is $97 a month](https://www.gohighlevel.com/pricing) for the whole business, Unlimited $297 and Agency Pro $497. Check its pricing page for the current rates before you decide
@@ -329,7 +432,7 @@ Here are HighLevel's main features:
 
 HighLevel is good value for a local business with several staff and channels. For one Instagram page, Kommo costs less. For LinkedIn relationships, neither is the right tool.
 
-## All 8 compared
+## All 11 compared
 
 ```tools
 Tool | Domain | Helps you | Starts at | Best for
@@ -338,8 +441,11 @@ LinkedIn Sales Navigator | sales.linkedin.com | Find people | $119.99 | Frequent
 folk | folk.app | Organize your network | $24 | Large networks
 Nimble | nimble.com | See who people are | $29.90 | Outlook and Google users
 Dex | getdex.com | Stay in touch | $12 | People working alone
+Surfe | surfe.com | Add LinkedIn contacts to your CRM | $0 | Teams with a CRM already
 Salesflare | salesflare.com | Turn chats into deals | $29 | Small B2B teams
+AuthoredUp | authoredup.com | Write better posts | $19.95 | Regular LinkedIn posting
 Kommo | kommo.com | Answer messages and comments | $25 | Instagram sellers
+Buffer | buffer.com | Post and answer comments | $0 | Several networks
 HighLevel | gohighlevel.com | Post and reply | $97 | Local businesses
 ```
 
@@ -380,6 +486,8 @@ You can also raise it yourself, as long as you're open about it. For example: "T
 ## Which social selling tool should you choose?
 
 Sales Navigator is the best way to find and follow people on LinkedIn. To stay in touch with them, Dex suits one person, while folk and Nimble work well for small teams. Kommo is the clear choice for Instagram, and HighLevel makes sense for local businesses with several channels.
+
+If your posts bring people to you, AuthoredUp helps you write for LinkedIn, and Buffer covers several networks with a free plan. Teams that already have HubSpot, Salesforce, Pipedrive or Copper can add Surfe and keep the CRM they know.
 
 If your conversations lead to B2B deals, compare Salesflare with Omniscient, which keeps [every conversation in one shared memory](/product/omniscience/).
 

@@ -145,6 +145,78 @@
       "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; MCP: use Close from ChatGPT or Claude, on every plan; Chloe and AI Agents: on every plan; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Calendar search: finds past and upcoming meetings with your contacts; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute",
       "status": "supported",
       "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "count",
+      "claim": "The guide covers 14 CRMs, nine with a Lovable connector and five through an API",
+      "status": "math",
+      "evidence": "14 numbered reviews; 9 + 5 = 14"
+    },
+    {
+      "id": "lov-connectors-2",
+      "claim": "Lovable catalog lists app + chat connectors for Attio, HubSpot, Twenty CRM, Zoho CRM, Notion, Airtable, Pipedrive, Brevo and ActiveCampaign (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://docs.lovable.dev/integrations/catalog, https://docs.lovable.dev/integrations/zoho-crm, https://docs.lovable.dev/integrations/notion, https://docs.lovable.dev/integrations/airtable, https://docs.lovable.dev/integrations/pipedrive, https://docs.lovable.dev/integrations/brevo, https://docs.lovable.dev/integrations/activecampaign"
+    },
+    {
+      "id": "zoho-lov",
+      "claim": "Zoho CRM: Free for 3 users and 5,000 records, Standard $14, Professional $23 billed yearly; Free edition has 5,000 API credits in 24 hours and most calls use 1; Lovable setup needs an API console app and an owner or admin",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/developer/docs/api/v8/api-limits.html (read December 31, 2026), https://www.zoho.com/crm/comparison.html and docs/blog-prices.md"
+    },
+    {
+      "id": "clarify-lov",
+      "claim": "Clarify: Free with 1,000 credits a month, Starter $40 billed yearly, Growth from $1,000; 30 credits a summary; unlimited seats; API can match on email when creating a record; personal and workspace keys; a key can read and write whatever its scope (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing, https://docs.clarify.ai/en/articles/12503528-clarify-api and https://docs.clarify.ai/en/articles/13367278-clarify-mcp"
+    },
+    {
+      "id": "clarify-math",
+      "claim": "About 33 meeting summaries a month on Clarify Free",
+      "status": "math",
+      "evidence": "1,000 / 30 = 33"
+    },
+    {
+      "id": "notion-lov",
+      "claim": "Notion: Free $0, Plus $10, Business $20 a seat; a single-member Free workspace made from November 23, 2026 can create 5,000 blocks, API content counts and deleting does not restore room; 180 requests a minute outside Business and Enterprise; 2,627 CRM templates (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing, https://developers.notion.com/reference/workspace-block-limits, https://developers.notion.com/reference/request-limits, https://www.notion.com/help/understanding-block-usage and https://www.notion.com/templates/category/crm"
+    },
+    {
+      "id": "airtable-lov",
+      "claim": "Airtable Free: 1,000 records per base, up to 5 editors, 100 automation runs, 500 AI credits per editor; Team $20 a seat billed yearly; free sales CRM template (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://airtable.com/pricing and https://www.airtable.com/templates/sales-crm/expaRDyCNa7YNZQoO"
+    },
+    {
+      "id": "pipedrive-lov",
+      "claim": "Pipedrive: 14-day trial, no card; email sync, 50 automations and 5 sequences a company on Growth; unlimited contacts; the Lovable connector uses a sign-in and supports webhooks",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive, docs/blog-tool-facts.md and https://docs.lovable.dev/integrations/pipedrive (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-lov",
+      "claim": "Brevo: Free 300 emails a day and up to 100,000 contacts, automation up to 2,000 contacts on Free and Starter, Starter $9 a month, one user on both; sales packages are separate, and Sales Free has 1 pipeline and 50 open deals (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/pricing/see-all-features/"
+    },
+    {
+      "id": "capsule-lov",
+      "claim": "Capsule: Free for 2 users, 250 contacts, 5 custom fields, 1 pipeline; Starter $18 with 30,000 contacts; Growth $36; 4,000 API requests an hour per user; tokens made in My Preferences (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/, https://developer.capsulecrm.com/v2/overview/handling-api-responses and https://capsulecrm.com/support/integrations/how-to-integrate-with-capsule/"
+    },
+    {
+      "id": "activecampaign-lov",
+      "claim": "ActiveCampaign, 1,000 contacts billed yearly: Starter $15 with 5 actions an automation, Plus $49; pipelines are an add-on from Plus; 1 user on Starter and Plus, 3 on Pro; creating a contact through the connector does not subscribe it (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing and https://docs.lovable.dev/integrations/activecampaign"
+    },
+    {
+      "id": "lov-examples-2",
+      "claim": "Half an hour of setup, 900 users and 300 emails a day taking three days, ten or more open sales conversations, several hundred users",
+      "status": "example",
+      "evidence": "sample sizes and our own guidance; 900 / 300 = 3"
     }
   ]
 }

@@ -157,6 +157,66 @@
       "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "workable",
+      "claim": "Workable for 1 to 20 employees: Standard $299 a month billed yearly ($3,588) or $360 monthly, Premier $599 and Enterprise $719 paid yearly; price depends on headcount; unlimited active jobs under fair use; 200+ job boards, interview kits and scorecards, self-scheduled interviews, offer letters, e-signatures and HR on every plan; Standard add-ons texting $89, video interviews $109, assessments $59 a month, included from Premier; Workable Agent uses credits (1 per candidate screened, 2 per candidate sourced), 3,000 free with a paid account, not in the trial; 400 million+ profiles (400M+); 15-day trial with the full Enterprise feature set, no card",
+      "status": "supported",
+      "evidence": "https://www.workable.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "workable-hire",
+      "claim": "About $359 a hire at ten hires a year",
+      "status": "math",
+      "evidence": "$3,588 / 10 = $358.80"
+    },
+    {
+      "id": "breezy",
+      "claim": "Breezy HR: no free plan; Startup $157 a month billed yearly or $189 monthly, Growth $273 or $329, Business $439 or $529; unlimited users and positions on every plan and the price does not change with company size; 50+ job boards, stage actions, interview self-scheduling and one-way video on every plan; multiple pipelines, scorecards, interview guides, reference checks and e-signatures from Growth; Breezy Intelligence from $30 per 100,000 credits; 14-day trial of every feature, no card",
+      "status": "supported",
+      "evidence": "https://breezy.hr/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "breezy-year",
+      "claim": "$1,884 a year on Startup",
+      "status": "math",
+      "evidence": "12 x $157 = $1,884"
+    },
+    {
+      "id": "manatal",
+      "claim": "Manatal: Professional $15 a user a month billed yearly or $19 monthly, 15 jobs and 10,000 candidates an account; Enterprise $35 yearly, unlimited, with workflow automation; Enterprise Plus $55 yearly with ChatGPT and Claude connection; unlimited hiring managers, CRM, AI recommendations and Chrome extension on every plan; AI Interviewer and AI notetaker are add-ons; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.manatal.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "manatal-two",
+      "claim": "Two recruiters pay $30 a month on Professional",
+      "status": "math",
+      "evidence": "2 x $15 = $30"
+    },
+    {
+      "id": "recruitcrm",
+      "claim": "Recruit CRM: Business $135 a user a month billed yearly or $159 monthly, with 200 shared credits a user a month; unlimited jobs, candidates and contacts; hiring manager portal; AI agents; sequences of up to 500 people; job posting to 3,000+ boards for 25 credits a job; 800 million+ outside profiles (800M+) at 3 credits per 100; LinkedIn messaging 150 credits a user a month; invoices from placements; Gmail, Outlook and IMAP mailbox; 30-day free trial",
+      "status": "supported",
+      "evidence": "https://recruitcrm.io/pricing/ and https://recruitcrm.io/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "recruitcrm-three",
+      "claim": "Three recruiters pay $405 a month on Business",
+      "status": "math",
+      "evidence": "3 x $135 = $405"
+    },
+    {
+      "id": "juicebox",
+      "claim": "Juicebox: Free $0; Starter $99 a seat a month billed yearly or $119 monthly, 750 agent credits (about 150 leads), 500 contact enrichments, 1 seat; Growth $179 or $199, 1,500 credits a seat (about 300 leads), 1,500 enrichments, up to 5 seats; Business custom, with ATS and CRM connections including Workable and Breezy; 800 million+ profiles and 30+ sources; sequences from Starter; agents pause at the credit limit, credits roll over up to 2x",
+      "status": "supported",
+      "evidence": "https://juicebox.ai/pricing and https://juicebox.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "metaview",
+      "claim": "Metaview notetaker: free for 25 calls a user a month with the last 14 days of calls; Pro $60 a user a month with unlimited calls; Google Meet, Teams, Webex and Zoom, phone and in person; botless app; notes and scorecards sync to Greenhouse, Ashby, Lever, Workday, Workable, Breezy, Manatal, Zoho Recruit and others; snippets, templates, opt-out wording per jurisdiction and retention windows; Reports is an add-on; sourcing and application review priced separately",
+      "status": "supported",
+      "evidence": "https://www.metaview.ai/interview-notes, https://www.metaview.ai/integrations and https://www.metaview.ai/pricing (read December 31, 2026)"
     }
   ]
 }

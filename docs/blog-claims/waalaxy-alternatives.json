@@ -1,90 +1,132 @@
 {
- "evidence_scope": "Pricing and feature pages of Waalaxy and the nine tools, LinkedIn help pages; Omniscient's own pages",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "waalaxy",
-   "claim": "Read December 31, 2026. Pro $19 or $16, 300 invitations; Advanced $39 or $32, 800; Business $69 or $55, 800, email sequences, 500 email credits; 25 credits on Pro and Advanced; LinkedIn Inbox add-on \u20ac20 a month with 500 free conversations; HubSpot, Pipedrive, 2,000+ apps; 99+ sequences; 14-day trial; 75% of users new to LinkedIn outreach; plan runs to the period end after turning off renewal",
-   "status": "supported",
-   "evidence": "https://www.waalaxy.com/pricing https://www.waalaxy.com/waalaxy-classic"
-  },
-  {
-   "id": "rules",
-   "claim": "LinkedIn does not permit unauthorized automation software and may restrict accounts",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
-  },
-  {
-   "id": "invites",
-   "claim": "Ignored, spam-marked and suspected automated invitations are reasons for a block; no number published",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"
-  },
-  {
-   "id": "omni",
-   "claim": "Omniscient $71 monthly or $59 yearly; 500 verified contacts, unused stay; 2 agents; unlimited outreach emails; A/B/C tests; LinkedIn requests and messages automatic or by hand; starts slowly; sorted replies; 14-day trial",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ https://tryomniscient.com/product/outreach/ docs/omniscient-description.md"
-  },
-  {
-   "id": "kanbox",
-   "claim": "Starter $20 or $12, 1 campaign, 300 imports; Essential $45 or $30, 3 campaigns, 600; Pro $80 or $50; inbox and pipelines on every plan; up to 6 follow-ups; cloud; email packs from $15 for 1,000 credits; no email steps listed",
-   "status": "supported",
-   "evidence": "https://www.kanbox.io/pricing"
-  },
-  {
-   "id": "lgm",
-   "claim": "Basic $69 or $58; Pro $138 or $115; 1,250 credits, 5 an email = 250 emails; voice messages; 25 free teammates; 14-day trial; invoiced in euros; custom sequences, A/B and shared inbox from Pro",
-   "status": "supported",
-   "evidence": "https://lagrowthmachine.com/pricing/"
-  },
-  {
-   "id": "linkedhelper",
-   "claim": "Standard $15 a month or $99 a year; Pro $45 or $297; cloud from $29.90; caps of 20 a day on Standard; desktop app; says settings cannot eliminate restriction risk; HubSpot, Pipedrive, Close",
-   "status": "supported",
-   "evidence": "https://www.linkedhelper.com/pricing https://www.linkedhelper.com/"
-  },
-  {
-   "id": "dripify",
-   "claim": "Pro $79 or $59; Advanced $99 or $79; email on every plan; 100 email credits; monthly payments non-refundable; A/B on Advanced",
-   "status": "supported",
-   "evidence": "https://dripify.com/pricing https://dripify.com/terms-and-conditions/"
-  },
-  {
-   "id": "alfred",
-   "claim": "LinkedIn Only $59 or $39, 3 active campaigns; Multi-Channel $69 or $49; Lead Finder 1,000 or 5,000; Agency 3 seats; 7-day trial, no card; post scheduling",
-   "status": "supported",
-   "evidence": "https://meetalfred.com/pricing"
-  },
-  {
-   "id": "duxsoup",
-   "claim": "STACKED local $55 or $41.25; cloud $99 or $74.17; unlimited campaigns; up to 12 actions; response detection; inbox",
-   "status": "supported",
-   "evidence": "https://www.dux-soup.com/pricing"
-  },
-  {
-   "id": "lemlist",
-   "claim": "Multichannel $109 or $87 with LinkedIn, SMS and calls; Email $69 without LinkedIn automation; 650M+ leads; 14-day trial",
-   "status": "supported",
-   "evidence": "https://www.lemlist.com/pricing"
-  },
-  {
-   "id": "heyreach",
-   "claim": "$79 a sender or $64 yearly; from ten $59 or $48; unlimited users; email through Instantly or Smartlead; 14-day trial, no card",
-   "status": "supported",
-   "evidence": "https://www.heyreach.io/pricing https://www.heyreach.io/multichannel-outreach"
-  },
-  {
-   "id": "math",
-   "claim": "2 x 4 = 8 calls; 8 x 10 = 80 connections; 80 x 3 = 240 invitations; 240 / 20 = 12 a day; with 1 in 5, 8 x 5 = 40 x 3 = 120; 240 / 2 = 120; 240 - 80 = 160; $71 - $19 = $52; $109 - $69 = $40; $59 - $19 = $40; $55 - $19 = $36; $55 - $49 = $6; $79 - $69 = $10; $99 - $79 = $20; $99 / 12 = about $8; $79 / $19 = about 4",
-   "status": "math",
-   "evidence": "sums from the prices above"
-  },
-  {
-   "id": "example",
-   "claim": "Bookkeeper for craft breweries, 10 to 50 staff, estimates of 1 in 4, 1 in 10, 1 in 3; 20-second voice message; 5 to 10 invitations a day; test with 20 people",
-   "status": "example",
-   "evidence": "worked example and advice"
-  }
- ]
+  "evidence_scope": "Pricing and feature pages of Waalaxy and the nine tools, LinkedIn help pages; Omniscient's own pages",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "waalaxy",
+      "claim": "Read December 31, 2026. Pro $19 or $16, 300 invitations; Advanced $39 or $32, 800; Business $69 or $55, 800, email sequences, 500 email credits; 25 credits on Pro and Advanced; LinkedIn Inbox add-on €20 a month with 500 free conversations; HubSpot, Pipedrive, 2,000+ apps; 99+ sequences; 14-day trial; 75% of users new to LinkedIn outreach; plan runs to the period end after turning off renewal",
+      "status": "supported",
+      "evidence": "https://www.waalaxy.com/pricing https://www.waalaxy.com/waalaxy-classic"
+    },
+    {
+      "id": "rules",
+      "claim": "LinkedIn does not permit unauthorized automation software and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "invites",
+      "claim": "Ignored, spam-marked and suspected automated invitations are reasons for a block; no number published",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"
+    },
+    {
+      "id": "omni",
+      "claim": "Omniscient $71 monthly or $59 yearly; 500 verified contacts, unused stay; 2 agents; unlimited outreach emails; A/B/C tests; LinkedIn requests and messages automatic or by hand; starts slowly; sorted replies; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ https://tryomniscient.com/product/outreach/ docs/omniscient-description.md"
+    },
+    {
+      "id": "kanbox",
+      "claim": "Starter $20 or $12, 1 campaign, 300 imports; Essential $45 or $30, 3 campaigns, 600; Pro $80 or $50; inbox and pipelines on every plan; up to 6 follow-ups; cloud; email packs from $15 for 1,000 credits; no email steps listed",
+      "status": "supported",
+      "evidence": "https://www.kanbox.io/pricing"
+    },
+    {
+      "id": "lgm",
+      "claim": "Basic $69 or $58; Pro $138 or $115; 1,250 credits, 5 an email = 250 emails; voice messages; 25 free teammates; 14-day trial; invoiced in euros; custom sequences, A/B and shared inbox from Pro",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/"
+    },
+    {
+      "id": "linkedhelper",
+      "claim": "Standard $15 a month or $99 a year; Pro $45 or $297; cloud from $29.90; caps of 20 a day on Standard; desktop app; says settings cannot eliminate restriction risk; HubSpot, Pipedrive, Close",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/pricing https://www.linkedhelper.com/"
+    },
+    {
+      "id": "dripify",
+      "claim": "Pro $79 or $59; Advanced $99 or $79; email on every plan; 100 email credits; monthly payments non-refundable; A/B on Advanced",
+      "status": "supported",
+      "evidence": "https://dripify.com/pricing https://dripify.com/terms-and-conditions/"
+    },
+    {
+      "id": "alfred",
+      "claim": "LinkedIn Only $59 or $39, 3 active campaigns; Multi-Channel $69 or $49; Lead Finder 1,000 or 5,000; Agency 3 seats; 7-day trial, no card; post scheduling",
+      "status": "supported",
+      "evidence": "https://meetalfred.com/pricing"
+    },
+    {
+      "id": "duxsoup",
+      "claim": "STACKED local $55 or $41.25; cloud $99 or $74.17; unlimited campaigns; up to 12 actions; response detection; inbox",
+      "status": "supported",
+      "evidence": "https://www.dux-soup.com/pricing"
+    },
+    {
+      "id": "lemlist",
+      "claim": "Multichannel $109 or $87 with LinkedIn, SMS and calls; Email $69 without LinkedIn automation; 650M+ leads; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing"
+    },
+    {
+      "id": "heyreach",
+      "claim": "$79 a sender or $64 yearly; from ten $59 or $48; unlimited users; email through Instantly or Smartlead; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.heyreach.io/pricing https://www.heyreach.io/multichannel-outreach"
+    },
+    {
+      "id": "math",
+      "claim": "2 x 4 = 8 calls; 8 x 10 = 80 connections; 80 x 3 = 240 invitations; 240 / 20 = 12 a day; with 1 in 5, 8 x 5 = 40 x 3 = 120; 240 / 2 = 120; 240 - 80 = 160; $71 - $19 = $52; $109 - $69 = $40; $59 - $19 = $40; $55 - $19 = $36; $55 - $49 = $6; $79 - $69 = $10; $99 - $79 = $20; $99 / 12 = about $8; $79 / $19 = about 4",
+      "status": "math",
+      "evidence": "sums from the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "Bookkeeper for craft breweries, 10 to 50 staff, estimates of 1 in 4, 1 in 10, 1 in 3; 20-second voice message; 5 to 10 invitations a day; test with 20 people",
+      "status": "example",
+      "evidence": "worked example and advice"
+    },
+    {
+      "id": "closely",
+      "claim": "Closely: Starter $49 a month for one LinkedIn account, from $29 yearly; Growth $119 for 3 accounts with 3,000 data credits; every plan has unlimited campaigns and email accounts, LinkedIn and email in one sequence with conditions, unified inbox, InMail, post likes, warm-up and daily limits, CRM connections; email finder not on Starter; 14-day trial, no card; periods already started are not refunded except as listed in its policy",
+      "status": "supported",
+      "evidence": "https://closelyhq.com/pricing and https://closelyhq.com/, read December 31, 2026"
+    },
+    {
+      "id": "salesrobot",
+      "claim": "SalesRobot per LinkedIn account: Basic $59 or $39 yearly, Advanced $79 or $59, Professional $99 or $79; Basic has 1 campaign and 20 requests, messages, voice and video messages a day; Advanced 75 requests a day, unlimited campaigns, A/B tests, webhooks and Zapier; email automation $15 an email account a month; AI Appointment Setter; footer says use may not comply with the LinkedIn User Agreement",
+      "status": "supported",
+      "evidence": "https://www.salesrobot.co/pricing and https://www.salesrobot.co/, read December 31, 2026"
+    },
+    {
+      "id": "expandi",
+      "claim": "Expandi Solo $99 a month or $79 yearly for one account; every seat has the sequence builder, limit ranges, warm-up, event and company follow invites, email follow-ups, A/B test of two versions and AI messages; image and GIF personalization is a paid add-on; 7-day trial renews; campaigns moved in 48 hours; HubSpot, Salesforce, Pipedrive",
+      "status": "supported",
+      "evidence": "https://expandi.io/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "skylead",
+      "claim": "Skylead All-in-one $100 a seat a month, yearly 12 months for the price of 10: LinkedIn and email, unlimited email accounts and warm-up, 100,000 emails a month, email finder and verifier, image and GIF personalization, smart sequences with if/else conditions, AI SDR, B2B database; 7-day trial, no card",
+      "status": "supported",
+      "evidence": "https://skylead.io/pricing/ and https://skylead.io/, read December 31, 2026"
+    },
+    {
+      "id": "botdog",
+      "claim": "Botdog Solo $79 a month list price for 1 sender: unlimited campaigns, all LinkedIn actions with voice notes and InMail, AI inbox sorted by intent, AI lead review, up to 4 message versions, imports from searches, posts, events and CSV, API and MCP; cloud; no refunds; no email steps listed",
+      "status": "supported",
+      "evidence": "https://www.botdog.co/pricing and https://www.botdog.co/, read December 31, 2026"
+    },
+    {
+      "id": "five-new",
+      "claim": "$69 - $49 = $20; $59 + $15 = $74; $59 - $19 = $40; $99 - $69 = $30; $79 - $20 = $59; $79 / $19 = about 4; within $10 of $69: Omniscient $71, La Growth Machine $69, SalesRobot $74, Dripify $79, Meet Alfred $69; 14 reviews in the guide",
+      "status": "math",
+      "evidence": "sums from the prices above"
+    },
+    {
+      "id": "five-examples",
+      "claim": "Wait five days before the next step; a range of 8 to 12 invitations; a few dozen emails a week",
+      "status": "example",
+      "evidence": "advice and examples"
+    }
+  ]
 }

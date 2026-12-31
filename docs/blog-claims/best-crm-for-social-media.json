@@ -196,7 +196,7 @@
     },
     {
       "id": "bitrix-plans",
-      "claim": "Free for 1 to 2 users; Basic $49 a month for five users billed yearly or $69 billed monthly, one price per organization",
+      "claim": "Free for 1 to 2 users; paid plans have a flat price per organization with a set number of users",
       "status": "supported",
       "evidence": "https://www.bitrix24.com/prices/ (read December 31, 2026, logged in facts-best-free-ai-crm.md)"
     },
@@ -262,7 +262,7 @@
     },
     {
       "id": "three-new",
-      "claim": "Three people: Bitrix24 $49 flat; SleekFlow $49 flat; Agorapulse 3 x $79 = $237; Brevo $18 + 3 x $31 = $111; EngageBay 3 x $13.79 = $41.37, about $41; Nimble 3 x $29.90 = $89.70, about $90",
+      "claim": "Three people: SleekFlow $49 flat; Agorapulse 3 x $79 = $237; Brevo $18 + 3 x $31 = $111; EngageBay 3 x $13.79 = $41.37, about $41; Nimble 3 x $29.90 = $89.70, about $90",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },

@@ -1,0 +1,156 @@
+{
+  "evidence_scope": "Vendor pricing pages listed below, tryomniscient.com/pricing and docs/blog-tool-facts.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "screens",
+      "claim": "Names, amounts, dates and counts described in the picture text come from the sample workspace shown in the screenshots, such as 48 leads and a change to 48,000",
+      "status": "example",
+      "evidence": "The screenshots in assets/blog/product, looked at December 31, 2026"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "claude",
+      "claim": "Claude: Free $0; Pro $20 monthly or $17 with a yearly plan; web search, file creation, connectors and up to 5 projects on Free; scheduled tasks and Claude Code from Pro",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "lindy",
+      "claim": "Lindy: Team $49.99 a month for each active user with 5,000 credits; $50 in free credits lasting 7 days; 3,000+ (3,000) integrations; routines, inbox help, meeting notes, iMessage; everyday requests use 2 to 250 credits, deep work 250 to 1,000; approvals built in",
+      "status": "supported",
+      "evidence": "https://www.lindy.ai/pricing and https://www.lindy.ai/"
+    },
+    {
+      "id": "hunter",
+      "claim": "Hunter: Free 50 credits a month with 1 email account and 500 recipients a sequence; Starter $34 a month billed yearly or $49 monthly, AI Writing Assistant; address found 1 credit, verified half a credit",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing"
+    },
+    {
+      "id": "carrd",
+      "claim": "Carrd: Pro Standard $19 a year with custom domains, forms, embeds and analytics; three sites without Pro; 7-day Pro trial, no card; free sites carry Made with Carrd branding",
+      "status": "supported",
+      "evidence": "https://carrd.co/pro"
+    },
+    {
+      "id": "tally",
+      "claim": "Tally: free with unlimited forms and submissions within fair use, payments, signatures, file uploads, logic and calculations, Google Sheets, Notion, Airtable; Pro $24 a month with branding removed, custom domain and drop-off analytics",
+      "status": "supported",
+      "evidence": "https://tally.so/pricing"
+    },
+    {
+      "id": "cal",
+      "claim": "Cal.com: Free for 1 user with unlimited links and calendars, email and SMS notifications, Stripe and PayPal payments, meeting limits, Calendly import; Teams $12 a user a month billed yearly with round robin, shared availability and branding removed",
+      "status": "supported",
+      "evidence": "https://cal.com/pricing"
+    },
+    {
+      "id": "fathom",
+      "claim": "Fathom: Free with unlimited recordings and AI summaries; Premium $16 yearly or $20 monthly; Team from $15 a user yearly with a 2-user minimum; clips; CRM sync for up to 3 users on Free",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "folk: Standard $24 yearly or $30 monthly, Premium $48 yearly with sequences and deals; 14-day trial, then the account is blocked; unlimited contacts, extension, email, calendar and WhatsApp sync, mobile call recording and MCP on every plan; last 30 interactions on Standard",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "honeybook",
+      "claim": "HoneyBook: Starter $36 and Essentials $59 a month billed monthly, less when billed yearly; proposals, contracts, invoices, client portal, unlimited projects and 2 lead forms on Starter; 10 forms, automations and unlimited scheduler sessions on Essentials; card fees from 2.9% plus 25 cents, bank transfers 1.5%; payment reminders",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing"
+    },
+    {
+      "id": "stripe",
+      "claim": "Stripe standard pricing is 2.9% plus $0.30 (30 cents) per successful domestic card payment, with no setup fee",
+      "status": "supported",
+      "evidence": "https://stripe.com/pricing"
+    },
+    {
+      "id": "stripe-links",
+      "claim": "Payment links: no code, one-time or recurring payments, 125+ (125) payment methods, QR codes, buy buttons, brand styling",
+      "status": "supported",
+      "evidence": "https://stripe.com/payments/payment-links"
+    },
+    {
+      "id": "stripe-math",
+      "claim": "About 45 cents on a $5 sale and about $6.10 on $200",
+      "status": "math",
+      "evidence": "5 x 0.029 + 0.30 = 0.445; 200 x 0.029 + 0.30 = 6.10"
+    },
+    {
+      "id": "buffer",
+      "claim": "Buffer: Free for 3 channels with 10 scheduled posts each, 100 ideas, AI Assistant and community inbox; Essentials $5 a month for a channel billed yearly with advanced analytics; LinkedIn, Instagram, Threads, YouTube and others",
+      "status": "supported",
+      "evidence": "https://buffer.com/pricing"
+    },
+    {
+      "id": "minutes",
+      "claim": "At $75 an hour the tools need to save 4, 19, 27, 40 and 47 minutes a month",
+      "status": "math",
+      "evidence": "5, 24, 34, 49.99 and 59 divided by 75, times 60 = 4, 19.2, 27.2, 40, 47.2"
+    },
+    {
+      "id": "week",
+      "claim": "The selling week adds up to four hours",
+      "status": "math",
+      "evidence": "45 + 60 + 75 + 30 + 30 = 240 minutes"
+    },
+    {
+      "id": "set",
+      "claim": "Carrd Pro Standard, Tally, Cal.com and Stripe cost $19 a year plus payment fees; seven of the tools have a lasting free plan",
+      "status": "math",
+      "evidence": "19 + 0 + 0 + 0; Claude, Hunter, Carrd, Tally, Cal.com, Fathom, Buffer"
+    },
+    {
+      "id": "examples",
+      "claim": "Example budgets, list sizes and habits: $20 a month, 20% off, $300, $5,000, $50, $2,000, 25 companies, 30 people, 50 to 200 staff, 200 people, 15 open conversations and similar",
+      "status": "example",
+      "evidence": "Used in advice worded with if, say or might"
+    },
+    {
+      "id": "fathom-superhuman",
+      "claim": "Fathom became part of Superhuman on September 14, 2026; same app and login",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/superhuman (read December 31, 2026)"
+    }
+  ]
+}

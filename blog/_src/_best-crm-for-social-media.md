@@ -56,7 +56,7 @@ Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/
 HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
 Omniscient | tryomniscient.com | No | Facebook, Instagram | [$177](/pricing/) | Finding business buyers
 HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
-Bitrix24 | bitrix24.com | Both | Facebook | [$49](https://www.bitrix24.com/prices/) | Messages, orders and tasks together
+Bitrix24 | bitrix24.com | Both | Facebook | [See pricing](https://www.bitrix24.com/prices/) | Messages, orders and tasks together
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
 SleekFlow | sleekflow.io | DMs, with automatic comment replies | Facebook, from Pro | [$49](https://sleekflow.io/pricing) | AI answers in chat
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
@@ -68,9 +68,9 @@ Nimble | nimble.com | Not listed | Not listed | [$90](https://www.nimble.com/pri
 Pipedrive | pipedrive.com | Not listed | Facebook, Instagram | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
-![Monthly price for a workshop of three: EngageBay $41, Bitrix24 $49, SleekFlow $49, HubSpot $60, folk $72, Kommo $75, respond.io $79, Nimble $90, HighLevel $97, Brevo $111, Omniscient $177, Agorapulse $237](/assets/blog/best-crm-for-social-media/three-people.svg)
+![Monthly price for a workshop of three: EngageBay $41, SleekFlow $49, HubSpot $60, folk $72, Kommo $75, respond.io $79, Nimble $90, HighLevel $97, Brevo $111, Omniscient $177, Agorapulse $237](/assets/blog/best-crm-for-social-media/three-people.svg)
 
-Zoho CRM isn't in the chart because it's free for three people, or $42 a month on Standard. Pipedrive is also left out, so check its pricing page for the current figure.
+Zoho CRM isn't in the chart because it's free for three people, or $42 a month on Standard. Bitrix24 and Pipedrive are also left out, so check their pricing pages for current figures.
 
 Zapier, which folk uses for ad forms, is a separate tool that passes information between apps. It may be an extra bill.
 
@@ -248,7 +248,7 @@ HighLevel is worth $97 a month for a local business with a busy phone and a grow
 ### 5. Bitrix24
 
 - **Best for:** A small team that wants social messages, a CRM and tasks in one account
-- **Pricing:** Free for one or two users. Basic is $49 a month for five users, billed yearly, or $69 billed monthly
+- **Pricing:** Free for one or two users. Paid plans have a flat price for a set number of users, listed on its [pricing page](https://www.bitrix24.com/prices/)
 
 Bitrix24 is an online workspace that combines a CRM with team chat, tasks and a website builder. Its Contact Center connects your social accounts to the CRM, so a new Instagram message opens a chat in Bitrix24. If the person isn't in your records yet, it creates a contact for them and saves the conversation there.
 
@@ -270,7 +270,7 @@ Here are Bitrix24's main features:
 **Pros**
 
 - **Comments and DMs covered:** You can answer both on Instagram and Facebook without opening either app.
-- **One price for five people:** A team of three pays $49 a month, with room for two more.
+- **One price for the team:** You pay for the plan as a whole, so adding a coworker doesn't raise the bill until you reach its user limit.
 - **Production work fits too:** Tasks and projects can follow an order after the customer says yes.
 
 **Cons**
@@ -279,7 +279,7 @@ Here are Bitrix24's main features:
 - **Channels depend on your plan:** Each Instagram account needs its own Open Channel, which is Bitrix24's name for a connected inbox, and plans limit how many you can create.
 - **A lot to learn:** The CRM shares its menus with documents, HR and website tools you may not need.
 
-Bitrix24 is a good choice if you'd like one system for messages, orders and the work that follows. Three people pay $49 a month on Basic. If you only want to answer DMs and close sales, Kommo is easier to learn, and it covers TikTok.
+Bitrix24 is a good choice if you'd like one system for messages, orders and the work that follows. A team of three needs a paid plan, because the free one stops at two users. If you only want to answer DMs and close sales, Kommo is easier to learn, and it covers TikTok.
 
 ### 6. Zoho CRM
 

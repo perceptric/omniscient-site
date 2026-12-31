@@ -375,6 +375,7 @@ Here are Fathom's main features:
 **Cons**
 
 - **CRM connections are limited at first:** Free, Premium and Team allow three connected users per company domain.
+- **A new owner:** Fathom [joined Superhuman](https://www.fathom.ai/superhuman) in September 2026. It says nothing changes for users today.
 - **A bot may join the call:** Capture without a bot is in beta on Mac. Either way, tell people you're recording and check the rules where they live.
 
 Try the free version on your next five demos. If your CRM already writes notes from Meet, Zoom or Teams transcripts, see whether you still need the recording.

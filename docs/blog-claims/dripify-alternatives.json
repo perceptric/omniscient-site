@@ -145,6 +145,54 @@
       "claim": "Three reps selling leadership training to HR managers, 150 requests each a month; a search for HR directors at companies with 200 to 1,000 staff; about 10 requests a day; a two-week trial campaign",
       "status": "example",
       "evidence": "Sample workload, worded as 'say', 'suppose' or 'if'"
+    },
+    {
+      "id": "closely",
+      "claim": "Closely, billed monthly: Starter $49 for 1 LinkedIn account, Growth $119 for 3, Essential $194 for 5, Team $329 for 10; billed yearly $29, $71 and $116 a month; unlimited email accounts and campaigns, email sending and a dedicated proxy per account on every plan; data credits not included on Starter, 3,000 on Growth; 2 credits an email, 20 a phone number; 14-day trial, no card; started periods aren't refunded",
+      "status": "supported",
+      "evidence": "https://closelyhq.com/pricing, read in a browser with both billing options (read December 31, 2026)"
+    },
+    {
+      "id": "closely-product",
+      "claim": "Runs from the cloud; branches for accepted and not accepted requests; one inbox; native HubSpot, Salesforce, Pipedrive, GoHighLevel and Zoho CRM integrations that copy the LinkedIn conversation",
+      "status": "supported",
+      "evidence": "https://closelyhq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist Multichannel $109 a user a month or $87 yearly, with LinkedIn, SMS and calls and 5 senders a user; Email plan $69 without LinkedIn automation; 650M+ contact database (more than 650 million), warm-up and AI agents on both; data add-on $20 a month for 2,000 credits, 400 emails",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing and https://www.lemlist.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "we-connect",
+      "claim": "We-Connect billed monthly: Growth $69, Professional $79, Scale $99 a LinkedIn account; billed yearly $49, $59, $79; teammates who don't send are free; email from Professional; Watchlist (up to 4) and intent agents on Scale, needing a paid LinkedIn plan; 20+ actions; HubSpot, Salesforce, Pipedrive and Zoho on every plan; MCP; 14-day trial of Scale, no card; 3 accounts on Professional $2,124 a year paid upfront",
+      "status": "supported",
+      "evidence": "https://we-connect.io/pricing, read in a browser, and https://we-connect.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesrobot",
+      "claim": "SalesRobot per LinkedIn account billed monthly: Basic $59, Advanced $79, Professional $99; billed yearly $39, $59, $79; Basic has 1 active campaign and 20 connection requests a day; A/B testing, webhooks and Zapier from Advanced; team management on Professional; 225 free credits, 75 emails; footer says use may not comply with LinkedIn's User Agreement",
+      "status": "supported",
+      "evidence": "https://www.salesrobot.co/pricing, read in a browser, and https://www.salesrobot.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "kanbox",
+      "claim": "Kanbox: Starter $20 monthly or $12 yearly (1 account, 1 campaign, 300 lead imports), Essential $45 or $30 (3 campaigns, 600 imports, team mode), Pro $80 or $50 (5 campaigns); inbox and pipelines on every plan; no email campaigns in the feature table; 7-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kanbox.io/pricing and https://www.kanbox.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "$237 - $119 = $118; 3 x $109 = $327; 3 x $79 = $237; 3 x $99 = $297; 3 x $59 = $177; 3 x $45 = $135; $109 - $79 = $30; $79 - $59 = $20; $20 / $79 is about a quarter",
+      "status": "math",
+      "evidence": "sums from the pricing pages above"
+    },
+    {
+      "id": "list-count",
+      "claim": "The post compares 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews"
     }
   ]
 }

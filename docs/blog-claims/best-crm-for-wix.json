@@ -169,6 +169,72 @@
       "claim": "One Omniscient seat is $59 a month, above Less Annoying CRM for three (3 x 15 = $45) and below HubSpot Starter for three (3 x 20 = $60)",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; https://www.lessannoyingcrm.com/pricing; https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "sm8-plans",
+      "claim": "ServiceM8 (US): Free $0 with 1 user and 30 jobs a month; Starter $29 a month with unlimited users and 50 jobs; Growing $79 with 150 jobs; recurring jobs, online bookings, scheduling, quotes and invoices on every plan; Zapier from Starter; booking reminders by email and text; QuickBooks and Xero; each new job card, quotes included, uses a job credit; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.servicem8.com/us/pricing and https://www.servicem8.com/us/, read December 31, 2026"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Bigin: Free for one user with 500 records, 1 pipeline, 3 automations, phone, card scanner and one booking page; Express $7 a user billed yearly with 50,000 records, 3 pipelines, 30 automations, email, WhatsApp Business, QuickBooks and payment links; Premier $12 with 100,000 records, 5 pipelines, 50 automations and sequences; apps for iPhone, iPad, Android and Mac",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html, read December 31, 2026"
+    },
+    {
+      "id": "housecall-plans",
+      "claim": "Housecall Pro billed yearly: Basic $59 (1 user), Essentials $149 (5 users), Max $299 (8 users); online booking from Google or your website, scheduling, estimates, payments and reviews on every plan; GPS and QuickBooks Online sync from Essentials; recurring service plans, Zapier and open API on Max; iOS and Android app",
+      "status": "supported",
+      "evidence": "https://www.housecallpro.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "kommo-plans",
+      "claim": "Kommo: Base $25, Advanced $35, Pro $45 a user a month, billed for 6 months ($150 a user on Base); 1 WhatsApp number and 1 Instagram account on Base plus 1 channel for each added user; pipelines, AI reply suggestions and summaries on every plan; bots, broadcasting and up to 3 AI agents from Advanced; booking page and up to 50 AI agents on Pro; 14-day trial, no card; Meta charges for some message types",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.kommo.com/buy/tariff/, read December 31, 2026; https://www.kommo.com/whatsapp-pricing-calculator/"
+    },
+    {
+      "id": "honeybook-plans",
+      "claim": "HoneyBook regular prices billed yearly: Starter $30, Essentials $49 with up to 2 team members, Premium $109 with unlimited members; 2 lead forms on Starter and 10 on Essentials; proposals, contracts, invoices, payment plans, client portal and unlimited clients on every plan; scheduler, automations and text reminders from Essentials; card fees from 2.9% plus 25 cents; US, Canada, UK and Australia",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Capsule: Free for 2 users and 250 contacts with 1 pipeline; Starter $18 a user billed yearly with 30,000 contacts, templates, shared mailbox and Xero; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, email sync and automations",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Brevo: Free with one user and 300 emails a day; Starter $9 a month billed monthly from 5,000 emails, single user; Standard $18 removes the Sent with Brevo footer; automation up to 2,000 contacts on Free and Starter; segments; SMS credits sold separately; Sales Free has 1 pipeline, 50 open deals, booking pages and live chat",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/pricing/see-all-features/, read December 31, 2026"
+    },
+    {
+      "id": "zap-wix-new",
+      "claim": "Zapier pairs Wix with ServiceM8 (create clients and jobs), Bigin (pipeline records from Wix forms), Housecall Pro, Kommo (leads from Wix forms), HoneyBook (projects from Wix forms), Capsule (contacts from Wix forms) and Brevo (add or update contacts)",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/wix/integrations/servicem8, https://zapier.com/apps/wix/integrations/bigin, https://zapier.com/apps/wix/integrations/housecall-pro, https://zapier.com/apps/wix/integrations/kommo, https://zapier.com/apps/wix/integrations/honeybook, https://zapier.com/apps/wix/integrations/capsulecrm, https://zapier.com/apps/wix/integrations/brevo, read December 31, 2026"
+    },
+    {
+      "id": "wix-app-market",
+      "claim": "The CRM category of the Wix App Market lists HubSpot apps (one of them free), a Zoho CRM integration and monday.com apps",
+      "status": "supported",
+      "evidence": "https://www.wix.com/app-market/category/communication/crm, read December 31, 2026"
+    },
+    {
+      "id": "three-new",
+      "claim": "Three people: Bigin 3 x $7 = $21; ServiceM8 Starter $29 flat; Capsule 3 x $18 = $54; Kommo 3 x $25 = $75, or 3 x $150 = $450 for six months; HoneyBook Premium $109 flat; Housecall Pro Essentials $149 with 5 users",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-examples",
+      "claim": "A yearly tuning, a grand piano restoration, a music school with four teachers",
+      "status": "example",
+      "evidence": "the example business"
     }
   ]
 }

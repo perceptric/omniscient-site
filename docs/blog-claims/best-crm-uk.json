@@ -199,6 +199,90 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "6 x $14 = $84"
+    },
+    {
+      "id": "opencrm",
+      "claim": "OpenCRM: £44 a user a month, every feature, excludes VAT, 2 TB storage, UK support included (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://opencrm.co.uk/pricing/"
+    },
+    {
+      "id": "opencrm-company",
+      "claim": "OpenCRM launched in 2005, HQ near Richmond, North Yorkshire, same owners; pay as you go with 60-day notice period; Microsoft 365, Google, Xero, Sage (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://opencrm.co.uk/faq/"
+    },
+    {
+      "id": "opencrm-data",
+      "claim": "OpenCRM keeps the primary system and backups in the AWS London region (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://opencrm.co.uk/security-data-protection/"
+    },
+    {
+      "id": "opencrm-features",
+      "claim": "Leads to orders, projects with one-click invoicing, helpdesk and portal, campaigns, custom fields, mobile app included; Xero invoices out and payments back; Sage 50 billed separately (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://opencrm.co.uk/features/, https://opencrm.co.uk/integrations/, https://opencrm.co.uk/mobile/, https://opencrm.co.uk/project-management/, https://opencrm.co.uk/sales-management/"
+    },
+    {
+      "id": "workbooks",
+      "claim": "Workbooks CRM £32 and Business £67 a user a month, 1, 2 or 3 year subscription billed annually; 30-day trial, no card; email sync +£7.50, project management +£16; Business has orders, invoices, credit notes, supplier purchase orders (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.workbooks.com/crm-packages-pricing/ and https://www.workbooks.com/workbooks-calculator/"
+    },
+    {
+      "id": "workbooks-company",
+      "claim": "Workbooks: UK office in Reading, for midsize businesses; quotes to orders in one click; Xero and QuickBooks; JumpStart launch within 28 days (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.workbooks.com/, https://www.workbooks.com/about/, https://www.workbooks.com/products/crm-sales-order-processing/, https://www.workbooks.com/products/accounting/"
+    },
+    {
+      "id": "goldvision",
+      "claim": "Gold-Vision: Northampton office; Core, Professional, Ultimate and Enterprise; no record limit; quotes, projects and automation from Professional; £35 Core and £40 shown on different pages, so no figure used; ISO 27001 and Cyber Essentials (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.gold-vision.com/, https://www.gold-vision.com/pricing-plans/, https://www.gold-vision.com/about/"
+    },
+    {
+      "id": "goldvision-features",
+      "claim": "Construction version with bid and tender management, Xero and Sage, due date alerts, service desk; onboarding packages of 1-2, 3-5 and 5-7 days (read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://www.gold-vision.com/crm/construction-software/, https://www.gold-vision.com/crm/projects/, https://www.gold-vision.com/services/crm-implementation/"
+    },
+    {
+      "id": "uk-new-sums",
+      "claim": "OpenCRM and Workbooks totals for six people",
+      "status": "math",
+      "evidence": "6 x £44 = £264; 6 x £32 = £192; 6 x (£32 + £7.50) = £237; 6 x £67 = £402"
+    },
+    {
+      "id": "uk-new-examples",
+      "claim": "A company of 20 or more as the size Workbooks suits; ovens and worktops ordered for a job",
+      "status": "example",
+      "evidence": "our own guidance and the example business"
+    },
+    {
+      "id": "count",
+      "claim": "The guide covers 11 CRMs",
+      "status": "math",
+      "evidence": "11 numbered reviews and 11 table rows"
+    },
+    {
+      "id": "workbooks-data",
+      "claim": "Workbooks lists an Equinix data centre with data located in the United Kingdom; some optional services use sub-processors elsewhere, such as Dublin and Amsterdam (policy updated July 2026, read December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://wb.workbooks.com/resources/=QzM/subprocessor.pdf"
+    },
+    {
+      "id": "capsule-gbp",
+      "claim": "Capsule prices with the UK & Europe (GBP) region chosen, a user a month billed yearly: Starter £14, Growth £27, Advanced £42; Free £0 (read in a browser December 31, 2026)",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "capsule-gbp-sums",
+      "claim": "Capsule in pounds",
+      "status": "math",
+      "evidence": "6 x £14 = £84; 6 x £27 = £162; £44 / £14 is about 3"
     }
   ]
 }

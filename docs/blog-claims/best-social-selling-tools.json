@@ -133,6 +133,60 @@
       "claim": "Standard syncs one account per person and Premium five; a WhatsApp account counts as one, so email or WhatsApp on Standard",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 11 tools",
+      "status": "math",
+      "evidence": "8 reviews plus Surfe, AuthoredUp and Buffer = 11"
+    },
+    {
+      "id": "surfe",
+      "claim": "Surfe: Free ($0) with 20 work emails a month; Essential $39 a user a month billed yearly with 150 emails, 50 mobiles, signals and CRM sync; Pro $79; Enterprise custom; nothing found, nothing charged",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "surfe-panel",
+      "claim": "Surfe panel on LinkedIn shows if a contact is in the CRM; one-click add; notes, tasks and deals; searches 20+ sources; similar profiles; works with Salesforce, HubSpot, Pipedrive and Copper",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/chrome-extension (read December 31, 2026)"
+    },
+    {
+      "id": "authoredup",
+      "claim": "AuthoredUp: Individual $19.95 a month or $199.50 a year for 1 profile; Business from 3 profiles at $44.85 a month; 14-day trial, no card; 50 AI credits, 200 more for $15; unlimited drafts and snippets, preview, readability grade, calendar for profiles, pages and groups, scheduling through the extension, reminders to engage, analytics with saves and followers, saved posts; Business adds shared calendar and team analytics",
+      "status": "supported",
+      "evidence": "https://authoredup.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "authoredup-each",
+      "claim": "Business comes to about $15 a profile",
+      "status": "math",
+      "evidence": "$44.85 / 3 = $14.95"
+    },
+    {
+      "id": "buffer",
+      "claim": "Buffer: Free ($0) for up to 3 channels, 10 scheduled posts each and 100 ideas; Essentials $5 a channel a month billed yearly with unlimited posts and advanced analytics; Team $10 with unlimited members and approval workflows; AI Assistant and community inbox on every plan",
+      "status": "supported",
+      "evidence": "https://buffer.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "buffer-community",
+      "claim": "Buffer Community handles comments on posts from 10 networks: Instagram, Facebook, LinkedIn, Threads, Bluesky, X, TikTok, Google Business Profile, YouTube and Mastodon",
+      "status": "supported",
+      "evidence": "https://buffer.com/community (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Surfe for 3 people $117; 8 Buffer channels on Team $80; 3 on Essentials $15",
+      "status": "math",
+      "evidence": "3 x $39 = $117; 8 x $10 = $80; 3 x $5 = $15"
+    },
+    {
+      "id": "li-extensions",
+      "claim": "LinkedIn has rules on browser extensions that copy data or change its site",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
     }
   ]
 }
