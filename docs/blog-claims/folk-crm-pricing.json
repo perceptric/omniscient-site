@@ -480,7 +480,7 @@
       "id": "folk-yearly-saving",
       "claim": "folk costs 20% less billed yearly: Standard $24 against $30, Premium $48 against $60",
       "status": "supported",
-      "evidence": "Arithmetic from folk.app/pricing, as logged above"
+      "evidence": "Arithmetic from https://www.folk.app/pricing, as logged above"
     },
     {
       "id": "omniscient-three",

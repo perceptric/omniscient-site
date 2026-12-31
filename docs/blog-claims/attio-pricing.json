@@ -408,7 +408,7 @@
       "id": "attio-yearly-saving",
       "claim": "Yearly billing saves about 20% on Attio Plus and Pro. Six people on Pro: $495 a month yearly against $620 monthly, so $125 a month or $1,500 a year",
       "status": "supported",
-      "evidence": "Arithmetic from the attio-prices claim"
+      "evidence": "Arithmetic from https://attio.com/pricing, as logged in attio-prices"
     }
   ]
 }
