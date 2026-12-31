@@ -112,13 +112,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $39 = $117; 3 x $35 = $105; 3 x $20 = $60; 3 x $48 = $144; 3 x $13 = $39; 3 x $49 = $147",
+      "claim": "3 x $39 = $117; 3 x $35 = $105; 3 x $20 = $60; 3 x $48 = $144; 3 x $13 = $39; 3 x $49 = $147; Attio Plus for four 40 + 3 x 35 = $145; Instantly Hypergrowth $107 - Growth $47 = $60 more",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "5,000 emails with forty replies, of which 22, nine, six and three; thirty-seven others",
+      "claim": "5,000 emails in a month with forty replies, of which three are interested, are a sample month",
       "status": "example",
       "evidence": "a sample month"
     },
@@ -154,7 +154,7 @@
     },
     {
       "id": "example-2",
-      "claim": "Greg back on the 14th, a team writing to 300 people instead of 5,000, ten minutes",
+      "claim": "A team writing to 300 people instead of 5,000, and a studio selling to dentists and gyms, are illustrations",
       "status": "example",
       "evidence": "a sample month"
     },
@@ -199,6 +199,12 @@
       "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Mail merge: 50 sends a day on the free plan, and more when you pay; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; Setup help: pipeline setup, data import, and team training on every paid plan",
       "status": "supported",
       "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

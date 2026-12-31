@@ -34,7 +34,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 a seat plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -87,12 +87,6 @@
       "evidence": "https://salesflare.com/"
     },
     {
-      "id": "example",
-      "claim": "The dog groomer software founder, 60 emails, first 50 customers, 20 conversations, 200-person company and first 20 prospects are illustrations; chore counts are our own reading",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -127,12 +121,6 @@
       "claim": "1,000 credits / 30 a summary = about 33 summaries",
       "status": "math",
       "evidence": "https://www.clarify.ai/pricing"
-    },
-    {
-      "id": "example-2",
-      "claim": "30 support emails, 25 groomers at a trade show, 11 PM, salons in Texas and three groomers asking for a text are illustrations",
-      "status": "example",
-      "evidence": "In the text"
     },
     {
       "id": "features-clarify",
@@ -181,6 +169,36 @@
       "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; AI agents: score leads and draft follow-ups, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Workflows: automate steps without code, on shared credits; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization; Detailed permissions and validation rules: from Organization; SSO: on Enterprise in the cloud",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "The dog grooming software founder with 12 calls and about 60 emails a week, first 50 customers, 20 conversations, first 20 leads, 25 salon owners at a trade show, salons in Texas and three owners asking for a text are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "two-people",
+      "claim": "Two people: Omniscient Email 2 x $39 = $78; Attio Pro $100 + $79 = $179; folk Premium 2 x $48 = $96. Day AI Professional 12 x $60 = $720 a year",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "tool-facts",
+      "claim": "Day AI: own lists from Executive at $200. folk Standard syncs 1 account per member and WhatsApp counts as one. Twenty extra credit packs from $20 a month. Clarify keeps recording at a zero balance",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hs-notetaker-plan",
+      "claim": "HubSpot's AI notetaker is on Sales Hub and Service Hub Starter, Professional and Enterprise and needs an assigned seat (Starter from $20). It works with Google Meet, Zoom and Teams and writes transcripts and notes. From April 2027, Starter accounts are limited to 5 transcribed bot meetings per seat a month, and more use HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker (read December 30, 2026)"
     }
   ]
 }

@@ -64,13 +64,13 @@
     },
     {
       "id": "five",
-      "claim": "5 x $23 = $115; 5 x $59 = $295; 5 x $25 = $125; 5 x $39 = $195; $40 + 4 x $35 = $180; 5 x $35 = $175; 5 x $15 = $75; 5 x $20 = $100",
+      "claim": "5 x $23 = $115; 5 x $59 = $295; 5 x $25 = $125; 5 x $39 = $195; $40 + 4 x $35 = $180; 5 x $35 = $175; 5 x $99 = $495; 5 x $15 = $75; 5 x $20 = $100; 5 x $90 = $450",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A search for brands with 20 to 200 people, a trailer cut in 2023, twelve homeowners, ninety students, freeway 405",
+      "claim": "A search for brands with 20 to 200 people; sample LA businesses of five people",
       "status": "example",
       "evidence": "sample LA businesses of five people"
     },
@@ -100,7 +100,7 @@
     },
     {
       "id": "la-examples",
-      "claim": "40 comments, 31 about size, midnight; $1,500 a month on ads; a trailer in 2024; a dozen people called; forty and ninety minutes; ten-minute visit; 11 o'clock; six months; box of cards from 2019; five or six stages",
+      "claim": "40 comments, 31 about size; $1,500 a month on ads; a producer from a 2024 job; ten-minute visit; 11 o'clock; six months; two weeks; five or six stages",
       "status": "example",
       "evidence": "sample situations and our own suggestions"
     },

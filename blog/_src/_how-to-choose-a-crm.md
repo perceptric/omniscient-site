@@ -2,83 +2,87 @@
 title: "How to Choose a CRM: A Step-by-Step Guide"
 slug: how-to-choose-a-crm
 target_keyword: "how to choose a crm"
-meta_description: "Choose a CRM in seven steps: write down what goes wrong today, shortlist three, test each one with real customers and let your least keen colleague decide."
+meta_description: "Choose a CRM in seven steps: write down what goes wrong today, shortlist three, test each one with real customers, score them and pick the one your team uses."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Seven steps to a CRM your team will still be using next year, with a scorecard and the questions to ask vendors."
 ---
 
 # How to Choose a CRM: A Step-by-Step Guide
 
-Most people choose a CRM the way they choose a gym. They look at the machines, imagine the person they're about to become, and sign for a year.
+The best CRM for you is the one your team will still be using a year from now. Long feature lists make that hard to judge, because CRMs can look similar on paper and feel very different in a normal working week.
 
-By March, nobody goes.
+This guide takes you through seven steps, from writing down what you need to signing a contract. You'll get a one-week test plan, a scorecard with a worked example and six questions to ask every vendor. A small team can finish in about four to six weeks.
 
-The gym was fine. So was the CRM, probably. It had everything. What nobody asked was whether they'd go there on a wet Tuesday in November.
-
-**To choose a CRM, write down what goes wrong today, decide on five things you can't do without, shortlist three, test each for a week with real customers, and pick the one your team used without being told to.** The rest of this guide is about how to do each of those.
+**To choose a CRM, write down what goes wrong today, decide on five things you can't do without, shortlist three, test each for a week with real customers, and pick the one your team used without being told to.**
 
 ## Step 1: Write down what goes wrong today
 
-Before you look at a single website. Ask everyone who deals with customers: "What went wrong in the past month because we didn't know something, or forgot something?"
+Do this before you visit any vendor's website, so your list reflects your own needs. Ask everyone who deals with customers: "What went wrong in the past month because we didn't know something, or forgot something?"
 
-You'll get things like this. Say it's a company that installs swimming pools, six people:
+Say you run a company of six that installs swimming pools. The answers might look like this:
 
-- "I called a customer who'd complained to Sara the day before."
+- "A customer had complained to Sara the day before my call, and nobody told me."
 - "We forgot to follow up on the school. They went with someone else."
-- "I spend Friday afternoon typing up the week."
+- "Every Friday afternoon goes on typing up the week."
 - "When Leo was ill, nobody knew where his deals were."
 
-That's your requirements list. It's better than anything with 140 rows, because each line is a real Tuesday.
+This short list is more useful than a requirements spreadsheet with 140 rows, because each line describes a problem that has already cost you time or a customer.
 
 ## Step 2: Turn it into five must-haves
 
 | What went wrong | So the CRM must |
 |---|---|
-| Called an angry customer | Show everybody's emails and calls on one page |
+| Called a customer without knowing about the complaint | Show everybody's emails and calls on one page |
 | Forgot to follow up | Tell us who's waiting |
 | Friday typing | Log emails and calls by itself |
-| Leo was ill | Show all open deals, whoever's they are |
+| Leo was ill | Show all open deals, whoever owns them |
 | (From the budget) | Fit what we can spend, with all six people in it |
 
-Five. If you've got twelve, you have wishes in there. Put those on a second list called "nice", and don't look at it until two CRMs are tied.
+Try to keep it to five. If you have twelve, some of them are probably nice to have. Move those to a second list, and use it only if two CRMs end up close together.
 
 ## Step 3: Know roughly which kind you need
 
-There are lots of ways to sort them, but for a buyer three groups are enough:
+For a buyer, it's enough to know three groups:
 
-- **Simple and tidy.** A list of contacts and a board with deals. Quick to learn. You do the typing.
-- **Big platforms.** Sales, marketing, service, reports, everything. Very capable. You'll need someone to set it up and look after it.
-- **AI CRMs.** They read your emails and calls and fill themselves in, and you can ask them questions. Newer. You'll want to check how well they get it right.
+- **Simple CRMs** give you a contact list and a board with deals. They're quick to learn and suit small teams with a simple sales process. You type in most of the information yourself.
+- **Large platforms** cover sales, marketing, service and reporting in one system. They can do a great deal, and you'll need someone to set them up and maintain them.
+- **AI CRMs** read your emails and calls, fill in records and answer questions about your customers. The category is newer, so check how accurate the results are during your trial.
 
-If the typing is on your list, look at the third group. If you've got 80 salespeople and a department for this, look at the second. If you just want to get out of a spreadsheet, the first may do. We've written about [what an AI CRM is](/blog/what-is-an-ai-crm/) and compared [the best CRMs for startups](/blog/best-crm-for-startups/) if you'd like names.
+If typing is on your list, start with the third group. If you have 80 salespeople and a team to manage the system, look at the second. If you mainly want to move out of a spreadsheet, the first may be all you need.
+
+You can read more about [what an AI CRM is](/blog/what-is-an-ai-crm/), or see [the best CRMs for startups](/blog/best-crm-for-startups/) for specific products to consider.
 
 ## Step 4: Shortlist three
 
-Not eight. With eight you'll be watching demos until summer and they'll blur into one long demo.
+Three is enough to give you a real choice, and you can still test each one properly. With eight, you'd spend weeks in demos and find it hard to remember which product did what.
 
-Find them by asking two or three companies like yours what they use and *what annoys them about it*. The second half is where the information is. Then read a few reviews, and go straight to the middling ones. Five stars are from the first week, one star is from a bad day. Three stars are written by people who've used it for a year.
+To find them, ask two or three companies like yours what they use and *what annoys them about it*. The second question can teach you more than the first.
+
+Then read some reviews, starting with the three-star ones. They tend to mention both what works and what doesn't, which makes them easier to learn from than the very high or very low scores.
 
 ## Step 5: Test each one with real customers
 
-This is the step that decides it, so give it time. A week for each. Don't use their sample data. Use yours.
+This step tells you the most, so give it time: one week for each CRM. Use your own data, because sample data always looks tidy and complete.
 
 ```graphic
 kind: rows
 # One test week
 Monday | [= Set up] | Connect one inbox, bring in 30 real customers
-Tuesday | [= Use it] | Do your normal day, with nothing on the side
+Tuesday | [= Use it] | Do your normal day in the CRM, without a separate spreadsheet
 Wednesday | [= Find things] | "What did the school say about the price?" Time it
-Thursday | [= Be ill] | A colleague takes over one of your deals, no questions
-Friday | [= Ask] | Who used it today without being reminded?
+Thursday | [= Hand over] | A colleague takes over one of your deals, no questions
+Friday | [= Review] | Who used it today without being reminded?
 ```
 
-Thursday is my favorite. If your colleague can pick up the school without calling you, the CRM works. If they call after four minutes, it's a filing cabinet.
+Thursday's test is especially useful. If your colleague can continue the deal using only what's in the CRM, the record is complete enough to rely on. If they have to call you, find out what was missing and whether the CRM could have captured it.
 
-Watch how much you type, too. Count it for one day. If it's 25 minutes a day for each of six people, that's 150 minutes, or 2.5 hours of typing daily, every day, for as long as you own it.
+Pay attention to how much you type as well, and time it for one day. If it's 25 minutes a day for each of six people, that adds up to 150 minutes, or 2.5 hours of typing for the team every day.
 
 ## Step 6: Score them
+
+Give each CRM 0 to 5 points per must-have. Here's how the pool company's results could look:
 
 ```graphic
 kind: table
@@ -92,57 +96,59 @@ Fits the budget | 5 | 1 | 3
 Total | 15 | 16 | 21
 ```
 
-Totals help, but look for zeros. A zero on something you called a must is a no, however nice the rest is.
+Look for zeros before you compare totals. A zero on a must-have means the CRM doesn't solve one of your five problems, so rule it out even if the total is high. Here, A does well on open deals and price, but it won't end the Friday typing.
 
-If two are close, let the person who's least excited about the whole thing choose. They're the one it has to work for. The enthusiast will use anything.
+If two are close, ask the person on your team who's least keen on a new CRM which one they'd rather use. If it's easy enough for them, everyone else is likely to manage too.
 
-## Step 7: Ask the awkward questions before you sign
+## Step 7: Ask these questions before you sign
 
 1. What will it cost *in total* for all of us, with everything we tested included?
 2. What's the smallest contract? Monthly, or a year?
 3. If we leave, how do we get our data out, and in what format?
 4. Who helps us set it up, and what does that cost?
 5. What happens to our data? Is it used to train anything?
-6. When something breaks on a Friday, who answers?
+6. If something breaks late on a Friday, how do we reach support?
 
-Number three tells you the most about a company. A good one answers in a sentence.
+Pay particular attention to the first and third. Prices often depend on the plan that includes the features you tested, and a clear answer on exporting data makes it easier to change your mind later. Ask for the answers in writing, so you can compare them side by side.
 
-## Mistakes that lead to the gym
+## Common mistakes when choosing a CRM
 
-**Buying for the company you'll be in five years.** You can switch later. It's a nuisance, and it's less of one than paying for five years of buttons nobody presses.
+**Buying for the company you'll be in five years.** You'd pay now for features you may never need. Choose for the next year or two, and check that you can export your data if you outgrow it.
 
-**The boss picks it alone.** From the reports. The reports will be beautiful and empty.
+**Letting one manager choose alone.** Managers often focus on reports, and reports are only as good as what the team enters. Include at least one person who'll use the CRM every day.
 
-**Comparing feature lists.** They all have "email integration". In one it means every email shows up by itself. In another it means you can forward them to an odd address.
+**Comparing feature lists only.** Two CRMs can both list "email integration". In one, every email appears on the right record automatically. In the other, you forward each message to a special address. A test week shows you the difference.
 
-**Skipping the test since the demo was great.** Demos are always great. That person does it nine times a day.
+**Deciding on the demo.** A demo shows the product at its best, run by someone who knows it well. It's a good introduction, and you'll still learn more from your own week with it.
 
-**Never deciding.** A decent CRM that you start using in January beats the perfect one you're still comparing in June.
+**Waiting for the perfect option.** A good CRM that you start using in January will help you more than a slightly better one you're still comparing in June.
 
 ## Where Omniscient fits
 
-[Omniscient](/) is in the third group. Emails, calls and meetings go on the right customer by themselves, it suggests updates to your deals, and you can [ask it questions](/product/ask-ai/) like Wednesday's one about the school and see the quote. It also finds new customers and sends the follow-ups.
+[Omniscient](/) belongs in the third group. It puts emails and meetings on the right customer's record, and it suggests updates to your deals after a call. You can [ask it questions](/product/ask-ai/), such as Wednesday's one about the school, and see the quote behind the answer. It also finds new customers and handles follow-up emails.
 
-It's a good match if typing and forgetting are high on your list. If you need a complicated setup across several departments with their own administrator, one of the big platforms will suit you better. Test it the same way as the others. Thursday included.
+Plans start at [$39 per seat a month, billed yearly](/pricing/). That covers finding leads, email outreach and the pipeline board. Call notes, deal updates and asking questions about customers are on Pro, at $139 per seat a month, billed yearly. There's a 14-day free trial, which leaves enough time for the test week.
 
-![Otto in Omniscient helping to set up the CRM by asking what the company does](/assets/blog/product/setup-with-otto.webp "Monday of the test week")
+It's a good match if typing and missed follow-ups are high on your list. It has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record than the large platforms. If you need a complicated setup across several departments with its own administrator, one of those platforms will suit you better.
+
+![Otto in Omniscient helping to set up the CRM by asking what the company does](/assets/blog/product/setup-with-otto.webp "Setting up Omniscient with Otto, its built-in agent")
 
 ## Conclusion
 
-Choose the CRM that fixes what went wrong last month, for the people you've got, on an ordinary day. Five must-haves, three candidates, one week each.
+Choose the CRM that solves the problems your team had last month and that people use without being reminded. Five must-haves, three candidates and a week with each will give you a well-founded answer.
 
-Ask your team today: "What did we forget in the past month?" Write down the answers. You've finished step one, and it's the one most people never do.
+You can start today by asking your team: "What did we forget in the past month?" Write down what they say, and step one is done. We wish you a CRM that your whole team is glad to open in the morning.
 
 ```faq
-Q: How do I choose the right CRM?
+Q: How do you choose the right CRM?
 A: List what goes wrong today, turn it into about five must-haves, shortlist three CRMs, test each for a week with real customers, score them and pick the one people used without being reminded.
-Q: What should I look for in a CRM?
+Q: What should you look for in a CRM?
 A: How little you have to type, whether everyone can see the full history of a customer, whether it tells you who's waiting, a price that includes everyone, and an easy way to export your data.
 Q: How long should it take to choose a CRM?
 A: About four to six weeks is reasonable for a small team: a few days to list needs, a few to shortlist, and a week to test each of three candidates.
 Q: Who should be involved in choosing a CRM?
 A: The people who'll use it every day, especially someone who isn't keen on it, plus whoever pays. Keep the group small.
-Q: What questions should I ask a CRM vendor?
+Q: What questions should you ask a CRM vendor?
 A: Ask for the total price for your team, the shortest contract, how to export your data, who helps with setup, how your data is used and how support works.
 ```
 

@@ -88,13 +88,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $25 = $75; 3 x $20 = $60; 3 x $39 = $117; 3 x $24 = $72; HighLevel and respond.io are one price",
+      "claim": "3 x $25 = $75; 3 x $150 = $450 for six months on Kommo Base; 3 x $20 = $60; 3 x $39 = $117; 3 x $24 = $72; 3 x $48 = $144; 3 x $14 = $42; HighLevel and respond.io are one price",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A 12-second video with 90,000 views, 14 comments and nine DMs; signs at $300, $350 and $400, six feet or 20 feet wide; a bar owner with five bars",
+      "claim": "A sign workshop of three with 14 comments and nine DMs in a day; signs from $350; a 20-foot hotel sign; a bar owner with five locations; ten creators",
       "status": "example",
       "evidence": "a sample neon sign workshop of three"
     },
@@ -157,6 +157,42 @@
       "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "hs-leadads",
+      "claim": "HubSpot's ads tool connects to a Facebook ad account and syncs Facebook lead ads on all products and plans, Free and Starter included",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/ads/manage-facebook-pages-syncing-leads-to-hubspot and https://knowledge.hubspot.com/ads/connect-your-facebook-ads-account-to-hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "hl-leadads",
+      "claim": "HighLevel takes in Facebook and Instagram lead ads directly once the page is connected and the form fields are mapped; without proper mapping lead data may not sync correctly",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000003095-workflow-trigger-facebook-lead-form-submitted and https://help.gohighlevel.com/support/solutions/articles/155000005064-getting-started-setup-facebook-and-instagram-lead-ads (read December 30, 2026)"
+    },
+    {
+      "id": "hl-comments",
+      "claim": "Workflows can start from a Facebook or Instagram comment and reply in the comments or by DM",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000002055-guide-to-facebook-instagram-comment-automation-ai (read December 30, 2026)"
+    },
+    {
+      "id": "pd-leadads",
+      "claim": "Pipedrive's Outfunnel marketing sync adds Facebook Lead Ads submissions (Facebook and Instagram campaigns) as contacts, leads or deals; on all plans from Lite; no separate account",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-facebook-leads (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
     }
   ]
 }

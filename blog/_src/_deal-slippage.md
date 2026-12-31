@@ -5,112 +5,114 @@ target_keyword: "deal slippage"
 meta_description: "Deal slippage is when a sale misses its close date and rolls into the next period. See how to measure it, the six usual causes and how to set dates that hold."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Why deals miss their close date, how to measure it, and how to build a date the buyer believes in too."
 ---
 
 # Deal Slippage: Causes, Prevention and Tools
 
-"It's basically done. They just need to get it signed."
+When a deal you were counting on moves into next quarter, your forecast is wrong and you have little time left to replace the revenue. If it happens often, planning anything else, such as hiring or stock, becomes difficult.
 
-If you've managed a sales team for more than one quarter, you felt something in your stomach just now. That sentence is spoken on the 24th of the month. On the 31st it becomes "early next week". By the 10th it's "after their planning session", and the deal has quietly moved house into the next quarter.
+A deal that's about to slip often shows signs in advance. This guide explains how to measure slippage, find what's causing it on your team, and agree on close dates that are more likely to hold. You'll also find a close plan to copy and a comparison of three tools.
 
-**Deal slippage is when a deal doesn't close by the date you expected and moves into a later month or quarter.** It isn't lost. That's what makes it annoying. A lost deal you can learn from and replace. A slipped one keeps its seat in the forecast and eats your time.
+**Deal slippage is when a deal doesn't close by the date you expected and moves into a later month or quarter.** The deal is still open, which makes it harder to manage than a lost one. It stays in the forecast and keeps taking up your time.
 
 - Measure it as slipped deals divided by all the deals that were due.
-- Most slips start weeks earlier, when somebody picks a date the buyer never agreed to.
-- The fix is a short plan with the buyer, working back from *their* date.
+- Many slips begin early, when the seller picks a date the buyer never agreed to.
+- The most useful fix is a short plan made with the buyer, working back from *their* date.
 
 ## How to measure deal slippage
 
-You need a snapshot. On the first day of the quarter, list every deal with a close date inside it. On the last day, see where each one ended up.
+You need a snapshot of your pipeline. On the first day of the quarter, list every deal with a close date inside it. On the last day, record where each one ended up.
 
-Say you sell racking to warehouses: big steel shelves, lots of measuring, average order $30,000. On October 1 you had 20 deals due by December 31.
+Say you sell steel racking to warehouses, with an average order of $30,000. On October 1, you had 20 deals due by December 31.
 
 ![Of 20 racking deals due in the quarter, 8 were won, 5 were lost and 7 slipped into the next quarter](twenty-deals.svg "Where 20 deals due by December 31 ended up")
 
 **Slippage rate = deals that slipped ÷ deals that were due**
 
-7 ÷ 20 = 35%. In money, that's 7 × $30,000 = $210,000 that you told your boss about in October and will be telling him about again in January.
+7 ÷ 20 = 35%. In money, that's 7 × $30,000 = $210,000 that was in October's forecast and has moved into the next quarter.
 
-Take the snapshot, and please don't rely on memory or on today's CRM view. Once a rep moves a close date, the old date is gone from the board and it looks as if everything was always going to close in February.
+Save the snapshot somewhere separate, because your live pipeline shows only today's dates. Once someone changes a close date, the board looks as if the deal was always due in February.
 
-If you can, count one more thing: **how many times each deal has moved.** One move is life. A deal that has moved three times is telling you something about the deal, not the calendar.
+If you can, also count **how many times each deal has moved.** One move is common and often has a good reason. A deal that has moved three times probably has a problem that a new date won't fix.
 
-What's a good rate? I'd be wary of anybody who gives you one number for every business. Work out your own for the last two quarters, then try to beat it.
+You may be wondering what a good rate is. It varies too much between businesses for one number to be useful. Work out your own rate for the last two quarters, then aim to improve on it.
 
 ## What causes deals to slip
 
-I'd look for the reason in this order, because the first two cover a lot of ground.
+There are six common causes. Check them in this order, because the first two are easy to miss and affect everything that follows.
 
-### 1. The date was yours, not theirs
+### 1. The seller chose the date
 
-Someone had to fill in the close date field, so they typed the last day of the quarter. The buyer has never heard of this date. When it passes, nothing happens to them.
+The CRM asks for a close date, so someone enters the last day of the quarter. The buyer hasn't heard of this date, and nothing changes for them when it passes.
 
-You can test it in one line. Ask yourself "why that day?" If the answer is about your quarter, it isn't a close date. It's a wish with a calendar icon.
+To test a date, ask yourself "why that day?" If the answer is about your own quarter, you still need to find out when the buyer wants this done.
 
-### 2. Nothing bad happens if they wait
+### 2. Nothing happens if they wait
 
-The warehouse manager would like new racking. He also has old racking, which is ugly and works. Waiting costs him nothing, so he waits, and he'll be perfectly nice about it the whole time.
+The warehouse manager would like new racking, but the old racking still works. Waiting costs nothing, so more urgent projects come first. The buyer can be friendly and interested the whole time and still not move.
 
-### 3. Somebody new appears
+### 3. Someone new gets involved
 
-The landlord has to approve holes in the floor. The insurer wants a load certificate. The finance director is back from leave and has never heard of you. Each one adds a week or two, and they always seem to turn up in the last week because that's the first time anyone asked.
+The landlord has to approve drilling into the floor. The insurer wants a load certificate. The finance director returns from leave and asks to see the proposal. Each of these can add a week or two, and they often come up late because nobody asked about them sooner.
 
 ### 4. The paperwork takes longer than the decision
 
-"Yes" on the 12th, signature on the 40th. Terms, supplier forms, a purchase order, an e-signature sitting in someone's spam. None of it is hard. All of it takes days that aren't in your plan.
+A buyer can say yes weeks before the order is signed. Terms, supplier forms and a purchase order all take time, even when everyone wants to go ahead. If those days aren't in your plan, the date slips.
 
-### 5. Your side was slow
+### 5. Your own team was slow
 
-It stings, but check. How long did the drawing take? Did a question about delivery sit in your inbox for four days? If you're slow, they relax too.
+Look at your side of the timeline too. How long did the drawing take? Did a question about delivery wait four days for an answer? Delays on your side make the project look less urgent to the buyer.
 
-### 6. It was never a real deal
+### 6. The deal was never likely to close
 
-Some of them slip because they were never going to close, and moving the date is easier than saying so. After the third move, treat the deal as lost until the buyer proves otherwise.
+Some deals slip because the buyer isn't going to buy, and moving the date is easier than closing the deal. After a third move, treat it as lost until the buyer gives you a new reason to believe in it.
 
-Go through your last slipped deals and give each one a single main reason. For the racking company's seven, it might look like this:
+### Find your own main cause
+
+Go through your last few slipped deals and give each one a single main reason. For the racking company's seven, it might look like this:
 
 | Main reason | Deals | Could we have known in October? |
 |---|---|---|
-| Our date, not theirs | 3 | Yes, by asking |
-| Landlord or insurer turned up late | 2 | Yes, both always get involved |
-| Supplier forms took three weeks | 1 | Yes, it's a big company |
+| The date was ours | 3 | Yes, by asking |
+| Landlord or insurer got involved late | 2 | Yes, both are usually involved |
+| Supplier forms took three weeks | 1 | Yes, it's a large company |
 | Budget frozen in November | 1 | No |
 
-Six of seven were knowable. That's an uncomfortable table to make and a very cheap one to learn from.
+Six of the seven could have been spotted in October. A table like this can be uncomfortable to fill in, but it shows you which question to start asking on every new deal.
 
 ## How to prevent deal slippage
 
-### Start from the day it has to work
+### Start from the day the buyer needs it
 
-Ask the buyer when they need the thing in use. Then walk backward together, out loud, on the call.
+Ask the buyer when they need the product in use. Then work backward together during the call.
 
-The warehouse gets its Christmas stock on November 20. The racking has to be up before then. So:
+In our example, the warehouse receives its holiday stock on November 20, so the racking has to be up before then:
 
 ```graphic
 kind: rows
 # Working back from November 20
-Nov 20 | [= Stock arrives] | The date that matters to them, and the reason for all the others
-Nov 13 | [= Racking installed] | A week spare, because lorries are late
+Nov 20 | [= Stock arrives] | The date that matters to the buyer, and the reason for all the others
+Nov 13 | [= Racking installed] | A week to spare, in case delivery runs late
 Oct 16 | [+ Order signed] | Four weeks to make and deliver. This is your close date
-Oct 9 | [~ Landlord says yes] | He needs the floor drawing first
-Oct 2 | [~ Drawing sent] | Your job, and it's this Friday
+Oct 9 | [~ Landlord says yes] | The landlord needs the floor drawing first
+Oct 2 | [~ Drawing sent] | Your task, due this Friday
 ```
 
-Two good things happen. Your close date is now October 16 and it has a reason. And it turns out the next move is yours, this week. In a normal forecast, that deal would have said December 31, and nobody would've thought about the landlord until December 29.
+Your close date is now October 16, and there's a reason behind it. You can also see that the next step is yours and it's due this week. Without this conversation, the deal might have sat at December 31, with the landlord's approval coming up only in the final days.
 
-### Write it down and send it
+### Write the plan down and send it
 
-People sometimes call this a mutual action plan or a close plan. It can be five lines in an email. Here's one to copy:
+This is often called a mutual action plan or a close plan. It can be a short email with a few dates. Here's one to copy:
 
 ```
 Subject: Dates for the racking
 
 Hi Marta,
 
-Here's the plan as I understood it. Shout if
-anything's off.
+Here's the plan we discussed on our call.
+Please correct anything that isn't right.
 
 Oct 2    We send the floor drawing      (Ed)
 Oct 9    Landlord confirms              (Marta)
@@ -119,75 +121,79 @@ Oct 16   Order signed                   (Marta)
 Nov 13   Installed and checked          (us)
 Nov 20   Your stock arrives
 
-If the landlord needs longer than the 9th, tell
-me early and we'll look at it together.
+If the landlord needs longer than the 9th, let
+me know early and we'll adjust the plan together.
 ```
 
-Watch what comes back. If Marta corrects a date, that's wonderful. It means she's using the plan. If she doesn't answer at all, you've learned in the first week that this deal isn't what you thought.
+The reply tells you a lot. If Marta corrects a date, she's reading the plan and taking part in it. If she doesn't answer, you've learned early that the deal may be less certain than it seemed, and you have time to find out why.
 
-### Ask the annoying question early
+### Ask about delays early
 
-Try these on the second call, not the last one:
+Ask these questions on the second call, while there's still time to act on the answers:
 
 - "When you bought something this size before, who had to sign off, and how long did it take?"
-- "Does anyone outside the company need to approve it? A landlord, an insurer, a head office?"
-- "What would push this back?"
-- "If it isn't in by the 20th, what do you do with the stock?"
+- "Does anyone outside the company need to approve it, such as a landlord, an insurer or a head office?"
+- "What could push this back?"
+- "If it isn't in by the 20th, what will you do with the stock?"
 
-The last one tells you whether the date is real. "We'd have to rent space across the road" is real. "Oh, we'd manage" isn't, and it's better to put that deal in January now.
+The last question shows how firm the date is. "We'd have to rent extra space" means a delay has a real cost. "We'd manage" suggests the date can move, so it's safer to forecast that deal for January.
 
-### Start the paperwork before the yes
+### Start the paperwork before the decision
 
-Send the terms and the supplier form while they're still deciding. Say why: "This usually takes your finance team a while, so I'd rather they had it early." It's helpful, it isn't pushy, and it quietly finds out whether anyone else is involved.
+Send the terms and the supplier form while the buyer is still deciding, and explain why: "This usually takes a finance team a while, so here it is early." It saves time later, and it may show you who else needs to be involved.
 
-### Make it a rule that dates cost something
+### Ask for a reason with every date
 
-On your own team, agree on two things:
+Agree on two habits with your own team:
 
-1. A close date needs a reason next to it, in words. "They open the new site on the 3rd."
-2. Moving a date means writing what changed. If the honest answer is "nothing", the deal goes down a stage.
+1. Every close date has a reason next to it, such as "They open the new site on the 3rd."
+2. Moving a date means writing down what changed. If nothing changed, the deal goes back a stage.
 
-Nobody gets told off for moving a date. You only have to say why. That small bit of friction cleans up a forecast faster than any spreadsheet formula.
+Make it clear that nobody will be blamed for moving a date. You want people to report changes early, and they're more likely to do that when the conversation stays calm.
 
 ## Early warning signs
 
-![Five signs that a deal is about to slip: no next meeting booked, replies slower, one contact only, a missed small promise, and a date that has moved before](warning-signs.svg "Any one of these is worth a call. Two together, and I'd move the date")
+![Five signs that a deal is about to slip: no next meeting booked, replies slower, one contact only, a missed small promise, and a date that has moved before](warning-signs.svg "One of these is worth a call. With two together, review the close date")
 
-A missed small promise is the one I trust most. If someone said they'd send the floor plan on Tuesday and it's Friday, they'll be late with the signature too.
+Watch for small promises that get missed. If a buyer said they'd send the floor plan on Tuesday and it's still missing on Friday, the project may have dropped down their list, and the signature could be late for the same reason.
 
-When you see a couple of these, pick up the phone and make it easy to be honest: "I've got us down for the 16th. How likely does that feel to you?" People will often say "not very", and they're relieved you asked.
+When you notice one or two of these signs, call the buyer and make it easy to be honest: "We have this down for the 16th. How likely does that feel to you?" An answer of "not very" is useful, because you can plan a new date together.
 
 ## What to do when a deal has already slipped
 
-Don't push. A discount "if you sign by Friday" teaches the buyer that waiting pays, and it doesn't get a landlord to answer any faster.
+It's natural to want to offer a discount for signing by Friday. Try to avoid it. A discount won't make a landlord answer faster, and it teaches the buyer that waiting brings the price down.
 
-Instead:
+These steps work better:
 
-1. Find out what changed, in their words.
+1. Ask what changed, and write it down in the buyer's words.
 2. Ask for the new date that matters to *them*, and rebuild the plan from it.
-3. If there isn't one, take it out of the forecast. Keep in touch, and let it come back when there's a reason.
+3. If there isn't one, take the deal out of the forecast. Stay in touch, and add it back when there's a reason to.
 
 ## Tools that help you spot slippage
 
-Any CRM stores a close date. What you want is one that notices when it's in trouble.
+Any CRM (customer relationship management software) can store a close date. These three go further, each in a different way.
 
 | Tool | What it does about slipping deals | Good for |
 |---|---|---|
 | [HubSpot](https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite) | A deal push rate report, plus ready views for stalled deals and close dates in the past | Counting slips by person, team or stage |
-| [Pipedrive](https://support.pipedrive.com/en/article/the-rotting-feature) | You set a number of idle days per stage, and the deal turns red on the board | A simple nudge everyone sees |
-| [Omniscient](/product/agentic-crm/) | Reads calls and emails and suggests a new close date or next step, with the buyer's words beside it | Hearing about it when the buyer says it |
+| [Pipedrive](https://support.pipedrive.com/en/article/the-rotting-feature) | You set a number of idle days per stage, and the deal turns red on the board | A simple reminder everyone sees |
+| [Omniscient](/product/agentic-crm/) | Reads calls and emails and suggests a new close date or next step, with the buyer's words beside it | Catching a change when the buyer mentions it |
 
-Omniscient is ours, so weigh that as you like. The idea behind it is that slips are usually announced. Somebody says "it might be after the holidays" 25 minutes into a call, the rep is thinking about something else, and the date in the CRM stays put. Omniscient picks up the sentence and offers you the change. You can also ask it things like "which deals closing this month haven't replied in two weeks?"
+**HubSpot** is the strongest of the three for measuring slippage. Its deal push rate report shows how many deals had their close date changed, by owner, team or stage. You need a Sales Hub subscription (Starter, Professional or Enterprise) to use it. The report counts the changes, so you'll still need to ask people for the reasons.
+
+**Pipedrive** helps you notice deals that have gone still. You choose how many days without activity is too long for each stage, and deals past that limit show in red on the board. You switch it on from the pipeline view, one stage at a time. It tracks inactivity, though, so a busy deal with an unrealistic date won't turn red.
+
+**Omniscient** works from what buyers say. If someone mentions on a call that the order "might be after the holidays", its agent, Otto, suggests a new close date and shows the sentence it came from. You can also ask questions such as "which deals closing this month haven't replied in two weeks?" These features start on the [Pro plan](/pricing/). It doesn't list a ready-made slippage report, so choose HubSpot if you want a regular chart of push rate per rep.
 
 ![A deal in Omniscient with a suggested new close date and next step, each waiting to be accepted or dismissed](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
-We don't list a ready-made slippage report like HubSpot's, so if a monthly chart of push rate per rep is what you're after, HubSpot is the more direct route. And a spreadsheet with a snapshot tab on the first of the month will give you the rate for free.
+If you only need the slippage rate, a spreadsheet is enough. Copy your open deals into a new tab on the first of each month and compare the dates at the end.
 
 ## Conclusion
 
-Deals slip because time passes and nobody has a reason to stop it. A date that belongs to the buyer is that reason.
+Deals are more likely to close on time when the date belongs to the buyer and everyone knows the steps before it. Measuring your slippage rate shows you the size of the problem, and a short table of reasons shows you where to start.
 
-Try it on one deal today. Pick the one you're least sure about, call them, and ask "when does this need to be working, and what happens if it isn't?" You'll either get a real date or find out you never had one. Both are worth the call.
+Try it with one deal today. Choose the one you're least sure about and ask the buyer, "When does this need to be working, and what happens if it isn't?" You'll either agree on a date you can rely on or learn that the forecast needs to change while there's still time. We hope your next quarter brings fewer surprises.
 
 ```faq
 Q: What is deal slippage in sales?
@@ -203,5 +209,5 @@ A: Rarely. If the delay is caused by an approval or paperwork, a discount won't 
 ```
 
 ```cta
-Catch the "maybe after the holidays" on the call, and keep your close dates true.
+See when a buyer mentions a new date, and keep your forecast accurate.
 ```

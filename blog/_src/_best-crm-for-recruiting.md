@@ -11,21 +11,15 @@ summary: "The 9 best CRMs for recruiting agencies, which ones can hold candidate
 
 # 9 Best CRMs for Recruiting Agencies in 2027
 
-You're scrolling LinkedIn on a Tuesday, and there she is. The finance director you placed two years ago has a new job, and she's hiring four people.
+Candidates tend to fill a recruiter's day, so client relationships get whatever time is left. That can be expensive. A finance director you placed two years ago might start a new job and need four hires, and the agency she calls may well be the one she's heard from recently.
 
-There's another agency's name on all four posts.
+A recruiting CRM helps you stay in touch. It records who you've worked with, what they told you and when to contact them again.
 
-It stings a little. She liked you! You found her that first job. But you were busy with candidates, she was busy with a new company, and you weren't on her mind the day she needed someone.
-
-This happens in recruiting all the time. Candidates get your whole day and clients get whatever's left of it. A CRM helps with that second part. It remembers who you've worked with and tells you when it's time to call.
-
-So let's go over the 9 best CRMs for recruiting agencies, what each one is good at, and what three recruiters would pay.
-
-Full disclosure, we make Omniscient, and it's first on this list. It's for winning and keeping clients. It won't manage your applicants, so I'll also show you which tools can.
+This guide covers the 9 best CRMs for recruiting agencies. You'll see how each one supports client work, whether it can hold candidates too, its strengths and limits, and what three recruiters would pay.
 
 ## Do you need a recruiting CRM or an ATS?
 
-You'll see both of these words everywhere, and they do different jobs. An ATS is an applicant tracking system. It handles candidates. A CRM handles clients.
+The two are often mentioned together, but they do different jobs. An ATS is an applicant tracking system, and it handles candidates. A CRM handles clients.
 
 | | Candidates | Clients |
 |---|---|---|
@@ -34,25 +28,25 @@ You'll see both of these words everywhere, and they do different jobs. An ATS is
 | You search by | Skill, salary, notice period | Last contact, growth, who moved |
 | It pays off | This month | For years |
 
-Some tools do both and are made for agencies. Bullhorn and Recruit CRM are two examples. If you get hundreds of applications a week, start with one of those.
+Some tools for agencies do both, such as Bullhorn and Recruit CRM. If you get hundreds of applications a week, start with one of those.
 
-The nine tools below are for the client side. A few of them can hold a small candidate list as well, and I'll point those out.
+The nine tools below are for the client side. A few can also hold a small candidate list, and the reviews say which ones.
 
 ## What to look for in a CRM for recruiting
 
-Here's what matters if you're the one who has to use it every day:
+These points matter most in daily agency work:
 
-- **LinkedIn:** You're on it all day anyway. Can you save someone without copying their name into a form?
-- **Job changes:** A past contact in a new job is about the warmest lead you'll ever get. It helps if someone tells you.
-- **Email history:** You'll want to see what a hiring manager told you a year ago, even if they told your coworker.
-- **More than one pipeline:** One for winning clients and, if you like, one for each open role.
-- **The price for your whole team:** Some of these charge a lot more once you need automatic follow-ups.
+- **LinkedIn:** You probably use it every day, so check whether you can save someone without retyping their details.
+- **Job changes:** A past contact in a new job is one of the best leads you can get. A tool that alerts you saves a lot of checking.
+- **Email history:** You should be able to see what a hiring manager said a year ago, even if they said it to a coworker.
+- **More than one pipeline:** You'll want one for winning clients and possibly one for each open role.
+- **The price for your whole team:** Some tools charge much more once you need automatic follow-ups.
 
-For the examples, let's say you've got three recruiters who fill finance and operations roles. You've worked with 90 companies at least once.
+For the examples, say your agency has three recruiters who fill finance and operations roles, and you've worked with 90 companies at least once.
 
 ## 9 best CRMs for recruiting agencies in 2027
 
-Here are the best CRMs for recruiters:
+Here are the best CRMs for recruiters, with the monthly price for a team of three:
 
 ```tools
 Tool | Domain | Client side | Candidate side | Price for 3 people
@@ -63,7 +57,7 @@ Pipedrive | pipedrive.com | Good | One pipeline per role | [See Pipedrive](https
 Close | close.com | By phone | No | [$105/month plus calls](https://www.close.com/pricing)
 HubSpot | hubspot.com | Content and forms | Basic | [$60/month](https://www.hubspot.com/products/sales)
 Copper | copper.com | From Gmail | Basic | [$177/month](https://www.copper.com/pricing)
-Zoho CRM | zoho.com | Good | With Zoho Recruit | [$0](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Good | With Zoho Recruit | [$0, or $42/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Basic | Who's working where | [$36/month](https://mondaycrm.ai/pricing)
 ```
 
@@ -71,21 +65,20 @@ monday CRM | monday.com | Basic | Who's working where | [$36/month](https://mond
 
 - **Best for:** Agencies that need more roles to fill
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It tells you when someone you know changes jobs
 
-Let's go back to the finance director. [Omniscient](/) checks for job changes every two weeks. So when someone you've saved starts somewhere new, or one of your companies starts hiring, you hear about it. Then you can call her while she's still working out who she needs.
+[Omniscient](/) is an agentic CRM that helps B2B teams find clients, contact them and manage the relationship afterwards. For recruiters, the most useful part is its tracking of people. It checks for job changes every two weeks and shows which companies are hiring, so you can call a contact while they're still planning their team.
 
-It also sends you a short email each morning, so you know what's on today and who's waiting for an answer:
+Each morning, it sends a short email with the day's meetings and the messages waiting for an answer:
 
-![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your day in one email")
+![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "The morning digest, with meetings, emails and deals")
 
-It'll find new clients for you too. You describe the companies you like working with, and you get a list of people there with verified work emails. Then you can email them from your own mailbox.
+To find new clients, you describe the companies you like working with. You get a list of people there with verified work emails, and you can email them from your own mailbox.
 
-On Pro, it writes up your briefing calls. So when a client says "they have to have worked in a family business", it's in the notes, and you don't find out again at the final interview.
+On Pro, it writes up your briefing calls. If a client says candidates must have worked in a family business, that requirement is in the notes when you start the search.
 
-You'll probably use the Chrome extension a lot. Open a company's page and you'll see your past work with them and everyone you know there:
+The Chrome extension shows your history while you browse. Open a company's page, and you'll see your past work with them and everyone you know there:
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "What your team knows about a company")
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its own website")
 
 Here are Omniscient's main features:
 
@@ -107,19 +100,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You find out about job changes and hiring early
-- It finds new clients and helps you email them
-- You can save people while you're on LinkedIn, up to 10 in one click
+- **Early signs of hiring:** Job changes and open roles give you a timely reason to call.
+- **Client search included:** You can find new companies and email them without a second tool.
+- **Works beside LinkedIn:** The extension saves up to 10 people in one click.
+- **Briefings on record:** On Pro, client requirements are written up from the call.
 
-Here are some cons:
+**Cons**
 
-- It isn't an ATS, so there's no CV parsing and no posting to job boards
-- Notes from your calls need Pro, at $139
-- There's no built-in phone dialer
+- **Not an ATS:** It doesn't parse CVs or post to job boards, so you'd keep a separate tool for candidates.
+- **Call notes need Pro:** They start at $139 a seat.
+- **No phone dialer:** If you win clients through cold calls, Close is a better fit.
 
-Overall, get this if you're short on clients. Three recruiters pay $117 a month on Email or $417 on Pro. If you've got plenty of roles and can't keep up with the CVs, you need an ATS first.
+Omniscient suits agencies that are short on clients. Three recruiters pay $117 a month on Email or $417 on Pro. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-recruiting&start=crm
@@ -128,12 +122,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Attio
 
 - **Best for:** Small search firms with a few roles at a time
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You can shape it around how you search
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio looks a bit like a spreadsheet that went to design school. You could keep clients as companies, candidates as people, and each role as a deal, and link them all together.
+Attio is a flexible CRM that works much like a set of connected spreadsheets. You could keep clients as companies, candidates as people and each role as a deal, and link them together.
 
-So you'd open a role and see the client, the shortlist, and every email about it. If you're running 15 searches with a careful list for each, that's a really nice way to work. If you get 400 CVs a week, it isn't.
+When you open a role, you'd see the client, the shortlist and the related emails. That works well for a firm running 15 searches with a carefully chosen list for each. It isn't designed for an agency that receives 400 CVs a week.
 
 Here are Attio's main features:
 
@@ -148,33 +141,33 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Free for a team of three
-- Contacts get created from your inbox
-- Company details fill themselves in
+- **Free for three recruiters:** The whole example team could start at no cost.
+- **Automatic records:** Contacts are created from your inbox, so you type less.
+- **Company details filled in:** Enrichment is on every plan, which helps when you research a client.
 
-Here are some cons:
+**Cons**
 
-- On Free, your team sees the subject line of an email but not what's in it
-- Your own custom objects need Pro, from $100 a month with one seat
+- **Limited email sharing on Free:** Your team sees the subject line of an email but not its content.
+- **Custom objects need Pro:** Building your own record types starts at $100 a month with one seat.
+- **You design the setup:** Someone has to decide how clients, roles and candidates connect.
 
-Overall, it's the best free option for a small search firm. Three people on Plus would pay $110 a month, and I'd move up when you want to read each other's emails.
+Attio is the best free option here for a small search firm. Three people on Plus pay $110 a month, and that's worth it once you need to read each other's emails. High-volume agencies should choose an ATS with client features instead.
 
 ### 3. folk
 
-- **Best for:** Executive search and long friendships
+- **Best for:** Executive search firms that build relationships over years
 - **Pricing:** Starts at $24 per user a month, billed yearly. Deals start at $48
-- **What I like:** You save people from LinkedIn in one click
 
-In executive search, the person you want isn't looking for a job. You might have coffee with them this year and place them in three. folk is good at that kind of slow work.
+In executive search, the right person often isn't looking for a job. You might meet this year and place them in three. folk is designed for that kind of long-term contact.
 
-You save someone from their LinkedIn profile, put them in a group, and stay in touch by email or WhatsApp. It all shows up on their page.
+You save someone from their LinkedIn profile in one click, add them to a group, and keep in touch by email or WhatsApp. The conversation shows up on their record.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -184,29 +177,28 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- Contacts are unlimited on every plan
-- It syncs WhatsApp, where a lot of candidates actually answer
-- It's friendly to look at
+- **Unlimited contacts:** Your network can keep growing on every plan.
+- **WhatsApp sync:** Useful for candidates who prefer messages to email.
+- **One-click LinkedIn capture:** Name, role and company come across without copying.
 
-Here are some cons:
+**Cons**
 
-- Deals and automatic follow-ups need Premium
-- Standard only shows the last 30 interactions with each person
-- There's no free plan
+- **Core sales tools need Premium:** Deals and automatic follow-ups cost $48 a user.
+- **Short history on Standard:** It only shows the last 30 interactions with each person.
+- **No free plan:** You get a 14-day trial and then pay per user.
 
-Overall, it's a great pick if your business is a network of people you've known for years. Go for Premium, because 30 interactions isn't much for someone you've known since 2019. That's $144 a month for three.
+folk is a strong choice if your business depends on people you've known for years. Choose Premium, at $144 a month for three, because 30 interactions won't cover a long relationship. Agencies that mainly need to track many open roles will prefer Pipedrive.
 
 ### 4. Pipedrive
 
-- **Best for:** Agencies that like to see everything on a board
+- **Best for:** Agencies that want to see every role on a board
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You can use a pipeline for almost anything
 
-You could have one pipeline for new clients and another for each open role. Then you drag a candidate from "first interview" to "offer", with your fee as the deal value.
+Pipedrive is a sales CRM built around visual pipelines, and recruiters can adapt it. You could run one pipeline for new clients and one for each open role, then drag a candidate from "first interview" to "offer" with your fee as the deal value.
 
-It's not what the tool was made for, but it makes sense the moment you see it. And if a candidate has been sitting in "waiting for feedback" for two weeks, Pipedrive can turn the card red. That's your sign to call the client.
+It can also show you what's stuck. If a candidate has waited two weeks for feedback, the card can turn red, which is a prompt to call the client.
 
 Here are Pipedrive's main features:
 
@@ -223,28 +215,28 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You see every role and every stage at once
-- Slow roles are easy to spot
-- Candidates can book their own interview slot
+- **Clear view of open roles:** You can see every stage at once and plan your day from it.
+- **Delays are visible:** Rotting deals highlight candidates who've waited too long.
+- **Self-service scheduling:** Candidates can book their own interview time.
 
-Here are some cons:
+**Cons**
 
-- Every candidate you add as a deal counts toward a limit of 2,500 per seat on Lite
-- Email sync and automations start on Growth
+- **Candidates count toward a limit:** Each one added as a deal uses part of the 2,500 per seat on Lite.
+- **Email sync isn't on Lite:** Both sync and automations start on Growth.
+- **Made for sales:** Its listed features don't include CV or job board tools, so you'd be adapting a sales process.
 
-Overall, it's a good fit for a small agency with a steady number of roles. I couldn't read the prices because the page blocks automated readers, so check those first.
+Pipedrive is a good fit for a small agency with a steady number of roles. Compare the current price of Growth, since that's the plan with email sync. If you process a high number of applicants, use a dedicated ATS.
 
 ### 5. Close
 
 - **Best for:** Agencies that win clients by phone
 - **Pricing:** Essentials is $35 per user a month, billed yearly, and calls are extra
-- **What I like:** The phone is already in there
 
-If your Monday is 60 calls to operations directors, get Close. You call and text from the CRM, and every call lands on the right person.
+Close is a CRM with calling and texting built in. Every call is logged on the right person's record, so you don't have to write up who you spoke to.
 
-On Growth, the Power Dialer goes through your list and calls the next person for you. You just need something to drink and a good opening line.
+If you make 60 calls to operations directors in a day, the Power Dialer saves time by calling the next person on your list for you. It's available from Growth.
 
 Here are Close's main features:
 
@@ -261,29 +253,28 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- You don't need a separate phone system
-- Texts and calls are on the same page as your emails
-- They'll move your data over for free
+- **Phone included:** You don't need to buy or connect a separate calling system.
+- **All contact in one view:** Texts, calls and emails appear on the same page.
+- **Free data transfer:** Close moves your standard data from tools such as HubSpot and Pipedrive.
 
-Here are some cons:
+**Cons**
 
-- The Power Dialer needs Growth, which is $297 a month for three
-- Calls, texts, and phone numbers are billed on top
-- Everyone has to be on the same plan
+- **The Power Dialer costs more:** Growth is $297 a month for three people.
+- **Usage charges:** Calls, texts and phone numbers are billed on top.
+- **One plan for everyone:** You can't put one heavy caller on Growth and the rest on Essentials.
 
-Overall, nothing else on this list is as good for cold calling. If you win clients through LinkedIn and referrals, you'd be paying for a phone you don't pick up.
+Close is the best tool on this list for cold calling. Three recruiters pay $105 a month on Essentials, plus calls. If most of your clients come through LinkedIn and referrals, you'd be paying for calling tools you rarely use.
 
 ### 6. HubSpot
 
 - **Best for:** Agencies that publish salary guides and reports
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It shows you who's reading your stuff
 
-Say you publish a salary guide every January. People who download it are either thinking about hiring or thinking about leaving. Both are good news for you.
+HubSpot connects your content to your client list. Say you publish a salary guide each January. The people who download it may be planning to hire, or thinking about a move, and both are useful to know.
 
-HubSpot gives you the form, saves the person, and lets you follow up with an email. After a while, you'll know which companies come back every year.
+HubSpot provides the form, saves each person as a contact and lets you follow up by email. Over time, you can see which companies return.
 
 Here are HubSpot's main features:
 
@@ -300,28 +291,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Leads from your website go straight into the CRM
-- Two people can use it for free
-- Lots of other apps connect to it
+- **Website leads captured automatically:** Form entries go straight into the CRM.
+- **Free for two people:** You can test the forms and pipeline before paying.
+- **Many connections:** Over 2,000 apps link to it, so check whether your ATS is one of them.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- Three recruiters won't fit on the free plan
+- **Automated follow-ups are expensive:** They need Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
+- **Free plan is too small for three:** It covers two users.
+- **Candidate tracking is basic:** You'd use contact records and lists rather than recruiting tools.
 
-Overall, it's worth it if you create content that hiring managers want. Three people on Starter pay $60 a month. If the only thing you publish is job ads, choose something simpler.
+HubSpot is worth it if you create content that hiring managers want. Three people on Starter pay $60 a month. If job ads are the only thing you publish, a simpler CRM such as Attio or Pipedrive will do more for you.
 
 ### 7. Copper
 
-- **Best for:** Agencies that work out of Gmail
+- **Best for:** Agencies that work in Gmail
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
-- **What I like:** Clients and candidates are right there in your inbox
 
-Copper sits next to your emails in Gmail. You open a message from a hiring manager and see who they are, what you've placed there, and when you last spoke. You can also add someone from LinkedIn in one click.
+Copper appears next to your emails in Gmail. When a hiring manager writes, you can see who they are, what you've discussed and when you last spoke. You can also add someone from LinkedIn in one click.
 
-You'd set up a pipeline and move people through your stages, a bit like in Pipedrive.
+For open roles, you'd set up a pipeline and move people through your stages, in a similar way to Pipedrive.
 
 Here are Copper's main features:
 
@@ -338,29 +329,28 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- There's hardly anything to learn if you live in Gmail
-- CVs in Google Drive stay connected to people
-- It adds LinkedIn contacts in one click
+- **Little to learn for Gmail users:** Your team works from the inbox they already know.
+- **CVs linked to people:** Files in Google Drive stay connected to each contact.
+- **LinkedIn capture on every plan:** New contacts take one click to add.
 
-Here are some cons:
+**Cons**
 
-- You need Professional to mark a role as won or lost
-- Basic holds 2,500 contacts, and recruiters collect people quickly
-- It's made for Google, so skip it if you use Outlook
+- **Won and lost need Professional:** On Basic, you can't mark a role as filled that way.
+- **Contact limit on Basic:** It holds 2,500, which an active agency can reach quickly.
+- **Made for Google:** It isn't a good choice if you use Outlook.
 
-Overall, it's a comfortable choice for a Google agency. Three recruiters pay $177 a month on Professional, and I wouldn't bother with Basic.
+Copper is a comfortable option for an agency on Google Workspace. Choose Professional, at $177 a month for three, because Basic leaves out too much for tracking roles. If you want a free start, Attio also builds records from Gmail.
 
 ### 8. Zoho CRM
 
-- **Best for:** Agencies that want clients and candidates from one company
-- **Pricing:** Free for three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
-- **What I like:** There's an ATS in the family
+- **Best for:** Agencies that want client and candidate tools from one company
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho also makes Zoho Recruit, which is an ATS for staffing agencies. It posts your jobs to over 75 job boards, tracks applicants, and matches candidates with AI on its Professional plan.
+Zoho CRM covers the client side, with leads, deals and automatic follow-ups. The same company makes Zoho Recruit, an ATS for staffing agencies. Recruit posts your jobs to over 75 job boards, tracks applicants, and matches candidates with AI on its Professional plan.
 
-So you could use Zoho CRM to win clients and Zoho Recruit to fill their roles. They're priced separately, and Recruit has a 15-day free trial.
+You could use the CRM to win clients and Recruit to fill their roles. They're priced separately, and Recruit has a 15-day free trial.
 
 Here are Zoho CRM's main features:
 
@@ -375,29 +365,28 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- All three recruiters can start for free
-- The free plan has automations
-- You can add a proper ATS later
+- **Free for three recruiters:** The full example team fits on the free plan.
+- **Automation at no cost:** Workflows are included on Free.
+- **A matching ATS:** You can add Zoho Recruit when candidate volume grows.
 
-Here are some cons:
+**Cons**
 
-- The free plan doesn't connect to your inbox
-- 5,000 records on Free will fill up fast if you add candidates
-- Two tools means two bills
+- **No inbox connection on Free:** Your client emails won't appear in the CRM.
+- **Record limit on Free:** 5,000 records will fill quickly if you add candidates.
+- **Two separate prices:** Using both products means two subscriptions to budget for.
 
-Overall, look here if you need both sides and want to keep costs down. The US prices for the paid plans wouldn't load for me, so check them before you decide.
+Zoho CRM makes sense if you need both sides and want to keep costs down. Three people can use the CRM free, or pay $42 a month on Standard to connect their inboxes. Zoho Recruit is a separate bill, so check its price too. If you only need client relationships, folk or Attio is easier to set up.
 
 ### 9. monday CRM
 
 - **Best for:** Temp and project staffing
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
-- **What I like:** You can see who's where next week
 
-In temp staffing, the big question every Friday is who's working where on Monday. A board with names, sites, and dates answers that better than a sales pipeline does.
+monday CRM keeps your work on flexible boards. In temp staffing, you need to know who's working where next week, and a board with names, sites and dates shows that more clearly than a sales pipeline.
 
-You can set the columns up yourself. And if your boss only wants to look, that doesn't cost a seat, because viewers are free.
+You can set up the columns yourself. Managers who only need to look can join as free viewers.
 
 Here are monday CRM's main features:
 
@@ -410,64 +399,66 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Boards are easy to change
-- Free viewers on every plan
-- $36 a month for three is hard to beat
+- **Easy to adapt:** You can change a board without technical help.
+- **Free viewers:** Managers and coordinators can check assignments at no cost.
+- **Low price for three:** Basic costs $36 a month in total.
 
-Here are some cons:
+**Cons**
 
-- Basic holds 1,000 contacts and deals in total
-- It only allows 5 columns per board on Basic
-- Two-way email starts on Standard
+- **Small limit on Basic:** It holds 1,000 contacts and deals combined.
+- **Few columns:** Basic allows 5 per board, which is tight for names, sites, dates and rates.
+- **Email starts on Standard:** Two-way sync with Gmail and Outlook costs $17 a seat.
 
-Overall, it's great for keeping track of people on assignments. For chasing new clients, most of the others will do more for you.
+monday CRM is a good choice for keeping track of people on assignments. An active agency can outgrow Basic, so compare it with Standard at $51 a month for three. For winning new clients, Close or folk will help more.
 
 ## How do you know when a company is about to hire?
 
-There's almost always a sign before the job ad goes up. These are the ones I'd watch for:
+There's often a sign before the job ad appears. These are worth watching for:
 
 ```graphic
 kind: rows
-# Call within a week of these
+# Signs that a company may hire soon
 A leader you placed moves | [+ Strongest] | They'll often want to build their own team
-New funding | [+ Strong] | There's money, and there's a plan to spend it
-A second site opens | [+ Strong] | Someone has to run it
-Their HR lead leaves | [~ Good] | Somebody's doing that job on top of their own
-Same job advertised twice | [~ Good] | It isn't working. Ask why, kindly
+New funding | [+ Strong] | There's a budget and a plan to grow
+A second site opens | [+ Strong] | It will need people to run it
+Their HR lead leaves | [~ Good] | The team may need outside help for a while
+Same job advertised twice | [~ Good] | The first search may not have worked, so offer to help
 ```
 
-Then, when you get in touch, talk about the thing you noticed:
+Try to get in touch within a week, and mention the change you noticed:
 
 > Hi Farah, congratulations on the new job! If it's anything like last time, you'll be rebuilding the finance team by spring. I know two people who'd work well with you. Want to meet one of them before you write the job ad?
 
-She doesn't have to need you today. She just has to think of you first.
+She may not need help today. A thoughtful message still makes it more likely that she'll contact you when she does.
 
-## How can three recruiters keep 90 clients warm?
+## How can three recruiters keep in touch with 90 clients?
 
-It sounds like a lot, but do the math. Say you call your best 20 companies every month and the other 70 once a quarter. That's about 43 calls a month, or roughly 14 for each of you. So three or four a week.
+It's more manageable than it sounds. Say you call your best 20 companies every month and the other 70 once a quarter. That's about 43 calls a month, or roughly 14 for each recruiter, which is three or four a week.
 
-You can do that before lunch on a Thursday. Here's how I'd set it up:
+Here's a simple way to set it up:
 
 ```steps
-1. Sort by the last real conversation: They wrote back or picked up. A newsletter doesn't count.
-2. Give every company a rhythm: Monthly for your best 20, and once a quarter for everyone else.
-3. Bring something useful: A salary range, a name, or something you've noticed in their market.
-4. Ask one question: "What's the hardest role for you to fill right now?" Then write down the answer.
+1. Sort by the last real conversation: Count replies and calls they answered. Newsletters don't show that you've spoken.
+2. Give every company a schedule: Monthly for your best 20, and once a quarter for everyone else.
+3. Bring something useful: A salary range, a name or a change in their market gives them a reason to take the call.
+4. Ask one question: "What's the hardest role for you to fill right now?" Then record the answer for next time.
 ```
 
-![A list of companies in Omniscient with the owner and last contact](/assets/blog/product/companies-list.webp "Sort by last contact, start from the top")
+![A list of companies in Omniscient with the owner and last contact](/assets/blog/product/companies-list.webp "Companies sorted by last contact, with an owner for each")
 
-Also, be nice in your notes. In many countries, candidates and clients can ask to see what you've written about them. "Talks a lot" is not something you want to explain.
+Keep your notes factual and respectful. In many countries, candidates and clients can ask to see what you've written about them.
 
 ## Which CRM is best for recruiting?
 
-If candidates are the hard part, get an ATS that's made for agencies. If you do executive search with a handful of roles, go with folk, or with Attio if you want to start for free. And if you live on the phone, get Close.
+If managing candidates is the hard part, choose an ATS that's made for agencies. For executive search with a handful of roles, folk is a good fit, and Attio lets you start for free. If you win clients by phone, choose Close.
 
-If what you need is more clients, try [Omniscient](/) next to the ATS you already have. The next time a finance director you know starts a new job, you'll be the one who calls that week.
+If you need more clients, try [Omniscient](/) next to the ATS you already have.
 
-Here are a few more posts you might like:
+A useful first step is to list the 20 people you've placed who are now in a position to hire. Add them to the free plan or trial you like best, and contact five of them this week. That will show you how the tool handles real conversations, and it could lead to your next role. Good luck with your search!
+
+You may also find these posts useful:
 
 - [folk CRM review](/blog/folk-crm-review/)
 - [Close CRM review](/blog/close-crm-review/)

@@ -11,29 +11,23 @@ summary: "How to build a sales cadence in six steps, with a 15-day example you c
 
 # How to Build a Sales Cadence: Steps and Examples
 
-On Monday, you send someone a really good email. You're proud of it. On Thursday you remember they never answered, so you send another one.
+Following up is much easier when you've already decided what to send and when. Without a plan, it's common to send one good email, get busy with a customer, and realize 12 days later that the second message never went out. The prospect hasn't said no, and the conversation has simply stalled.
 
-Then a customer has a problem, your week disappears, and suddenly it's been 12 days. Now it feels a bit weird to write again. So you don't.
+A sales cadence prevents that. You choose what happens on day 1, day 3, and day 6 ahead of time, so you don't have to keep 40 different follow-ups in your head.
 
-They never said no, by the way. You both just got busy.
-
-This happens to pretty much everyone who sells something, and it has nothing to do with how good you are at it. You were trying to keep 40 different follow-ups in your head, and heads aren't built for that.
-
-A sales cadence fixes it. You decide once what happens on day 1, day 3, and day 6, and then you follow the plan. In this post, I'll show you one you can copy, and we'll go over how to build your own in six steps.
+Below, you'll find a 15-day example to copy, followed by six steps for building your own. You'll also see how many people to add at once and how to tell whether the plan is working.
 
 ## What is a sales cadence?
 
 **A sales cadence is a planned series of emails, calls, and messages to a potential customer, spread over a set number of days. It ends when they reply, or when you get to the last step.**
 
-Each contact is called a touch. So an email is one touch, and a call is another one.
+Each contact is called a touch, so one email is a touch and one call is another.
 
-You'll also hear people say "sales sequence". It's the same idea, and which word you hear mostly depends on the tool someone uses.
+You may also hear the term "sales sequence". It means the same thing, and the choice of word mostly depends on the tool a team uses.
 
 ## A sales cadence example you can copy
 
-It's easier to build one when you've seen one, so let's start there.
-
-Say you sell a tool that helps hotels keep track of their laundry, and you're writing to operations managers. Here's a cadence with seven touches over 15 days:
+Say you sell a tool that helps hotels keep track of their laundry, and you're writing to operations managers. This cadence has seven touches over 15 days:
 
 | Day | How | What you say |
 |---|---|---|
@@ -43,59 +37,55 @@ Say you sell a tool that helps hotels keep track of their laundry, and you're wr
 | 6 | Email | Something useful, like how one evening count helps you find missing linen |
 | 9 | Call | Try a different time of day |
 | 12 | Email | A new angle, like what happens on a full weekend when the count is wrong |
-| 15 | Email | A friendly goodbye: "I'll stop here. If it comes up in spring, I'm easy to find." |
+| 15 | Email | A friendly last message: "This is my last email for now. If this comes up in spring, a quick reply here will reach me." |
 
-There are a few things going on here.
+Three choices make this plan work well.
 
-You're never contacting them two days in a row, so it doesn't feel like you're chasing them down the hallway. You're also switching between email and phone, because some people never answer one of those.
+First, there's always at least one free day between contact days, which gives the person time to respond. Second, it alternates between email and phone, because some people rarely answer one of the two.
 
-And each message makes sense on its own. There's a good chance it's the only one they'll read, so "as I mentioned in my last three emails" won't mean much to them.
+Third, each message makes sense on its own. It may be the only one they read, so a line like "as mentioned in my last three emails" wouldn't help them.
 
 ## How to build a sales cadence in 6 steps
 
 ### Step 1: Pick one type of person
 
-A hotel's operations manager worries about running out of towels on a Saturday. The owner worries about what those towels cost. If you send them both the same emails, one of them won't care.
+People in different roles care about different things, even within the same company. A hotel's operations manager worries about running out of towels on a Saturday, while the owner looks at what those towels cost. One set of emails can't speak well to both.
 
-So build your cadence for one of them. You can always make a second one later, and it'll be faster because you'll already know how it works.
+Build your first cadence for one role. The second will be quicker to write, because you'll already know which structure suits you.
 
 ### Step 2: Choose where to reach them
 
-Think about what their day looks like.
+Think about how your buyer spends the day. A hotel manager is often on the move with a phone close by, so a call can work well. A software developer may prefer not to answer unknown numbers but will read a thoughtful email in the evening.
 
-A hotel manager is on their feet all day with a phone in their pocket, so a call can work really well. A software developer might not pick up an unknown number for the rest of their life, but they'll answer a thoughtful email at 11 PM.
-
-I'd start with two channels, like email and phone. Three is plenty. If you're emailing, calling, texting, and commenting on their vacation photos, you've gone too far.
+Two channels, such as email and phone, are enough to start with. Three is a sensible maximum, because contact in too many places can feel intrusive and gives you more to keep track of.
 
 ### Step 3: Decide how many touches and how far apart
 
-This depends on how well they know you.
+The right pace depends on how well the person knows you.
 
-For someone who's never heard of you, six to eight touches over two or three weeks is a good place to start. For someone who filled in a form on your website this morning, you'd go a lot faster. Call them within minutes, email them the same day, and try again tomorrow.
+For someone who's never heard of you, start with six to eight touches over two or three weeks. For someone who filled in a form on your website this morning, move much faster. Call within minutes, email the same day, and try again the next day while they're still thinking about it.
 
 ![Two sales cadences side by side: a cold one with seven touches over 15 days and an inbound one with five touches over 6 days](two-cadences.svg "The warmer the person, the shorter the gaps")
 
-"Cold" means they don't know you yet, and "inbound" means they came to you. You'll want a separate cadence for each.
+"Cold" means they don't know you yet, and "inbound" means they came to you. Keep a separate cadence for each, since the timing and the first message are different.
 
 ### Step 4: Give each touch a reason
 
-I think this is the most important step, and it's the one most people skip.
-
-Before you write a message, write down why you're sending it. You have a few options:
+This is the most important step, because the reason is what makes a message worth reading. Before you write each one, note why you're sending it. Here are five good reasons:
 
 - **You noticed something** about their company, like a new location
-- **You have something useful,** like a checklist or a trick they can try
-- **You have a story** about a customer like them, if it's a real one
-- **You have a question** that you honestly want the answer to
-- **You're saying goodbye,** and you're making it easy for them to come back
+- **You have something useful,** like a checklist or a method they can try
+- **You have a story** about a customer like them, as long as it's a real one
+- **You have a question** that you'd genuinely like answered
+- **You're closing the loop,** and making it easy for them to come back later
 
-Try not to use the same reason twice. And if the only one you can think of is "I want to know if they saw my last email", delete that touch. Nobody has ever been excited to get that one.
+Try to use each reason once. If the only one you can find is "to check whether they saw the last email", remove that touch, because it gives the reader nothing new.
 
 ### Step 5: Write everything, then read it all at once
 
-Put all of your messages in one document and read them from top to bottom, like they'd just landed in your own inbox.
+Put all your messages in one document and read them from top to bottom, the way they'd arrive in your own inbox.
 
-You'll notice things. Maybe three of them start with "I". Maybe you say "save time" on day 1, day 6, and day 12. And sometimes the last one sounds a little hurt, like "I guess laundry isn't a priority for you." We've all felt that way, but take it out.
+Reading them together shows you what you'd miss one at a time. Several may start the same way, or you may have promised to "save time" on day 1, day 6, and day 12. Check the tone of the last email too. A line such as "it seems laundry isn't a priority for you" can sound resentful, so rewrite anything that puts pressure on the reader.
 
 Here's what the email on day 6 could look like:
 
@@ -107,7 +97,7 @@ Here's what the email on day 6 could look like:
 >
 > Joe
 
-Marta can use this even if she never buys anything. And that's a pretty good reason to open the next email from Joe.
+Marta can use this advice even if she never buys anything, which gives her a good reason to open Joe's next email.
 
 ### Step 6: Decide when to stop
 
@@ -116,63 +106,57 @@ Write your stop rules down before you send anything:
 ```graphic
 kind: rows
 # When to stop a sales cadence
-They reply, even with "not now" | [- Stop] | Answer them yourself, like a person
+They reply, even with "not now" | [- Stop] | Answer them yourself, with a personal message
 They book a meeting | [- Stop] | Cancel everything that's left
 They say no | [- Stop] | Thank them and make a note
 They get to the end | [~ Take a break] | Wait three to six months, then try with a new reason
 ```
 
-It sounds like common sense, but this is where a lot of cadences go wrong. Someone says "yes, let's talk", and an hour later they get an automatic email saying "just following up!" That's a rough start to a meeting.
+These rules matter most when your emails are automated. If someone agrees to talk and receives a scheduled "just following up" an hour later, it looks as though nobody read their reply.
 
-If you use software for your follow-ups, check that it stops by itself. We make a CRM called [Omniscient](/product/outreach/), and that's how it works there. Your emails go out from your own mailbox, and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account from the Multichannel plan. It doesn't have a phone dialer, though, so you'd make the calls yourself.
+If you use software for follow-ups, check that it stops by itself. In [Omniscient](/product/outreach/), a CRM with outreach built in, emails go out from your own mailbox and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account. One LinkedIn account is included from the Multichannel plan, and it's $25 a month per account on the Email plan. It doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up that checks for a reply before it does anything")
 
-You can also do all of this with a spreadsheet and a calendar reminder. If you're only following up with ten people, I'd start with that.
+A spreadsheet with calendar reminders also works. If you're following up with about ten people, that's the simplest way to begin.
 
 ## How many people should you add to a sales cadence?
 
-Fewer than you'd think. The first few days are easy, and then all of those follow-ups start to pile up.
+Start with fewer than you think you can handle. The first few days are light, and then the follow-ups for earlier contacts begin to add up.
 
-Let's say you add 10 new people every working day to the seven-touch cadence above. In the first week, you're mostly sending first emails. By week three, you also have people on day 3, day 6, day 9, day 12, and day 15.
+Say you add 10 new people every working day to the seven-touch cadence above. In the first week, you're mostly sending first emails. By week three, you also have people on day 3, day 6, day 9, day 12, and day 15.
 
-If nobody replies, that's 10 × 7 = 70 touches a day, and about 20 of them are phone calls. That's a full day for one person.
+If nobody replies, that's 10 × 7 = 70 touches a day, and about 20 of them are phone calls. That's a full day of work for one person.
 
-If you start with 30 people a day, you'd be at 210. By then, you'll skip the follow-ups because there are too many, and you're right back where you started.
+With 30 new people a day, you'd reach 210 touches. At that level, follow-ups get skipped, which is the problem the cadence was meant to solve.
 
-So begin with ten a day, or even five. You can add more once you know you can keep up.
+Begin with ten a day, or five if you have other responsibilities. Add more once you've kept up comfortably for a few weeks.
 
 ## How to know if your sales cadence is working
 
-Wait until about 100 people have gone through it. Before that, you're mostly looking at luck.
+Wait until about 100 people have gone through it, because results from a smaller group can be down to chance. Then look at two things.
 
-Then check two things.
+**Which touch gets replies?** Say 12 out of 100 people answered. Four replied to the first email, one to the second, three talked to you on the phone, and four replied to the last email.
 
-**Which touch gets replies?** Let's say 12 out of 100 people answered. Four replied to the first email, one to the second, three talked to you on the phone, and four replied to the last email.
+In this example, the last email did as well as the first. One likely reason is that it asks for very little. You could test that idea by writing the second email in the same relaxed way.
 
-That's interesting, because the goodbye did as well as the first email. Why is that? Probably because it doesn't ask for anything. So you could try writing the second email in the same relaxed way.
+**What do they say?** Twelve replies looks like a strong result until you find that eight of them ask to be taken off your list. Count the people who wanted to talk, and track that number over time.
 
-**What do they say?** Twelve replies sounds great until you see that eight of them are "please take me off your list". So count the people who actually wanted to talk.
-
-After that, change one thing and try it with the next 100 people. If you change everything at once, you won't know what helped.
+Then change one thing and try it with the next 100 people. A single change lets you see what made the difference.
 
 ## Common sales cadence mistakes
 
-I wouldn't feel bad about any of these. They're easy to fix:
+- **Everything happens in week one.** Three emails in three days can feel like pressure. Leave more room between them so people have time to answer.
+- **Every message asks for a meeting.** Send something helpful in at least two of them without asking for anything back. It shows the reader that your emails are worth opening.
+- **You always call at the same time.** If they have a team meeting at 9 today, they may well have one tomorrow too. Try the afternoon for the second call.
+- **There's no closing email.** A clear, polite last message tells people where things stand, and it may prompt a reply from someone who meant to answer.
+- **The plan is too complicated.** A cadence with 14 steps and three different paths takes a lot of upkeep. Begin with a simple one and add steps only when your results call for them.
 
-- **Everything happens in week one.** Three emails in three days is a lot, even from someone you like. Spread them out.
-- **Every message asks for a meeting.** Send something helpful in at least two of them, with no strings attached.
-- **You always call at the same time.** If they have a team meeting at 9 today, they'll probably have it tomorrow as well.
-- **You never say goodbye.** It feels like giving up, but a clear last email is polite, and it's the one that people often answer.
-- **It's too clever.** If your cadence has 14 steps and three different paths, you'll spend your week looking after it.
+## Conclusion
 
-## Final thoughts
+The best sales cadence is one you can keep up with during a busy week. Pick one type of person, plan six to eight touches, and give each one a reason.
 
-You don't need a perfect sales cadence. You need one you'll stick to in a bad week, when a customer is upset and your inbox is on fire.
-
-So pick one type of person, plan six to eight touches, and give each one a reason to exist.
-
-And here's a small trick. Write the last email first. Make it a warm, easy goodbye with no guilt in it. It'll set the tone for everything that comes before it.
+If you're not sure where to begin, write the last email first. Make it warm and easy to answer, then use the same tone for the messages that come before it. Your next follow-up will be easier to send with a plan already in place.
 
 ```faq
 Q: What is a sales cadence?
@@ -180,11 +164,11 @@ A: It's a planned series of emails, calls and messages to a potential customer o
 Q: How many touches should a sales cadence have?
 A: Six to eight over two or three weeks is a good start for people who don't know you yet. If someone just asked about your product, use fewer touches and put them much closer together.
 Q: What is the difference between a sales cadence and a sales sequence?
-A: There isn't really one. Some tools say cadence and others say sequence. Both are about when and how you contact someone.
+A: In everyday use, they mean the same thing. Some tools say cadence and others say sequence. Both describe when and how you contact someone.
 Q: How many days should there be between touches?
-A: Two or three days works well for most people. The example in this post uses days 1, 3, 6, 9, 12 and 15. You can leave more time for busy executives, and less for people who came to you.
-Q: Can I automate a sales cadence?
-A: You can automate the emails and the reminders. I'd make the calls yourself, and I'd write to your most important people by hand. Whatever you automate, check that it stops as soon as someone answers.
+A: Two or three days is a good starting point. The example in this post uses days 1, 3, 6, 9, 12 and 15. You can leave more time for busy executives, and less for people who came to you.
+Q: Can you automate a sales cadence?
+A: You can automate the emails and the reminders. It's better to make the calls yourself and to write to your most important prospects by hand. Whatever you automate, check that it stops as soon as someone answers.
 ```
 
 ```cta

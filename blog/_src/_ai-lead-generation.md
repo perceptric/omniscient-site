@@ -5,61 +5,61 @@ target_keyword: "ai lead generation"
 meta_description: "Use AI for lead generation where it helps: finding companies, checking fit, spotting a reason to write and answering fast. With a prompt and a 25-lead test."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Where AI helps in lead generation, where it makes things worse, a prompt for checking companies and a 25-lead test before you email anyone."
+updated: 2026-12-30
+summary: "Where AI helps in lead generation, where it makes mistakes, a prompt for checking companies and a 25-lead test before you email anyone."
 ---
 
 # AI Lead Generation: A Practical Guide (2027)
 
-You've had the email. "I loved your recent post about innovation in the packaging space!" You've never posted about packaging. You sell insurance.
+AI can take hours of research off your hands when you're looking for new customers. It can also fill your list with companies that don't fit and facts that aren't true, so it matters which jobs you give it.
 
-That's AI lead generation too, unfortunately. Somebody bought a list, pointed a robot at it and went to lunch.
-
-It can also be used by people with manners, and then it's very good. The trick is that the exciting part, writing 5,000 emails, is the part it's worst at. The dull part, reading 240 company websites to see which ones are worth writing to, is where it saves you a week.
+This guide shows you where AI helps and where a person should check the work. You'll follow one example from a long list of 240 companies to 5 booked calls, with a prompt to copy and a simple test to run before you email anyone.
 
 **AI lead generation means using AI to find companies and people who might buy, check whether they fit, spot a good moment to contact them, and answer those who contact you. It works best on research and speed. Leave the final list and the first message to a person.**
 
-## What AI is good at, and what it isn't
+## What AI does well, and where it needs help
 
-| Job | What AI does well | What goes wrong |
+| Job | What AI does well | What to watch for |
 |---|---|---|
-| Finding companies | Turns "small breweries with their own bar" into a search | It misses companies with bad websites |
-| Checking fit | Reads each site and answers your questions | It sounds equally sure when it's guessing |
-| Finding a reason to write | Notices job ads, new offices, new people | It invents a reason if you insist on one |
-| Finding email addresses | Not a language model's job. Use a database that verifies | It makes up addresses that look right |
-| Writing the first email | A decent draft | "I hope this email finds you well" |
-| Answering inbound leads | A reply within a minute, at any hour | It promises things you don't offer |
+| Finding companies | Turns "small breweries with their own bar" into a search | It can miss companies with little information online |
+| Checking fit | Reads each site and answers your questions | It can sound just as sure when it's guessing |
+| Finding a reason to write | Notices job ads, new offices and new hires | It may invent a reason if your prompt insists on one |
+| Finding email addresses | Best left to a database that verifies them | A chatbot can make up addresses that look right |
+| Writing the first email | Produces a first draft quickly | Drafts are often generic and need editing |
+| Answering inbound leads | Replies within a minute, at any hour | It may promise things you don't offer |
 
-The fourth row trips up a lot of people. If you ask a chatbot for the email address of the head of quality at some company, it may well give you one. It built it from a pattern. Email enough invented addresses and your real emails start landing in spam.
+Pay close attention to the fourth row. If you ask a chatbot for the email address of a head of quality, it may build one from a common pattern, such as first name and last name. Emails to made-up addresses bounce, and too many bounces make it harder for your real emails to reach the inbox.
 
 ## A worked example: a translation agency
 
-Say you run a translation agency with six people, and your best customers make medical devices. They need manuals and labels in a lot of languages, they need them exactly right, and they come back every time they enter a new country.
+Say you run a translation agency with six people, and your best customers make medical devices. They need accurate manuals and labels in many languages, and they come back each time they enter a new country.
 
-You'd like more of them. Here's how the week might go.
+You'd like to find more of them. Here's how to do it in six steps.
 
 ### 1. Write down who you're looking for, as questions
 
-"Medical device companies" is a category. AI needs questions it can answer by reading a website:
+"Medical device companies" is too broad to check. AI gives better answers when you ask questions it can settle by reading a website:
 
 - Do they make a physical medical device, under their own name?
 - Do they sell in more than one country?
 - Do they have between 30 and 500 people?
 - Is there a sign they're entering a new market this year?
 
-If you don't have this list yet, look at your five best customers and write down what's true of all of them.
+If you don't have a list like this yet, look at your five best customers and write down what they have in common.
 
-### 2. Make a long list, cheaply
+### 2. Build a long list
 
-Start wide. Trade show exhibitor lists are wonderful for this, and hardly anyone uses them. So are association member pages and business registers. A lead database works too: you describe the company and get names back.
+Start wide, because the next step will remove the companies that don't fit. Good sources include trade show exhibitor lists, member pages of industry associations and business registers. Exhibitor lists are especially useful, since the companies on them are active in the market right now.
 
-You end up with 240 companies. Most of them are wrong, and that's fine.
+A lead database also works. You describe the type of company, and it returns names.
+
+In this example, you collect 240 companies. Many won't be a match, which is normal at this stage.
 
 ### 3. Let AI read the websites
 
-This is the step to hand over. By hand, at six minutes a company, 240 companies is 24 hours of work, and by number 90 you'd be saying yes to a dentist. AI does it while you do something else.
+This is the step where AI saves the most time. At six minutes a company, checking 240 websites by hand takes 24 hours, and it's hard to stay consistent over that many.
 
-Any AI app that can search the web will do for the first twenty or so. Here's a prompt:
+For the first twenty or so, any AI app that can search the web will do. Here's a prompt to start with:
 
 > I run a translation agency that works for medical device makers. For each company below, open their website and answer:
 >
@@ -75,33 +75,35 @@ Any AI app that can search the web will do for the first twenty or so. Here's a 
 >
 > [paste company names and websites]
 
-"Quote the line and give the link" does the heavy lifting. It makes the answer checkable, and it makes the AI much less creative.
+The most important instruction is "Quote the line and give the link". It lets you check each answer in seconds. Allowing "none found" helps too, because the AI has an acceptable answer when there's nothing to report.
 
 ### 4. Check 25 by hand
 
-Say it marks 96 of the 240 as a strong fit. Before you do anything with them, take 25 at random and look at each website yourself. It takes about an hour.
+Say the AI marks 96 of the 240 as a strong fit. Before you use that list, take 25 at random and look at each website yourself. It takes about an hour.
 
-You find 21 are right and 4 are wrong. That's 84%, so roughly 80 of the 96 are real. Now look at the four. If two of them are distributors who sell other companies' devices, add a line to the prompt: "say no if they only resell". Run it again.
+You find that 21 are right and 4 are wrong. That's 84%, so you can expect roughly 80 of the 96 to be a real match.
+
+Next, look at what the 4 mistakes have in common. If two of them are distributors who sell other companies' devices, add a line to the prompt, such as "say no if they only resell". Then run it again.
 
 ![The list shrinking from 240 companies found, to 96 marked as a strong fit by AI, to about 80 after a person checked, to 9 replies and 5 calls](/assets/blog/ai-lead-generation/list-funnel.svg)
 
-This hour is the difference between the packaging email and a good one. If fewer than 20 of your 25 are right, fix the questions and don't send anything yet.
+If fewer than 20 of your 25 are right, improve the questions and test again before you contact anyone. An hour here protects both your time and your reputation with the people you're about to email.
 
-### 5. Get real contact details
+### 5. Get verified contact details
 
-Now you want a person: head of regulatory affairs, or whoever is in charge of quality. Use a tool with a contact database that checks addresses, and skip anyone it can't verify.
+Now find the right person at each company. For translated manuals, that could be the head of regulatory affairs or whoever is in charge of quality. Use a tool with a contact database that checks addresses, and skip anyone it can't verify.
 
-Know your local rules on emailing people at work, because they differ. In parts of Europe they're strict. And whoever you write to, make it easy to say "please don't".
+The rules on emailing people at work differ by country, and parts of Europe are strict. Look them up before you send, and give everyone a simple way to opt out.
 
-### 6. Write like you did the reading yourself
+### 6. Write a message based on your research
 
-You have 80 companies and a real fact about each one. Let AI draft from those facts if you like, then fix it. This is one worth sending:
+You now have about 80 companies and a real fact about each one. AI can draft from those facts, and you can then edit each draft so it's accurate and sounds like you. Here's an example:
 
 > **Subject:** Your infusion pump in Japan
 >
 > Hi Annika,
 >
-> I saw on your news page that you've started selling the pump in Japan. Congratulations, that one takes patience.
+> I saw on your news page that you've started selling the pump in Japan. Congratulations on the launch.
 >
 > We translate manuals and labels for device makers, Japanese included. If your second round of documents is coming up, I can show you how we keep the terms the same across versions.
 >
@@ -109,54 +111,68 @@ You have 80 companies and a real fact about each one. Let AI draft from those fa
 >
 > Marta
 
-Short, specific, and it couldn't have been sent to anyone else. Eighty of these take a day and a half. If 9 people answer and 5 agree to a call, that's a good week for a six-person agency.
+It's short, it starts with something true about Annika's company, and the request is easy to answer. Writing eighty of these might take a day and a half. If 9 people reply and 5 agree to a call, that's a useful number of conversations for a six-person agency.
 
-Compare that with sending 5,000 generic ones. Google asks everyone who emails Gmail accounts to keep their spam rate below 0.3%, which is three complaints in every thousand. Bored strangers will get you there before lunch.
+Sending 5,000 generic emails is faster, but it puts your future email at risk. Google asks everyone who emails Gmail accounts to keep their spam rate below 0.3%, which is three complaints in every thousand. Irrelevant messages make that limit much easier to reach.
 
-## Don't forget the leads who come to you
+## Use AI to answer inbound leads faster
 
-The fastest win in this whole guide might be your own contact form. A buyer who fills it in at 7 PM is thinking about you at 7 PM. By Monday they've talked to two others.
+If people already fill in your contact form, start there, because these buyers have come to you. Someone who writes at 7 PM is thinking about the problem at that moment, and may have spoken to other companies by the next working day.
 
-AI helps with the boring half: working out which company the person is from, looking up its size, picking who should answer, and sending a first reply straight away that says something true, such as "Marta will call you tomorrow before ten". Keep that first message modest. Nobody minds a short automatic reply. Everybody minds a long one that pretends to be Marta.
+AI can help with the first few minutes:
+
+- **Identify the company** behind the form and look up its size
+- **Choose who should answer,** based on your own rules
+- **Send a short reply** that sets a clear expectation, such as "Marta will call you tomorrow before ten"
+
+Keep that first reply brief, and make sure someone can keep the promise in it. Don't present an automatic message as a personal note, because it can cost you trust when the real conversation starts.
 
 ## Which AI lead generation tools do you need?
 
-Fewer than you'd think. Start with what's missing:
+You may need only one or two. Choose based on the step that's missing today:
 
 ```graphic
 kind: rows
 # What to use, by what you're missing
-You don't know which companies | [= AI chat app] | One with web search, plus an exhibitor list. {claude.ai} Claude searches the web on its free plan
+You don't know which companies to contact | [= AI chat app] | {claude.ai} Claude can search the web on its free plan. Pair it with an exhibitor list
 You need names and emails | [= Database] | {apollo.io} Apollo has a contact database and a free plan with no time limit
-You need to send in steps | [= Email tool] | {lemlist.com} lemlist and Instantly combine a lead database with email campaigns
-You want it all with the CRM | [+ Omniscient] | {tryomniscient.com} Lists, emails and the deals that follow in one place
+You need to send a series of emails | [= Email tool] | {lemlist.com} lemlist and Instantly combine a lead database with email campaigns
+You want leads, emails and a CRM together | [+ Omniscient] | {tryomniscient.com} Lists, emails and the deals that follow in one place
 ```
 
-**[Omniscient](/)** is our own CRM. You describe the buyer in a sentence and it [searches 808 million professionals](/product/find-leads/), shows a few samples first so you can adjust, and gives a reason next to each person. Emails get a grade before you send, and people you already know are marked. An agent can also keep looking every day, and add new people as it finds them. It notices job changes and hiring at your accounts, which gives you a reason to write.
+An AI chat app is the lowest-cost way to test your questions on a small list. You'll still need another tool for verified addresses and sending. A database or an email tool covers those steps, and you'd then connect it to wherever you manage your deals.
 
-![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "The sample comes first, so a wrong description costs you nothing")
+### Omniscient
 
-It has limits. A very odd niche, like "companies with a news page that mentions Japan", still needs the website-reading step above. And LinkedIn messages are yours to write. You can send them by hand, or let the Multichannel plan send them from your own account.
+**[Omniscient](/)** is an agentic CRM for B2B teams, so lead finding, outreach and deals are in the same product. You describe your buyer in a sentence, and it [searches 808 million professionals](/product/find-leads/). It shows a few sample leads first, so you can adjust the description before you run the full search.
 
-## Three habits that keep it honest
+Each person comes with a reason they match, and each work email gets a grade before you send. People you already know are marked. You can also save a search as an agent that keeps looking every day and adds new people as it finds them. For timing, Omniscient shows job changes and hiring at your accounts.
 
-- **Ask for the source, every time.** A fact without a link is a rumor.
-- **Check 25 before you send to 250.** Every new list, every time. It gets quicker.
-- **Judge it by calls.** AI makes the top of the list very big and very cheap. If calls don't go up, you've only made more work.
+![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+
+Plans start at $39 per seat a month, billed yearly, with 750 verified contacts a month. LinkedIn steps can go out from your own account or wait for you to send by hand. One LinkedIn account is included from the Multichannel plan, and it's $25 a month per account on the Email plan.
+
+It's a good fit if you want new leads and your pipeline in one system. A very specific search, such as "companies with a news page that mentions Japan", still needs the website-reading step above. If you're happy with your current CRM and only need contact data, a separate database is a simpler choice.
+
+## Three habits that keep your results accurate
+
+- **Ask for the source each time.** A link lets you confirm a fact before you repeat it to a buyer.
+- **Check 25 before you send to 250.** Do this with every new list, because a prompt that works for one market can fail in another.
+- **Judge the results by calls booked.** AI can make a list much longer at little cost. If calls don't increase, go back to your questions and your message.
 
 ## Conclusion
 
-AI can read 240 websites while you have lunch, and it still can't tell you why Annika should care. Let it do the reading. You do the caring.
+AI is a strong research assistant for lead generation. Let it read the websites and collect the evidence, and keep the final choice of companies and the message in human hands.
 
-Try it small: twenty companies, the prompt above and an hour of checking. If the answers hold up, do a hundred. For the CRMs that build this in, see our list of the [best AI CRMs](/blog/best-ai-crm/).
+You can start small today: take twenty companies, use the prompt above and spend an hour checking the answers. If they hold up, try a hundred. If you'd like these steps built into your sales system, compare the [best AI CRMs](/blog/best-ai-crm/). We hope your first list brings some good conversations.
 
 ```faq
 Q: What is AI lead generation?
-A: Using AI to find companies and people who might buy, check that they fit, notice a good time to contact them and reply to those who contact you. It's strongest at research and at answering quickly.
+A: It's the use of AI to find companies and people who might buy, check that they fit, notice a good time to contact them and reply to those who contact you. It's most helpful for research and for answering quickly.
 Q: Can ChatGPT or Claude generate leads?
 A: They can suggest companies and read their websites, especially with web search switched on. Don't ask them for email addresses, since they may invent ones that look right. Get contact details from a database that verifies them.
 Q: Are there free AI tools for lead generation?
-A: Yes, enough for a first test. An AI app with web search can check a small list of companies, and Apollo has a free plan with no time limit. Trade show exhibitor lists are free as well, and often better than a bought list.
+A: Yes, enough for a first test. An AI app with web search can check a small list of companies, and Apollo has a free plan with no time limit. Many trade shows also publish their exhibitor lists online.
 Q: Is AI lead generation legal?
 A: Researching companies is generally fine. Emailing people is covered by privacy and anti-spam laws that differ by country, and some European countries are strict about it. Check the rules where your prospects are, and always offer a way to opt out.
 Q: How do you check the quality of AI leads?

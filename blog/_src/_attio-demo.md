@@ -5,84 +5,79 @@ target_keyword: "attio demo"
 meta_description: "How to get an Attio demo, what the form asks, when a free trial beats a call, and the ten questions that show you whether Attio fits your sales team or not."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to book an Attio demo, when to skip it, what to bring, and ten questions that get you a straight answer."
 ---
 
 # Attio Demo: What to Expect and What to Ask (2027)
 
-Every CRM demo seems to have the same customer in it. She's called something like Sarah, she replies to every email, and her deal closes in the last five minutes of the call. I'd love to sell to Sarah.
+A CRM demo is most useful when it shows how the product handles your own deals, including the complicated ones. A standard tour uses tidy sample data, so it can leave you unsure about the parts that matter most to your team.
 
-You don't have Sarah. You have a museum director who goes quiet for six weeks because of a flood in the coin room. So the trick with any demo, Attio's included, is to get your own mess on the screen before the call ends.
+This guide helps you decide whether you need an Attio demo or only the free trial. It covers how to book a call, what to prepare, ten questions to ask and a simple way to score the answers afterward.
 
 **To get an Attio demo, fill in the "Talk to sales" form at attio.com/contact/sales. It asks for your name, work email, region, number of users and what you need. You don't have to do it to buy, though: every new workspace starts with 14 free days of the Pro plan, and even the biggest plan can be bought without a call. For a small team, start the trial first and book the call when you have real questions.**
 
-## Do You Need the Demo or Just the Trial?
+## Do you need a demo or a trial?
 
-Attio sells itself mostly through the product. Its own team has written that nobody has to speak to sales to buy, and that its salespeople spend their time on the companies that fit best. So a call isn't the gate it is with some CRMs. It's a tool, and it's good for some things and useless for others.
+Attio lets you sign up, try the product and buy it without speaking to anyone. Its team has written that nobody has to talk to sales first, and that its salespeople spend their time on the companies that fit best. So you can treat the call as optional and use it for questions the product can't answer.
 
 ```graphic
 kind: rows
 # Which one answers your question?
-Is it pleasant to use every day? | [+ Trial] | Nobody can tell you this on a call
+Is it pleasant to use every day? | [+ Trial] | You'll learn more from two days of real work
 Will our emails and calendar show up properly? | [+ Trial] | Connect one mailbox and look
-Can it model the odd way we sell? | [= Both] | Try it for a day, then ask someone who's done it fifty times
+Can it model an unusual sales process? | [= Both] | Try it for a day, then ask someone who sets it up for customers
 Can you move us from Salesforce? | [~ Call] | Attio helps with moves on paid plans, through sales
 Will it pass our security review? | [~ Call] | Attio says to talk to sales for this too
-What will it cost us in year two? | [= Both] | Prices are public. Credits and add-ons need a conversation
+What will it cost us in year two? | [= Both] | Prices are public. Credits and add-ons may need a conversation
 ```
 
-If you're five people with a spreadsheet, you can stop reading after the next section and go and click around. If you're forty people with eight years of Salesforce, book the call.
+If you're a team of five moving from a spreadsheet, the trial will probably tell you enough. If you're forty people with eight years of data in Salesforce, book the call early, because the move itself needs planning.
 
-## How to Book It
+## How to book an Attio demo
 
 1. Go to attio.com and click **Talk to sales**.
 2. Fill in your name, work email, region and number of users. The size bands start at 1 to 5.
-3. Use the **Details** box. Most people write "interested in a demo". Don't waste it.
+3. Use the **Details** box to describe your sales process and what you'd like to see.
 
-Attio scores the companies that come in and decides who gets a person, so the Details box is where you explain why you're worth forty minutes. It also decides what you'll be shown. Something like this:
+The Details box deserves the most care. Attio scores the companies that come in, so a clear description helps its team see whether you're a good fit. It also gives whoever takes the call something to prepare. Here's an example from a company that sells audio guides:
 
-> We're 6 people and sell audio guides to museums. About 90 open deals, each one takes around 9 months, and there are usually 3 or 4 people involved: a director, someone in education, someone in IT and a grant officer.
+> We're 6 people and sell audio guides to museums. We have about 90 open deals. Each one takes around 9 months and usually involves 3 or 4 people: a director, someone in education, someone in IT and a grant officer.
 >
-> We're on spreadsheets and Gmail today. In the call I'd like to see:
+> We're on spreadsheets and Gmail today. In the call we'd like to see:
 >
-> 1\. One deal with four people on it, and how we'd know who's gone quiet
+> 1\. One deal with four people on it, and how we'd know who hasn't replied
 >
 > 2\. How a grant deadline would show up and remind us
 >
-> 3\. A report of deals by the year the money arrives
+> 3\. A report of deals by the year the funding arrives
 >
 > We'd like to decide by the end of February.
 
-It's short, and whoever reads it can already build something for you. The date at the end helps too. A salesperson with a date treats you differently from one with a "maybe".
+It gives the team size, the current tools and three specific requests. The date at the end tells the salesperson when you need answers, so they can plan the next steps with you.
 
-## What Happens Next
+## What happens after you book
 
-Attio doesn't publish an agenda for its calls, so I won't pretend to know yours. What it does say is how the team is set up. There are account executives, who run the sale, and solutions engineers, who know how to build things. Paying customers then get some amount of onboarding, from one-to-one sessions to group workshops, depending on the size of the contract.
+Attio doesn't publish an agenda for its calls, so ask for one when you agree on a time. It does describe how its sales team is set up. Account executives run the sale, and solutions engineers know how to build things in the product. New customers then get onboarding that ranges from one-to-one sessions to group workshops, depending on the size of the contract.
 
-From that you can work out what to ask for:
+That gives you three useful things to ask for:
 
-- **Ask for a solutions engineer to join** if your process is unusual. Don't assume one will be there unless you've asked.
-- **Ask what onboarding you'd get** at your size, in writing. "Depends on the contract" is fair, but you want to know which side of it you're on.
-- **Ask to see your three things first.** Say it kindly in the first minute: "Could we start with the four-person deal, and do the tour after?"
+- **A solutions engineer on the call,** if your process is unusual. Ask in advance, since one may not join by default.
+- **The onboarding you'd get at your size,** in writing. It affects how much of the setup your own team has to do.
+- **Your three requests first.** You could open with, "Could we start with the four-person deal, and do the tour after?" That way the important parts aren't rushed at the end.
 
-## Bring Your Own Mess
+## What to prepare for the demo
 
-The museum team shouldn't bring their best deal. They should bring the worst one. Here's what I'd have ready in a tab:
+Bring examples that are hard to handle, because they show you more than your simplest deal would. Four are enough:
 
-![Four things to bring to an Attio demo: your messiest deal, 20 real rows, a report your boss asks for, and one thing that must happen on its own](/assets/blog/attio-demo/bring.svg)
+![Four things to bring to an Attio demo: your hardest deal, 20 real rows, a monthly report, and one thing that should happen automatically](/assets/blog/attio-demo/bring.svg)
 
-**The messiest deal you have.** Four contacts, two of whom left. A quote sent twice. Watch how they'd put that in, and how long it takes.
+- **Your most complicated deal:** For the audio guide company, that's one with four contacts, two of whom have left, and a quote that was sent twice. Watch how it's entered and how many steps it takes.
+- **Twenty real rows of your spreadsheet:** Change the names if you need to, and keep the typos and missing values. They show how the import copes with real data.
+- **One report your manager asks for every month:** Ask them to build it during the call. If it has to be sent later, find out what made it difficult.
+- **One thing that should happen automatically:** For this company, it's a reminder 60 days before a grant deadline.
 
-**Twenty real rows of your spreadsheet.** With the names swapped if you like. An import of clean sample rows proves nothing. An import with "Mus. of Nat Hist (??)" in it proves a lot.
-
-**One report your boss asks for every month.** Have them build it in front of you. If it takes four minutes, wonderful. If it takes "let me send you something after", that's an answer as well.
-
-**One thing that should happen by itself.** For the museums it's this: 60 days before a grant deadline, somebody gets told.
-
-## Ten Questions Worth Asking
-
-I've left out "is it easy to use?" because no one has ever said no to that.
+## Ten questions to ask in an Attio demo
 
 **About the fit**
 
@@ -90,7 +85,7 @@ I've left out "is it easy to use?" because no one has ever said no to that.
 2. Which of our three things needs a workflow, and can one of us build it?
 3. What do teams like ours usually get wrong in the first month?
 
-**About the money**
+**About the price**
 
 4. Which plan do the things you've just shown me belong to?
 5. How many credits would our workflows and Ask Attio use in a normal month, and what happens when they run out?
@@ -104,56 +99,64 @@ I've left out "is it easy to use?" because no one has ever said no to that.
 **About leaving**
 
 9. How do we get everything out if we go?
-10. Can I talk to a customer our size who's been on it for a year?
+10. Can we talk to a customer our size who's been on it for a year?
 
-Number 4 is the one that saves you. A demo is usually given on an account with everything switched on. Sequences, for example, start at the Pro plan, and SQL is on the Ultra plan only. Ask it each time you see something you like, and write the plan next to it.
+Question 4 has the biggest effect on what you'll pay. A demo account may have features that your plan doesn't include. Sequences, for example, start at the Pro plan, and SQL is on the Ultra plan only. Each time you see something you'd use, ask for the plan and write it down.
 
-Number 6 isn't a trap either. The Plus plan is for teams of up to 10, so for a growing team it's just a fair question. Our [guide to Attio's pricing](/blog/attio-pricing/) goes through what each step costs, so you'll know the answers before they do. Always a nice feeling.
+Question 6 matters for growing teams, because the Plus plan is for teams of up to 10. An eleventh person means moving to Pro. Our [guide to Attio's pricing](/blog/attio-pricing/) shows what each step costs, and it's worth reading before the call.
 
-## Score It the Same Day
+## Score the demo the same day
 
-You'll remember the salesperson and forget the software. Everybody does. So give each one a number before dinner, and if two of you were there, do it separately and compare.
+Your memory of the details fades quickly, so give each request a score soon after the call. If two of you attended, score it separately and then compare. The audio guide company's results might look like this:
 
 ```graphic
 kind: table
-# The museum team's score after one call
+# An example score after one call
 | What we asked | Score | What we saw
 Four people on one deal | [+ 5 of 5] | All four on the deal, with their last email
 Grant deadline reminder | [~ 3 of 5] | Possible, but we'd have to build the workflow
 Report by funding year | [+ 4 of 5] | Built on the call after adding one field
-Import of our 20 rows | [~ 3 of 5] | Worked. Three duplicates to fix by hand
+Import of our 20 rows | [~ 3 of 5] | Worked, with three duplicates to fix by hand
 Which plan it all needs | [- 2 of 5] | Higher than the one we had in mind
 ```
 
-That's 17 out of 25, which sounds average. But look at where the points went. The two 3s are an afternoon of work. The 2 is a money question, and it's the only one that should go back to Attio.
+The total is 17 out of 25, but the individual scores tell you more. The two 3s stand for setup work the team can do itself. The 2 is about price, so that's the topic to raise with Attio before deciding.
 
-Do the same table for the other CRM you're looking at. Same questions, same order. It's very hard to be charmed by a table.
+Use the same table for any other CRM you're considering, with the same questions in the same order. It makes the comparison fairer and easier to explain to colleagues.
 
-## Then Use the 14 Days Properly
+## How to use the 14-day trial
 
-A trial with nothing in it feels like a showroom flat. Lovely, and you learn nothing.
+An empty trial account won't tell you much. Add real deals early and ask two people to do their actual work in it.
 
 ```steps
-1. Day 1: Connect one mailbox and one calendar. Look at five companies you know well. Is what it shows right?
-2. Days 2 to 3: Import 20 to 50 real deals. Build your stages, and not one more field than you need.
-3. Days 4 to 8: Two people do their real work in it. No double entry in the spreadsheet, or they'll go back to it.
-4. Day 9: Build the report and the one automatic thing. Time yourself.
-5. Day 12: Ask the two people one question: "Would you be annoyed if I took it away?"
+1. Day 1: Connect one mailbox and one calendar. Look at five companies you know well and check that the details are right.
+2. Days 2 to 3: Import 20 to 50 real deals. Build your stages, and add only the fields you need.
+3. Days 4 to 8: Have two people do their normal work in it, and pause the spreadsheet so nothing is entered twice.
+4. Day 9: Build the report and the automatic reminder, and note how long each one takes.
+5. Day 12: Ask both people whether they'd want to keep using it, and why.
 ```
 
-If you're coming from another CRM and want to know the strong and weak spots before you start, read our [Attio review](/blog/attio-review/) first. It'll give you better questions than any demo will.
+If you're coming from another CRM, read our [Attio review](/blog/attio-review/) before you start. It covers the strong and weak points, so you'll know what to test first.
 
-## When You Should Skip Attio Altogether
+## When another CRM may suit you better
 
-Some things you can find out without anybody's calendar. If your team lives on the phone all day, look at a CRM built around calling. If you want a marketing suite with landing pages and newsletters in the same box, that's not what Attio is. And if nobody on your team enjoys setting things up, a very flexible CRM is a mixed blessing: it'll be exactly what you build, including on the days when nobody builds anything.
+Attio's strength is its flexible data model, and some teams need something else more. You can rule it out early in these cases:
 
-That last one is why we made [Omniscient](/), so of course I'd mention it. It comes with a sales setup ready, reads your email and meetings, and keeps the deals up to date from what was said. For the museum team, that's four people on a deal without anybody adding them. It doesn't record calls, and it bends less than Attio does, so if your business needs seven kinds of record all pointing at each other, Attio is the better bet. You can see the same worst deal in both, in one afternoon.
+- **Your team sells mainly by phone:** Look at a CRM built around calling, such as Close.
+- **You want marketing and sales in one product:** Attio isn't a marketing suite with landing pages and newsletters.
+- **Nobody on your team has time for setup:** Attio works the way you build it, so someone needs to design it and keep it up to date.
 
-![Deals by stage on the Omniscient pipeline board](/assets/blog/product/pipeline-board.webp "Put your messiest deal in and see where it lands here")
+### Omniscient
 
-When you compare the two, try the Chrome extension on a real customer. It shows their full record beside their LinkedIn profile.
+If setup is your main concern, [Omniscient](/) is one alternative. It's an agentic CRM for B2B teams with a sales setup already in place. It reads your team's emails and meetings and, on the Pro plan, suggests deal updates based on what was said. In the audio guide example, emails and meetings with all four contacts would be filed on their records automatically.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The record beside the page you're on")
+It's less flexible than Attio, so choose Attio if you need many linked record types. Omniscient also doesn't record calls. It works from the transcripts that Zoom, Google Meet and Teams make. You can enter the same complicated deal in both trials and compare them side by side.
+
+![Deals by stage on the Omniscient pipeline board](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient")
+
+If you do compare them, try the Chrome extension with a real customer as well. It shows their full record beside their LinkedIn profile.
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A customer's record in the Omniscient side panel")
 
 Here are Omniscient's main features:
 
@@ -173,23 +176,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Conclusion
 
-Start the trial today and put one real, ugly deal in it. By Thursday you'll have three questions, and that's when the call is worth booking.
+For most small teams, the best first step is the 14-day trial with a few real deals in it. After a couple of days you'll know which questions you still have, and that's a good time to book the call.
 
-Send the questions ahead, ask which plan each thing is on, and score it before you go to bed. And if they show you Sarah, ask to see the museum director.
+Send your questions ahead, ask which plan each feature is on, and score the answers the same day. You'll then have clear notes to base your decision on, whichever CRM you choose. We hope the call answers everything on your list.
 
 ```faq
 Q: Is the Attio demo free?
 A: Yes, and so is the trial. New workspaces get 14 days of the Pro plan, and afterwards you can pick any plan, including the Free one.
-Q: Can I see Attio without talking to sales?
-A: Yes. Sign up on attio.com and you're in. Attio also has video courses in its Academy, which work well as a demo you can pause.
-Q: Do I need to talk to sales to buy the Ultra plan?
+Q: Can you see Attio without talking to sales?
+A: Yes. You can sign up on attio.com and start using it. Attio also has video courses in its Academy, which you can watch at your own pace.
+Q: Do you need to talk to sales to buy the Ultra plan?
 A: No. Attio says you can buy it yourself. It suggests a call if you need help with a move or a security review.
 Q: Who should join the demo?
-A: The person who'll use it every day and the person who'll pay. Two or three people is plenty.
+A: The person who'll use it every day and the person who approves the cost. Two or three people is plenty.
 Q: How long should an Attio trial take?
-A: You'll know in about ten working days if two people do their real work in it. If it's only been looked at, you won't know after a month.
+A: Around ten working days is usually enough if two people do their real work in it. The 14-day trial covers that if you start on a Monday.
 ```
 
 ```cta
-Want to see your own deals in a CRM today? Connect your inbox and have a look.
+See your own deals in a CRM today. Connect your inbox to get started.
 ```

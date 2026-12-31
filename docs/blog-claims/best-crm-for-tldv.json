@@ -130,9 +130,9 @@
     },
     {
       "id": "example",
-      "claim": "A 47-minute call; Henrik at an aquarium, Ines in finance; five phone calls; three calls in the CRM; fifteen minutes",
+      "claim": "Three calls in the CRM; fifteen minutes for a written handover; a call of up to an hour and a conversation from two months ago",
       "status": "example",
-      "evidence": "a sample team of seven that sells ticketing software"
+      "evidence": "sample figures for a team of seven that hands customers from sales to customer success"
     },
     {
       "id": "features-hubspot",
@@ -175,6 +175,12 @@
       "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Calendar search: finds past and upcoming meetings with your contacts; Unlimited users and leads: from Essentials; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute",
       "status": "supported",
       "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

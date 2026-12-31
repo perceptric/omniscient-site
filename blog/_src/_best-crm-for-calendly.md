@@ -11,53 +11,45 @@ summary: "The 9 best CRMs for Calendly, what each one does when someone books, a
 
 # 9 Best CRMs for Calendly Users (2027)
 
-You get a notification. Someone just booked "30 min intro" with you for tomorrow at 9.
+When someone books a call through Calendly, you usually get a name, an email address and a short answer or two. The rest of the preparation is up to you: finding out who they are, checking whether you've spoken before, and adding the meeting to your CRM.
 
-You open it, and all you have is a Gmail address. Under "What would you like to talk about?" they wrote "yes".
+A CRM that connects to Calendly can do much of that for you, but the connections vary a lot. Some create the contact and keep the meeting up to date when it moves. Others only handle new bookings, or need Zapier before they do anything.
 
-So now you're playing detective. You Google the name, you check LinkedIn, and you search your inbox to see if you've talked before. If you get one booking a month, that's kind of fun. If you get 40, it's a part-time job.
-
-A CRM that works with Calendly can do most of that for you. But they don't all do the same thing when somebody books. Some create a contact and a deal and keep them updated. Others need Zapier, and a couple of them do nothing until you build it yourself.
-
-I'll go over the 9 best CRMs for Calendly, what each one does with a new booking, and which Calendly plan you'll need.
-
-We also make one of them, Omniscient. It doesn't have a ready-made Calendly connection, so I'll explain how it works without one and when you should pick something else.
+This guide compares the 9 best CRMs for Calendly users. For each one, you'll see what a new booking creates, which Calendly plan you need, the main features, and the pros and cons. You'll also find a short test to run before you share your booking link.
 
 ## What should a Calendly integration do?
 
-Let's say you design commercial kitchens, and about 40 people a month book a call through your website. Here's what you'd want to happen:
+Say you design commercial kitchens, and about 40 people a month book a call through your website. These are the four situations your CRM should handle:
 
 ```graphic
 kind: rows
 # What your CRM should do with a booking
 Someone new books | [+ Must have] | You get a contact with the answers they typed in
-Someone you know books | [+ Must have] | The meeting goes on their old record, so you don't have them twice
-They move or cancel | [~ Often missing] | The CRM changes too, and not just your calendar
-They don't show up | [~ Often missing] | You find out, so you can send them a nice email
+Someone you know books | [+ Must have] | The meeting goes on their existing record, with no duplicate
+They move or cancel | [~ Ask about it] | The CRM changes too, so your pipeline stays accurate
+They don't show up | [~ Ask about it] | You find out in time to offer a new date
 ```
 
-Most integration pages only talk about the first one. So ask about the other three before you pay for anything.
+Most integration pages describe only the first one. Ask about the other three before you pay, because they decide how much tidying up you'll do each week.
 
 ## Which Calendly plan do you need?
 
-This one's easy to miss. The connections start on [Calendly's paid plans](https://calendly.com/pricing):
+The CRM connections are part of [Calendly's paid plans](https://calendly.com/pricing), so include that cost in your budget:
 
-- **Standard, at $10 a seat a month:** This has the HubSpot and Zapier connections. You'll need it for most of the CRMs here.
-- **Teams, at $16 a seat a month:** This one adds Salesforce.
+- **Standard, at $10 a seat a month:** This has the HubSpot and Zapier connections, which cover most of the CRMs here.
+- **Teams, at $16 a seat a month:** This adds Salesforce.
 
-So if a CRM is free but needs Zapier, you still have a Calendly bill, and maybe a Zapier one as well.
-
-Okay, let's go over the list.
+A free CRM that connects through Zapier still needs a paid Calendly plan, and possibly a paid Zapier plan too.
 
 ## 9 best CRMs for Calendly in 2027
 
-Here are the best CRMs that work with Calendly:
+This table shows what each CRM creates from a booking and how it connects. Prices are for yearly billing where the vendor offers it.
 
 ```tools
 Tool | Domain | What a booking creates | Connection | Starting price
 HubSpot | hubspot.com | Contact and activity | Built by Calendly | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Omniscient | tryomniscient.com | Meeting, then what your workflow does | Through your calendar | [$39/seat/month](/pricing/)
-Close | close.com | Contact and lead | Built in | [$35/user/month](https://www.close.com/pricing)
+Close | close.com | Contact and lead | Built in | [$35/user/month for teams](https://www.close.com/pricing)
 Salesforce | salesforce.com | Lead, contact or opportunity | Built by Calendly | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Nutshell | nutshell.com | Lead | Zapier, paid by Nutshell | [$13/user/month](https://www.nutshell.com/pricing)
 Clarify | clarify.ai | Contact and meeting | Built in | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
@@ -68,19 +60,14 @@ Pipedrive | pipedrive.com | You choose | Zapier or its own scheduler | [See Pipe
 
 ### 1. HubSpot
 
-- **Best for:** Most people who use Calendly
+- **Best for:** Most Calendly users who want bookings to stay correct in the CRM
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It handles changes and cancellations too
 
-This is the most complete connection on the list, and Calendly built it.
+HubSpot has the most complete connection on this list, and Calendly built it. A new booking adds the person and the meeting to HubSpot. If the person is already there, their record is updated, so you don't end up with two. When they reschedule or cancel, HubSpot changes as well.
 
-When someone books, they get added to HubSpot along with the meeting. If they're already in there, their record gets updated and you don't end up with two of them. And if they move the call to Thursday or cancel it, HubSpot knows about that as well.
+It also works with HubSpot forms. After someone fills in a form on your website, they can choose a time with the right team member immediately. Calendly lists that kind of routing on its Teams plan. If you use Calendly's notetaker, the call summary is saved on the contact.
 
-You can also connect it to your HubSpot forms. Say someone fills in "I want a new kitchen for my restaurant" on your website. They can pick a time with the right designer straight away, without waiting for you to email them back. Calendly lists that kind of routing on its Teams plan.
-
-And if you use Calendly's notetaker, the summary of the call goes on the contact.
-
-By the way, HubSpot has its own meeting links. Try those first if you don't have Calendly yet. You might not need both.
+HubSpot has meeting links of its own too. If you haven't paid for Calendly yet, try those first, because they may be all you need.
 
 Here are HubSpot's main features:
 
@@ -97,42 +84,41 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- New bookings, changes, and cancellations are all covered
-- You can start on the free plan
-- Website visitors can book with the right person
+- **Covers changes and cancellations:** When a buyer reschedules, the meeting is updated in the CRM, so nobody prepares for the wrong day.
+- **No duplicates for known contacts:** Repeat bookings go on the existing record.
+- **Free to start:** Two people can use the CRM for $0 and pay only for Calendly Standard.
+- **Forms and bookings work together:** Website leads can book straight after they fill in a form.
 
-Here are some cons:
+**Cons**
 
-- You need Calendly's Standard plan for the connection
-- Automated follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
+- **Needs a paid Calendly plan:** The connection starts on Standard, at $10 a seat.
+- **Follow-ups cost much more:** Automated sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Small free plan:** It stops at two users and 1,000 contacts.
 
-Overall, if all you want is for your Calendly bookings to show up in your CRM and stay correct, get this one and don't overthink it.
+HubSpot is the best choice if your priority is having every booking recorded correctly. Three people on Starter pay about $60 a month, plus Calendly. If you also want automatic follow-ups after each call, compare the cost with the next two tools first.
 
 ### 2. Omniscient
 
-- **Best for:** Teams that want to be ready for the call and follow up after it
-- **Pricing:** Starts at $39 per seat a month. Meeting briefs and call notes are on Pro, at $139
-- **What I like:** The detective work is done before you sit down
+- **Best for:** Teams that want to be prepared for the call and follow up afterwards
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Meeting briefs and call notes are on Pro, at $139
 
-[Omniscient](/) doesn't connect to Calendly directly. It works through your calendar. Calendly puts the booking in your Google or Outlook calendar, and Omniscient syncs with that.
+[Omniscient](/) is an agentic CRM for B2B sales, and it reaches Calendly through your calendar. Calendly adds the booking to Google Calendar or Outlook, and Omniscient syncs with that calendar. There's no direct Calendly connection.
 
-From there, you can set up a [workflow](/product/workflows/) that starts whenever a meeting gets booked. It can pick an owner, write a brief, and post it in Slack:
+From there, a [workflow](/product/workflows/) can start each time a meeting is booked. It can assign an owner, write a brief and post it in Slack:
 
-![A workflow in Omniscient that starts from a booked meeting and assigns an owner](/assets/blog/product/workflow.webp "You set this up once, and it runs for every booking")
+![A workflow in Omniscient that starts from a booked meeting and assigns an owner](/assets/blog/product/workflow.webp "A workflow that runs each time a meeting is booked")
 
-The brief is the part I'd get excited about. You get one page on who you're meeting, what their company does, and what you've said to each other before. So when "yes" shows up at 9 tomorrow, you already know they run three restaurants.
+The brief is a one-page summary of who you're meeting, what their company does and what you've said to each other before. It's most useful when the booking form tells you very little.
 
-![A meeting brief in Omniscient with who is coming, their company and past conversations](/assets/blog/product/meeting-prep.webp "Who they are, before you join the call")
+![A meeting brief in Omniscient with who is coming, their company and past conversations](/assets/blog/product/meeting-prep.webp "A meeting brief, ready before the call")
 
-After the call, you get notes, suggested changes to the deal, and a follow-up email that's ready for you to read.
+After the call, Pro gives you notes, suggested changes to the deal and a draft follow-up email. If you'd like to look someone up yourself, open their LinkedIn profile and the Chrome extension shows your team's history with them.
 
-You can also look someone up yourself. Open their LinkedIn profile, and the Chrome extension shows you if your team has talked to them before.
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A contact's record beside their LinkedIn profile")
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Everything you know about them, next to their profile")
-
-There's one thing it can't do. If you ask questions on your Calendly page, the answers stay in the calendar event. They won't go into their own fields in Omniscient.
+One limit matters if you use a detailed booking form. The answers stay in the calendar event, so they won't fill in separate fields in Omniscient.
 
 Here are Omniscient's main features:
 
@@ -154,19 +140,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You don't have to connect one more thing, since your calendar already has the booking
-- You get a brief before the call and notes after it
-- It can find new customers as well, if you want more bookings
+- **Nothing extra to connect:** Bookings arrive through the calendar you already sync, so Zapier isn't needed.
+- **Preparation and follow-up in one tool:** Pro gives you a brief before the call, then notes and a draft email after it.
+- **Helps fill your calendar:** Lead lists and email outreach are on every plan, so you can bring in more bookings as well.
 
-Here are some cons:
+**Cons**
 
-- There's no ready-made Calendly connection
-- Your booking questions don't fill in fields
-- Briefs and call notes need Pro
+- **No direct Calendly connection:** You rely on the calendar event for the details.
+- **Booking answers don't fill in fields:** If you report on those answers, this will be a problem.
+- **Briefs and notes need Pro:** The $39 plan syncs the meeting but doesn't write it up.
+- **No free plan:** You get a 14-day trial, then pay per seat.
 
-Overall, choose this one if you care more about what happens on the call than about the booking itself. If you need every answer from your booking form in its own field, go with HubSpot, Close, or Salesforce.
+Choose Omniscient if the time before and after the call is where you lose deals. Three seats cost $117 a month on Email or $417 on Pro. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-calendly&start=crm
@@ -175,14 +162,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 3. Close
 
 - **Best for:** Teams that sell by phone and text
-- **Pricing:** Essentials is $35 per user a month, billed yearly
-- **What I like:** You can drop your booking link into a text in one click
+- **Pricing:** Solo is $9 a month for one person, and Essentials is $35 per user a month, both billed yearly
 
-Close adds your Calendly links to its emails and texts. So when a restaurant owner texts you "can we talk tomorrow?", you pick a link and send it. You don't have to go looking for the right one.
+Close is a sales CRM with calling, texting and email built in. With Calendly connected, your booking links appear while you're writing an email or a text, so you can send the right one in a click.
 
-When they book, Close creates a new contact and lead. You can also match your Calendly questions to fields in Close, so "New kitchen or refit?" ends up where you want it.
+A new booking creates a contact and a lead in Close. You can match your Calendly questions to Close fields, so the answer to "New kitchen or refit?" is saved where your team can filter by it.
 
-Its help page is refreshingly honest about what it doesn't do. It checks for changes to your Calendly setup every 10 minutes, and it won't update someone who's already in Close. If your team shares one booking link that takes turns, which Calendly calls round-robin, everyone on that link has to connect their own account.
+Close's help page is clear about the limits. It checks Calendly for changes every 10 minutes, and it doesn't update contacts who are already in Close. If your team shares a round-robin link, where bookings rotate between people, everyone on that link has to connect their own account.
 
 Here are Close's main features:
 
@@ -199,31 +185,31 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Your booking links are right there when you write an email or text
-- Answers can go into your own fields
-- You can call the person from the same place
+- **Links where you write:** You can add a booking link to a text or email without leaving Close.
+- **Answers go into fields:** Your Calendly questions can be matched to fields for reporting and follow-up.
+- **Calling from the same record:** You can phone the person who booked without a separate phone system.
 
-Here are some cons:
+**Cons**
 
-- People you already know don't get updated when they book
-- It doesn't work with Calendly's free plan
-- Calls and texts are billed on top
+- **Existing contacts aren't updated:** When a known customer books, you'll need to check their record yourself.
+- **No support for Calendly Free:** You need a paid Calendly plan.
+- **Usage is billed on top:** Calls, texts and phone numbers add to the seat price each month.
+- **Automation starts on Growth:** Workflows cost $99 a user, compared with $35 for Essentials.
 
-Overall, it's a great fit if most of your bookings come from people you're already texting or calling.
+Close is a good match if you already text or call most of the people who book. Three users on Essentials pay $105 a month before calls and texts. If most of your bookings come from existing customers, HubSpot keeps their records in better order.
 
 ### 4. Salesforce
 
-- **Best for:** Bigger teams where each customer has an owner
+- **Best for:** Larger teams where each customer has an assigned owner
 - **Pricing:** Starter is $25 per user a month
-- **What I like:** Existing customers get sent to the right person
 
-Imagine your biggest client books a call, and they end up with the new hire who started on Monday. It's a bit awkward for everyone.
+Salesforce is a CRM that an admin can shape around a complex sales process. Its Calendly connection is built by Calendly, and its main benefit is routing. Calendly looks up who owns a customer in Salesforce, then offers times with that person, so an important client isn't booked with someone they've never met.
 
-With Salesforce, Calendly can look up who owns that customer and let them book with that person. New people become a lead, a contact, or an opportunity, depending on how you set it up. The meeting gets added to them too.
+New people can become a lead, a contact or an opportunity, depending on how you set it up. The meeting is added to the record, and answers from the booking page can go into Salesforce fields. Calendly's notetaker can save its call summaries there too.
 
-You can also send the answers from your booking page into Salesforce. But you'll need someone to set this up, and it takes the Teams plan on Calendly.
+Plan for some setup work. Someone has to decide what each booking creates and match the fields.
 
 Here are Salesforce's main features:
 
@@ -238,31 +224,30 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Customers can book with the person who knows them
-- You decide what a booking creates
-- Calendly's notetaker can add its summaries to the record
+- **Customers reach their own rep:** Known accounts are matched to their owner when they book.
+- **You decide what a booking creates:** Leads, contacts and opportunities are all supported.
+- **Slack is included with Starter:** Your team chat and your CRM come in one subscription.
 
-Here are some cons:
+**Cons**
 
-- You need Calendly Teams, at $16 a seat
-- Quotes and forecasting need Pro Suite, at $100
-- It's a lot to set up if you're a small team
+- **Needs Calendly Teams:** That's $16 a seat, compared with $10 for the plan HubSpot needs.
+- **Quotes and forecasting cost more:** Both start on Pro Suite, at $100 a user.
+- **Setup takes time:** Small teams without an admin may find the configuration hard to maintain.
 
-Overall, this is the one for companies with account owners, territories, and somebody whose job is to look after Salesforce. If that doesn't sound like you, skip it.
+Salesforce fits companies with account owners, territories and someone who looks after the CRM. Three users on Starter pay $75 a month, plus Calendly Teams. A small team with a simple process will get running sooner with HubSpot or Nutshell.
 
 ### 5. Nutshell
 
-- **Best for:** Small teams that don't want to deal with Zapier
-- **Pricing:** Starts at $13 per user a month
-- **What I like:** Nutshell sets up the connection and pays for it
+- **Best for:** Small teams that want the Calendly connection set up for them
+- **Pricing:** Starts at $13 per user a month, billed yearly
 
-Zapier is a tool that passes information from one app to another. It's really useful, but it's also one more account, one more bill, and one more thing that breaks on a Friday.
+Nutshell is a sales CRM with web forms, chat and landing pages included. Many CRMs reach Calendly through Zapier, a tool that passes information between apps, and that normally means another account and another bill.
 
-Nutshell takes care of all of that for you. Its team sets up the Calendly connection, looks after it, and pays the Zapier cost. When someone books, they become a lead. It works on every plan.
+With Nutshell, the company's own team sets up the Calendly connection, maintains it and pays the Zapier cost. Each booking becomes a lead. This works on every plan, including the $13 one.
 
-If you're on Pro or higher, Nutshell has its own scheduler too. So you could end up canceling Calendly, which would be a funny way to finish this article.
+From Pro, Nutshell has a meeting scheduler too. If you plan to use that plan anyway, check whether the scheduler could replace Calendly.
 
 Here are Nutshell's main features:
 
@@ -278,30 +263,30 @@ Here are Nutshell's main features:
 - **Sales automation:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- You don't need your own Zapier account
-- It works on the cheapest plan
-- You can ask a real person for help
+- **The Zapier cost is covered:** You don't need your own Zapier account.
+- **Works on the cheapest plan:** Bookings become leads from $13 a user.
+- **Free help with setup:** Live support, onboarding and data migration are included.
 
-Here are some cons:
+**Cons**
 
-- The $13 plan stops at 100 open leads, and 40 bookings a month will get you there fast
-- You still need Calendly Standard or higher
+- **Low lead limit on Foundation:** At 100 open leads, 40 bookings a month would fill it within three months unless you close old ones.
+- **Still needs Calendly Standard:** You'll pay at least $10 a seat on the Calendly side.
+- **Automation starts on Pro:** Automatic sales steps need the $42 plan.
 
-Overall, it's my pick for a small team that wants bookings to become leads and never wants to hear the word "Zap" again.
+Nutshell is the easiest option for a small team that wants bookings to become leads without building anything. Three users pay $39 a month on Foundation or $126 on Pro. If reschedules and cancellations are common for you, ask how the connection handles them before you sign up.
 
 ### 6. Clarify
 
-- **Best for:** Startups that want the whole thing for free
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the team
-- **What I like:** It goes from the booking to the call notes on its own
+- **Best for:** Startups that want bookings and call notes on a free plan
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the workspace, billed yearly
 
-Clarify syncs with Calendly. When someone books, you get a new contact, and the upcoming meeting shows up on their company.
+Clarify is an AI CRM that builds its records from your email, calendar and meetings. It syncs with Calendly, so a booking creates the contact and shows the upcoming meeting on their company.
 
-Then the call recorder writes up the call for you. So your kitchen client books, talks to you, and leaves, and you have a record of all of it without typing anything. That's pretty good for $0.
+The call recorder then captures the conversation, and the AI writes a summary. You end up with a record that runs from the booking to the notes with very little typing.
 
-Just keep an eye on your credits. Each meeting summary takes 30, so you get about 33 a month on the free plan. With 40 bookings, you'd run out in the last week.
+Credits are the main limit. Each meeting summary uses 30, so Free covers about 33 a month. With 40 bookings, you'd run out before the end of the month and need the $40 plan.
 
 Here are Clarify's main features:
 
@@ -317,28 +302,28 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Contacts and meetings get created for you
-- Call notes are on the free plan
-- Your whole team can use it for one price
+- **Booking to notes in one place:** The contact, the meeting and the call summary are created for you.
+- **Call notes at no cost:** The recorder and summaries are part of the free plan.
+- **One price for the team:** Seats are unlimited on every plan.
 
-Here are some cons:
+**Cons**
 
-- AI features pause when your credits run out
-- Automations beyond the basics are expensive, since workflows start at $1,000 a month
+- **AI pauses at the limit:** On Free, summaries stop when the credits run out, until the next billing cycle.
+- **Expensive automation:** Workflows start on Growth, from $1,000 a month.
+- **One email campaign on Free:** You'll need Starter to run several at once.
 
-Overall, it's the best free option here if you want help with the call as well as the booking.
+Clarify is the best free option here if you want help with the call as well as the booking. A team of any size pays $0 or $40 a month. If you need to trigger several steps from each booking, choose a CRM with cheaper automation.
 
 ### 7. Capsule
 
 - **Best for:** Very small teams with a simple pipeline
-- **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** Each booking becomes a sale you can track
+- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-With Capsule, a new booking creates an opportunity in your pipeline. That's just its word for a possible sale. You open your board in the morning and there they are, waiting for you.
+Capsule is a light CRM with contacts, a sales pipeline and project boards. When someone books, it creates an opportunity, which is a possible sale you can track from stage to stage.
 
-It works on every Capsule plan, even Free. But it goes through Zapier, and you'll need a Zapier plan that allows more than one step. So the free CRM may not be completely free in the end.
+The connection works on every Capsule plan, including Free. It runs through Zapier and needs a Zapier plan that supports more than one step, so check that price before you count on a free setup.
 
 Here are Capsule's main features:
 
@@ -354,29 +339,28 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Bookings go straight into your pipeline
-- It's simple, and there isn't much to learn
-- Project boards help you deliver the work later
+- **Bookings enter the pipeline:** Each one becomes an opportunity, so you can see how many calls turn into sales.
+- **Works with the free plan:** The Calendly connection is listed for every Capsule plan, so you can test it before you pay for Capsule.
+- **Covers the work after the sale:** Project boards help you manage delivery in the same tool.
 
-Here are some cons:
+**Cons**
 
-- You need Zapier, and probably a paid plan there
-- The free plan stops at 250 contacts
-- Email sync starts on Growth, at $36
+- **Needs Zapier:** You have a second tool to set up, and probably pay for.
+- **Small free plan:** It holds 250 contacts, which is about six months of new people at 40 bookings a month.
+- **Email sync costs more:** Logging your Gmail and Outlook emails starts on Growth, at $36 a user.
 
-Overall, it's a nice little CRM if you get a few bookings a week and want them all on one board.
+Capsule works well if you get a few bookings a week and want them on one board. Three users pay $54 a month on Starter or $108 on Growth. With a higher volume, a CRM with a direct connection will leave you less to maintain.
 
 ### 8. Copper
 
 - **Best for:** Teams that work in Gmail and Google Calendar
-- **Pricing:** Basic is $23 per seat a month, Professional is $59
-- **What I like:** You see your customers next to your calendar
+- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Copper connects to Calendly through Zapier, so you decide what happens with a new booking. You could create a lead, add a task, or both.
+Copper is a CRM that works inside Gmail and Google Calendar. Calendly already puts your meetings in that calendar, so you can open tomorrow's booking and see the person's CRM record beside it.
 
-What makes it handy is that Copper lives inside Gmail and Google Calendar. Calendly already puts your meetings in there. So you can open tomorrow's 9 o'clock and look up the person without going to another app.
+The Calendly connection itself goes through Zapier. You choose what happens with a new booking, such as creating a lead or adding a task. That gives you control, and it also means you build and maintain the steps.
 
 Here are Copper's main features:
 
@@ -393,31 +377,30 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- It fits right into Google Calendar
-- You can choose what a booking creates
-- Contacts sync with Google
+- **Details beside your calendar:** You can check who you're meeting without opening another app.
+- **Flexible bookings:** With Zapier, you decide what each booking creates.
+- **Contacts stay in sync:** Google Contacts and Drive files are connected on every plan.
 
-Here are some cons:
+**Cons**
 
-- You have to build the Calendly part yourself
-- Basic doesn't track won and lost deals
-- Basic stops at 2,500 contacts
+- **You build the Calendly part:** Nothing is created from a booking until you've set up Zapier.
+- **No sales tracking on Basic:** Won and lost deals start on Professional, at $59.
+- **Contact limit on Basic:** It stops at 2,500 contacts.
 
-Overall, if you already love Google Workspace, this is an easy one to like. If Calendly is your main reason for getting a CRM, there are better options above.
+Copper is a comfortable choice for teams that spend the day in Google Workspace. Three seats cost $69 a month on Basic or $177 on Professional. If Calendly is your main reason for choosing a CRM, the options higher on this list connect with less work.
 
 ### 9. Pipedrive
 
-- **Best for:** Sales teams that can live without Calendly
+- **Best for:** Sales teams that could use a built-in scheduler instead of Calendly
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** It has its own booking page
 
-If you look for Pipedrive on Calendly's website, it sends you to Zapier. So you can connect the two, and you'd build the steps yourself.
+Pipedrive is a sales CRM built around a visual pipeline. Calendly's own directory sends Pipedrive users to Zapier, so connecting the two means building the steps yourself.
 
-But from Growth, Pipedrive has a scheduler of its own. You share a link, people pick a time, and the meeting gets added as an activity. So it might be easier to use that and save yourself the Calendly bill.
+From Growth, Pipedrive has its own scheduler. You share a link, the buyer picks a time, and the meeting is added as an activity. That could remove the need for Calendly altogether.
 
-One thing to know is that Growth only lets each user have one general booking link. If you want one for "New kitchen" and one for "Quick question", you'll need a higher plan.
+Check the number of links you need. Growth allows one general booking link per user, so separate links for a "New kitchen" call and a "Quick question" call need a higher plan.
 
 Here are Pipedrive's main features:
 
@@ -434,54 +417,58 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You may not need Calendly at all
-- The pipeline is really easy to follow
-- No limit on contacts
+- **Its own scheduler:** From Growth, you can take bookings without paying for Calendly.
+- **Clear pipeline:** Drag-and-drop stages are on every plan.
+- **AI meeting help on every plan:** Pipedrive Nova gives you a briefing before a meeting and a summary after it.
+- **No contact limit:** You can keep past bookings without paying for more space.
 
-Here are some cons:
+**Cons**
 
-- Connecting Calendly means building it in Zapier
-- The scheduler isn't on the Lite plan
+- **Calendly needs Zapier:** You build and maintain the connection.
+- **No scheduler on Lite:** The booking link starts on Growth.
+- **One general link on Growth:** Teams with several meeting types will need a higher plan.
 
-Overall, it's a very good sales CRM, but I'd only choose it over the others here if you're happy to switch to its own scheduler. I couldn't read its prices automatically, so check those too.
+Pipedrive is a strong sales CRM, and it makes the most sense here if you're happy to move to its scheduler. Compare the price of Growth with what you pay for Calendly today, since that's the first plan with a booking link. If you want to keep Calendly, HubSpot or Nutshell takes less setup.
 
 ## What should you ask on your Calendly page?
 
-No CRM can do anything with "yes". So before you connect anything, fix your booking page. Three questions are plenty:
+Your CRM can only save what people tell you, so it's worth improving the booking form first. Three questions are usually enough:
 
 ```steps
-1. Work email: Tell them why, like "so the invite goes to your work calendar". You'll get fewer Gmail addresses.
-2. What made you book today? People give much better answers to this than to "How can we help?"
-3. Something they can tap: For the kitchen designer, that's "New kitchen", "Refit" or "Just a question".
+1. Work email: Explain why you're asking, such as "so the invite goes to your work calendar". People are more willing to share it.
+2. What made you book today? This usually gets a more useful answer than "How can we help?"
+3. A multiple-choice question: For the kitchen designer, the options could be "New kitchen", "Refit" or "Just a question".
 ```
 
-That last one is really useful. You can use it to decide who takes the call, and you'll know what to prepare.
+The multiple-choice answer helps the most, because you can use it to decide who takes the call and what to prepare.
 
-I'd leave out the phone number unless you plan to call them. Each extra question gives people one more reason to close the tab.
+Leave out the phone number unless you plan to call. Each extra field gives people another reason to stop before they finish.
 
 ## How to test your Calendly integration
 
-Before you put your link on your website, book a few fake calls with yourself. It takes around 15 minutes, and you get to choose the names. Try these five:
+Before you put the link on your website, make a few test bookings. It takes around 15 minutes. Try these five:
 
-- **Somebody new:** Do you get a contact? Is their company there?
-- **The same person again:** Do you still have one record, or is there a twin?
-- **A different day:** Move the meeting and see if the CRM follows.
-- **A cancellation:** Is the deal still sitting there like nothing happened?
-- **A teammate's link:** Does the booking go to them, or do you get it?
+- **A new person:** Is a contact created, with the right company?
+- **The same person again:** Do you still have one record, or has a duplicate appeared?
+- **A different day:** Move the meeting and check that the CRM follows.
+- **A cancellation:** See whether the deal still looks active.
+- **A teammate's link:** Make sure the booking goes to the right owner.
 
-If you're using Zapier, pay attention to the cancellation. New bookings, cancellations, and no-shows are separate triggers there, so each one needs its own setup.
+With Zapier, pay special attention to cancellations. New bookings, cancellations and no-shows are separate triggers there, so each one needs its own setup.
 
 ## Which CRM is best for Calendly?
 
-For most people, it's HubSpot. You can start for free, and it keeps up when people move or cancel their meetings.
+HubSpot is the best starting point for most people. You can begin on the free plan, and it keeps records correct when meetings move.
 
-If you book most of your calls by phone and text, get Close. If you're a small team and never want to touch Zapier, get Nutshell.
+Choose Close if you arrange most calls by phone and text. Choose Nutshell if you're a small team and want someone else to set up the connection.
 
-And if your problem is that you walk into calls unprepared, or that nobody writes the follow-up, try [Omniscient](/) on Pro. The booking is the easy part. It's the 30 minutes after "nice to meet you" that sells the kitchen.
+If bookings are already recorded well and you'd like to be better prepared, look at [Omniscient](/) on Pro, which covers the brief, the notes and the follow-up.
 
-Here are a few more posts you might like:
+Once you've picked one, run the five test bookings above with your real booking page. You'll know within an hour whether it handles your calls the way you need. Good luck with the setup!
+
+These guides may help too:
 
 - [Close CRM review](/blog/close-crm-review/)
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
@@ -489,13 +476,13 @@ Here are a few more posts you might like:
 
 ```faq
 Q: Does Calendly have a CRM?
-A: It's working on one. Calendly's website lists a CRM in beta, for client leads and pipeline. Most people still connect Calendly to a separate CRM, like HubSpot or Salesforce, or use Zapier for the others.
+A: Calendly's website lists a CRM in beta, for client leads and pipeline. For now, most teams would connect Calendly to a separate CRM such as HubSpot or Salesforce, or use Zapier for the others.
 Q: Does the free Calendly plan connect to a CRM?
 A: Calendly lists its HubSpot and Zapier connections from the Standard plan, which is $10 a seat a month. For Salesforce, you need the Teams plan at $16.
 Q: Which CRMs have their own booking page?
 A: HubSpot has meeting links, Pipedrive has a scheduler from Growth, and Nutshell has one from Pro. If you use one of these, you may not need Calendly.
 Q: What happens in the CRM when someone cancels?
-A: With HubSpot, the meeting gets updated for you. With Zapier, you have to set up a separate step for cancellations. Book a fake call and cancel it to see what happens.
+A: With HubSpot, the meeting is updated for you. With Zapier, you have to set up a separate step for cancellations. Make a test booking and cancel it to see what your setup does.
 ```
 
 ```cta

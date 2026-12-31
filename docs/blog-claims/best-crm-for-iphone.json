@@ -100,13 +100,13 @@
     },
     {
       "id": "four",
-      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $24 = $96; 4 x $23 = $92; $40 + 3 x $35 = $145; 4 x $39 = $156; 4 x $14 = $56",
+      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $25 = $100; 4 x $24 = $96; 4 x $48 = $192; 4 x $23 = $92; 4 x $59 = $236; $40 + 3 x $35 = $145; 4 x $39 = $156; 4 x $139 = $556; 4 x $14 = $56",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Studio Amaro, 40 square meters of sage green, back on the 12th, 15 designers at an opening, a joke about 5 stars from two people",
+      "claim": "Studio Amaro, 40 square meters of sage green, back on the 12th, 15 designers at an opening; a team of four selling tiles, used as the example",
       "status": "example",
       "evidence": "a team of four selling tiles, used as the example"
     },

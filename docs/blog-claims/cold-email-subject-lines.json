@@ -11,7 +11,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient can run up to three versions of an email and show which gets replies",
+      "claim": "Omniscient can run up to three versions of an email and show which gets replies, from the Multichannel plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (A/B/C testing: Try up to three versions of an email and see which gets replies)"
     },
@@ -26,6 +26,12 @@
       "claim": "Tideline cleaning company: 30 new desks, a 5 AM cleaner, 11 as a line number, a list of 60 people",
       "status": "example",
       "evidence": "Sample business for the subject lines. 27 30 8"
+    },
+    {
+      "id": "groups",
+      "claim": "Groups of subject lines: 1 to 10, 11 to 18, 19 to 25, 26 to 31, 32 to 37, 38 to 42, 43 to 46, 47 to 50",
+      "status": "math",
+      "evidence": "Counted from the numbered list in the post"
     }
   ]
 }

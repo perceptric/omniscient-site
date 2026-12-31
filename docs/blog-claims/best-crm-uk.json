@@ -22,7 +22,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -87,20 +87,14 @@
       "evidence": "https://www.salesforce.com/uk/sales/pricing/"
     },
     {
-      "id": "free",
-      "claim": "Free seats on Pro for teammates who don't sell",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
-    },
-    {
       "id": "six",
-      "claim": "6 x $18 = $108; 6 x $20 = $120; 6 x £20 = £120; 3 x $69 = $207; $40 + 5 x $35 = $215; monday CRM ten-seat pack: 10 x $12 = $120",
+      "claim": "6 x $18 = $108; 6 x $20 = $120; 6 x £20 = £120; $40 + 5 x $35 = $215; monday CRM ten-seat pack: 10 x $12 = $120; 6 x $36 = $216; 6 x £80 = £480",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A kitchen company in Leeds with six people, forty restaurants, forty-question form, 8 January",
+      "claim": "A kitchen company in Leeds with six people; a reminder for 8 January; five real quotes in a trial",
       "status": "example",
       "evidence": "the example business and our own suggestion"
     },
@@ -155,7 +149,7 @@
     {
       "id": "examples-2",
       "status": "example",
-      "claim": "11:40 at night; pub groups with more than ten sites; a form with 12 fields; 200 people; calling back in two weeks",
+      "claim": "Pub groups with more than ten sites; 200 people; a couple of days of setup",
       "evidence": "sample situations"
     },
     {
@@ -199,6 +193,18 @@
       "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Automations: 250 a month on Standard and 25,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "6 x $14 = $84"
     }
   ]
 }

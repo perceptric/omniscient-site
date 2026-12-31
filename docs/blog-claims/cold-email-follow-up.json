@@ -6,6 +6,6 @@
     {"id": "google-re", "claim": "Google: don't send messages with subject lines starting with Re: or Fwd: unless they are actual replies or forwards", "status": "supported", "evidence": "https://support.google.com/mail/answer/81126?hl=en"},
     {"id": "omniscient", "claim": "Omniscient: your team writes the emails, they go out from your own mailbox, the workflow ends when someone replies or books a meeting, replies land in one list with labels such as Interested or Out of office", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/"},
     {"id": "dialer", "claim": "Omniscient has no phone dialer; Close has one built in", "status": "supported", "evidence": ".claude/skills/omniscient-positioning/SKILL.md and docs/blog-tool-facts.md (Close's own site)"},
-    {"id": "example", "claim": "A van wrapping shop writing to companies with 10 to 50 vans; a fleet of 23; messages on day 1, 4, 10 and 21; a show on March 12 with stand 44, emails on February 10, 14 and 24, vans needed before March 5; 20 people by hand", "status": "example", "evidence": "Sample sender and dates for the two sequences"}
+    {"id": "example", "claim": "A van wrapping shop writing to companies with 10 to 50 vans; messages on day 1, 4, 10 and 21; a show on March 12 with stand 44, emails on February 10, 14 and 24, vans needed before March 5; 20 people by hand", "status": "example", "evidence": "Sample sender and dates for the two sequences"}
   ]
 }

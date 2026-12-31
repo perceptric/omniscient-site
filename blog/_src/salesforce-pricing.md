@@ -5,56 +5,58 @@ target_keyword: "salesforce crm pricing"
 meta_description: "Salesforce CRM pricing for 2027: what each Sales Cloud edition costs and includes, how Flex Credits and add-ons work, and what teams of 5 and 8 will pay."
 type: pricing
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-30
 summary: "What all six Salesforce editions cost, what add-ons and Flex Credits do to your bill, and what teams of 5 and 8 pay in a year."
 ---
 
 # Salesforce Pricing: Plans and Costs Explained (2027)
 
-Salesforce starts at $0 and goes all the way up to $550 per user a month.
+Salesforce CRM pricing runs from $0 to $550 per user a month across six editions. By the end of this guide, you'll know which edition covers what you need, what your team would pay in a year, and which extras to ask about before you sign.
 
-That's a pretty big range. And it gets more confusing, because the bigger editions got new names and a lot of the good stuff is sold as an add-on. One of those add-ons starts at $150 per user. That's more than a whole Pro Suite seat.
+Two things make the price list harder to read than it looks. The larger editions were recently renamed, so an older quote may not match the website. Several features are also sold as add-ons, and one of them, the AI sales agents, starts at $150 per user a month. That's more than a whole Pro Suite seat.
 
-So let's clear it up. I'll go over what each edition costs, what you get, how the AI credits work, and what a real team would pay in a year.
+Below, you'll find each edition in turn, yearly totals for teams of 5 and 8, a plain explanation of AI credits, and some ways to keep the cost down.
 
 ## How much does Salesforce CRM cost?
 
-**Salesforce has a Free Suite at $0, a Starter Suite at $25 per user a month, and a Pro Suite at $100. Then there's Core at $195, Advanced at $395, and Max at $550.** Starter Suite can be billed monthly or yearly. From Pro Suite up, it's yearly.
+**Salesforce has a Free Suite at $0, a Starter Suite at $25 per user a month, and a Pro Suite at $100. The larger editions are Core at $195, Advanced at $395, and Max at $550.** Starter Suite can be billed monthly or yearly. From Pro Suite up, billing is yearly.
 
-If you're a small team, you're really choosing between two of them: Starter Suite, or Pro Suite if you need quotes and a forecast.
+For most small teams, the choice comes down to two of them: Starter Suite, or Pro Suite if you need quotes, a forecast or your own custom records.
 
 ```callout
-Prices are from Salesforce's site in December 2026.
+Prices are in US dollars, from Salesforce's own pricing pages in December 2026.
 ```
 
-I'll also compare it with Omniscient further down. That's the CRM we make, so take that part with a grain of salt.
+There's also a comparison with Omniscient, HubSpot and Attio further down, so you can see how the totals compare.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Salesforce | salesforce.com | A big sales platform you can shape to almost any process | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies with someone to set it up
-Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [$39 per seat a month, billed yearly](/pricing/) | Small B2B teams that want more customers and less setup
+Salesforce | salesforce.com | A sales platform you can shape to almost any process | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies with someone to set it up
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What do you get with Salesforce?
 
-Here are Salesforce's main features:
+Salesforce is a cloud CRM that keeps your leads, accounts, contacts and deals, with a platform underneath for building your own records and automations. Here are Salesforce's main features, with the edition where each one starts:
 
 - **Sales, service, marketing, and commerce:** all in one app on Starter
 - **Gmail and Outlook integration:** on every plan
 - **Automatic sync:** emails, events, and contacts, on Starter
 - **Slack:** included with Starter at no extra cost
 - **Mobile app:** from Starter
+- **AI assistant:** Agentforce Coworker answers questions and drafts emails, from Starter
 - **Quotes and forecasting:** from Pro Suite
+- **Custom objects:** your own record types, from Pro Suite
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **API access:** a paid extra on Pro Suite
+- **API access:** a paid extra on Pro Suite, included from Core
 - **Deal scoring and call insights:** from Core, at $195 a user
-- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+- **Agentforce for Sales:** AI agents for sales, an add-on for Core and Advanced, and included in Max
 
-As you can see, a lot depends on which edition you buy. So let's go through them.
+Because so much depends on the edition, it's worth listing the features you can't do without before you compare prices.
 
 ## Salesforce editions compared
 
-[Salesforce's editions](https://www.salesforce.com/sales/pricing/) come in two groups. Free, Starter, and Pro are for small and mid-sized businesses. Core, Advanced, and Max are for bigger sales teams, and they come with credits for Salesforce's AI agents.
+[Salesforce's editions](https://www.salesforce.com/sales/pricing/) come in two groups. Free, Starter and Pro are for small and mid-sized businesses. Core, Advanced and Max are for larger sales teams, and they include credits for Salesforce's AI agents.
 
 | Edition | Price per user a month | Billing | AI credits included |
 |---|---|---|---|
@@ -65,50 +67,51 @@ As you can see, a lot depends on which edition you buy. So let's go through them
 | Advanced | $395 | Yearly | 1 million Flex Credits per org |
 | Max | $550 | Yearly | 2.75 million Flex Credits per org a year |
 
+"Org" is Salesforce's word for your company's account, so everyone on your team draws from the same pool of credits.
+
 ![Salesforce Sales Cloud editions per user a month: Free Suite $0; Starter Suite $25, billed monthly or yearly; Pro Suite $100, billed yearly; Core $195 with 500,000 Flex Credits per org; Advanced $395 with 1 million Flex Credits; Max $550 with 2.75 million Flex Credits a year, all billed yearly](plans.svg "Sales Cloud editions per user a month")
 
-If someone sent you a quote with different names on it, here's the translation: Enterprise is now Core, Unlimited is now Advanced, and Agentforce 1 is now Max.
+If your quote uses other names, here's how they match up: Enterprise is now Core, Unlimited is now Advanced, and Agentforce 1 is now Max.
 
 You can try Salesforce free for 30 days without a credit card. The Starter Suite trial works for up to 10 users.
 
 ### 1. Free Suite: $0
 
-Free Suite is a nice way to see how Salesforce works. You can track leads, accounts, contacts, and deals, and connect Gmail or Outlook.
+Free Suite is a good way to learn how Salesforce works. It covers up to two users, who can track leads, accounts, contacts and deals, and connect Gmail or Outlook. Reports and dashboards are included too.
 
-There's no mobile app though. So if you check your deals on your phone, you'll need to pay.
+The mobile app isn't part of this edition, so anyone who updates deals from a phone will need Starter Suite. A third user also means moving to a paid plan.
 
 ### 2. Starter Suite: $25 per user a month
 
-This is where I'd start. For $25 you get quite a lot:
+For most small teams, this is the best place to start. It includes:
 
-- Sales, service, marketing, and commerce tools in one place
+- Sales, service, marketing and commerce tools in one place
 - The mobile app
-- Emails, events, and contacts that sync by themselves
+- Emails, events and contacts that sync on their own
 - Lead routing and built-in sales flows
-- Email marketing with analytics
+- Email marketing with analytics, with [2,000 emails a month](https://www.salesforce.com/small-business/starter/)
+- Agentforce Coworker, an assistant that answers questions about your records, drafts emails and summarizes video calls
 - Slack, at no extra cost
 
-It's also the only paid edition you can pay for monthly. So if you don't like it, you're not stuck for a year.
+It's also the only paid edition with monthly billing, which makes it easy to try for a quarter before you commit to a year.
 
-What's missing? Quotes, a forecast, and Flow Builder, which is the tool for making your own automations. If you send a lot of quotes, you'll have to write them somewhere else and type the total into the deal.
+Starter doesn't have quotes, a forecast, custom objects or Flow Builder, the tool for making your own automations. If your team sends a lot of quotes, you'd prepare them in another tool and enter the total on the deal by hand.
 
 ### 3. Pro Suite: $100 per user a month
 
-Pro Suite costs four times as much as Starter. For eight people, that's an extra $600 a month. Ouch.
-
-Here's what it adds:
+Pro Suite costs four times as much as Starter. For eight people, that's an extra $600 a month. Here's what it adds:
 
 - Quotes and forecasting
+- Custom objects and more ways to change the layout
 - Flow Builder, with up to 5 flows for your whole company
-- More customization
 - AgentExchange, the marketplace for apps and agents
 - The option to buy Premier Support
 
-Quotes and the forecast are the main reasons to upgrade. If you don't need those, stay on Starter.
+The upgrade makes sense if you need quotes, a forecast or records that Salesforce doesn't include, such as projects or renewals. If none of those apply, Starter will serve you well for less.
 
-Two things to check first. Five flows go quickly. One to assign leads, one to flag old quotes, one to tell finance about a won deal, and you only have two left.
+Look closely at two limits first. Five flows can fill up quickly: once you've automated lead assignment, a reminder for older quotes and a notice to finance when a deal is won, only two are left.
 
-And API access costs extra. That's what other software uses to talk to Salesforce, and it's $25 more per user. So if you need to connect your billing system, Pro Suite is really $125:
+The second is API access, which lets other software exchange data with Salesforce. It costs $25 more per user on this edition. If you need to connect a billing system, for example, a Pro Suite seat really costs $125:
 
 ```graphic
 kind: table
@@ -121,45 +124,45 @@ What you pay | [~ $125] | [~ $1,000]
 
 ### 4. Core: $195 per user a month
 
-Core is where Salesforce starts telling you which deals need your attention. You get:
+Core is built for managers who need a clearer view of the pipeline. It adds:
 
-- Opportunity scoring and a closer look at your pipeline
-- Conversation intelligence, which pulls insights from your calls
-- Built-in AI and Agentforce skills
-- 500,000 Flex Credits per org
+- Opportunity scoring and Pipeline Inspection, which show which deals are likely to close and which have changed
+- Conversation Intelligence, which transcribes sales calls and picks out action items
+- Agentforce skills and 500,000 Flex Credits per org
+- Approval processes, territories and full API access
 - Premier Success support
 - Slack Business+ and Tableau Next
 
-Weirdly, lead scoring isn't included. It's a paid extra here, and it comes with Advanced.
+Lead scoring isn't part of Core. It's a paid extra here and comes with Advanced.
 
-Eight people pay $760 a month more than on Pro Suite. I'd only do it if someone's going to look at those deal scores every week.
+Eight people pay $760 a month more than on Pro Suite. The extra cost is easiest to justify if a manager will review the scores every week, or if you need approvals and territories to run your process. Take API access into account as well. Pro Suite with that add-on is already $125 a user, so the step up to Core would be $70.
 
 ### 5. Advanced: $395 per user a month
 
-Advanced is mostly about security. It costs about twice as much as Core and adds:
+Advanced is mainly about security and larger volumes of data. It costs about twice as much as Core and adds:
 
 - Backup and Recover, Security Center, and Data Detect and Archive
 - 1 million Flex Credits per org
-- More data capacity and more AI, with lead scoring included
+- More data storage and more AI, with lead scoring included
 - Sales Programs, for training your salespeople
 
-That's $3,160 a month for eight people. Unless a big customer is asking for this level of security, I'd skip it.
+That's $3,160 a month for eight people. It's worth considering if your customers, regulators or IT team require these controls. Without that kind of requirement, Core will usually be enough.
 
 ### 6. Max: $550 per user a month
 
-Max is everything. You get:
+Max brings the most into one price:
 
-- Agentforce for Sales and Agentforce Coworker, with unmetered Agentforce
+- Agentforce for Sales and Agentforce Coworker, with unmetered Agentforce use for your employees
 - 2.75 million Flex Credits per org a year
 - Advanced Momentum, for activity and buyer signals
 - Sales Planning, Spiff for commissions, and Salesforce Maps for territories
 - Slack Enterprise+ and Tableau Next
 
-Here's a funny one. If you add Agentforce for Sales to Advanced, you pay at least $545. Max is $5 more and it's already in there. So if you're looking at Advanced with AI agents, just look at Max.
+If you're considering Advanced with AI agents, compare it with Max first. Advanced plus Agentforce for Sales costs at least $545 a user, so Max is only $5 more and includes the planning, commission and mapping tools as well.
 
 ## What does a team of 5 or 8 pay?
 
-Here's the whole thing added up. From Pro Suite up, this is with yearly billing:
+These are the totals for each edition's seats. From Pro Suite up, they're based on yearly billing:
 
 | Edition | 5 users, a month | 5 users, a year | 8 users, a month | 8 users, a year |
 |---|---|---|---|---|
@@ -169,13 +172,13 @@ Here's the whole thing added up. From Pro Suite up, this is with yearly billing:
 | Advanced | $1,975 | $23,700 | $3,160 | $37,920 |
 | Max | $2,750 | $33,000 | $4,400 | $52,800 |
 
-For eight people, going from Starter to Pro Suite costs $7,200 more a year. That's a lot to pay for quotes and a forecast, so make sure you'll use them.
+For eight people, moving from Starter to Pro Suite costs $7,200 more a year. Before you upgrade, it helps to estimate how often you'd use quotes and the forecast, so you can judge whether they're worth that amount.
 
-Setup isn't in these numbers either. A lot of companies need an admin or a partner to get Salesforce working the way they want.
+Setup isn't in these numbers. Many companies need an admin or a partner to fit Salesforce to their process, and that can be a large part of the first year's cost.
 
 ## What costs extra on Salesforce?
 
-This is where it adds up. The big one is Agentforce for Sales, which is Salesforce's set of AI sales agents. It takes a Core seat from $195 to at least $345:
+The biggest add-on for most sales teams is Agentforce for Sales, Salesforce's set of AI agents that research prospects, reply to leads and update deals. It takes a Core seat from $195 to at least $345:
 
 ```graphic
 kind: table
@@ -187,26 +190,28 @@ Max | $550 | [+ $550, it's included]
 note: Per user a month, billed yearly
 ```
 
-For eight people on Core, that's $2,760 a month.
+For eight people on Core, that's at least $2,760 a month.
 
-Here are the other add-ons:
+This chart shows the other common add-ons:
 
 ![Common Salesforce add-ons per user a month: Agentforce User License $5, plus Flex Credits; Agentforce Coworker $50; Sales Programs from $100; Agentforce for Sales from $150; Revenue Cloud from $200; Revenue Intelligence from $220](add-ons.svg "Common add-ons per user a month")
 
-When you ask for a quote, find out if you'll need any of these:
+When you ask for a quote, check whether you'll need any of these:
 
-- **Flex Credits:** your AI agents use these up as they work. [Extra credits are $500 per 100,000](https://www.salesforce.com/agentforce/pricing/)
-- **Agentforce licenses:** the User License is $5 per user a month and runs on Flex Credits. Agentforce Coworker is $50
+- **Flex Credits:** AI agents use these as they work. [Extra credits are $500 per 100,000](https://www.salesforce.com/agentforce/pricing/)
+- **Agentforce licenses:** the User License is $5 per user a month and runs on Flex Credits. Agentforce Coworker, bought separately, is $50
 - **Agents that talk to your customers:** these can be priced at $2 per conversation
 - **Sales add-ons:** per user a month, [Agentforce for Sales](https://www.salesforce.com/sales/pricing/) starts at $150, Sales Programs at $100, Revenue Cloud at $200, and Revenue Intelligence at $220
 - **Partner portals:** from $10 per login a month
 - **Setup help:** an admin or a partner
 
+One item to confirm in writing is Momentum, which turns calls and meetings into CRM updates. The pricing page lists it once as included from Core and once as a paid extra.
+
 ### How do Flex Credits work?
 
-Think of them like prepaid minutes for AI agents. Every time an agent does something, it uses some.
+Flex Credits are a prepaid balance for AI agents. Each time an agent completes an action, such as updating a record or answering a product question, it draws from that balance.
 
-A standard action uses 20 credits, which is about $0.10. So here's how far they go:
+A standard action uses 20 credits, which is about $0.10. This is how far different amounts go:
 
 ```graphic
 kind: table
@@ -218,53 +223,57 @@ Included in Advanced | 1 million | [= About 50,000]
 note: At 20 credits for each standard action
 ```
 
-If you just want to play around with agents first, Salesforce Foundations is free and comes with a small set of credits.
+Voice agents use 30 credits an action, so allow for that if you plan to automate calls. Credits you haven't used don't roll over into your next subscription term. If you go past your balance, Salesforce bills the extra each month at your contracted rate, and you can set alerts to warn you beforehand.
+
+To try agents without a budget, start with Salesforce Foundations. It's free and comes with a limited set of credits.
 
 ## How to pay less for Salesforce
 
-Here's what I'd do:
+These steps can lower your bill without giving up features you use:
 
-1. **Start on Starter Suite and pay monthly.** You can move up at any time, and by then you'll know what you're missing.
-2. **Use the 30-day trial for real work.** Make three real quotes on Pro Suite and see if it saves you time.
-3. **Only buy seats for people who sell.** If two of your eight people don't, that saves $2,400 a year on Pro Suite.
-4. **Ask about API access before you sign.** An extra $25 a user adds up.
-5. **Keep an eye on your Flex Credits.** See what your agents are using before you buy more.
+1. **Start on Starter Suite and pay monthly.** You can move up at any time, and a few months of use will show you which features you're missing.
+2. **Use the 30-day trial for real work.** Prepare three real quotes on Pro Suite, for example, so you can see how much time it saves.
+3. **Buy seats only for people who need them.** If two of your eight people rarely open the CRM, leaving them out saves $2,400 a year on Pro Suite.
+4. **Ask about API access before you sign.** The extra $25 a user is easier to plan for at the start than partway through a contract.
+5. **Review your Flex Credits each month.** Knowing which agents use the most helps you decide whether to buy more or adjust how they work.
 
 ## Is Salesforce worth the price?
 
-Here are some things I like about Salesforce's pricing:
+### Pros
 
-- Starter Suite gives you a lot for $25, and you can pay monthly
-- Slack comes with it
-- You get 30 days to try it
-- You can move up an edition at any time
+- **Strong value at the entry level:** Starter Suite includes sales, service, marketing, Slack and an AI assistant for $25 a user, with monthly billing.
+- **A useful trial:** You get 30 days with no credit card, which is enough time to work through real deals.
+- **Easy to move up:** You can change to a higher edition at any time and keep your data in the same system.
+- **Support is included from Core:** Premier Success comes with Core, Advanced and Max, so expert guidance isn't a separate purchase.
 
-Here are some cons:
+### Cons
 
-- Quotes and a forecast cost four times as much as Starter
-- You only get 5 flows on Pro Suite, and the API is extra
-- AI on your calls and deal scoring start at $195
-- Everything from Pro Suite up is billed yearly
+- **A steep step to quotes and forecasting:** Pro Suite costs four times as much as Starter, with no edition in between.
+- **Pro Suite has tight limits:** It allows 5 flows for the company, and API access costs $25 more a user.
+- **Deal scoring starts at $195:** Teams that want scores and coaching insights from calls need Core.
+- **Yearly billing from Pro Suite up:** You pay for a full year of seats, so a change in team size can be costly.
 
-Overall, Starter Suite is a good deal. After that, it only makes sense if you're really going to use what you're paying for.
+Overall, Starter Suite is good value for a small team. The higher editions are worth their price when you'll use the features that set them apart, such as custom records on Pro Suite or approvals and scoring on Core. If you'd be upgrading for one feature alone, compare other CRMs first.
 
 ## How does Salesforce compare with other CRMs?
 
-Here's what a team of 5 pays a month. In this chart, Salesforce is both the cheapest and the most expensive:
+This chart shows what a team of 5 pays a month. Depending on the edition, Salesforce is both the cheapest and the most expensive option on it:
 
 ![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Email $195, Multichannel $395 and Pro $695](compare.svg "A team of 5 users, billed yearly")
 
-- **HubSpot** is good if you want sales and marketing together. [Sales Hub Professional is $90 to $100 per seat a month](https://www.hubspot.com/pricing/sales), plus a one-time $1,500 onboarding fee. Starter starts at $20
-- **Attio** is good if you want to design your own setup. [Pro is $100 a month](https://attio.com/pricing) with the first seat, then $79 per seat, billed yearly
-- **Omniscient** is good if you want help finding customers. It's [$39 on Email, $79 on Multichannel, and $139 on Pro](/pricing/) per seat a month, billed yearly. Enterprise has a custom price
+The HubSpot bar uses its $90 rate. At $100 a seat, five people would pay $500 a month.
 
-We've also got a full [Salesforce review](/blog/salesforce-review/), and a list of [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) if you want something lighter.
+- **HubSpot** suits companies that want sales and marketing on one database. [Sales Hub Professional is $90 to $100 per seat a month](https://www.hubspot.com/pricing/sales), depending on how you pay, plus a one-time $1,500 onboarding fee. Starter begins at $20
+- **Attio** suits teams that want to design their own setup without an admin. [Pro is $100 a month](https://attio.com/pricing) with the first seat, then $79 per seat, billed yearly
+- **Omniscient** suits B2B teams that want help finding customers. It's [$39 on Email, $79 on Multichannel, and $139 on Pro](/pricing/) per seat a month, billed yearly. Enterprise has a custom price
+
+For a closer look at the product itself, read the [Salesforce review](/blog/salesforce-review/). There's also a list of [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) if you'd like something lighter.
 
 ### Salesforce or Omniscient?
 
-If you're a big company with territories, commissions, and a process nobody else has, stick with Salesforce. We're a newer product, and you can't shape Omniscient that far. We also don't have a phone dialer or bulk marketing email.
+Salesforce is the better choice for a larger company with territories, commission plans or a process that needs heavy customization. Omniscient can't be shaped that far. It also has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record.
 
-But if you're a small B2B team and you mostly want more customers, I'd go with Omniscient. You describe who you want to sell to, and our AI agent Otto builds a list with work emails.
+[Omniscient](/) is a better match for a small B2B team whose main goal is more customers. You describe who you want to sell to, and its AI agent, Otto, builds a list of people with work emails. The same CRM then handles the outreach and the deals.
 
 Here are Omniscient's main features:
 
@@ -286,15 +295,15 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-There's also a Chrome extension on every plan. It saves people from LinkedIn, looks up their work email, and gives them a fit score based on who you sell to.
+When you save someone from LinkedIn with the Chrome extension, it looks up their work email and gives them a fit score based on who you sell to. That helps you decide who to contact first:
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "Who to write to first, and why")
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score with the reasons behind it")
 
-On Pro, Otto also suggests changes to your deals after a call, like a new close date or next step. You can see them on the right here:
+On Pro, Otto also suggests changes to a deal after a call, such as a new close date or next step. The deal's fields are on the right of this page, beside the full history:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
 
-Everything customers say goes into [Omniscience](/product/omniscience/), a memory your whole team shares. So you can see what someone was promised, in their own words:
+Your team's emails, meetings and calls are kept in [Omniscience](/product/omniscience/), a memory everyone shares. Anyone taking over an account can see what the customer was promised, in the customer's own words:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
@@ -302,47 +311,47 @@ Everything customers say goes into [Omniscience](/product/omniscience/), a memor
 
 It depends on what you need. For eight people, billed yearly, Omniscient is $312 a month on Email, $632 on Multichannel, or $1,112 on Pro.
 
-- **Just a CRM:** Salesforce wins. Starter Suite is $200
-- **A forecast:** Salesforce wins again. Pro Suite is $800
-- **AI on your calls:** Omniscient Pro costs $448 a month less than Salesforce Core
-- **Finding leads and emailing them:** that's Omniscient Email, with 750 verified contacts a month for each seat
+- **A basic CRM:** Salesforce costs less, at $200 a month on Starter Suite. That includes summaries of your video calls.
+- **A forecast:** Salesforce costs less here too. Pro Suite is $800 a month.
+- **A forecast with deal reviews and insights from calls:** Omniscient Pro costs $448 a month less than Salesforce Core.
+- **Finding leads and emailing them:** Omniscient Email covers both, with 750 verified contacts a month for each seat.
 
-There are no AI credits to keep track of on [Omniscient's plans](/pricing/). If you'd rather pay monthly, Email is $47, Multichannel is $95, and Pro is $167.
+If you'd rather pay monthly on [Omniscient's plans](/pricing/), Email is $47 per seat, Multichannel is $95, and Pro is $167.
 
-If you already use Salesforce, you can [import your data](/integrations/) and look around. It's read-only, so nothing in your Salesforce changes:
+Teams that already use Salesforce can [import their data](/integrations/) to compare the two side by side. The import only reads from Salesforce:
 
-![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "One click to connect Salesforce")
+![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "Connecting Salesforce for an import")
 
-You get 14 days of Pro for free, with no card.
+The free trial includes everything in Pro for 14 days, and you don't need a card.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-pricing&start=crm)**
 
 ## Which Salesforce edition should you pick?
 
-- **Free Suite** if you just want to look around
-- **Starter Suite** if you're a small team. Pay monthly
-- **Pro Suite** if you need quotes and a forecast
-- **Core** if you'll really use deal scoring and call insights
-- **Advanced** if you have strict security rules
-- **Max** if you have a big sales team and want the AI agents included
+- **Free Suite** if you're one or two people and want to learn the system
+- **Starter Suite** if you're a small team with a standard sales process, ideally with monthly billing at first
+- **Pro Suite** if you need quotes, a forecast or custom records
+- **Core** if your managers will use deal scoring and call insights, or you need approvals and territories
+- **Advanced** if you have strict security or backup requirements
+- **Max** if you have a large sales team and want the AI agents included
 
-And if you'd rather spend that money on finding customers, give [Omniscient](/) a try. [Lead finding](/product/find-leads/) comes with every seat, and Pro adds [skills](/product/skills/) for each sales job.
+If finding customers is the bigger need, compare the cost with [Omniscient](/). [Lead finding](/product/find-leads/) comes with every seat, and Pro adds [skills](/product/skills/) for common sales jobs, such as preparing for a meeting.
 
-Either way, look at the yearly total before you sign anything.
+Before you sign, write down the yearly total with every add-on, the API access and any setup help included. With that one number in hand, you'll be able to compare your options fairly and choose with confidence.
 
 ```faq
 Q: How much is Salesforce per user per month?
 A: Free Suite is $0 and Starter Suite is $25, billed monthly or yearly. Pro Suite is $100, Core is $195, Advanced is $395, and Max is $550, all billed yearly. So a team of 5 pays $125 a month on Starter Suite, $500 on Pro Suite, or $975 on Core.
 Q: Can a small business use Salesforce for free?
-A: Yes. Free Suite is $0 and tracks leads, accounts, contacts, and deals. The mobile app isn't included, though. That starts on Starter Suite at $25 per user a month. You can also try a paid edition free for 30 days.
+A: Yes, for up to two users. Free Suite is $0 and tracks leads, accounts, contacts and deals. The mobile app starts on Starter Suite, at $25 per user a month. You can also try a paid edition free for 30 days.
 Q: How much do Salesforce Flex Credits cost?
 A: Extra credits are $500 per 100,000. A standard action uses 20, so that's about $0.10 each. Core comes with 500,000 per org, Advanced with 1 million, and Max with 2.75 million a year.
 Q: Does Salesforce still sell Enterprise and Unlimited?
-A: Not with those names. Enterprise is now Core at $195 per user a month, Unlimited is now Advanced at $395, and Agentforce 1 is now Max at $550, all billed yearly.
-Q: Which CRM includes AI in the price without credits?
-A: Omniscient does. It's ours, so I'm biased, but there are no AI credits to track. Finding leads and writing emails is on every plan, from $39 a seat a month billed yearly, and Pro adds call notes and deal updates. If you need deep customization or territory planning, Salesforce is the better pick.
+A: They're sold under new names. Enterprise is now Core at $195 per user a month, Unlimited is now Advanced at $395, and Agentforce 1 is now Max at $550, all billed yearly.
+Q: What's a good alternative to Salesforce for a small B2B team?
+A: Omniscient is worth comparing if you want to find new customers from the same tool. Finding leads and sending outreach emails is on every plan, from $39 a seat a month billed yearly, and Pro adds call notes and deal updates. If you need deep customization or territory planning, Salesforce is the better choice.
 ```
 
 ```cta
-Rather spend your budget on finding customers? Try Omniscient free for 14 days.
+Find new customers and run your pipeline in one CRM. Try Omniscient free for 14 days.
 ```

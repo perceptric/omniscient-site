@@ -5,7 +5,7 @@ target_keyword: "hubspot mcp"
 meta_description: "What HubSpot MCP does in Claude, ChatGPT, Gemini and Copilot, how to approve and set it up, its limits, prompts to copy and four CRM alternatives with MCP."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "What HubSpot's MCP server can read and change in each AI app, how a Super Admin sets it up, where it stops, and four alternatives."
 ---
 
@@ -13,10 +13,10 @@ summary: "What HubSpot's MCP server can read and change in each AI app, how a Su
 
 HubSpot MCP lets AI apps read and update your HubSpot data. You use it through a ready-made connector for Claude, ChatGPT or Gemini, an agent for Microsoft Copilot, or by connecting another AI app to HubSpot's MCP server. It's included in every HubSpot plan.
 
-The connectors don't all do the same things, though. Gemini can only read. Claude and ChatGPT can change records, but only 10 at a time. None of them can delete. In this guide, we cover what each one does, how to set it up, eight prompts for HubSpot data and four alternatives if HubSpot isn't the right CRM for you.
+The connectors differ in what they can do. Gemini can only read, while Claude, ChatGPT and Copilot can also change up to 10 records at a time. None of them can delete. This guide shows you what each one covers, how to set it up and eight prompts to try. It also reviews four alternatives, in case HubSpot isn't the right CRM for you.
 
 ```callout
-Everything about HubSpot here comes from its own help center and website, read on December 27, 2026.
+The HubSpot details in this guide come from its own help center and website, read on December 27, 2026.
 ```
 
 ## What is HubSpot MCP?
@@ -25,11 +25,11 @@ Everything about HubSpot here comes from its own help center and website, read o
 
 HubSpot runs the server, so there's nothing to host. It also powers HubSpot's own connectors. When you ask Claude about a deal, Claude calls the server, the server checks your HubSpot permissions, and the record comes back.
 
-Most people only need a connector. The server itself is for teams that build their own agents or use an AI app without a HubSpot connector. HubSpot explains that part in its developer documentation.
+If you use one of those AI apps, the connector is all you need. Connecting to the server directly is for teams that build their own agents, or that use an AI app without a HubSpot connector. HubSpot explains that part in its developer documentation.
 
 ## What can HubSpot MCP do in each AI app?
 
-This is the biggest source of confusion, so check your AI app first:
+What you can do depends on the AI app you use, so check yours first:
 
 | | Claude | ChatGPT | Gemini | Copilot |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ This is the biggest source of confusion, so check your AI app first:
 | Delete | No | No | No | No |
 | Who approves it | HubSpot Super Admin | HubSpot Super Admin | Google Workspace admin | Microsoft 365 admin, then HubSpot admin |
 
-Claude and ChatGPT go furthest. In Claude, the connector covers:
+Claude, ChatGPT and Copilot can all read, create and update. As an example of the range, the connector for Claude covers:
 
 - **Sales:** contacts, companies, deals, tasks and notes, with the history of emails, calls and meetings.
 - **Service:** tickets and conversations from the inbox and help desk.
@@ -49,7 +49,7 @@ It also draws charts from your data in the chat, which is useful before a meetin
 
 ### The HubSpot Sales Plugin for Claude
 
-HubSpot offers a [plugin for Claude](https://www.hubspot.com/claude) with ready-made skills on top of the connector. They cover the jobs a rep repeats each day: a brief before a call, a morning summary, a follow-up draft, a debrief after a call and a check for stalled deals. If you're new to this, start with the plugin. You get useful results before you've learned to write prompts.
+HubSpot offers a [plugin for Claude](https://www.hubspot.com/claude) with ready-made skills on top of the connector. They cover the jobs a rep repeats each day: a brief before a call, a morning summary, a follow-up draft, a debrief after a call and a check for stalled deals. If you're new to this, start with the plugin, because you'll get useful results without having to write your own prompts.
 
 ## How to set up HubSpot MCP
 
@@ -61,7 +61,7 @@ There are two parts. A Super Admin approves the connector once, and then each pe
 
 Super Admins and people with App Marketplace access can connect without approval. For everyone else, a Super Admin approves the connector first. During approval, they choose which data it may use and who may install it.
 
-Think about two choices here. Conversations from the inbox may contain private messages, and access to them depends on a permission only Super Admins have. If your account stores Sensitive Data, the connector can be given read-only access to it, but only if a Super Admin turns that on.
+Two choices deserve some thought. Conversations from the inbox may contain private messages, and access to them depends on a permission only Super Admins have. If your account stores Sensitive Data, the connector can be given read-only access to it, but only if a Super Admin turns that on.
 
 ### 2. Connect it to Claude
 
@@ -85,13 +85,13 @@ Ask for something you can check: "Show me my active deals by name, amount and st
 
 ## 8 prompts for HubSpot MCP
 
-These use things HubSpot stores that many CRMs don't. Change the words in brackets:
+These prompts make use of HubSpot's marketing, sales and support data together. Replace the words in brackets with your own:
 
 1. "How long did contacts spend in each lifecycle stage last quarter? Show it as a chart."
 2. "Which campaign brought in the most revenue last month?"
 3. "Which marketing email subject lines got the most clicks last month?"
 4. "Give me the full conversation history with [contact] across email, chat and calls. What are they waiting for?"
-5. "List the open tickets for [company]. Is there anything I should know before I call them about renewal?"
+5. "List the open tickets for [company]. What needs to be settled before our call about the renewal?"
 6. "Create a follow-up task for each contact who opened my email this week. Show me the list first."
 7. "Move [deal] to [stage] and add a note with the reason: [reason]."
 8. "What are the most common questions in our help desk this month?"
@@ -100,8 +100,8 @@ Prompt 5 shows where HubSpot is strong. Sales and support share a database, so a
 
 ## What are the limits of HubSpot MCP?
 
-- **Ten records at a time.** A bulk change to 300 contacts would take 30 rounds. Use an import or a workflow in HubSpot instead.
-- **No deleting.** You also can't ask it to remove a phone number from a contact.
+- **Ten records at a time.** A bulk change to 300 contacts would take 30 rounds, so an import or a workflow in HubSpot is faster.
+- **No deleting.** This includes single details, such as a phone number on a contact.
 - **One HubSpot account at a time.** An agency with several clients has to disconnect and reconnect to switch.
 - **Some saved reports don't open.** If a report uses data with property-level permissions, you'll see an error. HubSpot calls this a known limitation, so open the report in HubSpot.
 - **Some report types can't be created.** Web analytics, attribution and journey reports aren't supported.
@@ -121,7 +121,7 @@ HubSpot itself may collect short summaries of what was asked and whether it work
 
 ## Best alternatives to HubSpot MCP
 
-HubSpot's server is a good reason to stay if you already use HubSpot for marketing. If you mainly need a sales CRM, these four also have an official MCP server:
+If you already use HubSpot for marketing, its server is a good reason to stay. If you mainly need a sales CRM, these four also have an official MCP server:
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -133,13 +133,11 @@ Close | close.com | A CRM with calling built in | [$9 a month for one user, bill
 
 ### 1. Omniscient
 
-[Omniscient](/) finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) is on every plan and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
+[Omniscient](/) is an agentic CRM for B2B teams. It finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) is on every plan and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
 
-The bigger difference is what the AI can read. Omniscient saves each email and meeting on the right record and keeps the customer's words behind each fact:
+It saves each email and meeting on the right record and keeps the customer's words behind each fact, so an AI app can quote what a customer said:
 
 ![The Lumen Health record in Omniscient with a brief and three facts ringed, each with the customer's own words behind it](/assets/blog/product/company-record.webp "Facts with the sentence they came from")
-
-It has no bulk marketing email, no landing pages and no help desk. If those run your business, stay with HubSpot. If you do want to move, Omniscient has an import from HubSpot.
 
 The Chrome extension shows the same history in your browser. Open a company's website or LinkedIn page, and its record appears beside it.
 
@@ -157,25 +155,78 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+**Pros**
+
+- **MCP on the lowest plan:** The server is included from $39 per seat a month, billed yearly.
+- **Leads and outreach included:** You can find buyers and email them without adding another tool.
+- **Import from HubSpot:** You can bring your existing records with you.
+
+**Cons**
+
+- **No marketing or support tools:** It has no bulk marketing email, no landing pages and no help desk, so it can't replace all of HubSpot.
+- **Call notes start on Pro:** That plan is $139 per seat a month, billed yearly.
+- **No free plan:** There's a 14-day trial, while HubSpot lets two people use its CRM for free.
+
+Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. For five people, seats cost $195 a month on Email or $695 on Pro, billed yearly.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-mcp&start=crm
 ```
 
 ### 2. Attio
 
-Attio lets you design your own records, and its server works with them. It's on every plan and in the directories of Claude and ChatGPT. On the Ultra plan, an AI app can query your data with SQL. It has fewer marketing tools than HubSpot. Our [Attio vs HubSpot](/blog/attio-vs-hubspot/) comparison goes through the details.
+Attio is a CRM you can shape around your own business. It builds contact and company records from your email and calendar, and from the Pro plan you can add record types of your own, such as projects or partners. Its MCP server works with those records too, and it's listed in the directories of Claude and ChatGPT.
+
+**Pros**
+
+- **MCP on the free plan:** Up to three people can connect an AI app without paying for the CRM.
+- **Flexible records:** The AI app reads the same custom records your team sees.
+- **SQL access on Ultra:** An AI app can query your data directly, which helps with detailed reports.
+
+**Cons**
+
+- **Fewer marketing tools than HubSpot:** You'd need a separate product for landing pages and campaigns.
+- **Custom objects start on Pro:** That's $100 a month with one seat, then $79 per extra seat, billed yearly.
+
+Attio suits teams whose data doesn't fit the usual contacts, companies and deals. Five people pay $180 a month on Plus or $416 on Pro, billed yearly. Our [Attio vs HubSpot](/blog/attio-vs-hubspot/) comparison goes through the details.
 
 ### 3. Pipedrive
 
-Pipedrive's server is on every plan, with a token limit that depends on the plan. Actions are saved in its change log, and it has ready-made Skills for sales tasks. Choose it if your team wants a simple pipeline and little else.
+Pipedrive is a sales CRM built around a visual pipeline, where you drag deals from one stage to the next. Its MCP server lets an AI app read and update those deals, and it comes with ready-made Skills for sales tasks.
+
+**Pros**
+
+- **MCP on every plan:** You don't need an upgrade to connect an AI app.
+- **A record of AI changes:** Actions are saved in the change log, so you can check them later.
+- **No limit on contacts:** Your list can grow without a contact fee.
+
+**Cons**
+
+- **Token limits by plan:** How much you can use the server depends on your plan, so check the limit if your whole team will use it.
+- **Email sync starts on Growth:** On Lite, the AI app won't find emails unless someone logs them by hand.
+
+It's a good choice if your team wants a clear pipeline and doesn't need marketing or support in the same system. What five people pay depends on the plan, so compare the current prices on [Pipedrive's pricing page](https://www.pipedrive.com/en/pricing).
 
 ### 4. Close
 
-Close asks you to pick read, write safe or write destructive when you connect. That gives you more control at sign-in than most CRMs, but the highest level does allow deleting. It fits teams that spend their day on the phone.
+Close is a CRM for teams that sell by phone, with calling and texting built in. When you connect its MCP server, you choose one of three access levels: read, write safe or write destructive. That lets you decide how much the AI app may do before it sees any data.
+
+**Pros**
+
+- **Clear access levels:** You can allow updates while still blocking the most serious changes.
+- **Calling on every plan:** You don't need a separate phone system.
+- **MCP on every plan:** That includes Solo, at $9 a month for one user, billed yearly.
+
+**Cons**
+
+- **The highest level allows deleting:** HubSpot's connectors don't, so choose write safe unless you need more.
+- **Calls and texts cost extra:** They're billed on top of every plan.
+
+Choose Close if your reps spend most of the day on calls. Teams that mostly email have less reason to. Five people pay $175 a month on Essentials, billed yearly, plus usage.
 
 ## Should you use HubSpot MCP?
 
-If your data is in HubSpot, yes. It's included, it follows your permissions and it leaves a clear log. Start with one rep and one manager, keep approval on for changes, and see which questions they ask twice. Those are the ones to teach the rest of the team.
+If your data is already in HubSpot, it's well worth trying. It's included in your plan, it follows your permissions and it leaves a clear log. Start with one rep and one manager, and keep approval on for changes. After a couple of weeks, share the prompts they use most often with the rest of the team.
 
 ```graphic
 kind: rows
@@ -186,18 +237,18 @@ You mainly need leads and outreach | [= Compare] | Omniscient has both in the CR
 Your reps call all day | [= Compare] | Close has calling built in
 ```
 
-If you keep asking questions HubSpot can't answer because nobody logged the call, the connector isn't the problem. You'll get more from a CRM that records conversations on its own. For more options, see our [HubSpot alternatives](/blog/hubspot-crm-alternatives/) and [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/).
+Remember that the connector can only find what's in HubSpot. If answers are often incomplete, check whether calls and emails are being logged before you look at other tools. When you're ready to compare, see our [HubSpot alternatives](/blog/hubspot-crm-alternatives/) and [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/). Whichever you choose, try one prompt before your next meeting and see how much preparation it saves you.
 
 ```faq
 Q: Does HubSpot have an MCP server?
-A: Yes. HubSpot runs an MCP server that also powers its connectors for AI apps. Most people use the ready-made connectors for Claude, ChatGPT and Gemini, or the agent for Copilot.
+A: Yes. HubSpot runs an MCP server that also powers its connectors for AI apps. You can use the ready-made connectors for Claude, ChatGPT and Gemini, or the agent for Copilot.
 Q: Is HubSpot MCP free?
 A: The connectors are available on every HubSpot plan, including the free one. You may need a paid plan for the AI app. HubSpot's guide asks for a paid Claude plan, for example.
 Q: Can Claude update HubSpot?
 A: Yes. Claude can create and update records and log notes and tasks, up to 10 records at a time. Set Write tools to Needs Approval, so you see each change before it's saved.
 Q: Can HubSpot MCP delete contacts?
 A: No. HubSpot's connectors don't support deleting, and they can't clear a single field either.
-Q: Can I connect several HubSpot accounts?
+Q: Can you connect several HubSpot accounts?
 A: Not at the same time. One AI account connects to one HubSpot account. To switch, disconnect and connect the other one.
 ```
 

@@ -16,6 +16,7 @@
     {"id": "limits", "claim": "Too many ignored invitations can pause sending, most often for about one week; 30,000 connection maximum", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"},
     {"id": "accept", "claim": "LinkedIn recommends accepting people you know; the sender isn't told when you ignore", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a540852"},
     {"id": "posting", "claim": "Twice a week, up to five times more profile views on average", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a7134086"},
-    {"id": "example", "claim": "Dee, a lighting designer; 412 connections, 390 not spoken to, sixty percent, eleven people, a group of 90,000; 15 minutes a week (5+5+3+2); ten weeks gives ten messages, twenty comments, ten people", "status": "example", "evidence": "Sample person and plan"}
+    {"id": "omniscient", "claim": "Emails and meetings on each person's record; Chrome extension saves people from LinkedIn on every plan; from $39 per seat a month billed yearly; 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"},
+    {"id": "example", "claim": "Dee, a lighting designer who knows four people in Dublin; eleven people from past projects, a group of 90,000; 15 minutes a week (5+5+3+2); ten weeks gives ten messages, twenty comments, ten people", "status": "example", "evidence": "Sample person and plan"}
   ]
 }

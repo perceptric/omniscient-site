@@ -129,12 +129,6 @@
       "evidence": "Arithmetic"
     },
     {
-      "id": "example",
-      "claim": "Translation agency with three reps, 600 prospects, 40 a day per mailbox; 60 hospitals; 80 careful emails; 5,000 cold emails; farm of 25; eleven answers; thirty or twenty reps; half speed 20 a day; two or three weeks; the $300 tool",
-      "status": "example",
-      "evidence": "Sample workload and advice"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -145,6 +139,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "example-team",
+      "claim": "Translation agency with three reps, 600 prospects, 40 a day per mailbox; 60 hospitals; 80 careful emails; twenty reps; half speed 20 a day; two or three weeks; ten sending addresses",
+      "status": "example",
+      "evidence": "Sample workload and advice"
+    },
+    {
+      "id": "mailshake-1230",
+      "claim": "Mailshake: unlimited uploaded contacts on every plan; extra mailbox $12; Sales Engagement $99 with 10 addresses, power dialer and unlimited users; payment collected up front",
+      "status": "supported",
+      "evidence": "https://mailshake.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "lemlist-1230",
+      "claim": "lemlist: warm-up and deliverability hub, email and phone finder, CRM integrations and API on Email; LinkedIn, SMS and calls on Multichannel; dialers and WhatsApp are add-ons",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "instantly-more",
+      "claim": "Instantly: mailbox rotation, A/Z testing, AI Sales Agent, built-in CRM from Hypergrowth, 450M+ leads by credits",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing and https://instantly.ai/ (docs/blog-claims/best-cold-email-software.json)"
+    },
+    {
+      "id": "salesforge-more",
+      "claim": "Salesforge: AI writing in many languages, CRM connections with HubSpot, Salesforce, Attio and Pipedrive, no dialer on the plan cards",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/ (docs/blog-claims/best-cold-email-software.json and lemlist-alternatives.json, read December 2026)"
+    },
+    {
+      "id": "mixmax-more",
+      "claim": "Mixmax: polls, meeting times, tracking, templates, AI writing, Salesforce and HubSpot sync; pricing page refers only to Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (docs/blog-claims/best-cold-email-software.json)"
+    },
+    {
+      "id": "features",
+      "claim": "Apollo, Close and HubSpot feature lists. Close Call Assistant is $50 a month plus $0.02 a minute; Apollo yearly plans are paid upfront for 12 months; HubSpot Professional $90 to $100",
+      "status": "supported",
+      "evidence": "docs/blog-features.md, docs/blog-tool-facts.md and docs/blog-prices.md, with https://www.apollo.io/pricing, https://www.close.com/pricing and https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "li-email",
+      "claim": "Omniscient: LinkedIn on Email is $25 a month per account",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "outreach-more",
+      "claim": "Outreach: dialer and Research Agent on Essentials, Core, Plus and Pro; Personalization Agent on all but Essentials; Meeting Prep Agent and live content cards on all but Core; forecasting on Pro; AI credits per plan; price by quote",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read December 30, 2026; outreach.io redirects there)"
+    },
+    {
+      "id": "math-more",
+      "claim": "$96 - $61 = $35; $69 - $61 = $8; Mixmax 3 x $29 = $87 and 3 x $89 = $267; $327 / $69 is more than four times; HubSpot 3 x $90 = $270 to 3 x $100 = $300",
+      "status": "math",
+      "evidence": "Sums of the prices above"
     }
   ]
 }

@@ -5,207 +5,205 @@ target_keyword: "linkedin content strategy"
 meta_description: "What to post on LinkedIn when you're busy and not a writer: where ideas come from, four post shapes to copy, a four-week calendar and the numbers worth reading."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Turn the questions customers already ask you into two LinkedIn posts a week, with four shapes to copy and a month planned out."
 ---
 
 # LinkedIn Content Strategy: What to Post and How Often (2027)
 
-The box says "Start a post". The cursor blinks. You've been in your trade for nineteen years, and right now you can't think of one single thing you know.
+If you explain things to customers all day, you already have plenty to post on LinkedIn. The answers you give on the phone are useful to other buyers too, and writing them down takes less time than inventing topics.
 
-Then the phone rings. A customer asks why his container of garden chairs has been stuck at the port for six days, and you talk for eleven minutes without a break, with two examples and a joke.
-
-**That was the post.** You just gave it to one person.
-
-This is really the whole idea. You don't need to be interesting on demand. You need a way to catch what you already say all day, and put it where more people can hear it.
+This guide shows you how to collect those answers and turn them into two posts a week. You'll get four kinds of post to copy, advice on formats, a calendar for the first month and a simple way to tell which posts bring in customers.
 
 **A simple LinkedIn content strategy: write down the questions customers ask you, answer one per post, and publish twice a week in a mix of short text, a photo or a document. LinkedIn says members who post twice a week see up to five times more profile views on average. Judge posts by who read and answered them, more than by likes.**
 
-Our example is Femi. He's a customs broker, which means he gets other people's goods through the border without a fine. His customers are importers with five to fifty employees. He has no marketing team, no ring light and about ninety minutes a week.
+The examples come from Femi, a customs broker who helps importers with five to fifty employees bring goods across the border. He has no marketing team and about ninety minutes a week for LinkedIn.
 
-## Where the ideas come from
+## Where to find ideas
 
-Keep one note on your phone. Call it "Posts". For a week, add a line each time one of these happens:
+Keep one note on your phone for post ideas. For a week, add a line whenever one of these happens:
 
-- A customer asks a question. Write it in **their words**.
-- You say "people always get this wrong".
-- Something went badly, and you'd do it differently now.
-- You disagree with something your trade believes.
-- You explained something with your hands.
+- **A customer asks a question.** Write it in their words, because other buyers will recognize it.
+- **You correct a common misunderstanding.** If one person had it wrong, others probably do too.
+- **Something goes wrong,** and you'd handle it differently next time.
+- **You disagree with a common belief** in your industry.
+- **You explain something step by step.** That can become a checklist or a short video.
 
-After one ordinary week, Femi's note says:
+After one week, Femi's note might look like this:
 
 ```
-"why is my container stuck, nobody tells me anything"
-wrong code on candles. Third time this month
-"can I just put the value lower?" (NO)
-guy paid storage for 9 days because of one missing signature
-everyone says get a cheaper forwarder. Cheap one cost her more
-"what's an EORI and do I need one"
+"Why is my container stuck?"
+Wrong product code on candles, third time this month
+"Can we just put the value lower?"
+Customer paid 9 days of storage because of one missing signature
+Cheapest forwarder ended up costing more
+"What's an EORI and do we need one?"
 ```
 
-That's six lines, so three weeks of posts, and he did nothing but listen. "Can I just put the value lower?" is going to do very well.
+That's six ideas, which is enough for three weeks of posts.
 
-## Four post shapes to copy
+## Four kinds of post to copy
 
-Most good posts are one of these. Rotate them, so you're not telling a sad story every Tuesday.
+Most useful business posts fit one of these shapes. Rotating them keeps your posts varied and shows you what your readers prefer.
 
-### 1. The question, answered
+### 1. A question and its answer
 
-Start with the question exactly as the customer said it. Then answer it like you would on the phone.
+Begin with the question as the customer asked it. Then answer it the way you would on the phone.
 
-> "Can I just put the value a bit lower?"
+> "Can we just put the value a bit lower?"
 >
-> I get asked this about twice a month, usually in a quiet voice.
+> Customers ask me this about twice a month, usually because the duty is higher than they expected.
 >
-> No. If customs asks for proof of payment, and they do ask, the number has to match your bank statement. Then you're paying the duty anyway, plus a penalty, and your next few shipments get opened.
+> The answer is no. If customs asks for proof of payment, the number has to match your bank statement. If it doesn't, you pay the duty plus a penalty, and your next shipments may be checked more closely.
 >
-> If the duty hurts, check the product code first. That's where people overpay without knowing it.
+> If the duty seems high, check the product code first. That's where people sometimes overpay without knowing it.
 
-### 2. The mistake that cost something
+### 2. A mistake and what it cost
 
-One real thing that went wrong, what it cost, and how to avoid it. Leave the customer's name out, and ask them before you post even so.
+Describe one thing that went wrong, what it cost and how to avoid it. Leave out the customer's name, and ask for their permission before you post.
 
-> Nine days of storage. One missing signature.
+> Nine days of storage, because of one missing signature.
 >
-> The goods were fine. The paperwork was fine. The form that let me act for the importer was sitting unsigned in someone's spam folder.
+> The goods and the invoices were in order. The form that let me act for the importer was still unsigned, because the email had gone to a spam folder.
 >
-> If you import, search your inbox for the name of your broker right now. I'll wait.
+> If you import, search your inbox and your spam folder for your broker's name today. It only takes a minute.
 
-### 3. The checklist
+### 3. A checklist
 
-Three to seven points people will want to keep. This is the shape that suits a document, which readers can swipe through page by page.
+List three to seven points people will want to keep. This suits a document, which readers can swipe through page by page.
 
-> Before your first container leaves the factory, have these five things...
+> Before your first container leaves the factory, have these five things ready...
 
-### 4. The opinion
+### 4. An opinion
 
-Something you believe that part of your trade doesn't. Say it plainly and give your reason.
+Share something you believe that others in your field may see differently, and give your reason.
 
-> The cheapest freight quote is often the dearest one. Ask what happens on day six at the port, and watch who goes quiet.
+> The cheapest freight quote can turn out to be the most expensive one. Before you choose, ask what you'll pay if the container is still at the port on day six.
 
-Opinions get the most comments and need the most care. Argue with an idea. Leave the people alone.
+Opinions tend to start discussions, so keep them about the idea and stay respectful of the people who disagree.
 
 ## Which format to use
 
-LinkedIn lets you post text, images, video, documents, polls, articles and more. You need two or three.
+LinkedIn supports text, images, video, documents, polls, articles and more. Two or three of them are enough to start with.
 
 ![Which LinkedIn format fits which idea, and how long each takes Femi](/assets/blog/linkedin-content-strategy/formats.svg)
 
-- **Text** is where everyone should start. You get up to 3,000 characters, and I'd use about a third of that.
-- **A photo** of something real. A pallet with the wrong label beats any stock picture of a handshake.
-- **A document** for checklists. One point on each page, in big letters.
-- **Video** when showing is quicker than telling. Film it on your phone, by a window, in one go. LinkedIn says video on company Pages gets five times the engagement, so it's worth being uncomfortable once a month.
-- **A poll** if you're truly curious. Keep it rare, or you'll look as if you've run out of things to say.
-- **An article** for the long explanation you're tired of repeating. You can set how it shows up on search engines, and send people the link for years.
+- **Text** is the easiest place to begin. You can use up to 3,000 characters, and about a third of that is often enough.
+- **Photos** work well for something you can point at, such as a pallet with the wrong label. A real picture from your work tells readers more than a stock image.
+- **Documents** suit checklists. Put one point on each page in large letters, since many people read on a phone.
+- **Video** helps when showing is quicker than explaining. You can film it on your phone near a window. LinkedIn says video on company Pages gets five times the engagement, so it's worth trying once a month.
+- **Polls** are useful when you want to know the answer. Use them now and then, so each one gets attention.
+- **Articles** fit longer explanations you give often. You can choose how an article shows up on search engines and send the link to customers when they ask.
 
-## A month, planned
+## A content calendar for the first month
 
-Two posts a week, Tuesday and Thursday. Pick any days you like. The habit matters more than the hour.
+This plan has two posts a week, on Tuesday and Thursday. You can pick other days, because keeping a steady rhythm matters more than the exact time.
 
 ```graphic
 kind: table
 # Femi's four weeks
 Week | Tuesday | Thursday
-1 | [~ Question] "Can I put the value lower?" | [= Photo] The pallet with the wrong label
+1 | [~ Question] "Can we put the value lower?" | [= Photo] The pallet with the wrong label
 2 | [- Mistake] Nine days for one signature | [+ Checklist] Five things before the first container
-3 | [~ Question] "Why is my container stuck?" | [= Opinion] The cheap quote
-4 | [- Mistake] Three candle shipments, one wrong code | [~ Video] How to read a customs letter, two minutes
+3 | [~ Question] "Why is my container stuck?" | [= Opinion] The cheapest quote
+4 | [- Mistake] Three candle shipments, one wrong code | [~ Video] How to read a customs letter, in two minutes
 ```
 
-He writes all of it in two sittings. Forty minutes every other Friday gets four posts drafted. Then he **schedules** them. LinkedIn lets you schedule a post for later from the same window you write it in, so Tuesday's post goes out while he's on the phone.
+Writing in batches saves time. Femi drafts four posts in forty minutes every other Friday, then **schedules** them. LinkedIn lets you schedule a post from the same window you write it in, so it goes out while you're working on something else.
 
-That's twenty minutes a week. The other seventy are for something better than writing.
+That comes to twenty minutes a week for writing. The other seventy minutes are for conversations.
 
-## The half everyone skips: answering
+## Answer comments and join other conversations
 
-If somebody writes a comment, they've walked into your shop. Say something back the same day, and more than "Thanks!".
+When somebody comments, try to reply the same day. A question such as "Was it held for the value or the code?" keeps the conversation going, and other readers with the same problem may join in.
 
-Ask a question in return. "Was it held for the value or the code?" will often start a real conversation, and other readers join in because they had the same problem.
+Then spend about ten minutes on other people's posts. Choose people your customers know, such as importers and freight companies, and add something useful. LinkedIn may show comments to fewer people if they're generic, repeated or look written by AI. Three thoughtful comments will help you more than a long list of short ones.
 
-Then spend ten minutes under other people's posts. Pick importers and freight people, and add something useful. If your comments are generic, repeated or look written by a machine, LinkedIn may show them to fewer people. So write three good ones and stop.
+## Write posts people want to finish
 
-## Write it so people finish it
-
-People decide on the first line whether to read the second. Here are three lines, before and after:
+People often decide from the first line whether to keep reading. These examples show how a specific line gives them a reason to:
 
 | Before | After |
 |---|---|
-| "In today's complex trade landscape, compliance is more important than ever." | "Nine days of storage. One missing signature." |
-| "We are proud to offer end-to-end customs solutions." | "I spend most of my day reading labels on boxes." |
-| "Contact us to learn more!" | "What was yours held for?" |
+| "In today's complex trade landscape, compliance is more important than ever." | "Nine days of storage, because of one missing signature." |
+| "We are proud to offer end-to-end customs solutions." | "Check these two codes before you ship candles." |
+| "Contact us to learn more" | "What was your shipment held for?" |
 
-A few habits that help:
+A few habits make posts easier to read:
 
-- **Cut the first sentence.** The second is usually where it starts.
-- **One idea per post.** If there's an "also", that's Thursday.
-- **Read it aloud.** If you wouldn't say it on the phone, delete it.
-- **Short lines.** Most people read it on a phone, standing up.
+- **Check whether you need the first sentence.** The second one is often a stronger start.
+- **Keep to one idea per post.** If you have a second point, save it for another day.
+- **Read it aloud.** If a phrase sounds stiff, use the words you'd say on the phone.
+- **Use short paragraphs.** They're easier to follow on a small screen.
 
-### What about writing with AI?
+### Can you use AI to write LinkedIn posts?
 
-Use it to tidy up, shorten and check spelling. Don't use it to have the thought.
+AI is useful for shortening a draft, tidying it up and checking spelling. The idea and the details work best when they come from you.
 
-LinkedIn says posts that feel generic or don't have a clear point of view are less likely to be shown widely, and readers can now mark something as "Seems like AI slop". That's the real name of the option. Your best protection is a detail no machine could know, such as the spam folder.
+LinkedIn says that posts that feel generic, or that lack a clear point of view, are less likely to be shown widely. Readers can also mark a post with an option called "Seems like AI slop". A detail from your own work, such as the unsigned form in the spam folder, shows that a person with experience wrote it.
 
-## The numbers worth looking at
+## Which numbers to look at
 
-Open one of your posts and look at its analytics. LinkedIn gives you a lot, and says the figures are estimates. Here's how to read them:
+Open one of your posts to see its analytics. LinkedIn says the figures are estimates, so use them to compare your posts with each other.
 
-| Number | What it means | Worth your time? |
+| Number | What it means | How useful it is |
 |---|---|---|
-| Impressions | How many times the post was shown | A little. One person can count twice |
-| Members reached | How many different people saw it | Better |
-| Viewers' job titles and industries | Who they were | **Yes. Start here** |
-| Comments | Someone had something to say | Yes |
-| Saves and sends | Someone wants it later, or thinks a friend needs it | **Yes. The best sign of a useful post** |
-| Profile viewers from this post | They wanted to know who you are | Yes |
-| Reactions | They were polite | Not much |
+| Impressions | How many times the post was shown | Limited, since one person can count twice |
+| Members reached | How many different people saw it | Better than impressions |
+| Viewers' job titles and industries | Who saw it | **Very useful. Start here** |
+| Comments | People had something to add | Useful |
+| Saves and sends | People want to keep it or share it with someone | **Very useful. A good sign that the post helped** |
+| Profile viewers from this post | People wanted to know who you are | Useful |
+| Reactions | People liked it | Limited |
 
-Now look at two of Femi's posts:
+Compare two of Femi's posts:
 
-| | Office barbecue photo | "Can I put the value lower?" |
+| | Office barbecue photo | "Can we put the value lower?" |
 |---|---|---|
 | Impressions | 3,100 | 1,240 |
 | Reactions | 88 | 19 |
 | Saves and sends | 1 | 34 |
 | Messages from importers | 0 | 3 |
 
-On likes, the barbecue wins by a mile. One of these posts brought in three importers, and it wasn't the sausages.
+The barbecue photo reached more people and got more reactions. The question post brought in three messages from importers, so it did more for the business. That's why it helps to look past the likes.
 
-**What are impressions on LinkedIn, then?** They're the number of times your post was shown. It doesn't tell you if anyone read it, and it goes up when the same person scrolls past twice. Use it to compare your own posts with each other. Don't compare it with a stranger's.
+**What are impressions on LinkedIn?** They're the number of times your post was shown. The number goes up when the same person sees it twice, and it doesn't tell you whether anyone read the post. It's most useful for comparing your own posts.
 
-## After four weeks, change one thing
+## Review your posts after four weeks
 
-Sit down with your eight posts, and ask:
+Look at your eight posts and ask three questions:
 
 1. Which one did the **right people** respond to?
-2. Which shape was it?
-3. What question did they ask underneath?
+2. Which of the four shapes was it?
+3. What did they ask in the comments?
 
-Then do more of the first, and make the third your next post. Drop the shape that did nothing. Don't change the day, the style, the format and the subject at once, or you won't know what helped.
+Do more of the kind that worked, and use the questions from the comments as your next topics. Try to change only one thing at a time, such as the format or the day, so you can tell what made the difference.
 
-Repeat yourself, too. You'll be sick of the value question long before your readers have seen it once. Femi can answer it again in March with a different story, and hardly anybody will notice.
+It's also fine to return to a good topic. Many of your readers won't have seen the first post, and you can use a new example.
 
 ## When a reader becomes a customer
 
-Sooner or later, someone writes "can you look at mine?" That's the moment this stops being content.
+At some point, a reader may ask you to look at their own case. Suggest a call soon, and write down which post brought them to you. After six months, you'll know which topics lead to work.
 
-Move to a call quickly, and write down which post they came from. After six months you'll know which subject brings in work. It's rarely the one with the most likes.
+A spreadsheet is enough if you handle the inquiries yourself. If several people answer them, a CRM makes it easier to share the history. [Omniscient](/) is an agentic CRM for B2B teams: you add the person and note the post, and their emails and call notes are then added to the record. Call notes come with the Pro plan. It doesn't write or schedule LinkedIn posts, so you'd still use LinkedIn itself for that.
 
-Femi can do that in a spreadsheet. If several people are answering inquiries, a CRM is easier, and ours is [Omniscient](/): add the person, note the post, and their emails and calls collect on the record by themselves. It doesn't write or schedule LinkedIn posts. For that, the box with the blinking cursor is all you need.
+![A company record in Omniscient with its people, emails and what's been agreed](/assets/blog/product/company-record.webp "A company record with its people, emails and what's been agreed")
 
-![A company record in Omniscient with its people, emails and what's been agreed](/assets/blog/product/company-record.webp "Once a reader becomes a customer, the emails and calls are worth keeping too")
+## Conclusion
+
+A good LinkedIn plan can be small. Two posts a week, based on questions customers already ask, are enough to learn what your readers find useful.
+
+Start your note today and add the next question a customer asks you. By this time next week, you'll probably have your first few posts. We hope they start some good conversations.
 
 ```faq
-Q: What should I post on LinkedIn?
-A: Answers to the questions your customers ask you, mistakes others can avoid, short checklists and opinions you can back up. Start with a question a customer asked this week, in their words.
+Q: What should you post on LinkedIn?
+A: Post answers to the questions your customers ask, mistakes others can avoid, short checklists and opinions you can explain. Start with a question a customer asked this week, in their words.
 Q: How often should you post on LinkedIn?
-A: Twice a week is a good target. LinkedIn says members who do that see up to five times more profile views on average. Once a week that you keep up is better than five times a week for a fortnight.
+A: Twice a week is a good target. LinkedIn says members who do that see up to five times more profile views on average. If that's too much, choose once a week and keep it steady.
 Q: What's the best time to post on LinkedIn?
-A: LinkedIn's help pages don't name one that I could find. Try two different times for a month each, when your own readers are likely to be at a desk, and keep the one that reaches more of the right people.
+A: The LinkedIn help pages behind this guide don't name one. Try two different times for a month each, when your readers are likely to be at work, and keep the one that reaches more of the right people.
 Q: How long should a LinkedIn post be?
-A: The limit is 3,000 characters. Many good posts need fewer than 1,000. Stop when you've answered the question.
+A: The limit is 3,000 characters. Many good posts need fewer than 1,000, so stop when you've answered the question.
 ```
 
 ```cta

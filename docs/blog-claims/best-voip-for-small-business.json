@@ -1,36 +1,36 @@
 {
-  "evidence_scope": "Product and pricing pages of Quo, Google Voice, RingCentral, Dialpad, Aircall, JustCall, Kixie and Close, read December 27, 2026",
+  "evidence_scope": "Pricing and product pages of Quo, Google Voice, RingCentral, Dialpad, Aircall, JustCall, Kixie, Close and Omniscient, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
       "id": "quo-plans",
-      "claim": "Starter $15 a user billed yearly, Business $23 with AI call summaries and transcripts, Scale $35; one number per user; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
+      "claim": "Starter $15 a user billed yearly, Business $23 with automatic recording, AI call summaries and transcripts, phone menus, ring orders, HubSpot and Salesforce, Scale $35; shared numbers for up to 10 users on Starter; calls and texts to US and Canada; $19.50 one-time texting registration and $1.50 to $3 a month; 7-day trial; Sona AI answers calls, credits for 10 calls included",
       "status": "supported",
-      "evidence": "https://www.quo.com/pricing"
+      "evidence": "https://www.quo.com/pricing (read December 30, 2026)"
     },
     {
       "id": "ringcentral-plans",
-      "claim": "Core $20 a user billed yearly or $30 monthly; Advanced $25 or $35; Ultra $35 or $45; 25 texts a user on Core, 100 on Advanced; on-demand recording on Core",
+      "claim": "Core $20 a user billed yearly or $30 monthly; Advanced $25 or $35; Ultra $35 or $45; 25 texts a user on Core, 100 on Advanced; on-demand recording on Core, automatic from Advanced; fax and CRM integrations from Advanced; multi-level menus on every plan; video for up to 300; unlimited US and Canada calling",
       "status": "supported",
-      "evidence": "https://www.ringcentral.com/pricing/business-phone"
+      "evidence": "https://www.ringcentral.com/pricing/business-phone and https://www.ringcentral.com/office/plansandpricing.html (read December 30, 2026)"
     },
     {
       "id": "dialpad-plans",
-      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "claim": "Connect Standard $15 a user billed yearly with real-time transcripts, summaries and meetings, Pro $25 with CRM integrations and 24/7 support ($10 more); Sell from $39 with call recording and coaching. Recording isn't listed on Connect",
       "status": "supported",
-      "evidence": "https://www.dialpad.com/pricing/"
+      "evidence": "https://www.dialpad.com/pricing/ (read December 30, 2026)"
     },
     {
       "id": "aircall-plans",
-      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer and AI summaries; 3 licenses minimum; extra number $6",
+      "claim": "Essentials $30 a license billed yearly with recordings, AI transcripts, phone menus and basic analytics for up to 6 months; Professional $50 with Power Dialer, monitoring and coaching; 3 licenses minimum; 250+ integrations",
       "status": "supported",
-      "evidence": "https://aircall.io/pricing/"
+      "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
     },
     {
       "id": "justcall-plans",
-      "claim": "$29 a user a month billed yearly (2 users minimum), $49, $89; Business needs 10 users; calls, texts, transcription, WhatsApp",
+      "claim": "Team $29 a user a month billed yearly (2 users minimum), Pro $49, Pro Plus $89; Business needs 10 users; 500 text segments on Team and 1,000 on Pro; unlimited minutes and AI transcription; 100+ integrations; AI Voice Agent and AI Review Assist are add-ons; 14-day trial",
       "status": "supported",
-      "evidence": "https://justcall.io/pricing/"
+      "evidence": "https://justcall.io/pricing/ (read December 30, 2026)"
     },
     {
       "id": "close-plans",
@@ -40,9 +40,9 @@
     },
     {
       "id": "gv",
-      "claim": "Google Voice Starter $10 for up to 10 users, Standard $20 with ring groups and auto attendants, Premier $30; voicemail transcription; calls follow Google Calendar working hours; needs a Workspace plan; 14 countries",
+      "claim": "Google Voice Starter $10 for up to 10 users, Standard $20 with ring groups and auto attendants, Premier $30 with automatic recording; voicemail transcription; unlimited US texting in available markets; desk phone support; calls follow Google Calendar working hours; needs a Workspace plan; 14 countries",
       "status": "supported",
-      "evidence": "https://workspace.google.com/products/voice/"
+      "evidence": "https://workspace.google.com/products/voice/ (read December 30, 2026)"
     },
     {
       "id": "quo3",
@@ -64,15 +64,15 @@
     },
     {
       "id": "kix",
-      "claim": "PowerDialer, voicemail drop, CRM integrations, no prices shown",
+      "claim": "Single-Line PowerDialer or Multi-Line with up to four lines; voicemail drop, recording, SMS, CRM integrations and unlimited US and Canada minutes on every plan; ConnectionBoost local presence and spam prevention; integrations with HubSpot, Salesforce, Pipedrive, Zoho, Copper, monday, Close; 7-day trial, no card; no prices shown",
       "status": "supported",
-      "evidence": "https://www.kixie.com/pricing/"
+      "evidence": "https://www.kixie.com/pricing/ and https://www.kixie.com/ (read December 30, 2026)"
     },
     {
       "id": "jc3",
-      "claim": "Bulk SMS and power dialer on Pro; WhatsApp",
+      "claim": "Bulk SMS and power dialer on Pro; SMS, MMS and WhatsApp from one inbox; local and toll-free numbers in 70+ countries",
       "status": "supported",
-      "evidence": "https://justcall.io/pricing/"
+      "evidence": "https://justcall.io/pricing/ and https://justcall.io/ (read December 30, 2026)"
     },
     {
       "id": "own",
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "Geoff's gutters, the birthday cake, eighty voicemails, ten calls a day, press 1, ten minutes away",
+      "claim": "Eighty voicemails, around ten calls a day, press 1 for bookings, ten minutes away, closed at six and open at eight",
       "status": "example",
       "evidence": "the example business"
     },
@@ -103,6 +103,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "close-extra",
+      "claim": "US and Canada calls from $0.014 a minute out; everyone in an organization shares one plan; free data move; the trial includes calling credits",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Email $39 and Pro $139 a seat a month billed yearly; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
     }
   ]
 }

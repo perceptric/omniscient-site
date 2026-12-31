@@ -124,9 +124,9 @@
     },
     {
       "id": "limit-day",
-      "claim": "The team reaches $100 in the third week",
+      "claim": "The team reaches $100 in the fourth week",
       "status": "math",
-      "evidence": "$6.50 a day of calls and texts after $7.25 of monthly fees: day 15 of 21"
+      "evidence": "$100 / $6.50 a day of calls and texts = 15.4, so working day 16 of 21"
     },
     {
       "id": "steps",

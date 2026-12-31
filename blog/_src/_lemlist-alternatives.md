@@ -5,21 +5,28 @@ target_keyword: "lemlist alternatives"
 meta_description: "Eight lemlist alternatives compared by channel: email, LinkedIn, calls and WhatsApp. See which one covers the steps you use and what two reps would pay a month."
 type: alternatives
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Eight lemlist alternatives, matched to the channels your campaigns really use, with the monthly price for two reps."
 ---
 
 # 8 Best lemlist Alternatives in 2027
 
-Before you compare anything, open your last three lemlist campaigns and count the steps. How many were emails? How many were LinkedIn visits, invites, voice notes, texts, calls?
+The best lemlist alternative for you depends on which channels you use. lemlist covers email, LinkedIn, texts and calls, and its price reflects that. If your campaigns are mostly email, or email and phone, a simpler tool can do the same work for less.
 
-I'd bet on this: one channel does most of the work, one does some, and the rest sounded great in the demo.
+This guide compares eight lemlist alternatives by channel. For each one, you'll get the main features, the pros and cons, and what two reps would pay a month. It's based on each vendor's own pricing and product pages, read in December 2026.
 
-That matters because lemlist prices the difference. According to its [pricing page](https://www.lemlist.com/pricing), the Email plan is $69 a month for everybody together. The Multichannel plan, with LinkedIn, SMS and calls, is $109 for each person. If three quarters of your campaign is email, you're paying the second price for a habit you don't have.
+## Why look for a lemlist alternative?
 
-So this list is sorted by what you'd keep. The facts come from vendors' own pages, read in December 2026. We make Omniscient, which is number 7, and I'll tell you who shouldn't buy it.
+lemlist is a capable outreach tool, with a 650M+ contact database and AI agents that help write messages. The usual reason to compare it is how the two main plans are priced. On its [pricing page](https://www.lemlist.com/pricing), billed monthly:
 
-## Who Does Which Channel
+- **Email:** $69 a month in total, with unlimited users and 50,000 emails
+- **Multichannel:** $109 for each user, adding LinkedIn, SMS and calls
+
+Two reps on Multichannel pay $218 a month. If you're one of them and rarely use the extra channels, moving down to lemlist's own Email plan would save $149 a month without changing tools, so consider that first.
+
+To check, open your last three campaigns and count the steps by type. The channel with the most steps, and the most replies, is the one your next tool has to do well.
+
+## Which channels each tool covers
 
 ```graphic
 kind: table
@@ -37,17 +44,17 @@ Tool | Email | LinkedIn | Calls
 {hubspot.com} HubSpot | [+ Yes] | [~ Task] | [+ Yes]
 ```
 
-"Automated" on LinkedIn isn't a pure win. LinkedIn's help page on [prohibited software](https://www.linkedin.com/help/linkedin/answer/a1341387) says tools that perform actions on its site for you aren't permitted, and that accounts can be restricted. Your account has your name on it and ten years of contacts in it. Weigh that before you put "automated" on your wish list.
+Automated LinkedIn steps save time, and they carry a risk you should know about. LinkedIn's help page on [prohibited software](https://www.linkedin.com/help/linkedin/answer/a1341387) says it doesn't permit tools that perform actions on its site for you, and that it may restrict accounts. That applies to every tool marked "Automated" here. If your LinkedIn network matters a great deal to your work, a tool that gives you the step as a task is the safer option.
 
-## What Two People Would Pay
+## What two reps would pay
 
-Picture a company that sells dental chairs. Two reps, 150 clinics a month. Each clinic gets three emails, one LinkedIn note and, if somebody opens the door, a call. A chair costs as much as a car, so nobody here needs to send 50,000 emails. They need to be remembered by 150 dentists.
+To compare prices fairly, say you sell equipment to dental clinics. Two reps contact 150 new clinics a month, and each clinic gets three emails, one LinkedIn message and a call if they show interest. That's 450 emails a month, so sending limits won't be a problem on any of these tools.
 
-![Monthly price for two reps: Instantly Growth $47, Omniscient Email $94, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218](/assets/blog/lemlist-alternatives/two-reps.svg "Billed monthly, except Apollo, where we read the yearly price. Call minutes come on top")
+![Monthly price for two reps: Instantly Growth $47, Omniscient Email $94, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218](/assets/blog/lemlist-alternatives/two-reps.svg "Billed monthly, except Apollo, which shows the yearly price. Call minutes come on top")
 
-HubSpot is off the chart, at $200 a month plus $1,500 to start. Ours is shown on the Email plan. If you want the LinkedIn note sent for you, Omniscient Multichannel is $190 for the two reps.
+HubSpot isn't on the chart. Its sequences need Professional, which costs two reps $200 a month billed monthly, plus $1,500 for onboarding. Omniscient is shown on its Email plan. With LinkedIn messages sent for you, two reps on Multichannel pay $190.
 
-## The 8 Alternatives at a Glance
+## The 8 best lemlist alternatives
 
 ```tools
 Instantly | instantly.ai | Cold email with unlimited sending accounts | $47 a month | Email only, at volume
@@ -56,97 +63,220 @@ Salesforge | salesforge.ai | Email and LinkedIn in one sequence | $48 a month fo
 NetHunt | nethunt.com | A CRM inside Gmail with sequences | $60 per user a month for multichannel | Gmail teams that want a CRM too
 Apollo | apollo.io | Contact database, sequences and dialer | $0, or $49 per seat a month billed yearly | Finding the people in the first place
 Close | close.com | Sales CRM with calling and texting | $109 per user a month for workflows | Reps who call first
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that care what happens after the reply
-HubSpot | hubspot.com | CRM with sales and marketing tools | $100 per seat a month for sequences | Teams already in HubSpot
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM together
+HubSpot | hubspot.com | CRM with sales and marketing tools | $90 to $100 per seat a month for sequences | Teams already in HubSpot
 ```
-
-## "We Use It for Email"
 
 ### 1. Instantly
 
-If your count came out at nearly all email, [Instantly](https://instantly.ai/) is the obvious move. $47 a month covers unlimited sending accounts, unlimited warmup and 5,000 emails. Our dental chairs need 450.
+- **Best for:** Teams that only send email, from many mailboxes
+- **Pricing:** Growth is $47 a month, billed monthly. Hypergrowth is $107
 
-Mind you, lemlist's own Email plan is $69 with 50,000 emails and unlimited users. The saving is $22 a month. If you like lemlist and you're on Multichannel, dropping to the Email plan saves the two reps $149 without moving a single contact. Try that first. I know it's a strange thing to read in a list of alternatives.
+[Instantly](https://instantly.ai/) is a cold email platform. You connect as many sending accounts as you like, and it warms them up, which means it builds each address's reputation gradually so your emails are more likely to reach the inbox.
 
-**Pick it when:** you send a lot, from many mailboxes, and replies are handled somewhere else.
+The Growth plan includes 5,000 emails a month, more than ten times what the two reps in the example need. Leads are sold separately: you can upload your own list, or buy credits for its database of 450M+ contacts.
 
-**Look further when:** you want LinkedIn. Its site mentions LinkedIn steps, but the plan cards don't, so ask which plan has them.
+Here are Instantly's main features:
+
+- **Unlimited email accounts and warm-up:** on every outreach plan
+- **Monthly emails:** 5,000 on Growth and 125,000 on Hypergrowth
+- **Uploaded contacts:** 1,000 on Growth and 25,000 on Hypergrowth
+- **Lead database:** 450M+ contacts, with credits from $47 a month
+- **Built-in CRM and shared inbox:** from Hypergrowth
+- **AI Reply Agent:** on the $194 Scale bundle
+
+**Pros**
+
+- **Low price for a team:** The plan is charged by volume, so a second rep doesn't add a seat fee.
+- **Built for deliverability:** Unlimited accounts let you spread your sending across addresses.
+- **Room to scale:** You can move to higher sending limits without changing tools.
+
+**Cons**
+
+- **LinkedIn is unclear:** The site mentions LinkedIn steps, but the plan cards don't, so ask which plan has them.
+- **Leads cost extra:** The database needs its own credits plan on top of Growth.
+- **The CRM starts higher:** On Growth, you'd manage replies and deals in another tool.
+
+Choose Instantly if email does nearly all the work and you already have a CRM. The saving over lemlist's Email plan is only $22 a month, though. If you're happy with lemlist and just want to pay less, the Email plan is the easier change.
 
 ### 2. Mailshake
 
-[Mailshake](https://mailshake.com/) covers the other common pair: email and phone. Its Sales Engagement plan is $99 a month for the whole team, with ten sending addresses, five phone numbers and a power dialer.
+- **Best for:** Teams that follow up emails with phone calls
+- **Pricing:** Starter is $29 a month for one user, Email Outreach is $49 and Sales Engagement is $99, billed monthly
 
-For two reps that's less than half of lemlist's Multichannel. LinkedIn automation is announced as "coming soon", and a thing that's coming soon can't send anything this week.
+[Mailshake](https://mailshake.com/) runs automated email sequences and adds a phone dialer on its top plan. The two paid team plans have a flat price with unlimited users, so the cost depends on how many sending addresses you need.
 
-**Pick it when:** your second step is a call.
+For two reps who email and call, Sales Engagement costs less than half of what lemlist's Multichannel plan does. It comes with ten sending addresses, five phone numbers and free dialer minutes to North American numbers.
 
-**Look further when:** you want a trial. Its pricing page says there isn't one. If the phone is your main channel, skip ahead to Close.
+Here are Mailshake's main features:
 
-## "We Need LinkedIn in the Same Sequence"
+- **Email sequences and A/B testing:** on every plan
+- **AI email writing:** on every plan
+- **Unlimited sending:** from Email Outreach. Starter allows 1,500 emails a month
+- **Unified inbox:** from Email Outreach
+- **Salesforce, Pipedrive and HubSpot connections:** from Email Outreach
+- **Power dialer and phone scripts:** on Sales Engagement
+- **Data finder:** 50 free credits on the first two plans and 2,500 on Sales Engagement
+
+**Pros**
+
+- **One price for the team:** Adding a third or fourth rep doesn't raise the plan price.
+- **Calling is included:** North American dialer minutes come with Sales Engagement.
+- **Help getting started:** Sales Engagement includes a one-to-one onboarding call.
+
+**Cons**
+
+- **No LinkedIn automation yet:** Mailshake lists it as coming soon.
+- **No free trial:** You pay before you can test it.
+- **Few sending addresses on lower plans:** Starter has one and Email Outreach has two.
+
+Mailshake is good value for a team whose second step is a call. If the phone is your main channel, though, Close gives you a full CRM around the calls. And if LinkedIn brings in your replies, look at Salesforge instead.
 
 ### 3. Salesforge
 
-[Salesforge](https://www.salesforge.ai/) is the closest match. A sequence can visit a profile, send an invite, and carry on by email depending on what happened. When someone answers on LinkedIn, the email side pauses. All the replies come into one inbox.
+- **Best for:** Teams that want email and LinkedIn automated in one sequence
+- **Pricing:** Pro is $48 a month for one user and Growth is $96 with unlimited users, billed monthly
 
-What changes is the bill. The Growth plan is $96 a month with unlimited users and unlimited LinkedIn profiles. lemlist charges per person.
+[Salesforge](https://www.salesforge.ai/) is the closest match to lemlist's email and LinkedIn combination. A sequence can visit someone's profile, send an invite, and carry on by email depending on what happens.
 
-You'd miss a few lemlist extras: voice notes on LinkedIn, texting, and calling aren't on Salesforge's plan cards.
+When a person answers on LinkedIn, the email steps pause, so they don't get a follow-up to a question they've already answered. All replies arrive in one inbox.
 
-**Pick it when:** LinkedIn plus email is the whole campaign, and more than one person runs it.
+Here are Salesforge's main features:
 
-**Look further when:** the warning above bothered you. Then a tool that hands you the LinkedIn step as a task is the safer way.
+- **LinkedIn and email sequences:** with conditions that choose the next step
+- **Automatic pause:** a reply on LinkedIn stops the emails
+- **One inbox:** for email and LinkedIn replies
+- **Unlimited mailboxes:** on Pro and Growth
+- **Monthly emails:** 5,000 on Pro and 50,000 on Growth
+- **LinkedIn senders:** one on Pro and unlimited on Growth
+- **CRM connections:** HubSpot, Salesforce, Attio, folk and Pipedrive
+- **Agent Frank:** an AI agent for outreach, sold separately
+
+**Pros**
+
+- **Flat team price:** Growth covers unlimited users and LinkedIn profiles, where lemlist charges for each user.
+- **Channels work together:** The sequence reacts to what a person does on either one.
+- **Fits your current CRM:** It connects to most of the common ones.
+
+**Cons**
+
+- **Fewer channels than lemlist:** LinkedIn voice notes, texting and calling aren't on the plan cards.
+- **LinkedIn risk:** Automated actions go against LinkedIn's rules, as covered above.
+- **A CRM is separate:** You'll need somewhere else to manage deals.
+
+Salesforge makes the most sense when several people run email and LinkedIn campaigns. At $96 for the whole team, it's less than half of lemlist Multichannel for two reps, and the gap grows as you add people. Teams that need calls should choose Mailshake or Close.
 
 ### 4. NetHunt
 
-[NetHunt](https://nethunt.com/) is a CRM that sits in Gmail. On its Business plan it runs sequences that mix email with messages on what it calls "Professional Network". We take that to mean LinkedIn, so ask them to confirm it.
+- **Best for:** Gmail teams that need a CRM as well as sequences
+- **Pricing:** Basic is $30 a user a month, billed monthly. Sequences start on Business, at $60
 
-The interesting part is that the contact, the deal and the sequence are in one place. lemlist sends activity to your CRM. Here there's nothing to send.
+[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail through a browser extension. Contacts, deals and conversations appear next to your inbox, and sequences run from the same records. That removes a step you'd have with lemlist, which sends its activity to a separate CRM.
 
-**Pick it when:** you're on Gmail and you'd be paying for a CRM anyway. $60 a user a month covers both.
+On Business, sequences can mix email with messages on what NetHunt calls "Professional Network". That appears to mean LinkedIn, so ask the sales team to confirm it.
 
-**Look further when:** you use Outlook, or you want a big contact database included.
+Here are NetHunt's main features:
 
-## "We Need People to Write To"
+- **CRM in Gmail:** leads, deals, contacts and several pipelines, on every plan
+- **Mobile apps:** on every plan
+- **Mass email and WhatsApp:** from Basic Plus
+- **Multichannel sequences:** from Business
+- **Workflows:** up to 50, with 2,000 automation actions a month, on Business
+- **Web forms and sales reports:** from Business
+- **Calling:** through partner apps such as Aircall, from Business
+
+**Pros**
+
+- **Two tools in one:** The $60 price covers the CRM and the sequences.
+- **Little to learn:** Your team keeps working in Gmail.
+- **Startup discount:** Companies under 3 years old can get 75% off Business in the first year.
+
+**Cons**
+
+- **Gmail only:** Its site describes it for Gmail and Google Workspace, so it isn't a fit for Outlook teams.
+- **Sequences need the third plan:** Basic and Basic Plus don't include them.
+- **No refunds:** Unused time isn't paid back if you cancel, so use the 14-day trial.
+
+NetHunt is worth choosing if you're on Gmail and would be paying for a CRM anyway. Two reps pay $120 a month on Business. If you already have a CRM, or you need a large contact database, a pure outreach tool is a better use of the money.
 
 ### 5. Apollo
 
-lemlist has a large lead database, with 650M+ contacts by its own count. [Apollo](https://www.apollo.io/) is smaller on paper, at 240M, and it's where I'd still look first if finding people is the hard part, because the free plan lets you search and check whether your dentists are in there before you pay anybody.
+- **Best for:** Teams that still need to find the people to contact
+- **Pricing:** Free plan, then Basic at $49 and Professional at $79 a seat a month, billed yearly
 
-Do that. Search one city you know well. If you find eleven of the twelve clinics you can name, good. If you find four, no feature will make up for it.
+[Apollo](https://www.apollo.io/) combines a contact database with sequences and a dialer. You search for companies and people, use credits to get their email or phone number, and add them to a sequence.
 
-**Pick it when:** you don't have a list.
+lemlist lists more contacts, at 650M+ against Apollo's 240M. What matters is how well each one covers your market, and Apollo's free plan lets you check. Search for ten clinics you already know, and see how many come up with the right contact before you pay.
 
-**Look further when:** you want LinkedIn on autopilot. In Apollo it's a task for you to do. And credits expire at the end of each cycle, so don't stock up.
+Here are Apollo's main features:
 
-## "We Need to Call"
+- **Contact database:** 240M contacts, with credits shared by the team
+- **Email sequences:** on every plan, though Free only sends from Gmail
+- **Call steps and dialer:** calls can be part of a sequence
+- **AI Assistant:** builds sequence steps and drafts emails
+- **LinkedIn tasks:** a reminder to send a connection request yourself
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
+- **CRM sync:** with Salesforce and HubSpot
+
+**Pros**
+
+- **Data and outreach together:** You don't have to export a list from one tool to another.
+- **A free plan with no time limit:** You can test the data on your own market first.
+- **Email and calls in one sequence:** Reps have a single list of steps to work through.
+
+**Cons**
+
+- **LinkedIn is manual:** It gives you a task, so someone has to do each step.
+- **Credits expire:** Unused ones are lost at the end of each billing cycle.
+- **One plan for everyone:** If one rep needs Professional, every seat moves up.
+
+Apollo is the one to try first if you don't have a list yet. Two reps on Basic pay $98 a month, billed yearly. If you already have good contacts, much of what you'd be paying for will go unused.
 
 ### 6. Close
 
-[Close](https://www.close.com/) comes at it from the other side. It's a CRM first, made for people who are on the phone all day, and the emails and texts sit around the calls. Workflows can wait, send, text or put a call on your list. The Power Dialer rings one number after the next.
+- **Best for:** Reps who close deals over the phone
+- **Pricing:** Workflows and the Power Dialer start on Growth, at $109 a user a month billed monthly, or $99 billed yearly
 
-At $109 a user it costs exactly what lemlist Multichannel does. The question is what you'd rather have for that money: LinkedIn steps, or a CRM.
+[Close](https://www.close.com/) is a CRM designed around calling. Reps make calls, send texts and write emails from the same screen, and each one is saved to the lead's record.
 
-**Pick it when:** calls close your deals.
+Its workflows play the part of lemlist's sequences. They can send an email or a text, wait, and then add a call to a rep's list. The Power Dialer works through that list by ringing one number after the next.
 
-**Look further when:** you never pick up the phone. You'd pay for its best part and leave it in the box.
+Here are Close's main features:
 
-## "The Replies Are Where We Lose People"
+- **Built-in calling and texting:** on every plan, with usage billed on top
+- **Workflows:** automated emails, texts and next steps, from Growth
+- **Power Dialer:** from Growth
+- **Predictive Dialer:** on Scale
+- **Chloe and AI Agents:** on every plan
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Free data move:** from HubSpot, Salesforce, Pipedrive and others
+
+**Pros**
+
+- **A full CRM is included:** Growth costs the same as lemlist Multichannel when billed monthly, and you get deal tracking with it.
+- **Strong for calling:** Reps don't need a separate phone system.
+- **Lower commitment to try:** There's a 14-day trial, and new customers can get their first payment back within 30 days.
+
+**Cons**
+
+- **No LinkedIn steps:** You'd do that part yourself.
+- **Usage charges:** Calls, texts and phone numbers are added to each bill.
+- **Automation isn't on the lower plans:** Essentials has calling but no workflows.
+
+Choose Close if calls bring in your deals. Two reps on Growth pay $218 a month before call charges. A team that rarely phones anyone would be paying for its strongest feature without using it.
 
 ### 7. Omniscient
 
-A dentist writes back: "Interesting, but we renovate in September." What happens to that sentence?
+- **Best for:** B2B teams that want to find leads, contact them and manage the deals in one place
+- **Pricing:** Email is $39 a seat a month billed yearly, or $47 monthly. Multichannel, with LinkedIn, is $79 or $95
 
-In most outreach tools it's a reply, marked as such, in an inbox. In [Omniscient](/) it's part of the clinic's record. The follow-up date, the person and the thread are together, and when the August task comes up, whoever gets it can see why it exists.
-
-It starts before that, too. You describe the buyer, Omniscient finds people who fit with their work email, and [a workflow](/product/outreach/) writes to them from your own mailbox and stops when they answer. LinkedIn is a step in the same workflow. On Multichannel, Omniscient sends the connection request and the message from your own LinkedIn account, starting slow and keeping a steady daily pace. The words are yours. You can also keep that step in your To do and send it yourself.
+[Omniscient](/) is an agentic CRM with outreach built in. You describe the buyer you want, and Otto, its AI agent, returns people who fit with their work emails. [A workflow](/product/outreach/) then writes to them from your own mailbox and stops when they answer.
 
 ![Otto in Omniscient returning people who match a description, with names, titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the buyer, get names and work emails")
 
-It costs the two reps $94 a month on Email, billed monthly. The 150 clinics are covered, because each seat comes with 750 verified contacts a month. With LinkedIn, Multichannel is $190 a month for two, against $218 at lemlist. Salesforge is cheaper than both at $96, though without the CRM.
+LinkedIn can be a step in the same workflow. On Multichannel, Omniscient sends the connection request and message from your own LinkedIn account, starting slowly and keeping a steady daily pace. You can also keep that step in your To do list and send it yourself.
 
-**Pick it when:** you want one tool from the first email to the signed order.
-
-**Look further when:** you need a phone dialer, because we don't have one. If your CRM is fine and you only need a sender, take Instantly.
+Where it differs most from lemlist is after the reply. If a clinic answers "we're renovating, try us in September", the message is saved on that clinic's record with the contact and the full thread. Whoever follows up later can see why.
 
 Like lemlist, it has a Chrome extension for LinkedIn. It saves up to 10 people from a search in one click and looks up their work emails.
 
@@ -172,51 +302,96 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Contacts are included:** Each Email seat has 750 verified contacts a month, which easily covers the 150 clinics.
+- **Outreach and CRM together:** Replies and deals are kept on the same record, with nothing to sync.
+- **Lower price than lemlist with LinkedIn:** Two reps on Multichannel pay $190 a month, against $218, both billed monthly.
+
+**Cons**
+
+- **No phone dialer:** Reps who call will need another tool, or a CRM such as Close.
+- **Costs more than a sender alone:** Salesforge covers email and LinkedIn for $96, without the CRM.
+- **Call notes and deal AI need Pro:** That plan is $139 a seat a month, billed yearly.
+- **Shorter track record:** It's a newer product than most tools on this list.
+
+Omniscient suits a small B2B team that would otherwise buy a lead database, an outreach tool and a CRM. Two reps pay $94 a month on Email, billed monthly. If you're happy with your CRM and only need to send emails, Instantly is cheaper.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lemlist-alternatives&start=crm
 ```
 
 ### 8. HubSpot
 
-If your customers are already in [HubSpot](https://www.hubspot.com/products/sales), its [sequences](https://knowledge.hubspot.com/sequences/create-and-edit-sequences) may be enough. They send up to ten emails, add call and LinkedIn tasks in between, and stop on a reply or a booked meeting.
+- **Best for:** Teams that already keep their customers in HubSpot
+- **Pricing:** Sales Hub Professional is $90 to $100 a seat a month, depending on how you pay, plus $1,500 for onboarding
 
-It's a calm sort of outreach: one person at a time, from your own inbox. For 150 dentists, that works very well. For 5,000 it's the wrong tool.
+[HubSpot](https://www.hubspot.com/products/sales) is a CRM with sales and marketing tools on one database. Its version of a campaign is called a [sequence](https://knowledge.hubspot.com/sequences/create-and-edit-sequences), and it's included from Professional.
 
-**Pick it when:** you have Sales Hub Professional, or were about to buy it.
+A sequence can send up to ten emails, with call and LinkedIn tasks in between. It stops when someone replies or books a meeting. The emails go to one person at a time from your own inbox, which works well for 150 clinics and isn't designed for thousands of cold contacts.
 
-**Look further when:** sequences would be the only reason. $1,500 of onboarding is a lot of dental floss.
+Here are HubSpot's main features:
 
-## How to Move Without Writing to Anyone Twice
+- **Sequences:** automated follow-ups, on Professional
+- **Contact management:** every contact with a history of emails, calls and notes
+- **Deal pipelines:** your sales cycle on a board
+- **Email tracking and templates:** see opens, and share your best emails
+- **Meeting links:** let people book a time on your calendar
+- **Breeze:** an AI assistant that researches companies and sums up records
+- **Forecasting:** on Professional
+
+**Pros**
+
+- **No second system:** Outreach is saved on the contact records you already have.
+- **Marketing sees the same data:** Both teams can check what a person has received.
+- **Large app marketplace:** It connects to over 2,000 apps.
+
+**Cons**
+
+- **High starting cost:** Sequences aren't on Starter, and Professional adds the onboarding fee.
+- **Manual LinkedIn steps:** You get a task and do it yourself.
+- **Not made for high volume:** It suits personal follow-ups more than large cold campaigns.
+
+If you already have Professional, use its sequences before you buy anything else. If you don't, the first month for two reps comes to $1,700, which is hard to justify for sequences alone.
+
+## How to switch from lemlist
+
+The main thing to protect is the people you've already contacted. This order keeps anyone from getting the same message twice:
 
 ```steps
-1. Export replies and unsubscribes first: Not the campaigns. Those two lists are the ones that can embarrass you.
-2. Import them as "do not contact": Before you load a single new lead.
-3. Finish what's running: Someone on step three of five should get step four from the same place.
-4. Disconnect LinkedIn: If the new tool automates it as well, never have two of them on one account.
-5. Rebuild one campaign, your best: Then watch it for two weeks before you copy the others.
+1. Export replies and unsubscribes: Take these two lists out of lemlist before you export any campaigns.
+2. Import them as "do not contact": Do this before you load new leads, so nobody who opted out hears from you again.
+3. Let running campaigns finish: Someone on step three of five should get the rest from the same place.
+4. Disconnect LinkedIn from lemlist: If the new tool automates it too, two tools on one account raises the risk of a restriction.
+5. Rebuild your best campaign first: Watch it for two weeks, then move the others.
 ```
 
-And count the steps again when you rebuild. If nobody ever answered a voice note, let the voice note go.
+While you rebuild, leave out any step that never brought a reply. A shorter campaign is easier to manage, and it may let you choose a cheaper plan.
 
-## Which One Would I Pick?
+## Which lemlist alternative should you choose?
 
-For the dental chairs: 150 clinics, high price, long wait between first hello and signed order. That isn't a sending problem. It's a remembering problem, and I'd use a CRM with outreach in it. Omniscient if the list has to be found as well, Close if the reps love the phone.
+- **Almost all email:** Instantly, or lemlist's own Email plan if you'd like to stay.
+- **Email and phone:** Mailshake for a flat team price, or Close if you want a CRM built for calling.
+- **Email and LinkedIn:** Salesforge.
+- **You need contacts first:** Apollo, starting with the free plan.
+- **You want outreach and a CRM together:** Omniscient, or NetHunt if your team wants to stay in Gmail.
+- **You already have HubSpot Professional:** HubSpot sequences.
 
-If they were set on automated LinkedIn, Salesforge at $96, or ours at $190 if the CRM should come with it. And if the count at the start said "all email", lemlist's own $69 plan or Instantly. Both are fine. Nobody ever lost a dentist over $22.
+For the two reps selling to dental clinics, sales take months and depend on following up at the right time, so a CRM with outreach in it is the better fit. Whichever you pick, start with one campaign and compare its replies with your last one from lemlist. Good luck with the switch!
 
 ```faq
 Q: What is the best lemlist alternative?
 A: Salesforge if you want email and LinkedIn together, Instantly if you only send email, Close if you call, and Omniscient if you want outreach and the CRM in one place.
 Q: Is there a cheaper alternative to lemlist?
-A: For email, Instantly is $47 a month against lemlist's $69. For email plus LinkedIn, Salesforge Growth is $96 a month for the whole team, while lemlist Multichannel is $109 per user.
+A: For email, Instantly is $47 a month against lemlist's $69. For email plus LinkedIn, Salesforge Growth is $96 a month for the whole team, while lemlist Multichannel is $109 per user. All of these are monthly billing prices.
 Q: Is there a free lemlist alternative?
-A: Apollo has a free plan with sequences and a contact database. It has limits on credits and sending, so treat it as a long trial.
+A: Apollo has a free plan with sequences and a contact database. It limits credits and sending, so it's best for testing the data and small campaigns.
 Q: Is LinkedIn automation allowed?
-A: LinkedIn's help page says it doesn't permit third-party software that automates activity on its site, and that accounts may be restricted. Tools that give you the step as a task leave the clicking to you.
+A: LinkedIn's help page says it doesn't permit third-party software that automates activity on its site, and that accounts may be restricted. Tools that give you the step as a task leave the action to you.
 Q: Does lemlist have a free trial?
 A: Yes. Its pricing page lists a free trial of 14 days.
 ```
 
 ```cta
-Find the clinics, write to them and keep the September ones warm. Try Omniscient free for 14 days.
+Find your next buyers, contact them and manage every reply in one place. Try Omniscient free for 14 days.
 ```

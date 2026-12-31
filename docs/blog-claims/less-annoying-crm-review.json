@@ -87,40 +87,10 @@
       "evidence": "https://www.lessannoyingcrm.com/help-topics/importing-contacts"
     },
     {
-      "id": "close",
-      "claim": "Close has calling built in on every plan",
-      "status": "supported",
-      "evidence": "https://www.close.com/pricing"
-    },
-    {
       "id": "pipedrive",
       "claim": "Pipedrive has a forecast view",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md (support.pipedrive.com, read December 26, 2026)"
-    },
-    {
-      "id": "hubspot",
-      "claim": "HubSpot runs sales and marketing on one database",
-      "status": "supported",
-      "evidence": "docs/blog-tool-facts.md (HubSpot, read December 26, 2026)"
-    },
-    {
-      "id": "omniscient",
-      "claim": "Omniscient Basic $39 and Pro $69 a seat a month billed yearly plus leads; call notes on Pro; past emails sync; 14-day trial",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"
-    },
-    {
-      "id": "math",
-      "claim": "3 users: $45 a month, $540 a year; on Omniscient $117 or $207 a month before leads",
-      "status": "math",
-      "evidence": "3 x $15 = $45, x 12 = $540; 3 x $39 = $117; 3 x $69 = $207"
-    },
-    {
-      "id": "example",
-      "claim": "A cleaning company with three office staff, about 180 clients and 40 open quotes, and a 7 AM email; fifteen calls a week",
-      "status": "example",
-      "evidence": "A sample business to show a week of use"
     },
     {
       "id": "omniscient-new-plans",
@@ -145,6 +115,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "1 user: $15 a month, $180 a year; 3 users: $45 a month, $540 a year; 10 users: $150 a month, $1,800 a year; on Omniscient 3 x $39 = $117",
+      "status": "math",
+      "evidence": "multiples of $15 and $39"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Email $39 a seat a month billed yearly; 14-day trial; up to a year of past emails sync; no phone dialer, no free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 28, 2026)"
+    },
+    {
+      "id": "close",
+      "claim": "Close has calling built in on every plan; Essentials, the first plan for teams, is $35 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot runs sales and marketing on one database; Sales Hub Starter from $20 a seat a month",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "example",
+      "claim": "A cleaning company with three office staff, about 180 clients and 40 open quotes; an email to twelve contacts; a client of four years; fifteen calls a week",
+      "status": "example",
+      "evidence": "A sample business to show how it works"
     }
   ]
 }

@@ -6,24 +6,22 @@ meta_description: "9 CRMs that say they've passed a SOC 2 audit, with links to w
 type: best-of
 topic: crm
 updated: 2026-12-30
-summary: "The 9 best CRMs with SOC 2, what each company says about its report, and how to read one without falling asleep."
+summary: "The 9 best CRMs with SOC 2, what each company says about its report, and how to request one and read the parts that matter."
 ---
 
 # 9 Best SOC 2 Compliant CRMs for SMBs (2027)
 
-Let's say you've spent five months talking to a big customer, and they finally say yes. You're about to celebrate. Then their security team sends you a spreadsheet with 140 questions in it.
+When you sell to a larger company, its security team will often ask you to list every vendor that stores its data and attach a SOC 2 report for each one. Your CRM is one of those vendors, because it holds names, emails and records of your conversations.
 
-Question 23 says: "List every vendor that stores our data, and attach their SOC 2 report."
+If your CRM has a SOC 2 report, this is a quick step. If it doesn't, the question can hold up a deal that's almost signed.
 
-And you realize your CRM is one of those vendors. It has all of their names, emails, and phone calls in it. Does it have a SOC 2 report? Who do you even ask?
+This guide covers the 9 best CRMs that say they have SOC 2, with a link to the page where each company says so. You'll also learn how to request a report and which parts to read first.
 
-Don't worry, this is much easier than it looks. I'll go over the 9 best CRMs that say they have SOC 2, with a link to the page where each one says it. I'll also show you how to ask for the report and which parts of it to read.
-
-One thing before we start. We make a CRM called Omniscient, and **it isn't on this list**. Our [security page](/security/) explains how we protect your data, but it doesn't list a SOC 2 report. So if your customer needs one, pick from the nine below.
+You may also be considering Omniscient, which **isn't on this list**. Its [security page](/security/) explains how it protects your data, but it doesn't list a SOC 2 report. If your customer needs one, choose from the nine below.
 
 ## What is SOC 2?
 
-SOC 2 is a report about how a company protects its customers' data. An independent auditor comes in, checks whether the company does what it says it does, and writes down what they found.
+SOC 2 is a report on how a company protects its customers' data. An independent auditor checks whether the company does what it says it does, then writes down the findings.
 
 There are two types, and your customer will probably care which one you send:
 
@@ -33,39 +31,37 @@ kind: cols
 col: Type I
 + Checks the controls on one day
 + Quicker for the vendor to get
-- Like a photo of a clean kitchen
+- Doesn't show whether the controls keep working
 col: Type II
 + Checks the controls over several months
-+ The one most customers ask for
-+ Like a camera in the kitchen
++ The one larger customers often ask for
++ Shows how the controls work over time
 ```
 
-You'll see "Type II" and "Type 2" written both ways. They're the same thing.
+You'll see "Type II" and "Type 2" used for the same thing.
 
-A SOC 2 report doesn't promise that nothing will ever go wrong. It tells you that somebody qualified had a proper look. That's still a lot more than you get from a little padlock icon on a website.
+A SOC 2 report can't promise that nothing will ever go wrong. It does show that a qualified auditor examined the company's controls, which tells you more than a security badge on a website.
 
 ## What to look for in a SOC 2 compliant CRM
 
-Any company can put a badge on its homepage, so here's what I'd check:
+A badge on a homepage isn't enough to answer a security questionnaire. Check these points:
 
-- **The type:** You want Type II. If the page only says "SOC 2", ask which one they have.
-- **How you get the report:** Some vendors have a button for it, and others want you to sign an NDA first. That's a promise to keep the report private, and it's normal.
-- **Other standards:** If your customer also asks about ISO 27001 or HIPAA, it saves time to find a CRM that has those too.
-- **Where the data is stored:** A customer in Europe may want it to stay in Europe.
-- **What the CRM collects:** A CRM that records calls holds a lot more than one with names and phone numbers.
-- **The plan:** The audit covers the company, but features like single sign-on are often only on the biggest plan. Single sign-on means your team logs in with their normal work account.
+- **The type:** Look for Type II. If the page only says "SOC 2", ask which one the company has.
+- **How you get the report:** Some vendors have a request form, and others ask you to sign a non-disclosure agreement (NDA) first. That's a promise to keep the report private, and it's normal.
+- **Other standards:** If your customer also asks about ISO 27001 or HIPAA, a CRM that covers those too will save time.
+- **Where the data is stored:** A customer in Europe may want its data to stay in Europe.
+- **What the CRM collects:** A CRM that records calls holds more sensitive data than one with names and phone numbers.
+- **The plan:** The audit covers the company, but features such as single sign-on are often on the highest plan. Single sign-on lets your team log in with their normal work account.
 
-You'll want to have these three things in hand by the time you're done:
+By the end, you'll want to have these three things ready:
 
 ```graphic
 kind: cards
-# Three things to have in hand
+# Three things to have ready
 doc | The report | Type II, less than a year old
 check | The vendor list | Everyone your CRM shares data with
 lock | Your own settings | Two-step login on, old users removed
 ```
-
-Okay, here's the list.
 
 ## 9 best SOC 2 compliant CRMs in 2027
 
@@ -80,7 +76,7 @@ Nutshell | nutshell.com | Type 2 | Encryption and backups | [$13/user/month](htt
 Clarify | clarify.ai | Type 2 | HIPAA, GDPR | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Type II, under NDA | Encryption details | [$60/agent/month](https://day.ai/pricing)
 Lightfield | lightfield.com | Type II | HIPAA | [Ask for a price](https://lightfield.com/pricing)
-Zoho CRM | zoho.com | Type 2 | SOC 1, ISO 27017 | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Type 2 | SOC 1, ISO 27017 | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 folk | folk.app | SOC 2, type not stated | GDPR | [$24/user/month](https://www.folk.app/pricing)
 ```
 
@@ -88,13 +84,10 @@ folk | folk.app | SOC 2, type not stated | GDPR | [$24/user/month](https://www.f
 
 - **Best for:** Sales teams that spend the day on the phone
 - **Pricing:** Solo is $9 a month for one person and Essentials is $35 per user, billed yearly, plus calls
-- **What I like:** You can ask for the report right from its security page
 
-Close is a CRM with a phone built in. Your calls, texts, and emails all happen in the same place.
+Close is a CRM with calling, texting and email built in. Its [security page](https://www.close.com/security) lets you request access to the SOC 2 Type II report, so it's easy to know where to start.
 
-Its [security page](https://www.close.com/security) lets you request access to the SOC 2 Type II report. So when question 23 shows up, you know exactly where to go.
-
-There's one thing to think about, though. If you record your calls, those recordings are customer data too. Imagine a customer reading out their bank details on a call. When you get the report, check that it covers the calling side of things, and only record the calls you need.
+If you record calls, those recordings are customer data as well. A customer might share bank details on one, for example. When you get the report, check that it covers the calling features, and only record the calls you need.
 
 Here are Close's main features:
 
@@ -110,31 +103,30 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- The report is easy to find and ask for
-- Your calls, texts, and emails are with one vendor, so that's one less report to chase
-- They'll move your data over for free
+- **A clear way to get the report:** You can request it straight from the security page.
+- **Fewer vendors to document:** Calls, texts and emails are with one company, so there's one report to collect.
+- **Free migration:** Close moves standard data from CRMs such as HubSpot and Pipedrive.
 
-Here are some cons:
+**Cons**
 
-- Calls and texts are billed on top of your plan
-- Everyone has to be on the same plan
-- Automated workflows start on Growth, at $99
+- **Usage is billed separately:** Calls and texts add to the price of every plan.
+- **Everyone shares one plan:** If one rep needs Growth, the whole team has to move.
+- **Automation starts on Growth:** Workflows cost $99 a user.
 
-Overall, this is the one I'd pick for a team that sells by phone. You get the calling and the audit from the same company.
+Close is the best choice for a team that sells by phone and has customers who ask about security. Five people on Essentials pay $175 a month before calls. If you rarely phone customers, Nutshell offers a Type 2 audit at a lower price.
 
 ### 2. Pipedrive
 
-- **Best for:** Teams that want a simple pipeline and lots of security settings
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** It also has SOC 3, which is easier to share
+- **Best for:** Teams that want a simple pipeline and detailed security settings
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive says it [adheres to SOC 2 and SOC 3](https://www.pipedrive.com/en/features/privacy-security). A SOC 3 report is basically the short, public version of SOC 2. Some customers are happy with that one, and you won't have to sign anything.
+Pipedrive is a sales CRM built around a visual pipeline. The company says it [adheres to SOC 2 and SOC 3](https://www.pipedrive.com/en/features/privacy-security). A SOC 3 report is a short, public version of SOC 2, and some customers will accept it without an NDA.
 
-It lists ISO 27001 and ISO 27701 as well, and your account is hosted in Europe or the US.
+It also lists ISO 27001 and ISO 27701, and accounts are hosted in Europe or the US.
 
-What I like here is how much you can control yourself. You can make everyone use two-step login, limit access by time or location, and see where people logged in from over the last 60 days. If your whole team works from Berlin and there's a login from somewhere else at 3 AM, you'd want to know.
+Your own admin gets useful controls too. You can require two-step login, limit access by time or location, and review where people logged in from over the last 60 days.
 
 Here are Pipedrive's main features:
 
@@ -151,30 +143,31 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- SOC 2 and SOC 3, plus two ISO standards
-- A security dashboard with logs and alerts
-- The pipeline takes about a minute to understand
+- **Several standards:** SOC 2, SOC 3 and two ISO standards cover many of the usual questions.
+- **A security dashboard:** Logs and alerts help you notice an unusual login.
+- **European hosting available:** This helps with customers who ask where their data is kept.
+- **An easy pipeline:** Your team can learn the drag-and-drop board quickly.
 
-Here are some cons:
+**Cons**
 
-- Its page doesn't say if the SOC 2 report is Type I or Type II
-- Email sync and automations start on Growth
+- **The report type isn't stated:** The page doesn't say which type the SOC 2 report is, so ask before you list it.
+- **Email sync starts on Growth:** Lite users log emails by hand.
+- **Limited automations:** Growth allows 50 for the whole company, and Lite has none.
 
-Overall, it's a really good choice if you want a normal, friendly CRM that your customer's security team will also be okay with. I couldn't read its prices automatically, so have a look at its page before you decide.
+Pipedrive is a very good option if you want an easy CRM that also gives your admin control over security. Compare prices on Growth, which is the first plan with email sync. If your customer insists on a stated Type II report, start with Close or monday CRM.
 
 ### 3. monday CRM
 
-- **Best for:** Selling to banks, hospitals, and other big organizations
-- **Pricing:** Basic is $12 per seat a month, with three seats minimum
-- **What I like:** It has the longest list of certificates here
+- **Best for:** Selling to banks, hospitals and other large organizations
+- **Pricing:** Basic is $12 per seat a month billed yearly, with three seats minimum
 
-You know the kind of customer whose questionnaire has a second tab? This is the CRM for them.
+monday CRM puts deals on flexible boards that you can change yourself. It also has the longest list of certifications here.
 
-monday's [trust center](https://monday.com/trustcenter) lists SOC 1, SOC 2 Type II, and SOC 3 reports. Then there's a whole row of ISO certificates and a HIPAA agreement for health data.
+Its [trust center](https://monday.com/trustcenter) lists SOC 1, SOC 2 Type II and SOC 3 reports, several ISO certificates and a HIPAA agreement for health data.
 
-You may never need most of that. But if you sell to hospitals today and a bank tomorrow, there's a good chance you're already covered.
+A small company may not need all of these today. They become valuable when you sell to several regulated industries, because each one tends to ask for something different.
 
 Here are monday CRM's main features:
 
@@ -187,31 +180,31 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Lots of reports and certificates in one place
-- Free viewers, so your legal person can look things up without a paid seat
-- Support is there 24/7
+- **Broad coverage:** One vendor can answer questions about SOC 2, ISO and HIPAA.
+- **Free viewers:** Legal or finance can check a record without a paid seat.
+- **Support at any hour:** Help is available 24/7 on every plan.
 
-Here are some cons:
+**Cons**
 
-- You pay for three seats even if there's only one of you
-- Two-way email needs Standard, at $17
-- Basic stops at 1,000 contacts and deals
+- **A three-seat minimum:** One or two people still pay for three.
+- **Some protections need the top plan:** HIPAA is listed on Ultimate, which has custom pricing.
+- **Two-way email starts on Standard:** That's $17 a seat.
+- **Small limit on Basic:** It holds 1,000 contacts and deals combined.
 
-Overall, it's my pick if security questionnaires are a regular part of your life. If you only get one a year, something smaller will do.
+Choose monday CRM if security questionnaires are a regular part of your sales process. Five people on Standard pay $85 a month. If you only receive one a year, Nutshell or Close will be simpler.
 
 ### 4. Nutshell
 
-- **Best for:** Small teams that want SOC 2 without a big bill
-- **Pricing:** Starts at $13 per user a month
-- **What I like:** A proper audit at a small business price
+- **Best for:** Small teams that want SOC 2 without a large bill
+- **Pricing:** Starts at $13 per user a month, billed yearly
 
-It's easy to think SOC 2 is only for expensive software. Then you see Nutshell, which has passed a [SOC 2 Type 2 audit](https://www.nutshell.com/security) and starts at $13.
+Nutshell is a sales CRM for small businesses that has passed a [SOC 2 Type 2 audit](https://www.nutshell.com/security).
 
-Its security page is also nice to read. It tells you that your data is encrypted, that there are daily, weekly, and monthly backups, and that nobody at Nutshell can see your password. You could answer a good part of a questionnaire from that page alone.
+The security page is clear and answers many common questions. It says data is encrypted, backups run daily, weekly and monthly, and Nutshell's staff can't see your password.
 
-Say you run a cleaning company with four people, and an office building wants to know how you store their contacts. You'd have your answer without paying for a huge CRM.
+That suits a small company with one customer that needs security details. A four-person cleaning company, for example, could show an office building how its contacts are stored without paying for enterprise software.
 
 Here are Nutshell's main features:
 
@@ -227,31 +220,31 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- It's easy on a small budget
-- Live support on every plan, so you can ask a person about the report
-- They'll bring your data over for free
+- **An audit at a small business price:** Nutshell has passed SOC 2 Type 2, and its plans start at $13.
+- **Readable security information:** You can answer part of a questionnaire from one page.
+- **Live support on every plan:** You can ask a person how to get the report.
+- **Free data migration:** Nutshell helps move your existing records.
 
-Here are some cons:
+**Cons**
 
-- The $13 plan only holds 100 open leads
-- Single sign-on needs Enterprise, at $79
-- Sales automation starts on Pro, at $42
+- **Single sign-on needs Enterprise:** That's $79 a user, so check whether your customer requires it.
+- **100 open leads on Foundation:** A team with more than that needs Growth, at $25.
+- **Sales automation starts on Pro:** It costs $42 a user.
 
-Overall, it's the one I'd look at first if you're a small company with one demanding customer.
+Nutshell is the first one to look at if you're a small company with a limited budget. Five people pay $65 a month on Foundation. If your customer also requires ISO or HIPAA documents, monday CRM covers more.
 
 ### 5. Clarify
 
 - **Best for:** Startups that want an AI CRM for free
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
-- **What I like:** SOC 2 on a CRM you can start using for nothing
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM. It joins your calls, writes them up, and keeps your deals up to date.
+Clarify is an AI CRM that records your calls, summarizes them and keeps deals up to date. Because it processes full conversations, an audit is especially important.
 
-A tool like that hears everything, so I'd want an audit before letting it in. Clarify says it's [SOC 2 Type 2 compliant](https://www.clarify.ai/security) and that it supports HIPAA, with an agreement you can sign for health data.
+The company says it's [SOC 2 Type 2 compliant](https://www.clarify.ai/security). It also supports HIPAA, with an agreement you can sign for health data.
 
-The big thing to know is where your data lives. Right now it's only hosted in the US, and EU hosting is planned. If your customer is a German insurance company, that could be the end of the conversation. So ask them first.
+Data location is the main point to check. Clarify currently hosts in the US only, and EU hosting is planned. If your customer needs data to stay in Europe, ask about the timeline before you go further.
 
 Here are Clarify's main features:
 
@@ -267,31 +260,30 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- There's a free plan for your whole team
-- It has outside experts test its security every year
-- It writes your call notes for you
+- **SOC 2 with a free plan:** You can start without a budget and still answer the question.
+- **Yearly security testing:** Outside firms run a penetration test every year.
+- **Unlimited seats:** Your whole team can have access on any plan.
 
-Here are some cons:
+**Cons**
 
-- No EU hosting yet
-- AI features pause when you run out of credits
-- Single sign-on needs Enterprise
+- **No EU hosting yet:** This may rule it out for some European customers.
+- **AI features can pause:** They stop when your credits run out, unless you pay for more.
+- **Single sign-on needs Enterprise:** That plan has custom pricing.
 
-Overall, it's a great place to start if your customers are in the US and your budget is close to zero.
+Clarify is a great place to start if your customers are in the US and you want AI call notes at a low cost. Teams with European customers should look at Pipedrive or Zoho CRM, which both offer hosting there.
 
 ### 6. Day AI
 
-- **Best for:** Teams that want an AI assistant to run their CRM
+- **Best for:** Teams that want an AI agent to run their CRM
 - **Pricing:** Professional is $60 a month per agent, billed yearly
-- **What I like:** It tells you exactly how to get the report
 
-Day AI has a [SOC 2 Type II report](https://day.ai/trust) that you can get under an NDA, even if you're only thinking about buying. You enter your email, and the security team gets back to you.
+Day AI builds customer records from your meetings and emails, and its AI agent looks after your deals. Its [SOC 2 Type II report](https://day.ai/trust) is available under an NDA, including to people who are still deciding whether to buy. You enter your email, and the security team replies.
 
-It also puts everything else a security team asks for on the same page, like the list of companies it shares data with and how long it keeps things. I wish more vendors did this.
+The same page lists the companies it shares data with and how long it keeps information. Security teams often ask for both.
 
-Just remember that the NDA is between you and Day AI. If your customer wants the actual file, ask Day AI if you can pass it on, or if your customer should request their own copy.
+The NDA is between you and Day AI. If your customer wants the file itself, ask whether you may share it or whether they should request their own copy.
 
 Here are Day AI's main features:
 
@@ -304,30 +296,30 @@ Here are Day AI's main features:
 - **Contact identification:** finds the right people at a target account, from Executive
 - **Prospecting:** finds brand-new companies, on Super
 
-Here are some things I like about Day AI:
+**Pros**
 
-- You can see the report before you buy
-- All of the security documents are on one page
-- Your teammates are free once you have a Professional agent
+- **The report is available before you buy:** You can review it during your evaluation.
+- **Security documents in one place:** The vendor list and data retention terms are on the same page.
+- **Free teammates:** Others can join once you have a Professional agent.
 
-Here are some cons:
+**Cons**
 
-- You pay for the year upfront
-- Finding brand-new companies is only on Super, at $800
+- **Paid upfront for the year:** One Professional agent costs $720.
+- **Prospecting is expensive:** Finding new companies is only on Super, at $800 a month.
+- **Sensitive data by design:** It captures meetings and emails, so review the retention terms carefully.
 
-Overall, it's a solid option if you like the idea of asking an assistant to do your CRM work, and you have a customer who wants to see the paperwork.
+Day AI is a solid option if you want an agent to handle CRM work and a customer wants to see the paperwork. If you'd like to test an AI CRM without a yearly payment, Clarify has a free plan.
 
 ### 7. Lightfield
 
-- **Best for:** Startups that want email, Slack, and calls saved automatically
-- **Pricing:** You'll have to ask its sales team
-- **What I like:** SOC 2 and HIPAA are both listed
+- **Best for:** Startups that want email, Slack and calls saved automatically
+- **Pricing:** Custom, through its sales team, and billed yearly
 
-Lightfield saves your emails, Slack messages, and meetings, and suggests what to update. It lists [SOC 2 Type II and HIPAA](https://lightfield.com/pricing) on its pricing page.
+Lightfield captures your emails, Slack messages and meetings, then suggests what to update in the CRM. Its pricing page lists [SOC 2 Type II and HIPAA](https://lightfield.com/pricing).
 
-There's an ISO 27001 badge too, but it says "coming soon". So please don't put that one in your questionnaire. "Coming soon" is a lovely thing to say about a movie, and not so great for a certificate.
+An ISO 27001 badge appears there too, marked "coming soon". Don't include that one in a questionnaire until the certificate is available.
 
-You'll have to talk to someone to get a price anyway, so I'd ask for the SOC 2 report on that same call.
+Since you'll need to speak with sales about the price, ask for the SOC 2 report on the same call.
 
 Here are Lightfield's main features:
 
@@ -341,31 +333,30 @@ Here are Lightfield's main features:
 - **Two-way CRM sync and custom integrations:** on Enterprise
 - **Custom roles and audit logs:** on Enterprise
 
-Here are some things I like about Lightfield:
+**Pros**
 
-- Slack messages are captured as well as email
-- You can put a hard cap on your credits
-- Audit logs are there if you're a bigger team, on Enterprise
+- **Covers Slack as well as email:** Customer history is more complete if you use shared channels.
+- **SOC 2 and HIPAA together:** That helps if you sell to healthcare companies.
+- **A cap on spending:** You can set a hard limit on credits.
 
-Here are some cons:
+**Cons**
 
-- No public price
-- An extra seat that captures emails and calls is $200 a month
-- Growth is billed yearly
+- **No public price:** You can't compare it without a sales call.
+- **Extra capture seats are costly:** Each one is $200 a month.
+- **Audit logs need Enterprise:** Custom roles are on that plan too.
 
-Overall, it's worth a call if you want one tool to replace a few. But if you need an answer by Friday, start with one that shows its price.
+Lightfield is worth a call if you want one tool to replace a CRM, a call recorder and an outreach tool. If your customer needs an answer this week, start with a CRM you can sign up for online, such as Nutshell or Close.
 
 ### 8. Zoho CRM
 
-- **Best for:** Companies that want lots of tools from one vendor
-- **Pricing:** Free for three users. [See Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
-- **What I like:** One report covers all of its cloud apps
+- **Best for:** Companies that want many tools from one vendor
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho makes a CRM, but also email, accounting, invoicing, and a lot more. Its [compliance page](https://www.zoho.com/compliance.html) says SOC 2 covers all of its cloud services. So if you use Zoho for your email and your books too, you've answered question 23 for three tools at once.
+Zoho CRM is one part of a large set of business apps that includes email, accounting and invoicing. Its [compliance page](https://www.zoho.com/compliance.html) says SOC 2 covers all of its cloud services. If you use several Zoho apps, you may be able to answer for all of them at once.
 
 It also has data centers in Amsterdam and Dublin, which helps with customers in the EU.
 
-One tip here. Zoho says its audit runs from December to November, and the final report takes about three months after that. So if you ask in January, the newest report might not be ready yet. Ask for the last one, plus a letter that covers the gap.
+Timing matters when you request the report. Zoho says its audit period runs from December to November, and the final report takes about three months after that. In January, ask for the previous report and a letter that covers the gap.
 
 Here are Zoho CRM's main features:
 
@@ -380,36 +371,35 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- One vendor for a lot of your tools
-- EU data centers
-- Free for three people
+- **One report for many apps:** You have fewer vendors to list if you use Zoho widely.
+- **EU data centers:** You can point European customers to Amsterdam and Dublin.
+- **Free for three people:** The free plan includes forms and workflow automation.
 
-Here are some cons:
+**Cons**
 
-- The compliance page is long, and it takes a while to find what you need
-- The free plan stops at 5,000 records
-- The free plan doesn't connect to your inbox
+- **A long compliance page:** Finding the answer to one question takes time.
+- **Limits on Free:** It holds 5,000 records and doesn't connect to your inbox.
+- **AI starts on Professional:** Agents, call transcripts and writing help aren't on Standard.
 
-Overall, go with Zoho if you want to keep the number of vendors on your list as low as possible.
+Zoho CRM makes sense if you want to keep your vendor list short. Five people pay $70 a month on Standard, or $115 on Professional with the AI features. If you only need a CRM, Nutshell's security information is quicker to work through.
 
 ### 9. folk
 
 - **Best for:** Small teams that sell through people they know
 - **Pricing:** Starts at $24 per user a month, billed yearly
-- **What I like:** It says which areas were audited
 
-folk is a light CRM for relationships. You save people from LinkedIn or Gmail, sort them into groups, and keep in touch.
+folk is a light CRM for managing relationships. You save people from LinkedIn or Gmail, organize them into groups and keep in touch.
 
-It lists [SOC 2](https://www.folk.app/pricing) with audited controls for security, availability, and confidentiality, as well as GDPR. That's more detail than a plain badge gives you.
+It lists [SOC 2](https://www.folk.app/pricing) with audited controls for security, availability and confidentiality, along with GDPR. Naming those areas is more helpful than a badge alone.
 
-What the page doesn't tell you is whether it's Type I or Type II. That's the only reason it's down here at number nine. Send them one email, and if the answer is Type II, move it up as far as you like.
+The page doesn't say which type of report it is, so ask before you rely on it. If the company confirms it's Type II, it could move well up your own list.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -419,29 +409,29 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It names the areas that were audited
-- Unlimited contacts on every plan
-- Easy to learn, so your team will probably use it
+- **Audited areas are named:** You can see what the SOC 2 work covers.
+- **Unlimited contacts:** Every plan includes them.
+- **Quick contact capture:** The extension saves people from LinkedIn, Gmail and other sites.
 
-Here are some cons:
+**Cons**
 
-- You have to ask about the report type
-- Deals start on Premium, at $48
-- The cheaper plan only shows the last 30 interactions with each person
+- **The report type isn't stated:** You'll have to ask before you can answer a questionnaire.
+- **Deals start on Premium:** That's $48 a user.
+- **Limited history on Standard:** It shows the last 30 interactions with each person.
 
-Overall, it's a lovely little CRM for an agency or a consultant. Get the report type in writing before you add it to a questionnaire.
+folk is a good small CRM for an agency or a consultant. Five people on Premium pay $240 a month. Get the report type in writing before you add folk to a questionnaire.
 
 ## What about HubSpot, Salesforce, and Attio?
 
-HubSpot could easily be on this list. Its [security page](https://www.hubspot.com/security) says it has a public SOC 3 report and a SOC 2 Type 2 report that customers and prospects can download. So if you already use HubSpot, you're all set. Go get the file.
+HubSpot also has SOC 2. Its [security page](https://www.hubspot.com/security) describes a public SOC 3 report and a SOC 2 Type 2 report that customers and prospects can download. If you already use HubSpot, there's no need to switch for this reason.
 
-I couldn't open Salesforce's and Attio's trust centers to read what's in them, so I won't guess. If you use one of them, look there before you think about switching.
+Salesforce and Attio publish security information in their own trust centers. This guide doesn't describe those reports, because the details couldn't be confirmed at the time of writing. If you use either one, check its trust center before you consider a change.
 
 ## How to ask a vendor for its SOC 2 report
 
-Vendors get this request all the time, so you don't have to explain much. You can copy this one:
+Vendors receive this request often, so a short email is enough:
 
 > Hello,
 >
@@ -451,27 +441,27 @@ Vendors get this request all the time, so you don't have to explain much. You ca
 >
 > Thank you!
 
-Ask for that list in the same email. It's going to be question 24.
+Asking for the vendor list in the same email saves a second round, because security teams often want it next.
 
-If the report ended a few months ago, you can also ask for a bridge letter. It's a short note from the vendor that covers the time between the end of the report and today.
+If the report's period ended a few months ago, ask for a bridge letter too. It's a short note from the vendor that covers the time between the end of the report and today.
 
 ## How to read a SOC 2 report in 30 minutes
 
-So the report arrives, and let's say it's 80 pages long. You don't have to read all of it. Here's what I'd look for:
+These reports are long, but you only need a few sections. Look for these five things:
 
 ```steps
-1. The opinion: It's near the front. You want the word "unqualified", which sounds terrible and is actually the good one.
+1. The opinion: It's near the front. You want the word "unqualified", which means the auditor had no major reservations.
 2. The dates: A Type II covers a period of time. If it ended over a year ago, ask for a newer one.
 3. The scope: Make sure the CRM is named in there, and that it isn't about a different product from the same company.
 4. The exceptions: These are the tests that didn't go well, with the vendor's answer. A few small ones are normal.
-5. Your homework: There's a section on what customers have to do, like turning on two-step login.
+5. Your responsibilities: There's a section on what customers have to do, like turning on two-step login.
 ```
 
-Please don't skip number five. The vendor can do everything right, and it won't help much if someone who left your company in March can still log in.
+The fifth one is easy to overlook, and it matters a lot. A vendor's controls won't protect your data if a former employee can still log in to your account.
 
 ## SOC 2 vs. ISO 27001, GDPR, and HIPAA
 
-These all end up in the same questionnaire, and it's easy to mix them up:
+These names often appear in the same questionnaire, and each one covers something different:
 
 ```graphic
 kind: rows
@@ -482,25 +472,25 @@ GDPR | [~ A law] | Rules for personal data of people in the EU
 HIPAA | [~ A law] | Rules for health information in the US
 ```
 
-One doesn't replace the other. If a question asks about HIPAA and you attach a SOC 2 report, you'll get a very polite email asking you to try again.
+One doesn't replace another. If a question asks about HIPAA, a SOC 2 report won't answer it, so send the document that matches.
 
 ## Do you really need a SOC 2 compliant CRM?
 
 It depends on who you sell to.
 
-If your customers are small businesses, you might not need one yet. Turn on two-step login, remove people when they leave, and stop emailing customer lists as spreadsheets. That'll do a lot for your security, and it's free.
+If your customers are small businesses, you may not need one yet. Turn on two-step login, remove people when they leave, and avoid emailing customer lists as spreadsheets. These steps are free, and they reduce your risk whichever CRM you use.
 
-If you sell to big companies, banks, or healthcare, then yes, I'd get one. The report won't win you the deal. But not having one can leave you waiting for weeks while someone in security decides if they can make an exception.
+If you sell to large companies, banks or healthcare, choose a CRM with a Type II report. It won't win the deal by itself, but it can prevent a delay while the security team decides whether to make an exception.
 
 ## Which CRM is best for SOC 2 compliance?
 
-If your customers ask for every certificate under the sun, go with monday CRM. If your team is on the phone all day, I'd choose Close. And if you're small and want to keep the bill low, Nutshell has a Type 2 audit from $13 a user.
+monday CRM is the strongest choice if your customers ask for many different certificates. Close is best for phone sales, and Nutshell offers a Type 2 audit from $13 a user.
 
-For an AI CRM, look at Clarify if your data can stay in the US, or Day AI if you want to see the report before you buy.
+Among the AI CRMs, Clarify works well if your data can stay in the US. Day AI is a good option if you want to read the report before you buy.
 
-Whichever one you pick, get the report before you sign up. Then save it somewhere you'll find it, because there's going to be another spreadsheet.
+Whichever you prefer, request the report before you sign up and save it where your team can find it. The next questionnaire will then take minutes, and you can get back to the part of the deal your customer cares about most.
 
-Here are a few more posts you might like:
+These reviews can help you look closer:
 
 - [Pipedrive review](/blog/pipedrive-review/)
 - [folk CRM review](/blog/folk-crm-review/)
@@ -508,17 +498,17 @@ Here are a few more posts you might like:
 
 ```faq
 Q: What does SOC 2 compliant mean for a CRM?
-A: It means an independent auditor has checked how the company protects customer data and written a report about it. A Type II report covers several months, and it's the one most bigger customers ask for.
+A: It means an independent auditor has checked how the company protects customer data and written a report about it. A Type II report covers several months, and it's the one bigger customers often ask for.
 Q: Is SOC 2 required by law?
 A: No. It's something customers ask for in their contracts, mostly in the US. GDPR and HIPAA are laws, and a SOC 2 report doesn't replace them.
-Q: Can I see a CRM's SOC 2 report before I buy?
-A: Usually, yes. You'll probably have to sign an NDA first. Day AI, for example, shares its report with people who are still deciding. If a vendor says it has one but won't let you see it, ask why.
+Q: Can you see a CRM's SOC 2 report before you buy?
+A: Often, yes. You may have to sign an NDA first. Day AI, for example, shares its report with people who are still deciding. If a vendor says it has one but won't let you see it, ask why.
 Q: What is the cheapest CRM with SOC 2?
-A: Clarify has a free plan, and Zoho CRM is free for three users. If you want a paid plan, Close has one for a single person at $9 a month, and Nutshell starts at $13 per user.
+A: Among the prices listed here, Clarify has a free plan, and Zoho CRM is free for three users. If you want a paid plan, Close has one for a single person at $9 a month, Nutshell starts at $13 per user, and Zoho CRM Standard is $14. All three prices are for yearly billing.
 Q: Does Omniscient have a SOC 2 report?
-A: Our security page doesn't list one. It covers encryption, email privacy for each person, and the history of every change. If your customer needs a SOC 2 report, choose one of the nine CRMs above.
+A: Its security page doesn't list one. It covers encryption, email privacy for each person, and the history of every change. If your customer needs a SOC 2 report, choose one of the nine CRMs above.
 ```
 
 ```cta
-No SOC 2 on your checklist? Find your next customers with Omniscient, free for 14 days.
+If your customers don't ask for SOC 2, see how Omniscient finds and wins new ones. Try it free for 14 days.
 ```

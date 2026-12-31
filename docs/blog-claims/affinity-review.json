@@ -1,6 +1,6 @@
 {
   "evidence_scope": "affinity.co: pricing page with table and FAQ, relationship intelligence, activity capture, Ascend agents, data permissions, venture capital and data pages; pricing pages of the tools named; tryomniscient.com",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "affinity",
@@ -64,7 +64,7 @@
     },
     {
       "id": "example",
-      "claim": "A seed fund of five with Paul, Ines and Tom; a 2023 lunch; a CRM with 11 records in it",
+      "claim": "A seed fund of five with two partners, an associate and a founder in climate software; relationship labels in the graphic",
       "status": "example",
       "evidence": "Sample firm"
     },
@@ -79,6 +79,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "affinity-ranking",
+      "claim": "Affinity ranks every colleague who knows a person by strength and shows when each last made contact; a trigger can fire when a score drops below a threshold",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/product/relationship-intelligence (read December 30, 2026)"
+    },
+    {
+      "id": "affinity-ascend-more",
+      "claim": "Ascend includes a warm introduction agent that maps the path to a target and document summaries; no extra charge from Scale; hosted MCP server for Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/product/agents (read December 30, 2026)"
+    },
+    {
+      "id": "affinity-setup",
+      "claim": "No mandatory implementation fee; extra customization is scoped and priced separately; legacy CRM migrations take longer (typically scoped in quarters)",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "affinity-api",
+      "claim": "Scale and Advanced include 100,000 API calls a month, and MCP questions count toward it",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing, logged in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "affinity-industry-pages",
+      "claim": "Affinity has pages for private equity, private credit, investment banking, family offices, funds of funds and corporate venture capital",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/ menu, /industries/ pages (read December 30, 2026)"
     }
   ]
 }

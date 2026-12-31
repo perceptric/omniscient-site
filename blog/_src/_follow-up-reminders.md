@@ -2,158 +2,160 @@
 title: "How to Set Follow-Up Reminders That Work? (2027)"
 slug: follow-up-reminders
 target_keyword: "follow up reminder"
-meta_description: "Set follow-up reminders you won't swipe away: how to write one, choose the day, and set it in Gmail, Google Tasks, Outlook or a CRM, with steps for each one."
+meta_description: "Set follow-up reminders you'll act on: how to write one, choose the day, and set it in Gmail, Google Tasks, Outlook or a CRM, with steps for each one."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to write reminders you'll act on, where to set them in Gmail and Outlook, and how to need fewer of them."
 ---
 
 # How to Set Follow-Up Reminders That Work? (2027)
 
-It's Thursday, 9:00, and your phone says: **"Call Marek."**
+A reminder that only says "Call Marek" is easy to dismiss. It goes off on time, but it doesn't tell you which Marek, what you wanted to discuss or why today matters. You put it off, and a customer who was expecting your call doesn't get one.
 
-Which Marek? About what? You're parking. You swipe it away, and that was the end of the reminder, the call and quite possibly Marek.
+This guide shows you how to write reminders you can act on right away, how to choose a good day and hour, and how to set them in Gmail, Google Tasks and Outlook. It also covers what to do when you have more follow-ups than you can track by hand.
 
-The reminder did its job. It went off on the right day at the right time. It just arrived with no idea what it wanted, so you did what everybody does.
+**A follow-up reminder works when it says who, why and what to do first, and goes off at a moment when you can do it. Set it as soon as a conversation ends, attach it to the email it's about, and tie the date to something in the other person's calendar.**
 
-Most people who say reminders don't work for them have reminders like that one. The good news is that it's a problem of about ten words.
+## Write reminders you'll understand in three weeks
 
-**A follow-up reminder works when it says who, why and what to do first, and goes off at a moment when you can do it. Set it the second a conversation ends, attach it to the email it's about, and tie the date to something in the other person's life.**
+The details of a conversation feel obvious on the day, and most of them are gone a few weeks later. So write each reminder as if someone else had to act on it.
 
-## Write it for a tired stranger
-
-That stranger is you, in three weeks. You won't remember a thing.
-
-Say you're an insurance broker, and Marek runs a joinery workshop. You spoke today. He's happy with his current policy, but it runs out on March 31 and he's just bought an expensive saw.
+Say you're an insurance broker and you spoke to Marek today. He runs a joinery workshop and he's happy with his current policy. It ends on March 31, though, and he has just bought an expensive saw. Here are four ways to write that reminder:
 
 ```graphic
 kind: rows
-# Same reminder, four ways
-"Call Marek" | [- Swiped] | Who? Why?
-"Follow up with Marek re: insurance" | [- Swiped] | You sell insurance. Everyone is re: insurance
-"Marek, joinery: policy ends March 31" | [~ Better] | Now you know why, and not what to do
-"Ask Marek if the new saw is covered. Policy ends March 31" | [+ Done] | You could make this call while walking
+# Four versions of the same reminder
+"Call Marek" | [- Too vague] | It doesn't say who he is or what to ask
+"Follow up with Marek re: insurance" | [- Too vague] | Insurance applies to every client you have
+"Marek, joinery: policy ends March 31" | [~ Better] | You know why it matters, but the first step is missing
+"Ask Marek if the new saw is covered. Policy ends March 31" | [+ Ready to use] | You know what to ask and when it's due
 ```
 
-The last one has a first sentence in it. You can dial and say, "Marek, that saw you bought, did you ever add it to the policy?" You don't have to think, so you don't put it off.
+The last version gives you an opening question. You can call and say, "Marek, did you add the new saw to your policy?" Since there's nothing left to work out, you're less likely to postpone it.
 
-The recipe: **verb, name, reason, date that matters.** If you can't fill in the reason, there may not be one, and then you don't need the reminder.
+A simple formula covers most cases: **verb, name, reason and the date that matters.** If you can't fill in the reason, ask yourself whether the follow-up is needed at all.
 
-## Choose their day, and your hour
+## Choose a day that suits them and an hour that suits you
 
-"In two weeks" is what people pick when they haven't thought about it. Take the date from what the person told you.
+"In two weeks" is a common choice, but it's only a guess. A better date comes from something the other person told you.
 
 | They said | Set it for |
 |---|---|
 | "We renew at the end of March" | Early February, so there's time to compare |
-| "I'll talk to my partner this weekend" | Tuesday. On Monday everyone's catching up |
-| "Call me after the holidays" | The second week, not the first morning |
-| "Send me something and I'll look" | Three working days later |
+| "We'll talk it over this weekend" | Tuesday, when they've caught up after the weekend |
+| "Call me after the holidays" | The second week, once the backlog has cleared |
+| "Send me something to look at" | Three working days after you send it |
 | "Not this year" | The month before their budget gets decided. Ask when that is |
 
-Then the hour. A reminder should go off when you could do the thing. Nine o'clock sounds sensible, and it's when you're parking, making coffee or in the Monday meeting.
+Next, pick the hour. Nine o'clock sounds sensible, but many people are traveling to work or sitting in a meeting at that time. If you can't act on a reminder when it appears, it's easy to dismiss it and forget.
 
-What works better for most people is one block, say 11:00 to 11:30, when all of the day's follow-ups are due together. You get used to it. It becomes the half hour when you ring people.
+A daily block often works better. Set all of the day's follow-ups for the same half hour, such as 11:00 to 11:30, and keep that time free. After a few weeks, making those calls becomes part of your routine.
 
 ## How to set a reminder in Gmail
 
-Gmail has two good ways, and they do different jobs.
+Gmail gives you two main options. Choose between them based on whether you need to add a note.
 
-**Snooze**, when the email itself is the reminder. It leaves your inbox and comes back on the day you choose.
+### Snooze an email
+
+Snooze suits an email that is itself the reminder. It leaves your inbox and returns on the day you choose.
 
 1. Point at the email in your inbox, or open it.
-2. Click **Snooze**, the clock.
+2. Click **Snooze**, the clock icon.
 3. Choose a day and time.
 
-Until then, it's in the **Snoozed** folder on the left. It's perfect for "I'll get back to you on Tuesday". The weak spot is that it returns with no note, so you have to read the thread again to know what you wanted.
+Until then, you can find it in the **Snoozed** folder on the left. This works well when someone writes that they'll reply on Tuesday. The email comes back without a note, so you may need to reread the thread to remember what you wanted to do.
 
-**Add to Tasks**, when you need to write down what to do.
+### Add an email to Google Tasks
+
+Tasks is the better choice when you want to write down the next step.
 
 1. Open the email.
 2. Click **Add to Tasks** at the top. The task opens at the side, linked to the email.
-3. Change the title to your ten good words, and add a date and time.
+3. Change the title to your full reminder, and add a date and time.
 
-The task also turns up in Google Calendar. I'd choose this one for anything more than a few days away.
+A task with a date also appears in Google Calendar. This is a good default for anything more than a few days away, because the note will still make sense when the day comes.
 
-There's a third trick for the times you already know what you'll say. Write the follow-up now, click the arrow next to **Send**, and choose **Schedule send**. If he replies before then, cancel it. You have to remember to do that, though, and it's the one weakness of the plan.
+### Schedule the follow-up itself
+
+Sometimes you already know what you'll say. In that case, write the follow-up now, click the arrow next to **Send**, and choose **Schedule send**. If the person replies before it goes out, remember to cancel it, or they'll get a message that ignores their answer.
 
 ## How to set a reminder in Outlook
 
-In Outlook, it's done with flags.
+Outlook uses flags for follow-ups.
 
-**On an email you've received:** flag it for follow-up and choose a day, such as Today, Tomorrow, This Week or Next Week. If you want it to pop up, choose **Add Reminder** and set a date and time.
+**On an email you've received:** flag it for follow-up and choose a day, such as Today, Tomorrow, This Week or Next Week. For a pop-up, choose **Add Reminder** and set a date and time.
 
-**On an email you're about to send:** this is the clever one. In the message window, choose **Follow Up**, then the day, or **Add Reminder** for an exact time. You've set the reminder in the same ten seconds you spent sending the email, before you had a chance to forget.
+**On an email you're about to send:** in the message window, choose **Follow Up** and then the day, or **Add Reminder** for an exact time. This is worth making a habit, because you set the reminder while the reason is still fresh.
 
-The menus look a bit different between new Outlook, classic Outlook and the web, but look for the flag and you're close.
+The menus differ a little between new Outlook, classic Outlook and the web version, so look for the flag icon if a label doesn't match.
 
-A flag on its own adds the email to a list. It doesn't ring. If you know you don't look at lists, always add the reminder as well.
+A flag on its own adds the email to a list and doesn't alert you. If you don't check that list every day, add a reminder as well.
 
-## How to set one on your phone
+## How to set a reminder on your phone
 
-For the promise you make in a parking lot. Both iPhone and Android assistants will take it by voice, so say the whole thing: "Remind me on February 3 at 11 to ask Marek if the new saw is covered."
+Many follow-ups are promised in person or on the way out of a meeting. The voice assistants on iPhone and Android can both take a reminder, and it helps to say the whole thing: "Remind me on February 3 at 11 to ask Marek if the new saw is covered."
 
-It takes eight seconds, and nobody has ever regretted sounding slightly odd in a parking lot.
+It takes a few seconds, and you keep the reason along with the name.
 
-## One list is enough
+## Keep all your follow-ups in one list
 
-Now for the part that really decides if this works. If you snooze some emails, flag others, have sticky notes on the monitor and a few in a notebook, you'll miss things, even with perfect reminders. You just won't know where.
+Good reminders can still fail if they're spread across snoozed emails, flags, sticky notes and a notebook. You can't tell what's missing when there's no single place to check.
 
-Choose one place for follow-ups. It hardly matters which. What matters is that on any morning you can look at one list and say, "that's all of it".
+Pick one tool for follow-ups and move everything there. The choice of tool matters less than being able to look at one list each morning and trust that it's complete.
 
-Then keep it honest:
+These habits keep the list useful:
 
-- **More than eight or so a day?** You won't do them. Move the weak ones now and don't wait for guilt to do it.
-- **Moved the same one three times?** You don't want to do it. Do it today, or delete it.
-- **Done?** Set the next one before you put the phone down. It's the single best habit in here.
+- **Limit the day to about eight.** When the list is longer than that, move the less urgent ones to another day so the important ones get done.
+- **Decide after three postponements.** If you've moved a reminder three times, either do it today or delete it.
+- **Set the next reminder before you hang up.** If you build only one of these habits, choose this one, because it keeps every open conversation on your list.
 
-![The follow-up loop: talk to someone, write down what they said, set the next reminder before you hang up, act on it that day](/assets/blog/follow-up-reminders/loop.svg "The next reminder gets set before the last one is over")
+![The follow-up loop: talk to someone, write down what they said, set the next reminder before you hang up, act on it that day](/assets/blog/follow-up-reminders/loop.svg "Each conversation ends with the next reminder already set")
 
-## A week of Marek and friends
+## An example day of follow-ups
 
-Here's what a broker's list might look like on a Wednesday, all of it due at 11:
+Here's what the broker's list might look like on a Wednesday, with everything due at 11:
 
 | Reminder | Why it's there |
 |---|---|
-| Ask Marek if the new saw is covered. Policy ends March 31 | He told me on January 12 |
-| Send Ola the two quotes side by side, she decides with her sister tonight | Promised yesterday |
-| Ring the bakery: has the claim been paid? | It should have arrived by now |
-| Ask Mr. Lind who's taking over when he retires in May | He mentioned it in passing |
+| Ask Marek if the new saw is covered. Policy ends March 31 | He mentioned it on January 12 |
+| Send Ola the two quotes side by side. She decides with her sister tonight | Promised yesterday |
+| Call the bakery: has the claim been paid? | The payment should have arrived by now |
+| Ask Mr. Lind who's taking over when he retires in May | He brought it up on the last call |
 
-Four calls and half an hour. Every one starts with something about them. If you were Mr. Lind, would you guess that a reminder was behind it? You'd just think that your broker pays attention, and you'd be right.
+That's three calls and an email, which fit in the half hour. Each one starts with something the client said or is waiting for, so it's useful to them as well. Clients notice when you remember the details, and it gives them a reason to stay with you.
 
 ## When reminders aren't enough
 
-Reminders have one flaw, which is that you have to set them. The follow-ups people really miss are the ones where nobody wrote anything down: the client who went quiet in October, the quote that never got an answer.
+A reminder only exists if you set it. The follow-ups that get missed are often the ones nobody wrote down, such as a client who stopped replying in October or a quote that never got an answer.
 
-That's what a CRM is for. It can work out for itself who's waiting.
+A CRM can help here, because it keeps each client's history and can show you who's waiting.
 
-In [Omniscient](/product/email-sync/), which we make, your emails and meetings are on each client's record already, and the emails that still need an answer sit at the top. Otto picks up what was promised in a meeting and suggests the next step. You can also [set a rule](/product/workflows/) such as "three days after a quote with no reply, tell me", and never set that reminder again.
+[Omniscient](/product/email-sync/) is one option for B2B sales teams. It puts your emails and meetings on each client's record, and the emails that still need an answer sit at the top. You can also [set a rule](/product/workflows/) that alerts you when a quote has had no reply for three days. Those parts come with every plan, from $39 per seat a month, billed yearly. On the Pro plan, at $139 per seat a month billed yearly, its agent Otto also reads your meeting transcripts and suggests the next step on a deal.
 
-![A workflow in Omniscient that waits three days after a proposal and then notifies the owner or sends a reply](/assets/blog/product/workflow.webp "For the follow-ups you'd set every single time, let a rule do it")
+![A workflow in Omniscient that waits three days after a proposal and then notifies the owner or sends a reply](/assets/blog/product/workflow.webp "A workflow can take over the follow-ups you'd otherwise set by hand every time")
 
-If you've got 15 clients and a good memory, you don't need it. Google Tasks and a daily half hour will be just fine. For 300 policies that all end on different dates, you do want something keeping count.
+With about 15 clients, you probably don't need a CRM for this. Google Tasks and a daily half hour cost less and work well. With 300 policies that end on different dates, a system that tracks them for you is worth paying for.
 
 ## Conclusion
 
-Say who, why and what to do first. Set it for their date and your half hour. Keep one list, and set the next reminder before you put the phone down.
+Write who, why and what to do first. Choose a date from what the person told you, and handle the day's follow-ups in one block. Keep them all in one list, and set the next one before each conversation ends.
 
-Then open your reminders and find your own "Call Marek". There's one in there. Rewrite it while you can still remember what it was about.
+To get started, open your current reminders and rewrite the vaguest one while you still remember what it was about. It only takes a minute, and the person on the other end will be glad you called.
 
 ```faq
-Q: How do I set a follow-up reminder in Gmail?
+Q: How do you set a follow-up reminder in Gmail?
 A: To have the email come back, point at it, click Snooze and choose a day and time. To add a note, open the email, click Add to Tasks, write what you want to do and set a date.
-Q: How do I set a follow-up reminder in Outlook?
+Q: How do you set a follow-up reminder in Outlook?
 A: Flag the email and choose a day, or choose Add Reminder for an exact date and time. You can also set it on a message before you send it, with Follow Up in the message window.
-Q: When should I set a follow-up reminder for?
+Q: What date should a follow-up reminder have?
 A: Use a date the other person gave you, such as when their contract ends or when they decide. If there isn't one, three working days is a good default after you've sent something.
 Q: How many follow-up reminders per day is too many?
-A: More than about eight and most people start skipping. Move the less important ones to another day on purpose.
+A: About eight is a sensible limit for most people. Past that, reminders start to get skipped, so move the less important ones to another day.
 Q: What should a follow-up reminder say?
 A: A verb, a name, the reason and the date that matters, for example "Ask Marek if the new saw is covered. Policy ends March 31".
 ```
 
 ```cta
-See who's waiting for you, without having to set a reminder first.
+See which customers are waiting for an answer, without setting a reminder first.
 ```

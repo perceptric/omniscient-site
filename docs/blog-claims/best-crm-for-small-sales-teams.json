@@ -76,7 +76,7 @@
     },
     {
       "id": "example",
-      "claim": "The training company, 30 demos a week, 60 calls, teams of 3 to 10, 50 people, 40 fields, 15 people, 10 days and the 25 minute meeting are illustrations or advice",
+      "claim": "60 calls a day, teams of 3 to 10, 15 people, 10 days without a reply, ten real deals and the 25 minute meeting are illustrations or advice",
       "status": "example",
       "evidence": "In the text"
     },
@@ -169,6 +169,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Professional is $90 to $100 a seat depending on how you pay; seats can't be reduced until renewal; view-only seats are free",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (https://www.hubspot.com/pricing/sales)"
+    },
+    {
+      "id": "extra-facts",
+      "claim": "Nutshell AI outcomes: 20 a month on Growth and 40 on Pro; Freshsales branded documents $19 a user a month and Enterprise $59; monday seats in packs, so seven people buy ten",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (https://www.nutshell.com/pricing, https://www.freshworks.com/crm/pricing/, https://mondaycrm.ai/pricing)"
+    },
+    {
+      "id": "hubspot-low",
+      "claim": "HubSpot Professional at the low end of its range: 5 x 90 = $450",
+      "status": "math",
+      "evidence": "docs/blog-tool-facts.md (https://www.hubspot.com/pricing/sales)"
     }
   ]
 }

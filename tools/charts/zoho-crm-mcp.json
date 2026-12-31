@@ -1,4 +1,4 @@
-[{"file":"month.svg","svgTitle":"A month with Zoho CRM MCP","desc":"Week 1: read only, with crm-data-insights. Week 2: fix records, two people. Week 3: add one rule. Week 4: give the reps the read-only server.","type":"flow","label":"One server at a time","title":"A calm first month","hero":0,"items":[
+[{"file":"month.svg","svgTitle":"A month with Zoho CRM MCP","desc":"Week 1: read only, with crm-data-insights. Week 2: fix records, two people. Week 3: add one rule. Week 4: give the reps the read-only server.","type":"flow","label":"One server at a time","title":"A first month, step by step","hero":0,"items":[
 {"icon":"eye","name":"Week 1","text":"Read only. Ask questions"},
 {"icon":"pencil","name":"Week 2","text":"Fix records, two people"},
 {"icon":"settings","name":"Week 3","text":"Add one workflow rule"},

@@ -1,7 +1,7 @@
 {
-  "evidence_scope": "Definition checked against Salesforce's conversation intelligence guide; tryomniscient.com meetings, calls-email-intelligence and ask-ai pages; the beehive company is a worked example",
-  "checked": "2026-12-27",
-  "prices": false,
+  "evidence_scope": "Definition checked against Salesforce's conversation intelligence guide; tryomniscient.com meetings, calls-email-intelligence, ask-ai and pricing pages; the beehive company is a worked example",
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "definition",
@@ -23,9 +23,21 @@
     },
     {
       "id": "omniscient",
-      "claim": "Works with Zoom, Google Meet and Teams; summary, action items and quotes on the deal; suggested changes to accept or skip; ask across calls and emails",
+      "claim": "Works with Zoom, Google Meet and Teams; summary, action items and quotes on the deal; suggested changes; ask across calls and emails",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Call notes and asking about customers on Pro, $139 per seat a month billed yearly, which includes lead finding and email outreach; reads transcripts with no bot in the call; no rep scorecards or coaching view",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "gong",
+      "claim": "Gong's own site describes a revenue AI product for go-to-market teams that processes sales conversations",
+      "status": "supported",
+      "evidence": "https://www.gong.io/ (read December 30, 2026)"
     }
   ]
 }

@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Daily limit per mailbox, new mailboxes start slowly, pauses when bounces rise",
+      "claim": "Daily limit per mailbox, new mailboxes start slowly, pauses when bounces rise; no bulk marketing email",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/outreach/"
+      "evidence": "https://tryomniscient.com/product/outreach/ and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "hubspot",
@@ -64,7 +64,7 @@
     },
     {
       "id": "example",
-      "claim": "A wine importer; 400 emails sent at 4 PM; 10 a day and then 1,900; one email to 50 people in Bcc",
+      "claim": "A wine importer with 620 customers; 400 emails sent at 4 PM; 10 a day for a year and then 1,900 in one day; one email to 50 people in Bcc",
       "status": "example",
       "evidence": "Sample business and counts"
     }

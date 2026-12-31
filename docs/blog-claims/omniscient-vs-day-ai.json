@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Affinity, Apollo, Attio, Day AI, HubSpot, Pipedrive, Salesforce Sales Cloud, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "affinity-prices",
@@ -675,12 +675,6 @@
       "evidence": "https://day.ai/pricing (volume table, read December 24, 2026)"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48, 80",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "dayai-annual-discount",
       "claim": "Day AI: annual billing carries a 20% discount, according to the pricing FAQ",
       "status": "supported",
@@ -709,6 +703,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the product screenshots: 48 leads, 80 more seats, five website visitors",
+      "evidence": "Shown in the product screenshots"
+    },
+    {
+      "status": "supported",
+      "id": "dayai-audit",
+      "claim": "Day AI agents have names, job descriptions and titles, hear feedback, and an audit trail says what ran",
+      "evidence": "https://day.ai/ (read December 30, 2026)"
     }
   ]
 }

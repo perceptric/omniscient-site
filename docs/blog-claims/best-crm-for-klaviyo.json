@@ -99,12 +99,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "A soap brand with 4,000 shoppers and 40 stockists; Ingrid's six hotels and 900 bars every three months; 30 shops from a fair; a creator with 80,000 followers; 10% off; a cart email at 3 AM",
-      "status": "example",
-      "evidence": "a sample soap brand"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -163,6 +157,36 @@
       "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "A soap brand with 4,000 shoppers and 40 stockists; a buyer with six hotels and 900 bars every three months; 30 shops from a fair; 10% off a first order",
+      "status": "example",
+      "evidence": "a sample soap brand"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Nutshell has email sync on every plan and free onboarding; Capsule project boards on Growth; Zoho CRM's free plan includes workflow automation, and Standard adds forecasting and cadences; Attio syncs email and enriches companies on every plan",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, docs/blog-features.md and https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

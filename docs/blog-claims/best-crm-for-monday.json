@@ -40,7 +40,7 @@
     },
     {
       "id": "zoho-plans",
-      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard; the comparison table marks inbox integration from Standard",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/comparison.html"
     },
@@ -88,13 +88,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $39 = $117; 3 x $17 = $51; 3 x $20 = $60; 3 x $35 = $105; 3 x $25 = $75; 3 x $69 = $207",
+      "claim": "3 x $39 = $117; 3 x $17 = $51; 3 x $20 = $60; 3 x $35 = $105; 3 x $25 = $75; 3 x $69 = $207; Attio Plus for four 40 + 3 x 35 = $145; Salesforce Pro Suite $100 is four times $25; 50,000 records are ten times 5,000",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A company of twelve that builds trade show booths, where three people sell and nine deliver; a client board that grew from five people to 140 rows; pretend dates such as March and May",
+      "claim": "A company of twelve that builds trade show booths, where three people sell and nine deliver; a buyer who goes quiet for six weeks",
       "status": "example",
       "evidence": "a sample team"
     },
@@ -175,6 +175,24 @@
       "claim": "Basic: 5 columns per board, quotes and invoices, no automations listed; Standard: 250 automations, AI meeting notetaker and meeting prep agent; seats in sizes 3, 5, 10 and up; unlimited free viewers",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (read December 30, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "evidence_scope": "monaco.com/pricing and Monaco's December 7, 2026 pricing article, tryomniscient.com/pricing, attio.com/pricing and hubspot.com",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "monaco",
@@ -52,9 +52,9 @@
     },
     {
       "id": "hubspot",
-      "claim": "Sales Hub Professional starts at $100 a seat a month",
+      "claim": "Sales Hub Professional $90 to $100 a seat a month by how you pay",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales"
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     },
     {
       "id": "hubspot-math",
@@ -67,6 +67,18 @@
       "claim": "Prices were read on December 27, 2026",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monaco-signature",
+      "claim": "The $10,000 is one payment, due at signature",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-batch",
+      "claim": "Contacts are added 50 at a time",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (as logged in docs/blog-claims/best-contact-management-software.json)"
     }
   ]
 }

@@ -5,79 +5,75 @@ target_keyword: "chatgpt for sales"
 meta_description: "Nine ways to use ChatGPT for sales, from research and call practice to reading why you lost, each with a prompt to copy and what to check before sending."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Nine sales jobs ChatGPT is good at, with prompts to copy, and three it should stay away from."
 ---
 
 # ChatGPT for Sales: 9 Use Cases With Prompts (2027)
 
-Helen runs the buildings for a big school. She's busy, she's been let down by a supplier before, and she's about to hang up on you. You're sitting in a car park with your phone on your knee, and Helen is ChatGPT.
+Many salespeople start with ChatGPT by asking it to write an email. It can do that, but it often saves more time on the work around the email, such as researching an account, preparing for a difficult call or finding a pattern in lost deals.
 
-You ask for the site visit too early. She says she has to go. You try again, and the third time it works. Then you go inside and meet the real one.
-
-That's ten minutes well spent, and it's nothing like how most people start using ChatGPT for sales, which is "write me an email". It can do the email too. But it's far better at the homework around it: reading a school's building plans, finding the pattern in 60 lost deals, or being Helen.
-
-Here are the nine jobs I'd give it, with the words to copy.
+This guide gives you nine ways to use ChatGPT in sales, each with a prompt to copy and adapt. You'll also see how to set it up so you don't repeat yourself, what to check before anything reaches a customer and which jobs to keep for yourself.
 
 **ChatGPT helps salespeople most with research, preparing for calls, cleaning up notes, drafting replies and finding patterns in old deals. Give it a project with facts about your business, tell it who you're selling to, and ask for one thing at a time. Check every name, number and promise before it goes to a customer. It can't know what happened in your deals unless you paste it in or connect your tools.**
 
-## Before You Start: Give It a Desk
+All the prompts use one example, so you can see how they fit together. Say you sell bike shelters to schools and town councils. You have three salespeople, orders run from 4,000 to 60,000, and a committee usually has to approve each purchase.
 
-Say you sell bike shelters to schools and town councils. Three salespeople, orders from 4,000 to 60,000, and a customer who has to ask a committee before buying a doormat.
+## Set up a project first
 
-If you open a fresh chat each time, you'll explain all that again and again. Make a *project* instead. It's a folder in ChatGPT that keeps files, chats and standing instructions together.
+In a new chat, ChatGPT may know little about your business, so you'd have to explain it again. A *project* solves that. It's a folder in ChatGPT that keeps files, chats and standing instructions together.
 
 On the web, hover over **Projects** in the sidebar and click the plus. Then open the three dots, choose **Project settings**, and paste something like this:
 
 > We sell bike shelters to schools and town councils in the UK. Typical order: 4,000 to 60,000. Sales take 3 to 7 months because a committee has to approve them.
 >
-> Buyers are usually a business manager or a facilities manager. They worry about: planning permission, safety, rust, and looking silly in front of the committee.
+> Buyers are usually a business manager or a facilities manager. They worry about: planning permission, safety, rust, and getting the committee to agree.
 >
 > We're good at: fitting during school holidays, a 25-year frame warranty, handling the planning paperwork. We're not the cheapest. Say so if it comes up.
 >
 > Rules: British spelling. Emails under 100 words. Never invent a price, a date, a customer or a statistic. If you don't know, ask me.
 
-Add your price list, your last three good emails and your FAQ as files. It takes twenty minutes, and it's the difference between a clever stranger and a colleague in their second week.
+Add your price list, your FAQ and three good emails you've sent as files. Setting this up takes about twenty minutes, and every chat in the project can then use it.
 
-## Finding and Researching Customers
+## Finding and researching customers
 
-### 1. Get to Know One Big Account
+### 1. Research a large account
 
-For a large deal, use **Deep research**. You'll find it under the plus button in the message box. It reads many pages, shows you a plan first, and gives you a report with links to what it read.
+For an important deal, use **Deep research**. You'll find it under the plus button in the message box. It shows you a plan first, reads many pages and gives you a report with links to its sources.
 
 > Research Millbrook Academy Trust. I sell bike shelters. Find: how many schools they run, any building work or travel plans published in the last 18 months, who looks after facilities, and where their money for sites comes from. For each fact give the link and the date. Finish with three reasons they might want a shelter this year, and one reason they won't.
 
-The last line is the good one. Ask only for reasons to buy and it'll find you ten. It's very encouraging that way.
+Keep the request for a reason they won't buy. If you only ask for reasons to buy, you may get a report that makes every account look promising. Then open the links behind any fact you plan to mention.
 
-### 2. Sort a Long List
+### 2. Sort a long list
 
-You have 80 schools from a trade show and a Friday afternoon.
+Say you come back from a trade show with a list of 80 schools and need to know which to call first.
 
 > Here are 80 schools with pupil numbers, town and notes. Score each from 1 to 5 for how likely they are to need a shelter. Count these as good signs: over 800 pupils, a new building, a town with a cycling plan. Show the reason for each score in under 10 words. If there isn't enough to judge, write "don't know". Don't guess.
 
-Read the fives and the "don't knows". The fives you call. Some of the "don't knows" turn out to be better, since nobody else has bothered with them.
+Call the schools that score 5 first. Look at the ones marked "don't know" as well, because a few minutes of research may turn some of them into good prospects.
 
-### 3. Write the First Email
+### 3. Write the first email
 
-Now you can write, because there's something to say.
+Write the email after the research, so there's something specific to say.
 
 ![The same email before and after giving ChatGPT one real fact about the school](/assets/blog/chatgpt-for-sales/email.svg)
 
 > Write a first email to Helen, facilities manager at Millbrook. The one fact to use: their travel plan says they want 150 more pupils cycling by September. Ask one question she can answer in a line. No compliments, no "I hope". Give me 3 versions, the shortest first.
 
-One real fact beats any amount of style. If you haven't got a fact, go back to number 1.
+One real fact shows the reader why you're writing to them. If you don't have one yet, go back to the research prompt before you ask for an email.
 
-## Before and After the Call
+## Before and after the call
 
-### 4. Practice With Someone Difficult
+### 4. Practice a difficult call
 
-This is the car park one, and it's my favorite of the nine. Do it with voice, out loud. Typing doesn't make your palms sweat.
+ChatGPT can play the buyer, so you can rehearse before a call that matters. Use voice mode if you can, because answering out loud is closer to the real conversation than typing.
 
 > Play Helen, facilities manager at a large school. You're busy and a bit skeptical. Last year a supplier left you with a half-built fence for six weeks. Don't be won over easily. I'm calling to book a site visit. After five minutes, stop and tell me the one moment you nearly hung up.
 
-You'll feel daft for the first minute. Then it asks about the fence, you hear yourself answer badly, and you're glad it wasn't Helen.
+It can feel awkward at first, and that's normal. The feedback at the end is the useful part, since it shows you which answer to improve. Try the same call again until you can handle the objection comfortably.
 
-### 5. Turn a Messy Call Into a Next Step
+### 5. Turn call notes into a next step
 
 > Here are my notes from today's call. Give me:
 >
@@ -91,11 +87,11 @@ You'll feel daft for the first minute. Then it asks about the fence, you hear yo
 >
 > Then a follow-up email under 90 words that covers only 1 and 2.
 
-Point 4 is worth the whole exercise. It might tell you nobody mentioned the budget, which is a strange thing to leave out of a 40-minute call, and we've all done it.
+The fourth question is easy to leave out, and it's often the most helpful. It may show that nobody mentioned the budget during a 40-minute call. You can then raise it in your next conversation, before you prepare a quote.
 
-### 6. Answer the Hard Reply
+### 6. Answer a price objection
 
-"Thanks, but we've had a cheaper quote."
+Suppose Helen writes back to say she's had a cheaper quote.
 
 > Helen replied: [paste]. The other quote is about 20% lower. We won't match it. Give me three replies:
 >
@@ -107,37 +103,37 @@ Point 4 is worth the whole exercise. It might tell you nobody mentioned the budg
 >
 > Tell me which you'd send and why.
 
-Ask for three, always. The first answer is the average answer, and the second or third is often where the good sentence is hiding.
+Asking for three approaches gives you a real choice, where a single request tends to return a standard reply. You can also combine them, for example by opening with the question from the first and using the explanation from the second.
 
-## Looking After the Whole Pipeline
+## Looking after the whole pipeline
 
-### 7. Find Out Why You Lose
+### 7. Find out why you lose deals
 
-Export your lost deals from the last year, with size, source, stage and the reason someone typed. Upload the file.
+Export last year's lost deals with their size, source, stage and the reason your team recorded. Then upload the file.
 
 > These are our 60 lost deals. Don't trust the "reason" column, the team picks "price" when they're in a hurry. Look at deal size, source, how long each stage took and the notes. What do the lost deals have in common that you'd want to check? Give me three ideas, how many deals support each one, and the deal names so I can look for myself.
 
-For the shelter company it might say that 22 of the 60 lost deals stopped right after the planning question, whatever the reason column says. Then you go and read five of those. If it holds up, you've learned that the planning leaflet should go out with the quote, not three weeks later.
+For the bike shelter company, it might report that 22 of the 60 lost deals stopped right after a question about planning permission. Treat that as an idea to test. Read five of those deals yourself, and if the pattern holds, start sending the planning information with the quote so the question is answered early.
 
-### 8. Prepare the Customer's Committee
+### 8. Help your contact win over the committee
 
-Helen isn't the one who decides. She has to stand up in front of seven governors.
+Your contact may like your offer and still need approval from others. In this example, Helen has to present it to seven school governors, so give her something clear to share.
 
 > Turn this quote into one page Helen can show her governors. They aren't technical. Cover: what they get, what it costs, what happens if they wait a year, and the two questions they'll ask. Use only the facts in the quote. Mark anything missing with [ASK].
 
-You're writing for people you'll never meet, through someone who's nervous. It's a kind thing to do, and it moves deals.
+The [ASK] marker shows you which details are missing, so you can fill them in before the page goes out. Send it to Helen as an editable file, because she knows what her governors care about.
 
-### 9. Let It Keep an Eye on Things
+### 9. Monitor your accounts for news
 
 ChatGPT can run a job on a schedule. Click **Scheduled** in the sidebar, then **New task**.
 
 > Every Monday at 7:30, check for news from the past week about these 10 schools and councils: [list]. Only tell me about building work, new grants, a new head or a cycling plan. One line each with the link. If there's nothing, say "nothing" and stop.
 
-One thing to know: a task you make inside a project can't open the files in that project. So put the list in the prompt itself. The free plan allows 3 active tasks, which is plenty for this.
+A task you create inside a project can't open that project's files, so put the list in the prompt itself. The free plan allows 3 active tasks, which is enough for this use.
 
-## Which of These Saves the Most?
+## Which use cases save the most time?
 
-It's not the emails. Here's roughly how the bike shelter team's week might look, for one salesperson.
+Here's an estimate for one salesperson at the bike shelter company. Your own numbers will differ, but the comparison helps you decide where to start.
 
 ```graphic
 kind: table
@@ -150,40 +146,40 @@ First emails | 10 | [~ 3] | 30
 Call practice | 1 | [~ 0] | 0
 ```
 
-That's 270 minutes, so four and a half hours. Research is the big one. And call practice saves you nothing at all. It only makes the other calls better, which is why I'd keep it.
+That adds up to 270 minutes, or four and a half hours. Research accounts for the largest share, and first emails save less than you might expect. Call practice doesn't save any time, but it's still worth doing because it can improve the calls themselves.
 
-## What to Check Before Anything Goes Out
+## What to check before you send anything
 
-ChatGPT writes wrong things in the same calm voice as right ones. So before a customer sees it, look at four things:
+ChatGPT sounds equally confident whether it's right or wrong. Before a customer sees anything it wrote, check these four points:
 
-1. **Names and titles.** People change jobs. Its source might be from 2023.
-2. **Numbers.** Prices, sizes, dates. Against your own price list, not its memory.
-3. **Promises.** "We can fit this in August" is a promise. Can you?
-4. **The first line.** If it could go to any school in the country, cut it.
+1. **Names and titles.** People change jobs, and the source it used might be from 2023.
+2. **Numbers.** Compare every price, size and date with your own price list.
+3. **Promises.** A line such as "We can fit this in August" commits your team, so make sure you can keep it.
+4. **The first line.** If it could go to any school in the country, replace it with something specific.
 
-And think about what you paste. On personal plans (Free, Plus and Pro), OpenAI may use your chats to improve its models unless you switch that off. It's under **Settings, Data controls**, called "Improve the model for everyone". Do it before you upload 60 deals with names in them, and ask your boss which plan the company wants you to use.
+Think about privacy too. On personal plans (Free, Plus and Pro), OpenAI may use your chats to improve its models unless you switch that off. The setting is called "Improve the model for everyone", under **Settings, Data controls**. Change it before you upload deals with customer names in them, and ask which ChatGPT plan your company wants you to use.
 
-## Three Jobs I Wouldn't Give It
+## Three jobs to keep for yourself
 
-**Sending on its own.** The day it sends Helen the wrong school's quote, you'll spend more time apologizing than you saved all year.
+**Sending emails without a review.** An email with the wrong price or the wrong school's details is hard to take back. A quick read before you send helps you catch these mistakes.
 
-**Deciding the forecast.** It'll give you a number to the penny, and it doesn't know that the council's finance man is retiring. You do.
+**Deciding the forecast.** ChatGPT can add up your deals, but it only knows what you've given it. If a budget holder is about to leave, you may know that before it's written down anywhere.
 
-**Remembering your customers.** A chat isn't a customer record. In June you won't find what you told Helen in January, and your colleague never could.
+**Keeping your customer records.** A chat is hard to search months later, and your colleagues may not have access to it. Save decisions, dates and promises in your CRM.
 
-## When You're Tired of Pasting
+## How to use ChatGPT with your CRM
 
-That last one is where people get stuck. Everything above works by copying: notes in, email out, then back to the CRM to type it all again. There are two ways past it.
+Most of these prompts rely on copying: notes go in, a draft comes out, and then you update the CRM by hand. There are two ways to reduce that work.
 
-You can connect ChatGPT to your CRM, if it has an app for that. Go to **Settings, Plugins** and look for its name. Then number 5 can end with "and update the deal".
+The first is to connect ChatGPT to your current CRM, if it has an app for that. Go to **Settings, Plugins** and look for its name. The call notes prompt could then end with "and update the deal", as long as the app allows it.
 
-Or use a CRM that does this part itself. We make one, [Omniscient](/). It reads your emails and call notes, drafts the follow-up from what was really said, and suggests the change to the deal. There's nothing to paste, because the history is already there. It also works from inside ChatGPT, so you can keep the chat you like. It won't play Helen for you in the car park, and for one big research report I'd still use ChatGPT.
+The second is a CRM with an AI agent built in. [Omniscient](/) is one example. Its agent, Otto, works from the emails and call notes already on the record, drafts the follow-up and suggests changes to the deal, so there's nothing to paste. You can also connect Omniscient to ChatGPT and keep using the chat you know. For call practice and long research reports, ChatGPT itself remains the better choice.
 
-![Otto drafting a follow-up email from a real conversation in Omniscient](/assets/blog/product/otto-email-draft.webp "The draft starts from the last email, so there's nothing to paste")
+![Otto drafting a follow-up email from a real conversation in Omniscient](/assets/blog/product/otto-email-draft.webp "Otto drafts a follow-up from the previous conversation")
 
-There's a Chrome extension too. It saves people from LinkedIn and fills in their company and work email, so you're not copying profiles into a chat.
+Omniscient has a Chrome extension too. It saves people from LinkedIn and fills in their company and work email, so you don't have to copy profiles into a chat.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the details filled in")
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
 
 Here are Omniscient's main features:
 
@@ -197,29 +193,31 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+Call notes, drafted follow-ups and deal updates start on Pro, so check the price of that plan if those are your reason to switch. If you're happy with your CRM and it connects to ChatGPT, you may not need to change anything.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=chatgpt-for-sales&start=crm
 ```
 
 ## Conclusion
 
-Make the project today and fill in your version of the instructions. Then try number 4 before your next difficult call, and number 7 at the end of the month.
+ChatGPT is most useful in sales when you give it real information about your business and your customer. Set up the project first, since every other prompt works better with it.
 
-Save the prompts that work in one shared document. After a few weeks you'll have six, and they'll sound like you. And say hello to Helen. She's nicer than she lets on.
+Next, choose one use case. Account research is a good place to start if you want to save time, and call practice is worth trying before your next difficult conversation. Save the prompts that work in a shared document, so the whole team benefits. We hope it gives you more time with your customers.
 
 ```faq
 Q: Can ChatGPT find leads?
-A: It can research companies you name and suggest some from the web. It isn't a contact database, so don't trust an email address it gives you until you've checked it.
+A: It can research companies you name and suggest some from the web. It isn't a contact database, so check any email address it gives you before you use it.
 Q: Is ChatGPT free for sales use?
-A: The free plan covers most of these jobs with lower limits. For customer data, look at a business plan and your company's rules first.
-Q: Can ChatGPT connect to my CRM?
-A: If your CRM offers an app for it, yes. Look in Settings under Plugins. What it can read and change depends on the app and your own access.
+A: There's a free plan you can start with, and it includes 3 active scheduled tasks. Limits differ by plan, so check them before you depend on it. For customer data, look at a business plan and your company's rules first.
+Q: Can ChatGPT connect to a CRM?
+A: Yes, if your CRM offers an app for it. Look in Settings under Plugins. What it can read and change depends on the app and your own access.
 Q: Will customers notice an email written by ChatGPT?
-A: They notice one with nothing in it. Use one true, specific fact, keep it short, and read it out loud before you send it.
+A: They may, especially if it's general and could have gone to anyone. Use one true, specific fact, keep it short, and read it out loud before you send it.
 Q: What's the best ChatGPT prompt for sales?
-A: The one with your own facts in it. "Write a sales email" gets you the same thing as everybody else.
+A: One that includes your own facts: who the customer is, what you know about them and what you want them to do. A short request such as "Write a sales email" tends to give you a generic result.
 ```
 
 ```cta
-Want follow-ups drafted from the real conversation? Connect your inbox and see.
+See follow-ups drafted from your real customer conversations.
 ```

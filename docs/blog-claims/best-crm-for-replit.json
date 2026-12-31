@@ -154,7 +154,7 @@
     },
     {
       "id": "example",
-      "claim": "Noor, a company that rents coffee machines to offices, ten salespeople, Leeds, offices with 50 to 300 people, rentals that end in 60 days, 30 requests from each rep, parking space six",
+      "claim": "A company that rents coffee machines to offices, ten salespeople, Leeds, offices with 50 to 300 people, rentals that end in 60 days, 30 requests from each rep",
       "status": "example",
       "evidence": "the example company"
     },
@@ -199,6 +199,12 @@
       "claim": "Omniscient: Email $39, Multichannel $79 and Pro $139 per seat a month, billed yearly",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

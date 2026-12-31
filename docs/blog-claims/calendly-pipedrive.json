@@ -12,6 +12,7 @@
     {"id": "native", "claim": "Calendly's directory lists Pipedrive and the entry links to zapier.com/apps/calendly/integrations/pipedrive", "status": "supported", "evidence": "https://calendly.com/integration"},
     {"id": "calendly-features", "claim": "Calendly has payments, routing forms and no-show tracking", "status": "supported", "evidence": "https://calendly.com/help and https://calendly.com/help/calendly-zapier"},
     {"id": "omniscient", "claim": "Gmail, Outlook and calendar sync, notes from Zoom, Google Meet and Teams, suggested updates, workflows start from a booked meeting", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/integrations/"},
-    {"id": "example", "claim": "A kitchen ventilation company with three Calendly events; Thursday at 2; five test bookings; under an hour", "status": "example", "evidence": "Sample business, 'say you fit ventilation'"}
+    {"id": "example", "claim": "A kitchen ventilation company with three Calendly events; five test bookings; under an hour", "status": "example", "evidence": "Sample business, 'say you fit ventilation'"},
+    {"id": "omniscient-price", "claim": "Call notes and deal updates are on Pro, $139 a seat a month billed yearly; no booking page", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"}
   ]
 }

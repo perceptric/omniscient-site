@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "Hotel group with 220 staff, café with 6, restaurant chain with 90, a call at 10 or 11, May 1, Tuesday at 2, five leads a week, twelve boxes, five hospitals, Dev and Chiara",
+      "claim": "Hotel group with 220 staff, café with 6, restaurant chain with 90, a message at 9 p.m., calls at 10 or 11, May 1, Tuesday at 2, five leads a week, twelve fields, five hospitals, Dev and Chiara in the sample emails",
       "status": "example",
       "evidence": "Sample inquiries for a uniform supplier"
     },
@@ -34,10 +34,10 @@
       "evidence": "https://tryomniscient.com/product/email-sync/"
     },
     {
-      "id": "shoe",
-      "claim": "Boots in a size 39 and an answer by Friday",
-      "status": "example",
-      "evidence": "Opening picture"
+      "id": "omniscient-dialer",
+      "claim": "Omniscient has no phone dialer",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md, Honest trade-offs"
     }
   ]
 }

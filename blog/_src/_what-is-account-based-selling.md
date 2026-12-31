@@ -11,25 +11,21 @@ summary: "What account-based selling is, how to tell if it's worth it for you, s
 
 # What Is Account-Based Selling? Definition and Steps
 
-Think back to the last time you looked for a job.
+Some customers are worth far more than others, and winning them takes more than one email to one person. Account-based selling is a way to give those companies the time they need, without spreading your team too thin.
 
-You could send the same CV to 100 companies and hope for the best. Or you could pick the five places you'd really love to work. You'd read up on them, find out who runs the team, ask a friend who used to work there, and write each one a letter that could only be for them.
-
-The second way takes a lot longer. But if you've ever wanted one particular job, you know which way you'd go.
-
-Account-based selling is the second way, for finding customers. I'll explain what it is, help you work out if it makes sense for you, and take you through seven steps. We'll use one example the whole way, and there's a one-page plan you can copy.
+It isn't the right choice for every business, so this guide includes a short calculation that shows whether it would pay off for you. After that, you'll find seven steps, a single example that runs through all of them, and a one-page account plan to copy.
 
 ## What is account-based selling?
 
-**Account-based selling is when you choose a small number of companies that would be great customers, then work on each one as a team and talk to several people there.** "Account" is just a sales word for a company.
+**Account-based selling is when you choose a small number of companies that would be great customers, then work on each one as a team and talk to several people there.** "Account" is the sales term for a company.
 
-Everything you do is made for that one company, from the research to the first meeting. You'll probably hear people shorten it to ABS.
+Your work is tailored to that one company, from the research to the first meeting. The approach is often shortened to ABS.
 
-There's also **account-based marketing**, or ABM. It's the marketing side of the same idea, with ads, events, and articles aimed at a chosen list of companies. The two work best when both teams use the same list. (You'd be surprised how often they don't.)
+You may also hear about **account-based marketing**, or ABM. It's the marketing side of the same idea, with ads, events, and articles aimed at a chosen list of companies. The two work best when both teams share one list, so agree on it together before you start.
 
 ## How is it different from regular selling?
 
-Most teams start with leads, which are people who've shown some interest. Here's how the two compare:
+Many teams start with leads, which are people who've shown some interest. Here's how the two approaches compare:
 
 | | Lead-based | Account-based |
 |---|---|---|
@@ -40,39 +36,37 @@ Most teams start with leads, which are people who've shown some interest. Here's
 | Who's involved | One salesperson | Sales, marketing, sometimes the founder |
 | What you count | Leads and meetings | How far you've got in each company |
 
-One isn't better than the other. If you sell something for $30 a month, please don't spend two hours reading a customer's annual report. You can also do both, with a short list of dream companies and regular leads for everything else.
+Each suits a different kind of sale. If your product costs $30 a month, two hours of research on one customer won't pay for itself, and a lead-based approach makes more sense. You can also combine them, with a short list of target companies and regular leads for everything else.
 
 ## When is account-based selling worth it?
 
-Let's do some quick math before you get excited.
+A quick calculation will give you a good idea.
 
 Say it takes your team 40 hours to go after one company properly, spread over a few months. If an hour of their time costs $60, that's 40 × $60 = $2,400 per company.
 
-You won't win them all. If you win one in five, each new customer costs you 5 × $2,400 = $12,000 in time.
+You won't win every one. If you win one in five, each new customer costs you 5 × $2,400 = $12,000 in time.
 
-Now look at what a customer pays you:
+Now compare that with what a customer pays you:
 
 ```graphic
 kind: rows
 # Is $12,000 of work worth it?
 They pay $90,000 a year | [+ Yes] | You've earned it back in under two months
 They pay $12,000 a year | [~ Maybe] | It takes a year, so they need to stay
-They pay $3,000 a year | [- No] | It takes four years. Stick with regular leads
+They pay $3,000 a year | [- No] | It takes four years. Regular leads are a better fit
 ```
 
-Put your own numbers in. It takes five minutes, and it could save you a very long quarter.
+Put your own numbers in before you commit. It only takes a few minutes, and it can save your team months of work on deals that are too small.
 
 A few other things should be true as well:
 
-- **Several people decide.** If one person can say yes, just talk to that person.
-- **You know who you'd pick.** Can you name 20 companies you'd love to have, right now, without looking anything up?
-- **You can wait.** It may take two or three quarters before the first deal comes in.
+- **Several people decide.** If one person can say yes, a direct conversation with that person is simpler.
+- **You know who you'd pick.** You should be able to name around 20 companies you'd like to work with. If that's difficult, define your ideal customer first.
+- **You can wait.** It may take two or three quarters before the first deal comes in, so you'll need other income in the meantime.
 
 ## What does an account plan look like?
 
-This is my favorite part, because it makes the whole idea click.
-
-Let's say you sell energy monitoring for factories. One company on your list makes frozen food and has four sites. Here's your plan for them:
+Say you sell energy monitoring for factories. One company on your list makes frozen food and has four sites. Your plan for it could look like this:
 
 ```graphic
 kind: table
@@ -81,102 +75,100 @@ Who | What they care about | What we do | Status
 Plant manager | Freezers failing at night | Visit the oldest site with her | [+ Knows us]
 Energy manager | Reporting for the group | Send a sample report with their format | [+ Knows us]
 Finance director | Power bill, payback time | One-page sum with their own tariff | [~ Not met]
-Head of IT | Another box on his network | Our engineer calls his engineer | [~ Not met]
+Head of IT | New devices on his network | Our engineer calls his engineer | [~ Not met]
 Group COO | All four sites on one screen | Our founder writes, after the pilot | [- Too early]
 ```
 
-It's five people, and they all want something different. The plant manager wants to sleep through the night. The finance director wants to know when it pays for itself. And the head of IT would mostly like to be left alone.
+Each of the five people cares about something different. The plant manager wants equipment she can rely on overnight. The finance director wants to know when the investment pays for itself, and the head of IT needs to be sure the network stays secure and easy to run.
 
-Imagine sending all five the same email about "real-time energy insights". Each of them would think it was meant for somebody else.
+A general email about "real-time energy insights" wouldn't speak to any of those concerns. The table helps you plan a relevant message for each person.
 
-Under the table, write down your goal, like "a pilot at one site by May". A pilot is a small test before they buy the whole thing. Then add the next three steps with a name and a date on each.
-
-That's it. One page per company.
+Under the table, write down your goal, such as "a pilot at one site by May". A pilot is a small test before the customer commits to the full purchase. Then add the next three steps, with a name and a date on each. Keep the plan to one page per company, so it's quick to read before a call.
 
 ## How do you do account-based selling?
 
-Here are the seven steps, with our frozen food company as the example.
+Here are the seven steps, using the frozen food company as the example.
 
 ### Step 1: Choose the companies
 
-Look at your best customers and find more like them. If your happiest customers all run cold storage, then a frozen food maker is a good bet.
+Look at your best customers and find more like them. If your happiest customers all run cold storage, a frozen food maker is a sensible target.
 
-Then cut your list, because it'll be too long. Two people can look after about ten companies well. If you give them fifty, they'll end up sending the same email to everyone, and you're back where you started.
+Then shorten your list. Two people can look after about ten companies well. With fifty, they'd have no time to tailor their messages, and the main advantage of this approach would be lost.
 
 ### Step 2: Learn about each one
 
-Give each company two hours. Read their news, their job ads, and the annual report if there is one. Job ads are great, by the way. A company that's hiring three night-shift technicians is telling you something about its nights.
+Give each company two hours. Read its news, its job ads, and the annual report if there is one. Job ads can be especially revealing. If a company is hiring three night-shift technicians, it may be having trouble with equipment overnight.
 
-You've done enough when you can finish this sentence: "This year, they're trying to..."
+You've done enough research when you can finish this sentence: "This year, they're trying to..."
 
-### Step 3: Work out who's who
+### Step 3: Work out who's involved
 
-You're looking for the person who has the problem, the one who pays, the ones who'll have to live with it, and anyone who could stop it.
+You're looking for the person who has the problem, the one who pays, the people who'll use the product, and anyone who could stop the purchase.
 
-Write down the names you can find. You'll have gaps, and that's normal. Your first few conversations will fill them in.
+Write down the names you can find. There will be gaps at first, and your early conversations will help you fill them in.
 
 ### Step 4: Find your way in
 
-Start with the person who'd be happiest to hear from you. That's usually not the boss.
+Start with the person who has the most to gain from talking to you. That's often someone below the top level.
 
-At the frozen food company, it's the plant manager. When a freezer fails at 3 AM, it's her phone that rings. She'll talk to you. The COO won't, at least not yet.
+At the frozen food company, it's the plant manager. When a freezer fails at 3 AM, she's the one who gets the call, so she has a clear reason to listen. The COO is further from the problem and will be easier to reach once you have results to show.
 
-Look for people you both know, too. Has anyone on your team worked there? Does one of your customers sell to them? A friendly introduction beats a clever email.
+Look for shared contacts too. Someone on your team may have worked there, or one of your customers may supply them. An introduction from a person they trust will often get a better response than a cold email.
 
 ### Step 5: Give each person something made for them
 
-This doesn't have to be fancy. For the finance director, it's one page with their own electricity price in it. For the plant manager, it could be a photo from your visit with three things circled.
+This can be simple. For the finance director, it's one page of figures based on their own electricity price. For the plant manager, it could be a photo from your site visit with three problem areas marked.
 
-They can tell you've put in the work. And it's easy to pass along, so it might get read in meetings you're not invited to.
+Material like this shows that you've done the work. It's also easy to pass along, so it can support your case in meetings you don't attend.
 
 ### Step 6: Work as a team
 
-Get everyone together for 20 minutes a week. Who did we talk to? What did we learn? Who's doing what next?
+Meet for 20 minutes a week. Go through who you've spoken to, what you learned, and who will do what next.
 
-Marketing might invite the energy manager to a small event. Your engineer calls their engineer, and they have a nice time talking about routers. Your founder writes to the COO when the moment's right.
+Different people can lead different conversations. Marketing might invite the energy manager to a small event, while your engineer talks to theirs about the technical setup. Your founder can write to the COO once the pilot has gone well.
 
-What if you're on your own? Then you're the team, and the meeting's very short. Five companies is plenty.
+If you work alone, you can still use this approach. Keep the list to about five companies, and set aside the same 20 minutes each week to review your plans.
 
 ### Step 7: Start small
 
-Ask for one site and one month. That's a lot easier to say yes to than "all four sites, forever".
+Ask for one site and one month. That's a much easier decision for the customer than a contract for all four sites.
 
-If it goes well, the plant manager has something to show the other three. She'll be better at convincing them than you are.
+If the pilot goes well, the plant manager can share the results with the other three sites. A recommendation from a colleague will carry more weight than anything you could say yourself.
 
 ## How do you know if it's working?
 
-These deals are slow, so you can't only count the wins. You'd have nothing to look at for months. Once a month, ask yourself this about each company:
+These deals move slowly, so counting wins alone won't tell you much in the first few months. Once a month, ask these questions about each company:
 
-- How many people on the plan have we talked to? (Two out of five, for our frozen food company.)
+- How many people on the plan have we talked to? (Two out of five, for the frozen food company.)
 - Has anyone come to us with a question?
 - Is there a next meeting on the calendar?
 
-If a company hasn't moved in three months, give its spot to another one. You can always come back later.
+If a company hasn't moved in three months, give its place to another one. You can return to it when something changes there.
 
 ## How do you keep track of everyone?
 
-One contact fits in your head. Five people at ten companies doesn't, especially when three of your coworkers are writing to them as well. Sooner or later someone offers the finance director a discount, and your founder finds out from the finance director.
+Five people at each of ten companies is too much for one person to remember, especially when several colleagues are writing to them as well. Without a shared record, two people on your team could easily make different offers to the same customer.
 
-So keep everything about a company in one place, and have everyone look there before they write. A shared doc is okay when you've got three companies. After that, you'll want a CRM.
+Keep everything about a company in one place, and agree that everyone checks it before they write. A shared document is fine for three companies or so. Beyond that, a CRM will save you time.
 
-The one we make is called [Omniscient](/product/omniscience/). Your team's emails, calls, and meetings all go to the company's page. You can see who's on your side, who signs, and who's missing, like when nobody from finance has joined a conversation yet. Here's a company's page:
+[Omniscient](/product/omniscience/) is one option. It collects your team's emails, calls, and meetings on the company's page. You can see who supports you, who signs, and who's missing, for example when nobody from finance has joined a conversation yet. Call notes start on the Pro plan. Here's a company's page:
 
-![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations](/assets/blog/product/company-record.webp "Where things stand, and what people there have told you")
+![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations](/assets/blog/product/company-record.webp "A company page in Omniscient, with a brief and what people there have said")
 
 ## Common mistakes in account-based selling
 
-These are easy ones to fall into:
+These are worth checking for in your first few months:
 
-- **Picking famous names.** Everyone wants the big logo. If they don't need what you sell, it's just an expensive hobby.
-- **Only changing the greeting.** Putting the company's name into a template doesn't count. They've seen that one before.
-- **Having one friend.** If you've only got the plant manager and she changes jobs, you're starting over. Get to know a second person early.
-- **Giving up after a quarter.** You picked this because the deals are big, and big deals take their time.
+- **Choosing companies because they're well known.** A famous customer looks good on your website, but if the company doesn't need what you sell, the hours are hard to earn back.
+- **Changing only the greeting.** Adding a company's name to a template doesn't make it personal. Mention something specific to their situation.
+- **Relying on one contact.** If the plant manager is the only person you know and she changes jobs, you'll have to start again. Get to know a second person early.
+- **Giving up because there's no sale after a quarter.** Larger deals take longer to close, so judge your early progress by the monthly questions above.
 
 ## Final thoughts
 
-Account-based selling comes down to choosing a few companies on purpose, getting to know the people there, and bringing each of them something useful. It's a lot like going after that one job you really wanted.
+Account-based selling means choosing a few companies carefully, getting to know the people there, and bringing each of them something useful.
 
-Try it with a single company first. Pick the one you'd be most excited to win, draw the table with five rows, and fill in what you know. The empty boxes are your to-do list for next week.
+Try it with a single company first. Pick the one you'd most like to win, draw the table with five rows, and fill in what you know. The empty boxes will show you what to find out next week. It takes patience, and we hope the first plan leads you to a customer you'll enjoy working with for years.
 
 ```faq
 Q: What is account-based selling?

@@ -5,47 +5,45 @@ target_keyword: "whatsapp tips"
 meta_description: "12 WhatsApp tips for sales teams: get permission, write a first message people answer, use voice notes with care, follow up in 24 hours and share chats."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Twelve small changes to how you write, follow up and share WhatsApp chats, with messages to copy."
 ---
 
 # WhatsApp Tips for Sales Teams: 12 Quick Wins (2027)
 
-Tomasz sells used forklifts. His best customer once bought two of them by sending a thumbs up.
+WhatsApp can be one of the fastest ways to move a sale forward, because people usually read a chat message soon after it arrives. It's also a personal space for most of them, so how you write matters more than it does in email.
 
-His worst week also happened on WhatsApp. He wrote "Hi" to a warehouse manager, got no reply, wrote "Hello?" the next day, then "???", and lost a sale of four machines to somebody who had simply written the price.
+These 12 tips will help you get permission, write messages that are easy to answer, follow up at a good pace and share chats with your team. You'll find example messages to adapt along the way, and most of the tips take less than a minute.
 
-It's the same app both times. WhatsApp is where people talk to their sister, so a message there is read quickly and judged quickly too.
+**The WhatsApp tips that help sales teams most: write only to people who said yes to it, put your reason in the first message, ask one question at a time, agree on the next step before the chat ends, and save the chat where your colleagues can find it.**
 
-**The WhatsApp tips that help sales teams most: write only to people who said yes to it, put your reason in the first message, ask one question at a time, send the next step before the chat goes quiet, and save the chat where your colleagues can find it.**
-
-Here are all 12. Most take less than a minute.
+The example messages come from a company that sells used forklifts, but the same ideas work for almost any product.
 
 ## Before You Write
 
 ### 1. Ask if WhatsApp is okay
 
-Do it on the call or by email, when you already have a reason to talk:
+Ask on a call or by email, when you already have a reason to talk:
 
 > "Is WhatsApp easier for you? I'd send photos of the machine there."
 
-Nearly everyone who works on their feet says yes. And now you're a person they invited, which is a much better thing to be than a stranger with their number. It's also part of WhatsApp's rules: marketing messages from a business are for people who have [opted in](https://respond.io/help/whatsapp/whatsapp-message-templates).
+This works well with people who are away from a desk for most of the day. Once they've said yes, they're expecting your message, so they're more likely to answer it. It's also part of WhatsApp's rules, which say that marketing messages from a business are for people who have [opted in](https://respond.io/help/whatsapp/whatsapp-message-templates).
 
-### 2. Use a business number, not your own
+### 2. Use a business number
 
-If you sell from your private number, your customers move with you to your next job, and your boss knows it. You'll also get forklift questions on Christmas Eve, between photos of your nephew.
+If reps sell from their private numbers, the customer history leaves the company when they do. It also means customers can reach them at any hour, on the same phone they use for family.
 
 Get a separate number with WhatsApp Business. It's also the kind you can connect to a CRM later.
 
 ### 3. Fill in the profile
 
-A message from an unknown number with a gray circle looks like a scam. Company name, logo, address, website, hours. Ten minutes, once.
+People are careful about messages from numbers they don't know, and a complete profile helps them see that you're a real company. Add your company name, logo, address, website and opening hours. It takes about ten minutes, and you only need to do it once.
 
 ## Writing the Message
 
-### 4. Never send just "Hi"
+### 4. Put your reason in the first message
 
-"Hi" makes the other person do the work. They have to answer, wait, and find out what you want. Put it all in one:
+If you only write "Hi", the other person has to answer and wait before they learn what you want. It's easier for them when your name, your reason and your question are all in one message:
 
 ```graphic
 kind: table
@@ -53,98 +51,107 @@ kind: table
 Before | After
 Hi | Hi Agnieszka, Tomasz from the forklift yard. The 2.5-ton Toyota you asked about is back in stock. Do you want photos?
 Just checking in | You were waiting for your new hall. Is it finished?
-Did you see my offer? | The offer I sent on Monday has two machines in it. Would one be enough to start?
+Did you see my offer? | Monday's offer has two machines in it. Would one be enough to start?
 Can we talk? | Do you have 5 minutes at 2 pm? It's about the delivery date
 ```
 
-Everything on the right can be answered standing up, with a glove on one hand.
+Each message on the right can be answered in a few words, which suits someone reading it between two jobs.
 
-### 5. One question per message
+### 5. Ask one question per message
 
-Ask three things and you'll get an answer to the last one. Ask about the lifting height. When they reply, ask about the floor. It feels slow and it's faster.
+If you ask three things at once, you'll often get an answer to only one of them. Start with the most important question, such as the lifting height the customer needs. When they reply, ask about the floor. It can feel slower, but you end up with complete answers.
 
-### 6. Send the photo you'd want to see
+### 6. Send real photos
 
-Not the brochure. The tires, the hour counter, the scratch on the left side. In a chat, a real photo with its flaws sells better than a glossy one, because the reader is already wondering what you're hiding.
+Photos of the actual product are more useful in a chat than a brochure. For a used forklift, show the tires, the hour counter and any scratches. Buyers want to know the condition before they visit, and being open about small flaws helps them trust the rest of what you say.
 
 ### 7. Keep voice notes short, and add a line of text
 
-A voice note is lovely when you know each other. It's also a small job for someone in a meeting. Stay under 30 seconds and write what's in it:
+A voice note can add a personal touch when you already know the customer. It's harder to deal with for someone in a meeting, so keep it under 30 seconds and write a short summary with it:
 
-> 🎤 "About the battery: it's from 2023, and I'd give it four more years."
+> "About the battery: it's from 2023, and I expect it to last about four more years."
 
-Prices, dates and addresses always go in text. Nobody wants to listen to a minute and a half to find a phone number. That emoji, by the way, is about as many as a price needs.
+Always put prices, dates and addresses in text, so the customer can find them again without replaying the message.
 
 ## Keeping It Moving
 
 ### 8. Answer inside 24 hours
 
-This is good manners, and it's also a rule. Once your number runs through WhatsApp's business platform, you can write freely for [24 hours after the customer's last message](https://respond.io/help/whatsapp/whatsapp-pricing). After that you may only send a message WhatsApp approved in advance.
+A quick answer shows that you're reliable, and there's also a rule to know about. Once your number runs through WhatsApp's business platform, you can write freely for [24 hours after the customer's last message](https://respond.io/help/whatsapp/whatsapp-pricing). After that, you may only send a message that WhatsApp approved in advance.
 
-So if you don't have the answer yet, say when you will: "I'll know the delivery date tomorrow by noon." Then the chat stays yours.
+If you don't have the answer yet, tell the customer when you will: "We'll know the delivery date by noon tomorrow." That way they know you're working on it.
 
-### 9. Say the next step before you stop
+### 9. Agree on the next step before the chat ends
 
-Chats don't end. They fade. Close each one with something that has a day in it:
+It's easy for a chat to stop without a decision. To avoid that, close each one with a next step that includes a day:
 
-- "I'll send the offer by email today. Shall I call on Thursday?"
-- "I'm holding it for you until Friday at 5."
-- "You talk to your boss, and I'll ask on Tuesday. Okay?"
+- "You'll get the offer by email today. Is Thursday good for a call?"
+- "We're holding it for you until Friday at 5."
+- "You'll check with your manager, and we'll talk again on Tuesday. Does that work?"
 
-"Okay" is all you need.
+A short "okay" is enough to confirm it.
 
-### 10. Follow up twice, then leave them in peace
+### 10. Follow up twice, then give them space
 
-A gentle plan for someone who went quiet:
+Here's a simple plan for someone who hasn't replied:
 
-| When | Write |
+| When | What to write |
 |---|---|
-| Day 2 | "Agnieszka, is the 2.5-ton still interesting, or has it been solved?" |
-| Day 7 | "I'm selling the Toyota to someone else this week unless you'd like it. Totally fine either way." (Only if it's true) |
-| After that | Nothing on WhatsApp. An email in three months |
+| Day 2 | "Agnieszka, are you still interested in the 2.5-ton, or have you found one?" |
+| Day 7 | "Another customer would like the Toyota this week. Would you like us to keep it for you, or let it go? Either is fine." (Only send this if it's true) |
+| After that | No more messages on WhatsApp. Send an email in three months |
 
-Being ignored on WhatsApp feels personal to you. Being chased on WhatsApp feels personal to them. People can block you with one tap, and then you can't write about the next machine either.
+Two messages are usually enough to find out if someone is interested. If you send more, they may block your number, and then you can't reach them about the next machine either.
 
 ## Working as a Team
 
-### 11. Move the important things out of the chat
+### 11. Confirm agreements outside the chat
 
-A price in a chat is hard to find in March. When you've agreed on something, sum it up in the chat and send it by email as well:
+A price in a long chat is hard to find a few months later. When you've agreed on something, sum it up in the chat and send it by email as well:
 
-> So: one Toyota, 2.5 tons, delivered on the 14th, 12 months' warranty. I'll send it by email now so you have it on paper.
+> So that's one Toyota, 2.5 tons, delivered on the 14th, with a 12-month warranty. I'll send this by email now so you have it in writing.
 
-The customer has proof, you have proof, and your bookkeeper stops asking for screenshots.
+Both sides then have a record, and your bookkeeper has what they need for the invoice.
 
 ### 12. Put the chats where everyone can see them
 
-This is the one that changes the most, so I've saved it for last. When Tomasz is on holiday, his chats are on holiday too. A customer writes "is it ready?", and his colleague Ewa would love to know what "it" is.
+This tip usually makes the biggest difference to a team. When a rep is on vacation and a customer writes "Is it ready?", a colleague needs to see the earlier messages to give a useful answer.
 
-For a team of one, the phone is enough. From two people on, connect your business number to something you share. Shared inboxes such as [Kommo](https://www.kommo.com/unified-inbox/) are made for teams that chat all day. [Omniscient](/), which is ours, is a CRM that puts [WhatsApp Business chats](/product/whatsapp/) on the customer's record, next to emails and meetings. Ewa opens the record, reads the last five messages, and answers from the company number. It works with business numbers only, and it doesn't make phone calls.
+If you work alone, the phone is enough. From two people on, connect your business number to a system you share:
 
-![A company record in Omniscient](/assets/blog/product/company-record.webp "One record per customer, so a colleague can pick up where you left off")
+- **[Kommo](https://www.kommo.com/unified-inbox/)** brings your chats into one shared inbox. It suits teams that spend most of the day in chat.
+- **[Omniscient](/)** is an agentic CRM that puts [WhatsApp Business chats](/product/whatsapp/) on the customer's record, next to emails and meetings. A colleague can open the record, read the last messages and answer from the company number. It suits B2B teams that also sell by email and in meetings. It works with business numbers only, and it doesn't make phone calls.
 
-## Which One First?
+![A company record in Omniscient](/assets/blog/product/company-record.webp "A company record in Omniscient, where a colleague can see the history before answering")
 
-- **You work alone:** 4 and 9. They cost nothing and you can start with the next message.
-- **You're on a team:** 12, and 2 if you haven't done it.
-- **Customers have stopped answering you:** 1 and 10. Be honest about how often you wrote.
+## Which Tips to Start With
+
+You don't need to change everything at once. Pick the row that's closest to your situation:
+
+```graphic
+kind: rows
+# Where to begin, by situation
+You work alone | [= Tips 4 and 9] | They cost nothing, and you can use them in your next message
+You're on a team | [= Tips 2 and 12] | Get a business number, then connect it so everyone can see the chats
+Customers have stopped answering | [= Tips 1 and 10] | Check that they agreed to WhatsApp, and how often you wrote
+```
 
 ## Conclusion
 
-Open your last ten sales chats and look at the final message in each. If it's yours and it doesn't have a question or a date in it, you know what to write this afternoon.
+Good WhatsApp selling comes down to asking first, making each message easy to answer, and agreeing on what happens next.
 
-Tomasz did that on a rainy Tuesday. Three people wrote back. One sent a thumbs up, and with him you never know, so he's washing the forklift.
+To put this into practice today, open your last ten sales chats and look at the final message in each one. If it's yours and it doesn't include a question or a date, that's a good customer to write to this afternoon. We hope a few of those chats turn into sales.
 
 ```faq
 Q: Is it okay to sell on WhatsApp?
 A: Yes, to people who agreed to hear from you there. Ask first, say who you are, and stop when they ask you to.
 Q: How fast should a sales team answer on WhatsApp?
 A: Within the hour during the day if you can, and always within 24 hours. On WhatsApp's business platform you can only write freely for 24 hours after the customer's last message.
-Q: Should I use my personal number for customers?
-A: Better not. Use a WhatsApp Business number, so that the chats belong to the company and can be connected to your CRM.
+Q: Should you use a personal number for customers?
+A: It's better to use a WhatsApp Business number, so the chats belong to the company and can be connected to your CRM.
 Q: Are voice notes a good idea in sales?
 A: With people you know, yes, if they're short. Put prices, dates and addresses in text so they can be found again.
-Q: How many follow-ups should I send on WhatsApp?
+Q: How many follow-ups should you send on WhatsApp?
 A: Two is a good limit. After that, switch to email and leave a longer gap.
 ```
 

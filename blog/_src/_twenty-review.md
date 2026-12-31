@@ -5,95 +5,86 @@ target_keyword: "twenty crm review"
 meta_description: "Twenty is an open-source CRM from $9 a user, or free if you host it yourself. What you get, what each plan leaves out, and who should pick something else."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "A review of Twenty for people deciding between the $9 cloud plan, hosting it themselves and a CRM that comes with more decided for them."
+updated: 2026-12-30
+summary: "A review of Twenty for teams deciding between the $9 cloud plan, hosting it themselves and a CRM that needs less setup."
 ---
 
 # Twenty Review (2027): Is It a Good CRM?
 
-Every company has one piece of software that somebody's cousin built. It's ugly, it does exactly what the business needs, and everyone is a little afraid of the day the cousin moves to Portugal.
+Twenty offers something few CRMs do: you can shape it around your business, read its code, and run it on your own server for free. If you'd rather not manage a server, the hosted version starts at $9 a user.
 
-Twenty is an attempt to give you that fit without the cousin. It's an open-source CRM that looks like a modern app, lets you create your own kinds of records, and lets a developer change nearly everything else. You can rent it for $9 a user, or run it on your own server for free.
+That flexibility comes with work, so the main question is whether your team has the time and skills for it. This review covers what Twenty includes, how the cloud and self-hosted versions compare, what each plan costs, and which teams should look at something else.
 
-**Twenty is a good CRM if your business doesn't fit the usual contacts and deals, and someone on the team enjoys setting things up. It's one of the cheapest ways to get custom records. If you want a CRM that arrives with opinions about how to sell, or one that finds you customers, look elsewhere.**
+It's based on Twenty's website, documentation and release notes, read in December 2026.
 
-This review comes from Twenty's own website, documentation and release notes, read in December 2026. We haven't run it ourselves. We also make a CRM, Omniscient, and it's a competitor, so I've kept it to one section near the end.
+## Is Twenty a good CRM?
 
-```tools
-Tool | Domain | What it is | Starting price | Best for
-Twenty | twenty.com | An open-source CRM you can rent or host yourself | [$9 per user a month, billed yearly](https://twenty.com/pricing) | Teams with unusual data and someone who likes setup
-Attio | attio.com | A flexible CRM with no server to run | [$0 for 3 seats](https://attio.com/pricing) | Custom records without running anything yourself
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find buyers too
-```
+**Yes, if your business doesn't fit the usual contacts and deals, and someone on your team enjoys setting things up.** It's one of the least expensive ways to get custom records, and the free self-hosted version is a complete CRM.
 
-## The short version
+It's a weaker choice if you want a ready-made sales process, or if you need the CRM to find new customers for you.
 
-```graphic
-kind: cols
-# Twenty at a glance
-col: Good
-+ Custom records and fields on the $9 plan
-+ Free to host yourself
-+ Google, Microsoft and other mailboxes
-+ Claude and ChatGPT can read and update it
-col: Less good
-- No free seats for people who only look
-- Custom roles start at $19 on the cloud
-- Single sign-on starts at $39 on the cloud
-- You design the process yourself
-```
+## What is Twenty?
 
-## What Twenty does well
+Twenty is an open-source CRM. Open source means the code is public, so a developer can inspect it, change it and build on it. In daily use, it looks like a modern web app with tables, boards, calendars and record pages.
 
 ![Twenty homepage](tool:twenty.com)
 
-### It lets you describe your own business
+You can use it in two ways. Twenty can host it for you in the cloud, or you can install it on your own server. Both versions let you create your own record types without writing code.
 
-Say you run a crane hire company with eight people in the office. Your deals aren't "a contact and an amount". They're a contractor, a building site, a crane, a driver, and a permit from the city that is always late.
+## Who is Twenty for?
 
-In many CRMs you'd cram that into a notes field. In Twenty you create a Site, a Crane and a Permit as proper records, link them to each other, and look at them as a table, a board or a calendar. That's on every plan, with no charge per custom object.
+Twenty is a good fit for:
 
-The calendar view is the quiet winner here. Permits have dates. Put them on a calendar and you can see that three of them run out in the same week, in time to do something about it.
+- **Companies that track more than deals,** such as sites, equipment, permits or properties
+- **Teams with a developer,** who can extend it or connect it to other systems
+- **Organizations that must keep data on their own servers,** because of a client contract or a regulation
+- **Small teams on a tight budget,** as long as someone has time for the setup
 
-### The price is low, and the free version is real
+## Twenty's main features
 
-The cloud Pro plan is $9 per user a month billed yearly. For eight people that's $72 a month. It includes email and calendar sync, workflows, dashboards, AI chat and the API.
+Here are Twenty's main features:
 
-If you host it yourself, you get the same CRM features for $0, plus custom roles, which cost extra on the cloud. The documentation is clear about the other side of that: you bring your own AI keys, and help comes from the community on Discord, not from Twenty's team.
+- **Open source:** host it yourself for free, or use the cloud version
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Email and calendar sync:** with Google, Microsoft and other mailboxes, from Pro
+- **Workflows:** automate steps without code, on every plan
+- **AI chat and AI agents:** ask questions, score leads and draft follow-ups, from Pro
+- **Dashboards:** unlimited, from Pro
+- **API and webhooks:** on every plan
+- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
+- **Call recording:** 10 free hours per user a month, from Organization
+- **Custom roles and validation rules:** from Organization in the cloud
+- **SSO:** on Enterprise in the cloud
 
-### Email isn't only for Google people
+### Custom records
 
-You can connect Gmail, Outlook, or any mailbox that speaks IMAP. If your company's email still lives with the web host that made your site in 2011, that matters. You can connect several mailboxes per person, and choose for each one how much teammates see: everything, the subject lines, or only that an email was sent.
+This is Twenty's biggest strength. Say you run a crane hire company with eight people in the office. Each deal involves a contractor, a building site, a crane and a city permit, and a standard CRM would have you keep most of that in a notes field.
 
-Emails then show up on the person, the company and the deal. You can reply from there as well.
+In Twenty, you can create a Site, a Crane and a Permit as separate records and link them together. You can view them as a table, a board or a calendar. There's no charge for each custom object, and it's available on every plan.
 
-### It's moving quickly
+The calendar view is especially useful for anything with a deadline. With permits on a calendar, the team can see which ones expire in the same week and renew them in time.
 
-The release notes list eight versions in October 2026 alone, with things like Microsoft Teams transcripts and linking an email thread to a deal. I find that a good sign, with one caution. Software that changes twice a week will now and then move a button you were fond of.
+### Email and calendar
 
-## Where Twenty falls short
+You can connect Gmail, Outlook or any mailbox that uses IMAP, a standard that most email providers support. That makes Twenty an option for companies whose email isn't with Google or Microsoft.
 
-### The $9 plan trusts everybody
+Each person can connect several mailboxes. For each one, you choose what teammates can see: the full message, the subject line, or only that an email was sent. Messages appear on the related person, company and deal, and you can reply from there.
 
-On cloud Pro there are two roles, Admin and Member. If you want the yard manager to see sites but not prices, you need custom roles, and those start on Organization at $19. So do rules such as "you can't mark this deal won without an amount".
+### Workflows and AI
 
-For our crane company that's the difference between $72 and $152 a month. Still cheap. But if permissions are the reason you're shopping, compare from $19, not from $9.
+Workflows run a set of steps when something happens, such as creating a task when a deal changes stage. You build them in the settings without code.
 
-### Everybody needs a paid seat
+The AI chat answers questions about your data and understands which record you have open. You can also add AI agents to a workflow to sort new leads, fill in company details or draft a follow-up from meeting notes. Both respect the permissions you've given each role, so the AI can't show someone a record they aren't allowed to see.
 
-The billing page is direct about this: no free seats for viewers. The accountant who opens the CRM twice a month costs the same as the person who lives in it. At $9 you may shrug. At $39 you'll start asking the accountant what she really needs.
+On the cloud version, each person gets a weekly allowance for AI chat, at about 100 tasks on Pro and 200 on Organization. Workflows use a separate balance of credits, which the pricing section covers.
 
-### It asks you to know what you want
+### Release pace
 
-This is the real price. A blank, flexible CRM needs someone to decide what a stage means, which fields matter and what should happen when a deal is won. Twenty gives you guides for all of it. It won't do the deciding.
+Twenty changes quickly. Its release notes list eight versions in October 2026 alone, including saved transcripts from Microsoft Teams and links between emails and deals. New features arrive often, though screens may also move, so anyone writing internal guides should expect to update them.
 
-Teams often love this for two weeks. They build beautiful objects for cranes, slings and hard hats, and nobody has called the contractor in Leeds.
+## How much does Twenty cost?
 
-### Moving in takes some handwork
-
-You can import CSV or Excel files, up to 10,000 records in each, one type of record per file. Custom fields have to exist before you import, because the file won't create them. And if you're leaving another CRM, its views, workflows and permissions have to be rebuilt by hand. Twenty says all this in its own guide, which I appreciate.
-
-## Twenty pricing
+Cloud plans are priced per user a month, billed yearly. There's a 30-day free trial, and you don't need a card. For the eight-person crane company, the totals look like this:
 
 ![Twenty for eight people on the cloud, billed yearly: Pro $72, Organization $152, Enterprise $312 a month](eight-people.svg "Prices from twenty.com, December 2026")
 
@@ -106,20 +97,34 @@ You can import CSV or Excel files, up to 10,000 records in each, one type of rec
 | Recorded calls | No free hours | 10 hours per user a month | 20 hours per user a month |
 | Single sign-on | No | No | Yes |
 
-There's a 30-day trial without a card.
+Twenty's pages differ on LinkedIn for Pro. The documentation lists it at $7 per account, and the comparison table on the pricing page marks it as not included, so confirm this before you rely on it.
 
-The cloud plans also come with a small monthly balance of credits, for workflows and AI. One credit is a dollar of work. Ordinary workflow steps are so cheap that one credit covers 10,000 of them, so automations won't hurt you. Big AI jobs can: the docs say a large one can use about a dollar or more in a single run. If you plan to let AI loose on every record, do that sum first.
+### Permissions raise the price
 
-### Should you host it yourself?
+Cloud Pro has two roles, Admin and Member. If the yard manager should see sites but not prices, you need custom roles, which start on Organization at $19 a user. That plan also adds validation rules, such as requiring an amount before a deal can be marked as won.
 
-The software is free. The evening when it stops working is not.
+For the crane company, the change takes the bill from $72 to $152 a month. It's still inexpensive, but if permissions matter to you, treat $19 as the starting price.
 
-You need a server with at least 2GB of memory, Docker, a secure web address, and backups. Then you need someone who does the upgrades. The upgrade guide starts by telling you, in bold, to back up the database first.
+### Everyone needs a paid seat
 
-So here's my rule. Host it yourself if you already run other things on servers, or if a client or a law says the data must stay with you. If you'd be learning Docker to save $72 a month, pay the $72.
+Twenty doesn't offer free seats for people who only view records. An accountant who checks the CRM twice a month costs as much as a full-time user. At $9 that's a small amount, and at $39 it's worth counting carefully.
+
+### Credits for workflows and AI
+
+Each cloud plan includes a monthly balance of credits, with 1 per user on Pro. One credit is worth a dollar of usage and covers about 10,000 ordinary workflow steps, so simple automations cost very little.
+
+Large AI jobs use more. Twenty's documentation says one can cost about a dollar or more in a single run. If you plan to run AI across every record, test it on a small group first and check the usage page.
+
+### Should you host Twenty yourself?
+
+Self-hosting gives you the CRM features of cloud Pro for $0, and it includes custom roles as well. You supply your own AI keys, and support comes from the community on Discord.
+
+The software is free, but running it takes time. You need a server with at least 2GB of memory, Docker, a secure web address and backups. Someone also has to install the upgrades, and Twenty's guide says to back up the database before each one.
+
+Host it yourself if you already manage other servers, or if your data has to stay under your control. If you'd have to learn all of that just for the CRM, the $72 a month for cloud Pro is money well spent.
 
 ```tree
-# Which Twenty should you pick?
+# Which version of Twenty should you choose?
 Does someone on your team already look after servers?
   Yes: Do you need support or single sign-on?
     No: Twenty | Self-hosted, free
@@ -129,19 +134,75 @@ Does someone on your team already look after servers?
     Yes: Twenty | Cloud Organization, $19 a user
 ```
 
-## Who should use Twenty, and who shouldn't
+## Setting up and importing data
 
-**Pick Twenty if** you track things that aren't deals, you want to own your data, or you have a developer who'll build the odd missing piece. It's also a fair choice if you're simply on a tight budget and patient.
+Plan for some preparation before your team can use Twenty. Someone has to decide which records you need, what each stage means, and what should happen when a deal is won. Twenty has guides for each step, but the decisions are yours.
 
-**Look at [Attio](/blog/attio-review/)** if you like the idea of shaping your own CRM and would rather not think about servers or credits. It costs more, and custom records start on its Pro plan.
+You can import CSV or Excel files with up to 10,000 records each, and one type of record per file. Create your custom fields first, because the import won't add them. If you're moving from another CRM, its views, workflows and permissions have to be rebuilt by hand.
 
-**Look at Omniscient, which is ours,** if the problem isn't where to put the data but where the next customer comes from. You describe the companies you want, it [finds the people](/product/find-leads/) and emails them from your own mailbox, and on the Pro plan it [suggests deal updates](/product/calls-email-intelligence/) with the sentence from the call or email that backs them up. It has [custom records](/product/data-model/) on every plan too. It isn't open source, you can't host it, and at $39 a seat it costs four times as much as Twenty Pro. Our own Pro, with the deal updates, is $139. For a crane company that gets its work from the same thirty contractors, Twenty is the better buy.
+A common risk with flexible tools is building too much at the start. Begin with the two records that matter most, and add others once the team is using those.
 
-## The verdict
+## Twenty pros and cons
 
-Twenty gives you a lot of CRM for $9, and it's honest about what the $9 leaves out. What it can't give you is an answer to "how should we sell?", and no price fixes that.
+### Pros
 
-If I were the crane company, I'd start the 30-day trial and build only two things: sites and permits. If the team is still updating them in week three, stay. If they've gone back to the whiteboard, the problem was never the software.
+- **Custom records at $9 a user:** Many CRMs keep these for more expensive plans, and Twenty doesn't limit how many you create.
+- **A complete free version:** Self-hosting includes the main CRM features and custom roles.
+- **Works with most email providers:** IMAP support means you aren't tied to Google or Microsoft.
+- **Control over your data:** You can keep customer records on your own servers.
+- **Open to AI assistants:** Claude and ChatGPT can read and update a cloud workspace.
+
+### Cons
+
+- **You design the process:** There's no built-in sales method, so a busy team may struggle to get started.
+- **Basic permissions on cloud Pro:** Limiting what people can see takes the $19 plan.
+- **No free viewers:** Each occasional user adds to the bill.
+- **SSO is expensive in the cloud:** It's only on Enterprise, at $39 a user.
+- **Self-hosting needs skills:** Upgrades, backups and outages are your responsibility.
+
+## Twenty alternatives
+
+```graphic
+kind: cols
+# Twenty at a glance
+col: Strong points
++ Custom records and fields on the $9 plan
++ Free to host yourself
++ Google, Microsoft and other mailboxes
++ Claude and ChatGPT can read and update it
+col: Limits
+- No free seats for people who only look
+- Custom roles start at $19 on the cloud
+- Single sign-on starts at $39 on the cloud
+- You design the process yourself
+```
+
+If those limits rule it out, these two are worth comparing:
+
+```tools
+Tool | Domain | What it is | Starting price | Best for
+Twenty | twenty.com | An open-source CRM you can rent or host yourself | [$9 per user a month, billed yearly](https://twenty.com/pricing) | Teams with unusual data and someone who likes setup
+Attio | attio.com | A flexible CRM with no server to run | [$0 for 3 seats](https://attio.com/pricing) | Custom records without running anything yourself
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find buyers too
+```
+
+### Attio
+
+[Attio](/blog/attio-review/) also lets you design your own CRM, and it creates people and companies from your email and calendar. It's free for up to 3 people. Choose it if you want flexibility in a fully hosted product. It costs more than Twenty, because custom records start on its Pro plan, at $100 a month for the first seat billed yearly.
+
+### Omniscient
+
+[Omniscient](/) is an agentic CRM for teams that also need to find their next customers. You describe the companies you want, and it [finds the people](/product/find-leads/) and emails them from your own mailbox. It has [custom records](/product/data-model/) on every plan. On Pro, it [suggests deal updates](/product/calls-email-intelligence/) and shows the sentence from the call or email behind each one.
+
+It isn't open source, and you can't host it yourself. Plans start at $39 a seat billed yearly, about four times the price of Twenty Pro, and the Pro plan with deal updates is $139. For a crane company that gets most of its work from the same thirty contractors, Twenty is the better buy.
+
+## Final verdict
+
+Twenty offers a great deal for $9 a user, and its website is clear about what that plan leaves out. It's an excellent choice for a team with specific data, some technical confidence and a limited budget.
+
+Choose something else if nobody has time to design the system, or if you expect the CRM to bring a sales process with it. Budget for Organization if you need detailed permissions.
+
+The best way to decide is to use the 30-day trial on something small. The crane company could build only sites and permits, then check in the third week whether the team is still updating them. If they are, it's safe to build the rest.
 
 ```faq
 Q: Is Twenty CRM really free?
@@ -150,12 +211,12 @@ Q: Is Twenty open source?
 A: Yes. The code is on GitHub, and you can run it on your own server or use Twenty's cloud.
 Q: Does Twenty work with Gmail and Outlook?
 A: Yes. It syncs email and calendars from Google and Microsoft accounts, and connects to other mailboxes through IMAP.
-Q: Can I use Twenty with Claude or ChatGPT?
+Q: Does Twenty work with Claude or ChatGPT?
 A: Yes. Cloud workspaces come with an MCP server, so your assistant can read and update the CRM.
-Q: Do I need a developer to use Twenty?
+Q: Do you need a developer to use Twenty?
 A: Not for custom records, fields, views and simple workflows, which are made in the settings. You'll want one for hosting it yourself or building your own apps.
 ```
 
 ```cta
-Would you rather have the next customers found for you? Try Omniscient free for 14 days.
+Find your next customers and manage every deal in one CRM. Try Omniscient free for 14 days.
 ```

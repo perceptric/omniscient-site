@@ -5,124 +5,136 @@ target_keyword: "buying committee"
 meta_description: "A buying committee is the group of people who decide on a purchase together. Meet the seven roles, see them in one deal and learn how to help them agree."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Who sits on a buying committee, what each of them worries about, and how to help a group say yes."
 ---
 
 # What Is a Buying Committee? Roles and Examples
 
-Try choosing a restaurant with seven friends. One's vegetarian, one's broke, one had Thai yesterday. Forty minutes later you're all eating sandwiches at a gas station, because it was the only thing nobody was against.
+When you sell something expensive or important, you're rarely selling to one person. A manager, a finance lead, the people who'll use it and someone from IT may all have a say, and each of them is judging your offer by different standards.
 
-Companies buy things in much the same way.
+This guide helps you work out who those people are and what each one needs from you. You'll see the seven common roles in a sample deal, followed by six steps for helping a group reach a decision.
 
-**A buying committee is the group of people in a company who together decide whether to buy something.** You'll also hear "buying group". There's rarely a meeting with that name on the calendar. It's simply everyone who can push a purchase forward or stop it.
+**A buying committee is the group of people in a company who together decide whether to buy something.** It's also called a "buying group". Your customer may not use either name. It describes everyone who can move a purchase forward or stop it.
 
-The larger and riskier the purchase, the more people join. And the hard part for the seller is seldom convincing one of them. It's getting them to agree with each other.
+The larger and riskier the purchase, the more people tend to join. Convincing one of them is often manageable. Helping them agree with each other takes more planning.
 
 ## The seven roles in a buying committee
 
-| Role | Their question | If you forget them |
+| Role | Their question | If you leave them out |
 |---|---|---|
-| **Starter** | "Can't we fix this?" | You lose the story of why |
-| **Champion** | "How do I get everyone on board?" | Nobody speaks for you when you're not there |
-| **User** | "Will this make my day better or worse?" | They won't use it |
-| **Technical checker** | "Will it work with what we have? Is it safe?" | A no in week ten |
-| **Budget owner** | "What do we get for it, and why now?" | "Maybe next year" |
-| **Signer** | "Does everybody agree?" | A contract that lies on a desk |
-| **Blocker** | "Why change?" | They tell the others, not you |
+| **Starter** | "Can't we fix this?" | You don't learn why the project began |
+| **Champion** | "How can we get everyone on board?" | Nobody speaks for you when you're not there |
+| **User** | "Will this make my day better or worse?" | The product may go unused |
+| **Technical checker** | "Will it work with what we have? Is it safe?" | A serious objection can come up late |
+| **Budget owner** | "What do we get for it, and why now?" | The purchase gets moved to next year |
+| **Signer** | "Does everybody agree?" | The contract waits for a signature |
+| **Blocker** | "Why change?" | You hear about their concerns too late |
 
-One person can have several roles, and in a 30-person company three people might cover all seven. They're hats, and people swap them.
+One person can have several roles. In a 30-person company, three people might cover all seven.
 
-The **champion** is the one you can't do without. That's somebody who wants this to happen, has some influence, and will argue for you in rooms you never see. If you have no champion, you don't really have a deal. You have a nice contact.
+The **champion** deserves the most attention. This is someone who wants the purchase to happen, has some influence, and will argue for it in meetings you don't attend. If you haven't found a champion yet, make that your first goal, because the deal is much harder to move without one.
 
 ## A buying committee example
 
-Say you sell patient lifts to a nursing home group with five homes. Those are the devices that help move someone from bed to chair. Here's who turns up over three months:
+Say you sell patient lifts, the devices that help move someone from a bed to a chair. Your customer is a nursing home group with five homes. Over three months, you meet these people:
 
 ```graphic
 kind: table
 # Who's deciding about the lifts
-Who | Hat | What they said | Where they stand
-Head nurse, Elm House | Starter, champion | "Two of my people are off with bad backs" | [+ For it]
-Night staff | Users | "The last one took ten minutes, so nobody used it" | [~ Wait and see]
+Who | Role | What they said | Where they stand
+Head nurse, Elm House | Starter, champion | "Two of my team are off with back injuries" | [+ In favor]
+Night staff | Users | "The last one took ten minutes, so nobody used it" | [~ Undecided]
 Maintenance lead | Technical checker | "Who repairs it on a Sunday?" | [~ Open question]
 Finance manager | Budget owner | "How many sick days are we talking about?" | [~ Needs numbers]
 Managing director | Signer | "If the homes want it" | [= Follows the others]
 Head of another home | Blocker | "We manage fine" | [- Against]
 ```
 
-Read down the third column. There's no single pitch that answers all of that. The night staff don't care about sick day costs. The finance manager will never lift anyone.
+The third column shows why one pitch can't cover everyone. Night staff want to know how long the lift takes to use. The finance manager needs to see what sick days cost.
 
-And look at the last row. The head of another home isn't being difficult. She's afraid of something being pushed on her. If nobody talks to her, she'll say "we manage fine" at exactly the wrong meeting.
+The last row is worth attention too. The head of another home may simply be concerned that a change will be forced on her team. If nobody speaks with her, her objection could come up in the final meeting, when there's little time to respond.
 
 ## How to sell to a buying committee
 
-### 1. Find out who's in it
+### 1. Find out who's involved
 
-Ask your champion: "Who was involved the last time you bought equipment?" and "Is there anyone who'd be annoyed if they heard about this late?" The second question finds the blocker.
+Ask your champion two questions: "Who was involved the last time you bought equipment?" and "Is there anyone who should hear about this early?" The second one often leads you to a person with concerns.
 
-### 2. Draw it
+### 2. Map the group
 
-Names, hats, what each of them wants, where they stand. The table above on a sheet of paper is plenty. Update it after each conversation. Gaps are fine as long as you can see them.
+Write down each person's name, role, what they want and where they stand. A table like the one above is enough. Update it after each conversation, and use the gaps to decide who to speak with next.
 
-### 3. Give each one their answer
+### 3. Give each person the answer they need
 
-- **Night staff:** let them try it on a real shift. Time it together.
-- **Maintenance:** the repair contract, with the Sunday phone number on it.
-- **Finance:** sick days times cost per day, using their own figures.
-- **The other home:** a visit, no pitch. "How do you do it at the moment?"
+- **Night staff:** Let them try the lift on a real shift, and time it together.
+- **Maintenance:** Show the repair contract, including the number to call on a Sunday.
+- **Finance:** Multiply sick days by the cost per day, using their own figures.
+- **The other home:** Visit to learn how they work today, and leave the sales talk for later.
 
-Small things, made for one person. A 40-page brochure for all of them is a sandwich at the gas station.
+A short answer written for one person is more helpful than a 40-page brochure sent to all of them, because nobody has to search for the part that concerns them.
 
-### 4. Equip your champion
+### 4. Prepare your champion
 
-She has to explain it to five people while you're somewhere else. Give her a half page she can forward: the problem, what it costs, what's proposed, what it would take. Ask what she expects people to say, and practice the answers. This is probably the best use of an hour in the whole sale.
+Your champion has to explain the purchase to several colleagues without you. Give her half a page she can forward, covering the problem, what it costs today, what you propose and what it would take. Then ask which questions she expects and practice the answers together. An hour spent on this can save weeks later.
 
-### 5. Get them in one room, once
+For the patient lifts, her half page could look like this:
 
-If everybody has their own opinion and has never heard the others, they'll find out at the end. A short meeting halfway through, with the lift in the room, lets the night nurse tell finance how it feels at 3 AM. You couldn't say that. She can.
+```graphic
+kind: rows
+# Half a page the head nurse can forward
+The problem | [= Why now] | Two people at Elm House are off with back injuries
+What it costs today | [~ Ask finance] | Sick days times the cost per day, in their own figures
+What we propose | [+ Small start] | Two lifts at Elm House for six weeks
+What it would take | [= Their part] | Staff time each transfer and record the sick days
+Who repairs it | [= Attached] | The repair contract, with the number to call on a Sunday
+```
+
+### 5. Bring everyone together once
+
+If people only share their views at the end, disagreements appear when it's hardest to solve them. Arrange a short meeting about halfway through, with the lift in the room. The night staff can then explain to finance what a difficult transfer is like, which is more convincing than hearing it from a supplier.
 
 ### 6. Help them agree, and write it down
 
-At the end, sum up: "So Elm House tries two lifts for six weeks, and we count minutes and sick days. If it's under three minutes and people use it, you'll talk about the other four homes." Everybody can live with that, including the one who's against. She keeps her home out of it for now.
+Finish with a clear summary: "Elm House will try two lifts for six weeks, and we'll record the time per transfer and the number of sick days. If a transfer takes under three minutes and the staff use the lift, you'll discuss the other four homes."
 
-A smaller first step is often what a group can say yes to when it can't say yes to all of it.
+A smaller first step like this is easier for a group to approve. It also gives the person who's against the idea time to see results before her own home is involved.
 
 ## Why deals with committees get stuck
 
-**They can't agree on the problem.** The nurse thinks it's backs, finance thinks it's staffing. If you help them agree on what's wrong, you're halfway there.
+**People see different problems.** The nurse is thinking about injuries, and finance is thinking about staffing costs. Agree on one description of the problem before you discuss solutions.
 
-**You've only met two of them.** Then the third shows up in the last week with a question nobody's ready for.
+**You've only met two of them.** A third person may join in the last week with a question nobody has prepared for. Ask regularly whether anyone new is involved.
 
-**Everyone likes it and no one owns it.** Ask: "Who takes this forward from here?" and don't leave until there's a name.
+**Everyone likes it, but nobody owns it.** End each meeting by asking "Who takes this forward from here?" and write down the name.
 
-**It's easier to do nothing.** For a group it's always the simplest thing to agree on. So the cost of waiting has to be on the table, in their numbers.
+**Waiting is the easiest choice.** Groups often agree to do nothing because nobody objects to it. Show what the delay costs, using their own numbers.
 
-**Someone leaves.** If it's your champion, you start again, unless you know at least two others well.
+**Someone leaves.** If your champion changes jobs, you may have to start again. Knowing at least two other people well protects the deal.
 
 ## How is it different from a decision maker?
 
-The **decision maker** is one person who can say the final yes. The **buying committee** is everyone whose opinion that person will ask for or can't ignore. In small companies they're the same person. In large ones the managing director signs, and the decision was made weeks before by the people around the table.
+The **decision maker** is one person who can give the final approval. The **buying committee** is everyone whose opinion that person will ask for. In a small company, both may be the same person. In a larger one, the managing director signs, but the people around them have often shaped the decision weeks earlier.
 
-So you do want to know who signs. Just don't put all your effort there.
+It's useful to know who signs. Spend time with the rest of the group as well, since they'll influence what the signer hears.
 
-## Keeping six conversations straight
+## Keep track of every conversation
 
-With six people and three of your colleagues involved, somebody's going to lose track. The maintenance lead asked about Sundays on a call that you weren't on. If no one passes that along, he'll remember.
+With six people on their side and several colleagues on yours, details get lost easily. The maintenance lead may have asked about Sunday repairs on a call you didn't join, and he'll expect you to know. A shared document works for one deal at a time, if everyone keeps it up to date.
 
-This is a good job for a CRM. In [Omniscient](/product/omniscience/), everything from emails, calls and meetings goes on the deal, whoever on your team was there. It shows who your champion is and who has the final say, along with what they said, and it points out when someone's missing, for instance if finance hasn't been part of it yet. Before the group meeting, the [brief](/product/meetings/) lists who's coming and what they each asked last time.
+A CRM is easier when you have several deals like this. [Omniscient](/product/omniscience/) puts emails and meetings on the deal, whoever on your team took part. It shows who your champion is and who has the final say, along with what they said, and it points out when someone is missing, such as finance. On the Pro plan, a [brief before each meeting](/product/meetings/) lists who's coming and what they asked last time.
 
-![A deal in Omniscient with a brief on who is involved and what's still open](/assets/blog/product/deal-brief.webp "Six people, one page")
+![A deal in Omniscient with a brief on who is involved and what's still open](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, with who's involved and what's still open")
 
 ## Conclusion
 
-A buying committee is a group of people with different worries who need to end up at the same table. Find out who they are, answer each one, and look after your champion.
+A buying committee is a group of people with different concerns who need to reach one decision. Learn who they are, answer each person's question, and give your champion what they need to speak for you.
 
-Take your largest open deal and write down everyone who could stop it. If there's a name on the list you've never spoken to, there's your next call.
+To put this into practice, take your largest open deal and list everyone who could stop it. If there's someone you haven't spoken to, plan a short conversation with them this week. It may feel like extra work, but it's one of the kindest things you can do for your champion too.
 
 ```faq
 Q: What is a buying committee?
-A: It's the group of people in a company who together decide on a purchase. It usually includes someone with the problem, future users, a technical checker, a budget owner and whoever signs.
+A: It's the group of people in a company who together decide on a purchase. It can include someone with the problem, future users, a technical checker, a budget owner and whoever signs.
 Q: Who is on a B2B buying committee?
 A: Common roles are the starter, champion, user, technical checker, budget owner, signer and blocker. One person can have more than one role.
 Q: What is a champion in a buying committee?

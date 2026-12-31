@@ -157,6 +157,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "relationship-features",
+      "claim": "Copper's activity feed shows team emails, projects and tasks; rekindle emails reconnect with contacts you haven't heard from; it can email a client for a review or referral when a project wraps up; closed deals can be duplicated into a project",
+      "status": "supported",
+      "evidence": "https://www.copper.com/ (feature cards, read December 30, 2026)"
     }
   ]
 }

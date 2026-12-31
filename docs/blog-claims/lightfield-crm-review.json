@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Own pages of Attio, Day AI, HubSpot, Lightfield, Pipedrive, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "evidence_scope": "Own pages of Attio, Day AI, HubSpot, Lightfield (site and docs.lightfield.app), Pipedrive, and tryomniscient.com/pricing",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "attio-prices",
@@ -475,6 +475,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-site",
+      "claim": "Trusted by 5,000+ companies; SOC 2 Type II, HIPAA and GDPR; replaces the CRM, call recorder, sequencer and enrichment tools; credits cover automations, workflows, sequences and advanced enrichment",
+      "evidence": "https://lightfield.com/pricing (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-series-a",
+      "claim": "$47 million Series A led by a16z; migration agent moves records, history and pipelines",
+      "evidence": "https://lightfield.com/ (read December 30, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "lightfield-ask-example",
+      "claim": "Example answer: four of six lost accounts had the same blocker",
+      "evidence": "https://lightfield.com/ product view (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-ai-fill",
+      "claim": "AI fill can be set to Off, Suggest or Auto for each field; record updates from meetings follow that setting",
+      "evidence": "https://lightfield.com/enterprise and https://docs.lightfield.app/help/meetings/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-no-auto-opps",
+      "claim": "Lightfield doesn't create opportunities automatically from email or meetings; people, the agent or an automation do",
+      "evidence": "https://docs.lightfield.app/help/opportunities/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-automations",
+      "claim": "Automations are built in chat and replace workflows for new processes; email drafts wait for approval unless automatic sending is allowed",
+      "evidence": "https://docs.lightfield.app/help/automations/ and /help/settings/workflows/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-sequences",
+      "claim": "Email and LinkedIn sequences stop when the contact replies",
+      "evidence": "https://docs.lightfield.app/help/sequences/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-export",
+      "claim": "Record tables export as CSV, Excel or JSON on every plan",
+      "evidence": "https://docs.lightfield.app/help/getting-started/tables-views-and-exports/ (read December 30, 2026)"
+    },
+    {
+      "status": "math",
+      "id": "six-capture",
+      "claim": "Five sellers plus a founder need six capture seats",
+      "evidence": "5 + 1"
     }
   ]
 }

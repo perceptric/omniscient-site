@@ -11,23 +11,19 @@ summary: "How to build a prospect list of 50 good companies in six steps, with f
 
 # How to Build a Prospect List, Step by Step
 
-You've opened a new spreadsheet. You've named it "Prospects FINAL". You've made the top row blue, and you've frozen it so it stays there when you scroll.
+Starting a prospect list from an empty spreadsheet can feel like the hardest part of finding customers. Buying 10,000 names looks like a shortcut, but many of them may not fit what you sell, and you could spend your time on calls that go nowhere.
 
-And now there's nothing to scroll.
-
-I think this is the hardest part of finding customers. Calling people is scary, but at least you know what to do. An empty spreadsheet just sits there and blinks at you. So it's really tempting to go and buy 10,000 names from somewhere and call it a day.
-
-You can do better than that, and it won't take as long as you think. In this post, I'll show you how to build a list of 50 companies you'd be happy to sell to. You'll get six steps, a list of free places to look, and the columns to copy into that blue row.
+A smaller list you've built yourself will serve you better. This guide takes you through six steps to a list of 50 companies you'd be glad to sell to. It includes free places to look, the columns to copy into your spreadsheet, and an estimate of how long each part takes.
 
 ## What is a prospect list?
 
 **A prospect list is a list of companies and people who fit what you sell, and who you plan to contact.** To build one, you describe who you want, find companies that match, find the right person at each one, check their contact details, write down a reason to talk, and put them in order.
 
-A prospect is just someone who could become a customer. They might not have heard of you yet, and that's okay. You're about to fix that.
+A prospect is someone who could become a customer. They may not have heard of you yet, so the list also needs to tell you why each one is worth contacting.
 
 ## What should a prospect list include?
 
-Eight columns will do. Let's say you rent out forklifts. One of your rows could look like this:
+Eight columns are enough. Say you rent out forklifts. One of your rows could look like this:
 
 | Column | Example |
 |---|---|
@@ -40,46 +36,46 @@ Eight columns will do. Let's say you rent out forklifts. One of your rows could 
 | Reason to contact | They're hiring four forklift drivers |
 | Status | Not contacted yet |
 
-If you only care about one of these, make it the reason to contact. That's your first sentence when you call. Without it, you're stuck with "I hope this finds you well", and nobody has ever rented a forklift because of that.
+Pay the most attention to the reason to contact. It becomes the first sentence of your call or email, and it shows the other person that you've looked into their business.
 
 ## Step 1: Describe who you're looking for
 
 Write one sentence that a friend could use to search for you.
 
-"Companies with a warehouse" is too wide. Your friend would be at it until summer. This one's much better:
+"Companies with a warehouse" is too wide, because it matches thousands of businesses you'd never sell to. This version is much easier to work with:
 
 > Food and drink companies within 50 miles of us that have their own warehouse and 30 to 200 people.
 
-If you already have customers, look at your five favorites. What do they have in common? Maybe they all run two shifts, or they all moved in the last couple of years. Put that in your sentence.
+If you already have customers, look at your five best ones and note what they have in common. They might all run two shifts, or have moved in the last couple of years. Add that to your sentence.
 
-And if you don't have any customers yet, just take your best guess. You can change it after ten calls.
+If you don't have customers yet, make your best guess. You can adjust it after your first ten calls, once you've heard how people respond.
 
 ## Step 2: Find the companies
 
-Aim for about 70, because you'll throw some of them out later. Here's where I'd look, and none of these cost anything:
+Aim for about 70, because you'll remove some of them later. These places are free to search:
 
 ```graphic
 kind: cards
 # Free places to find companies
 search | Google Maps | Search "beverage distributor" and move the map around
-person | Job boards | A company that's hiring forklift drivers has forklifts
+person | Job boards | Search for the job, and you'll see who needs what you rent out
 team | Trade associations | Many show their member list on their website
-doc | Trade shows | The list of exhibitors is usually public
-chart | Local news | A new warehouse needs all sorts of things
+doc | Trade shows | The list of exhibitors is often public
+chart | Local news | A company opening a new warehouse will need equipment
 gear | LinkedIn | Search companies by industry, size, and place
 ```
 
-My favorite is the job board. Search for the job instead of the company. If you type in "forklift driver", every result is a company that needs forklifts right now, and it gives you the reason to call at the same time.
+Job boards are especially useful if you search for the job instead of the company. When you type in "forklift driver", the results are companies that use forklifts right now, and the job ad also gives you a reason to call.
 
-There's another good one if you visit customers. Look at the signs on the buildings next door. Businesses that need the same things often end up on the same street.
+If you visit customers in person, look at the businesses next door. Companies with similar needs often share the same street or industrial area.
 
-For now, just write down the names. Don't read their whole website and get lost in the founder's story about his grandfather's orchard. It's lovely, but you'll have nine companies by dinner.
+At this stage, write down only the names. Reading each website in detail now would slow you down, and you'll do that research once the list is shorter.
 
 ## Step 3: Find the right person
 
-Now go down your list and find a person at each company. You're looking for whoever has the problem every day. If you can, find the one who pays for things as well.
+Next, find a person at each company. You're looking for whoever deals with the problem every day and, if possible, the person who approves the spending as well.
 
-For forklifts, that's probably the warehouse manager and the operations director. In a company of 40 people, it might be the same person, and she might also do the payroll.
+For forklifts, that's probably the warehouse manager and the operations director. In a company of 40 people, one person may do both jobs.
 
 Try these in order:
 
@@ -87,23 +83,23 @@ Try these in order:
 2. **LinkedIn.** Search for the company and look through the people.
 3. **The phone.** Call the front desk and ask, "Who looks after your warehouse equipment?"
 
-That third one feels old-fashioned, but it works. It's a perfectly normal question, and people like being helpful.
+A phone call is often the quickest of the three. It's an ordinary business question, and front desk staff can usually answer it.
 
-Try to get two names per company. If one of them just went on parental leave, you'll still have someone to write to.
+Try to get two names per company. If one of them is on leave or has changed jobs, you'll still have someone to contact.
 
 ## Step 4: Find their contact details and check them
 
 You need a work email, and a phone number if you can get one.
 
-Companies tend to use the same pattern for everyone's email. So if the press contact is anna.reed@, then Dee is probably dee.hartley@.
+Companies tend to use the same pattern for everyone's email. If the press contact is anna.reed@, then Dee's address is probably dee.hartley@.
 
-But please don't send anything to a "probably". Run your addresses through an email verification tool first. It tells you if the address really exists.
+A guess like that needs checking before you use it. Run your addresses through an email verification tool, which tells you whether each one is likely to exist.
 
-This matters because of what happens when lots of your emails bounce, which means they come back undelivered. Gmail and Outlook start to think you're a spammer, and then even your good emails can land in the spam folder.
+This step protects your future emails. When many of your messages bounce, which means they come back undelivered, providers such as Gmail and Outlook can start to treat you as a spammer. After that, even your good emails may land in the spam folder.
 
 ## Step 5: Write down one reason to get in touch
 
-One line for each company is plenty. What's going on there that makes this a good time to talk?
+One line for each company is enough. Look for something that makes this a good time to talk:
 
 - They're hiring for a job that has to do with what you sell
 - They moved, or they opened a second location
@@ -111,28 +107,28 @@ One line for each company is plenty. What's going on there that makes this a goo
 - A review mentions the problem you solve
 - They use something you could replace
 
-You won't find one for every company, and that's fine. Leave it empty and move on. You're not writing a biography.
+You won't find a reason for every company. Leave the field empty and move on, because the next step takes that into account.
 
 ## Step 6: Sort the list and cut it
 
-Give every company a letter. It takes ten minutes, and you'll know who to call on Monday morning without thinking about it.
+Give every company a letter. It takes ten minutes, and it settles in advance who you'll call on Monday morning.
 
 ```graphic
 kind: rows
 # From 70 companies to 50
 They fit, and you have a reason | [+ A] | Contact them this week with a personal message
 They fit, but there's no reason yet | [~ B] | Contact them next, or wait for a reason
-They sort of fit | [= C] | Keep them for a slow month
-They don't fit | [- Delete] | You had a feeling when you added them
+They partly fit | [= C] | Keep them for a slower month
+They don't fit | [- Delete] | Remove them so they don't take up your time
 ```
 
-So you might end up with 15 As and 35 Bs. The other 20 are Cs, or they're gone. That's your 50.
+You might end up with 15 As and 35 Bs, which makes your 50. The other 20 are Cs or have been deleted.
 
-Deleting hurts a little, I know. You found those! But a company that doesn't fit takes just as long to call as one that does.
+It can be hard to remove companies you worked to find. Keep in mind that a poor fit takes just as long to call as a good one.
 
 ## How long does it take to build a prospect list?
 
-If you do it all by hand, here's a rough guess for 50 companies with two people at each:
+Here's a rough estimate for doing it all by hand, with 50 companies and two people at each:
 
 | What you're doing | Minutes per company | For 50 companies |
 |---|---|---|
@@ -142,49 +138,47 @@ If you do it all by hand, here's a rough guess for 50 companies with two people 
 | Finding a reason | 3 | 2.5 hours |
 | **Total** | **13** | **10 hours 50 minutes** |
 
-That's about a day and a half. If you contact ten companies a day, you'll have a full week of first messages, plus all the follow-ups after that.
+That's about a day and a half. If you contact ten companies a day, you'll have a full week of first messages, plus the follow-ups after that.
 
-If you'd rather not spend it copying names, software can do a lot of this. We make one called [Omniscient](/product/find-leads/). You describe who you want in a sentence, and it gives you a list of people with their job titles, companies, and work emails:
+Software can shorten the search. With [Omniscient](/product/find-leads/), a CRM with lead finding built in, you describe who you want in a sentence and get a list of people with their job titles, companies, and work emails:
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list of people to look through")
+![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "A list of matching people in Omniscient, based on a one-sentence description")
 
-Then you save the ones you like. It marks the people you already have, so you won't introduce yourself to someone who's been your customer since spring.
+You then save the ones you like. People you already have are marked, so you won't contact an existing customer as if they were new.
 
-That leaves you more time for the reason column. I'd still spend a few minutes on that yourself, because it's what makes your message sound like it came from a person.
+It's still worth spending a few minutes on the reason column yourself, since that's what makes a message feel personal. And if 50 local companies is all you need, building the list by hand works perfectly well.
 
 ## Should you buy a prospect list?
 
-I wouldn't buy a ready-made file. You don't know how old it is or how many other people bought the same one. You could call three numbers and get a fax machine, someone who left two years ago, and a very confused florist.
+A ready-made file is rarely a good choice. You often can't tell how old it is or how many other businesses have bought the same one, so you may spend hours on wrong numbers and people who have moved on.
 
-There's a legal side too. In some countries, you can't email people from a bought list unless you've got a good legal reason. So check the rules for the places you're writing to.
+There's a legal side too. In some countries, you can't email people from a bought list unless you have a valid legal reason. Check the rules for the places you're writing to.
 
-A search tool is a different thing. You put in your own description and get people who match it. You're still building your own list, just with less typing.
+A search tool works differently. You enter your own description and get people who match it, so you're still building your own list with less typing.
 
 ## How to keep your prospect list up to date
 
-A list goes stale faster than you'd think. People change jobs, companies move, and you forget who you called. A few small habits will help:
+A list goes out of date as people change jobs and companies move. A few small habits keep it useful:
 
-- **Update the status right away.** "Called, try again Monday" takes five seconds.
-- **Add five new companies every week.** Then you won't run out in the middle of a bad month.
+- **Update the status right away.** A note such as "Called, try again Monday" takes five seconds and saves you from guessing later.
+- **Add five new companies every week.** That way, you'll always have someone to contact, even in a slow month.
 - **Take people off when they ask you to.** Do it the same day, and don't add them back.
-- **Look through your Bs once a month.** Some of them will have a reason by then.
+- **Look through your Bs once a month.** Some of them will have given you a reason to call by then.
 
-And at some point, the spreadsheet won't be enough. It's usually when a second person starts using it, and you both call Dee on the same morning. That's a good time to move the list into a CRM, which is a tool that keeps your contacts and everything you've talked about in one place.
+Once a second person starts using the list, a spreadsheet becomes harder to manage, and two of you could call the same prospect on the same day. That's a good time to move to a CRM, which keeps your contacts and everything you've discussed with them in one place.
 
 ## Final thoughts
 
-A good prospect list is pretty small. You find about 70 companies, keep 50, and call your 15 As this week.
+A useful prospect list can be quite small. You find about 70 companies, keep 50, and contact your 15 As this week.
 
-If you want to start right now, open a job board. Search for the job title of someone who'd use what you sell, close to where you are, posted in the last week. Write down the first five companies.
-
-There you go. Now you've got something to scroll. Well, almost.
+To begin today, open a job board and search for the job title of someone who'd use what you sell. Look close to where you are, and at ads posted in the last week. Write down the first five companies that fit, and your list is underway. We hope some of them become long-term customers.
 
 ```faq
 Q: What is a prospect list?
 A: It's a list of companies and people who fit what you sell and who you plan to contact. It has their details, why they're a good fit and what happened each time you got in touch.
 Q: How many companies should be on a prospect list?
 A: Around 50 is a good number for one person to start with. It's enough to keep you busy, and small enough that you can look at each one properly.
-Q: Where can I find prospects for free?
+Q: Where can you find prospects for free?
 A: Try Google Maps, job boards, trade association member lists, trade show exhibitor lists, local business news and LinkedIn's company search. Pick the two that suit your industry and start there.
 Q: What should a prospect list include?
 A: The company, where they are, why they fit, a person, their job title, their contact details, a reason to get in touch and a status. Leave out anything you wouldn't use.

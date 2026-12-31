@@ -5,49 +5,45 @@ target_keyword: "whatsapp lead management"
 meta_description: "WhatsApp lead management made simple: catch every inquiry, ask three questions, give it an owner, a stage and a date, and know when a CRM is worth it."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Give every WhatsApp inquiry a name, an owner, a stage and a next date, first in a table and later in a CRM."
 ---
 
 # WhatsApp Lead Management: A Practical Guide (2027)
 
-Scroll down in your WhatsApp. Keep going, past the school group and the plumber. Somewhere around the third week you'll find a message like this one:
+When customers ask about your product on WhatsApp, each new message pushes the older ones down the screen. A promising inquiry can easily go unanswered for weeks, simply because it's no longer in view.
 
-*"Hello, how much for solar on a farm roof? About 400 m²"*
-
-And below it, your answer: *"Hi! Can you send me a photo of the roof?"*
-
-And below that, a photo of a roof. From 19 days ago.
-
-Kwame found that one in his own phone. He runs a solar company with two colleagues, and the farm would have been their biggest job of the year. Nobody decided to ignore it. It slid down the screen as newer messages arrived, and that's how chat apps work: the newest thing is on top, whether it matters or not.
+A simple system fixes that. This guide shows you how to turn a chat into a lead with three questions, keep track of it in a table, and follow up on time. It also helps you decide when a table is enough and when a CRM is worth paying for.
 
 **WhatsApp lead management means giving every inquiry in your chats four things: a name, an owner, a stage and a next date. Up to about 10 new inquiries a week, a shared table will do. Beyond that, or with several people answering, connect your WhatsApp Business number to a CRM so that chats and leads are in one place.**
 
+The examples follow a solar company with three people who answer inquiries. One of its leads is a farm that asked about a 400 m² roof, sent a photo, and then waited 19 days for an answer.
+
 ## What Counts as a Lead?
 
-Not every "how much?" is a lead, and you'll go mad if you treat it like one. Kwame's rule fits on a sticky note:
+Some people who ask about a price are ready to buy, and others are only curious. This rule helps you tell them apart:
 
 > It's a lead when we know **what** they want, **where** it is, and **when** they'd like it.
 
-Until then it's a chat. So the first job is to get from one to the other, quickly.
+Until you know all three, it's still a chat. Your first job is to find out quickly, so you can spend your time on the people who are likely to buy.
 
 ### Three questions, in this order
 
 ```steps
-1. What: "Is it for your home, or for a business?" Easy to answer, and it tells you who should take it.
-2. Where: "Which town are you in?" If it's too far away, say so now and suggest someone.
-3. When: "Would you like it done this summer, or are you still comparing?" Both are fine. They get different follow-ups.
+1. What: "Is it for your home, or for a business?" It's easy to answer, and it tells you who should take it.
+2. Where: "Which town are you in?" If it's too far away, say so now and suggest another company.
+3. When: "Would you like it done this summer, or are you still comparing?" Either answer is fine, and it tells you when to follow up.
 ```
 
-One per message. If you send all three at once, it's a form, and people don't fill in forms from a tractor.
+Ask one question per message. Three at once can feel like a form, and people on their phones often answer only one of them.
 
-## Give It Four Things
+## Keep Four Things for Every Lead
 
-Now it goes on the list. Kwame's looks like this:
+Once an inquiry becomes a lead, add it to a list that your whole team can see. The solar company's list looks like this:
 
 ```graphic
 kind: table
-# Kwame's list on Monday morning
+# The lead list on Monday morning
 Name | What they want | Owner | Stage | Next date
 Brandt farm | 400 m² barn roof | Kwame | [~ Visit planned] | Tue, visit at 10
 Mrs. Osei | Family home, battery | Lina | [= New] | Today, ask for town
@@ -55,104 +51,114 @@ Hotel Seeblick | Roof and car park | Kwame | [+ Offer sent] | Thu, call
 Jonas K. | Garage | Pavel | [- Waiting on us] | Overdue since Fri
 ```
 
-**Name.** WhatsApp shows whatever people call themselves, so you'll have leads named "🌻" and "Papa". Rename them on day one: name, town, what they want.
+**Name.** WhatsApp shows whatever name people chose for themselves, which may be a nickname or an emoji. Rename each lead on the first day with their name, town and what they want, so anyone can recognize it.
 
-**Owner.** One person. Not "the team". If two people can answer, two people will each think the other one did.
+**Owner.** Choose one person for each lead. When two people share it, it's easy for each to assume the other one has answered.
 
 **Stage.** Five are plenty: New, Talking, Visit planned, Offer sent, Won or lost.
 
-**Next date.** This is the column that would have saved the barn roof. A lead without a next date is a lead you're hoping about.
+**Next date.** Write down when you'll contact them next and what you'll do. This is the most important column, because it brings a lead back to your attention even when the chat has moved out of view.
 
-Then sort the list by date, not by name. In the morning you do what's on top. That's the opposite of what WhatsApp does, and it's the whole trick.
+Sort the list by next date, and start each morning at the top. That way, you work on what's due today, whatever order WhatsApp shows the chats in.
 
 ## Rules for the First Day
 
-The person who writes to you has probably written to two others. A few habits that help:
+Someone who writes to you has probably contacted other companies too, so the first few hours matter. These habits help:
 
-- **Answer fast, even if it's short.** "Thanks, I've got it. I'm on a roof and I'll write properly at 5." Then do it at 5.
-- **Send one useful thing.** A photo of a similar job beats a PDF about the company.
-- **Get a second way to reach them.** "What's your email? I'll send the offer there." Phones get lost and so do chats.
-- **Write down where they came from.** The van, a neighbor, the website. In six months you'll want to know which one pays.
+- **Answer fast, even if it's short.** For example: "Thanks, we've got your message. You'll have a full answer by 5 today." Then make sure you send it by 5.
+- **Send one useful thing.** A photo of a similar job is often more helpful than a brochure, because the customer can picture the result.
+- **Get a second way to reach them.** Try "What's your email? We'll send the offer there." You'll still have a contact if they lose or change their phone.
+- **Write down where they came from.** It might be your website, a neighbor or the sign on your van. In six months, you'll see which of these brings the most customers.
 
-### A clock you should know about
+### The 24-hour rule
 
-If your number is connected to a CRM or another tool, WhatsApp's 24-hour rule applies. You can [write freely for 24 hours](https://respond.io/help/whatsapp/whatsapp-pricing) after the person's last message. Then you need a template, a message approved in advance, and it's paid.
+If your number is connected to a CRM or another tool, WhatsApp's 24-hour rule applies. You can [write freely for 24 hours](https://respond.io/help/whatsapp/whatsapp-pricing) after the person's last message. After that, you need a template, which is a message approved in advance, and it's paid.
 
-So keep two ready:
+It helps to have two templates ready:
 
 > Hello {{name}}, you asked us about solar for your {{building}}. Would you still like an offer?
 >
 > Hello {{name}}, your offer is ready. May I send it to you here?
 
-They're short on purpose. All you want is a reply, because a reply gives you another 24 hours.
+Keep them short, because their only job is to get a reply. Once the person answers, you can write freely for another 24 hours.
 
-## Friday, 20 Minutes
+## A 20-Minute Review Every Friday
 
-Count four things. Here's a week at Kwame's:
+At the end of the week, count four things. Here's one week at the solar company:
 
 | | This week |
 |---|---|
 | New chats | 24 |
 | Became a lead (what, where, when) | 15 |
 | Got a visit or an offer | 9 |
-| Nobody has answered since Wednesday | 3 |
+| Still waiting for our answer since Wednesday | 3 |
 
-Of 24 chats, 15 turned into leads. The other nine asked for a price and vanished, or live too far away. That's normal.
+Of 24 chats, 15 turned into leads. The other nine asked for a price and didn't reply again, or live too far away. That's normal for this kind of inquiry.
 
-The number that hurts is the last one. Those three are people who wanted something from him and are waiting right now. Answer them before you go home. It's the cheapest marketing you'll do all week.
+Look at the last row first. Those three people want something from you and are waiting, so answer them before you finish for the week.
 
-And if few chats become leads, look at your three questions. If few leads become visits, look at how long you take.
+The other rows show you where to improve:
 
-## When a Table Stops Working
-
-A table is honest and free, and I'd start there. You've outgrown it when:
-
-- somebody forgets to copy a chat into it, every week
-- two people answer the same customer, with two prices
-- a colleague is away and you ask for photos of their phone screen
-- you type more into the table than into WhatsApp
-
-At that point, connect the number to something. What to choose depends on where your work happens:
-
-**All day in chats, with Instagram and Facebook too?** Look at tools built around messaging, such as [Kommo](https://www.kommo.com/whatsapp/). The inbox is the center, and the pipeline sits beside it.
-
-**Already in HubSpot or Pipedrive?** Both connect to WhatsApp Business, on some of their plans. Try what you have before you buy something new.
-
-**Selling to companies, by email, meetings and WhatsApp?** That's what [Omniscient](/), our own CRM, is for. A [new number that writes in](/product/whatsapp/) becomes a new person with their WhatsApp name, and the chat stays on that person's record, beside the emails. You can link them to a company, add a deal with a stage and an owner, and ask in plain words what they said about the roof. It needs a WhatsApp Business number, and it doesn't make calls. For a shop with hundreds of quick questions a day, a chat tool fits better.
-
-![A pipeline in Omniscient with deals in stages](/assets/blog/product/pipeline-board.webp "Every lead has a stage and an owner, so the old ones don't slide off the screen")
-
-## Moving From Phone to System in One Afternoon
-
-```steps
-1. Scroll back 60 days: Read every chat with a customer in it. Make a list of the ones still open.
-2. Delete the dead ones: From the list, not from your phone. If they bought elsewhere, they're lost, and that's fine.
-3. Write to the rest: "Sorry for the silence. Are you still looking at solar for the barn?" Honest and short.
-4. Give each one an owner and a date: Everyone sits together for this. It takes half an hour and there will be some blushing.
-5. From tomorrow, new chats go on the list the same day: By 6 pm, no exceptions.
+```graphic
+kind: rows
+# What your weekly numbers tell you
+Few chats become leads | [= Your questions] | Check that you ask what, where and when, one at a time
+Few leads get a visit or an offer | [= Your speed] | Check how long people wait for an answer
+Several people are still waiting | [- Your time] | Answer them first, then agree who covers the inbox
 ```
 
-Kwame wrote to the farmer on day 19. "Sorry for the silence" and nothing clever. The farmer had been busy with the harvest and thought *he* was the one who hadn't answered.
+## When to Move From a Table to a CRM
 
-It doesn't always go like that. But you only find out by scrolling down.
+A table is free and easy to start with. You've probably outgrown it when:
+
+- chats regularly don't get copied into it
+- two people answer the same customer with different prices
+- a colleague is away and nobody else can see their chats
+- updating the table takes longer than answering customers
+
+At that point, connect your number to a shared system. The right choice depends on where most of your work happens:
+
+**Mostly in chat, including Instagram and Facebook.** Look at tools built around messaging, such as [Kommo](https://www.kommo.com/whatsapp/). The shared inbox is at the center, and the pipeline sits beside it.
+
+**Already in HubSpot or Pipedrive.** Both connect to WhatsApp Business on some of their plans. It makes sense to check what your plan includes before you pay for another tool.
+
+**Selling to companies by email, in meetings and on WhatsApp.** [Omniscient](/) is an agentic CRM made for this. A [new number that writes in](/product/whatsapp/) becomes a new person with their WhatsApp name, and the chat stays on that person's record, beside the emails. You can link them to a company and add a deal with a stage and an owner. On the Pro plan, you can also ask in plain words what they said about the roof.
+
+Plans start at $39 per seat a month, and Pro is $139, both billed yearly. You need a WhatsApp Business number, and Omniscient doesn't make calls. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
+
+![A pipeline in Omniscient with deals in stages](/assets/blog/product/pipeline-board.webp "A pipeline in Omniscient, with a stage and an owner for every deal")
+
+## How to Move Your Chats Into a System
+
+You can usually do this in one afternoon:
+
+```steps
+1. Go back 60 days: Read every customer chat and list the ones that are still open.
+2. Mark the closed ones: If someone bought elsewhere, record the lead as lost. Keep the chat itself.
+3. Write to the rest: "Sorry for the late reply. Are you still looking at solar for the barn?"
+4. Give each one an owner and a date: Do this together as a team. It takes about half an hour.
+5. Add new chats the same day: Agree on a time, such as 6 pm, when the list has to be up to date.
+```
+
+Don't be discouraged if some of these chats are weeks old. A short apology and a clear question are enough to restart a conversation, and some people will still be looking. The farm that waited 19 days may simply have been busy with the harvest.
 
 ## Conclusion
 
-Tonight, scroll back three weeks and answer the oldest open question you find. Tomorrow, make the table with five columns: name, what, owner, stage, next date.
+You can start today with two small steps. First, go back three weeks in your chats and answer the oldest open question. Then make a table with five columns: name, what they want, owner, stage and next date.
 
-If you still need it in a month and it's become a chore, that's your sign to connect a CRM.
+Use it for a month. If keeping it up to date takes too much time by then, that's a good sign it's time to connect a CRM, and our guide to the [best CRMs for small teams](/blog/best-crm-for-startups/) can help you compare. We hope you find a good customer or two in those older chats.
 
 ```faq
 Q: What is WhatsApp lead management?
 A: It's how you keep track of people who ask about your product on WhatsApp: who they are, who looks after them, how far along they are and when you'll next write.
-Q: Can I manage leads in WhatsApp itself?
-A: For a handful a week, yes, with a table next to it. WhatsApp sorts by the newest message, so older leads slip out of sight unless you keep a list with dates.
-Q: How do I turn a WhatsApp chat into a lead?
+Q: Can you manage leads in WhatsApp itself?
+A: For a handful a week, yes, with a table next to it. WhatsApp sorts by the newest message, so older leads move out of sight unless you keep a list with dates.
+Q: How do you turn a WhatsApp chat into a lead?
 A: Ask what they need, where they are and when they'd like it. Once you know those three, put them on your list with an owner and a next date.
 Q: Which CRM works with WhatsApp?
 A: Kommo, HubSpot, Pipedrive and Omniscient all connect to WhatsApp Business numbers. Kommo is built around chats. The others keep chats next to the rest of your sales work.
-Q: How quickly should I answer a new WhatsApp lead?
-A: Within the hour if you can. A short "got it, I'll write at 5" is enough to hold their attention, as long as you do write at 5.
+Q: How quickly should you answer a new WhatsApp lead?
+A: Within the hour if you can. A short message that says when you'll send a full answer is enough at first, as long as you keep to that time.
 ```
 
 ```cta

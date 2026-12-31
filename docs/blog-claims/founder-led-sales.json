@@ -20,6 +20,18 @@
       "claim": "Emails, calls and meetings logged by themselves; ask who is waiting; skills are written instructions Otto follows",
       "status": "supported",
       "evidence": "https://tryomniscient.com/for/founders/ and https://tryomniscient.com/product/skills/"
+    },
+    {
+      "id": "omniscient-no-dialer",
+      "claim": "Omniscient has no phone dialer",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md (honest trade-offs)"
+    },
+    {
+      "id": "omniscient-pro-limits",
+      "claim": "Asking Otto about customers, call notes and skills start on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026) and docs/omniscient-description.md"
     }
   ]
 }

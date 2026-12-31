@@ -5,114 +5,178 @@ target_keyword: "monday crm review"
 meta_description: "monday CRM is easy to shape and strong on handing work over. This review covers its real price per person, its limits by plan and which teams should skip it."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "What monday CRM does for a team of six, what it charges for ten seats, and how to tell if a board is enough for your sales."
+updated: 2026-12-30
+summary: "What monday CRM does well, what it really costs per person, the limits on each plan, and which teams should choose something else."
 ---
 
 # monday CRM Review (2027): Is It a Good CRM?
 
-A wedding caterer sells for about three weeks and then works for eight months. There's the tasting, the menu, the head count that changes four times, the cousin who's now vegan. The sale is the short part.
+monday CRM turns monday.com's boards into a sales system. If your team already likes working in boards, or your sales turn into projects, it could be a very good fit.
 
-Keep that business in mind, because it's the kind monday CRM was made for. The deal gets won, and the very same row turns into the job. Now think of a software company where the sale takes eight months and the job is sending a login. Same tool, and a much worse fit.
+This review will help you decide. It covers how the CRM works, its main features and AI agents, the limits on each plan, and what you'd really pay, since seats are sold in packs and the price per person can be higher than it looks.
 
-I've gone through monday's pricing page, its feature list and its pages about AI agents, email and pipelines to write this. That's what it's based on, no hands-on test. You should also know that we sell a CRM ourselves.
+It's based on monday's pricing page and its product pages about agents, the notetaker, email and pipelines, read in December 2026.
 
-**Is monday CRM good? Yes, for teams whose sale turns into a project. It's easy to change, the plans are fairly priced and won work stays in view. It's weaker if you live in email follow-ups, because those start on the third plan, and if your team size falls between its seat steps, you pay for empty chairs.**
+## Is monday CRM worth it?
 
-## Quick Marks
+**Yes, for teams whose sale turns into a project. monday CRM is easy to change, the plans are fairly priced, and won work stays in the same place as the deal. It's a weaker choice if you rely on email follow-ups, because those start on the third plan, or if your team size falls between two seat packs.**
+
+Here's how it does in the areas buyers ask about most:
 
 ```graphic
 kind: rows
 # monday CRM at a glance
 Changing it to fit you | [+ Strong] | Boards, columns and views, with no developer
 Sale to delivery | [+ Strong] | Projects, clients and deals in one account
-Value for money | [~ Good] | Fair prices, odd seat steps
-AI | [~ Promising] | Plenty of agents, but the included credits are a one-time trial
+Value for money | [~ Good] | Fair prices, but seats are sold in packs
+AI | [~ Promising] | Several agents, but the included credits are a one-time trial
 Email follow-ups | [~ From Pro] | Sequences and mass email aren't on the first two plans
-Tiny teams | [- Weak] | Three seats is the minimum
+Very small teams | [- Weak] | Three seats is the minimum
 ```
+
+## What is monday CRM?
+
+monday CRM is the sales product from monday.com, the work platform used for projects and tasks. Leads, contacts and deals each have a board. Every row is one record, and columns hold details such as the value, owner, status and close date.
 
 ![monday.com homepage](tool:monday.com)
 
-## How It Works, in Caterer Terms
+You can look at the same records as a list, a pipeline, a calendar or a map. Because it shares a platform with monday.com's project tools, the work that follows a sale can be managed in the same account.
 
-Everything in monday is a board, and everything on a board is a row. The caterer would have a board for leads, one for deals, one for contacts. Each has columns: date, guests, budget, status, who's on it.
+## Who is monday CRM for?
 
-You can look at the same rows as a list, a kanban, a calendar or a map. That sounds like decoration until you see twelve Saturdays in June on one screen and notice that three of them have two weddings.
+It suits businesses whose customers become projects, such as agencies, builders, event companies and consulting teams. It's also a natural choice if the rest of your company already works in monday.com.
 
-Then you add rules. When a deal moves to Won, make a project from the template, tell the kitchen, set the tasting date. You pick these from menus.
+A wedding caterer is a good example. The sale takes about three weeks, and the work continues for eight months, with a tasting, a menu and a changing guest count. The kitchen needs to see what the salesperson agreed, and in monday it can.
 
-So the caterer never re-types anything. That's the best argument for monday CRM, and it's a good one.
+It fits less well in these cases:
 
-## What It Costs, Really
+- **You're one or two people,** because you'd pay for at least three seats
+- **You win customers through outbound email,** since sequences need Pro
+- **You have long sales with many emails and calls,** where the conversation matters more than the board
+- **Your reps don't like updating records,** as a board depends on people keeping it current
 
-| Plan | Per seat, billed yearly | Contacts and deals | Columns per board | The reason to pick it |
-|---|---|---|---|---|
-| Basic | $12 | 1,000 | 5 | Trying it with a tiny list |
-| Standard | $17 | 10,000 | 15 | Running sales with your own two hands |
-| Pro | $28 | 100,000 | 75 | Follow-ups that send themselves |
-| Ultimate | Ask sales | Unlimited | Unlimited | Permissions, HIPAA, help moving in |
+## monday CRM's main features
 
-Monthly billing is $18, $25 and $41.
+Here are monday CRM's main features, with the plan each one starts on where monday's pricing page states it:
 
-Now the odd bit. You can't buy six seats. monday sells them in steps: 3, 5, 10, 15, 20 and so on. Our caterer has six people who need to get in, so it's ten seats. On Pro that's $280 a month, or about $47 for each person who actually exists.
+- **Custom pipelines:** as many as you need, on every plan
+- **Several views:** list, pipeline, calendar and map
+- **Free viewers:** unlimited read-only users, on every plan
+- **Quotes and invoices:** 20 a month on Basic, 50 on Standard and 250 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 actions a month on Standard and 25,000 on Pro
+- **Email sequences and mass email:** from Pro
+- **AI notetaker:** joins Zoom, Google Meet and Teams calls
+- **AI agents:** find leads, make calls, prepare meetings and check your pipeline
+- **24/7 support:** on every plan
 
-![What monday CRM Pro costs per person who uses it: 1 person $84, 2 people $42, 3 people $28, 4 people $35, 5 people $28, 6 people $47, 8 people $35, 10 people $28](per-person.svg "monday CRM Pro, billed yearly, divided by the people really using it")
+### Boards and pipelines
 
-Two ways around it. Viewers are free and unlimited, so the chef who only checks dates doesn't need a seat. And if you're at six, look hard at whether it's really five.
+You can rename a stage, add a column or build a new view without a developer. That's a real advantage for a small company, because the CRM can change as your process does.
 
-One more thing before you pay: a yearly plan is charged in one go. For those ten seats that's $3,360. If you cancel within 30 days you get the rest back. Downgrade after that and you don't.
+It helps to put one person in charge of the structure. When anyone can add a column, boards fill up quickly and become harder to read. Agree on the columns you need, and review them every few months.
 
-## The Good Parts
+### Moving from sale to project
 
-**You can fix it yourself.** Wrong stage name? Click it, type, done. There's no admin course for that. For a small company, being able to change your CRM on a Tuesday afternoon matters more than most features.
+This is the strongest reason to choose monday CRM. When a deal moves to "Won", an automation can create the project, notify the person who takes over and pass on the files and call summaries.
 
-**Nothing's lost at the handover.** I've said it already, and I'll say it again because it's the reason to buy. The kitchen sees what the salesperson promised.
+For the caterer, that means nobody has to retype the date, guest count or budget. It's easy to lose information at this point when sales and delivery use separate tools.
 
-**The AI is more than a chat box.** There's an agent that looks for new leads, one that calls and qualifies them, one that flags slowing deals and one that prepares you for a meeting. The notetaker joins Zoom, Meet or Teams calls and suggests updates to the deal. monday says a person can review each action first, and that agents can't delete data. Those are the right promises to make.
+### Automations and email
 
-**Two-way email.** Connect Gmail or Outlook, and the thread shows up on the record. According to the feature table this isn't on Basic.
+You build automations from menus, such as "when a new lead arrives, assign it and send a notification". Connected email appears on the record, so the team can read earlier messages.
 
-## The Less Good Parts
+Check the monthly limit on Standard, though. If each new inquiry sets off 4 actions, the 250 included would cover about 62 inquiries. Pro raises the limit to 25,000, and it's also where automated email sequences begin.
 
-**Five columns.** That's Basic. Date, guests, budget, status, owner. You're done, and you haven't written down the vegan cousin yet.
+### AI agents and notetaker
 
-**Automations run out on Standard.** It includes 250 custom automation actions a month. Say each new enquiry sets off 4 of them (assign it, tell someone, set a date, change a status). 62 enquiries and you're through. Pro raises it to 25,000, which is a comical jump and also a hint about which plan they'd like you on.
+monday offers several [AI agents](https://mondaycrm.ai/ai-agents):
 
-**Trial-size AI.** Basic, Standard and Pro come with 6,000 AI credits, given one time. After that you buy more. The table also lists hours for the notetaker and minutes for the calling agent, but it doesn't say if those renew each month. Ask before you plan around them.
+- **Lead Sourcing Agent:** finds, enriches and scores new leads every day
+- **Calling Agent:** contacts leads and asks the first qualifying questions
+- **Meeting Prep Agent:** writes a brief with company background and talking points
+- **Pipeline Monitor Agent:** flags deals that are slowing down and suggests next steps
 
-**Boards need a grown-up.** When anybody can add a column, everybody does. This isn't in any feature table. It's just what happens to shared spreadsheets, and a board is a spreadsheet with better manners. Pick one person who may add columns.
+monday says you review each agent's action before it happens, that every action is logged, and that agents can never delete data. Those are sensible controls for a team that's new to AI.
 
-**A deal is only as fresh as its row.** You can automate a lot, and the notetaker helps. But the basic idea is still that people update a board. If yours won't, colors don't help.
+The [notetaker](https://mondaycrm.ai/ai-notetaker) records and transcribes meetings, picks out decisions and action items, and drafts a follow-up email. It can also suggest changes to the deal, which you approve or edit.
 
-## Who Should Get It?
+Two points need a question to monday before you buy. Every plan up to Pro includes 6,000 AI credits, but they're given one time, so regular use costs extra. The pages also disagree on access: the agents page says they come with Pro and above, while the pricing page lists several of them on Standard.
 
-Get monday CRM if you're an agency, a builder, an event company, a consultant with a team: anyone whose customer sticks around as a project. Also get it if the rest of your company already lives in monday.com. Being where everyone already looks is worth a lot.
+## How much does monday CRM cost?
 
-Skip it if you're one or two people, if outbound email is how you find work, or if the salespeople have never once updated a board by themselves.
+monday CRM starts at [$12 a seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least 3 seats. There's a 14-day trial that doesn't need a card, and no free plan.
 
-A few others to put next to it:
+| Plan | Per seat, billed yearly | Per seat, billed monthly | Contacts and deals | Columns per board | Good for |
+|---|---|---|---|---|---|
+| Basic | $12 | $18 | 1,000 | 5 | Trying it with a short list |
+| Standard | $17 | $25 | 10,000 | 15 | Sales teams that follow up by hand |
+| Pro | $28 | $41 | 100,000 | 75 | Automated follow-ups and larger lists |
+| Ultimate | Ask sales | Ask sales | Unlimited | Unlimited | Advanced permissions, HIPAA and help with the move |
+
+Contacts and deals count toward the same limit, so add them together when you compare plans. Five columns on Basic is also very few: date, guests, budget, status and owner would use them all.
+
+### What you'd pay per person
+
+Seats come in packs of 3, 5, 10, 15, 20 and more. A team of six has to buy ten seats, which costs $280 a month on Pro. That works out at about $47 for each person who uses it.
+
+![What monday CRM Pro costs per person who uses it: 1 person $84, 2 people $42, 3 people $28, 4 people $35, 5 people $28, 6 people $47, 8 people $35, 10 people $28](per-person.svg "monday CRM Pro, billed yearly, divided by the number of people using it")
+
+You can sometimes avoid the larger pack. Viewers are free and unlimited, so a chef who only checks dates doesn't need a seat. If you have six people, see whether one of them could be a viewer, because five seats cost $140.
+
+### Billing terms
+
+A yearly plan is one upfront payment. For ten Pro seats, that's $3,360. You can cancel within 30 days for a prorated refund, but there's no refund for moving to a smaller plan after that. It's safer to start with the plan and seats you need today.
+
+## monday CRM pros and cons
+
+### Pros
+
+- **Easy to change yourself:** Your team can adjust stages, columns and views in minutes, with no admin course.
+- **Smooth handover to delivery:** Won deals can become projects with their details and files attached.
+- **Free viewers:** People who only need to look things up don't add to the bill.
+- **Follow-ups at a fair price:** Sequences on Pro cost $28 a seat billed yearly, less than Attio, Close or HubSpot charge for them.
+- **Clear AI controls:** Agent actions are logged and reviewed, and agents can't delete records.
+
+### Cons
+
+- **Seats are sold in packs:** Teams of 1, 2, 4 or 6 to 9 people, for example, pay for seats they don't use.
+- **Basic is very limited:** You get 5 columns per board and 1,000 contacts and deals combined.
+- **Sequences need Pro:** Standard has email sync, but follow-ups are sent by hand.
+- **AI isn't fully included:** The credits are a trial amount, so ongoing use is an extra cost.
+- **Boards need upkeep:** Someone has to keep the structure tidy and make sure deals are updated.
+
+## monday CRM alternatives
+
+If the seat packs or email limits don't suit you, compare these:
 
 ```tools
-monday CRM | monday.com | Sales boards that turn into project boards | [from $12 a seat a month, billed yearly, 3 seats or more](https://mondaycrm.ai/pricing) | Teams who deliver projects
-Capsule | capsulecrm.com | A quiet CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | The same idea with less to set up
-Pipedrive | pipedrive.com | A pipeline built only for selling | [See pricing](https://www.pipedrive.com/en/pricing) | Teams who love a board and hate clutter
+Tool | Domain | What it is | Price | Best for
+monday CRM | monday.com | Sales boards that turn into project boards | [from $12 a seat a month, billed yearly, 3 seats or more](https://mondaycrm.ai/pricing) | Teams that deliver projects
+Capsule | capsulecrm.com | A simple CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Sales and projects with less to set up
+Pipedrive | pipedrive.com | A pipeline built only for selling | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that want a board focused on sales
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Long B2B sales with a lot of email and calls
 ```
 
-## Where Our Own CRM Fits
+### Capsule
 
-If the caterer called us, I'd send them to monday. We don't do head counts.
+Capsule also combines sales pipelines with project boards, in a simpler tool. You'll need Growth, at $36 a user a month billed yearly, to get email sync, automations and five project boards. There's no seat pack, so six people pay for six. Choose it if monday has more options than you want to manage.
 
-[Omniscient](/) is for that other company, the one with the eight-month sale. Months of emails, six people on the customer's side, a promise made in March that matters in October. A row can't hold that. In Omniscient each deal has a short brief of what's going on, built from the emails and calls, and you can ask what the customer said about anything.
+### Pipedrive
+
+Pipedrive has a similar drag-and-drop board and keeps the focus on sales. Email sync, automated sequences and a forecast view start on Growth, its second plan. Projects are only included from Premium, so it's a better match for teams that don't manage delivery in their CRM.
+
+### Omniscient
+
+[Omniscient](/) suits a different kind of sale. Think of a software company with an eight-month sales cycle, months of emails and six people involved on the customer's side. A row on a board can't show all of that.
+
+In Omniscient, each deal on Pro has a short brief built from its emails and calls, and you can ask what the customer said about any topic.
 
 ![A deal brief in Omniscient with the current status, who is involved and what could go wrong](/assets/blog/product/deal-brief.webp "A deal in Omniscient, summed up from its emails and calls")
 
-You can use both, too. Sell in one, deliver in the other, and agree who moves the won deals.
+The Chrome extension shows past emails and meetings next to a person's LinkedIn profile, so you can catch up before you write to them.
 
-In a sale that long, it helps to see the past quickly. The Chrome extension shows old emails and meetings next to a person's LinkedIn profile.
-
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "What you've talked about so far")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with someone, beside their profile")
 
 Here are Omniscient's main features:
 
@@ -134,26 +198,32 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+It starts at $39 a seat a month billed yearly, and call notes, briefs and the forecast need Pro, at $139. It has no project management, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-review&start=crm
 ```
 
-## Use the 14 Days Well
+## How to test monday CRM in 14 days
 
-The trial needs no card, so the only thing you can waste is time. I'd spend it like this:
+The trial is long enough to see whether it fits, as long as you use real work.
 
-1. **Day 1.** Set up one pipeline with the fewest columns you can stand.
-2. **Day 2.** Put in ten real deals. Real ones, with the messy bits.
-3. **Day 3 to 9.** Work from it. No spreadsheet on the side, no cheating.
-4. **Day 10.** Win one, and see if it turns into a project without re-typing.
-5. **The next day.** Count your seats, your contacts and your automations, and pick the plan from that.
-6. **Day 14.** Ask the person who grumbles most. If they say "it's fine", buy it.
+```steps
+1. Day 1, build one pipeline: Use as few columns as you can, so you learn which ones you really need.
+2. Day 2, add ten real deals: Include a complicated one, because that's where problems show up.
+3. Days 3 to 9, work from it: Leave your old spreadsheet closed, or you won't find out what's missing.
+4. Day 10, win a deal: Check that it becomes a project without anyone retyping the details.
+5. Day 11, count what you use: Look at your seats, records and automations, and choose the plan from those numbers.
+6. Day 14, ask your team: If the people who update it each day found it easy, that's a strong sign it will last.
+```
 
-## Final Word
+## Final verdict
 
-monday CRM won't be anyone's idea of a hardcore sales machine. It's a good place to keep customers if the work begins after the handshake, and you'll understand your own setup a year from now, which can't be said of every CRM.
+monday CRM is a good choice when the real work starts after the sale. It's flexible, your team can manage it without a specialist, and the link between deals and projects is its best feature.
 
-If your sale ends in a project, try it. If it ends in a contract and a login, look for something that pays more attention to the conversation.
+Look elsewhere if you're a team of one or two, or if long email conversations decide your deals. Before you buy, check your headcount against the seat packs and price Pro if you want automated follow-ups.
+
+If your customers turn into projects, start the trial with your next few deals. By the end of two weeks you'll know whether it makes the handover easier, and we hope it does.
 
 ```faq
 Q: Is monday CRM a real CRM?
@@ -169,5 +239,5 @@ A: monday.com is the wider work platform for projects and tasks. monday CRM is i
 ```
 
 ```cta
-Long sale, lots of emails? Try Omniscient free for 14 days.
+See the full story behind every deal, from the first email to the last call. Try Omniscient free for 14 days.
 ```

@@ -2,55 +2,59 @@
 title: "Sales Workflow: How to Map Yours and Automate the Dull Parts (2027)"
 slug: sales-workflow
 target_keyword: "sales workflow"
-meta_description: "Map your sales workflow from new lead to handover, see which steps eat the hours, and copy five automations, with a clear line on what a person should keep."
+meta_description: "Map your sales workflow from new lead to handover, see which steps take the most hours, and copy five automations, plus advice on what a person should keep."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Draw what really happens to a new lead, find the hours it costs, and automate five parts of it."
+updated: 2026-12-30
+summary: "Map what really happens to a new lead, find the hours it costs, and automate five parts of it."
 ---
 
 # Sales Workflow: How to Map Yours and Automate the Dull Parts (2027)
 
-A lead fills in the form on your website at 9:12 on a Monday. What happens next?
+Many deals are lost between the steps of a sale. A new lead waits two days for a reply, or a quote goes out and nobody follows up. These delays are easy to miss, because each person involved has done their own part well.
 
-You might say "we call them". So try to follow an actual one. The form sends an email to info@. Someone sees it at 10:40, isn't sure whose area it is, and forwards it to two people. Both think the other one has it. On Wednesday somebody asks "did anyone ring that lady about the shredding?" and there's a small silence.
+This guide helps you find the gaps in your sales workflow and close them. You'll map what happens to a real lead, add up the hours each step takes, and set up five small automations you can copy.
 
-That's your sales workflow. The real one, not the one in the slides.
+**A sales workflow is the chain of small actions that moves a lead through your sales: who does what, in what order, and what sets off each step.** Once it's on paper, you can see which steps need a person's judgment and which are routine work that software can handle.
 
-**A sales workflow is the chain of small actions that moves a lead through your sales: who does what, in what order, and what sets off each step.** When you draw it, you'll see two kinds of steps: ones where a person makes a difference, and ones where a person is a very expensive copy and paste machine.
+## Workflow, process and pipeline: what's the difference?
 
-This guide shows how to draw yours and what to hand to software.
+People often use these words for the same thing, but they answer different questions:
 
-## Workflow, process, pipeline: which is which?
+- **Sales process:** the main stages and what you want to achieve in each one, such as finding out whether a lead is a good fit.
+- **Pipeline:** where each deal stands right now.
+- **Sales workflow:** the detail that connects the stages, such as the email that goes out, the person who's told, and the reminder on day three.
 
-Quickly, because the words get mixed up. Your *process* is the big steps and what you want to achieve in each, such as "find out if they're a fit". Your *pipeline* shows where every deal is right now. Your *workflow* is the plumbing in between: the email that goes out, the person who gets told, the reminder on day three.
-
-A good process with bad plumbing leaks. It's rarely anyone's fault, and it's usually cheap to fix.
+You can have a well-designed process and still lose deals if the workflow has gaps. The good news is that those gaps are usually inexpensive to fix.
 
 ## Step 1: Follow three real leads
 
-Don't draw what should happen. Take three leads from last month, one you won, one you lost and one nobody remembers. Go through emails, calendar and notes, and write down each thing that happened with the time next to it.
+Map what actually happens, even if it differs from what you've planned. Choose three leads from last month: one you won, one you lost, and one that stopped without a clear reason. Go through the emails, calendar and notes, and write down each event with its time.
 
-Say you run a document shredding service. Offices put paper in your locked bins, your truck comes round and it's shredded in the parking lot. Here's a lead from last month, a law firm:
+Say you run a document shredding service. Offices put paper in your locked bins, and your truck comes to shred it on site. Here's what happened with a law firm that contacted you last month:
 
 | When | What happened | Who |
 |---|---|---|
 | Mon 9:12 | Form filled in | Law firm |
 | Mon 10:40 | Email forwarded to two people | Office |
-| Wed 11:05 | "Did anyone ring her?" | Office |
+| Wed 11:05 | Someone asks whether the lead was called | Office |
 | Wed 15:30 | First call | Mike |
-| Thu 16:00 | Quote typed up and sent | Mike |
-| ... | Nothing for 11 days | |
-| Mon 9:30 | "Just checking in" email | Mike |
-| Tue 14:00 | "Sorry, we went with someone else" | Law firm |
+| Thu 16:00 | Quote written and sent | Mike |
+| ... | No contact for 11 days | |
+| Mon 9:30 | Follow-up email | Mike |
+| Tue 14:00 | Reply: they've chosen another company | Law firm |
 
-Mike's call was good. The quote was fair. They lost it in the two gaps, and no training in the world would have helped with those.
+The call went well and the quote was fair. The deal was lost during the two waits: more than two days before the first call, and 11 days after the quote. Better sales training wouldn't have changed either of them.
 
-Look for three things in your own list: **gaps** where nothing happened, **handovers** where it went from one person to another, and **double typing** where someone copied what was already written somewhere.
+In your own map, mark these three things:
+
+- **Gaps,** where nothing happened for a day or more
+- **Handovers,** where the work passed from one person to another
+- **Double typing,** where someone copied information that already existed elsewhere
 
 ## Step 2: Count the hours
 
-Now do the sum for a normal month. The shredding company gets 90 inquiries. Around 60 turn into a phone call, 40 into a quote and 15 into a customer.
+Next, estimate how much time each step takes in a normal month. The shredding company gets 90 inquiries. About 60 lead to a phone call, 40 to a quote and 15 to a new customer.
 
 | Step | Times a month | Minutes each | Hours |
 |---|---|---|---|
@@ -58,56 +62,60 @@ Now do the sum for a normal month. The shredding company gets 90 inquiries. Arou
 | First reply | 90 | 6 | 9 |
 | Phone call | 60 | 15 | 15 |
 | Write the quote | 40 | 18 | 12 |
-| Chase the quote | 40 | 12 | 8 |
+| Follow up on the quote | 40 | 12 | 8 |
 | Hand over to route planning | 15 | 16 | 4 |
 | **Total** | | | **54** |
 
-Of the 54 hours, 15 are spent talking to customers. The other 39 are plumbing.
+Only 15 of the 54 hours are spent talking to customers. The other 39 go to admin around those conversations.
 
-That doesn't mean all 39 should go. But it tells you where to look first, and it isn't at the calls. The calls are fine.
+Some of that admin is necessary, so don't expect to remove all of it. The table simply shows where to look first. In this example, first replies, quotes and follow-ups offer the biggest savings, while the calls should stay as they are.
 
-## Step 3: Decide what stays with a person
+## Step 3: Decide what a person should keep
 
-For every step, I ask two questions. Is it the same every time? And if it went wrong, would the customer mind?
+For each step, ask whether it's the same every time, and whether a mistake would upset the customer. Steps that are always the same and low in risk are the best ones to automate.
 
 ```graphic
 kind: rows
 # Who should do each step?
-Decide who gets the lead | [+ Software] | It's a rule about zip codes. Nobody enjoys it
-Confirm we got it | [+ Software] | The same friendly note for everyone, within a minute
-Find out what they need | [- A person] | "We're moving offices in May" changes the whole order
-Write the quote | [~ Both] | A template fills in the prices, Mike adds the one line that matters
-Chase the quote | [~ Both] | Software sends the first two, Mike makes the call
-Say no, or fix a complaint | [- A person] | Always
+Decide who gets the lead | [+ Software] | A simple rule based on zip codes
+Confirm you received the request | [+ Software] | The same short message for everyone, sent within a minute
+Find out what they need | [- A person] | Details such as an office move in May can change the whole order
+Write the quote | [~ Both] | A template fills in the prices, and a person adds what's specific to the customer
+Follow up on the quote | [~ Both] | Software sends the first note, and a person makes the call
+Decline a request or handle a complaint | [- A person] | These conversations need care
 ```
 
-When in doubt, keep the person and let software do the reminding. An automated reminder to Mike can't embarrass you. An automated email to a customer can.
+If you're unsure about a step, let software send a reminder to your colleague and leave the customer message to them. A wrong internal reminder is easy to ignore, while a wrong email to a customer is much harder to put right.
 
 ## Step 4: Set up five small workflows
 
-You don't need a big project. These five cover most of the leaks. Each one has something that starts it, a few steps and something that stops it. The last part gets forgotten a lot, and it's how people end up getting "still interested?" two days after they signed.
+You don't need a large project to see a benefit. Each of these workflows has a start, a few actions and a condition that stops it. Give the stop condition as much thought as the start, because without it, customers can receive follow-ups after they've already replied.
 
-**1. New lead, right person**
+### 1. Send each new lead to the right person
 
 ```
 START  A form is filled in
 DO     Set the owner by area
        Tell the owner in Slack
-       Send "Got it, Mike will ring you today"
+       Send "Thanks, Mike will call you today"
 STOP   When the owner logs a call or a reply
 IF NOT Nothing after 4 hours: tell the manager
 ```
 
-**2. Quote follow-up**
+This closes the first gap in the law firm example, since the lead has an owner within a minute.
+
+### 2. Follow up on each quote
 
 ```
 START  Deal moves to "Quote sent"
 DO     Wait 3 days. No reply? Send a short note
-       Wait 4 days. No reply? Tell Mike to ring
+       Wait 4 days. No reply? Tell Mike to call
 STOP   They reply, or the deal changes stage
 ```
 
-**3. Meeting tomorrow**
+If you only have time for one, choose this one. Every quote already represents 18 minutes of work and a buyer who's shown real interest.
+
+### 3. Remind people about a meeting
 
 ```
 START  A meeting is booked
@@ -116,7 +124,9 @@ DO     The day before: send the time, the place
 STOP   The meeting is moved or canceled
 ```
 
-**4. Won, and handed over**
+The question helps the buyer prepare, which makes the meeting more useful for both of you.
+
+### 4. Hand over a new customer
 
 ```
 START  Deal moves to "Won"
@@ -127,7 +137,9 @@ DO     Tell route planning, with the address,
 STOP   First pickup is booked
 ```
 
-**5. Not now, but later**
+New customers know who to contact, and nobody has to type the same details twice.
+
+### 5. Return to deals lost on timing
 
 ```
 START  Deal is lost with the reason "timing"
@@ -136,58 +148,64 @@ DO     Wait until the month they named
 STOP   Someone opens a new deal
 ```
 
-The fifth one is my favorite. "We've got a contract until October" is one of the best leads you'll ever get, and it's so easy to file it under "lost" and forget it.
+A buyer who has a contract until October has told you exactly when to call back. This reminder makes sure you do.
 
-If you only set up one this week, take number two. Every one of those quotes has 18 minutes of work in it already.
+## What can you expect to save?
 
-## What do you get out of it?
+Here's how the shredding company's month could look afterward, using cautious estimates:
 
-Here's the shredding company afterward, with careful numbers:
-
-![Hours a month before and after: 54 before, 25.5 after](hours.svg "The same 90 inquiries, with 28.5 hours back")
+![Hours a month before and after: 54 before, 25.5 after](hours.svg "The same 90 inquiries, with 28.5 hours saved")
 
 | Step | Before | After | What changed |
 |---|---|---|---|
 | Decide who gets it | 6 h | 0 h | A rule does it |
-| First reply | 9 h | 1.5 h | Goes out by itself, Mike checks the odd ones |
-| Phone call | 15 h | 15 h | Nothing, on purpose |
+| First reply | 9 h | 1.5 h | Sent automatically, and Mike checks the unusual ones |
+| Phone call | 15 h | 15 h | No change, because these conversations matter most |
 | Quote | 12 h | 6 h | A template with prices filled in |
-| Chasing | 8 h | 2 h | Two notes go out alone, Mike calls the rest |
-| Handover | 4 h | 1 h | Everything's on the deal already |
-| **Total** | **54 h** | **25.5 h** | **28.5 hours back** |
+| Follow-up | 8 h | 2 h | The first note goes out automatically, and Mike calls the rest |
+| Handover | 4 h | 1 h | The details are already on the deal |
+| **Total** | **54 h** | **25.5 h** | **28.5 hours saved** |
 
-The hours are nice. I'd be more excited about the law firm, though. She'd have had a reply at 9:13 and a call before lunch.
+The faster response may be worth even more than the hours. With these workflows, the law firm would have had a confirmation at 9:13 and a call the same day.
 
-Set aside an hour or so a month for upkeep. Prices change, people leave, and one day a workflow will keep assigning leads to somebody who's been gone since August.
+Allow an hour or so each month for maintenance. Prices change and people leave, so check that your templates are current and that leads aren't being assigned to a former colleague.
 
-## Rules that keep automation from annoying people
+## Tips for automation that customers appreciate
 
-- **Every message stops when they reply.** Test this one yourself, with your own email address, before anything goes live.
-- **Write it the way you'd write it.** "Got it, Mike will ring you today" is fine. "Your inquiry is important to us" is worse than silence.
-- **Don't promise what a person has to keep.** If the note says "today", Mike needs to be in today.
-- **One owner for each workflow.** With a name on it. Otherwise nobody dares to change it.
-- **Start with drafts or internal alerts.** Let it run for two weeks where only your team sees it, then switch on the customer part.
-- **Keep a list.** Name, what it does, who owns it. After ten workflows you won't remember, and you'll find out that two of them email the same person.
+- **Stop messages when someone replies.** Test this with your own email address before you go live, since it's the mistake customers notice most.
+- **Use plain, personal wording.** "Thanks, Mike will call you today" tells the reader what happens next. A general statement about how much you value their inquiry doesn't.
+- **Only promise what you can keep.** If the message says "today", make sure someone is available to call.
+- **Give each workflow an owner.** That person keeps it up to date and is the one to ask before making changes.
+- **Begin with internal alerts.** Run the workflow for two weeks with messages going only to your team, then switch on the customer emails.
+- **Keep a list of your workflows.** Note the name, purpose and owner of each, so you can spot two that contact the same person.
 
 ## Tools for sales workflows
 
-What you use depends on where the steps happen.
+The right tool depends on where your steps take place.
 
-If your leads and deals are in a CRM, look there first, because it knows when a stage changes or someone replies. If you need to connect different apps, such as a form, a spreadsheet and your accounting, a connector like [Zapier](https://zapier.com/) is made for that.
+### Your CRM
 
-In [Omniscient](/product/workflows/), our CRM, a workflow can start from a new lead, a stage change, a booked meeting, an incoming email, a schedule or a webhook. It can send your team's own templates from the owner's mailbox, wait, take a different path if they replied, and alert the owner in Slack. You can save it as a draft first, and you can always see who's in it and which step they're on.
+If your leads and deals are in a CRM, look there first. It already knows when a stage changes or a customer replies, so it can start and stop a workflow without extra connections. The main thing to check is your plan, because many CRMs only include automation on their middle or higher plans.
 
-![A workflow in Omniscient: when a deal moves to proposal, wait three days, then notify the owner if they replied or send an email in the same thread](/assets/blog/product/workflow.webp "Number two from the list above, as a picture")
+### A connector such as Zapier
 
-Where it won't help: it doesn't ring people, since there's no phone in it, and it isn't a newsletter tool. For big mailings to thousands of subscribers, use something built for that.
+If your steps run across separate apps, such as a form, a spreadsheet and your accounting software, a connector like [Zapier](https://zapier.com/) can link them. It works with a very large number of apps and has a free plan with 100 tasks a month and two-step automations. Longer workflows need a paid plan, and the price rises with the number of tasks you run.
 
-And it's perfectly all right to begin with a shared inbox rule and a calendar reminder. If those two fix your law firm problem, you've saved yourself some money.
+### Omniscient
+
+[Omniscient](/product/workflows/) is an agentic CRM with workflows built in. They can start from a new lead, a stage change, a booked meeting, an incoming email, a schedule or a webhook. From there, they can send your team's email templates from the owner's mailbox, wait, take a different path if the person has replied, and alert the owner in Slack. You can save a workflow as a draft, pause it at any time, and see which step each person has reached.
+
+![A workflow in Omniscient: when a deal moves to proposal, wait three days, then notify the owner if they replied or send an email in the same thread](/assets/blog/product/workflow.webp "A quote follow-up workflow in Omniscient")
+
+It's a good match for B2B teams that want workflows, email and deals in the same system, and plans start at $39 per seat a month, billed yearly. It doesn't have a phone dialer, so calls happen outside it, and it isn't designed for newsletters or mailings to thousands of subscribers. Choose a dedicated tool if either of those is central to your work.
+
+If you're not ready for new software, an inbox rule and a calendar reminder can close the two gaps in this example. That's a sensible way to test the idea before you spend anything.
 
 ## Conclusion
 
-Follow three leads. Mark the gaps. Automate the reminder before the message, and the message before anything clever.
+To improve your sales workflow, follow three real leads, mark the gaps, and automate the one that costs you the most. For many teams, that's the time between sending a quote and following up.
 
-The best place to start is the lead nobody remembers. Find out where it went quiet, and put a small workflow exactly there.
+You could start with a lead that stopped without a clear reason. Find the point where contact ended, and add one reminder there this week. Small fixes like that add up quickly, and we hope they win you a few more deals.
 
 ```faq
 Q: What is a sales workflow?

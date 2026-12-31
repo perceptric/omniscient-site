@@ -111,12 +111,6 @@
       "evidence": "https://tryomniscient.com/product/outreach/"
     },
     {
-      "id": "example",
-      "claim": "Priya's shop, 900 people, the 3rd, 40 opinions, 10 at night, $20 an hour sum; an hour a week at $30 is far more than $20 a month; the list covers 13 tools",
-      "status": "example",
-      "evidence": "the example shop"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -148,7 +142,7 @@
     },
     {
       "id": "features-claude",
-      "claim": "Free plan with web search, files, memory and app connections; Projects from Pro; Pro $17 a month billed yearly or $20 monthly; usage limits",
+      "claim": "Claude Free has web search, files, memory, app connections and up to 5 Projects; Pro adds Research, Claude Code, Chrome and Microsoft 365; Pro $17 a month billed yearly or $20 monthly; usage limits every 5 hours and every week",
       "status": "supported",
       "evidence": "https://claude.com/pricing (read December 30, 2026)"
     },
@@ -160,9 +154,9 @@
     },
     {
       "id": "features-brevo",
-      "claim": "Free with 300 emails a day; Starter from $9 with AI content generator and forms; Standard from $18 with automation; SMS credits separate",
+      "claim": "Free for a single user with 300 emails a day, AI content generator on every plan and 1 pipeline; Starter from $9 (5,000 emails) with templates and forms; Standard from $18 with automation and A/B testing; SMS credits separate",
       "status": "supported",
-      "evidence": "https://www.brevo.com/pricing/ (read December 30, 2026)"
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/pricing/see-all-features/ (read December 30, 2026)"
     },
     {
       "id": "features-klaviyo",
@@ -202,7 +196,7 @@
     },
     {
       "id": "example-bikes",
-      "claim": "A bike shop with four people, 19 subscriptions, 10:40 at night, 25 opinions, a hotel that wants 20 bikes, three weeks, nine messages, a two-star review",
+      "claim": "A bike shop with four people, a hotel that wants 20 bikes, a child's bike bought two years ago, five questions, ten conversations, the list covers 13 tools",
       "status": "example",
       "evidence": "examples in the post"
     },
@@ -211,6 +205,66 @@
       "claim": "Feature list: Contact management: up to 1,000 contacts with their full history; Deal pipeline: see your sales on a board; Breeze: an AI assistant that researches companies and sums up records; Forms and chatbot builder: collect leads from your website; Email tracking: find out when someone opens your email; Email templates: reuse your best emails; Shared inbox and ticketing: keep customer questions in one place; Mobile app: for iPhone and Android",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "quo-more",
+      "claim": "Quo: shared numbers up to 10 users on Starter; Slack, Zapier, ChatGPT and Claude on every plan; phone menus, call transfers, HubSpot and Salesforce from Business at $23 billed yearly; US texting needs a one-time $19.50 review fee and $1.50 to $3 a month; international calls cost extra; Sona answers 24/7",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "kommo-more",
+      "claim": "Kommo: no monthly billing, six-month minimum; 100+ integrations; broadcasting from Advanced; booking page on Pro; one WhatsApp number on Base plus one for each added user; Telegram",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "klaviyo-more",
+      "claim": "Klaviyo Free: 250 profiles, 500 emails a month, 10 Customer Agent resolutions, $5 of mobile messages; Email $20 at 500 profiles; Composer and Customer Agent have paid tiers",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "otter-more",
+      "claim": "Otter Basic: 20 AI Chat queries a month; transcription in 17 languages; joins Zoom, Google Meet and Teams",
+      "status": "supported",
+      "evidence": "https://otter.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "notion-more",
+      "claim": "Notion Free: 10 guests, 5 MB uploads, 5 GB from Plus; Business $20 a seat billed yearly",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "granola-more",
+      "claim": "Granola: Slack and phone apps on every plan; follow-up emails from Business",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zapier-more",
+      "claim": "Zapier MCP on every plan",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "chatgpt-more",
+      "claim": "ChatGPT Free includes data analysis with limits",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq (read December 30, 2026)"
+    },
+    {
+      "id": "team-math",
+      "claim": "4 x $15 = $60 (Quo); 6 x $25 = $150; 2 x $35 = $70 and 70 x 6 = $420 (Kommo); 4 x $20 = $80 (Notion Business); 900 / 300 = 3 days (Brevo); 3 x $20 = $60 (HubSpot); 300 / 30 = 10",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

@@ -17,9 +17,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Shows champions and decision makers with quotes and when a finance contact is missing; job changes",
+      "claim": "Shows champions and decision makers with quotes and when nobody who signs is involved; job changes; call notes from the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/prospecting/"
+      "evidence": "https://tryomniscient.com/product/omniscience/, https://tryomniscient.com/product/prospecting/ and docs/omniscient-description.md"
     }
   ]
 }

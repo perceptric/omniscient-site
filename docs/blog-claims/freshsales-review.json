@@ -4,15 +4,15 @@
   "claims": [
     {
       "id": "freshsales",
-      "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; chat, email and phone, kanban view and basic workflows on Growth; sales sequences, contact scoring, deal insights and territory management on Pro; forecasting insights and custom modules on Enterprise; AI agent $49 per 100 sessions, 500 free once; 14-day trial",
+      "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; chat, email and phone, kanban view, lifecycle stages and basic workflows on Growth; sales sequences, contact scoring, deal insights and territory management on Pro; forecasting insights, custom modules, field permissions, sandbox and audit logs on Enterprise; AI agent $49 per 100 sessions, 500 free once; 14-day trial",
       "status": "supported",
-      "evidence": "https://www.freshworks.com/crm/pricing/"
+      "evidence": "https://www.freshworks.com/crm/pricing/ (re-read December 30, 2026)"
     },
     {
       "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly ($20, $35, $50 monthly); no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (US prices confirmed in a browser, December 2026; see docs/blog-prices.md) and https://www.zoho.com/crm/comparison.html"
     },
     {
       "id": "close",
@@ -28,9 +28,9 @@
     },
     {
       "id": "features",
-      "claim": "Rotten deals by deal age; phone with call logs and recordings; website chat; two-way email with Gmail and Outlook add-ons; offline mode, check-in and voice notes in the mobile app; Freshdesk sync shows tickets; 14-day trial without a card; Freddy scores contacts, finds duplicates, detects out-of-office replies, deal insights",
+      "claim": "Rotten deals by deal age; phone with call logs and recordings; website chat; two-way email with Gmail and Outlook add-ons; multiple pipelines, product catalog, sales goals; sequences of emails, calls and SMS; offline mode, check-in and voice notes in the mobile app; Freshdesk two-way sync shows tickets; over 100 marketplace apps, webhooks and API; standard, custom and win-loss reports; 14-day trial without a card; Freddy scores contacts, finds duplicates, detects out-of-office replies, deal insights",
       "status": "supported",
-      "evidence": "https://www.freshworks.com/crm/features/"
+      "evidence": "https://www.freshworks.com/crm/features/ (re-read December 30, 2026)"
     },
     {
       "id": "freddy",
@@ -58,7 +58,7 @@
     },
     {
       "id": "example",
-      "claim": "A scaffolding rental firm with five sellers; 300 chats a month; last 20 won deals; 21 days",
+      "claim": "A scaffolding rental firm with five sellers; emails after four and ten days; 300 chats a month; last 20 won deals; 21 days",
       "status": "example",
       "evidence": "Sample team"
     },
@@ -73,6 +73,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "Five people on Zoho CRM Standard: $70 a month",
+      "status": "math",
+      "evidence": "5x14"
     }
   ]
 }

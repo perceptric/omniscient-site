@@ -861,12 +861,6 @@
       "evidence": "5,000 / 30 = 166.7; 166 / 5 = 33.2"
     },
     {
-      "id": "monaco-vs-day",
-      "claim": "$10,000 pays for one Professional Day AI agent for more than 13 years",
-      "status": "math",
-      "evidence": "$60 x 12 = $720 a year; $10,000 / $720 = 13.9"
-    },
-    {
       "id": "apollo-2-seats",
       "claim": "Two Apollo Basic seats cost $98 a month, billed annually",
       "status": "math",

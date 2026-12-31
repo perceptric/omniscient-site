@@ -1,7 +1,7 @@
 {
-  "evidence_scope": "Twenty's MCP help page, introduction, AI overview and pricing page; Claude help center on custom connectors; Attio, HubSpot and Close MCP pages; tryomniscient.com.",
-  "checked": "2026-12-27",
-  "prices": false,
+  "evidence_scope": "Twenty's MCP help page, introduction, AI overview and pricing page; Claude help center on custom connectors; Attio, HubSpot and Close MCP pages; tryomniscient.com. Twenty, Attio and Close pricing pages were read again on December 30, 2026.",
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "server",
@@ -56,6 +56,36 @@
       "claim": "Five tools (search, open, list, update, add a note), none deletes; every plan; fills in from inbox and calendar",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/mcp/"
+    },
+    {
+      "id": "twenty-prices",
+      "claim": "Twenty Cloud Pro $9 per user a month billed annually; self-hosted Pro is free",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "attio-prices",
+      "claim": "Attio Free for up to 3 users; Plus $40 and Pro $100 a month for the workspace and first user, billed yearly; custom objects from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read December 30, 2026) and docs/blog-features.md"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot Free for up to 2 users; Sales Hub Starter from $20 a seat a month; Professional $90 to $100 a seat a month plus $1,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales, in docs/blog-prices.md (re-read December 30, 2026)"
+    },
+    {
+      "id": "close-prices",
+      "claim": "Close Solo $9 a month for 1 user and Essentials $35 per user a month, billed annually; calls, texts and numbers billed on top; calling on every plan",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-prices",
+      "claim": "Omniscient Email $39 and Pro $139 a seat a month, billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "example",

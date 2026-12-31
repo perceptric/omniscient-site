@@ -964,7 +964,7 @@
     },
     {
       "id": "zoho-prices",
-      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; paid prices are in zoho-paid-plans",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -1309,6 +1309,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "engagebay-limits",
+      "claim": "EngageBay: contacts 250 on Free, 500 on Basic, 5,000 on Growth, 10,000 on Pro; marketing automation and A/B testing from Growth; 2 email sequences on Free and 100 on Basic; AI conversations a month 20 on Free and 50 on Basic; free migration from other platforms; yearly prices Basic $13.79, Growth $59.79, Pro $110.39 a user",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "engagebay-team-of-6",
+      "claim": "Six EngageBay Growth users cost about $359 a month billed yearly",
+      "status": "math",
+      "evidence": "6 x $59.79 = $358.74"
+    },
+    {
+      "id": "salesflare-team-of-6",
+      "claim": "Six Salesflare users cost $174 a month on Growth or $294 on Pro, billed yearly",
+      "status": "math",
+      "evidence": "6 x $29 = $174; 6 x $49 = $294"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-math",
+      "claim": "HubSpot Professional totals at the $90 and $100 rates",
+      "status": "math",
+      "evidence": "6 x $90 = $540; $540 - $495 = $45"
     }
   ]
 }

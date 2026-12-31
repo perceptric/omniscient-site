@@ -112,7 +112,7 @@
     },
     {
       "id": "example",
-      "claim": "The six reps with 900 shops, 40 blue rakes, 2 o'clock, eight shops between 11 and 12, 20 minutes, the 14th, 9 p.m., 60 reps and the 40-minute drive are illustrations",
+      "claim": "The six reps with 900 shops, 40 blue rakes, 2 o'clock, eight shops between 11 and 12, six visits a day, the 14th, 9 p.m., 60 reps and the 40-minute drive are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -223,6 +223,18 @@
       "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Mobile apps: for iPhone and Android; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Relationship view: see who on your team knows whom; Email campaigns: personalized emails to a list, on every plan; No hidden limits: on contacts, custom fields, or pipelines; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro; Lead credits: 5 on Growth and 100 on Pro, for finding new people",
       "status": "supported",
       "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "nutshell-ai",
+      "claim": "Nutshell AI outcomes come from a shared monthly allowance: 10 on Foundation, 20 on Growth, 40 on Pro; the page does not say whether voice logging counts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (docs/blog-tool-facts.md, Nutshell)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

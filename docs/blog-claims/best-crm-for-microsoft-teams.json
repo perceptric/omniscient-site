@@ -184,7 +184,7 @@
     },
     {
       "id": "examples",
-      "claim": "The 14th, deals over $20,000, 300 pallets, three people for two weeks and Priya are illustrations",
+      "claim": "Deals over $20,000, 300 pallets, three people for two weeks and the IT admin in the sample message are illustrations",
       "status": "example",
       "evidence": "In the text, worded as 'let's say' and 'you could'"
     },
@@ -241,6 +241,18 @@
       "claim": "Sales Enterprise and Premium include limited capabilities such as conversation intelligence in Teams",
       "status": "supported",
       "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 30, 2026)"
+    },
+    {
+      "id": "more-sums",
+      "claim": "Twelve people a month: Omniscient Email 12 x 39 = $468; Capsule Growth 12 x 36 = $432. Clarify Free: 1,000 / 30 = about 33 summaries",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

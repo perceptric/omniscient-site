@@ -11,37 +11,33 @@ summary: "The 8 best field sales CRMs, what each phone app can do, and what six 
 
 # 8 Best Field Sales CRMs in 2027
 
-Somewhere in your car, there's a gas station receipt with "Greta, 40 blue, not before Easter!" written on the back.
+Field reps do most of their work away from a desk, so the CRM has to work well on a phone. If it doesn't, visit notes end up on paper and get typed up days later, when the details are harder to remember.
 
-You wrote it. You were in a hurry, and it made perfect sense at the time. Now it's Thursday, you're at the kitchen table with your laptop, and you've got no idea if that's 40 rakes or 40 hoses.
+A good field sales CRM lets a rep find nearby customers, check the history before walking in, and record what happened before driving off.
 
-Selling on the road is like that. The important stuff happens on doorsteps and in stockrooms, and your CRM is on a computer at home. So you write things on whatever's closest and promise yourself you'll type it up later.
-
-The right CRM lets you do it on your phone before you've started the engine. In this post, I'll go over the 8 best ones for field sales, what their apps can do, and what they cost for a team of six. I'll also show you how to plan a week so you drive less.
-
-And yes, we make Omniscient, which comes last on this list. We didn't put it there to look modest. It really isn't the best one to use in a car, and I'll explain who should still look at it.
+This guide compares the 8 best field sales CRMs, with a close look at what each phone app can do and what a team of six would pay. You'll also find a simple format for visit notes and a way to plan the week with less driving.
 
 ## What to look for in a field sales CRM
 
-Nearly every CRM has a phone app these days. But some of them are just the website, squeezed. During your trial, sit in your car and try these five things:
+Nearly every CRM has a phone app, but some offer far more than others. During your trial, try these five things on a real day of visits:
 
 ```graphic
 kind: rows
-# Five things to try from the driver's seat (parked, please)
-Who's near me? | [+ Map] | Your 2 o'clock cancels. Who else is ten minutes away?
-Save this card | [+ Camera] | So you never have to type an email address with your thumbs
-Tell it what happened | [+ Voice] | "They'll take 40 rakes if we fix the invoice"
-No signal? | [+ Offline] | Stockrooms and basements are terrible for this
-What did I promise? | [+ History] | You want it on one screen before you walk in
+# Five things to test on your phone
+Who's nearby? | [+ Map] | A 2 o'clock visit is canceled. Who else is ten minutes away?
+Save this card | [+ Camera] | Scanning is faster than typing an email address on a phone
+Log what happened | [+ Voice] | "They'll take 40 rakes if we fix the invoice"
+No signal? | [+ Offline] | Stockrooms and basements often have poor reception
+What did we promise? | [+ History] | It should be on one screen before you walk in
 ```
 
-You may not need all five. If you see six customers a day in one city, signal won't be a problem, but parking will be. If you cover half of Montana, offline is the first thing I'd check.
+You may not need all five. If your reps see six customers a day in one city, signal is rarely a problem. If they cover a large rural area, check offline use first.
 
-Also have a look at which plan the features are on. A lovely map doesn't help much if it's two plans up from yours.
+Look at which plan each feature is on too. A map or offline mode that's only on a higher plan could change which CRM is the best value for you.
 
 ## 8 best field sales CRMs in 2027
 
-Let's say you've got six reps who sell garden tools to 900 shops, and they're out four days a week. Here's what each CRM would give them:
+Say you have six reps who sell garden tools to 900 shops and spend four days a week on the road. Here's what each CRM would give them:
 
 ```tools
 Tool | Domain | Map | Works offline | Price for 6 reps
@@ -55,19 +51,18 @@ Salesflare | salesflare.com | Not listed | Not listed | [$174/month](https://sal
 Omniscient | tryomniscient.com | Not listed | Not listed | [$234/month](/pricing/)
 ```
 
-"Not listed" means I didn't see it on the pages I read, so ask them if it matters to you.
+"Not listed" means the vendor pages used for this guide don't mention it, so ask the company if it matters to you.
 
 ### 1. Nutshell
 
-- **Best for:** Reps who'd rather talk than type
+- **Best for:** Reps who'd rather speak their notes than type them
 - **Pricing:** Foundation is $13 per user a month billed yearly
-- **What I like:** You can log a visit with your voice
 
-After a visit, you get back in the car, tell your phone what happened, and Nutshell's AI fills in the details. That's it. No more receipts.
+Nutshell is a sales CRM with a phone app that covers most of what a field team needs. After a visit, a rep describes what happened out loud, and the AI fills in the details on the record.
 
-The app also has a map view, so you can plan your route when you've got several shops to see. And if someone hands you a business card, you can scan it.
+The app has a map view for planning visits when there are several shops to see. It can also scan a business card to create a new contact.
 
-The part I like best is that the app is included with every plan, even the $13 one. Six reps pay $78 a month on Foundation, or $252 on Pro.
+All of this comes with every plan, including the $13 one. Six reps pay $78 a month on Foundation, or $252 on Pro.
 
 Here are Nutshell's main features:
 
@@ -83,31 +78,31 @@ Here are Nutshell's main features:
 - **Free help:** live support, onboarding, and moving your data over
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- A map, a card scanner, and voice notes in one app
-- You don't need a bigger plan to get the app
-- Free help with moving your customers over
+- **Complete mobile app at a low price:** The map, card scanner and voice notes don't need an upgrade.
+- **Fast visit notes:** Speaking takes less effort than typing, so reps are more likely to do it after each stop.
+- **Help with the move:** Nutshell transfers your customer data for free.
 
-Here are some cons:
+**Cons**
 
-- Its mobile page doesn't mention working offline
-- Foundation only holds 100 open leads for the whole account
-- Sales automation starts on Pro, at $42
+- **Offline use isn't mentioned:** Its mobile page doesn't say what happens without a signal, so test this first.
+- **A low lead limit on Foundation:** The plan holds 100 open leads for the whole account.
+- **AI use is limited:** Foundation has a shared allowance of 10 AI tasks a month. Ask whether voice notes count toward it.
+- **Automation starts on Pro:** At $42 per user, that's more than three times the entry price.
 
-Overall, this is my first pick for most field teams. If your reps lose signal a lot, test that carefully, or look at the next one.
+Nutshell is the best first choice for most field teams, because the map, card scanner and voice notes are on the cheapest plan. If your reps often work without reception, compare it with Pipedrive before you decide.
 
 ### 2. Pipedrive
 
 - **Best for:** Reps who often have no signal
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** The app keeps working in a basement
 
-You know that shop where the owner always takes you down to the storeroom, and your phone gives up halfway down the stairs? With Pipedrive, you can still open the customer and make changes. It all gets sent when you're back online.
+Pipedrive's phone app keeps working offline on both iPhone and Android. A rep in a storeroom with no reception can open the customer and make changes, and the app updates once it reconnects.
 
-It also has a Nearby map. It starts with contacts within 10 kilometers of you, which is about 6 miles, and you can search a bigger area. So when someone cancels, you'll find another door to knock on.
+Its Nearby map shows contacts, companies and deals around you. It starts with a radius of 10 kilometers, about 6 miles, and you can search a wider area. That's useful for filling a gap when a visit is canceled.
 
-And you can scan business cards, one at a time. It asks you to check the details before it saves them, so you can fix it when "Bob" turns into "Boo".
+The app can scan business cards one at a time. It asks you to review the details before saving, so errors are caught early.
 
 Here are Pipedrive's main features:
 
@@ -123,31 +118,29 @@ Here are Pipedrive's main features:
 - **Forecast view:** your expected revenue by stage, from Growth
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- A map, a card scanner, and offline use are all in the app
-- You can open an address in your navigation app
-- The pipeline is easy to read on a small screen
+- **Reliable without reception:** Reps can keep working and let the app catch up later.
+- **Directions in one tap:** You can open a customer's address in your navigation app.
+- **Easy to read on a phone:** The pipeline is a simple board of cards.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth
-- Nearby only finds companies that have an address saved, so clean those up first
-- I couldn't read its prices, because the page blocks automated readers
+- **Email sync and automations cost more:** Both start on Growth.
+- **The map depends on your data:** Nearby only shows records with a saved address, so plan some cleanup.
 
-Overall, it's the safest choice if you cover a big area with patchy signal. If you hate typing notes, go back to number one.
+Pipedrive is the safest choice for a team that covers a large area with patchy signal. Its pricing page couldn't be read for this comparison, so check the cost for six people there. If typing notes is the bigger problem, Nutshell's voice logging will help more.
 
 ### 3. Zoho CRM
 
 - **Best for:** Teams that plan long routes
-- **Pricing:** Standard is $14 per user a month billed yearly, and RouteIQ starts at $9 more
-- **What I like:** It works out the best order for your stops
+- **Pricing:** Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40. RouteIQ starts at $9 more
 
-Eight shops, one day, and a customer who can only see you between 11 and 12. You could spend 20 minutes with a map and a pen, or you could let Zoho do it.
+Zoho offers a dedicated route planner, RouteIQ, that works with its CRM. It puts your leads and customers on a map and builds an optimized route around your appointments. If you have eight shops to visit and one can only see you between 11 and 12, it works out the order for you.
 
-It has a route planner called RouteIQ. It puts your leads and customers on a map and plans a route around your appointments. You can change it halfway through the day if someone cancels. Reps can also check in when they get to a customer.
+Reps can change the route during the day, and check in when they arrive at a customer.
 
-RouteIQ is a separate product, so you'd pay for both. For six reps, that's $84 for Zoho CRM on Standard and $54 for RouteIQ, or $138 a month.
+RouteIQ is a separate product, so you pay for both. For six reps, that's $84 for Zoho CRM on Standard and $54 for RouteIQ, or $138 a month.
 
 Here are Zoho CRM's main features:
 
@@ -161,29 +154,28 @@ Here are Zoho CRM's main features:
 - **Territory management:** from Enterprise
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Real route planning, with check-ins
-- Both products together still cost less than some CRMs do alone
-- You can try RouteIQ free for 15 days
+- **Real route planning:** RouteIQ works out the order of up to 25 stops, which saves reps planning it by hand.
+- **Good value for two products:** The CRM and RouteIQ together cost $23 per user.
+- **Time to test it:** RouteIQ has a 15-day free trial.
 
-Here are some cons:
+**Cons**
 
-- You have to buy and set up two things
-- Zoho has a lot of settings to get through
-- Territories need Enterprise, at $40
+- **Two products to set up:** You'll buy, configure and connect both.
+- **A lot of settings:** Zoho CRM covers so much that a small team may need time to simplify it.
+- **Territories cost more:** They need Enterprise, at $40 per user.
 
-Overall, get this if fuel and driving time are what's costing you. If your reps see three customers a day, you won't need a route planner to put them in order.
+Zoho CRM with RouteIQ is the one to choose if driving time and fuel are your main costs. It's less useful for reps with two or three visits a day, since a short route is easy to plan without software.
 
 ### 4. Capsule
 
 - **Best for:** Small teams that want something light
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
-- **What I like:** There's almost nothing to learn
 
-Some reps will use any app you give them. Others still have a flip phone "for emergencies". Capsule is a good one for the second group, because there isn't much to get wrong.
+Capsule is a simple CRM with a capable phone app on every plan, including the free one. It works offline and updates later, which makes it a good option for reps who visit rural shops or basements.
 
-It works offline and catches up later. When you call someone from the app, it asks you to add a note the next time you open it. You can record an audio note too. And you can see a customer's address on a map, although it won't plan your day for you.
+When a rep calls a customer from the app, Capsule prompts for a note afterwards. Notes can be typed or recorded as audio. You can view a single customer's address on a map, but the app doesn't plan a route between several.
 
 Six reps pay $108 a month on Starter.
 
@@ -201,28 +193,27 @@ Here are Capsule's main features:
 - **Accounting:** connects to Xero and QuickBooks
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- The app is on every plan, including the free one
-- It works without signal
-- You could have it running by lunch
+- **Offline on every plan:** Even the free plan lets a rep keep working without a signal.
+- **Little to learn:** That matters for reps who aren't comfortable with new software.
+- **Connects to accounting:** Xero and QuickBooks links help when customers ask about an invoice.
 
-Here are some cons:
+**Cons**
 
-- No route planning on its app page
-- Email sync and automations need Growth, at $36
+- **No route planning:** Its app page doesn't list it, so a day with many stops needs another tool.
+- **Email isn't logged on Starter:** Sync and automations start on Growth, at $36.
 
-Overall, it's a nice, calm choice for a small team. Once you've got lots of stops to plan each day, you'll want Nutshell or Zoho.
+Capsule is a good match for a small team that wants the basics done well. If your reps plan many stops each day, Nutshell or Zoho will save them more time.
 
 ### 5. HubSpot
 
-- **Best for:** Field reps whose office already uses HubSpot
+- **Best for:** Field reps whose company already uses HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It can take notes in a meeting
 
-Your phone rings while you're in line for coffee. HubSpot's app shows you it's Greta from the garden center, so you don't have to answer with "Hiii... you!"
+HubSpot's app keeps field reps on the same customer record as the office. Its caller ID shows which customer is ringing before you answer, and Breeze, its AI assistant, can answer questions about your deals and contacts from your phone.
 
-When you're sitting down with a customer, you can also tap once to record the meeting. HubSpot's AI, Breeze, takes the notes and saves a summary to the CRM. Ask if it's okay before you hit record, of course.
+For sit-down meetings, a rep can start recording with one tap. Breeze takes notes and saves a summary to the CRM. Ask for permission before you record, since the rules differ from place to place.
 
 Six reps pay $120 a month on Starter, and there are lower prices for new customers.
 
@@ -238,30 +229,29 @@ Here are HubSpot's main features:
 - **App marketplace:** connects to over 2,000 apps
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- You know who's calling
-- Notes from a sit-down meeting are written for you
-- The office and the road share the same customer record
+- **Useful caller ID:** You know who's calling and can open their record.
+- **In-person meetings are summarized:** A rep gets notes from a face-to-face visit without typing them.
+- **One record for everyone:** Marketing, support and field sales see the same history.
 
-Here are some cons:
+**Cons**
 
-- Its app page doesn't mention a map or offline use
-- Automated follow-ups are on Professional, from $90 to $100 a seat plus $1,500 for onboarding
+- **No map or offline use listed:** Its app page mentions neither, which is a real gap for field work.
+- **Follow-ups are expensive to automate:** Sequences are on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, it's great if marketing and support already work in HubSpot. If the whole company is six people in six vans, start higher up on this list.
+HubSpot makes sense when the rest of the company already works in it. A team made up mainly of field reps will get more from Nutshell or Pipedrive.
 
 ### 6. Salesforce
 
-- **Best for:** Big field teams with someone to run the CRM
-- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100
-- **What I like:** It can cover a very large operation
+- **Best for:** Large field teams with someone to run the CRM
+- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100 billed yearly
 
-If you've got 60 reps, a warehouse, and a service crew, you'll probably end up looking at Salesforce. It has a phone app from Starter, and it can work fully offline from Pro Suite.
+Salesforce is built for size. A company with 60 reps, a warehouse and a service crew can keep all of them on one system. The phone app starts on Starter, and the full offline mode starts on Pro Suite.
 
-It also makes Salesforce Maps, for planning territories and routes. That's included with Max, the $550 plan. For the smaller plans, ask what it costs to add.
+It also makes Salesforce Maps, for planning territories and routes. That's included with Max, the $550 plan. If you're on a smaller plan, ask what it costs to add.
 
-Six reps would pay $150 a month on Starter, or $600 on Pro Suite if they need the full offline mode.
+Six reps would pay $150 a month on Starter, or $600 on Pro Suite if they need full offline use.
 
 Here are Salesforce's main features:
 
@@ -274,28 +264,27 @@ Here are Salesforce's main features:
 - **Sales, service, marketing, and commerce:** all in one app on Starter
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It can handle hundreds of reps
-- Your sales and service teams can both be on it
-- Starter can be paid month by month
+- **Suits large operations:** Sales and service teams can share customers and history.
+- **Flexible start:** Starter can be paid monthly, so you can try it with a few reps.
+- **Specialist mapping is available:** Salesforce Maps handles both territories and routes.
 
-Here are some cons:
+**Cons**
 
-- Full offline use costs four times as much as Starter
-- Somebody has to build it and look after it
+- **Offline use costs four times as much:** You move from $25 to $100 per user to get it.
+- **It needs an administrator:** Someone has to build it and keep it in order.
 
-Overall, it makes sense for a big company with a big map. For six reps, it's like renting a truck to deliver a rake.
+Salesforce is a sensible choice for a large company with many reps and an admin. For a team of six, Pipedrive or Capsule gives you offline use with far less to manage.
 
 ### 7. Salesflare
 
-- **Best for:** Reps who split the week between the car and the inbox
+- **Best for:** Reps who divide their week between visits and email
 - **Pricing:** Growth is $29 per user a month billed yearly
-- **What I like:** It fills in your contacts for you
 
-Typing out someone's job title and company details on a phone is nobody's idea of fun. Salesflare pulls those from emails and email signatures, so the record is mostly done when you open it.
+Salesflare's strength is that it fills in records for you. It takes job titles and company details from emails and email signatures, which saves typing on a phone.
 
-It also logs your meetings and phone calls. So before you walk in, you can check when somebody last spoke to them and what it was about.
+It also logs meetings and phone calls, so before a visit you can see when someone last spoke to the customer and what it was about.
 
 Six reps pay $174 a month on Growth.
 
@@ -312,35 +301,34 @@ Here are Salesflare's main features:
 - **Custom dashboards and reports:** from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- There's very little typing
-- You get the full product on your phone
-- Onboarding is free
+- **Very little data entry:** Contact details arrive by themselves from your email.
+- **Email campaigns on the first plan:** You can write to a group of shops without upgrading.
+- **Free onboarding:** You get help setting it up, and a 30-day trial.
 
-Here are some cons:
+**Cons**
 
-- Its pricing page doesn't mention a map, a card scanner, or offline use
-- Follow-ups with more than one email start on Pro, at $49
-- You can only choose who sees what on Pro
+- **No field tools listed:** Its pricing page doesn't mention a map, a card scanner or offline use.
+- **Follow-ups need Pro:** Workflows with more than one email start there, at $49.
+- **Permissions are also on Pro:** On Growth, you can't limit who sees or edits what.
 
-Overall, it's a good fit if half your selling happens by email. If you're in the car from Monday to Thursday, take one with a map.
+Salesflare is a good fit if about half of your selling happens by email. Reps who are on the road most of the week will be better off with an app that has a map.
 
 ### 8. Omniscient
 
-- **Best for:** Finding new shops to visit, and getting ready before you go
+- **Best for:** Finding new shops to visit and preparing for meetings
 - **Pricing:** Email is $39 per seat a month billed yearly, and Pro is $139
-- **What I like:** The brief you can read before a meeting
 
-If you live in your car, choose one of the first four. I mean it. [Omniscient](/) doesn't list a map, route planning, a card scanner, or offline use, and you'd miss those by Tuesday.
+[Omniscient](/) is an agentic CRM for the whole sales motion, and it's designed mainly for teams that sell by email and meetings. Its site doesn't list a map, route planning, a card scanner or offline use. If your reps rely on those every day, choose one of the first four tools.
 
-But most field reps have a desk day too, and that's when it helps. You can ask it for new customers that look like your best ones. And on Pro, it writes you a one-page brief before a meeting in your calendar, with what they said last time and what to ask:
+It's more useful for the office side of field sales. You can ask for new companies that resemble your best customers. On Pro, it also writes a one-page brief before a meeting in your calendar, covering what was said last time and what to ask:
 
 ![A brief before a visit in Omniscient, with history and open questions](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
 
-Lots of shop owners would rather send a WhatsApp message than an email. If you connect your WhatsApp Business number, those [chats](/product/whatsapp/) show up on the right person, next to their emails.
+If your customers prefer WhatsApp to email, you can connect a WhatsApp Business number. Those [chats](/product/whatsapp/) appear on the right person, next to their emails.
 
-You can also open a company's website, and the Chrome extension will help you find who works there. That's much nicer than driving 40 minutes to ask for "the owner".
+When you're researching a shop, you can open its website and use the Chrome extension to find who works there. That way, you know who to ask for before you make the trip.
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department and see who works there")
 
@@ -366,19 +354,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It finds new people to visit, with work emails
-- The brief tells you what's still open before you walk in
-- WhatsApp chats and emails are in one place
+- **Finds new customers:** You get names and work emails for companies your reps haven't visited yet.
+- **Better prepared meetings:** The brief shows what's still open with each customer.
+- **WhatsApp and email together:** The whole conversation is in one place, whichever channel a customer prefers.
 
-Here are some cons:
+**Cons**
 
-- No map, route planning, card scanner, or offline use on its site
-- Meeting briefs and call notes need Pro
-- Its call notes come from Zoom, Google Meet, Teams, or a recording you upload, so a chat over the counter takes an extra step
+- **No field tools listed:** There's no mention of a map, route planning, a card scanner or offline use.
+- **Briefs and call notes need Pro:** That's $100 more per seat than the Email plan.
+- **In-person visits take an extra step:** Call notes come from Zoom, Google Meet, Teams or a recording you upload.
 
-Overall, get it if your problem is running out of new shops to visit. If your problem is Thursday's pile of receipts, Nutshell will help you more.
+Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-field-sales-crm&start=crm
@@ -386,56 +374,54 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## What about Badger Maps and SPOTIO?
 
-These two are made only for field sales, so you'll probably run into them.
+Both are made only for field sales, so you'll probably come across them in your search.
 
-Badger Maps plans routes, tracks mileage, and connects to your CRM. Its Business plan is $58 per user a month billed yearly. SPOTIO does territories, route planning, and activity tracking, and it has a page just for door-to-door teams. Every plan needs at least five users.
+Badger Maps plans routes, tracks mileage and connects to your CRM. Its Business plan is $58 per user a month billed yearly. SPOTIO covers territories, route planning and activity tracking, and it has a page for door-to-door teams. Every SPOTIO plan needs at least five users.
 
-I left them off the list because Badger is meant to work alongside a CRM, and SPOTIO is a whole field sales platform that syncs with one. But if you've got a CRM you like and it's only missing the map, look at these before you switch everything.
+They aren't ranked here because Badger Maps is meant to work alongside a CRM, and SPOTIO is a separate field sales platform that syncs with one. If you're happy with your CRM and only need better maps, adding one of these may be easier than switching.
 
 ## What should you write down after a visit?
 
-Make yourself a rule: the car doesn't move until the note's done. It takes two minutes, and it's a lot easier than trying to remember six visits at 9 p.m.
+Ask reps to finish the note before they drive to the next stop. It takes about two minutes, and it's much easier than remembering six visits at 9 p.m.
 
-Four sentences are enough:
+Four short points are enough:
 
 1. What happened
 2. What's in the way
 3. What's changing
 4. What you'll do next
 
-So Greta's note could sound like this:
+A note on a customer called Greta might look like this:
 
-> Saw Greta. She'll take 40 blue rakes if we fix the double invoice from March. Her son's taking over this summer, and he likes the cheaper brand. I'm back on the 14th, and I'll bring the new shears.
+> Saw Greta. She'll take 40 blue rakes if we fix the double invoice from March. Her son is taking over this summer, and he likes the cheaper brand. I'm back on the 14th and I'll bring the new shears.
 
-Look at the third sentence. Nobody at the office could've known that, and it's worth more than the rakes. If the son takes over and nobody's met him, you could lose the whole shop.
+The point about her son is the most valuable one, because nobody in the office could have known it. If the shop changes hands before anyone has met him, you could lose the account.
 
 ## How to plan your week so you drive less
 
-Urgent customers are always at opposite ends of the map. I don't know why. It's just how the universe works.
-
-You can't fix that, but you can plan around it:
+Unplanned visits often mean crossing the same area twice. Giving each day its own area reduces that:
 
 ```steps
-1. Give each day an area: Monday is north, Tuesday is along the river, and so on.
-2. Book two big visits in each area: Do these first, and don't move them.
-3. Leave two gaps: Use them for whoever's nearby when something gets canceled.
-4. Call before you drive: A lot of "urgent" visits turn out to be a five-minute phone call.
-5. Keep Friday for your desk: Send your quotes, say thank you, and look for new shops.
+1. Give each day an area: For example, north on Monday and the riverside towns on Tuesday.
+2. Book two important visits in each area: Arrange these first and build the day around them.
+3. Leave two gaps: Use them for nearby customers when a visit is canceled.
+4. Call before you drive: Some urgent requests can be solved in a five-minute phone call.
+5. Keep Friday for desk work: Send quotes, follow up on visits and look for new shops.
 ```
 
-Let's say this saves each of your six reps one 40-minute drive a day, four days a week. That's 16 hours a week for the team. You could fit in a lot more visits, or everyone could just get home for dinner.
+Say this saves each of your six reps one 40-minute drive a day, four days a week. That's 16 hours a week for the team, which is enough time for many more visits.
 
-And here's a good way to spend some of that Friday. Describe the kind of customer you want, and build next month's list:
+Part of that desk day can go toward finding new customers. In Omniscient, for instance, you describe the kind of customer you want and get a list of new shops to contact:
 
 ![New shops found by Omniscient that match the best customers](/assets/blog/product/otto-find-leads.webp "Ask for who you want to meet, and get a list of names")
 
 ## Which CRM is best for field sales?
 
-For most teams, I'd choose between Nutshell and Pipedrive. Go with Nutshell if your reps like to talk, and Pipedrive if they're always losing signal. If you spend your life planning routes, get Zoho with RouteIQ. And if you want the simplest thing that works offline, that's Capsule.
+Most teams should start with Nutshell and Pipedrive. Nutshell suits reps who'd like to speak their notes, and Pipedrive suits those who often lose signal. If route planning is your biggest need, choose Zoho CRM with RouteIQ. For a simple app that works offline, Capsule is a good choice.
 
-If you keep visiting the same 900 shops and you need some new ones, try [Omniscient](/) on your next desk day.
+If your main problem is finding new shops to add to the 900 you already visit, take a look at [Omniscient](/) as well.
 
-And do check that receipt. I think it was rakes.
+Before you commit, give two reps a trial each and have them use it on real visits for a week, including one stop with poor reception. Their experience will tell you more than any demo. We hope it gives your team shorter evenings and better notes.
 
 You might also like these posts:
 
@@ -447,11 +433,11 @@ You might also like these posts:
 Q: What is a field sales CRM?
 A: It's a CRM that works well on a phone, for people who visit their customers. The most useful parts are a map, offline use, a business card scanner and quick voice notes.
 Q: Which CRM has the best mobile app for field sales?
-A: Nutshell has a map, a card scanner and voice notes on every plan. Pipedrive has a map of nearby contacts, a card scanner and offline use. I'd try both for a week.
-Q: Can I use a CRM without internet?
+A: Nutshell has a map, a card scanner and voice notes on every plan. Pipedrive has a map of nearby contacts, a card scanner and offline use. It's worth trying both for a week.
+Q: Can you use a CRM without internet?
 A: Yes. Pipedrive and Capsule both say their phone apps work offline and update when you're connected again. Salesforce has full offline use from Pro Suite. Test it in airplane mode during your trial.
-Q: Should I track my reps with GPS?
-A: Check-ins at a customer can help you plan. Following people around all day costs you their trust, and some places have rules about it. Talk to your reps and check the law first.
+Q: Should you track field reps with GPS?
+A: Check-ins at a customer can help with planning. Tracking people all day can damage their trust in you, and some places have rules about it. Talk to your reps and check the law first.
 ```
 
 ```cta

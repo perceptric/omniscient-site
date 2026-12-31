@@ -1,10 +1,10 @@
 {
-  "evidence_scope": "LinkedIn's help pages and the product and pricing pages of folk, Dex, Nimble, Salesflare, Copper, Close, Nutshell and Omniscient, read December 27, 2026",
+  "evidence_scope": "Pricing and product pages of folk, Dex, Nimble, Salesflare, Copper, Close, Nutshell and Omniscient, and LinkedIn's help pages, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
       "id": "folk-plans",
-      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Each person can sync 1 account on Standard and 5 on Premium, and WhatsApp counts as one. Standard shows the last 30 interactions per contact",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing"
     },
@@ -52,9 +52,9 @@
     },
     {
       "id": "lir2",
-      "claim": "LinkedIn doesn't permit third-party software, including browser extensions and AI agents, that copies data, changes the site or automates activity; it may restrict accounts",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software, including browser extensions and AI agents, that copies data, changes the site or automates activity; it may restrict accounts",
       "status": "supported",
-      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 30, 2026)"
     },
     {
       "id": "linote",
@@ -70,9 +70,9 @@
     },
     {
       "id": "fx",
-      "claim": "folkX saves name, role, company and profile in one click",
+      "claim": "folkX saves name, role, company and profile in one click, and an email or phone when the profile shows them; people can be sorted into groups",
       "status": "supported",
-      "evidence": "https://www.folk.app/integrations/linkedin"
+      "evidence": "https://www.folk.app/integrations/linkedin (read December 30, 2026)"
     },
     {
       "id": "dx",
@@ -82,9 +82,9 @@
     },
     {
       "id": "nx",
-      "claim": "Prospector works on LinkedIn and other websites",
+      "claim": "Prospector works on LinkedIn and other websites; company revenue, headcount and industry; notes, reminders and tracked templates; Chrome, Safari, Edge and Firefox extensions and an Outlook add-in",
       "status": "supported",
-      "evidence": "https://www.nimble.com/"
+      "evidence": "https://www.nimble.com/ and https://www.nimble.com/prospector/ (read December 30, 2026)"
     },
     {
       "id": "sx",
@@ -94,21 +94,21 @@
     },
     {
       "id": "cx2",
-      "claim": "Adds leads, checks for duplicates, notes, tasks and stages; message logging planned",
+      "claim": "Adds leads in one click, checks for duplicates, shows records, notes, tasks and deal stages; message logging coming soon",
       "status": "supported",
-      "evidence": "https://www.copper.com/integrations/linkedin"
+      "evidence": "https://www.copper.com/integrations/linkedin (read December 30, 2026)"
     },
     {
       "id": "clx2",
-      "claim": "Saves people as leads, logs LinkedIn steps",
+      "claim": "Close connects to LinkedIn through partner extensions: Add to CRM adds people in one click, others include LinkMatch and PortifyLead",
       "status": "supported",
-      "evidence": "https://www.close.com/integrations/linkedin"
+      "evidence": "https://www.close.com/integrations/linkedin (read December 30, 2026)"
     },
     {
       "id": "nux",
-      "claim": "Saves profiles in one click and keeps details up to date",
+      "claim": "The LinkedIn extension saves profiles in one click and keeps contact details up to date; a separate extension for Gmail and Outlook",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/pricing"
+      "evidence": "https://www.nutshell.com/pricing (read December 30, 2026)"
     },
     {
       "id": "own",
@@ -118,7 +118,7 @@
     },
     {
       "id": "example",
-      "claim": "The Head of Operations with pallets, thirty people, 500 profiles, five a day and not fifty, eleven years, 10:02 and 10:04, 3 warehouses",
+      "claim": "Two minutes a profile and thirty people is an hour; 500 profiles; five a day for five days is 25; 3 warehouses; a colleague's email in March",
       "status": "example",
       "evidence": "the example search"
     },
@@ -133,6 +133,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features",
+      "claim": "folk: sequences, deals and dashboards from Premium, last 30 interactions on Standard. Dex: 2,500 connections on Premium and 9,000 on Professional, 10 research credits, 7-day trial with a card. Salesflare: 5 lead credits on Growth, 100 on Pro. Nimble: 25,000 contacts. Nutshell: 100 open leads on Foundation, free live support and data migration",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md"
     }
   ]
 }

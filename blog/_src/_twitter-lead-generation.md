@@ -5,54 +5,50 @@ target_keyword: "twitter lead generation"
 meta_description: "Six ways to find leads on X (Twitter) without automation: searches to copy, what to reply, when to move to email, and a 20-minute routine you can keep up."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Six ways to find buyers on X, with searches and replies to copy, and when X is the wrong place to look."
 ---
 
 # How to Find Leads on X (Twitter)? 6 Ways That Work (2027)
 
-At 11 at night, a man who runs a three-person game studio posts: "Does anybody understand tax on Steam income? My accountant thinks Steam is a sauna."
+People use X to ask for recommendations, complain about tools and announce new jobs, launches and funding. When you sell something that helps, those posts show you who has a problem and what they call it, often on the day it comes up.
 
-That's a lead. He has a problem, he's told the world about it in his own words, and he's awake.
-
-X is good for exactly this. People complain there in public, ask for recommendations in public, and announce new jobs, launches and funding in public. Few other places let you see a stranger's problem on the day it happens.
-
-It's also full of noise, so you need a way to look for those posts instead of scrolling until one turns up.
+The useful posts are mixed in with a lot of others, so you need a method for finding them. This guide gives you six, with searches and replies you can adapt. You'll also learn how to check if your buyers use X at all, and how to fit the work into 20 minutes a day.
 
 **To find leads on X, search for the sentences buyers write ("anyone recommend", "looking for", "switching from"), follow the ten accounts your buyers listen to, and answer questions in public before you send a private message. Give it 20 minutes a day, and move the conversation to email or a call once there's a real question.**
 
-I'll use one example all the way through: Lena, a bookkeeper who works for small game studios.
+One example runs through the guide: Lena, a bookkeeper who works for small game studios.
 
-## First, Is Your Buyer on X at All?
+## First, check that your buyers use X
 
-Ask before you spend a month there. Take ten customers you already have and look each of them up. Do they have an account? Did they post in the last month?
+This check takes a few minutes and can save you a month of work. Look up ten of your current customers and see if each one has an account and has posted in the last month.
 
-- **Seven or more:** great, carry on.
-- **Three to six:** worth a try, next to something else.
-- **Fewer than three:** close this tab and go where they are. If you sell to dentists or roofers, that may well be the phone.
+- **Seven or more:** X is worth your time.
+- **Three to six:** Try it alongside another channel.
+- **Fewer than three:** Spend the time where your buyers already are. For dentists or roofers, that may be the phone.
 
-Developers, game makers, founders, journalists, writers, investors and marketing people tend to talk shop there. Plenty of trades don't. Lena checked ten studios and found eight. Off we go.
+Developers, game makers, founders, journalists, writers, investors and marketing people often discuss their work on X. Many other trades rarely do. Lena looks up ten studios and finds eight, so she goes ahead.
 
-## 1. Search for What Buyers Say
+## 1. Search for the words buyers use
 
-Most people search for their own product category. Buyers don't write "bookkeeping services". They write "help".
+It's natural to search for your own product category, but buyers often describe their problem in other words. Few people would post "bookkeeping services". They're more likely to ask whether anyone knows a good accountant.
 
-Try the phrases someone would use on the day they need you:
+Try the phrases someone would write on the day they need you:
 
 | What's going on | Phrases to search |
 |---|---|
-| They're asking | "anyone recommend", "who do you use for", "looking for a" |
-| They're annoyed | "so tired of", "why is it so hard to", "is it just me or" |
-| They're leaving somebody | "switching from", "cancelled our", "alternative to" |
-| Something new started | "we just raised", "we're hiring our first", "launching next month" |
+| They're asking for advice | "anyone recommend", "who do you use for", "looking for a" |
+| They're frustrated | "so tired of", "why is it so hard to", "is it just me or" |
+| They're leaving a provider | "switching from", "cancelled our", "alternative to" |
+| Something new has started | "we just raised", "we're hiring our first", "launching next month" |
 
-Then add one word from your trade. For Lena: "anyone recommend" accountant, "we just launched" studio, "so tired of" invoices.
+Then add one word from your field. Lena could search for "anyone recommend" with accountant, "we just launched" with studio, or "so tired of" with invoices.
 
-Save the three that give the best results in a note and run them each morning. X changes its search options now and then, so check [its help center](https://help.x.com/) for the filters you have today.
+Save the three searches that give the best results in a note, and run them each morning. X changes its search options from time to time, so check [its help center](https://help.x.com/) for the filters that are available today.
 
-## 2. Use Google When X's Search Gets in the Way
+## 2. Search X through Google
 
-You can search one site from Google with `site:`, and look for exact phrases with quotation marks. Adding `after:` with a date leaves out old posts. Google [explains all three](https://support.google.com/websearch/answer/2466433), and they work together:
+Google can search a single site when you add `site:`, and it looks for an exact phrase when you use quotation marks. Adding `after:` with a date leaves out older posts. Google [explains all three](https://support.google.com/websearch/answer/2466433), and you can combine them:
 
 ```
 site:x.com "recommend" accountant "game studio" after:2026-12-01
@@ -60,119 +56,127 @@ site:x.com "recommend" accountant "game studio" after:2026-12-01
 site:x.com "looking for" bookkeeper indie game after:2026-12-01
 ```
 
-Don't put a space after the colon.
+Don't put a space after the colon, or the search won't work as intended.
 
-Google doesn't show every post, and it's slower than X to pick up new ones. I'd use it for digging, about once a week, and not for catching somebody tonight.
+Google doesn't show every post, and it can take a while to pick up new ones. Use it about once a week to find conversations you missed, and rely on X's own search for posts from today.
 
-You can also let it come to you. [Google Alerts](https://support.google.com/websearch/answer/4815696) emails you when new results show up for a phrase. Set one for your own company name while you're there.
+You can also have results sent to you. [Google Alerts](https://support.google.com/websearch/answer/4815696) emails you when new results appear for a phrase. An alert for your company name is useful too, because it shows you when someone mentions you.
 
-## 3. Follow the People Your Buyers Listen To
+## 3. Follow the accounts your buyers follow
 
-Your buyers may be quiet. The people they follow aren't.
+Many buyers rarely post, but they may still reply to people they respect. That makes the replies under certain accounts a good place to look.
 
-Find ten accounts your customers all read. For Lena that's two game lawyers, somebody who writes about Steam sales, a few developers who post their numbers, and the organizer of a local games meetup. Then read the replies under their posts. That's where the studios are, asking things.
+Find ten accounts your customers read. Lena's list has two lawyers who work with games, someone who writes about Steam sales, a few developers who share their numbers, and the organizer of a local games meetup. She reads the replies under their posts, because that's where studio owners ask questions.
 
 ```graphic
 kind: flow
-# Where Lena finds studios
+# How Lena finds studio owners
 from: One post by a well-known developer | "My first year of taxes", 40 replies, Mostly studio owners
 search | Lena reads the replies | Three have a question she can answer
-chat | She answers those three | In public, in full
+chat | She answers all three | In public, with full answers
 ```
 
-Put those accounts in a list so you can read them without the rest of the feed. Ten good accounts beat a thousand you follow out of politeness.
+Put those accounts in a list, so you can read their posts without the rest of your feed. Ten accounts your buyers care about will teach you more than a long list of loosely related ones.
 
-## 4. Answer in Public First
+## 4. Answer in public first
 
-This is the part that does the work. When you find a question, answer it. Properly, right there, without "DM me for details".
+A helpful public answer is the most valuable step in this guide. When you find a question you can answer, give the full answer in your reply.
 
-**The post:** "Does anybody understand tax on Steam income?"
+Say a studio owner posts, "Does anybody understand tax on Steam income?" Here are two ways to respond:
 
 | Weak reply | Better reply |
 |---|---|
-| "Hi! I'm a bookkeeper for game studios. Check my profile!" | "A bit. First thing to find out: does your report show the amount before or after Valve's share? People often book the wrong one. If you tell me your country I can say which form comes next." |
+| "Bookkeeper for game studios here. Check my profile!" | "Start with your sales report: does it show the amount before or after Valve's share? It's easy to record the wrong one. Which country are you in? The next form depends on that." |
 
-The better one gives something away and asks for something small. The person who asked sees it, and so does everyone else who had the same question and kept quiet about it. One good answer can bring people for weeks.
+The better reply gives the person something they can use, then asks for one detail that keeps the conversation going. Other people with the same question can read it too, so a single good answer may bring in more than one lead.
 
-Be sure you're right, of course. It's a public place, and someone will check.
+Check your facts before you post. Your answer is public and carries your name, so a mistake can cost you trust.
 
-## 5. Post What You'd Tell a Customer
+## 5. Post what you'd tell a customer
 
-You don't need to become a personality. Once or twice a week, post one thing you explained to a customer that day.
+Your own posts help people decide whether to trust you. Once or twice a week, share one thing you explained to a customer. Three kinds of post suit most small businesses:
 
-Three kinds that suit most small businesses:
+- **A common mistake:** "A studio had 14 months of refunds booked as costs, and it took an afternoon to fix. If your refunds and your software bills are in the same list, it's worth checking yours."
+- **A number:** Share what something costs or how long it takes, based on your own work.
+- **A question:** "Studio owners: do you pay yourselves monthly, or when there's money?" The answers teach you about your market, and they show you who owns a studio.
 
-- **The mistake:** "Studio had 14 months of refunds booked as costs. Took an afternoon to fix. If your refunds and your software bills are in the same list, have a look."
-- **The number:** what something costs or how long it takes, in your trade, from your own work.
-- **The question:** "Studio owners: do you pay yourselves monthly, or when there's money?" The answers are market research, and everybody who replies has just told you they own a studio.
+Then update your profile, because people will visit it after they read a good reply. Say who you help and with what, and link to a page where they can take the next step. "Bookkeeping for small game studios" is clear at a glance.
 
-Then make your profile do its half. Say who you help and with what, and link to a page where they can do something about it. "Bookkeeping for small game studios. I like spreadsheets so you don't have to" is better than "Entrepreneur. Dreamer. Dad."
+## 6. Watch for changes at the companies you want
 
-## 6. Watch for the Big Moments
+New funding, a new job, a first employee or a launch often leads a company to look for new tools or outside help. A post about one of these gives you a reason to get in touch.
 
-New money, a new job, a first employee, a launch. Those are the weeks when people change tools and hire help.
+Lead with something helpful. When a studio announces its launch date, Lena could write: "Great to see a date for the launch. One tip for launch month: download the sales report in the first week, while it's easy to check the numbers." Her advice is useful right away, and it shows what she does without a pitch.
 
-When a studio announces a launch date, Lena doesn't pitch. She writes: "Congratulations. One boring tip for launch month: ask for the sales report in the first week, while you still remember what the numbers should be." In launch week, everybody else sends confetti.
+## When to send a private message
 
-## Moving to a Private Message
+Wait until you've had a short exchange in public, about two or three replies each. By then the person will recognize your name. Here's a message Lena could send:
 
-You've had a real exchange. Two or three replies each. Now it's fine to write privately:
+> Hi Sam, we talked about the Steam reports on Tuesday. I had another look at your question, and I think you may be paying for more software than you need. Would you like me to send you what I'd change? Email works too if that's easier: lena@example.com
 
-> Hi Sam, we talked about the Steam reports on Tuesday. I had another look at your question and I think you may be paying for the wrong software plan. Want me to send you what I'd do? Happy to use email if that's easier: lena@example.com
-
-Rules I'd keep:
+These habits make a reply more likely:
 
 - Mention the public conversation in the first line.
-- One question per message.
-- No link and no price in the first one.
-- If they don't answer, let it be. You'll meet again in the replies.
+- Ask one question per message.
+- Leave links and prices out of the first message.
+- If there's no answer, don't write again. You can still talk in the replies.
 
-Not everybody accepts messages from people they don't follow, so a public "I'll drop you a note, look out for it" helps.
+Some people don't accept messages from accounts they don't follow, so tell them in public that you've sent one.
 
-And please don't automate it. Tools that send the same message to 500 people are the reason everyone's guard is up, and losing your account over one would cost you more than you could gain. Read X's rules on automation before you connect any tool to it.
+Later, some conversations will need more room than X offers. This is a simple way to decide where to continue:
 
-## A 20-Minute Routine
-
-```steps
-1. Five minutes, searches: Run your three saved phrases. Open anything from the last day.
-2. Ten minutes, answers: Write two good replies. Two, not ten.
-3. Three minutes, follow-ups: Did somebody answer yesterday's reply? Continue there.
-4. Two minutes, notes: Write down who you talked to, about what, and when to check back.
+```graphic
+kind: rows
+# Where to continue the conversation
+Someone asks a question you can answer | [= Public reply] | Give the full answer, so others can read it too
+You've each written two or three replies | [= Private message] | Mention the public conversation and ask one question
+They need details, a file or a price | [+ Email or a call] | Offer it in your message and let them choose
 ```
 
-Do it for four weeks before you judge it. In Lena's first month that would be about 40 replies. If five turn into conversations and one becomes a customer, was it worth the seven hours? For a client who stays for years, yes. For a one-time sale of $30, no.
+It's best to write each message yourself. A tool that sends the same text to 500 people is likely to annoy them, and it can put your account at risk. Read X's current rules on automation before you connect any tool to it.
 
-Count it honestly, and stop if the answer is no.
+## A 20-minute daily routine
 
-## Don't Lose Them After the Chat
+```steps
+1. Five minutes on searches: Run your three saved phrases. Open anything from the last day.
+2. Ten minutes on answers: Write two good replies.
+3. Three minutes on follow-ups: See who answered yesterday's replies, and continue those conversations.
+4. Two minutes on notes: Write down who you talked to, about what, and when to check back.
+```
 
-The note in step four gets skipped most, and it's the one that pays. A studio owner who says "after our launch in May" means it. In May he won't remember your handle.
+Try it for four weeks before you judge the results. At two replies a day, Lena would write about 40 in her first month and spend around seven hours.
 
-Give each person a line somewhere: name, studio, the link to the conversation, what they said, and when to write again. A spreadsheet is fine up to about 30 people.
+Say five of those replies turn into conversations and one person becomes a customer. That's a good return if clients stay with her for years. It wouldn't be worth it for a one-time sale of $30. Do the same calculation for your own business, and put the time into another channel if the numbers don't work.
 
-After that a CRM helps. In [Omniscient](/), which is ours, you'd add the studio, look up the [work email](/product/find-leads/) of its owner if you need one, and from then on every email and meeting lands on their record by itself. We don't connect to X, so the public part stays by hand. If answering X messages as a team is your main need, a social inbox tool will suit you better.
+## Keep track of people after the chat
 
-![Finding people with Omniscient](/assets/blog/product/otto-find-leads.webp "Useful once you know which kind of studio buys from you")
+The notes in step four are easy to skip, but much of the value comes from them. If a studio owner says "after our launch in May", you'll need to be the one who remembers.
+
+Record each person's name and company, a link to the conversation, what they said and when to write again. A spreadsheet handles this well for up to about 30 people.
+
+Beyond that, a CRM makes it easier. In [Omniscient](/), you can add the studio and look up its owner's [work email](/product/find-leads/). Your emails and meetings with them then land on their record. Omniscient doesn't connect to X, so you'd add the public conversation by hand. Plans start at $39 per seat a month, billed yearly. If your team mainly needs to answer X messages together, a social inbox tool will suit you better.
+
+![Finding people with Omniscient](/assets/blog/product/otto-find-leads.webp "Omniscient can build a list of similar companies once you know who buys from you")
 
 ## Conclusion
 
-Look up ten customers tonight. If most of them are on X, write down the three sentences they'd post on a bad day, and search for them tomorrow morning.
+Begin by looking up ten customers. If most of them are active on X, write down three sentences they might post when they need help, and search for those tomorrow morning.
 
-Then answer two people properly. You'll know within a month whether it's a sales channel or just a nice way to spend 20 minutes.
+Then give two people a full, useful answer. After four weeks you'll have enough conversations to decide if X deserves a regular place in your week. We hope you meet some great customers there.
 
 ```faq
 Q: Is X (Twitter) good for B2B lead generation?
 A: For some buyers, yes. Founders, developers, marketers, writers and investors talk about work there. Look up ten of your current customers first. If fewer than three post, spend your time elsewhere.
-Q: How do I find leads on Twitter for free?
-A: Search for phrases buyers use, such as "anyone recommend" plus your trade, read the replies under accounts your buyers follow, and answer questions in public. None of that needs a paid tool.
-Q: Should I use a tool that sends messages on X automatically?
-A: I wouldn't. Mass messages annoy people and can put your account at risk. Two good replies a day do more.
-Q: How many followers do I need?
-A: Fewer than you'd think. When you answer someone's question, they see it even if nobody follows you.
-Q: When should I move from X to email?
-A: When there's a question that needs details, a file or a price. Offer email in the same message and let them choose.
+Q: How do you find leads on Twitter for free?
+A: Search for phrases buyers use, such as "anyone recommend" plus your field, read the replies under accounts your buyers follow, and answer questions in public. None of that needs a paid tool.
+Q: Should you use a tool that sends messages on X automatically?
+A: It's better to avoid it. Mass messages annoy people and can put your account at risk. Two helpful replies a day are a safer way to start conversations.
+Q: How many followers do you need?
+A: You can start with very few. When you answer someone's question, they can see your reply even if they don't follow you.
+Q: When should you move from X to email?
+A: Move when a question needs details, a file or a price. Offer email in the same message and let the other person choose.
 ```
 
 ```cta
-Remember every conversation, wherever it started. Try Omniscient free.
+Keep track of every lead, wherever the conversation started. Try Omniscient free for 14 days.
 ```

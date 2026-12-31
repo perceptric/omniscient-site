@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Attio, HubSpot, Lightfield, Monaco, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "attio-prices",
@@ -387,12 +387,6 @@
       "evidence": "4 x $39 x 12, 4 x $79 x 12, 4 x $139 x 12"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "features-monaco",
       "claim": "Feature list: Monaco: Target account list: built for you and ready on day one; Account scores: AI ranks every company and tells you why it fits; Signals: shows which companies to reach out to now; Sequences: automated outreach from the same tool; Automatic capture: emails, calls, meetings, and messages get saved and summed up; Call recording: built in; Pipeline tracking: in the same place as your outreach, with warnings on risky deals; Ask Monaco: a chat that tells you who to talk to next; Unlimited users and agents: no seat fees or platform fee; Spend breakdown: see where your credits go, almost in real time; Hands-on help: an account executive from Monaco helps you build and run it",
       "status": "supported",
@@ -409,6 +403,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "monaco-company",
+      "claim": "Founded August 2023 by Sam Blond (former CRO of Brex and Zenefits), Brian Blond, Malay Desai and Shek Viswanathan; investors Benchmark, Founders Fund, Human Capital and Greenoaks",
+      "evidence": "https://www.monaco.com/company (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "monaco-replaces",
+      "claim": "Replaces five tools: CRM, contact database, sequencer, dialer and call recorder; teams of 20 to 40+ users run on it, including teams replacing Salesforce or HubSpot",
+      "evidence": "https://www.monaco.com/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "monaco-product",
+      "claim": "Target market built from your ICP, existing customers and email history; plain-language signals with evidence; email, LinkedIn and call steps in one sequence; dialer with manual or power dialing and voicemail drop; messages send automatically or wait for approval; a reply on any channel stops the sequence; recorder joins Zoom, Google Meet and Teams, updates fields and drafts the follow-up; stages move by a rule you write and can be overridden; API and MCP server",
+      "evidence": "https://www.monaco.com/product (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "monaco-plan",
+      "claim": "One plan; implementation is included; no long-term commitment after the initial payment; service doesn't pause when credits run out; the credit cost of each action is not listed",
+      "evidence": "https://www.monaco.com/pricing (read December 30, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and product screenshots: 48 leads, 20 to 200 staff, ten potential customers",
+      "evidence": "Shown in the product screenshots or used as an example"
+    },
+    {
+      "status": "math",
+      "id": "omni-year-costs",
+      "claim": "A year of Omniscient: 5 people $2,340, $4,740, $8,340; 4 people $1,872, $3,792, $6,672",
+      "evidence": "seats x $39, $79 or $139 x 12"
     }
   ]
 }

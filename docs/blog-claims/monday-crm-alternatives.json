@@ -63,12 +63,6 @@
       "evidence": "https://twenty.com/pricing"
     },
     {
-      "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
-    },
-    {
       "id": "lacrm",
       "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
       "status": "supported",
@@ -79,12 +73,6 @@
       "claim": "AI credits are one time; yearly plan paid upfront; no refund for downgrades after the refund period; campaigns are a separate product; no free plan beyond a 14-day trial, nonprofits may qualify",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing"
-    },
-    {
-      "id": "math",
-      "claim": "Five seats: monday Pro $140 a month, $1,680 a year; Freshsales Pro $195; Omniscient Email $195; Nutshell Pro $210; Salesflare Pro $245; Attio Pro $416; HubSpot Professional $450; Twenty Pro $45; two users of Less Annoying CRM $30",
-      "status": "math",
-      "evidence": "5x28=140, x12=1,680; 5x39; 5x39; 5x42; 5x49; 100+4x79=416; 5x90=450; 5x9=45; 2x15=30"
     },
     {
       "id": "count",
@@ -115,6 +103,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; monthly or yearly with no contract; 10 custom fields per module, cadences, calling and forecasting on Standard; Blueprint (3 on Professional, 50 on Enterprise) and AI agents on Professional; territories on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026) and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "features-sheet",
+      "claim": "Pipedrive: 25 sequences and 150 automations per company on Premium, Nova on every plan. HubSpot: over 2,000 apps, unused credits expire. Twenty: 10 recording hours on Organization",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "Five seats: monday Pro $140 a month, $1,680 a year; Freshsales Growth $45 and Pro $195; Omniscient Email $195; Nutshell Pro $210; Salesflare Growth $145 and Pro $245; Attio Plus $180 and Pro $416; Capsule Growth $180; HubSpot Professional $450; Twenty Pro $45; Zoho Standard $70, half of $140; two users of Less Annoying CRM $30; Freshsales $12 - $9 = $3 and $39 - $9 = $30; Salesflare $49 - $29 = $20",
+      "status": "math",
+      "evidence": "5x28=140, x12=1,680; 5x9; 5x39; 5x42; 5x29; 5x49; 40+4x35=180; 100+4x79=416; 5x36; 5x90=450; 5x9=45; 5x14=70; 2x15=30"
     }
   ]
 }

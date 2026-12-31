@@ -7,42 +7,38 @@ type: best-of
 topic: crm
 summary: "The 9 best CRMs with MCP, their main features, what Claude and ChatGPT can do in each one, and what you'll pay."
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 # 9 Best MCP CRM Platforms in 2027
 
-It's kind of amazing that you can now open Claude or ChatGPT, type "which deals have gone quiet?", and get an answer from your real CRM.
+With an MCP CRM, you can open Claude or ChatGPT, ask "which deals have gone quiet?", and get an answer from your own records. Most popular CRMs now offer this, so the useful comparison is what happens after you connect.
 
-That's what an MCP CRM does. And at this point, most of the popular CRMs have it. So "does it have MCP?" isn't really the question anymore.
+The differences are bigger than you might expect. Some CRMs let an AI app delete records, and others don't offer it at all. Some count each request against your plan. Several need an admin to approve the connection first.
 
-The better question is what happens after you connect. Some CRMs let AI delete records, and others don't. Some count every request against your plan. And with some of them, you'll need to go find an admin before you can do anything.
-
-So I went through each company's own guide and compared four things: what AI can change, who's in control, what the limits are, and how you connect. In this post, I'll go over the 9 best ones, their main features, and who I think each one is for.
-
-By the way, the first one is our own CRM. The others are all good too, and I'll tell you what they do better.
+This guide compares the 9 best MCP CRMs on four points: what AI can change, who controls it, what the limits are and how you connect. It's based on each company's own MCP guide and pricing page. You'll also find the main features of each CRM, with its pros, cons and prices.
 
 ## What is an MCP CRM?
 
-An MCP CRM is a CRM that AI apps can plug into and use, after you sign in. MCP stands for Model Context Protocol. It's an open standard, so any AI app that supports it can work with any tool that supports it.
+An MCP CRM is a CRM that AI apps can connect to and use, after you sign in. MCP stands for Model Context Protocol. It's an open standard, so any AI app that supports it can work with any tool that supports it.
 
-Before this, you had to write code or copy and paste your data into a chat. Now the CRM company builds one server, and that's it.
+Before MCP, you had to write code or copy your data into a chat. Now the CRM company provides one server, and every supported AI app can use it:
 
 ![How an MCP CRM works: an AI app such as Claude or ChatGPT sends a request to the CRM's MCP server, the server checks who you are and what you may do, then reads or changes the CRM record](/assets/blog/best-mcp-crm/how-it-works.svg)
 
-## Why would you want one?
+## Why use a CRM with MCP?
 
-Because you're probably in Claude or ChatGPT all day anyway. You can prep for a call, save your notes, and write the follow-up, all in one chat.
+If you already work in Claude or ChatGPT, MCP lets you prepare for a call, save your notes, and write the follow-up in the same chat.
 
-My favorite part is that you can mix sources. Try something like: "Look at my meetings tomorrow. For each company, read the CRM and our last emails, and tell me what they're waiting for." That's your calendar, your CRM, and your inbox in one question.
+You can also combine sources. For example, try: "Look at my meetings tomorrow. For each company, read the CRM and our last emails, and tell me what they're waiting for." That one question covers your calendar, your CRM, and your inbox.
 
-There's one catch, and it's a big one. AI can only read what's in your CRM. If nobody logs their calls, the best MCP server in the world is going to give you nothing. So I also looked at how well each CRM fills itself in.
+There's one limit to plan for. AI can only read what's in your CRM, so if calls and emails aren't being saved, the answers will be thin. As you read the reviews below, look at how each CRM captures emails and meetings too.
 
-## 9 best MCP CRMs in 2027
+## The 9 best MCP CRMs
 
-All of these have an official MCP server from the company itself. Prices are in US dollars, billed yearly unless I say otherwise, and they're from December 27, 2026.
+Each CRM here has an official MCP server from the company itself. Prices are in US dollars, billed yearly unless noted, and were read on December 27, 2026.
 
-Not sure where to start? Try this:
+This chart suggests where to start, based on what matters most to you:
 
 ```tree
 # Which MCP CRM should you try first?
@@ -61,25 +57,22 @@ What do you want from the connection?
     AI agents as teammates: Day AI
 ```
 
-Alright, let's get into it.
-
 ### 1. Omniscient
 
-- **Best for:** Giving Claude or ChatGPT a CRM that's actually up to date
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** AI can read what your customers said, in their own words
+- **Best for:** Giving Claude or ChatGPT a CRM that stays up to date
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Multichannel is $79 and Pro is $139
 
-Connecting [Omniscient](/product/mcp/) is pretty simple. You paste one address into Claude, ChatGPT, or Cursor, an owner or admin approves it, and you pick read only, or read and write. You can turn it off whenever you want.
+Omniscient is an agentic CRM, which means an AI agent does part of the sales work. To [connect it](/product/mcp/), you paste one address into Claude, ChatGPT, or Cursor. An owner or admin approves the connection and chooses read only, or read and write. It can be turned off at any time.
 
-The server has five tools: search, open a record, list records, update a record, and add a note. There's no delete tool, so you don't have to worry about that one.
+The server has five tools: search, open a record, list records, update a record, and add a note. It has no delete tool.
 
-But the reason the answers are good is what's behind it. [Emails and meetings get saved](/product/email-sync/) to the right customer without you doing anything, and [the important facts are kept](/product/omniscience/) with the quote they came from. This is what your AI app gets to read:
+The quality of the answers comes from the records behind them. [Emails and meetings are saved](/product/email-sync/) to the right customer automatically, and [the important facts are kept](/product/omniscience/) with the quote they came from. This is what your AI app gets to read:
 
 ![The Lumen Health record in Omniscient with a brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "What Claude or ChatGPT reads when you ask about this company")
 
-You may not even need a second AI app. Omniscient has its own agent, Otto, who finds leads on every plan. On Pro, you can [ask him the same questions](/product/ask-ai/), and he'll draft your follow-ups too.
+Omniscient also has its own agent, Otto, which finds leads on every plan. On Pro, you can [ask Otto the same kinds of questions](/product/ask-ai/) without a second AI app, and it drafts your follow-ups.
 
-And when you're just browsing, the Chrome extension gives you the same records in a side panel. You can search your CRM, add a note, or save someone new, so your AI app has more to work with.
+The Chrome extension gives you the same records in a side panel while you browse. You can search your CRM, add a note, or save someone new, which gives your AI app more to work with:
 
 ![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
 
@@ -103,22 +96,22 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- MCP is on every plan
-- Your CRM fills up without anyone typing
-- No delete tool
-- There's [an API and webhooks](/developers/) if you want to build something yourself
+- **MCP on every plan:** You can connect an AI app from $39 a seat.
+- **Records that fill in automatically:** Emails and meetings are saved for you, so there's more for the AI to read.
+- **No delete tool:** An AI app can't remove a record, whichever access level you choose.
+- **Open to developers:** There's [an API and webhooks](/developers/) if you want to build something yourself.
 
-Here are some cons:
+**Cons**
 
-- An owner or admin has to approve each connection, so a rep can't set it up alone
-- It's five tools for records and notes. If you want AI to work on reports or marketing emails, HubSpot does more
-- Call notes and Ask Otto are only on Pro
+- **Approval is needed:** An owner or admin has to approve each connection, so a rep can't set it up alone.
+- **A short list of tools:** The five tools cover records and notes. HubSpot does more with reports and marketing emails.
+- **Call notes are on Pro:** You'll need the $139 plan for those and for Ask Otto.
 
-You get 750 verified contacts a month on Email at $39, 1,000 plus LinkedIn on Multichannel at $79, and 1,500 on Pro at $139. Enterprise has a custom price. The trial is 14 days with no card, and [all the plans are here](/pricing/).
+Email comes with 750 verified contacts a month per seat at $39. Multichannel has 1,000 plus LinkedIn at $79, and Pro has 1,500 at $139. Enterprise has a custom price. The trial is 14 days with no card, and [all the plans are here](/pricing/).
 
-Overall, if your AI app keeps telling you "I couldn't find anything about that," this is the one to try.
+Choose Omniscient if your AI app often can't find anything about a customer, because emails and meetings are saved without any typing. If you want AI to work on marketing data as well, HubSpot is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm
@@ -128,11 +121,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Asking about marketing and sales at the same time
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month
-- **What I like:** The connector even works on the free plan
 
-HubSpot has ready-made connectors for Claude and ChatGPT, and they can see a lot. You get contacts, companies, deals, and tickets, but also campaigns, marketing emails, landing pages, and reports.
+HubSpot has ready-made connectors for Claude and ChatGPT, and they reach across the whole platform. AI can read contacts, companies, deals, and tickets, along with campaigns, marketing emails, landing pages, and reports.
 
-I also like how the controls work. A Super Admin picks which data the connector can use, everyone's own permissions still count, and the log shows both the person and the connector behind each change.
+The controls are thorough. A Super Admin picks which data the connector can use, and each person's own permissions still apply. A log shows both the person and the connector behind every change.
 
 Here are HubSpot's main features:
 
@@ -151,32 +143,29 @@ Here are HubSpot's main features:
 - **App marketplace:** connects to over 2,000 apps
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- AI can create and update records, but not delete them
-- It covers sales, marketing, and support
-- You can try all of this for free
+- **Works on the free plan:** You can try the connector before you pay for anything.
+- **Wide coverage:** Questions can span sales, marketing, and support.
+- **No deleting:** AI can create and update records, but the connector has no way to delete one.
 
-Here are some cons:
+**Cons**
 
-- It can only change 10 records at a time, so a big clean-up takes a while
-- Most people need a Super Admin to approve it first. Ask before you plan a demo
-- HubSpot's guide for Claude asks for a paid Claude plan
-- Sequences need Professional, from $100 a seat, and Enterprise starts at $150
+- **Small batches:** It can change 10 records at a time, so a large clean-up takes a while.
+- **Super Admin approval:** Most people need it before they connect, so ask early.
+- **A paid Claude plan:** HubSpot's guide for Claude asks for one.
+- **Follow-ups cost more:** Sequences need Professional, at $90 to $100 a seat depending on how you pay. Enterprise starts at $150.
 
-Overall, if you're already on HubSpot, turn this on today. There's no reason not to.
+If you already use HubSpot, turning on the connector is an easy first step. For a new team, it's a strong choice when marketing matters as much as sales. If you only need sales records, a simpler CRM will cost less once you want automation.
 
 ### 3. Attio
 
-- **Best for:** People who like to ask weird, specific questions
-- **Pricing:** [Free for three seats](https://attio.com/pricing), then $40 a month for the first seat and $35 for each extra one
-- **What I like:** It works with record types you made up yourself
+- **Best for:** Teams with their own types of records
+- **Pricing:** [Free for three seats](https://attio.com/pricing), then $40 a month for the first seat and $35 for each extra one, billed yearly
 
-In Attio, you design your own records, and the MCP server understands them. AI can search and update your records, write notes, manage tasks, and read your emails and meeting data. Everyone on every plan can use it.
+In Attio, you design your own records, and the MCP server understands them. AI can search and update records, write notes, manage tasks, and read your emails and meeting data. It's available to everyone on every plan.
 
-They also have a [library of prompts](https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices), which is great if you're staring at an empty chat and don't know what to ask.
-
-And if you're on Ultra, AI can query your data with SQL. So you get exact numbers for things like revenue by month.
+Attio also publishes a [library of prompts](https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices), which is useful when you're not sure what to ask first. On Ultra, AI can query your data with SQL, so you get exact numbers for questions like revenue by month.
 
 Here are Attio's main features:
 
@@ -191,29 +180,28 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- It asks you before it does most things
-- It matches people by email or domain, so you don't end up with duplicates
-- The free plan includes MCP
+- **Asks before most actions:** You approve a change before it's made.
+- **Avoids duplicates:** It matches people by email and companies by domain.
+- **MCP on the free plan:** Three people can use it at no cost.
 
-Here are some cons:
+**Cons**
 
-- It doesn't write or send emails. Your AI app writes the text, and you send it
-- SQL is only on Ultra, which is $1,000 a month with five seats
-- Custom objects need Pro, at $100 a month with one seat and $79 for each extra one
+- **No email sending:** Your AI app writes the text, and you send it yourself.
+- **SQL is only on Ultra:** That plan is $1,000 a month with five seats.
+- **Custom objects need Pro:** It's $100 a month with one seat and $79 for each extra one.
 
-Overall, it's a really nice match for people who want to dig around in their data.
+Attio is a very good match for people who ask detailed questions about their data. Start on Free to see how the answers look. If you want something that needs no design work, Pipedrive will be quicker to set up.
 
 ### 4. Pipedrive
 
 - **Best for:** Keeping track of what AI changed
-- **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- **What I like:** Everything AI does is saved in the change log
+- **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-If you're a bit nervous about letting AI touch your CRM, Pipedrive has a good answer. Every action goes into the change log. So if something looks off, you can see what happened.
+Pipedrive is a visual sales CRM, and every action an AI app takes is saved in its change log. If a record looks wrong, you can see what happened and when.
 
-It's in both the Claude and ChatGPT directories, so connecting takes a few clicks. And it comes with Skills, which are ready-made instructions for things like "what should I focus on this week?"
+It's in both the Claude and ChatGPT directories, so connecting takes a few clicks. It also comes with Skills, which are ready-made instructions for questions such as what to focus on this week.
 
 Here are Pipedrive's main features:
 
@@ -232,35 +220,32 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can always check what AI did
-- It's really quick to connect
-- AI only sees what you're allowed to see
+- **Every change is recorded:** You can review what AI did in the change log.
+- **Quick to connect:** You choose it from the directory in Claude or ChatGPT.
+- **Follows your permissions:** AI only sees what you're allowed to see.
 
-Here are some cons:
+**Cons**
 
-- There's a token limit that depends on your plan. If your team asks a lot, you may have to buy more
-- The email tools need email sync, which starts on Growth
-- Claude may not load all the tools at first. There's a setting you have to turn on
+- **Usage is limited:** Each plan has a token limit, and a team that asks a lot may have to buy more.
+- **Email tools need Growth:** They depend on email sync, which starts there.
+- **A setting to check:** Claude may not load all the tools at first, so you may need to turn them on.
 
-Overall, it's a safe pick if you want AI in your CRM but also want a paper trail.
+Pipedrive is a safe pick if you want AI in your CRM along with a clear record of its work. It suits teams that already like a simple pipeline. If you need AI to read full call transcripts, look at Day AI.
 
 ### 5. Close
 
 - **Best for:** Deciding exactly how much AI can do
-- **Pricing:** [$9 a month for one user](https://www.close.com/pricing), then $35 per user
-- **What I like:** Three clear levels of access
+- **Pricing:** [$9 a month for one user](https://www.close.com/pricing), then $35 per user, billed yearly
 
-When you connect Close, it asks you how much you trust your AI app. There are three levels:
+Close is a CRM for phone and email sales, and it has the most detailed access choices on this list. When you connect an AI app, you pick one of three levels:
 
 - **Read:** it can look at your data
 - **Write safe:** it can add new things, like notes and tasks
 - **Write destructive:** it can edit and delete too
 
-I wish every CRM did this. The name "write destructive" alone makes you stop and think.
-
-In Claude and ChatGPT, your leads and contacts also show up as little cards you can click.
+In Claude and ChatGPT, your leads and contacts also appear as cards you can click.
 
 Here are Close's main features:
 
@@ -278,29 +263,28 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- You can't delete something by accident if you never allowed it
-- MCP is on every plan, even Solo
-- It works with Cursor, VS Code, and n8n too
+- **Three access levels:** You can allow new notes without allowing edits or deletions.
+- **MCP on every plan:** It's even included on Solo, at $9 a month.
+- **Works with developer tools:** You can connect Cursor, VS Code, and n8n as well.
 
-Here are some cons:
+**Cons**
 
-- Editing and deleting are on the same level. You can't allow one and block the other
-- Checking off a task from a card needs the highest level
-- Going from Essentials to Growth is a big jump, from $35 to $99 a user. Scale is $139
+- **Editing and deleting go together:** You can't allow one and block the other.
+- **Tasks need the top level:** Marking one as done from a card takes "write destructive" access.
+- **A large step to Growth:** The price goes from $35 to $99 a user for automation. Scale is $139.
 
-Overall, it has the best access controls here, and it's a great CRM for calling. Start on "write safe" and you'll be fine.
+Close has the best access controls here, and it's an excellent CRM for calling. "Write safe" is a sensible level to start with. If your team rarely uses the phone, you'd be paying for features you don't need.
 
 ### 6. Clarify
 
 - **Best for:** Giving the whole company access without paying per person
-- **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the whole workspace
-- **What I like:** Unlimited seats
+- **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the whole workspace, billed yearly
 
-With most CRMs, letting everyone connect their AI app means buying everyone a seat. With Clarify, it doesn't. You can add as many people as you want, even on the free plan.
+Most CRMs charge a seat for each person who connects an AI app. Clarify has unlimited seats, even on the free plan, so everyone can use it.
 
-It also records your meetings and writes the summary. So there's always something fresh for your AI app to read.
+It also records your meetings and writes the summaries. That gives your AI app recent conversations to read without extra typing.
 
 Here are Clarify's main features:
 
@@ -317,29 +301,28 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Adding people doesn't add to the bill
-- It's in Claude's directory
-- Call recording is on the free plan
+- **No cost per person:** Adding people doesn't change the bill.
+- **Listed in Claude's directory:** Connecting takes a few clicks.
+- **Free call recording:** It's on every plan and doesn't use credits.
 
-Here are some cons:
+**Cons**
 
-- Clarify's own AI runs on credits, and you get 1,000 a month for free. When they run out, summaries stop until next month (unless you allow extra ones)
-- On a Claude team plan, an admin has to add Clarify first
-- Advanced permissions start on Growth, from $1,000 a month
+- **Its own AI uses credits:** Free has 1,000 a month. When they run out, summaries stop until next month unless you allow extra ones.
+- **Claude team plans need an admin:** They have to add Clarify before anyone can connect.
+- **Advanced permissions cost more:** They start on Growth, from $1,000 a month.
 
-Overall, it's a really cheap way to try all of this with a full team.
+Clarify is one of the cheapest ways to try MCP with a full team. The free plan is enough for a proper test. If you need detailed permissions on a small budget, choose Close.
 
 ### 7. Day AI
 
 - **Best for:** Teams that want AI agents doing the CRM work
-- **Pricing:** [$60 a month for a Professional agent](https://day.ai/pricing), and teammates are free
-- **What I like:** AI can read your meeting transcripts
+- **Pricing:** [$60 a month for a Professional agent](https://day.ai/pricing), billed yearly, and teammates are free
 
-Day AI is a little different. You're not paying for people here, you're paying for agents. And its MCP server lets Claude and other apps use the same customer memory those agents have.
+Day AI charges for agents, and people join for free. Its agents work from a shared customer memory, and the MCP server lets Claude and other apps use that same memory.
 
-So you can search your meetings, contacts, and deals, and have it draft emails. It's in Claude's directory, and it works with Cursor and Claude Code too.
+You can search your meetings, contacts, and deals, and ask for email drafts. It's in Claude's directory, and it also works with Cursor and Claude Code.
 
 Here are Day AI's main features:
 
@@ -353,27 +336,26 @@ Here are Day AI's main features:
 - **Contact identification:** finds the right people at a target account, from Executive
 - **Prospecting:** finds brand-new companies, on Super
 
-Here are some things I like about Day AI:
+**Pros**
 
-- Your teammates don't cost extra
-- It can search what was said in your meetings
-- There's a kit if you want to build your own app on it
+- **Meeting transcripts are searchable:** Your AI app can find what was said on a call.
+- **Free teammates:** You don't pay more as the team grows.
+- **A developer kit:** You can build your own app on the same data.
 
-Here are some cons:
+**Cons**
 
-- The tools you get depend on your agent's tier, so check yours first
-- There's a $24 agent called Turbo, but every workspace needs at least one Professional or Executive ($200) agent
-- Finding brand-new companies needs Super, at $800 a month
+- **Tools depend on the tier:** Check what your agent's plan includes before you connect.
+- **The $24 agent isn't enough alone:** Every workspace needs at least one Professional or Executive agent, and Executive is $200.
+- **Finding new companies is expensive:** It needs Super, at $800 a month.
 
-Overall, it's an interesting one if you're all in on AI agents. If you just want a normal CRM with MCP, look at the others first.
+Day AI is worth trying if you plan to give agents real responsibility. If you want a more traditional CRM with MCP added, Pipedrive or Attio will feel more familiar.
 
 ### 8. folk
 
 - **Best for:** Agencies, investors, and people who sell through their network
-- **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing)
-- **What I like:** You can ask who knows someone best
+- **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly
 
-Here's a fun one from folk's own guide. Ask your AI app to find everyone you know at a company, and explain who has the strongest connection. If you get customers through introductions, that's worth a lot.
+folk is a CRM for relationships. One example from its own guide is to ask your AI app for everyone you know at a company, and who has the strongest connection. That's very useful if your customers come through introductions.
 
 You add folk with a server address and sign in. After that, AI can search people, read the history, add notes, and update deals.
 
@@ -381,7 +363,7 @@ Here are folk's main features:
 
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -390,29 +372,28 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- MCP is on every plan
-- It works with Claude, ChatGPT, Cursor, and VS Code
-- Saving people from LinkedIn is super easy
+- **MCP on every plan:** You can use it from Standard.
+- **Works with four AI tools:** Claude, ChatGPT, Cursor, and VS Code are supported.
+- **Easy to add people:** The extension saves contacts from LinkedIn, so there's more for AI to search.
 
-Here are some cons:
+**Cons**
 
-- Deals need Premium, at $48. On Standard, AI only has your contacts to work with
-- There's only one level of access. If you can do it in folk, AI can too
-- Standard only shows the last 30 interactions with a contact, so AI doesn't see more than that
+- **Deals need Premium:** On Standard, AI only has your contacts to work with. Premium is $48 a user.
+- **One level of access:** AI can do whatever you can do in folk.
+- **Short history on Standard:** AI sees the last 30 interactions with each contact.
 
-Overall, it's great for relationship people. Go with Premium if you want AI to help with deals. (Enterprise is there too, from $80 a user.)
+folk suits people whose work depends on who they know. Choose Premium if you want AI to help with deals, and expect to pay from $80 a user for Enterprise. If you want to limit what AI can change, Close gives you more control.
 
 ### 9. Twenty
 
 - **Best for:** Teams with a developer
-- **Pricing:** Starts at [$9 per user a month](https://twenty.com/pricing) in the cloud
-- **What I like:** You can run it on your own server
+- **Pricing:** Starts at [$9 per user a month](https://twenty.com/pricing) in the cloud, billed yearly
 
-If you care about where your data lives, look at Twenty. It's open source. You can use their cloud or host it yourself, and you can see how everything works.
+Twenty is an open source CRM that you can use in its cloud or run on your own server. It's the one to look at if you care where your data is stored.
 
-Every cloud workspace has an MCP server. You just sign in, and AI can read and write your records.
+Every cloud workspace has an MCP server. You sign in, and your AI app can read and write records.
 
 Here are Twenty's main features:
 
@@ -428,23 +409,23 @@ Here are Twenty's main features:
 - **Detailed permissions and validation rules:** from Organization
 - **SSO:** on Enterprise in the cloud
 
-Here are some things I like about Twenty:
+**Pros**
 
-- The code is open
-- You can make your own record types
-- It's really cheap for what you get
+- **Open code:** Your developers can check how it works.
+- **Your own record types:** Custom objects are unlimited on every plan.
+- **Low price:** The first cloud plan is $9 a user, with email sync included.
 
-Here are some cons:
+**Cons**
 
-- Someone has to set it up
-- Twenty's own AI uses paid credits, in packs from $20 a month
-- If you host it on a private network, Claude can't reach it without extra setup
+- **Setup takes technical help:** Someone has to configure it, and maintain it if you host it yourself.
+- **Its own AI costs extra:** Twenty's agents use credits, in packs from $20 a month.
+- **Private networks need more work:** Claude can't reach a server there without extra setup.
 
-Overall, it's a dream if you have someone technical. If you don't, you'll get going a lot faster with Pipedrive. The bigger plans are $19 and $39 a user.
+Twenty is a great option if you have someone technical on the team. The bigger plans are $19 and $39 a user. Without that person, you'll be up and running faster with Pipedrive.
 
 ## MCP CRMs compared
 
-Here are all nine in one table:
+This table shows all nine side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
@@ -459,7 +440,7 @@ folk | folk.app | - | Relationship history | $24/user/month
 Twenty | twenty.com | - | Open source | $9/user/month
 ```
 
-And here's what AI can do in each one:
+The next one shows what AI can do in each:
 
 | CRM | What AI can change | How you connect |
 |---|---|---|
@@ -475,33 +456,35 @@ And here's what AI can do in each one:
 
 ## What about Salesforce, monday CRM, Nutshell, and Streak?
 
-They have MCP too. monday CRM has a hosted server, Nutshell includes one on every plan, and Streak has one on its paid plans. I left them out because their public guides didn't give me enough to compare. For Salesforce, ask your admin, since it's set up inside your own Salesforce.
+They have MCP too. monday CRM has a hosted server, Nutshell includes one on every plan, and Streak has one on its paid plans. They aren't reviewed here because their public guides don't give enough detail for a fair comparison. For Salesforce, ask your admin, since it's set up inside your own Salesforce account.
 
-If you already use one of these, don't switch just for MCP. Connect it, do the test below, and only look around if the answers aren't good.
+If you already use one of these, MCP alone isn't a reason to switch. Connect it and run the test below first. Then look at other CRMs only if the answers don't help.
 
 ## How to choose an MCP CRM
 
-Use the free trials. Pick two CRMs, add ten real accounts to both, and ask the same five things:
+The free trials and free plans make this easy to test. Pick two CRMs, add ten real accounts to both, and ask the same five things:
 
 ```steps
-1. A lookup: "Find [company] and tell me what we know." Is it right?
-2. A list: "Which open deals have had no reply in two weeks?" Count them yourself.
-3. A summary: "What did [company] ask for last month?" See if it can tell you where it got that.
-4. A small change: "Add this note to the deal." Find the note in the CRM and see whose name is on it.
-5. A refusal: Ask for something your login can't see. The AI app shouldn't see it either.
+1. A lookup: Ask "Find [company] and tell me what we know", and check that the answer is right.
+2. A list: Ask "Which open deals have had no reply in two weeks?", then count them yourself.
+3. A summary: Ask "What did [company] ask for last month?" and see whether it can tell you where it got the answer.
+4. A small change: Ask it to add a note to a deal. Then find the note in the CRM and check whose name is on it.
+5. A refusal: Ask for something your login can't see. The AI app shouldn't be able to see it either.
 ```
 
-Number three is the one that really separates them. If a CRM only has fields, you'll get a stage and an amount. If it has your conversations, you'll hear what the customer said.
+The third question tells you the most. If a CRM only stores fields, you'll get a stage and an amount. If it stores your conversations, you'll get what the customer said.
 
-## Which should you pick?
+## Which MCP CRM should you choose?
 
-If you're already on one of these, connect it and see how far you get. You might not need anything new.
+If you already use one of these CRMs, connect it first and see how far it gets you. You may not need anything new.
 
-If you're starting fresh, think about what you care about most. For control, it's Close. For marketing data, HubSpot. For a big team on a small budget, Clarify.
+If you're starting fresh, decide what matters most. Close is the best choice for control, and HubSpot is best for marketing data. Clarify suits a big team on a small budget.
 
-And if you want your CRM to stay full by itself so your AI app always has something good to read, go with [Omniscient](/). You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm).
+If you want records that fill in from your email and meetings, so your AI app has more to read, choose [Omniscient](/). You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm).
 
-If you want to keep reading, check out the [best AI CRMs](/blog/best-ai-crm/) or our post on [what an agentic CRM is](/blog/agentic-crm/).
+A good first step this week is to connect one CRM and ask it about your next meeting. We hope the answer saves you some preparation.
+
+You can read more in the [best AI CRMs](/blog/best-ai-crm/) and in the guide to [what an agentic CRM is](/blog/agentic-crm/).
 
 ```faq
 Q: Which CRMs have an MCP server?
@@ -510,12 +493,12 @@ Q: Is MCP free with a CRM?
 A: Usually. HubSpot, Attio, Pipedrive, Close, folk and Omniscient include it in every plan. Pipedrive has a usage limit, and Streak only has it on paid plans. You may also need a paid plan for your AI app.
 Q: Which MCP CRM works best with Claude?
 A: HubSpot, Attio, Pipedrive, Close, Clarify and Day AI are all in Claude's directory, so those are the fastest to connect. With Omniscient and folk, you paste in an address, which is one extra step.
-Q: Can an AI app delete my CRM records through MCP?
-A: Only if the CRM can do it and you allow it. Close has it on its highest access level. HubSpot and Omniscient don't have a delete tool.
+Q: Can an AI app delete CRM records through MCP?
+A: Only if the CRM offers it and you allow it. Close has it on its highest access level. HubSpot and Omniscient don't have a delete tool.
 Q: Is MCP better than a CRM with built-in AI?
-A: They're good at different things. Built-in AI works in the background on your emails and calls. MCP is for when you want to use that data in Claude or ChatGPT, like when you're writing or planning something.
+A: They're good at different things. Built-in AI works in the background on your emails and calls. MCP helps when you want to use that data in Claude or ChatGPT, for example while you're writing or planning.
 ```
 
 ```cta
-Give Claude and ChatGPT a CRM worth reading. Try Omniscient free for 14 days.
+Give Claude and ChatGPT customer records that stay up to date. Try Omniscient free for 14 days.
 ```

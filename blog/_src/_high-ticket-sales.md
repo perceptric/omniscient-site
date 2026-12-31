@@ -2,116 +2,113 @@
 title: "High-Ticket Sales: How to Sell Something Expensive (2027)"
 slug: high-ticket-sales
 target_keyword: "high ticket sales"
-meta_description: "High-ticket sales explained without the hype: who to sell to, how to make a big price feel safe, how to say the number out loud and what goes in the proposal."
+meta_description: "High-ticket sales explained in plain words: who to sell to, how to lower the buyer's risk, how to say the price clearly and what to put in the proposal."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "How selling changes when the price has an extra zero, with a worked example, a price script and a two-page proposal."
+updated: 2026-12-30
+summary: "How selling changes when the price is much higher, with a worked example, a price script and a two-page proposal."
 ---
 
 # High-Ticket Sales: How to Sell Something Expensive (2027)
 
-Search for "high-ticket sales" and you'll meet a man in a rented car who promises to teach you to close $10,000 deals from the beach. His course costs $2,000, which tells you what the high-ticket item was.
+Selling something for $45,000 takes a different approach from selling something for $500. More people are involved, the decision takes months, and the buyer needs to feel sure it won't go wrong.
 
-There's a real craft behind the phrase, though. Plenty of ordinary people sell expensive things every day: machines, renovations, consulting, software for a whole company. They don't do it with pressure. If anything, they're a bit slow and ask a lot of questions.
+This guide takes you through a high-ticket sale from choosing the right customers to following up after the proposal. You'll get questions for the first conversation, words to use when you say the price, a two-page proposal outline and a fair way to split the payments. The same approach suits machinery, renovations, consulting and company-wide software.
 
-**High-ticket sales means selling something expensive enough that the buyer can't afford to be wrong about it.** There's no official price where it starts. For a café it might be $5,000, and for a hospital $500,000. What changes is the buyer's main feeling. They stop asking "do I want this?" and start asking "what if this goes badly, and it was my idea?"
+**High-ticket sales means selling something expensive enough that a wrong decision would hurt the buyer.** There's no official price where it starts. For a café it might be $5,000, and for a hospital $500,000. At that level, wanting the product isn't enough. Buyers also ask what happens if it goes badly and they were the one who recommended it.
 
-Nearly everything below follows from that second question.
+Most of the steps below help you answer that worry.
 
 ## What changes when the price goes up
 
-Say you run leadership retreats. Three days in the countryside for a company's top twelve people, with two facilitators and good food, for $45,000. You used to run half-day workshops for $500 a seat, so you can feel the difference.
+Say you run leadership retreats. You offer three days for a company's top twelve people, with two facilitators, for $45,000. Until now you've run half-day workshops at $500 a seat. Here's how the two sales compare:
 
 | | $500 workshop | $45,000 retreat |
 |---|---|---|
-| Who decides | One person, over lunch | The CEO, the head of HR, somebody from finance |
+| Who decides | One person, often the same day | The CEO, the head of HR and somebody from finance |
 | How long it takes | A day or two | Two to four months |
 | What they compare you with | Other workshops | Doing nothing, or hiring someone |
-| What they're afraid of | A boring afternoon | Looking foolish in front of the whole board |
+| What they worry about | A wasted afternoon | Recommending something that fails in front of senior colleagues |
 | What wins it | A clear page and a date | Trust that you've done this before |
 | Sales you need for $540,000 | 1,080 seats | 12 retreats |
 
-That last row is why people are drawn to it. Twelve sounds lovely. Then you notice what it means: every single one matters, and if two fall through in the same month, you feel it.
+The last row explains the appeal: 12 retreats bring in as much as 1,080 workshop seats. It also shows the risk, because losing two in the same month has a real effect on your year.
 
-You also need fewer conversations, but better ones. If you win four in ten serious talks, 12 retreats take 30 of them a year. That's about one new one every 12 days. You can afford to prepare properly for each.
+You need fewer conversations, and each one deserves more preparation. If you win four in ten serious talks, 12 retreats take 30 of them a year. That's about one new conversation every 12 days, which leaves you time to research each company properly.
 
-## 1. Choose who it's cheap for
+## 1. Choose customers with an expensive problem
 
-Odd way to put it, I know. But $45,000 is a lot for a company of 20 people, and very little for one whose directors have stopped speaking and are losing big customers over it.
+A $45,000 retreat is a lot of money for a company of 20 people. It's a small amount for a larger company that's losing big customers because its directors don't work together.
 
-So before you look for people with money, look for people with an expensive problem. For the retreat, that might be a company that has merged, doubled in size or got a new CEO. In each case, twelve people who don't pull together cost far more than three days in the countryside.
+So look for the problem first and the budget second. For the retreat, good signs are a merger, a team that has doubled in size or a new CEO. In each case, twelve leaders who don't work well together can cost the company far more than three days away.
 
-Write one sentence and use it as a filter: *"This is a bargain for [who], because otherwise [what it costs them]."* If you can't finish it, the price isn't your problem yet.
+Write one sentence and use it to screen every lead: *"This is good value for [who], because otherwise [what it costs them]."* If the sentence is hard to finish, work on who you're selling to before you change the price.
 
-Then say no to the rest, kindly. With 30 conversations a year, one that was never going to happen costs you a week.
+When a company doesn't fit, tell them early and politely. With only 30 conversations a year, a poor match takes time away from a buyer you could help.
 
-## 2. Slow down at the start
+## 2. Use the first conversation to understand
 
-With a small sale you can explain, answer two questions and send a link. Here, the first conversation should be nearly all theirs. An hour is fine. You want to understand:
+With a small sale, you can explain the offer, answer two questions and send a link. In a high-ticket sale, plan an hour and let the buyer do most of the talking. You want to learn:
 
 - What's happening now, and what it's costing them
-- What they've tried, and why it didn't stick
+- What they've tried, and why it didn't last
 - What would be different a year from now if it worked
-- Who else has a view, and what they'll be nervous about
+- Who else has a say, and what each of them will worry about
 
-Take the head of HR, Yusuf. Halfway through, he says that the two sales directors haven't spoken properly since the merger, and each region quotes its own prices to the same customers. You ask what that did last year. He thinks for a bit and says they probably lost one large account over it, worth about $300,000.
+In our example, the head of HR tells you that the two sales directors have barely spoken since a merger, and each region quotes its own prices to the same customers. You ask what effect that had last year. He says they probably lost one large account over it, worth about $300,000.
 
-You haven't mentioned your price yet, and already it's in a different light.
+That answer gives your price a useful comparison before you've mentioned it. It also came from the buyer, so he can repeat it to his CEO with confidence.
 
-Don't rush to fix it. The most expensive-sounding thing you can say in that moment is "tell me more about that".
+When you hear a problem like this, hold back from presenting your solution right away. "Can you tell me more about that?" often brings out the details you'll need for the proposal.
 
-## 3. Take the risk out, piece by piece
+## 3. Lower the buyer's risk
 
-Yusuf likes you. What keeps him awake is standing in front of his CEO in October after a $45,000 flop. So your job, from here on, is to make it safe to say yes.
+The head of HR may already want to work with you. He still has to recommend spending $45,000, and his name will be attached to the result. Your job now is to answer each worry with something he can check:
 
 ```graphic
 kind: rows
-# What he worries about, and what helps
-"Have they done this before?" | [+ Someone like him] | A 15-minute call with a customer who had a merger too, without you on the line
-"What if it's just talk?" | [+ Show the end] | A plan another team left with, shared with their permission
-"What if they don't get on with our people?" | [+ A small first step] | One paid day with the two directors before the retreat
+# What the buyer worries about, and what helps
+"Have they done this before?" | [+ A similar customer] | A 15-minute call with a customer who had a merger too, without you on the line
+"Will anything change afterward?" | [+ A real result] | A plan another team left with, shared with their permission
+"Will they work well with our people?" | [+ A small first step] | One paid day with the two directors before the retreat
 "What if we have to move it?" | [+ Clear terms] | What happens if they cancel or change the date, in plain words
-"What will finance say?" | [+ A sum] | One paragraph he can paste into an email
+"What will finance say?" | [+ A short calculation] | One paragraph he can paste into an email
 ```
 
-The small first step deserves a closer look. A paid day at $3,500 lets both sides find out how it is to work together. It shouldn't be free. Free days get canceled, and they tell people that your time isn't worth much. If they go on to book the retreat, you can take it off the price if you like.
+The small first step is especially useful. A paid day at $3,500 lets both sides see how they work together before the larger commitment. Charging for it matters, because people are more likely to protect the date and prepare for something they've paid for. If they go on to book the retreat, you can take the amount off the price.
 
-And be careful with proof. Use stories you have permission to tell. If you've done four retreats, say four. People who are about to spend a lot of money check, and "four, and here's what we changed after the second" is more convincing than "hundreds of leaders".
+Be exact with your proof, and only share stories you have permission to tell. If you've run four retreats, say four. Buyers at this price may well check, and "we've run four, and here's what we changed after the second" gives them something they can believe.
 
-## 4. Say the price out loud
+## 4. Say the price clearly
 
-Many of us are fine until this point and then start to mumble. We say "it's, um, so normally it would be around 45, but we can obviously look at that". You've just given a discount to nobody.
+It's common to feel nervous here and to soften the price before anyone has questioned it. "It's normally around 45, but we can look at that" offers a discount the buyer didn't ask for.
 
-Say it on a call, not first in a PDF. One sentence, and then stop:
+Say the price on a call before you send it in writing, so you can hear the reaction and answer questions. Use one sentence that covers what's included, then give the buyer time to respond:
 
 > "For the twelve of you, three days with two of us, including the day with your directors and the follow-up in January, it's $45,000."
 
-Then breathe. He'll say something, and it's usually one of these:
+Here are four common responses and how to answer them:
 
-**"That's more than we thought."** "What had you thought?" Then listen. If they had $15,000 in mind, you should both know now. You can offer a different, smaller thing, but not the same thing for a third of the price.
+- **"That's more than we thought."** Ask, "What had you thought?" If they had $15,000 in mind, it helps you both to know now. You can offer something smaller, but keep the full retreat at its full price.
+- **"Can you do it for 35?"** Try "For 35 we could do two days, or do it with one facilitator. Which part matters least to you?" When the price goes down, the work should go down with it. That keeps your original price believable.
+- **"Finance has to approve it."** Ask, "Of course. What will they want to know?" Then help write the answer.
+- **Silence.** Wait a few seconds. The buyer may be thinking it through, and filling the gap often leads to an early discount.
 
-**"Can you do it for 35?"** "Not like this. For 35 we could do two days, or do it with one facilitator. Which part matters least to you?" The price moves when the work moves.
+If saying your price feels uncomfortable, practice it aloud ten times with a colleague. It gets easier with repetition, and a steady delivery helps the buyer trust the number.
 
-**"I need to run it past finance."** "Of course. What will they ask?" And then write the answer for him.
+## 5. Write a proposal other people can read without you
 
-**Silence.** Let it be. He's doing a sum in his head, and you'd be interrupting.
-
-If your price makes *you* uncomfortable, practice saying it to a friend ten times. It sounds silly, and it works a good deal better than any closing technique.
-
-## 5. Write a proposal that travels
-
-Yusuf's CEO will read it on a train without you there. So make it two pages, in his words, and leave the company history out.
+The CEO and finance will probably read your proposal when you aren't in the room. Keep it to two pages, use the buyer's own words, and leave out the company history.
 
 ```
 PROPOSAL, 2 PAGES
 
-1  What's going on
+1  The situation
    In their words. "Two regions, two price lists,
    one lost account worth about $300,000."
 
 2  What will be different by January
-   Three things you could check, not feelings.
+   Three results you could check.
 
 3  What we'll do
    The day with the directors, the three days,
@@ -130,48 +127,50 @@ PROPOSAL, 2 PAGES
    next morning.
 ```
 
-Number five is the unusual one. Hardly anyone puts it in, and it does more for trust than your logo wall.
+Section 5 is easy to leave out. It's worth including because the CEO is likely to have the same questions, and a written answer shows you've planned for problems.
 
-One price is better than three packages in most cases. If you do want to give a choice, offer two and say which you'd take.
+One price is easier to approve than three packages in most cases. If you want to give a choice, offer two options and say which one you recommend and why.
 
-### Split the payments so they feel fair
+### Split the payments to match the work
 
-Big sums are easier in pieces that match the work.
+A large sum is easier to approve when each payment is tied to something you've delivered or reserved. For the retreat, it could look like this:
 
-![Three payments for a $45,000 retreat: $15,000 to hold the date, $20,000 two weeks before, and $10,000 after the January follow-up](payments.svg "The last payment waits until the work is done")
+![Three payments for a $45,000 retreat: $15,000 to hold the date, $20,000 two weeks before, and $10,000 after the January follow-up](payments.svg "The last payment is due once the work is finished")
 
-Holding back the last part until you've delivered says "we'll still be here", and it costs you nothing if you are.
+Leaving the last part until after the follow-up shows the buyer that you'll see the work through. Check that the earlier payments cover your costs, so a late final payment doesn't cause you a problem.
 
-## 6. Follow up like a professional
+## 6. Follow up with something useful
 
-Two to four months is a long time for a busy person to remember you. So never leave a conversation without the next date. And between dates, only write when you've got something useful: the answer to a question, a contact for him to call, a note that the venue is filling up *if it really is*.
+Two to four months is a long time for a busy buyer to keep you in mind, so agree on the next date before each conversation ends. Between those dates, write when you have something helpful: the answer to a question, a customer they can call, or news that the venue is filling up, if that's true.
 
-Pretend scarcity is the fastest way to lose a big sale. A person spending $45,000 will ring the venue.
+Only mention a deadline or limited places when they're real. A buyer who's about to spend $45,000 may well call the venue, and one false claim can end the sale.
 
-After three unanswered messages, ask straight: "Has this moved down the list? If so, I'll let go of the October dates and we can talk in spring." It's true, it's polite, and it gets an answer more often than "just checking in".
+After three unanswered messages, ask directly: "Has this moved down the list? If so, we'll release the October dates and we can talk in spring." It's polite, it's easy to answer, and it lets you plan your own calendar.
 
-## What to stay away from
+## What to avoid
 
-- **Pressure calls.** "This price is only for today" tells a careful person to be careful.
-- **Selling to people who can't afford it.** Getting someone to put a coaching course on three credit cards is a high-ticket sale too. It's also a rotten thing to do. If the money would hurt them, say no for them.
-- **Overpromising.** You'll be judged on it in January, in front of the CEO, by twelve people.
-- **Taking on too many.** If you can run 12 a year, don't sell 15.
+- **Pressure on the call.** "This price is only for today" makes a careful buyer more careful, because it suggests the offer won't hold up to a second look.
+- **Selling to people who can't afford it.** If someone would need to go into debt for a coaching course, for example, recommend something smaller or advise them to wait. It's the fair thing to do, and it protects your reputation.
+- **Promising too much.** The buyer will compare the result with your proposal, so write down only what you can deliver.
+- **Taking on too many projects.** If you can run 12 retreats a year well, don't sell 15. The work you deliver is what earns your next referral.
 
 ## Do you need special software?
 
-Not for closing, no. With 30 conversations a year, you need a good memory more than anything. Yusuf mentioned the two directors in March, and in June you'd better not ask him what the problem was again.
+A document for each company is enough at first. The main challenge is remembering details over several months. If the head of HR explained the problem in March, you'll want his exact words in front of you when you call in June.
 
-A document for each company does the job for a while. When there are ten going at once, or a colleague joins you, a CRM earns its place. [Omniscient](/product/omniscience/) is the one we make, and its memory is the reason I'd bring it up here: emails, meetings and calls end up on the company's record, and before you ring Yusuf in June you can ask "what did he say about the directors?" and get his own words with the date. Before a meeting you get a page on who's coming and what's still open.
+A CRM starts to help when you have around ten sales open at once, or when a colleague joins you and needs the same history.
 
-![A short brief on a customer in Omniscient, with the next step, the timeline and an open question, each with the customer's own sentence below it](/assets/blog/product/facts-with-quotes.webp "What they said, in their words, ready before the next call")
+**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. Emails and meetings are saved on the company's record. On the Pro plan, it also adds call notes and prepares a page before each meeting on who's coming, what was said last time and what's still open. You can ask a question there too, such as "What did he say about the directors?", and get his words back with the date. Pro costs $139 a seat a month, billed yearly.
 
-It won't write your proposal or send a contract, so you'll need a document and an e-signature tool for that part.
+![A short brief on a customer in Omniscient, with the next step, the timeline and an open question, each with the customer's own sentence below it](/assets/blog/product/facts-with-quotes.webp "A customer brief in Omniscient, with the customer's own words under each point")
+
+It suits teams with several long sales running side by side. It doesn't write proposals or send contracts, so you'll need a document and an e-signature tool for those. If you have only a few open conversations, a document per company will serve you well for now.
 
 ## Conclusion
 
-Selling something expensive is mostly about making a careful person feel safe, and deserving it. Find people for whom it's a bargain. Ask more than you tell. Show them how it could go wrong and what you'd do.
+High-ticket sales go better when you focus on the buyer's risk. Choose companies with a problem that costs more than your price, spend the first conversation listening, and answer each worry with proof they can check.
 
-And tonight, say your price out loud ten times. By the seventh, it's just a number.
+A good place to start is the sentence from step 1. Write down who your offer is good value for and what the problem costs them, then use it to review the sales you have open today. We hope it makes your next big conversation easier.
 
 ```faq
 Q: What is high-ticket sales?
@@ -179,13 +178,13 @@ A: It's selling products or services that cost enough for the buyer to think har
 Q: What are examples of high-ticket sales?
 A: Machinery, building work, company-wide software, consulting projects, executive training and commercial property are common ones. In each, a few sales a year can carry the business.
 Q: How do you close a high-ticket sale?
-A: Find out what the problem costs them, answer each worry with proof or a small first step, say the price in one clear sentence, and agree on the date for the next conversation each time. Pressure tends to scare off exactly the people you want.
+A: Find out what the problem costs the buyer, answer each worry with proof or a small first step, say the price in one clear sentence, and agree on the date of the next conversation each time. Avoid pressure, because it tends to put careful buyers off.
 Q: Should you put a high-ticket price on your website?
-A: A starting price or a range helps in many cases. It saves you calls with people who could never pay it, and it tells the others that you're not hiding anything.
+A: A starting price or a range helps in many cases. It saves you calls with people who could never pay it, and it shows the others that you're open about cost.
 Q: How long does a high-ticket sale take?
-A: Often weeks or months, because several people have a say and nobody wants to be blamed. You can shorten it by finding out early who's involved and what each of them needs to see.
+A: Often weeks or months, because several people have a say. You can shorten it by finding out early who's involved and what each of them needs to see.
 ```
 
 ```cta
-Remember what every buyer told you, even four months later.
+Keep every buyer's exact words on record, even through a four-month sale.
 ```

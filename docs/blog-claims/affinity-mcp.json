@@ -1,7 +1,7 @@
 {
-  "evidence_scope": "affinity.co pricing page, MCP announcement and integrations page, Affinity's listing in Claude's marketplace, Claude help center on connectors; folk and Attio facts from their logs; tryomniscient.com. support.affinity.co and developer.affinity.co are blocked on our network, so no Affinity-side clicks are given.",
-  "checked": "2026-12-27",
-  "prices": false,
+  "evidence_scope": "affinity.co pricing page, MCP announcement and integrations page, Affinity's listing in Claude's marketplace, Claude help center on connectors; folk and Attio facts from their logs; tryomniscient.com. support.affinity.co and developer.affinity.co are blocked on our network, so no Affinity-side clicks are given. Affinity, folk and Attio pricing pages and Affinity's Claude listing were read again on December 30, 2026.",
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "plans",
@@ -46,8 +46,38 @@
       "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/"
     },
     {
+      "id": "affinity-prices",
+      "claim": "Affinity, billed annually: Essential $2,000 per user a year, Scale $2,300, Advanced $2,700, Enterprise custom; 100,000 API calls a month on Scale and Advanced, unlimited on Enterprise, not stated for Essential; every plan has a contract minimum",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "affinity-upgrade",
+      "claim": "Seven people moving from Essential to Scale pay $2,100 more a year",
+      "status": "math",
+      "evidence": "7 x ($2,300 - $2,000) = $2,100"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "folk Standard $24 and Premium $48 per user a month billed yearly; email, calendar and WhatsApp sync and the folkX extension on every plan; deals and custom objects from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (prices read December 30, 2026) and docs/blog-features.md"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Attio Free for up to 3 users; Plus $40 a month for the workspace and first user; Pro $100 a month for the workspace and first user, then $79 per extra user, billed yearly; custom objects from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (prices read December 30, 2026) and docs/blog-features.md"
+    },
+    {
+      "id": "omniscient-prices",
+      "claim": "Omniscient Email $39 and Pro $139 a seat a month, billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
       "id": "example",
-      "claim": "A seven-person fund with 40 names, three partners, nine that moved, two years, four months",
+      "claim": "A seven-person fund with forty names and nine that changed; forty emails with a lawyer; a year; four months",
       "status": "example",
       "evidence": "Sample fund"
     },

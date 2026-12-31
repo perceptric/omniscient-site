@@ -47,9 +47,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails and calls collect on the record",
+      "claim": "Emails and call notes are added to the record; call notes come with Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/ ; .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "example",

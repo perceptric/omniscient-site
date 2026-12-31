@@ -34,7 +34,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -46,7 +46,7 @@
     },
     {
       "id": "zoho",
-      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; paid prices are in zoho-paid-plans",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/free-crm.html"
     },
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "The agency with 90 companies, 15 mandates, 400 CVs, 60 directors, the best 20 and the first 100 days are illustrations",
+      "claim": "The agency with 90 companies, 15 searches, 400 CVs, 60 calls a day and the best 20 are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -130,7 +130,7 @@
     },
     {
       "id": "example-2",
-      "claim": "Four hires, two years, coffee this year and a placement in three, and 2019 are illustrations",
+      "claim": "Four hires, two years, a meeting this year and a placement in three are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -181,6 +181,30 @@
       "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "math-monday",
+      "claim": "Three people on monday CRM Standard: 3 x 17 = $51 a month",
+      "status": "math",
+      "evidence": "docs/blog-prices.md, https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
     }
   ]
 }

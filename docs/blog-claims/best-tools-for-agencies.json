@@ -1,16 +1,16 @@
 {
-  "evidence_scope": "Product and pricing pages of Omniscient, Apollo, Calendly, Copper, HighLevel, monday, Slack, Notion, Granola, Grain, Claude, ChatGPT and Zapier, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of Omniscient, Apollo, Calendly, Copper, HighLevel, monday, Slack, Notion, Granola, Grain, Claude, ChatGPT and Zapier, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly with 750 verified contacts; Multichannel $79 with 1,000 and one LinkedIn account; Pro $139 with 1,500 and call notes; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "apollo-plans",
-      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI features and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
     },
@@ -58,9 +58,9 @@
     },
     {
       "id": "grain-plans",
-      "claim": "Free $0; paid seats $19 a month; notes with or without a bot; 14-day trial",
+      "claim": "Free for 20 meetings; paid seats from $19 a month billed yearly; 14-day trial; custom prompts and note templates on Pro; free Lite seats and at least two Full seats on Business; HubSpot and Salesforce on Business; clips; with or without a bot",
       "status": "supported",
-      "evidence": "https://grain.com/pricing"
+      "evidence": "https://grain.com/pricing (read December 30, 2026), https://grain.com/integrations/hubspot and https://grain.com/integrations/salesforce"
     },
     {
       "id": "claude-plans",
@@ -82,37 +82,31 @@
     },
     {
       "id": "cal2",
-      "claim": "Questions on the booking form, reminders; Teams $16",
+      "claim": "Free: one event type, one calendar; Standard: unlimited event types, up to six calendars, reminders; Teams $16: round-robin; questions on the booking form; Notetaker add-on",
       "status": "supported",
-      "evidence": "https://calendly.com/pricing"
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
     },
     {
       "id": "cop4",
-      "claim": "Closed deals become projects",
+      "claim": "Closed deals become projects; logs emails and meetings; works in Gmail and Google Calendar; Won, Lost and deal totals from Professional; 2,500 contacts on Basic",
       "status": "supported",
-      "evidence": "https://www.copper.com/"
+      "evidence": "https://www.copper.com/ (read December 30, 2026), https://www.copper.com/pricing and docs/blog-tool-facts.md"
     },
     {
       "id": "hil2",
-      "claim": "Your own branding for clients on higher plans, not priced per person",
+      "claim": "Starter has three sub-accounts, the $297 plan unlimited; own branding on higher plans; phone and email usage billed on top; missed call text-back; calendars, forms, websites; 14-day trial",
       "status": "supported",
-      "evidence": "https://www.gohighlevel.com/pricing"
-    },
-    {
-      "id": "ownseat",
-      "claim": "Free seats on Pro for people who don't sell",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://www.gohighlevel.com/pricing (read December 27, 2026; blocks automated readers) and https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide (read December 30, 2026)"
     },
     {
       "id": "sum",
-      "claim": "2 x $39 = $78; 8 x $7.25 = $58; 8 x $10 = $80; 3 x $20 = $60; $78 + $58 + $80 + $0 + $60 = $276; $276 / 8 = $34.50",
+      "claim": "2 x $39 = $78; 2 x $79 = $158; 2 x $49 = $98; 3 x $59 = $177; 10 x $12 = $120; 10 x $17 = $170; 2 x $14 = $28; 8 x $7.25 = $58; 8 x $10 = $80; 3 x $20 = $60; $78 + $58 + $80 + $0 + $60 = $276; $276 / 8 = $34.50, about $35",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "13 tools, eight people, five clients, 11 p.m. voice messages, Lena, Synkly at $29, 20 or 2,000 names, forty ideas (40), 35 bad ones, 5 p.m., six o'clock",
+      "claim": "13 tools, eight people, 20 chosen names, 40 campaign angles, 40 minutes of client setup",
       "status": "example",
       "evidence": "the example agency"
     },
@@ -127,6 +121,48 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "slack2",
+      "claim": "Free: 90 days of history, up to 10 apps, one-on-one huddles; Pro: unlimited history and apps, group huddles, shared channels, AI summaries; AI search on Business+; 2,600+ apps",
+      "status": "supported",
+      "evidence": "https://slack.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "notion2",
+      "claim": "$10 and $20 a seat are for yearly billing; page history 7, 30 and 90 days; guest access; basic forms on Free; Notion Agent and Notetaker on Business",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "granola2",
+      "claim": "30 days of history on Basic, unlimited from Business; templates, chat and shared folders on every plan; Notion, HubSpot, Zapier and follow-up emails on Business; iPhone and Android apps",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "claude2",
+      "claim": "Web search, files and connectors on every plan; projects; Research on paid plans; usage limits",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zapier2",
+      "claim": "Two-step Zaps and MCP on Free; multi-step and webhooks from Professional; 25 users on Team",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "claude-projects",
+      "claim": "Projects are on Free too, up to 5",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-recording",
+      "claim": "Call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
     }
   ]
 }

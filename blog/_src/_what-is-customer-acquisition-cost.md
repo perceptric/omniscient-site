@@ -11,49 +11,45 @@ summary: "What CAC means, what to count, how to compare your channels, and how l
 
 # What Is Customer Acquisition Cost (CAC)? Formula and Examples
 
-A friend of yours gets a free puppy. Free! She tells everyone.
+If you spend $500 on ads and five people buy, it looks as if each customer cost you $100. That leaves out the time spent writing the ads, the sales calls and the tools you used along the way. Once you include them, the real cost can be several times higher.
 
-Then come the vet, the bed, the crate, the second bed (the first one was delicious), and a new pair of shoes for her husband. By spring, that free puppy has cost her about the same as a used car. She'd do it all again, of course. But "free" wasn't quite the word.
-
-New customers are a bit like that. You spend $500 on ads, five people buy, and it looks like you paid $100 for each. Then you remember the two evenings you spent writing the ads, the three days of calls, the brochure, and the lunch with the one who nearly said no.
-
-Customer acquisition cost is the number with all of that included. Below, I'll go over how to work it out, what to count, and how to tell if yours is too high. We'll use one small company the whole way through, so you can swap in your own numbers as you go.
+Customer acquisition cost is the figure that counts all of it. This guide will help you calculate yours, judge whether it's too high for your business and find the channels that bring in customers for less. One small company serves as the example throughout, so you can replace its numbers with your own.
 
 ## What is customer acquisition cost?
 
 **Customer acquisition cost (CAC) is what you spend on sales and marketing to win one new customer.** You add up everything you spent and divide it by the number of new customers you got.
 
-It matters because it tells you if growing is making you money. If a customer costs you $900 to win and brings in $3,000, that's great. If they bring in $700, each new customer makes you a little poorer, and you might not notice until you look at your bank account.
+It tells you whether growth is making you money. If a customer costs $900 to win and brings in $3,000, you have room for the cost of the work and a profit. If they bring in $700, you lose money on each new customer, and growing faster makes the loss bigger.
 
 ## How do you calculate CAC?
 
 **CAC = sales and marketing costs ÷ new customers**
 
-Use the same period for both. A quarter works well for most small companies.
+Use the same period for both. A quarter works well for a small company, because it smooths out unusual weeks.
 
-Let's say you clean and repair kitchen hoods for restaurants. (Somebody has to, and it's a great business, because they get greasy again.) Here's what you spent last quarter:
+Say you clean and repair kitchen hoods for restaurants. Here's what you spent last quarter:
 
 | Cost | Amount |
 |---|---|
 | Google and trade magazine ads | $6,000 |
 | One salesperson, with salary and commission | $21,000 |
 | Part-time marketing help | $4,500 |
-| CRM, email, and phone tools | $900 |
+| CRM, email and phone tools | $900 |
 | Trade show stand and travel | $3,600 |
 | **Total** | **$36,000** |
 
-You won 24 new customers. So that's $36,000 ÷ 24 = **$1,500 per customer**.
+You won 24 new customers, so that's $36,000 ÷ 24 = **$1,500 per customer**.
 
-If you'd only counted the ads, you'd have gotten $6,000 ÷ 24 = $250. That's a big difference! It's also the number people tend to share, usually without mentioning the rest. So if someone tells you their CAC is tiny, it's fair to ask what's in it.
+If you'd counted only the ads, you'd get $6,000 ÷ 24 = $250, which is a sixth of the real figure. When another company shares a very low CAC, ask which costs it includes before you compare it with yours.
 
 ## What should you include in CAC?
 
-Here's an easy way to decide. Ask yourself, "Would we still pay for this if we stopped looking for new customers?" If the answer is no, count it.
+One question settles most cases: "Would we still pay for this if we stopped looking for new customers?" If the answer is no, count it.
 
 ```graphic
 kind: cols
 # What goes into your CAC?
-> One easy test: would you still pay for it if you stopped looking for new customers?
+> The test: would you still pay for it if you stopped looking for new customers?
 col: Count it | [+ In]
 + Ads and events
 + Pay for the people who sell or do marketing
@@ -67,23 +63,23 @@ col: Leave it out | [= Not in]
 - Repeat orders from old customers
 ```
 
-Two of these trip people up.
+Two items are easy to get wrong.
 
-**Your own time.** If you're the founder and you spend half your week selling, add half a salary for yourself, even if you're not paying yourself yet. Otherwise your CAC will look wonderful until the day you hire a salesperson, and then it'll look terrible overnight.
+**Your own time.** If you're the founder and spend half your week selling, add half a salary for yourself, even if you aren't paying yourself yet. Otherwise your CAC will jump on the day you hire a salesperson, and your plans will have been based on a number that was too low.
 
-**Old customers.** If a restaurant you've had for years books another cleaning, that's lovely, but don't count them as new. You already paid to win them once.
+**Existing customers.** If a restaurant you've served for years books another cleaning, don't count it as a new customer. You already paid to win it once.
 
-There's a timing thing, too. If it takes you two months to win a customer, then the people who signed in March came from what you spent in January. Over a quarter that mostly evens out. If you look month by month, one big trade show can make a perfectly good month look awful.
+Timing also affects the result. If it takes you two months to win a customer, the people who signed in March came from what you spent in January. Over a quarter, this mostly evens out. Month by month, the cost of a single trade show can distort the picture.
 
 ## What is a good CAC?
 
-I wish I could give you one number. But $1,500 is cheap for a customer who stays for years, and it's far too much for somebody who orders once and disappears.
+There's no single good number, because it depends on how much a customer pays you and for how long. A CAC of $1,500 is low for a customer who stays for years and too high for someone who orders once.
 
-So you compare it with two things.
+Two comparisons will tell you whether yours is healthy.
 
 ### How long does it take them to pay you back?
 
-This is called the payback period, and here's how it works:
+This is called the payback period:
 
 **Payback = CAC ÷ gross profit per customer per month**
 
@@ -91,23 +87,25 @@ Gross profit is what's left after you've paid for doing the work itself. Say a r
 
 $1,500 ÷ $150 = **10 months**.
 
-You can think of it as a loan you're giving each new customer. For ten months, they're paying it back. From month eleven, you're making money.
+For the first ten months, the customer is repaying what you spent to win them. After that, their gross profit is yours to keep.
 
-Is ten months okay? If you've got savings, sure. If you need this month's payments to cover next month's wages, it's going to feel very long. And the faster you grow, the more of those loans you've got out at once.
+Whether ten months is acceptable depends on your cash. With savings, it can be comfortable. If this month's payments have to cover next month's wages, it can become a strain, and faster growth adds to it because you pay for more new customers at the same time.
 
 ### How much are they worth in the end?
 
-This one is called lifetime value, or LTV. It's the profit you make from a customer from their first day to their last.
+This is called lifetime value, or LTV. It's the profit you make from a customer from their first day to their last.
 
-Let's say your restaurants stay for four years on average. That's 48 months × $150 = $7,200.
+Say your restaurants stay for four years on average. That's 48 months × $150 = $7,200.
 
-Then you compare the two: $7,200 ÷ $1,500 = 4.8. So for every dollar you spend on winning a customer, you get back almost five.
+Then compare the two: $7,200 ÷ $1,500 = 4.8. For every dollar you spend on winning a customer, you get back almost five.
 
-You'll often hear that 3 or more is healthy. It's a rule of thumb, so don't lose sleep over a 2.8. But if it's below 1, you're paying people to be your customers, and there are nicer ways to make friends.
+A ratio of [at least 3](https://www.zendesk.com/blog/customer-acquisition-cost/) is often described as healthy. Treat that as a rule of thumb, so there's no need for concern at 2.8. Below 1, customers cost more to win than they ever bring in, and that needs attention soon.
 
 ## What does CAC look like for each channel?
 
-An average can hide a lot. So let's split that $36,000 by where the customers came from. A channel is just a way people find you, like ads or a trade show.
+A channel is a way people find you, such as ads or a trade show. Splitting your CAC by channel shows where your money works best, which an overall average can't do.
+
+Here's the same $36,000, with salaries divided by where the hours went:
 
 ```graphic
 kind: table
@@ -119,58 +117,54 @@ Cold calls | $10,000 | 8 | [+ $1,250]
 Referrals | $2,000 | 5 | [+ $400]
 ```
 
-(The salaries are in there too. I split them by where the hours went.)
+One customer from an ad costs about the same as six from referrals. If nobody at the company asks for referrals regularly, that's a clear place to start.
 
-Look at the bottom row. One customer from an ad costs about the same as six from referrals. And I'd bet nobody at the company has "ask for referrals" in their calendar.
+Before you cut the ads, check which customers each channel brings. If the ads attract restaurant chains with twelve kitchens, $2,500 may be a good price. If they mostly bring in single small cafés, that money could do more elsewhere.
 
-Before you cancel the ads, though, check who's coming from each channel. If the ads bring in restaurant chains with twelve kitchens, then $2,500 is a bargain. If they bring in one small café at a time, you might want to spend that money somewhere else.
-
-You'll need to know where each customer came from to do this. If you don't have that yet, start asking today. "How did you hear about us?" takes five seconds, and people are usually happy to tell you.
+You'll need to know where each customer came from. If you haven't recorded it so far, begin now by asking every new contact, "How did you hear about us?" It takes a few seconds, and after one quarter you'll have enough answers for a table like this one.
 
 ## How can you lower your CAC?
 
-Here are five things I'd try, starting with the cheapest:
+These five steps start with the ones that cost the least:
 
-1. **Ask for referrals.** Do it early, while they're still excited. For our hood company, that's right after the second good cleaning. You could say, "Do you know another kitchen that could use this?"
-2. **Reply faster.** Someone who fills in your form has already cost you money. If they wait three days for an answer, you've paid to send a customer to someone else.
-3. **Go back to old leads.** Somebody who said "not this year" last January might be ready now. You've already met them, so all it costs is a call.
-4. **Contact fewer people, and pick them better.** Look at who said yes the fastest last year, and find more like them. Every hour you spend with someone who was never going to buy is part of your CAC.
-5. **Give your salespeople their time back.** In our example, the salesperson is the biggest cost. If a third of their week goes into typing notes and updating lists, that's $7,000 a quarter for typing.
+1. **Ask for referrals.** Do it early, while the good result is fresh. For the hood company, that's after the second successful cleaning. You could say, "Do you know another kitchen that could use this?"
+2. **Reply faster.** Someone who fills in your form has already cost you money. If they wait three days for an answer, they may choose another company, and that money is lost.
+3. **Go back to old leads.** Someone who said "not this year" last January might be ready now. You've already paid to meet them, so a new conversation only costs you a call.
+4. **Contact fewer people, and choose them more carefully.** Look at who said yes the fastest last year, and find more companies like them. Hours spent on poor fits are part of your CAC too.
+5. **Reduce your salespeople's admin work.** In this example, the salesperson is the largest cost. If a third of their week goes into typing notes and updating lists, that's $7,000 a quarter.
 
-That last one is something a good CRM can help with. We make one called Omniscient, and it [fills in a lot of the CRM for you](/blog/crm-with-automatic-data-entry/). Your emails and meetings land on the right customer, and on the Pro plan, you get the notes from your calls too:
+Software can help with the last step. Omniscient, an agentic CRM for B2B teams, [fills in much of the CRM for you](/blog/crm-with-automatic-data-entry/). Emails and meetings land on the right customer on every plan, and call notes are added on the Pro plan:
 
-![Call notes in Omniscient with the summary and action items filled in](/assets/blog/product/call-notes.webp "The notes from a call, ready to read")
+![Call notes in Omniscient with the summary and action items filled in](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary and action items")
 
-It also keeps your first conversation with each customer. So when you're trying to remember at the end of the quarter if they came from the trade show or from a friend, you can go back and look.
+It also keeps your first conversation with each customer, which helps if you need to check later where someone came from. Remember to count the subscription in your CAC, as you would with any sales tool. If your salesperson only spends an hour a week on admin, the saving may not cover the price.
 
 ## When is it okay to have a high CAC?
 
-Sometimes a high number is nothing to worry about.
+A high number can be reasonable in these situations.
 
-**You've just started.** Your first few customers will cost a silly amount, because you're still working out what to say and who to say it to. Check that the number is coming down over time.
+**You've just started.** Early customers can cost more, because you're still learning what to say and who to approach. Check that the number comes down over time.
 
-**You're trying something new.** Your first trade show will probably be expensive for what you get. Decide on a budget and an end date before you start, and judge it when you get there.
+**You're trying something new.** A first trade show may be expensive for what it brings in. Set a budget and an end date before you begin, and judge the result then.
 
-**Your customers grow.** Say a restaurant starts with one kitchen and has nine by the second year. That first $1,500 is going to look pretty smart.
+**Your customers grow.** Say a restaurant starts with one kitchen and has nine by the second year. The $1,500 you spent at the beginning will have been well worth it.
 
-I'd pay attention if your CAC goes up every quarter and nothing else has changed. It could mean that you've already won the people who were easy to win. Then it's a good time to try a new channel or a new kind of customer.
+Look more closely if your CAC rises every quarter and nothing else has changed. You may have already reached the buyers who were easiest to win, which makes it a good time to test a new channel or a new type of customer.
 
 ## What are some common CAC mistakes?
 
-They're all easy to make, and just as easy to fix:
+Each of these has a simple fix:
 
-- **Only counting ads.** Add the salaries, or you'll be planning with a number that's far too low.
-- **Dividing by leads.** A lead is someone who's interested. CAC is only about people who paid.
-- **Comparing yourself with a stranger.** A software company and a hood cleaner will have very different numbers. Compare yourself with your own last quarter.
-- **Checking it every week.** One slow week will scare you for no reason. Once a quarter is plenty.
+- **Only counting ads:** Add salaries, or you'll plan with a number that's far too low.
+- **Dividing by leads:** A lead is someone who's interested. CAC counts only people who paid.
+- **Comparing yourself with a different kind of company:** A software company and a cleaning company have very different costs. Your own last quarter is a better comparison.
+- **Checking it every week:** One slow week can look like a problem when it isn't. Once a quarter is enough.
 
 ## Final thoughts
 
-Your CAC is one simple division. The hard part is being honest about what goes on top.
+CAC is a single division, and its accuracy depends on counting every cost. With an honest figure, you can decide how fast to grow and where to spend.
 
-So try it for last quarter. Add up everything, with the salaries, and divide by your new customers. Then split it by channel, even if you have to guess a bit the first time.
-
-My guess is that your cheapest channel will be something you hardly ever do on purpose. Do a little more of that this month. And if someone offers you a free puppy, you'll know what to ask.
+Try it for last quarter. Add up everything, salaries included, and divide by your new customers. Then split it by channel, using estimates where you need to. If one channel turns out to be much cheaper than the rest, give it a little more time this month and see how it responds. That's often the simplest improvement you can make.
 
 ```faq
 Q: What is customer acquisition cost in simple words?
@@ -178,7 +172,7 @@ A: It's what it costs you to win one new customer. You add up what you spent on 
 Q: How do you calculate CAC?
 A: Add up your ads, salaries, tools, events and other sales and marketing costs, then divide by new customers. If you spent $36,000 and won 24 customers, your CAC is $1,500.
 Q: What is a good customer acquisition cost?
-A: One that your customers pay back long before they leave. Many companies aim for a lifetime value of at least three times their CAC. For a small business, how fast you get the money back matters just as much.
+A: One that your customers pay back long before they leave. A common rule of thumb is a lifetime value of at least three times your CAC. For a small business, how fast you get the money back matters just as much.
 Q: Should salaries be included in CAC?
 A: Yes, for everyone who sells or does marketing. If you're the founder and you do the selling, include a fair amount for your own time too.
 Q: What is the difference between CAC and cost per lead?

@@ -1,8 +1,96 @@
-{"evidence_scope":"HubSpot, Salesforce, Streak and Zoho pages, tryomniscient.com/pricing, /product/email-sync and /product/whatsapp, and a sample freight forwarder","checked":"2026-12-27","claims":[
-{"id":"omniscient","claim":"From $39 per seat a month billed annually; emails, meetings and WhatsApp chats saved on the customer; email privacy per person; free teammate seats from Pro; not a help desk","status":"supported","evidence":"https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"},
-{"id":"hubspot","claim":"Mentions in notes and comments notify a colleague, on all products and plans; free plan","status":"supported","evidence":"https://knowledge.hubspot.com/records/mention-a-user-on-a-record and https://www.hubspot.com/pricing/sales"},
-{"id":"salesforce","claim":"Salesforce from $25 per user a month; Slack and Salesforce work together, records updated through conversation","status":"supported","evidence":"https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/slack/"},
-{"id":"streak","claim":"CRM inside Gmail with pipelines and team-wide email logging","status":"supported","evidence":"https://www.streak.com/"},
-{"id":"zoho","claim":"Portals for customers, partners and vendors with controlled access","status":"supported","evidence":"https://www.zoho.com/crm/customization/portals.html"},
-{"id":"count","claim":"5 tools, four agreements, three types","status":"math","evidence":"Counted on the page"},
-{"id":"example","claim":"Freight forwarder with 24 people: 6 sales, 11 operations, 4 service, 3 finance; two containers a month; invoice 12 days late","status":"example","evidence":"Sample company worded as 'say you're a freight forwarder'; 6+11+4+3 = 24"}]}
+{
+ "evidence_scope": "HubSpot, Salesforce, Streak and Zoho pages, tryomniscient.com/pricing, /product/email-sync and /product/whatsapp, and a sample freight forwarder",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "omniscient",
+   "claim": "From $39 per seat a month billed annually; emails, meetings and WhatsApp chats saved on the customer; email privacy per person; every user needs a paid seat; $47 billed monthly; Pro $139; 14-day trial; not a help desk",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"
+  },
+  {
+   "id": "hubspot",
+   "claim": "Mentions in notes and comments notify a colleague, on all products and plans; free plan",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/records/mention-a-user-on-a-record and https://www.hubspot.com/pricing/sales"
+  },
+  {
+   "id": "salesforce",
+   "claim": "Salesforce from $25 per user a month; Slack and Salesforce work together, records updated through conversation",
+   "status": "supported",
+   "evidence": "https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/slack/"
+  },
+  {
+   "id": "streak",
+   "claim": "CRM inside Gmail with pipelines and team-wide email logging",
+   "status": "supported",
+   "evidence": "https://www.streak.com/"
+  },
+  {
+   "id": "zoho",
+   "claim": "Portals for customers, partners and vendors with controlled access",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/customization/portals.html"
+  },
+  {
+   "id": "hubspot-detail",
+   "claim": "Free for up to 2 users; Starter from $20 per seat a month; Professional $90 to $100 plus $1,500 onboarding, with sequences and forecasting; free plan has shared inbox and ticketing; over 2,000 apps; mentions on contacts, companies, deals, tickets and more",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (https://www.hubspot.com/pricing/sales, https://www.hubspot.com/products/crm); https://knowledge.hubspot.com/records/mention-a-user-on-a-record, read 2026-12-30"
+  },
+  {
+   "id": "salesforce-detail",
+   "claim": "Starter Suite $25 billed monthly or yearly, includes Slack and covers sales, service, marketing and commerce; Flow Builder from Pro Suite at $100 billed yearly; Slack channels tied to a record; records updated from Slack after confirming",
+   "status": "supported",
+   "evidence": "https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/slack/, read 2026-12-30"
+  },
+  {
+   "id": "streak-detail",
+   "claim": "Pro $49 billed yearly or $59 monthly; Pro+ $69 yearly with automations; whole team on one plan; no view-only price; setup help and training on paid plans; assign tasks; permissions per pipeline",
+   "status": "supported",
+   "evidence": "https://www.streak.com/pricing and https://www.streak.com/, read 2026-12-30"
+  },
+  {
+   "id": "zoho-detail",
+   "claim": "Free for up to 3 users; workflow automation on every plan; Standard 10 custom fields per module; Blueprint from Professional; no contract; portal page doesn't name plans",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/customization/portals.html, read 2026-12-30"
+  },
+  {
+   "id": "team-cost",
+   "claim": "24 people cost $936 a month on Omniscient Email, $600 on Salesforce Starter Suite and $1,176 on Streak Pro",
+   "status": "math",
+   "evidence": "24 x 39 = 936; 24 x 25 = 600; 24 x 49 = 1,176"
+  },
+  {
+   "id": "count",
+   "claim": "5 tools, four agreements, three types",
+   "status": "math",
+   "evidence": "Counted on the page"
+  },
+  {
+   "id": "example",
+   "claim": "Freight forwarder with 24 people: 6 sales, 11 operations, 4 service, 3 finance; two containers a month; invoice 12 days late",
+   "status": "example",
+   "evidence": "Sample company worded as 'say you're a freight forwarder'; 6+11+4+3 = 24"
+  },
+  {
+   "id": "free-plans",
+   "claim": "Salesforce has a Free Suite at $0; Streak's free plan has Gmail email tools and no pipelines; Salesforce's Slack page doesn't name plans for each connection",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md (https://www.salesforce.com/sales/pricing/, https://www.streak.com/pricing) and https://www.salesforce.com/slack/, read 2026-12-30"
+  },
+  {
+   "id": "zoho-paid-plans",
+   "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+  },
+  {
+   "id": "zoho-paid-math",
+   "claim": "Zoho CRM team totals on yearly billing",
+   "status": "math",
+   "evidence": "24 x $14 = $336; 24 x $23 = $552"
+  }
+ ]
+}

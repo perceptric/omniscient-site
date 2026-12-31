@@ -54,6 +54,8 @@ Sources: https://support.pipedrive.com/en/article/email-sync, https://support.pi
 
 ## Salesforce Sales Cloud
 
+- Salesforce (its own pages, December 30, 2026): Starter Suite ($25) includes the Agentforce Coworker assistant and AI transcripts and summaries of video calls. Free Suite covers up to 2 users. Custom objects start on Pro Suite. Approval processes, deal scoring and call insights start on Core ($195). So never write that Salesforce AI or call summaries start on Core. Sources: https://www.salesforce.com/small-business/starter/, https://www.salesforce.com/crm/free-crm/, https://www.salesforce.com/sales/pricing/
+
 - **Free Suite:** $0/user/month (comparison table, no billing label)
 - **Starter Suite:** $25/user/month, billed monthly or annually
 - **Pro Suite:** $100/user/month billed annually
@@ -262,7 +264,7 @@ Sources: https://mondaycrm.ai/pricing
 ## Zoho CRM
 
 - **Free:** $0/month, up to 3 users
-- **Standard, Professional, Enterprise, Ultimate:** US prices don't load for our reader, so link "See Zoho's pricing"
+- **Standard, Professional, Enterprise, Ultimate:** US prices were read in a browser: Standard $14, Professional $23, Enterprise $40, billed yearly (docs/blog-prices.md)
 - **Trial:** Free trial on Standard, Professional and Enterprise. The saved page doesn't give its length.
 
 Limits:
@@ -283,7 +285,7 @@ Strengths:
 - Built-in calling is listed on Standard.
 - Paid plans come with Zoho's Classic support.
 
-Leave out: US dollar prices load by script and are blank in the saved page. Don't convert the rupee prices: the page doesn't say they match the dollar prices. The comparison page was last updated on May 12, 2026, so newer limits may differ from it. The .txt drops repeated cells in the comparison table. Which plan each limit belongs to was read from zohocmp.html. The trial line is in the page description in zoho.html and isn't in zoho.txt.
+US dollar prices load by script; they were read in a browser and are in docs/blog-prices.md (Standard $14, Professional $23, Enterprise $40, billed yearly). Don't convert the rupee prices: the page doesn't say they match the dollar prices. The comparison page was last updated on May 12, 2026, so newer limits may differ from it. The .txt drops repeated cells in the comparison table. Which plan each limit belongs to was read from zohocmp.html. The trial line is in the page description in zoho.html and isn't in zoho.txt.
 
 Sources: https://www.zoho.com/crm/comparison.html, https://www.zoho.com/crm/zohocrm-pricing.html
 
@@ -558,7 +560,7 @@ Limits:
 - Dropping seats or plans mid-cycle gives no refund for unused time. Why it matters: Add seats when people start, because removing one early does not return money.
 - On the Free plan you can only connect Gmail accounts for sending. Why it matters: A team on Microsoft email needs a paid plan to send campaigns.
 - For more advanced or custom integrations, API access is on Custom plans. Why it matters: A team that wants to build its own connection has to talk to sales.
-- Apollo lists AI features, call recording and advanced CRM integrations under Professional. Why it matters: Reps who want recorded calls should price Professional, not Basic.
+- Apollo suggests Professional for teams that need AI features, call recording and advanced CRM integrations; its help center says recording minutes depend on the plan. Why it matters: ask how many minutes a plan includes before you rely on recorded calls.
 
 Strengths:
 - Apollo has a contact database built in.

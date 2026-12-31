@@ -10,7 +10,7 @@
     },
     {
       "id": "apollo-plans",
-      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79, suggested for teams that need AI features, call recording and advanced CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
     },
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "Tuesday from 9:00 to 11, with 9:10, 9:20, 9:25, 9:30, 9:40, 10:00 and 10:50; 90 days; 200 gyms and eleven of them; 250, 100, 25, 15 and 500 people; two hours, twenty minutes",
+      "claim": "A weekly two-hour plan with times 9:00, 9:10, 9:20, 9:30, 10:00 and 10:50; 90 days; 200 gyms and eleven of them; 100, 25, 20, 15 and 500 people; two minutes each",
       "status": "example",
       "evidence": "the example morning"
     },
@@ -103,6 +103,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "salesnav-more",
+      "claim": "Sales Navigator: 50 InMail messages a month on every plan; TeamLink, Relationship Explorer, Account IQ, Lead IQ, job change alerts; Advanced Plus for teams with CRM integration",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-more",
+      "claim": "Lusha: email 1 credit, phone 5 credits; extension, CRM and CSV export and signals on every plan; waterfall enrichment from Starter; website visitors from Pro",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "lemlist-more",
+      "claim": "lemlist: warm-up on all plans; signal, enrichment and messaging AI agents; HubSpot, Salesforce and Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "cognism-more",
+      "claim": "Cognism: Standard and Pro with 5 seats each; AI account research; CSV export and enrichment; premium mobile filter, on-demand verification and buying intent on Pro; a credit is only used again after a job change",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "clay-more",
+      "claim": "Clay: Launch $185 and Growth $495 billed monthly; job change signals from Launch; email campaigns on paid plans; data credits and actions counted separately",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-agent",
+      "claim": "HubSpot prospecting agent: from Starter; $1 per lead recommended for outreach with HubSpot Credits; watches funding rounds, leadership changes and site visits; scores accounts; sources contacts through ZoomInfo, Apollo, Surfe and Seamless; review and autonomous modes",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "Apollo: contact database, email campaigns, shared credits and pipelines on every plan, Free sends from Gmail only; Outlook on paid plans; Salesforce and HubSpot connections; included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need call recording, AI features and advanced CRM integrations; AI notes on calls from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
+    },
+    {
+      "id": "credit-math",
+      "claim": "40 / 5 = 8 and 400 / 5 = 80 phone numbers (Lusha); 200 x $1 = $200 (HubSpot agent)",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "clay-flex",
+      "claim": "Clay Flex $50 a month, monthly billing, with email campaigns; Free allows up to 200 rows a table; Launch adds more credits and job change signals",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (December 30, 2026)"
+    },
+    {
+      "id": "apollo-free-ai",
+      "claim": "Apollo Free has an AI Assistant with 5 chats and AI research at 1 credit a run",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, opened in a browser (December 30, 2026), same reading as docs/blog-claims/best-free-ai-crm.json"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

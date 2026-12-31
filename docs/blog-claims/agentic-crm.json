@@ -282,7 +282,7 @@
       "id": "hubspot-prices",
       "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/pricing/sales"
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026)"
     },
     {
       "id": "hubspot-1",
@@ -624,7 +624,7 @@
       "id": "sample-figures",
       "claim": "Sample figures in the example graphics and the Northwind screenshots: 80, $18,000, $36,000",
       "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+      "evidence": "Sample figures in the example graphics and product screenshots"
     },
     {
       "id": "omni-features-2",

@@ -1,5 +1,5 @@
-[{"file":"loop.svg","svgTitle":"The follow-up loop","desc":"Talk to someone, write down what they said, set the next reminder before you hang up, and act on it that day.","type":"steps","label":"Every conversation","title":"The loop that keeps itself going","cols":1,"numbers":["1","2","3","4"],"hero":2,"items":[
+[{"file":"loop.svg","svgTitle":"The follow-up loop","desc":"Talk to someone, write down what they said, set the next reminder before you hang up, and act on it that day.","type":"steps","label":"Every conversation","title":"The follow-up loop, step by step","cols":1,"numbers":["1","2","3","4"],"hero":2,"items":[
 {"icon":"chat","name":"Talk","text":"Ask when they decide, renew or buy"},
-{"icon":"pencil","name":"Write down the reason","text":"The saw, the sister, the date"},
+{"icon":"pencil","name":"Write down the reason","text":"What they said and the date that matters"},
 {"icon":"clock","name":"Set the next one","text":"Before you put the phone down"},
-{"icon":"check","name":"Do it that day","text":"In your half hour, and round again"}]}]
+{"icon":"check","name":"Do it that day","text":"In your daily block, then start again"}]}]

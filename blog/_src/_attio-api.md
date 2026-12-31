@@ -2,51 +2,49 @@
 title: "Attio API: What You Can Build and How to Start (2027)"
 slug: attio-api
 target_keyword: "attio api"
-meta_description: "The Attio API is on every plan, free included. Get a key, make your first two requests, see six things worth building, and dodge the mistakes that cost a day."
+meta_description: "The Attio API is on every plan, free included. Get a key, make your first two requests, see six things worth building, and avoid creating duplicate records."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Get an Attio key, copy two working requests, choose from six useful builds, and avoid the mistakes that leave you with 400 duplicate companies."
+updated: 2026-12-30
+summary: "Get an Attio key, copy your first two requests, choose from six useful builds, and avoid the mistakes that leave you with 400 duplicate companies."
 ---
 
 # Attio API: What You Can Build and How to Start (2027)
 
-It usually starts with a form. Someone fills in "Get a quote" on your website, an email arrives in a shared inbox, and a person copies the name, the company and the phone number into Attio. Four minutes. Then another one arrives.
+The Attio API lets you move data between Attio and your other systems without anyone retyping it. A common first project is a website form: someone asks for a quote, and their company and contact details appear in Attio a moment later.
 
-By the twentieth form you think: surely a computer can do this. It can, in about fifteen lines. That's what the Attio API is for, and it's one of the friendlier ones to start with.
+Below you can check whether you need the API, then create a key and send your first two requests. After that you'll find six projects worth building, the mistakes that most often cause trouble, and how webhooks work. You'll need to be able to run a command in a terminal, or have a colleague who can.
 
-This guide is for the person who can copy a command into a terminal, or has a colleague who can. We'll get a key, send two real requests, and then look at what's worth building and what isn't.
+**The Attio API is a REST API that lets your own code read and write the data in your Attio workspace, including companies, people, deals, lists, notes and meetings. For emails, it only returns metadata (details about each message), without the content. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
 
-**The Attio API is a REST API that lets your own code read and write everything in your Attio workspace: companies, people, deals, lists, notes, emails, meetings and more. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
+## Do you need the Attio API?
 
-## Do You Need the API at All?
-
-Attio gives you four ways in, and the API is the third one I'd try.
+There are four ways to connect something to Attio, and two of them need no code. Start with what you want to happen:
 
 ```tree
 What do you want to happen?
   Ask questions in Claude or ChatGPT: Use Attio's MCP server
   Join two well-known apps: Try a ready-made integration or Zapier
-  Move data your own way, on your terms: The API
+  Move data between Attio and your own system: The API
   Add a button or panel inside Attio: The App SDK
 ```
 
-If you only want answers in a chat, stop here and read up on MCP. There's no code in it at all. If you want a well-known form tool to make a person in Attio, look at the integrations first. Somebody has probably written that already.
+If you only want answers in a chat, the MCP server is the simplest route. If you want a well-known form tool to create a person in Attio, check the integrations first, because a ready-made one saves you from maintaining code.
 
-Come to the API when the data comes from something of your own: your website, your product, the odd little system in the warehouse.
+The API makes sense when the data comes from something of your own, such as your website, your product or an internal ordering system.
 
-## Get a Key
+## How to get an API key
 
-You have to be an admin.
+You need to be an admin.
 
 ```steps
 1. Open the settings: Click the arrow beside your workspace name, then Workspace settings.
 2. Go to Developers: Click + New access token.
-3. Name it after its job: "Website quote form" is good. "Test 2" is how you'll end up afraid to delete it.
+3. Name it after its job: "Website quote form" tells a colleague what will stop working if the key is deleted.
 4. Choose the scopes: These say what the key may do. For the form, it needs to read and write records, and to read the object configuration.
 ```
 
-Attio's keys don't expire, so a forgotten one works forever. Give each project its own key with as few scopes as it needs, and when the project ends, delete it.
+Attio's keys don't expire, so a forgotten one keeps working. Give each project its own key with as few scopes as it needs, and delete the key when the project ends.
 
 To see that it works:
 
@@ -55,11 +53,11 @@ curl https://api.attio.com/v2/self \
   -H "Authorization: Bearer YOUR_KEY"
 ```
 
-You'll get back your workspace and the list of things the key may do. It's the "is this thing on?" of the Attio API, and it settles a lot of later arguments.
+You'll get back your workspace and the list of things the key may do. If a later request fails, run this one again first. It helps you see whether the key or one of its scopes is the cause.
 
-## Your First Two Requests
+## Your first two requests
 
-Say you rent quiet work pods to hotels. The Hotel Marlin fills in your form, and the person's name is Ines.
+Say you rent quiet work pods to hotels. Someone called Ines at Hotel Marlin fills in the form on your website. You need two requests: one for the company and one for the person.
 
 **First, the company:**
 
@@ -78,7 +76,7 @@ curl -X PUT \
   }'
 ```
 
-Look at the end of the address: `matching_attribute=domains`. That's the most useful bit of the whole API. It means "if there's already a company with this domain, update it. If not, make one." Send the same form ten times and you still have one Hotel Marlin.
+Look at the end of the address: `matching_attribute=domains`. It tells Attio to update the company if one with this domain already exists, and to create it if not. You can send the same form ten times and still have one record for Hotel Marlin.
 
 **Then the person, tied to the company:**
 
@@ -101,80 +99,90 @@ curl -X PUT \
   }'
 ```
 
-You didn't need the company's ID. You pointed at it by its domain. That saves the step where most APIs have you look up an ID, store it, and lose it.
+This request points to the company by its domain, so you don't have to look up and store Attio's ID for it first.
 
-Those two requests are the quote form. Everything else you build is a variation.
+Those two requests cover the quote form, and most other projects use the same pattern with different fields.
 
-## Six Things Worth Building
+## Six things worth building
 
-I've put these in the order I'd do them, by how much they give back for the work.
+They're in a suggested order, with the ones that give back the most for the work at the top.
 
-![Six Attio API projects from an afternoon to a week: web form, product usage, order history, won deals, Friday export and a nightly check](/assets/blog/attio-api/builds.svg)
+![Six Attio API projects in a suggested order: web form, product usage, order history, won deals, Friday export and a nightly check](/assets/blog/attio-api/builds.svg)
 
-**1. Your website form.** You've nearly done it. Half a day with testing.
+### 1. A website form
 
-**2. What customers do in your product.** If you sell software, send "last logged in" and "seats used" to the company once a night. Then a rep can open a list called "bought five seats, using one" and call them before the renewal does.
+The two requests above do most of this already. Allow about half a day with testing. It removes the copying, and new inquiries reach your reps sooner.
 
-**3. Orders from your shop or billing system.** The pod company adds "pods rented" and "contract ends". Two fields, and nobody asks finance any more.
+### 2. Product usage
 
-**4. A won deal that sets things in motion.** This goes the other way: Attio tells you. You add a *webhook*, which is an address Attio calls when something changes. Deal won, and the warehouse gets a pick list.
+If you sell software, send "last logged in" and "seats used" to the company record once a night. A rep can then open a list of customers who bought five seats and use one, and offer help well before the renewal.
 
-**5. A Friday export.** Your boss likes a spreadsheet. Bosses do. Pull the deals and write them to one, and let that be the end of it.
+### 3. Orders from your shop or billing system
 
-**6. A nightly check.** Count companies with no owner and deals with no next step, and post the number in Slack. It's boring, and it's the one that keeps the rest honest.
+The pod company could add two fields, "pods rented" and "contract ends". Reps can then see what a customer has and when to call, without asking finance.
+
+### 4. An alert when a deal is won
+
+Here the information goes the other way, from Attio to your system. You add a *webhook*, which is an address Attio calls when something changes. When a deal is won, the warehouse can receive its pick list straight away.
+
+### 5. A Friday export
+
+If a manager prefers a spreadsheet, pull the open deals once a week and write them to one. It saves someone from building the same report by hand.
+
+### 6. A nightly check
+
+Count the companies with no owner and the deals with no next step, and post the numbers in Slack. It shows you which records need attention, and your other reports get more accurate as you fix them.
 
 If you have the Ultra plan, 5 and 6 get easier, because you can send the API a SQL query instead of paging through records.
 
-## The Mistakes That Cost a Day
+## Common mistakes and how to avoid them
 
-**Creating instead of matching.** There are two ways to add a record. `POST` always makes a new one, or complains. `PUT` with a matching attribute updates or creates. Use `POST` in a loop and forget the domain, and on Monday you have 400 Hotel Marlins.
+- **Creating instead of matching:** There are two ways to add a record. `POST` always tries to make a new one, and `PUT` with a matching attribute updates or creates. A script that uses `POST` without a domain could leave you with 400 copies of the same hotel.
+- **Writing names in the wrong order:** Attio reads a name as "Last, First". If you send "Ines Duarte" without the comma, the whole name is saved as her first name, and it will show up that way in your emails.
+- **Expecting deals to match by themselves:** Companies have domains and people have email addresses, but a deal has nothing unique by default. Attio suggests adding a field with an ID from your own system, such as the quote number, and matching on that. Set it up before your first import.
+- **Overwriting a list of tags:** If a field holds several values, an update replaces them all unless you say otherwise. Add `multiselect_values=add` to the address to keep what's there.
+- **Trying to change enriched facts:** Attio fills in some company details on its own, and the API can't overwrite those. If your figure is more accurate, store it in a field you create.
+- **Forgetting to switch on Deals:** The Deals object is off by default, and an admin has to activate it. If the API can't find deals, check this first.
+- **Sending requests too fast:** The limit of 25 writes a second is 90,000 an hour, which is enough for most imports. If you go over it, you get a "429" reply with a time to try again. Build in a wait and a retry.
 
-**Writing names the friendly way.** Attio reads a name as "Last, First". Send "Ines Duarte" without the comma and it files the whole thing under her first name. Then your lovely email starts "Hi Ines Duarte".
+## How Attio's webhooks work
 
-**Expecting deals to match by themselves.** Companies have domains and people have emails. A deal has nothing unique by default. Attio suggests adding your own field, such as the quote number, and matching on that. Do it before the first import, not after.
+Your code could ask Attio every minute whether anything has changed. A webhook is more efficient, because Attio contacts you only when something does. Create one in the same Developers settings or through the API, choose events like `record.updated`, and give it an https address.
 
-**Wiping a list of tags.** If a field holds several values, an update replaces them all unless you say otherwise. Add `multiselect_values=add` to the address to keep what's there.
-
-**Fighting enrichment.** Attio fills in some company facts on its own, and the API can't overwrite those. If your number is better than theirs, make your own field.
-
-**Forgetting Deals is off.** The Deals object exists in every workspace, but an admin has to switch it on. If the API says it can't find deals, that's why.
-
-**Going too fast.** 25 writes a second sounds slow. It's 90,000 an hour. If you do go over, you get a "429" reply with a time to try again. Wait, retry, carry on.
-
-## Webhooks: Let Attio Call You
-
-You can ask Attio "anything new?" every minute, or you can have it tell you. The second is better for everyone. Create a webhook in the same Developers settings or through the API, choose events like `record.updated`, and give it an https address.
-
-Four rules will save you a weekend:
+Four details are worth handling from the start:
 
 ```graphic
 kind: rows
 # If you listen to Attio's webhooks
-Answer fast | [~ 5 seconds] | Say "got it" first, then do the work. Slower than that counts as a failure
+Answer quickly | [~ 5 seconds] | Confirm you received it, then do the work. A slower answer counts as a failure
 Expect repeats | [~ Check the key] | The same message can come twice. Its Idempotency-Key tells you
-Check who's calling | [- Don't skip] | Attio signs each message. Compare the signature with your secret
+Confirm the sender | [- Don't skip] | Attio signs each message. Compare the signature with your secret
 Ask for less | [+ Filter] | Through the API you can filter to one list or one field
 ```
 
-If your server is down, Attio tries up to ten more times over about three days. So a bad night isn't a disaster. A bad week is.
+If your server is down, Attio tries up to ten more times over about three days. A short outage usually resolves itself. After a longer one, compare your records with Attio's, since some messages won't have arrived.
 
-## What It Won't Be
+## Where the API is a poor fit
 
-It isn't a place to run reports from, unless you're on Ultra with SQL. Paging through 40,000 records to add up a number is slow and a bit sad. Use Attio's own reports for that.
+Reporting is the main one, unless you're on Ultra with SQL. Paging through 40,000 records to add up a number is slow, and Attio's own reports can do it for you.
 
-And somebody has to own it. The form will change, the key will be rotated, a field will be renamed by a person who didn't know. Write three lines about what you built and where it runs, and put them somewhere your replacement will look.
+Remember the upkeep too. Forms change, keys get replaced and fields get renamed. Write a short note that says what you built, where it runs and which key it uses, and keep it where your colleagues can find it.
 
-## If You're Choosing a CRM for Its API
+## Choosing a CRM for its API
 
-Attio's is among the best to work with, and if "we'll model it our way" is your team's idea of fun, it's a good pick. There's more on the rest of the product in our [Attio review](/blog/attio-review/).
+Attio's API is a good fit for a team with a developer. It's on every plan, it covers records, lists, notes, tasks, meetings and files, and matching on a domain or email helps prevent duplicates. There are limits to weigh too. SQL needs the Ultra plan, custom objects start on Pro, enriched values can't be changed and email content isn't available. Our [Attio review](/blog/attio-review/) covers the rest of the product.
 
-We make [Omniscient](/), so weigh this accordingly. Our [API](/developers/) covers less: companies, people, deals, notes and your own record types, with the same four calls for each, plus webhooks. You won't find SQL or an app SDK. What you may find is that you need to build less, because the CRM already files emails and meetings, finds leads and suggests the updates. If your list of six things above was mostly "stop people typing", try that first and code second.
+### Omniscient
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The same record types you see here are the ones the API reads and writes")
+[Omniscient](/) is an agentic CRM for B2B teams, and its [API](/developers/) covers less ground than Attio's. It handles companies, people, deals, notes and your own record types, with the same four calls for each, plus webhooks. There's no SQL and no app SDK, so Attio is the better choice if you want to build your own tools on top of a CRM.
 
-If your script only adds new people, you may not need one. Omniscient's Chrome extension saves them from LinkedIn and fills in the company and work email.
+Omniscient may leave you with less to build. It files emails and meetings on the right record, finds leads and, on the Pro plan, suggests deal updates. If your list of projects is mostly about removing data entry, see what a CRM does by default before you write code.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact without the typing")
+![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The Companies object in Omniscient, with its fields and their types")
+
+If your script would only add new people, the Chrome extension may cover it. It saves them from LinkedIn and fills in the company and work email.
+
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn with the work email and job details added")
 
 Here are Omniscient's main features:
 
@@ -194,23 +202,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Conclusion
 
-Make a key today and send the `self` request. It takes five minutes and tells you whether the rest will be easy. Then do the web form with `PUT` and a matching domain, and leave it running for a week.
+The Attio API is approachable for a first project, and you can find out today whether it suits yours. Create a key and send the `self` request, which takes about five minutes.
 
-You'll know it worked when someone says "Hotel Marlin just asked for a quote" and nobody typed it in.
+Then build the website form with `PUT` and a matching domain, and let it run for a week. If the records arrive complete and without duplicates, you have a pattern you can reuse for the other five projects. It's a satisfying moment when the first record shows up on its own.
 
 ```faq
 Q: Is the Attio API free?
 A: It's included on every Attio plan, including Free. Some parts need a higher plan. SQL through the API is on Ultra.
-Q: Where do I find my Attio API key?
-A: An admin creates it under Workspace settings, then Developers, then New access token. The key belongs to the workspace, not to one person.
+Q: Where do you find your Attio API key?
+A: An admin creates it under Workspace settings, then Developers, then New access token. The key belongs to the workspace and isn't tied to one person.
 Q: What are the Attio API rate limits?
 A: 100 read requests and 25 write requests a second. Listing large sets with heavy filters has an extra limit based on how complex the query is.
 Q: Does the Attio API support webhooks?
 A: Yes, for records, list entries, notes, comments, files, call recordings and more. You can set them up in the Developers settings or through the API.
-Q: Should I use an API key or OAuth?
-A: A key, if it's for your own workspace. Use OAuth if you're building an app that other companies will connect to their Attio.
+Q: Should you use an API key or OAuth?
+A: Use a key if it's for your own workspace. Use OAuth if you're building an app that other companies will connect to their Attio.
 ```
 
 ```cta
-Would you rather not build it? See what Omniscient fills in from your inbox on its own.
+See what Omniscient fills in from your inbox before you build it yourself.
 ```

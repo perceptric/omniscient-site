@@ -11,53 +11,47 @@ summary: "8 AI tools for small private equity firms: finding companies, reading 
 
 # 8 Best AI Tools for Private Equity in 2027
 
-The data room opens on a Sunday evening. It has 1,900 pages in it, a folder called "Misc FINAL (2)", and a lease that somebody scanned sideways. Your offer is due in nine days.
+Small private equity firms do a lot of slow work with few people. Someone has to find companies worth buying, keep in touch with owners for years, and then read a data room that might hold 1,900 pages with an offer due in nine days.
 
-And that's the easy half of the job! Before you got this far, somebody at your firm spent three years having the occasional coffee with the owner, so that she'd think of you when she was ready to sell.
+AI tools can shorten much of that. They read long documents quickly, search for companies that don't appear in the usual databases, and keep a record of what an owner told you two years ago. For a firm of five or six people, the time saved can go into judging deals and meeting owners.
 
-AI won't have the coffee for you. But it can read very fast, it can find companies you've never heard of, and it can remember what the owner told you in 2024. For a firm of five or six people, that's a lot of evenings back.
+This guide compares 8 AI tools for private equity, chosen with smaller firms in mind, especially those that buy companies from their founders. For each one, you'll see what it does, its main features, its pros and cons, and the price. There are also sections on what to keep out of AI tools and how to test one on a past deal.
 
-So here are 8 AI tools for private equity, what each one is good for, and what you'd pay. I've picked them for smaller firms that buy companies from the people who built them.
-
-You'll find our own product in here too, at number eight. Omniscient is a CRM for finding and keeping up with people, and I'll tell you when Affinity is the better choice, because for plenty of firms it is.
-
-This is a guide to software for the work around a deal. Whether a deal is a good one is for you and your advisers.
+It covers software for the work around a deal. For the investment decision itself, rely on your own judgment and your advisers.
 
 ## Where can AI help a private equity firm?
 
-Let's follow one example the whole way through. Say your firm buys small manufacturers, and you've got your eye on a company that makes playground slides. The owner, Rita, is 66 and has run it for 31 years.
-
-Here's where the time goes, from first hearing about Rita to owning a slide factory:
+Say your firm buys small manufacturers, and you're interested in a company that makes playground equipment. The owner has run it for 31 years and may want to retire. This table shows where the time goes between hearing about the company and owning it:
 
 ```graphic
 kind: table
 # From a name on a list to a signed deal
 Stage | The slow part | AI that helps
-Finding | Who else makes playground equipment? | [+ Omniscient, Clay, ZoomInfo]
-Getting introduced | Does anyone here know Rita? | [+ Affinity]
+Finding | Which other companies make playground equipment? | [+ Omniscient, Clay, ZoomInfo]
+Getting introduced | Does anyone at the firm know the owner? | [+ Affinity]
 Asking around | Six calls with people in the industry | [+ Fireflies]
-Learning | How does this business even work? | [+ ChatGPT]
+Learning | How does this kind of business work? | [+ ChatGPT]
 Reading | 1,900 pages in nine days | [+ Claude]
 Owning | Monthly numbers from every company | [+ Zapier]
 ```
 
-You won't need all eight. Most firms have one stage that hurts, and I'd start there.
+You're unlikely to need all eight. If one stage takes your firm longer than the rest, that's the best place to begin.
 
 ## What to look for in AI tools for private equity
 
-These matter more for you than for most teams:
+Some of these points matter more in private equity than in most fields, because the documents belong to someone else:
 
-- **Where your documents go:** Sellers share things under an NDA, which is a promise to keep them private. Look for a business plan that doesn't train its AI on what you upload.
-- **Whether you can check it:** An answer with a page number is useful. An answer without one is a rumor.
-- **How it finds small companies:** Some databases are great at big companies and know very little about a family business with 40 people. Test with names you already know.
-- **Who can see what:** Some deals should only be visible to two people at your firm.
-- **How it's sold:** A few of these come with a yearly contract. Ask about the minimum before you fall in love.
+- **Where your documents go:** Sellers share information under an NDA, which is a promise to keep it private. Look for a business plan that doesn't train its AI on what you upload.
+- **Whether you can check answers:** A page number lets you confirm a claim in seconds. Without one, you have to search the document yourself.
+- **How well it covers small companies:** A database can be strong on large companies and have little on a family business with 40 people. Test it with names you already know.
+- **Who can see what:** Some deals should only be visible to two or three people at your firm.
+- **How it's sold:** Several of these come with a yearly contract, so ask about the minimum early.
 
-You might already pay for a market database such as PitchBook. I've left those out. The tools below sit next to it.
+Market databases such as PitchBook aren't compared here. The tools below work alongside them.
 
 ## 8 best AI tools for private equity in 2027
 
-Here are the best AI tools for private equity firms:
+Here are the 8 tools, with the part of the job each one helps with:
 
 ```tools
 Tool | Domain | Helps with | Starts at | Best for
@@ -74,14 +68,13 @@ Omniscient | tryomniscient.com | Finding and following up | [$39 per seat a mont
 ### 1. Affinity
 
 - **Best for:** Firms that get most of their deals through bankers and advisers
-- **Pricing:** Starts at $2,000 per user a year
-- **What I like:** It works out who at your firm knows whom
+- **Pricing:** Starts at $2,000 per user a year, billed yearly
 
-Affinity is a CRM made for private capital, so it already speaks your language. It knows what a CIM is. (That's a confidential information memorandum, the long sales document a banker sends you about a company.)
+Affinity is a CRM built for private capital. It's designed around deals, funds and introductions, so you don't have to adapt a sales tool to fit how a firm works.
 
-The clever part is relationships. It reads your firm's emails and calendars and scores how well each of you knows people. So you type in Rita's company, and you might find out that your newest associate used to work with her accountant. That's a much nicer way to meet someone than a cold letter.
+Its main strength is relationship data. It reads your firm's emails and calendars and scores how well each colleague knows each contact. When you look up a target, you might learn that an associate used to work with its accountant, which gives you a warmer introduction than a letter.
 
-It also has AI agents, called Ascend. They can sum up a CIM when it lands, put together a brief before you meet management, draft the investment committee memo, and tell you when a portfolio company has gone quiet.
+It also has AI agents, called Ascend. They can sum up a CIM (confidential information memorandum, the sales document a banker sends about a company), prepare a brief before you meet management, and draft the investment committee memo. They'll also tell you when a portfolio company has gone quiet.
 
 Here are Affinity's main features:
 
@@ -96,31 +89,30 @@ Here are Affinity's main features:
 - **PitchBook data:** from Advanced, if you have your own PitchBook subscription
 - **Single sign-on:** on Enterprise
 
-Here are some things I like about Affinity:
+**Pros**
 
-- It's built for this work, so you don't have to bend a sales tool into shape
-- You can limit a deal to a short list of people, and everyone else only sees that it exists
-- It connects to Claude and ChatGPT, so you can ask about your own deals there
+- **Built for deal teams:** The records and stages match private equity work from the start.
+- **Deal-level privacy:** You can limit a deal to a short list of people, and everyone else only sees that it exists.
+- **Works with your AI assistant:** It connects to Claude and ChatGPT, so you can ask about your own deals there.
 
-Here are some cons:
+**Cons**
 
-- The AI chat, notetaker and agents start on Scale, at $2,300
-- There's a contract minimum, and the page doesn't say how much
-- The Slack and Salesforce connections need Advanced, at $2,700
+- **The AI starts on Scale:** Chat, the notetaker and the agents cost $2,300 per user a year.
+- **Unclear minimum:** Every plan has a contract minimum, and the pricing page doesn't say how much.
+- **Integrations need Advanced:** Slack and Salesforce connections cost $2,700 per user a year.
 
-Overall, if your deals come through bankers, lawyers and old colleagues, start with this one. Five people on Essential would pay at least $10,000 a year. That's real money, so make sure everyone will connect their inbox, because it learns from those.
+Affinity should be first on your list if deals reach you through bankers, lawyers and former colleagues. Five people on Essential pay at least $10,000 a year. Its scores depend on email and calendar data, so make sure everyone is willing to connect an inbox. A firm that finds owners through its own research will get less from it.
 
 ### 2. Claude
 
 - **Best for:** Reading long documents and checking spreadsheets
 - **Pricing:** Free, then Pro is $17 a month if you pay for a year
-- **What I like:** You can ask a pile of contracts a question
 
-Back to those 1,900 pages. You could give Claude the customer contracts and ask, "Which of these can be cancelled if the company is sold, and on what page does it say so?" Then you open those pages and read them yourself. You still do the checking, on four pages instead of four hundred.
+Claude is an AI assistant from Anthropic that's well suited to long documents. In a data room, you could give it the customer contracts and ask which ones can be cancelled if the company is sold, and on what page. You'd then read those pages yourself, which is far quicker than starting from the first contract.
 
-It works inside Excel too, on the paid plans. When Rita's accountant sends a model with 14 tabs and no explanation, you can ask what a cell does and where its numbers come from. In Word, it edits with tracked changes, so you can see what it did to your memo.
+On paid plans, it works inside Microsoft Office. If a seller sends a model with 14 tabs and no explanation, you can ask what a cell does and where its numbers come from. In Word, it edits with tracked changes, so you can review each one.
 
-For anything confidential, look at the Team plan. It starts at $20 a seat a month billed yearly, for two people or more, and Anthropic says it doesn't train on your content by default. On the personal plans, you have to opt out yourself.
+For confidential material, look at the Team plan. It starts at $20 a seat a month, billed yearly, for two people or more, and Anthropic says it doesn't train on your content by default. On personal plans, you have to opt out yourself.
 
 Here are Claude's main features:
 
@@ -133,31 +125,30 @@ Here are Claude's main features:
 - **Single sign-on:** on Team
 - **Audit logs and custom data retention:** on Enterprise
 
-Here are some things I like about Claude:
+**Pros**
 
-- It's happy to argue with your memo if you ask it to
-- You can see every change it makes in Word and Excel
-- You can test it for free on public documents
+- **Good at reviewing arguments:** Ask it to challenge your memo, and it'll look for gaps in the reasoning.
+- **Edits you can see:** Changes are tracked in Word and highlighted in Excel.
+- **Easy to test:** You can try it on public documents for free before any deal data is involved.
 
-Here are some cons:
+**Cons**
 
-- It can be wrong and sound very sure about it
-- Usage limits reset every five hours and every week, and a big data room uses a lot
-- You still need to read what your NDA says about AI
+- **Confident mistakes:** It can state something wrong as if it were certain, so every answer needs checking.
+- **Usage limits:** They reset every five hours and every week, and a large data room uses a lot.
+- **NDA questions remain:** A business plan helps, but you still have to confirm that the agreement allows AI tools.
 
-Overall, this is the one I'd buy first for the reading half of the job. Treat it like a fast junior colleague. You'd check their work too.
+Claude is the strongest choice here for the reading part of a deal. Five people on Team pay $100 a month, billed yearly. Review its work as you would a junior colleague's. If your NDAs rule out AI tools altogether, keep it for public research and internal drafts.
 
 ### 3. ZoomInfo
 
 - **Best for:** Finding targets that are big enough to have a finance director
 - **Pricing:** Packages start at $3,000 a year
-- **What I like:** Company details and contact details come together
 
-ZoomInfo is a database of companies and the people who work there. It's made for sales teams, and it's useful to you for the same reason: you can see who runs a company, how it's organized, and how to reach them.
+ZoomInfo is a database of companies and the people who run them. It's sold mainly to sales teams, but the same information helps a buyer: how a company is structured, who leads it and how to reach them.
 
-It's a good fit for add-ons, which is when a company you own buys a smaller one. Say you already own a business that installs playgrounds. You could look for others like it in nearby states and get the names of who runs them.
+It's most useful for add-ons, which is when a company you own buys a smaller one. If you already owned a business that installs playgrounds, you could look for similar companies in nearby states and get the names of their managers.
 
-Rita's company may or may not be in there. Before you sign anything, use the free trial to look up ten small companies you already know. You'll see quickly whether it covers your part of the world.
+Coverage of very small companies is the main thing to check. Use the free trial to look up ten small businesses you already know, and see how many appear with correct details.
 
 Here are ZoomInfo's main features:
 
@@ -165,40 +156,39 @@ Here are ZoomInfo's main features:
 - **Company insights:** size, structure, and who owns what
 - **AI chat and agents:** ask questions and hand over research, from Starter
 - **Conversation intelligence:** call recording and analysis with Chorus, from Starter
-- **CRM enrichment:** fill in missing details in your CRM, from Pro
+- **CRM enrichment:** fill in missing details in your CRM, with enough credits for basic use on Pro
 - **Pay once per record:** updates to a record are free for 12 months, on every package
 
-Here are some things I like about ZoomInfo:
+**Pros**
 
-- You can see how companies fit together, including subsidiaries
-- Updates on the same company are free for a year
-- There's a free trial
+- **Shows company structure:** You can see parents and subsidiaries, which helps when a target belongs to a group.
+- **Company and contact data together:** You find the business and the person to write to in one search.
+- **Free updates for a year:** A target you've already looked up stays current without another charge.
 
-Here are some cons:
+**Cons**
 
-- Pro, with CRM enrichment, starts at $10,000 a year
-- You have to talk to sales to get your price
-- It's built for sales teams, so some of it won't matter to you
+- **CRM enrichment can cost much more:** The first package ZoomInfo describes as having enough credits for it is Pro, from $10,000 a year.
+- **Sold through a sales team:** You have to talk to them to get your exact price.
+- **Features you may not use:** Much of it is designed for outbound sales teams.
 
-Overall, get this if your targets have a few hundred people and a management team. If you buy companies with one owner and one phone line, try the next one first.
+ZoomInfo is worth trialing if your targets have a few hundred people and a management team. Budget at least $3,000 a year. If you usually buy businesses run by one owner, Clay's website research may find companies that a database misses.
 
 ### 4. Clay
 
 - **Best for:** Searches that no database has a filter for
 - **Pricing:** Free, then Flex is $50 a month
-- **What I like:** You can ask almost any question about a list of companies
 
-Let's say you've got a hunch. You'd like to find metal companies in five states, started before 2000, where the owner's last name is in the company name. A name on the door often means there's a family behind it.
+Clay looks like a spreadsheet, and each column can research something about the companies in it. That makes it useful for testing an investment idea.
 
-There's no box to tick for that. But Clay has an AI agent called Claygent that can go to each website and look. You start with a list of companies, add a column that says "Is the founder's name in the company name?", and it fills in the answers one row at a time.
+Suppose you want metal companies in five states, founded before 2000, where the founder's last name is in the company name, since that often points to family ownership. No database offers that filter. In Clay, you'd build a list of companies and add the question as a column. Its AI agent, Claygent, then visits each website and fills in the answer.
 
-Check the first 20 rows yourself before you let it do 200.
+Check the first 20 rows yourself before you run 200. You'll usually find a way to word the question better.
 
 Here are Clay's main features:
 
 - **Claygent:** an AI agent that researches each company on the web, on every plan
 - **Company and people search:** up to 2,000 results every 30 days on Free, and 50,000 on Flex
-- **200+ data providers:** buy data from many sources in one place
+- **[150+ data providers](https://www.clay.com/pricing):** buy data from many sources in one place
 - **Waterfalls:** if one provider doesn't have an email, it tries the next, on every plan
 - **Unlimited seats:** on every plan
 - **Phone numbers:** from Flex
@@ -206,31 +196,30 @@ Here are Clay's main features:
 - **CRM sync:** from Growth
 - **Reasoning trace:** see how the agent got to its answer
 
-Here are some things I like about Clay:
+**Pros**
 
-- Everyone at the firm can use it without paying per person
-- You can find companies that other buyers haven't thought to look for
-- The free plan is enough to test one idea
+- **Finds less obvious targets:** You can search by details other buyers may not have thought to check.
+- **No charge per person:** Everyone at the firm can use it on any plan.
+- **Free to test an idea:** The free plan is enough for one small search.
 
-Here are some cons:
+**Cons**
 
-- Someone needs to learn it, and it takes a while
-- You pay with credits and actions, so a big search can cost more than you expected
-- CRM sync needs Growth, which starts at $495 a month if you pay monthly
+- **Takes time to learn:** Someone at the firm has to own it.
+- **Costs vary:** Credits and actions add up, so a broad search can cost more than planned.
+- **CRM sync is on a high plan:** Growth starts at $495 a month if you pay monthly.
 
-Overall, it's the most fun tool here if someone on your team enjoys a puzzle. Try one search on the free plan and see who gets excited.
+Clay is a strong choice for a firm with a specific thesis and someone who enjoys research. The whole team can work on Flex for $50 a month. If nobody has time to learn it, or your targets are already in a database, ZoomInfo will take less effort.
 
 ### 5. Fireflies
 
 - **Best for:** Calls with experts, customers and management
 - **Pricing:** Free, then Pro is $10 per seat a month, billed yearly
-- **What I like:** You can search across all your calls
 
-While you're looking at Rita's company, you might talk to six people who know the industry. By Friday, you'll remember that someone said something worrying about steel prices, and you won't remember who.
+Fireflies records and transcribes calls, then lets you search all of them at once. During due diligence, that helps you connect what different people said.
 
-Fireflies records and writes up each call, and you can search them all at once. So you type "steel" and find it. It turns out three of them brought it up. That's worth a proper question to management.
+Say you speak to six people who know the playground industry. Later in the week, you remember that someone raised a concern about steel prices. A search for "steel" could show that three of them mentioned it, which makes it a question to raise with management.
 
-Please ask before you record, every time. Expert networks (the companies that set up these calls) often have their own rules, and so do some countries.
+Ask permission before you record each call. Expert networks, the companies that arrange these conversations, often have their own rules, and so do some countries.
 
 Here are Fireflies' main features:
 
@@ -240,33 +229,34 @@ Here are Fireflies' main features:
 - **AskFred:** ask an AI assistant about your meetings, on every plan
 - **Search across meetings:** find a word in every call
 - **No-bot option:** the Chrome extension can record Google Meet without a bot
-- **Video recording and downloads:** from Pro
+- **Recording uploads:** add audio or video you already have
 - **Private storage and custom data retention:** on Enterprise
 - **SSO and audit logs:** on Enterprise
 
-Here are some things I like about Fireflies:
+**Pros**
 
-- It's one of the cheapest tools on this list
-- It handles calls in lots of languages
-- You can upload a recording you already have
+- **Low cost:** At $10 a seat, it's one of the cheapest paid tools on this list.
+- **Works across languages:** That helps if you buy companies in more than one country.
+- **Patterns across calls:** Search shows when several people raise the same issue.
 
-Here are some cons:
+**Cons**
 
-- Free gives your whole team 400 minutes of storage
-- A bot in the call can make people careful about what they say
-- The strictest data controls need Enterprise, at $39 a seat
+- **Small free allowance:** Free gives your whole team 400 minutes of storage.
+- **People may hold back:** A visible bot can make a source more careful about what they say.
+- **Strict data controls cost more:** Private storage and custom retention need Enterprise, at $39 a seat, billed yearly.
 
-Overall, it's a good buy if you do a lot of calls on each deal. If you do three calls a month, your own notes are fine.
+Fireflies is good value for firms that make many calls on each deal. Five people on Business pay $95 a month, billed yearly. With only a few calls a month, or sources who don't want to be recorded, written notes will do.
 
 ### 6. ChatGPT
 
 - **Best for:** Learning about an industry before a meeting
 - **Pricing:** Free, then Plus is $20 a month
-- **What I like:** You can ask the questions you'd be embarrassed to ask Rita
 
-You're meeting Rita on Tuesday, and you know nothing about slides. So ask: "How do playground slides get made? What do the buyers care about? What tends to go wrong in a business like this?" In 20 minutes you'll know enough to ask her something interesting.
+ChatGPT is OpenAI's general AI assistant. For a deal team, it's most helpful early on, when you need to understand an unfamiliar business before you meet the owner.
 
-Just don't use it as your source. If it tells you a market is growing, find out where that came from before it ends up in a memo. And keep the seller's numbers out of anyone's personal account.
+You could ask how playground equipment is made, what its buyers care about, and what tends to go wrong in that kind of company. In about 20 minutes, you'd have enough background to ask better questions.
+
+Treat its answers as a starting point for your own research. If it says a market is growing, find the original figure before it goes into a memo. Keep the seller's numbers out of personal accounts.
 
 Here are ChatGPT's main features:
 
@@ -278,28 +268,28 @@ Here are ChatGPT's main features:
 - **Office add-ins:** for Excel, Word, and PowerPoint
 - **Business and Enterprise plans:** made for companies
 
-Here are some things I like about ChatGPT:
+**Pros**
 
-- It's quick, and most people already know how to use it
-- Free covers a surprising amount
+- **Little training needed:** You ask in plain language, and many people have used it already.
+- **Generous free plan:** Everyday questions don't require a subscription.
+- **Longer reports when you need them:** Deep research can collect sources on a market for you to check.
 
-Here are some cons:
+**Cons**
 
-- Facts and figures need checking
-- Free, Go and Plus are made for individuals, and you have to opt out of training
-- It overlaps a lot with Claude
+- **Facts need checking:** Figures can be out of date or wrong.
+- **Personal plans aren't for deal data:** Free, Go and Plus are designed for individuals, and you have to opt out of training.
+- **Overlaps with Claude:** Paying for both is hard to justify at a small firm.
 
-Overall, pick either this or Claude as your main assistant, and pay for the business version of that one. For a quick lesson on slides, Free will do.
+ChatGPT on Free is enough for industry background. If you want one main assistant for the firm, choose between this and Claude, then pay for the business version. Plus costs $20 a month per person, and it isn't the right plan for confidential documents.
 
 ### 7. Zapier
 
 - **Best for:** Getting monthly numbers from the companies you own
 - **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
-- **What I like:** Nobody has to send reminder emails anymore
 
-You own nine companies. Every month, nine finance people send you nine spreadsheets, and two of them arrive after you've asked twice.
+Zapier connects apps so that an event in one starts an action in another. In private equity, it can take over the routine part of portfolio reporting.
 
-Zapier connects apps so things happen by themselves. Here, it could send each company a form on the first of the month, add the answers to one sheet, and post a message in Slack when they're in. You still have to read the numbers. You just don't have to chase them.
+If you own nine companies, someone probably spends time each month asking nine finance teams for their numbers and copying them into one sheet. Zapier could send each company a form on the first of the month, add the answers to that sheet, and post a message in Slack when they arrive. Your team can start with the analysis.
 
 Here are Zapier's main features:
 
@@ -310,37 +300,36 @@ Here are Zapier's main features:
 - **Shared Zaps for up to 25 people:** on Team
 - **Single sign-on:** from Team
 
-Here are some things I like about Zapier:
+**Pros**
 
-- It works with almost everything
-- You don't need to write code
-- 100 tasks a month are free
+- **Fits the tools you have:** Portfolio companies can keep their own apps, since it connects to more than 10,000.
+- **No code:** An analyst can build a simple automation without a developer.
+- **Free allowance:** 100 tasks a month covers a small reporting form.
 
-Here are some cons:
+**Cons**
 
-- Every action counts as a task, so busy months cost more
-- If a company changes its spreadsheet, somebody has to fix the Zap
-- Financial numbers will pass through it, so check that everyone's okay with that
+- **Charged by task:** Every action counts, so busy months cost more.
+- **Changes can break it:** If a company edits its spreadsheet, someone has to update the automation.
+- **Financial data passes through it:** Check that each company agrees before you set it up.
 
-Overall, it's a small tool that saves a real headache, and your analyst may thank you.
+Zapier is a low-cost way to remove a monthly chore, starting at $19.99 for the firm. It suits firms with several portfolio companies that report in the same format. If you own one or two, a calendar reminder and a shared template will be simpler.
 
 ### 8. Omniscient
 
 - **Best for:** Firms that write to owners before there's a banker involved
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** What an owner told you is still there years later
 
-Rita gets a lot of letters from people who'd like to buy her company. Most of them sound the same. The firm that gets a reply will probably be the one that wrote about her slides, and then stayed in touch for as long as it took.
+[Omniscient](/) is an agentic CRM. It's built for B2B sales, and direct deal sourcing works in a similar way: you find the right owner, start a conversation and stay in touch until the timing is right.
 
-That's what you'd use [Omniscient](/) for. You describe who you're looking for, such as "owners of playground equipment makers in the Midwest", and get people with verified work emails. You can narrow it by industry, location, company size and revenue. Otto, our built-in agent, helps you write to them, and the emails go out from your own mailbox.
+You describe who you're looking for, such as "owners of playground equipment makers in the Midwest", and get people with verified work emails. You can narrow the list by industry, location, company size and revenue. Otto, its built-in agent, helps you write to them, and the emails go out from your own mailbox.
 
-Then Rita writes back: "Not until my last apprentice finishes, so two years at least." That email stays on her record. If you talk on a call, Pro saves the facts with her own words next to them, like this:
+The record matters most over the long run. If an owner replies that she won't sell for at least two years, that email stays with her details. On Pro, facts from calls are saved with the person's own words next to them:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with what the person actually said")
 
-You could add a date field called "Call again" and sort by it. In two years, whoever opens her page will know about the apprentice, even if you've changed jobs.
+You could add a date field called "Call again" and sort by it. When the time comes, whoever opens the record has the full background, even if a different partner had the first conversation.
 
-The Chrome extension helps while you're researching. Open a company's website, and you'll see if anyone at your firm has been in touch before:
+The Chrome extension helps during research. On a company's website, it shows whether anyone at your firm has been in touch:
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "What your firm knows about a company")
 
@@ -364,19 +353,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It [finds companies and writes to them](/product/prospecting/) from one place
-- It [remembers every conversation](/product/omniscience/), whoever had it
-- Five people pay $195 a month on Email
+- **Search and outreach together:** It [finds companies and writes to them](/product/prospecting/) from one place.
+- **A lasting record:** It [keeps every conversation](/product/omniscience/) with an owner, whoever had it.
+- **Lower price than a private equity CRM:** Five people pay $195 a month on Email, billed yearly.
 
-Here are some cons:
+**Cons**
 
-- It's made for sales, so there's no investor reporting and no data room
-- Call notes and asking Otto about someone need Pro, at $139
-- It doesn't score who on your team knows whom the way Affinity does
+- **Made for sales:** There's no investor reporting and no data room.
+- **AI notes and answers need Pro:** Call notes and Ask Otto cost $139 a seat a month, billed yearly.
+- **No relationship scores:** It doesn't rate who on your team knows whom, as Affinity does.
+- **Shorter track record:** It's a newer product, so use the 14-day trial to check that it fits your process.
 
-Overall, get this if you find companies yourself and it takes years. If most of your deals come from bankers, get Affinity.
+Omniscient fits firms that source their own deals and build relationships over years. If most of your deals come from bankers, or you need fund-level reporting, Affinity is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-private-equity&start=crm
@@ -384,7 +374,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## What should you never paste into an AI tool?
 
-Sellers trust you with their whole business. So before anyone uploads anything, agree on a few rules together. Here's a simple version to start from:
+Sellers trust you with sensitive information, so agree on a few rules before anyone uploads a file. This is a simple version to adapt:
 
 ```graphic
 kind: rows
@@ -392,29 +382,29 @@ kind: rows
 A company's public website | [+ Fine] | Anyone can read it
 Your own notes, without names | [+ Fine] | Use the firm's account anyway
 Documents under an NDA | [~ Check first] | Read the NDA, and check whether the tool trains on uploads
-Staff names, pay or health details | [- No] | Ask your lawyer before you even think about it
+Staff names, pay or health details | [- No] | Speak to your lawyer first
 Anything, from a personal account | [- No] | Even for a quick question
 ```
 
-If you're unsure, call your lawyer. It's a short call when you make it before the upload.
+If you're unsure, ask your lawyer before the upload, while every option is still open.
 
 ## How do you test an AI tool on a deal?
 
-Use one that's already finished. You know how it ended, so you can tell if the AI is any good.
+Use a deal that's already finished. You know how it ended, so you can judge whether the AI found what mattered.
 
 ```steps
-1. Pick a deal you closed or walked away from: Choose one that had a nasty surprise.
-2. Check you're allowed to use the documents: The NDA may still count.
-3. Ask what you asked back then: "What should worry us in here?"
-4. Look for the surprise: Did it find it? Did it also invent two problems that weren't there?
-5. Compare the time: How long did it take you then, and how long did it take to check the answers now?
+1. Pick a deal you closed or walked away from: Choose one where a serious problem came up late.
+2. Check you're allowed to use the documents: The NDA may still apply.
+3. Ask what you asked back then: For example, "What should worry us in here?"
+4. Look for the problem you know about: Note whether it found it, and whether it reported any that weren't real.
+5. Compare the time: Set the hours you spent then against the time it takes to check the answers now.
 ```
 
-If it spots the pension problem you found in week six, wonderful. If it finds three problems that don't exist, that's useful too. Now you know how carefully to read it.
+If it finds the pension problem your team only discovered in week six, that's a strong sign. False alarms are useful to know about too, because they tell you how closely to check its work.
 
 ## What would a firm of five pay?
 
-Here's what five people would spend, going by the cheapest paid plan I'd use for each job:
+These are the costs for five people on the lowest plan that suits each job:
 
 | Tool | Plan | For five people |
 |---|---|---|
@@ -426,23 +416,23 @@ Here's what five people would spend, going by the cheapest paid plan I'd use for
 
 ## Which AI tool is best for private equity?
 
-If deals come to you through people, get Affinity. For the reading, get Claude on a Team plan. If your targets are larger, look at ZoomInfo, and if you've got a very particular kind of company in mind, try Clay.
+Choose Affinity if deals come to you through your network. For due diligence, a Claude Team plan offers the most help for the money. ZoomInfo suits larger targets, while Clay is better when you're looking for a very particular kind of company.
 
-And if you're the kind of firm that writes to owners like Rita and waits, [Omniscient](/product/outreach/) will help you find them and keep track of what they said. You can try it free for 14 days without a card.
+If you contact owners directly and follow up over years, [Omniscient](/product/outreach/) can help you find them and keep track of what they said. It's free to try for 14 days without a card.
 
-Whatever you choose, go and have the coffee. That part still works best in person.
-
-Here are a few more things you might like:
+Start with the stage that costs your team the most time, and test one tool there on a past deal. These guides go further:
 
 - [What is an AI CRM?](/blog/what-is-an-ai-crm/)
 - [Best AI CRMs](/blog/best-ai-crm/)
 - [How Omniscient remembers your conversations](/product/omniscience/)
 
+We wish you good conversations with the owners you meet this year.
+
 ```faq
 Q: How is AI used in private equity?
 A: Mostly to find companies, sum up long documents, take notes on calls, draft memos and collect numbers from portfolio companies. People still judge the business and get to know the owner.
 Q: What is the best AI tool for due diligence?
-A: I'd start with Claude, because it can read long documents and works inside Excel and Word on paid plans. Ask it for page numbers, and check each answer against the page.
+A: Claude is a strong choice, because it can read long documents and works inside Excel and Word on paid plans. Ask it for page numbers, and check each answer against the page.
 Q: Is it safe to put deal documents into AI?
 A: Only if your NDA allows it, and only on a business plan whose terms you've read. Keep them out of personal accounts.
 Q: What CRM do private equity firms use?
@@ -450,5 +440,5 @@ A: Affinity is one that's built for private capital. Smaller firms that write to
 ```
 
 ```cta
-Find the owners you'd like to meet, and remember what they told you.
+Find the owners you'd like to meet, and keep every conversation on record. Try Omniscient free for 14 days.
 ```

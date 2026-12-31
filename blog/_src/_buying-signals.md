@@ -11,23 +11,21 @@ summary: "What buying signals are, 20 examples from calls, emails, websites and 
 
 # What Are Buying Signals? Types and Examples
 
-You're in a furniture store, looking at a green sofa. You sit on it. You get up, walk around it, and sit on it again. Then you ask the guy in the store, "Would this fit through a narrow hallway?"
+When you have more accounts than time, you need a way to tell which buyers are close to a decision. Buying signals help with that. They're also easy to miss, because many of them sound like ordinary practical questions.
 
-Now, he could just say yes. But if he's any good, he'll notice what you really told him. In your head, that sofa is already in your living room. You're only worried about the hallway.
-
-That question is a buying signal. Your customers give you these all the time, and they're really easy to miss, because they often sound like boring practical questions.
-
-In this post, I'll show you what to look out for, with 20 examples. I'll also go over what to say when you spot one, and what to do when you've got 40 customers and time to call three of them.
+Below you'll find 20 examples from calls, emails, websites and company news, along with how much weight to give the main ones. You'll also see what to say when you notice a signal, and a simple points system for choosing who to call first.
 
 ## What is a buying signal?
 
 **A buying signal is something a person says or does that suggests they're getting closer to buying.** It could be a question about delivery, a second look at your pricing page, or a job ad for someone to run the project.
 
-One signal on its own doesn't prove anything. Some people just love sitting on sofas. But it does tell you who's worth your next hour, and that's a big help when you can't call everybody.
+Take a customer who asks whether a product comes with installation. They're already thinking about life after the purchase, and that's worth more attention than a general compliment.
+
+One signal on its own doesn't prove anything. It does help you decide where your next hour is best spent, which matters when you can't call everybody.
 
 ## What are the types of buying signals?
 
-I'd split them into three groups, based on how you find out about them:
+They fall into three groups, based on how you find out about them:
 
 ```graphic
 kind: cards
@@ -37,112 +35,112 @@ search | What they do | Visits to your website, trial sign-ups, inviting a cowor
 team | What happens to them | A new boss, a new office, or a contract that's ending
 ```
 
-The things people say are usually the strongest, because you heard it from them. With the things they do, you have to guess at the reason. Maybe they came back to your pricing page because they're interested. Maybe they're writing a school project.
+What people say is often the strongest evidence, because you heard it from them directly. With actions, you have to work out the reason yourself. A second visit to your pricing page may show real interest, or it may be someone doing general research.
 
-The third group is a bit different. If a company just moved to a bigger building, they might need you and not know it yet.
+The third group works differently. A company that has just moved to a bigger building might need you before it has started looking, so you have a chance to be the first to get in touch.
 
 ## 20 examples of buying signals
 
-Let's say you sell screens for meeting rooms. Here's what you might hear and see.
+Say you sell screens for meeting rooms. Here's what you might hear and see.
 
 ### On a call or in a meeting
 
-1. They ask about something that only matters once they've bought it, like delivery, setup, or whether the wall brackets are included.
-2. They start saying "we'll". "We'll need one for the big room too" is a lovely thing to hear.
+1. They ask about something that only matters after the purchase, like delivery, setup, or whether the wall brackets are included.
+2. They start saying "we'll", as in "We'll need one for the big room too."
 3. They ask how the price works for more than one.
 4. They mention a date you didn't bring up.
-5. They tell you what's wrong with the screens they have now, in detail.
+5. They describe what's wrong with their current screens in detail.
 6. They ask what happens if it doesn't work out.
-7. They explain your product to a coworker who just walked in.
+7. They explain your product to a coworker who has just joined.
 
-Number six can make your stomach drop, because it sounds like doubt. But people don't usually ask about the return policy on something they aren't thinking of buying.
+Number six can sound like doubt, but it's usually encouraging. People rarely ask about the return policy on something they aren't considering.
 
 ### By email
 
 8. They used to take four days to reply, and now it takes an hour.
 9. There's someone new in copy.
-10. They ask for the price "in something I can forward".
-11. They send you a long list of questions. It's a pain to answer, I know. But somebody spent an afternoon writing it.
+10. They ask for the price in a format they can forward to someone else.
+11. They send you a long list of questions. Answering it takes time, but somebody on their side invested time in writing it.
 
 ### On your website or in your product
 
 12. A few people from the same company visit in the same week.
 13. They read the pricing page, then the security page, then the help pages.
 14. Someone on a free trial invites a coworker.
-15. They come back after three months of nothing.
+15. They come back after three months without contact.
 
-### Out in the world
+### In company news
 
 16. There's a new head of the department you sell to.
 17. They're hiring for a job your product would make easier.
 18. They've opened an office or bought another company.
 19. They've raised money.
-20. Their contract with someone else is ending soon.
+20. Their contract with another supplier is ending soon.
 
 ## Which buying signals are the strongest?
 
-A good rule is to look at how much effort it took. Clicking on a newsletter takes a second. Getting your finance person to join a call takes some convincing.
+A good rule is to look at how much effort the action took. Opening a newsletter takes a second, while bringing a finance colleague to a call takes planning and persuasion.
 
 ```graphic
 kind: rows
 # How seriously to take each one
 "Can we start on the 1st?" | [+ Strong] | They're planning around it, so talk about the order
-They bring in finance or legal | [+ Strong] | Nobody invites a lawyer just to say hi
+They bring in finance or legal | [+ Strong] | Other people are now giving their time to it
 They ask to talk to one of your customers | [~ Medium] | They want to be sure, so set it up today
 Two visits to the pricing page in a week | [~ Medium] | It's a good day to call
-They hired someone who used you before | [~ Medium] | You may already have a fan in there
-They opened your newsletter | [= Weak] | Nice, but don't change your plans
+They hired someone who used you before | [~ Medium] | You may already have a supporter there
+They opened your newsletter | [= Weak] | Good to know, but no reason to change your plans
 ```
 
-It's also worth looking at who gave you the signal. "We could start in March" means a lot more from the person who signs than from the intern who found you on Google.
+Consider who gave you the signal too. "We could start in March" carries more weight from the person who signs the contract than from someone doing early research.
 
 ## What should you do when you spot a buying signal?
 
-Do something the same day, if you can. People get excited about a purchase, and then their week gets in the way.
+Respond the same day if you can. Interest is highest at that moment, and other work can push the purchase down the list by next week.
 
 What you say depends on where the signal came from.
 
 ### If they said something
 
-Answer the question. Then ask one small thing that helps them keep planning:
+Answer the question first. Then ask one small thing that helps them keep planning:
 
 > **Them:** Are the wall brackets included?
 >
-> **You:** They are! Which room would the first one go in?
+> **You:** They are. Which room would the first one go in?
 
-See how easy that was? You didn't have to "close" anyone. They'll picture the room, and there's a good chance they'll start telling you about the second one.
+The follow-up question is useful to both of you. It helps the customer picture the product in place, and it may lead them to mention other rooms or needs.
 
-What you don't want to do is say "yes, they're included" and go back to slide 14. I think everyone who's ever given a demo has done that at least once.
+It's tempting to answer quickly and return to your slides, especially during a demo. Staying with the customer's question for a minute will usually tell you more.
 
 ### If they did something
 
-Use it to decide who to call, and keep how you know to yourself. "I saw you were on our pricing page at 9:42" is a bit creepy, even if it's true.
+Use the information to decide who to call, and keep the tracking details to yourself. Telling someone you saw them on your pricing page at 9:42 can feel intrusive, even when it's accurate.
 
 You could write this:
 
 > Hi Imani, I was thinking about your question on setup. Did you get everything you needed, or would ten minutes on the phone help?
 
-She gets some help, and she doesn't feel watched.
+She gets an offer of help at a good moment, and nothing in the message makes her uncomfortable.
 
 ### If something happened to them
 
-Be the person who noticed, and say something useful about it:
+Mention the event, and connect it to something useful:
 
-> Hi Marek, congratulations on the Denver office! When a company opens a second one, the meeting rooms are often the last thing anyone thinks about. Is someone looking after that already?
+> Hi Marek, I saw that you've opened an office in Denver. Well done to the whole team. With so much to set up in a new office, the meeting rooms can be easy to leave until last. Is someone looking after that already?
 
-If he says it's all handled, that's fine. You've said congratulations, and he knows who you are.
+If he says it's handled, you've still made a considerate first contact, and he knows what you do if his needs change.
 
 ## How do you decide who to call first?
 
-This is where it gets really handy. Say you've got 40 accounts and one free afternoon. You could call the people you like best, which is what most of us would do. Or you could give each account some points.
+Say you have 40 accounts and one free afternoon, which is enough for three good calls. Many of us would choose the customers we know best. A points system gives you a fairer way to choose.
 
-Only count the last 14 days, and keep it easy:
+Count only the last 14 days, and keep the scoring simple:
 
 - 3 points for a strong signal
 - 2 points for a medium one
 - 1 point for a weak one
 
-Here's how that could look for four of them:
+Here's how that could look for four of the accounts:
 
 | Account | What happened | Points |
 |---|---|---|
@@ -151,48 +149,48 @@ Here's how that could look for four of them:
 | Oak & Rye | Opened two newsletters (1 + 1) | 2 |
 | Northern Paper | Nothing yet | 0 |
 
-You'd call Ferris Dental first and ask when they'd like to start. Then you'd call Cobalt Gyms and ask about the new hire. Oak & Rye gets a friendly email, and Northern Paper can wait.
+You'd call Ferris Dental first and ask when they'd like to start. Next, you'd call Cobalt Gyms and ask about the new hire. Oak & Rye gets a friendly email, and Northern Paper can wait.
 
-The points don't have to be perfect. If you argue with yourself for 20 minutes about whether something's a two or a three, you could've called both of them.
+The scores only need to be roughly right. If you're unsure whether something is a two or a three, pick one and make the call, since the conversation will tell you far more than the score.
 
 ## What looks like a buying signal but isn't?
 
-These fool everyone, so don't feel bad if you recognize a few:
+Some signs of interest are easy to misread. Here are four common ones, and how to check them:
 
-- **"This is really great!"** People are polite. Ask what they'd use it for, and see if they've got an answer.
-- **"Can you send me some information?"** Sometimes they mean it. Sometimes they want to get off the phone. Ask what they'd like to see in it, and you'll know which one it is.
-- **A long, friendly chat with no dates in it.** You might've just made a friend. That's nice too.
-- **Lots of visits to your careers page.** They'd like a job, please.
+- **"This is really great!"** It may be politeness. Ask what they'd use it for, and see whether they have an answer.
+- **"Can you send me some information?"** Some people mean it, and others want to end the call. Ask what they'd like to see in it, and you'll usually find out which it is.
+- **A long, friendly chat with no dates in it.** A good relationship helps, but there may be no project yet. Ask what's planned for the next few months.
+- **Lots of visits to your careers page.** These are more likely to come from job seekers than from buyers.
 
-If you can't tell, try asking, "What would you need to see before you could decide?" Someone who's thinking about buying will have an answer. Someone who isn't will tell you it's been great talking to you.
+If you still can't tell, try asking, "What would you need to see before you could decide?" Someone who's seriously considering a purchase can usually answer that.
 
 ## How do you keep track of buying signals?
 
-You'll hear "is training included?" on Tuesday, and it'll seem so clear that you won't write it down. By Friday it's gone.
+Signals are easy to forget. A question about training that stands out on Tuesday may be gone from memory by Friday, after several more calls.
 
-So after each call, write one line about anything they asked that somebody who isn't buying wouldn't ask. Put it on their record in your CRM, next to their emails and website visits. One question about brackets is easy to ignore. A question about brackets, a new person in copy, and three visits in a week is pretty hard to miss when it's all in one place.
+After each call, write one line about anything the customer asked that relates to life after the purchase. Keep it on their record in your CRM, next to their emails and website visits. A question about brackets may not mean much alone. Together with a new person in copy and three visits in a week, it points clearly to an active project.
 
-If you'd like some help with that, we make a CRM called [Omniscient](/product/prospecting/). It can show you which saved contacts have changed jobs, and which companies are hiring for roles that match what you sell. On the Pro plan, you'll also see the companies that visited your website:
+[Omniscient](/product/prospecting/) is a CRM that can collect many of these signals for you. It shows which saved contacts have changed jobs, and which companies are hiring for roles that match what you sell. The Pro plan also lists the companies that visited your website:
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Which companies stopped by, and how much they looked at")
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The Visitors page in Omniscient, with the companies that visited and how many pages they viewed")
 
-Pro also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each one comes with the words behind it, so you can see what they really said.
+Pro also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each suggestion comes with the customer's own words, so you can check what was said.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, ready to add to the deal")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date and next step for a deal in Omniscient")
 
-A notebook will do the job too, as long as you open it again on Friday.
+If you only have a handful of accounts, a notebook works well too. Set aside a few minutes each Friday to read back through it.
 
 ## Final thoughts
 
-Most buying signals are small and practical. People stop asking if they should buy, and they start asking how it'll work: when it comes, who sets it up, and what they should tell their boss.
+Most buying signals are small and practical. The customer moves from asking whether to buy to asking how it will work: when it arrives, who sets it up, and what to tell their manager.
 
-So on your next call, listen for the first question about what happens after they've bought it. Answer it, ask which room it's for, and then let them talk. The hallway's probably wide enough.
+On your next call, listen for the first question about what happens after the purchase. Answer it, ask one small planning question in return, and give the customer time to talk. With a little practice, you'll start to hear these moments in most of your conversations.
 
 ```faq
 Q: What is a buying signal?
 A: It's anything a person says or does that suggests they're getting closer to buying, like asking about delivery, bringing in someone from finance or going back to your pricing page.
 Q: What are examples of verbal buying signals?
-A: "When could we start?", "Is training included?", "Who would we talk to if something breaks?" and "Can you send me that so I can forward it?" They're all about what happens after the decision.
+A: "When could we start?", "Is training included?", "Who would we talk to if something breaks?" and "Could you send that over for our finance team?" They're all about what happens after the decision.
 Q: What are the strongest buying signals?
 A: The ones that take some effort or bring in other people, like suggesting a start date, sending a list of questions or inviting a coworker from finance or legal. Opens and clicks are much weaker.
 Q: What should you do when you see a buying signal?

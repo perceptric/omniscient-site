@@ -23,7 +23,7 @@
     },
     {
       "id": "example",
-      "claim": "A gym flooring seller; 14 gyms, about $64,000 for the first three; meeting at 2 PM, 1:55 and 1:58; a meeting 15 minutes shorter; 30 minute call",
+      "claim": "A gym flooring seller; 14 gyms, about $64,000 for the first three; meeting on Wednesday at 2 PM; 15 minutes of prep, 5 for a check-in",
       "status": "example",
       "evidence": "Sample situation and rules of thumb"
     },
@@ -38,6 +38,7 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
-    }
-  ]
+    },
+{"id":"omniscient-price","claim":"Pro $139 a seat a month billed yearly","status":"supported","evidence":"https://tryomniscient.com/pricing (read December 29, 2026)"}
+]
 }

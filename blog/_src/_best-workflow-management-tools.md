@@ -5,221 +5,314 @@ target_keyword: "workflow management tools"
 meta_description: "Compare 8 workflow management tools that move work along by themselves. See what each one is good at, what it costs and the first workflow worth building."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "A workflow is just what happens next. We compare 8 tools that make it happen without a "did you see my email?", and show how to draw your first one."
+updated: 2026-12-30
+summary: "The 8 best workflow management tools, what each one automates, what it costs, and how to plan your first workflow."
 ---
 
 # 8 Best Workflow Management Tools in 2027
 
-Here's how a new customer gets started at lots of companies.
+Most work gets delayed in the gap between two people. A customer signs on Monday, sales passes the news to a colleague who's on holiday, and by Thursday the customer is writing to ask what happens next.
 
-Sales says yes on the phone. Sales tells Marco. Marco's on holiday. On Thursday the customer writes, "Hi, should I have heard something?" Everybody looks at each other. Sales says, "I told Marco." Marco's in Sardinia, eating a peach.
+A workflow management tool closes that gap. You set the rule once, such as "when a deal is won, assign the setup and email the customer", and the software carries it out every time.
 
-Nobody was lazy. The work just didn't know where to go next.
+The tools do this in quite different ways, so the right choice depends on where your work gets stuck. This guide covers what 8 of them automate, what they cost and who they suit. At the end, you'll find a short method for planning your first workflow.
 
-A workflow management tool tells it. When this happens, do that, tell them, wait two days, check. It works on Thursdays and it doesn't go to Sardinia.
-
-There are hundreds of these tools, and they're not all the same animal. We compared 8, and one is ours. It only does one kind of workflow, so we'll say where it doesn't belong.
-
-## Three animals
+## Three kinds of workflow tool
 
 ```graphic
 kind: cards
-# Which one are you after?
-team | A shared board | People do the work, the board shows where it is. monday, Notion | [= Projects]
-gear | A messenger | It carries things between the apps you've got. Zapier, n8n, Slack | [= Plumbing]
-person | A customer minder | It makes sure nobody waits for an answer. HubSpot, Kommo, Omniscient | [= Sales]
+# Which kind do you need?
+team | A shared board | People do the work, and the board shows where it is. monday, Notion | [= Projects]
+gear | An app connector | It passes information between the apps you already use. Zapier, n8n, Slack | [= Integrations]
+person | A customer follow-up tool | It makes sure every lead and customer gets an answer. HubSpot, Kommo, Omniscient | [= Sales]
 ```
 
-If you're not sure, ask where Marco's peach problem happens. Between *people*, get a board. Between *apps*, get a messenger. Between you and a *customer*, get a minder.
+To choose, look at your last few delays. If they happened between *people*, start with a board. If someone was copying data between *apps*, you need a connector. If a *customer* was waiting for you, look at the third group.
 
 ## The 8 best workflow management tools
 
 ### 1. monday CRM
 
-**Best for:** work that passes through several hands
+- **Best for:** Work that passes through several people's hands
+- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, billed yearly. Automations start on Standard, at $17
 
-Sold, measured, ordered, fitted, paid. Each one's a column, and each has a face on it. When Sara drags it to "ordered", the fitter's told, the date's set, and nobody has to write to anybody. You can read the whole company from the doorway.
+monday CRM puts each job or deal on a board, with columns for its stage, owner and dates. When someone moves a job from "sold" to "ordered", an automation can tell the next person and set the date, so nobody has to send a message.
 
-There's monday for projects and monday for sales. If your workflow starts with a customer, take the CRM one.
+monday also sells a separate product for projects. The CRM version is the better fit when your workflow begins with a customer.
 
-**Pros:**
+Here are monday CRM's main features:
 
-- Everyone understands it in a day
-- "When this changes, do that", in plain words
-- Templates for nearly everything
+- **Unlimited pipelines:** you can change them without a developer, on every plan
+- **Automations:** "when this changes, do that" rules, with 250 a month on Standard and 25,000 on Pro
+- **Two-way email:** works with Gmail and Outlook, from Standard
+- **Email sequences and mass emails:** from Pro
+- **Free viewers:** as many read-only users as you want, on every plan
+- **24/7 support:** on every plan
 
-**Cons:**
+**Pros**
 
-- 250 automatic actions a month on Standard
-- Seats in packs
-- Somebody will add a 19th column
+- **Easy to read:** One board shows who has each job and what stage it's at, so status meetings get shorter.
+- **Rules in plain words:** You build an automation as a sentence, which means a team lead can do it without technical help.
+- **Free view-only access:** Managers and colleagues who only check progress don't need a paid seat.
+
+**Cons**
+
+- **A low limit on Standard:** 250 automations a month is about 12 per working day, which a busy team can use up.
+- **Seats come in packs:** You buy 3, 5, 10, 15 and up, so a team of 7 pays for 10.
+- **Few columns on Basic:** Each board holds 5 columns there and 15 on Standard, which limits how much you can track.
 
 **Pricing (monday CRM, per seat, billed yearly):**
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
+- Basic: $12/month
 - Standard: $17/month
 - Pro: $28/month
-- Seats come in packs of 3, 5, 10, 15 and up
+
+Choose monday CRM if your work moves through clear stages and several people. A team of 5 pays $85 a month on Standard, or $140 on Pro if you expect to go past 250 automations. If your steps happen inside other apps, Zapier is a closer match.
 
 ### 2. Notion
 
-**Best for:** when the "how" matters as much as the "what"
+- **Best for:** Processes that need written instructions beside each step
+- **Pricing:** [Free to start](https://www.notion.com/pricing). Plus is $10 per seat a month billed yearly, or $12 billed monthly
 
-Hiring. Writing. Opening a new shop. Things with lots of explaining. In Notion, the checklist and the explanation live on the same page. So the new person doesn't only see "do the insurance", they see how, and who to call when it goes wrong.
+Notion combines documents and databases in one workspace. For a workflow, that means a checklist and its instructions can share a page. A new colleague who sees "arrange the insurance" can also read how it's done and who to call with questions.
 
-**Pros:**
+This suits hiring, content production or opening a new location, where each step takes some explaining. Notion's AI agents can take over regular jobs such as weekly updates, starting on Business.
 
-- Steps and instructions together
-- Looks how you like
-- AI agents can do the regular bits
+Here are Notion's main features:
 
-**Cons:**
+- **Databases:** lists of tasks or projects that you can sort, filter and connect to each other
+- **Database automations:** set a status, an assignee or a new page automatically, from Plus. The Free plan has buttons only
+- **Forms:** collect requests straight into a database
+- **AI agents:** Notion Agent and Custom Agents, on Business
+- **AI meeting notes:** also on Business
+- **Page history:** 7 days on Free, 30 on Plus and 90 on Business
 
-- Automations are simpler than monday's
-- Agents need Business, $20
-- Someone has to weed it
+**Pros**
+
+- **Instructions sit with the work:** People can follow a process without asking someone to explain it again.
+- **Flexible layout:** You can shape pages and databases around the way your team already works.
+- **A useful free plan:** You can set up and try a shared process before paying.
+
+**Cons**
+
+- **Lighter automation:** The rules work mainly on Notion's own databases, so monday goes further for multi-step handoffs.
+- **Agents cost more:** They need Business, at $20 a seat billed yearly.
+- **Needs an owner:** Pages go out of date unless somebody is responsible for them.
 
 **Pricing (per seat, billed yearly):**
 
-- Free: [$0](https://www.notion.com/pricing)
+- Free: $0
 - Plus: $10/month
-- Business: $20/month, with the AI in it
+- Business: $20/month, with the AI included
+
+Choose Notion if people often ask how a job should be done. Five people pay $50 a month on Plus or $100 on Business, billed yearly. Teams that mainly want tasks to move by themselves will get more from monday or Zapier.
 
 ### 3. Zapier
 
-**Best for:** apps that don't talk to each other
+- **Best for:** Connecting apps that don't work together
+- **Pricing:** [Free for 100 tasks a month](https://zapier.com/pricing). Professional starts at $19.99 a month, billed yearly
 
-Form filled in? Make a row, send a message, open a project. Zapier knows more than 10,000 apps, including the strange one your accountant uses. You describe it in a sentence and it builds most of it.
+Zapier watches for something to happen in one app, then does something in another. When a form is filled in, for example, it can add a row to a spreadsheet, message your team and open a project. It connects more than 10,000 apps, so it usually covers the less common ones too.
 
-**Pros:**
+You can describe the workflow in a sentence and let Zapier's Copilot draft it. Each automation is called a Zap, and every step that runs uses up a task.
 
-- Connects almost everything
-- Working in ten minutes
-- 100 tasks a month for free
+Here are Zapier's main features:
 
-**Cons:**
+- **10,000+ app connections:** including forms, spreadsheets, CRMs and accounting tools
+- **Copilot:** drafts a workflow from your description, with a daily limit on Free
+- **Multi-step Zaps:** chain several actions together, from Professional. Free Zaps have two steps
+- **Filters and Paths:** run a step only when a condition is met, from Professional
+- **Tables:** a simple database for your workflows, on every plan
+- **Zapier MCP:** lets AI apps such as Claude and ChatGPT use your connected apps
 
-- Each step counts, so busy workflows cost
-- When it breaks, it's quiet
-- Not a place to *see* your work
+**Pros**
+
+- **Very wide app coverage:** You can probably connect the tools you have without replacing any.
+- **Quick to set up:** A simple two-step Zap needs no code.
+- **A free plan for testing:** 100 tasks a month is enough to see whether an automation helps.
+
+**Cons**
+
+- **The bill grows with use:** Every step counts as a task, so a long workflow that runs often gets expensive.
+- **Slower checks on Free:** It looks for new events every 15 minutes, compared with every 2 on Professional.
+- **No overview of the work:** Zapier moves information, but you'll still need a board or CRM to see where a job stands.
 
 **Pricing (billed yearly):**
 
-- Free: [$0](https://zapier.com/pricing) with 100 tasks a month
+- Free: $0 with 100 tasks a month
 - Professional: from $19.99/month with 750 tasks
-- Team: from $69/month with 2,000 tasks
+- Team: from $69/month with 2,000 tasks and up to 25 users
+
+Choose Zapier if the delay comes from copying information between apps. One person can start on Professional, while a group that builds automations together needs Team. If you have a developer and expect a high volume, compare the cost with n8n first.
 
 ### 4. n8n
 
-**Best for:** the technical colleague who smiled when you said "server"
+- **Best for:** Technical teams that want control over complex workflows
+- **Pricing:** [Free on your own server](https://docs.n8n.io/deploy/host-n8n/community-edition-features). Cloud plans [start at €20 a month](https://n8n.io/pricing/), billed yearly
 
-n8n does what Zapier does, except you can run it yourself, for free, for as long as you like. Boxes and lines on a big canvas, with code where you want it. If you've got someone who enjoys this, you'll have wonderful workflows and no bill for steps. If you haven't, please don't.
+n8n also connects apps, and its main difference is that you can run it yourself. You build on a canvas by joining boxes with lines, and you can add code wherever a ready-made step isn't enough. AI steps can be part of the same flow.
 
-**Pros:**
+It also charges in a way that favors long workflows. n8n Cloud counts each full run once, however many steps it has.
 
-- Free on your own machine
-- No limit but your server's
-- Very flexible, AI steps included
+Here are n8n's main features:
 
-**Cons:**
+- **Visual canvas:** see the whole workflow, its branches and its data in one place
+- **Custom code:** write your own logic inside a workflow
+- **AI steps:** use AI models and agents alongside your other apps
+- **Community edition:** nearly the full feature set, free on your own server
+- **Unlimited users and workflows:** on every Cloud plan
+- **Single sign-on and Git version control:** from Business
 
-- You look after it
-- Harder to learn
-- When that colleague leaves, so does the manual
+**Pros**
+
+- **Free to self-host:** The Community edition has no license fee and no time limit.
+- **Predictable cost for long flows:** A run with 20 steps counts the same as a run with 2.
+- **Room for unusual needs:** Code steps mean you aren't held back by the ready-made ones.
+
+**Cons**
+
+- **You maintain it:** Self-hosting means updates, backups and security are your team's job.
+- **Harder to learn:** It assumes you're comfortable with data and a little code.
+- **Limited sharing for free:** The Community edition leaves out sharing workflows, team projects and single sign-on.
 
 **Pricing:**
 
-- Community edition: [free, on your own server](https://docs.n8n.io/deploy/host-n8n/community-edition-features)
-- n8n Cloud: paid, with a free trial
+- Community edition: free, on your own server
+- n8n Cloud: Starter is €20 a month with 2,500 runs, and Pro is €50 with 10,000, both billed yearly after a free trial
+
+Choose n8n if someone technical will own it for the long term, and make sure they write down how each workflow works. A small team can start on Cloud for €20 a month. Without that person, Zapier is much easier to run.
 
 ### 5. Slack
 
-**Best for:** little things people ask for all day
+- **Best for:** Small internal requests and approvals
+- **Pricing:** [Pro is $7.25 per user a month](https://slack.com/pricing), billed yearly. The free plan doesn't include Workflow Builder
 
-Holiday requests. "Can I have a new laptop?" "Please approve this." Slack has a workflow builder inside: a small form, a yes button, a message to the right person. You tell it what you want and it makes it. Nobody needs a new login, and that's why it gets used.
+Slack's Workflow Builder handles the requests people send all day, such as time off, a new laptop or a quick approval. Someone fills in a short form, the right person gets a message, and their answer goes back to whoever asked.
 
-**Pros:**
+You can describe the workflow and have AI build it. Because it all happens in the app your team already has open, there's no new tool for people to learn.
 
-- Where people already are
-- Built from a sentence
-- Perfect for yes-or-no things
+Here are the main features for workflows in Slack:
 
-**Cons:**
+- **Workflow Builder:** no-code workflows, from Pro
+- **AI builder:** creates a workflow from your description
+- **Forms and triggers:** start a workflow from a shortcut, a schedule or a colleague's action
+- **Conditions:** send a request down a different path depending on the answer
+- **Connectors:** over 70 apps, including Jira, Salesforce and Google Sheets
+- **Message history:** 90 days on Free, unlimited on paid plans
 
-- Better on a paid plan
-- Not for long projects
-- Things scroll away
+**Pros**
+
+- **People already use it:** Requests get answered sooner when they arrive in the same place as everything else.
+- **Fast to build:** A form with an approval step is a small job, even for a beginner.
+- **Included in the plan:** Workflow Builder has no separate fee if your team is already on Pro.
+
+**Cons**
+
+- **Paid plans only:** Teams on the free version will need to upgrade to use workflows.
+- **Not suited to long projects:** There's no strong view of work that runs for weeks.
+- **Requests can get lost:** Messages move up the channel, so record important decisions somewhere permanent.
 
 **Pricing (per user, billed yearly):**
 
-- Free: [$0](https://slack.com/pricing)
+- Free: $0
 - Pro: $7.25/month
 - Business+: $15/month
 
+Choose Slack if your team already works there and the workflow ends in a yes or no. Five people pay about $36 a month on Pro. For jobs with many stages, use a board such as monday next to it.
+
 ### 6. HubSpot
 
-**Best for:** companies whose leads come from the website
+- **Best for:** Following up with leads who come from your website
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales). Workflows start on Professional, at $90 to $100 per seat a month
 
-Somebody downloads your guide. Wait two days, send a story. Clicked it? Tell sales. Didn't? Try another in a week. HubSpot's very good at this, once you're on Professional, and marketing and sales can both see where everybody is.
+HubSpot keeps marketing and sales on one customer database, and its workflows act on what each contact does. Say someone downloads your guide. HubSpot can wait two days, send a related story, then alert sales if they click it or try another email a week later if they don't.
 
-**Pros:**
+You design this in a visual editor with if/then branches. Both teams see the same record, so sales knows what a lead has already received.
 
-- Marketing and sales in one flow
-- Lots of ready-made ones
-- Good reports on what worked
+Here are HubSpot's main features:
 
-**Cons:**
+- **Workflows:** emails, alerts and record updates based on what a contact does, on Professional
+- **Sequences:** automated sales follow-ups that stop when someone replies or books, on Professional
+- **Forms and live chat:** website leads go straight into the CRM
+- **Deal pipelines:** a board of every deal, with tasks
+- **Reporting dashboard:** marketing, sales and support numbers together
+- **App marketplace:** more than 2,000 apps
 
-- Real workflows start at $100 a person
-- Setup fee
-- Only about customers
+**Pros**
+
+- **One flow for two teams:** A lead can move from marketing to sales without being exported or re-entered.
+- **Follow-ups stop on time:** Sequences end when a contact replies, so nobody gets an awkward reminder.
+- **Clear reporting:** You can see which emails and forms lead to deals.
+
+**Cons**
+
+- **Automation is on the higher plans:** Starter costs from $20, but workflows need Professional.
+- **A setup fee:** Professional adds $1,500 once for onboarding.
+- **Built around contacts:** It isn't designed for internal processes such as hiring or purchasing.
 
 **Pricing (per seat):**
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
+- Free: $0 for two users
 - Starter: from $20/month
-- Professional: from $100/month
+- Professional: $90 to $100/month, by how you pay
 - Enterprise: from $150/month
+
+Choose HubSpot if your website brings in steady leads and marketing shares the work. Five Professional seats cost up to $500 a month, plus the onboarding fee. If you only send sales follow-ups, a lighter tool will cost far less.
 
 ### 7. Kommo
 
-**Best for:** businesses that sell in chats
+- **Best for:** Businesses that sell through chat
+- **Pricing:** [From $25 per user a month](https://www.kommo.com/pricing/), paid 6 months at a time. Automation starts on Advanced, at $35
 
-A message arrives on Instagram at 10 p.m. A bot asks what they need, gives the price, offers Tuesday, and hands you the chat in the morning. You draw it like a little map. If your customers live in WhatsApp, this is the workflow that earns money.
+Kommo is a CRM built around messaging. It brings WhatsApp, Instagram and other chats into one inbox and links each one to a sales pipeline.
 
-**Pros:**
+Its no-code bots do the first part of the conversation. If a message arrives on Instagram at 10 p.m., the bot can ask what the customer needs, give a price and offer a time, then pass the chat to a person in the morning.
 
-- Made for chat
-- A bot you can draw yourself
-- Never asleep
+Here are Kommo's main features:
 
-**Cons:**
+- **One inbox:** WhatsApp, Instagram, Facebook, TikTok and Telegram together
+- **No-code bots:** draw the conversation as a flow, from Advanced
+- **Pipeline automation:** trigger messages and tasks as a lead moves stage, from Advanced
+- **Broadcasts:** message many contacts at once, from Advanced
+- **AI agents:** up to 3 on Advanced and 50 on Pro
+- **Booking pages:** let customers choose a time, on Pro
 
-- Paid six months at a time
-- Not for internal work
-- Bots annoy people if you hide the human
+**Pros**
 
-**Pricing (per user):**
+- **Made for messaging:** Chats and deals are connected from the start, with no extra app between them.
+- **Replies outside working hours:** Customers get a first answer in the evening or at the weekend, when your team is away.
+- **A visual bot builder:** You can change the conversation yourself as your prices or offers change.
 
-- Base: [$25/month](https://www.kommo.com/pricing/)
+**Cons**
+
+- **Paid up front:** The shortest term is 6 months, or $210 per user on Advanced.
+- **No automation on Base:** The $25 plan covers the inbox and pipeline, but bots cost more.
+- **Customer work only:** You'd need another tool for internal processes.
+
+**Pricing (per user, billed every 6 months):**
+
+- Base: $25/month
 - Advanced: $35/month
 - Pro: $45/month
-- You pay for at least six months at once
+
+Choose Kommo if most of your customers write to you on WhatsApp or Instagram. A team of 5 on Advanced pays $175 a month, billed as $1,050 every 6 months. Whichever bot you build, give people an easy way to reach a person. If you sell mainly by email, HubSpot or Omniscient fits better.
 
 ### 8. Omniscient
 
-**Best for:** everything between "hello" and "yes" with a business customer
+- **Best for:** B2B sales follow-up, from the first email to the signed deal
+- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. Deal updates from emails and calls are on Pro, at $139
 
-We don't do holiday requests or kitchens. We do one thing: making sure a customer never waits for a Marco.
+[Omniscient](/) is an agentic CRM for B2B sales, so its workflows are about finding, contacting and following up with customers. You tell Otto, its AI agent, what you'd like to happen, and it builds the workflow from your description. You can also edit the steps yourself.
 
-Most workflow tools need a button. Someone has to change the column, or nothing starts. Otto starts from what people *say*. A customer writes, "We've got the go-ahead!" Nobody's touched a column. But the deal's new stage is suggested, the next step's there, and a welcome email's written. You build these by telling Otto what you'd like. No boxes, no lines, unless you like those.
+A workflow can begin with a stage change, a new record, a booked meeting, an email or a schedule. From there it can send an email from your team's templates, wait, branch, update a field or post an alert in Slack:
 
-![A workflow in Omniscient](/assets/blog/product/workflow.webp "When this happens, wait, check, then do that")
+![A workflow in Omniscient](/assets/blog/product/workflow.webp "A workflow with a trigger, a wait, a check and the next step")
 
-You can start a workflow from LinkedIn, too. The Chrome extension saves a person and adds them to one from the same page.
+On Pro, Otto also reads what customers say. If a buyer writes "We've got the go-ahead", Otto suggests the new deal stage and the next step, along with the sentence it came from.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a profile to your first email")
+You can start a workflow from LinkedIn too. The Chrome extension saves a person and adds them to one from the same page:
+
+![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding someone to a workflow from their profile")
 
 Here are Omniscient's main features:
 
@@ -245,96 +338,103 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-workflow-management-tools&start=crm
 ```
 
-**Pros:**
+**Pros**
 
-- [Build a workflow by describing it](/product/workflows/)
-- On Pro, starts from emails and calls as well as buttons
-- [Connects to about 100 apps](/product/mcp/)
+- **Workflows from a description:** [Tell Otto what should happen](/product/workflows/) and it sets up the steps, which saves learning a builder first.
+- **Reacts to conversations:** On Pro, deal updates come from emails and calls, so a deal can move forward even if nobody edits the board.
+- **Works with your other tools:** It [connects to about 100 apps](/product/mcp/), including Slack and Notion.
 
-**Cons:**
+**Cons**
 
-- Only for customers and sales
-- Not a project board
-- No free plan
+- **Sales work only:** It has no use for holiday requests, purchasing or other internal processes.
+- **No project board:** Once a deal is won, you'd manage the delivery in a tool such as monday or Notion.
+- **No free plan:** You get a 14-day trial of Pro, with 300 verified contacts and no card, and then you'll need a paid seat.
 
 **Pricing (per seat, billed yearly):**
 
-- Email: [$39/month](/pricing/), with 750 verified contacts
+- Email: $39/month, with 750 verified contacts
 - Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
 - Pro: $139/month, with 1,500 contacts and call notes
 - Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
 
-## The 8 compared
+Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $195 a month on Email or $695 on Pro. For general office workflows, pick one of the first five tools here.
+
+## The 8 tools compared
 
 ```tools
-Tool | Domain | Which animal? | Starts at | Best for
-monday CRM | monday.com | Board | $12 | Several hands
-Notion | notion.com | Board | $0 | Lots of explaining
-Zapier | zapier.com | Messenger | $0 | Joining apps
-n8n | n8n.io | Messenger | $0, on your server | Technical teams
-Slack | slack.com | Messenger | $0 | Small requests
-HubSpot | hubspot.com | Minder | $100 with workflows | Website leads
-Kommo | kommo.com | Minder | $25 | Chats
-Omniscient | tryomniscient.com | Minder | $39, or $139 with deal updates | Business customers
+Tool | Domain | Type | Starts at | Best for
+monday CRM | monday.com | Board | $12 | Work with several owners
+Notion | notion.com | Board | $0 | Steps that need instructions
+Zapier | zapier.com | App connector | $0 | Joining apps
+n8n | n8n.io | App connector | $0, on your server | Technical teams
+Slack | slack.com | App connector | $0, or $7.25 with workflows | Small requests
+HubSpot | hubspot.com | Customer follow-up | $90 to $100 with workflows | Website leads
+Kommo | kommo.com | Customer follow-up | $25, or $35 with bots | Chat sales
+Omniscient | tryomniscient.com | Customer follow-up | $39, or $139 with deal updates | B2B sales
 ```
 
-## Draw it before you buy it
+## How to plan your first workflow
 
-Paper. A pen. Marco, if he's back.
+Plan it on paper before you buy anything. Automating a process that's unclear only repeats the confusion faster, and ten minutes with a pen will show you which step really needs help.
 
 ```steps
-1. Write how it starts: "A customer says yes."
-2. Write how it ends: "They've had their first good day with us."
-3. Fill in the middle: Each step's one thing done by one person. Expect about seven.
-4. Circle the waits: Where does it sit? That's nearly always between two people.
-5. Fix one circle: The worst. Use a tool for that one and leave the rest alone.
+1. Write how it starts: For example, "A customer says yes."
+2. Write how it ends: For example, "The customer has had a good first day with us."
+3. Fill in the middle: Give each step one task and one owner. Around seven steps is plenty to start with.
+4. Circle the waits: Mark where work sits still. It's often between two people.
+5. Fix one of them: Choose the longest wait, use a tool for that step, and leave the rest as they are for now.
 ```
 
-Most people do this the other way around. They buy the tool, build all seven, and make the mess run faster.
+Once that step runs well for a few weeks, move on to the next circle.
 
-## Which ones should run by themselves?
+## Which steps should you automate?
+
+Steps that are the same every time are safe to automate. Keep a person on anything where tone or judgment matters:
 
 ```graphic
 kind: rows
-# Let it run, or keep a person?
-"Thanks, we've got your form" | [+ Let it run] | Same every time
-Giving a job to whoever's free | [+ Let it run] | Nobody enjoys doing it
-Chasing an unpaid bill | [~ First one only] | The second needs a human
-Saying no to somebody | [- A person] | Always
-Anything with an angry customer | [- A person] | Quickly
+# Automate it, or keep a person?
+Confirming that a form arrived | [+ Automate] | The message is the same every time
+Assigning a job to whoever's free | [+ Automate] | A simple rule can decide
+Reminding someone about an unpaid bill | [~ First reminder only] | A second one may need a conversation
+Turning down a request | [- A person] | People deserve a reason
+Replying to an unhappy customer | [- A person] | It needs care and a quick answer
 ```
 
-A good test: if it went wrong ten times before anyone noticed, how bad would it be? A double "thank you" is funny. Ten wrong invoices aren't.
+If you're unsure, ask what would happen if the step went wrong ten times before anyone noticed. A thank-you email sent twice does little harm, while ten wrong invoices would take real work to put right.
 
-## Look after it
+## How to keep workflows working
 
-Workflows rot. Somebody leaves, a price changes, and a robot keeps sending a 2024 brochure with Marco's name on it.
+Workflows go out of date. People leave, prices change, and an automated email can keep sending an old brochure long after everyone has forgotten it. Three habits prevent most of this:
 
-So write down who owns each one. Look at them every three months. And when you turn one on, send it to yourself first. You'd be amazed how often "Hi [First name]" makes it out the door.
+- **Name an owner for each workflow:** Someone should know why it exists and be able to turn it off.
+- **Review them every three months:** Check the people, prices and links in each one.
+- **Test on yourself first:** Send yourself every email before customers get it, so you catch an unfilled "Hi [First name]".
 
-## Conclusion
+## Which workflow management tool should you choose?
 
-monday when work goes from hand to hand. Zapier when it goes from app to app, or n8n if you've got the right colleague. Slack for small stuff.
+Go with monday CRM when work passes between people, and Notion when each step needs explaining. Zapier is the simplest way to connect apps, and n8n does the same job with more control if you have technical help. Slack covers quick internal requests.
 
-If it's customers who are left waiting, [describe your workflow to Otto](/product/workflows/) and go eat a peach.
+For customer follow-up, HubSpot suits website leads and Kommo suits chat. If you sell to other businesses by email and meetings, you can [describe your workflow to Otto](/product/workflows/) in Omniscient and see how it's built.
+
+Whichever you pick, start with the one step where work waits the longest. Fixing it gives your team a quick, visible improvement, and the next workflow will be easier to plan.
 
 **Read more:** [What an agentic CRM is](/blog/agentic-crm/) and [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/).
 
 ```faq
 Q: What is a workflow management tool?
-A: Software that moves work from one step to the next, by showing whose turn it is, passing information between apps, or doing simple steps by itself.
+A: It's software that moves work from one step to the next. It can show whose turn it is, pass information between apps, or complete simple steps by itself.
 
 Q: What's the difference between workflow and project management?
-A: A project happens once, such as moving office. A workflow happens again and again, such as starting a new customer.
+A: A project happens once, such as moving to a new office. A workflow repeats, such as welcoming each new customer.
 
 Q: What is the best free workflow tool?
-A: Notion for a shared board, Zapier for up to 100 tasks a month, and n8n if you can run it on your own server.
+A: Notion is a good free choice for a shared board, and Zapier is free for up to 100 tasks a month. n8n is also free if you can run it on your own server.
 
-Q: Which workflow should I automate first?
-A: The one where work most often sits and waits between two people. Automate only that step, and see if it helps.
+Q: Which workflow should you automate first?
+A: Start with the step where work most often waits between two people. Automate only that one, then check whether things really move faster.
 ```
 
 ```cta
-Marco's on holiday. The customer got a hello anyway.
+Describe the follow-up you want, and Otto builds the workflow. Try Omniscient free for 14 days.
 ```

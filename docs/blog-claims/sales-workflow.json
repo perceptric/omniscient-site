@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Craft advice and a worked example; Omniscient workflows page; Zapier's home page",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "c1",
@@ -23,9 +23,9 @@
     },
     {
       "id": "c4",
-      "claim": "Zapier connects apps",
+      "claim": "Zapier connects 10,000+ apps; free plan with 100 tasks a month and two-step Zaps; paid plans priced by tasks",
       "status": "supported",
-      "evidence": "https://zapier.com/apps/custify/integrations and https://zapier.com/"
+      "evidence": "https://zapier.com/ and https://zapier.com/pricing (read December 30, 2026)"
     },
     {
       "id": "c5",
@@ -44,6 +44,12 @@
       "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
       "status": "supported",
       "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Omniscient plans start at $39 per seat a month, billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 30, 2026)"
     }
   ]
 }

@@ -11,29 +11,25 @@ summary: "What a sales funnel is, the stages, and an example with real sums so y
 
 # What Is a Sales Funnel? Stages and Examples
 
-Say you check your website stats on the first of the month and see 4,000 visitors. Amazing! Then you check your bank account, and you've got six new customers.
+A sales funnel helps you see where potential customers drop off, so you can decide what to improve next. If 4,000 people visit your website in a month and six of them buy, the funnel shows you what happened to the other 3,994.
 
-So where did the other 3,994 go?
+The math is simple counting and division, and a spreadsheet is enough to do it.
 
-That's the question a sales funnel answers. It sounds like something you'd need a marketing degree for, but it's really a bit of counting and some division. If you can split a restaurant bill, you'll be fine.
-
-In this post, I'll go over what a sales funnel is, the stages, and a full example with numbers. Then I'll show you how to work out which part of yours to fix first, because it's often a different one than you'd expect.
+This guide explains what a sales funnel is and which stages to use, then works through a full example with numbers. After that, you'll learn how to choose the step to fix first, which is often a different one than you'd expect.
 
 ## What is a sales funnel?
 
 **A sales funnel shows how many people reach each step on the way to buying from you, from the first time they notice you to the moment they pay.**
 
-It's called a funnel because it's wide at the top and narrow at the bottom. Lots of people find out you exist, fewer of them get in touch, and fewer still become customers.
+The name comes from its shape, which is wide at the top and narrow at the bottom. Many people find out you exist, fewer get in touch, and fewer still become customers.
 
-And that's normal, by the way. Every business loses people at every step. Some of them were never going to buy, and one or two were probably looking for a different company with a similar name.
-
-What you're looking for is the step where you lose more people than you should.
+Losing people along the way is normal for every business. Some visitors were never going to buy, because they arrived by accident or need something you don't offer. What you're looking for is the step where you lose more people than you should.
 
 ## What are the stages of a sales funnel?
 
-If you look this up, you'll run into something called AIDA. It stands for attention, interest, desire, and action, and it's the classic version.
+The classic version is called AIDA, which stands for attention, interest, desire, and action. It describes how a buyer's thinking develops, and it's useful when you're planning an ad or a web page.
 
-There's nothing wrong with it. But I've got no idea how you'd count "desire" on a Tuesday afternoon. So for your own business, I'd use stages where you can point at a person and say yes, they did that:
+It's harder to use for measuring, because you can't count how many people feel "desire". For your own business, choose stages that someone has clearly reached or hasn't:
 
 ```graphic
 kind: cards
@@ -45,13 +41,13 @@ doc | Offer | They ask what it would cost
 check | Customer | They pay
 ```
 
-You can change these to fit how you sell. If you run a trial, add it. If people book a site visit before you give them a price, that's a stage too.
+You can change these to match how you sell. If you offer a trial, add it as a stage. If people book a site visit before you give them a price, that's a stage too.
 
 ### What do TOFU, MOFU, and BOFU mean?
 
-You'll also hear people talk about the top, middle, and bottom of the funnel. Marketers shorten those to TOFU, MOFU, and BOFU, and they say it with a completely straight face.
+These are short names for the top, middle, and bottom of the funnel. Marketers use them to describe how close someone is to buying.
 
-The idea behind it is useful, though. People at each point have a different question in their head, so they need something different from you:
+The idea is helpful because people at each point have a different question in mind, so they need something different from you:
 
 | Part of the funnel | What they're wondering | What helps them |
 |---|---|---|
@@ -59,21 +55,17 @@ The idea behind it is useful, though. People at each point have a different ques
 | Middle (MOFU) | "Who can fix this, and how are they different?" | A demo, a comparison, or a story from a customer |
 | Bottom (BOFU) | "Is this a safe choice?" | A clear price, a trial, or a chat with someone who already bought |
 
-This is where a lot of good work goes to waste. If somebody just found out they have a problem, a price list is a bit much. It's like bringing up baby names on a first date.
-
-It goes wrong the other way too. When someone's ready to buy and asks for a price, please don't send them your beginner's guide.
+Matching the two saves a lot of wasted effort. Someone who has only just noticed a problem isn't ready for a price list, and a helpful article will do more for them. Someone who's ready to buy and asks for a price needs a quick, clear answer, and a beginner's guide would only slow them down.
 
 ## Sales funnel example with numbers
 
-Okay, let's go back to those 4,000 visitors.
-
-Say you sell safety training to building companies. Someone finds your website, fills in the form, has a call with you, and gets an offer for training their crew. Here's how last month went:
+Say you sell safety training to building companies. People find your website, fill in a form, have a call with you, and get an offer for training their crew. Last month, those 4,000 visitors turned into this:
 
 ![Bar chart of a sales funnel after 4,000 website visits: 120 leads, 48 conversations, 24 offers and 6 customers](funnel.svg "What happened after 4,000 website visits")
 
-You can already see the shape. But the useful part is the percentage of people who make it from one step to the next, which is called the conversion rate.
+The chart shows the shape of the funnel. To decide what to improve, you also need the percentage of people who move from one step to the next, which is called the conversion rate.
 
-To get it, take the later number and divide it by the earlier one. So 48 conversations divided by 120 leads is 40%.
+Divide the later number by the earlier one. For example, 48 conversations divided by 120 leads is 40%.
 
 | Step | The sum | Conversion rate |
 |---|---|---|
@@ -83,15 +75,13 @@ To get it, take the later number and divide it by the earlier one. So 48 convers
 | Offer to customer | 6 ÷ 24 | 25% |
 | **The whole funnel** | **6 ÷ 4,000** | **0.15%** |
 
-Please don't panic about the 0.15%. It includes everyone who clicked by accident, plus students writing an essay about hard hats. I wouldn't put it on a poster, but it doesn't tell you much either.
+The 0.15% can look discouraging, but it includes everyone who clicked by accident or was only doing research. It's a hard number to act on, because it doesn't tell you where people left.
 
-The four numbers above it are the ones that help you decide something.
+The four rates above it do, and they're the ones to base your decisions on.
 
 ## Which step of your funnel should you fix first?
 
-Most people look at that table and go straight for the 3%. It's the smallest number, so it must be the problem, right?
-
-Maybe. But you can check on paper before you spend any money. Take one step, improve it, leave the others alone, and see how many customers come out at the end:
+It's natural to start with the 3%, because it's the smallest number in the table. Before you spend money on it, though, you can check the effect on paper. Improve one step, leave the others alone, and see how many customers come out at the end:
 
 ```graphic
 kind: rows
@@ -101,87 +91,83 @@ Talk to 60% of leads instead of 40% | [+ 9 customers] | 72 conversations, 36 off
 Win 8 of the 24 offers instead of 6 | [~ 8 customers] | About 33%. You'd need a better offer or better follow-up
 ```
 
-Doubling your visits wins on paper. But now you need another 4,000 people to show up, and if you're buying ads, that could double your ad bill.
+Doubling your visits gives the best result on paper. It also means finding another 4,000 visitors, and if your traffic comes from ads, that could double your ad bill.
 
-I'd start with the second one. You already did the hard work of getting those 120 leads, and 72 of them never had a conversation with you. They raised their hand and nobody called on them.
+The second option is a better place to start. You've already done the work of attracting 120 leads, and 72 of them never had a conversation with you even though they asked to hear more.
 
-Fixing that costs you some phone calls. And once it's working, sending more visitors to your site makes a lot more sense.
-
-So "we need more leads" can turn into "we need to call the ones we've got". That's a much cheaper sentence.
+Reaching them mostly takes time on the phone. Once that step works well, extra visitors become more valuable too, because more of them will end up in a conversation.
 
 ### How to find your own weak step
 
-If the answer doesn't jump out at you, there are two things I'd try.
+If the answer isn't clear from your table, two checks can help.
 
-First, **compare with your own past months.** You'll find plenty of industry averages online, but they mix together companies with different prices and different customers. If your lead-to-conversation rate was 55% in spring and it's 40% now, that's a better clue than any average.
+**Compare with your own past months.** Industry averages are easy to find online, but they mix companies with different prices and different customers. If your lead-to-conversation rate was 55% in spring and it's 40% now, you know something changed, and you can look for the cause.
 
-Second, **ask the people who disappeared.** Pick three leads who went silent and call them. You could say something like this:
+**Ask the people who stopped replying.** Choose three leads who went silent and call them. You could say something like this:
 
-> Hi Dana, you asked us about scaffold training a few weeks ago and we never got to talk. I'm trying to get better at this. Did you find someone else, or did it drop off the list?
+> Hi Dana, you asked us about scaffold training a few weeks ago and we never got to talk. I'm trying to improve how we handle these requests. Did you find someone else, or has it become less important?
 
-It's a slightly awkward ten minutes. But you might find out that they waited four days for an answer and booked somebody else, and you won't see that in a spreadsheet.
+These calls can feel a little uncomfortable, but they're short and people are often happy to tell you. You might learn that they waited four days for an answer and booked someone else, which a spreadsheet wouldn't show you.
 
 ## What's the difference between a sales funnel and a sales pipeline?
 
-People mix these two up all the time, and I get why. They cover the same journey.
+The two terms are easy to confuse because they cover the same journey. The difference is whether you're looking at a group or at individual deals.
 
 A **sales funnel** counts people as a group. It tells you things like "half of our conversations end in an offer".
 
-A **sales pipeline** is a list of the actual deals you're working on. It tells you "Kestrel Builders has our offer, and I'm calling them on Friday".
+A **sales pipeline** is a list of the actual deals you're working on. It tells you "Kestrel Builders has our offer, and we're calling them on Friday".
 
-So you'd look at your funnel about once a month to decide what to improve. You'd look at your pipeline every day to decide who to call. The pipeline normally lives in your CRM, which is the software where you keep your customers and deals.
+Look at your funnel about once a month to decide what to improve, and at your pipeline every day to decide who to call. The pipeline normally lives in your CRM, which is the software where you keep your customers and deals.
 
 ## How to build a sales funnel
 
-You don't need any special software for this. A spreadsheet is fine, and you can have a first version done this week:
+You can have a first version ready this week, using a spreadsheet and last month's numbers:
 
 ```steps
 1. Write down your steps: Start with the five from earlier and change whatever doesn't match how people buy from you.
-2. Decide what counts: A lead left an email or called you. A conversation means you spoke, so voicemail doesn't count. Write this down, because in two months you won't remember.
+2. Decide what counts: A lead left an email or called you. A conversation means you spoke, so voicemail doesn't count. Write the rules down so everyone uses the same ones.
 3. Count last month: Visits come from your website analytics. The rest is in your inbox, your calendar, and your CRM if you have one.
 4. Work out the percentages: Later number divided by earlier number, for each step.
 5. Pick one step to improve: Change one thing, give it a month, and count again.
 ```
 
-Step 2 seems like a formality, but don't skip it. If one of you counts voicemails and the other doesn't, your numbers will go up and down for no reason at all.
+Take your time with step 2. If one colleague counts voicemails and another doesn't, your numbers will move up and down even when nothing has changed.
 
-### Two things that can trick you
+### Two things that can mislead you
 
-**Slow sales.** If it takes people two months to decide, some of March's customers were January's leads. For a rough picture, that's okay. If you want an exact one, take everyone who came in during January and follow that group until they've bought or said no.
+**Long sales cycles.** If people take two months to decide, some of March's customers were January's leads. That's fine for a rough picture. For an exact one, take everyone who came in during January and follow that group until they've bought or said no.
 
-**Tiny numbers.** If you made four offers and won one, you're at 25%. Win one more and you're suddenly at 50%, and you haven't become twice as good at your job. I'd wait until you have around 20 before you read much into a percentage.
+**Small numbers.** If you made four offers and won one, your rate is 25%. Win one more and it jumps to 50%, although very little has changed. Wait until you have around 20 offers before you rely on the percentage.
 
 ## Common sales funnel mistakes
 
-If you've done any of these, you're in good company.
+### Adding more people at the top too early
 
-### Adding more people at the top
-
-It's the most tempting fix, because more visitors feels like progress. But if you can't keep up with 120 leads, 240 of them will just wait longer.
+More visitors feels like progress, so this is a tempting first move. But if you can't keep up with 120 leads, doubling them to 240 means each person waits longer. Fix the follow-up first, then bring in more traffic.
 
 ### Making new leads wait
 
-Someone who fills in your form at 4 PM has the problem at 4 PM. By Thursday they might have solved it, or found someone who picked up.
+Someone who fills in your form at 4 PM is thinking about the problem at 4 PM. By Thursday, they may have solved it or found another company that answered sooner.
 
-You can fix a lot of this with a shared rule, like "whoever's on lunch cover answers the form". You can also have software do it. We make a CRM called [Omniscient](/product/workflows/), and you can set up a workflow that gives each new lead to a rep, pings them in Slack, and sends the first email right away. That way nobody has to remember to check the shared inbox.
+A shared rule can solve much of this, such as naming who answers the form each day, including over lunch. Software can also handle the first response. In [Omniscient](/product/workflows/), for example, you can set up a workflow that assigns each new lead to a rep, alerts them in Slack, and sends the first email right away, so no one has to keep checking a shared inbox.
 
 ### Forgetting about people once they've paid
 
-The funnel picture ends at "customer", so it's easy to stop there. But customers come back, buy more, and tell their friends.
+The funnel picture ends at "customer", so it's easy to stop there. Customers can also come back, buy more, and recommend you to others.
 
-If one builder recommends you to two others, you've got two new leads and you didn't pay for a single click. It's worth asking for that.
+If one builder recommends you to two others, you gain two new leads without paying for a click. A good time to ask is soon after a job that went well.
 
 ### Fixing everything at once
 
-You rewrite the website, change your prices, and start calling faster, all in the same week. Sales go up. Great! Now, which one did it?
+If you rewrite the website, change your prices, and start calling faster in the same week, you won't know which change made the difference.
 
-Go one at a time. It's slower and a bit boring, but you'll know what to keep doing.
+Work on one step at a time. It takes longer, but you'll learn what to keep doing.
 
-## Final thoughts
+## Conclusion
 
-A sales funnel is a way to see where people drop off, so you can stop guessing. You count five things, work out four percentages, and pick one step to work on this month.
+A sales funnel shows you where people drop off, so you can choose your next improvement with evidence. Count five things, work out four percentages, and pick one step to work on this month.
 
-If you only have half an hour today, count two numbers. How many leads did you get last month, and how many of them did you talk to? If there's a big gap between the two, you've found your first project, and you probably have their phone numbers already.
+If you have half an hour today, start with two numbers: how many leads you got last month, and how many of them you talked to. A large gap between them is a good first project, because those people have already asked to hear from you. A friendly call this week is a good way to begin.
 
 ```faq
 Q: What are the 4 stages of a sales funnel?
@@ -192,7 +178,7 @@ Q: What is a good conversion rate for a sales funnel?
 A: It depends on your price, your market, and where your leads come from. Your own past months are the best comparison. If one step gets better and the others stay the same, you're on the right track.
 Q: What is the difference between a marketing funnel and a sales funnel?
 A: A marketing funnel usually covers the first part, from hearing about you to becoming a lead. A sales funnel covers the part from lead to customer. In a small company it's often all one funnel, and the same person looks after it.
-Q: Do I need software to build a sales funnel?
+Q: Do you need software to build a sales funnel?
 A: No, a spreadsheet with five numbers will do. A CRM makes the counting easier, since your leads, calls, and deals are already in there.
 ```
 

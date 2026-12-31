@@ -5,171 +5,176 @@ target_keyword: "social selling linkedin"
 meta_description: "What social selling on LinkedIn means in practice: a 25-minute daily routine, one customer followed from first comment to signed deal, and what to count."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Social selling is being known and useful before anyone needs you. Here's the daily routine, and one deal followed week by week."
 ---
 
 # Social Selling on LinkedIn: The Complete Guide (2027)
 
-"Social selling" sounds like something you'd do at a party with a tray of samples. If the phrase makes you slightly uncomfortable, good. You'll be better at it than the people who love it.
+Some of the people who could buy from you this year aren't ready to talk to a salesperson yet. Social selling is a way to become familiar and helpful to them now, so you're one of the first people they contact when the need comes up.
 
-Here's all it means. Somewhere there's a person who'll need what you sell in about four months. Right now they don't, so a pitch would only annoy them. But if they've seen your name twenty times by then, and it was attached to something helpful each time, you'll get the call before anyone else is even on the list.
-
-You probably know somebody who works this way offline. The insurance broker who's at every brewers' meetup, who told you over a pint to check whether your policy covers a burst tank. You've never bought a thing from her. You'd call her tomorrow.
+This guide shows you how to do that on LinkedIn in about 25 minutes a day. It covers your profile, a daily routine, what to post, when to send a message and which numbers tell you it's working. You'll also follow one sale from the first comment to the signed deal.
 
 **Social selling on LinkedIn means building trust with likely buyers through your profile, comments, posts and messages, so they think of you when the need comes up. In practice it's about 25 minutes a day: answer people, comment on your buyers' posts, share one useful thing a week, and start conversations when there's a reason.**
 
 - It takes two to three months before it shows in your sales.
-- It works best when deals are worth a conversation and you can name the people who buy.
-- It adds to calls and email. It doesn't replace them.
+- It works best when each deal is large enough for a conversation and you can name the people who buy.
+- It adds to calls and email, so keep those going as well.
 
-## What social selling is, and what it isn't
+## What social selling looks like in practice
 
-Let's stay with the broker, because she'll be our example. Say you run a small insurance brokerage, just you and an assistant, and you've decided to specialize in craft breweries. There are perhaps 300 of them within reach. You can't outspend the big brokers, but you can know more about tanks than they do.
+Say you run a small insurance brokerage with one assistant, and you've decided to specialize in craft breweries. There are perhaps 300 of them within reach. Larger brokers have bigger advertising budgets, but you can build deeper knowledge of what breweries need.
+
+The same half hour on LinkedIn can go two ways:
 
 ```graphic
 kind: cols
-# Same half hour, two ways to spend it
-col: Social selling | [+ Do this]
+# Two ways to spend half an hour on LinkedIn
+col: Social selling | [+ Builds trust]
 + Explaining in a comment why taproom cover is separate
 + Congratulating a brewer on a second site, and asking about it
-+ Posting a photo of a claim form with the tricky box circled
++ Posting a claim form with the hardest question explained
 + Messaging when somebody mentions their renewal
-col: Selling on social | [- Skip this]
-- "Thanks for connecting, here's our brochure"
-- Fifty invitations before lunch
-- Liking everything a prospect has posted since 2022
-- A post that starts with "I'm humbled"
+col: Pitching on social media | [- Often ignored]
+- Sending a brochure as soon as someone connects
+- Sending fifty invitations in one go
+- Liking every old post a prospect has written
+- Posting only about your own company
 ```
 
-The left side is slower. It's also the only side people come back to.
+The first approach is slower. It gives people a reason to remember you and to reply, which is what leads to a conversation later.
 
 ## Do you need a high Social Selling Index?
 
-You may have seen this score. LinkedIn made the **Social Selling Index**, or SSI, as a number from 0 to 100 for how well you build your brand, find the right people, engage with insights and build relationships. People put screenshots of it in their posts.
+LinkedIn's **Social Selling Index**, or SSI, is a score from 0 to 100. It rates how well you build your brand, find the right people, engage with insights and build relationships.
 
-Don't aim for it. LinkedIn itself now says a high score doesn't always match real sales results, and that chasing it can take time away from closing deals. When the inventor of the ruler says to stop measuring with it, I'd listen.
+You can check it, but it isn't a good goal. LinkedIn itself says a high score doesn't always match real sales results, and that chasing it can take time away from closing deals.
 
-The four ideas behind it are still sound, so we'll use them as a checklist and leave the number.
+The four areas behind the score are still a sensible checklist, and the rest of this guide covers all of them.
 
-## Before you start: your profile, in 20 minutes
+## Set up your profile first
 
-Every comment you write sends a few people to your profile. Make sure they land somewhere useful.
+Each comment you write can send a few people to your profile, so spend about 20 minutes making it clear who you help:
 
-- **Headline:** say who you help. "Insurance for craft breweries. Tanks, taprooms and the van." You could be more formal, but nobody forgets that one.
-- **Photo:** your face, recent, looking at the camera.
-- **About:** three short paragraphs. Who you help, the problem you see most, how to reach you.
-- **Featured:** one thing worth opening, such as a one-page renewal checklist.
+- **Headline:** Say who you work with and what you do for them, such as "Insurance for craft breweries: tanks, taprooms and vehicles". It appears beside every comment you make.
+- **Photo:** Use a recent, clear picture of your face, so people recognize you when you meet or call.
+- **About:** Write three short paragraphs on who you help, the problem you see most and how to reach you.
+- **Featured:** Add one useful item, such as a one-page renewal checklist.
 
-LinkedIn suggests adding keywords to your headline and summary so searches find you, and warns against stuffing it with them. "Insurance" and "brewery" once each will do.
+LinkedIn suggests adding keywords to your headline and summary so searches can find you, and it warns against overloading them. In this example, using "insurance" and "brewery" once in each is enough.
 
-## The 25-minute routine
+## The 25-minute daily routine
 
-This is the whole method. It fits before the first coffee is cold.
+A fixed order makes the routine easier to keep, and it puts the most valuable work first.
 
 ![A 25-minute daily routine: answer people, comment on three posts, look for news, write to one person, log it](/assets/blog/social-selling-on-linkedin/routine.svg)
 
-**Answer people (5 minutes).** Replies to your comments and messages come first. Somebody who's answered you is worth ten who haven't.
+**Answer people (5 minutes).** Start with replies to your comments and messages. These people have already shown interest, so a prompt answer keeps the conversation going.
 
-**Comment on three posts (10 minutes).** Keep a list of 30 brewery owners, plus the hop suppliers and brewers' guild people they listen to. Follow them all. Comment only where you have something to add, and write it like you'd say it:
+**Comment on three posts (10 minutes).** Keep a list of 30 brewery owners, along with the hop suppliers and brewers' associations they follow. Follow them all, and comment where you have something useful to add:
 
-> One thing to check with a second site: most policies need the new address added before the first delivery, and it's usually the delivery that gets forgotten.
+> One thing to check with a second site: most policies need the new address added before the first delivery. It's an easy step to miss when you're busy with the opening.
 
-Copying the same friendly line under forty posts won't work, by the way. LinkedIn may show repetitive or generic comments to fewer people.
+Write each comment for that post. LinkedIn may show repetitive or generic comments to fewer people.
 
-**Look for news (4 minutes).** Open **My Network**, then **Catch up**. New jobs and hires show up there. A brewery that hires an operations manager is growing, and growing breweries have out-of-date cover.
+**Look for news (4 minutes).** Open **My Network**, then **Catch up**, where new jobs and hires appear. A brewery that hires an operations manager may be growing, and its insurance may need updating.
 
-**Write to one person (5 minutes).** One. With a reason. We'll get to what to say.
+**Write to one person (5 minutes).** Choose somebody with a clear reason to hear from you. The section on messages below shows what to say.
 
-**Write it down (1 minute).** Who, what they said, when to look again.
+**Write it down (1 minute).** Note who you spoke to, what they said and when to check in again.
 
-Once a week, swap the comments for a post of your own. LinkedIn says members who post twice a week see up to five times more profile views on average, so if you enjoy it, do two. If you hate it, one good post beats four tired ones, and commenting alone will still get you a long way.
+Once a week, use the commenting time to write a post of your own. LinkedIn says members who post twice a week see up to five times more profile views on average, so two a week is a good goal if you have time. If you don't, one useful post and regular comments will still help people get to know you.
 
-## What to post when you have nothing to say
+## What to post
 
-You do have something. You answered three questions from customers this week, and each is a post.
+Your customers' questions are the best source of ideas. If you answered three this week, each could become a post. For the insurance broker, a month could look like this:
 
-For our broker, a month might go like this:
+1. **A question somebody asked.** "Does my policy cover beer in someone else's warehouse?" Follow it with the answer in five sentences.
+2. **A problem and what it taught you.** For example, a chiller that failed over a holiday weekend, what it cost and what was covered. Leave out the customer's name.
+3. **A useful list.** Six things to photograph now, in case you need to make a claim later.
+4. **A professional opinion.** "Many small breweries insure their vehicles for too much and their tanks for too little." Explain why you think so, and ask what others have seen.
 
-1. **A question somebody asked.** "Does my policy cover beer in someone else's warehouse?" Then the answer, in five sentences.
-2. **A thing that went wrong.** A chiller failed on a bank holiday. What it cost, what was covered, what wasn't. No names.
-3. **A useful list.** Six things to photograph today, before you need to claim.
-4. **An opinion.** "I think most small breweries are over-insured on the van and under-insured on the tanks." People will argue. That's the point.
-
-Leave the company news out. Your new office is exciting to you and your landlord.
+Keep company news to a minimum. Your readers follow you for help with their own business, so put that first.
 
 ## One customer, week by week
 
-It helps to see how this looks when it works, because from the inside it feels like nothing is happening.
+Progress can be hard to notice while it's happening. Here's how one sale might develop over 13 weeks:
 
 | Week | What happened | What you did |
 |---|---|---|
 | 1 | Tom, who owns Fallow Field Brewing, posts a photo of a new tank | Followed him, commented on the floor loading |
 | 3 | He asks other owners about delivery vans | Answered in the thread, two sentences |
-| 4 | He likes your chiller post | Nothing. A like isn't a hint |
-| 5 | You send an invitation, he accepts | Said hello, asked how the tank was settling in |
-| 8 | He asks if spilled beer counts as stock | Answered properly, with no offer attached |
+| 4 | He likes your chiller post | Nothing yet, because a like alone isn't a reason to write |
+| 5 | You send an invitation, he accepts | Said hello, asked how the new tank was working out |
+| 8 | He asks if spilled beer counts as stock | Answered in full, with no offer attached |
 | 10 | He says his renewal is in January and the form is 14 pages | Offered to go through it with him by phone |
 | 11 | Half an hour on the phone | Found two gaps, sent a quote |
-| 13 | He signs | Asked who else he brews with |
+| 13 | He signs | Asked if he knows another brewer who needs help |
 
-Thirteen weeks, and maybe an hour and a half of your time on Tom before the phone call. In weeks 4 and 8 it would've been easy to pounce. Waiting for week 10 is the skill.
+Before the phone call, this took perhaps an hour and a half of your time. An offer in week 4 or week 8 might have come too early. In week 10, Tom mentioned a date and a problem, so an offer to help was welcome.
 
-And of course, you were doing the same with 29 others. Most of them never got past week 5, and that's all right. Some will have a renewal next year.
+You'd be doing the same with the 29 other people on your list. Many won't get past the first few weeks, and that's normal. Some may come back when their own renewal is due.
 
-## From comment to conversation
+## When to move from comments to a message
 
-People get stuck here. They comment happily for months and never write to anyone, or they write too early and too big.
+Knowing when to write is one of the harder parts. These four signs are a good guide:
 
-Write when one of these happens: they reply to you twice, they mention a date or a problem, they change jobs, or they ask you anything at all. Then keep it about that one thing.
+- They've replied to you twice
+- They mention a date or a problem
+- They change jobs
+- They ask you a question
 
-> Hi Tom, 14 pages is a lot of form for a brewery your size. I've filled in a few of those, and pages 6 to 9 usually don't apply to you. Want to go through it on the phone? Twenty minutes, and you can keep your current broker.
+When you write, keep the message to that one subject:
 
-You'll notice the last line. It takes the pressure off, and people are curious about a broker who says it.
+> Hi Tom, 14 pages is a lot of form for a brewery your size. I've filled in a few of those, and pages 6 to 9 usually don't apply to you. Would you like to go through it on the phone? It takes about half an hour, and you're free to keep your current broker.
 
-When someone doesn't answer, let it be. Go back to being useful where they can see you. You haven't lost anything, which is the nicest part of selling this way.
+The message offers something specific and useful, says how long it takes and doesn't ask for a commitment. That makes it easy to accept.
+
+If someone doesn't answer, give it time and carry on commenting where you can help. They may reply when the subject becomes more pressing.
 
 ## What to measure
 
-Forget the likes. Once a month, count these:
+Likes tell you little about future sales. Once a month, count these instead:
 
 | Number | A healthy sign for one person | If it's low |
 |---|---|---|
-| Replies you got from people on your list | 8 or more | Your comments are too polite. Say something |
-| Conversations started in messages | 4 | You're waiting too long. Pick a trigger and write |
+| Replies you got from people on your list | 8 or more | Add more specific advice or a question to your comments |
+| Conversations started in messages | 4 | You may be waiting too long. Use the four signs above |
 | Calls from those conversations | 1 or 2 | Offer something smaller and more useful |
 | Deals where LinkedIn came first | Track it from month three | Check you have the right 30 people |
 
-Those are my rough numbers for a routine this size, so use them for the first month and then compare with your own.
+These are rough guides for a routine of this size. Use them for the first month, then compare each month with your own earlier results.
 
-For the last row, you need to note where each deal began. Ask every new customer how they first heard of you. "I kept seeing you on LinkedIn" is a sentence no dashboard will catch for you.
+For the last row, ask every new customer how they first heard of you and write down the answer. People who've read your posts for months may still contact you by phone or email, so LinkedIn's own figures won't show the full picture.
 
-## Keep track of 30 people without going mad
+## Keeping track of 30 people
 
-After two months you'll have half-finished conversations with a dozen people, in LinkedIn messages, in email and on the phone. That's when somebody's January renewal gets forgotten in December.
+After two months you may have open conversations with a dozen people across LinkedIn, email and phone. Without a record, it's easy to miss a date such as Tom's January renewal.
 
-A sheet with four columns works for a while: name, last thing they said, next date, source. Set yourself one reminder a week to read it.
+A spreadsheet with four columns works well at first: name, last thing they said, next date and source. Set a weekly reminder to read through it.
 
-When it stops working, that's a job for a CRM. Ours is [Omniscient](/), and I'll be plain about the limits: it won't write your comments or messages on LinkedIn. It takes over once a conversation moves on. Emails and calls from Zoom, Google Meet or Teams land on Tom's record by themselves, and before you phone him you can read a [short brief](/product/meetings/) with what he said last time.
+When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM that's useful once a conversation moves beyond LinkedIn comments. Emails and meetings land on the person's record without being logged by hand. On the Pro plan, notes from Zoom, Google Meet and Teams calls are added too, and before a call you can read a [short brief](/product/meetings/) with what was said last time. Pro costs $139 a seat a month, billed yearly.
 
-![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "What was said, what's open, and what to ask")
+![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with what was said and what's still open")
 
-If your team also wants LinkedIn steps next to emails, they can wait as reminders in your [To do](/product/outreach/), and you send each one yourself. On the Multichannel plan they can also go out from your own LinkedIn account. For 30 people you want to know well, I'd send them by hand.
+LinkedIn steps can also wait as reminders in your [To do](/product/outreach/) for you to send by hand. If you prefer, Omniscient can send them from your own LinkedIn account. One account is included from the Multichannel plan, at $79 a seat a month billed yearly, and on the Email plan it's $25 a month per account. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said.
 
-## When social selling is the wrong tool
+Omniscient doesn't write your LinkedIn comments or messages, so the daily routine is still yours to do. If LinkedIn is your only channel and you have a handful of conversations, the spreadsheet is enough.
 
-It isn't for everyone, whatever the posts say.
+## When social selling isn't the right choice
 
-- **Your buyers aren't there.** Some trades barely log in. Search for ten customers you already have. If two have posted this year, go to their trade show instead.
-- **You need sales this month.** Pick up the phone. This starts paying in the second quarter.
-- **The sale is small and quick.** Nobody needs to trust you for three months to buy printer paper.
-- **You'd have to fake it.** Hiring someone to be charming in your name works until the first real phone call.
+Another approach may serve you better in these cases:
 
-## Start tomorrow morning
+- **Your buyers don't use LinkedIn.** Search for ten customers you already have. If only two have posted this year, trade shows or phone calls are likely to work better.
+- **You need sales this month.** Social selling takes two to three months to show results, so call or email people first and build this alongside.
+- **The sale is small and quick.** For everyday items such as printer paper, buyers rarely need to know the seller, so the time won't pay back.
+- **You don't have time to do it yourself.** Buyers expect the person they've been talking to online to be the one on the call, so it's hard to hand over to somebody else.
 
-Make the list of 30 today. That's the only preparation that matters.
+## Conclusion
 
-Then do the 25 minutes tomorrow, and the day after. Around week three you'll be convinced it's pointless. Do it anyway, because Tom is in week three as well.
+Social selling works when you help a small group of the right people regularly, and contact them when they give you a reason. The daily work is modest, and the results build over a few months.
+
+Start by listing 30 people you'd like as customers. Tomorrow, spend your first 25 minutes following them and answering one question well. The first few weeks can feel slow, so give it the full two to three months before you judge it. We wish you some good conversations along the way.
 
 ```faq
 Q: What is an example of social selling?
@@ -179,7 +184,7 @@ A: Plan on two to three months before it brings regular conversations about work
 Q: How is social selling different from social media marketing?
 A: Marketing speaks to an audience, usually from the company's account. Social selling is one person building relationships with named people they could work with.
 Q: Is the Social Selling Index still worth checking?
-A: As a curiosity, yes. LinkedIn now says a high score doesn't always go together with sales results, so count replies, conversations and calls.
+A: It can be interesting to see, but LinkedIn says a high score doesn't always go together with sales results. Count replies, conversations and calls instead.
 ```
 
 ```cta

@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "The training company with 4,200 readers, a 41% open rate, 15 buyers, 40 people, sunflower88 and 8,400 emails are illustrations",
+      "claim": "The training company with 4,200 readers, a 41% open rate, 15 buyers, 40 people and 8,400 emails are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -154,7 +154,7 @@
     },
     {
       "id": "example-2",
-      "claim": "The 212 people missing from one tool, 30 comments, 40 warehouse managers and 14 days are illustrations; 4,200 readers / 300 emails a day = 14 days",
+      "claim": "The 30 comments, 40 warehouse managers and 14 days are illustrations; 4,200 readers / 300 emails a day = 14 days",
       "status": "math",
       "evidence": "4,200 / 300 = 14"
     },
@@ -193,6 +193,12 @@
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Reporting dashboard: one place for your sales, marketing, and support numbers; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "math-teams",
+      "claim": "Five people: Copper 5 x 59 = $295, Nutshell 5 x 13 = $65. Two people on Less Annoying CRM: 2 x 15 = $30",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
     }
   ]
 }

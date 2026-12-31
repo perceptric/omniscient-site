@@ -11,7 +11,7 @@
     },
     {
       "id": "event",
-      "claim": "250 people, a 20-minute break, 40 coffees per cart and 80 with two, $600 for the second cart, a line at 10:35, 60 people",
+      "claim": "250 people, a 20-minute break, 40 coffees per cart and 80 with two, $600 for the second cart, a group of 60 people",
       "status": "example",
       "evidence": "Sample event"
     },
@@ -23,9 +23,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Calls and emails from the team land on the same company; ask across them with quotes",
+      "claim": "Emails and meetings from the team land on the same company; ask across them with quotes on the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/solutions/expansion/ and https://tryomniscient.com/product/ask-ai/"
+      "evidence": "https://tryomniscient.com/solutions/expansion/, https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md"
     }
   ]
 }

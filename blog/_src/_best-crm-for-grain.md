@@ -11,34 +11,28 @@ summary: "The 8 best CRMs for Grain users, with where your recordings and clips 
 
 # 8 Best CRMs for Grain Users (2027)
 
-A client looks at your proposal and says, "Hm. Interesting."
+Grain records your client calls and lets you cut short clips from them, so a colleague can hear exactly how something was said. The recording is most useful when it's attached to the deal it belongs to, where anyone can find it before the next conversation.
 
-Was that a good interesting? Or was it the kind your aunt uses for your new haircut? You can write the word down, but the word isn't the useful part. The useful part is the little pause before it.
+Whether that happens depends on your CRM, the software where you keep customers and deals. Grain connects directly to two of the CRMs below. Five more connect through Zapier, and one writes its own call notes.
 
-That's why people love Grain. It records the call, and you can cut out those ten seconds and play them to someone who wasn't there. They'll know right away which kind of interesting it was.
-
-The thing is, your clips are in Grain and your clients are in your CRM (that's the software where you keep your customers and deals). If the two are connected, you can open a client's page and the recording is right there. If they aren't, you need to remember which Tuesday it was.
-
-So here are the 8 best CRMs for Grain users. For each one, I'll cover where the recording ends up, what it's like to live with, and what you'd pay for a team of six. I'll also show you how to skip a few of those seats, because you may not need all six.
-
-One of these CRMs, Omniscient, is made by us. It doesn't do video clips at all, so I'll be clear about who should pass on it.
+This guide will help you choose between them. For each of the 8 best CRMs for Grain users, you'll see where the recording ends up, the main features, the pros and cons, and the monthly cost for a team of six. You'll also see how to avoid paying for seats that some of your team don't need.
 
 ## What to look for in a CRM for Grain
 
-You don't need a long checklist. I'd look at four things:
+Four points make the biggest difference:
 
-- **Where the recording goes:** On the person is fine. On the deal is better, since that's the page you'll have open before the next call.
-- **If it can fill in fields:** A field is one box on a record, like "deadline" or "budget". With some CRMs, Grain can write the answer into the box for you.
-- **If it needs Zapier:** Zapier is a tool that passes information from one app to another. It works fine, but you're the one who sets it up and looks after it.
-- **Who has to pay:** Some people on your team record calls, and others just want to watch. You shouldn't pay the same for both.
+- **Where the recording goes:** A link on the contact is useful. A link on the deal is better, because that's the page you'll open before the next call.
+- **Whether Grain can fill in fields:** A field is one box on a record, such as "deadline" or "budget". With HubSpot and Salesforce, Grain can write the answer into the box for you.
+- **Whether it needs Zapier:** Zapier passes information from one app to another. You don't need to write code, but someone on your team has to set it up and look after it.
+- **Who has to pay:** Some people record calls and others only watch them. Look for a CRM that doesn't charge both groups the same.
 
 ### Which Grain plan do you need?
 
-For the HubSpot and Salesforce connections, you need Grain Business. It's $29 per seat a month billed yearly, with at least two paid seats. The other CRMs on this list go through Zapier, and Grain has that on its smaller plans too.
+You need Grain Business for the HubSpot and Salesforce connections. It costs $29 per seat a month billed yearly, with at least two paid seats. The other CRMs connect through Zapier, which Grain includes on its smaller plans too.
 
-Here's the nice part. With Grain, you only pay for people who record, upload, or import meetings. Everyone else on Business gets a free Lite seat, and you can have as many of those as you want.
+Grain only charges for people who record, upload or import meetings. Everyone else on Business gets a free Lite seat, with no limit on how many you add.
 
-Let's say there are six of you, and you design exhibits for small museums. It might look like this:
+Say you run a design studio of six people that creates museum exhibits. The seats could work out like this:
 
 ```graphic
 kind: table
@@ -47,16 +41,16 @@ kind: table
 Person | What they do with calls | Grain seat
 Two project leads | Run the calls and record them | [~ Full, paid]
 Exhibit designer | Watches the client describe the room | [+ Lite, free]
-Writer | Looks for good stories to put on the walls | [+ Lite, free]
-Founder | Checks in on one call a week | [+ Lite, free]
+Writer | Looks for stories to use in the exhibit text | [+ Lite, free]
+Founder | Reviews one call a week | [+ Lite, free]
 Bookkeeper | Looks up what was agreed | [+ Lite, free]
 ```
 
-That's two paid seats, so $58 a month. Keep this in mind, because we'll do the same trick with the CRM later.
+Two paid seats come to $58 a month. The same approach can lower your CRM bill, as you'll see in the price comparison further down.
 
 ## 8 best CRMs for Grain in 2027
 
-Here are the best CRMs for Grain users. The last column is for all six people:
+Here are the best CRMs for Grain users. The last column shows the monthly cost for all six people:
 
 ```tools
 Tool | Domain | Where the recording goes | Starting price | Six people a month
@@ -72,15 +66,14 @@ Less Annoying CRM | lessannoyingcrm.com | The contact, with Zapier | [$15/user/m
 
 ### 1. HubSpot
 
-- **Best for:** Most people who use Grain
-- **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Grain can answer a question about each call and save the answer on the deal
+- **Best for:** Most Grain users, especially teams where some people only need to view records
+- **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
 
-HubSpot and Grain get along really well. After a client meeting, Grain saves a note on the contact, the company, and the deal. The note has a summary, the key points with timestamps you can click, and a link to the recording.
+HubSpot keeps contacts, companies, deals and marketing in one database, and it has the most complete connection to Grain on this list. After a client meeting, Grain saves a note on the contact, the company and the deal. The note includes a summary, key points with timestamps you can click, and a link to the recording.
 
-If the person isn't in HubSpot yet, Grain adds them. So when a museum's new curator joins halfway through, you don't have to do anything about it.
+If someone on the call isn't in HubSpot yet, Grain creates the contact. That keeps your records complete when a new decision maker joins partway through a project.
 
-But the part I'd set up first is the prompts. You write a question once, such as "When does the exhibit open?", and Grain puts the answer into a HubSpot property after each call. (A property is just HubSpot's name for a field.) Start with two or three questions you always end up asking your colleagues.
+Grain can also answer a set question after every call and save the answer in a HubSpot property, which is HubSpot's name for a field. For example, "When does the exhibit open?" could fill in a date on each deal. It's best to begin with two or three questions your team asks often, then add more once the answers look right.
 
 Here are HubSpot's main features:
 
@@ -93,39 +86,37 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The recording is linked on the contact, the company, and the deal
-- Grain can fill in fields for you
-- View-only seats are free on the paid plans, which is perfect for people who just want to watch
+- **Recording on three records:** The note is saved on the contact, the company and the deal, so people find it wherever they start.
+- **Fields filled from calls:** Your own prompts turn answers from a call into HubSpot properties you can filter and report on.
+- **Free view-only seats:** On paid plans, colleagues who only look things up don't add to the bill.
+- **Built by Grain:** The connection is Grain's own, so you don't have a Zapier rule to maintain.
 
-Here are some cons:
+**Cons**
 
-- You need Grain Business for the connection
-- The free plan stops at two users
-- Forecasting and automatic follow-ups need Professional, at about $100 a seat plus $1,500 for onboarding
+- **Needs Grain Business:** The connection isn't part of Grain's smaller plans.
+- **Two users on the free plan:** A third person who edits records means paying for Starter.
+- **Costly step up:** Forecasting and automatic follow-ups need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, this is the one I'd start with. The connection is built by Grain, it does the most, and it won't cost six people very much.
+HubSpot is the best starting point for most Grain users. Six people on Starter pay $120 a month, or less if some only need to view. If you'd need automatic follow-ups or a forecast from the first day, compare the Professional price with the other options here first.
 
 ### 2. Omniscient
 
-- **Best for:** Small teams that want the call to update the deal
-- **Pricing:** Pro, the plan with call notes, is $139 per seat a month billed yearly
-- **What I like:** It reads the call and tells you what should change
+- **Best for:** B2B teams that mainly use the written summary of a call and want it to update the deal
+- **Pricing:** Starts at $39 per seat a month billed yearly. Call notes are on Pro, at $139
 
-[Omniscient](/) looks at the same call from another side. Grain is great at "listen to how she said it". We're better at "okay, so what do we change now?"
+[Omniscient](/) is an agentic CRM that covers the whole sale, from finding buyers to closing the deal. It doesn't connect to Grain. It's on this list because it can replace the note-taking part of Grain for teams that rarely use video.
 
-Let's say you're on a call with Odette, who runs a maritime museum. She tells you the opening has moved to June, and that her board has to see the lighting plan first. Otto, our AI agent, writes the notes and suggests a new close date and next step for the deal. It keeps the sentence each one came from.
+Otto, its AI agent, writes notes from Zoom, Google Meet and Teams without a bot joining the call. It then suggests what to change on the deal. If a client says the opening has moved to June and the board has to see the lighting plan first, you'd get a new close date and next step to review, each with the sentence it came from. You can also upload a recording made somewhere else and get notes from that.
 
-It does that from Zoom, Google Meet, and Teams, with no bot joining the call. If you have a recording from somewhere else, you can upload it on Pro and get notes from that as well.
+![A meeting page in Omniscient with notes, what was learned and next steps](/assets/blog/product/call-notes.webp "A call summary in Omniscient, with next steps and who owns them")
 
-![A meeting page in Omniscient with notes, what was learned and next steps](/assets/blog/product/call-notes.webp "The short version of the call, with who does what next")
+There are no video clips, highlight reels or coaching views in Omniscient. If clips are the main reason you pay for Grain, this isn't a replacement.
 
-Now for the honest bit. There are no video clips in Omniscient. You can't make a highlight reel for your Monday meeting, and there's no coaching view. There's no ready-made connection to Grain either. So if clips are the reason you pay for Grain, please keep Grain.
+Between calls, the Chrome extension shows your emails and meetings with a person beside their LinkedIn profile:
 
-One more thing that's handy between calls is the Chrome extension. When you look at Odette's LinkedIn profile, your emails and meetings with her show up beside it:
-
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "What you've talked about so far, next to the profile")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings, next to a LinkedIn profile")
 
 Here are Omniscient's main features:
 
@@ -147,19 +138,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [The deal gets updated from what the client said](/product/meetings/)
-- You can ask "What did Odette want for the lighting?" and get an answer with the source
-- [It finds new clients too](/product/find-leads/), with 1,500 verified contacts a month for each Pro seat
+- **Deals updated from the call:** [Suggested changes](/product/meetings/) to dates, amounts and next steps come with the client's own words.
+- **Answers with a source:** You can ask what a client wanted for the lighting and see the call or email the answer came from.
+- **Finds new clients:** Each Pro seat includes 1,500 verified contacts a month for [building lead lists](/product/find-leads/).
+- **Email outreach included:** Follow-ups go out from your own mailbox and stop when someone replies, so you may not need a separate tool.
 
-Here are some cons:
+**Cons**
 
-- It has no clips, and it doesn't connect to Grain
-- Call notes are only on Pro, which gives it the highest bill in the chart below
-- There's no free plan after the 14-day trial
+- **No connection to Grain:** Your existing recordings won't appear on your deals.
+- **No clips:** You can't cut or share a video highlight.
+- **Highest price here:** Call notes are only on Pro, which costs six people $834 a month.
+- **No free plan:** After the 14-day trial, everyone who needs access needs a paid seat.
 
-Overall, it's a good choice if you mostly read the summaries in Grain and you've never really cut a clip. If you cut clips every week, go with HubSpot and be happy.
+Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. If your team shares clips every week, HubSpot with Grain is the better choice and costs far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-grain&start=crm
@@ -167,15 +160,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. Salesforce
 
-- **Best for:** Bigger teams that want a report on everything
-- **Pricing:** Starter Suite is $25 per user a month
-- **What I like:** You choose which fields Grain can change by itself
+- **Best for:** Larger sales teams that need detailed reports and have someone to run the CRM
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-This is the other CRM that Grain connects to directly. Your calls get logged on the lead, the contact, the account, and the opportunity (that's a deal in Salesforce's language), with links to the recording and the highlights.
+Salesforce is a CRM that an administrator can adapt to almost any sales process. It's the second CRM here with a direct Grain connection. Calls are logged on the lead, contact, account and opportunity (the Salesforce word for a deal), with links to the recording and its highlights.
 
-Grain can also suggest a value for the fields you pick. For each one, you decide if it updates by itself or waits for somebody to look at it. I'd let it fill in things like the opening date, and keep a human on anything with a dollar sign.
+Grain can suggest values for the fields you pick. For each field, you decide whether it updates on its own or waits for a person to review it. A sensible split is to let simple facts such as an opening date update automatically, and to review anything that affects the forecast, such as the amount.
 
-You can choose whose meetings get sent, too, so a chat about someone's salary doesn't end up next to a client.
+You also choose whose meetings are sent across, which helps keep internal or sensitive conversations out of client records.
 
 Here are Salesforce's main features:
 
@@ -187,31 +179,31 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **API access:** a paid extra on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Highlights are linked on the opportunity
-- You can review what Grain suggests, field by field
-- Starter can be billed monthly, so you're not locked in
+- **Highlights on the opportunity:** Reviewers can go straight to the moments that matter in a deal.
+- **Review rules for each field:** You can automate low-risk updates and check the important ones.
+- **Control over whose calls sync:** You pick the team members whose meetings are logged.
+- **Monthly billing on Starter:** You can try the $25 plan without a yearly commitment.
 
-Here are some cons:
+**Cons**
 
-- It needs Grain Business as well
-- Starter Suite doesn't include the API, which is how many apps connect, so ask Grain if it works with your plan
-- Somebody on your team will have to look after it
+- **Needs Grain Business:** As with HubSpot, the smaller Grain plans don't include it.
+- **No API on Starter Suite:** Many apps connect through the API, so ask Grain whether the connection works on your Salesforce plan before you buy.
+- **Needs an administrator:** Someone has to set up fields and reports, and keep them current.
 
-Overall, it's a strong match if you already have Salesforce and a person who knows their way around it. I wouldn't pick it for six people who'd rather be designing whale skeletons.
+Salesforce makes sense if your company already uses it or needs reporting across a larger team. Six people on Starter Suite pay $150 a month. A small team with no one to manage it will find HubSpot easier to run.
 
 ### 4. Pipedrive
 
-- **Best for:** People who like to see every deal on one board
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and there's a 14-day trial
-- **What I like:** It's easy to understand on the first day
+- **Best for:** Sales teams that want to see every deal on a visual board
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-In Pipedrive, your deals are cards on a board, and you drag them to the right as things move along. There's no direct connection with Grain, but both of them are on Zapier.
+Pipedrive is a sales CRM organized around a pipeline board. Each deal is a card, and you drag it from one stage to the next, which makes it quick to learn for people who haven't used a CRM before.
 
-A simple setup would be: when there's a new recording in Grain, add a note to the person in Pipedrive, with a link. Use the client's email address to find the right person, since names get messy. (There are always two Davids.)
+It has no direct connection to Grain, but both work with Zapier. A simple rule would be: when Grain has a new recording, add a note with the link to the matching person in Pipedrive. Match people by email address, because two contacts can share a name.
 
-Zapier can also start from a new highlight. So you could send only the clips you cut, and keep the other 40 minutes out of your CRM.
+Zapier can also start from a new highlight. With that setup, only the clips you cut reach the CRM, and the deal history stays short.
 
 Here are Pipedrive's main features:
 
@@ -223,31 +215,31 @@ Here are Pipedrive's main features:
 - **Forecast view:** your expected revenue by stage, from Growth
 - **Unlimited contacts:** no cap on any plan
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- The board is really clear
-- There's no limit on contacts
-- One Zapier rule covers the basics
+- **Clear pipeline view:** You can see which stage each deal is in without building a report.
+- **No contact limit:** Your list can grow on any plan without forcing an upgrade.
+- **Warnings on slow deals:** Once you switch it on, a deal turns red when it sits in one stage too long.
+- **Meeting summaries on every plan:** Pipedrive Nova writes briefings before meetings and summaries after them.
 
-Here are some cons:
+**Cons**
 
-- Your recordings depend on a Zapier setup that you look after
-- Email sync starts on Growth, the second plan
-- I couldn't read its prices, because the page blocks automated readers
+- **Recordings depend on Zapier:** If a rule stops working, new calls won't appear until someone fixes it.
+- **Email sync isn't on the first plan:** It starts on Growth, so check that price when you compare.
+- **Fields stay manual:** You get a note with a link, and your reps update the deal themselves.
 
-Overall, it's a nice pick if you think in deals and you don't mind spending a little time in Zapier.
+Pipedrive is a good choice if your team thinks in deals and you're comfortable setting up a Zapier rule. Check its site for the current price of Growth, which most teams will want for email sync. If you'd like Grain to fill in fields, choose HubSpot or Salesforce.
 
 ### 5. Attio
 
-- **Best for:** Studios that keep track of more than deals
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You decide what a record is
+- **Best for:** Teams that track more than standard contacts and deals
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each one after, billed yearly
 
-Attio is a CRM you shape yourself. You can keep lists of clients, press contacts, and the lovely man who lends you taxidermy. Your contacts get created from your email and calendar, so it isn't empty when you arrive.
+Attio is a flexible CRM where you decide what each list holds and how records connect. An exhibit studio could keep clients, press contacts and suppliers in one workspace. Contacts and companies are created from your email and calendar, so there's less to enter on the first day.
 
-You'd connect Grain through Zapier, and send the call to whichever record you like.
+Grain connects through Zapier, and you can send a call to the type of record you choose.
 
-Before you move up to the Pro plan, though, have a think about recording. Attio Pro has its own call recording and notes. You probably don't want two apps sitting in on the same meeting, and you definitely don't want to pay for both.
+Before you move to Attio Pro, compare it with Grain. Pro has its own call recording and notes, so you could end up paying twice for the same job. Keep both only if your team relies on Grain's clips.
 
 Here are Attio's main features:
 
@@ -259,31 +251,31 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- It fits the way you already work
-- Contacts and companies fill themselves in
-- Automations are on every plan
+- **Adapts to your business:** Lists and records can follow your process, which suits project-based work.
+- **Records build themselves:** Contacts and companies come in from email and calendar on every plan.
+- **Automation from the start:** Workflows are included even on the free plan, within its monthly credits.
+- **Good free plan for three:** It includes Ask Attio, enrichment and email sync.
 
-Here are some cons:
+**Cons**
 
-- Six people is too many for the free plan
-- Zapier sits between it and Grain
-- Custom objects, for tracking things like exhibits, start on Pro
+- **Free plan is too small for six:** A fourth person means moving to Plus.
+- **Zapier is required for Grain:** Setting up and checking the rule is your responsibility.
+- **Custom objects start on Pro:** Tracking something like exhibits as its own record type costs $100 a month with one seat, then $79 a seat.
 
-Overall, go for it if someone on your team enjoys setting things up. If nobody does, HubSpot will get you there with less thinking.
+Attio is a strong option if someone on your team enjoys setting up systems. Six people on Plus pay $215 a month. If you want a CRM that works with Grain without much setup, HubSpot will get you there sooner.
 
 ### 6. monday CRM
 
-- **Best for:** Teams where every sale turns into a project
-- **Pricing:** Basic is $12 per seat a month billed yearly
-- **What I like:** The sale and the work can live side by side
+- **Best for:** Agencies and studios where each sale turns into a project
+- **Pricing:** Basic is $12 per seat a month, billed yearly and sold in packs of seats
 
-When Odette says yes, your job is just getting started. Now somebody has to measure the room, find a boat, and work out how to get the boat through the door.
+monday CRM combines a sales pipeline with project boards, so the work after a sale can live next to the deal. That helps when the people who deliver a project weren't on the sales calls.
 
-monday CRM is good for that. A won deal can carry on as a project, and a Zapier rule can put the Grain link on the client's item. Then your designer hears the brief from Odette herself, and doesn't have to rely on what the project lead remembers.
+A Zapier rule can add the Grain link to the client's item. The designer can then hear the brief directly from the client before work begins.
 
-Seats come in packs, and there isn't a pack of six. You'd buy ten. But people who only need to look can join as free viewers, and that changes the price a lot.
+Seats are sold in packs, and there isn't one for six, so you'd buy ten. People who only need to look can join as free viewers, though, and that can reduce the bill a lot.
 
 Here are monday CRM's main features:
 
@@ -295,31 +287,31 @@ Here are monday CRM's main features:
 - **Email sequences and mass emails:** from Pro
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Everybody can see who's doing what
-- Free viewers on every plan
-- It's one of the cheapest options for a small team
+- **Sales and delivery together:** The team can see the client's history and the project tasks in one place.
+- **Unlimited free viewers:** Read-only access costs nothing on every plan.
+- **Low entry price:** Three seats on Basic cost $36 a month, billed yearly.
+- **Support at any hour:** Help is available 24/7 on every plan.
 
-Here are some cons:
+**Cons**
 
-- You pay for ten seats when there are six of you
-- Basic only holds 1,000 active contacts and deals
-- Follow-up emails that send themselves start on Pro
+- **Seat packs:** A team of six pays for ten seats unless some people can be viewers.
+- **Small limit on Basic:** It holds 1,000 active contacts and deals combined.
+- **Follow-up emails cost more:** Email sequences start on Pro, at $28 a seat billed yearly.
 
-Overall, it's my pick for agencies and studios that build something after the sale. If you only sell and hand over, a normal CRM will feel lighter.
+Choose monday CRM if you build or deliver something after the sale and want both teams on one system. Six people pay $120 a month on Basic for a ten-seat pack. If you only need a sales pipeline, HubSpot or Pipedrive will be simpler.
 
 ### 7. Close
 
-- **Best for:** Teams that sell over the phone
-- **Pricing:** Essentials is $35 per user a month billed yearly
-- **What I like:** Phone calls and video calls can sit in one place
+- **Best for:** Teams that sell mostly by phone
+- **Pricing:** Solo is $9 a month for one person. Essentials, for teams, is $35 per user a month billed yearly, with calls and texts charged on top
 
-Close has a phone inside the CRM. You click a number, you talk, and the call is saved on the lead. If you spend your mornings ringing up small museums that don't answer email, that's really useful.
+Close is a sales CRM with a phone built in. You call from the lead's page, and the call is saved there along with emails and texts, so reps don't have to log their activity.
 
-Your video calls would come from Grain through Zapier, as a note on the lead.
+Your video calls can come in from Grain through Zapier, as a note on the lead.
 
-Before you set that up, though, Close has an AI Notetaker of its own for meetings, and it's on every plan. If all you need is a written summary, you may not need Grain for sales calls. If you need the clip where the client laughs, you still do.
+Close also has its own AI Notetaker for meetings, on every plan. If you only need written summaries, that may cover your sales calls without Grain. If you share video clips with your team, you'll still want both.
 
 Here are Close's main features:
 
@@ -331,31 +323,31 @@ Here are Close's main features:
 - **Power Dialer:** calls through a list for you, from Growth
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, and emails are on one timeline
-- You can start calling on any plan
-- They'll move your data from another CRM for free
+- **One timeline for each lead:** Calls, texts and emails appear in order, so handing a lead to a colleague is easier.
+- **Calling on every plan:** You don't need a separate phone system.
+- **Meeting notes included:** The AI Notetaker comes with every plan.
+- **Free data move:** Close transfers your standard data from CRMs such as HubSpot, Salesforce and Pipedrive.
 
-Here are some cons:
+**Cons**
 
-- Minutes, texts, and phone numbers cost extra
-- Automatic follow-ups start on Growth, at $99 a user
-- It's made for selling, so it won't help you run the project afterwards
+- **Usage charges:** Minutes, texts and phone numbers are added to the seat price, so the bill varies by month.
+- **Automation starts high:** Automatic follow-ups need Growth, at $99 a user billed yearly.
+- **Built for selling only:** It isn't designed to manage the project after a deal closes.
 
-Overall, it's great if your team is on the phone all day. If your calls are all on video, look at HubSpot or Pipedrive first.
+Close is the best fit here for teams that spend their day on the phone. Six people on Essentials pay $210 a month plus calls. If nearly all your calls are on video, HubSpot or Pipedrive will suit you better.
 
 ### 8. Less Annoying CRM
 
-- **Best for:** Small teams that want one simple page per client
+- **Best for:** Small teams that want a simple CRM with one price
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** There's one plan, so there's nothing to compare
 
-I have a soft spot for the name. It's a small, friendly CRM with contacts, a calendar, tasks, and pipelines, and everything is in the one price.
+Less Annoying CRM is built for small businesses and keeps things simple. It has contacts, a calendar, tasks and pipelines, and every feature comes with the single plan, so there are no tiers to compare.
 
-Grain goes through Zapier here too. A new recording can become a note on the client, with the link in it.
+Grain connects through Zapier. A new recording can become a note on the client's page, with the link inside.
 
-And if you get stuck, you can call them. Support by phone and email is free, even during the trial.
+Support is a real strength. You can call or email for help at no charge, including during the 30-day trial.
 
 Here are Less Annoying CRM's main features:
 
@@ -368,29 +360,30 @@ Here are Less Annoying CRM's main features:
 - **Team sharing:** share your notes and choose who sees what
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- It's the lowest price I found if all six of you need a seat
-- Everyone gets the same features
-- Real people help you by phone
+- **Lowest cost for six full users:** At $90 a month plus tax, it's the lowest listed price here when everyone needs to edit.
+- **Every feature included:** You won't find something you need locked behind a higher plan.
+- **Free phone support:** A person can help you with setup, which is useful for a first CRM.
+- **No contract:** You can cancel at any time.
 
-Here are some cons:
+**Cons**
 
-- Each person costs the same, even if they only look things up
-- Zapier does all the connecting with Grain
-- It doesn't list any AI features on its product page
+- **No view-only price:** Someone who only looks things up costs the same as a daily user.
+- **Zapier is required for Grain:** Recordings arrive as notes, so your team updates the lead by hand.
+- **No AI features listed:** Its product page doesn't mention any, so you'd still rely on Grain for call summaries.
 
-Overall, it's lovely if you want something that just works. If you'd like Grain to fill in fields for you, it's not the one.
+Less Annoying CRM is a sensible choice for a small team that values simplicity and good support. If you want call details to flow into fields, HubSpot is worth the extra $30 a month for six.
 
 ## How much will six people pay?
 
-If you put everyone on a paid seat, here's how the CRMs compare. These are yearly prices where there's a choice:
+This chart compares the monthly cost if all six people have a paid seat. Prices are for yearly billing where there's a choice:
 
 ![Monthly CRM price for six people: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Close $210, Attio $215, Omniscient $834](/assets/blog/best-crm-for-grain/six-people.svg)
 
-But remember the Grain trick from earlier? Three people in our studio change things in the CRM: the two project leads and the founder. The designer, the writer, and the bookkeeper just want to look.
+You may not need six, though. In the exhibit studio, only the two project leads and the founder change anything in the CRM. The designer, writer and bookkeeper just look things up.
 
-HubSpot has free view-only seats on its paid plans, and monday CRM has free viewers. So the bill gets smaller:
+HubSpot has free view-only seats on its paid plans, and monday CRM has free viewers. That lowers the bill:
 
 | CRM | All six pay | Only three pay | The other three |
 |---|---|---|---|
@@ -398,40 +391,38 @@ HubSpot has free view-only seats on its paid plans, and monday CRM has free view
 | monday CRM Basic | $120 (10 seats) | $36 (3 seats) | Viewers, free |
 | Omniscient Pro | $834 | $417 | No access, since each person needs a seat |
 
-The museum studio could run on HubSpot Starter and Grain Business for $60 + $58, or $118 a month. That's pretty good for six people.
+With HubSpot Starter and Grain Business, the studio would pay $60 + $58, or $118 a month in total.
 
-We're the expensive one here. A Pro seat comes with lead lists, outreach, and call notes, so it makes sense if you'd pay for those anyway.
+Omniscient is the most expensive option in this comparison. A Pro seat includes lead lists, email outreach and call notes, so the price is easier to justify if you'd otherwise pay for those separately.
 
 ## Which clips should you save?
 
-You're not going to watch a whole call again. I know you think you will. You won't.
-
-But there are three short moments that are worth keeping for each client:
+Few people have time to watch a full call again, so it helps to save a few short moments from each client. These three are usually the most useful:
 
 ```graphic
 kind: cards
 # Three clips to save for each client
 > Each one is under a minute
-spark | The problem, in their words | "People walk past the best room in the building." Put that line at the top of your proposal. | [= Before you quote]
-check | The yes, and the "but" | "Yes, as long as it's open before the school trips start." Now the whole team knows the date. | [= Before you start]
-chart | The first happy moment | When they see the first room, ask if you can quote them. | [= Before you ask for more work]
+spark | The problem, in their words | "People walk past the best room in the building." Use that line at the top of your proposal. | [= Before you quote]
+check | The yes, with its conditions | "Yes, as long as it's open before the school trips start." The whole team now knows the date. | [= Before you start]
+chart | The first good result | When the client is pleased with the first room, ask if you can quote them. | [= Before you ask for more work]
 ```
 
-Then do these three small things, and you'll be able to find them next year:
+These habits will make the clips easy to find later:
 
-1. **Give the clip a normal name.** "Odette explains the empty room" is easy to find. "Clip 14" isn't.
+1. **Use a descriptive name.** "Client explains the empty room" is much easier to search for than "Clip 14".
 2. **Put the link on the deal.** If your CRM is connected, the recording is already there. Paste the clip's link next to it.
-3. **Tell people you're recording.** Say it at the start, in a friendly way. The rules are different depending on where you and your client live, so look yours up.
+3. **Tell people you're recording.** Say so at the start of the call. The law depends on where you and your client are, so check the rules that apply to you.
 
 ## Which CRM is best for Grain?
 
-I'd go with HubSpot. The recording lands on the contact, company, and deal, Grain can fill in the fields, and people who only look don't cost you anything. If your sales turn into projects, go with monday CRM. And if you want something small and friendly, Less Annoying CRM is hard to beat for the price.
+HubSpot is the best CRM for most Grain users. The recording is saved on the contact, company and deal, Grain can fill in fields, and people who only view records don't cost extra.
 
-If you read all of that and thought, "I've honestly never made a clip", then try [Omniscient](/) on your next two client calls. It's free for 14 days, and you'll see what it suggests for the deal.
+Choose monday CRM if your sales turn into projects, or Less Annoying CRM if you want something simple at a low price. Salesforce is the better option for a larger team with an administrator. If you rarely cut clips and want your calls to update your deals, try [Omniscient](/) on your next two client calls during its 14-day trial.
 
-Either way, the next time someone says "interesting", you'll know what they meant.
+Whichever you choose, connect it to one real call first and check where the recording appears. That short test will tell you a lot before you move your whole team over.
 
-You might also like these:
+You might also find these useful:
 
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 - [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
@@ -442,8 +433,8 @@ Q: Does Grain integrate with HubSpot?
 A: Yes, on Grain's Business and Enterprise plans. Meetings are saved as notes on contacts, companies and deals, and Grain can fill in HubSpot properties with answers to your questions.
 Q: Does Grain work with Salesforce?
 A: Yes, on the same two plans. Calls are logged on leads, contacts, accounts and opportunities. Grain can also suggest values for the fields you choose, and you can review them first.
-Q: Can I connect Grain to Pipedrive or Attio?
-A: Yes, through Zapier. You can start from a new recording or a new highlight, and add a note with the link in your CRM.
+Q: How do you connect Grain to Pipedrive or Attio?
+A: Use Zapier. A rule can start from a new recording or a new highlight, then add a note with the link in your CRM.
 Q: Does my whole team need to pay for Grain?
 A: No, only the people who record, upload or import meetings. Others can watch and comment with a free Lite seat, which comes with the Business plan. Business needs at least two paid seats.
 Q: How much is Grain Business?
@@ -451,5 +442,5 @@ A: It's $29 per seat a month billed yearly, or $39 billed monthly.
 ```
 
 ```cta
-Finish the call and see what Otto suggests for the deal. Free for 14 days, no card needed.
+Turn your next client call into notes and a clear next step. Try Omniscient free for 14 days, no card needed.
 ```

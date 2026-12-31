@@ -11,44 +11,38 @@ summary: "The 11 best CRMs for seed startups, what they cost for 4 people and fo
 
 # 11 Best CRMs for Seed Startups in 2027
 
-Congrats on the round! You've posted the team photo, your aunt has commented on it, and there's a slide somewhere that says you're hiring two salespeople by June.
+After a seed round, sales stops being something only the founder does. Your first salesperson needs to see every open deal, and they need to understand why your early customers bought.
 
-Then the first one starts on a Monday and asks, "Where can I see our deals?"
+Most of that knowledge is spread across your inbox, your notes and your memory. A good CRM collects it in one place, so a new hire can start selling without asking you for the background on every account.
 
-And you open a spreadsheet, two inboxes, and a notebook with a coffee ring on it. "So," you say, "there's a bit of context."
-
-That context is worth a lot. You know what your first customers said, what they refused to pay for, and why the good ones bought. But right now it's all in your head, and you're about to get very busy.
-
-So a CRM at this stage has one big job, which is to get everything out of your head and in front of your team. I'll go over the 11 best CRMs for seed startups, what they cost for 4 people and for 12, and how to hand over sales without losing the good stuff.
-
-Quick heads up that we make Omniscient, which is one of the 11. It isn't the cheapest one, and I'll be clear about who should pick something else.
+This guide compares the 11 best CRMs for seed startups. For each one, you'll see how it works, its pros and cons, and what it costs for a team of 4. Later on, you'll find the cost for 12 people and a simple plan for handing sales over.
 
 ## What changes after a seed round?
 
-Before the round, you were the sales team. Now somebody who missed the first ten customers has to sell to the next hundred.
+Before the round, the founder often makes every sale. Afterward, someone who never met the first ten customers has to win the next hundred.
 
 ```graphic
 kind: rows
 # Before and after
 Who sells | [= The founder] | Now it's the founder and someone who wasn't there for the first ten customers
 What you need to know | [~ Will anyone buy?] | Now it's who buys, how long it takes and why the rest say no
-Who's asking | [= Nobody] | Now there's a board meeting every quarter with a pipeline slide
-What a mistake costs | [- An afternoon] | Now a wrong CRM costs a month of your new hire's ramp
+Who's asking | [= Mostly you] | Now there's a board meeting every quarter with a pipeline slide
+What a mistake costs | [- An afternoon] | Now a wrong CRM can slow down your new hire's first weeks
 ```
 
-If you haven't raised yet and you can count your customers on your fingers, you don't need most of this. A spreadsheet or a free plan is fine. We have a list of [CRMs for startups](/blog/best-crm-for-startups/) that starts from there.
+If you haven't raised yet and only have a few customers, a spreadsheet or a free plan is enough. Our list of [CRMs for startups](/blog/best-crm-for-startups/) starts from that point.
 
 ## What to look for in a CRM for a seed startup
 
-You probably don't have anyone to run a CRM, and you won't for a while. So I'd look for these:
+You probably won't have a dedicated person to run your CRM for some time, so give these points the most weight:
 
-- **It brings in your old conversations.** Your first year of customer emails is the best training your new hire will ever get.
-- **It's quick to set up.** If it takes longer than an afternoon to be useful, it'll lose to everything else on your list.
-- **You know the price at 12 people.** Something that's cheap for two can look very different after three rounds of hiring.
-- **It fits how you sell.** Phone, email, and introductions from investors all need different tools.
-- **There's a startup discount.** A couple of companies here take a lot off the first year, but you have to apply.
+- **It brings in your old conversations.** A year of customer emails is excellent training material for a new hire.
+- **It's quick to set up.** Aim for something useful within an afternoon, because a longer setup tends to get postponed.
+- **You know the price at 12 people.** A tool that's cheap for two can look very different after a few rounds of hiring.
+- **It fits how you sell.** Phone sales, email sales and investor introductions each call for a different tool.
+- **There's a startup discount.** A couple of companies here take a lot off the first year, though you have to apply.
 
-For the examples, let's say your startup makes software that checks invoices for construction companies. There are four of you, and you're planning to be 12 in a year.
+The examples below use a startup that sells invoice-checking software to construction companies. It has four people today and plans to have 12 in a year.
 
 ## 11 best CRMs for seed startups in 2027
 
@@ -56,7 +50,7 @@ Here are the best CRMs for seed-stage startups, with prices billed yearly:
 
 ```tools
 Tool | Domain | Best at | Free option | Price for 4 people
-Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$556/month, or $278 with 2 sellers](/pricing/)
+Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$556/month on Pro, or $278 for 2 sellers](/pricing/)
 Attio | attio.com | Your own data model | 3 seats | [$145/month](https://attio.com/pricing)
 HubSpot | hubspot.com | Familiar to every hire | 2 users | [About $80/month](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | One price for everyone | 1,000 credits | [$40/month](https://www.clarify.ai/pricing)
@@ -73,17 +67,16 @@ Twenty | twenty.com | Open source | Self-hosted | [$36/month](https://twenty.com
 
 - **Best for:** Founders who are handing sales over to a first hire
 - **Pricing:** Starts at $39 per seat a month, billed yearly. Pro is $139
-- **What I like:** Your new hire can read why the first customers bought
 
-When you connect your inbox to [Omniscient](/), up to a year of your emails and meetings gets sorted onto the right people and companies. On Pro, your calls get written up there too, with quotes from the customer.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from finding customers to closing deals. When you connect your inbox, up to a year of emails and meetings is sorted onto the right people and companies. On Pro, your calls are written up there too, with quotes from the customer.
 
-So on that first Monday, your new salesperson can open one of your early customers and see the whole story. They'll know what was broken, who pushed for it, and what nearly stopped the deal. And you don't have to retell it for the fifth time.
+This gives a new salesperson the history they missed. They can open an early customer's record and read what problem it had, who supported the purchase and what nearly stopped it:
 
-![A company record in Omniscient with its people, history and open deals](/assets/blog/product/company-record.webp "The context, without the founder in the room")
+![A company record in Omniscient with its people, history and open deals](/assets/blog/product/company-record.webp "A company's people, history and open deals on one page")
 
-It helps you find the next customers too. You can describe who you want, like "finance managers at construction companies with more than one site", and get a list with verified work emails. Or give it one of your best customers and ask for companies like it.
+It also helps you find the next customers. Describe who you want, such as "finance managers at construction companies with more than one site", and you'll get a list with verified work emails. You can also give it one of your best customers and ask for similar companies.
 
-If you post on LinkedIn, there's a fun one for you. The Chrome extension can save the people who commented on a post, up to 10 at a time, and look up their work emails. Your aunt may show up in there, so check the list first.
+If you post on LinkedIn, the Chrome extension can save the people who commented, up to 10 at a time, and look up their work emails:
 
 ![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
 
@@ -107,19 +100,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- A year of your old emails becomes something your team can read
-- Finding leads, emailing them, and tracking the deals all happen in one place
-- You can ask it questions like "why did our first customers buy?" on Pro
+- **Your inbox becomes shared history:** Up to a year of past email is organized for you, on every plan.
+- **Prospecting is included:** Finding leads, emailing them and tracking the deals happen in the same tool.
+- **Questions about past deals:** On Pro, a new hire can ask "why did our first customers buy?" and read the sources.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan after the 14-day trial
-- Four seats on Pro are $556 a month, the highest price in the table above
-- It doesn't have a phone dialer
+- **No free plan:** You need a paid seat after the 14-day trial.
+- **Pro is expensive for a small team:** Four seats cost $556 a month, the highest of the prices shown in the table above.
+- **No phone dialer:** Startups that sell by phone should look at Close.
 
-Overall, I'd pick it if your customer knowledge is stuck in your inbox and you need more customers soon. To keep the bill down, only buy Pro seats for the people who sell. Two of those are $278 a month. Or put all four of you on Email for $156, without the call notes and deal updates.
+Omniscient is a strong fit if your customer knowledge is stuck in your inbox and you need more customers soon. To control the cost, buy Pro seats only for the people who sell. Two of those are $278 a month. You could also put all four people on Email for $156, without call notes or deal updates.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-seed-startups&start=crm
@@ -128,14 +121,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Attio
 
 - **Best for:** Startups that want to shape the CRM around their product
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra
-- **What I like:** The startup discount is really good
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra, billed yearly
 
-Attio is the CRM your designer won't complain about. It looks great, and you can bend it to fit your business. On Pro, you could give construction sites, contractors, and invoices each their own table and link them together.
+Attio is a modern CRM that you can adapt to almost any business. On Pro, you could give construction sites, contractors and invoices their own record types and link them together.
 
-If you've raised venture money, check its startup program before you pay. You can get 80% off a yearly Pro plan in the first year and 30% off in the second, for up to 10 seats. You have to apply within 90 days of creating your workspace, so don't leave that tab open until spring.
+Venture-backed startups should check its startup program before paying. It takes 80% off a yearly Pro plan in the first year and 30% off in the second, for up to 10 seats. You have to apply within 90 days of creating your workspace.
 
-I have one small warning. A tool this flexible is a lot of fun to set up, and it can eat a founder's whole weekend. Give yourself two hours and then go talk to a customer.
+Set aside a fixed amount of time for setup. With so many options, it's easy to spend days on the structure when a simple version would do for now.
 
 Here are Attio's main features:
 
@@ -150,31 +142,31 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Contacts and companies appear from your inbox on every plan
-- Three people can use it for free
-- It can grow into something pretty advanced
+- **Automatic records on every plan:** Contacts and companies are created from your inbox and calendar.
+- **A generous startup discount:** At 80% off, a yearly Pro plan is affordable in the first year.
+- **Free for three people:** A founding team can use it before spending anything.
+- **Room to grow:** Custom objects and workflows support more complex processes later.
 
-Here are some cons:
+**Cons**
 
-- Custom objects, sequences, and call recording all need Pro
-- Plus stops at 10 seats, and you're planning on 12
-- After the discount ends, 12 people on Pro is $969 a month
+- **The sales tools need Pro:** Custom objects, sequences and call recording all start there.
+- **Plus stops at 10 seats:** A startup planning for 12 people would have to change plans.
+- **The full price is much higher:** Once the discount ends, 12 people on Pro cost $969 a month.
 
-Overall, it's a great choice if your data is a bit unusual and someone on the team enjoys building things. Four people on Plus is $145 a month.
+Choose Attio if your data doesn't fit a standard CRM and someone on the team enjoys building systems. Four people on Plus pay $145 a month. If you'd like to start selling this week with little setup, Pipedrive is simpler.
 
 ### 3. HubSpot
 
-- **Best for:** Startups that want a CRM their hires already know
+- **Best for:** Startups that want a CRM their hires may already know
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Seed founders can get 90% off the first year
 
-There's a good chance your first salesperson has used HubSpot before. That saves you a week of "where do I click?" and HubSpot Academy has free courses for much of the rest.
+HubSpot combines sales, marketing and support in one system. It's widely used, so your first salesperson may have worked with it before. If not, HubSpot Academy has free courses.
 
-And you're exactly who its startup program is for. [HubSpot for Startups](https://www.hubspot.com/startups) gives seed and Series A founders 90% off the first year. Apply before you buy anything.
+Seed companies qualify for its startup program. [HubSpot for Startups](https://www.hubspot.com/startups) gives seed and Series A founders 90% off the first year, and you should apply before you buy.
 
-But please look up the full price today, while you're still in a good mood. Sequences and forecasting are on Professional, from $100 a seat plus $1,500 for onboarding. For 12 people, that's $1,200 a month once the discount is over.
+Plan for the full price at the same time. Sequences and forecasting are on Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding. For 12 people, that's $1,080 to $1,200 a month once the discount ends.
 
 Here are HubSpot's main features:
 
@@ -191,31 +183,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- New hires tend to know it already
-- Marketing, sales, and support can share it as you grow
-- People who only need to look get free seats on paid plans
+- **Easier onboarding:** Experienced hires may know it, and free courses cover the rest.
+- **A shared system as you grow:** Marketing and support can join later without a second database.
+- **Free view-only seats:** On paid plans, engineers and advisors can look things up at no cost.
 
-Here are some cons:
+**Cons**
 
-- Year two can be a shock
-- The tools a sales team wants are on Professional
-- The free plan stops at two users and 1,000 contacts
+- **A steep second year:** The price rises sharply when the 90% discount ends.
+- **Sales automation is on Professional:** Starter users send each follow-up by hand.
+- **Small free plan:** It covers two users and 1,000 contacts.
 
-Overall, if you were going to end up on HubSpot anyway, this is the cheapest year you'll ever have to start. Just write the year-two price in your budget now.
+HubSpot makes sense if you expect marketing and sales to share one system for years. Put the year-two price in your budget before you accept the discount. If you only need a pipeline and follow-ups for a few sellers, Salesflare costs far less than Professional.
 
 ### 4. Clarify
 
 - **Best for:** Teams that are about to hire a lot of people
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
-- **What I like:** The price stays the same when you add someone
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify charges for the workspace, so you don't pay per person. Four of you is $40 a month. Twelve of you is also $40 a month, as long as your credits last.
+Clarify is an AI CRM that charges for the workspace. Four people cost $40 a month, and so do twelve, as long as your credits last.
 
-You use credits when the AI does something, and a meeting summary costs 30. On the 5,000-credit plan, that's about 166 summaries before you've done anything else.
+Credits are used when the AI does something. A meeting summary costs 30, so the 5,000 credits on Starter cover about 166 summaries if you spend them on nothing else.
 
-It also has a call recorder on every plan. So if you do founder-led demos on Zoom or Google Meet, your new hire can go back and hear how you explain the product.
+Every plan includes a call recorder. If you run founder-led demos on Zoom or Google Meet, a new hire can go back and hear how you explain the product.
 
 Here are Clarify's main features:
 
@@ -231,29 +222,28 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Hiring doesn't change your bill
-- The free plan is enough to try it properly
-- You get an email when you're getting close to your credit limit
+- **Hiring doesn't raise the bill:** Every plan has unlimited seats.
+- **A useful free plan:** It includes the recorder and the AI sales agent, so you can test it properly.
+- **Credit warnings:** You get an email as you approach your limit.
 
-Here are some cons:
+**Cons**
 
-- Workflow automation needs Growth, from $1,000 a month
-- You can only have two custom objects on Starter
-- Someone has to keep an eye on the credits
+- **Automation is far more expensive:** Workflows need Growth, from $1,000 a month.
+- **Limited structure:** Starter allows two custom objects.
+- **Usage needs watching:** When credits run out, the AI features pause until the next cycle.
 
-Overall, it's the best deal here for a team that's growing fast and has simple needs. If you know you'll want a lot of automation, check that Growth price first.
+Clarify is excellent value for a growing team with simple needs. If your sales process will rely on automated workflows, check the Growth price first, because the gap from Starter is large.
 
 ### 5. Close
 
-- **Best for:** Startups whose customers pick up the phone
+- **Best for:** Startups that sell by phone
 - **Pricing:** Essentials is $35 per user a month, billed yearly
-- **What I like:** You can start calling right away
 
-If you sell to construction companies, email might not get you very far. Your buyer is on a site, wearing gloves, and they'll answer a call way before they'll open your newsletter.
+Close is a sales CRM with a phone system built in. Calls, texts and emails sit on the same lead, so a new hire can work through a call list without setting up another tool.
 
-Close is made for that. Calls, texts, and emails are all in one place, so a new hire can get through a list of numbers on their second day without setting up a phone system first.
+This suits industries where email gets few answers. Construction buyers, for example, are often on site and may be easier to reach by phone.
 
 Here are Close's main features:
 
@@ -269,34 +259,33 @@ Here are Close's main features:
 - **MCP:** use Close from ChatGPT or Claude, on every plan
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calling is on every plan
-- No limit on leads or users from Essentials
-- They'll move your data from another CRM for free
+- **Calling on every plan:** You don't need a separate phone provider.
+- **No limit on users or leads from Essentials:** Your list can grow without a plan change.
+- **Free data transfer:** Close moves standard data from CRMs such as HubSpot and Pipedrive.
 
-Here are some cons:
+**Cons**
 
-- Calls and texts cost extra on top of your seats
-- Automated workflows and the Power Dialer start on Growth, at $99 a user
-- It's less useful if nobody on your team likes calling
+- **Usage costs extra:** Calls and texts are billed on top of your seats.
+- **Automation starts at $99:** Workflows and the Power Dialer are both on Growth.
+- **One plan for everyone:** If a single rep needs Growth, every seat has to move up.
 
-Overall, get this one if you sell by phone. Four people is $140 a month plus your calls. If your customers buy over email, you'd be paying for a phone that never rings.
+Close is the one to choose if your customers prefer the phone. Four people on Essentials pay $140 a month plus calls. If your buyers respond by email, Salesflare gives you more of what you need for less.
 
 ### 6. folk
 
 - **Best for:** Founders who sell through people they know
 - **Pricing:** Standard is $24 per user a month, Premium is $48, both billed yearly
-- **What I like:** It keeps your whole network organized
 
-A lot of early sales come from introductions. An investor knows someone, an old coworker knows someone else, and suddenly you're keeping track of 80 favors.
+folk is a contact-focused CRM. It works well for early sales that come from introductions, when you need to remember who introduced whom and when to follow up.
 
-folk is great for that. You can group people however you like, and its browser extension saves contacts from LinkedIn, Gmail, and any website. It also syncs WhatsApp, which is where half of those introductions seem to happen.
+You can group people however you like. The browser extension saves contacts from LinkedIn, Gmail and other websites, and WhatsApp chats sync along with your email and calendar.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Deals and custom objects:** from Premium
 - **Email sequences:** automated follow-ups, from Premium
 - **Unlimited contacts:** on every plan
@@ -306,29 +295,29 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- You can save someone from almost any page
-- Contacts are unlimited on every plan
-- From Premium, their team brings over the data from your old CRM
+- **Fast contact capture:** You can save someone from almost any web page.
+- **WhatsApp history:** Conversations there are kept with your emails, on every plan.
+- **Unlimited contacts:** Your network can grow at no extra cost.
+- **Help with moving:** From Premium, folk's team imports the data from your old CRM.
 
-Here are some cons:
+**Cons**
 
-- Deals start on Premium, so that's the plan you'd want
-- Standard only shows the last 30 interactions with each person
-- There's no free plan, only a 14-day trial
+- **Deals start on Premium:** A team that wants to track deals as their own records pays $48 a user.
+- **Short history on Standard:** It only shows the last 30 interactions with each person.
+- **No free plan:** You have a 14-day trial to decide.
 
-Overall, it's a lovely tool while most of your customers come through someone you know. Four people on Premium is $192 a month. You may want something with more reporting once you hire a head of sales.
+folk is a good choice while most customers come through people you know. Four people on Premium pay $192 a month. Once you hire a head of sales, you may want a CRM with deeper reporting.
 
 ### 7. Pipedrive
 
 - **Best for:** First-time founders who want a clear list of deals
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You don't need to explain it to anyone
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-You see your deals as cards on a board, and you drag them to the right as they get closer to paying you. That's most of it, and I mean that as a compliment.
+Pipedrive shows your deals as cards on a board, and you move them along as they get closer to signing. That simplicity is its main strength, because one look at the board tells you where every deal stands.
 
-You can also have deals turn red when they've been sitting still for too long. When you're raising, hiring, and selling all at once, that's a very helpful little nudge.
+You can also set deals to turn red when they've been in one stage for too long. That's a helpful reminder when you're hiring and selling at the same time.
 
 Here are Pipedrive's main features:
 
@@ -345,30 +334,30 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- A new hire can use it on day one
-- AI meeting briefings and summaries come with every plan
-- There's no limit on contacts
+- **Quick to learn:** A new hire can start using the board on the first day.
+- **AI for meetings on every plan:** Nova writes briefings and summaries even on the lowest tier.
+- **Unlimited contacts:** You won't outgrow it because of your list size.
 
-Here are some cons:
+**Cons**
 
-- Email sync, automations, and the forecast start on Growth
-- Its pricing page blocks automated readers, so I can't give you a total for four people
+- **Lite is limited:** Email sync, automations and the forecast all start on Growth.
+- **Shared automation limits:** Growth has 50 automations and 5 sequences for the whole company.
+- **AI writing costs more:** It starts on Premium.
 
-Overall, it's a safe pick if you want a pipeline and not much else. Compare the Growth plan when you look at prices, since Lite will feel small pretty fast.
+Pipedrive is a dependable option for a straightforward sales process. Compare prices on the Growth plan, since a sales team will need email sync. If you also want to find leads in the same tool, its prospecting tool comes with LeadBooster, from Premium.
 
 ### 8. Lightfield
 
-- **Best for:** Startups that live in Slack and want a CRM that updates itself
-- **Pricing:** Talk to sales, there's no public price
-- **What I like:** It picks up Slack as well as email and meetings
+- **Best for:** Startups that talk to customers in Slack and want a CRM that updates itself
+- **Pricing:** [Talk to sales](https://lightfield.com/pricing), billed yearly. There's no public price
 
-If you have shared Slack channels with your early customers, you know how much gets decided there. Lightfield captures that along with your email, records your meetings, and suggests what to update.
+Lightfield captures email and Slack messages, records your meetings, and suggests updates to your records. That's valuable if you share Slack channels with early customers, since a lot of decisions are made there.
 
-The Growth plan is for smaller teams, up to 20 seats. It covers finding new people and running email and LinkedIn sequences too, so you wouldn't need a separate tool for that.
+The Growth plan covers teams of up to 20 seats. It includes prospecting and sequences for email and LinkedIn, so you may not need a separate outreach tool.
 
-One thing to ask about is capture seats. Those are the ones that sync email and record meetings, and an extra one is $200 a month. The rest of your team gets viewer seats, which can look at records and ask questions.
+Ask how many capture seats you'd get. These are the seats that sync email and record meetings, and each extra one costs $200 a month. Everyone else gets a viewer seat, which can look at records and ask questions.
 
 Here are Lightfield's main features:
 
@@ -382,31 +371,30 @@ Here are Lightfield's main features:
 - **Two-way CRM sync and custom integrations:** on Enterprise
 - **Custom roles and audit logs:** on Enterprise
 
-Here are some things I like about Lightfield:
+**Pros**
 
-- Slack conversations count as customer history
-- Outreach is included on the Growth plan
-- You can put a hard limit on credits
+- **Slack counts as customer history:** Messages are captured along with email and calls.
+- **Outreach in the same product:** Growth includes list building and sequences.
+- **Spending control:** You can set a hard cap on credits.
 
-Here are some cons:
+**Cons**
 
-- You have to talk to sales before you know the price
-- Extra capture seats are expensive
-- Growth is billed yearly
+- **No public price:** You need a sales call before you can compare it.
+- **Extra capture seats are costly:** Growing from two sellers to five could add $600 a month.
+- **Yearly billing:** That's a long commitment for a young company.
 
-Overall, it's worth a call if a lot of your customer conversations happen in Slack. Ask how many capture seats you get, and what the total is for 12 people.
+Lightfield is worth a call if many of your customer conversations happen in Slack. Ask for the total at 4 people and at 12, including capture seats. If you'd rather start today, Clarify has a free plan you can sign up for yourself.
 
 ### 9. Day AI
 
-- **Best for:** Tiny teams that spend all day in meetings
+- **Best for:** Small teams with a lot of meetings
 - **Pricing:** Professional is $60 a month per agent, billed yearly
-- **What I like:** The rest of your team is free
 
-Day AI is another one that builds the CRM out of your meetings and emails. You pay for an AI agent, and your teammates can join for free with their meetings and emails captured too.
+Day AI builds the CRM from your meetings and emails. You pay for an AI agent, and teammates join for free with their conversations captured too.
 
-So four people is $60 a month with one agent. And if you hire eight more, it can still be $60.
+Four people can work with one agent for $60 a month. If you hire eight more, the price can stay the same.
 
-It does work differently from the CRMs your new hires have used before. Plan on a short tour for everyone who joins.
+It works differently from a traditional CRM, so plan a short walkthrough for each new hire.
 
 Here are Day AI's main features:
 
@@ -419,28 +407,28 @@ Here are Day AI's main features:
 - **Contact identification:** finds the right people at a target account, from Executive
 - **Prospecting:** finds brand-new companies, on Super
 
-Here are some things I like about Day AI:
+**Pros**
 
-- One agent can cover the whole team
-- No usage fees to guess at
-- It builds up history from the meetings you're having anyway
+- **One agent can serve the team:** You aren't charged for each person.
+- **No usage fees:** The monthly cost is easy to forecast.
+- **History builds itself:** Records come from meetings you're already having.
 
-Here are some cons:
+**Cons**
 
-- The listed prices are for a year, paid upfront
-- Finding brand-new companies is only on Super, at $800 a month
+- **Paid a year ahead:** One Professional agent is $720 upfront.
+- **Finding new companies is expensive:** Prospecting is only on Super, at $800 a month.
+- **Limited automation per agent:** Professional has 5 automated skill slots.
 
-Overall, it's an interesting one for a small team that never updates anything. A year is a long time for a startup, though, so be sure before you pay.
+Day AI is a good option for a small team that struggles to keep records updated. Since the listed price covers a full year, make sure it suits you before you pay. If you need new leads most, choose a tool with prospecting on a lower plan.
 
 ### 10. Salesflare
 
-- **Best for:** Founders who sell over email and hate admin
+- **Best for:** Founders who sell over email and want less admin
 - **Pricing:** Growth is $29 per user a month, billed yearly
-- **What I like:** The first plan already covers a lot
 
-Salesflare finds contact details in your emails and the signatures at the bottom of them, so you don't have to type in phone numbers like it's 2004.
+Salesflare reduces typing by filling in contact details from your emails, signatures and social profiles. It works inside Gmail, Outlook and LinkedIn, so you rarely have to switch tabs.
 
-It also shows you who on your team knows whom. Say you want to reach a big builder and it turns out your cofounder emailed their finance director last year. That's a much better start than a cold email.
+It also shows who on your team knows whom. If you want to reach a large builder and your cofounder has already emailed their finance director, you can ask for an introduction before sending a cold email.
 
 Here are Salesflare's main features:
 
@@ -455,31 +443,31 @@ Here are Salesflare's main features:
 - **Custom dashboards and reports:** from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- It works inside Gmail, Outlook, and LinkedIn
-- The trial is 30 days, which is long enough to close something
-- No hidden limits on contacts or pipelines
+- **A capable first plan:** Growth already has contact capture, campaigns and mobile apps.
+- **A long trial:** You get 30 days with no credit card.
+- **No hidden limits:** Contacts, custom fields and pipelines aren't capped.
+- **Free onboarding:** Help with getting started is included.
 
-Here are some cons:
+**Cons**
 
-- Follow-ups with more than one step need Pro, at $49
-- Permissions and custom reports are on Pro too
-- You only get 5 lead credits on Growth
+- **Multi-step follow-ups need Pro:** That's $49 a user.
+- **Permissions and custom reports are on Pro too:** You may want both once you have several reps.
+- **Few lead credits:** Growth comes with 5, so it isn't a prospecting tool.
 
-Overall, it's one of the easiest CRMs here to live with. Four people is $116 a month, and I'd happily suggest it to a founder who just wants less typing.
+Salesflare is one of the easiest CRMs here to keep up to date. Four people pay $116 a month on Growth, which is fair for a founder-led team that sells by email. If you need to find a lot of new contacts, look elsewhere on this list.
 
 ### 11. Twenty
 
 - **Best for:** Technical teams that want to own their CRM
-- **Pricing:** $9 per user a month in the cloud, or free if you host it yourself
-- **What I like:** You can change anything, since it's open source
+- **Pricing:** $9 per user a month in the cloud, billed yearly, or free if you host it yourself
 
-Open source means the code is public. Your engineers can run Twenty on your own server and change how it works. If your product and your CRM need to share data, that's pretty great.
+Twenty is an open source CRM, which means the code is public. Your engineers can run it on your own server, change how it works and connect it closely to your product.
 
-You don't have to host it, though. The cloud version is $36 a month for four people, and it comes with email sync and custom objects.
+Hosting is optional. The cloud version costs $36 a month for four people and includes email sync and custom objects.
 
-I'd be a little careful here. Every hour an engineer spends improving your CRM is an hour they didn't spend on the thing you raised money for. And CRMs are very fun to improve.
+Before you customize it heavily, think about engineering time. Hours spent on the CRM come out of the time for your product, so it helps to agree on a limit first.
 
 Here are Twenty's main features:
 
@@ -495,67 +483,74 @@ Here are Twenty's main features:
 - **Detailed permissions and validation rules:** from Organization
 - **SSO:** on Enterprise in the cloud
 
-Here are some things I like about Twenty:
+**Pros**
 
-- Paid seats start at just $9
-- Unlimited custom objects on every plan
-- You can keep all of your data on your own server
+- **Low price:** Cloud seats start at $9.
+- **Unlimited custom objects:** You can model your business on every plan.
+- **Control over your data:** Self-hosting keeps everything on your own server.
 
-Here are some cons:
+**Cons**
 
-- Hosting it yourself takes someone's time
-- Free call recording hours and record-level permissions start on Organization, at $19
+- **Self-hosting takes time:** Someone has to maintain and update it.
+- **Some features need Organization:** Free call recording hours and record-level permissions start there, at $19.
+- **Better with engineers:** A team without technical people won't use its main advantage.
 
-Overall, it's a great fit for a technical team that wants control. Use the cloud version unless you have a real reason to host it.
+Twenty is a great match for a technical team that wants control at a low cost. Start with the cloud version unless you have a clear reason to host it. A sales-led team will get more ready-made help from Salesflare or HubSpot.
 
 ## What does a CRM cost as your startup grows?
 
-Let's fast forward a year. There are 12 of you now, and someone has bought a plant for the office. Here's what a seat for everyone would cost:
+Prices change a lot between 4 people and 12. Here's what a seat for everyone would cost a year from now:
 
 ![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Attio Pro $969, HubSpot Professional $1,200 and Omniscient Pro $1,668](/assets/blog/best-crm-for-seed-startups/cost.svg)
 
-Yep, we're the longest bar. Twelve seats on Omniscient Pro is $1,668 a month, and I wouldn't buy that many.
+HubSpot Professional is shown at $100 a seat. On its $90 rate, 12 people pay $1,080. Onboarding is extra.
 
-Your engineers don't need a sales seat, and neither does your designer. Count the people who talk to customers. If two of you sell, that's $278. And if you want all 12 on the Email plan, without the call notes, it's $468.
+Omniscient Pro is the most expensive in this chart, at $1,668 a month for 12 seats. You may not need that many, because engineers and designers can often do without a sales seat.
 
-Do the same with every tool here. Count your sellers first, and then compare plans.
+Two sellers on Pro pay $278 a month. All 12 people on the Email plan, without call notes, would pay $468.
+
+The same approach works for every tool here. Count the people who talk to customers first, then compare plans for that number.
 
 ## How to hand over sales to your first hire
 
-This is the part I'd spend the most time on. Do it in the two weeks before they start:
+A CRM helps most when you prepare the handover too. Try to finish these steps in the two weeks before your new hire starts:
 
 ```steps
 1. Write down ten wins: One sentence for each customer about what was broken and who said yes.
-2. Write down ten losses: Be honest here. "They liked me but had no budget" is really useful.
+2. Write down ten losses: Include the real reason, such as "liked the product but had no budget".
 3. Pick four stages: Talking, trying it, agreeing on terms, and signed. You can add more later.
 4. Connect your inbox: Let the CRM build the history, so you don't have to.
-5. Sell three deals together: You lead the first, share the second, and stay silent in the third. The third one is painful.
+5. Sell three deals together: You lead the first, share the second, and only listen in the third.
 ```
+
+The last step can be uncomfortable, because you'll hear things you would have said differently. It's also how your new hire learns to run a deal alone.
 
 Here's what a good note for step 1 could look like:
 
 > Marlow Construction. They were paying some invoices twice because three sites used three spreadsheets. The finance manager found us, and the owner said yes after we caught a duplicate in the trial.
 
-Your new hire can use that on their very next call. "Great customer, super friendly" won't help them at all.
+A new hire can use those details on their next call. A note like "great customer, very friendly" gives them nothing to work with.
 
 ### What to show your board
 
-One slide is plenty. Put four things on it:
+One slide is enough. Include four things:
 
 - New deals this quarter
 - Deals you won
-- How long it takes from the first hello to a signature
+- How long it takes from the first conversation to a signature
 - The most common reason people say no
 
-If your CRM can answer those, it's doing its job. If you're putting them together by hand at midnight before the meeting, something needs fixing.
+Check that your CRM can answer all four. If you have to put them together by hand before each meeting, your stages or loss reasons probably need tidying up.
 
 ## Which CRM is best for seed startups?
 
-If your customers answer the phone, get Close. If you want to build something custom, try Attio and apply for the discount. If you know you'll end up on HubSpot, this is the year to join. And if money is really tight, Clarify and Twenty go a long way for very little.
+Match the tool to how you sell. Close is best for phone sales, and folk suits introductions. Attio is a good choice for unusual data, especially with its startup discount. HubSpot makes sense if you plan to stay on it after the first year, while Clarify and Twenty have the lowest prices for four people among the ones listed here.
 
-For a founder who's handing over sales, I'd go with [Omniscient](/). What you learned from your first customers is in your inbox and your calls, and it turns that into something your team can read and ask questions about. Start with seats for the people who sell, and add more when you need them.
+If you're handing sales over and want your inbox and calls to become history the whole team can read, consider [Omniscient](/). Begin with seats for the people who sell, and add more as you need them.
 
-Here are a few more posts you might like:
+Whichever you choose, connect your own inbox before the new hire's first day. They'll have real customer stories to learn from, and you'll have more time for the rest of the company. Good luck with the next hundred customers.
+
+You may also find these helpful:
 
 - [Best CRMs for founders](/blog/best-crm-for-founders/)
 - [Best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/)
@@ -573,5 +568,5 @@ A: With most of the tools here, a team of four pays between $40 and $300 a month
 ```
 
 ```cta
-Your first customers already told you how to win the next ones. Let Otto read those emails, free for 14 days.
+Turn your first year of customer emails into history your new hire can read. Try Omniscient free for 14 days.
 ```

@@ -1,13 +1,91 @@
-{"evidence_scope":"Anthropic's article on agents and the current product or help pages of Apollo, HubSpot, monday CRM, Close, Zoho, Klaviyo and Omniscient, plus a sample tile wholesaler","checked":"2026-12-27","prices":false,"claims":[
-{"id":"anthropic","claim":"Workflows follow predefined paths, agents direct their own process; find the simplest solution possible","status":"supported","evidence":"https://www.anthropic.com/engineering/building-effective-agents"},
-{"id":"apollo","claim":"Lead Discovery sends a list to approve; Sequence Creation drafts multi-step sequences; Sequence Optimization watches opens, replies, bounces and spam signals and proposes one fix at a time","status":"supported","evidence":"https://www.apollo.io/ai/assistant"},
-{"id":"hubspot-prospecting","claim":"Prospecting agent monitors companies for buying signals, recommends outreach and uses HubSpot Credits per lead","status":"supported","evidence":"https://knowledge.hubspot.com/prospecting/use-the-prospecting-agent"},
-{"id":"hubspot-customer","claim":"Customer agent answers from existing content, asks follow-up questions, reassigns to a human; leads marked qualified or not","status":"supported","evidence":"https://knowledge.hubspot.com/customer-agent/set-up-the-customer-agent and https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent"},
-{"id":"hubspot-closing","claim":"Closing agent answers buyers' questions on quotes and hands over to the quote owner","status":"supported","evidence":"https://knowledge.hubspot.com/quotes/set-up-use-the-closing-agent"},
-{"id":"monday","claim":"monday CRM lists a research agent, Meeting Prep Agent and Pipeline Monitor Agent","status":"supported","evidence":"https://mondaycrm.ai/"},
-{"id":"close","claim":"Voice Agents call, qualify and log; General Agents (Beta) prepare agendas and clean up lead data on a schedule or event","status":"supported","evidence":"https://help.close.com/feature-guide/agents and https://help.close.com/feature-guide/agents/voice-agents"},
-{"id":"zoho","claim":"Zia Agents Store lists a follow-up scheduler, deal analyzer, quote generator and revenue growth specialist","status":"supported","evidence":"https://www.zoho.com/crm/zia/agents.html"},
-{"id":"klaviyo","claim":"Customer Agent finds an order, checks its status and sends an update","status":"supported","evidence":"https://www.klaviyo.com/solutions/ai"},
-{"id":"omniscient","claim":"Prospecting agents add people to the CRM or wait for approval","status":"supported","evidence":"https://tryomniscient.com/product/prospecting/"},
-{"id":"count","claim":"15 examples","status":"math","evidence":"Fifteen numbered sections"},
-{"id":"example","claim":"Tile wholesaler with six salespeople, shops within 150 miles, 400 square meters of tile, 10 PM question, 500 companies a morning; two weeks and 90% as a rule of thumb","status":"example","evidence":"Sample company worded as 'say you're a tile wholesaler' and the author's advice"}]}
+{
+ "evidence_scope": "Anthropic's article on agents and the current product or help pages of Apollo, HubSpot, monday CRM, Close, Zoho, Klaviyo and Omniscient, plus a sample tile wholesaler",
+ "checked": "2026-12-30",
+ "prices": false,
+ "claims": [
+  {
+   "id": "anthropic",
+   "claim": "Workflows follow predefined paths, agents direct their own process; find the simplest solution possible",
+   "status": "supported",
+   "evidence": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+   "id": "apollo",
+   "claim": "Lead Discovery sends a list to approve; Sequence Creation drafts multi-step sequences; Sequence Optimization watches opens, replies, bounces and spam signals and proposes one fix at a time; Lead Discovery runs every weekday at 8:00 AM; Optimization checks daily",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/ai/assistant"
+  },
+  {
+   "id": "hubspot-prospecting",
+   "claim": "Prospecting agent monitors companies for buying signals, recommends outreach and uses HubSpot Credits per lead; 100 HubSpot Credits to recommend outreach for one lead",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/prospecting/use-the-prospecting-agent"
+  },
+  {
+   "id": "hubspot-customer",
+   "claim": "Customer agent answers from existing content, asks follow-up questions, reassigns to a human; leads marked qualified or not; needs Professional or Enterprise; 50 HubSpot Credits per resolved text conversation",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/customer-agent/set-up-the-customer-agent and https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent"
+  },
+  {
+   "id": "hubspot-closing",
+   "claim": "Closing agent answers buyers' questions on quotes and hands over to the quote owner; answers with a source from files, articles and URLs; Revenue Hub Professional or Enterprise",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/quotes/set-up-use-the-closing-agent"
+  },
+  {
+   "id": "monday",
+   "claim": "monday CRM lists a Meeting Prep Agent (company intel, talking points, attendees) and a Pipeline Monitor Agent (flags slowing deals, recommends next steps)",
+   "status": "supported",
+   "evidence": "https://mondaycrm.ai/"
+  },
+  {
+   "id": "close",
+   "claim": "Voice Agents call, qualify and log; General Agents (Beta) prepare agendas and clean up lead data on a schedule or event; Voice Agents are outbound only, English only, US and Canadian numbers, disclose that they're a virtual assistant and that the call is recorded, and use AI credits plus call charges",
+   "status": "supported",
+   "evidence": "https://help.close.com/feature-guide/agents and https://help.close.com/feature-guide/agents/voice-agents"
+  },
+  {
+   "id": "zoho",
+   "claim": "Zia Agents Store lists a follow-up scheduler, deal analyzer, quote generator and revenue growth specialist",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zia/agents.html"
+  },
+  {
+   "id": "klaviyo",
+   "claim": "Customer Agent finds an order, checks its status and sends an update",
+   "status": "supported",
+   "evidence": "https://www.klaviyo.com/solutions/ai"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Prospecting agents add people to the CRM or wait for approval; Ask Otto on Pro at $139 a seat a month billed yearly (tryomniscient.com/pricing, read December 29, 2026)",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/product/prospecting/"
+  },
+  {
+   "id": "count",
+   "claim": "15 examples",
+   "status": "math",
+   "evidence": "Fifteen numbered sections"
+  },
+  {
+   "id": "example",
+   "claim": "Tile wholesaler with six salespeople, shops within 150 miles, 400 square meters of tile, 10 PM question, two weeks and 90% as a rule of thumb",
+   "status": "example",
+   "evidence": "Sample company worded as 'say you're a tile wholesaler' and general advice"
+  },
+  {
+   "id": "breeze",
+   "claim": "HubSpot's Breeze assistant researches companies",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/products/crm (docs/blog-features.md)"
+  },
+  {
+   "id": "credits",
+   "claim": "500 leads at 100 credits each use 50,000 credits",
+   "status": "math",
+   "evidence": "500 x 100 = 50,000"
+  }
+ ]
+}

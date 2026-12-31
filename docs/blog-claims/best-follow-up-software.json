@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Product and pricing pages of Gmail, Mixmax, Streak, Less Annoying CRM, Salesflare, HubSpot, Close and Omniscient, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of Gmail, Mixmax, Streak, Less Annoying CRM, Salesflare, HubSpot, Close and Omniscient, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "lacrm-plans",
@@ -46,21 +46,21 @@
     },
     {
       "id": "gm",
-      "claim": "Snooze brings an email back to the top of the inbox at the chosen time",
+      "claim": "Snooze removes an email and brings it back to the top of the inbox at the chosen time; several can be snoozed at once; found under Snoozed or with in:snoozed",
       "status": "supported",
-      "evidence": "https://support.google.com/mail/answer/7622010"
+      "evidence": "https://support.google.com/mail/answer/7622010 (read December 30, 2026)"
     },
     {
       "id": "lac2",
-      "claim": "A daily email with who to touch base with; $15 a user, one plan",
+      "claim": "A daily email with who to touch base with; $15 a user, one plan; email and calendar sync with Google and Outlook; tasks, pipelines, mobile app; pricing page lists email logging and no automatic sequences",
       "status": "supported",
-      "evidence": "https://www.lessannoyingcrm.com/"
+      "evidence": "https://www.lessannoyingcrm.com/ and https://www.lessannoyingcrm.com/pricing (read December 30, 2026)"
     },
     {
       "id": "str2",
-      "claim": "Email and link tracking and 50 mail merges a day free",
+      "claim": "Email and link tracking, snippets and 50 mail merge sends a day free; 1,500 a day with automatic follow-ups on paid plans; tasks and reminders on paid plans; follow-ups stop on a reply by default",
       "status": "supported",
-      "evidence": "https://www.streak.com/pricing"
+      "evidence": "https://www.streak.com/pricing (read December 30, 2026) and https://support.streak.com/en/articles/10910135-advanced-mail-merge-settings"
     },
     {
       "id": "sf3",
@@ -70,15 +70,15 @@
     },
     {
       "id": "own",
-      "claim": "Drafts from emails and call notes, stops on reply, returns on a date",
+      "claim": "Workflows send follow-ups from your own mailbox and stop on reply; drafts from emails and call notes on Pro",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
     },
     {
       "id": "example",
-      "claim": "Karen's fence, ten quotes a week, day 3, day 10 and day 21, 20 cm, the 12th",
+      "claim": "A fence company, ten quotes a week, day 3, day 10 and day 21, the 12th, four messages",
       "status": "example",
-      "evidence": "the example quote"
+      "evidence": "the example quotes"
     },
     {
       "id": "omniscient-full",
@@ -91,6 +91,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "mix2",
+      "claim": "Sequences until reply, polls, booking times, tracking, reminders, CRM sync; all features on every paid plan; limited features on Free",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "cl2",
+      "claim": "Built-in calling and texting and Chloe on every plan",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "sums",
+      "claim": "$100 - $20 = $80",
+      "status": "math",
+      "evidence": "sum from the pricing page"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

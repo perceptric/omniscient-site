@@ -5,180 +5,186 @@ target_keyword: "follow up email after demo"
 meta_description: "Write a demo follow-up your buyer can forward: a five-part structure, a full example, four versions for different endings, and what to send if it goes quiet."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "The demo follow-up that works for the person who wasn't in the room, with examples for every ending."
+updated: 2026-12-30
+summary: "How to write a demo follow-up that also works for the person who wasn't in the meeting, with examples for every outcome."
 ---
 
 # How to Write a Follow-Up Email After a Demo? (2027)
 
-Somewhere tomorrow morning, the person who liked your demo is going to stand in a doorway and explain your product to somebody who has never heard of it.
+After a good demo, your contact often has to explain your product to someone who wasn't there, such as an owner or a finance lead. You won't be in that conversation, but your follow-up email can be, if it's written so that anyone can understand it.
 
-They'll have about forty seconds. They'll get one feature slightly wrong, forget the price, and say "it was actually pretty good". And that's the meeting where the decision starts.
+This guide shows you how to write one. You'll get a five-part structure, a complete example, four versions for different outcomes and a schedule for when the buyer goes quiet.
 
-You're not invited to it. Your follow-up email is.
+**A good follow-up email after a demo has five parts: the problem they want to solve, the two or three things from the demo that solve it, answers to open questions, the price or where to find it, and one next step with a date.** Send it the same day, keep it to one screen, and leave out the features they didn't ask about.
 
-That's the best way I know to think about this email. You're writing it to Joanne, who was at the demo, so that she can forward it to Martin, who wasn't.
+## Spend five minutes on your notes first
 
-**A good follow-up email after a demo has five parts: the problem they want to solve, the two or three things from the demo that solve it, answers to open questions, the price or where to find it, and one next step with a date.** Send it the same day, keep it to one screen, and leave out everything they didn't react to.
+Do this right after the demo, even if you plan to write the email later. Answer four questions:
 
-## First, five minutes with your notes
+- **What interested them most?** Look for the moment they asked to see something again.
+- **What worried them?** Include mild comments too, such as "We'd have to check how that works with payroll."
+- **Who else is involved?** Write down everyone they mentioned, by name or job title.
+- **What did you promise?** List everything, including small things like a sample file.
 
-Do this before the next meeting starts, even if you write the email later. Four lines:
+Say you sell time tracking software to landscaping companies. You've just shown it to Fernhill Gardens, which has 34 people working on site. Joanne runs the office, and Dev leads the crews. Your notes might look like this:
 
-- **What made them lean in?** The moment they asked "wait, can you show that again?"
-- **What worried them?** Include the polite version, such as "I'd have to check how that works with payroll."
-- **Who else is involved?** Everyone they mentioned, by name or job title.
-- **What did you promise?** All of it, even the small one.
+> Joanne spends every Monday typing up paper timesheets. Liked the approval screen. Not sure it will fit their payroll. Dev asked if crews can use it with gloves on. Martin, the owner, signs off. I promised a sample payroll export and a price for 34 people.
 
-Say you sell time tracking to landscaping companies, and you've just shown it to Fernhill Gardens, with 34 people out on jobs. Joanne runs the office. Dev leads the crews. Your notes say:
+You now have everything you need for the email. The next step is to put it in a helpful order.
 
-> Joanne: Mondays go on typing up paper timesheets, "the whole day, honestly". Loved the approval screen. Worried it won't fit payroll. Dev: will the crews use it with gloves on? Martin (owner) signs off. I promised the payroll export and a price for 34.
-
-That's the whole email, in the wrong order.
-
-## The structure, with a full example
+## The five-part structure, with a full example
 
 > **Subject:** Getting Joanne's Mondays back (Fernhill)
 >
 > Hi Joanne, hi Dev,
 >
-> Thanks for the hour. As I understood it, the thing to fix is Monday: 34 paper timesheets, typed up by hand, before anyone can be paid.
+> Thank you for your time today. As I understood it, the main thing to fix is Monday: 34 paper timesheets have to be typed up by hand before anyone can be paid.
 >
-> Three things from today that would change that:
+> Three things from the demo would change that:
 >
-> - Crews clock in at the gate from their phone, so the hours arrive already typed
+> - Crews clock in from their phones, so the hours arrive already typed
 > - Joanne approves the week on one screen, sorted by job
-> - Hours export to your payroll file. I've attached a sample, so you can try it on last week
+> - Hours export to your payroll file. I've attached a sample, so you can try it with last week's data
 >
-> **Dev, you asked about gloves.** The clock-in button takes up half the screen for that reason. It still doesn't work with thick winter gloves. Crews usually have one person clock everyone in.
+> **Dev, you asked about gloves.** The clock-in button takes up half the screen, so it works with thin work gloves. It doesn't work with thick winter gloves. Crews usually have one person clock everyone in on those days.
 >
-> **The price** for 34 people is on the attached page, with nothing extra for setup.
+> **The price** for 34 people is on the attached page. There's no extra charge for setup.
 >
-> **Next step:** could we do 20 minutes with Martin on Thursday or Friday? I'd show him the approval screen and the price, and nothing else.
+> **Next step:** could we take 20 minutes with Martin on Thursday or Friday? I'd show him the approval screen and go through the price.
 >
 > Anna
 
-Look at what it does. The first line is the problem, in Joanne's words, so Martin gets it without having been there. Each person's question gets an answer with their name on it. And the glove answer includes the bad news, which is why anyone will believe the rest.
+Here's why each part is there:
 
-There's no list of the other eleven features you showed. They didn't ask about those.
+1. **The problem** comes first and in Joanne's terms, so Martin can follow the email without having seen the demo.
+2. **The solution** is limited to the three things they responded to. The other features you showed would only make the email longer.
+3. **Open questions** are answered next to the name of the person who asked. The answer about gloves includes a limitation, which makes the rest of the email easier to believe.
+4. **The price** is easy to find, so nobody has to guess it in your absence.
+5. **The next step** names a person, a length and two possible days, so Joanne can answer in one line.
 
-![The five parts of a demo follow-up email in order: their problem, two or three things that solve it, open questions answered, the price, one next step with a date](/assets/blog/follow-up-email-after-demo/parts.svg "Five parts, one screen")
+![The five parts of a demo follow-up email in order: their problem, two or three things that solve it, open questions answered, the price, one next step with a date](/assets/blog/follow-up-email-after-demo/parts.svg "The five parts of a demo follow-up email")
 
-## Who's really reading it?
+## Write for everyone who'll read it
 
-Usually three people, and they want different things from the same email.
+In this example, three people will read the same email, and each one is looking for something different.
 
 ```graphic
 kind: cards
 # One email, three readers
 person | Joanne, who wants it | Something she can forward without explaining it | [+ Her words at the top]
-team | Dev, who has to use it | An honest answer to his question | [+ His name next to it]
-money | Martin, who pays | What it fixes, what it costs, what he has to do | [+ Price and next step]
+team | Dev, who has to use it | A straight answer to his question | [+ His name next to it]
+money | Martin, who pays | What it fixes, what it costs and what he needs to do | [+ Price and next step]
 ```
 
-If you leave the price out "to discuss on the next call", Martin's first question to Joanne will be what it costs, and she'll guess. I'd rather he had the real number.
+Include the price even if you'd prefer to discuss it on a call. Martin is likely to ask Joanne what it costs, and an accurate figure from you is better than her best guess.
 
-The exception is when you don't know enough to quote. Then say so and give the reason: "I need the number of depots before I can price it. Send me that and you'll have it the same day."
+If you need more information before you can quote, say so and explain what's missing: "The price depends on how many depots you have. Once you send me that number, you'll have a quote the same day."
 
-## Four versions for how the demo ended
+## Four versions for different outcomes
 
 ### They want to go ahead
 
-Don't celebrate for a paragraph. Make it easy.
+Make it easy to start. A short list of steps shows them exactly what happens next and what you need from them.
 
 > Hi Joanne,
 >
-> Good, let's get you started. Three things and you're live:
+> I'm glad you'd like to go ahead. Here's how we'll get you started:
 >
 > 1. You send me the list of names and mobile numbers
-> 2. I set up the jobs and send everyone a login, which takes me a day
-> 3. We run one crew for a week next to the paper sheets, so you can compare
+> 2. I set up the jobs and send everyone a login, which takes a day
+> 3. One crew uses it for a week alongside the paper sheets, so you can compare the results
 >
-> If the list reaches me by Wednesday, Dev's crew can start on Monday. Does that work?
+> If I have the list by Wednesday, Dev's crew can start on Monday. Does that work for you?
 
-### Nice demo, but it isn't the right time
+### They like it, but the timing is wrong
+
+Agree with their reasoning, offer a date and leave them something useful to look at in the meantime.
 
 > Hi Joanne,
 >
-> Makes sense to leave it until the spring rush is over. Changing how people clock in during your busiest month would make me unpopular with everybody.
+> It makes sense to wait until the spring rush is over. Changing how people clock in during your busiest month would be difficult for everyone.
 >
-> I'll write on June 8. Until then, here's the payroll sample, so you can check whether that part would work. If something changes before June, you've got my number.
+> I'll get in touch on June 8. In the meantime, I've attached the payroll sample, so you can check whether that part would work for you. If anything changes before then, please call me.
 
-Then write on June 8. Being the one supplier who wrote on the day they said they would is a surprisingly good sales technique.
+Then write on June 8. Keeping a small promise like this shows the buyer how you'll treat them as a customer.
 
-### Somebody in the room wasn't convinced
+### Someone in the meeting had doubts
+
+Write to that person directly. They may be more open in a private message than in front of their colleagues.
 
 > Hi Dev,
 >
-> I had the feeling you weren't sold on this, and you're the one who'd live with it, so I wanted to ask you directly.
+> I had the impression that you weren't fully convinced, and you're the one who'd use this every day, so I wanted to ask you directly.
 >
-> Is it the phones, or is it one more thing for the crews to forget? If it's the phones, I can put you in touch with a crew leader who uses it in the rain. If it's the second one, I'd like to hear more before you two spend any more time on us.
+> Is it using phones on site, or is it one more thing for the crews to remember? If it's the phones, I can put you in touch with a crew leader at another company who uses it in all weather. If it's the second, I'd like to understand more before we take up more of your time.
 
-Copy nobody. This one's between you and Dev. And only offer the crew leader if you've asked them first.
+Before you offer a customer as a reference, check that they're happy to be contacted.
 
-### It isn't a fit
+### It isn't a good fit
+
+Tell them early and point them toward something better. They'll save time, and they may still recommend you to others.
 
 > Hi Joanne,
 >
-> I've thought about the subcontractors, and I don't think we're right for you. More than half your hours come from people who'd need their own logins every week, and that would be a chore in our product.
+> I've thought about your subcontractors, and I don't think our product is right for you. More than half of your hours come from people who'd need new logins every week, and that would mean a lot of extra work.
 >
-> A payroll service that takes hours from subcontractor invoices would suit you better. Ask them how they handle people who work for only a day. That's where it usually goes wrong.
+> A payroll service that takes hours from subcontractor invoices would probably suit you better. When you compare them, ask how they handle people who work for only one day.
 >
-> Good luck with it, and with the bowling green.
+> I wish you all the best with it.
 
-It takes three minutes, and it's the only email from that whole week she'll tell a friend about.
+## What to do if they go quiet
 
-## If they go quiet
+If you don't hear back for a few days, it doesn't always mean a no. Your contact may be busy or waiting for a colleague. Spread your follow-ups over about three weeks, and give each one a purpose.
 
-Demos create a lot of goodwill and surprisingly little free time. Silence after a few days mostly means that Joanne is typing up timesheets.
-
-| When | What to send | Why they'd open it |
+| When | What to send | Why it helps |
 |---|---|---|
-| Same day | The recap above | It has their answers in it |
-| 2 to 3 days later | One thing you promised, or one new answer | It's useful even if they've gone off you |
-| About a week later | A question about Martin: "Did he raise anything I should answer?" | It gives her an easy reply |
-| 2 to 3 weeks later | A clear close: "Shall I check back in June, or leave it?" | It's a yes or no |
+| Same day | The recap above | It answers their questions while the demo is fresh |
+| 2 to 3 days later | Something you promised, or a new answer | It's useful whether or not they reply |
+| About a week later | A question about the decision: "Did Martin have any questions?" | It's easy to answer and shows you what's holding things up |
+| 2 to 3 weeks later | A clear choice: "Would June be a better time, or would you like to leave it?" | It lets them say no without any awkwardness |
 
-Here's the second one in full. It has a reason to exist, which puts it ahead of "just checking in":
+Here's an example of the second message:
 
-> Hi Joanne, I ran last week's Fernhill hours through the export and opened it in your payroll file. The job codes came through as text, so they'd need one setting changed. Two minutes, and I can show Martin on Thursday. Shall I hold 2 PM?
+> Hi Joanne, I ran last week's Fernhill hours through the export and opened the result in your payroll file format. The job codes came through as text, so you'd need to change one setting. It takes two minutes, and I can show you and Martin on Thursday. Would 2 PM work?
 
-And a small thing about that third touch. Ask what Martin said, never whether he's "had a chance to look". The first question has an answer. The second one has an excuse.
+It gives her new information, which "just checking in" doesn't.
+
+For the third message, ask what Martin said. A question such as "Has he had a chance to look?" is easy to answer with "not yet", and you'd be no further along.
 
 ## What to leave out
 
-- **The full slide deck.** Send the two slides they stopped on.
-- **"As discussed".** Say what was discussed. Martin wasn't there.
-- **A recording with no directions.** Nobody watches 52 minutes. "The payroll part starts at 31:10" is a kindness.
-- **Three calendar links.** One question with two days in it is easier to answer.
-- **A deadline you invented.** If the price goes up on Friday, say so. If it doesn't, don't.
+- **The full slide deck.** Send the two slides they spent time on. A long file is less likely to be opened.
+- **"As discussed".** Say what was discussed, because some readers weren't there.
+- **A recording without directions.** Few people will watch all 52 minutes. "The payroll part starts at 31:10" takes them straight to what they need.
+- **Several calendar links.** One question with two suggested days is quicker to answer.
+- **An invented deadline.** If the price really does change on Friday, mention it. A deadline that passes without consequences makes your next one hard to believe.
 
-## Writing it faster
+## How software can help
 
-The slow part is remembering, so fix that part. If your demos are on Zoom, Google Meet or Teams, turn on the transcript and work from it.
+For many people, the slow part is remembering what was said. If your demos are on Zoom, Google Meet or Teams, turn on the transcript and work from that.
 
-[Omniscient](/product/meetings/) is our CRM, and this is one of the things it's for. After the demo, the summary and action items are on the deal, and Otto drafts the follow-up from what was said. It suggests the new stage and next step too, with the quote next to each. You still write the line to Dev yourself. No software noticed his face.
+[Omniscient](/product/meetings/) is an agentic CRM that handles several of these steps on its Pro plan. After the demo, the summary and action items are on the deal, and its agent, Otto, drafts the follow-up from what was said. It also suggests a new stage and next step, with the quote beside each.
 
-![Call notes in Omniscient: a short summary of the meeting, what was learned and the next steps with an owner for each](/assets/blog/product/call-notes.webp "The promises, written down before you forget them")
+![Call notes in Omniscient: a short summary of the meeting, what was learned and the next steps with an owner for each](/assets/blog/product/call-notes.webp "Call notes in Omniscient after a meeting, with next steps and an owner for each")
 
-If you run two demos a month, a notebook and the four lines above will serve you just as well.
+A transcript won't show that someone looked unsure during the meeting, so write the message to a person like Dev yourself. If you only give a couple of demos a month, a notebook and the four questions above will serve you well.
 
 ## Conclusion
 
-Write for the person in the doorway. Put the problem first in their words, answer each worry next to the name of whoever had it, give the price and ask for one date.
+The most useful demo follow-up is one your contact can forward without adding a word. Start with their problem, answer each question by name, state the price and ask for one next step.
 
-Before you send it, imagine you're Martin and you've read nothing else. If you'd know what it is, what it costs and what's being asked of you, press send.
+Before you send it, read it as if you were the person who missed the demo. If it's clear what the product does for them, what it costs and what they need to do, it's ready to go. We hope it gets you a yes.
 
 ```faq
 Q: When should you send a follow-up email after a demo?
 A: The same day, while they can still picture what you showed. If you're waiting for a price or an answer from a colleague, send the recap now and say when the rest is coming.
 Q: What should the subject line be?
-A: Name the thing they want fixed, plus their company. "Getting Mondays back (Fernhill)" is easy to find again a week later. "Demo follow-up" looks like every other one in the inbox.
-Q: Should I send the demo recording?
-A: If they asked for it, or if someone important missed the demo. Add the minute where their topic starts. Otherwise the email alone does the job.
-Q: How many times should I follow up after a demo?
+A: Name the thing they want fixed, plus their company. "Getting Mondays back (Fernhill)" is easy to find again a week later, while "Demo follow-up" could be from anyone.
+Q: Should you send the demo recording?
+A: Yes, if they asked for it or if someone important missed the demo. Add the minute where their topic starts. Otherwise the email alone does the job.
+Q: How many times should you follow up after a demo?
 A: Three or four times over about three weeks, each with something new in it. Then ask plainly whether to check back later or leave it.
-Q: Should I email everyone who attended?
+Q: Should you email everyone who attended?
 A: Send the recap to everyone, with each person's question answered by name. If someone had doubts, write to them separately as well.
 ```
 

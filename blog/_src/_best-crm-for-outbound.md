@@ -11,31 +11,23 @@ summary: "The 9 best outbound CRMs, which ones find leads, send emails and make 
 
 # 9 Best CRMs for Outbound Sales in 2027
 
-After three weeks of cold emails, somebody finally writes back. "Sounds interesting. Can you call me Thursday?"
+Outbound sales means contacting people before they've heard of you. It involves three jobs: finding the right people, emailing them a few times, and calling them. Many teams use a separate tool for each one.
 
-You do a tiny victory lap around the kitchen.
+Problems tend to appear where those tools meet. If your email tool doesn't know that a buyer replied, it can send them another automated follow-up, which makes a good conversation start badly.
 
-Two hours later, your email tool sends the same person follow-up number three. "Hi Denise, I'm guessing you've been too busy to reply!"
-
-She did reply. She was lovely about it. But your email tool and your CRM don't talk to each other, so now you look like you don't read your own mail.
-
-Outbound sales means you contact people first, before they've ever heard of you. It takes three jobs: finding the right people, writing to them a few times, and calling them. When those jobs live in three different tools, you get moments like the one with Denise.
-
-So for this list, I looked at how much of outbound each CRM can do by itself. I'll go over 9 of them, with what they're good at and what four salespeople would pay.
-
-A quick note on who's writing this: we make Omniscient, and I've put it first because outbound is a big part of what it does. It has no phone dialer, though, so if you sell by phone, skip straight to number two.
+This guide compares 9 CRMs by how much of outbound each one can handle by itself. You'll find the main features, pros and cons, and the monthly price for four salespeople. After the reviews, there's help with lead numbers, a first email and staying out of spam.
 
 ## What to look for in an outbound CRM
 
-Here's what I'd check first:
+Keep these five questions in mind as you compare:
 
-- **Where the leads come from:** Some CRMs find people for you. With the others, you bring your own list, and that's an extra bill.
-- **Which plan has sequences:** A sequence is a set of emails that go out over a few days. They're often on the second or third plan, so the cheapest price can be a bit misleading.
-- **What happens after a reply:** The follow-ups should stop by themselves. Ask Denise.
-- **How you call:** A dialer goes through a list of numbers for you. If you make 60 calls a day, you'll want one. If you make six, your phone is fine.
-- **What it's like after the sale:** Some outbound tools are great until you have customers to look after.
+- **Where do the leads come from?** Some CRMs find people for you. With the others, you bring your own list, and that's an extra cost.
+- **Which plan has sequences?** A sequence is a set of emails that goes out over several days. It's often on the second or third plan, so the lowest advertised price may not apply to you.
+- **What happens after a reply?** Follow-ups should stop automatically.
+- **How do you call?** A dialer works through a list of numbers for you. It's worth paying for at 60 calls a day, but at six a day, your phone is enough.
+- **What's it like after the sale?** Some outbound tools are much weaker once you have customers to look after.
 
-And here's how the nine compare on those three jobs:
+Here's how the nine handle the three main jobs:
 
 | | Finds people | Sends sequences | Makes calls |
 |---|---|---|---|
@@ -49,11 +41,11 @@ And here's how the nine compare on those three jobs:
 | monday CRM | With an AI agent | From Pro | With an AI agent |
 | folk | Only their emails | From Premium | From the mobile app |
 
-"Not listed" means the pages I read don't mention it.
+"Not listed" means the vendor's pricing and feature pages didn't mention it in December 2026.
 
 ## 9 best CRMs for outbound sales in 2027
 
-These are the best CRMs for outbound, with prices for a team of four:
+Here are the monthly prices for a team of four:
 
 ```tools
 Tool | Domain | Best for | Leads included | Price for 4 reps
@@ -68,21 +60,20 @@ monday CRM | monday.com | Sales that turn into projects | With an AI agent | [$1
 folk | folk.app | Short, careful lists | Finds their emails | [$192/month](https://www.folk.app/pricing)
 ```
 
-These prices are for the cheapest paid plan with sequences, since you can't do much outbound without them. They're billed yearly, and HubSpot goes down to $360 if you pay the year upfront.
+Each price is for the cheapest paid plan with sequences, because outbound is hard to run without them. They're billed yearly, and HubSpot drops to $360 if you pay for the year upfront.
 
 ### 1. Omniscient
 
-- **Best for:** Finding people, emailing them, and keeping the ones who say yes
-- **Pricing:** $39 per seat a month billed yearly, with 750 verified contacts
-- **What I like:** Follow-ups stop when someone replies
+- **Best for:** B2B teams whose outbound runs mainly on email and LinkedIn
+- **Pricing:** [$39 per seat a month](/pricing/), billed yearly, with 750 verified contacts per seat. Multichannel is $79 and Pro is $139
 
-Let's say you sell safety training to factories. In [Omniscient](/), you'd type "safety managers at food factories in Ohio with over 200 people". Otto, our AI agent, finds them and gives you a list with work emails.
+[Omniscient](/) is an agentic CRM that finds leads, emails them and manages the deals that follow. You start with a description of your buyer. If you sell safety training, you could ask for "safety managers at food factories in Ohio with over 200 people". Its AI agent, Otto, returns a list with work emails.
 
 ![Otto's list of heads of operations at logistics companies in the Midwest, ready to save](/assets/blog/product/otto-find-leads.webp "Describe who you want to reach, and save the ones you like")
 
-You can also have Otto write the emails, and they go out from your own mailbox. As soon as Denise answers, her follow-ups stop. Her reply gets sorted into "interested", and it's saved on her record. No awkward email number three.
+Otto can write the emails too, and they go out from your own mailbox. When someone answers, their follow-ups stop, the reply is sorted by interest, and it's saved on their record.
 
-If you find someone on LinkedIn, the Chrome extension can put them in a workflow while you're still on their profile. A workflow is just the steps you've set up, like email, wait, email.
+If you find someone on LinkedIn, the Chrome extension can add them to a workflow from their profile. A workflow is the set of steps you've planned, such as email, wait, then email again.
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Pick a workflow without leaving the profile")
 
@@ -106,19 +97,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Four seats come with up to 3,000 verified contacts a month
-- Leads, emails, and deals are all in one place
-- Unused contacts stay with you
+- **Leads in the seat price:** Four seats include up to 3,000 verified contacts a month, and unused ones stay with you.
+- **One system for the whole process:** Leads, emails and deals share the same records, so there's no sync to maintain between them.
+- **Outreach on the first plan:** Email sequences don't require an upgrade.
 
-Here are some cons:
+**Cons**
 
-- There's no phone dialer
-- LinkedIn is $25 a month per account on the Email plan
-- Call notes and the forecast start on Pro, at $139 a seat
+- **No phone dialer:** Teams that sell by phone should choose Close.
+- **LinkedIn is extra on Email:** It costs $25 a month per account, or it's included from Multichannel.
+- **Call notes and forecast need Pro:** That's $100 more per seat than Email.
+- **Shorter track record:** It's a newer product than most on this list.
 
-Overall, it's a great fit if most of your outbound happens by email and LinkedIn. If your team lives on the phone, get Close.
+Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $156 a month on Email. If calling is your main channel, you'd need a second tool, so start with Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outbound&start=crm
@@ -127,14 +119,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Close
 
 - **Best for:** Teams that sell by phone
-- **Pricing:** Growth is $99 a user billed yearly, plus calls
-- **What I like:** It dials the next number for you
+- **Pricing:** [Growth is $99 a user a month](https://www.close.com/pricing), billed yearly, plus calls. Essentials is $35
 
-Some people don't answer cold emails, but they do pick up the phone. Factories are like that. There's a front desk, somebody answers, and they'll shout for Denise.
+Close is a CRM with calling, texting and email in one place. It suits markets where buyers ignore cold emails but answer the phone.
 
-Close is made for this. On Growth, the Power Dialer goes through your list one person at a time. If nobody picks up, you can leave a voicemail you recorded earlier with one click. After saying the same thing 40 times, you'll be very grateful for that.
+On Growth, the Power Dialer works through your list and calls the next person for you. If nobody picks up, you can leave a voicemail you recorded earlier in one click. Over a day of calls, that saves a rep a lot of repetition.
 
-Email and texts are in there too, so you can call on Monday and write on Tuesday from the same screen. You'll need to bring your own list, though.
+Emails and texts are part of the same workflows, so a rep can call on Monday and write on Tuesday without changing screens. You'll need to bring your own list, because Close's pages don't mention a lead database.
 
 Here are Close's main features:
 
@@ -147,31 +138,30 @@ Here are Close's main features:
 - **MCP:** use Close from ChatGPT or Claude, on every plan
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calling is built in on every plan
-- Calls, texts, and emails are in one place
-- You can try it for 14 days without a card
+- **Phone system included:** Calling is built in on every plan, so there's no separate product to buy.
+- **All channels in one history:** Calls, texts and emails are kept on the same lead.
+- **Easy to try:** The 14-day trial doesn't need a card.
 
-Here are some cons:
+**Cons**
 
-- The dialer and automated follow-ups need Growth
-- Calls and texts are billed on top
-- Everyone has to be on the same plan
+- **Growth is the practical starting plan:** The dialer and automated follow-ups aren't on Essentials.
+- **Usage adds up:** Calls and texts are billed on top of the seats.
+- **One plan for everyone:** If one rep needs the dialer, the whole team moves to Growth.
 
-Overall, it's the best one here for calling, and I say that as someone who works on another CRM. It's a lot to pay if you mostly write emails.
+Close is the best option on this list for calling. Four reps pay $396 a month on Growth before call charges. If you mostly write emails, the extra cost is hard to justify.
 
 ### 3. Apollo
 
 - **Best for:** Teams that only do outbound
-- **Pricing:** Basic is $49 a seat, and Professional is $79, billed yearly
-- **What I like:** There's a huge database inside
+- **Pricing:** [Basic is $49 a seat a month](https://www.apollo.io/pricing) and Professional is $79, billed yearly. There's a free plan
 
-With Apollo, the leads come first. You search its database, save the people you like, and add them to a sequence. For a new outbound team, it may be all you need for a while.
+Apollo is a sales platform built around a large contact database. You search it, save the people you want, and add them to a sequence. For a new outbound team, that can be enough by itself for quite a while.
 
-You can start for free with two sequences, which is enough to find out if anyone wants safety training. Basic takes that limit away. It also lets you make calls in the US, which use credits.
+The free plan includes two sequences, so you can check whether there's interest in what you sell before you pay. Basic removes that limit and adds calls in the US, which use credits.
 
-The bit I'd think about is what happens when people buy. Apollo does have deals. But if you're going to look after those factories for years, you may want a CRM that's more about the relationship.
+It has deals as well, but its strengths are at the start of the sale. If you expect to look after customers for years, compare its deal tools with a dedicated CRM before you decide.
 
 Here are Apollo's main features:
 
@@ -186,31 +176,30 @@ Here are Apollo's main features:
 - **A/B testing:** try two versions of an email, on Professional
 - **Advanced Dialer:** power dialing, parallel dialing, and international calls, for $119 a month per team
 
-Here are some things I like about Apollo:
+**Pros**
 
-- Leads and sequences come together
-- The free plan has no time limit
-- Credits are shared by the whole team
+- **Leads and sequences together:** You can go from a search to a first email in one tool.
+- **Free plan with no time limit:** You can test a market at your own pace.
+- **Mailbox tools on Basic:** Warmup and extra domains help you prepare new sending addresses.
 
-Here are some cons:
+**Cons**
 
-- Credits you don't use expire at the end of the billing cycle
-- Everyone has to be on the same plan
-- The yearly price is paid upfront
+- **Credits expire:** Any you don't use are lost at the end of the billing cycle.
+- **One plan for the whole account:** You can't put a single rep on Professional.
+- **Yearly price is paid upfront:** You commit to 12 months at the start.
 
-Overall, it's a solid choice if you want one tool that does nothing but outbound. Many teams add a CRM later, once there are customers to take care of.
+Apollo is a solid choice if you want one tool dedicated to outbound. Four reps pay $196 a month on Basic. Many teams add a CRM later, once there are customers to look after, so include that in your longer-term budget.
 
 ### 4. Attio
 
-- **Best for:** People who like building their own system
-- **Pricing:** Pro is $100 a month with one seat, then $79 a seat, billed yearly
-- **What I like:** You can connect Apollo and Clay to your workflows
+- **Best for:** Teams that want to design their own outbound system
+- **Pricing:** [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 a seat, billed yearly
 
-Attio is like a box of building blocks. You could make a workflow that asks Apollo for safety managers at a new factory, checks if the place is hiring, and tells you if it's worth writing to them.
+Attio is a flexible CRM where you build the process yourself. A workflow could use its Apollo app to find safety managers at a factory, check whether the company is hiring, and record the result for your rep.
 
-Sequences then send the emails, but you need Pro for that. The free plan and Plus don't have them.
+Sequences then send the emails, but they start on Pro. The free plan and Plus don't include them.
 
-You'll have to pay for the leads somewhere else, and you'll have to enjoy setting things up. Some people really do!
+You'll also need to pay for leads elsewhere, for example with your own Apollo or Clay account.
 
 Here are Attio's main features:
 
@@ -222,31 +211,30 @@ Here are Attio's main features:
 - **MCP:** connect Claude or ChatGPT to your workspace, on every plan
 - **Call intelligence:** recording and notes for your calls, from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- It has its own Apollo app
-- You can shape it around the way you sell
-- Three people can start for free
+- **Connects to lead tools:** It has its own Apollo app and a two-way Clay connection.
+- **Fits unusual processes:** You choose the records, fields and steps.
+- **Free for three people:** You can try the structure before you pay for Pro.
 
-Here are some cons:
+**Cons**
 
-- You need Pro for sequences
-- Workflows run on monthly credits
-- I didn't see a dialer on its pages
+- **Sequences need Pro:** That makes $337 a month the realistic price for four people.
+- **Workflows run on credits:** Heavy automation can use up the monthly amount.
+- **No dialer listed:** Its pricing page doesn't mention one, so calls need another tool.
 
-Overall, go with Attio if someone on your team already loves tools like this. If you'd rather start emailing tomorrow, pick something simpler.
+Attio is a very good option if someone on your team enjoys building systems and already uses Apollo or Clay. If you want to start emailing this week, Apollo or Omniscient will be quicker to set up.
 
 ### 5. HubSpot
 
-- **Best for:** Teams where people also come to you
-- **Pricing:** Professional is $90 to $100 a seat, plus $1,500 once
-- **What I like:** Sales can see what marketing sees
+- **Best for:** Teams that combine outbound with inbound leads
+- **Pricing:** [Professional is $90 to $100 a seat a month](https://www.hubspot.com/pricing/sales), plus $1,500 once for onboarding
 
-Say a factory ignores your emails in May. In July, someone there downloads your guide about forklifts. In HubSpot, that shows up on the same contact, so you know it's a good moment to call.
+HubSpot keeps sales and marketing on the same contact records. That helps when a prospect ignores your emails in May, then downloads a guide from your website in July. The download shows up on the same contact, and your rep knows it's a good time to call.
 
 Sequences start on Professional. They stop when someone replies or books a meeting, and each one holds up to 10 email templates. You can also call from HubSpot, with 500 minutes on Starter and 3,000 on Professional.
 
-There's a prospecting agent from Starter as well. Check how many HubSpot Credits it uses before you count on it for 1,000 leads.
+There's a prospecting agent from Starter as well. It uses HubSpot Credits, so check the rate before you rely on it for 1,000 leads.
 
 Here are HubSpot's main features:
 
@@ -258,30 +246,30 @@ Here are HubSpot's main features:
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 - **Forms and live chat:** leads from your website go straight into the CRM
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Sales and marketing share one database
-- Sequences stop by themselves
-- It's free for two people to look around
+- **Marketing activity in view:** Reps can see when a cold prospect starts to show interest.
+- **Sequences stop on a reply:** They also stop when someone books a meeting.
+- **Calling minutes included:** Paid plans come with a monthly amount.
 
-Here are some cons:
+**Cons**
 
-- No sequences on Free or Starter
-- The one-time onboarding fee is $1,500
+- **No sequences below Professional:** Free and Starter users have to follow up by hand.
+- **Onboarding fee:** Professional adds $1,500 in the first month.
+- **Costly for outbound alone:** You'd be paying for marketing features you may not use.
 
-Overall, HubSpot makes sense if you have a website that brings people in. If you only do outbound, you'd pay for a lot you won't open.
+HubSpot makes sense if your website already brings people in. Four reps pay $360 to $400 a month on Professional. A team that only does outbound will get more for its money from Apollo, Omniscient or Freshsales.
 
 ### 6. Pipedrive
 
-- **Best for:** Seeing where every deal is
+- **Best for:** Keeping track of everyone who's shown interest
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing), with a 14-day free trial
-- **What I like:** New people learn it fast
 
-Pipedrive is a board with your deals on it, and you drag them from left to right. For outbound, that means you can see at a glance that 12 people said "maybe" and nobody has called them.
+Pipedrive is a sales CRM built around a board that shows your deals by stage. In outbound, that makes follow-up easier to manage. You can see straight away that 12 people replied with some interest and haven't been called yet.
 
-Sequences are included from Growth, but your whole company shares five. It's fine for four people if you don't make a new one every time you have an idea.
+Sequences are included from Growth, though the whole company shares five. For four people, that's workable if you agree on a small set and keep improving it.
 
-Premium gives you 25, plus LeadBooster, which includes a tool for finding leads.
+Premium raises the number to 25 and adds LeadBooster, which includes a tool for finding leads.
 
 Here are Pipedrive's main features:
 
@@ -293,31 +281,30 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **Unlimited contacts:** no cap on any plan
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- The pipeline is very easy to read
-- There's no limit on contacts
-- You can add a lead to a sequence right from its page
+- **Clear pipeline:** Reps can see what needs attention without running a report.
+- **No limit on contacts:** You can keep large lists on any plan.
+- **Sequences from the lead page:** You can enroll someone without leaving their record.
 
-Here are some cons:
+**Cons**
 
-- Lite doesn't have email sync, sequences, or automations
-- Finding leads needs Premium
-- One synced email account per person on Growth
+- **Lite isn't enough for outbound:** It lacks email sync, sequences and automations.
+- **Lead finding needs Premium:** On lower plans, you bring your own list.
+- **One mailbox per person on Growth:** A rep who sends from two addresses needs Premium.
 
-Overall, choose it if your problem is losing track of people who showed interest. It's less useful for finding new ones.
+Pipedrive is a good choice if interested prospects are slipping through the cracks. If your main need is a supply of new names, choose a tool with a lead database on its lower plans.
 
 ### 7. Freshsales
 
-- **Best for:** Phone and email without a big bill
-- **Pricing:** Pro is $39 a user billed yearly
-- **What I like:** The phone comes with the $9 plan
+- **Best for:** Small teams that want phone and email at a low price
+- **Pricing:** [Pro is $39 a user a month](https://www.freshworks.com/crm/pricing/), billed yearly
 
-Freshsales has phone, chat, and email from its smallest plan. Move up to Pro and you get sequences, which can include emails, calls, and texts.
+Freshsales is a sales CRM with phone, chat and email from its smallest plan, at $9 a user. On Pro, you also get sequences, which can combine emails, calls and texts.
 
-You also get contact scoring on Pro. It puts the people most worth your time at the top, so you're not calling factories in alphabetical order.
+Pro includes contact scoring too. It puts the most promising people at the top of the list, so reps spend their calling time where it's most likely to pay off.
 
-Four people pay $156 a month, the same as four seats of Omniscient. Here you get a phone, and you bring your own leads.
+You'll need your own leads, since its pricing page doesn't list a contact database.
 
 Here are Freshsales' main features:
 
@@ -330,31 +317,30 @@ Here are Freshsales' main features:
 - **Deal insights and territories:** from Pro
 - **Forecasting insights:** on Enterprise
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- Calls and emails are in one tool
-- $39 is a fair price for sequences and scoring
-- You can try everything for 14 days
+- **Calling and email in one tool:** Both are available from the first plan.
+- **Good price for sequences:** Pro includes them, along with scoring, for $39.
+- **Open trial:** You can use the full CRM for 14 days.
 
-Here are some cons:
+**Cons**
 
-- I didn't see a lead database on its pricing page
-- Sequences aren't on the $9 plan
-- Forecasting insights need Enterprise
+- **No lead database listed:** A separate source of contacts adds to the bill.
+- **No sequences on Growth:** The $9 price won't cover automated outreach.
+- **Forecasting insights need Enterprise:** That's $59 a user.
 
-Overall, it's my pick for a small team with a small budget and a list that's ready to go.
+Freshsales is the best low-cost pick for a team with a list ready to go. Four people pay $156 a month on Pro, the same as four Omniscient seats on Email. The difference is what's included: Freshsales has a phone, and Omniscient has the leads.
 
 ### 8. monday CRM
 
 - **Best for:** Teams with a lot of work after the sale
-- **Pricing:** Pro is $28 a seat billed yearly
-- **What I like:** The deal can turn into a project
+- **Pricing:** [Pro is $28 a seat a month](https://mondaycrm.ai/pricing), billed yearly
 
-When a factory says yes, the work begins. Someone has to book the trainer, print the booklets, and find out where to park. monday is great at that part.
+monday CRM runs on the same kind of boards as monday.com's project tool. When a customer signs, you can manage the delivery next to the deal. For a training company, that means booking the trainer, preparing the materials and arranging the visit.
 
-For outbound, you'd want Pro, which has sequences and mass emails. It also comes with AI agents. One looks for new leads and another can call people. The pricing page says up to 600 leads on Pro, but it doesn't say if that's every month, so ask.
+For outbound, you'd need Pro, which has sequences and mass emails. It also comes with AI agents that look for new leads and make calls. The pricing page says up to 600 leads on Pro but doesn't say whether that's per month, so ask before you count on it.
 
-Seats come in packs. There's a pack of three and a pack of five, so your team of four would buy five, at $140 a month.
+Seats come in packs. There's a pack of three and a pack of five, so a team of four would buy five.
 
 Here are monday CRM's main features:
 
@@ -365,63 +351,61 @@ Here are monday CRM's main features:
 - **Unlimited pipelines:** change them yourself, on every plan
 - **Free viewers:** as many read-only users as you want, on every plan
 - **24/7 support:** on every plan
-
 - **Lead sourcer agent:** finds people who match who you're looking for
 - **Outreach caller agent:** calls and qualifies leads, then logs a summary
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- You can plan the delivery next to the deal
-- People who only need to look are free
-- Pipelines are easy to change
+- **Delivery beside the deal:** The team doing the work can see what was sold.
+- **Free viewers:** People who only need to look don't take up a seat.
+- **Flexible pipelines:** You can change stages yourself on any plan.
 
-Here are some cons:
+**Cons**
 
-- No sequences on Basic or Standard
-- You pay for seats in packs
-- Basic stops at 1,000 contacts and deals
+- **Outreach needs Pro:** Basic and Standard have no sequences.
+- **Seat packs:** You'll often pay for one or more seats you don't use.
+- **Low limit on Basic:** It stops at 1,000 contacts and deals combined.
 
-Overall, it's a good one if closing the deal is the easy part and delivering it is the hard part.
+monday CRM fits teams where delivery takes more effort than selling. The five seat pack costs $140 a month on Pro. If outreach is the harder part, a CRM made for it, such as Close or Apollo, will do more for you.
 
 ### 9. folk
 
-- **Best for:** Writing to a few people really well
-- **Pricing:** Premium is $48 a user billed yearly
-- **What I like:** You save someone from LinkedIn in one click
+- **Best for:** Personal outreach to a short list
+- **Pricing:** [Premium is $48 a user a month](https://www.folk.app/pricing), billed yearly
 
-Maybe you don't want 1,000 leads. Maybe there are 40 factories you'd love to work with, and you want to write to each one properly.
+folk is a contact-focused CRM for careful, one-to-one outreach. If there are 40 factories you'd like to work with, and you want each message to be specific, it gives you a simple way to do that.
 
-folk is great for that. You save the plant manager from LinkedIn, and folk looks for their email. It can also tell you when a conversation has gone quiet, with a reply drafted for you.
+You save a plant manager from LinkedIn, and folk looks for their email address. When a conversation goes quiet, it tells you and drafts a reply for you to edit.
 
-Sequences and deals are on Premium. If you want to call, you can do it from the mobile app, and you get a recording and a summary.
+Sequences and deals are on Premium. Calls are made from the mobile app, which records and summarizes them.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Email sequences:** automated follow-ups, from Premium
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Deals and custom objects:** from Premium
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 
-Here are some things I like about folk:
+**Pros**
 
-- It feels personal, and your emails will too
-- WhatsApp chats are saved with your emails
-- You get unlimited contacts
+- **Quick capture from LinkedIn:** One click saves the person to your list.
+- **WhatsApp and email together:** Both kinds of conversation are saved on the contact.
+- **Unlimited contacts:** Your list isn't restricted on any plan.
 
-Here are some cons:
+**Cons**
 
-- Standard doesn't have sequences or deals
-- It finds emails, but you have to know who you want
-- It's a bit small for 1,000 leads a month
+- **Outreach needs Premium:** Standard has no sequences or deals.
+- **No lead search:** It finds email addresses for people you've already identified.
+- **Not built for volume:** A team working through 1,000 leads a month will want more automation.
 
-Overall, folk is lovely for a short list. If you need lots of new names every month, look at Omniscient or Apollo.
+folk is a good fit when quality matters more than quantity. Four people pay $192 a month on Premium. If you need many new names every month, look at Omniscient or Apollo.
 
 ## How many leads do you need for outbound?
 
-It depends on your numbers, so let's do an example. Our four people start with 1,000 leads for the safety training:
+It depends on your own results, but a worked example helps. Here's what might happen when four people start with 1,000 leads for safety training:
 
 ```graphic
 kind: rows
@@ -433,19 +417,19 @@ kind: rows
 3 customers | [+ Later] | One in four meetings
 ```
 
-Where would you try to improve this? Most people say "more leads". But look at the 14 people who said "not now". They wrote back! They told you it might be a yes in a few months.
+When results are low, the usual response is to buy more leads. It's worth looking first at the 14 people who said "not now". They took the time to reply, and some of them may be ready in a few months.
 
-If you go back to them, you could have 16 meetings instead of 12, and it won't cost you a single extra lead.
+If four of them agree to talk later, you'd have 16 meetings where you had 12, with no extra spending on leads.
 
 ## What should your first email say?
 
-Keep it short, and give them a reason you picked them:
+Keep it short, and give a clear reason for contacting that person:
 
-> Hi Denise, I saw your plant is hiring 30 people for the night shift. That's a lot of first nights around heavy machines! We do safety training in two short sessions during the shift, so the line keeps running. Want me to send you what a session looks like?
+> Hi Denise, I saw your plant is hiring 30 people for the night shift. New starters often need safety training quickly, and it's hard to stop the line for it. We run two short sessions during the shift, so production keeps going. Would you like me to send you an outline of a session?
 
-She can answer that with one word, even while walking.
+It works because the reason is specific, the benefit is clear, and she can answer in one word.
 
-Write a second email about four days later, and put something new in it. A third one a week after that is plenty. If she's still quiet, leave her alone until you have a good reason to write again.
+Send a second email about four days later with something new in it, such as a short example or a useful guide. A third one a week after that is usually enough. If there's still no answer, wait until you have a good reason to write again.
 
 Here's how waiting and checking for a reply looks in Omniscient, in this case after a proposal:
 
@@ -453,7 +437,7 @@ Here's how waiting and checking for a reply looks in Omniscient, in this case af
 
 ## How do you stay out of spam?
 
-If you send hundreds of emails from a brand new address, they'll go to spam. Your invoices might end up there with them. So take it slowly:
+A new address that suddenly sends hundreds of emails is likely to be marked as spam, and your ordinary messages, such as invoices, can be affected too. These steps lower the risk:
 
 ```steps
 1. Use a separate domain: Get one that looks like yours, and have it lead to your website.
@@ -463,17 +447,17 @@ If you send hundreds of emails from a brand new address, they'll go to spam. You
 5. Watch the bounces: If more than 3 in 100 come back, stop and check your list.
 ```
 
-The rules for cold emails are different in each country, so look up yours before you send the first one.
+Rules for cold email differ from country to country, so check the ones that apply to your buyers before you send anything.
 
 ## Which CRM is best for outbound?
 
-If you sell by phone, get Close. If you only do outbound and you want the leads included, get Apollo. And if you've got a list and not much budget, try Freshsales.
+Choose Close if you sell by phone. Apollo is a good choice if you only do outbound and want the leads included. If you already have a list and a small budget, try Freshsales.
 
-If you'd like to find people, email them, and still have them in the same place a year after they buy, try [Omniscient](/).
+If you'd like to find people, email them, and keep them in the same system after they buy, try [Omniscient](/).
 
-Whichever one you pick, test it with a friend first. Have them reply to your first email, and make sure number two never shows up.
+Before you commit, run one test in the trial: send a sequence to a colleague, ask them to reply, and check that the next email doesn't go out. It takes a few minutes, and it's the simplest way to protect the replies you're about to earn. We wish you a full calendar!
 
-Here are a few more posts you might like:
+These posts cover some of the tools in more detail:
 
 - [Close CRM review](/blog/close-crm-review/)
 - [Pipedrive pricing](/blog/pipedrive-pricing/)
@@ -482,14 +466,14 @@ Here are a few more posts you might like:
 ```faq
 Q: What is an outbound CRM?
 A: It's a CRM for teams that contact people first. It helps you find leads, send a series of emails, make calls, and turn the replies into deals.
-Q: Do I need a separate tool for cold email?
+Q: Do you need a separate tool for cold email?
 A: Often you don't. Omniscient, Apollo, Close, Attio, HubSpot, Pipedrive, Freshsales, monday CRM and folk can all send sequences, but most of them need a bigger plan for it.
 Q: How many leads does an outbound salesperson need each month?
 A: For planning, 200 to 300 a person is a reasonable start. If you research each one carefully, you'll need fewer.
 Q: What is a good reply rate for cold email?
-A: If a few people in every hundred write back, you're doing fine. Compare it with your own last month, since every market is different.
+A: A few replies for every hundred emails is a reasonable result. Compare it with your own previous month, since every market is different.
 ```
 
 ```cta
-Describe your buyer, get a list, and write to them today.
+Describe your buyer, get a list of leads and email them from one CRM. Try Omniscient free for 14 days.
 ```

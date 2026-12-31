@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Claude help center (projects, Google Workspace connectors), Anthropic's prompting guide, claude.com/solutions/sales, tryomniscient.com product pages",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "projects",
@@ -50,6 +50,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-cost",
+      "claim": "Meeting briefs, follow-up drafts and skills on Pro at $139 per seat a month billed yearly; 2 seats cost $278; MCP on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
     }
   ]
 }

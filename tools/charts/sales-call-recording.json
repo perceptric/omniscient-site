@@ -1,4 +1,4 @@
-[{"file":"life.svg","type":"flow","label":"From the first question to the bin","title":"The life of a recording","desc":"Ask, record, write the note the same day, keep the recording while the deal is open, then delete it.","hero":0,"items":[
+[{"file":"life.svg","type":"flow","label":"From the first question to deletion","title":"The life of a recording","desc":"Ask, record, write the note the same day, keep the recording while the deal is open, then delete it.","hero":0,"items":[
 {"icon":"message","name":"Ask","text":"Before you start"},
 {"icon":"mic","name":"Record","text":"Get the yes again"},
 {"icon":"file","name":"Note","text":"Same day, six lines"},

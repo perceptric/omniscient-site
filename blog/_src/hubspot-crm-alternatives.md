@@ -5,27 +5,27 @@ target_keyword: "hubspot crm alternatives"
 meta_description: "Compare the 13 best HubSpot CRM alternatives in 2027, from Omniscient to Pipedrive and Zoho CRM. See pros, cons and what a small sales team would pay."
 type: alternatives
 topic: crm
-updated: 2026-12-27
-summary: "13 HubSpot CRM alternatives with their main features, what each one costs a team of six, and when it's smarter to stay with HubSpot."
+updated: 2026-12-30
+summary: "The 13 best HubSpot CRM alternatives, with main features, pros and cons, what each one costs a team of six, and when it makes sense to stay with HubSpot."
 ---
 
 # 13 Best HubSpot CRM Alternatives in 2027
 
-I think HubSpot's free CRM is one of the best deals in software. If there are only two of you and it does what you need, keep it.
+HubSpot's free CRM is one of the best places to start if there are only two of you. Many teams begin to look elsewhere when they need a third login, automated follow-up emails or a sales forecast. Follow-ups and forecasts both start on Professional, at $90 to $100 a seat a month plus a $1,500 onboarding fee.
 
-The trouble starts when you want the next thing. You need a third login, or emails that follow up by themselves, or a forecast. Suddenly you're looking at $90 to $100 a seat every month, plus a $1,500 onboarding fee.
+This guide compares the 13 best HubSpot CRM alternatives. For each one, you'll find what it does, its main features, the pros and cons, and what a team of six would pay. There's also a section on when HubSpot is still the right choice, and steps for moving your data.
 
-That's when most people start googling HubSpot alternatives. So here are the 13 best ones, with their main features, what they'd cost a team of six, and what you'd give up.
+If you're short on time, start with these three:
 
-Fair warning: the first one, Omniscient, is made by us. It's not right for everybody, and I'll tell you where it isn't (newsletters, for one).
+- **Omniscient** if your team finds its own customers
+- **Zoho CRM** if you want sequences and a forecast at a low price
+- **EngageBay** if you also need to replace HubSpot's marketing tools
 
 ## What is a HubSpot CRM alternative?
 
-It's any CRM that can hold your contacts, deals, and conversations in place of HubSpot. You bring your data over, connect your inbox, and new emails and meetings get saved to the right customer from then on.
+It's any CRM that can hold your contacts, deals and conversations in place of HubSpot. You import your data and connect your inbox, and new emails and meetings are saved to the right customer from then on.
 
-But HubSpot is really two products in one. There's the sales side, and there's the marketing side. Most of the tools below only replace the sales side.
-
-So if you send a newsletter from HubSpot, figure out where it's going to live before you switch:
+Keep in mind that HubSpot covers both sales and marketing. Most of the tools below replace only the sales side, so if you send a newsletter from HubSpot, decide where it will go before you switch:
 
 ```graphic
 kind: table
@@ -39,31 +39,31 @@ Leave it where it is | [= Stay on HubSpot] | Best if campaigns start most of you
 
 ## Why switch from HubSpot?
 
-Pretty much always, it's the price. Here's what you get on each [Sales Hub plan](https://www.hubspot.com/pricing/sales):
+For many small teams, the main reason is price. Here's what each [Sales Hub plan](https://www.hubspot.com/pricing/sales) includes:
 
 ![HubSpot Sales Hub plans and what each adds. Free: $0, up to 2 users, with HubSpot branding. Starter: from $20 a seat a month, with lower prices for new customers and 500 HubSpot Credits a month. Professional: $90 to $100 a seat a month, with sequences, forecasting and 3,000 credits, plus a $1,500 onboarding fee paid once. Enterprise: from $150 a seat a month, with 5,000 credits, plus a $3,500 onboarding fee paid once.](hubspot-plans.svg)
 
-See the gap between Starter and Professional? That's the problem. Sequences are only on Professional, so six people go to $540 to $600 a month. And your first bill has the $1,500 on top.
+The step from Starter to Professional is the largest one. Sequences start on Professional, so six people would pay $540 to $600 a month, and the first bill adds $1,500 for onboarding.
 
-This is the feature everyone wants, by the way. You write a few emails, and they go out on their own until someone replies:
+A sequence is a set of emails that go out on their own until someone replies. For a sales team, it's often the feature that forces the upgrade:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "An automated email step in a sequence. Image: HubSpot Knowledge Base")
 
-You can get that for a lot less. Zoho CRM, monday CRM, and Freshsales all have sequences for under $40 a seat, and Omniscient has them at $39. Here's how the first paid plans compare:
+Several alternatives include sequences for much less. Zoho CRM, monday CRM and Freshsales all have them for under $40 a seat, and so does Omniscient, at $39. This chart compares the first paid plan of each tool:
 
 ![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Email $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
 
 ## How to choose a HubSpot alternative
 
-Before you fall in love with a demo, go through these:
+These questions will narrow your list before you book any demos:
 
-- **What are you actually missing?** Write it down. "We need sequences" and "we need a third login" lead to very different tools.
-- **What does the whole first year cost?** Include onboarding, add-ons, and the newsletter tool. I've done the math for you below.
-- **Which HubSpot tools does your marketer use every week?** If the answer is most of them, be careful.
-- **How is the AI priced?** It's either part of the seat or it runs on credits. HubSpot's credits expire at the end of each period, so check how the new tool handles that.
-- **Does it work on a real deal?** Connect your inbox, work one live deal for a week, and see how much you still have to type.
+- **What's missing today?** Write it down. "We need sequences" and "we need a third login" lead to different tools.
+- **What will the first year cost?** Include onboarding, add-ons and a newsletter tool if you need one. The table below does this for a team of six.
+- **Which HubSpot tools does your marketer use every week?** If it's most of them, choose a product that covers marketing too.
+- **How is the AI priced?** It may be part of the seat or run on credits. HubSpot's credits expire at the end of each period, so check how the new tool handles unused ones.
+- **Does it work with a real deal?** Connect your inbox and use one live deal for a week. You'll see how much you still have to type.
 
-Here's that first year for six people:
+Here's the first year for six people on several of these plans:
 
 ```graphic
 kind: table
@@ -78,30 +78,30 @@ Plan | First year | What to know
 {zoho.com} Zoho CRM Standard | $1,008 | Mass email stops at 250 a day
 ```
 
-And yes, our own Pro plan is the most expensive one in that table. If you only need sequences and a pipeline, the Email plan is the one to compare.
+Omniscient Pro is the most expensive plan in that table, because it adds call notes, verified contacts and AI on top of the forecast. If you only need sequences and a pipeline, compare the Email plan instead.
 
 ## The 13 best HubSpot CRM alternatives in 2027
 
-Here's the full list with starting prices:
+Prices come from each company's own site, and most are for yearly billing:
 
 ```tools
-Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds leads and emails them for you | [$39/seat/month billed annually](/pricing/)
-Pipedrive | pipedrive.com | Not rated | Easy pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
-Zoho CRM | zoho.com | Not rated | Sequences and a forecast for less | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
-monday CRM | monday.com | Not rated | Sales and projects on the same boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Freshsales | freshsales.io | Not rated | Phone, email and chat built in | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
-EngageBay | engagebay.com | Not rated | Marketing and sales together | [$13.79/user/month billed annually](https://www.engagebay.com/pricing)
-Nutshell | nutshell.com | Not rated | Free help with the move | [$13/user/month billed annually](https://www.nutshell.com/pricing)
-Close | close.com | Not rated | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
-Salesflare | salesflare.com | Not rated | Fills itself in from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
-Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
-Copper | copper.com | Not rated | Works inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
-folk | folk.app | Not rated | Saves people from LinkedIn | [$24/user/month billed annually](https://www.folk.app/pricing)
-Less Annoying CRM | lessannoyingcrm.com | Not rated | One simple plan | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
+Tool | Domain | Best feature | Starting price
+Omniscient | tryomniscient.com | Finds leads and emails them for you | [$39/seat/month billed annually](/pricing/)
+Pipedrive | pipedrive.com | Easy pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
+Zoho CRM | zoho.com | Sequences and a forecast for less | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
+monday CRM | monday.com | Sales and projects on the same boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
+Freshsales | freshsales.io | Phone, email and chat built in | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
+EngageBay | engagebay.com | Marketing and sales together | [$13.79/user/month billed annually](https://www.engagebay.com/pricing)
+Nutshell | nutshell.com | Free help with the move | [$13/user/month billed annually](https://www.nutshell.com/pricing)
+Close | close.com | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
+Salesflare | salesflare.com | Fills itself in from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
+Attio | attio.com | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
+Copper | copper.com | Works inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
+folk | folk.app | Saves people from LinkedIn | [$24/user/month billed annually](https://www.folk.app/pricing)
+Less Annoying CRM | lessannoyingcrm.com | One simple plan | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
 ```
 
-Not sure where to start? Follow this:
+If you know what the new CRM has to do best, this chart shows where to begin:
 
 ```tree
 # Which HubSpot alternative fits you?
@@ -119,31 +119,28 @@ What do you need the new CRM to do best?
     With simple follow-ups: Less Annoying CRM
 ```
 
-Okay, let's go through them.
-
 ### 1. Omniscient
 
-- **Best for:** Sales teams that go out and find their own customers
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** The thing HubSpot charges $90 for is on the first plan
+- **Best for:** Sales teams that find their own customers
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and the forecast are on Pro, at $139
 
-HubSpot is great when people come to you. They read a blog post, fill in a form, and there's your lead.
+[Omniscient](/) is an agentic CRM that covers a sale from the first lead to the closed deal. HubSpot is strongest when buyers come to you through content and forms. Omniscient puts more weight on going out to find them.
 
-[Omniscient](/) (our product, as I said) is for when you go to them. It has an AI agent called Otto. You tell him who you sell to, and he comes back with a list of people and their work emails:
+You tell Otto, its AI agent, who you sell to, and he returns a list of people with verified work emails:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. You pick which ones to save.")
 
-Then a workflow emails them from your own mailbox and keeps following up until they reply. That's all on the $39 plan. For six people, it's $234 a month, less than half of what you'd pay for HubSpot Professional.
+A workflow then emails them from your own mailbox and follows up until they reply. Both are part of the $39 plan. Six people pay $234 a month, which is less than half the price of HubSpot Professional.
 
-If you also want call notes, you'll need Pro. Otto reads the transcript from your Zoom, Google Meet, or Teams call and writes down what you learned and who's doing what next:
+On Pro, Otto also reads the transcript from your Zoom, Google Meet or Teams calls. He writes down what you learned and the next steps for each side:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
-My favorite part is that he keeps the customer's exact words. So when a buyer says they'll switch once their contract ends in June, you can ask about it months later and see the real quote:
+Those notes keep the customer's exact words. If a buyer says they'll switch when a contract ends in June, you can ask about it months later and see the quote:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-You'll also use the Chrome extension a lot if you find customers on LinkedIn. Save someone, and you can add them to a workflow right from their profile.
+The Chrome extension helps if you find customers on LinkedIn. You can save someone and add them to a workflow from their profile:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From their profile to your next email")
 
@@ -168,20 +165,21 @@ Here are Omniscient's main features:
 - **Website visitors:** see which companies are looking at your site, on Pro
 - **[Skills](/product/skills/):** show Otto how your team does things, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Sequences, lead lists, and the pipeline are all on the first plan
-- [AI is part of the seat price](/pricing/)
-- There's no onboarding fee
-- It imports straight from HubSpot
+- **Sequences on the first plan:** Automated follow-ups, lead lists and the pipeline board all start at $39 a seat.
+- **AI is included:** [It's part of the seat price](/pricing/), so Otto doesn't need a plan of his own.
+- **No onboarding fee:** You can start without the $1,500 that HubSpot adds on Professional.
+- **Direct import from HubSpot:** Companies, contacts, deals and notes come over in one import.
 
-Here are some cons:
+**Cons**
 
-- There's no newsletter tool, so your marketer will need a separate one
-- The forecast is on Pro at $139. Six people pay $834 a month, which is more than HubSpot Professional
-- There's no free plan, only a 14-day trial (no card needed)
+- **No newsletter tool:** Your marketer would need a separate product for bulk email.
+- **The forecast costs more:** It's on Pro, where six people pay $834 a month, which is more than HubSpot Professional.
+- **No free plan:** There's a 14-day trial with no card, and then every person needs a paid seat.
+- **Shorter track record:** It's a much newer product than HubSpot, so try it on real deals before you move everything.
 
-Overall, if your team finds its own customers, this is my pick. If most of your deals come from blog posts and campaigns, stay with HubSpot.
+Choose Omniscient if your sales team does its own prospecting and wants leads, outreach and deals in one place. If most of your deals start with blog posts, forms and campaigns, HubSpot or EngageBay will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm
@@ -189,17 +187,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Pipedrive
 
-- **Best for:** Salespeople who just want a clean pipeline
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** It doesn't try to be a marketing tool too
+- **Best for:** Salespeople who want a clear pipeline
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial with no credit card
 
-HubSpot has a menu for everything. Pipedrive has your deals, right in the middle of the screen:
+Pipedrive is a sales CRM organized around a visual pipeline. Your deals fill the main screen, and you drag each one along as it moves forward:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
-It also has a meeting assistant called Nova that writes you a brief before a call, then records it and sums it up after. That one's on every plan.
+Its AI meeting assistant, Nova, is on every plan. It writes a brief before a call, then records the call and sums it up.
 
-Your marketer might not love it, though. Forms and live chat come in a kit called LeadBooster, and you only get it from Premium.
+The marketing side is limited. Web forms and live chat come in a kit called LeadBooster, which starts on Premium.
 
 Here are Pipedrive's main features:
 
@@ -216,31 +213,31 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- It's focused on one thing
-- You get sequences and a forecast on Growth, the second plan
-- The trial is 14 days with no credit card
+- **Focused on selling:** The pipeline is the center of the product, so reps can see what needs attention at a glance.
+- **Sequences and a forecast together:** Both are on Growth, the second plan, where HubSpot needs Professional.
+- **Meeting help on every plan:** Nova's briefs and summaries are included from Lite.
+- **No limit on contacts:** You can import a large HubSpot list on any plan.
 
-Here are some cons:
+**Cons**
 
-- The Lite plan has no email sync
-- The whole company shares 5 sequences on Growth
-- Replacing HubSpot's forms means paying for Premium
+- **No email sync on Lite:** Reps would have to log emails by hand on the first plan.
+- **Sequences are shared:** The whole company gets 5 on Growth, so each rep can't keep a full set.
+- **Forms cost more:** Replacing HubSpot's web forms means paying for Premium.
 
-Overall, it's a great choice for a sales team that doesn't need the marketing half. Go for Growth, not Lite.
+Pipedrive is a good replacement for HubSpot's sales tools if you don't need the marketing ones. Price Growth rather than Lite, because that's where email sync, automations and the forecast begin.
 
 ### 3. Zoho CRM
 
-- **Best for:** Getting sequences and a forecast on a small budget
-- **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html), then from $14 per user a month
-- **What I like:** The two big HubSpot Professional features are on its cheapest paid plan
+- **Best for:** Sequences and a forecast on a small budget
+- **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-This is the best value on the list if you ask me. Sequences (Zoho calls them cadences) and sales forecasting are both on Standard. For six people, that's $84 a month, compared with $540 or more on HubSpot.
+Zoho CRM is a full sales CRM with an unusually complete first paid plan. Standard includes sequences, which Zoho calls cadences, as well as sales forecasting. Both need Professional on HubSpot. For six people, that's $84 a month, compared with $540 or more.
 
-And a cadence isn't just emails. It can send a thank-you note after a demo, line up a call for Thursday, and then send a WhatsApp message a week later.
+A cadence can use more than email. It could send a thank-you note after a demo, schedule a call two days later, and follow up on WhatsApp the week after.
 
-What you give up is simplicity. There are four paid plans to compare, and someone on your team will have to own the setup.
+The trade-off is a longer setup. There are four paid plans to compare and many settings, so it helps to have one person in charge of it.
 
 Here are Zoho CRM's main features:
 
@@ -255,29 +252,29 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- The free plan has room for one more person than HubSpot's
-- It's so much cheaper for what you get
-- You can pay monthly and there's no contract
+- **Very good value:** Cadences, forecasting and calling are all on the $14 plan.
+- **A useful free plan:** It covers three users and includes workflow automation, where HubSpot's covers two.
+- **Flexible billing:** You can pay monthly and there's no contract.
+- **Room for more records:** Standard holds 100,000, up from 5,000 on Free, so your list has space to grow.
 
-Here are some cons:
+**Cons**
 
-- 250 mass emails a day is not a lot. A newsletter to 2,000 people would take eight days
-- The AI agents start on Professional, at $23
-- Standard only has 10 custom fields per module
+- **A low cap on mass email:** Standard sends 250 a day for the whole company, so a newsletter to 2,000 people would take eight days.
+- **AI starts a plan higher:** Agents, call transcripts and writing help are on Professional, at $23.
+- **Few custom fields on Standard:** You get 10 per module, which can run out if you track a lot about each deal.
 
-Overall, if money is the reason you're leaving HubSpot, look here first.
+Zoho CRM is the first one to try if price is your reason for leaving HubSpot. Choose something simpler, such as Less Annoying CRM, if nobody on your team has time to look after the setup.
 
 ### 4. monday CRM
 
-- **Best for:** Teams that already run their projects on monday.com
-- **Pricing:** [Starts at $12 per seat a month](https://mondaycrm.ai/pricing), with at least three seats
-- **What I like:** The sale and the work that comes after it sit side by side
+- **Best for:** Teams that already run projects on monday.com
+- **Pricing:** [Starts at $12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least three seats
 
-When a customer signs, someone has to actually do the work. In monday CRM, the kickoff can sit right next to the deal, so that person can see who the customer is and what they bought.
+monday CRM puts sales on the same kind of boards that teams use for projects. When a customer signs, the kickoff can sit beside the deal, so the person doing the work can see who the customer is and what they bought.
 
-Now, watch out for one thing with the price. monday sells seats in packs of 3, 5, 10, and so on. So six people pay for ten seats. On Pro, which is where sequences and mass email start, that's $280 a month and not $168. It's still about half of HubSpot Professional.
+Check the seat count before you compare prices. monday sells seats in packs of 3, 5, 10 and so on, so six people pay for ten. On Pro, where sequences and mass email start, that's $280 a month, and six individual seats would have been $168. It's still about half the price of HubSpot Professional.
 
 Here are monday CRM's main features:
 
@@ -290,29 +287,31 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Sales and delivery can share the same boards
-- People who only look don't need a paid seat
-- You can start without a credit card
+- **Sales and delivery together:** The team that does the work can see the deal behind it.
+- **Free viewers:** People who only read don't need a paid seat, on any plan.
+- **Easy to change:** You can edit pipelines yourself without a developer.
+- **Support at any hour:** Help is available 24/7 on every plan.
 
-Here are some cons:
+**Cons**
 
-- Seats come in packs, so you might pay for people you don't have
-- Basic only holds 1,000 contacts and deals together, and most HubSpot lists are bigger than that
-- The trial AI credits are one time only, so after that you pay
+- **Seats come in packs:** You may pay for people you don't have.
+- **A small limit on Basic:** It holds 1,000 contacts and deals combined, so a larger HubSpot list won't fit.
+- **AI credits are given once:** After the first 6,000, you need the paid add-on.
 
-Overall, it makes a lot of sense if your team already loves monday.com. If you've never used it, plan some time for setup.
+monday CRM makes sense if your company already uses monday.com, because your team knows the boards. If you're new to the product and mainly want sales features, Zoho CRM and Freshsales both have sequences without the seat packs.
 
 ### 5. Freshsales
 
-- **Best for:** Teams with more leads than time
-- **Pricing:** [Starts at $9 per user a month](https://www.freshworks.com/crm/pricing/)
-- **What I like:** It tells you who to call first
+- **Best for:** Teams with more leads than they can call
+- **Pricing:** [Starts at $9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly. Pro is $39 and Enterprise is $59
 
-Say you run a campaign and 40 people sign up over the weekend. Who do you call on Monday morning? Freshsales Pro gives each contact a score, so you start at the top. A sequence can write to everyone else.
+Freshsales is a sales CRM with phone, email and chat built in from the first plan. On Pro, it also scores contacts, which helps when leads arrive faster than you can reply.
 
-Phone, email, and chat are built in too, even on the $9 plan. Six people pay $54 a month for that, or $234 on Pro.
+Say a campaign brings in 40 signups over a weekend. On Monday, you'd call the contacts with the highest scores first, while a sequence writes to everyone else.
+
+Six people pay $54 a month on Growth or $234 on Pro.
 
 Here are Freshsales's main features:
 
@@ -327,29 +326,29 @@ Here are Freshsales's main features:
 - **Forecasting insights:** on Enterprise
 - **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- $9 is the lowest starting price for a team on this list
-- You can call people without buying a phone tool
-- The 14-day trial opens the full CRM
+- **A low price to begin:** Growth is $9 a user, with a pipeline board included.
+- **Calling without another tool:** The phone is part of every plan.
+- **Scores show who to call first:** Contact scoring and sequences are both on Pro.
+- **A full trial:** You can use the whole CRM for 14 days.
 
-Here are some cons:
+**Cons**
 
-- Sequences and scoring need Pro, at $39
-- The forecast is only on Enterprise, where six people pay $354 a month
-- The chatbot gets pricey. 300 website chats would add $147
+- **Follow-ups need Pro:** Sequences and scoring cost $30 more per user than Growth.
+- **An expensive forecast:** Forecasting insights are on Enterprise, where six people pay $354 a month.
+- **The chatbot is charged by use:** After the 500 included sessions, 300 website chats would add $147.
 
-Overall, it's a really good replacement for the sales side of HubSpot. If you need a forecast, Zoho CRM has one for much less.
+Freshsales is a good match for sales teams that work through a steady list of inbound leads. If you need a forecast, Zoho CRM includes one for much less.
 
 ### 6. EngageBay
 
-- **Best for:** Replacing both halves of HubSpot
-- **Pricing:** [Free for up to 15 users](https://www.engagebay.com/pricing), then from $13.79 per user a month
-- **What I like:** Marketing, sales, and support are all in there
+- **Best for:** Replacing HubSpot's marketing and sales tools together
+- **Pricing:** [Free for up to 15 users](https://www.engagebay.com/pricing), then $13.79 per user a month on Basic, $59.79 on Growth and $110.39 on Pro, billed yearly
 
-If you came here thinking "I want HubSpot, but cheaper," this is the closest you'll get. Someone signs up on your landing page, they start getting your emails, and your sales team sees them in the same CRM.
+EngageBay is the closest match to HubSpot's range on this list. It combines email marketing, landing pages, a sales CRM and a helpdesk. Someone can sign up on your landing page, start receiving your emails, and appear in the CRM your sales team uses.
 
-The free plan is open to 15 people, which sounds amazing next to HubSpot's two. But it only holds 250 contacts, so think of it as a long trial.
+The plans differ mainly by size. Free holds 250 contacts, Basic 500, Growth 5,000 and Pro 10,000. Marketing automation, such as workflows and A/B testing, starts on Growth.
 
 Here are EngageBay's main features:
 
@@ -362,29 +361,29 @@ Here are EngageBay's main features:
 - **AI conversations:** a set amount each month
 - **15 free users:** with up to 250 contacts
 
-Here are some things I like about EngageBay:
+**Pros**
 
-- Your marketer and your salespeople see the same leads
-- You can try sequences for free
-- It covers more of HubSpot than anything else here
+- **Covers marketing, sales and support:** You can replace several HubSpot tools with one product.
+- **Try it with the whole team:** Up to 15 people can use the free plan.
+- **Sequences from the start:** Free includes 2, and Basic raises that to 100.
+- **Free migration:** EngageBay says it moves your data from other platforms at no charge.
 
-Here are some cons:
+**Cons**
 
-- One busy trade show could fill the 250 free contacts
-- Growth is $59.79, more than four times the price of Basic, so check which plan has what you need
-- The AI conversations can run out before the month does
+- **Low contact limits:** Basic stops at 500 contacts, so many HubSpot users would need Growth.
+- **A large price step:** Growth costs more than four times as much as Basic.
+- **A monthly limit on AI:** AI conversations stop at 20 a month on Free and 50 on Basic.
 
-Overall, go with this one if you use HubSpot for marketing and you're only leaving because of the price.
+EngageBay is worth trying if you rely on HubSpot's marketing tools and want a lower bill. Compare plans by contact count first. With more than 500 contacts, six people pay about $359 a month on Growth, which is still less than HubSpot's Sales Hub Professional.
 
 ### 7. Nutshell
 
 - **Best for:** Small teams that want help moving
-- **Pricing:** [Starts at $13 per user a month](https://www.nutshell.com/pricing)
-- **What I like:** They move your data over for free
+- **Pricing:** [Starts at $13 per user a month](https://www.nutshell.com/pricing), billed yearly. Pro, with sales automation, is $42
 
-Switching CRMs is a pain, and Nutshell knows it. Onboarding, data migration, and live support don't cost extra.
+Nutshell is a sales CRM for small teams that includes free onboarding, data migration and live support. That's useful when you're leaving HubSpot without an operations person to manage the move.
 
-It's also one of the few tools here that can take your newsletter. Email marketing is an add-on at $25 a month for 1,000 contacts, and that includes 8,000 sends. So six people on Pro plus the newsletter comes to $277 a month, about half of HubSpot Professional.
+It can also take over your newsletter. Email marketing is an add-on at $25 a month for 1,000 contacts and 8,000 sends. Six people on Pro with that add-on pay $277 a month, about half the price of HubSpot Professional.
 
 Here are Nutshell's main features:
 
@@ -400,31 +399,32 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Forms and landing pages are on the cheapest plan
-- Your newsletter and pipeline can stay together
-- There are no setup fees
+- **Free help with the move:** Nutshell transfers your data and helps you get set up.
+- **Website tools on every plan:** Forms, landing pages and chat start at $13 a user.
+- **Newsletter and pipeline together:** You don't need to connect a separate email product.
+- **No setup fees:** You pay for the seats and any add-ons you choose.
 
-Here are some cons:
+**Cons**
 
-- The newsletter gets more expensive as your list grows
-- Sales automation needs Pro, at $42
-- Pro only includes 40 AI outcomes a month for things like call summaries
+- **A small first plan:** Foundation is limited to 100 open leads.
+- **Automation needs Pro:** At $42 a user, it costs more than three times the starting price.
+- **Newsletter costs grow with your list:** The add-on is priced by the number of contacts.
+- **Limited AI:** Jobs such as call summaries draw on a shared monthly allowance, which is 40 on Pro.
 
-Overall, it's a really friendly option if nobody on your team wants to be the CRM person.
+Nutshell suits small teams that value personal support and still send a newsletter. If you need more advanced marketing, such as automated campaigns and landing page tests, look at EngageBay.
 
 ### 8. Close
 
-- **Best for:** Teams that call people all day
-- **Pricing:** [Solo is $9 a month for one user](https://www.close.com/pricing), then $35 per user on Essentials
-- **What I like:** The dialer goes through your list for you
+- **Best for:** Teams that make a lot of calls
+- **Pricing:** [Solo is $9 a month for one user](https://www.close.com/pricing), then $35 per user on Essentials and $99 on Growth, billed yearly
 
-I'll be honest, Close won't save you much money. Automated follow-ups and the Power Dialer start on Growth, and six people pay $594 a month for that. It's about the same as HubSpot Professional, minus the $1,500 onboarding.
-
-You'd pick it because it's better on the phone. Reps can see how many calls they've made today and just press Start Calling:
+Close is a CRM built around calling, with texting and email in the same place. Reps can see how many calls they've made today and start working through a list:
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Dialer options in Close. Image: Close help center")
+
+It won't save much money compared with HubSpot. Automated follow-ups and the Power Dialer start on Growth, where six people pay $594 a month. That's close to HubSpot Professional, although there's no $1,500 onboarding fee. The reason to switch is better tools for the phone.
 
 Here are Close's main features:
 
@@ -441,29 +441,30 @@ Here are Close's main features:
 - **MCP:** use Close from ChatGPT or Claude, on every plan
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, and emails are all in one place
-- They'll move your standard HubSpot data for free
-- There's a 14-day trial with no credit card
+- **Every conversation in one record:** Calls, texts and emails with a buyer are saved together.
+- **Built for call volume:** The Power Dialer goes through a list, so reps don't dial each number.
+- **Free data transfer:** Close moves your standard HubSpot data at no charge.
+- **AI on every plan:** The Chloe assistant is included from Solo.
+- **An easy trial:** You get 14 days with no credit card, and some calling and AI credits to use.
 
-Here are some cons:
+**Cons**
 
-- Calls and texts are billed on top of every plan
-- Essentials has no automated follow-up
-- Call summaries cost extra, even on the top plan
+- **Usage charges:** Calls, texts and phone numbers are billed on top of every plan.
+- **No automation on Essentials:** Follow-ups and dialing through a list both start on Growth.
+- **Call summaries cost extra:** Call Assistant is $50 a month plus $0.02 a minute, even on the top plan.
 
-Overall, get Close if the phone is how you sell. If you only call a few people a week, Freshsales has calling from $9.
+Close is the right choice when the phone is your main way of selling. If you only make a few calls a week, Freshsales includes a phone from $9 a user.
 
 ### 9. Salesflare
 
-- **Best for:** Small B2B teams tired of updating HubSpot by hand
-- **Pricing:** [Starts at $29 per user a month](https://salesflare.com/pricing)
-- **What I like:** New contacts show up already filled in
+- **Best for:** Small B2B teams that don't have time to update a CRM
+- **Pricing:** [Starts at $29 per user a month](https://salesflare.com/pricing), billed yearly. Pro is $49
 
-Have a first meeting with a new company, and Salesflare finds it on your calendar, adds the person, and fills in what it can. You don't have to do anything.
+Salesflare is a CRM that fills in much of its own data. When you meet a new company, it picks up the meeting from your calendar, suggests the contact, and adds details from emails, signatures and social profiles.
 
-You also get to see what buyers do next. If someone opens your pricing email or visits your website, you'll know, and that's usually a good time to call.
+It also shows what buyers do next. You can see when someone opens your pricing email or visits your website, which is often a good time to call.
 
 Here are Salesflare's main features:
 
@@ -478,33 +479,33 @@ Here are Salesflare's main features:
 - **User permissions:** choose who can see, edit, or delete things, from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- There's very little typing
-- Your marketer can send campaigns from the first plan
-- You get 30 days to try it, with no credit card
+- **Less data entry:** Contact details are filled in for you on every plan.
+- **Campaigns on the first plan:** You can send personalized emails to a list from Growth.
+- **Works where you write:** The sidebar opens in Gmail, Outlook and LinkedIn.
+- **A long trial:** You get 30 days, with no credit card.
 
-Here are some cons:
+**Cons**
 
-- A campaign with a second or third email needs Pro, at $49
-- Growth only comes with 5 lead credits, and 250 more start at $39 a month
-- It doesn't replace HubSpot's landing pages
+- **Multi-step follow-ups need Pro:** Growth can send a campaign, but second and third emails cost $20 more per user.
+- **Few lead credits:** Growth includes 5, and 250 more start at $39 a month.
+- **No landing pages:** You'd need another tool to replace HubSpot's.
 
-Overall, it's a great fit if your HubSpot is always out of date because nobody has time to update it.
+Salesflare is a good fit if your HubSpot records are often out of date and your sales run through email. Six people pay $174 a month on Growth or $294 on Pro. Teams that need forms, landing pages or a newsletter should look at Nutshell.
 
 ### 10. Attio
 
-- **Best for:** Teams whose business doesn't fit a normal CRM
-- **Pricing:** [Free for three users](https://attio.com/pricing), then Plus is $40 a month for the first user and $35 for each extra one
-- **What I like:** You can create any type of record you want
+- **Best for:** Teams whose business doesn't fit a standard CRM
+- **Pricing:** [Free for three users](https://attio.com/pricing). Billed yearly, Plus is $40 a month for the first user and $35 for each extra one
 
-Say you sell to a company with six offices, and only three have signed so far. In Attio, you can create a record type called Locations, link them all to the customer, and see which three are left.
+Attio lets you create your own types of records and decide how they connect. Say you sell to a company with six offices, and three have signed so far. You could create a Locations record, link all six to the customer, and see which three are left.
 
-Workflows come with every plan too, even Free. This one adds new records to a list, and you can see that it used 1 credit:
+Workflows come with every plan, including Free. This one adds new records to a list, and the run history shows that it used 1 credit:
 
 ![An Attio workflow run that starts when a record is created, passes through a Switch step and adds the record to a list, with the run history showing 1 credit used](/assets/blog/attio-pricing/attio-workflow.webp "A workflow run and its credit cost. Image: Attio help center")
 
-Just don't pick it to save money. Custom record types and sequences are on Pro, and six people pay $495 a month there. That's only $45 less than HubSpot Professional, although you do skip the onboarding fee.
+Price isn't the reason to choose it. Custom record types and sequences are on Pro, where six people pay $495 a month. That's at least $45 less than HubSpot Professional, and there's no $1,500 onboarding fee to add.
 
 Here are Attio's main features:
 
@@ -519,31 +520,31 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- It bends to fit your business
-- Your records build themselves from your inbox
-- The free plan fits three people
+- **Adapts to your business:** You can model offices, projects or partners as their own records.
+- **Records from your inbox:** Contacts and companies are created from email and calendar on every plan.
+- **A capable free plan:** Three people get workflows, enrichment and the AI assistant.
+- **Works with AI apps:** Claude and ChatGPT can connect to your workspace on every plan.
 
-Here are some cons:
+**Cons**
 
-- The best stuff is on Pro
-- If you use a lot of AI, extra credits start at $70 a month for 5,000
-- A marketer who just wants to send a campaign won't have much fun here
+- **Key features are on Pro:** Custom objects, sequences and call notes all start there.
+- **Credits can add to the bill:** Extra ones start at $70 a month for 5,000.
+- **No marketing tools to match HubSpot's:** You'd need something else for newsletters and landing pages.
 
-Overall, choose it for the flexibility and not the price.
+Attio is a strong choice for teams that care most about flexibility and have someone to design the setup. If you want a pipeline that's ready on the first day, Pipedrive is easier to start with.
 
 ### 11. Copper
 
-- **Best for:** Agencies and consultants who run on Google
-- **Pricing:** [Starts at $23 per seat a month](https://www.copper.com/pricing)
-- **What I like:** You can save a lead without leaving the email
+- **Best for:** Agencies and consultants who use Google Workspace
+- **Pricing:** [Starts at $23 per seat a month](https://www.copper.com/pricing), billed yearly. Sales tracking starts on Professional, at $59
 
-Copper sits next to your inbox. When someone new writes to you, you can add them, read your last few emails, and set a reminder to call:
+Copper is a CRM that works beside your Gmail inbox. When someone new writes to you, you can add them, read your recent emails, and set a reminder to call without opening another tab:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-Be careful with the cheap plan, though. HubSpot tracks deals for free, but Copper Basic can't even mark a deal as won or lost. You need Professional for that, which is $354 a month for six.
+Look closely at the plans before you choose. HubSpot tracks deals on its free plan, but Copper Basic can't mark a deal as won or lost. That starts on Professional, which costs $354 a month for six people.
 
 Here are Copper's main features:
 
@@ -560,36 +561,36 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- It feels like part of Gmail
-- It works with Google Calendar and Drive too
-- Professional can send bulk email, so your marketer isn't stuck
+- **Part of Gmail:** Your team can update a record from the email they're reading.
+- **Connected to Google:** Calendar, Contacts and Drive are linked on every plan.
+- **Task automation from Basic:** Routine to-dos are created for you.
+- **Bulk email on Professional:** Your marketer can still send to a list.
 
-Here are some cons:
+**Cons**
 
-- Automated email series are on Business, where six people pay $594 a month
-- Bulk email uses Gmail's daily limit, so a big newsletter can take a few days
-- It's made for Google, so it's no good if half your team is on Outlook
+- **Follow-ups are on the top plan:** Email series start on Business, where six people pay $594 a month.
+- **Gmail's daily limit applies:** A large newsletter may need a few days to go out.
+- **A poor match for Outlook:** The main features depend on Google Workspace.
 
-Overall, it's a lovely CRM for a Google team, as long as you budget for Professional.
+Copper is a good choice for service teams that work in Gmail all day and keep long client relationships. Budget for Professional. If automated follow-ups matter most, several tools here include them for less.
 
 ### 12. folk
 
 - **Best for:** Founders and agencies who sell through people they know
-- **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing)
-- **What I like:** Saving someone from LinkedIn takes a click
+- **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly. Premium is $48
 
-HubSpot is built for leads. folk is built for people. If your first customers come from introductions, that's a big difference.
+folk is a contact manager and light CRM for relationship selling. It suits businesses whose first customers come from introductions more than from marketing.
 
-Its extension works on LinkedIn, so after an event you can go through the profiles, save the good ones, and add a note while you still remember the conversation:
+Its browser extension works on LinkedIn. After an event, you could go through the profiles of people you met, save the ones you want to stay in touch with, and add a note while the conversation is fresh:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -599,29 +600,29 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- WhatsApp chats get saved to the contact
-- You can email a list of people on Standard
-- There's not much to set up
+- **WhatsApp chats on the contact:** folk saves them beside your emails and meetings.
+- **Campaigns on Standard:** You can email a list of people without moving to a higher plan.
+- **Quick to set up:** You connect an inbox, add the extension and start saving people.
+- **Unlimited contacts:** The size of your network doesn't affect the price.
 
-Here are some cons:
+**Cons**
 
-- Deals, sequences, and dashboards all need Premium. That's $288 a month for six
-- Standard only shows the last 30 interactions with each contact
-- Connecting your newsletter tool through Zapier needs Premium too
+- **Sales features need Premium:** Deals, sequences and dashboards cost $288 a month for six people.
+- **Short history on Standard:** You only see the last 30 interactions with each contact.
+- **Zapier is on Premium:** You'd need it to connect a separate newsletter tool.
 
-Overall, it's great when you're selling to friends of friends. A sales manager will probably find it a bit light.
+folk works well for a founder or small agency that sells through a network. A sales manager who needs detailed reports or a large pipeline will be better served by Pipedrive or Zoho CRM.
 
 ### 13. Less Annoying CRM
 
-- **Best for:** People who only use a tiny bit of HubSpot
+- **Best for:** People who only use a small part of HubSpot
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
-- **What I like:** One plan with everything in it
 
-If you open HubSpot and wonder what half of the menu is for, try this one. It does contacts, a pipeline, and follow-ups. That's kind of it, and I mean that as a compliment.
+Less Annoying CRM keeps to the basics: contacts, a pipeline, a calendar and follow-up reminders. There's one plan with every feature included, so you never have to work out which tier you need.
 
-Six people pay $90 a month before tax. And if you get stuck, you can call someone for free.
+It's a good answer if most of HubSpot's menu goes unused. Six people pay $90 a month before tax, and phone and email support are free.
 
 Here are Less Annoying CRM's main features:
 
@@ -637,32 +638,33 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- You'll never have to upgrade to get a feature
-- There's no contract
-- The trial is 30 days with no credit card
+- **One price for everything:** You won't need to upgrade to get a feature.
+- **Free support from people:** You can call or email, even during the trial.
+- **No contract:** You can cancel at any time and export all your data.
+- **A generous trial:** It lasts 30 days, with no credit card.
 
-Here are some cons:
+**Cons**
 
-- Everyone pays $15, even people who only look things up. HubSpot lets them in for free on paid plans
-- They suggest staying under 50,000 contacts and companies
-- It connects to Mailchimp, but it's not a marketing tool
+- **Everyone pays:** People who only read cost $15 too, while HubSpot's paid plans include free view-only seats.
+- **Suited to smaller databases:** The company suggests staying under 50,000 contacts and companies.
+- **Little marketing:** It connects to Mailchimp but has no email marketing of its own.
 
-Overall, it's perfect if you want tidy records, a simple bill, and nothing else.
+Choose Less Annoying CRM if you want organized records and a bill that's easy to predict. If you expect to need automated sequences or a forecast soon, start with Zoho CRM so you don't have to switch again.
 
-## When I'd stay with HubSpot
+## When to stay with HubSpot
 
-I don't think everyone should leave. HubSpot has a few things that are really hard to replace:
+HubSpot is still the better choice for many teams. These parts are hard to replace:
 
-- **The free CRM never ends.** Two people can use it for as long as they want.
-- **Marketing and sales share one database.** Your rep can see which emails a buyer already got.
-- **Looking is free.** Every paid plan has unlimited view-only seats, so your bookkeeper costs nothing.
-- **There's a startup program.** [HubSpot for Startups](https://www.hubspot.com/startups) has discounts for founders at Seed and Series A, so apply before you pay full price.
+- **The free CRM has no end date.** Two people can use it for as long as they like.
+- **Marketing and sales share one database.** A rep can see which emails a buyer has already received.
+- **View-only seats are free.** Every paid plan includes unlimited ones, so people who only read don't add to the bill.
+- **There's a startup program.** [HubSpot for Startups](https://www.hubspot.com/startups) offers discounts to founders at Seed and Series A, so check it before you pay full price.
 
-And if most of your deals start with a campaign, Professional probably pays for itself.
+If most of your deals start with a marketing campaign, Professional may be worth its price.
 
-Here are HubSpot's main features, so you can check what you'd be giving up:
+Here are HubSpot's main features, so you can check what you'd need to replace:
 
 - **Contact management:** every contact with their full history of emails, calls, and notes
 - **Deal pipelines:** see your whole sales cycle on a board and assign tasks
@@ -677,28 +679,28 @@ Here are HubSpot's main features, so you can check what you'd be giving up:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-If you do stay, keep an eye on your AI credits. Unused ones don't roll over, and you can see your balance in the top bar:
+If you stay, keep track of your AI credits. Unused ones don't roll over, and the balance is in the top bar:
 
 ![The HubSpot Credits usage pop-up in the top bar showing 950 of 20,000 credits used, a reset date and View usage and Set monthly limits buttons](/assets/blog/hubspot-crm-pricing/hubspot-credits-usage.webp "The credits meter. Image: HubSpot Knowledge Base")
 
-I also wrote a longer comparison of [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/) if you're stuck between those two.
+For a closer look at two of the options in this guide, read [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/).
 
 ## How to move from HubSpot to another CRM
 
-Moving your contacts is the easy part. Your workflows and sequences are what take time, because you usually have to rebuild them yourself. So keep both tools running for a couple of weeks.
+Moving contacts and deals is usually quick. Workflows and sequences take longer, because most have to be rebuilt by hand. For that reason, it's best to keep both tools running for a couple of weeks.
 
 ```steps
 1. Connect your inbox and calendar: Add Gmail or Outlook first, so the new CRM's timeline fills in while HubSpot is still running.
 2. Invite your team: Use the same email addresses as in HubSpot, so deal owners match when you import.
 3. Save what won't move: Export the contacts that have no email address, and write down your workflows and sequences.
 4. Run the import: Bring everything over, then check the stage, amount and owner on five deals by hand.
-5. Rebuild automations last: Wait until the data settles, so no workflow fires on a half imported record.
+5. Rebuild automations last: Wait until the data settles, so no workflow runs on an incomplete record.
 6. Plan around your renewal: If you committed to a year of HubSpot, time the switch to your renewal date.
 ```
 
-Please don't skip that last one. HubSpot won't let you drop seats until you renew, so if you leave in month four, you keep paying.
+The last step protects your budget. HubSpot only lets you reduce seats at renewal, so if you leave in month four, you'd keep paying for the rest of the term.
 
-If you're moving to Omniscient, here's what the importer brings over and what it doesn't:
+If you're moving to Omniscient, here's what the importer brings over and what you'd handle yourself:
 
 ```graphic
 kind: cols
@@ -715,43 +717,45 @@ col: Left in HubSpot | [- Export or rebuild]
 - Sequences
 ```
 
-It's in Settings, under Imports. You connect HubSpot, and it shows you how much came over:
+You'll find it in Settings, under Imports. Once you connect HubSpot, it shows how much came over:
 
 ![Omniscient's Imports page with HubSpot picked, a Connect HubSpot button and two finished imports below it](/assets/blog/product/import-hubspot.webp "One click to connect HubSpot")
 
-Then rebuild the follow-up you'd miss the most. For me, that would be the one for quiet proposals. This workflow waits three days, and if the buyer hasn't answered, it replies in the same thread:
+Then rebuild your most useful follow-up. Unanswered proposals are a good place to start, because those buyers already know you. This workflow waits three days, and if there's no answer, it replies in the same thread:
 
 ![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up for proposals that go quiet")
 
 ## Which should you pick?
 
-Here's the short version:
+These are the best starting points for common situations:
 
 - **You find your own customers:** Omniscient
-- **You want sequences and a forecast for as little as possible:** Zoho CRM
-- **You need the marketing tools too:** EngageBay, or Nutshell if you want help moving
-- **You just want a clean pipeline:** Pipedrive
-- **You sell by phone:** Close, or Freshsales on a budget
-- **You live in Gmail:** Copper
-- **You want something tiny and simple:** Less Annoying CRM
+- **You want sequences and a forecast at the lowest price:** Zoho CRM
+- **You need marketing tools too:** EngageBay, or Nutshell if you want help moving
+- **You want a clear pipeline and little else:** Pipedrive
+- **You sell by phone:** Close, or Freshsales on a smaller budget
+- **You work in Gmail:** Copper
+- **You want something small and simple:** Less Annoying CRM
 
-My advice is to pick your top two and run a few real deals through both. Keep the one your team is still opening after a week.
+Choose your top two and run a few real deals through both. After a week, ask your team which one was easier to keep up to date, because a CRM only helps when people use it.
 
-If you want Omniscient to be one of them, [the trial is free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm) and it can sit next to HubSpot while you decide. And if you're just starting out, have a look at our list of the [best CRMs for startups](/blog/best-crm-for-startups/) too.
+If Omniscient is one of them, [the trial is free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm), and you can use it beside HubSpot while you decide. New companies may also like this guide to the [best CRMs for startups](/blog/best-crm-for-startups/).
+
+Take your time with the trial, and good luck with the move.
 
 ```faq
 Q: What is a HubSpot CRM alternative?
-A: It's a CRM that can take over your contacts, deals and conversations from HubSpot. Most people start looking when they need a third login, sequences or a forecast, and the HubSpot plan that has them costs more than they want to spend.
+A: It's a CRM that can take over your contacts, deals and conversations from HubSpot. Many people start looking when they need a third login, sequences or a forecast, and the HubSpot plan that has them costs more than they want to spend.
 Q: How do HubSpot CRM alternatives keep your pipeline up to date?
 A: They connect to your inbox and calendar, so emails and meetings get added to the right contact. Many can import your HubSpot data too. Omniscient only reads from HubSpot, so you can run both until you're sure.
 Q: Is a HubSpot CRM alternative worth it for a small sales team?
-A: If you need sequences and a forecast, I'd say yes. HubSpot charges $90 to $100 a seat for them, plus $1,500 for onboarding. Zoho CRM has both from $14 a user, billed yearly.
+A: It usually is if you need sequences and a forecast. HubSpot charges $90 to $100 a seat for them, plus $1,500 for onboarding. Zoho CRM has both from $14 a user, billed yearly.
 Q: What features should a HubSpot CRM alternative have?
-A: You want contacts, deals, a visual pipeline, email and calendar sync, and reports. If your team does a lot of calls, look for one that writes the notes for you. Omniscient does that on Pro, and it keeps the customer's own words next to each fact.
+A: Look for contacts, deals, a visual pipeline, email and calendar sync, and reports. If your team makes a lot of calls, choose one that writes the notes for you. Omniscient does that on Pro, and it keeps the customer's own words next to each fact.
 Q: Which tool should you choose if you need more than contacts and a pipeline?
-A: I'd go with Omniscient (it's ours, so I'm biased), because it finds leads and emails them too. If you sell mostly by phone, try Close. If you need bulk marketing email, try EngageBay.
+A: Omniscient is a good option, because it finds leads and emails them too. If you sell mostly by phone, try Close. If you need bulk marketing email, try EngageBay.
 ```
 
 ```cta
-Get lead lists, automatic follow-ups and a pipeline from $39 a seat. Try Omniscient free for 14 days, no credit card needed.
+Get lead lists, automated follow-ups and a pipeline from $39 a seat. Try Omniscient free for 14 days, no credit card needed.
 ```

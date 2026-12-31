@@ -22,9 +22,9 @@
     },
     {
       "id": "hubspot-prices",
-      "claim": "Free for up to two users at $0, Starter from $20, Professional from $100, Enterprise from $150",
+      "claim": "Free for up to two users at $0, Starter from $20, Professional $90 to $100 depending on how you pay, Enterprise from $150",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales and https://www.hubspot.com/products/crm"
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-tool-facts.md) and https://www.hubspot.com/products/crm"
     },
     {
       "id": "attio",
@@ -187,6 +187,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "pipedrive-trial",
+      "claim": "Pipedrive has a 14-day free trial",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (docs/blog-tool-facts.md)"
     }
   ]
 }

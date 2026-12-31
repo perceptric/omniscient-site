@@ -5,56 +5,68 @@ target_keyword: "ai email personalization"
 meta_description: "Use AI to personalize emails without sounding like AI: what to feed it, a prompt for a whole list, four openers judged one by one and a quick check to copy."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to get a true, specific first line for every person on your list, and catch the ones that only look personal."
 ---
 
 # AI Email Personalization: A Practical Guide (2027)
 
-"Hi Sam, I was really impressed by your background in hospitality."
+AI can help you write to 60 people and still say something specific to each one. The quality depends on what you give it. With only a name, a job title and a company, it tends to write a general compliment that could go to anyone.
 
-You've had this email. I've had this email. It has your name in it, and your industry, and it was obviously written to nobody. If anything it's worse than a plain one, because somebody went to the trouble of pretending.
+When it has a real fact about the person, the result is much better. AI can also help you find those facts, for example by reading 40 restaurant reviews and telling you that three guests found it hard to hear each other.
 
-That's what most AI personalization looks like: a compliment, assembled from a job title. And it happens because the AI was given a name, a title and a company, and told to be personal. What else was it going to do?
-
-Give it something real and it gets surprisingly good. It can read 40 restaurant reviews in the time you read one, and tell you that three people complained they couldn't hear each other.
+In this guide, you'll learn how to choose the right facts, collect them in a sheet, turn them into opening lines with a prompt you can copy and check the results before you send.
 
 **AI email personalization works when you give the AI a true, specific fact about each person, have it write only the first line or two, and read every line before it goes out. The facts come from places like reviews, job ads, news and your own CRM notes. A name and a job title aren't enough.**
 
-## Four kinds of personal
+## Four levels of personalization
 
-It helps to be honest about which one you're doing.
+Emails can be personal to different degrees. This table shows what each level sounds like and whether it's worth your time.
 
 | Level | Sounds like | Worth doing? |
 |---|---|---|
-| Name and company | "Hi Sam, I see you work at Olive & Thyme" | It's a mail merge. Fine, but not personal |
-| Role or industry | "As a restaurant owner, you know how hard staffing is" | True of everyone on the list |
-| Something about them | "Two of your reviews this month mention the noise on Fridays" | Yes. This is the one |
-| Something about them that needs you | "...and the bare brick wall in your photos is probably why" | The best. Hard to fake |
+| Name and company | "Hi Sam, hope all is well at Olive & Thyme" | Fine as a basic mail merge, but the reader won't see it as personal |
+| Role or industry | "As a restaurant owner, you know how hard staffing is" | Only a little, because it's true of everyone on the list |
+| A fact about them | "Your Friday evenings sound lively" | Yes. It shows you looked at their business |
+| A fact linked to your offer | "...and bare brick walls can make it harder to talk" | Yes, this is the strongest. It gives them a reason to reply |
 
-AI gets you from level two to level three, for a whole list, in an afternoon. Level four is where you come in, since it takes someone who knows what brick does to sound.
+AI can take a whole list from the second level to the third in an afternoon. The fourth usually needs you, because you know how your product relates to what you found.
 
-## Step 1: Decide what fact you're after
+Here's how the work is shared in the steps that follow:
 
-Don't ask the AI to "research" people. Decide what you'd look for if you had all day.
+```graphic
+kind: table
+# Who does what
+Job | Who | Why
+Choose the fact to look for | [+ You] | You know what makes someone a good prospect
+Read the pages and copy the quote and link | [= AI] | It can read many pages quickly
+Open each link | [+ You] | AI can produce a quote that doesn't exist
+Write one opening line | [= AI] | It has a clear fact and rules to follow
+Approve, fix or skip each line | [+ You] | You can tell how it would feel to receive it
+Write the rest of the email | [+ You] | Everyone on the list gets this part
+```
 
-Say you sell acoustic panels to restaurants. What would make a noisy restaurant worth writing to? Guests who say it's loud. So the fact is: *a recent review that mentions noise, and what exactly it says.* You've just turned a vague job into one a computer can do.
+## Step 1: Decide which fact to look for
 
-A few others, for other trades:
+"Research this person" is too vague for an AI tool to do well. It works better when you name the one fact that would make someone worth writing to.
+
+Say you sell acoustic panels to restaurants. Your best prospects are places where guests say it's noisy, so the fact to look for is *a recent review that mentions noise, and what exactly it says.* That's clear enough for AI to find, and easy for you to check.
+
+Here are some ideas for other businesses:
 
 | You sell | Look for |
 |---|---|
 | Payroll or HR help | Job ads, and how many are open at once |
-| Websites | What's broken on their phone version |
+| Websites | What doesn't work on their phone version |
 | Translation | Which languages they sell in, and which are missing |
 | Accounting | A new branch, a new company, a filing date |
 | Anything, to someone you've talked to before | What they told you last time |
 
-That last row is the one people forget. The most personal thing you could ever write to someone is what they told you themselves in May. It's in your notes, if you kept any.
+The last row is easy to overlook, and it's often the best source you have. If a customer told you about a plan in May, following up on it is more personal than anything you could find online. Look through your notes before you start searching.
 
 ## Step 2: Put the facts in a sheet
 
-One row per person, and a column for the fact, copied word for word, with the link.
+Use one row per person. Add a column for the fact, copied word for word, and another for the link.
 
 | Name | Place | What we found | Source |
 |---|---|---|---|
@@ -63,26 +75,26 @@ One row per person, and a column for the fact, copied word for word, with the li
 | Marcus | The Copper Pot | Nothing about noise. Opened a second room in October | their site |
 | Greta | Lindqvist's | Nothing found | |
 
-An AI app that can browse the web can fill in this column for you. Have it give you the exact quote and the link, and open each link before you use the fact. AI sometimes remembers a review that nobody ever wrote.
+An AI app that can browse the web can fill in the fact column for you. Ask for the exact quote and the link, and open each link before you use the fact. AI tools sometimes produce a quote that sounds real and doesn't exist.
 
-Look at Greta. **"Nothing found" is a perfectly good answer.** It means Greta gets a good plain email, with no invented compliment. Tell the AI that explicitly, or it'll find something anyway to be polite.
+**Allow "nothing found" as an answer.** In this example, Greta simply gets a good plain email without a personal opener. Say so in your instructions, because the AI may otherwise invent something to fill the space.
 
-And keep it to things people have put out there for the public or told you directly. A review of their restaurant is fair. Their holiday photos aren't.
+Keep to information people have published about their business or told you directly. A review of someone's restaurant is reasonable to use. Their family photos aren't, even if you can see them.
 
 ## Step 3: Let AI write one line
 
-Only the opener. You write the rest of the email once, properly, and it stays the same for everybody. That way, most of what goes out has been read by a human being with full attention.
+Ask for the opening line only. You write the rest of the email once, with care, and it stays the same for everyone. That keeps your offer accurate and leaves you with much less to check.
 
 ```
 You'll get a list of restaurant owners. For each row,
-write ONE opening line for an email from me. I sell
+write ONE opening line for an email. The sender sells
 acoustic panels.
 
 Rules:
 - Use only the "What we found" column. Add nothing.
 - Under 20 words. Plain, friendly, no compliments.
 - Mention the fact, not how you found it.
-- Don't quote a guest's words back in full. It stings.
+- Don't repeat a guest's criticism word for word.
 - If "What we found" says nothing about noise, use the
   fact without linking it to noise.
 - If it says "Nothing found", write SKIP.
@@ -90,48 +102,48 @@ Rules:
 Return a table: Name | Opening line
 ```
 
-The fourth rule is worth a pause. Reading "we were shouting across the table" from a stranger, first thing in the morning, isn't a nice start for Sam. The same fact can be put kindly.
+The fourth rule protects the relationship. Few owners enjoy reading a complaint about their restaurant in an email from a stranger. You can refer to the same fact politely and still show that you understand the problem.
 
-## Step 4: Read every line, and be strict
+## Step 4: Check every line
 
-This is what might come back, and what I'd do with it:
+Here's what the AI might return, and what to do with each line:
 
 ```graphic
 kind: rows
-# Four openers, judged
-"Fridays sound like a good problem to have at Olive & Thyme, apart from the actual sound." | [+ Send] | True, kind, and only for Sam
-"I noticed that guests find your evenings deafening." | [- Rewrite] | True, and it hurts. Try "Your evenings are clearly popular"
-"Congratulations on your successful expansion!" | [~ Fix] | Which one? Say "the second room"
+# Four opening lines, reviewed
+"Friday evenings at Olive & Thyme sound lively, which can make conversation harder at the tables." | [+ Send] | It's based on the review, polite and specific to Sam
+"Guests find your evenings deafening." | [- Rewrite] | It's true but reads as criticism. Try "Evenings at Casa Norte sound lively"
+"Great to hear about your successful expansion." | [~ Fix] | It's too vague. Mention the second room
 "SKIP" | [= Plain email] | Greta gets the version without an opener
 ```
 
-Read them as the recipient. For each one ask three things: is it true, could it be sent to anybody else, and would I say this to their face at the bar?
+Read each line as if you were the person receiving it, and ask three questions. Is it true? Could it go to someone else on the list? Would you be comfortable saying it to them in person?
 
-You'll reject more than you'd expect in the first batch. Add a rule for each mistake you see twice, and the second batch will need much less.
+Expect to change quite a few in the first batch. When you see the same mistake twice, add a rule to the prompt, and the next batch should need less work.
 
 ## The finished email
 
-Here's Sam's. The subject and the first line are his. The rest went to all 60 on the list.
+This is the full email to Sam. The subject and the first line were written for him, and the rest went to all 60 people on the list.
 
 > **Subject:** Friday nights at Olive & Thyme
 >
 > Hi Sam,
 >
-> Fridays sound like a good problem to have at Olive & Thyme, apart from the actual sound.
+> Friday evenings at Olive & Thyme sound lively, which can make conversation harder at the tables.
 >
-> When a room has brick, glass and a hard floor, voices bounce. So people talk louder, and that bounces too. A few soft panels on the ceiling break the circle. Guests don't notice them. They notice they've stopped leaning in.
+> Brick, glass and hard floors reflect sound, so people raise their voices and the room gets louder still. A few soft panels on the ceiling absorb some of that sound, and guests can talk more comfortably.
 >
-> If you send me a photo of the room, I'll tell you where I'd put them and roughly what it costs. No visit needed.
+> If you send me a photo of the room, I'll tell you where I'd put them and roughly what it would cost. There's no need for a visit.
 >
 > Leo
 
-Would you know that AI touched it? I don't think Sam would, or would mind. It's true, it's about his Fridays, and there's something in it for him.
+The opener works because it leads naturally into the offer. Sam can see why Leo is writing to him, and sending a photo is an easy next step.
 
 ## How much time does it save?
 
-Let's do 60 restaurants, all by hand first. Six minutes each to look, find something and write a line comes to six hours.
+Take the same 60 restaurants. If you do everything by hand, at six minutes each to find a fact and write a line, it takes six hours.
 
-With AI doing the reading and the first draft:
+With AI doing the reading and the first draft, it looks like this:
 
 | Job | Time |
 |---|---|
@@ -140,47 +152,47 @@ With AI doing the reading and the first draft:
 | Reading and fixing 60 openers at a minute each | 60 min |
 | **Total** | **2 h 10 min** |
 
-So roughly four hours back. What you don't get back is the checking, and I'd be suspicious of anyone who says you can skip it. The whole point was that somebody paid attention.
+That saves you roughly four hours. Most of the time that's left goes into checking, and it's worth keeping. A wrong fact in the first line can do more harm than having no personal line at all.
 
-## Where you can do this
+## Which tools can you use?
 
-**A chat app and a spreadsheet.** ChatGPT, Claude or Gemini, with the sheet pasted in. For lists under a hundred, it's all you need.
+**A chat app and a spreadsheet.** You can paste the sheet into ChatGPT, Claude or Gemini and copy the opening lines back. For a list under a hundred, this is usually enough, and it's the simplest way to test your prompt.
 
-**Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. So make a column called Opener, and insert @opener where the first line goes. It can't fill in the subject line, and it adds an unsubscribe link at the bottom on its own.
+**Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. Add a column called Opener, then insert @opener where the first line goes. Tags don't work in the subject line, so choose one subject that suits the whole list. Gmail also adds an unsubscribe link at the bottom automatically.
 
-**Your CRM.** The advantage here is the last row of the "look for" table: it knows what people told you. [Omniscient](/product/outreach/) is our product. You describe who you want to reach, and Otto writes the emails. For people you've already talked to, Otto writes from [the history on their record](/product/email-sync/), which beats any review.
+**Your CRM.** A CRM already holds what people have told you, which suits follow-ups especially well. In [Omniscient](/product/outreach/), an agentic CRM, you describe who you want to reach, and its AI agent Otto writes the emails. For people you've already talked to, Otto drafts from [the history on their record](/product/email-sync/). Outreach is on every plan, and drafted follow-ups after a call start on Pro.
 
-![Otto in Omniscient writing a reply that uses the customer's own request: pricing for more seats and an answer about single sign-on](/assets/blog/product/otto-email-draft.webp "The best material is what they've already told you")
+![Otto in Omniscient writing a reply that uses the customer's own request: pricing for more seats and an answer about single sign-on](/assets/blog/product/otto-email-draft.webp "Otto drafting a reply from the customer's own questions")
 
-If you mostly send a monthly newsletter to thousands of people, though, you want an email marketing tool, and simple groups will do more for you than AI openers.
+If your main job is a monthly newsletter to thousands of people, an email marketing tool is a better choice than any of these. Omniscient doesn't send bulk marketing email, and simple audience groups will usually help you more than individual openers.
 
-## Mistakes that give you away
+## Common mistakes to avoid
 
-- **Complimenting something you clearly haven't seen.** "Loved your website" fools nobody.
-- **The same skeleton every time.** If all 60 openers start with "I noticed that", two of those people will know each other.
-- **Too much detail.** One fact is thoughtful. Four facts is a dossier.
-- **A personal opener on a generic pitch.** If line two could go to anyone, line one feels like a trick. The fact and the offer have to belong together.
-- **Old facts.** Congratulating someone on a job they've since left is a bad way to say hello.
+- **Praising something in general terms.** "Loved your website" could be sent to anyone. Name the page or detail that caught your attention.
+- **Starting every email the same way.** If all 60 openers begin with the same three words, they'll read like a template, and some of the people on your list may know each other.
+- **Including too many details.** One relevant fact shows you've done your research. Four can make the reader uncomfortable.
+- **Adding a personal opener to an unrelated pitch.** The first line should lead into your offer. If it doesn't, choose another fact or use the plain email.
+- **Using old information.** Check the date on each fact, so you don't congratulate someone on a job they've since left.
 
 ## Conclusion
 
-AI is a very fast reader and a decent writer with no idea what's true. So give it facts, let it write one line, and check that line as if your name was on it. Which it is.
+AI is very useful for reading quickly and writing a first draft. It can't be relied on to know what's true, so your part is to supply good facts, limit it to one line and check that line before you send.
 
-Start with ten people. Find the facts yourself this time, so you know what good ones look like. Then hand the reading over for the next fifty.
+Start with ten people, and find the facts yourself for this first group. You'll learn what a useful fact looks like, which makes it easier to write clear instructions for the next fifty. We hope it brings you warmer replies.
 
 ```faq
 Q: What is AI email personalization?
-A: Using AI to adapt an email to each reader, usually by turning a fact about them into an opening line. The useful kind starts from something specific, such as a review or an earlier conversation, and goes beyond a name and a job title.
-Q: How do I stop AI from making things up about people?
+A: It means using AI to adapt an email to each reader, usually by turning a fact about them into an opening line. It works best with something specific, such as a review or an earlier conversation, because a name and a job title say very little.
+Q: How do you stop AI from making things up about people?
 A: Give it the facts in a column and tell it to use only those. Ask for a link next to each fact, and let it answer "nothing found". Then check the links before you send.
 Q: Should AI write the whole email?
-A: You can let it, but for a list I'd have it write the first line only. You write the main text once and carefully, and everyone gets that version.
+A: It can, but for a list it's safer to have it write the first line only. You write the main text once and carefully, and everyone gets that version.
 Q: Is it okay to use public information to personalize an email?
 A: Business information that people published themselves, such as job ads, news or reviews of their business, is usually fine to mention. Stay away from private life. Privacy rules differ by country, so check the ones that apply to your readers.
 Q: Does personalization work for follow-ups too?
-A: Yes, and it's easier. You already have the best material, which is what they said last time.
+A: Yes, and it's often easier. You already have the best material, which is what they said last time.
 ```
 
 ```cta
-Write to people from what you know about them, and check every email before it goes out.
+Write to people from what you already know about them, with your emails and customer history in one place.
 ```

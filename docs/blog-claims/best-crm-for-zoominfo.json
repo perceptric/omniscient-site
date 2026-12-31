@@ -136,7 +136,7 @@
     },
     {
       "id": "example",
-      "claim": "Baker & Sons with 140 employees and a record from 2023; 48 people in the screenshot; eight or two of ten people using ZoomInfo; 30 callers; 20 companies to compare",
+      "claim": "One company entered three times, with 140 employees in ZoomInfo; 48 people in the screenshot; eight or two of ten people using ZoomInfo; 30 callers; 20 companies to compare",
       "status": "example",
       "evidence": "a sample company and team"
     },
@@ -181,6 +181,12 @@
       "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly, so ten people pay 10 x $14 = $140",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and docs/blog-prices.md"
     }
   ]
 }

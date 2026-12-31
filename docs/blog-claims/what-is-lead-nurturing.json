@@ -44,6 +44,12 @@
       "claim": "The 60 days' notice, 20% off, five messages, six useful things, nine groups, 5 tips and the fourth floor are illustrations",
       "status": "example",
       "evidence": "In the text"
+    },
+    {
+      "id": "omniscient-no-bulk",
+      "claim": "Omniscient doesn't send bulk marketing email or newsletters; HubSpot does",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (honest trade-offs)"
     }
   ]
 }

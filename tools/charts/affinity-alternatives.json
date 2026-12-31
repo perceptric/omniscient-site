@@ -2,7 +2,7 @@
  {
   "file": "eight-people.svg",
   "svgTitle": "What eight people cost for a year",
-  "desc": "Affinity Advanced $21,600; Salesforce Pro Suite $9,600; Attio Pro $7,836; Omniscient Pro $6,624; Streak Pro+ $6,624; Copper Professional $5,664; folk Premium $4,608; Dex Team $3,744; Clarify Starter $480",
+  "desc": "Affinity Advanced $21,600; Omniscient Pro $13,344; Salesforce Pro Suite $9,600; Attio Pro $7,836; Streak Pro+ $6,624; Copper Professional $5,664; folk Premium $4,608; Dex Team $3,744; Clarify Starter $480",
   "type": "bars",
   "label": "Eight people, one year",
   "title": "The yearly bill",
@@ -12,6 +12,13 @@
     "logo": "affinity.co",
     "value": 21600,
     "display": "$21,600"
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 13344,
+    "display": "$13,344",
+    "hero": true
    },
    {
     "label": "Salesforce Pro Suite",
@@ -24,13 +31,6 @@
     "logo": "attio.com",
     "value": 7836,
     "display": "$7,836"
-   },
-   {
-    "label": "Omniscient Pro",
-    "logo": "tryomniscient.com",
-    "value": 6624,
-    "display": "$6,624",
-    "hero": true
    },
    {
     "label": "Streak Pro+",
@@ -63,6 +63,6 @@
     "display": "$480"
    }
   ],
-  "foot": "Setup, data and leads are extra. Affinity also has a contract minimum."
+  "foot": "Setup and data are extra. Affinity also has a contract minimum."
  }
 ]

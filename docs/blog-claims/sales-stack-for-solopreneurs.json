@@ -1,8 +1,48 @@
-{"evidence_scope":"Calendly, PandaDoc, Claude, Attio, HubSpot and Omniscient pricing pages, and a sample piano tuner","checked":"2026-12-27","claims":[
-{"id":"calendly","claim":"Calendly Free: one event type, one calendar; Standard $10 per seat billed yearly with unlimited event types and reminders","status":"supported","evidence":"https://calendly.com/pricing"},
-{"id":"pandadoc","claim":"PandaDoc Free is $0 for up to 5 documents a month","status":"supported","evidence":"https://www.pandadoc.com/pricing"},
-{"id":"claude","claim":"Claude Free; Pro $17 a month with annual billing","status":"supported","evidence":"https://claude.com/pricing"},
-{"id":"free-crm","claim":"Attio and HubSpot have free plans","status":"supported","evidence":"https://attio.com/pricing and https://www.hubspot.com/pricing/sales"},
-{"id":"omniscient","claim":"Email $39 per seat a month billed yearly with 750 verified contacts; Pro $139 for call notes and questions about deals","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
-{"id":"math","claim":"$27 = $10 + $17; $66 = $27 + $39; $4,800 = 30 x $160; about five contacts a week; $1,280 = 4 pianos x 2 x $160; $468 = 12 x $39","status":"math","evidence":"280 visits / 52 weeks = 5.4"},
-{"id":"example","claim":"Piano tuner with 140 customers at $160 a visit, two visits a year, 30 skipping one; 12 customers in the prompt; hotels within 100 miles; 400 names later; hour split into 10, 20, 15, 10 and 5 minutes","status":"example","evidence":"Sample business worded as 'say you tune and repair pianos'"}]}
+{
+  "evidence_scope": "Calendly, PandaDoc, Claude, Attio, HubSpot and Omniscient pricing pages, and a sample piano tuner",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "calendly",
+      "claim": "Calendly Free: one event type, one calendar; Standard $10 per seat billed yearly with unlimited event types, reminders, and payments through Stripe and PayPal",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "PandaDoc Free is $0 for up to 5 documents a month",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing"
+    },
+    {
+      "id": "claude",
+      "claim": "Claude Free with usage limits; Pro $17 a month with annual billing ($200 up front), $20 billed monthly, with more usage",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "free-crm",
+      "claim": "Attio Free: up to 3 seats, 50,000 records, records from email and calendar, sequences from Pro. HubSpot Free: up to 2 users, 1,000 contacts, deal board, templates, forms; sequences on Professional",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing, https://www.hubspot.com/pricing/sales and https://www.hubspot.com/products/crm (docs/blog-features.md and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Email $39 per seat a month billed yearly with 750 verified contacts, lead lists, email outreach that stops on a reply, email and calendar sync; Pro $139 for call notes and questions about deals; no phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "math",
+      "claim": "$27 = $10 + $17; $66 = $27 + $39; $4,800 = 30 x $160; about five contacts a week; $1,280 = 4 pianos x 2 x $160; $468 = 12 x $39",
+      "status": "math",
+      "evidence": "280 visits / 52 weeks = 5.4"
+    },
+    {
+      "id": "example",
+      "claim": "Piano tuner with 140 customers at $160 a visit, two visits a year, 30 skipping one; 12 customers in the prompt; hotels within 100 miles; 400 names later; an hour with marks at 0, 10, 30, 45, 55 and 60 minutes",
+      "status": "example",
+      "evidence": "Sample business worded as 'say you tune and repair pianos'"
+    }
+  ]
+}

@@ -11,51 +11,43 @@ summary: "What a marketing qualified lead is, how to score one with points you c
 
 # What Is a Marketing Qualified Lead (MQL)?
 
-Your first free guide just went live, and 140 people downloaded it. That's a great week!
+If 140 people download your free guide, your sales team will want to know which ones to call. Some could be future customers. Others may be students, competitors, or people who left a made-up name.
 
-Then your boss leans over and asks which of them the sales team should call.
+Marking the promising ones as marketing qualified leads gives everyone a shared answer.
 
-So you open the spreadsheet. Row 1 looks promising. Row 2 is a student. Row 3 works for your biggest competitor, and she used her work email, which is kind of impressive. Row 4 is called "asdf asdf".
-
-You need a way to pick the good ones, and that's what an MQL is for.
-
-In this post, I'll explain what a marketing qualified lead is and how to spot one. We'll score three people from that spreadsheet together, and I'll show you how to agree on the rules with sales so nobody grumbles about them later.
-
-One bit of housekeeping: we make Omniscient, a CRM that can score leads. You can do everything in this post with a spreadsheet, though.
+This guide explains what an MQL is and how to recognize one. You'll score three sample leads with a points table you can copy, then see how to agree on the rules with sales so both teams trust the list. A spreadsheet is enough to follow along.
 
 ## What is an MQL?
 
 **A marketing qualified lead (MQL) is someone who fits the kind of customer you want and has shown enough interest in your marketing to be worth a closer look from sales.**
 
-They've read a few pages, joined a webinar, or downloaded something. They haven't asked to buy anything yet.
-
-It's like someone walking into a shop and picking up the same jacket twice. They haven't said a word to you, but you'd probably walk over and say hi.
+They may have read a few pages, joined a webinar, or downloaded something. They haven't asked to buy yet, so the first contact from sales should be a light, helpful one.
 
 ## What makes someone an MQL?
 
-You're looking at two things: who they are, and what they've done. People in marketing call these "fit" and "interest", and you need both.
+Two things matter: who the person is, and what they've done. Marketers call these "fit" and "interest", and an MQL needs both.
 
 ```graphic
 kind: table
 # What to do with each kind of lead
 How interested | Good fit | Bad fit
-Lots of interest | [+ MQL] Pass them to sales | [~ Be nice] They may tell a friend
-A little interest | [~ Stay in touch] Send something useful | [= Leave it] Nothing to do here
+Lots of interest | [+ MQL] Pass them to sales | [~ Keep it friendly] They may recommend you
+A little interest | [~ Stay in touch] Send something useful | [= Leave it] No action needed
 ```
 
-Let's say you sell scheduling software to vet clinics. Your free guide is about planning weekend shifts, and these three people downloaded it:
+Say you sell scheduling software to vet clinics. Your free guide is about planning weekend shifts, and these three people downloaded it:
 
-- **Priya** manages a clinic group with four locations. She came to your webinar and looked at your pricing page.
-- **Tom** owns a tiny practice. He's the only vet there, so his weekend shift plan is "Tom".
-- **Zoe** is studying to be a vet. She's read every article you've ever written, and she clicks on all your emails.
+- **Priya** manages a clinic group with four locations. She also looked at your pricing page.
+- **Tom** owns a small practice where he's the only vet, so he has very little scheduling to do.
+- **Zoe** is studying to be a vet. She's read many of your articles, and she clicks on most of your emails.
 
-If you only count interest, Zoe wins by a mile. She might be your biggest fan. But she doesn't have a clinic, so a sales call would be a bit awkward for everyone.
+Going by interest alone, Zoe would be at the top of the list. She doesn't run a clinic, though, so a sales call wouldn't help either of you.
 
-Priya is your MQL. Tom could be one later, if he hires people.
+Priya is your MQL, because she has both the need and the interest. Tom could become one later if he hires more people.
 
 ## What are some examples of MQL behavior?
 
-These are good signs that someone's interested. One on its own usually isn't enough:
+These actions suggest that someone is interested. One on its own usually isn't enough, so look for a combination:
 
 - They downloaded a guide or a template
 - They came to a webinar and stayed for the questions
@@ -63,19 +55,19 @@ These are good signs that someone's interested. One on its own usually isn't eno
 - They came back to your site a few times in one week
 - They clicked on several of your emails in a row
 
-And then there are people who've gone way past that:
+Other actions show that someone is ready to talk now:
 
 - They asked for a demo or a price
 - They started a trial
 - They wrote "can someone call me?"
 
-Please don't score those. Just call them! I mention it because a scoring system will happily leave someone waiting for ten more points while they're asking to talk to you.
+Contact these people right away and leave them out of your scoring. Otherwise, a request for a call could wait in the system because the person hasn't collected enough points.
 
 ## How do you score leads?
 
-Lead scoring means giving people points for fit and points for interest. When they get past a certain number, they're an MQL.
+Lead scoring means giving people points for fit and points for interest. When their total passes a number you've chosen, they become an MQL.
 
-It sounds technical, but it's really a list of rules in a table. Here's what yours could look like for the vet clinic software:
+In practice, it's a list of rules in a table. Here's what one could look like for the vet clinic software:
 
 | Fit | Points | Interest | Points |
 |---|---|---|---|
@@ -84,7 +76,7 @@ It sounds technical, but it's really a list of rules in a table. Here's what you
 | Runs the clinic or the schedule | 15 | Downloaded a guide | 10 |
 | Student | -10 | Clicked three emails | 5 |
 
-Let's put the line at 60 points. Here's how our three people do:
+With the line set at 60 points, the three people score like this:
 
 ```graphic
 kind: rows
@@ -94,29 +86,29 @@ Tom, 45 points | [~ Not yet] | 35 for fit and 10 for the guide
 Zoe, 5 points | [= Send her the newsletter] | 15 for the guide and the emails, minus 10
 ```
 
-Priya gets 20 + 15 + 15 for fit. Then she gets 15 for the pricing page and 10 for the guide. That's 75, and I haven't even counted the webinar.
+Priya gets 20 + 15 + 15 for fit, then 15 for the pricing page and 10 for the guide. That brings her to 75, well past the line.
 
-Tom works at a clinic and he runs the schedule, so he gets 20 + 15. Add 10 for the guide and he's at 45.
+Tom works at a clinic and runs the schedule, so he gets 20 + 15. The guide adds 10, for a total of 45.
 
-And Zoe gets 10 + 5, and loses 10 for being a student. Sorry, Zoe.
+Zoe gets 10 for the guide and 5 for the emails, and loses 10 because she's a student. She's still a reader worth keeping, and the newsletter is the right place for her.
 
 ### Where do the points come from?
 
-From your own customers. Look at the last 20 people who bought from you, and check what they did before they first talked to sales.
+They should come from your own customers. Look at the last 20 people who bought from you and check what they did before they first talked to sales.
 
-Let's say 14 of them had looked at your pricing page, and only 5 had been to a webinar. Then the pricing page deserves more points than the webinar. They both get 15 in my table, so that's the first thing I'd fix.
+Say 14 of them had looked at your pricing page, and only 5 had been to a webinar. The pricing page would then deserve more points than the webinar. Both get 15 in the table above, so you'd adjust that first.
 
-If you don't have 20 customers yet, take a guess and change it later. And don't spend an afternoon on whether something is worth 10 points or 12. You only need to get people in roughly the right order.
+If you don't have 20 customers yet, make a reasonable guess and update it as you learn. The exact values matter less than the order they produce, so it isn't worth debating whether an action deserves 10 points or 12.
 
 ### What if a lead goes cold?
 
-Someone who read your pricing page yesterday is more interesting than someone who read it last spring.
+Interest fades over time. Someone who read your pricing page yesterday is more likely to want a call than someone who read it last spring.
 
-So it's a good idea to let points for interest run out. You could take them away after 90 days without a visit, for example. The points for fit can stay, because Priya's four clinics are still there.
+For that reason, let points for interest expire, for example after 90 days without a visit. Points for fit can stay, because Priya still manages four clinics whether or not she's visited lately.
 
 ## What's the difference between an MQL and an SQL?
 
-An SQL is a sales qualified lead. It's what an MQL can turn into after someone in sales has talked to them.
+An SQL is a sales qualified lead. An MQL can become one after someone in sales has talked to them and confirmed a real need.
 
 | | MQL | SQL |
 |---|---|---|
@@ -125,59 +117,57 @@ An SQL is a sales qualified lead. It's what an MQL can turn into after someone i
 | How they'd put it | "Oh, that's interesting" | "We need this working by June" |
 | What's next | A first call or a personal email | A real sales conversation |
 
-In other words, an MQL is a good guess. Then sales finds out if you were right.
+You can think of an MQL as an informed guess that sales then checks.
 
-Lots of them won't be, and that's fine. Priya might tell you she picked another tool last month and just wanted the guide.
+Many MQLs won't become SQLs, and that's expected. Priya might say she chose another tool last month and only wanted the guide. That's still useful to know, and you can note when to contact her again.
 
 ## How do you agree on MQLs with sales?
 
-You could write the best scoring rules in the world, and they'd still flop if the sales team never saw them. They're the ones making the calls.
+Scoring rules only work if the sales team trusts them, because they're the ones making the calls. Involving them early also helps you, since they know what good customers say on a first call.
 
-So sit down together for an hour. Bring snacks. Try to leave with these three things written down:
+Set aside an hour together and agree on these three points in writing:
 
 ```steps
 1. Who counts: One sentence anyone can understand, like "a clinic with two or more locations, where the person who runs the schedule has looked at pricing or joined a webinar."
-2. What sales will do: Maybe they'll contact every MQL within one working day, and try four times before they give up.
+2. What sales will do: Maybe they'll contact every MQL within one working day, and try four times before they stop.
 3. What happens after: Sales marks each lead as good, too early, or wrong fit, so marketing finds out how it went.
 ```
 
-The third one gets skipped the most, and it's the one that makes your list better.
+The third point is the easiest to forget, and it's the one that improves your list over time.
 
-Here's why. Say marketing sends over 50 MQLs in March. Sales marks 30 as good, 12 as too early, and 8 as the wrong fit. So 30 out of 50 were good, which is 60%.
+Here's an example. Say marketing passes 50 MQLs to sales in March. Sales marks 30 as good, 12 as too early, and 8 as the wrong fit. So 30 out of 50 were good, which is 60%.
 
-Then you look at the 8 wrong fits, and it turns out they're all one-person practices like Tom's. Now you know what to change. Take away a few points for clinics with one location, and April's list will be better.
+You then look at the 8 wrong fits and find that they're all one-person practices like Tom's. That tells you what to change: clinics with one location should lose a few points, and April's list will be more accurate.
 
-The 12 who were too early go back to marketing. Keep sending them useful things, and add a note about when to try again.
+The 12 who were too early go back to marketing. Keep sending them useful material, and add a note about when to try again.
 
 ## Is the MQL dead?
 
-You might see people say this online. They've got a point, too.
+Some marketers argue that it is, and the concern behind the claim is fair.
 
-If a marketing team gets paid for the number of MQLs, it'll find lots of MQLs. You could give away a tablet tomorrow and have thousands of leads by Friday. Most of them would really like a tablet.
+When a marketing team is judged on the number of MQLs, it has a reason to collect as many as possible. A prize draw for a tablet could bring in thousands of leads, but most of those people would be interested in the prize.
 
-I'd still count MQLs, since they give you an idea of how busy sales will be next month. I just wouldn't use them as the big goal. Look at how many turn into real conversations and customers.
+MQLs are still worth counting, since they give you an idea of how busy sales will be next month. For your main goal, look at how many turn into real conversations and customers.
 
-And if there are three of you in the whole company, you can skip all of this. When the same person writes the newsletter and makes the calls, there's nobody to hand a lead to. You just need a short list of who to call first.
+If your whole company is three people, you may not need MQLs at all. When the same person writes the newsletter and makes the calls, there's no handover to manage, and a short list of who to call first will do the job.
 
 ## What tools do you need to track MQLs?
 
-A spreadsheet is fine to start with. Make one row per person and one column per rule, and add it up on Mondays.
+A spreadsheet is fine to start with. Make one row per person and one column per rule, and update the totals once a week.
 
-It gets annoying once the emails are in one tool, the webinar list is in another, and the phone calls live in somebody's head. That's when a CRM helps, because it keeps everything about a person in one place.
+It becomes harder to manage when your emails are in one tool, your webinar list is in another, and your call notes are somewhere else. At that point, a CRM helps by keeping everything about a person in one place.
 
-In [Omniscient](/solutions/inbound/), each person gets a fit score based on your best customers. You can also set up a workflow that gives a new lead to the right salesperson and tells them in Slack. And on Pro, you can see which companies have been looking at your website:
+In [Omniscient](/solutions/inbound/), for example, each person gets a fit score based on your best customers. You can also set up a workflow that gives a new lead to the right salesperson and alerts them in Slack. On the Pro plan, you can see which companies have been looking at your website:
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "14 pages in 4 visits is a pretty good sign of interest")
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited your website, with pages and visits for each")
 
-That helps with the "interest" half, especially for people who read a lot and never fill in a form.
+That covers part of the "interest" side, especially for companies that read a lot and never fill in a form. If you mainly need bulk marketing email with scoring attached, look at a marketing tool instead, because Omniscient doesn't send newsletters.
 
-## Final thoughts
+## Conclusion
 
-An MQL is someone who looks like your customers and acts like they might want to become one. You need both halves, or you'll end up calling Zoe.
+An MQL looks like your best customers and has shown real interest in what you do. Checking for both keeps your sales team focused on people they can help.
 
-If you're starting from zero, forget about points for now. Take last month's leads, sit next to someone from sales, and sort them into "call" and "don't call". Ask them why each time.
-
-Write down the reasons, and there are your first scoring rules. You can deal with "asdf asdf" together.
+If you're starting from zero, you can leave the points for later. Sit down with someone from sales, go through last month's leads, and sort them into "call" and "don't call". Ask for the reason each time and write it down, because those reasons will become your first scoring rules. It's also a good way for the two teams to get to know each other's work.
 
 ```faq
 Q: What does MQL stand for?

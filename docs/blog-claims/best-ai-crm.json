@@ -976,7 +976,7 @@
     },
     {
       "id": "zoho-prices",
-      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; paid prices are in zoho-paid-plans",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -1228,7 +1228,7 @@
     },
     {
       "id": "example-team",
-      "claim": "Bills and credits are worked out for a team of eight, and the opening pictures five calls by 4:45",
+      "claim": "Bills and credits are worked out for a team of eight",
       "status": "example",
       "evidence": "Sample size for the math"
     },
@@ -1369,6 +1369,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "monday-team-of-8",
+      "claim": "Eight people on monday CRM Pro pay $280 a month billed annually, because seats come in packs and the next pack up is 10",
+      "status": "math",
+      "evidence": "10 x $28 = $280; seat packs of 3, 5, 10 and up, https://mondaycrm.ai/pricing (docs/blog-tool-facts.md, December 27, 2026)"
+    },
+    {
+      "id": "close-team-of-8",
+      "claim": "Eight people on Close Growth pay $792 a month billed annually, before calls and texts",
+      "status": "math",
+      "evidence": "8 x $99 = $792, https://www.close.com/pricing"
+    },
+    {
+      "id": "omniscient-ai-credits",
+      "claim": "Omniscient comes with a monthly amount of AI credits, shared by the team",
+      "status": "supported",
+      "evidence": "docs/pricing.md in the Omniscient app repo (read December 30, 2026); not on https://tryomniscient.com/pricing/ yet"
+    },
+    {
+      "id": "agent-features-dec30",
+      "claim": "monday CRM: Lead Sourcing Agent finds and scores new leads, agents can be checked in simulation mode; Salesforce: account insights inside Slack and Teams; Attio: Scoring Agent assigns fit to leads; Zoho: ready agents in the Agent Store and custom ones in Agent Studio; Close: Voice Agent qualifies a lead and books a demo",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/, https://www.salesforce.com/sales/, https://attio.com/platform/automations, https://www.zoho.com/zia/agents/ and https://www.close.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "8 x $23 = $184"
     }
   ]
 }

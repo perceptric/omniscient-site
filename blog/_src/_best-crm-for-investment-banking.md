@@ -11,47 +11,44 @@ summary: "The 9 best CRMs for banks and M&A boutiques, how each one handles owne
 
 # 9 Best CRMs for Investment Banking and M&A (2027)
 
-It's the Monday coverage meeting. Someone reads out the name of a packaging company, and two bankers say "mine" at the same time.
+An investment bank needs two things from a CRM that rarely come together. It has to hold years of history with owners who aren't ready to sell yet, and it has to keep a live process organized when 120 buyers are moving at different speeds, all in confidence.
 
-There's a pause. One of them had lunch with the owner in 2024. The other one emailed the CFO last month. Neither of them knew about the other, and the owner has probably been wondering why your bank introduces itself every year.
+Most CRMs are built for sales that close in a few weeks, so the usual feature lists don't tell you much about either job.
 
-It's funny until the owner decides to sell and calls someone who seems more organized.
-
-Banking is like that. You can know an owner for seven years before there's any business to do, and then you've got a few busy months with 120 buyers, all of them confidential. Most CRMs were built for people who close deals in three weeks.
-
-So I've picked the 9 best CRMs for investment banking and M&A. I'll show you which ones are good at the long wait, which ones can handle a live process, and what a boutique of six would pay for a year.
-
-One of the nine is ours. We make Omniscient, and you'll find it at number two, behind a tool that was made for dealmakers.
+This guide reviews the 9 best CRMs for investment banking and M&A with those two jobs in mind. You'll see which ones suit long-term coverage, which can run a buyer list, how each handles access between deal teams, and what a boutique of six would pay for a year.
 
 ## What makes a CRM for investment banking different?
 
-You've really got three jobs, and they run at very different speeds:
+A bank does three kinds of work, and each runs on its own timescale:
 
 ```graphic
 kind: rows
-# Three clocks in one bank
+# Three timescales in one bank
 Coverage | [= Years] | Who owns this relationship, and how warm is it today?
 Winning the mandate | [~ Months] | Who else is pitching, and who really decides?
 The live process | [+ Days] | 120 buyers, each at a different step, each one confidential
 ```
 
-If you're new to the lingo, coverage means keeping up with the owners you'd like to advise one day. A mandate is when one of them hires you. And the process is everything that happens after that, from the first teaser to the signature.
+In case any of these terms are new, coverage means keeping up with the owners you'd like to advise one day. A mandate is the agreement you sign when one of them hires you. The process is everything after that, from the first teaser to the signed deal.
+
+Coverage is where a shared CRM pays off first. Without one, two bankers can approach the same owner in the same month, and the owner concludes that your bank isn't well organized.
 
 ## What to look for in an investment banking CRM
 
-Here's what I'd check before booking any demos:
+Raise these points in every demo:
 
-- **Automatic email and calendar capture:** Bankers don't log calls. They just don't. Pick something that fills itself in.
+- **Automatic email and calendar capture:** Bankers rarely have time to log calls, so the CRM should record contact without being asked.
 - **Who knows whom:** Before a pitch, you want to see which colleague has the best relationship with that buyer.
 - **Buyer lists:** You'll need one list per deal, with a column for the teaser, the NDA (the confidentiality agreement), and the offer.
-- **Information barriers:** These keep one deal team from seeing another team's deal. Ask which plan they're on, because it's often the most expensive one.
+- **Information barriers:** These stop one deal team from seeing another team's deal. Ask which plan they're on, because it's often the most expensive one.
+- **Security paperwork:** Your compliance team will want to see security reports and access logs, so request them early.
 - **The price for a year:** Some of these are sold by the year with a minimum contract, so compare yearly totals.
 
-For the prices, let's say you're a boutique with six people, about 700 owners you'd like to advise, and three live mandates.
+The prices below are for a boutique of six people that covers about 700 owners and has three live mandates.
 
 ## 9 best CRMs for investment banking in 2027
 
-Here are the best CRMs for investment banks and M&A advisors:
+This table shows how the nine compare on access controls and yearly cost. The price is for the plan a boutique would most likely start on, which isn't always the one with the access controls:
 
 ```tools
 Tool | Domain | Best for | Walls between deal teams | Price for 6 people
@@ -66,19 +63,18 @@ Pipedrive | pipedrive.com | Business brokers | Visibility groups, from Premium |
 HubSpot | hubspot.com | Reports and events | Not listed | [$1,440/year](https://www.hubspot.com/products/sales)
 ```
 
-You'll also hear about DealCloud, from Intapp. I haven't compared it here, but if you're a bigger firm, put it on your demo list next to Affinity.
+DealCloud, from Intapp, is another well-known option for dealmaking firms. It isn't reviewed here, but larger banks should compare it with Affinity.
 
 ### 1. Affinity
 
 - **Best for:** Banks that win work through relationships
-- **Pricing:** Starts at $2,000 per user a year, with a minimum contract
-- **What I like:** It scores how well each of your colleagues knows someone
+- **Pricing:** [Starts at $2,000 per user a year](https://www.affinity.co/pricing), with a minimum contract
 
-Affinity was made for dealmakers, and you can tell. It reads your team's email and calendar and gives every relationship a score. So the day before a pitch, you might find out that your quietest analyst has been emailing the CFO for two years.
+Affinity is a CRM built for private capital and dealmaking firms. It captures activity from your team's email and calendar, then scores how strong each relationship is. The day before a pitch, you can see which colleague has the warmest path to the CFO, even if that person is an analyst who never mentioned it.
 
-It also handles the live part. You can keep the buyer and lender lists inside the CRM, next to who last spoke to whom, so there's no separate spreadsheet to update at midnight.
+It supports the live process as well. Buyer and lender lists sit inside the CRM next to the history of who last spoke to whom, so you don't need a separate spreadsheet for each deal.
 
-Now, about those information barriers. Affinity can lock a deal down to a list of people you choose. That's exactly what you want when two teams are working on deals that could clash. But the pricing table only ticks it on Enterprise, which has a custom price. If you need it, ask for that quote first.
+For information barriers, Affinity can restrict a deal to a list of people you choose. Its pricing table includes that only on Enterprise, which has a custom price. If two of your teams could work on conflicting deals, ask for that quote first.
 
 Here are Affinity's main features:
 
@@ -91,39 +87,36 @@ Here are Affinity's main features:
 - **PitchBook data:** from Advanced, if you have your own PitchBook subscription
 - **Single sign-on:** on Enterprise
 
-Here are some things I like about Affinity:
+**Pros**
 
-- It fills itself in from the first day, on every plan
-- You can find the warmest way in to a buyer
-- Moving your old data over is included
+- **Automatic records on every plan:** Email and calendar activity is captured from the first day.
+- **Relationship scores:** You can find the best introduction to a buyer without asking around the office.
+- **Onboarding included:** The subscription covers setup and importing your existing data.
 
-Here are some cons:
+**Cons**
 
-- The Outlook and Gmail add-ins and the mobile app start on Scale, at $2,300
-- Restricted deals and fund-level permissions are only on Enterprise
-- Every plan has a minimum contract, and the page doesn't say how big it is
+- **Inbox add-ins cost more:** The Outlook and Gmail add-ins and the mobile app start on Scale, at $2,300 a user.
+- **Restricted deals need Enterprise:** So do fund-level permissions, and the price isn't public.
+- **Minimum contract:** It applies to every plan, and the pricing page doesn't say how large it is.
 
-Overall, I'd start here if your bank has the budget. Six people pay $12,000 a year on Essential and $13,800 on Scale, which is the one I'd compare, because bankers without a phone app aren't happy bankers.
+Affinity is the first one to consider if your bank has the budget. Six people pay $12,000 a year on Essential and $13,800 on Scale. Scale is the fairer comparison, since most bankers will want the inbox add-in and the mobile app. For a two-person advisory firm, folk or Attio costs far less.
 
 ### 2. Omniscient
 
-- **Best for:** Boutiques that want to be the bank an owner calls first
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Pro is $139
-- **What I like:** You can ask it what an owner told you two years ago
+- **Best for:** Boutiques that need to stay in touch with hundreds of owners
+- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. Pro is $139
 
-[Omniscient](/) is at its best in those seven years before the mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings ends up on the right owner's page. From then on it keeps adding to it.
+[Omniscient](/) is an agentic CRM for B2B teams, and it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
 
-So when two people say "mine" on Monday, you open the page and see both conversations. No arm wrestling needed.
-
-On Pro, it writes up your video calls and remembers what was said. If an owner mentions that his daughter might take over, that's on his page the next time you call. Here's what that looks like on another customer's page:
+On Pro, it writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. Here's what one of its briefs looks like:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the words behind it")
 
-It can also find new owners for you. Describe the kind of company you've advised before, and you'll get people at similar ones with their work emails. Your analysts will like the Chrome extension too, because it opens beside any company's website and shows your history with them:
+It can find new owners too. Describe the kind of company you've advised before, and you'll get people at similar ones with their work emails. The Chrome extension opens beside a company's website and shows your history with it:
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your history with a company, next to its page")
 
-One thing to know: each person chooses how much of their inbox the team can see. That's handy, but it isn't a formal wall between deal teams.
+Each person chooses how much of their inbox the team can see. That setting protects personal correspondence, but it isn't a formal information barrier between deal teams.
 
 Here are Omniscient's main features:
 
@@ -145,19 +138,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It finds owners and keeps up with them in the same place
-- The quote and the date come with every answer
-- You can set up a custom record for mandates, buyers, or anything else
+- **Coverage and sourcing together:** It finds owners and keeps up with them in the same place.
+- **Answers with sources:** Each one comes with the quote and the date, so a banker can check it before a meeting.
+- **Custom records:** You can set up your own record types for mandates or buyers on every plan.
 
-Here are some cons:
+**Cons**
 
-- Call notes, meeting briefs, and asking questions need Pro
-- Roles, field permissions, and audit logs are on Enterprise
-- It's newer than most tools here, so try it on real owners first
+- **Key features need Pro:** Call notes, meeting briefs and asking questions all start at $139 a seat.
+- **No formal deal walls:** Roles, field permissions and audit logs are on Enterprise, and it isn't designed around information barriers.
+- **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it before your compliance team starts its review.
+- **Not made for banking:** You'd set up the mandate and buyer records yourself.
+- **Shorter track record:** It's newer than most tools here, so test it with real owners first.
 
-Overall, choose this if your problem is staying in touch with 700 owners without hiring someone to do it. Six people pay $10,008 a year on Pro. If two of your teams can't know about each other's deals, look at Affinity's Enterprise plan or Salesforce.
+Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $10,008 a year on Pro. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or Salesforce.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-investment-banking&start=crm
@@ -166,14 +161,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 3. Salesforce
 
 - **Best for:** Large banks with someone to run it
-- **Pricing:** Pro Suite is $100 per user a month, billed yearly
-- **What I like:** There's a version made for financial services
+- **Pricing:** [Pro Suite is $100 per user a month](https://www.salesforce.com/sales/pricing/), billed yearly
 
-If you've worked at a big bank, you've probably met Salesforce already. It can be shaped into almost anything, and that includes a coverage system.
+Salesforce is a general CRM that can be configured for almost any process, including a coverage system across several offices.
 
-There's also Financial Services Cloud, a version with ready-made records for financial firms. That one starts at $350 per user a month. You'll usually want a partner to set it up, and they'll send their own invoice.
-
-For six people, that's a bit like buying a ship to cross a pond. Somebody has to be captain.
+There's also Financial Services Cloud, a version with ready-made records for financial firms, which starts at $350 per user a month. Most firms work with a partner to set either one up, and that's a separate cost. The same partner can advise on access rules between deal teams, so make those part of the first conversation.
 
 Here are Salesforce's main features:
 
@@ -185,29 +177,28 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Deal scoring and call insights:** from Core, at $195 a user
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- You won't outgrow it
-- It works with both Gmail and Outlook
-- The financial services version speaks a banker's language
+- **Scales to any size:** You can add offices, teams and products without changing systems.
+- **Works with Gmail and Outlook:** The inbox integration is on every plan.
+- **A version for financial firms:** Financial Services Cloud gives you a closer starting point than a standard sales CRM.
 
-Here are some cons:
+**Cons**
 
-- You only get 5 automated flows on Pro Suite
-- Connecting other tools through the API costs extra on Pro Suite
-- Setup takes time, and probably a consultant
+- **Few automations on Pro Suite:** It allows 5 flows for the whole company.
+- **API access costs extra on Pro Suite:** That matters if you connect market data or other internal tools.
+- **A longer setup:** Plan for a consultant and someone to manage it afterward.
 
-Overall, it makes sense for a bank with several offices and a systems person. Six people pay $7,200 a year on Pro Suite or $25,200 for Financial Services Cloud, before setup.
+Salesforce makes sense for a bank with several offices and its own systems person. Six people pay $7,200 a year on Pro Suite or $25,200 for Financial Services Cloud, before setup. A six-person boutique can get what it needs from a lighter tool.
 
 ### 4. Attio
 
 - **Best for:** Boutiques that want to design their own buyer lists
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one
-- **What I like:** You can link a buyer to every deal they've ever looked at
+- **Pricing:** Free for three seats. Plus is [$40 a month with one seat](https://attio.com/pricing) and $35 for each extra one, billed yearly
 
-Attio is great for the live process. You'd make one list for each mandate, with columns for teaser, NDA, offer, and my favorite, "why they passed".
+Attio is a flexible CRM that suits the live process particularly well. You'd create a list for each mandate, with columns for the teaser, the NDA, the offer, and the reason a buyer passed.
 
-Then link each buyer to every list they've been on. After a few deals you'll notice things. Like the group that asks for every teaser within an hour and has never made an offer.
+You can then link each buyer to every list they've been on. After a few deals, that history becomes useful. You can see which groups ask for every teaser and never make an offer, and which ones move quickly in a particular sector.
 
 Here are Attio's main features:
 
@@ -221,29 +212,28 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Lists are quick to build and nice to look at
-- You can keep some lists private from Plus
-- It's one of the cheapest options for six people
+- **Quick list building:** A new buyer list with your own columns takes very little time to set up.
+- **Private lists from Plus:** You can keep a sensitive mandate out of general view.
+- **Low yearly cost:** Of the prices in the table above, only HubSpot's is lower for six people.
 
-Here are some cons:
+**Cons**
 
-- A separate record type for mandates needs Pro, since custom objects start there
-- Plus stops at 10 seats
-- Somebody has to design it and keep it tidy
+- **Mandate records need Pro:** Custom objects start there, at $100 a month with one seat.
+- **Plus has a seat limit:** It stops at 10, so a growing firm will need Pro.
+- **You design it yourself:** Someone has to build the structure and keep it tidy.
 
-Overall, it's the best pick for a boutique that already has opinions about its buyer list. Six people pay $2,580 a year on Plus and $5,940 on Pro. I'd go for Pro if you want to control who sees what by team or person.
+Attio is the best choice for a boutique that already knows how it wants its buyer lists to work. Six people pay $2,580 a year on Plus and $5,940 on Pro. Go for Pro if you need to control access by team or person. If nobody wants to own the setup, Affinity gives you more from the start.
 
 ### 5. Dynamics 365 Sales
 
 - **Best for:** Firms that run on Microsoft
-- **Pricing:** Professional is $65 per user a month, paid yearly
-- **What I like:** Bankers can stay in Outlook
+- **Pricing:** [Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), paid yearly
 
-Some people open Outlook in the morning and close it when they go home. If that's your whole firm, Dynamics is worth a look, because it's from Microsoft and works with the rest of the family.
+Dynamics 365 Sales is Microsoft's CRM, and it connects closely to Outlook, Teams and the Office apps. If your bankers work from Outlook all day, they can do much of their CRM work there too.
 
-On Enterprise, Copilot can create a record, sum up a long email thread, and draft your reply from inside Outlook. It can also suggest which colleague knows someone at a company, a lot like Affinity does, and Premium gives you a fuller version of that.
+That depends on the plan. On Enterprise, Copilot can create a record, sum up a long email thread and draft a reply inside Outlook. Enterprise also suggests which colleague knows someone at a company, and Premium has a fuller version of that.
 
 Here are Dynamics 365 Sales's main features:
 
@@ -255,61 +245,59 @@ Here are Dynamics 365 Sales's main features:
 - **Custom apps:** built with Power Apps, from Enterprise, with extra licenses
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise, with more on Premium
 
-Here are some things I like about Dynamics:
+**Pros**
 
-- There's less to learn if you already know Microsoft's apps
-- There's a free trial
-- It can suggest who could introduce you, from Enterprise
+- **Familiar tools:** There's less to learn if your firm already uses Microsoft 365.
+- **Introductions from colleagues:** From Enterprise, it can point you to someone who knows the buyer.
+- **Free trial:** You can see how it works with your own Outlook before you commit.
 
-Here are some cons:
+**Cons**
 
-- Copilot in Outlook isn't on Professional
-- It's made for sales teams, so you'll need help turning it into a banking tool
+- **Copilot isn't on Professional:** The AI in Outlook starts on Enterprise, at $105 a user.
+- **Built for sales teams:** Mandates, buyer lists and deal walls will need custom work.
 
-Overall, go for it if you have an IT partner you trust. Six people pay $4,680 a year on Professional or $7,560 on Enterprise, and the setup comes on top.
+Dynamics is a reasonable choice if you have an IT partner you trust. Six people pay $4,680 a year on Professional or $7,560 on Enterprise, and the setup comes on top. Firms on Google Workspace should look at Copper.
 
 ### 6. folk
 
-- **Best for:** Advisors with one or two colleagues
-- **Pricing:** Starts at $24 per user a month, billed yearly. Deals start on Premium, at $48
-- **What I like:** You could be up and running tomorrow
+- **Best for:** Solo advisors and very small teams
+- **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly. Deals start on Premium, at $48
 
-Let's say you left a big bank to go solo. You know 200 owners, you've got one assistant, and you never want to sit through a software rollout again. folk is for you.
+folk is a light, contact-focused CRM. It suits an advisor who's left a larger bank to work alone, knows about 200 owners, and wants to be organized within a day or two.
 
-You save people from LinkedIn or Gmail with one click, sort them into groups, and write to them personally. If an owner prefers WhatsApp, those chats can show up on their page as well.
+You save people from LinkedIn or Gmail with one click, sort them into groups, and write to each one personally. WhatsApp conversations sync too, which helps when an owner prefers messages to email.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It's friendly, and nobody needs training
-- You can keep as many contacts as you like, on every plan
-- A Follow-up Assistant tells you when a conversation has gone quiet
+- **Very little setup:** The layout is simple, so a small team can start without training.
+- **Unlimited contacts:** Your coverage list can grow on any plan.
+- **Prompts to follow up:** The Follow-up Assistant tells you when a conversation has gone quiet.
 
-Here are some cons:
+**Cons**
 
-- Standard only shows the last 30 interactions with each person
-- Limiting who sees a group of contacts needs Enterprise, from $80
-- Its pages don't mention anything for running a sale process
+- **Short history on Standard:** It shows only the last 30 interactions with each person.
+- **Group-level access needs Enterprise:** That starts at $80 a user.
+- **No sale process tools:** Its product pages don't mention anything for running a buyer process.
 
-Overall, this is my pick for a one- or two-person advisory shop. Get Premium, because seven years of coffee won't fit in 30 interactions. For six people that's $3,456 a year.
+folk is the best fit here for a firm of one or two people. Choose Premium, because relationships that run for years will soon pass 30 interactions. For six people, that's $3,456 a year. If confidentiality between teams is a concern, choose one of the larger tools.
 
 ### 7. Copper
 
 - **Best for:** Advisory firms on Google Workspace
-- **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
-- **What I like:** Every email with an owner is saved without anyone doing anything
+- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), billed yearly, and Professional is $59
 
-There aren't many banks that use Gmail for work. If yours is one of them, Copper sits right inside it.
+Copper is a CRM that works inside Gmail and Google Calendar. When you open an email from an owner, you see who they are, what's been said and any related files from Google Drive.
 
-You open an email from an owner and see who they are, what's been said, and any files from Google Drive.
+That makes it a good shared memory for a small team. NDAs and teasers stored in Drive stay connected to the people they relate to, and nobody has to open a separate app to find them.
 
 Here are Copper's main features:
 
@@ -322,29 +310,28 @@ Here are Copper's main features:
 - **Workflow automation:** from Professional
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- It feels like part of Gmail
-- You can add someone from LinkedIn in one click
-- NDAs and teasers in Google Drive stay connected to the right people
+- **Works where you write emails:** Bankers can update a record without leaving Gmail.
+- **Drive files linked to people:** Deal documents are easy to find from the contact.
+- **One-click LinkedIn capture:** New contacts are quick to add.
 
-Here are some cons:
+**Cons**
 
-- You can't mark a deal won or lost on Basic
-- Professional holds 15,000 contacts, and unlimited contacts need Business
-- It won't help you if you're on Outlook
+- **Basic doesn't track results:** You can't mark a deal won or lost until Professional.
+- **Contact limits:** Professional holds 15,000, and unlimited contacts need Business.
+- **Google only in practice:** A firm on Outlook would lose its main benefit.
 
-Overall, it's a comfortable option for a Google firm that mostly needs a shared memory. Six people pay $4,248 a year on Professional.
+Copper is a comfortable option for a Google-based firm that mostly wants shared history. Six people pay $4,248 a year on Professional. It doesn't score relationships the way Affinity does, so a larger team may find it too simple.
 
 ### 8. Pipedrive
 
-- **Best for:** Business brokers who sell lots of small companies
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** One look at the board tells you where everything is
+- **Best for:** Business brokers who sell many small companies
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Selling a chain of car washes for $80 million isn't the same as selling 30 family shops a year. If you're doing the second one, you've got a real pipeline with quick steps, and Pipedrive is very good at those.
+Pipedrive is a sales CRM built around a visual pipeline. It's better suited to brokerage than to large, slow transactions. A firm that sells 30 family shops a year has a steady flow of deals with clear steps, and that's what the board shows well.
 
-You could have one board for finding sellers and another for each sale, with buyers moving from "teaser sent" to "visited" to "offer". If something hasn't moved for a while, the card can turn red.
+You could use one board for finding sellers and another for each sale, with buyers moving from "teaser sent" to "visited" to "offer". If a card stays in one stage too long, it can turn red as a reminder.
 
 Here are Pipedrive's main features:
 
@@ -357,29 +344,28 @@ Here are Pipedrive's main features:
 - **Forecast view:** your expected revenue by stage, from Growth
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can learn it in an afternoon
-- Contacts are unlimited on every plan
-- It gives you a short briefing before each meeting
+- **Easy to read:** The board shows where every sale stands without a report.
+- **Unlimited contacts:** Your buyer database can grow on any plan.
+- **Meeting briefings included:** Nova prepares a short summary before each meeting on every plan.
 
-Here are some cons:
+**Cons**
 
-- Every buyer you add as a deal counts toward a limit of 2,500 per seat on Lite
-- Separate visibility groups for teams start on Premium
-- It treats a seven-year friendship like any other lead
+- **Buyers use up your allowance:** Each one you add as a deal counts toward the limit of 2,500 per seat on Lite.
+- **Access groups need Premium:** Visibility groups for separate teams start there.
+- **Little support for long relationships:** It's organized around open deals, so years of coverage are harder to follow.
 
-Overall, I'd choose it over anything fancier for a busy brokerage. I couldn't open the pricing page, because it blocks automated readers, so check that yourself.
+Pipedrive is a practical choice for a busy brokerage and may be all you need. Prices vary by plan and region, so check its page. If you advise on a few large deals a year, Affinity or Attio will match your work better.
 
 ### 9. HubSpot
 
-- **Best for:** Banks that publish reports or run events
-- **Pricing:** Free for two users, then Starter from $20 per seat a month
-- **What I like:** Owners can find you, for a change
+- **Best for:** Banks that publish research or run events
+- **Pricing:** Free for two users, then [Starter from $20 per seat a month](https://www.hubspot.com/products/sales)
 
-Say you put out a report every spring on what companies in your sector are selling for. Owners love that sort of thing. They'll read it at the kitchen table long before they admit they're thinking of selling.
+HubSpot combines a CRM with marketing tools, so it helps owners find you. Say you publish a report every spring on what companies in your sector are selling for. Owners fill in a form to download it and are added to your CRM.
 
-With HubSpot, they fill in a form to get the report, and they land in your CRM. If the same owner comes back for it three years in a row, I'd pick up the phone.
+Repeat downloads are a useful signal. An owner who requests the report three years in a row may be starting to think about a sale, and it's a good reason to call.
 
 Here are HubSpot's main features:
 
@@ -392,49 +378,49 @@ Here are HubSpot's main features:
 - **App marketplace:** connects to over 2,000 apps
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Forms put new people straight into the CRM
-- You can see who opened your email
-- Two people can use it for free
+- **Turns readers into contacts:** Forms add new people to the CRM without manual entry.
+- **Shows interest:** You can see who opened your email and decide whom to call first.
+- **Free for two people:** You can test the idea with one report before paying.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- It's made for sales and marketing teams, so you'd build the banking parts yourself
+- **Automatic follow-ups are expensive:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Built for sales and marketing:** You'd have to build coverage lists and buyer tracking yourself.
 
-Overall, it's a good choice if you've got something worth reading. Six people pay $1,440 a year on Starter. If you win all your work over lunch, you won't use most of it.
+HubSpot is a good addition for firms with something worth publishing. Six people pay $1,440 a year on Starter. If all of your work comes from personal relationships, much of it would go unused, and Affinity or Omniscient would suit you better.
 
 ## How do you check your bank's coverage?
 
-You can do this before you buy anything, and it only takes one meeting.
+You can do this before you buy anything, and it takes one meeting.
 
-Print the 50 owners you'd most like to advise. Go around the table, and for each name, someone has to say the month they last had a real conversation. A holiday card doesn't count.
+List the 50 owners you'd most like to advise. For each name, ask who had the last real conversation and in which month. Holiday cards don't count, because they don't tell you anything new about the owner's plans.
 
 ```graphic
 kind: rows
 # What the month tells you
 Under 3 months | [+ Warm] | Keep doing what you're doing
 3 to 9 months | [~ Cooling] | Call this week with something useful
-Over 9 months | [- Cold] | They may be having coffee with another bank
-Two bankers say "mine" | [~ Awkward] | Pick one, and introduce them properly
+Over 9 months | [- Cold] | They may be talking to another bank
+Claimed by two bankers | [~ Unclear] | Pick one, and introduce them properly
 ```
 
-If most of your list is cold, that's normal. At least you know who to call.
+It's common for most of the list to be cold, so don't be discouraged by the first result. You'll have a clear set of owners to call.
 
-Do it again in six months. A CRM that reads your email can give you the dates, and then you can use the meeting to decide who calls whom.
+Repeat the exercise in six months. A CRM that reads your email can supply the dates, and you can spend the meeting deciding who calls whom.
 
 ## What should you write down when a buyer says no?
 
-Most people write "passed" and move on. I'd ask one more question first, because a buyer who tells you why they passed is telling you what they'd say yes to.
+Many teams record "passed" and move on. It's worth asking one more question, because the reason a buyer passed usually tells you what they would consider.
 
-So "too small" becomes "show them the bigger one next year". And "no plants in the south" becomes this, eighteen months later:
+"Too small" becomes a note to show them a larger company next year. "No plants in the south" could lead to this email eighteen months later:
 
-> Hi Stefan, you passed on the packaging company in 2025 because it had no site in the south. I'm having coffee with an owner near Bari this month. It isn't for sale. If it ever were, would you want to be early?
+> Hi Stefan, you passed on the packaging company in 2025 because it had no site in the south. I'm meeting an owner near Bari this month. The company isn't for sale. If it ever were, would you want to hear about it early?
 
-Stefan gets to feel special, and you get to walk into that coffee knowing there's a buyer. All because somebody wrote down one short sentence.
+The buyer sees that you listened, and you go into the owner meeting knowing there's likely interest. One sentence in the CRM makes that possible.
 
-Put it on the buyer's record, and link it to the deal. Here's what a deal record can look like:
+Put the reason on the buyer's record and link it to the deal. Here's what a deal record can look like:
 
 ![A deal record in Omniscient with stage, people and next steps](/assets/blog/product/deal-record.webp "One deal, with the people, the stage and the next step")
 
@@ -442,17 +428,17 @@ Put it on the buyer's record, and link it to the deal. Here's what a deal record
 
 - **You want a tool made for dealmakers:** Affinity
 - **You need to stay in touch with hundreds of owners:** Omniscient
-- **You've got several offices and a systems team:** Salesforce
+- **You have several offices and a systems team:** Salesforce
 - **You want to design your own buyer lists:** Attio
-- **Everyone lives in Outlook:** Dynamics 365 Sales
-- **It's only you and maybe one other person:** folk
+- **Your firm works in Outlook:** Dynamics 365 Sales
+- **You work alone or with one colleague:** folk
 - **Your firm uses Gmail:** Copper
-- **You sell lots of small businesses:** Pipedrive
-- **Owners come to you for your reports:** HubSpot
+- **You sell many small businesses:** Pipedrive
+- **Owners come to you for your research:** HubSpot
 
-If you're stuck between two, run the 50 owner exercise and load that list into both trials. You'll know within a week which one your bankers will really open.
+If you're deciding between two, do the 50 owner exercise first and load that list into both trials. After a week, ask your bankers which one they opened without being reminded. Their answer is the best guide you'll get, and we hope it leads to a few overdue conversations with owners.
 
-For more on a few of these, take a look at:
+These posts go further into the pricing and features of three tools above:
 
 - [Salesforce pricing](/blog/salesforce-pricing/)
 - [Attio pricing](/blog/attio-pricing/)
@@ -464,11 +450,11 @@ A: It's a system that keeps track of the owners you cover, your mandates, and th
 Q: What CRM do investment banks use?
 A: Affinity and DealCloud are made for dealmaking firms, and Salesforce has a version for financial services. Smaller boutiques can also do well with flexible tools such as Attio or Omniscient.
 Q: Do M&A advisors need information barriers in a CRM?
-A: If two of your teams could work on deals that clash, yes. Ask each company if access can be limited deal by deal, if every view is logged, and which plan that's on.
+A: If two of your teams could work on deals that conflict, yes. Ask each company if access can be limited deal by deal, if every view is logged, and which plan that's on.
 Q: Can a small M&A firm use a normal CRM?
 A: Yes. With two to six people, a flexible CRM is enough. Make one list per mandate, and agree on who owns each relationship.
 ```
 
 ```cta
-Be the bank that already knows the owner. Try Omniscient free for 14 days.
+Keep years of owner conversations where your whole team can find them. Try Omniscient free for 14 days.
 ```

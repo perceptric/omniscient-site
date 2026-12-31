@@ -5,38 +5,38 @@ target_keyword: "hubspot chrome extension"
 meta_description: "What the HubSpot Chrome extension does in Gmail, how to install and remove it, what Salesloft offers, and four alternatives with who each one suits best."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How the HubSpot Sales extension works in Gmail, what Salesloft Connect does, and four alternatives."
 ---
 
 # HubSpot and Salesloft Chrome Extensions: 4 Alternatives (2027)
 
-A salesperson's day happens in Gmail. The CRM lives in another tab, and that tab is where good intentions go. "I'll log it later" is the most common lie in sales, and nobody even means to lie.
+Sales reps write their emails in Gmail and keep their records in a CRM, so conversations often go unlogged when the day gets busy. A browser extension helps by putting the CRM next to the email, where saving takes one click.
 
-A sales extension puts a bit of the CRM next to the email. You tick a box, the email is saved, and you don't have to go anywhere.
+This guide explains how the HubSpot extension works, how to install it and what its limits are. It also covers what Salesloft offers, and reviews four alternatives so you can pick the one that fits the way your team works.
 
-**The HubSpot Sales Chrome extension adds tracking, logging and other HubSpot tools to Gmail in Chrome, and you can install it on every HubSpot plan. Salesloft has the same idea, called Salesloft Connect, for Gmail and Outlook. If neither fits, look at Omniscient for a CRM that fills itself in, Apollo for finding contacts, Streak for a CRM inside Gmail, or Pipedrive's Gmail add-on if you already use Pipedrive.**
+**The HubSpot Sales Chrome extension adds tracking, logging and other HubSpot tools to Gmail in Chrome, and you can install it on every HubSpot plan. Salesloft has a similar tool, called Salesloft Connect, for Gmail and Outlook. If neither fits, look at Omniscient for a CRM that logs email by itself, Apollo for finding contacts, Streak for a CRM inside Gmail, or Pipedrive's Gmail add-on if you already use Pipedrive.**
 
 ## The Short Comparison
 
 ```graphic
 kind: table
 # Six tools that sit next to your work
-> Read on December 27, 2026
+> Read in December 2026
 Tool | Where it works | What it's best at | Needs
 {hubspot.com} HubSpot Sales | Gmail in Chrome. A separate add-in for Outlook | Tracking and logging single emails | A HubSpot account
 Salesloft Connect | Gmail, Outlook | Using Salesloft without leaving the inbox | A Salesloft account
-{tryomniscient.com} Omniscient | LinkedIn and company websites | Saving people and seeing your history with them | An Omniscient account
+{tryomniscient.com} Omniscient | LinkedIn, Gmail and company websites | Saving people and seeing your history with them | An Omniscient account
 {apollo.io} Apollo | Websites, your CRM, Gmail | Finding emails and phone numbers | A free or paid Apollo account
 {streak.com} Streak | Inside Gmail | Running the whole pipeline in the inbox | A Google account
 {pipedrive.com} Pipedrive add-on | Gmail's side panel | Seeing deals next to an email | A Pipedrive account
 ```
 
-Everything here comes from each company's own pages.
+The details in this guide come from each company's own website and help pages.
 
 ## How the HubSpot Chrome Extension Works
 
-The full name is HubSpot Sales. It's for Gmail in Chrome. If your team uses Outlook, HubSpot has an add-in for Microsoft 365 that does the same sort of job.
+The extension's full name is HubSpot Sales, and it's made for Gmail in Chrome. If your team uses Outlook, HubSpot has a separate add-in for Microsoft 365 that does a similar job.
 
 ### Install it
 
@@ -44,114 +44,166 @@ HubSpot's [install page](https://knowledge.hubspot.com/connected-email/how-to-in
 
 ```steps
 1. Open the Chrome Web Store: Search for HubSpot Sales.
-2. Check your account: Look in the top right corner. Is it your work Gmail, or the one from university?
+2. Check your account: Look in the top right corner to confirm you're signed in with your work Gmail.
 3. Add it: Click Add to Chrome.
 4. Confirm: Click Add extension in the box that opens.
 5. Log in: Sign in to HubSpot when it asks.
 ```
 
-A Google admin can install it for the whole team at once. That's worth ten minutes, because "everyone please install this" gets you about half of everyone.
+A Google admin can also install it for the whole team at once. That's usually worth the few minutes it takes, because everyone starts with the same setup and nobody has to be reminded.
 
 ### Track and log an email
 
-When you write a new email in Gmail, you'll see two boxes near the send button. They do different things, and people mix them up all the time.
+When you write a new email in Gmail, you'll see two boxes near the send button. It's easy to mix them up, so here's what each one does:
 
 ```graphic
 kind: rows
-# Two boxes, two jobs
+# The two HubSpot boxes in Gmail
 Track | [= For you] | Tells you when somebody opens the email
 Log | [= For the team] | Saves the email on the contact's record in HubSpot
 ```
 
-Tick **Log** and the small menu next to it lets you choose which contact, company or deal the email belongs to. If the person is new, you can create the contact there too. HubSpot describes both in [its guide for Gmail](https://knowledge.hubspot.com/connected-email/track-and-log-emails-with-the-hubspot-sales-chrome-extension).
+When you tick **Log**, the small menu next to it lets you choose which contact, company or deal the email belongs to. If the person is new, you can create the contact there too. HubSpot describes both boxes in [its guide for Gmail](https://knowledge.hubspot.com/connected-email/track-and-log-emails-with-the-hubspot-sales-chrome-extension).
 
 ### What to know before you rely on it
 
-- **Old emails stay out.** Turning on logging doesn't bring in what you've already sent.
-- **Click tracking costs extra.** Seeing clicks on links in your emails needs a paid Sales Hub plan and a sales seat. Opens don't.
-- **"Opened" is a guess.** The open is counted when an invisible picture loads. Some email apps block it, and HubSpot says forwarded emails and settings can affect the count too. Don't call somebody because they "opened it four times".
-- **In some countries you need permission.** HubSpot names France and Italy as places where people must agree before you track them. Ask your lawyer, then maybe leave the box empty.
-- **Replies are a separate matter.** To log answers automatically, you connect your inbox to HubSpot. The extension alone doesn't do it.
+- **Old emails stay out.** Logging starts with the emails you send from now on. Anything you sent earlier isn't added.
+- **Click tracking costs extra.** To see clicks on links in your emails, you need a paid Sales Hub plan and a sales seat. Open tracking doesn't need either.
+- **An open is an estimate.** HubSpot counts one when an invisible picture in the email loads. Some email apps block that picture, and HubSpot says forwarded emails and settings can affect the count too. Treat opens as a hint, and rely on replies when you decide who to call.
+- **Some countries require consent.** HubSpot names France and Italy as places where people must agree before you track them. If you email people there, check with your lawyer first and leave the Track box empty until you know.
+- **Replies need a connected inbox.** The extension alone doesn't log answers automatically, so connect your inbox to HubSpot as well.
 
 ### Remove it
 
-In Chrome, click the three dots, then **Extensions > Manage Extensions**, find HubSpot Sales and click **Remove**. HubSpot also suggests [clearing the browser cache](https://knowledge.hubspot.com/connected-email/uninstall-the-hubspot-sales-email-extension). Removing the extension doesn't disconnect your inbox. That's another setting.
+In Chrome, click the three dots, then **Extensions > Manage Extensions**, find HubSpot Sales and click **Remove**. HubSpot also suggests [clearing the browser cache](https://knowledge.hubspot.com/connected-email/uninstall-the-hubspot-sales-email-extension). Your inbox stays connected to HubSpot after this, so disconnect it separately in HubSpot's settings if you want that to stop too.
 
 ## What About the Salesloft Chrome Extension?
 
-Salesloft plans who a rep contacts and when, mostly for bigger sales teams. Its version for the inbox is called Salesloft Connect, and [Salesloft says](https://www.salesloft.com/platform/integrations) it lets you use its features directly from Gmail or Outlook.
+Salesloft helps sales teams plan who each rep contacts and when. Its inbox tool is called Salesloft Connect, and [Salesloft says](https://www.salesloft.com/platform/integrations) it lets you use its features directly from Gmail or Outlook.
 
-That's as far as the public pages go. The step-by-step help sits behind a customer login, so I won't guess at the buttons. If you're a customer, search your help center for "Salesloft Connect", or ask your admin to install it for everybody.
+The public pages don't go into more detail, because Salesloft's step-by-step help is behind a customer login. If you're a customer, search your help center for "Salesloft Connect", or ask your admin to install it for the team.
 
-If you're not a customer, don't choose Salesloft for the extension. You'd be buying a whole system for sales teams, and the extension is the door handle.
+If you aren't a customer yet, judge Salesloft as a whole system first. The extension only works with a Salesloft account, so it makes sense once you've decided the main product is right for you.
 
 ## 4 Alternatives
 
 ### 1. Omniscient
 
-This is ours, so weigh what I say. We came at the problem from the other side: if the CRM is connected to your inbox, there's no "Log" box to forget. Emails and meetings [go on the right record](/product/email-sync/) without you ticking anything.
+- **Best for:** B2B teams that want email logged automatically, plus a side panel for looking people up
+- **Pricing:** From $39 per seat a month, billed yearly, with a 14-day free trial. The extension is on every plan
 
-[Our extension](/product/chrome-extension/) is for the other tab, where you look people up. You save a person from their profile or a company from its website in one click. The side panel shows who on your team owns the account, the deal stage and the last emails, so you don't write to somebody your colleague called yesterday. If a follow-up plan has a LinkedIn step, the text waits there, and you can send it yourself. On the Multichannel plan, our outreach can also send LinkedIn requests and messages from your own account, so weigh LinkedIn's rules (number 4 in the checklist below) before you switch that on.
+[Omniscient](/) is an agentic CRM, which means it has an AI agent that does part of the work for you. You connect Gmail or Outlook once, and emails and meetings [go on the right record](/product/email-sync/) without a Log box to tick.
 
-It works in Chrome, Edge, Arc and Brave, and only when you click.
+[The Chrome extension](/product/chrome-extension/) covers the other half of the job, which is looking people up. It opens in Chrome's side panel beside a LinkedIn profile, an email in Gmail or a company's website. You can save a person or company in one click, and see who on your team owns the account, the deal stage and the last emails. That way you'll know if a colleague is already in touch. When a workflow has a LinkedIn step for you to send by hand, the message waits in the panel.
 
-![A person's emails and meetings in Omniscient](/assets/blog/product/deal-timeline.webp "Emails and meetings end up here without a Log box")
+![A person's emails and meetings in Omniscient](/assets/blog/product/deal-timeline.webp "Emails and meetings on a deal's timeline in Omniscient")
 
-**Pick it if** you want a CRM that keeps itself up to date. **Don't** if you're happy with HubSpot and only want tracking in Gmail. In that case HubSpot's own extension is the right one.
+**Pros**
+
+- **Automatic logging:** Emails and meetings reach the right record from the connected inbox, so the history doesn't depend on anyone remembering.
+- **Useful context while you research:** The panel shows the owner, the deal and recent emails next to the page you're on.
+- **Works in four browsers:** Chrome, Edge, Arc and Brave are all supported.
+
+**Cons**
+
+- **Manual install:** The extension isn't in the Chrome Web Store yet, so you download it from Omniscient's settings and add it yourself.
+- **It comes with a CRM:** You'd be moving your records too, which is more than you need if you only want tracking in Gmail.
+- **LinkedIn's rules still apply:** From the Multichannel plan, a workflow can send LinkedIn requests and messages from your own account. Read number 4 in the checklist below before you switch that on.
+
+Choose Omniscient if you want a CRM that keeps its own records up to date. If you're happy with HubSpot and only want tracking in Gmail, HubSpot's own extension is the better choice.
 
 ### 2. Apollo
 
-[Apollo's extension](https://www.apollo.io/product/chrome-extension) is made for finding people. While you're on a company's website, in your CRM or in Gmail, it shows contact details from Apollo's database, and lets you add someone to a list or an email sequence. The extension is free to download and works with Apollo's free plan as well.
+- **Best for:** Finding work emails and phone numbers
+- **Pricing:** Free plan with no time limit. Basic is $49 and Professional is $79 per seat a month, billed yearly
 
-**Pick it if** your problem is "who do I write to, and what's the address?" **Don't** if you already have the contacts and only lose track of the conversations.
+[Apollo's extension](https://www.apollo.io/product/chrome-extension) is made for prospecting. While you're on a company's website, in your CRM or in Gmail, it shows contact details from Apollo's database. You can then add someone to a list or to an email sequence, which is a series of planned emails.
+
+**Pros**
+
+- **Free to start:** The extension is free to download and works with Apollo's free plan.
+- **From contact to outreach in one place:** You can put someone in a sequence as soon as you've found them.
+
+**Cons**
+
+- **Credits expire:** Unused credits end with each billing cycle, so it helps to buy for the month you expect.
+- **One plan for everyone:** If one rep needs Professional, the whole team pays for Professional.
+
+Choose Apollo if your main question is who to write to and what their address is. If you already have the contacts and want a better record of your conversations, one of the other three will help more.
 
 ### 3. Streak
 
-[Streak](https://www.streak.com/) is a CRM that lives inside Gmail. Your deals, stages and tags show up right in the inbox, so there's no second tab at all. It runs in Chrome, Safari and Edge.
+- **Best for:** Small teams that do all their selling in Gmail
+- **Pricing:** The free plan has email tools only. Pro, with the CRM, is $49 per user a month billed yearly, or $59 billed monthly
 
-**Pick it if** you're a small team on Gmail and everybody hates opening a CRM. **Don't** if part of the team uses Outlook, or if your sales process is bigger than an inbox.
+[Streak](https://www.streak.com/) is a CRM that lives inside Gmail. Your deals, stages and tags show up in the inbox itself, so there's no second tab to open. Emails and activity from teammates are logged on each deal's timeline automatically. It runs in Chrome, Safari and Edge, and there's a mobile app for iPhone and Android.
+
+**Pros**
+
+- **Everything stays in the inbox:** Each email shows its pipeline and stage, so you can see where a deal stands as you read.
+- **Free email tools:** Email and link tracking, snippets and 50 mail merge sends a day cost nothing.
+
+**Cons**
+
+- **Gmail only:** Teammates who use Outlook can't work in it.
+- **Automations cost more:** They start on Pro+, at $69 per user a month billed yearly, and everyone on the team has to be on the same plan.
+
+Choose Streak if your team is on Gmail and wants the CRM to be part of the inbox. If some people use Outlook, or your sales process involves a lot of work outside email, a separate CRM will suit you better.
 
 ### 4. Pipedrive's Gmail add-on
 
-This one isn't a Chrome extension. It's an add-on from Google's own marketplace, and it opens in Gmail's side panel. Open an email, and [Pipedrive shows](https://support.pipedrive.com/en/article/pipedrive-gmail-add-on) that person's details, deals, activities and notes. If they're new, you can add them there.
+- **Best for:** Teams that already use Pipedrive
+- **Pricing:** Needs a Pipedrive account. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-**Pick it if** you already use Pipedrive. It's an easy yes. **Don't** choose Pipedrive because of it.
+This is an add-on from Google's own marketplace, so it opens in Gmail's side panel and doesn't use a Chrome extension. When you open an email, [Pipedrive shows](https://support.pipedrive.com/en/article/pipedrive-gmail-add-on) that person's details, deals, activities and notes. With no email open, you see your activities for today.
+
+**Pros**
+
+- **Quick updates:** You can add people, deals, activities and notes beside the email, and they sync to Pipedrive.
+- **Simple for admins and reps:** You install it from Gmail or the Google Workspace Marketplace and log in once.
+
+**Cons**
+
+- **Some parts need a higher plan:** The link that lets people book a meeting with you starts on Growth.
+- **Wide access to your Google account:** Pipedrive's help page says you have to grant it, so check with whoever manages your security.
+
+If you already use Pipedrive, this is an easy addition. If you don't, compare Pipedrive with other CRMs on its full set of features, since the add-on is a small part of it.
 
 ## Which One Should You Choose?
 
-Ask yourself what you were doing the last time you were annoyed.
+Start with the task that takes up the most time in your week:
 
-| You were | Get |
+| What you need to do | What to use |
 |---|---|
-| Copying an email into HubSpot | The HubSpot extension, and connect your inbox while you're at it |
-| Wondering if they'd read it | The HubSpot extension, with some doubt about the answer |
-| Looking for someone's email address | Apollo |
-| Asking a colleague "do we know this company?" | Omniscient |
-| Closing a CRM tab with a sigh | Streak or Omniscient |
+| Save emails to HubSpot | The HubSpot extension, with your inbox connected |
+| See whether an email was opened | The HubSpot extension, keeping in mind that opens are estimates |
+| Find someone's email address | Apollo |
+| Check whether your team already knows a company | Omniscient |
+| Stop switching between the inbox and the CRM | Streak or Omniscient |
 
-One is enough. Two extensions that both add buttons to Gmail tend to argue about where to put them, and you're the one who has to restart Chrome.
+For most teams, one of these is enough. Two extensions that both add buttons to Gmail can get in each other's way, so try one at a time.
 
 ## Before You Install Anything
 
-An extension can see the pages it works on. For one that sits in Gmail, that means your email. So before the whole team clicks yes:
+An extension can see the pages it works on, and for one that sits in Gmail, that includes your email. These five checks only take a few minutes:
 
-1. **Read what it asks for.** Chrome shows the list before you confirm.
-2. **Check who made it.** The name in the store should be the company, not a stranger with a similar logo.
-3. **Look at the date of the last update.** Two years ago is a no.
-4. **Think about LinkedIn.** LinkedIn [doesn't permit extensions](https://www.linkedin.com/help/linkedin/answer/a1341387) that copy its data or act for you without its approval, and it can restrict accounts over it. Read that page before you install any extension that saves people from profiles, ours included, and stay well away from ones that visit profiles or send messages for you.
-5. **Clean up twice a year.** Every team has a "free PDF converter" from 2023 that can still read everything.
+1. **Read what it asks for.** Chrome shows the list of permissions before you confirm, so you can stop if something looks too broad.
+2. **Check who made it.** The name in the store should match the company, because copies with similar logos do exist.
+3. **Look at the date of the last update.** If it's two years old, pick something else, since old extensions may miss security fixes.
+4. **Think about LinkedIn.** LinkedIn [doesn't permit extensions](https://www.linkedin.com/help/linkedin/answer/a1341387) that copy its data or act for you without its approval, and it can restrict accounts over it. Read that page before you install any extension that saves people from profiles, Omniscient's included. It's safest to avoid ones that visit profiles or send messages for you.
+5. **Review your extensions twice a year.** Remove any you no longer use, because they keep their access until you do.
 
 ## Conclusion
 
-If your company uses HubSpot, install its extension today and tick **Log** for a week. It costs nothing extra, and you'll feel the difference by Friday.
+If your company uses HubSpot, install its extension today, connect your inbox and tick **Log** for a week. It's included in every HubSpot plan, so it's a simple way to see how much a fuller record helps.
 
-If you notice you're still forgetting the box, that's your answer: you don't need a better extension, you need a CRM that doesn't wait for you to tick one.
+If emails still go unlogged after that week, consider a CRM that logs them automatically. Our guide to the [best CRM software](/blog/best-crm-software/) compares the options, with prices. We hope this makes your day in the inbox a little easier.
 
 ```faq
 Q: Is the HubSpot Chrome extension free?
 A: Yes, HubSpot lists it for all products and plans, including free accounts. Some things need a paid plan, such as tracking clicks in one-to-one emails.
 Q: Does the HubSpot extension work with Outlook?
-A: Not the Chrome one. HubSpot has a separate add-in for Outlook that needs a Microsoft 365 email account and a connected inbox.
+A: The Chrome extension is for Gmail. HubSpot has a separate add-in for Outlook that needs a Microsoft 365 email account and a connected inbox.
 Q: Why aren't my emails showing up in HubSpot?
 A: Check that Log was ticked when you sent the email and that your sending address belongs to your HubSpot user. Emails you sent before you turned on logging aren't added on their own.
 Q: Is there a Salesloft Chrome extension?
@@ -161,5 +213,5 @@ A: Tracking tells you when an email is opened. Logging saves a copy on the conta
 ```
 
 ```cta
-Skip the Log box. Your emails land on the right record by themselves. Try Omniscient free.
+Connect your inbox and see your emails and meetings on the right records. Try Omniscient free for 14 days.
 ```

@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "A 40-liter tank; 60 of 800 wheels; $30,000 as too much; total $3,800; fewer than 15 wheels lost; 11 or 40 lost; a $50 fan; 14 parts; 30 other people",
+      "claim": "60 of 800 wheels; $30,000 as too much; total $3,800; fewer than 15 wheels lost; 11 or 40 lost; a $50 fan; 14 parts; 30 other people",
       "status": "example",
       "evidence": "Sample project for a cheese maker"
     },
@@ -32,6 +32,12 @@
       "claim": "Facts from calls and emails kept with quote and date; ask questions across customers",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Asking about any customer, with facts and quotes from calls, is on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (read December 29, 2026)"
     }
   ]
 }

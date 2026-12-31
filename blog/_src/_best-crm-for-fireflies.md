@@ -11,28 +11,22 @@ summary: "The 9 best CRMs for Fireflies.ai users, with what lands in each one af
 
 # 9 Best CRMs for Fireflies.ai Users (2027)
 
-You know that meeting where you're the first person to join, but you're not the first one there? Fireflies has been waiting in the lobby for two minutes. It's the most punctual coworker you've got.
+If you use Fireflies.ai, your meetings are already recorded and summarized. The next step is getting those summaries into your CRM, so the deal shows what the customer said without anyone retyping it.
 
-It's also a great listener. It writes everything down, and it never says "sorry, I was on mute".
+How well that works depends on the CRM. Fireflies sends only a note to some of them. To others it sends the note, a new contact and a list of tasks.
 
-But then what? The summary is sitting in Fireflies, and the deal is sitting in your CRM. If the customer said "we need this by March, and Ilse has to sign off", somebody still has to carry that from one place to the other. And that somebody is you, at 5:40, with your coat on.
-
-The right CRM does the carrying. The tricky part is that Fireflies sends different things to different CRMs. One gets a note, while another gets a note, a new contact, and a list of tasks.
-
-In this post, I'll go over the 9 best CRMs to use with Fireflies. I'll show you what arrives in each one after a call, what's good and bad about it, and what you'd pay for a team of five.
-
-One of the nine is ours. We make Omniscient, so when you get to number one on this list, read the cons twice.
+This guide compares the 9 best CRMs to use with Fireflies. For each one, you'll see what arrives after a call, the main features, the pros and cons, and the monthly cost for a team of five. By the end, you should have one or two worth trying with your own meetings.
 
 ## What to look for in a CRM for Fireflies
 
-There are four things I'd want after every call:
+Four things make the connection useful after a call:
 
-- **A note in the right place:** A note on the person is okay. A note on the deal is better, because that's what you'll open before the next call.
-- **New people get added:** Someone's colleague always joins halfway through. They should end up in your CRM without you asking how to spell their name.
-- **Promises become tasks:** Fireflies picks out action items, like "send the price for two locations". Some CRMs turn those into real tasks, and in others they stay in the text.
-- **Your old meetings come too:** If you've used Fireflies for a year, that's a lot of history. A few CRMs can get it.
+- **A note in the right place:** A note on the person is helpful. A note on the deal is better, because that's the page you'll open before the next call.
+- **New people get added:** Colleagues often join partway through a sale. They should appear in your CRM without anyone typing in their details.
+- **Action items become tasks:** Fireflies picks out promises, such as "send the price for two locations". Some CRMs turn those into real tasks, while in others they stay in the text of the note.
+- **Past meetings can be imported:** If you've used Fireflies for a year, you have a lot of customer history. A few CRMs can bring it in.
 
-Here's how they compare, based on what Fireflies says about each one:
+This chart compares them, based on what Fireflies says about each connection:
 
 ![What Fireflies sends to each CRM: HubSpot and Salesforce get deal notes, new contacts and tasks; Attio and Affinity get new contacts and tasks; Pipedrive and Zoho CRM get deal notes and new leads; Close and folk get new contacts](/assets/blog/best-crm-for-fireflies/what-arrives.svg)
 
@@ -40,7 +34,7 @@ You'll need a paid Fireflies plan to connect a CRM. Pro is $10 per seat a month,
 
 ## 9 best CRMs for Fireflies in 2027
 
-Here are the best CRMs for Fireflies users. The last column is for five people:
+Prices and features come from each company's website and Fireflies' own integration pages, read in December 2026. The last column is for five people:
 
 ```tools
 Tool | Domain | Where the note goes | Starting price | Five people a month
@@ -51,25 +45,24 @@ Attio | attio.com | Person and company | [$0 for 3 seats](https://attio.com/pric
 Salesforce | salesforce.com | Lead, contact, or opportunity | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $125
 Close | close.com | Contact | [$9/month for one](https://www.close.com/pricing) | $175 plus calls
 folk | folk.app | Person and company | [$24/user/month](https://www.folk.app/pricing) | $240
-Zoho CRM | zoho.com | Lead, contact, or deal | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
+Zoho CRM | zoho.com | Lead, contact, or deal | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
 Affinity | affinity.co | Person and organization | [$2,000/user/year](https://www.affinity.co/pricing) | About $833
 ```
 
 ### 1. Omniscient
 
-- **Best for:** Teams that want the call to update the deal
-- **Pricing:** Pro, the plan with calls, is $139 per seat a month billed yearly
-- **What I like:** It tells you what should change, and shows you the sentence that made it think so
+- **Best for:** B2B teams that want a call to update the deal
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Pro, the plan that works with calls, is $139
 
-Let's say you sell booking software to climbing gyms. Ilse runs three of them, and on the call she says, "We'd love to start in March, but only with two gyms at first."
+[Omniscient](/) is an agentic CRM that finds leads, runs outreach and tracks deals in one place. On Pro, its AI agent, Otto, reads your meeting transcripts and suggests what should change on the deal.
 
-In most CRMs, that sentence arrives as part of a long note. In [Omniscient](/), Otto, our AI agent, reads the call and suggests the changes: a March close date, a smaller amount, and a next step. Each one has Ilse's words beside it.
+Say you sell booking software to gyms. A customer with three locations tells you, "We'd love to start in March, but only with two gyms at first." Otto suggests a March close date, a smaller amount and a next step, each with the customer's words beside it.
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
-You can keep using Fireflies with it. Or let Omniscient write the notes itself from Zoom, Google Meet, and Teams, with nobody extra sitting in the lobby.
+It reads Fireflies transcripts, so you can keep the notetaker you have. It can also write notes from the transcripts that Zoom, Google Meet and Teams create, with no bot joining the call.
 
-Before the next call, you get a one-page brief about who's coming and what they said last time. And if you're looking at Ilse on LinkedIn, the Chrome extension shows you what you've talked about so far:
+Before the next meeting, you get a one-page brief on who's coming and what they said last time. The Chrome extension shows the same history beside a person's LinkedIn profile:
 
 ![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your emails and meetings, right beside the profile")
 
@@ -93,19 +86,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Your deals keep up with your calls
-- You can ask "What did Ilse say about the price?" and get her exact words
-- It also finds new customers and emails them, so it isn't only for after the call
+- **Calls lead to deal changes:** You review a suggested amount or date, which is quicker than reading a full note and editing the fields yourself.
+- **Answers with sources:** Ask what a customer said about price, and you'll get their words with the call or email they came from.
+- **Covers the start of the sale too:** Lead finding and email outreach are on every plan, so you may need fewer separate tools.
 
-Here are some cons:
+**Cons**
 
-- Everything to do with calls is on Pro, and $139 a seat is more than most tools here
-- There's no free plan after the 14-day trial
-- It's newer than HubSpot or Salesforce, so it has a shorter track record
+- **Call features are only on Pro:** At $139 a seat, it's one of the most expensive options here for meeting notes.
+- **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
+- **Shorter track record:** It's newer than HubSpot or Salesforce, so try it with real deals before you move everything.
 
-Overall, choose it if you're tired of reading a note and then typing half of it into the deal. If you just want your notes saved somewhere sensible, HubSpot does that for a lot less.
+Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. Five people pay $695 a month on Pro, billed yearly. If you only want notes saved to the right record, HubSpot does that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-fireflies&start=crm
@@ -113,15 +106,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. HubSpot
 
-- **Best for:** Getting nearly everything Fireflies can send
+- **Best for:** Teams that want nearly everything Fireflies can send
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Notes, new contacts, and tasks all arrive
 
-If you made a wish list for a Fireflies connection, it'd look a lot like this one. The note goes on the contact, the company, and the deal. New people get added. "Send Ilse the price for two gyms" becomes a task in HubSpot.
+HubSpot is a CRM with sales, marketing and support tools on one database. Its Fireflies connection is one of the two most complete in this guide, alongside Salesforce.
 
-You can even add small Fireflies cards to a contact's page, so you'll see your recent meetings there without clicking around.
+After a meeting, the note is saved to the contact, the company and the deal. New people are added, and action items become HubSpot tasks. If someone promised to send a price for two locations, that task is waiting in the CRM.
 
-And if you call people from HubSpot's own dialer, Fireflies can write those calls down too.
+You can add Fireflies cards to a contact's page to show recent meetings. Fireflies can also transcribe calls made with HubSpot's own dialer, so phone calls and video meetings are treated the same way.
 
 Here are HubSpot's main features:
 
@@ -134,31 +126,30 @@ Here are HubSpot's main features:
 - **Reporting dashboard:** one place for your sales, marketing, and support numbers
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It's one of the two most complete Fireflies connections here
-- Two people can use it for free
-- Your marketing can live in the same place
+- **Complete Fireflies connection:** Notes, contacts and tasks all arrive, and the note reaches the deal as well as the person.
+- **Free for two people:** You can test the whole setup without paying HubSpot.
+- **Marketing in the same place:** Forms, chat and reporting use the same contacts your sales team sees.
 
-Here are some cons:
+**Cons**
 
-- The note is still text, so you'll change the deal amount yourself
-- Automatic follow-ups need Professional, at $100 a seat plus $1,500 for onboarding
-- There's a lot to click through if you only came for the notes
+- **Deal fields don't update from the note:** It arrives as text, so you'll change the amount or close date yourself.
+- **Follow-ups cost more:** Automated sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **More than some teams need:** If you only want a place for meeting notes, there's a lot of extra product to set up.
 
-Overall, this is where I'd start if there are one or two of you. You could connect it tonight and not pay HubSpot anything.
+HubSpot is the best starting point for most Fireflies users, especially a team of one or two. Five people pay $100 a month on Starter, and new customers are sometimes offered a lower price. If you want the lowest price for a bigger team, compare it with Zoho CRM.
 
 ### 3. Pipedrive
 
-- **Best for:** People who like to see their deals on a board
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and there's a 14-day trial
-- **What I like:** You choose which pipelines get the notes
+- **Best for:** Small sales teams that work from a visual pipeline
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive shows your deals as cards that move from left to right. Fireflies can put the summary on a contact, a lead, or the deal itself. So you click on the card for Ilse's gyms, and the call is right there.
+Pipedrive is a sales CRM that shows deals as cards on a board, moving from one stage to the next. Fireflies can save the summary to a contact, a lead or the deal, so the notes are on the card when you open it.
 
-If you've got a pipeline for new customers and one for partners, you can pick the ones you want notes in. That keeps things tidy.
+You choose which pipelines receive notes. That's useful if you have one pipeline for new customers and another for partners, and only want sales calls logged.
 
-When someone new was on the call, it can create a lead for them, but you decide if that's on.
+When a new person joins a call, Fireflies can create a lead for them. This setting is optional, so you can keep it off if your calls include people who aren't prospects.
 
 Here are Pipedrive's main features:
 
@@ -171,31 +162,30 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **AI email writing:** from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Notes go straight to the deal
-- It's easy to learn
-- There's no limit on contacts
+- **Notes on the deal:** The call summary is on the record you use to manage the sale.
+- **Control over where notes go:** You can limit them to the pipelines you choose.
+- **AI briefings on every plan:** Nova prepares you before a meeting, which works well alongside Fireflies' summary afterward.
 
-Here are some cons:
+**Cons**
 
-- Fireflies doesn't say that action items become Pipedrive activities, so test that first
-- Email sync starts on Growth, the second plan
-- I couldn't read its prices, because the page blocks automated readers
+- **Action items may stay as text:** Fireflies says they're logged with the contact, and doesn't say they become Pipedrive activities. Test this first if you rely on tasks.
+- **Email sync starts on Growth:** On Lite, reps log emails by hand.
+- **Shared limit on sequences:** Growth allows five for the whole company, so reps can't each keep their own set.
 
-Overall, it's a good pick for a small sales team that wants a clear board and notes that land in the right spot.
+Pipedrive is a good fit for a small team that wants a clear board and meeting notes on each deal. If tasks matter most to you, HubSpot and Salesforce handle them better. Prices aren't given here because the pricing page couldn't be read, so check the current figures on Pipedrive's site.
 
 ### 4. Attio
 
 - **Best for:** Teams that want to design their own CRM
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** Action items turn into tasks, even though it's a young, light tool
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio builds your contacts from your email and calendar, and you shape the rest. You could add a field for how many climbing walls a gym has, if that's the sort of thing you need to know.
+Attio creates contacts and companies from your email and calendar, and lets you decide which fields and lists to track. A company selling to gyms could add a field for the number of locations, then filter by it.
 
-Fireflies adds its notes to the person and the company, in the order they happened. Action items become tasks in Attio, and new people are added for you.
+Fireflies adds its notes to the person and the company in date order. It creates new people and turns action items into Attio tasks.
 
-What Fireflies doesn't mention is deals. So you'd open the company to read about the call, and then go and update the deal.
+Its integration page doesn't mention deals, though. You'd read about the call on the company's page and then update the deal separately.
 
 Here are Attio's main features:
 
@@ -208,31 +198,30 @@ Here are Attio's main features:
 - **Sequences:** automated outreach, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Promises turn into tasks
-- It's free for up to three people
-- You can change nearly everything about it
+- **Action items become tasks:** Promises made on a call are tracked in the CRM.
+- **Useful free plan:** Up to three people get enrichment, email sync and automatic records.
+- **Flexible structure:** You can add the fields your sales process needs without a developer.
 
-Here are some cons:
+**Cons**
 
-- Notes go to people and companies, with no mention of deals
-- Plus stops at 10 seats
-- Pro has its own call recording, so you could end up paying for two notetakers
+- **No deal notes listed:** Fireflies describes notes on people and companies only.
+- **Ten-seat limit on Plus:** An eleventh person means moving everyone to Pro.
+- **Overlap on Pro:** Attio's own call recording starts there, so you could end up paying for two notetakers.
 
-Overall, it's great for a small team that likes building its own setup. Just decide which notetaker you're keeping before you move up to Pro.
+Attio suits a small team that likes to set up its own system. Five people pay $180 a month on Plus, billed yearly. Before you move up to Pro, decide whether you still need Fireflies, since Attio would then record calls too.
 
 ### 5. Salesforce
 
-- **Best for:** Bigger teams with someone who runs the CRM
-- **Pricing:** Starter Suite is $25 per user a month
-- **What I like:** You can bring in your old meetings
+- **Best for:** Larger teams with someone to manage the CRM
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Fireflies does a lot with Salesforce. Notes can go under leads, contacts, or opportunities, which is what Salesforce calls deals. Action items become tasks. A stranger on the call can become a new lead, if you want that.
+Salesforce is a CRM that can be adapted to almost any sales process, usually with an admin's help. Its Fireflies connection is as complete as HubSpot's.
 
-It can also sync past meetings. So if you've had Fireflies since last winter and you're only getting a CRM now, that history doesn't have to stay behind.
+Notes can be saved to leads, contacts or opportunities, which is Salesforce's name for deals. Action items become tasks. Someone new on the call can become a lead, if you turn that on.
 
-One admin can set it up for the whole team, so nobody has to send around a page of instructions.
+It can also sync past meetings, so a team that has used Fireflies for a while can bring that history into a new CRM. One admin sets up the connection for everyone, which saves each rep from doing it.
 
 Here are Salesforce's main features:
 
@@ -243,31 +232,30 @@ Here are Salesforce's main features:
 - **Quotes and forecasting:** from Pro Suite
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Notes on the deal, plus tasks and new leads
-- Your past meetings can come along
-- It'll still fit when you're a much bigger company
+- **Notes, tasks and leads:** Each part of a Fireflies summary has a proper place in Salesforce.
+- **Past meetings can come along:** You start with your customer history already in the CRM.
+- **Room to grow:** There are plans for small teams and very large ones, so you're less likely to switch later.
 
-Here are some cons:
+**Cons**
 
-- Forecasting starts on Pro Suite, at $100 per user
-- Starter Suite doesn't have Flow Builder, its main automation tool
-- It takes time to set up and look after
+- **Big price jump for forecasting:** It starts on Pro Suite, at four times the Starter price.
+- **No Flow Builder on Starter:** Salesforce's main automation tool isn't included on the $25 plan.
+- **Needs upkeep:** Someone has to configure it and adjust it as your process changes.
 
-Overall, go for it if you've got an admin, or you're about to hire one. With five people and no admin, HubSpot is easier to live with.
+Choose Salesforce if you have an admin or plan to hire one. Five people pay $125 a month on Starter Suite, or $500 on Pro Suite. A five-person team without an admin will find HubSpot easier to run.
 
 ### 6. Close
 
 - **Best for:** Teams that make a lot of phone calls
-- **Pricing:** Essentials is $35 per user a month billed yearly
-- **What I like:** Your phone calls and video meetings end up in one place
+- **Pricing:** Essentials is $35 per user a month, billed yearly. Calls are charged on top
 
-Some gym owners would never join a video call. They answer the phone with one hand while holding a rope with the other.
+Close is a CRM with calling, texting and email built in. If many of your customers prefer the phone, those calls are already in the CRM before Fireflies gets involved.
 
-Close has a phone built in, so those calls are already in the CRM. The video meetings come from Fireflies, with the notes, the transcript, and a link to the recording. It all goes on the contact, and older meetings can come over too.
+Fireflies covers the video meetings. It adds the notes, the transcript and a link to the recording to the contact, and it can bring in past meetings.
 
-Before you pay for both, though, have a look at Close's own notetaker. It writes up your video meetings, and it's included on every plan.
+Check Close's own AI Notetaker before you pay for both. It writes up video meetings and is included on every plan.
 
 Here are Close's main features:
 
@@ -281,67 +269,65 @@ Here are Close's main features:
 - **MCP:** use Close from ChatGPT or Claude, on every plan
 - **Unlimited users and leads:** from Essentials
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, emails, and meetings are all on one page
-- You can bring in past meetings
-- You can call from every plan
+- **One history for every channel:** Calls, texts, emails and Fireflies notes are saved to the same contact.
+- **Past meetings can be imported:** Your older conversations don't have to stay in Fireflies.
+- **Calling on every plan:** You don't need a separate phone system, even on the lowest price.
 
-Here are some cons:
+**Cons**
 
-- Fireflies puts notes on the contact, and doesn't mention deals
-- Minutes and phone numbers cost extra
-- Transcripts of your phone calls are a paid add-on, at $50 a month plus $0.02 a minute
+- **Notes go to the contact only:** Fireflies doesn't mention deals for this connection.
+- **Usage adds to the bill:** Minutes, texts and phone numbers are charged separately.
+- **Phone transcripts cost extra:** Call Assistant is $50 a month plus $0.02 a minute.
 
-Overall, Close is lovely if you sell by phone. You might find that you don't need Fireflies once you've got it, at least for sales.
+Close is a strong choice for teams that sell by phone and also hold video meetings. Five people pay $175 a month on Essentials, plus call costs. Because it has its own notetaker, you may find that your sales team no longer needs Fireflies.
 
 ### 7. folk
 
-- **Best for:** Partnerships, agencies, and people who know everybody
-- **Pricing:** You need Premium for Fireflies, at $48 per user a month billed yearly
-- **What I like:** Notes can go to the person and their company
+- **Best for:** Partnerships, agencies, and relationship-based sales
+- **Pricing:** Standard is $24 per user a month, billed yearly. Fireflies needs Premium, at $48
 
-folk is a light CRM for relationships. If you work with route setters, gym owners, and a few people who run competitions, you can keep each group in its own list.
+folk is a light CRM for managing relationships. You can keep partners, customers and press contacts in separate groups, and each one can have its own pipeline view.
 
-Fireflies puts notes on the person, and you can switch on notes for the company as well. New people can be created for you.
+Fireflies saves notes to the person, and you can turn on notes for their company too. It can also create new people from your meetings.
 
-You connect it with an API key, which is a long password that lets two tools talk to each other. You copy it from folk and paste it into Fireflies. But folk's API is only on Premium, so the $24 plan won't work here.
+You connect the two with an API key, a long code that lets one tool talk to another. You copy it from folk and paste it into Fireflies. folk's API starts on Premium, so the $24 plan won't work for this.
 
 Here are folk's main features:
 
 - **API, Zapier, and Make:** from Premium
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It's friendly and quick to learn
-- The extension saves people while you browse
-- There's no limit on contacts
+- **Quick contact capture:** The folkX extension saves people from LinkedIn and other sites as you browse.
+- **WhatsApp is included:** Messages sync along with email and calendar on every plan.
+- **No contact limit:** A large network doesn't push you to a higher plan.
 
-Here are some cons:
+**Cons**
 
-- Fireflies needs the $48 plan
-- There's no mention of notes on deals, or of tasks
-- There's no free plan
+- **Fireflies doubles the price:** The connection needs Premium, at $48 a user compared with $24 for Standard.
+- **No deals or tasks listed:** Fireflies only mentions notes on people and companies, plus new contacts.
+- **No free plan:** The 14-day trial is your only chance to test it before paying.
 
-Overall, it's a good match if you care more about people than pipelines. If you need every promise turned into a task, look at HubSpot or Attio.
+folk is a good match when your work depends more on people than on sales stages. Five people pay $240 a month on Premium, billed yearly. If you need action items turned into tasks, choose HubSpot or Attio.
 
 ### 8. Zoho CRM
 
-- **Best for:** Getting a lot of CRM for a small price
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-- **What I like:** You can choose if a meeting becomes a note or an event
+- **Best for:** Teams that want a full CRM at a low price
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM can do most things, and it doesn't cost much. Fireflies logs your meetings under leads, contacts, and deals, and adds a link to the recording.
+Zoho CRM offers a wide set of sales tools at one of the lowest prices in this guide. Forecasting and built-in calling, for example, start on Standard.
 
-You also get to pick how a meeting shows up. As a note, it's something to read. As an event, it sits with your other meetings. I'd go with notes, since you already have a calendar.
+Fireflies logs your meetings under leads, contacts and deals, with a link to the recording. You choose whether each meeting is saved as a note or as an event. Notes are usually the better option, because your meetings are already on your calendar.
 
-Watch out for one thing. Fireflies has two Zoho connections, one for Zoho CRM and one for Zoho Projects. The Projects one is for turning action items into project tasks, and it's easy to click the wrong one.
+Fireflies has two Zoho connections, one for Zoho CRM and another for Zoho Projects. The Projects one turns action items into project tasks, so make sure you've picked the CRM version.
 
 Here are Zoho CRM's main features:
 
@@ -353,31 +339,30 @@ Here are Zoho CRM's main features:
 - **Built-in calling:** from Standard
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Notes go on the deal, with the recording linked
-- Five people on Standard cost $70 a month
-- New people on the call can be added for you
+- **Notes on the deal, with the recording:** Anyone on the team can read the summary or play back the call.
+- **Lowest team price here:** Five people pay $70 a month on Standard.
+- **Automation on every plan:** Even Free includes workflow automation, which other CRMs often keep for higher plans.
 
-Here are some cons:
+**Cons**
 
-- You only get 10 custom fields per module on Standard
-- Zoho's own AI starts on Professional
-- There are a lot of menus
+- **Few custom fields on Standard:** You get 10 per module, which run out quickly if you track much detail.
+- **AI starts on Professional:** Standard doesn't include Zoho's agents or call transcripts.
+- **Tasks need a separate connection:** Fireflies describes turning action items into tasks for Zoho Projects, and that's a different product.
 
-Overall, it's the best price here for five people. You'll pay for it with a bit of patience in the first week.
+Zoho CRM is the best option when price is the deciding factor. Five people pay $70 a month, and a team of three can use the free plan. Allow some time for setup in the first week, since there are many modules to configure.
 
 ### 9. Affinity
 
 - **Best for:** Venture capital and private equity firms
-- **Pricing:** Essential is $2,000 per user a year
-- **What I like:** Action items become reminders
+- **Pricing:** Essential is $2,000 per user a year, with a contract minimum
 
-This one's different from the rest. Affinity is made for investors, so it's about who knows whom, and how well.
+Affinity is a CRM for investors. It captures emails and meetings automatically and scores your relationships, so you can see which colleague is best placed to make an introduction.
 
-Let's say you take eight calls with founders every week. You promise one of them an introduction, and another one feedback on their slides. By Friday, those two have blurred into one very confusing founder. Fireflies can turn each promise into a reminder in Affinity, on the right person.
+For firms that meet many founders, the Fireflies connection helps with follow-through. If you take eight calls a week and promise an introduction on one and feedback on another, each promise can become a reminder on the right person.
 
-It adds new people for you as well.
+Fireflies also adds notes to people and organizations, and creates new contacts for you.
 
 Here are Affinity's main features:
 
@@ -388,25 +373,25 @@ Here are Affinity's main features:
 - **Gmail, Outlook, and Chrome add-ins and the mobile app:** from Scale
 - **Workflow automations:** from Advanced
 
-Here are some things I like about Affinity:
+**Pros**
 
-- Reminders come out of your calls
-- It shows who on your team knows someone best
-- Email and calendar are captured on every plan
+- **Reminders from your calls:** Action items turn into follow-ups, so promises to founders aren't missed.
+- **Shows your team's connections:** Relationship scoring is included from the first plan.
+- **Automatic capture:** Emails and meetings are logged on every plan with no manual entry.
 
-Here are some cons:
+**Cons**
 
-- It's $2,000 per user a year, and there's a contract minimum
-- Its own notetaker starts on Scale, at $2,300
-- You have to go through its sales team to buy it
+- **High price:** It's $2,000 per user a year, and the contract minimum isn't published.
+- **Mobile and inbox tools cost more:** The app, the add-ins and Affinity's own notetaker start on Scale, at $2,300.
+- **Sold through a sales team:** You can't sign up online and try it the same day.
 
-Overall, it makes sense if you invest money for a living. If you sell software to climbing gyms, please don't.
+Affinity makes sense for investment firms that rely on introductions. Five people pay $10,000 a year on Essential, or about $833 a month. A company selling a product or service will get more useful sales features elsewhere on this list.
 
 ## What will five people pay?
 
-Let's go back to the booking software company. There are five of you, and you all use Fireflies Pro. That's 5 × $10, or $50 a month, before you've picked a CRM.
+Say your team of five uses Fireflies Pro. That's 5 × $10, or $50 a month, before you add a CRM.
 
-Here's what comes on top, billed yearly:
+These are the CRM costs on top. All of them are the price per month on yearly billing where the vendor offers it:
 
 | CRM | Plan | Five people a month |
 |---|---|---|
@@ -419,35 +404,35 @@ Here's what comes on top, billed yearly:
 | Omniscient | Pro | $695 |
 | Affinity | Essential | About $833 |
 
-We're near the expensive end here, and I'd rather you heard that from me. Pro has the call notes, the lead lists, and the emails in it, so it can replace a few other tools. If you've already got those and you're happy with them, a cheaper CRM will do the job.
+The higher prices cover different things. Omniscient's Pro plan includes call notes, lead lists and email outreach, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
 
-Two of these prices need a quick look before you buy. HubSpot sometimes has a lower Starter price for new customers, and Close adds your phone minutes.
+Check two of these prices before you sign up. HubSpot sometimes offers new customers a lower Starter price, and Close adds your phone minutes.
 
-## How to connect Fireflies without making a mess
+## How to connect Fireflies to your CRM
 
-The connecting part is quick. The mess comes from everything else you do on calls, like interviews, team meetings, and that one chat with the accountant. You don't want all of those people in your CRM.
+Connecting the accounts is quick. The part that takes care is deciding which meetings and people should reach your CRM, because Fireflies may also record interviews, team meetings and calls with suppliers.
 
-So I'd go slowly:
+A gradual setup keeps your records clean:
 
 ```steps
 1. Start with people you already have: Leave "create new contacts" off for the first week, and see what arrives.
-2. Check three calls yourself: Did the note go to the right person? Look closely if somebody joined with a private email address.
-3. Now switch on new contacts: If it's all going to the right place, let it add people.
-4. Give every task to someone: If nobody owns it, it's only a nicer kind of note.
-5. Bring in old meetings last: If your CRM can get them, do it once you trust the setup.
+2. Check three calls yourself: Confirm that each note went to the right person, especially if someone joined with a private email address.
+3. Turn on new contacts: Once the notes are landing correctly, let Fireflies add people.
+4. Give every task an owner: A task nobody owns is easy to miss, so assign them as they arrive.
+5. Import past meetings last: If your CRM supports it, do this once you trust the setup.
 ```
 
-If you want to choose which meetings get sent, Fireflies has something called Integration Rules. You could skip every meeting with "interview" in the title, for example. They're on its Business plan, at $19 per seat a month billed yearly.
+Fireflies also has Integration Rules, which let you choose which meetings are sent. You could skip every meeting with "interview" in the title, for example. They're on its Business plan, at $19 per seat a month billed yearly.
 
-Here's a nice way to check if it's working. Pick a deal that belongs to someone else on your team, and read it. If you can tell what the customer wants, and what happens next, you're all set. If you have to go and ask, something's missing.
+To check that the setup works, open a deal that belongs to a teammate. You should be able to tell what the customer wants and what happens next. If you have to ask, look at which notes are missing and adjust the settings.
 
 ## Which CRM is best for Fireflies?
 
-For most small teams, I'd go with HubSpot. You get notes on the deal, new contacts, and tasks, and it's free for two people. Pick Zoho CRM if the price matters most, Attio if you want to build it your way, and Close if you're always on the phone.
+HubSpot is the best choice for most small teams. It gets notes on the deal, new contacts and tasks, and it's free for two people. Pick Zoho CRM if price matters most, Attio if you want to design your own setup, and Close if you sell by phone.
 
-And if you'd like the call to change the deal, and you also need to find the next customer, give [Omniscient](/) a try. Bring your Fireflies notes along to the free trial, have one real call, and see what it suggests.
+If you'd like calls to suggest changes to the deal itself, and you also need to find new customers, try [Omniscient](/). Bring your Fireflies transcripts into the free trial and compare its suggestions with what you'd have entered by hand.
 
-Then you can put your coat on at 5:40 and actually leave.
+Whichever you choose, connect it to one real meeting this week and see what arrives. One call is enough to show you whether the notes land where your team needs them.
 
 You might also like these posts:
 
@@ -460,12 +445,12 @@ Q: Does Fireflies.ai have a CRM?
 A: No, it records and summarizes your meetings. It keeps a list of the people you've met, but for deals and follow-ups, you'd connect it to a CRM.
 Q: Which CRMs does Fireflies integrate with?
 A: HubSpot, Salesforce, Pipedrive, Attio, Close, folk, Zoho CRM and Affinity are all on its list. So are Copper, Salesflare, Freshsales, monday CRM, GoHighLevel and Microsoft Dynamics 365, plus Redtail and Wealthbox for financial advisors.
-Q: Do I need a paid Fireflies plan to connect a CRM?
+Q: Do you need a paid Fireflies plan to connect a CRM?
 A: Yes, app and CRM connections come with the paid plans. Pro is $10 per seat a month billed yearly, or $18 billed monthly.
-Q: Can Fireflies send old meetings to my CRM?
+Q: Can Fireflies send old meetings to a CRM?
 A: For some of them. Fireflies describes syncing past meetings for Salesforce, Close, Freshsales and Salesflare.
-Q: Do I still need Fireflies if my CRM takes notes?
-A: Maybe not. Close, Attio Pro and Omniscient Pro can all take notes on your calls. It's worth keeping if people outside sales use it too, like recruiting.
+Q: Do you still need Fireflies if your CRM takes notes?
+A: Maybe not. Close, Attio Pro and Omniscient Pro can all take notes on your calls. Fireflies is worth keeping if people outside sales use it too, such as recruiters.
 ```
 
 ```cta

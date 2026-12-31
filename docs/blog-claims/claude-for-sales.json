@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Anthropic's sales page, Sales plugin listing and help articles on projects, skills, plugins and scheduled tasks; tryomniscient.com. Nadia's week is an example.",
+  "evidence_scope": "Anthropic's sales page, Sales plugin listing and help articles on projects, skills, plugins and scheduled tasks; tryomniscient.com. The packaging team is an example.",
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
@@ -65,7 +65,7 @@
     },
     {
       "id": "example",
-      "claim": "Nadia, a team of four selling packaging to food brands of 1 to 30 people, orders of 2,000 to 20,000 pieces, a 9:30 call read at 8:55, sample nine days late, brief at 7:45, review Friday 15:00, email under 80 words, minutes 0 to 15, 15 to 30, 30 to 40, 40 to 60, checked January 2027",
+      "claim": "A team of four selling packaging to food brands of 1 to 30 people, orders of 2,000 to 20,000 pieces, a 9:30 call, sample nine days late, brief at 7:45, review Friday 15:00, email under 80 words, minutes 0 to 15, 15 to 30, 30 to 40, 40 to 60, checked January 2027",
       "status": "example",
       "evidence": "Sample business"
     },
@@ -80,6 +80,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "From $39 a seat a month billed yearly; Pro $139; four seats on Pro cost $556 a month",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026); 4 x 139 = 556"
     }
   ]
 }

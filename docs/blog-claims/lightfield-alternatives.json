@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Apollo, Attio, Clarify, Close, Day AI, folk, HubSpot, Lightfield, Monaco, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "apollo-prices",
@@ -909,12 +909,6 @@
       "evidence": "5 x $24, 5 x $35, $40 + 4 x $35, 5 x $49, 5 x $20"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: $30,000",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "omni-features-2",
       "claim": "Omniscient searches 808M professionals and returns work emails; workflows send from the rep's own mailbox and stop on a reply; replies are sorted by interest; the Chrome extension saves up to 10 people at a time; notes come from Zoom, Google Meet and Teams transcripts with no bot; HubSpot, Salesforce, Attio and Pipedrive import",
       "status": "supported",
@@ -991,6 +985,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics: a deal amount that changes from $30,000 to $10,000",
+      "evidence": "Example in the quote graphic"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-export",
+      "claim": "Record tables export as CSV, Excel or JSON on every plan",
+      "evidence": "https://docs.lightfield.app/help/getting-started/tables-views-and-exports/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "dayai-agents",
+      "claim": "Each agent has a name, a job, skills and a person it reports to; one shared customer memory",
+      "evidence": "https://day.ai/ (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "monaco-sequences",
+      "claim": "Monaco sequences cover email, LinkedIn and call steps",
+      "evidence": "https://www.monaco.com/product (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "clarify-reread",
+      "claim": "Clarify warns at 80%, 90% and 100% of credits and paid plans can set a dollar spend cap; recording is never credit-gated",
+      "evidence": "https://www.clarify.ai/pricing (read December 30, 2026)"
     }
   ]
 }

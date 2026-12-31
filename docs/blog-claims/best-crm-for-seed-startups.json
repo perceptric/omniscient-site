@@ -16,7 +16,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -136,7 +136,7 @@
     },
     {
       "id": "examples-2",
-      "claim": "Two salespeople by June, 80 favors, 2004, two hours and the Marlow Construction note are illustrations; hiring eight more people makes 12",
+      "claim": "The invoice software for construction companies and the Marlow Construction note are illustrations; hiring eight more people makes 12",
       "status": "example",
       "evidence": "In the text"
     },
@@ -205,6 +205,36 @@
       "claim": "HubSpot Academy has free online video lessons and certification courses",
       "status": "supported",
       "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-microsoft-teams (site menu, read December 30, 2026)"
+    },
+    {
+      "id": "lightfield-seats",
+      "claim": "Three extra capture seats at $200 each add $600 a month; one Day AI Professional agent is 60 x 12 = $720 a year, paid upfront",
+      "status": "math",
+      "evidence": "https://lightfield.com/pricing and https://day.ai/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "plan-limits",
+      "claim": "Close puts everyone in an organization on the same plan; Salesflare onboarding is free and its trial needs no card; Day AI Professional has 5 automated skill slots; Clarify pauses AI features when credits run out",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, from https://help.close.com/account-management/plans-and-billing, https://salesflare.com/pricing, https://day.ai/pricing and https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding; 12 seats are $1,080 to $1,200 a month",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026); 12 x 90 = 1,080, 12 x 100 = 1,200"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-math",
+      "claim": "HubSpot Professional totals at the $90 and $100 rates",
+      "status": "math",
+      "evidence": "12 x $90 = $1,080"
     }
   ]
 }

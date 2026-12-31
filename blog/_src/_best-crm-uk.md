@@ -11,32 +11,28 @@ summary: "The 8 best CRMs for UK businesses, including which are British, where 
 
 # 8 Best CRMs for UK Businesses in 2027
 
-You ring a customer in Harrogate to ask about the quote you sent. "It's very nice," he says. "We'll have a think."
+Most CRMs do the same core job: they keep your customers and quotes in one place and remind you when to follow up. Choosing one in the UK raises a few extra questions. Where is your customer data stored? Can you pay in pounds? Will it work with Xero?
 
-If you grew up here, you know that could mean three things. He might love it. He might have already bought from someone else. Or he opened the PDF, saw the total, and had to go and sit in the garden.
+This guide compares the 8 best CRMs for UK businesses and answers those questions for each one, as far as the companies publish the details. You'll also find the main features, pros and cons, and what a team of six would pay.
 
-You won't find out unless somebody calls him back in two weeks. And that's really the main job of a CRM: it keeps all your customers and quotes in one place, and it reminds you to pick up the phone.
-
-Nearly all of them can do that. So for this list, I went looking for the things you'd ask in the UK. Is it British? Where does my data live? Can I pay in pounds? I'll go over the 8 best CRMs for UK businesses, answer those questions for each one, and show you what a team of six would pay.
-
-We make one of them. It's Omniscient, at number five, and it's American in at least one way: the price is in dollars. I'll tell you who should buy it and who shouldn't.
+The examples use a six-person company in Leeds that designs and fits commercial kitchens. Two people sell, two fit, one runs the office, and one owns the business. If you sell something else, the points to check are much the same.
 
 ## What to look for in a CRM in the UK
 
-You want something your team will open on a wet Monday in February. After that, I'd check these:
+Start with whether your team will find it easy to use every day, because an empty CRM doesn't help anyone. Then check these points:
 
-- **Where your data is stored:** If you sell to the NHS, a council, or a school, you may get a long security form, and this question tends to be on it.
+- **Where your data is stored:** If you sell to the NHS, a council, or a school, you may have to fill in a security form that asks about this.
 - **Help with GDPR:** GDPR is the law about people's personal data. Your CRM should let you find, export, and delete what you hold on someone.
-- **The currency:** A price in dollars changes a little every month on your card. It's not a disaster, but your bookkeeper will ask.
-- **VAT:** Prices on software websites usually come before tax, so look at the last page of the checkout.
-- **Your accounts software:** If you're on Xero, it's nice when sales can see who's paid.
+- **The currency:** A price in dollars changes slightly each month with the exchange rate, which makes it harder to budget.
+- **VAT:** Prices on software websites usually come before tax, so check the total at the end of the checkout.
+- **Your accounts software:** If you use Xero, it helps when your sales team can see which customers have paid.
 
 Here's how the 8 compare on the first few:
 
 ```graphic
 kind: table
 # Where they're from, where your data goes, and what you pay in
-CRM | British? | Data center nearby | Prices I found
+CRM | British? | Data center nearby | Published prices
 Capsule | [+ Manchester] | Not listed | US dollars
 HubSpot | No | Germany | US dollars
 Zoho CRM | No | [+ London and Manchester] | US dollars
@@ -47,9 +43,7 @@ Attio | [+ Started in London] | Not listed | US dollars
 monday CRM | No | Not listed | US dollars
 ```
 
-"Not listed" means I didn't see it on the pages I read. If it matters to you, email them and ask. Do it before you sign up, and keep the reply, because you can paste it into the next security form.
-
-For the examples, let's say you design and fit commercial kitchens in Leeds. There are six of you: two sell, two fit, one runs the office, and one owns the place and still carries ovens up the stairs.
+"Not listed" means the pages read for this guide don't say. If it matters to you, ask the company by email before you sign up. Keep the reply, because you can reuse it in the next security form.
 
 ## 8 best CRMs for UK businesses in 2027
 
@@ -62,24 +56,25 @@ HubSpot | hubspot.com | EU data center | [$120](https://www.hubspot.com/products
 Zoho CRM | zoho.com | Data in London | [$84](https://www.zoho.com/crm/zohocrm-pricing.html) | Keeping data in the UK
 Salesforce | salesforce.com | Priced in pounds | [£120](https://www.salesforce.com/uk/sales/pricing/) | Bigger companies
 Omniscient | tryomniscient.com | Finds UK companies | [$234](/pricing/) | Finding new customers
-Pipedrive | pipedrive.com | Easy for everyone | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams that hate CRMs
+Pipedrive | pipedrive.com | Easy to learn | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams new to CRMs
 Attio | attio.com | Began in London | [$215](https://attio.com/pricing) | Startups
 monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pricing) | Fitting and installs
 ```
 
 ![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Attio $215, Omniscient $234](/assets/blog/best-crm-uk/team-of-six.svg)
 
+Zoho CRM isn't in the chart. Six people pay $84 a month on Standard, which is less than any total shown.
+
 ### 1. Capsule
 
 - **Best for:** Small British firms that want something simple
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
-- **What I like:** It's from Manchester, and it does what you'd expect
 
-Capsule doesn't try to run your whole company. You get your customers, your quotes, and a list of what to do next. If your office manager has never used a CRM, she'll be fine by lunchtime.
+Capsule is a CRM from Manchester made for small businesses. It focuses on the essentials: your customers, your quotes, and a list of what to do next. That makes it a comfortable step up from a spreadsheet, even for people who haven't used a CRM before.
 
-It works well with Xero. Before you ring that café in Ilkley about a new extractor fan, you can see that the last invoice is still open. That's a different phone call.
+Its connection to Xero is especially useful in the UK. Before you call a café about a new extractor fan, you can see that their last invoice is still unpaid, and plan the conversation around that.
 
-And when you win a kitchen, you can follow the work on a project board, so the fitters know what's been agreed.
+After you win a job, a project board takes over. The kitchen fitters could check there what was agreed, without asking the salesperson.
 
 Here are Capsule's main features:
 
@@ -94,31 +89,28 @@ Here are Capsule's main features:
 - **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- It's made in the UK, and it has a page about GDPR you can send to a customer
-- Invoices from Xero show up next to the customer
-- You can try it for 14 days without a card
+- **A UK company:** It's based in Manchester, and it publishes a GDPR page you can send to customers who ask.
+- **Invoices next to the customer:** With Xero connected, sales can see what's been paid before they call.
+- **Easy to test:** The trial is 14 days and doesn't need a card.
 
-Here are some cons:
+**Cons**
 
-- Its prices are in dollars, which is a bit cheeky for Manchester
-- Email sync and automations start on Growth, at $36
-- It won't find new customers for you
+- **Prices are in dollars:** Your bill will move with the exchange rate, even though the company is British.
+- **Email sync starts on Growth:** So do automations, and that plan is $36 a user, twice the price of Starter.
+- **No tools for finding customers:** You'll need another way to build a list of new prospects.
 
-Overall, this is my first pick for a small firm that's coming from a spreadsheet. Six people pay $108 a month on Starter.
+Capsule is the best first choice for a small firm that wants to move on from a spreadsheet. Six people pay $108 a month on Starter, or $216 if you need email sync. If you have to prove that your data stays in the UK, Zoho gives a clearer answer.
 
 ### 2. HubSpot
 
 - **Best for:** Companies that get inquiries from their website
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** A form on your site turns into a customer in your CRM
 
-Someone's opening a brunch place in York. It's 11:40 at night, she can't sleep, and she fills in the form on your website.
+HubSpot brings your website, marketing and sales together. When someone fills in a form at any time of day, they're added to your CRM with their message. You can reply with a link to book a call and get a notification when they open your email.
 
-With HubSpot, she's in your CRM before you've had your tea in the morning. You can see what she wrote, send her a link to book a call, and get a notification when she opens your email.
-
-On data, HubSpot has a center in Germany for Europe. It picks your location from where you are when you sign up, and you can change it later if you're on a paid plan.
+On data, HubSpot has a center in Germany for European customers. It chooses your location from where you are when you sign up, and you can change it later if you're on a paid plan. Ask your customers whether EU storage is acceptable, because some public bodies may want the UK.
 
 Here are HubSpot's main features:
 
@@ -133,31 +125,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It catches website inquiries really well
-- Your data can stay in the EU
-- Two people can use it for free
+- **Website inquiries are captured for you:** Forms, chat and booking links all feed the same contact record.
+- **EU data hosting:** You can keep your data in Germany, and HubSpot explains how that works in its help center.
+- **Free for two people:** The owner and one salesperson could try it before the rest of the team joins.
 
-Here are some cons:
+**Cons**
 
-- Professional starts at $100 a seat, plus $1,500 for onboarding
-- Automatic follow-ups and forecasts are on that bigger plan
-- It's easy to pay for more than you'll use
+- **A steep second step:** Professional is $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
+- **Follow-ups and forecasts sit on that plan:** On Starter, you'd send each reminder by hand.
+- **Easy to overbuy:** The bigger plans include a lot that a small firm won't use, so list what you need before you talk to sales.
 
-Overall, go for it if people find you online. Six people pay $120 a month on Starter.
+HubSpot is worth choosing if people mostly find you online. Six people pay $120 a month on Starter. If your work comes from referrals and repeat orders, Capsule covers what you need with less to learn.
 
 ### 3. Zoho CRM
 
 - **Best for:** Keeping your data in Britain
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-- **What I like:** It lists data centers in London and Manchester
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Let's say a hospital in Bradford wants a new canteen kitchen. Their form asks where you keep their information. With Zoho, you can point to a page that says London, with Manchester as the second one. Most tools on this list make you write to support for that.
+Zoho CRM is a broad CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
 
-Your location depends on the country you pick when you sign up, so take a second with that box.
+That's helpful when you bid for public work. If a hospital asks where you keep its information, you can point to that page, where most other tools here would need a written answer from support. Your location depends on the country you choose at sign-up, so check that field carefully.
 
-The rest of it is big. There's something for quotes, something for calls, and a menu for your menus. Give one patient person a couple of days to switch off what you don't need.
+The range of features also means more to set up. It works best if one person spends a couple of days turning off what you don't need before everyone else joins.
 
 Here are Zoho CRM's main features:
 
@@ -171,31 +162,28 @@ Here are Zoho CRM's main features:
 - **Blueprint:** guides every deal through the same steps, from Professional
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- A clear answer on where your data sits
-- Forecasts and follow-ups come with the first paid plan
-- The price is low for what you get
+- **UK data storage in writing:** London and Manchester are named on its site.
+- **Follow-ups and forecasts on the first paid plan:** HubSpot asks for Professional before you get either.
+- **Low price for the range of features:** Calling and automation are included at $14 a user.
 
-Here are some cons:
+**Cons**
 
-- Free stops at three people, and there are six of you
-- It takes some setting up
-- The screens are busy
+- **Free won't cover a team of six:** It stops at three users.
+- **Setup takes effort:** Plan a couple of days to adapt it to your process.
+- **Busy screens:** People who only want customers and quotes may find it harder to use than Capsule.
 
-Overall, choose this one if your customers ask about data. Six people pay $84 a month on Standard. That's the US price, so look at what your page shows, and VAT comes on top.
+Pick Zoho CRM if customers regularly ask about data location, or if you want more automation for less. Six people pay $84 a month on Standard. That's the US price, so check what the page shows in the UK, and add VAT.
 
 ### 4. Salesforce
 
-- **Best for:** Bigger companies, and anyone tired of exchange rates
+- **Best for:** Bigger companies, and businesses that want to pay in pounds
 - **Pricing:** Starter Suite is £20 per user a month, and Pro Suite is £80, billed yearly
-- **What I like:** The price is in pounds
 
-You'd be surprised how rare that is. Starter Suite is £20 a person, whether you pay by the month or the year, and that's what lands on the company card.
+Salesforce is one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
 
-Starter is fine for a small team. It has your customers, your deals, and marketing emails. The jump comes when you want quotes and a forecast, because those are on Pro Suite at four times the price.
-
-And at that point you'll probably want somebody to set it up. If you'd like a consultant to come by with a laptop and a lot of diagrams, there's no shortage of them.
+Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. You may also want outside help to set up the bigger plans, so allow for that in your budget.
 
 Here are Salesforce's main features:
 
@@ -208,35 +196,34 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- You can budget in pounds
-- Starter can be paid monthly
-- It'll still fit when there are 200 of you
+- **Prices in pounds:** Your monthly cost doesn't depend on the exchange rate.
+- **Flexible billing on Starter:** You can pay monthly at the same price while you decide.
+- **Room to grow:** You won't need to switch systems if you reach 200 people.
 
-Here are some cons:
+**Cons**
 
-- Quotes and forecasts need Pro Suite
-- Pro Suite is billed for the year
-- It's a lot for six people and a van
+- **Quotes need Pro Suite:** For a company that quotes for every job, the real starting price is £80 a user.
+- **Yearly commitment on Pro Suite:** It's billed for the year, so be sure of your number of seats.
+- **More than most small teams need:** Setting it up well takes time or outside help.
 
-Overall, it makes sense if you're growing quickly, or if a big customer expects it. Six people pay £120 a month on Starter Suite.
+Salesforce makes sense if you're growing quickly, or if a large customer expects you to use it. Six people pay £120 a month on Starter Suite, or £480 on Pro Suite. A small firm that needs quotes and reminders will get started faster with Capsule or Pipedrive.
 
 ### 5. Omniscient
 
-- **Best for:** Finding customers you haven't met
+- **Best for:** Finding new business customers
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** You describe who you'd like to sell to, and you get names
 
-Your two salespeople know everybody in Leeds. They don't know who opens new sites for a pub group in Bristol.
+[Omniscient](/) is an agentic CRM for companies that sell to other businesses. It covers the sale from the first contact to the signed deal, and it's strongest where the other tools here stop: finding people to sell to.
 
-You could ask [Omniscient](/) for "property and operations managers at pub groups in the south west with more than ten sites". Otto, our AI agent, [finds the people](/product/find-leads/) and their verified work emails. Then it writes a first email and the follow-ups, and they're sent from your own mailbox.
+Say your salespeople know every restaurant owner in Leeds, but you want to work with pub groups in Bristol. You could ask for "property and operations managers at pub groups in the south west with more than ten sites". Otto, the AI agent, [finds the people](/product/find-leads/) and their verified work emails. It then writes a first email and the follow-ups, which are sent from your own mailbox.
 
-Now, back to the man in Harrogate who's having a think. On Pro, Omniscient writes the notes after a video call and suggests what to change on the deal. So if he says "ring me after the bank holiday", you get a new date to accept, and the reminder doesn't live on a sticky note.
+On Pro, Omniscient also writes up your video calls and suggests changes to the deal. If a customer asks you to call back after the bank holiday, you'll see a new date to accept:
 
 ![Suggested changes to a deal in Omniscient after a call](/assets/blog/product/suggested-updates.webp "A new close date and next step, ready to accept or dismiss")
 
-If you like looking for people yourself, search for them on LinkedIn and save up to ten at once with the Chrome extension.
+If you prefer to research people yourself, you can search on LinkedIn and save up to ten at once with the Chrome extension:
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you'd like to meet and save them in one go")
 
@@ -260,19 +247,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can look for customers by region, company size, and job title
-- Follow-ups stop as soon as someone replies
-- On Pro, you can [ask it anything](/product/ask-ai/) about a customer
+- **Precise searches:** You can look for customers by region, company size and job title, which suits a move into a new area.
+- **Email sync on the first plan:** It's included at $39, along with outreach and follow-ups that stop when someone replies.
+- **Quick answers about customers:** On Pro, you can [ask it anything](/product/ask-ai/) about a customer's emails and calls.
 
-Here are some cons:
+**Cons**
 
-- It costs the most in our chart, and you pay in dollars
-- There's no phone dialer
-- It's for selling to companies, so it won't help you find homeowners
+- **The highest price in the chart:** You also pay in dollars, so the cost in pounds will vary.
+- **Data location isn't listed:** If your customers ask where data is stored, get a written answer first.
+- **No phone dialer:** You'd make calls from your usual phone.
+- **Companies only:** It won't help you find homeowners.
 
-Overall, get this if you need more people to quote for. Six seats are $234 a month on Email and $834 on Pro, but the fitters don't need one. Two seats for the two who sell are $78. If you've got plenty of inquiries and you just need to keep track of them, Capsule will do that for less.
+Omniscient is a good choice if you need more companies to quote for. Six seats are $234 a month on Email and $834 on Pro, but fitters don't need one. Two seats for the two people who sell are $78. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm
@@ -280,15 +268,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 6. Pipedrive
 
-- **Best for:** Salespeople who can't stand CRMs
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You can explain it in one sentence
+- **Best for:** Teams that have struggled to stick with a CRM
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). We couldn't confirm the current figures for this guide
 
-Here's the sentence: every quote is a card, and you drag it to the right until it's won.
+Pipedrive is a sales CRM that's easy to explain: every quote is a card, and you drag it across the board until it's won. That simplicity helps when some of the team spend little time at a desk. An owner who's often on site can update a deal from a phone in a few seconds.
 
-That's why it's good for the owner who carries ovens. He's not going to fill in a form with 12 fields. But he'll move a card on his phone while he's waiting for the kettle.
-
-If a card hasn't moved in a while, it can turn red. That's your "we'll have a think" pile, and it's worth a look every Friday.
+If a card hasn't moved for a while, it can turn red. Checking those cards once a week is a good habit, because they show you which quotes need a call.
 
 Here are Pipedrive's main features:
 
@@ -304,29 +289,28 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- There's hardly anything to learn
-- Quotes that have gone quiet are easy to spot
-- The 14-day trial doesn't need a card
+- **Little training needed:** The board makes sense at a glance, so people start using it sooner.
+- **Old quotes are easy to spot:** Red cards tell you who to call this week.
+- **A 14-day trial without a card:** That's long enough to run your current quotes through it.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth
-- There's no free plan
-- I couldn't read its prices, because the page blocks automated readers
+- **Emails are logged by hand on Lite:** Email sync and automations start on Growth.
+- **No free plan:** After the trial, every user needs a paid seat.
+- **Limits are shared:** Growth allows 5 email sequences and 50 automations for the whole company.
 
-Overall, it's a safe choice if you've bought a CRM before and nobody used it. You'd pay for six seats on whichever plan you choose.
+Pipedrive is a safe choice if you've bought a CRM before and the team stopped using it. You'd pay for six seats on whichever plan you pick, so compare Growth with Capsule's $36. If you also need to manage the installation work, look at monday CRM.
 
 ### 7. Attio
 
 - **Best for:** Startups
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one
-- **What I like:** Contacts appear without anyone typing them in
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio began in London, and it still has people there. You connect your inbox and calendar, and it makes a page for every person and company you've been talking to.
+Attio is a flexible CRM that began in London and still has a team there. You connect your inbox and calendar, and it creates a page for every person and company you've been in touch with.
 
-I wouldn't give it to a kitchen company, to be honest. You have to enjoy building things in software. But if you're five people in Shoreditch and you change your mind about your sales process every second Tuesday, it bends very nicely.
+Its strength is that you decide how the data is organized. A young software company that's still changing its sales process can adjust Attio each time. A trade business with a steady process, like the kitchen company, won't gain much from that flexibility and would have to spend time on the setup.
 
 Here are Attio's main features:
 
@@ -340,29 +324,28 @@ Here are Attio's main features:
 - **Sequences:** automated outreach, from Pro
 - **Call intelligence:** recording and notes for your calls, from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- It started in the UK
-- Three people can use it for free
-- You can shape it around how you work
+- **Contacts add themselves:** Your address book fills up from email and calendar, with no typing.
+- **A useful free plan:** Three people get enrichment, workflows and AI answers at no cost.
+- **Adapts to your process:** You can change stages and fields as your company learns what works.
 
-Here are some cons:
+**Cons**
 
-- Somebody has to design it
-- Automated outreach and call notes need Pro, from $100 a month with one seat
-- Plus stops at ten seats
+- **Needs someone to design it:** You have to plan the structure before the team starts.
+- **Outreach and call notes cost more:** They need Pro, from $100 a month with one seat.
+- **Plus stops at ten seats:** A growing team will have to move to Pro.
 
-Overall, it's my pick for a young tech company. Six people pay $215 a month on Plus.
+Attio is the one to choose for a young tech company with someone who enjoys setting up software. Six people pay $215 a month on Plus. More traditional businesses will be up and running sooner with Capsule or Pipedrive.
 
 ### 8. monday CRM
 
-- **Best for:** When the hard part starts after the sale
+- **Best for:** Businesses with a lot of work after the sale
 - **Pricing:** Basic is $12 per seat a month, billed yearly
-- **What I like:** The quote and the installation sit side by side
 
-You sold the kitchen in January. In March, two people turn up in a van and find out that the customer was promised a six-burner range. Nobody told them. There's a four-burner in the van.
+monday CRM is part of monday.com, which is known for project boards. You can keep one board for sales and another for the jobs you've won, so the details of a quote stay with the work.
 
-With monday CRM, you can have one board for the sale and one for the job. The fitters open it, see what was promised, and tick things off. If somebody only needs to look, like the customer's project manager, they can have a free viewer seat.
+That solves a common problem for installers. If the customer was promised a six-burner range and nobody tells the fitters, they arrive with the wrong one. With a shared board, they can check the order before they leave. People who only need to look, such as the customer's project manager, get a free viewer seat.
 
 Here are monday CRM's main features:
 
@@ -375,73 +358,75 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Sales and fitting can work from the same place
-- You can change the boards without a developer
-- Viewers are free
+- **Sales and delivery in one place:** Fitters see what was agreed without calling the office.
+- **Boards you can edit yourself:** Changing a stage or a column doesn't need a developer.
+- **Free seats for viewers:** Customers and subcontractors can follow progress at no cost.
 
-Here are some cons:
+**Cons**
 
-- Seats come in packs, so six people pay for ten
-- Two-way email starts on Standard, at $17
-- Basic holds 1,000 contacts and deals, and old ones add up
+- **Seats come in packs:** Six people pay for ten.
+- **Email needs Standard:** Two-way sync with Gmail and Outlook starts at $17 a seat.
+- **A low limit on Basic:** It holds 1,000 contacts and deals, and finished ones count too.
 
-Overall, it's great if your problems tend to happen on site. Ten seats on Basic are $120 a month, so you've got four to spare.
+Choose monday CRM if handovers between sales and delivery are where things go wrong. Ten seats on Basic are $120 a month, so you'd have four to spare. If you only need to manage sales, you'd pay for seats you don't use, and Capsule is the better value.
 
-## What does "we'll have a think" really mean?
+## How to record a polite "maybe"
 
-Your CRM can only help if what's in it is true. And this is where being polite gets us into trouble, because everyone writes "very interested" next to a customer who was being nice.
+A CRM can only help if the notes in it are accurate. Customers are often too polite to say no, and it's tempting to write "very interested" next to someone who was only being kind. That makes your forecast look better than it is.
 
-So here's a small phrasebook. Your customers may vary, but I think you'll recognize a few:
+These are some common replies, with a suggestion for how to record each one:
 
 ```graphic
 kind: rows
-# A British phrasebook for your sales pipeline
+# What a reply usually tells you
 > What they said, and what to put in the CRM
-"Send me something over" | [~ Too early] | Ask one more question before you hang up
-"It's certainly interesting" | [- Probably no] | Try once more, then leave it
-"I'd have to run it past Karen" | [+ Real] | Ask if you can meet Karen
-"Let's pick this up in the new year" | [~ Could be] | Set a reminder for 8 January and ring them
+"Send me something over" | [~ Too early] | Ask one more question before the call ends
+"It's certainly interesting" | [- Probably no] | Try once more, then close it
+"Let me run it past my manager" | [+ Real] | Ask if you can meet the manager
+"Let's pick this up in the new year" | [~ Could be] | Set a reminder for 8 January and call them
 "What's the lead time?" | [+ Very real] | Call back today
 ```
 
-And give every quote a next date. If you can't think of one, ask the customer: "When would be a good time to ring you about this?" Most people will tell you. Then they're expecting your call, and it's a lot less awkward for you both.
+It also helps to give every quote a next date. If you're not sure what it should be, ask the customer: "When would be a good time to call you about this?" Most people will tell you, and then they're expecting to hear from you.
 
 ## Can you email businesses that don't know you?
 
-I'm not a lawyer, so please read the official guidance from the Information Commission too. But here's the short version.
+In many cases you can, but the rules depend on who you're writing to. This is a general summary, so read the official guidance from the Information Commission as well, and ask a lawyer if you're unsure.
 
 The UK's electronic marketing rules ask for permission before you send marketing emails to "individual subscribers". That covers private people, and it also covers sole traders and some partnerships. There's an exception if they've bought something similar from you before and you gave them an easy way to say no. A limited company or a PLC isn't an individual subscriber, so that permission rule doesn't cover it.
 
-GDPR still applies when there's a person's name in the address, even at a big company. So I'd do three things every time:
+GDPR still applies when there's a person's name in the address, even at a big company. These three steps are good practice every time:
 
 1. Say who you are and why you're writing to them.
-2. Make it easy to say "no thanks", and note it in your CRM when they do.
-3. Write to people who could really use what you sell. "Dear Sir or Madam, do you need an oven?" isn't going to get you far anyway.
+2. Make it easy to say no, and note it in your CRM when they do.
+3. Write only to people who could really use what you sell. It's fairer to them, and you'll get more replies.
 
 ## Which CRM is best for UK businesses?
 
-For most small firms, I'd start with Capsule. It's simple, it's from here, and it gets on with Xero. If people find you through your website, get HubSpot. If your customers want their data kept in the UK, Zoho has the clearest answer.
+For most small firms, Capsule is the best place to start. It's simple, it's based in the UK, and it works with Xero. If people find you through your website, choose HubSpot. If your customers want their data kept in the UK, Zoho has the clearest answer.
 
-And if the phone just isn't ringing enough, [tell Otto who you'd like to sell to](/) and see who it finds.
+If you need more companies to sell to, [Omniscient can help you find them](/).
 
-Here are a couple more posts you might like:
+Before you decide, make a short list of two and enter five real quotes in each. The one your team finds easier is usually the right one. Good luck with the switch!
+
+You may also find these reviews useful:
 
 - [Attio review](/blog/attio-review/)
 - [Pipedrive review](/blog/pipedrive-review/)
 
 ```faq
 Q: What is the best CRM for a small UK business?
-A: Capsule is a good first choice if you want something simple. HubSpot suits you better if you get inquiries online, and Pipedrive is easy to like if your team has never enjoyed a CRM.
+A: Capsule is a good first choice if you want something simple. HubSpot suits you better if you get inquiries online, and Pipedrive is easy to learn if your team is new to CRMs.
 Q: Which CRMs are British?
 A: Capsule is based in Manchester. Attio began in London and still has a team there. Both of them sell all over the world.
 Q: Which CRM stores data in the UK?
 A: Zoho lists data centers in London and Manchester. HubSpot has one in Germany for European customers. For the others, ask in writing before you sign up.
-Q: Do I need a GDPR-compliant CRM?
+Q: Do you need a GDPR-compliant CRM?
 A: You need one that lets you find, export, and delete a person's data. Following the rules is still your job, so write down what you keep about people and why.
 ```
 
 ```cta
-Find the pub groups, hotels and cafés you haven't met yet. Your first 300 contacts are free.
+Find the pub groups, hotels and restaurants you'd like to work with. Your first 300 contacts are free.
 ```

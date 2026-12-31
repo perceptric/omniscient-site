@@ -3,59 +3,15 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {
-      "id": "c1",
-      "claim": "Water filter seller: 140 slides, three weeks to learn, six-week sales cycle, four weeks of practice, $30,000 a month for an experienced rep, targets of 40 calls, 8 meetings, 10 open deals, 10 or 15 sales before hiring, 20-minute weekly call review; 30, 60 and 90 days",
-      "status": "example",
-      "evidence": "Sample situation worded as 'say you sell' and advice"
-    },
-    {
-      "id": "c2",
-      "claim": "3 + 6 + 4 = 13 weeks",
-      "status": "math",
-      "evidence": "sum"
-    },
-    {
-      "id": "c3",
-      "claim": "0%, 25%, 50%, 75%, 100% of $30,000 = $0, $7,500, $15,000, $22,500, $30,000; gaps 30,000 + 22,500 + 15,000 + 7,500 = $75,000",
-      "status": "math",
-      "evidence": "sums"
-    },
-    {
-      "id": "c4",
-      "claim": "Taking a month out: reaching full speed over four months (0, 33, 67, 100%) leaves a gap of 30,000 + 20,000 + 10,000 = $60,000, which is $15,000 less",
-      "status": "math",
-      "evidence": "75,000 - 60,000 = 15,000"
-    },
-    {
-      "id": "omniscient-timeline",
-      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
-    },
-    {
-      "id": "omniscient-ask",
-      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/"
-    },
-    {
-      "id": "omniscient-knowledge",
-      "claim": "Omniscient answers from the pricing pages, playbook files and links you add to Knowledge",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/"
-    },
-    {
-      "id": "omniscient-skills",
-      "claim": "Skills are steps you write down in plain words and share with the team, and Omniscient follows them",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/agentic-crm/"
-    },
-    {
-      "id": "omniscient-noscore",
-      "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
-      "status": "supported",
-      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
-    }
+    {"id": "c1", "claim": "Water filter seller: three weeks to learn, six-week sales cycle, four weeks of practice, $30,000 a month for an experienced rep, targets of 40 calls, 8 meetings, 10 open deals, 10 or 15 sales before hiring, 20-minute weekly call review; 30, 60 and 90 days", "status": "example", "evidence": "Sample situation worded as 'say you sell' and advice"},
+    {"id": "c2", "claim": "3 + 6 + 4 = 13 weeks", "status": "math", "evidence": "sum"},
+    {"id": "c3", "claim": "0%, 25%, 50%, 75%, 100% of $30,000 = $0, $7,500, $15,000, $22,500, $30,000; gaps 30,000 + 22,500 + 15,000 + 7,500 = $75,000", "status": "math", "evidence": "sums"},
+    {"id": "c4", "claim": "Taking a month out: reaching full speed over four months (0, 33, 67, 100%) leaves a gap of 30,000 + 20,000 + 10,000 = $60,000, which is $15,000 less", "status": "math", "evidence": "75,000 - 60,000 = 15,000"},
+    {"id": "omniscient-timeline", "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline", "status": "supported", "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"},
+    {"id": "omniscient-ask", "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
+    {"id": "omniscient-knowledge", "claim": "Omniscient answers from the pricing pages, playbook files and links you add to Knowledge", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
+    {"id": "omniscient-skills", "claim": "Skills are steps you write down in plain words and share with the team, and Omniscient follows them", "status": "supported", "evidence": "https://tryomniscient.com/product/agentic-crm/"},
+    {"id": "omniscient-noscore", "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view", "status": "supported", "evidence": ".claude/skills/omniscient-positioning/SKILL.md"},
+    {"id": "omniscient-price", "claim": "Asking Otto and skills are on Pro, $139 a seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"}
   ]
 }

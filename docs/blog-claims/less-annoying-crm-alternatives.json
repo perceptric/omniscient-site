@@ -63,40 +63,16 @@
       "evidence": "https://www.freshworks.com/crm/pricing/"
     },
     {
-      "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
-    },
-    {
-      "id": "keap",
-      "claim": "Keap: starts at $299 a month, billed at $2,988 a year on the yearly plan; required implementation services; email and text marketing, landing pages, appointments, invoices in one platform; bought by Thryv",
-      "status": "supported",
-      "evidence": "https://keap.com/pricing"
-    },
-    {
       "id": "export",
       "claim": "Export everything as spreadsheets at any time; data kept a year after closing; no contract; 25GB per user",
       "status": "supported",
       "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/data-after-account-cancellation"
     },
     {
-      "id": "math",
-      "claim": "Four users a month: $60; Nimble $119.60; Capsule Growth $144; Omniscient Email $156; Freshsales Pro $156; Nutshell Pro $168; Salesflare Pro $196; Close Growth $396; Keap $249 a month. Freshsales Growth $36, $24 less than $60. Two weeks of overlap about $30. $299 is about 5 times $60",
-      "status": "math",
-      "evidence": "4 x 15, 4 x 29.90, 4 x 36, 4 x 39, 4 x 39, 4 x 42, 4 x 49, 4 x 99; 2,988 / 12 = 249; 60 - 36 = 24; 60 / 2 = 30"
-    },
-    {
       "id": "count",
       "claim": "11 tools are written up",
       "status": "math",
       "evidence": "Count of the numbered sections"
-    },
-    {
-      "id": "example",
-      "claim": "A sign shop with four CRM users; hospitals with more than 200 staff; thirty calls before lunch",
-      "status": "example",
-      "evidence": "Sample business used for the math"
     },
     {
       "id": "omniscient-full",
@@ -109,6 +85,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "keap",
+      "claim": "Keap: from $299 a month, or $2,988 a year on the yearly plan; 2 users included, more at $39 a month; required implementation package billed separately; 500 text messages and 100 voice minutes included, US only; payment processing charged separately; $299 early termination fee on annual contracts; email and text marketing, landing pages, appointments, invoices",
+      "status": "supported",
+      "evidence": "https://keap.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "Four users a month: $60; Nimble $119.60; Capsule Growth $144; Omniscient Email $156 and Pro $556; Freshsales Pro $156 and Growth $36, $24 less than $60; Nutshell Pro $168; Salesflare Growth $116 and Pro $196; Close Essentials $140 and Growth $396; HubSpot Starter $80 and Professional from $360; Keap $249 a month with 2 users, about $327 with 4. $15 - $9 = $6; $39 - $9 = $30. Two weeks of overlap about $30. $299 is about 5 times $60",
+      "status": "math",
+      "evidence": "4 x 15, 4 x 29.90, 4 x 36, 4 x 39, 4 x 139, 4 x 39, 4 x 9, 4 x 42, 4 x 29, 4 x 49, 4 x 35, 4 x 99, 4 x 20, 4 x 90; 2,988 / 12 = 249; 249 + 2 x 39 = 327"
+    },
+    {
+      "id": "features-sheet",
+      "claim": "Feature lists and limits for Nutshell, Capsule (60,000 contacts on Growth), Pipedrive (rotting deals, Nova), HubSpot (over 2,000 apps), Nutshell calendar sync with Google and Office 365, Nimble (1,000 group emails per user a month, daily Q&A), Freshsales and Zoho CRM",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "A sign shop with four CRM users; hospitals with more than 200 staff; thirty calls in a morning; three emails read before a quote",
+      "status": "example",
+      "evidence": "Sample business used for the math"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences, calling and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026) and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "4 x $14 = $56",
+      "status": "math",
+      "evidence": "Zoho's pricing page"
     }
   ]
 }

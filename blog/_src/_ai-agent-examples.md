@@ -5,21 +5,21 @@ target_keyword: "ai agent examples"
 meta_description: "15 AI agent examples from sales, each with a product that does it today, the job it takes over and the point where a person should step in. Sorted by risk too."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Fifteen sales jobs AI agents do today, with a real product for each, the place where a person steps in and advice on which to try first."
 ---
 
 # AI Agent Examples: 15 Real Uses in Sales (2027)
 
-Ask ten vendors what an AI agent is and you'll hear about a digital teammate that never sleeps. Ask what it did on Tuesday and the room gets quieter.
+AI agents are easier to judge once you see the exact job each one does. This guide describes 15 of them in sales, from finding new companies to answering questions about an order, so you can pick the one that would help your team most.
 
-So here's what they do on Tuesday. Fifteen jobs, each with a product that offers it today according to the maker's own pages, and each with the moment where you'd want a human to walk in.
+For every example, you'll find what the agent does, a product that offers it today and the point where a person should step in. The product details come from each vendor's own pages, read in December 2026. At the end, we sort all 15 by the cost of a mistake, which is a helpful way to choose your first one.
 
 **An AI agent is software you give a goal, and it works out the steps by itself: it looks things up, decides what to do next and acts in your other tools.** In sales, agents are used to find leads, research companies, write outreach, call and qualify people, prepare meetings, answer questions about quotes and watch the pipeline.
 
 ## Agent, automation or assistant?
 
-Anthropic, the company behind Claude, draws [a useful line](https://www.anthropic.com/engineering/building-effective-agents): in a workflow, the steps are fixed in advance, and an agent decides its own steps as it goes. Here's the same job done three ways:
+These words are often used for the same product, so it helps to know the difference. Anthropic, the company behind Claude, draws [a useful line](https://www.anthropic.com/engineering/building-effective-agents): in a workflow, the steps are fixed in advance, while an agent decides its own steps as it goes. Here's one job done in three ways:
 
 | | You say | It does |
 |---|---|---|
@@ -27,177 +27,181 @@ Anthropic, the company behind Claude, draws [a useful line](https://www.anthropi
 | Assistant | "Draft a reply to this form" | One draft, and it waits for you |
 | Agent | "Handle new forms and book the good ones" | Reads, looks up the company, asks a question, books or passes on |
 
-The same article advises finding the simplest solution that works. If a plain rule does the job, use the rule. Several of the fifteen below could be a rule on a quiet day.
+The same article recommends the simplest solution that works. If a fixed rule can do the job, choose the rule, because it costs less and you can predict what it will do.
 
-For the examples, say you're a tile wholesaler. You sell to builders, bathroom shops and architects, with six salespeople and a warehouse that's always colder than you remember.
+In the examples below, say you're a tile wholesaler. You sell to builders, bathroom shops and architects, and you have six salespeople.
 
-## Finding buyers
+## Agents that find buyers
 
 ### 1. The daily lead finder
 
-You describe your buyer once. Every morning there's a short list of new companies and people that fit. For the tile company: bathroom shops within 150 miles that opened a second location.
+You describe your ideal buyer once, and each day the agent looks for new companies and people who match. For the tile company, that could be bathroom shops within 150 miles that have opened a second location.
 
-**Who does it:** [Apollo's Lead Discovery agent](https://www.apollo.io/ai/assistant) sends you a list to approve. In [Omniscient](/product/prospecting/), which is ours, agents look all day and can add the people they find to your CRM.
+**Products that do this:** [Apollo's Lead Discovery agent](https://www.apollo.io/ai/assistant) runs every weekday morning and sends you a list to approve. In [Omniscient](/product/prospecting/), agents search through the day and can add the people they find to your CRM.
 
-**Step in when:** you see the first list. Reject the wrong ones and say why, or you'll get more of them tomorrow.
+![A lead list in Omniscient built from one sentence, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+
+**Where a person helps:** Review the first few lists closely. Reject the companies that don't fit and say why, since your feedback shapes the next results.
 
 ### 2. The signal watcher
 
-It keeps an eye on companies you care about and tells you when something changes that makes them likely to buy.
+This agent follows the companies you care about and tells you when a change makes them more likely to buy, such as a new office or a visit to your pricing page.
 
-**Who does it:** [HubSpot's prospecting agent](https://knowledge.hubspot.com/prospecting/use-the-prospecting-agent) monitors companies for buying signals and suggests outreach. It uses HubSpot Credits for each lead it recommends.
+**Products that do this:** [HubSpot's prospecting agent](https://knowledge.hubspot.com/prospecting/use-the-prospecting-agent) monitors companies for buying signals and suggests outreach. It uses 100 HubSpot Credits for each lead it recommends, so estimate your monthly volume before you turn it on.
 
-**Step in when:** the signal is a guess. "They're hiring" can mean growth. It can also mean everybody left.
+**Where a person helps:** A signal can have more than one meaning. New job ads may show growth, or they may show that several people have left. Check before you mention it in an email.
 
 ### 3. The company researcher
 
-You give it a name, and it reads the website, the news and the job ads and hands you half a page. An architect's firm with three hotel projects gets a different first sentence from one that does kitchens.
+Give it a company name, and it reads the website, the news and the job ads and returns a short summary. For the tile company, it could tell you that an architect's firm has three hotel projects, which gives you a relevant first sentence.
 
-**Who does it:** monday CRM lists a [research agent](https://mondaycrm.ai/) among its ready-made ones.
+**Products that do this:** HubSpot's assistant, Breeze, researches companies inside its CRM. On [monday CRM](https://mondaycrm.ai/), company details are part of the brief that its Meeting Prep Agent writes.
 
-**Step in when:** you're about to quote a fact back at the customer. Click the source first.
+**Where a person helps:** Open the source before you repeat a fact to a customer. An error about their own company makes a poor first impression.
 
 ### 4. The sequence writer
 
-It takes your product, your buyer and a goal, and drafts a series of emails.
+It takes your product, your buyer and a goal, and drafts a series of emails with follow-ups.
 
-**Who does it:** Apollo's Sequence Creation agent drafts multi-step sequences based on what you've told it about your company.
+**Products that do this:** Apollo's Sequence Creation agent drafts multi-step sequences from what you've told it about your company. You review the draft before it's used.
 
-**Step in when:** always, before the first send. Read it as if you were the architect. Would you answer?
+**Where a person helps:** Read every new sequence before the first email goes out. Ask whether you'd reply if you were the architect receiving it, and rewrite anything that sounds generic.
 
-## First contact
+## Agents that make first contact
 
-### 5. The sequence fixer
+### 5. The sequence optimizer
 
-It watches the emails that are already going out and proposes improvements, one at a time.
+This one studies emails that are already going out and suggests improvements.
 
-**Who does it:** Apollo's Sequence Optimization agent looks at opens, replies, bounces and spam signals.
+**Products that do this:** Apollo's Sequence Optimization agent checks opens, replies, bounces and spam signals every day and proposes one change at a time. That makes it easier to see which change helped.
 
-**Step in when:** it suggests changing what you promise. Subject lines are fair game. "Free delivery" isn't.
+**Where a person helps:** Look carefully at any suggestion that changes your offer. A new subject line is low risk, but a promise such as free delivery needs approval from someone who can keep it.
 
 ### 6. The caller
 
-This one makes people nervous, and it should, a little. An AI phones a lead, has a real conversation, asks your questions and writes up the outcome.
+An AI phones a lead, has a spoken conversation, asks your questions and records the outcome in the CRM.
 
-**Who does it:** Close has [Voice Agents](https://help.close.com/feature-guide/agents/voice-agents) that call leads, qualify them and log summaries and transcripts.
+**Products that do this:** Close has [Voice Agents](https://help.close.com/feature-guide/agents/voice-agents) that call leads, qualify them and log summaries and transcripts. They make outbound calls only, in English, to US and Canadian numbers. Each call begins by saying that the caller is a virtual assistant and that the call is recorded. You pay for AI credits plus the usual call charges.
 
-**Step in when:** before you begin. Check the rules on automated calls and recording in every place you'd call, and have it say that it's an AI. Start with people who asked to be called.
+**Where a person helps:** Before you begin, check the rules on automated and recorded calls everywhere you plan to call. Start with people who asked to be contacted, because they're expecting to hear from you.
 
 ### 7. The website qualifier
 
-Someone asks on your website at 10 PM whether the tiles are safe for a wet room floor. The agent answers from your pages, asks how big the job is and passes on the good ones.
+A builder visits your website at 10 PM and asks whether a tile is safe for a wet room floor. The agent answers from your own pages, asks about the size of the project and passes suitable inquiries to sales.
 
-**Who does it:** [HubSpot's customer agent](https://knowledge.hubspot.com/customer-agent/set-up-the-customer-agent) answers from your own content, asks follow-up questions and hands over to a person. It can also mark leads as qualified or not.
+**Products that do this:** [HubSpot's customer agent](https://knowledge.hubspot.com/customer-agent/set-up-the-customer-agent) answers from your content, asks follow-up questions and hands over to a person when it isn't confident. It can also mark leads as qualified or not. It needs a Professional or Enterprise subscription and uses 50 HubSpot Credits for each text conversation it resolves.
 
-**Step in when:** the question is about safety or price. Make sure the page it reads is right.
+**Where a person helps:** Check the pages it reads, especially those about safety and price. Its answers can only be as accurate as your content.
 
 ### 8. The scheduler
 
-It spots deals that need another meeting and writes to the customer to arrange it.
+It finds deals that need another meeting and writes to the customer to arrange one.
 
-**Who does it:** Zoho lists a [follow-up scheduler](https://www.zoho.com/crm/zia/agents.html) among its ready-made agents.
+**Products that do this:** Zoho lists a [follow-up scheduler](https://www.zoho.com/crm/zia/agents.html) among its ready-made agents.
 
-**Step in when:** it's your biggest customer. Call her yourself.
+**Where a person helps:** Contact your most important customers yourself. A personal call is worth the extra time for an account that matters.
 
-## Working the deal
+## Agents that help with open deals
 
 ### 9. The meeting preparer
 
-Before each meeting, a page appears: who's coming, what was said last time, what's still open.
+Before each meeting, you get a page that shows who's coming, what was said last time and which questions are still open.
 
-**Who does it:** monday CRM has a Meeting Prep Agent, and Close's General Agents, still in beta, can prepare agendas on a schedule.
+**Products that do this:** monday CRM's Meeting Prep Agent delivers a brief with company information, talking points and attendees. Close's General Agents, still in beta, can prepare agendas on a schedule.
 
-**Step in when:** rarely. It only reads, so the worst case is a wrong page and ten seconds of your time. That makes it the best one to start with.
+**Where a person helps:** Read the page and correct it if something looks wrong. The agent only reads and summarizes, so you can catch a mistake before it reaches the customer. That makes it a good first agent.
 
 ### 10. The quote explainer
 
-The customer has your quote open and wonders what "rectified edge" means. She asks on the page and gets an answer straight away.
+A customer has your quote open and wants to know what "rectified edge" means. She asks on the page and gets an answer right away, while the quote still has her attention.
 
-**Who does it:** [HubSpot's closing agent](https://knowledge.hubspot.com/quotes/set-up-use-the-closing-agent) answers buyers' questions on quotes and passes the conversation to the quote owner when it needs a person.
+**Products that do this:** [HubSpot's closing agent](https://knowledge.hubspot.com/quotes/set-up-use-the-closing-agent) answers questions from the files, articles and web pages you give it, and shows a source. It passes the conversation to the quote owner when a person is needed. You need Revenue Hub Professional or Enterprise.
 
-**Step in when:** she asks for a better price. That's you.
+**Where a person helps:** Handle requests for a different price yourself. They often tell you something about the customer's budget or a competing offer.
 
 ### 11. The quote builder
 
-It puts together a quote from your price rules and the conversation so far.
+It prepares a quote from your price rules and the conversation so far.
 
-**Who does it:** Zoho lists a quote generator that works from company pricing and deal details.
+**Products that do this:** Zoho lists a quote generator that works from company pricing, deal details and customer messages.
 
-**Step in when:** before anything goes out. A quote is a promise with your name on it, and nobody accepts "the AI forgot a zero".
+**Where a person helps:** Check each quote before it goes out. Customers will treat the figures as a commitment, so confirm the quantities, discounts and delivery terms.
 
 ### 12. The pipeline watcher
 
-It goes through every open deal and points at the ones in trouble: no reply, no next step, a date that keeps moving.
+It reviews every open deal and points out the ones that need attention: no recent reply, no next step or a closing date that keeps moving.
 
-**Who does it:** monday CRM has a Pipeline Monitor Agent. Zoho's deal analyzer gives a win probability and suggests what to do next.
+**Products that do this:** monday CRM's Pipeline Monitor Agent flags deals that are slowing down and recommends next steps. Zoho's deal analyzer gives a win probability and suggests what to do next.
 
-**Step in when:** it's about to become a stick. Use it to help a rep, not to surprise one in a meeting.
+**Where a person helps:** Use the results to support your reps. Share the list with them before a team meeting, so they have time to add what the CRM doesn't show.
 
-## After the sale, and the housekeeping
+## Agents for customers and data
 
 ### 13. The data cleaner
 
-It fixes what nobody wants to fix: missing cities, three spellings of one shop, job titles in capital letters.
+It fills in missing cities, corrects inconsistent job titles and finds different spellings of the same company.
 
-**Who does it:** Close's General Agents list cleaning up lead data as one of their jobs.
+**Products that do this:** Close names lead data cleanup as one of the jobs for its General Agents, which are in beta.
 
-**Step in when:** it wants to merge or delete. Ask for a list first.
+**Where a person helps:** Approve anything that merges or deletes records. Ask for a list of proposed changes first, because these are hard to reverse.
 
 ### 14. The order tracker
 
-"Where's my pallet?" It looks up the order and answers.
+A customer asks where a delivery is, and the agent looks up the order and replies.
 
-**Who does it:** [Klaviyo's Customer Agent](https://www.klaviyo.com/solutions/ai) finds the order, checks the status and sends an update. It's made with online shops in mind.
+**Products that do this:** [Klaviyo's Customer Agent](https://www.klaviyo.com/solutions/ai) finds the order, checks the status and sends an update. It's designed for online shops, so a wholesaler should check that it works with their order system.
 
-**Step in when:** the pallet is lost. An agent telling someone calmly that their tiles have vanished won't be well received.
+**Where a person helps:** Step in when an order is lost, damaged or very late. The customer will want someone who can solve the problem.
 
-### 15. The upsell spotter
+### 15. The upsell finder
 
-It reads through existing customers and suggests what else they might need. Somebody who bought 400 square meters of floor tile and no grout is buying grout somewhere else.
+It reviews your existing customers and suggests what else they might need. For example, a customer who bought 400 square meters of floor tile without any grout may be buying it elsewhere.
 
-**Who does it:** Zoho's revenue growth specialist looks for upsell and cross-sell chances among existing customers.
+**Products that do this:** Zoho's revenue growth specialist looks for upsell and cross-sell opportunities among existing customers and suggests how to approach them.
 
-**Step in when:** the customer has an open complaint. Check that before every single one.
+**Where a person helps:** Check for open complaints before you get in touch. An offer is much better received once a problem has been solved.
 
-## Which one should you start with?
+## Which AI agent should you start with?
 
-Not with the most impressive one. Sort them by what happens if they get it wrong:
+Sort the options by what happens if the agent makes a mistake. Begin where only your team would see it, and move on as you gain confidence:
 
 ```graphic
 kind: rows
 # What does a mistake cost?
-Only you see it | [+ Start here] | Meeting prep, research, pipeline watching, lead lists
-A bit of cleaning up | [~ Next] | Data cleaning, email drafts, upsell ideas
+Only your team sees it | [+ Start here] | Meeting prep, research, pipeline watching, lead lists
+It takes some time to correct | [~ Next] | Data cleaning, email drafts, upsell ideas
 The customer sees it | [- Later] | Website chat, calls, scheduling, order updates
-It costs money | [- With approval] | Quotes and anything with a price
+It affects money | [- With approval] | Quotes and anything with a price
 ```
 
-I'd put the meeting preparer first for nearly any sales team. It runs every day, and you'll know within a week whether you trust it.
+For most sales teams, we'd suggest the meeting preparer. It's used every working day, so you'll know within a week or two whether you can rely on it.
 
-Then run it like a trial employee:
+Whichever you choose, introduce it gradually:
 
-1. Give it one job, written in three sentences.
-2. Check everything it does for two weeks.
-3. Count what it got right. Under 90%, fix the instructions.
-4. Only then let it act without asking, and only for the safe part.
+1. **Give it one job,** described in about three sentences. A narrow task is easier to check.
+2. **Review everything it does for two weeks.** Keep a simple record of what was right and wrong.
+3. **Work out its accuracy.** If fewer than 90% of the results are right, improve the instructions and test again.
+4. **Then let it act without approval,** and only for the low-risk part of the job.
 
-![An answer from Otto in Omniscient listing this week's deals, with what needs attention for each](/assets/blog/product/otto-deals-this-week.webp "Reading and pointing things out: the safest place to begin")
+Omniscient, for instance, lets you begin with questions about your pipeline. Its agent, Otto, reads your deals and tells you which ones need attention and why. Asking Otto starts on the Pro plan, at $139 per seat a month, billed yearly.
 
-## What goes wrong with agents
+![An answer from Otto in Omniscient listing this week's deals, with what needs attention for each](/assets/blog/product/otto-deals-this-week.webp "Otto in Omniscient, answering which deals need attention this week")
 
-**They're confidently wrong.** Not often, but in the same calm voice as when they're right.
+## Common problems with AI agents
 
-**Costs creep.** Several of these run on credits, and an agent that checks 500 companies every morning uses a lot of them. Find the counter before you find the bill.
+**Errors that sound certain.** An agent uses the same tone whether it's right or wrong. Ask for sources wherever the product offers them, and continue to check a few results each week.
 
-**No one's in charge.** An agent without an owner keeps going long after the reason for it has gone. Put a name next to each one.
+**Rising costs.** Many agents run on credits. At 100 credits per lead, 500 leads would use 50,000 credits, so look at the price of a normal month before you increase the volume.
 
-**They work on bad data.** An agent reading a messy CRM is a fast way to make messy decisions. Clean first.
+**No clear owner.** An agent can keep running long after its purpose has changed. Name one person who reviews its work and decides when to change it or turn it off.
+
+**Poor source data.** An agent that reads an incomplete CRM will reach the wrong conclusions. Clean up your most important records before you begin.
 
 ## Conclusion
 
-Behind every one of these fifteen is a small, slightly boring job that somebody on your team is doing right now with a sigh. That's how to choose. Listen for the sigh.
+Each of these 15 agents takes over one clear, repeated task. Some only prepare work for your team, while others speak to customers directly, and the closer an agent gets to the customer, the more checking it needs.
 
-Pick one where only you would see the mistake, give it two weeks, and keep score. If you want agents that come with the CRM they work in, our guide to [agentic CRMs](/blog/agentic-crm/) explains what to look for.
+To choose your first one, ask your team which routine task takes the most time each week. Pick one where a mistake stays inside the company, try it for two weeks and measure the results. If you'd like agents that come with the CRM they work in, our guide to [agentic CRMs](/blog/agentic-crm/) explains what to look for. We hope your first one gives your team back a few good hours.
 
 ```faq
 Q: What is an example of an AI agent?
@@ -213,5 +217,5 @@ A: No. Many CRMs have ready-made agents or let you describe one in plain words. 
 ```
 
 ```cta
-Describe your buyer and wake up to a short list of people who fit.
+Describe your buyer and start each day with a list of people who fit.
 ```

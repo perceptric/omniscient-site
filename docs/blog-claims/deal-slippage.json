@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "c1",
-      "claim": "Racking seller: average order $30,000, 20 deals due by December 31 on October 1; 8 won, 5 lost, 7 slipped; dates Oct 2, 9, 14, 16, Nov 13, 20, December 29; quotes such as the 24th, 31st, 10th, 12th, 40th; 25 minutes into a call",
+      "claim": "Racking seller: average order $30,000, 20 deals due by December 31 on October 1; 8 won, 5 lost, 7 slipped; dates Oct 2, 9, 14, 16, Nov 13, 20; four days to answer a question; new site on the 3rd",
       "status": "example",
       "evidence": "Sample situation worded as 'say you sell'"
     },
@@ -17,7 +17,7 @@
     },
     {
       "id": "c3",
-      "claim": "HubSpot has a deal push rate report by owner, team or deal stage",
+      "claim": "HubSpot has a deal push rate report by owner, team or deal stage; the sales analytics reports need Sales Hub Starter, Professional or Enterprise (read again 2026-12-30)",
       "status": "supported",
       "evidence": "https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite"
     },
@@ -50,6 +50,12 @@
       "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Suggested deal updates and asking about deals start on Omniscient's Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
     }
   ]
 }

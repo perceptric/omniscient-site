@@ -70,9 +70,9 @@
     },
     {
       "id": "folk",
-      "claim": "folk's server address is https://mcp.folk.app/mcp, on every plan",
+      "claim": "folk's server address is https://mcp.folk.app/mcp, on every plan; it follows your own permissions",
       "status": "supported",
-      "evidence": "https://www.folk.app/pricing"
+      "evidence": "https://www.folk.app/pricing and https://www.folk.app/articles/folk-crm-mcp-review"
     },
     {
       "id": "omniscient",
@@ -97,6 +97,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-cons",
+      "claim": "Omniscient has no built-in phone dialer and no bulk marketing email; Close has built-in calling and HubSpot sends marketing email",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, https://www.close.com/pricing and https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "every-plan",
+      "claim": "HubSpot, Attio, Pipedrive and Close include their AI connection on every plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors, https://attio.com/help/reference/attio-ai/attio-mcp, https://www.pipedrive.com/en/features/mcp-server and https://www.close.com/pricing (docs/blog-features.md)"
     }
   ]
 }

@@ -11,27 +11,21 @@ summary: "What a sales process is, the seven usual steps with a worked example, 
 
 # What Is a Sales Process? Steps and Examples
 
-Your new salesperson starts on Monday. By lunch, she asks a very reasonable question: "So, how do we usually sell this?"
+A written sales process lets anyone on your team answer two questions about a deal: what should happen next, and what do we still need to find out? It's especially valuable for new salespeople, who would otherwise get different advice from each colleague they ask.
 
-One person tells her to get a demo booked as fast as possible. Someone else says never to do a demo before you know the budget. And the founder says, "I just sort of talk to people."
+You probably have most of a process already. The people who close deals follow steps that work for them, but those steps may never have been written down or compared.
 
-All three of them close deals, so none of them is wrong. But she still doesn't know what to do on Tuesday.
-
-What she needs is a sales process, and you probably have most of one already. It's just spread across a few people's heads. In this post, I'll explain what a sales process is, go through the seven usual steps, and show you a full example. Then we'll write yours.
-
-(We also make a CRM called Omniscient. It comes up once near the end, and you can do everything here with a shared doc.)
+This guide explains what a sales process is and goes through the seven usual steps with a completed example. You'll then learn how to write your own from deals you've already won and lost, and how to find the step that needs work. A shared document is all you need.
 
 ## What is a sales process?
 
 **A sales process is the set of steps your team follows to take someone from first contact to paying customer.** Each step tells you what to do, what to find out, and how you know it's time for the next one.
 
-Think of the checklist you'd leave for a house sitter. You know where the spare key is and which tap drips. They don't, until you write it down.
-
-The "how you know it's time for the next one" part is what most teams forget. Without it, a deal moves forward because somebody had a nice call and feels good about it. I get it, nice calls are nice. They just don't always lead anywhere.
+The third part is the easiest to leave out. Without it, a deal can move forward because a call felt friendly, even though the buyer hasn't committed to anything. A clear rule for moving on keeps your view of each deal realistic.
 
 ## Sales process vs. sales pipeline vs. sales methodology
 
-People mix these up all the time, so here's a quick cheat sheet:
+These three terms are related, and it's easy to mix them up:
 
 | | What it tells you | What it sounds like |
 |---|---|---|
@@ -39,27 +33,27 @@ People mix these up all the time, so here's a quick cheat sheet:
 | Sales pipeline | Where each deal is today | "Five deals are waiting on a price" |
 | Sales methodology | How you handle the conversation | SPIN, Challenger, or consultative selling |
 
-You need the first two. A methodology is a style of selling that someone has written a book about. It can help a lot, but I'd sort out your steps before you start on the reading list.
+Start with the first two, because every team needs to know its steps and where its deals are. A methodology is a structured approach to sales conversations. It can improve your calls a great deal, and it's easier to adopt once your steps are settled.
 
 ## What are the 7 steps of a sales process?
 
-Most companies that sell to other companies go through something like this:
+Many companies that sell to other companies go through something like this:
 
 1. **Prospect:** You find companies that fit and the right people to talk to.
 2. **Connect:** You get a reply or a short first call.
-3. **Qualify:** You both work out if this is worth more of your time.
+3. **Qualify:** You both work out whether this is worth more of your time.
 4. **Discover:** You learn about the problem. What does it cost them? Who has to deal with it? What have they tried?
-5. **Present:** You show them how you'd fix that problem. Try to resist showing them everything else.
+5. **Present:** You show them how you'd solve that problem, and leave out the features that don't relate to it.
 6. **Agree on terms:** You talk about the price, the timing, and any security or legal questions.
 7. **Close and hand over:** They sign, and you introduce them to whoever looks after them next.
 
-You don't have to use all seven, or these names. If you sell something small, steps 2 to 5 might fit into one phone call. If you sell to hospitals, step 6 alone could take months. That's normal.
+Adapt the number and the names to your business. If you sell something small, steps 2 to 5 might fit into one phone call. If you sell to hospitals, step 6 alone could take months.
 
 ## Sales process example
 
-A list of steps is a start, but it won't help our new hire much on its own. She needs the details.
+To be useful to a new salesperson, the list needs more detail: what happens in each step, what to learn, and when to move on.
 
-So let's say you sell time-tracking software to architecture firms. Once you fill in what happens at each step, your process could look like this:
+Say you sell time-tracking software to architecture firms. Your process could look like this:
 
 ```graphic
 kind: table
@@ -73,41 +67,39 @@ Agree | One-page summary with the price | Who signs, and the start date | They s
 Hand over | Joint call with support | Who'll use it every day | The first timesheet is in
 ```
 
-Now here's how one deal might go through it.
+Here's how one deal might move through it.
 
-You email the office manager at an 18-person firm, and she agrees to a quick call. They're using a spreadsheet, and their year-end is coming up. That's more than 10 people and a reason to do it now, so they qualify.
+You email the office manager at an 18-person firm, and she agrees to a quick call. They track time in a spreadsheet, and their year-end is coming up. They have more than 10 people and a reason to act now, so they qualify.
 
-On the next call, she brings one of the architects. He admits that he fills in his timesheet on Friday from memory. Together they guess that the firm misses about six billable hours a week. If they charge $90 an hour, that's $540 a week.
+She brings one of the architects to the next call. He explains that he fills in his timesheet on Friday from memory. Together, they estimate that the firm misses about six billable hours a week. If they charge $90 an hour, that's $540 a week.
 
-That number is my favorite part of the whole table. When the price comes up later, they'll be comparing it with $540 a week. Without the number, they'd be comparing it with a free spreadsheet, and good luck with that.
+That figure will help both sides later. When you share the price, they can compare it with $540 a week in missed billing. Without it, the only comparison they have is a free spreadsheet.
 
-Then you'd make sure the partner joins the demo, since he's the one who signs. You send a one-page summary, he writes back with a yes, and support takes it from there.
+Next, you make sure the partner joins the demo, because he's the one who signs. You send a one-page summary, he agrees in writing, and support takes over.
 
-And notice when it's really finished. It's when the first timesheet is in, because a customer who never gets started is going to leave.
+Notice where the process ends. The deal is complete when the first timesheet is in, because a customer who never gets started is likely to leave.
 
 ## How to create a sales process in 5 steps
 
-You don't have to come up with anything clever here. You're mostly writing down what already works.
+Most of this work is recording what already goes well, so you don't have to invent anything new.
 
 ### Step 1: Look at your last few deals
 
-Pick five deals you won and five you lost. Go through the emails and the calendar, and write down what happened in order.
+Pick five deals you won and five you lost. Go through the emails and the calendar, and write down what happened in order. Do this with a colleague if you can, since two people remember more accurately than one.
 
-I'd do it with a coworker. Everyone remembers a deal they won as a masterclass, and it helps to have a witness.
+Then compare the two groups. You might find that in all five wins, the person who signs was on a call before you sent a price, while that happened in only one of the losses. That's your first rule.
 
-Then compare the two groups. Maybe in all five wins, the person who signs was on a call before you sent a price. In the losses, that happened once. You've just found your first rule.
-
-If you're brand new and don't have ten deals yet, use whatever you've got. Three is fine. You can also borrow the seven steps above and fix them as you learn.
+If you're new and don't have ten deals yet, use the ones you have. Even three will show you something. You can also borrow the seven steps above and adjust them as you learn.
 
 ### Step 2: Name four to seven stages
 
-Look for the moments when something changed, and give each one a name that a new person would understand. "Waiting for the partner" is a better name than "Stage 3B".
+Look for the moments when something changed, and give each one a name that a new colleague would understand. "Waiting for the partner" explains itself, while "Stage 3B" needs a key.
 
-If a step never makes any difference to a deal, leave it out.
+If a step never makes a difference to a deal, leave it out.
 
 ### Step 3: Write down when a deal moves on
 
-This is the one to spend time on. Use something the buyer has done, so that two people looking at the same deal would give you the same answer.
+This step deserves the most time. Base each rule on something the buyer has done, so that two people looking at the same deal would give the same answer.
 
 | Hard to check | Easy to check |
 |---|---|
@@ -116,29 +108,29 @@ This is the one to spend time on. Use something the buyer has done, so that two 
 | They have budget | They told us what they pay today |
 | It's basically closed | We have a yes in writing |
 
-We've all had a deal that was "basically closed". Some of them are still basically closed.
+The rules on the right also make your forecast more dependable, because every deal in a stage has passed the same check.
 
 ### Step 4: Add a few helpful extras
 
-What do people ask you for again and again? It's usually things like:
+Think about what colleagues ask you for most often. It could be:
 
 - Five good questions for the discovery call
 - A template for the summary email
-- A decent answer to "why are you more expensive than the other one?"
+- A clear answer to "why are you more expensive than the other one?"
 
-Keep each of these short and put a link to it right next to the step it belongs to.
+Keep each one short and link to it from the step where it's needed. People will use it more if they don't have to search for it.
 
-### Step 5: Try it, then fix it
+### Step 5: Try it, then improve it
 
-Tell everyone it's a draft and use it for the next ten deals. Afterward, ask people which parts they skipped and why.
+Tell everyone it's a draft and use it for the next ten deals. Afterward, ask which parts people skipped and why.
 
-If one person skips a step, have a chat. If everybody skips it, the step is probably the problem.
+If one person skips a step, talk it through with them. If everyone skips it, the step probably needs to change.
 
 ## How to tell which sales step needs work
 
-This is where a process really starts to pay off. When every deal goes through the same steps, you can count how many make it to the next one.
+When every deal goes through the same steps, you can count how many reach each one and see where they stop.
 
-Let's go back to the time-tracking company. Say 60 firms had a first call last quarter:
+Say 60 firms had a first call with the time-tracking company last quarter:
 
 ```graphic
 kind: table
@@ -151,34 +143,34 @@ Summary and price | 24 | [+ 89%]
 Signed | 6 | [- 25%]
 ```
 
-Things look pretty healthy until the price goes out. Then 18 of the 24 disappear.
+The early steps look healthy. After the price goes out, 18 of the 24 firms drop out.
 
-Your first thought might be that you're too expensive. Maybe you are! But read through those 18 deals before you give everyone a discount. Say you find that in most of them, the partner heard about the software for the first time when the price landed on his desk. He'd never seen the demo or heard about the missing hours. Of course he said no.
+It would be natural to conclude that the price is too high. Before you offer a discount, read through those 18 deals. You might find that in most of them, the partner first heard about the software when the price arrived. He hadn't seen the demo or heard about the missing hours, so he had no reason to say yes.
 
-So you'd change one line: the partner has to be in the demo. It's free, and you'll know by next quarter if it helped.
+In that case, the rule from the table above, that the partner has seen the demo, isn't being followed. You'd ask everyone to hold the price until he has. It costs nothing, and next quarter's numbers will show you whether it helped.
 
-One small warning, though. With numbers this low, a couple of deals can swing the percentages a lot. Use them to decide where to look, and then go read the actual conversations.
+Keep in mind that with counts this small, a couple of deals can move the percentages a lot. Use them to decide where to look, then read the conversations to find out why.
 
 ## How to get your team to follow the process
 
-Lots of sales processes end up as a lovely PDF that gets opened once, on the day it's launched. Here's how to avoid that:
+A process only helps if people use it after the first week. These four habits make that more likely:
 
 - **Put it in your CRM.** A CRM is the software where you keep your customers and deals. Your steps become the stages, and the things you need to find out become the fields.
-- **Use it when you talk about deals.** Ask "has the partner seen it?" in your weekly meeting. You'll get a much better answer than you would to "how's it looking?"
+- **Use it when you talk about deals.** Asking "has the partner seen it?" in your weekly meeting gets a more useful answer than "how's it looking?"
 - **Leave some room.** Everyone has to find out who signs, but they can ask in their own way.
-- **Keep the typing down.** If every call means 20 minutes of forms, people will find reasons to skip it. I would too.
+- **Keep data entry short.** If every call means 20 minutes of forms, people will understandably start to skip them. Ask only for details you'll use.
 
-That last one is something we worked on a lot with [Omniscient](/product/skills/). You can write down how your team does a job, like wrapping up a call or getting ready for a meeting. We call that a skill. Otto, the AI agent inside Omniscient, follows it, and it reads your call notes to suggest what to update on the deal. Skills and call notes are on the Pro plan.
+Some CRMs can take on part of that data entry. In [Omniscient](/product/skills/), you can write down how your team does a job, such as wrapping up a call or preparing for a meeting. This is called a skill, and Otto, the built-in AI agent, follows it. Otto also reads your call notes and suggests what to update on the deal. Skills and call notes are on the Pro plan.
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Each skill is one job, done the way your team likes it")
 
-If you've got three deals and one salesperson, though, you don't need any of that yet. A doc you both look at is great.
+With three deals and one salesperson, you don't need that yet. A document you both refer to will serve you well.
 
-## Final thoughts
+## Conclusion
 
-A sales process is really just your best advice for the next person, in the order they'll need it. If it fits on one page and tells them when to move on, you've done a good job.
+A good sales process gives the next person your best advice in the order they'll need it. Aim for one page that says what to do, what to find out, and when to move on.
 
-To get started, ask whoever sells the most on your team one question: "What do you always find out before you send a price?" Write down the answer and build from there. Your new hire might even have something to go on by Tuesday.
+To get started, ask the person who sells the most on your team one question: "What do you always find out before you send a price?" Write down the answer and build from there. Your next new colleague will be glad to have it.
 
 ```faq
 Q: What are the 7 steps of the sales process?
@@ -186,9 +178,9 @@ A: Prospect, connect, qualify, discover, present, agree on terms, and close with
 Q: What is the difference between a sales process and a sales pipeline?
 A: The process is what your team does at each step. The pipeline shows which step each of your deals is at right now. It's easiest to write the process first and use its steps as your pipeline stages.
 Q: Why is a sales process important?
-A: New people learn faster, important questions don't get missed, and you can see where you're losing deals. It also means that your best ideas don't leave when someone changes jobs.
+A: New people learn faster, important questions don't get missed, and you can see where you're losing deals. It also means that your team's knowledge stays with you when someone changes jobs.
 Q: How long should a sales process be?
-A: Four to seven steps is plenty for most teams, and it should fit on one page. If people have to search through it to find an answer, try cutting it down.
+A: Four to seven steps is a good range to aim for, and it should fit on one page. If people have to search through it to find an answer, try cutting it down.
 Q: How often should you change your sales process?
 A: Take a look every quarter and change one thing at a time, so you can tell what helped. It's also worth checking when you launch something new or start selling to a different kind of customer.
 ```

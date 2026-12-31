@@ -11,28 +11,20 @@ summary: "The 9 best CRMs for WordPress, which ones are plugins, which ones conn
 
 # 9 Best CRMs for WordPress Users (2027)
 
-You log in to WordPress to fix one typo. Fourteen plugins would like an update. One of them, you're fairly sure, you've never seen before in your life.
+If your WordPress site brings in inquiries, a CRM helps you answer all of them. A form plugin collects messages, but it won't show you who still needs a reply, who already has a quote or who asked you to get back in touch in March.
 
-While you're there, you click on your form entries. There are 23 of them. Five are robots selling backlinks, and one is a very polite lady called Joan who'd like a garden sauna by the summer.
+WordPress owners also have a choice most people don't. You can run the whole CRM inside your site as a plugin, or use an online CRM and connect your forms to it.
 
-She wrote that three weeks ago.
-
-I think every WordPress owner has a Joan. Your site did its job, and your form did too. But a form plugin just collects messages. It won't tell you who still needs an answer, who got a quote, or who said "ask me again in March".
-
-That's what a CRM does. And with WordPress you've got an extra option that most people don't have, because you can put the whole CRM inside your website as a plugin.
-
-In this post I'll go over the 9 best CRMs for WordPress, both the plugins and the ones that live outside. I'll pretend we're a small company with three people who build garden saunas, so you can see what each one would be like in real life.
-
-Omniscient, at number 6, is made by us. It has no WordPress plugin, so I'll be clear about when it makes sense.
+This guide covers the 9 best CRMs for WordPress, with both kinds included. For each one, you'll see how it connects, the main features, the pros and cons, and the cost for a team of three. The examples use a small company that builds garden saunas and sells them by quote.
 
 ## Should your CRM be inside WordPress or outside?
 
-This is the first thing to decide, and it'll cut your list in half:
+It's best to settle this first, because it narrows the list quickly:
 
 ```graphic
 kind: cols
 # Two places for a CRM
-> Both work. They suit different people
+> Both work well, for different kinds of business
 col: Inside WordPress | [= Jetpack CRM, FluentCRM]
 + No monthly fee per person
 + Your data stays on your own server
@@ -47,17 +39,17 @@ col: Outside WordPress | [= All the others]
 - You may need something to connect your forms
 ```
 
-If people buy things on your site, I'd look inside first. A plugin can see their orders. If your site is where people say hello and the rest happens on the phone or in their garden, go outside.
+If customers buy on your site, look at the plugins first, because they can see each person's orders. If your site only brings in the first message and you sell by phone, email or a visit, an outside CRM is often more comfortable to work in.
 
 ## What to look for in a CRM for WordPress
 
-- **How your forms get in:** Some CRMs have their own plugin. Others need an add-on from your form builder, or Zapier, which passes information from one app to another.
-- **Which form plugin you use:** Contact Form 7, Gravity Forms, WPForms... check that yours is on the CRM's list before you fall in love with it.
-- **The real cost:** A free plugin can come with paid extensions. A paid CRM can come with a free plugin. Look at both.
+- **How form entries arrive:** Some CRMs have their own plugin. Others need an add-on from your form builder, or Zapier, a service that passes information from one app to another.
+- **Support for your form plugin:** Check that yours is on the CRM's list, whether it's Contact Form 7, Gravity Forms or WPForms, before you compare anything else.
+- **The full cost:** A free plugin can need paid extensions, and a paid CRM can include a free plugin, so add up both sides.
 
 ## 9 best CRMs for WordPress in 2027
 
-Here's the list, with prices for our three sauna builders:
+Here's the list, with monthly prices for three people:
 
 ```tools
 Tool | Domain | How it connects | Three people a month | Best for
@@ -65,32 +57,31 @@ HubSpot | hubspot.com | Its own plugin | [$60](https://www.hubspot.com/products/
 Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm.com/pricing/) | Quotes and invoices
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
-Zoho CRM | zoho.com | Its own plugin | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
+Zoho CRM | zoho.com | Its own plugin | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
 Omniscient | tryomniscient.com | Webhook | [$117](/pricing/) | Finding business customers
 Nutshell | nutshell.com | Zapier, included | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Attio | attio.com | Zapier | [$0](https://attio.com/pricing) | Making it your own
 Salesforce | salesforce.com | Plugins by other makers | [$300 on Pro Suite](https://www.salesforce.com/sales/pricing/) | Larger companies
 ```
 
-Five of these have a page in the WordPress plugin directory, either their own or from another maker. Here's how many sites use them:
+Five of these have a page in the WordPress plugin directory, either their own or from another maker. This chart shows how many sites use each one:
 
 ![Active installs of five WordPress plugins: HubSpot 200,000+, FluentCRM 80,000+, Jetpack CRM 30,000+, Zoho 3,000+, CRM Perks for Salesforce 1,000+](/assets/blog/best-crm-for-wordpress/installs.svg)
 
-A big number doesn't mean it's right for you, but it does mean somebody has already asked about your problem.
+A large number doesn't mean a plugin is right for you. It does make it more likely that someone has already asked, and answered, the question you'll have.
 
 ### 1. HubSpot
 
-- **Best for:** Getting forms, live chat, and a CRM in one afternoon
+- **Best for:** Adding forms, live chat and a CRM in one step
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
-- **What I like:** You can see which pages someone looked at
 
-HubSpot has its own WordPress plugin, and it's on more than 200,000 sites.
+HubSpot is a CRM with marketing, sales and support tools on one database. Its official WordPress plugin is used on more than 200,000 sites.
 
-You install it, connect your account, and you can make forms and a chat window without leaving WordPress. If you already have a form you like, it works with most of the popular form plugins too.
+Once you've installed the plugin and connected your account, you can create forms and a chat window without leaving WordPress. It also works with most of the popular form plugins, so you may be able to keep the one you have.
 
-So when Joan writes in, you'd see her message next to the pages she visited. If she's looked at the wood-burning saunas, you know what to talk about when you call. That's so much better than "Hi, you filled in a form?"
+Each contact's record shows the pages they visited along with their message. If someone looked at your wood-burning models before they wrote to you, you'll know what to talk about on the first call.
 
-If your site is on WordPress.com, you'll need the Business plan to install it.
+If your site is hosted on WordPress.com, you'll need its Business plan to install the plugin.
 
 Here are HubSpot's main features:
 
@@ -102,28 +93,28 @@ Here are HubSpot's main features:
 - **Mobile app:** for iPhone and Android
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The plugin is official, and it's free
-- Chat, forms, and contacts all come from one place
-- You can test it with two people before you pay
+- **An official, free plugin:** It's maintained by HubSpot itself.
+- **Page history on each contact:** You can see what interested someone before you reply.
+- **Several tools from one install:** Chat, forms and contacts work together from the start.
+- **Easy to test:** Two people can start on the free plan.
 
-Here are some cons:
+**Cons**
 
-- A third person means Starter for everyone, so $60 a month
-- Automated follow-ups need Professional, from $100 a seat plus $1,500 to get started
+- **The third person changes the price:** Your team moves to Starter, at $60 a month for three.
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, this is where I'd tell most people to start. It's the shortest way from "someone filled in my form" to "I know who they are".
+HubSpot is the best starting point for a WordPress owner who's new to CRMs, because it takes the least work to link a form entry to a real contact record. If you mainly need quotes and invoices, look at Jetpack CRM first.
 
 ### 2. Jetpack CRM
 
 - **Best for:** Sending quotes and invoices from WordPress
-- **Pricing:** The main plugin is free, and bundles of extensions start at $11 a month billed yearly
-- **What I like:** Clients can look at their quote on your own website
+- **Pricing:** The main plugin is free. Bundles of extensions start at $11 a month billed yearly
 
-Jetpack CRM lives completely inside WordPress, and it does a lot for a free plugin. You can write Joan a quote, send it, and let her open it in a client area on your website. When she says yes, you make the invoice in the same place.
+Jetpack CRM runs entirely inside WordPress. You can write a quote, send it, and let the client open it in a private area on your own website. When they accept, you create the invoice in the same place.
 
-The free version covers a lot. You might want an extension to connect Gravity Forms or take payments with Stripe, though. The Freelancer bundle has four of them for $11 a month, and Entrepreneur has all of them, more than 30, for $17. Both are for one website, and there's no price per person.
+The free version covers a lot. You may want paid extensions to connect Gravity Forms or take payments with Stripe. The Freelancer bundle includes four extensions for $11 a month, and Entrepreneur includes all of them, more than 30, for $17. Both cover one website, with no charge per person.
 
 Here are Jetpack CRM's main features:
 
@@ -136,30 +127,28 @@ Here are Jetpack CRM's main features:
 - **Tasks and calendar:** linked to a contact or a company
 - **Paid extensions:** Gravity Forms, Contact Form 7, Stripe, PayPal, and more
 
-Here are some things I like about Jetpack CRM:
+**Pros**
 
-- Quotes, invoices, and a client area for free
-- It costs the same for one person or ten
+- **Quotes and invoices at no cost:** The client area is part of the free plugin too.
+- **No price per person:** Ten people cost the same as one.
+- **Your data stays with you:** Everything is stored in your own WordPress install.
 
-Here are some cons:
+**Cons**
 
-- When your website has a bad day, your CRM does too
-- Form plugins and payments need a paid extension
-- On the free version, help comes from the forum
+- **It depends on your website:** When the site is down, the CRM is unavailable.
+- **Form and payment links cost extra:** Gravity Forms and Stripe both need an extension.
+- **Limited free support:** Help comes through the forum unless you pay.
 
-Overall, get this one if quotes and invoices are what's eating your evenings. If you mostly want to remember who to call, an outside CRM with a board is nicer to work in.
+Choose Jetpack CRM if quotes and invoices take up most of your admin time. If your main need is remembering who to call, an outside CRM with a visual pipeline, such as Pipedrive, will be easier to work in.
 
 ### 3. FluentCRM
 
 - **Best for:** Newsletters and automatic emails
-- **Pricing:** Free plugin, with Pro at $129 a year for one site
-- **What I like:** You don't pay more when your list grows
+- **Pricing:** Free plugin. Pro is $129 a year for one site
 
-FluentCRM is an email tool that happens to know your contacts really well. It sits in WordPress, and it can send a series of emails when somebody signs up, or a different one after they buy something in WooCommerce.
+FluentCRM is an email marketing tool and contact database that lives in WordPress. It can send a series of emails when somebody signs up, and a different series after they buy something in WooCommerce. A sauna builder might use it to send care instructions a month after each installation.
 
-For our sauna company, that could be a friendly email a month after the build: "How's the sauna? Here's how to look after the wood."
-
-The makers don't limit your contacts or your emails, which is rare. But something still has to send those emails. You can do that with your own hosting, though I'd connect a proper mail service. Sending 2,000 newsletters from a cheap hosting plan is a good way to meet the spam folder.
+There's no limit on contacts or emails. You do need a way to deliver the messages. Your own hosting can do it, but a dedicated mail service is safer. If you send 2,000 newsletters from a low-cost hosting plan, many of them could end up in spam.
 
 Here are FluentCRM's main features:
 
@@ -171,30 +160,30 @@ Here are FluentCRM's main features:
 - **Opt-in forms:** simple ones are built in
 - **Your own server:** contacts and emails are stored on your site
 
-Here are some things I like about FluentCRM:
+**Pros**
 
-- No limit on contacts, even for free
-- It reacts to what people do on your site
-- The yearly price is for the website, however many of you there are
+- **Unlimited contacts:** Your list can grow without changing the price, even on the free version.
+- **Reacts to activity on your site:** Sign-ups, form entries and purchases can each start an automation.
+- **Priced by website:** Pro costs the same however many people use it.
 
-Here are some cons:
+**Cons**
 
-- It's built around email, so it's a weak spot if you live by quotes and calls
-- You look after the updates and backups
+- **Weak for selling by quote:** It's designed around email, so there's little help with calls and proposals.
+- **Maintenance is yours:** You handle updates and backups.
+- **Sending needs its own setup:** Plan for a mail service as well.
 
-Overall, it's great if you've got a list and you'd like to write to it. As the only CRM for a team that sells saunas, it isn't enough. You could happily use it next to one, though.
+FluentCRM is a very good choice if you have a mailing list and want to keep in touch with it. For a team that sells by quote, it works better alongside another CRM than as the only one.
 
 ### 4. Pipedrive
 
-- **Best for:** Following every quote until you get a yes or a no
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
-- **What I like:** A quote that's been forgotten turns red
+- **Best for:** Following each quote until you get an answer
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-A sauna goes from "asked" to "visited the garden" to "sent the quote" to "building it". In Pipedrive those are columns on a board, and Joan is a card you drag from one to the next.
+Pipedrive is a sales CRM built around a board. Each stage of your process is a column, such as "asked", "visited", "quote sent" and "building", and each customer is a card you move along.
 
-If her card sits in "sent the quote" for too long, it can turn red. That's a setting you switch on, and you should. Three red cards on a Monday morning will do more for your sales than any motivational poster.
+It also has a setting that turns a card red when it has been in one stage for too long. It's worth switching on, because a quote without a reply is easy to miss in a busy week.
 
-To get your forms in, check your form plugin first. WPForms, for example, has its own Pipedrive connection. If yours doesn't, Zapier has recipes that send Gravity Forms entries to Pipedrive as people.
+To bring in your form entries, check your form plugin first. WPForms, for example, has its own Pipedrive connection. If yours doesn't, Zapier has templates that add Gravity Forms entries to Pipedrive as people.
 
 Here are Pipedrive's main features:
 
@@ -205,30 +194,28 @@ Here are Pipedrive's main features:
 - **Email sync:** from Growth, with one account a user
 - **Automations:** 50 per company on Growth and 150 on Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You always know which quotes need a call
-- It's one of the easier ones to learn
+- **Overdue quotes are easy to spot:** Cards change color when nothing has happened for a while.
+- **Simple to learn:** Most of the daily work happens on one screen.
+- **Unlimited contacts:** Your list can grow without an upgrade.
 
-Here are some cons:
+**Cons**
 
-- It has no free plan
-- Your form plugin or Zapier has to pass the leads on
-- The web forms it makes itself come with Premium, one of the bigger plans
+- **No free plan:** You pay after the 14-day trial.
+- **Forms need a go-between:** Your form plugin or Zapier has to pass the leads on.
+- **Its own web forms cost more:** They're part of Premium, one of the higher plans.
 
-Overall, if you send a lot of quotes, this is the one I'd choose. I couldn't read its prices because the page blocks automated readers, so take a look before you decide.
+If you send a lot of quotes, Pipedrive is the strongest tool here for following them up. The pricing page couldn't be read for this guide, so check the current price for three people before you decide.
 
 ### 5. Zoho CRM
 
-- **Best for:** Three people who don't want to pay anything
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-- **What I like:** The CRM and the plugin are both free
+- **Best for:** Teams of three that need a free CRM
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho has a free plugin that puts forms on your site and turns the answers into leads. It works with Contact Form 7 as well, so you may be able to keep the form you have.
+Zoho CRM is a full sales CRM with a free plan for three people. It also has a free WordPress plugin that puts forms on your site and turns the answers into leads. The plugin works with Contact Form 7, so you may be able to keep the form you have.
 
-And the CRM is free for three people. For our little sauna company, that's the whole team for $0. You can see why people put up with the menus.
-
-I should mention that the plugin has 3.2 out of 5 stars on WordPress.org. I'd send a few test entries before you count on it.
+The plugin has mixed reviews, with 3.2 out of 5 stars on WordPress.org. Send a few test entries before you rely on it.
 
 Here are Zoho CRM's main features:
 
@@ -238,40 +225,38 @@ Here are Zoho CRM's main features:
 - **Built-in calling:** from Standard
 - **Blueprint:** guides every deal through the same steps, from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Free for the three of you
-- Forms can go straight in as leads
+- **No cost for three people:** Both the CRM and the plugin are free.
+- **Form entries become leads:** You don't need Zapier for the basic connection.
+- **Automation on the free plan:** You can set up simple follow-up steps without paying.
 
-Here are some cons:
+**Cons**
 
-- Mixed reviews for the plugin
-- It takes some time to find your way around
-- Connecting your inbox starts on Standard
+- **Mixed plugin reviews:** Test it carefully, and again after each update.
+- **Takes time to learn:** There are many menus, so plan a day for setup.
+- **Inbox connection costs extra:** It starts on Standard.
 
-Overall, you can't beat the price. Set aside a rainy Saturday for it, and turn off everything you don't need.
+Zoho CRM gives a small team the most for $0. It suits you if someone is willing to turn off the modules you don't need. If you'd prefer a more polished free option, compare it with Attio.
 
 ### 6. Omniscient
 
-- **Best for:** Finding business customers instead of waiting for the form
+- **Best for:** Companies that sell to businesses and want to find new customers
 - **Pricing:** Email is $39 per seat a month, billed yearly
-- **What I like:** It shows you companies that visited your site and left
 
-Most of this list is about people who write to you first. That's fine in May. In November, not a lot of people are thinking about their garden.
+[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. Most tools here organize the people who write to you. This one also helps you reach companies that haven't, which is useful when website inquiries slow down.
 
-[Omniscient](/) helps you go and find work. You could ask for "owners of small hotels and campsites in Vermont", and Otto, our AI agent, gives you a list with their work emails. It can write the first email and the follow-ups as well. One campsite that wants six saunas would make for a pretty good winter.
+You describe the customers you want, such as "owners of small hotels and campsites in Vermont". Otto, its AI agent, returns a list with verified work emails, and it can write the first email and the follow-ups.
 
-On the Pro plan, you also see which companies have been looking at your website, even if they never touched the form:
+On Pro, you can also see which companies looked at your website without filling in the form:
 
 ![A list of companies that visited a website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited, how many pages they saw, and how often they came back")
 
-If one of them looks interesting, open their website. The Chrome extension shows you what you already know about them, and helps you find the right person to write to:
+When one looks promising, open its website. The Chrome extension shows what you already know about the company and helps you find the right person to contact:
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The company's details, people, and deals, right next to its website")
 
-To bring in your form entries, you'd use a webhook. That's a small automatic message one app sends to another. WPForms and Gravity Forms can both send them, but check which of their plans includes it.
-
-I'll be honest about Joan, though. Omniscient finds people at companies. If you only sell to homeowners, get HubSpot or Zoho and save your money.
+There's no WordPress plugin. To bring in form entries, you'd use a webhook, a small automatic message one app sends to another. WPForms and Gravity Forms can both send them, but check which of their plans includes it.
 
 Here are Omniscient's main features:
 
@@ -293,35 +278,33 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [It finds companies that match your description](/product/find-leads/)
-- [It writes to them and follows up](/product/outreach/)
-- Leads from website forms and Facebook ads can land in the same place
+- **It finds companies for you:** You get [people who match your description](/product/find-leads/), on every plan.
+- **Outreach is included:** It [writes to them and follows up](/product/outreach/) from your own mailbox.
+- **Inbound leads land in the same place:** Website forms and Facebook lead ads can both feed the CRM.
+- **You can see interested companies:** Pro lists the ones that visited your site.
 
-Here are some cons:
+**Cons**
 
-- There's no WordPress plugin
-- It's not made for finding private customers
-- Seeing your website visitors needs Pro, which is $417 a month for three people
+- **No WordPress plugin:** Connecting your form means setting up a webhook.
+- **Not designed for private customers:** It finds people at companies, so it won't help you reach homeowners.
+- **Website visitors are on Pro:** That's $417 a month for three people, compared with $117 on Email.
+
+Choose Omniscient if businesses are your best customers and you'd like more of them. If you sell mainly to homeowners, or your form already keeps you busy, HubSpot or Zoho CRM will serve you better for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wordpress&start=crm
 ```
 
-Overall, it's a good fit if businesses are your best customers and you'd like more of them. If the form keeps you busy enough, you don't need us.
-
 ### 7. Nutshell
 
-- **Best for:** Anyone who'd like help setting it up
+- **Best for:** Small teams that want help with the setup
 - **Pricing:** Foundation is $13 per user a month, billed yearly
-- **What I like:** Their team can connect your WordPress site for you
 
-If the word "Zapier" makes you want to go outside and chop some wood, you'll like this one.
+Nutshell is a sales CRM with web forms, email sync and live support on every plan. It can receive your WordPress form entries through Zapier, and its team will help you connect them. Nutshell covers the setup and the Zapier fees on every plan.
 
-Nutshell can connect your WordPress forms through Zapier, or their team will help you set it up. They cover the setup and the Zapier fees, and it's included on every plan.
-
-You can also skip the form plugin completely. Nutshell has its own forms on every plan, and you can put one on any WordPress page. That's one less plugin asking for an update!
+You can also do without a form plugin. Nutshell's own forms are included on every plan and can be placed on any WordPress page, which leaves you with one plugin fewer to maintain.
 
 Here are Nutshell's main features:
 
@@ -332,30 +315,30 @@ Here are Nutshell's main features:
 - **Lead assignment rules:** send new leads to the right rep, from Growth
 - **Sales automation:** from Pro
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Real people will help you connect it
-- Forms are included, so you may not need a plugin for them
-- $39 a month for all three of you
+- **People help you connect it:** You don't need to understand Zapier yourself.
+- **Forms are included:** They can replace your current form plugin.
+- **Affordable for three:** The team pays $39 a month on Foundation.
+- **Unlimited contacts:** Old customers don't count against a limit.
 
-Here are some cons:
+**Cons**
 
-- Foundation stops at 100 open leads, which a busy spring could fill up
-- Sales automation needs Pro, at $42 a user
+- **A cap on open leads:** Foundation stops at 100, which a busy season could fill.
+- **Automation is two plans up:** Sales automation needs Pro, at $42 a user.
 
-Overall, it's a really good choice if you'd rather build saunas than build integrations. For the price, that help is worth a lot.
+Nutshell is an excellent choice if nobody on your team wants to handle integrations. The help alone is worth a lot at this price. If you expect more than 100 open leads, budget for Growth, at $25 a user.
 
 ### 8. Attio
 
-- **Best for:** People who like to arrange things their own way
-- **Pricing:** Free for three users, then Plus is $40 a month with one seat
-- **What I like:** Every list can have its own columns
+- **Best for:** People who like to design their own system
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat, billed yearly
 
-Attio starts out quite empty, and you decide what goes in it. Our sauna builders might make one list for people who've asked for a quote, one for finished builds, and one for the architects who send them work.
+Attio is a flexible CRM where you decide what to track. A sauna builder might keep one list for people who've asked for a quote, another for finished projects, and a third for architects who refer work.
 
-Your form entries come in through Zapier, which connects Attio with both Gravity Forms and WPForms.
+Form entries arrive through Zapier, which connects Attio with both Gravity Forms and WPForms.
 
-It also fills in details about companies for you. That's handy for the architects. For Joan, you'll have to ask her yourself, and she'd probably enjoy that more anyway.
+It also fills in company details automatically. That's helpful for business contacts, and less so for private customers, because you'll still need to ask them about their plans.
 
 Here are Attio's main features:
 
@@ -365,31 +348,30 @@ Here are Attio's main features:
 - **Workflows:** automations that run on monthly credits, on every plan
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Three people can use it for free
-- You can shape it around the way you work
-- New contacts get created from your email by themselves
+- **Free for three people:** Your whole team can use it at no cost.
+- **Lists you can shape:** Each one can have its own columns.
+- **Automatic contacts:** New ones are created from your email.
 
-Here are some cons:
+**Cons**
 
-- It needs Zapier to reach your forms
-- Free only shows your teammates the subject lines of your emails
-- Your own record types, like "sauna" or "site visit", need Pro at $100 a month with one seat
+- **Forms need Zapier:** There's no WordPress plugin.
+- **Limited email sharing on Free:** Your teammates only see subject lines.
+- **Custom record types need Pro:** Tracking something like "site visit" as its own record starts at $100 a month with one seat.
 
-Overall, it's the best looking of the free options, in my opinion. Choose Zoho if you want things ready-made, and Attio if you enjoy setting them up.
+Attio is a good free choice if you enjoy setting things up and want a modern design. If you'd like stages and fields that are ready on day one, Zoho CRM or Pipedrive will be quicker.
 
 ### 9. Salesforce
 
 - **Best for:** Larger companies with several teams
-- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100 billed yearly
-- **What I like:** It can handle almost any kind of business
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Let's say the sauna company grew up. It has 60 people now, dealers in four countries, and somebody whose job title includes the word "operations". WordPress is just the front door.
+Salesforce is a CRM that can be adapted to almost any business. It's a fit once WordPress is only the front door to a bigger operation, for example a company with 60 people, dealers in several countries and someone in charge of systems.
 
-Then Salesforce starts to make sense. There are plugins from other makers that send your forms there. The one by CRM Perks works with Contact Form 7, WPForms, Elementor, and a few more.
+Form entries reach it through plugins from other makers. The one by CRM Perks works with Contact Form 7, WPForms, Elementor and several more.
 
-Look at the plans carefully before you buy. These plugins usually talk to Salesforce through its API, and Starter doesn't have one. On Pro Suite it's an extra $25. The CRM Perks plugin can also use a simpler method called Web2Lead, so ask them which one works with your plan.
+Check the plans before you buy. A form plugin may need Salesforce's API, which Starter doesn't include. On Pro Suite it costs an extra $25 a user each month. The CRM Perks plugin can also use a simpler method called Web2Lead, so ask its makers which one works with your plan.
 
 Here are Salesforce's main features:
 
@@ -399,56 +381,58 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **API access:** a paid extra on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It works for lots of teams
-- You can choose between several form plugins
-- Sales, service, and marketing are in one app from Starter
+- **Serves several departments:** Sales, service and marketing are in one app from Starter.
+- **A choice of form plugins:** Several makers support it.
+- **Built to scale:** You can add plans and products as the company grows.
 
-Here are some cons:
+**Cons**
 
-- The form plugins come from other companies, so support does too
-- Quotes and forecasting start on Pro Suite, so three people pay $300 a month
-- You'll want someone to look after it
+- **Plugin support comes from other companies:** Salesforce won't fix a form that stops working.
+- **Key sales features cost more:** Quotes and forecasting start on Pro Suite, at $300 a month for three people.
+- **Needs someone to manage it:** Setup and changes take regular attention.
 
-Overall, it's a serious tool for a serious size. With three people and a van, I'd pick something else.
+Salesforce is a sensible choice for a large company with an administrator. A team of three would pay for a lot it doesn't use, so one of the simpler tools above is a better fit.
 
 ## How to test your WordPress form
 
-Whichever one you choose, please do this today. Forms can stop working after an update, and nobody tells you. The site looks great, it's just very quiet.
+Whichever CRM you choose, test the form today. Forms can stop working after an update, and there's often no warning, only fewer messages.
 
 It takes about ten minutes:
 
 ```steps
-1. Fill in your own form: Use a private browser window and a different email address. Call yourself Joan.
-2. Check the time: See how long it takes until she's in the CRM.
+1. Fill in your own form: Use a private browser window and a different email address, so you see what a visitor sees.
+2. Check the time: Note how long it takes for the entry to appear in the CRM.
 3. Read what arrived: Look for cut-off messages and missing phone numbers.
-4. Look for a name: One person should be responsible for her. If it's "everybody", it's nobody.
-5. Do it again after big updates: Put it in your calendar for the first Monday of every month.
+4. Check the owner: One named person should be responsible for each new lead, so it doesn't get missed.
+5. Repeat it regularly: Add a reminder for the first Monday of every month, and test after big updates too.
 ```
 
-I'd also keep the normal email notification on. If the connection breaks, you'll still get the message.
+It's also a good idea to leave the normal email notification on. If the connection breaks, you'll still receive the message.
 
-Then delete the form plugins you've replaced. You deserve a nicer number than fourteen.
+Once everything works, remove the form plugins you've replaced. You'll have fewer updates to manage and less that can go wrong.
 
 ## What to do after someone fills in your form
 
-The CRM gives you the name. The next part is up to you, and it's simpler than people think:
+A few simple habits will turn more of those entries into customers:
 
-- **The same day:** Write back, even if it's short. "Hi Joan, thanks! I'll call you tomorrow about the size" is plenty.
-- **After the call:** Write down what they want, and put a date on the next step.
-- **A few days after the quote:** Call. Lots of people are just waiting for someone to make it easy.
-- **If they say "next year":** Set a reminder for next year. They'll be amazed that you remembered.
+- **The same day:** Reply, even if it's short. "Thanks for getting in touch! Expect a call tomorrow about the size" is enough to show that someone has read the message.
+- **After the call:** Write down what they want, and add a date for the next step.
+- **A few days after the quote:** Call them. Many people have a small question they haven't asked yet.
+- **If they say "next year":** Set a reminder for next year. It's a small gesture that customers remember.
 
 ## Which CRM is best for WordPress?
 
-For most people, I'd say HubSpot. The plugin is easy, and you can try it for free with two people. If you want $0 for three, get Zoho CRM or Attio.
+HubSpot is the best first choice. Its plugin is easy to install, and two people can try it for free. If you need $0 for three people, choose Zoho CRM or Attio.
 
-If you'd like to keep everything inside WordPress, take Jetpack CRM for quotes and invoices, or FluentCRM for newsletters. And if you'd like a hand with it, call Nutshell.
+To keep everything inside WordPress, pick Jetpack CRM for quotes and invoices or FluentCRM for newsletters. If you'd like help with the setup, Nutshell is the one to call.
 
-When it's November and the form has gone quiet, [Omniscient can help you find companies to write to](/). You get 14 days and 300 verified contacts to try it.
+If you sell to businesses and want to reach more of them, [Omniscient can help you find companies to write to](/). The 14-day trial includes 300 verified contacts.
 
-You might also like these posts:
+Start with one tool and one form, and send yourself a test entry. Once that works, you can be confident that the next real customer will get an answer.
+
+Here's some further reading:
 
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 - [Best CRM for startups](/blog/best-crm-for-startups/)
@@ -458,9 +442,9 @@ Q: Does WordPress have a CRM built in?
 A: No. It keeps track of users, but not of leads or deals. Plugins like Jetpack CRM and FluentCRM add a CRM to your dashboard.
 Q: What is the best free CRM for WordPress?
 A: Jetpack CRM is a good one if you want it inside your site. Outside, Zoho CRM and Attio are free for three people and HubSpot is free for two.
-Q: Will a CRM plugin slow down my site?
-A: It can, like any plugin. Test your loading time before and after you install it, and remove any old form or chat plugins you don't need anymore.
-Q: Can I send Contact Form 7 or Gravity Forms entries to a CRM?
+Q: Will a CRM plugin slow down your site?
+A: It can, like any plugin. Test your loading time before and after you install it, and remove any old form or chat plugins you no longer need.
+Q: Can you send Contact Form 7 or Gravity Forms entries to a CRM?
 A: Yes. Zoho's plugin works with Contact Form 7, and Jetpack CRM has paid extensions for both. For many other CRMs, you can connect Gravity Forms with Zapier.
 ```
 

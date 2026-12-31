@@ -1,13 +1,13 @@
 {
   "evidence_scope": "Craft advice and a worked example; Omniscient product pages",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "c1",
       "claim": "Translation agency: 32-minute call, Tom talks 21 of 32 minutes, eleven languages (written 11), nine days; after six weeks 48%, calls with a date 3 of 10 then 6 of 10, 2 of 10 then 7 of 10; half-hour review with steps at 5, 10, 20, 27 and 30 minutes; a play of 30 seconds; a team of 30 reps",
       "status": "example",
-      "evidence": "Sample situation introduced as 'our example' and advice"
+      "evidence": "Sample situation introduced as 'say you run' and advice"
     },
     {
       "id": "c2",
@@ -38,6 +38,12 @@
       "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
       "status": "supported",
       "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Call notes, uploaded recordings and questions about deals are on Pro, $139 per seat a month billed yearly; Omniscient reads the transcripts Google Meet, Zoom and Teams create",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 30, 2026)"
     }
   ]
 }

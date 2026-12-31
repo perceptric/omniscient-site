@@ -5,21 +5,19 @@ target_keyword: "no show follow up email"
 meta_description: "12 no-show follow-up emails in order, from five minutes into an empty call to the last polite note, plus the reminder that helps prevent the next one."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What to send when nobody joins, from minute five to the final note, and how to have fewer empty calls."
+updated: 2026-12-30
+summary: "What to send when nobody joins, from minute five to the final note, and how to have fewer missed calls."
 ---
 
 # 12 No-Show Follow-Up Email Templates (2027)
 
-It's 10:04. You're alone in a video call, looking at your own face. You've checked the link. You've checked the time zone. You've moved a plant slightly to the left.
+A missed call doesn't have to mean a lost deal. People get held up, lose the link or mix up the time zone, and a quick, kind message makes it easy for them to rebook.
 
-Most people who miss a call feel bad about it, and they feel bad for about a day. That day is your best chance of getting them back, provided your message doesn't make them feel worse.
-
-So the tone of these emails is always the same: things happen, here are two new times. What changes is how long it's been, whether it's happened before, and whether, let's be honest, it was you who forgot.
+This guide gives you 12 templates in the order you'd use them, from a text five minutes into the call to a final note about ten days later. It also covers special cases, such as a second no-show or a call you missed yourself, and shows you how to prevent some no-shows in the first place.
 
 **After a no-show, send a short message within 15 minutes, assume a good reason, and offer two specific new times. If there's no reply, write again the next day with something useful in it, and once more about a week later. After that, let it go.**
 
-In the examples below, Ruben runs a payroll service for restaurants. His no-shows are chefs and owners, people whose mornings go wrong for a living.
+In the examples, Ruben runs a payroll service for restaurants. His buyers are chefs and owners, whose days often change at short notice.
 
 ## Which one to send when
 
@@ -28,41 +26,56 @@ kind: rows
 # From minute five to day ten
 Minute 5 | [= Template 1] | A text, in case they're looking for the link
 Minute 15 | [= Templates 2 and 3] | The call isn't happening. Offer new times
-Next day | [= Templates 4 and 5] | Something useful, or no call at all
-Day 4 | [= Template 6] | One question
+Next day | [= Templates 4 and 5] | Something useful, with or without a call
+Day 4 | [= Template 6] | One question, if you'd like an extra step
 Day 10 | [= Template 12] | A friendly last note
-Special cases | [= Templates 7 to 11] | They apologized, it happened twice, the boss was missing, it was you, or they're a customer
+Special cases | [= Templates 7 to 11] | They apologized, it happened twice, the decision maker was missing, it was you, or they're a customer
+```
+
+Most of these emails follow the same few rules, so you can also use them to write your own:
+
+```graphic
+kind: cols
+# What to put in a no-show email
+col: Include | [+ Makes it easy to reply]
++ A kind assumption about why they missed it
++ Two specific times
++ Something useful, from the second email on
+col: Leave out | [- Makes it harder]
+- How long you waited
+- The words "you missed our call"
+- A request for an explanation
 ```
 
 ## The first hour
 
 ### 1. Five minutes in, by text
 
-Email is too slow for this one. If you have their mobile number and they've given it to you for this, use it.
+A text is more likely than an email to be seen while there's still time to join. Use it if they gave you their mobile number for this kind of message.
 
-> Hi Lucia, it's Ruben, I'm in the call now. Here's the link in case it's hiding: [link]. If the lunch delivery just arrived, tell me and we'll move it.
+> Hi Lucia, it's Ruben. I'm on our call now, and here's the link in case you need it: [link]. If now isn't a good time, let me know and we'll move it.
 
 ### 2. Fifteen minutes in
 
-You've waited long enough. Close the call and send this before you do anything else.
+At this point, close the call and send this email straight away. Two specific times are easier to answer than "let me know when you're free".
 
-> **Subject:** shall we try again?
+> **Subject:** Shall we find another time?
 >
 > Hi Lucia,
 >
-> We missed each other this morning. No problem at all.
+> We missed each other this morning, and that's no problem at all.
 >
 > I can do Wednesday at 10 or Thursday at 3. Does one of those work, or is there a quieter time of day for you?
 >
 > Ruben
 
-It doesn't say "you missed our call" or "I waited for you". She knows.
+Notice that the email doesn't mention how long Ruben waited. Lucia knows she missed the call, and a reminder of it could make her less comfortable about replying.
 
-### 3. The same thing, for somebody very busy
+### 3. A shorter version for a very busy person
 
-Some people won't read four lines. Give them something they can answer with one digit.
+Some people are more likely to answer if they can reply with a single number.
 
-> Hi Pete, looks like today got away from you. Reply with a number and I'll do the rest:
+> Hi Pete, it looks like today was a busy one. Reply with a number and I'll take care of the rest:
 >
 > 1 = Wednesday at 10
 >
@@ -72,154 +85,164 @@ Some people won't read four lines. Give them something they can answer with one 
 
 ## The next day
 
-### 4. Skip the call altogether
+### 4. Answer their question without a call
 
-Maybe they never wanted a call. Maybe they wanted an answer, and the call was your idea.
+Look back at what they wrote when they booked. If you can answer it by email, do that, because it saves them time and shows you know your subject.
 
-> **Subject:** you may not need the call
+> **Subject:** How we handle tips
 >
 > Hi Lucia,
 >
-> When you booked, you wrote that you wanted to know how we handle tips. It's short, so here it is: you enter the total for the night, we split it by hours worked, and everyone sees their share on the payslip.
+> When you booked, you asked how we handle tips. Here's the short answer: you enter the total for the night, we split it by hours worked, and everyone sees their share on the payslip.
 >
-> If that was the whole question, you're done. If it raises three more, I'm free tomorrow at 10.
+> If that covers it, there's no need for a call. If you have more questions, I'm free tomorrow at 10.
 
 ### 5. Send what you'd have shown them
 
-> Hi Pete, I'd prepared a sample payslip for a line cook on split shifts, so you might as well have it. It's attached.
+Share something you prepared for the call. It gives them a reason to look again and a clearer idea of what they'd get.
+
+> Hi Pete,
 >
-> The bit to look at is the overtime line. That's where kitchens usually get it wrong, and it's worth two minutes even if we never speak.
+> I prepared a sample payslip for a line cook on split shifts, and it's attached in case it's useful.
 >
-> If you'd like to see it with your own hours in it, pick any time here: [link]
-
-### 6. Day four, still nothing
-
-One question. Give them the honest way out.
-
-> Hi Lucia, is payroll still something you want to change this month, or has it slid behind the new menu?
+> Take a look at the overtime line first, since split shifts can make that part hard to work out by hand.
 >
-> Either answer helps me. If it's the menu, I'll write in March.
+> If you'd like to see it with your own hours, pick any time here: [link]
 
-## When the story is a bit different
+### 6. Day four, with no reply
+
+Ask one question and make it comfortable to say that plans have changed.
+
+> Hi Lucia,
+>
+> Is payroll still something you'd like to change this month, or has the new menu taken priority?
+>
+> Either answer helps me plan. If it's the menu, I'll check in again in March.
+
+## Special cases
 
 ### 7. They wrote back and apologized
 
-Be quick, be kind, and move straight to a time. Don't make them apologize twice.
+Reply quickly, reassure them in one line and move on to a new time.
 
-> Hi Pete, a flooded walk-in is a better excuse than most. I hope the fish made it.
+> Hi Pete,
 >
-> Thursday at 3? I'll send a new invite, and I'll keep it to 20 minutes.
+> No need to apologize. I hope the repairs to the cold room went well.
+>
+> Would Thursday at 3 work? I'll send a new invite and keep it to 20 minutes.
 
 ### 8. It's the second time
 
-Two missed calls is information. Say so without the sigh, and change the plan, since the old one clearly doesn't suit them.
+Two missed calls suggest that the format or the time doesn't suit them. Offer a different way to move forward instead of a third invite.
 
-> **Subject:** maybe not a call
+> **Subject:** An easier way to do this
 >
 > Hi Lucia,
 >
-> That's twice the kitchen has won, so I don't think mornings and video calls are your thing. That's fine. They aren't really mine.
+> It looks like mornings are hard to protect in your kitchen, so here's an option that doesn't need a meeting.
 >
-> How about this: send me last month's payroll sheet with the names removed. I'll do it our way and send it back by Friday, with a note on what's different. No meeting. If you like what you see, call me when it's quiet.
+> Send me last month's payroll sheet with the names removed. I'll run it through our system and send it back by Friday, with a note on what's different. If you like what you see, call me whenever it's quiet.
 
-### 9. Everybody came except the one who decides
+### 9. The decision maker was missing
 
-The call went ahead without the owner. Write to the owner, and let the others off the hook.
+Sometimes the call goes ahead without the person who has to approve the purchase. Write to them directly with a short summary and the points they'll care about.
 
 > Hi Marta,
 >
-> We missed you this afternoon. Pete and Lucia asked good questions, so you're only 10 minutes behind.
+> We missed you this afternoon. Pete and Lucia asked good questions, and I can bring you up to date in 10 minutes.
 >
-> The short version: they'd like to move all three restaurants on April 1. Before that happens they need you to be comfortable with two things, the cost and who can see the salaries. I'd rather go through those with you directly than have Pete translate.
+> In short, they'd like to move all three restaurants on April 1. Before that, they'd like you to be comfortable with the cost and with who can see the salaries.
 >
-> Would 10 minutes on Friday suit you? I'll come to the restaurant if that's easier.
+> Would 10 minutes on Friday suit you? I'm happy to come to the restaurant if that's easier.
 
-### 10. You missed it
+### 10. You missed the call
 
-It happens to everybody once. Call first if you can. Then write, and don't include the word "unfortunately".
+Call first if you can, then write. Take responsibility in one line and do something that saves them time.
 
-> **Subject:** I missed our call. I'm sorry
+> **Subject:** I missed our call, and I'm sorry
 >
 > Hi Lucia,
 >
-> You were on time and I wasn't there. I'd put it in for tomorrow. That's my mistake, and I know what a free half hour costs you on a Friday.
+> You were on time and I wasn't there. I had the call down for tomorrow, and that was my mistake.
 >
-> I'll fit around you from here: tonight after service, Sunday morning, whenever suits. And I've already filled in the sheet we were going to do together, so it'll take 10 minutes instead of 30. It's attached.
+> I'll fit around you: tonight after service, Sunday morning, or whenever suits. I've also filled in the sheet we were going to do together, so it should take 10 minutes instead of 30. It's attached.
 
 ### 11. A customer missed their check-in
 
-They already pay you. Don't sell. Find out whether anything's wrong.
+This person already pays you, so leave selling out of it. Share anything they need to know and check that everything's going well.
 
-> Hi Tomasz, we had our quarterly catch-up in for this morning, but I can see your July payroll went out on time, so I'm guessing all is well.
+> Hi Tomasz,
 >
-> Two small things, and then you can have the half hour back. The new minimum wage starts next month, and we'll change it for you. And you still have two people on the old contract type. Do you want me to fix that, or is it deliberate?
+> We had our quarterly check-in planned for this morning. I can see that your July payroll went out on time, so I hope all is well.
+>
+> Two quick points. The new minimum wage starts next month, and we'll update it for you. You also have two people on the old contract type. Would you like me to change that, or is it intentional?
 
-When a customer who always turns up stops turning up, though, pick up the phone.
+If a customer who normally joins every call starts missing them, phone them. It can be an early sign that something is wrong.
 
-### 12. The last one
+### 12. The final note
 
-About ten days after the first. No sulking, no "I'll assume you're not interested".
+Send this about ten days after the missed call. Close the conversation politely and leave the way open for them to return.
 
-> **Subject:** closing the loop on payroll
+> **Subject:** Closing the loop on payroll
 >
 > Hi Pete,
 >
-> I'll stop here so you can run your kitchen. The sample payslip is yours to keep.
+> I'll stop writing here so I don't add to your inbox. Please keep the sample payslip.
 >
-> If payroll day ever turns into payroll night, I'm at this address, and you won't have to explain why it's been a while.
+> If payroll starts taking up too much of your time, you can always reach me at this address, and there's no need to explain the gap.
 >
 > Ruben
 
-I like that last sentence. Plenty of people who vanish would come back if it weren't a little embarrassing. So take the embarrassment away.
+The last sentence matters because some people don't reply because they feel awkward about the silence. Telling them it's fine makes it easier to come back.
 
-## Fewer empty calls next time
+## How to have fewer no-shows
 
-The best no-show email is the one you didn't need. A few habits do most of the work:
+A few small changes to how you book calls can prevent some of them:
 
-- **Book it soon.** A call tomorrow is something they want. A call in three weeks is something they once agreed to.
-- **Say what they'll get.** "Payroll demo" is easy to skip. "Your tips, split and checked" is harder.
-- **Send a reminder that asks something.** People answer questions, and answering makes it real.
-- **Check the time zone in the invite.** This accounts for more "no-shows" than anybody admits.
+- **Book it soon.** Interest is often strongest right after someone asks for a call, and plans are more likely to change over three weeks than overnight.
+- **Say what they'll get.** "Payroll demo" is vague. "See your tips split and checked" gives them a reason to turn up.
+- **Ask a question in your reminder.** Answering it takes a moment, and it reminds them why they booked.
+- **Check the time zone in the invite.** It's an easy mistake to make, and an easy one to fix before the call.
 
-Here's the reminder, for the afternoon before:
+Here's a reminder to send the afternoon before:
 
-> Hi Lucia, we're on for tomorrow at 10. Should I use the figures for one restaurant or for all three? If something's come up, tell me now and we'll move it.
+> Hi Lucia, we're meeting tomorrow at 10. Should I use the figures for one restaurant or for all three? If something has come up, let me know and we'll move it.
 
-You'll get one of three things back:
+You'll usually get one of these three responses:
 
 ```graphic
 kind: cards
 # What the answer to your reminder tells you
-check | "All three" | They're coming, and they've started thinking about it | [+ Prepare]
-clock | "Can we do Thursday?" | A no-show you've just avoided | [+ Move it]
-search | Nothing | It might be fine. Have another job ready for ten o'clock | [~ Plan B]
+check | "All three" | They plan to come, and they're already thinking about it | [+ Prepare]
+clock | "Can we do Thursday?" | You've avoided a no-show and kept the call | [+ Move it]
+search | No reply | They may still join. Have another task ready in case they don't | [~ Plan B]
 ```
 
 ## Can you automate it?
 
-Some of it. If people book through Calendly, open the meeting's details on the Calendar page after the start time and select **Mark no-show**. Its Automations can then send your no-show email, and that person won't get your cheerful "thanks for your time" one. Automations aren't on every plan, so check yours. You still have to mark the no-show by hand.
+You can automate part of it. If people book through Calendly, open the meeting's details on the Calendar page after the start time and select **Mark no-show**. Calendly's Automations can then send your no-show email, and that person won't receive the thank-you message meant for people who attended. Automations aren't on every plan, so check yours first. You'll still need to mark each no-show by hand.
 
-In a CRM, the useful bit is the reminder and the memory. In ours, [Omniscient](/product/workflows/), a workflow can start when a meeting is booked and send an email your team wrote, so the "one restaurant or three?" question goes out every time. The no-show itself is for you to handle. You're the one who knows about the flooded walk-in.
+A CRM can help with reminders and keep the history in one place. In [Omniscient](/product/workflows/), an agentic CRM, a workflow can start when a meeting is booked and send an email your team wrote, so the "one restaurant or all three?" question goes out every time. Following up on the no-show itself is still a job for you.
 
-I'd automate templates 2 and 12 at most. Number 8 written by a robot would be a very odd email.
+Templates 2 and 12 are the safest ones to automate, since they change very little from person to person. Write the others yourself, because they depend on what you know about the buyer.
 
 ## Conclusion
 
-Be quick, be generous about the reason, and offer two times. Then have something useful ready for the next day, because that's the email that brings people back.
+Reply quickly, assume a good reason and offer two new times. If you don't hear back, send something useful the next day so your second message gives them a new reason to answer.
 
-And before your next call, send the reminder with a question in it. It takes a minute, and it beats rearranging the plant.
+For your next call, try sending the reminder with a question in it. It takes about a minute, and it may mean you don't need a follow-up at all. We hope everyone makes it to your next call.
 
 ```faq
 Q: How long should you wait for someone who doesn't show up?
-A: Ten to fifteen minutes for a call of half an hour or more. Send a short text with the link at minute five, since people often just can't find it.
+A: Ten to fifteen minutes for a call of half an hour or more. Send a short text with the link at minute five, in case they're having trouble finding it.
 Q: What do you say in a no-show email?
 A: That you missed each other, that it's no problem, and two specific new times. Leave out anything that sounds like a complaint, including how long you waited.
 Q: Should you charge or penalize no-shows?
-A: For a free sales call, no. For paid appointments, a fee can be fair if people agreed to it when they booked. Say it at booking and never for the first time afterward.
+A: For a free sales call, no. For paid appointments, a fee can be fair if people agreed to it when they booked. Explain it at the time of booking so it doesn't come as a surprise.
 Q: How many times should you follow up after a no-show?
-A: Three times over about ten days: the same day, the next day and once more. If they've missed two calls, offer another way, such as doing it by email.
-Q: Should I call or email after a no-show?
-A: Text or call in the first minutes if you have their number, then email. An email gives them time to answer once the crisis is over.
+A: Three or four times over about ten days: the same day, the next day, perhaps once around day four, and a final note. If they've missed two calls, offer another way, such as doing it by email.
+Q: Should you call or email after a no-show?
+A: Text or call in the first minutes if you have their number, then email. An email lets them answer when they have time.
 ```
 
 ```cta

@@ -2,243 +2,307 @@
 title: "8 Best Cold Email Software Tools in 2027"
 slug: best-cold-email-software
 target_keyword: "cold email software"
-meta_description: "Compare 8 cold email tools on price for a team of three, mailboxes, follow-ups and leads. Plus a cold email that got the tone right, and why it works."
+meta_description: "Compare 8 cold email tools on features, pros and cons, and the price for a team of three. Plus a sample cold email, a follow-up schedule and tips to avoid spam."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Cold email works when it reads like you meant to write to that one person. We compare 8 tools for three people sending it, and take one email apart."
+updated: 2026-12-30
+summary: "8 cold email tools compared for a team of three, with main features, pros and cons, prices, and a sample email you can learn from."
 ---
 
 # 8 Best Cold Email Software Tools in 2027
 
-Here's a real mystery. Everybody hates cold emails. And yet somewhere in your inbox there's one you answered.
+Cold email still brings in customers when each message is relevant to the person reading it. The software handles the rest: it sends from several addresses, spreads emails through the day, follows up on time, stops when someone answers and helps you stay out of spam.
 
-You remember it, probably. It was short. It was about something you were actually annoyed by that week. You thought, "How did they know?"
+These tools look alike, but they charge in different ways and suit different teams. This guide will help you pick one of the 8 best cold email tools, using a team of three that sells to other companies as the example.
 
-They didn't know. They looked.
+After the reviews, you'll find a sample cold email with an explanation of why it works, a follow-up schedule and a short checklist for reaching the inbox.
 
-Cold email software can't do the looking-like-you-care part, though a few now try. What it does is the boring rest: send from several addresses, spread it over the day, follow up on Thursday, stop when somebody answers, and keep you out of the spam folder.
+## How cold email software charges
 
-We compared 8 for a team of three people who sell to other companies. Yes, ours is here too.
-
-## You pay for one of three things
-
-This is what confuses people. The prices look alike and they aren't.
+Prices only make sense once you know what they're based on. There are three common models:
 
 ```graphic
 kind: cols
 # What does the price depend on?
-col: Emails you send | [= Cheap for big teams]
+col: Emails you send | [= Good for larger teams]
 + Instantly
 + Woodpecker
-+ Salesforge
++ Salesforge Growth
 + lemlist Email
-col: People on your team | [= Cheap for one]
+col: People on your team | [= Good for one or two people]
 + Apollo
 + Omniscient
 + lemlist Multichannel
-col: People you write to | [= Cheap for short lists]
+col: People you write to | [= Good for short lists]
 + Mixmax
 ```
 
-Three people sending a little? Pay per person. Three people sending a lot? Pay per email.
+If three people each send a little, paying per person can work well. If they send a lot, a plan based on email volume usually costs less. Mailshake mixes the models, because its plans depend mostly on how many addresses you send from.
 
-## The 8 best cold email tools
+## The 8 best cold email tools compared
+
+Here are all eight, with the monthly price for three people:
+
+```tools
+Tool | Domain | Leads included? | Three people a month | Best for
+Woodpecker | woodpecker.co | 100 credits | From $29 | Small budgets
+Instantly | instantly.ai | For credits | $47 | High volume
+Mailshake | mailshake.com | 50 credits | $49 | Email and phone
+lemlist | lemlist.com | Yes, with credits | $55 | Personalized emails
+Mixmax | mixmax.com | No | $87 | Short lists in Gmail
+Salesforge | salesforge.ai | Separate product | $96 | Several languages
+Omniscient | tryomniscient.com | 750 a person | $117 | Replies kept in a CRM
+Apollo | apollo.io | Yes, with credits | $147 | Finding contacts
+```
+
+![Three people a month: Woodpecker $29, Instantly $47, Mailshake $49, lemlist $55, Mixmax $87, Salesforge $96, Omniscient $117, Apollo $147](/assets/blog/best-cold-email-software/three-people.svg)
 
 ### 1. Instantly
 
-**Best for:** sending a lot
+- **Best for:** Sending a lot of email
+- **Pricing:** Growth is [$47 a month](https://instantly.ai/pricing), billed monthly, for 5,000 emails. Hypergrowth is $107 for 125,000 emails, and Light Speed is $358
 
-Connect as many mailboxes as you want. It warms them up, takes turns between them and keeps the numbers low on each. Everybody on the team can work in it for the one price. It's what agencies tend to use, which tells you something good and something bad.
+Instantly is a cold email platform for teams that send in volume. You connect as many mailboxes as you like, and it warms them up, takes turns between them and keeps the daily number low on each one.
 
-**Pros:**
+The price depends on volume, so everyone on the team can share one plan. You can bring your own list or buy contacts from its database of more than 450 million leads with separate credits.
 
-- Mailboxes and warm-up without limits
-- One price for everybody
-- Starts in an afternoon
+Here are Instantly's main features:
 
-**Cons:**
+- **Unlimited email accounts:** with warm-up, on every plan
+- **Mailbox rotation:** spreads a campaign over several addresses
+- **Lead database:** 450M+ contacts, paid for with credits
+- **A/Z testing:** try different versions of an email
+- **AI Sales Agent:** learns what you sell from your website and drafts campaigns
+- **Built-in CRM:** from Hypergrowth
+- **AI Reply Agent:** answers replies, on the $194 bundle
 
-- 1,000 contacts on the first plan goes fast
-- Leads cost extra credits
-- Not much of a CRM below Hypergrowth
+**Pros**
 
-**Pricing:**
+- **No fee per mailbox or person:** Costs stay the same as you add addresses or coworkers.
+- **Warm-up is included:** New addresses can build a good reputation before a campaign.
+- **Room to grow:** Plans go from 5,000 to 500,000 emails a month.
 
-- Growth: [$47/month](https://instantly.ai/pricing), 5,000 emails
-- Hypergrowth: $107/month, 125,000 emails
-- Light Speed: $358/month
+**Cons**
 
-**Three people pay:** $47 a month
+- **A small contact limit at first:** Growth allows 1,000 uploaded contacts.
+- **Leads are extra:** You'll pay for credits if you don't have a list.
+- **The CRM costs more:** On Growth, you'll need another place to track deals.
+
+Instantly is the strongest option here for volume, and three people pay $47 a month in total. If your list is short or you want deals and replies together, a CRM with outreach will suit you better.
 
 ### 2. lemlist
 
-**Best for:** emails with a bit of personality
+- **Best for:** Personalized emails
+- **Pricing:** Email is [$55 a month](https://www.lemlist.com/pricing) for the whole team, billed yearly. Multichannel is $87 per user, and Enterprise is a custom price
 
-lemlist would like every email to sound as if you wrote it on a good day. It finds leads, writes a first line for each, and mixes in calls and texts. The Email plan covers the whole team.
+lemlist is an outreach platform that puts personalization first. It finds leads in its own database, and AI agents help write a message for each one, using details about the person or company.
 
-**Pros:**
+The Email plan covers unlimited users, unlimited senders and 50,000 emails a month. Multichannel adds LinkedIn, texts and calls in the same sequence.
 
-- Very good at the personal touch
-- 50,000 emails a month on the first plan
-- Its own lead database
+Here are lemlist's main features:
 
-**Cons:**
+- **650M+ lead database:** with an email and phone finder
+- **AI agents:** for signals, contact details and writing messages
+- **Email warm-up and deliverability tools:** on every plan
+- **CRM connections and API:** HubSpot, Salesforce and Pipedrive
+- **LinkedIn, texts and calls:** on Multichannel
+- **5 senders per user:** on Multichannel
+- **Power and parallel dialers:** add-ons for Multichannel
 
-- Other channels cost $87 a person
-- Lots of buttons
-- Lead credits run out
+**Pros**
 
-**Pricing (billed yearly):**
+- **Helpful with personal details:** Each lead can get a message written for them, which is slow to do by hand.
+- **One price for the team on Email:** Three people or ten pay the same $55.
+- **Unused credits roll over:** They stay available while you're subscribed.
 
-- Email: [$55/month](https://www.lemlist.com/pricing) for the whole team
-- Multichannel: $87/user/month
-- Enterprise: ask
+**Cons**
 
-**Three people pay:** $55 a month on Email
+- **Other channels are priced per person:** Three users on Multichannel pay $261 a month.
+- **More to set up:** Signals, agents and several channels take time to learn.
+- **Finding contacts uses credits:** A large list will need more than the plan includes.
+
+Choose lemlist if you'd rather send fewer emails that feel personal. Three people pay $55 a month on Email. If plain sending is all you need, Woodpecker costs less.
 
 ### 3. Woodpecker
 
-**Best for:** small teams that count pennies
+- **Best for:** Small teams on a tight budget
+- **Pricing:** From [$29 a month](https://woodpecker.co/pricing/), with any number of teammates
 
-As many teammates and mailboxes as you like, and every address gets checked for free before you send. So fewer emails bounce, and fewer bounces means less spam. It's plain, careful software. We mean that as a compliment.
+Woodpecker is a cold email tool with a simple approach: you pay for the number of emails you send, and people, mailboxes and stored contacts are unlimited.
 
-**Pros:**
+It checks every address for free before sending. That reduces bounces, and fewer bounces protect your sending reputation. You can also set conditions in a campaign, so people get a different follow-up depending on what they did.
 
-- Teammates are free
-- Checks addresses for free
-- 14 days to try everything
+Here are Woodpecker's main features:
 
-**Cons:**
+- **Free address checks:** unlimited, on the Email plan
+- **Unlimited team members and mailboxes:** at no extra cost
+- **Warm-up:** 3 included, and more as an add-on
+- **Lead Finder:** 100 credits to begin with
+- **A/B testing:** up to 5 versions of an email
+- **Reply sorting:** detects interest and filters out-of-office messages
+- **LinkedIn steps:** on the Multichannel plan
 
-- Looks simple
-- Lead finder credits are few to start
-- Reports are basic
+**Pros**
 
-**Pricing:**
+- **Low cost for a team:** A new coworker doesn't add to the bill.
+- **Address checks are built in:** You won't need a separate tool to clean a list.
+- **Try everything first:** The trial has all features for 14 days or 500 emails, with no card.
 
-- From [$29/month](https://woodpecker.co/pricing/), any number of teammates
-- 14-day trial
+**Cons**
 
-**Three people pay:** from $29 a month
+- **Integrations cost extra:** HubSpot, Pipedrive and the API come with a paid add-on.
+- **Few lead credits:** 100 won't build much of a list.
+- **Limited warm-up:** Teams with more than three new mailboxes will pay for more.
+
+Woodpecker is the best value for a team that already has a list, at $29 a month for three people. Look at Apollo or Omniscient if you need help finding contacts.
 
 ### 4. Mailshake
 
-**Best for:** email and a phone in one place
+- **Best for:** Teams that combine email with phone calls
+- **Pricing:** Starter is [$29 a month](https://mailshake.com/pricing/), Email Outreach is $49 and Sales Engagement is $99, all billed monthly
 
-Mailshake is easy. Write, pick your list, go. On the top plan you get a phone that dials for you, with calls in North America included. If your second step is usually "call them", that's handy.
+Mailshake is an outreach tool that's known for being easy to follow: write the emails, choose a list and start the campaign. Its AI writer, SHAKEspeare, can draft the text.
 
-**Pros:**
+The top plan adds a phone. A power dialer calls people from your list one after another, and calls to North America are included. That's helpful if your second step is usually a call.
 
-- Easy to learn
-- Phone dialer on the top plan
-- Everyone shares one plan
+Here are Mailshake's main features:
 
-**Cons:**
+- **Automated sequences and A/B testing:** on every plan
+- **Unlimited warm-up and address checks:** on every plan
+- **AI email writer:** on every plan
+- **Unified inbox:** from Email Outreach
+- **Salesforce, HubSpot, and Pipedrive:** from Email Outreach
+- **Email addresses:** 1 on Starter, 2 on Email Outreach, and 10 on Sales Engagement
+- **Power dialer:** with 5 phone numbers, on Sales Engagement
+- **Data Finder:** 50 credits on the first two plans and 2,500 on Sales Engagement
 
-- Only two mailboxes on the middle plan
-- No free trial
-- 1,500 emails a month on Starter
+**Pros**
 
-**Pricing:**
+- **Calls and email together:** On the top plan, reps can work from one list.
+- **Unlimited users from Email Outreach:** The team shares one price.
+- **CRM connections on the middle plan:** You don't need the top plan to sync with HubSpot or Salesforce.
 
-- Starter: [$29/month](https://mailshake.com/pricing/)
-- Email Outreach: $49/month
-- Sales Engagement: $99/month
+**Cons**
 
-**Three people pay:** $49 a month, with two mailboxes
+- **Few mailboxes:** Two addresses on Email Outreach limit how much you can send safely.
+- **No free trial:** You pay before you can try it.
+- **Starter is small:** It's for one user, one address and 1,500 emails a month.
+
+Mailshake is a sensible pick if your reps follow emails with calls to the US or Canada. Three people pay $49 a month for email alone, or $99 with the dialer. For email without calls, Instantly gives you unlimited mailboxes for less.
 
 ### 5. Salesforge
 
-**Best for:** writing to several countries
+- **Best for:** Writing to people in several countries
+- **Pricing:** Pro is [$48 a month](https://www.salesforge.ai/pricing) for one user, and Growth is $96 with unlimited users, both billed monthly
 
-Salesforge writes each email in the reader's language. If you sell in Germany, Spain and Poland on the same day, that's a big thing. There's Agent Frank too, if you'd rather the robot did all of it.
+Salesforge is a cold email platform whose AI writes each message in the reader's language. If you sell in Germany, Spain and Poland, you can run one campaign instead of preparing three.
 
-**Pros:**
+It sends by email and LinkedIn, and mailboxes are unlimited. If you'd like to hand over the work entirely, there's also Agent Frank, an AI sales agent sold separately from $499 a month.
 
-- Writes in many languages
-- Unlimited mailboxes
-- An AI agent if you want one
+Here are Salesforge's main features:
 
-**Cons:**
+- **AI writing in many languages:** for each contact
+- **Unlimited mailboxes:** on both main plans
+- **Email volume:** 5,000 a month on Pro and 50,000 on Growth
+- **Email and LinkedIn in one sequence:** a LinkedIn reply pauses the emails
+- **Shared inbox:** all replies in one place, with a mobile app
+- **CRM connections:** HubSpot, Salesforce, Attio, Pipedrive and others
+- **Agent Frank:** an AI agent that finds and contacts leads, sold separately
 
-- Extras are separate products with separate bills
-- Someone should check the Polish
-- Paid monthly it's $48
+**Pros**
 
-**Pricing (billed monthly):**
+- **Local languages without extra staff:** You can contact new markets before you hire there.
+- **Unlimited mailboxes:** Adding a sending address doesn't change your plan.
+- **A 14-day trial:** You can check the writing quality before you pay.
 
-- Pro: [$48/month](https://www.salesforge.ai/pricing)
-- Growth: $96/month
+**Cons**
 
-**Three people pay:** $48 a month
+- **Pro is for one user:** A team needs Growth, which costs twice as much.
+- **Extras are separate products:** Lead data and mailboxes from the same company come with their own bills.
+- **Translations need a check:** Ask a native speaker to read the first few emails.
+
+Salesforge is worth paying for if you sell across languages. Three people pay $96 a month on Growth. If everyone you write to speaks English, Instantly covers the whole team for $47 a month.
 
 ### 6. Apollo
 
-**Best for:** not having a list yet
+- **Best for:** Teams that don't have a list yet
+- **Pricing:** Free is [$0](https://www.apollo.io/pricing). Basic is $49 per seat a month and Professional is $79, both billed yearly
 
-Find 200 heads of logistics, tick the box, write to them. Same screen. The free plan sends from Gmail and doesn't run out, so you can find out if cold email works for you before you spend anything.
+Apollo is a contact database with outreach built in. You can search for 200 heads of logistics, choose the ones that fit and add them to an email campaign without leaving the page.
 
-**Pros:**
+The free plan has no time limit and sends from Gmail, so you can see how cold email works for you before spending anything.
 
-- The leads are inside
-- Free to begin
-- Calls as well on higher plans
+Here are Apollo's main features:
 
-**Cons:**
+- **Contact database:** over 240 million contacts
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **Shared credits:** for emails and phone numbers, on every plan
+- **Deal pipelines:** track deals next to your outreach
+- **CRM connections:** Salesforce and HubSpot
+- **Outlook and other providers:** on paid plans
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 
-- Each person pays
-- Warm-up is less of a focus
-- Other people are writing to the same leads
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Contacts are included:** You can build a list and email it in one tool.
+- **Free to start:** There's no deadline to decide.
+- **More than email:** Deal pipelines are included, so you can track what happens after a reply.
 
-- Free: [$0](https://www.apollo.io/pricing), sending from Gmail
-- Basic: $49/month
-- Professional: $79/month
+**Cons**
 
-**Three people pay:** $147 a month on Basic
+- **Every seat is charged:** At $147 a month for three, Basic is the highest price in the table above.
+- **One plan for everyone:** If one rep needs Professional, the whole team moves up.
+- **Credits expire:** Anything you don't use in a billing cycle is lost.
+
+Apollo is the easiest place to begin if you need both contacts and email. Three people pay $147 a month on Basic. If you already have a good list, you'd be paying for data you don't need.
 
 ### 7. Mixmax
 
-**Best for:** 100 well-chosen people, from Gmail
+- **Best for:** Around 100 well-chosen people, contacted from Gmail
+- **Pricing:** [Free](https://www.mixmax.com/pricing) for 50 people a month, then per user and billed yearly: $29 a month for 100 people or $89 for 1,500
 
-If your list is short and good, you don't need a sending machine. Mixmax follows up from inside Gmail, and your emails can have a poll or free times in them. You pay by how many people you write to.
+Mixmax adds sales tools to Gmail. You write emails where you always do, then set up follow-ups that go out until someone replies. You can also place a poll or a few open meeting times inside the message, so answering takes one click.
 
-**Pros:**
+You pay by the number of people you add to a sequence each month, and every paid plan has the same features.
 
-- Stays in Gmail
-- Follow-ups and polls
-- Free for 50 people a month
+Here are Mixmax's main features:
 
-**Cons:**
+- **Sequences:** follow-ups that stop when someone replies
+- **Polls and meeting times:** inside the email
+- **Email tracking:** opens, clicks and replies
+- **Templates and snippets:** reuse your best text
+- **AI writing and meeting notes:** on paid plans
+- **CRM sync:** with Salesforce and HubSpot
+- **Dialer:** an add-on, from $9 a user a month
 
-- Gets expensive with long lists
-- Gmail only
-- No leads
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Works inside Gmail:** Your team won't have to learn a new inbox.
+- **Easy to reply to:** Polls and meeting times help busy readers answer quickly.
+- **All features on every paid plan:** You only choose how many people you'll contact.
 
-- Free: [$0](https://www.mixmax.com/pricing) for 50 people a month
-- $29/month for 100 people
-- $89/month for 1,500 people
-- 14-day trial
+**Cons**
 
-**Three people pay:** $87 a month for 100 people each
+- **Expensive for long lists:** 1,500 people a month costs $89 per user.
+- **Gmail only:** Its pricing page doesn't mention Outlook.
+- **No contact database:** You'll need to bring your own list.
+
+Mixmax is a good match for account managers and founders who write to a few people with care. Three people pay $87 a month for 100 contacts each. For anything close to volume, choose Woodpecker or Instantly.
 
 ### 8. Omniscient
 
-**Best for:** cold email that turns into customers you remember
+- **Best for:** Teams that want outreach and replies in the same CRM
+- **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and Pro is $139 with 1,500. Enterprise is a custom price
 
-Most of these tools stop being useful the moment somebody writes back. Then you copy them into the CRM. Or you mean to.
+[Omniscient](/) is an agentic CRM with cold email included. You describe who you want to reach, and Otto, its AI agent, finds them with verified work emails and writes the messages. They go out from your own mailbox.
 
-Here the reply's already where it belongs. Otto finds the people, checks the addresses, writes to each about something real, and sends from your own mailbox. If they answer, it stops, sorts the answers into "yes", "not now" and "please don't", and opens a deal for the yeses. Three months later you can still ask what they said.
+When someone answers, the follow-ups stop, and the reply is sorted as interested, not interested or out of office. It's saved on that person's record, so you can find it when they're ready to buy.
 
-There's a limit on how many each mailbox sends a day, and we like it that way. For 100,000 emails a month, go to Instantly.
+You can build the steps yourself in a workflow, like this one:
 
 ![A follow-up workflow in Omniscient](/assets/blog/product/workflow.webp "A workflow that waits, checks for a reply, and picks what to do next")
 
-You can add people as you find them, too. The Chrome extension saves someone from LinkedIn, looks up their work email, and puts them in a workflow.
+If you find someone on LinkedIn, the Chrome extension looks up their work email and adds them to a workflow:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a profile to your first email")
 
@@ -262,122 +326,101 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **[Finding, writing and following up together](/product/outreach/):** You don't need a separate database and sending tool.
+- **No copying into a CRM:** Replies are already on the customer's record.
+- **Contacts are in the price:** Three seats share 2,250 verified contacts a month.
+
+**Cons**
+
+- **Each person pays:** Larger teams will find volume-based tools cheaper.
+- **A daily limit per mailbox:** It protects your address, and it rules out very large campaigns.
+- **LinkedIn costs more:** Automatic messages come with Multichannel, at $79 a seat, or as a $25 add-on per account on Email.
+- **No phone dialer:** For calls, look at Mailshake.
+
+Omniscient makes sense for a small team that sends focused campaigns and wants to manage the deals that follow. Three people pay $117 a month on Email, and there's a 14-day trial of Pro with 300 verified contacts and no card. If you plan to send 100,000 emails a month, Instantly is the better tool.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-cold-email-software&start=crm
 ```
 
-**Pros:**
+## A sample cold email, and why it works
 
-- [Finds, writes and follows up](/product/outreach/)
-- Replies sorted for you
-- No copying into a CRM
-
-**Cons:**
-
-- Each person pays
-- Not for huge volumes
-- Automatic LinkedIn messages start on Multichannel, at $79 a seat
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Three people pay:** $117 a month on Email
-
-## All 8 compared
-
-```tools
-Tool | Domain | Leads included? | Three people a month | Best for
-Woodpecker | woodpecker.co | A few credits | From $29 | Saving money
-Instantly | instantly.ai | For credits | $47 | Big volume
-Salesforge | salesforge.ai | Separate product | $48 | Many languages
-Mailshake | mailshake.com | 50 credits | $49 | Email and phone
-lemlist | lemlist.com | Yes, with credits | $55 | Personality
-Mixmax | mixmax.com | No | $87 | Short lists in Gmail
-Omniscient | tryomniscient.com | 750 a person | $117 | Remembering replies
-Apollo | apollo.io | Yes, with credits | $147 | No list yet
-```
-
-![Three people a month: Woodpecker $29, Instantly $47, Salesforge $48, Mailshake $49, lemlist $55, Mixmax $87, Omniscient $117, Apollo $147](/assets/blog/best-cold-email-software/three-people.svg)
-
-## One email, taken apart
-
-Say you sell shelves to warehouses.
+Say you sell shelving to warehouses, and you've read that a logistics company is taking over a building in Leeds:
 
 > **Subject:** the Leeds building
 >
 > Hi Tom,
 >
-> Saw you're taking on the old Morrison site in Leeds. That one's got the low ceiling at the back, hasn't it?
+> I saw you're taking on the old Morrison site in Leeds. That building has a low ceiling at the back, which makes standard shelving hard to fit.
 >
-> We fitted out a similar one last year and got two extra rows in by turning the shelving sideways. Happy to send the drawing.
+> We worked on a similar one last year and got two extra rows in by turning the shelving sideways. I'm happy to send you the drawing.
 >
 > Would that be useful, or is it all planned already?
 >
 > Ana
 
-Why does it work?
+Four things make it easy to answer:
 
 ```graphic
 kind: rows
-# Four small things
-The subject | [+ Dull on purpose] | It looks like it's from a colleague
-The first line | [+ About Tom] | And only about Tom
-The offer | [+ A drawing] | Not "a quick 30-minute call"
-The question | [+ Easy to say no] | So people don't mind answering
+# Four details that help
+The subject | [+ Plain] | It reads like a message from a colleague
+The first line | [+ About Tom] | It shows you've looked at his situation
+The offer | [+ A drawing] | It's useful even if he doesn't buy
+The question | [+ Easy to decline] | He can say no in one line
 ```
 
-It's 60-odd words. It took ten minutes, because somebody had to find out about the ceiling. That's the trade. Ten minutes, and Tom writes back. Or ten seconds, and a thousand Toms don't.
+The email is 60-odd words and may take ten minutes, mostly spent on finding out about the building. That research is what earns the reply, so save it for the companies you most want to work with.
 
-## The follow-up
+## When to follow up
 
-The first email often gets nothing. People aren't rude. They're in a warehouse.
+Many people miss the first email or plan to answer later, so a few polite reminders are worth sending. Give each one something new:
 
 ```steps
-1. Day 1, the email: Like the one above.
-2. Day 4, add something: "Here's the drawing anyway." Attach nothing. Offer it.
-3. Day 11, a new angle: One other thing they might care about. Two sentences.
-4. Day 25, let go nicely: "I'll leave you in peace. If the ceiling becomes a problem, I'm here."
+1. Day 1, the first email: Short and specific, like the example above.
+2. Day 4, add something useful: Offer the drawing, a photo or a short example.
+3. Day 11, try a new angle: Mention one other problem they may have, in two sentences.
+4. Day 25, close politely: Say you won't write again, and that they can reach you if things change.
 ```
 
-Four, then stop. Never write "just bumping this to the top of your inbox". Nobody has ever been glad about that.
+Stop after the fourth. Avoid "just bumping this to the top of your inbox", because it asks for attention without giving the reader anything.
 
-## Staying out of spam
+## How to stay out of spam
 
-- **Set up the three records.** SPF, DKIM and DMARC. Your tool has a page for it. It takes 20 minutes and a deep breath.
-- **Use a separate address.** Not the one your invoices come from.
-- **Start with 20 a day.** Then a few more each week.
-- **Check addresses before you send.** Bounces hurt.
-- **Take "no" for an answer.** Remove them the same day.
+- **Set up SPF, DKIM and DMARC:** These three records prove that an email really comes from you. Your tool will have a guide, and it takes about 20 minutes.
+- **Use a separate domain:** If something goes wrong, your main company email won't be affected.
+- **Start with 20 emails a day:** Add a few more each week, so mailbox providers learn to trust the address.
+- **Check addresses first:** Bounced emails damage your reputation quickly.
+- **Remove people the day they ask:** It's respectful, and it prevents spam complaints.
 
-Rules for cold emails depend on the country, and they apply where Tom lives, not only where you do. Look them up first.
+The rules for cold email depend on the country, and the ones where your reader lives apply as well as your own. Check both before your first campaign.
 
-## Conclusion
+## Which cold email software should you choose?
 
-Woodpecker or Instantly for three people sending plenty. Mixmax for short lists. Apollo if you don't have a list.
+Choose Woodpecker or Instantly if you have a list and three people who send a lot. Mixmax is the better fit for short lists in Gmail, and Apollo helps if you have no list at all. Salesforge is the one to try for several languages, and Mailshake if you'll also call.
 
-And if you'd like the replies to end up somewhere better than an inbox, [see how ours handles them](/product/outreach/).
+If you want the replies and deals in the same place as the outreach, see [how outreach works in Omniscient](/product/outreach/).
+
+Before you commit, write one careful email to 20 people and see who answers. You can do that with most of these trials, and it will show you what to improve before you send more. Good luck with your first campaign!
 
 **Read more:** [CRMs for founders](/blog/best-crm-for-founders/) and [Close CRM alternatives](/blog/close-crm-alternatives/).
 
 ```faq
 Q: What is the best cold email software?
-A: For sending a lot, Instantly. For a small budget, Woodpecker. For keeping leads, emails and replies in one place, Omniscient.
+A: Instantly is best for sending a lot, and Woodpecker for a small budget. Omniscient is a good choice for keeping leads, emails and replies in one place.
 
 Q: Is cold email legal?
 A: In many countries you may email companies about something relevant, with your details and a way to opt out. Others are stricter. Check the rules where your readers live.
 
-Q: How many cold emails can I send a day?
-A: Start with about 20 per mailbox and add slowly. If you need more, use more mailboxes instead of pushing one harder.
+Q: How many cold emails can you send a day?
+A: Start with about 20 per mailbox and add slowly. If you need more, use more mailboxes and keep the number low on each.
 
-Q: How many follow-ups should I send?
+Q: How many follow-ups should you send?
 A: Three after the first email is plenty. Add something new each time, and stop as soon as they answer.
 ```
 
 ```cta
-They wrote back. Now what? We've got that part.
+Find leads, write to them and keep every reply in one place. Try Omniscient free for 14 days.
 ```

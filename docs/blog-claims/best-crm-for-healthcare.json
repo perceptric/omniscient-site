@@ -94,7 +94,7 @@
     },
     {
       "id": "example",
-      "claim": "Dr. Osei who sends 3 a month, twenty referrers, three visits a week, forty doctors",
+      "claim": "Dr. Osei with three referrals in May, twenty referrers, three visits a week, forty doctors",
       "status": "example",
       "evidence": "a sample clinic and our own suggestion"
     },
@@ -166,7 +166,7 @@
     },
     {
       "id": "example-2",
-      "claim": "Three referrals in May; two people from a hospital and nine from a running shop; four people to hire; a call at 8:30; a five-minute visit",
+      "claim": "Two people from a hospital and nine from a running shop",
       "status": "example",
       "evidence": "worded as examples"
     },
@@ -199,6 +199,18 @@
       "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "6 x $14 = $84"
     }
   ]
 }

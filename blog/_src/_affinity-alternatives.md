@@ -5,23 +5,21 @@ target_keyword: "affinity alternatives"
 meta_description: "Affinity costs from $2,000 a person each year. Compare 11 alternatives for funds, advisors and sales teams, with the yearly bill for a firm of eight people."
 type: alternatives
 topic: crm
-updated: 2026-12-27
-summary: "Before the Affinity renewal lands, see 11 other places to keep your deals and your network, what eight people would pay, and what you'd lose."
+updated: 2026-12-30
+summary: "Compare 11 alternatives to Affinity for managing deals and relationships, what eight people would pay for each, and what you'd give up."
 ---
 
 # 11 Best Affinity Alternatives in 2027
 
-Picture the budget meeting at a small private equity firm. Eight people, a nice table, a very nice view. Somebody reads out the Affinity renewal: eight seats on Advanced, $21,600 for the year.
+If your Affinity renewal is coming up, it's a good time to check whether you still need everything you're paying for. Eight people on Advanced cost $21,600 a year, and several other CRMs cover a large part of the same work for less.
 
-There's a pause. Then a partner asks the dangerous question. "What do we actually use it for?"
+This guide compares 11 of them. You'll see what each one does, what it costs for a firm of eight, and which Affinity features you'd lose by switching.
 
-If the answer is "warm introductions, every week", sign the renewal and close this page. If people start looking at the view, you have some choices. Here are 11 Affinity alternatives, ranked for investment firms first. I'll also point out the ones for people who bought Affinity without being an investor.
+The list puts tools for investment firms first. It also includes options for advisors and for companies that chose Affinity without being investors. Prices and features come from each company's own website, read in December 2026.
 
-We make number 6, Omniscient. It isn't a CRM for funds, and I'm not going to dress it up as one. What I say about the others is from their own websites, December 2026.
+## What you'd give up by leaving Affinity
 
-## What You'd Be Giving Up
-
-Be careful here. Affinity's best trick is hard to copy: it reads the firm's email and calendars, and scores how well each of you knows a person.
+Affinity's strongest feature is hard to replace. It reads the firm's email and calendars, then scores how well each of you knows a person. Before you compare prices, check which of these parts your firm uses:
 
 ```graphic
 kind: table
@@ -32,102 +30,213 @@ Logs email and meetings by itself | [+ Yes] | Attio, Clarify, Omniscient
 Tracks deals and stages | [+ Yes] | Nearly all of them
 Scores relationship strength | [~ Rarely] | Ask in every demo
 Moves PitchBook data in | [~ Extra work] | Ask PitchBook what it connects to
-Speaks fund language | [~ You build it] | Attio, Clarify
+Has funds and LPs built in | [~ Sometimes] | Clarify, or build them in Attio
 ```
 
-If you need the fourth row, stay. I mean it. A CRM that costs half as much and hides the one introduction you needed isn't cheaper.
+If your partners rely on the relationship scores, staying with Affinity is probably the right decision. One good introduction can be worth more than the savings.
 
-Two names are missing from this list, 4Degrees and DealCloud. Both are made for private capital, and both belong in your research. Their pages wouldn't open for me, so I've left them unranked. I don't like describing things I couldn't read.
+Two other names belong in your research: 4Degrees and DealCloud. Both are made for private capital. They aren't ranked here because their pages couldn't be opened to check the details.
 
-## The Bill for Eight People
+## What eight people would pay
 
 ![Yearly cost for eight people: Affinity Advanced $21,600, Omniscient Pro $13,344, Salesforce Pro Suite $9,600, Attio Pro $7,836, Streak Pro+ $6,624, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price")
 
-Clarify isn't a typo. It charges per workspace, not per person. More on the catch below.
+Clarify is so much lower because it charges for the whole workspace, with AI work paid for in credits. Its section below explains the limits.
 
 ```tools
 Attio | attio.com | A flexible CRM built from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Funds who want to design their own
 Dex | getdex.com | A shared view of who knows whom | [Team $39 a seat a month, billed yearly](https://getdex.com/pricing) | Warm introductions
-Clarify | clarify.ai | An AI CRM with free seats | [Free, then $40 a month for the workspace, billed yearly](https://www.clarify.ai/pricing) | Partners who never type
+Clarify | clarify.ai | An AI CRM with free seats | [Free, then $40 a month for the workspace, billed yearly](https://www.clarify.ai/pricing) | Partners who don't update a CRM by hand
 folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | Small funds and search firms
 Salesforce | salesforce.com | A CRM you can build anything on | [from $25 a user a month](https://www.salesforce.com/sales/pricing/) | Big firms with an admin
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B companies who bought Affinity
 Streak | streak.com | A CRM inside Gmail | [from $49 a user a month, billed yearly](https://www.streak.com/pricing) | Deals run from the inbox
 Copper | copper.com | A CRM for Google Workspace | [from $23 a seat a month, billed yearly](https://www.copper.com/pricing) | Advisory firms on Google
 Twenty | twenty.com | An open-source CRM | [$9 a user a month, billed yearly, or free to self-host](https://twenty.com/pricing) | Keeping data in-house
-Notion | notion.com | Documents and databases | [Free, then from $10 a seat a month](https://www.notion.com/pricing) | Very young funds
+Notion | notion.com | Documents and databases | [Free, then from $10 a seat a month, billed yearly](https://www.notion.com/pricing) | Very young funds
 Nimble | nimble.com | One place for scattered contacts | [$29.90 a seat a month, billed yearly](https://www.nimble.com/pricing/) | Solo advisors
 ```
 
+## The 11 best Affinity alternatives
+
 ### 1. Attio
 
-*For the fund that knows exactly how it works.*
+- **Best for:** Funds that want to design their own CRM around how they work
+- **Pricing:** Free for up to 3 people. Plus is $40 a month with 1 seat, then $35 a seat. Pro is $100 a month with 1 seat, then $79 a seat. All billed yearly.
 
-Every fund has its own idea of a pipeline. "First look", "Partner coffee", "Maybe in spring". [Attio](https://attio.com/) lets you build precisely that, with funds, LPs and portfolio companies as their own linked records, and it fills in people and companies from everyone's email.
+[Attio](https://attio.com/) is a flexible CRM that creates people and companies from your team's email and calendar. You then shape the rest: funds, LPs and portfolio companies can each be their own type of record, linked to one another, with the deal stages your partners already use.
 
-Union Square Ventures moved to it from an older CRM and tells the story on Attio's site, so you wouldn't be the first fund through the door.
+Union Square Ventures uses it this way. The venture firm moved from older CRMs and built its own records for events and talent searches, a story it tells on Attio's site.
 
-**What it lacks next to Affinity:** the ready-made fund setup. Somebody has to sit down and design it, and that somebody may be you.
+Here are Attio's main features:
 
-**For eight:** $7,836 a year on Pro, which you'd need for custom objects. There's more in our [Attio review](/blog/attio-review/).
+- **Automatic records:** built from email and calendar, on every plan
+- **Automatic enrichment:** fills in company and contact details, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** answers questions about your data, on every plan
+- **MCP:** connects Claude or ChatGPT, on every plan
+- **Custom objects:** your own record types, from Pro
+- **Sequences and call intelligence:** from Pro
+
+**Pros**
+
+- **Fits an unusual process:** You decide on the records, fields and stages, so a fund doesn't have to follow a sales template.
+- **Fills itself in:** Capture works on every plan, so partners don't have to add each new contact.
+- **Startup discount:** Venture-backed startups with up to 10 seats can get 80% off yearly Pro in the first year.
+
+**Cons**
+
+- **No ready-made fund setup:** Compared with Affinity, someone at your firm has to plan and build it.
+- **Custom objects need Pro:** Free and Plus don't include them, and most funds will want them for LPs and portfolio companies.
+- **Single sign-on costs extra:** On Pro, it's part of an add-on at $30 a seat a month.
+
+**The verdict:** Choose Attio if someone on your team enjoys setting up systems and your process is hard to fit into other tools. Firms that want fund records on day one should compare Clarify. Eight people pay $7,836 a year on Pro. The [Attio review](/blog/attio-review/) covers it in more depth.
 
 ### 2. Dex for Teams
 
-*For the fund that only ever used the introductions.*
+- **Best for:** Firms that mainly used Affinity for introductions
+- **Pricing:** Team is $39 a seat a month billed yearly, or $49 billed monthly, from 2 seats.
 
-A small thing with one good idea. In [Dex](https://getdex.com/) you search for a founder and see which colleagues know them and when they last spoke. Everyone connects their own email and LinkedIn, and decides how much the others may see.
+[Dex](https://getdex.com/) began as a personal CRM, and Teams adds a shared workspace. Search for a founder, and you'll see which colleagues know them and when they last spoke.
 
-If your partner's answer to "what do we use it for?" was "finding out who knows people", this is most of that for a fraction of the money.
+Each person connects their own email and LinkedIn, then decides what goes into the workspace. They can share full emails or only the subject lines, and notes can stay private.
 
-**What it lacks next to Affinity:** deals. There are no stages. Dex itself says teams who need them can run it next to a CRM.
+Here are Dex for Teams' main features:
 
-**For eight:** $3,744 a year. The trial is 14 days without a card.
+- **Who knows whom:** search by person or company
+- **Shared timeline:** emails, meetings and notes from everyone who knows the contact
+- **Keep-in-touch reminders:** for one person or the whole team
+- **LinkedIn sync:** refreshes about every two days
+- **Research credits:** 50 a month to look up people
+- **MCP:** ask about your network from an AI assistant
+
+**Pros**
+
+- **Covers the introduction search:** It answers "who here knows this person?" for a fraction of Affinity's price.
+- **Clear privacy choices:** Each colleague controls what the others see, which makes it easier to get everyone connected.
+- **Easy to try:** The Team trial lasts 14 days and doesn't need a card.
+
+**Cons**
+
+- **No deal stages:** Dex itself suggests running it next to a CRM if you need them.
+- **No CRM connections yet:** They're marked as coming soon, so the two systems would be separate for now.
+- **No strength score:** Dex shows who knows a person and when they last spoke, and you judge how close they are.
+
+**The verdict:** Dex is a good choice if your firm tracks deals somewhere else and only needs the network view. It can't replace Affinity's pipeline on its own. Eight people pay $3,744 a year.
 
 ### 3. Clarify
 
-*For partners who will never, ever fill in a field.*
+- **Best for:** Partners who are unlikely to update a CRM by hand
+- **Pricing:** Free with unlimited seats. Starter is $40 a month for the workspace billed yearly, or $50 billed monthly. Growth starts at $1,000 a month, billed yearly.
 
-[Clarify](https://www.clarify.ai/) has a page for venture firms and a quote on it from Uncork Capital, which says it moved over from Affinity. Deals, LPs, funds and portfolio companies can live in one workspace. Email and meetings get logged, passes are kept with the reason, and it can draft an investment memo from your notes.
+[Clarify](https://www.clarify.ai/) is an AI CRM with a version of its product for venture firms. Funds, LPs, deals and portfolio companies share one workspace, and email and meetings are logged for you.
 
-**What it lacks next to Affinity:** relationship scores today. A view of who on your team knows someone through LinkedIn is marked as coming soon.
+It keeps a record of who passed on a company, when and why, so the context is there if the founder comes back. It can also draft an investment memo from your notes. Its site quotes Uncork Capital, a venture firm that moved from Affinity.
 
-**The catch:** the $40 plan allows 2 custom objects, and a fund could want three. AI work uses credits. The next plan starts at $1,000 a month.
+Here are Clarify's main features:
 
-**For eight:** $480 a year on Starter. Try it before you believe it.
+- **Automatic capture:** from email, calendar, Google Meet and Zoom
+- **Call recorder:** on every plan, without using credits
+- **Meeting summaries:** 30 credits each
+- **AI assistant:** answers questions from your firm's own records
+- **Enrichment:** fills in contact details without using credits
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
+
+**Pros**
+
+- **Low cost for a whole firm:** Every plan has unlimited seats, so adding an associate doesn't raise the bill.
+- **Made with funds in mind:** LPs and funds are part of its venture setup, which saves you building them.
+- **Help with moving:** Clarify says a dedicated person handles the switch from Affinity.
+
+**Cons**
+
+- **No relationship scores today:** A view of who knows someone through LinkedIn is marked as coming soon.
+- **AI work can pause:** Starter has 5,000 credits a month, and AI features stop when they run out unless you pay for more.
+- **A big jump to Growth:** Workflow automation takes you from $40 to at least $1,000 a month.
+- **Limited custom objects:** Starter allows 2, so ask whether fund and LP records count toward that.
+
+**The verdict:** Clarify is worth a trial for any small fund that wants its CRM to stay current without much typing. Firms that depend on relationship scores should stay with Affinity. Eight people pay $480 a year on Starter, as long as the credits cover your meetings.
 
 ### 4. folk
 
-*For small funds and search firms who live in LinkedIn.*
+- **Best for:** Small funds and search firms that find people on LinkedIn
+- **Pricing:** Standard is $24 a user a month, and Premium is $48. Both billed yearly, or $30 and $60 billed monthly.
 
-[folk](https://www.folk.app/) treats people as the main thing and companies as a detail. You save a founder from LinkedIn in one click, put her in a group called "Climate, early", and WhatsApp messages come along too.
+[folk](https://www.folk.app/) is organized around people. You save a founder from LinkedIn in one click, add them to a group such as "Climate, early stage", and keep the emails and WhatsApp messages in the same place.
 
-It's a lovely fit for recruiters, scouts and angels, and a bit light for a firm running diligence on six deals.
+That works well for recruiters, scouts and angel investors who look after a wide network. It's lighter on the deal side, so a firm running due diligence on several companies at once may outgrow it.
 
-**What it lacks next to Affinity:** depth on deals, and any idea of how warm a contact is.
+Here are folk's main features:
 
-**For eight:** $4,608 a year on Premium, where deals start. See the [folk review](/blog/folk-crm-review/).
+- **folkX extension:** saves people from LinkedIn, Gmail and other websites, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Call recording:** from the mobile app, with a summary, on every plan
+- **Deals and custom objects:** from Premium
+- **Email sequences and dashboards:** from Premium
+
+**Pros**
+
+- **Quick to add people:** One click in the browser saves a contact, which suits anyone who researches on LinkedIn.
+- **WhatsApp is included:** Conversations sync on the first plan, so messages with founders aren't lost.
+- **Room for a large network:** There's no contact cap on any plan.
+
+**Cons**
+
+- **No relationship strength:** Unlike Affinity, it doesn't show how warm a contact is.
+- **Deals cost double:** They start on Premium, at $48 a user against $24.
+- **Short history on Standard:** You only see the last 30 interactions with each contact.
+- **Private groups need Enterprise:** Limiting who sees a group starts at $80 a user a month.
+
+**The verdict:** Pick folk if your work is mostly about knowing the right people. If you need detailed deal tracking, Attio or Clarify will serve you better. Eight people pay $4,608 a year on Premium. There's more in the [folk review](/blog/folk-crm-review/).
 
 ### 5. Salesforce
 
-*For the firm with 80 people and a compliance officer.*
+- **Best for:** Large firms with strict access rules and an admin to run the system
+- **Pricing:** Starter Suite is $25 a user a month, billed monthly or yearly. Pro Suite is $100 and Core is $195, both billed yearly.
 
-Nobody ever fell in love with [Salesforce](https://www.salesforce.com/) at first sight. But if you need strict rules on who sees which deal, reports for five funds and a link to everything you own, it can be built, and there are people whose whole job is building it.
+[Salesforce](https://www.salesforce.com/) is a general CRM that can be adapted to almost any business. A large investment firm can use it to control who sees which deal, report across several funds, and connect other systems.
 
-**What it lacks next to Affinity:** speed. A fund on Affinity is up in weeks. A proper Salesforce build is a project with a project manager.
+Little of that comes ready for investors. You'll need an admin or a consultant to build it and look after it, so include their time in your budget.
 
-**For eight:** $9,600 a year on Pro Suite, before you pay whoever sets it up. Our [Salesforce review](/blog/salesforce-review/) has the details.
+Here are Salesforce's main features:
+
+- **Gmail and Outlook integration:** on every plan
+- **Automatic email, event and contact sync:** on Starter
+- **Slack:** included with Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** automations, with 5 flows on Pro Suite
+- **Deal scoring and call insights:** from Core
+- **Agentforce:** AI agents for sales, as an add-on for larger plans
+
+**Pros**
+
+- **Highly adaptable:** It can be shaped around complicated reporting and access rules.
+- **Plenty of specialists:** Many consultants and admins do this work full time, so help is easy to find.
+- **Room to grow:** You can add products or move up a plan at any time.
+
+**Cons**
+
+- **Slower to set up than Affinity:** Affinity says most firms are live within 60 days, while a custom Salesforce build is a project of its own.
+- **Automation limits:** Starter doesn't include Flow Builder, and Pro Suite stops at 5 flows.
+- **API access costs more:** It's an extra $25 a user a month on Pro Suite.
+
+**The verdict:** Salesforce makes sense for a large firm with compliance needs and someone to manage it. It's more than most small funds need. Eight people pay $9,600 a year on Pro Suite, plus setup. See the [Salesforce review](/blog/salesforce-review/) for the details.
 
 ### 6. Omniscient
 
-*For companies who aren't funds at all.*
+- **Best for:** B2B companies that sell products or services and don't need fund features
+- **Pricing:** Email is $39 a seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise is custom.
 
-Maybe you sell things. You're a consultancy, a software firm, a data provider. You wanted a CRM that fills itself in, your investor recommended the one *they* use, and now you're paying for a tool with LPs in the menu.
+Some companies choose Affinity because it fills itself in, then find they're paying for LP and fund features they never open. If you're a consultancy, a software firm or a data provider, a sales CRM is likely to be a better match.
 
-Then look at [Omniscient](/). It logs email and meetings by itself too, then does the sales part: it finds companies that fit, writes to them from your mailbox, and tells you where each deal really stands.
+[Omniscient](/) is an agentic CRM for that kind of team. It logs email and meetings automatically, finds companies that fit your description, and writes to them from your own mailbox. On Pro, Otto, its AI agent, can review your deals and tell you which ones need attention.
 
-![Otto in Omniscient listing the deals that need attention this week with the reasons](/assets/blog/product/otto-deals-this-week.webp "What a sales team asks on a Monday")
+![Otto in Omniscient listing the deals that need attention this week with the reasons](/assets/blog/product/otto-deals-this-week.webp "Asking Otto which deals need attention this week")
 
-The Chrome extension works on company websites, too. You'll see your history with a company while you read its page.
+The Chrome extension also works on company websites, where it shows your history with a company while you read its page.
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its page")
 
@@ -151,9 +260,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-**What it lacks next to Affinity:** relationship scores, LPs, funds and PitchBook. If those words mean something to you every day, choose one of the first five.
+**Pros**
 
-**For eight:** $13,344 a year on Pro, or $3,744 on Email. Pro has the call notes, deal reviews and forecast. That makes it the most expensive after Affinity on the chart above, so start with Email if lists, outreach and a pipeline are all you need.
+- **Finds new customers too:** Lead lists with verified work emails are on every plan, so you may not need a separate contact database.
+- **Outreach and pipeline together:** Emails, replies and deals stay on one record from the first message.
+- **Outreach on the first plan:** The Email plan covers lists, outreach and the pipeline board for $39 a seat a month.
+
+**Cons**
+
+- **No investor features:** It doesn't have relationship scores, LP or fund tracking, or a PitchBook link.
+- **Call notes and forecasting need Pro:** At $139 a seat, that makes it the most expensive option after Affinity in the chart above.
+- **No phone dialer:** Teams that sell by phone will need another tool for calls.
+- **A newer product:** It has a shorter track record than most of the CRMs here.
+
+**The verdict:** Consider Omniscient if you sell to other businesses and want lead finding, outreach and the CRM in one place. If you invest for a living, one of the first five will suit you better. Eight people pay $3,744 a year on Email, or $13,344 on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-alternatives&start=crm
@@ -161,71 +281,185 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 7. Streak
 
-*For deals that already live in Gmail.*
+- **Best for:** Firms on Gmail that receive most of their deals by email
+- **Pricing:** Pro is $49 a user a month and Pro+ is $69, both billed yearly, or $59 and $89 billed monthly.
 
-[Streak](https://www.streak.com/) puts a pipeline on top of your inbox. A deck arrives, you add it to "First look", and the whole email thread is the record. For a fund that gets most of its deals by email, there's a certain logic to never leaving.
+[Streak](https://www.streak.com/) adds a pipeline to your Gmail inbox. When a pitch deck arrives, you add the email to a stage such as "First look", and the whole thread becomes part of that deal's record.
 
-**What it lacks next to Affinity:** anything outside Google. An Outlook firm can stop reading here.
+Because everyone already knows Gmail, there's little new to learn. It helps most when your inbox really is where deals start.
 
-**For eight:** $4,704 a year on Pro, or $6,624 on Pro+ if you want automations.
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** on every paid plan
+- **Unlimited contacts, pipelines and records:** on every paid plan
+- **Contact enrichment:** on every paid plan
+- **Email and link tracking:** on every plan, including the free one
+- **MCP:** find and update deals from Claude, ChatGPT or Gemini, on paid plans
+- **Automations and integrations:** Slack, Zapier and Calendly, from Pro+
+
+**Pros**
+
+- **No switching between apps:** You read a pitch and file it from the same screen.
+- **Setup help included:** Every paid plan comes with pipeline setup, data import help and team training.
+- **Keeps past emails:** From Pro+, a former colleague's email history stays without a paid seat.
+
+**Cons**
+
+- **Only works with Google:** A firm on Outlook will need a different tool.
+- **Automations start on Pro+:** That raises the price from $49 to $69 for everyone, since a team shares one plan.
+- **Few AI credits on Pro:** You get 20 per user a month, against 150 on Pro+.
+
+**The verdict:** Streak suits a small Google-based fund with plenty of inbound pitches. It doesn't map or score your firm's network the way Affinity does. Eight people pay $4,704 a year on Pro, or $6,624 on Pro+ with automations.
 
 ### 8. Copper
 
-*For advisors and boutiques who run on Google Workspace.*
+- **Best for:** Advisors and boutiques that use Google Workspace
+- **Pricing:** Basic is $23 a seat a month, Professional is $59 and Business is $99, all billed yearly.
 
-[Copper](https://www.copper.com/) sits next to your email and calendar, and it moves from winning a mandate to running it in the same tool. For a corporate finance boutique with ten mandates a year, that's a sensible shape.
+[Copper](https://www.copper.com/) is a CRM that sits next to Gmail and Google Calendar. You can win a mandate and then manage the work in the same tool, which is a good fit for a corporate finance boutique with ten mandates a year.
 
-**What it lacks next to Affinity:** the network view. You also get a cap on contacts, 15,000 on Professional, and a well-connected partner can fill a good part of that alone.
+Its Chrome extension shows a contact's record beside their email, so you can update a deal while you reply.
 
-**For eight:** $5,664 a year on Professional. More in the [Copper review](/blog/copper-crm-review/).
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** on every plan
+- **Google Contacts and Drive sync:** on every plan
+- **Task automation:** on every plan
+- **Won and lost tracking:** from Professional
+- **Workflow automation, bulk email and reports:** from Professional
+- **Slack, QuickBooks and DocuSign:** from Professional
+- **Email series:** automated follow-ups, on Business
+
+**Pros**
+
+- **Closely tied to Google:** Contacts and Drive files sync on every plan, and you can update records from Gmail.
+- **Covers the work after the deal:** Mandates can move from pitch to delivery without a second system.
+- **Simple to try:** The 14-day trial doesn't need a card.
+
+**Cons**
+
+- **No network view:** It won't show which colleague has the best link to someone, which is Affinity's main strength.
+- **Contact limits:** You get 2,500 on Basic and 15,000 on Professional, and well-connected partners can use a lot of that.
+- **Basic is limited:** Deal values and won or lost statuses start on Professional.
+
+**The verdict:** Go with Copper if you advise clients, work in Google all day and want deals and delivery together. Investment firms with large networks may run into the contact cap. Eight people pay $5,664 a year on Professional. The [Copper review](/blog/copper-crm-review/) goes further into each plan.
 
 ### 9. Twenty
 
-*For firms who don't want their deals on somebody else's server.*
+- **Best for:** Firms that want to keep deal data on their own servers
+- **Pricing:** Pro is $9 a user a month, Organization is $19 and Enterprise is $39, all billed yearly. Self-hosted Pro is free.
 
-You can run [Twenty](https://twenty.com/) yourself, for free, wherever your lawyer sleeps best. Unlimited custom objects means funds, LPs and co-investors are all possible.
+[Twenty](https://twenty.com/) is an open-source CRM. You can pay for the cloud version or run it on your own servers, which gives you full control over where confidential deal information is stored.
 
-**What it lacks next to Affinity:** everything specific to investing, and a person to call if you host it.
+Custom objects are unlimited, so you can create funds, LPs and co-investors as separate records. You'll be designing these yourself, much like in Attio.
 
-**For eight:** $1,824 a year for the hosted Organization plan, which is the one with rules about who sees which record.
+Here are Twenty's main features:
+
+- **Custom objects, fields and views:** unlimited, on every plan
+- **Google and Microsoft sync:** email and calendar, from Pro
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **MCP:** for Claude, ChatGPT and Cursor, on every cloud plan
+- **Record permissions:** from Organization
+- **Call recording:** 10 free hours per user a month, from Organization
+
+**Pros**
+
+- **Control over your data:** Self-hosting keeps records on servers you choose.
+- **Low price:** Even the plan with record permissions is $19 a user a month.
+- **No charge for custom records:** You can model a complex fund without moving up a plan.
+
+**Cons**
+
+- **Nothing specific to investing:** Compared with Affinity, there are no relationship scores or fund templates.
+- **Self-hosting takes technical skill:** Someone has to install it, update it and keep it secure.
+- **Extra AI use is paid:** Pro has 1 workflow credit per user a month, and more start at $20 a month.
+
+**The verdict:** Twenty is a good option for firms with technical help and strict rules about data. Without that help, a hosted CRM with a guided setup is easier. Eight people pay $1,824 a year on the cloud Organization plan, which adds rules about who sees each record.
 
 ### 10. Notion
 
-*For a fund that closed its first round of money last month.*
+- **Best for:** New funds with a short list of companies to track
+- **Pricing:** Free to start. Plus is $10 a seat a month and Business is $20, both billed yearly.
 
-You have 60 companies to track and two partners. A [Notion](https://www.notion.com/) database with a stage, an owner and a "why we passed" column does the job, and the memos sit right beside it.
+[Notion](https://www.notion.com/) combines documents and databases. It isn't a CRM, but a new fund with two partners and 60 companies to follow can build a simple one: a database with a stage, an owner and a column for why you passed.
 
-**What it lacks next to Affinity:** it won't read your email. Everything in it was typed by someone, which works until someone's busy.
+Your investment memos can sit next to each company, so the reasoning and the record stay together.
 
-**For eight:** $960 a year on Plus, $1,920 on Business.
+Here are Notion's main features:
+
+- **Databases:** with your own fields and views
+- **Forms:** collect pitches straight into a database
+- **Charts:** show your pipeline by stage
+- **Notion Agent:** completes multi-step tasks using your pages, on Business
+- **AI Notetaker:** meeting notes, on Business
+- **Row-level access and single sign-on:** on Business
+
+**Pros**
+
+- **Inexpensive to begin with:** You can build a working deal list on the free plan or for $10 a seat.
+- **Memos beside the deal:** Notes, documents and status share one page.
+- **Easy to change:** You can add a field or a stage in seconds as your process develops.
+
+**Cons**
+
+- **No email capture:** Affinity logs your correspondence, while a Notion database relies on someone typing it in.
+- **You maintain it yourself:** It isn't a CRM, so your team sets up the stages and keeps every entry current.
+- **Limiting access costs more:** Showing people only certain rows needs Business.
+
+**The verdict:** Notion is a sensible first step while your list is short. Plan to move to a proper CRM once updates start slipping. Eight people pay $960 a year on Plus, or $1,920 on Business.
 
 ### 11. Nimble
 
-*For one advisor with 20 years of contacts.*
+- **Best for:** Independent advisors with a large personal network
+- **Pricing:** One plan at $29.90 a seat a month billed yearly, or $35.90 billed monthly.
 
-[Nimble](https://www.nimble.com/) gathers contacts from your inbox, calendar and social networks into one list and reminds you to stay in touch. It's on this list for the placement agent who works alone.
+[Nimble](https://www.nimble.com/) brings contacts from your inbox, calendar and social networks into one list, and reminds you to stay in touch. For a placement agent or consultant with 20 years of contacts, that can be enough.
 
-**What it lacks next to Affinity:** the firm. It's good for your own network, less so for seven colleagues' networks.
+There's only one plan, so you don't have to compare tiers. A few extras, such as more email marketing and contact enrichment, are sold separately.
 
-**For eight:** $2,870 a year. For one: $359.
+Here are Nimble's main features:
 
-## A Test for Your Next Partner Meeting
+- **Prospector extension:** works in Gmail, Outlook, social sites and other web pages
+- **Google and Microsoft sync:** email, calendars and contacts
+- **Stay-in-touch reminders:** on the schedule you choose
+- **AI Sequences:** automated follow-up emails
+- **Workflows and pipelines:** for deals and repeated processes
+- **MCP:** use it from Claude and ChatGPT
 
-Before you cancel anything, take last year's five best deals. For each one, ask how it reached you and write the answer in one of three columns:
+**Pros**
+
+- **Everything in one plan:** You know the full seat price from the start.
+- **Works with Google and Microsoft:** It suits advisors whose clients use either one.
+- **Helpful support:** You can reach real people by chat and email, and join daily Q&A sessions.
+
+**Cons**
+
+- **Built around your own contacts:** Unlike Affinity, it doesn't rank which colleague knows someone best.
+- **A shared contact cap:** Each account holds 25,000 contacts, however many seats you have.
+- **Add-ons raise the cost:** Email marketing is $15 a month per company, and enrichment credits are $10 per 100.
+
+**The verdict:** Choose Nimble if you work alone and want reminders and tidy contacts at one clear price. A firm that shares relationships should look at Dex first. One person pays $359 a year, and eight pay $2,870.
+
+## How to decide: look at last year's best deals
+
+Take last year's five best deals and write down how each one reached you. The pattern will show which kind of tool you need.
 
 | It came through... | Then you need... | Look at |
 |---|---|---|
 | Someone at the firm who knew someone | A network view | Affinity or Dex |
 | An email, a banker, an application form | A good pipeline | Attio, Streak or Clarify |
-| Our own research and outreach | A sourcing tool | Clarify, plus your data provider |
+| The firm's own research and outreach | A sourcing tool | Clarify, plus your data provider |
 
-If four of the five are in the first row, $21,600 looks different. If none are, you've got your answer, and you didn't even need the view.
+If four of the five came through someone at the firm, Affinity's $21,600 may be money well spent. If none did, you can switch to a less expensive CRM without losing much.
 
-## How to Leave Without Losing Anything
+## How to move away from Affinity
 
-Ask Affinity for a full export early, well before the renewal date, and check that notes and past reasons for passing are in it. Those are worth more than the contacts, which your email can rebuild.
+1. **Ask for a full export well before the renewal date.** That leaves time to fix anything missing.
+2. **Check the notes and your reasons for passing.** These matter most, because a new CRM can rebuild many contacts from your email but can't recreate your team's thinking.
+3. **Avoid switching during a fundraise.** You'll be talking to LPs often, and it's a bad time for gaps in your records.
+4. **Try two tools with the same ten companies.** You'll quickly see which one your partners are willing to use.
 
-And don't move in the middle of a fundraise. LPs notice when you forget their names.
+Most of the tools here have a free plan or a trial, so start with the one that covers what your firm uses most. A CRM your partners are glad to open is worth taking a few weeks to find.
 
 ```faq
 Q: What is the best alternative to Affinity for venture capital?
@@ -235,11 +469,11 @@ A: Yes, almost all of them. For eight people, Dex Team is $3,744 a year and Atti
 Q: Is there a free alternative to Affinity?
 A: Attio is free for up to 3 people, Clarify has a free plan with unlimited seats, and Twenty is free if you host it yourself.
 Q: What about 4Degrees and DealCloud?
-A: Both are made for private capital and are worth a demo. We didn't rank them because we couldn't open their pages to check the details.
+A: Both are made for private capital and are worth a demo. They aren't ranked here because their pages couldn't be opened to check the details.
 Q: Is Omniscient a good replacement for Affinity?
 A: For a B2B sales team, yes. For an investment fund, no. It doesn't have relationship scores, LP tracking or a PitchBook link.
 ```
 
 ```cta
-Bought a fund's CRM for a sales team? Try Omniscient free for 14 days.
+Do you sell to other businesses? Find leads, send outreach and track deals in one CRM. Try Omniscient free for 14 days.
 ```

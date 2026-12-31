@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "300 leads, 60 MQLs, 24 SQLs, 6 customers; a group with 90 hotels; a four-room guesthouse; six hotels by June; a group with 14 hotels and approval over $15,000; calls at 10 AM, 10:04 and 2 PM; a bonus that takes the team to 48 SQLs",
+      "claim": "300 leads, 60 MQLs, 24 SQLs, 6 customers; a group with 90 hotels; a four-room guesthouse; six hotels by June; a group with 14 hotels and approval over $15,000; a call at 2 PM; a bonus that takes the team to 48 SQLs",
       "status": "example",
       "evidence": "Sample month and a sample handover note, worded as 'say' and 'let's say'"
     },
@@ -44,6 +44,12 @@
       "claim": "6 of 48 = 12.5%; 48 is twice 24",
       "status": "math",
       "evidence": "6 / 48 = 0.125; 24 x 2 = 48"
+    },
+    {
+      "id": "omniscient-ask-pro",
+      "claim": "Asking questions about a customer starts on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
     }
   ]
 }

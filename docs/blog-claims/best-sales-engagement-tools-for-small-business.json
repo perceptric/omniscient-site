@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Product and pricing pages of Mixmax, Apollo, lemlist, Close, Freshsales, JustCall, Nutshell and Omniscient, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of Mixmax, Apollo, lemlist, Close, Freshsales, JustCall, Nutshell and Omniscient, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "mixmax-plans",
@@ -10,7 +10,7 @@
     },
     {
       "id": "apollo-plans",
-      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI features and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
     },
@@ -34,9 +34,9 @@
     },
     {
       "id": "justcall-plans",
-      "claim": "$29 a user a month billed yearly (2 users minimum), $49, $89; Business needs 10 users; calls, texts, transcription, WhatsApp",
+      "claim": "Team $29 a user a month billed yearly, Pro $49, Pro Plus $89, 2 users minimum; Business and SalesPro by quote; unlimited minutes and AI transcription on Team, Pro and Pro Plus; 500 SMS segments on Team; local numbers in 70+ countries; 100+ integrations; bulk SMS and power dialer from Pro; AI call scoring and coaching on Pro Plus",
       "status": "supported",
-      "evidence": "https://justcall.io/pricing/"
+      "evidence": "https://justcall.io/pricing/ (read December 30, 2026)"
     },
     {
       "id": "nutshell-plans",
@@ -46,7 +46,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly with 750 verified contacts; Multichannel $79 with 1,000 and one LinkedIn account; Pro $139 with 1,500 and call notes; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -64,25 +64,25 @@
     },
     {
       "id": "nut3",
-      "claim": "Forms, chat, email marketing; sales automation from Pro",
+      "claim": "Web chat, forms and landing pages on every plan; sales automation and scheduler from Pro; free live support and data migration; email marketing $25 a month for 1,000 contacts; 10 AI outcomes a month on Foundation and 20 on Growth; texting in a paid add-on",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/pricing"
+      "evidence": "https://www.nutshell.com/pricing and docs/blog-tool-facts.md"
     },
     {
       "id": "own",
-      "claim": "Email, texts and LinkedIn steps you send yourself; stops on reply",
+      "claim": "Email, texts and LinkedIn steps in one workflow; stops on reply",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
     },
     {
       "id": "three",
-      "claim": "3 x $9 = $27; 3 x $29 = $87; 3 x $35 = $105; 3 x $39 = $117; 3 x $42 = $126; 3 x $49 = $147",
+      "claim": "3 x $9 = $27; 3 x $29 = $87; 3 x $35 = $105; 3 x $39 = $117; 3 x $42 = $126; 3 x $49 = $147; 3 x $87 = $261",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Forty people (40), 30 quotes, 20 open quotes, eleven seconds, four steps over three weeks, ten minutes, twenty minutes",
+      "claim": "30 open quotes, 20 open quotes, 40 leads a month, four steps over three weeks, ten minutes",
       "status": "example",
       "evidence": "the example small businesses"
     },
@@ -103,6 +103,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "lem2",
+      "claim": "Email plan with unlimited users and 50,000 emails; warm-up; unified inbox; credits roll over; LinkedIn, calls and SMS on Multichannel; 650M+ (650 million) contacts",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "lirule",
+      "claim": "LinkedIn doesn't allow software that automates activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "fs2",
+      "claim": "Growth: phone, chat, email, kanban view, templates, basic workflows; Pro: sequences and contact scoring; Freddy AI Agent with 500 sessions once",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ and docs/blog-features.md"
+    },
+    {
+      "id": "mix2",
+      "claim": "Sequences until reply, polls, scheduling, tracking, templates, AI meeting notes, Salesforce and HubSpot sync, all features on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-recording",
+      "claim": "Call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
     }
   ]
 }

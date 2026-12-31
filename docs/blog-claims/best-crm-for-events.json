@@ -16,7 +16,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 a seat plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -52,7 +52,7 @@
     },
     {
       "id": "zoho",
-      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan, which starts on Standard. Paid prices are in zoho-prices",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/free-crm.html"
     },
@@ -61,12 +61,6 @@
       "claim": "monday CRM: 5 seats x $12 = $60, Standard 5 x $17 = $85, 3 seats = $36, six people pay for a pack of ten; for five people: Omniscient Email 5 x 39 = $195 and Pro 5 x 139 = $695, folk Premium 5 x 48 = $240, Copper Professional 5 x 59 = $295, Nutshell Growth 5 x 25 = $125",
       "status": "math",
       "evidence": "https://monday.com/crm/pricing and the prices in this log"
-    },
-    {
-      "id": "example",
-      "claim": "Let's say the event team has five people, two festivals and 30 events; 26 cards, 90 tasks, 1,900 visitors, 2,000 guests, a barn for 120 people, 11 p.m., 20 emails, a nine-day-old quote, six tabs, eight months of work, 10 minutes and the follow-up plan are illustrations",
-      "status": "example",
-      "evidence": "In the text"
     },
     {
       "id": "count",
@@ -175,6 +169,36 @@
       "claim": "folk sends personalised emails to one contact or a whole group, with templates and variables",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "The team of five with two festivals and 30 company events, 1,900 visitors, space for 120 people, 20 emails, a nine-day-old quote, 10 minutes and the follow-up plan are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "math-plans",
+      "claim": "Five people a month: HubSpot Starter $100, folk Standard $120, Capsule Growth $180, Nutshell Foundation $65; two people on Capsule Starter $36; Omniscient Pro $139 - $39 = $100 more a seat than Email",
+      "status": "math",
+      "evidence": "docs/blog-prices.md; seats x the seat price"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Zoho CRM US prices a user a month, billed yearly: Standard $14, Professional $23, Enterprise $40 (monthly billing $20, $35 and $50)",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026)"
+    },
+    {
+      "id": "math-zoho",
+      "claim": "Five people a month: Standard 5 x $14 = $70; Professional 5 x $23 = $115",
+      "status": "math",
+      "evidence": "zoho-prices; seats x the seat price"
     }
   ]
 }

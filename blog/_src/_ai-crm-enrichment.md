@@ -5,75 +5,81 @@ target_keyword: "ai crm enrichment"
 meta_description: "AI CRM enrichment fills records from data providers, websites and your own emails and calls. What each source is good at, how to set rules and what to skip."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Where AI finds the missing details in your CRM, which source to trust for which field, and how to turn it on without making a mess."
+updated: 2026-12-30
+summary: "Where AI finds the missing details in your CRM, which source to trust for each field, and how to test the results before you turn it on."
 ---
 
 # AI CRM Enrichment: The Complete Guide (2027)
 
-Open any company in your CRM. Count the empty fields.
+Most CRM records start with a name and a lot of empty fields. This guide will help you decide which of those fields are worth filling, where the answers should come from, and what rules to set so the data stays accurate.
 
-If you rent out work uniforms, like the company in this guide, it might look like this. Name: Halden Bakery. Industry: blank. Employees: blank. Number of people who wear a uniform: blank. Current supplier: blank. Contract ends: blank. Phone: a number that turns out to be the fax.
+The example throughout is a company that rents out work uniforms. One of its prospects is a bakery whose record has no industry, no headcount, no current supplier and no contract end date.
 
-Now, some of those blanks can be bought. A data provider knows it's a bakery with 85 people. But no provider on earth can tell you that 60 of them need an apron, and that they're stuck with someone else until October. The bakery told you that itself, on the phone, in March. It's in a transcript nobody has opened since.
+A data provider can supply some of that. It knows this is a bakery with 85 people. It can't tell you that about 60 of them wear a uniform, or that their current contract probably ends in October. The bakery mentioned both on a call in March, and the details are still sitting in the transcript. AI can now read that transcript and fill in the fields, which opens up details that no database holds.
 
-That second kind of blank is where AI has changed things.
+**AI CRM enrichment uses AI to fill in missing details on the people and companies in your CRM. It draws on three places: data providers for basic facts like size and industry, public web pages for things a company says about itself, and your own emails and calls for what customers told you. The last one is often the most valuable, because competitors can't buy it.**
 
-**AI CRM enrichment uses AI to fill in missing details on the people and companies in your CRM. It draws on three places: data providers for basic facts like size and industry, public web pages for things a company says about itself, and your own emails and calls for what customers told you. The last one is the most valuable, because no competitor can buy it.**
+## The three sources of enrichment data
 
-## Three Places to Look
+Each source suits different fields. Here's how the bakery's record could be filled:
 
 ```graphic
 kind: table
-# Halden Bakery, field by field
+# One bakery's record, field by field
 Field | Best source | What comes back
 Industry and size | Data provider | [+ Bakery, 85 people]
 Work email of the buyer | Data provider | [+ Found and checked]
-Number of sites | Their website | [~ 3, says the contact page]
+Number of sites | Their website | [~ 3, from the contact page]
 Hiring right now? | Their website | [~ 6 open jobs]
 People in uniform | Your own calls | [+ "About 60"]
-Contract ends | Your own calls | [+ "October, I think"]
+Contract ends | Your own calls | [+ "October, probably"]
 ```
 
-**Data providers** are giant address books for businesses. They're good at facts that change slowly and that somebody has already collected: industry, headcount, location, job titles, work emails. They're weaker for small local firms, and they can be a year behind.
+### Data providers
 
-**The web** is good for things companies like to say about themselves. How many locations, which markets, who they're hiring. AI can read a page and pull out an answer, which used to be an intern's summer. It can also read the wrong page, so ask it for the link.
+Data providers keep large databases of businesses and the people who work there. They're good at facts that change slowly and that somebody has already collected, such as industry, headcount, location, job titles and work emails. Coverage is weaker for small local firms, and some entries can be a year out of date.
 
-**Your own conversations** hold everything that matters for the sale: what they use now, what annoys them, what they pay, when they could switch, who has to agree. This used to get lost, because it needed somebody to type it in after a call. AI can read the call and do the typing.
+### Public web pages
 
-If you only do one of the three this year, do the third. Your competitors can buy the same headcount you can. They can't buy "October, I think".
+A company's website tells you what it chooses to share: how many locations it has, which markets it serves and which roles it's hiring for. AI can read a page and pull out the answer in seconds. It can also read the wrong page, so ask for the link with every value and you'll be able to check it.
 
-## Pick Eight Fields
+### Your own emails and calls
 
-The temptation is to fill everything, because it's suddenly easy. Please don't. A record with 45 filled fields is as hard to read as an empty one.
+Your conversations hold the details that shape a sale: what the customer uses now, what they'd like to change, what they pay, when they could switch and who has to agree. These details used to get lost, because someone had to type them in after each call. AI can read the call and do that typing.
 
-A field deserves enrichment if you'd do something different depending on the answer. For the uniform company:
+If you only have time to set up one source this year, choose this one. Any competitor can buy the same headcount, while what the customer told you on a call stays with your team.
 
-| Field | What you'd do with it |
+## Choose the fields that are worth filling
+
+Since enrichment takes so little effort, it's tempting to fill everything. A record with 45 filled fields is hard to read, though, and every extra field is one more thing that can be wrong.
+
+A field deserves enrichment if you'd do something different depending on the answer. For the uniform company, eight fields pass that test:
+
+| Field | How it changes what you do |
 |---|---|
 | Industry | Bakeries need aprons, garages need coveralls |
-| Headcount | Below 20 people, no visit |
-| Number of sites | More than one means a different price |
-| People in uniform | It's the size of the deal |
-| Current supplier | Changes what you say first |
+| Headcount | Companies below 20 people don't get a site visit |
+| Number of sites | More than one site means a different price |
+| People in uniform | Sets the size of the deal |
+| Current supplier | Changes what you open the conversation with |
 | Contract end date | Tells you when to call |
-| Who signs | Saves a month |
-| Work email | You'd like to write to them |
+| Who signs | Gets the right person involved from the start |
+| Work email | Lets you contact the buyer |
 
-Eight. "Year founded" isn't on it. Neither is their number of followers. If a field makes you say "oh, interesting" and nothing else, leave it out.
+"Year founded" and "number of followers" aren't on the list, because neither would change how this team sells. Try the same question on your own fields, and leave out any that are only nice to know.
 
-## Set the Rules Before You Switch It On
+## Set the rules before you switch it on
 
-This is the part people skip, and then they spend a Friday undoing it.
+A few settings at the start can save you hours of corrections later. These four cover most problems:
 
-1. **Never overwrite a person.** If someone on your team typed 60, a provider's guess of 85 doesn't get to replace it. Fill blanks only, at least to begin with.
-2. **Every value says where it came from.** "85, data provider, December" or "60, call with Mrs. Halden, March 4". Without a source, you can't tell a fact from a guess a year later.
-3. **Dates and money need a person.** Industry can fill itself in. A contract end date decides when you call, so someone should look at the quote and say yes.
-4. **Unknown is a fine answer.** Tell the AI so. If it has to produce something, it will, and it'll sound sure.
+1. **Protect what people typed.** If someone on your team entered 60, a provider's 85 shouldn't replace it. Start by filling blank fields only.
+2. **Store the source with every value.** For example, "85, data provider, December" or "60, call, March 4". A year from now, the source tells you how far to trust the number.
+3. **Have a person confirm dates and money.** An industry can fill itself in. A contract end date decides when you call, so someone should read the quote before accepting it.
+4. **Allow "unknown" as an answer.** Tell the AI to leave a field empty when it can't find the information. Without that permission, it may give you a guess that reads like a fact.
 
-Point four matters most with AI. Old enrichment tools left a blank when they didn't know. AI can write you a very believable number.
+The fourth rule matters most with AI. Older enrichment tools usually left a blank when they had no data, while an AI model can produce a believable number from nothing.
 
-Here's an instruction for a field, which you can adapt to any CRM that lets you describe one:
+Here's an instruction for one field. You can adapt it to any CRM that lets you describe a field in words:
 
 ```
 Field: Contract end date
@@ -92,73 +98,93 @@ Rules:
 - Always attach the exact sentence.
 ```
 
-"Leave it empty" has saved more CRMs than any clever feature.
+The last two lines do the most work. An empty field shows you what to ask on the next call, and the attached sentence lets you check a value without replaying the recording.
 
-## Try It on 25 Records First
+## Test it on 25 records first
 
-Pick 25 companies you know well and run it on those. Then check each value by hand, and count.
+Pick 25 companies you know well, run enrichment on those, then check each value by hand and count the results.
 
 ![Out of 200 values checked, 152 were right, 14 were wrong and 34 were left empty](check.svg)
 
-That's eight fields on 25 companies, so 200 values. In this case, 152 were right, 14 were wrong and 34 stayed empty. The next step is to look at where the 14 are. Nine of them were headcounts for small family firms, where the provider was simply out of date.
+Eight fields on 25 companies gives you 200 values. In this example, 152 were right, 14 were wrong and 34 stayed empty. Next, look at where the 14 mistakes are. Nine of them were headcounts for small family firms, where the provider's data was out of date.
 
-So you'd keep enrichment on for everything else and get headcount from calls. That's an hour of checking, and it saves you from sending "for a team of your size" to a man with four employees.
+That points to a simple fix: keep enrichment on for the other fields and collect headcount on calls. The check takes about an hour, and it stops you from quoting the wrong company size to a prospect.
 
-A rough rule: if a field is wrong more than one time in ten, don't automate that field.
+As a rule of thumb, if a field is wrong more than one time in ten, don't automate that field yet.
 
-## How It Works in Different CRMs
+## How enrichment works in three CRMs
 
-**HubSpot** has enrichment for contacts and companies from its Starter plans up. It's off until you turn it on. For each property, you can set [an overwrite rule](https://knowledge.hubspot.com/records/manage-data-enrichment-settings), such as filling empty values only. It looks people up by name and work email and companies by domain, so a contact with a Gmail address stays blank. HubSpot also explains that names and business emails it verifies this way [may be added to its own dataset](https://knowledge.hubspot.com/records/how-data-enrichment-works-in-hubspot). Read that page before you switch it on. For your own questions there are smart properties, which can read transcripts and use credits.
+### HubSpot
 
-**Attio** enriches records [automatically](https://attio.com/help/reference/managing-your-data/enriched-data), with description, location, social profiles and more, and marks those cells in lilac so you can tell them apart. Values you type yourself aren't overwritten. One catch worth knowing about: enriched data can't be exported.
+HubSpot includes enrichment for contacts and companies from its Starter plans up. It's off until you turn it on, and each property can have [its own overwrite rule](https://knowledge.hubspot.com/records/manage-data-enrichment-settings), such as filling empty values only. That makes it easy to follow the first rule above.
 
-**Omniscient**, our CRM, covers two of the three sources without extra setup. Save a company and its industry, size and location fill in. Save a person and it looks for a work email, graded from A to F. Every value shows its source, and you can undo a fill. On the Pro plan, it also fills [fields you made yourself](/product/data-model/) from your emails and calls: it suggests a value and shows the sentence it came from.
+HubSpot matches people by name and work email, and companies by domain, so a contact with a personal Gmail address stays blank. For questions specific to your business, smart properties can read call transcripts and other activity. They use HubSpot Credits, so estimate the volume before you apply one to every record.
 
-![A company record in Omniscient with a short brief and the facts from its emails, each with the sentence it came from](/assets/blog/product/company-record.webp "What the customer said, with the email behind each fact")
+Check the data policy before you start as well. HubSpot explains that names and business emails it verifies this way [may be added to its own dataset](https://knowledge.hubspot.com/records/how-data-enrichment-works-in-hubspot).
 
-If you need twenty data providers and custom research on fifty thousand companies, a dedicated enrichment tool is the better choice. That's a job for a specialist with patience, and Omniscient isn't trying to be it.
+HubSpot is a sensible choice if your team already works there and wants control over each property.
 
-You can try it with the Chrome extension. Save someone from LinkedIn, and their title, company, and work email get filled in on the record.
+### Attio
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact without the typing")
+Attio enriches records [automatically](https://attio.com/help/reference/managing-your-data/enriched-data), with details such as description, location and social profiles. Enriched cells are marked in lilac, so you can tell them apart from what your team entered, and values you type yourself aren't overwritten.
+
+The main limit is that enriched data can't be exported. If you may move to another CRM later, or you build reports outside Attio, have someone enter the values you depend on by hand, since typed values can be exported.
+
+Attio suits teams that want basic company facts filled in with no setup.
+
+### Omniscient
+
+**[Omniscient](/)** is an agentic CRM for the whole sales motion, and it covers two of the three sources: company and contact data, and your own conversations. When you save a company, its industry, size and location fill in. When you save a person, it looks for a work email and grades it from A to F. Every value shows its source, and you can undo a fill.
+
+On the Pro plan, it also fills [fields you create yourself](/product/data-model/) from your emails and calls. It suggests a value and shows the sentence it came from, which is how the uniform company would capture a contract end date.
+
+![A company record in Omniscient with a short brief and the facts from its emails, each with the sentence it came from](/assets/blog/product/company-record.webp "A company record, with the email behind each fact")
+
+You can also enrich people as you find them with the Chrome extension. Save someone from LinkedIn, and their title, company and work email are filled in on the record.
+
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with work email and job details added")
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page, on every plan
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
 - **Pipeline board:** drag deals from the first call to won, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+
+Omniscient fits a B2B team that wants its records filled from customer conversations and its pipeline in the same place. If you need twenty data providers or custom research on fifty thousand companies, a dedicated enrichment tool is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-crm-enrichment&start=crm
 ```
 
-## Keep It Fresh
+## Keep the data fresh
 
-People change jobs. Companies move. Your bakery opens a fourth shop. Enrichment you ran once in January is a photo of January.
+People change jobs, companies move and businesses open new sites, so a one-time enrichment slowly loses its value. How often to refresh depends on the type of data:
 
 - **Company facts:** refresh every few months, or let your CRM do it.
-- **Job titles and emails:** check before a campaign. A bounced email is the polite version. Writing "as head of purchasing" to someone who left is the other one.
-- **What customers told you:** updates itself, as long as calls and emails keep flowing in. A new answer should replace an old one, with both visible.
+- **Job titles and emails:** check these before each campaign. Old addresses bounce, and an email that mentions a role someone has left tells them you didn't check.
+- **What customers told you:** a CRM that reads your emails and calls can pick up changes as they happen. A new answer should replace the old one, with both still visible.
 
-And don't refresh companies you'd never call. Data often costs money per record, and half your CRM may be people you met once at a trade show.
+You can skip companies you don't plan to contact. Data often costs money per record, and many CRMs hold a large number of people from old events who were never a fit.
 
-## A Word on Privacy
+## Handle personal data with care
 
-Work details about people are still personal data in many countries. In the EU and the UK you need a good reason to hold them, and people can ask what you have. Stick to business facts. Skip the private phone number even if somebody offers to sell it to you. And if a customer said something personal on a call ("I'm off next month, surgery"), it doesn't belong in a field.
+Work details about people still count as personal data in many countries. In the EU and the UK, you need a lawful reason to hold them, and people can ask what you have on file.
 
-A simple check: would you be comfortable reading the record out loud to the person it's about?
+Business facts are usually enough, so leave out private phone numbers even when a provider offers them. If a customer mentions something personal on a call, such as time off for surgery, keep it out of your fields.
 
-## Where to Start
+One question helps with the unclear cases: would you be comfortable showing this record to the person it describes?
 
-Open five customers you know well. Write down the three things about each that helped you win the deal. I'd bet a decent uniform that none of the fifteen was "industry".
+## Where to start
 
-Those are your fields. Then see how many are already sitting in your emails and calls, waiting for somebody to write them down.
+Open the records of five customers you know well, and write down the three facts about each that helped you win the deal. Those fifteen answers will show you which fields matter to your team. You may find that "industry" barely appears.
+
+Then check how many of those facts are already in your emails and calls. Start with those, test them on 25 records and add more once the results hold up. A small set of fields you can trust will serve you better than a full record you can't, and two or three are enough to begin with.
 
 ```faq
 Q: What is AI CRM enrichment?
@@ -166,9 +192,9 @@ A: It's using AI to fill missing information on your CRM records. The informatio
 Q: What's the difference between data enrichment and AI enrichment?
 A: Classic enrichment looks a company up in a database and copies the facts. AI can also read text, so it finds answers on web pages and in your own conversations, including ones no database has.
 Q: How accurate is AI enrichment?
-A: It varies by field. Industry and location tend to be reliable, headcount and phone numbers less so. Test it on 25 companies you know, and only automate the fields that hold up.
+A: It varies by field. Industry and location tend to be reliable, while headcount and phone numbers are less so. Test it on 25 companies you know, and only automate the fields that hold up.
 Q: Will enrichment overwrite my data?
-A: Only if you let it. Look for a setting such as "fill empty values only" and turn it on before the first run.
+A: That depends on the CRM and its settings. Look for an option such as "fill empty values only" and turn it on before the first run.
 Q: Is CRM enrichment allowed under GDPR?
 A: It can be, but you need a lawful basis, you should only keep what you need, and people have the right to know what you hold. If you sell in the EU or UK, get advice for your own case.
 ```

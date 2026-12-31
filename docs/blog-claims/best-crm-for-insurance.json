@@ -76,7 +76,7 @@
     },
     {
       "id": "example",
-      "claim": "Mrs. Alvarez, a client for eleven years; the renewal plan of 90, 75, 45 and 30 days",
+      "claim": "Mrs. Alvarez, a sample client in the call script; the renewal plan of 90, 75, 45 and 30 days",
       "status": "example",
       "evidence": "a sample office of four and our own suggested plan"
     },
@@ -124,7 +124,7 @@
     },
     {
       "id": "example-2",
-      "claim": "A bakery with two ovens and four employees; trucking companies with 10 to 50 people; forty quotes; sixty names; a hundred people; ten years; three months; two new trucks",
+      "claim": "Trucking companies with 10 to 50 people; forty quotes; sixty names; a brokerage of a hundred people; a family worth $300 a year for ten years; three months; two new trucks; a house, two cars and a boat",
       "status": "example",
       "evidence": "worded as examples"
     },
@@ -163,6 +163,30 @@
       "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "4 x $14 = $56"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-math",
+      "claim": "HubSpot Professional totals at the $90 and $100 rates",
+      "status": "math",
+      "evidence": "4 x $90 = $360; 4 x $100 = $400"
     }
   ]
 }

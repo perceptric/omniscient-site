@@ -11,29 +11,19 @@ summary: "The 7 best CRMs with European hosting, where each one says your data i
 
 # 7 Best GDPR-Compliant CRMs You Can Host in Europe (2027)
 
-You're about to win a nice big customer in Munich. The last call is going really well. Then their IT person joins, says hello, and asks where you keep customer data.
+If you sell to companies in Europe, sooner or later a customer will ask where you store their data. A clear answer, such as "in Germany", builds trust. A vague one can hold up the deal while their IT or legal team looks into it.
 
-"In the cloud," you say.
+Many CRMs can keep your data in Europe, but the details differ. Some name a country or a city, some only say "Europe", and most have exceptions you should know about before you import any contacts.
 
-"Which country is the cloud in?"
+This guide covers the 7 best options. For each one, you'll see where the company says your data is kept, what may still leave Europe, the main features and the price. After that, you'll find a list of questions to send a vendor and the steps for answering a personal data request.
 
-And it gets very quiet.
-
-It's a fair question, and it comes up a lot when you sell in Europe. Your customers want to know where their details go. So do their works councils, their lawyers, and sometimes their mothers.
-
-The good news is that plenty of CRMs can keep your data in Europe. Some even name the city. But each one does it a bit differently, and a few have small print you'll want to read before you import anything.
-
-So let's go over the 7 best ones. For each, I'll tell you where the company says your data is kept, what still leaves Europe, and what it costs. After that, I'll show you which questions to send a vendor and what to do when someone asks for their data.
-
-We make a CRM too. It's called Omniscient, and I left it off this list on purpose. Our security page doesn't name a European location for your data, so it wouldn't be fair to put it here.
-
-*This is a friendly guide and not legal advice. For the big decisions, please talk to someone who's qualified in your country.*
+*This guide gives general information and isn't legal advice. For important decisions, please speak to someone who's qualified in your country.*
 
 ## Is there such a thing as a GDPR-compliant CRM?
 
-Sort of. GDPR is the European law about personal data, and it applies to your company and how you use people's details. A CRM can make that easier, but buying one doesn't make you compliant. In the same way, buying running shoes doesn't count as a run.
+Only in part. GDPR is the European law on personal data, and it applies to your company and how you use people's details. A CRM can make compliance easier, but it can't make you compliant by itself.
 
-It helps to split the work in two:
+It helps to separate the vendor's responsibilities from your own:
 
 ```graphic
 kind: cols
@@ -44,7 +34,7 @@ col: What the CRM should do
 + Sign a data processing agreement with you
 + Let you export and delete a person
 col: What you have to do
-- Have a good reason to store someone's details
+- Have a valid reason to store someone's details
 - Tell them that you have them
 - Delete what you don't need anymore
 - Answer when they ask what you know about them
@@ -52,21 +42,21 @@ col: What you have to do
 
 A data processing agreement, or DPA, is a contract that says what the CRM company may do with the data you put in. GDPR asks for one with every company that handles personal data for you.
 
-And here's something that surprises people. GDPR doesn't say your data has to stay in Europe. It can leave if certain protections are in place. Many companies still want it nearby because it's so much easier to explain. "It's in Germany" is a very short conversation.
+GDPR doesn't require your data to stay in Europe. It can be transferred if certain protections are in place. Many companies still prefer European hosting, because it's much easier to explain to customers.
 
 ## What to look for in a CRM with European hosting
 
-Here's what I'd check before you sign anything:
+Check these points before you sign anything:
 
-- **A named place:** "Our servers are secure" doesn't answer the question. You want a country, or even better, a city.
-- **How you get the European version:** With some CRMs, it depends on where you were sitting when you signed up. It might be hard to change later.
-- **What still leaves:** Support staff, usage data, and AI features can all involve other countries.
-- **The apps you connect:** Your CRM might be in Frankfurt while the app you plugged into it is in Texas.
-- **Deleting someone for good:** Try it in the trial with a test contact. You'll need it one day.
+- **A named place:** A general statement that servers are secure doesn't answer the question. Look for a country or, better still, a city.
+- **How you get the European version:** With some CRMs, it depends on where you are when you sign up, and it may be hard to change later.
+- **What still leaves Europe:** Support staff, usage data and AI features can all involve other countries.
+- **The apps you connect:** Your CRM may be hosted in Frankfurt while an app you've linked to it stores data in Texas.
+- **Permanent deletion:** Try it during the trial with a test contact, because you'll need it when someone asks to be removed.
 
 ## 7 best GDPR-compliant CRMs in 2027
 
-These are the best CRMs that can keep your data in Europe:
+Here are the best CRMs that can keep your data in Europe:
 
 ```tools
 Tool | Domain | Where your data can be | Named place | Starting price
@@ -79,21 +69,20 @@ Salesforce | salesforce.com | EU regions | Germany is one | [$25/user/month](htt
 Dynamics 365 Sales | microsoft.com | EU and EFTA | Not listed | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 ```
 
-"Not listed" means the page I read doesn't name a country or city. You can always ask, and I'll give you a message to copy further down.
+"Not listed" means the vendor page used for this guide doesn't name a country or city. You can ask the company directly, and there's a message to copy further down.
 
 ### 1. HubSpot
 
 - **Best for:** Marketing and sales teams that share one customer list
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It tells you the country, and what might leave it
 
-HubSpot has a data center in Germany for its European customers. Your account is kept there, and the backups stay in the same region.
+HubSpot combines a CRM with marketing and support tools, and it has an EU data center in Germany. Accounts assigned to it are kept there, and backups stay in the same region.
 
-You get a data center when you sign up, based on where your internet connection is. So if you're in Lisbon, you'll most likely land in Germany. But if you create the account while you're visiting New York, you might not. You can see where you are under Privacy & Consent in the settings.
+Your data center is chosen when you sign up, based on your internet connection. Someone registering in Lisbon will most likely be placed in Germany, but the same person signing up on a trip to New York might not be. You can check it under Privacy & Consent in the settings.
 
-On a paid plan, you can move to another data center later. On the free tools, you'd have to upgrade first. So it's worth checking on day one, before you add your first contact.
+Paid accounts can move to another data center later, while free ones have to upgrade first. It's best to check on the first day, before you add any contacts.
 
-What I really like is that the help page lists the exceptions. Data about how you use HubSpot goes to the United States. Support staff in other countries might look at your account to help you. And any app you connect can send data somewhere else.
+HubSpot is also open about the exceptions. Its help page says that usage data goes to the United States, that support staff in other countries may access your account, and that connected apps can send data elsewhere.
 
 Here are HubSpot's main features:
 
@@ -109,31 +98,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Germany is written down in black and white
-- You can check your data center in the settings
-- There's a permanent delete for people who ask to be removed
+- **A named country:** You can tell customers that your CRM data is in Germany.
+- **Easy to verify:** The data center is shown in your account settings.
+- **Permanent delete:** There's a dedicated option for people who ask to be removed.
 
-Here are some cons:
+**Cons**
 
-- A free account can't switch data centers without upgrading
-- A permanent delete can take up to 30 days to finish
-- Usage data goes to the US, whichever data center you're in
+- **Free accounts can't switch:** If you're placed in the wrong region, you'll need to pay before you can move.
+- **Deletion takes time:** A permanent delete can take up to 30 days to complete.
+- **Some data still goes to the US:** Usage data is sent there from every data center.
 
-Overall, this is the one I'd look at first if you do marketing as well as sales. When the IT person in Munich asks, you can say "Germany" and get on with the call.
+HubSpot is the first one to consider if you do marketing as well as sales. Two people can start for free, and a team of five pays from $100 a month on Starter. If your customers need every type of data to stay in the EU, ask about Salesforce's EU Operating Zone or host Twenty yourself.
 
 ### 2. Pipedrive
 
 - **Best for:** Small sales teams that want something simple
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Your contract is with a company in Estonia
 
-Pipedrive keeps accounts in Amazon's data centers in Europe and the US. If you're in the EU, you sign up with its Estonian company, which is inside the EU as well. That's a nice thing to be able to tell your lawyer.
+Pipedrive is a sales CRM built around a visual pipeline. It uses Amazon's data centers in Europe and the US. Customers in the EU sign their contract with Pipedrive's Estonian company, which is based in the EU as well.
 
-It also says it follows ISO 27001 and SOC 2. Those are well-known security standards, and big customers like to see them on a list. You can export your data or ask Pipedrive to delete it, and there's a data protection officer whose job is to look after all of this.
+Its security page says it follows ISO 27001 and SOC 2, two well-known security standards that larger customers often ask about. You can export your data or ask Pipedrive to delete it, and the company has a data protection officer.
 
-The page says "Europe and the US" without naming a country. So ask which one you'd be in, and get the answer in an email.
+The page only says "Europe and the US", so ask which one your account would use and get the answer in writing.
 
 Here are Pipedrive's main features:
 
@@ -148,31 +136,30 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **AI email writing:** from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- EU customers sign with an EU company
-- You choose what each person on your team can see
-- Login alerts tell you if something odd happens
+- **An EU contract:** Your agreement is with a company in Estonia, which can simplify legal review.
+- **Control over who sees what:** Visibility groups limit which records each person can open.
+- **Login alerts:** You're told about unusual sign-ins, which helps you react quickly.
 
-Here are some cons:
+**Cons**
 
-- Its security page doesn't name a country in Europe
-- Email sync and automations start on Growth
-- I couldn't read the prices, because the page blocks automated readers
+- **No country named:** You'll need to ask where in Europe your data would be stored.
+- **Email sync and automations cost more:** Both start on Growth.
+- **Limits are shared:** Sequences and automations are counted for the whole company.
 
-Overall, it's an easy choice for a sales team of five or ten. You'll spend an afternoon learning it, and one email finding out where your data is.
+Pipedrive is a good choice for a sales team of five or ten that wants to get started quickly. Its pricing page couldn't be read for this comparison, so check the cost of Growth there. If you need to name a country without asking first, HubSpot and Zoho are easier.
 
 ### 3. Zoho CRM
 
-- **Best for:** Companies that want lots of tools from one supplier
-- **Pricing:** Free for three users
-- **What I like:** It names two cities
+- **Best for:** Companies that want many tools from one supplier
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
 
-Zoho wins the prize for the clearest answer. Its main European data center is in Amsterdam, and the second one is in Dublin. That's it. You could point at them on a map.
+Zoho gives the most specific answer in this guide. Its main EU data center is in Amsterdam, and the second one is in Dublin.
 
-Which one you get depends on the country you pick when you sign up. Zoho fills it in for you based on your connection, so take a second to look at that box. It's a tiny dropdown that decides something pretty big.
+The country you choose at sign-up decides which data center you get. Zoho fills in that field from your internet connection, so check it carefully before you continue.
 
-If you want a data processing agreement, you write to Zoho's legal team and ask for it. Tell them which data center you're on.
+To get a data processing agreement, you email Zoho's legal team and tell them which data center you use.
 
 Here are Zoho CRM's main features:
 
@@ -185,31 +172,30 @@ Here are Zoho CRM's main features:
 - **Blueprint:** guides every deal through the same steps, from Professional
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Amsterdam and Dublin, with nothing to guess
-- Three people can use it for free
-- Zoho promises to tell customers about a data breach within 72 hours of finding out
+- **Two named cities:** You can answer a customer's question exactly.
+- **Free for three people:** A small team can use EU hosting without paying.
+- **A clear breach commitment:** Zoho says it tells customers within 72 hours of becoming aware of a data breach.
 
-Here are some cons:
+**Cons**
 
-- You have to ask by email for the data processing agreement
-- The free plan stops at 5,000 records
-- It has a lot of settings, and you'll meet most of them
+- **The DPA isn't automatic:** You have to request it by email.
+- **A record limit on Free:** 5,000 records covers contacts, companies and everything else you store.
+- **Many settings to configure:** Allow time to simplify it for your team.
 
-Overall, it's a good pick if you like getting your CRM, email, and invoices from the same place. Just double-check the country box when you sign up.
+Zoho CRM suits a company that would like its CRM and other business tools from one supplier with named EU locations. A team of five pays $70 a month on Standard. Confirm the country field when you sign up. If you want less to configure, Pipedrive is simpler to use.
 
 ### 4. Brevo
 
-- **Best for:** Newsletters with a small sales pipeline next to them
+- **Best for:** Newsletters with a small sales pipeline
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
-- **What I like:** Deleting someone is really simple
 
-Brevo says it's hosted in the EU, and it does so in the menu of its website. You don't have to dig for it.
+Brevo is mainly an email marketing tool, with a basic CRM included. It states on its website that it's hosted in the EU.
 
-It's mainly an email marketing tool, and that's where people trip over GDPR the most. Brevo's guide is refreshingly practical. It suggests a separate checkbox for each thing you want to send. So if somebody signs up for your newsletter, don't assume they'd love your automated sales emails as well.
+Email marketing is an area where consent matters a great deal, and Brevo's GDPR guide gives practical advice. It recommends a separate opt-in for each type of message. Someone who signs up for your newsletter hasn't necessarily agreed to receive automated sales emails.
 
-If a contact asks to be forgotten, you delete them from your lists and their personal data goes with them. If they want a copy, you export it as a file.
+If a contact asks to be forgotten, you delete them from your lists and their personal data is erased with them. If they'd like a copy, you can export it as a file.
 
 Here are Brevo's main features:
 
@@ -223,33 +209,30 @@ Here are Brevo's main features:
 - **Landing pages:** from Standard
 - **Phone calls:** in the top sales package
 
-Here are some things I like about Brevo:
+**Pros**
 
-- It says "hosted in the EU" where you can see it
-- Deleting a contact erases their personal data
-- Email and a small CRM share the same list
+- **EU hosting is stated openly:** You don't have to search the help center or ask sales.
+- **Simple deletion:** Removing a contact erases their personal data.
+- **One list for marketing and sales:** There's no second copy to keep up to date or delete.
 
-Here are some cons:
+**Cons**
 
-- It doesn't name the country on the page I read
-- The CRM part is basic
-- The free plan is for one user
+- **No country named:** The page used for this guide only says "EU".
+- **A basic CRM:** The free sales package has one pipeline and 50 open deals.
+- **One user on Free:** You can't share the free plan with a colleague.
 
-Overall, choose this one if your newsletter is the heart of your marketing and you've got a handful of deals. If you have a real sales team, go for one of the first three.
+Brevo is a good fit if newsletters are the center of your marketing and you manage a small number of deals. A dedicated sales team will need more, and HubSpot, Pipedrive or Zoho would serve it better.
 
 ### 5. Twenty
 
-- **Best for:** Teams with a developer and strict customers
-- **Pricing:** Free if you host it yourself, or from $9 per user a month in the cloud
-- **What I like:** You decide exactly where the data is
+- **Best for:** Teams with a developer and customers who have strict requirements
+- **Pricing:** Free if you host it yourself, or from $9 per user a month in the cloud, billed yearly
 
-Twenty is open source. You can take the software and run it on your own server, which could be in Helsinki, in Vienna, or in the room next to the coffee machine.
+Twenty is an open source CRM that you can run on your own server. That gives you full control over location, because you choose the country, the provider and who has access. Its self-hosting guide names data residency as one of the reasons to do this.
 
-So when someone asks where their data is, you can say "over there" and point.
+The responsibility moves to you as well. Your team handles updates, backups and security, and someone needs to be available if it stops working. Decide who covers that when your developer is on vacation.
 
-It does mean you're the one looking after it. You do the updates and the backups, and you're the person who gets the call when it breaks. Before you start, ask yourself who does all of that when your developer is camping for two weeks without a phone.
-
-Twenty also has a cloud version. I didn't find a European location for it on the pages I read, so ask first if you'd rather go that way.
+Twenty also has a cloud version. Its pages don't name a European location for it, so ask before you choose that option.
 
 Here are Twenty's main features:
 
@@ -265,31 +248,30 @@ Here are Twenty's main features:
 - **LinkedIn messaging:** sync your conversations, from Organization
 - **SSO:** on Enterprise in the cloud
 
-Here are some things I like about Twenty:
+**Pros**
 
-- You pick the country, the city, and the room
-- Its guide mentions data residency as a reason to host it yourself
-- No limit on users or records
+- **Complete choice of location:** You can use a data center in any country, or your own building.
+- **No CRM vendor holding your data:** On your own server, you decide who can reach it.
+- **No limit on users or records:** Your costs don't rise with every new colleague.
 
-Here are some cons:
+**Cons**
 
-- Security, updates, and backups are your job
-- Detailed permissions are on Organization, at $19 in the cloud
-- You'll need somebody technical who sticks around
+- **Security is your job:** A missed update or failed backup is your responsibility.
+- **Permissions cost extra:** Detailed access rules start on Organization, at $19 per user, even if you host it yourself.
+- **You depend on technical staff:** If your developer leaves, someone else has to be able to take over.
 
-Overall, it's the strongest answer you can give a strict customer, as long as you have someone to run it. Without a developer, I'd skip it.
+Twenty gives you the strongest answer for a strict customer, as long as you have someone to run it. There's no license cost for the self-hosted Pro version, so your main costs are the server and your team's time. Without a developer, HubSpot or Zoho gives you a named EU location with no servers to manage.
 
 ### 6. Salesforce
 
-- **Best for:** Banks, public offices, and other large organizations
+- **Best for:** Banks, public offices and other large organizations
 - **Pricing:** Starter is $25 per user a month, before extras
-- **What I like:** You can have your data and your support team in the EU
 
-Salesforce runs on something it calls Hyperforce, which lets you choose a region. Germany is one of them.
+Salesforce runs on infrastructure called Hyperforce, which lets you choose a region. Germany is one of them, and choosing a region doesn't cost extra.
 
-For the strictest customers, there's also the EU Operating Zone. Your data is stored and handled inside the EU, and the support people helping you are there too. That last part is rare. With most tools, the data stays put but someone on another continent can look at it when you open a ticket.
+For the strictest requirements, it also sells the EU Operating Zone. Customer data is stored and processed inside the EU, and the support staff are based there too. That closes a common gap, since HubSpot, for example, says that support staff in other regions may access an account.
 
-It's a paid extra, though. And the page says some products have parts that run in other countries. So bring a list of everything you plan to use, and ask about each one.
+The EU Operating Zone is a paid option, and Salesforce says some products have components that run in other countries. List everything you plan to use and ask about each product.
 
 Here are Salesforce's main features:
 
@@ -302,31 +284,30 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- You can ask for support staff who are based in the EU
-- Moving to Hyperforce itself doesn't cost extra
-- It can cover sales, service, and marketing
+- **EU-based support is available:** With the EU Operating Zone, both data and support stay in the EU.
+- **Choice of region at no extra cost:** Hyperforce includes Germany.
+- **Covers several departments:** Sales, service and marketing can follow the same data rules.
 
-Here are some cons:
+**Cons**
 
-- The EU Operating Zone is a paid offer
-- Some products may run partly in other countries
-- It's a big system, and you'll need help to set it up
+- **The strictest option costs more:** The EU Operating Zone is a paid offer, and you'll need a quote.
+- **Not every product is covered:** Some have parts that run in other countries.
+- **Complex to set up:** Most organizations will need an admin or a partner.
 
-Overall, it's a serious answer for organizations with a legal department. If your legal department is you with a cup of tea, HubSpot or Pipedrive will be a lot easier.
+Salesforce is a strong choice for an organization with a legal team, an IT department and detailed data requirements. Five people pay $125 a month on Starter, before the EU Operating Zone. A small company will find HubSpot or Pipedrive much easier to buy and run.
 
 ### 7. Dynamics 365 Sales
 
 - **Best for:** Companies that already run on Microsoft
 - **Pricing:** Professional is $65 per user a month, paid yearly
-- **What I like:** Your CRM can follow the same rules as your email
 
-Microsoft has something called the EU Data Boundary. It's a promise to store and process customer data inside the EU and EFTA, which adds countries like Norway and Switzerland.
+Dynamics 365 Sales is Microsoft's sales CRM. It comes under the EU Data Boundary, Microsoft's commitment to store and process customer data within the EU and EFTA. EFTA adds countries such as Norway and Switzerland.
 
-It also publishes documents that explain which data still moves and why. They aren't exactly beach reading. But if your customer's IT person wants details, you can send a link and let them enjoy it.
+Microsoft also publishes documents that explain which data still moves and why. They're detailed, which is helpful when a customer's IT team has specific questions.
 
-If your company's email and files are with Microsoft already, there's one less new supplier to check.
+If your email and files are already with Microsoft, you also avoid adding another supplier to your data protection records.
 
 Here are Dynamics 365's main features:
 
@@ -339,39 +320,41 @@ Here are Dynamics 365's main features:
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
 
-Here are some things I like about Dynamics 365 Sales:
+**Pros**
 
-- Storage and processing are both covered by the promise
-- The exceptions are written down
-- It works with the Microsoft tools you have
+- **Storage and processing are both covered:** Some commitments only mention where data is stored.
+- **Exceptions are documented:** You can share Microsoft's own explanation with a customer.
+- **Works with Outlook and Teams:** Reps can use the CRM from tools they already have.
 
-Here are some cons:
+**Cons**
 
-- $65 a user is a lot for a small team
-- You'll want IT people to set it up
-- You should ask which AI features work inside the boundary
+- **Expensive for a small team:** Professional costs $65 per user, and Copilot starts on Enterprise at $105.
+- **Usually needs IT support:** Setup isn't something most sales teams will do alone.
+- **AI features need checking:** Ask which ones work entirely inside the boundary.
 
-Overall, it's the natural choice if you're a Microsoft company with an IT department. For a team of four, it's too much.
+Dynamics 365 Sales is a natural choice for a Microsoft company with an IT department. Four people would pay $260 a month on Professional, so a small team without one should look at Zoho or HubSpot first.
 
 ## What about the other CRMs?
 
-You might be using one of these already, and that can be perfectly fine. I just couldn't find a European home for your data on their pages:
+You may already use one of the CRMs below. They can still be suitable, since GDPR allows transfers with the right protections, but their pages don't confirm a European location for your data:
 
-- **folk** says it's GDPR compliant and has a SOC 2 report. The page I read doesn't mention where the data is stored.
-- **Capsule** has a long and helpful GDPR page, and it runs on Amazon's cloud. It explains how it protects data that leaves Europe.
-- **Close** has GDPR information and a SOC 2 Type II report you can ask for.
+- **folk** says it's GDPR compliant and has a SOC 2 report. Its pricing page doesn't mention where data is stored.
+- **Capsule** has a detailed GDPR page and runs on Amazon's cloud. It explains how it protects data that leaves Europe.
+- **Close** has GDPR information and a SOC 2 Type II report you can request.
 - **Clarify** keeps data in the United States only for now, and says European hosting is planned.
-- **Omniscient** is ours. It never trains AI on your emails or calls, and when you disconnect your inbox, the emails we stored get deleted. If you need a European location, please [write to us](mailto:hello@tryomniscient.com) before you start.
+- **Omniscient** doesn't name a European location on its security page, and the page doesn't list a SOC 2 report. It says it never trains AI on your emails or calls, and that stored emails are deleted when you disconnect your inbox. If you need a European location, [email its team](mailto:hello@tryomniscient.com) before you start.
 
-In Omniscient, each person also chooses what their coworkers can see from their inbox. It's a good habit with any CRM, because the fewer people who can read something, the better:
+Whichever CRM you use, limit who can read personal data inside your company too. In Omniscient, for example, each person chooses what coworkers can see from their inbox:
 
 ![Sharing settings in Omniscient: full threads, only that a conversation happened, or nothing](/assets/blog/product/inbox-sharing.webp "Share the whole thread, just the fact that you talked, or nothing at all")
 
 ## What to ask a CRM company before you sign up
 
-You can copy this and send it today. If they take two weeks to reply, that tells you something too.
+You can copy this message and send it to each vendor on your shortlist. How quickly and clearly they answer is useful information too.
 
-> Hello! We're looking at your CRM for our company in the EU, and I have a few questions about data:
+> Hello,
+>
+> We're considering your CRM for our company in the EU, and I have a few questions about data:
 >
 > 1. In which country will our data be stored, and where are the backups?
 > 2. Can anyone outside the EU see it? If so, who, and why?
@@ -382,45 +365,45 @@ You can copy this and send it today. If they take two weeks to reply, that tells
 >
 > Thank you!
 
-"Sub-processors" are the other companies your CRM uses, such as the one that runs its servers. Every CRM has a few. You just want to know who they are.
+"Sub-processors" are the other companies your CRM uses, such as the one that runs its servers. It's normal to have several, and you should know who they are.
 
-Keep the answers in a folder. The next time a customer asks, you'll look very organized.
+Save the answers in one folder. When a customer asks you the same questions, you'll be able to reply right away.
 
 ## What to do when someone asks for their data
 
-Let's say you get an email from Marieke. You talked to her two years ago at a trade fair, and now she writes:
+Say you met Marieke at a trade fair two years ago, and she sends you this email:
 
 > Could you please send me all the personal data you have about me?
 
-Don't panic. Most people who ask this are just curious, or a bit annoyed by an email. You usually have one month to answer, and here's what I'd do:
+This is a normal request, and you usually have one month to answer. Here's a process to follow:
 
-1. **Write back today.** "Thanks, Marieke. We've got your request, and you'll hear from us by the 28th."
-2. **Make sure it's her.** If she's writing from the address you have on file, that's a good sign. Don't ask for a copy of her passport if you don't need it.
-3. **Look everywhere.** Check the CRM, your inbox, the newsletter tool, old spreadsheets, and the business cards in your drawer.
-4. **Send her a clear copy.** Tell her what you have, where you got it, why you have it, and how long you'll keep it.
-5. **Tidy up.** You'll find something that nobody can explain. Everybody does. Delete it.
+1. **Confirm that you received it.** You could write: "Thank you, Marieke. We've received your request, and you'll hear from us by the 28th."
+2. **Check that it's her.** An email from the address you have on file is a good sign. Avoid asking for a passport copy unless you really need it.
+3. **Search everywhere.** Look in the CRM, your inbox, the newsletter tool, old spreadsheets and any paper records.
+4. **Send a clear copy.** Tell her what you have, where you got it, why you have it and how long you'll keep it.
+5. **Delete what you don't need.** A search like this often turns up old data that no longer has a purpose.
 
-If it's really complicated, you can sometimes take up to two more months. But you have to tell her so within the first one, and explain why.
+For a complicated request, you can sometimes take up to two more months. You have to tell the person within the first month and explain why.
 
-And now a slightly scary exercise. Open your CRM and read ten random notes about people. "Talks a lot, bad breath" is personal data, and Marieke would get to read it. Write your notes as if she'll see them, because one day she might.
+Notes about people count as personal data too, and Marieke would be entitled to see them. Read ten random notes in your CRM and check that you'd be comfortable sharing each one. It's a good habit to write every note with that in mind.
 
 ## How to keep less data in your CRM
 
-The easiest data to protect is the data you don't have. So once a year, put on some music and do a little spring cleaning.
+Data you've deleted can't be leaked, and it doesn't need to be searched when someone sends a request. A yearly review keeps the amount under control.
 
-Look for people you haven't talked to in three years who aren't customers. Then decide. Either there's a good reason to write to them, or it's time to let them go.
+Start with people who aren't customers and haven't been in touch for three years. Either you have a good reason to contact them again, or it's time to remove them.
 
-![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "Go down the list once a year and ask if you still need everyone on it")
+![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "Review the list once a year and ask if you still need everyone on it")
 
-Your CRM will be nicer to use as well. You'll stop scrolling past four people named Thomas who left their jobs in 2021.
+This helps your sales team as well, because they'll spend less time on contacts who've changed jobs or are no longer relevant.
 
-The fines are the part everyone knows about. They can reach 4% of a company's yearly turnover or €20 million, whichever is higher. But most small companies get far more out of having a clean list that they can find things in.
+The penalties are serious. Fines can reach 4% of a company's yearly turnover or €20 million, whichever is higher. For most small companies, though, the everyday benefit is a clean list where people are easy to find.
 
 ## Which CRM is best for GDPR?
 
-If you do marketing and sales together, I'd go with HubSpot and its German data center. For a small sales team, Pipedrive is simple and your contract is with an EU company. If you want to name the exact city, Zoho makes that easy. And if a customer wants to know the building, host Twenty yourself.
+For marketing and sales together, HubSpot is the best starting point because it names Germany and shows your data center in the settings. Pipedrive suits a small sales team that would like a contract with an EU company. Zoho is the most specific about location, with Amsterdam and Dublin. If you need full control and have a developer, host Twenty yourself.
 
-Whichever one you pick, check your data location on the first day and take a screenshot. Then the next time someone asks which country the cloud is in, you'll have a very good answer.
+When you've chosen one, check your data location on the first day and save a copy of the setting or the vendor's written answer. The next time a customer asks, you'll have a clear reply ready. We hope this makes those conversations much easier.
 
 Here are a few more posts you might like:
 
@@ -435,10 +418,10 @@ Q: Does GDPR require data to stay in the EU?
 A: No. Data can leave the EU if the right protections are in place, such as standard contractual clauses. Many companies still prefer European hosting because it's easier to explain to customers.
 Q: What is a data processing agreement?
 A: It's a contract between you and a company that handles personal data for you. It says what they may do with the data and how they protect it. GDPR asks for one, so get it from your CRM company before you add contacts.
-Q: How long do I have to answer a data request?
+Q: How long do you have to answer a data request?
 A: Usually one month from the day you get it. For complicated requests, you can add up to two more months, but you have to tell the person why within the first month.
 ```
 
 ```cta
-If European hosting isn't a must for you, try Omniscient free for 14 days and find your next customers.
+If you don't need European hosting, try Omniscient free for 14 days and find your next customers.
 ```

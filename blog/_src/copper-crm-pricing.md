@@ -5,23 +5,23 @@ target_keyword: "copper crm pricing"
 meta_description: "Copper CRM pricing for 2027: what Basic, Professional and Business cost per seat, why most sales teams need Professional, and what a team of 5 pays a year."
 type: pricing
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-30
 summary: "What Copper's three plans cost, what's missing from Basic, and what a team of 5 pays each month."
 ---
 
 # Copper CRM Pricing: Plans and Costs Explained (2027)
 
-Copper has some of the simplest pricing of any CRM. There are three plans, you pay per seat, and there are no credits or usage fees to think about.
+Copper's pricing is easy to follow: three plans, a price per seat, and no credits or usage fees. The harder part is knowing which plan covers the work you need to do.
 
-But there's one catch, and it's a big one. The $23 plan has pipelines, so it looks like all you need. Except those pipelines don't track sales. And the next plan is $59.
+That matters because the lowest price, $23 a seat, doesn't include sales tracking. If you want to record which deals you won and what your pipeline is worth, you'll need the $59 plan.
 
-So in this post, I'll go over what each Copper plan costs, what you can't do on Basic, and which one I'd get. I'll also compare it with a few other CRMs, including the one we make.
+This guide will help you choose a plan and work out your yearly bill. It covers what each plan includes, what Basic leaves out, the costs outside the seat price, and how Copper compares with three other CRMs.
 
 ## How much does Copper CRM cost?
 
-**Copper is $23 a seat a month on Basic, $59 on Professional, and $99 on Business, billed yearly. If you're using it for sales, you'll most likely need Professional.** If you pay monthly, it's $29, $69, and $134.
+**Copper costs $23 a seat a month on Basic, $59 on Professional and $99 on Business, billed yearly. Most teams that use it for sales will need Professional.** Billed monthly, the same plans cost $29, $69 and $134.
 
-There's no free plan. You do get a 14-day free trial of any plan, with no credit card.
+There's no free plan. You can try any plan free for 14 days, and you don't need a credit card.
 
 ```callout
 Prices are from Copper's site in December 2026.
@@ -35,12 +35,12 @@ Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, a
 
 ## Which Copper plan do you need?
 
-You really only have to answer two questions:
+Two questions usually settle it:
 
-- **How many contacts do you have?** Basic stops at 2,500. Every old lead and past customer counts.
-- **Do you need to track sales?** If so, you start on Professional.
+- **How many contacts do you have?** Basic stops at 2,500, and old leads and past customers count toward that number.
+- **Do you need to track sales?** If you do, Professional is the first plan that can.
 
-Here's how [Copper's plans](https://www.copper.com/pricing) look side by side:
+Here's how [Copper's plans](https://www.copper.com/pricing) compare:
 
 | Plan | Billed yearly, per seat a month | Billed monthly | Contacts | Sales tracking |
 |---|---|---|---|---|
@@ -50,23 +50,24 @@ Here's how [Copper's plans](https://www.copper.com/pricing) look side by side:
 
 ![Copper plans per seat a month on yearly billing: Basic $23, or $29 billed monthly, with up to 2,500 contacts and no sales tracking; Professional $59, or $69 billed monthly, with up to 15,000 contacts and sales tracking; Business $99, or $134 billed monthly, with unlimited contacts](plans.svg "Copper plans on yearly billing")
 
-And here's what that means for a team of five:
+The next chart applies those two questions to a team of five:
 
 ```graphic
 kind: rows
-# Where does your team of five land?
-> A month, on yearly billing
+# Which plan fits a team of five?
+> Cost a month, billed yearly
 1,800 contacts, client projects only | [+ Basic, $115] | You don't need deal values or a forecast
 1,800 contacts, deals to track | [~ Professional, $295] | Sales tracking starts here
-3,100 contacts, client projects only | [~ Professional, $295] | Or clean up to 2,500 and stay on Basic
-Follow-up emails that go out over weeks | [= Business, $495] | Email series are only on Business
+3,100 contacts, client projects only | [~ Professional, $295] | Or remove enough contacts to stay under 2,500
+Follow-up emails sent over several weeks | [= Business, $495] | Email series are only on Business
 ```
 
 ![Copper homepage](tool:copper.com)
 
 ## Copper's main features
 
-Before we go plan by plan, here are Copper's main features:
+Copper is a CRM built to work inside Google Workspace. Here are its main features, with the plan each one starts on:
+
 
 - **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
 - **Google Contacts and Drive sync:** people and files stay connected, on every plan
@@ -84,28 +85,28 @@ Before we go plan by plan, here are Copper's main features:
 
 ## Copper Basic: $23 a seat a month
 
-Think of Basic as a shared address book inside Gmail, with some project management on top. You get:
+Basic keeps your contacts and client work organized inside Gmail. It includes:
 
 - Up to 2,500 contacts, with details filled in for you
-- The Chrome extension for Gmail, plus Google Calendar, Contacts, and Drive
-- Projects, tasks, and task automation
+- The Chrome extension for Gmail, plus Google Calendar, Contacts and Drive
+- Projects, tasks and task automation
 - Email templates and web forms
-- Zapier, the LinkedIn connection, mobile apps, and live chat support
+- Zapier, the LinkedIn connection, mobile apps and live chat support
 - 25 custom fields
 
-The Gmail extension is the best part of Copper, and it's nice that you get it on the cheapest plan. When someone new emails you, you see who they are and add them with one button:
+The Gmail extension is one of Copper's strongest features, and you get it on every plan. When someone new emails you, the panel shows who they are and lets you add them with one button:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-Projects are on here too, so you can give each task an owner and a due date:
+Projects are included as well, so each piece of client work can have an owner and a due date:
 
 ![The Copper My Tasks list grouped by project, with each task's priority, activity type, owner, related record and due date](/assets/blog/copper-crm-review/copper-projects.webp "Tasks grouped by project, on every plan. Image: Copper help center")
 
-### What can't you do on Basic?
+### What does Basic leave out?
 
-You can't track sales. Copper's own help center calls these pipelines ["Basic (without Sales Tracking)"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines).
+The main gap is sales tracking. Copper's help center describes the pipelines on this plan as ["Basic (without Sales Tracking)"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines).
 
-In plain English, that means you can't mark a deal as won or lost, and you can't see how much money is sitting in each stage. Here's the same deal on both plans:
+In practice, you can move a card from stage to stage, but you can't mark a deal as won or lost or see how much money sits in each stage. Here's how the same deal works on both plans:
 
 ```graphic
 kind: cols
@@ -122,51 +123,51 @@ col: Professional | [+ Sales tracking]
 + Leads and opportunities have their own records
 ```
 
-If you just manage client projects, you won't even notice. But if anyone on your team is going to ask "how much is in the pipeline?", skip Basic.
+If you only manage client projects, Basic may be all you need. If someone on your team will want to know what the pipeline is worth, start with Professional.
 
 ## Copper Professional: $59 a seat a month
 
-This is the plan where Copper turns into a real sales CRM. Copper says 63% of its customers started here, and I'm not surprised.
+Professional is where Copper becomes a full sales CRM. It's also where many customers begin: Copper says 63% of them started on this plan.
 
-Your deals have values now, and you can flag the ones that are big or slipping:
+Deals now have values, and you can flag the ones that are large or slipping:
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](/assets/blog/copper-crm-review/copper-pipeline.webp "A sales pipeline with deal values. Image: Copper help center")
 
-Here's what you get:
+Professional adds:
 
-- **Sales tracking:** leads, opportunities, deal values, win percentages, and sales reports
-- **Workflow automation:** a change in one place starts the next step, like when you mark a deal as won
+- **Sales tracking:** leads, opportunities, deal values, win percentages and sales reports
+- **Workflow automation:** a change in one place starts the next step, such as when a deal is marked as won
 - **Bulk email,** with open tracking
-- **AI email tools:** one writes a template for you, and the other fixes up your wording
-- **Integrations:** Slack, QuickBooks, Mailchimp, DocuSign, Zendesk, Google Sheets, and the API
+- **AI email tools:** one drafts a template for you, and the other improves your wording
+- **Integrations:** Slack, QuickBooks, Mailchimp, DocuSign, Zendesk, Google Sheets and the API
 - **Higher limits:** 15,000 contacts and 50 custom fields
 
-For the AI templates, you just pick what kind of email you need and it writes a first draft:
+To draft a template with AI, you choose the type of email you need, such as a quote reminder, and edit the result:
 
 ![The Copper Edit Email Template window with a Draft an email template for me option and a menu of template types such as Webform Response, Quote Reminder and Request Referrals](/assets/blog/copper-crm-review/copper-ai-template.webp "AI email template drafts. Image: Copper help center")
 
-One thing to keep in mind is that bulk email goes out through your own Gmail, so [Gmail's daily limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. A note to 80 past clients is fine. For a newsletter to 3,100 people, use the Mailchimp connection.
+Before you plan a large mailing, keep in mind that bulk email goes out through your own Gmail account, so [Gmail's daily limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. A note to 80 past clients should be fine. For a newsletter to 3,100 people, the Mailchimp connection is a better route.
 
 ## Copper Business: $99 a seat a month
 
-Business costs $40 more a seat than Professional. For five people, that's $200 more a month. It adds:
+Business costs $40 more per seat than Professional, which comes to $200 more a month for five people. It adds:
 
 - **Unlimited contacts and custom fields**
 - **Email series:** follow-up emails that go out over time
-- **Click tracking,** so you know who opened the link to your price list
+- **Click tracking,** which shows who opened a link such as your price list
 - **Custom reports**
-- **Multi-currency,** if you bill in dollars and pounds
+- **Multi-currency,** useful if you bill in more than one, such as dollars and pounds
 - **Web forms without Copper's branding**
 
-I think the email series are the only reason most teams would move up. The contact limit almost never is. If you have 3,100 contacts, you still have room for almost 12,000 more on Professional.
+For most teams, email series are the main reason to move up. The contact limit is less likely to force the change: with 3,100 contacts, you'd still have room for almost 12,000 more on Professional.
 
-Before you pay for it, see if a workflow and a good template on Professional can do the job. This one runs as soon as a deal is won:
+It's worth checking first whether a workflow and a good template on Professional would do the job. This workflow, for example, runs as soon as a deal is won:
 
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow that starts when a deal is won. Image: Copper help center")
 
 ## How much does a team of 5 pay for Copper?
 
-It's just the seat price times five, plus tax:
+Multiply the seat price by five, then add tax:
 
 | Plan | Billed yearly, a month | Billed monthly | Saved over a year |
 |---|---|---|---|
@@ -174,34 +175,34 @@ It's just the seat price times five, plus tax:
 | Professional | $295 | $345 | $600 |
 | Business | $495 | $670 | $2,100 |
 
-So on Professional, that's $295 a month, or $3,540 a year.
+On Professional, which suits most sales teams, that's $295 a month, or $3,540 a year.
 
 ![What a team of 5 pays Copper a month: Basic $115 billed yearly or $145 monthly, Professional $295 or $345, Business $495 or $670](team-cost.svg "Five seats, yearly against monthly billing")
 
 ## Does anything cost extra?
 
-Copper doesn't list any usage fees or credit packs, which I really like. But a few things can still push your bill up:
+Copper doesn't list any usage fees or credit packs, so the bill stays predictable from month to month. A few things can still raise it:
 
 - **Tax:** Copper's prices are in US dollars, before taxes and fees.
-- **Other apps:** From Professional, you can connect JustCall or RingCentral for calls, and DocuSign or PandaDoc for documents. You pay for each of those separately.
-- **Contact number 2,501:** Going past the limit on Basic moves everyone to Professional. For five people, that's $180 more a month. If you're already at 2,200, plan for it now.
+- **Connected apps:** From Professional, you can connect JustCall or RingCentral for calls, and DocuSign or PandaDoc for documents. Each of those has its own bill.
+- **Outgrowing Basic:** Your 2,501st contact moves the whole team to Professional. For five people, that's $180 more a month, so if you're already at 2,200, it's a good idea to budget for it now.
 
-Support is included. Everyone gets live chat, the help center, and webinars. Personal onboarding and a customer success manager are only for eligible Professional and Business teams that pay yearly.
+Support is included. Every plan has live chat, a help center and webinars. Personal onboarding and a customer success manager are limited to eligible Professional and Business teams that pay yearly.
 
 ## How can you save money on Copper?
 
-Paying yearly is the easy one. Copper says you save up to 26%, but that's on Business. It's about 14% on Professional and 21% on Basic.
+Yearly billing is the simplest saving. Copper advertises up to 26% off, which applies to Business. On Basic you save about 21%, and on Professional about 14%.
 
-Here are a few more ideas:
+These steps can lower the cost further:
 
-1. **Clean up your contacts first.** Duplicates and old newsletter sign-ups count. If you can get under 2,500 and you don't track sales, you can stay on Basic.
-2. **Use real deals in the trial.** Add five and work on them for a week. If you catch yourself looking for the "won" button, you need Professional.
-3. **Pay monthly until you're sure.** On Professional, it's $10 more a seat. Three months for five people costs $150 extra, which beats being stuck on the wrong plan for a year.
-4. **Don't buy seats for people who never log in.** If someone checks the pipeline once a month, just send them a report.
+1. **Clean up your contacts first.** Duplicates and old newsletter sign-ups count toward your limit. If you get below 2,500 and don't track sales, you can stay on Basic.
+2. **Use real deals in the trial.** Add five and work on them for a week. If you find you need to mark deals as won, you'll know that Basic won't be enough.
+3. **Pay monthly until you're sure of the plan.** On Professional, it costs $10 more per seat. Three months for five people adds $150, which is less than a year on a plan that doesn't suit you.
+4. **Buy seats only for people who'll log in.** If someone checks the pipeline once a month, a report sent by email may be enough for them.
 
 ## Is Copper cheaper than other CRMs?
 
-Basic is the cheapest way to start out of these four. But once you need to track deals, that changes:
+Copper Basic has the lowest starting price of these four CRMs. The comparison changes once you need to track deals, because that takes Copper to $59:
 
 ![What a team of 5 pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Email $195, Multichannel $395 and Pro $695; Close Essentials $175 and Growth $495, plus calls and texts; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
@@ -212,13 +213,13 @@ Basic is the cheapest way to start out of these four. But once you need to track
 | Close | [Essentials, $35](https://www.close.com/pricing) | [Growth, $99](https://www.close.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
-If you sell by phone, look at Close, since calling is built in. If you're a small B2B team that wants something simple, Salesflare Pro is $10 a seat less than Copper Professional.
+Close is worth a look if you sell by phone, since calling is built in. For a small B2B team that wants a simple sales CRM, Salesflare Pro costs $10 a seat less than Copper Professional.
 
 ### Copper vs Omniscient on price
 
-Okay, this is the part where I talk about our own product, so weigh it however you like.
+[Omniscient](/) is an agentic CRM for B2B teams, with an AI agent called Otto that finds leads and helps with outreach. Its $39 plan includes a pipeline board, at $20 a seat less than Copper Professional.
 
-[Omniscient](/) has a pipeline board on its $39 plan, which is $20 a seat less than Copper Professional. But if you want a sales forecast, Copper is a lot cheaper. You get win percentages on Professional, and our forecast is on Pro, at $139.
+For a forecast, though, Copper costs much less. It has win percentages on Professional, while Omniscient's sales forecast is part of Pro, at $139.
 
 ```graphic
 kind: cols
@@ -235,7 +236,7 @@ col: {tryomniscient.com} Omniscient Email, $195 | [+ Clients you want]
 - No client projects or bulk marketing email
 ```
 
-The simple way to look at it is that Copper is for looking after the clients you have. Omniscient is for getting new ones.
+In short, Copper is designed around the clients you already have, and Omniscient puts more weight on winning new ones.
 
 Here are Omniscient's main features:
 
@@ -257,64 +258,64 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-There's a Chrome extension on every plan too. It shows people's records next to Gmail and LinkedIn, and puts your team's templates in the window where you write.
-
-![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
-
-Otto is the AI agent that does the work. Tell him who you'd like as a client, and he builds the list:
+To build a lead list, you describe the clients you'd like to reach, and Otto returns people who match:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
-Your emails get matched to the right company, and you can see who wrote last:
+Emails you exchange with them are matched to the right company, so you can see which side wrote last:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-That all goes into [Omniscience](/product/omniscience/), a memory of every customer conversation that your whole team shares. And the pipeline board adds up each stage for you:
+The Chrome extension, also on every plan, shows a person's record beside Gmail and LinkedIn. In Gmail, it opens your team's templates in the window where you write:
+
+![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
+
+Every conversation goes into [Omniscience](/product/omniscience/), a memory your whole team shares, and the pipeline board totals the deals in each stage:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-[Here's the pricing](/pricing/), billed yearly:
+[Omniscient's prices](/pricing/), billed yearly:
 
-- **Email:** $39 per seat a month, with 750 verified contacts a month and automated follow-ups. Five seats are $195, which is $100 less than Copper Professional.
-- **Multichannel:** $79 per seat a month, with 1,000 verified contacts and LinkedIn messages from your own account. Five seats are $395.
-- **Pro:** $139 per seat a month, with 1,500 verified contacts, call notes, deal updates, and the forecast. Five seats are $695, which is $200 more than Copper Business.
-- **Enterprise:** a custom price, with roles, single sign-on, and audit logs.
+- **Email:** $39 per seat a month, with 750 verified contacts a month and automated follow-ups. Five seats cost $195, which is $100 less than Copper Professional.
+- **Multichannel:** $79 per seat a month, with 1,000 verified contacts and LinkedIn messages from your own account. Five seats cost $395.
+- **Pro:** $139 per seat a month, with 1,500 verified contacts, call notes, deal updates and the forecast. Five seats cost $695, which is $200 more than Copper Business.
+- **Enterprise:** a custom price, with roles, single sign-on and audit logs.
 
-Automated follow-ups are where the gap is biggest. They're on every one of our plans, and Copper has them on Business at $99.
+Automated follow-ups are where the two differ most on price. Omniscient has them on every plan, and Copper starts them on Business, at $99.
 
-And the cons: Omniscient doesn't do client projects or bulk marketing email, and it's newer than Copper. If you need either of those two, go with Copper.
+Omniscient doesn't handle client projects or bulk marketing email, and it's a newer product than Copper. If you need either of those two jobs done in your CRM, Copper is the better choice.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-pricing&start=crm)**
 
 ## Which Copper plan should you pick?
 
-- **Go with Basic** if you only manage contacts and projects, and you have fewer than 2,500 contacts.
-- **Go with Professional** if you sell anything. This is the one I'd get.
-- **Go with Business** if you need email series, custom reports, or more than 15,000 contacts.
+- **Choose Basic** if you manage contacts and projects without tracking sales, and you have fewer than 2,500 contacts.
+- **Choose Professional** if you sell. It's the first plan with won and lost deals, deal totals and workflow automation.
+- **Choose Business** if you need email series, custom reports or more than 15,000 contacts.
 
-Overall, Copper is good value for a service team that works in Gmail all day. Just treat $59 as the real starting price, not $23.
+Copper is good value for a service team that works in Gmail all day. When you compare it with other sales CRMs, use the $59 price, because that's the plan you'll most likely be on.
 
-If you're more worried about where the next client is coming from, look for a CRM with [lead finding](/product/find-leads/). In Omniscient, that's on the first plan, and Pro adds [skills](/product/skills/) for each sales job. Both trials are 14 days, so you can put the same five deals in each and see which one you like more.
+If finding the next client is your bigger concern, look for a CRM with [lead finding](/product/find-leads/). Omniscient includes it on the first plan, and Pro adds [skills](/product/skills/) for each sales job. Both products have a 14-day trial, so you can put the same five deals into each and see which one suits your team.
 
-You might also want to read:
+These guides can help with the next step:
 
 - [Copper CRM review](/blog/copper-crm-review/)
 - [Omniscient vs Copper](/blog/omniscient-vs-copper/)
 - [Copper alternatives](/blog/copper-crm-alternatives/)
 
 ```faq
-Q: Can I use Copper CRM for free?
-A: Only during the 14-day trial. You don't need a credit card for it. After that, the cheapest option is Basic, at $23 a seat a month billed yearly or $29 billed monthly.
+Q: Can you use Copper CRM for free?
+A: Only during the 14-day trial, which doesn't ask for a credit card. After that, the lowest price is Basic, at $23 a seat a month billed yearly or $29 billed monthly.
 Q: Does Copper Basic include sales pipelines?
-A: Sort of. You get pipelines and can move cards through stages, but you can't mark deals as won or lost, see their value by stage or set win percentages. All of that starts on Professional, at $59 a seat a month billed yearly.
+A: It includes pipelines without sales tracking. You can move cards through stages, but you can't mark deals as won or lost, see their value by stage or set win percentages. Those start on Professional, at $59 a seat a month billed yearly.
 Q: What is Copper's contact limit?
 A: It's 2,500 on Basic and 15,000 on Professional. Business has no limit. If you're getting close, delete duplicates and old sign-ups before you pay for the next plan.
 Q: How much do you save with yearly billing on Copper?
-A: A Basic seat goes from $29 to $23 a month, Professional from $69 to $59, and Business from $134 to $99. A team of five on Professional saves $600 a year. I'd still use the free trial first, so you don't commit to the wrong plan.
+A: A Basic seat goes from $29 to $23 a month, Professional from $69 to $59, and Business from $134 to $99. A team of five on Professional saves $600 a year. Try the free trial before you commit to a year, so you know the plan is right.
 Q: Which CRM should you use if you need to find new clients too?
-A: That's what we built Omniscient for. Otto finds leads and writes the outreach emails from $39 a seat a month billed yearly, and Pro adds call notes and deal updates at $139. If you mostly manage client projects in Gmail, I'd go with Copper.
+A: Omniscient is worth a look. Otto finds leads and writes the outreach emails from $39 a seat a month billed yearly, and Pro adds call notes and deal updates at $139. If you mostly manage client projects in Gmail, Copper is the better fit.
 ```
 
 ```cta
-Need new clients too? Try Omniscient free for 14 days with the Gmail you already use.
+Find new clients and email them from the Gmail account you already use. Try Omniscient free for 14 days.
 ```

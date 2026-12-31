@@ -1,24 +1,24 @@
 {
-  "evidence_scope": "Product and pricing pages of Gong, Fireflies, Grain, tl;dv, Close, Aircall, JustCall and Dialpad, read December 27, 2026",
+  "evidence_scope": "Pricing and product pages of Gong, Fireflies, Grain, tl;dv, Close, Aircall, JustCall, Dialpad and Omniscient, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
       "id": "gong-plans",
-      "claim": "No prices on the page; licenses per user plus a platform fee by number of users; captures calls, emails, meetings; agents for pipeline review, coaching, deal risk; forecasting; 5,000+ revenue teams",
+      "claim": "No prices on the page; licenses per user plus a platform fee by number of users; integrations are free; captures calls, emails, meetings; Gong Enable, Forecast and Engage; agents for pipeline review, coaching, deal risk and custom agents without code; 300+ partners and integrations",
       "status": "supported",
-      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform"
+      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform (read December 30, 2026)"
     },
     {
       "id": "fireflies-plans",
-      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription and summaries; Business $19 or $29 with conversation intelligence and team analytics; Enterprise $39 yearly. Global search, AskFred, soundbites, file uploads; Chrome extension for Google Meet without a bot",
       "status": "supported",
-      "evidence": "https://fireflies.ai/pricing"
+      "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
     },
     {
       "id": "grain-plans",
-      "claim": "Free $0; paid seats $19 a month; notes with or without a bot; 14-day trial",
+      "claim": "Free $0; paid seats from $19 a month; Business $29 a seat billed yearly with at least two Full seats, a shared workspace and unlimited free Lite seats; notes with or without a bot; 14-day trial; 30-day money back guarantee; Zoom, Google Meet, Teams, Webex and Slack huddles; MCP and API; 100+ languages",
       "status": "supported",
-      "evidence": "https://grain.com/pricing"
+      "evidence": "https://grain.com/pricing and https://grain.com/ (read December 30, 2026)"
     },
     {
       "id": "close-plans",
@@ -28,15 +28,15 @@
     },
     {
       "id": "aircall-plans",
-      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer and AI summaries; 3 licenses minimum; extra number $6",
+      "claim": "Essentials $30 a license billed yearly with recordings, AI transcripts and phone menus; Professional $50 with Power Dialer, AI summaries, key topics, talk-to-listen ratios, monitoring, whispering and Salesforce; 3 licenses minimum; 250+ integrations",
       "status": "supported",
-      "evidence": "https://aircall.io/pricing/"
+      "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
     },
     {
       "id": "justcall-plans",
-      "claim": "$29 a user a month billed yearly (2 users minimum), $49, $89; Business needs 10 users; calls, texts, transcription, WhatsApp",
+      "claim": "Team $29 a user a month billed yearly (2 users minimum), Pro $49 with Power Dialer, Pro Plus $89 with AI call scoring and sentiment; unlimited AI transcription from Team; 100+ integrations; AI Voice Agent and AI Review Assist are add-ons; WhatsApp and texts",
       "status": "supported",
-      "evidence": "https://justcall.io/pricing/"
+      "evidence": "https://justcall.io/pricing/ and https://justcall.io/ (read December 30, 2026)"
     },
     {
       "id": "dialpad-plans",
@@ -52,7 +52,7 @@
     },
     {
       "id": "fir3",
-      "claim": "Unlimited transcription from Pro, video on Business, search and AskFred, 100+ languages",
+      "claim": "Search and AskFred, 100+ languages, most of them in beta",
       "status": "supported",
       "evidence": "https://fireflies.ai/pricing"
     },
@@ -64,9 +64,9 @@
     },
     {
       "id": "tl3",
-      "claim": "Questions across many meetings, in-person recording, works offline",
+      "claim": "Questions across many meetings with links to the moments, bot or no bot, Slack huddles and WhatsApp calls, in-person recording, works offline",
       "status": "supported",
-      "evidence": "https://tldv.io/"
+      "evidence": "https://tldv.io/ (read December 30, 2026)"
     },
     {
       "id": "ai3",
@@ -76,15 +76,15 @@
     },
     {
       "id": "jc4",
-      "claim": "Automatic recording, consent rules by state, AI call scoring on higher plans",
+      "claim": "Automatic recording saved to the contact and deal, consent rules by state that ask first or skip recording, AI call scoring on higher plans",
       "status": "supported",
-      "evidence": "https://justcall.io/product/record-phone-calls/"
+      "evidence": "https://justcall.io/product/record-phone-calls/ (read December 30, 2026)"
     },
     {
       "id": "di4",
-      "claim": "Sell $39, $59, $79; live guidance such as \"Talking too fast\"; unlimited US and Canada minutes; 1-year retrieval",
+      "claim": "Sell $39, $59, $79 billed yearly; recording, transcripts and recaps on every Sell plan; Live Coach, local presence and voicemail drop from Advanced; Listen In, Barge In, Take Over; live guidance such as \"Talking too fast\"; unlimited US and Canada minutes; 1-year retrieval on Essentials; Salesforce, HubSpot and Zoho",
       "status": "supported",
-      "evidence": "https://www.dialpad.com/pricing/"
+      "evidence": "https://www.dialpad.com/pricing/ (read December 30, 2026)"
     },
     {
       "id": "own",
@@ -94,13 +94,13 @@
     },
     {
       "id": "six",
-      "claim": "6 x $19 = $114; 6 x $29 = $174; 6 x $30 = $180; 6 x $35 = $210; 6 x $39 = $234; 1,400 - 3 = 1,397",
+      "claim": "6 x $19 = $114; 6 x $10 = $60; 6 x $29 = $174; 4 x $29 = $116; 6 x $18 = $108; 6 x $30 = $180; 6 x $50 = $300; 6 x $35 = $210; 6 x $39 = $234; 6 x $59 = $354",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "1,400 calls, Biscuit, Martin, 40 seconds, 30 seconds, thirty sellers (30), 20 minutes a week",
+      "claim": "1,400 calls, Martin, 40 seconds, 30 seconds, thirty sellers (30), 20 minutes a week",
       "status": "example",
       "evidence": "the example team"
     },
@@ -115,6 +115,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "tld-plans",
+      "claim": "Free $0 with unlimited recordings and AI notes for up to 10 meetings, no CRM integrations; Pro $18 a seat a month billed yearly with personal CRM integrations; Business $29 adds team-wide integrations. Shareable clips on every plan",
+      "status": "supported",
+      "evidence": "https://tldv.io/app/pricing/ (read in a browser December 30, 2026, see docs/blog-claims/best-crm-for-tldv.json)"
+    },
+    {
+      "id": "close-live",
+      "claim": "Listen, whisper and barge on Scale at $139",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/blog/close-crm-review/ and docs/blog-tool-facts.md"
     }
   ]
 }

@@ -29,15 +29,21 @@
     },
     {
       "id": "example",
-      "claim": "A truck at 11:40, 14 deliveries",
+      "claim": "A truck at 11:40, 14 deliveries, a five-hour delivery window",
       "status": "example",
-      "evidence": "Sample conversation"
+      "evidence": "Sample conversation with a store manager"
     },
     {
       "id": "omniscient",
-      "claim": "Takes notes and keeps quotes; brief before the next call",
+      "claim": "Notes from Zoom, Google Meet and Teams transcripts with quotes, and a brief before the next call, from the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
+    },
+    {
+      "id": "stages",
+      "claim": "Rackham's four stages of a sale: opening, investigating, demonstrating capability, obtaining commitment",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/blog/sales/proven-sales-techniques/spin-selling.html (read December 30, 2026)"
     }
   ]
 }

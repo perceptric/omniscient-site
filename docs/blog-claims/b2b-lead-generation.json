@@ -11,9 +11,9 @@
     },
     {
       "id": "example",
-      "claim": "Trade show for $4,800 with 80 leads and 2 customers; calls for $3,000 with 25 leads and 5 customers; a bought list of 10,000 names; fifty people you chose; a lead who writes at 10 AM; a search at 7 AM; 14 free pens; a spreadsheet for the first 20 leads; opens in three weeks",
+      "claim": "Trade show for $4,800 with 80 leads and 2 customers; calls for $3,000 with 25 leads and 5 customers; a bought list of 10,000 names; fifty people you chose; a lead who writes at 10 AM; a search at 7 AM; a spreadsheet for the first 20 leads; opens in three weeks",
       "status": "example",
-      "evidence": "Sample sizes, worded as 'let's use a pest control company' and 'say'; the speeds in the strategy table are worded as my rough guess"
+      "evidence": "Sample sizes, worded as 'let's use a pest control company' and 'say'; the speeds in the strategy table are worded as rough estimates"
     },
     {
       "id": "cpl",
@@ -56,6 +56,12 @@
       "claim": "$600 / $2,400 = one quarter of the cost per customer; $60 is half of $120",
       "status": "math",
       "evidence": "From the cpl and cpc claims"
+    },
+    {
+      "id": "omniscient-no-dialer",
+      "claim": "Omniscient has no phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md"
     }
   ]
 }

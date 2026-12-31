@@ -17,7 +17,7 @@
     },
     {
       "id": "run",
-      "claim": "The code runs as printed: check_stock PF-221 gives 'Pump 220 V: 6 in stock at $62.00 each'; gasket search finds GH-058 (140) and BO-330 (35); http address http://127.0.0.1:8000/mcp",
+      "claim": "The code runs as printed with Python 3.13: check_stock PF-221 gives 'Pump 220 V: 6 in stock at $62.00 each'; gasket search finds GH-058 (140) and BO-330 (35); http address http://127.0.0.1:8000/mcp",
       "status": "supported",
       "evidence": "Run on our own machine on Dec 27, 2026, following https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md"
     },
@@ -47,7 +47,7 @@
     },
     {
       "id": "example",
-      "claim": "An espresso machine parts seller, its stock file (58 mm, 220 V, $4.50, $18.00, $9.80), eleven questions a day, 4,000 rows, up to 20 parts",
+      "claim": "An espresso machine parts seller, its stock file (58 mm, 220 V, $4.50, $18.00, $9.80), 4,000 rows, up to 20 parts",
       "status": "example",
       "evidence": "Sample business"
     },

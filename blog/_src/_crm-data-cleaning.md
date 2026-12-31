@@ -2,109 +2,107 @@
 title: "CRM Data Cleaning: The Complete Guide (2027)"
 slug: crm-data-cleaning
 target_keyword: "crm data cleaning"
-meta_description: "A CRM data cleaning plan that fits in one day: start with open deals, archive the dead, fix the fields you use, fill the gaps and keep it clean in 15 minutes."
+meta_description: "A CRM data cleaning plan that fits in one day: start with open deals, archive old contacts, fix the fields you use, fill the gaps and spend 15 minutes a week."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "A one-day plan for cleaning a messy CRM, in the order that pays off first, with the formulas and the weekly habit that keep it that way."
 ---
 
 # CRM Data Cleaning: The Complete Guide (2027)
 
-The pipeline says $2.1 million. Everyone in the room knows it isn't $2.1 million.
+If your team has stopped trusting the numbers in your CRM, you can fix most of the problem in about a day. The key is to work in the right order, so you don't spend hours correcting records you'll never use.
 
-There's the hospital that went with someone else in the spring. The hotel deal with a close date of March 31, and no year anybody wants to defend. Three deals belong to Kevin, who left. But the number is on the screen, so for a moment the meeting pretends.
+This guide gives you that order, along with spreadsheet formulas you can copy and a 15-minute weekly check. It starts with open deals. There are far fewer of them than contacts, and they have the biggest effect on your forecast.
 
-That's what dirty CRM data does. It doesn't break anything. It just makes every number a little bit fictional, until people stop looking and go back to their own spreadsheets.
+**To clean your CRM data, export a backup, then work in this order: close or update old deals, archive contacts nobody will write to, merge duplicates, fix the few fields you use, and fill in what's missing. Finish with two or three rules that keep the data clean. For a small team, it's about a day's work.**
 
-Most guides to cleaning it start with contacts, because that's where the most rows are. I'd start with the deals. There are far fewer, and they're the ones everybody argues about.
+## What counts as dirty CRM data?
 
-**To clean your CRM data, export a backup, then work in this order: close or update old deals, archive contacts nobody will ever write to, merge duplicates, fix the handful of fields you really use, and fill in what's missing. Finish with two or three rules that stop the mess coming back. For a small team it's about a day's work.**
-
-## What Counts as Dirty?
-
-Six kinds of mess cover nearly everything. They don't cost you equally.
+Look for these six problems first, since some cost you more than others:
 
 | Problem | What it looks like | What it costs you |
 |---|---|---|
-| Dead deals | Open, close date last spring | A forecast nobody believes |
-| No owner | Assigned to someone who left | Customers nobody calls |
-| Duplicates | Same person, three records | Two reps, one annoyed buyer |
-| Dead addresses | Emails that bounce | Your good emails land in spam too |
-| Blank or mixed fields | "UK", "U.K.", "England" | Lists and reports that miss people |
-| Fields nobody uses | "Fax", "Lead temperature 2" | New people fill them in, or don't, and ask why |
+| Dead deals | Still open, with a close date last spring | A forecast your team can't rely on |
+| No active owner | Assigned to someone who left | Customers who don't hear from you |
+| Duplicates | Three records for one person | Two reps contacting the same buyer |
+| Dead addresses | Emails that bounce | Valid emails can start landing in spam too |
+| Mixed or empty fields | "UK", "U.K." and "England" | Lists and reports that miss people |
+| Unused fields | "Fax" or "Lead temperature 2" | Extra work and confusion for new colleagues |
 
-Notice what isn't on the list: missing middle names, a phone number with a space too many, a company size that's off by thirty. If a mistake doesn't change what somebody does, leave it alone. You have a business to run.
+Some errors are safe to ignore, such as a missing middle name, an extra space in a phone number or a company size that's off by thirty people. If a mistake wouldn't change what anyone on your team does, your time is better spent elsewhere.
 
-## The Example
+## The example in this guide
 
-Say you service elevators. Fourteen technicians, three people who sell maintenance contracts, and a CRM that has been running for six years without anyone looking under it. It holds 3,140 contacts and 212 open deals worth $2.1 million.
+Say you run an elevator service company with fourteen technicians and three people who sell maintenance contracts. Your CRM has been in use for six years without a cleanup. It holds 3,140 contacts and 212 open deals worth $2.1 million.
 
-Here's how the day goes.
+The steps below follow that company through one day of cleaning.
 
-## Before You Start: Take a Copy
+## Before you start: make a backup
 
-Export contacts, companies and deals to files. Put the date in the file name. It takes five minutes, and at some point this afternoon you'll be glad.
+Export your contacts, companies and deals to files, and put the date in each file name. It takes about five minutes, and it protects you if a merge or an import goes wrong.
 
-Then tell the team. "I'm cleaning the CRM on Thursday. If you have notes hidden in odd places, shout now." Somebody always does.
+Then tell the team which day you're planning to do it. Ask whether anyone keeps important notes in unusual fields, so you can save them first.
 
-## 1. Deals: One Hour, Biggest Payoff
+## 1. Close or update old deals (one hour)
 
-Make a list of open deals where the close date has passed. For the elevator company, that's 88 of the 212.
+List the open deals whose close date has passed. At the elevator company, that's 88 of the 212.
 
-Sit down with each rep and go through theirs. Out loud, 30 seconds a deal, three possible answers:
+Go through each rep's deals together, spending about 30 seconds on each one. Every deal gets one of three answers:
 
-- **It's dead.** Mark it lost and pick a reason. "Went quiet" is a reason.
-- **It's alive.** Give it a new date and a next step with a day on it. If you can't name a next step, see above.
-- **It's not a deal yet.** Take it out of the pipeline and set a reminder to call in June.
+- **It's over.** Mark it as lost and choose a reason. "No reply" is a valid reason.
+- **It's still active.** Set a new close date and a next step with a day on it. If nobody can name a next step, it probably belongs in the first group.
+- **It's too early to be a deal.** Take it out of the pipeline and set a reminder to get in touch later.
 
-People resist the first one. Marking a deal lost feels like losing it. It was lost in April. You're just writing it down.
+Marking deals as lost can be uncomfortable, especially when someone has put months into them. It may help to explain that the aim is an accurate forecast, and that a lost deal can be reopened if the buyer comes back.
 
-In our example, 71 deals close as lost and take $830,000 with them.
+In this example, 71 deals are marked as lost, with a combined value of $830,000.
 
 ```graphic
 kind: table
-# One hour with the open deals
+# Open deals before and after one hour
 What | Before | After
 Open deals | 212 | 141
 Past their close date | 88 | 0
 Pipeline value | $2.1 million | $1.27 million
-Would you bet lunch on it? | [- No] | [+ Yes]
+Safe to plan with? | [- No] | [+ Yes]
 ```
 
-The pipeline is 40% smaller and worth a lot more, because now you can plan with it. While you're there, give Kevin's deals to someone.
+The pipeline is 40% smaller, but it now shows deals that can still close. That makes it a far better basis for hiring and revenue plans. Before you move on, assign a current owner to any deals that belonged to people who left.
 
-## 2. Contacts: Archive Before You Fix
+## 2. Archive contacts you no longer need
 
-There's no point in polishing records you'll never use. So get rid of those first.
+Do this before you correct any contact details, because it cuts the number of records left to fix.
 
-Filter for contacts with no activity in three years who were never customers. Look at the first page for anyone famous, then archive the lot. Do the same for everyone whose email has bounced and who has no phone number.
+Filter for contacts who had no activity in three years and were never customers. Look through the first page for anyone important, then archive the group. Do the same for contacts whose email has bounced and who have no phone number.
 
-I say archive and not delete on purpose. In most CRMs, deleting a contact also takes the notes and emails with it. If your CRM has no archive, use a status called "Inactive" and hide it from your views.
+Archiving is safer than deleting. In many CRMs, deleting a contact also removes the notes and emails attached to it. If your CRM has no archive, create a status called "Inactive" and hide it from your views.
 
-![3,140 contacts become 1,855: 640 with no activity for three years, 290 with dead email addresses and 355 duplicates are gone](contacts.svg)
+![3,140 contacts become 1,855 after archiving 640 with no activity for three years and 290 with dead email addresses, and merging 355 duplicates](contacts.svg)
 
-Keep the people who asked you not to contact them, though. If you remove them, the next import brings them back as fresh leads and you'll email someone who told you to stop.
+Keep a record of everyone who asked not to be contacted. If you remove them completely, a later import could add them back as new leads, and someone might email them by mistake.
 
-## 3. Merge the Duplicates
+## 3. Merge duplicates
 
-Companies first, then people. When two companies become one, their contacts end up side by side, and the double ones are easy to spot.
+Start with companies and move on to people. When two company records become one, their contacts appear side by side, which makes the duplicates easier to find.
 
-For each pair, keep the record with the most history and the right email address. Match by email whenever you can. Names lie.
+For each pair, keep the record with the longest history and the right email address. Match by email whenever you can, because two different people may share a name.
 
-In most CRMs, a merge can't be undone, so go slowly with anything that only matches by name. HubSpot, Pipedrive and Attio all have their own merge screens, and they'll point out some of the pairs for you.
+Take extra care with pairs that match only by name, since a merge can't be undone in HubSpot, Pipedrive or Attio. All three have their own merge screens, and they'll suggest some of the pairs for you.
 
-## 4. Fix the Fields You Really Use
+## 4. Fix the fields you use
 
-Now a question that saves hours. Which fields do you filter by, report on or put in emails?
+You can save hours here by asking which fields your team filters by, reports on or uses in emails.
 
-For the elevator people it's five: owner, building type, city, contract end date and phone number. They have 38 fields. The other 33 can stay as messy as they like.
+The elevator company has 38 fields but relies on five: owner, building type, city, contract end date and phone number. The other 33 don't need any work today. For the five that matter, there are three jobs.
 
-For each of the five:
+### Replace free text with a dropdown
 
-**Turn typing into choosing.** If "building type" is a text box, you have "Hotel", "hotel", "Hotels" and "htl". Make it a dropdown with six options and map the old values to them. This is the single most useful change on this page, because it can't go wrong again.
+When "building type" is a text field, you may find "Hotel", "hotel", "Hotels" and "htl" in it. Change it to a dropdown with six options and map the old values to them. This is one of the most useful fixes you can make, because it also prevents the same problem from returning.
 
-**Fix the rest in a spreadsheet.** Export, clean, import the file again with the record ID so it updates the same people. These formulas work in Google Sheets:
+### Correct the remaining values in a spreadsheet
+
+Export the records and clean them. Then import the file again with the record ID, so your CRM updates the same people instead of creating new ones. These formulas work in Google Sheets:
 
 ```
 Remove spaces and capitals from emails   =LOWER(TRIM(A2))
@@ -114,54 +112,59 @@ Flag emails that appear twice            =COUNTIF(A:A,A2)>1
 Get the website from an email            =REGEXEXTRACT(A2,"@(.+)$")
 ```
 
-Watch PROPER with names like McDonald and de Vries. It means well.
+Check the results of PROPER by eye, because it gets names such as McDonald and de Vries wrong.
 
-**Hide the fields nobody uses.** Every blank box is a tiny reason not to open the CRM. If a field is empty on nine out of ten records, ask who wants it. If nobody answers within a week, it's gone.
+### Hide unused fields
 
-HubSpot users get some help here. Its [data quality page](https://knowledge.hubspot.com/data-management/use-data-quality-tools) lists duplicates, formatting problems and fields that are empty or unused, and it can send you a weekly summary.
+Empty boxes make a CRM slower to use and harder to learn. If a field is blank on nine out of ten records, ask the team whether anyone needs it. When nobody does after a week, hide it.
 
-## 5. Fill the Gaps
+If you use HubSpot, its [data quality page](https://knowledge.hubspot.com/data-management/use-data-quality-tools) lists duplicates, formatting problems and fields that are empty or unused. It can also email you a weekly summary.
 
-Last, because now you're filling in 1,855 people and not 3,140.
+## 5. Fill in missing details
 
-Start with the contacts tied to open deals and current customers. For everyone else, ask whether you'll contact them in the next three months. No? Then a missing job title can wait until you do.
+This step comes last because you now have 1,855 contacts to consider instead of 3,140.
 
-You can look things up by hand, use an enrichment tool that fills in company size, industry and work email, or ask the person. That last one is underrated. "Are you still the right person for the elevators at Baxter House?" gets answers, and once in a while it gets you a new contract.
+Begin with people linked to open deals and current customers. For everyone else, decide whether you'll contact them in the next three months. If you won't, a missing job title can wait until you do.
 
-AI can also fill in what the customer has already told you. The contract end date is probably in an email from two years ago. A tool that reads your synced inbox can find it and show you the sentence. Check it before it's saved.
+There are a few ways to find the missing details:
 
-## Keep It Clean in 15 Minutes a Week
+- **Look them up by hand.** This works well for a short list of important contacts.
+- **Use an enrichment tool.** It can add company size, industry and work email to many records at once.
+- **Ask the person.** "Are you still the right person for the elevators at Baxter House?" is an easy question to answer, and it can restart a useful conversation.
+- **Search your own email with AI.** A contract end date may be in a message from two years ago. A tool that reads your synced inbox can find it and show you the sentence, so you can confirm it.
 
-A cleaned CRM drifts back. Slowly, like a kitchen. Three rules do most of the work:
+## How to keep your CRM clean in 15 minutes a week
 
-1. **No open deal without a next step and a date in the future.** Look at it every Monday. It takes the time of one coffee.
-2. **No contact without an email address.** That's what your CRM uses to spot duplicates.
-3. **One person owns the fields.** Anyone can ask for a new one, one person says yes. Otherwise you're back at 38.
+Data drifts out of date as people change jobs and deals move on. Three rules prevent most of the problems:
 
-And a short check on Fridays:
+1. **Every open deal has a next step and a future date.** Review this on Mondays so the forecast stays current.
+2. **Every contact has an email address.** Your CRM uses it to spot duplicates.
+3. **One person approves new fields.** Anyone can request one, but a single owner keeps the list short.
 
-| Look at | You want |
+On Fridays, check these four numbers:
+
+| What to check | Target |
 |---|---|
 | Open deals past their close date | 0 |
 | Deals and customers without an active owner | 0 |
 | Emails that bounced this week | Fixed or archived |
 | Contacts added without a company | Fewer than 10 |
 
-If the numbers creep up, don't send a stern message about data discipline. Find out what's annoying about entering it. People skip the CRM when it asks for things they don't have.
+If a number keeps rising, ask your team what makes the data hard to enter. A required field that reps can't answer yet, for example, leads to blanks and guesses. Removing that obstacle works better than a reminder.
 
-## Less to Clean in the First Place
+## How to reduce manual data entry
 
-The mess has one main cause: people typing things in at the end of the day. So the lasting fix is to have less typing.
+Much of the mess comes from people typing in updates at the end of a busy day. If your CRM can capture emails, meetings and contact details for you, there's less to correct later.
 
-That's a big part of why we built [Omniscient](/product/clean-data/). Emails and meetings land on the right person and company by themselves. New records are matched by email and website, so you rarely get the same person twice. Company details fill in with their source, and every field has a history, so you can see what it used to say and undo a change, merges included. After calls, Otto suggests the new stage, amount or next step with the buyer's words.
+[Omniscient](/product/clean-data/) is an agentic CRM that does much of this automatically. Emails and meetings are saved on the right person and company, and new records are matched by email and website to avoid duplicates. Company details fill in with their source. Every field keeps a history, so you can see the earlier value and undo a change, including a merge.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A deal that asks to be updated is a deal that stays up to date")
+After calls, Otto, its built-in agent, suggests a new stage, amount or next step and shows the buyer's words behind it. Deal updates from calls start on the Pro plan.
 
-What it can't do is decide that the hospital deal is dead. You still have to have that conversation with Kevin's replacement.
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested updates on a deal, ready to accept or dismiss")
 
-New people come in clean, too. Save someone from LinkedIn with the Chrome extension, and the title, company, and work email are filled in the same way every time.
+The Chrome extension helps with new contacts. When you save someone from LinkedIn, it fills in their title, company and work email in the same format each time.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the details filled in")
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
 
 Here are Omniscient's main features:
 
@@ -175,37 +178,39 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+Plans start at $39 a seat a month billed yearly, and Pro is $139.
+
+It's a good fit for B2B teams that want one system for finding leads and managing deals. It's a newer product with a shorter track record, and it has no phone dialer. If you like your current CRM and only need cleaner records, its own data tools or a separate enrichment tool will take less effort than switching. You'll also still need someone to decide which old deals to close.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-data-cleaning&start=crm
 ```
 
-## Clean It or Start Over?
+## Should you clean your CRM or start over?
 
-Sometimes a CRM is so far gone that people ask whether to just begin again. My rule: if you're changing CRM anyway, clean first and move only what survived. Dragging 1,285 dead and doubled contacts into a shiny new system is like moving house with the bins full.
+If you're moving to a new CRM, clean the old one first and bring over only the records you want to keep. In this example, that leaves 1,285 inactive and duplicate contacts behind, and your team starts with a list they can trust.
 
-If you're staying, clean. Starting over throws away the history, and the history is the one thing you can't buy back.
+If you're staying with the same CRM, clean it instead of wiping it. Starting from zero would remove years of emails, notes and deal history that you can't easily rebuild.
 
 ## Conclusion
 
-CRM data cleaning sounds like a job for a patient person with a spreadsheet. The part that matters is one honest hour with your open deals.
+A CRM cleanup is easier to finish when you start with open deals, remove what you don't need and correct only the fields you use. The weekly check then keeps the work small.
 
-Do that hour this week, even if you do nothing else. The number on the screen will be smaller. For the first time in a while, it'll also be true.
-
-If you'd like a CRM that needs less of this, here's our list of [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/).
+If you can't spare a full day, set aside one hour this week for your overdue deals. You'll have a more accurate forecast by the end of it. To cut down on typing after that, compare the [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/). We hope your next pipeline meeting is a shorter one.
 
 ```faq
 Q: How often should you clean a CRM?
-A: A proper clean once or twice a year, and 15 minutes a week in between. Add a short check after every big import, since that's when most of the mess arrives.
-Q: What should I clean first?
-A: Open deals with a close date in the past. There aren't many, they affect your forecast, and you'll see the difference the same day.
-Q: Should I delete old contacts?
-A: Archive them if you can. Deleting usually removes the notes and emails too. Do keep a record of anyone who asked not to be contacted. If someone asks you to erase their personal data, that's a legal request, so handle it as one.
-Q: Can AI clean my CRM?
-A: Parts of it. AI is good at spotting likely duplicates, tidying formats and finding missing details in old emails. It shouldn't decide on its own which deals are dead or which records to merge when only the names match.
+A: For a small team, plan a full cleanup once or twice a year, with 15 minutes of checks each week. Add a short review after every large import, since imports often bring in duplicates and blanks.
+Q: What should you clean first?
+A: Open deals with a close date in the past. There are fewer of them than contacts, they affect your forecast, and you'll see the difference the same day.
+Q: Should you delete old contacts?
+A: Archive them if you can, because deleting can remove the notes and emails too. Keep a record of anyone who asked not to be contacted. If someone asks you to erase their personal data, treat it as a legal request and handle it separately.
+Q: Can AI clean a CRM?
+A: It can do parts of the work, such as spotting likely duplicates, tidying formats and finding missing details in old emails. A person should decide which deals are over, and whether to merge records that match only by name.
 Q: Who should be responsible for CRM data?
-A: One named person for the setup and the fields, and every rep for their own deals. If it's everyone's job, it's nobody's.
+A: Name one person to look after the setup and the fields, and ask each rep to keep their own deals up to date. Clear ownership makes it much more likely that problems get fixed.
 ```
 
 ```cta
-Let the CRM do the typing, so there's less to clean. Try Omniscient free.
+Spend less time typing updates and cleaning up after them. Try Omniscient free.
 ```

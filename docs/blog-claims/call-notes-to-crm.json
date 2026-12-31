@@ -1,7 +1,7 @@
 {
   "evidence_scope": "HubSpot Notetaker help, Google Meet help (transcripts, take notes for me), Attio's Fireflies and Granola app pages, tryomniscient.com/product/meetings and /pricing",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "meet",
@@ -53,7 +53,7 @@
     },
     {
       "id": "example",
-      "claim": "A warehouse solar seller; a 28 minute call; 200 thousand; seven years; $90,000 deal; 20 seconds to update; checked at 4:40",
+      "claim": "A warehouse solar seller; a 28 minute call; 200, meaning about $200,000; seven years; $90,000 deal; 20 seconds to update; ten deals checked",
       "status": "example",
       "evidence": "Sample situation"
     },
@@ -68,6 +68,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-cost",
+      "claim": "Pro $139 a seat a month billed yearly x 2 = $278; call notes on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
     }
   ]
 }

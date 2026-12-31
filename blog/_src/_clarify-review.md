@@ -5,25 +5,62 @@ target_keyword: "clarify crm review"
 meta_description: "Clarify records calls, updates deals and gives everyone a free seat. This review works out how far its credits go, what's missing and who it really suits."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "Clarify gives you unlimited seats and charges for what the AI does. Here's how long 5,000 credits last, and whether you'd want it running your sales."
+updated: 2026-12-30
+summary: "Clarify gives you unlimited seats and charges for what the AI does. See how long 5,000 credits last, what each plan includes, and who should choose it."
 ---
 
 # Clarify Review (2027): Is It a Good CRM?
 
-On Clarify's homepage there's a schedule of a perfect working day. At 7:30 your meetings are prepared. At noon it has already found some prospects for you. By 5 p.m. you're asking it for a slide deck, and at night the agents take over.
+Clarify prices itself differently from most CRMs. Everyone on your team gets a seat for free, and you pay for the work its AI does. That can be very good value, or it can become expensive, depending on how many meetings you hold and how much automation you need.
 
-Nobody's day looks like that. But go down the list and you'll notice there's a feature behind every line, and that's rarer than it should be in this market.
+By the end of this review, you'll know what Clarify does, how to estimate your own credit use, what each plan includes, and when another CRM would serve you better.
 
-So this is a review of Clarify by its own published detail: the pricing page, the product pages, the weekly change notes. We make a rival, Omniscient, and the two overlap more than I'd like. I've tried to be useful anyway.
+The review is based on Clarify's pricing page, product pages and changelog, read in December 2026.
 
-**Clarify is a good CRM for small B2B teams who want AI to do the admin and who dislike paying per seat. The free plan is a proper plan. The two things to check are your credit use and the gap between Starter at $40 a month and Growth at $1,000, because that's where workflow automation lives.**
+## Is Clarify a good CRM?
 
-## What Clarify Does All Day
+**Yes, for small B2B teams that want AI to keep records up to date and don't want to pay for every seat. The free plan is complete enough to run a small sales process.**
+
+There are two things to check before you commit. The first is your credit use, since each meeting summary costs 30 credits. The second is automation: Starter costs $40 a month, but workflows are only on Growth, which starts at $1,000 a month.
+
+## What is Clarify?
+
+Clarify is a CRM that builds itself from your conversations. You connect your Gmail or Outlook account and your calendar, and it creates people, companies and deals from what it finds there. It also records your calls and uses them to keep each deal current.
+
+An assistant called Rep sits across the whole product. You can ask it about a deal, have it draft a campaign, or tell it to build a dashboard. You can also work with your Clarify data from Claude or ChatGPT.
+
+![Clarify homepage](tool:clarify.ai)
+
+## Who is Clarify for?
+
+Clarify is a good match for:
+
+- **B2B teams of about 2 to 15 people** that sell mostly through meetings and email
+- **Companies with many occasional users,** such as a cofounder or finance lead who only checks a deal now and then
+- **Founders without an admin,** who want notes and updates handled for them
+
+It's a weaker fit if your sales process depends on automated rules and you can't spend $12,000 a year on Growth. You'll also want something else if you need purchase orders, stock control or layered approvals.
+
+## Clarify's main features
+
+Here are Clarify's main features:
+
+- **Unlimited seats:** on every plan, including Free
+- **Email and calendar sync:** with Google and Microsoft, on every plan
+- **Call recorder and notetaker:** on every plan, and recording doesn't use credits
+- **Deal and meeting intelligence:** updates deals from what was said, on every plan
+- **Rep, the AI sales agent:** on every plan
+- **Lead Finder:** builds lists from a database of more than 100 million prospects, on every plan
+- **Enrichment:** fills in contact details without using credits, on every plan
+- **Email campaigns:** 1 on Free, 5 on Starter and 20 on Growth
+- **Dialer:** calls one person or works through a list
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
 ```graphic
 kind: table
-# The jobs it takes on
+# What Clarify can do, and what's on the free plan
 Job | How Clarify does it | On Free?
 Notes from calls | Records with or without a bot, then summarizes | [+ Yes]
 Updating the deal | Suggests or makes the change after the meeting | [+ Yes]
@@ -33,25 +70,62 @@ LinkedIn | Messages on the record, steps in campaigns | [- From Starter]
 Workflow automation | Rules that run by themselves | [- From Growth]
 ```
 
-There's an assistant in the middle of it, called Rep. You can ask Rep about a deal, get it to draft a campaign, or let it build a dashboard. You can also reach your Clarify from Claude or ChatGPT.
+### Meeting recording and deal updates
 
-And it has a dialer. Call from a person's record or work down a list, and the call gets recorded, written out and filed. For a CRM this young, that's a lot of ground covered.
+Clarify can join a call with a bot, or record from its Mac and Windows apps without one. The iPhone app covers meetings in person. If you already use a notetaker such as Granola, you can import its transcripts.
 
-![Clarify homepage](tool:clarify.ai)
+After the call, you get a summary and action items, and the next steps are written to the deal. Rep can then answer questions across all your recorded calls, such as which objections came up in the deals you lost. Changes are kept in the record's history, so you can review one or undo it.
 
-## Will 5,000 Credits Be Enough?
+This is Clarify's strongest area, and it's available on the free plan. The main limit is the 30 credits that each summary uses.
 
-This is the question, so let's do it properly.
+### Prospecting and campaigns
 
-Credits pay for what the AI does. Seats are free. Recording is free. Enrichment is free. From Clarify's pages, here's what costs something:
+You describe the buyers you want, and Lead Finder returns a list with their details filled in. You can also turn a prompt into a multi-step email campaign and edit it before it goes out. Emails are sent from your own Gmail or Outlook account, so your account's sending limits apply.
+
+When someone unsubscribes, Clarify blocks them from every future campaign in your workspace. That protects your sending reputation, and it saves you from managing a separate list.
+
+### Dialer
+
+You can call from a person's record or work down a list, on the web, a desktop app or an iPhone. Each call is recorded, transcribed and saved to the record with an outcome such as "Meeting booked." There are also controls for do-not-call lists, calling hours and how often a person can be tried.
+
+Calls from your own verified number are included. If you'd rather use a local number from Clarify, the number and its minutes are paid for with credits.
+
+### LinkedIn
+
+From Starter, your LinkedIn messages appear on the person's record. Only you can read them. Teammates see that a conversation exists, but the text is hidden from them and from admins.
+
+Rep can draft a reply, and you press send. Campaigns can also visit profiles, send connection requests and send messages from your account. Clarify sets daily limits and pauses if LinkedIn pushes back, but there's still some risk to the account, so read LinkedIn's rules before you turn this on.
+
+### Integrations
+
+Clarify lists Google, Microsoft, HubSpot and Zapier on every plan. It can sync both ways with HubSpot and Salesforce, which helps if you want to try it next to the CRM you already have. Developers get an API and webhooks.
+
+## How much does Clarify cost?
+
+Prices are for the whole company, with no charge per person:
+
+| Plan | Price | Credits a month | Records | Campaigns |
+|---|---|---|---|---|
+| Free | $0 | 1,000 | 20,000 | 1 |
+| Starter | $40 a month, billed yearly, or $50 monthly | 5,000, up to 40,000 for $320 | 250,000 | 5 |
+| Growth | From $1,000 a month, billed yearly | 100,000 and up | 750,000 | 20 |
+| Enterprise | Custom, billed yearly | Custom | Custom | Unlimited |
+
+Three people on Starter pay about $13 each, and ten people pay $4 each. Very few CRMs offer this much for that price.
+
+The next step up is steep. Workflow automation, agents shared across the workspace and advanced permissions all start on Growth, so you go from $480 a year to at least $12,000. If you expect to need automated rules within a year, include that in your comparison now.
+
+### How far do 5,000 credits go?
+
+Credits pay for what the AI does. Seats, recording and enrichment don't use any. These are the rates Clarify publishes on the pages we read:
 
 - A meeting summary: 30 credits
-- A new contact imported from the lead finder: 1 credit
+- A new contact imported from Lead Finder: 1 credit
 - A campaign email that gets sent: 1 credit
 
-Other jobs, such as creating deals and updating fields, use credits too, but the rates I'd want sit in a help center that didn't open for me. Leave room for them.
+Other jobs, such as updating fields and creating tasks, use credits too. We couldn't confirm those rates, so leave some room for them.
 
-Now say you sell microscopes and lab gear to universities. Two founders and a salesperson. Between you there are 80 meetings in a month, 400 new contacts, and a three-step campaign to those 400.
+Say you sell lab equipment to universities with a team of three. In a month, you have 80 meetings, import 400 new contacts, and send each of them a three-step campaign.
 
 | What you do | Sum | Credits |
 |---|---|---|
@@ -60,81 +134,61 @@ Now say you sell microscopes and lab gear to universities. Two founders and a sa
 | Campaign emails | 400 × 3 | 1,200 |
 | **Total so far** | | **4,000** |
 
-![The lab supplier uses 4,000 credits a month: 2,400 on meeting summaries, 1,200 on campaign emails and 400 on new contacts, against 5,000 on Starter](credit-use.svg "Where the credits go in a normal month. Starter includes 5,000")
+![The lab supplier uses 4,000 credits a month: 2,400 on meeting summaries, 1,200 on campaign emails and 400 on new contacts, against 5,000 on Starter](credit-use.svg "Where the credits go in a typical month. Starter includes 5,000")
 
-That's 4,000 of the 5,000 on Starter, with 1,000 left for everything else. It fits, just. And meetings eat more than half of it.
+That leaves 1,000 of Starter's 5,000 credits for everything else, so the plan is just large enough. Meetings account for more than half of the total.
 
-So here's the rule I'd use: **count your meetings, multiply by 30, and double it.** If that's under 5,000, you'll probably be all right on Starter. That's 83 meetings a month.
+For a quick estimate, **count your monthly meetings, multiply by 30, then double the result** to allow for other work. If the answer is under 5,000, Starter will probably be enough. That works out to about 83 meetings a month.
 
-What if you run out? The AI pauses until next month, or you switch on extra credits with a limit in dollars. Your calls still get recorded either way. That's a considerate way to fail.
+When credits run out, the AI features pause until the next billing cycle. On a paid plan, you can turn on extra credits and set a spending limit in dollars. Your calls are recorded either way, so you won't lose the conversation itself.
 
-## The Plans
+## Clarify pros and cons
 
-| Plan | Price | Credits a month | Records | Campaigns |
-|---|---|---|---|---|
-| Free | $0 | 1,000 | 20,000 | 1 |
-| Starter | $40 a month, billed yearly, or $50 monthly | 5,000, up to 40,000 for $320 | 250,000 | 5 |
-| Growth | From $1,000 a month, billed yearly | 100,000 and up | 750,000 | 20 |
-| Enterprise | Ask | Ask | Ask | Unlimited |
+### Pros
 
-Prices are for the whole company, not per person. Three people on Starter come to about $13 each. Ten people come to $4. I've read a lot of price pages this month, and that's hard to match for what's in it.
+- **No charge for seats:** People who only look in occasionally can have their own login, which per-seat CRMs make expensive.
+- **A capable free plan:** You get the call recorder, Rep, Lead Finder and enrichment, along with 1,000 credits a month.
+- **Recording never stops:** Calls are captured even when your credit balance is zero.
+- **Private LinkedIn messages:** Colleagues and admins can see that you've been in touch, but they can't read the conversation.
+- **Calling is included:** There's a dialer in the CRM, so a team that makes some calls doesn't need another tool.
+- **Active development:** November 2026 alone brought signals, the LinkedIn connection, an iPhone app and formula fields.
 
-Then there's the cliff. Workflow automation, agents for the whole workspace, detailed permissions and help with moving your data all begin on Growth. You go from $480 a year to at least $12,000. If the lab supplier hires five more people and wants proper rules, that's the bill waiting for them.
+### Cons
 
-## Things Clarify Gets Right
+- **Automation is expensive:** Workflows start at $1,000 a month on a yearly bill, and there's no plan in between.
+- **Credits need watching:** A busy month of meetings can pause your summaries, and unused credits on Starter don't roll over.
+- **Tight limits on Starter:** Two custom objects and five campaigns can run out quickly if you track more than standard deals.
+- **Frequent changes:** Updates arrive every week, so training guides you write for your team may go out of date.
+- **Limited support on lower plans:** Free relies on documentation, Starter adds chat and email, and a dedicated contact comes with Growth.
 
-**It's fair to people who only peek.** In a per-seat CRM, the founder's cofounder and the finance person share a login, or do without. Here they just get one.
+## Clarify alternatives
 
-**LinkedIn privacy.** Your messages show up on the record, but only you can read them. Teammates see that a conversation exists, with the words hidden, and admins can't get around it. Somebody thought about that properly.
-
-**Agents don't send behind your back.** On LinkedIn, Rep writes a draft and you press send. Only campaigns that you set up go out by themselves.
-
-**It keeps moving.** November alone brought signals, the LinkedIn connection, an iPhone app and formula fields.
-
-## Things to Think Twice About
-
-**It keeps moving.** Yes, again. When a product changes every week, the guide you wrote for your team in October is a historical document.
-
-**LinkedIn automation is your account's risk.** Clarify's campaigns can visit profiles, send requests and send messages from your own account, with daily limits and a pause if LinkedIn pushes back. That's careful engineering. It's still your name on the profile, so read LinkedIn's rules and decide for yourself.
-
-**Small ceilings on Starter.** Two custom objects, five campaigns. The lab supplier would use one object for instruments and one for grants, and be full.
-
-**Support by chat and email.** A named person to call comes with Growth.
-
-**It's young.** Don't expect the shelf of books, courses and consultants that Salesforce has. When you're stuck, you'll be asking support or Rep.
-
-## Who's It For?
-
-Pick Clarify if you're a team of 2 to 15 selling to businesses, most of your selling happens in meetings, and you'd rather not have an admin. Also if you have many part-time users.
-
-Pass if your process needs automation and you don't have $12,000 a year for it. Pass if you need purchase orders, stock or complicated approvals. And if you have hardly any meetings, much of what makes it good won't get used.
-
-Others worth a tab:
+These three cover the most common reasons to look beyond Clarify:
 
 ```tools
 Clarify | clarify.ai | An AI CRM with unlimited seats, priced by credits | [Free, then $40 a month for the workspace, billed yearly](https://www.clarify.ai/pricing) | Small teams with many meetings
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Teams who want workflows from the start
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Teams that want workflows from the first plan
 Attio | attio.com | A flexible CRM built from your email | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Teams with unusual data
-Day AI | day.ai | AI agents at a flat price, with free teammates | [from $60 an agent a month, billed yearly](https://day.ai/pricing) | Teams who hate meters
+Day AI | day.ai | AI agents at a flat price, with free teammates | [from $60 an agent a month, billed yearly](https://day.ai/pricing) | Teams that want a fixed AI cost
 ```
 
-We've reviewed two of those: [Attio](/blog/attio-review/) and [Day AI](/blog/day-ai-review/).
+Attio includes workflows on every plan, though they run on credits as well, and custom objects need its Pro plan. Day AI charges a flat rate for each agent and has no usage billing. Both have their own reviews: [Attio](/blog/attio-review/) and [Day AI](/blog/day-ai-review/).
 
-## Clarify or Omniscient?
+### Clarify vs Omniscient
 
-Let's put it plainly. They have the same goal: you sell, the CRM looks after itself.
+Clarify and [Omniscient](/) share a goal: the CRM should keep itself up to date while your team sells. They differ in what they include and how they charge.
 
-Clarify does three things that [Omniscient](/) doesn't. It has a dialer, it records calls by itself, and extra people are free. If one of those is at the top of your list, take Clarify and don't feel bad about it.
+Clarify has three clear advantages. It has a phone dialer, it can record calls itself, and extra people are free. If one of those is near the top of your list, Clarify is the better choice.
 
-I'd point you to Omniscient for two reasons. Workflows and custom objects are on the first plan, at $39 a seat. And on Pro it shows its evidence: when it suggests that a deal should move, you see the customer's own sentence next to it.
+Omniscient is stronger on automation and on showing its sources. Workflows and custom objects are on the first plan, at $39 a seat. On Pro, when Otto, its AI agent, suggests a change to a deal, the customer's own sentence appears beside it, so you can check it quickly.
 
-![Facts about a deal in Omniscient, each with the customer's own words beside it](/assets/blog/product/facts-with-quotes.webp "Every fact in Omniscient comes with the sentence it came from")
+![Facts about a deal in Omniscient, each with the customer's own words beside it](/assets/blog/product/facts-with-quotes.webp "Each fact in Omniscient comes with the sentence it was taken from")
 
-For three people that's $117 a month on Email, or $417 on Pro, which is where the call notes are. Clarify is cheaper on paper, no argument. The question is whether you'll need Growth within the year.
+Three people pay $117 a month on Email, or $417 on Pro, which is the plan with call notes, both billed yearly. Clarify costs much less at Starter level. The comparison changes if you'd need Growth for workflows.
 
-One more thing to try is the Chrome extension. It saves people from LinkedIn and gives each one a fit score out of 100, based on who you sell to.
+Omniscient also has a Chrome extension that saves people from LinkedIn and gives each one a fit score out of 100, based on who you sell to.
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "Who to write to first")
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score helps you decide who to write to first")
 
 Here are Omniscient's main features:
 
@@ -160,27 +214,27 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=clarify-review&start=crm
 ```
 
-## How to Try It
+## How to try Clarify
 
-You don't need a trial, since Free doesn't run out. Do this:
+The free plan doesn't expire, so you can test it at your own pace:
 
-1. Connect one calendar and one inbox. Not the whole team's.
-2. Let it handle a normal week of meetings.
-3. On Friday, open the billing page and see how many credits went. Multiply by four.
-4. Check three deals it updated. Would you have written the same thing?
-5. Then invite the others, because they're free.
+1. **Connect one inbox and one calendar.** Starting with a single person makes problems easier to spot.
+2. **Let it handle a normal week of meetings.** Avoid an unusually quiet or busy one, because it would skew your estimate.
+3. **Check the billing page.** Multiply the week's credits by four to see what a month would use.
+4. **Review three deals it updated.** Compare each one with what you'd have written, since accuracy matters more than any single feature.
+5. **Invite the rest of the team.** Seats are free, so it costs nothing to get their view.
 
-Step 4 is the important one. An AI CRM that's right nine times out of ten still needs somebody to spot the tenth.
+## Final verdict
 
-## The Verdict
+Clarify is one of the best-value CRMs for a small team that meets customers often. Recording, enrichment and unlimited seats at $40 a month are hard to match, and the free plan lets you test all of it on real deals.
 
-I came to this expecting to find the catch, and there is one, but it's printed on the price page: $40, then $1,000. Below that line, Clarify offers more for less than nearly anyone.
+Look elsewhere if automated workflows are central to how you sell, because the jump to Growth is large for a small company. In that case, compare Omniscient and Attio, which both offer workflows on their first plan.
 
-If you're small and you meet people all day, start with the free plan on Monday. Your perfect day may still not begin at 7:30, but at least the notes will be done.
+If you're still unsure, run Clarify on one inbox for a week and check the credits. That one number will answer most of the pricing question for you.
 
 ```faq
 Q: Is Clarify a good CRM?
-A: Yes, for small B2B teams with a lot of meetings. It records calls, updates deals and finds leads, and seats are free. Teams who need workflow automation have to go to the Growth plan.
+A: Yes, for small B2B teams with a lot of meetings. It records calls, updates deals and finds leads, and seats are free. Teams that need workflow automation have to go to the Growth plan.
 Q: How much does Clarify cost?
 A: Free is $0. Starter is $40 a month for the whole workspace billed yearly, or $50 monthly. Growth starts at $1,000 a month, billed yearly.
 Q: What are Clarify credits?
@@ -192,5 +246,5 @@ A: Yes, from the Starter plan. Messages sync to the person's record, and campaig
 ```
 
 ```cta
-Want workflows without the jump? Try Omniscient free for 14 days.
+Get workflows, lead finding and outreach on the first plan. Try Omniscient free for 14 days.
 ```

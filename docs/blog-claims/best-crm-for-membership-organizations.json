@@ -52,13 +52,13 @@
     },
     {
       "id": "sums",
-      "claim": "$3,000 / 12 = $250; 3 x $20 = $60; 3 x $15 = $45; 3 x $25 = $75; 1 x $39; 2,000 - 400 = 1,600",
+      "claim": "$3,000 / 12 = $250; 3 x $20 = $60; 3 x $15 = $45; 10 x $15 = $150; 3 x $25 = $75; 3 x $14 = $42; 1 x $39; 2,000 - 400 = 1,600",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "400 members, 2,000 companies in the field, three staff, gala income of forty thousand, 60 and 90 day checks",
+      "claim": "400 members, 2,000 companies in the field, three staff, 60 and 90 day checks",
       "status": "example",
       "evidence": "a sample association and our own suggestion"
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "mem-examples",
-      "claim": "Eleven badges, 200 people at check-in, a site from 2014, 900 survey downloads, six people at a conference, eleven regions, 20 members as a test, fifty phone calls, ten volunteers, reminder number four",
+      "claim": "900 survey downloads, six people at a conference, 20 members as a test, ten volunteers, a 20-minute monthly check",
       "status": "example",
       "evidence": "sample situations and our own suggestions"
     },
@@ -139,6 +139,18 @@
       "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Flow Builder: for automations, with 5 flows on Pro Suite; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; API access: a paid extra on Pro Suite",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
     }
   ]
 }

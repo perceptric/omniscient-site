@@ -11,7 +11,7 @@
     },
     {
       "id": "omniscient-campaign",
-      "claim": "Describe who you want to reach, then review what Otto wrote before the first email goes out",
+      "claim": "Describe who you want to reach and Otto writes the emails, on every plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (AI campaign builder; Does Omniscient contact them for me?)"
     },
@@ -32,6 +32,12 @@
       "claim": "60 people at 6 minutes is 6 hours; with AI 40 + 30 + 60 minutes is 2 h 10 min; about four hours saved",
       "status": "math",
       "evidence": "60 x 6 = 360 min; 40 + 30 + 60 = 130 min = 2 h 10; 360 - 130 = 230 min, close to four hours"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Email outreach is on every plan; follow-up drafts after a call start on Pro; no bulk marketing email",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ on December 29, 2026"
     }
   ]
 }

@@ -5,45 +5,46 @@ target_keyword: "tools for agencies"
 meta_description: "Compare 13 tools for agencies, from winning clients to getting the work out of the door. See what a team of eight pays and which subscriptions to cancel."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Agencies collect subscriptions the way other people collect mugs. We picked 13 tools, one job each, for a team of eight with too many tabs."
+updated: 2026-12-30
+summary: "Compare 13 tools for agencies by the job each one does, with prices, pros and cons, a five-tool setup for a team of eight and a yearly check on what to cancel."
 ---
 
 # 13 Best Tools for Agencies in 2027
 
-An agency is eight clever people, five clients, and one client who sends feedback at 11 p.m. as a voice message.
+Agencies need software for two kinds of work: winning clients and serving them. It's easy to collect a separate subscription for every task, so after a few years, you can end up paying for two tools that do the same job.
 
-There's a tool for that. There's a tool for everything, and by the third year most agencies are paying for all of them. Two project boards, because someone liked the other one. A design tool nobody's opened since Lena left. $29 a month to something called "Synkly", and no one remembers what it was.
+This guide will help you choose a smaller set that covers the whole job. You'll find 13 tools, grouped by what they help with, and each review covers the main features, the price, and the pros and cons. After the reviews, there's an example setup for an agency of eight and a simple way to decide what to cancel.
 
-So we've picked 13, and tried to be strict. One job each. You won't need all of them. You'll probably need five, and we'll say which.
+You won't need all 13. A small agency can cover the basics with about five.
 
-Our agency for this list has eight people and does websites and campaigns. Yes, one of the 13 is ours.
+## Start with your biggest problem
 
-## The 13, by the thing you're stuck on
+If one area is slowing you down, look at those tools first:
 
 ```graphic
 kind: cards
-# What hurts most?
-search | "January's empty" | Omniscient, Apollo, Calendly | [= Winning work]
-person | "Who's looking after them?" | Copper, HighLevel | [= Keeping clients]
-clock | "It was due yesterday" | monday, Slack, Notion | [= Doing the work]
-doc | "What did they actually say?" | Granola, Grain | [= Meetings]
-spark | "I've written this email 40 times" | Claude, ChatGPT, Zapier | [= The dull bits]
+# What do you need help with?
+search | Finding new clients | Omniscient, Apollo, Calendly | [= Winning work]
+person | Keeping track of client relationships | Copper, HighLevel | [= Keeping clients]
+clock | Delivering projects on time | monday, Slack, Notion | [= Doing the work]
+doc | Remembering what clients said | Granola, Grain | [= Meetings]
+spark | Repeated writing and admin | Claude, ChatGPT, Zapier | [= Routine work]
 ```
 
-## Winning work
+## Tools for winning work
 
 ### 1. Omniscient
 
-**The job:** making sure January isn't empty
+- **Best for:** Agencies that need a steady flow of new business clients
+- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
 
-You know how it goes. Work comes in, everybody's flat out, nobody looks for clients. Then the big project ends and it's very, very quiet.
+Many agencies go through the same cycle. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. [Omniscient](/) is an agentic CRM that keeps the search going while the team is working.
 
-Omniscient keeps looking while you're busy. You tell Otto what a good client looks like, such as "hotels with an awful booking page", and every week he brings a few, with a first email about *their* booking page. When somebody says "ask us after the season", he asks after the season. It takes you about twenty minutes a week. You can manage that, even in November.
+You describe a good client in plain words, such as independent hotels with an outdated booking page. Its agent, Otto, finds companies that fit, looks up work emails and writes a first message to each. Follow-ups go out from your own mailbox and stop when someone replies. If a prospect says to come back after the season, that note stays on their record.
 
-![Otto finds companies that fit](/assets/blog/product/otto-find-leads.webp "Tell it who you'd love to work with")
+![Otto finds companies that fit](/assets/blog/product/otto-find-leads.webp "Describe a good client and get a list")
 
-If you spot one of those booking pages yourself, the Chrome extension helps you find who to write to, right from the hotel's website.
+If you come across a good prospect yourself, the Chrome extension helps you find who to write to, right from the company's website.
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people at this company, with a button to save them")
 
@@ -67,399 +68,493 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Finds clients during busy months:** [Prospecting](/product/prospecting/) continues in the background, so your pipeline doesn't depend on spare time.
+- **Keeps every conversation:** [Past emails and meetings](/product/omniscience/) stay with the client, which helps when someone returns months later.
+- **Contacts are included:** Each seat has 750 verified contacts a month on the first plan.
+
+**Cons**
+
+- **No project management:** You'll need another tool to plan and deliver the work.
+- **No free plan:** You can try Pro for 14 days with 300 verified contacts and no card, then you'll need a paid seat.
+- **For business clients:** If your clients are consumers, the lead lists won't help.
+- **Call notes start on Pro:** Agencies that want meeting notes in the CRM pay $139 a seat, which includes 1,500 contacts.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-agencies&start=crm
 ```
 
-**Pros:**
-
-- [Finds new clients while you work](/product/prospecting/)
-- [Remembers every "not yet"](/product/omniscience/)
-- 750 verified contacts a seat each month, included
-
-**Cons:**
-
-- Doesn't manage projects
-- No free plan
-- For clients that are companies
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
+Choose Omniscient if winning clients is what holds your agency back. Two people pay $78 a month on Email, or $158 on Multichannel with 1,000 contacts each and LinkedIn steps. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
 
 ### 2. Apollo
 
-**The job:** a long list, today
+- **Best for:** Agencies with a wide market that want a long list of prospects quickly
+- **Pricing:** [Free plan](https://www.apollo.io/pricing), then Basic at $49 per seat a month and Professional at $79, billed yearly
 
-Some agencies need twenty perfect names. Others need 2,000 okay ones. Apollo's for the second kind. If your niche is wide and somebody on the team likes sending email, it's good value.
+Apollo is a contact database with email outreach attached. You filter more than 240 million contacts by industry, location, job title and other details, then add the people you choose to a series of emails.
 
-**Pros:**
+It works well if almost any business in your field could be a client. If you only want 20 carefully chosen names, a short search by hand may be quicker.
 
-- Free plan to try
-- Emails and phone numbers
-- Sends as well
+Here are Apollo's main features:
 
-**Cons:**
+- **Contact database:** people and companies with emails and phone numbers
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **Shared credits:** for contact details, on every plan
+- **Deal pipelines:** track replies that turn into opportunities
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
+- **AI notes for calls:** from Professional
 
-- Everyone on one plan
-- Your rivals have the same names
-- Takes real time each week
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **The free plan doesn't expire:** You can check how well it covers your market before paying.
+- **List and outreach together:** You don't need a separate email tool to contact people.
+- **Works with common CRMs:** It connects to Salesforce and HubSpot.
 
-- Free: [$0](https://www.apollo.io/pricing), sending from Gmail
-- Basic: $49/month
-- Professional: $79/month
+**Cons**
+
+- **One plan for the whole team:** If one person needs Professional, everyone moves to it.
+- **Unused credits expire:** Buy for the month you expect.
+- **Other agencies use the same data:** A personal message matters more, because prospects may hear from several of you.
+
+Apollo is good value if someone on the team enjoys outreach and has a few hours a week for it. Two people pay $98 a month on Basic. If nobody has that time, a tool that does more of the work for you is a better fit.
 
 ### 3. Calendly
 
-**The job:** no more "does Thursday work?"
+- **Best for:** Booking first calls without a chain of emails
+- **Pricing:** [Free](https://calendly.com/pricing), then Standard at $10 per seat a month and Teams at $16, billed yearly
 
-Send a link. They pick a time. It even asks them a question or two first, such as "what's your budget?" People will tell a form things they'd never tell you.
+Calendly gives you a booking page linked to your calendar. A prospect picks a free time, and you both get an invitation.
 
-**Pros:**
+For agencies, the questions on the booking form are the most useful part. Ask about budget, timing and the type of project, and you'll arrive at the first call prepared.
 
-- Works in five minutes
-- Reminds people, so they turn up
-- Asks questions first
+Here are Calendly's main features:
 
-**Cons:**
+- **Booking page:** one event type and one calendar on Free
+- **Unlimited event types:** from Standard, with up to six calendars
+- **Booking questions:** collect project details before the call
+- **Automatic reminders:** from Standard
+- **Round-robin scheduling:** shares calls across the team, from Teams
+- **Notetaker:** AI meeting notes, as an add-on
 
-- Some clients find links cold
-- Sharing among a team is on Teams, $16
-- Please don't send it to your biggest client
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Quick to set up:** You can have a working page in a few minutes.
+- **Fewer missed calls:** Reminders go out for you on paid plans.
+- **Better first calls:** You know the budget and timeline before you start.
 
-- Free: [$0](https://calendly.com/pricing)
-- Standard: $10/month
-- Teams: $16/month
+**Cons**
 
-## Keeping clients
+- **Free is limited to one event type:** You'll need Standard to offer both a short intro and a longer workshop.
+- **Sharing calls costs more:** Round-robin starts at $16 a seat.
+- **A link can feel impersonal:** For important clients, offer two or three times yourself.
+
+Almost any agency can benefit from Calendly, and one free account is enough to begin. Pay for Standard when reminders would save you missed calls.
+
+## Tools for keeping clients
 
 ### 4. Copper
 
-**The job:** knowing who's who, in Gmail
+- **Best for:** Agencies that use Google Workspace and want contacts beside their email
+- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional $59 and Business $99, billed yearly
 
-Agencies on Google like Copper because it's just there, beside the email. When you win a job, it turns into a project, with the contacts already in it.
+Copper is a CRM that works inside Gmail and Google Calendar. When a client emails, you can see their history next to the message, and Copper logs emails and meetings as you work.
 
-**Pros:**
+It also covers the handover from sales to delivery. A closed deal can become a project with its own tasks, so the contact details don't have to be entered again.
 
-- Nothing new to learn
-- A deal becomes a project
-- Looks nice, and designers care
+Here are Copper's main features:
 
-**Cons:**
+- **Gmail and Calendar extension:** on every plan
+- **Google Drive sync:** connects client files, on every plan
+- **Email templates and task automation:** on every plan
+- **Sales tracking:** Won, Lost and deal totals, from Professional
+- **Projects:** follow the work after a deal closes
+- **Workflow automation and bulk email:** from Professional
+- **Email series:** on Business
 
-- Deals from Professional, $59
-- Google only
-- Projects are simple
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Little to learn:** The team keeps working in Gmail.
+- **Sales connects to delivery:** A won deal turns into a project in the same tool.
+- **Client files stay close:** Drive documents link to the right people.
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+**Cons**
+
+- **Full deal tracking needs Professional:** That raises the price from $23 to $59 a seat.
+- **Made for Google:** Agencies that use Outlook should look elsewhere.
+- **Limited contacts on Basic:** The cap is 2,500.
+
+Copper suits agencies that value a tidy client history in Gmail. Three people who manage clients pay $177 a month on Professional. For detailed project planning, you may still want a dedicated board.
 
 ### 5. HighLevel
 
-**The job:** something to sell to your clients
+- **Best for:** Marketing agencies that want to offer software to their own clients
+- **Pricing:** [Starter is $97 a month](https://www.gohighlevel.com/pricing) for the whole business, Unlimited $297 and Agency Pro $497. Confirm the current prices on its pricing page before you budget
 
-HighLevel is odd, in a good way. It isn't mostly for you. It's for your clients: pages, booking, texts, reviews, with *your* logo on it. You pay one price and charge each client a bit. Lots of small marketing agencies pay their rent with it.
+HighLevel is an all-in-one marketing platform built with agencies in mind. You can set up a separate account for each client, with their website pages, booking calendar, texts and messages.
 
-**Pros:**
+On higher plans, you can put your own branding on it and charge clients for access. For an agency that serves dentists, gyms or other local businesses, that can become a second source of income.
 
-- Your name on the software
-- One price, any number of people
-- Dentists and gyms love it
+Here are HighLevel's main features:
 
-**Cons:**
+- **Client accounts:** three on Starter, and unlimited on the $297 plan
+- **One conversation stream:** texts, Messenger, Instagram, WhatsApp and live chat
+- **Websites, forms and calendars:** built for each client
+- **Social planner:** schedule posts in advance
+- **Missed call text-back:** replies when a client can't answer the phone
+- **Your own branding:** on higher plans
+- **14-day trial:** on the plans above
 
-- Big, and it shows
-- You're now a support desk
-- $97 a month, and more to resell it properly
+**Pros**
 
-**Pricing:**
+- **A service you can resell:** Clients pay you for software as well as your time.
+- **The price isn't per person:** Your whole team can use it for one fee.
+- **Covers local marketing well:** Texts, bookings and messages are in one tool.
 
-- Starter: [$97/month](https://www.gohighlevel.com/pricing) for the whole business
-- Unlimited: $297/month
-- Agency Pro: $497/month
+**Cons**
 
-## Doing the work
+- **It takes time to learn:** There's a lot to set up before the first client can use it.
+- **You become the support team:** Clients will come to you with questions about the software.
+- **Usage costs extra:** Phone and email sending are billed on top of the plan.
+
+HighLevel is worth considering if you have several local clients with similar needs. Start at $97 with up to three client accounts. If you mainly do design or consulting projects, it's more than you need.
+
+## Tools for doing the work
 
 ### 6. monday CRM
 
-**The job:** who's doing what by when
+- **Best for:** Seeing sales and projects on one set of boards
+- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
 
-Any project board will do, honestly, if you use just one. monday's easy to read from across the room, it bends into almost any shape, and clients can look in. The CRM version adds your deals.
+monday.com is a work platform with colorful, flexible boards. The CRM version adds contacts, deals and email, so an agency can follow a client from the first enquiry to the final delivery.
 
-**Pros:**
+The boards show who's responsible for each task and what's late. You can also give clients read-only access, which saves you some status emails.
 
-- Everyone gets it
-- Good for "what's late?"
-- Sales and projects together
+Here are monday CRM's main features:
 
-**Cons:**
+- **Custom pipelines and boards:** unlimited, on every plan
+- **Free viewers:** unlimited read-only access, on every plan
+- **Contacts and deals:** 1,000 on Basic and 10,000 on Standard
+- **Gmail and Outlook sync:** from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences:** on Pro
 
-- Eight people pay for ten seats
-- It invites fiddling
-- Somebody has to keep it tidy
+**Pros**
 
-**Pricing (monday CRM, per seat, billed yearly):**
+- **Easy to read:** Colors and columns show the status of each project.
+- **Late work is visible:** You can sort every project by due date and owner.
+- **Clients can follow along:** Viewers don't need a paid seat.
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Seats come in packs of 3, 5, 10, 15 and up
+**Cons**
+
+- **Seat packs can waste money:** Eight people pay for ten seats.
+- **It needs an owner:** Without one, boards multiply and get out of date.
+- **Automation is limited on Standard:** 250 runs a month can go quickly in a busy agency.
+
+monday CRM is a good choice if you want one place for sales and delivery. For eight people, plan on ten seats: $120 a month on Basic or $170 on Standard. If you already have a CRM you like, a simpler project tool may be enough.
 
 ### 7. Slack
 
-**The job:** fewer meetings, more shouting
+- **Best for:** Quick team communication, with one channel per client
+- **Pricing:** [Free](https://slack.com/pricing), then Pro at $7.25 per user a month and Business+ at $15, billed yearly
 
-One channel for each client. That's the whole trick. Invite the client if you're brave, and mute it at six.
+Slack organizes conversations into channels. A simple setup for agencies is one channel for each client, so the team can find every decision about that account in one place.
 
-**Pros:**
+You can also invite clients into a shared channel on paid plans. It speeds up small questions, though it's wise to agree on response times first.
 
-- Everyone can find it later
-- Clients can join a channel
-- Connects to everything here
+Here are Slack's main features:
 
-**Cons:**
+- **Channels:** conversations by client or topic, on every plan
+- **Message history:** 90 days on Free, and unlimited from Pro
+- **Shared channels with clients:** from Pro
+- **Huddles:** quick calls, one-on-one on Free and in groups from Pro
+- **App connections:** up to 10 on Free, and unlimited from Pro
+- **AI summaries:** of channels and calls, from Pro
+- **AI search:** from Business+
 
-- Free plan hides old messages
-- It'll eat your day if you let it
-- "Quick question" is never quick
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Easy to search:** Anyone can look up a past discussion, even if they weren't part of it.
+- **Closer contact with clients:** Shared channels cut down on long email threads.
+- **Connects to most tools:** It works with more than 2,600 apps, so updates can arrive where the team already talks.
 
-- Free: [$0](https://slack.com/pricing)
-- Pro: $7.25/month
-- Business+: $15/month
+**Cons**
+
+- **Free only shows 90 days:** Long projects will lose their early conversations.
+- **Frequent interruptions:** Agree on quiet hours so people can focus.
+- **Decisions get buried:** Record important ones in your project notes.
+
+Slack fits agencies whose people work in different places or on several accounts. Eight people pay $58 a month on Pro. If you all sit in one room, the free plan may be enough.
 
 ### 8. Notion
 
-**The job:** a home for how you do things
+- **Best for:** Client pages, briefs and internal guides
+- **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
 
-Where's the logo? What do we charge for a rush? What did we promise in the kickoff? Put it all in Notion, and new people stop asking. Give each client a page. They'll feel looked after, and it took you a minute.
+Notion combines documents and simple databases. An agency can use it for project briefs, rate cards, brand files and step-by-step guides for new staff.
 
-**Pros:**
+It's also a neat way to share information with clients. Give each one a page with the timeline, files and decisions, and they'll have a single place to check.
 
-- Client pages look good
-- Free to start
-- Its AI finds things in your notes
+Here are Notion's main features:
 
-**Cons:**
+- **Pages and databases:** for notes, projects and files, on every plan
+- **Guest access:** share single pages with clients
+- **Page history:** 7 days on Free, 30 on Plus and 90 on Business
+- **Forms:** basic ones on Free
+- **Notion Agent:** answers questions and creates pages, on Business
+- **Notetaker:** meeting notes, on Business
 
-- Goes messy without a gardener
-- AI's on Business, $20
-- Don't try to make it your CRM
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Clear client pages:** They look professional and take minutes to create from a template.
+- **One home for your process:** New people can find answers without asking.
+- **Low cost to start:** The free plan lets you test the structure first.
 
-- Free: [$0](https://www.notion.com/pricing)
-- Plus: $10/month
-- Business: $20/month, with the AI in it
+**Cons**
 
-## Meetings
+- **It gets messy without care:** Someone should review and archive old pages.
+- **AI needs Business:** That doubles the price from $10 to $20 a seat.
+- **Weak as a CRM:** It doesn't record your emails with clients.
+
+Notion is a good base for agencies that want to document how they work. Eight people pay $80 a month on Plus. For projects with many linked tasks and deadlines, monday is stronger.
+
+## Tools for meetings
 
 ### 9. Granola
 
-**The job:** notes for people who'd rather listen
+- **Best for:** Clear meeting notes without a recording bot in the call
+- **Pricing:** [Free with a limited history](https://www.granola.ai/pricing), then Business at $14 per user a month and Enterprise from $35
 
-You type three words, it writes the rest. No robot walks into the client's call. That matters when it's their first meeting with you and they're a bit shy.
+Granola listens through your computer's audio and turns your rough notes into full ones. Since no bot joins the call, a first meeting with a new client feels more natural.
 
-**Pros:**
+You should still tell people you're taking AI notes. It's courteous, and some places require consent.
 
-- No bot in the meeting
-- Tidy notes
-- Free to begin
+Here are Granola's main features:
 
-**Cons:**
+- **AI notes:** built from your own notes and the conversation
+- **Any meeting app:** it uses your device's audio
+- **Chat across meetings:** ask what a client said about a topic
+- **Templates and shared folders:** on every plan
+- **Notion, HubSpot and Zapier connections:** on Business
+- **Follow-up emails:** on Business
 
-- History is limited for free
-- No video
-- Everyone needs their own
+**Pros**
 
-**Pricing (per user):**
+- **No extra participant:** Clients see only the people they expect.
+- **Notes follow your focus:** The points you type guide what it writes, so the summary covers what matters to you.
+- **Works on phones too:** It has apps for iPhone and Android.
 
-- Basic: [$0](https://www.granola.ai/pricing), with a limited history
-- Business: $14/month
-- Enterprise: from $35/month
+**Cons**
+
+- **Free keeps 30 days:** Longer projects need Business.
+- **No video:** You can't replay the moment a client explained something.
+- **Each person needs a seat:** Costs rise if everyone takes notes.
+
+Granola is a strong choice for account managers and founders who lead client calls. Two people pay $28 a month on Business. If you need recordings to share, choose Grain.
 
 ### 10. Grain
 
-**The job:** proof
+- **Best for:** Sharing short clips of what clients said
+- **Pricing:** [Free](https://grain.com/pricing) for 20 meetings, then paid seats from $19 a month, billed yearly, with a 14-day trial
 
-"We never asked for a blue one." Grain keeps the clip where they did. It's also lovely for the other thing: a client saying something nice, in 20 seconds, for your website. Ask them first.
+Grain records meetings, writes notes and lets you cut the recording into clips. It can record with or without a bot in the call.
 
-**Pros:**
+Clips are useful in two ways. A designer can hear the client describe a change in their own words, and with permission, you can turn positive feedback into a testimonial.
 
-- Share a clip, not an hour
-- With or without a bot
-- Great for quotes
+Here are Grain's main features:
 
-**Cons:**
+- **Recording and AI notes:** with or without a bot
+- **Video clips:** select a moment and share it
+- **Custom prompts and note templates:** on Pro
+- **Lite seats:** free for people who only view shared meetings, on Business
+- **HubSpot and Salesforce connections:** on Business
 
-- Paid seats are $19
-- Another place to look for things
-- Winning an argument isn't always winning
+**Pros**
 
-**Pricing (per seat):**
+- **Less gets lost in translation:** The whole team can hear the original request.
+- **Good source of testimonials:** You can collect quotes from calls you already have.
+- **Viewers can be free:** On Business, only the people who record need a full seat.
 
-- Free: [$0](https://grain.com/pricing)
-- Paid seats: from $19/month
-- 14-day trial
+**Cons**
 
-## The dull bits
+- **The free plan is short:** 20 meetings may only last a few weeks.
+- **Another library to manage:** Decide which recordings to keep and for how long.
+- **CRM connections cost more:** They start on Business, which needs at least two full seats.
+
+Grain is worth paying for if feedback often gets misunderstood between the client and the people doing the work. If you only need written notes, Granola costs less.
+
+## Tools for routine work
 
 ### 11. Claude
 
-**The job:** the second pair of eyes at 5 p.m.
+- **Best for:** Long briefs, careful writing and reviewing your drafts
+- **Pricing:** [Free](https://claude.com/pricing), then Pro at $17 a month billed yearly or $20 monthly, and Max from $100
 
-Give it the brief and your draft, and ask what's missing. It's good with long documents and careful with tone. It's also a patient partner for the email that starts "Unfortunately, the third round of changes".
+Claude is an AI assistant from Anthropic that handles long documents well. You can give it a client brief and your draft proposal, and ask what's missing or unclear.
 
-**Pros:**
+It's also helpful with sensitive messages, such as explaining that a third round of changes isn't covered by the contract.
 
-- Good with long briefs
-- Writes the awkward email
-- Connects to other tools
+Here are Claude's main features:
 
-**Cons:**
+- **File reading and creation:** documents and spreadsheets
+- **Web search:** on the free plan too
+- **App connections:** link the tools you use
+- **Projects:** keep each client's files and instructions together, with up to five projects on Free
+- **Research:** longer reports, on paid plans
 
-- Free plan has limits
-- Clients may have rules about AI, so ask
-- It'll never say "this is boring" unless you ask
+**Pros**
 
-**Pricing:**
+- **Good with detail:** It can compare a long brief with a draft and list the gaps.
+- **Projects suit agency work:** Each client can have separate background and tone notes.
+- **Useful for free:** Search, files and app connections don't need a paid plan.
 
-- Free: [$0](https://claude.com/pricing)
-- Pro: $17/month if you pay for a year, or $20
-- Max: from $100/month
+**Cons**
+
+- **Usage limits:** Heavy days can reach the cap, even on Pro.
+- **Client rules may apply:** Check contracts before you upload confidential material.
+- **It needs direction:** Ask for criticism directly if you want an honest review of an idea.
+
+Claude suits the people who write proposals, strategy and client emails. Three people pay $60 a month on Pro, billed monthly. Others can stay on the free plan.
 
 ### 12. ChatGPT
 
-**The job:** forty ideas by lunch
+- **Best for:** Quick ideas and early visuals
+- **Pricing:** [Free](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq), then Plus at $20 a month
 
-Thirty-five will be bad. That's normal, that's a brainstorm. It makes pictures as well, which is handy for showing what you mean before you make the real one.
+ChatGPT is a general AI assistant that's helpful at the start of a project. Ask for 40 campaign angles, keep the five that have something in them, and develop those with your team.
 
-**Pros:**
+It also creates images, so you can show a client the direction you have in mind before a designer spends a day on it.
 
-- Quick ideas
-- Pictures
-- Everyone knows it
+Here are ChatGPT's main features:
 
-**Cons:**
+- **Text chat:** unlimited everyday messages on Free
+- **Image creation:** with limits on Free
+- **File uploads:** ask questions about documents, with limits on Free
+- **Web search:** for recent information
+- **Higher limits:** on Plus
 
-- You don't need both this and Claude
-- Same idea goes to your rival
-- Check any fact
+**Pros**
 
-**Pricing:**
+- **Fast brainstorming:** You get plenty of starting points in minutes.
+- **Images for early concepts:** They help a client react to an idea sooner.
+- **Familiar to most people:** New staff probably know it already.
 
-- Free: [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
-- Plus: $20/month
+**Cons**
+
+- **Similar prompts give similar ideas:** Use them as a starting point, since other agencies can get the same ones.
+- **Facts need checking:** It can state wrong information with confidence.
+- **It overlaps with Claude:** A small agency may only need to pay for one.
+
+Choose ChatGPT if images and brainstorming matter more to you than long documents. Try the same real task in both assistants, then pay for the one you prefer.
 
 ### 13. Zapier
 
-**The job:** the thing you do every Friday
+- **Best for:** Repeating admin, such as setting up a new client
+- **Pricing:** [Free](https://zapier.com/pricing) with 100 tasks a month, then Professional from $19.99 with 750 tasks and Team from $69 with 2,000, billed yearly
 
-New client signs? Zapier makes the Slack channel, the Notion page and the monday board, and says hello. It used to take an account manager forty minutes, and they always forgot the board.
+Zapier connects more than 10,000 apps and moves information between them. Client setup is a good first use: when a deal is won, Zapier can create the Slack channel, add a Notion page and start a project on your board.
 
-**Pros:**
+If that takes an account manager 40 minutes by hand, automating it saves time and makes every client's start consistent.
 
-- More than 10,000 apps
-- No code
-- Free for 100 small jobs a month
+Here are Zapier's main features:
 
-**Cons:**
+- **Two-step automations:** on Free
+- **Multi-step automations:** from Professional
+- **Webhooks:** connect apps that aren't listed, from Professional
+- **Zapier MCP:** lets Claude or ChatGPT use your other apps, on every plan
+- **Shared automations:** for up to 25 people, on Team
 
-- Every step counts
-- One person must know how it works
-- Fails quietly
+**Pros**
 
-**Pricing (billed yearly):**
+- **Works with nearly everything here:** You can link your current tools without changing them.
+- **No code required:** You choose each step from a menu.
+- **A clear time saving:** Setup steps happen the same way for every client.
 
-- Free: [$0](https://zapier.com/pricing) with 100 tasks a month
-- Professional: from $19.99/month with 750 tasks
-- Team: from $69/month with 2,000 tasks
+**Cons**
 
-## All 13 in one table
+- **Each action uses a task:** Longer automations reach the limit faster.
+- **Someone has to maintain it:** Write down what each one does, so more than one person understands it.
+- **Problems can go unnoticed:** Check your automations every month.
+
+Zapier is worth adding once your main tools are settled. Client setup needs several steps, so plan on Professional at $19.99 a month.
+
+## All 13 tools compared
 
 ```tools
-Tool | Domain | The job | Starts at | Best for
-Omniscient | tryomniscient.com | New clients | $39 | Quiet Januaries
-Apollo | apollo.io | Long lists | $0 | Wide niches
-Calendly | calendly.com | Booking | $0 | First calls
-Copper | copper.com | Client contacts | $23 | Gmail agencies
-HighLevel | gohighlevel.com | Reselling | $97 | Local marketing
-monday CRM | monday.com | Projects | $12 | Seeing what's late
-Slack | slack.com | Chat | $0 | One channel per client
-Notion | notion.com | Know-how | $0 | New people
-Granola | granola.ai | Notes | $0 | Shy clients
-Grain | grain.com | Clips | $0 | Proof and praise
-Claude | claude.ai | Second opinion | $0 | Long briefs
-ChatGPT | chatgpt.com | Ideas | $0 | Brainstorms
-Zapier | zapier.com | Repeating jobs | $0 | Client setup
+Tool | Domain | Main job | Starts at | Best for
+Omniscient | tryomniscient.com | Finding clients | $39 | A steady pipeline
+Apollo | apollo.io | Prospect lists | $0 | Wide markets
+Calendly | calendly.com | Booking calls | $0 | First meetings
+Copper | copper.com | Client contacts | $23 | Google Workspace agencies
+HighLevel | gohighlevel.com | Software for clients | $97 | Local marketing agencies
+monday CRM | monday.com | Sales and projects | $12 | Shared deadlines
+Slack | slack.com | Team chat | $0 | One channel per client
+Notion | notion.com | Knowledge and briefs | $0 | Client pages and guides
+Granola | granola.ai | Meeting notes | $0 | Calls without a bot
+Grain | grain.com | Recordings and clips | $0 | Client feedback
+Claude | claude.ai | Writing and review | $0 | Long documents
+ChatGPT | chatgpt.com | Ideas and images | $0 | Brainstorming
+Zapier | zapier.com | Automation | $0 | Client setup
 ```
 
-## If you only want five
+## A five-tool setup for an agency of eight
 
-Here's what we'd give eight people: two who sell, six who make.
+Say your agency has eight people: two who sell and six who deliver the work. These five tools would cover sales, communication, projects and writing:
 
 ```graphic
 kind: table
-# A small, calm stack
-Tool | Who has it | A month
-Omniscient Email | Two who sell | $78
+# An example setup for eight people
+Tool | Who uses it | A month
+Omniscient Email | Two people who sell | $78
 Slack Pro | All eight | $58
 Notion Plus | All eight | $80
-Calendly | One, free | $0
-Claude Pro | Three who write | $60
-Together | | [= $276]
+Calendly | One person, on Free | $0
+Claude Pro | Three people who write | $60
+Total | | [= $276]
 ```
 
-That's about $35 a person. Your projects live in Notion until it hurts. Then you add a board, and you'll know why you're adding it.
+That's about $35 per person a month. Omniscient, Slack and Notion are priced with yearly billing, and Claude is billed monthly.
 
-## The tab funeral
+Projects can live in Notion at first. When deadlines start to clash, add a dedicated board such as monday, and you'll know exactly what you need from it.
 
-Do this once a year. Make it nice. Bring cake.
+## How to decide which tools to cancel
+
+Once a year, set aside an hour to review what you pay for. It's one of the simplest ways to cut costs without affecting your clients.
 
 ```steps
-1. Print the card statement: On real paper. Every subscription gets a line.
-2. Say who used it this month: Out loud. No name, no tool.
-3. Look for twins: Two boards, two note takers, two chats. Keep the one people open.
-4. Cancel three: There are always three.
-5. Pick one gap: Just one. What hurt most this year? That's where the money goes.
+1. List every subscription: Use your card statement, so you catch the ones paid by a single person.
+2. Check who used each one this month: If nobody did, put it on the cancel list.
+3. Look for overlap: Two project boards, two note takers or two chat tools can often become one.
+4. Cancel and export: Download your data first, then end the subscription before it renews.
+5. Choose one gap to fill: Ask the team what slowed them down most this year, and spend some of the savings there.
 ```
 
-"Synkly" goes in the first round. If it was important, someone will scream. Nobody ever does.
+For small tools nobody can explain, ask in your team chat before you cancel. If there's no answer in a week, you can safely let it go.
 
-## Conclusion
+## Which agency tools should you choose?
 
-Get one tool for finding clients, one for talking, one for writing things down. Add the rest only when you can name the pain.
+Begin with one tool for winning clients, one for communication and one for documents. Add others when you can name the problem they'd solve.
 
-If the pain is January, [Otto's looking for work already](/product/find-leads/).
+If your pipeline is the problem, compare Omniscient with Apollo. Copper is a good home for client contacts in Gmail, and HighLevel makes sense if you want to resell software. For projects, choose monday when deadlines matter most and Notion when knowledge does.
+
+You can see how [lead finding works in Omniscient](/product/find-leads/) if new clients are the priority this year. A smaller set of tools that everyone uses will serve you better than a long list, and it gives your team more time for the work clients hired you to do.
 
 **Read more:** [CRMs for founders](/blog/best-crm-for-founders/) and [Copper pricing](/blog/copper-crm-pricing/).
 
 ```faq
 Q: What tools does an agency need?
-A: Five cover most of it: something to find clients, a chat, a home for notes and projects, a booking link and an AI assistant. Add more when something hurts.
+A: Five cover most of it: something to find clients, team chat, a home for notes and projects, a booking link and an AI assistant. Add more when you have a clear need.
 
 Q: What is the best CRM for an agency?
-A: Omniscient if you need new clients, Copper if you want your contacts inside Gmail, HighLevel if you want to resell software to your own clients.
+A: Omniscient is a good choice if you need new business clients. Copper suits agencies that want their contacts inside Gmail, and HighLevel is better if you want to resell software to your own clients.
 
 Q: How much should an agency spend on software?
-A: Our example stack for eight people comes to about $276 a month. If you're far above that, look for twins.
+A: The example setup for eight people comes to about $276 a month, or roughly $35 each. If you pay far more, look for tools that do the same job.
 
 Q: Do agencies need separate tools for sales and projects?
-A: Usually, yes. Selling is about people and memory, projects are about dates. monday does both if you'd rather have one place.
+A: Often, yes. Sales tools keep track of people and conversations, and project tools keep track of tasks and dates. monday CRM covers both if you'd rather have one place.
 ```
 
 ```cta
-January's coming. Want some company?
+Keep new clients coming while your team delivers. Try Omniscient free for 14 days.
 ```

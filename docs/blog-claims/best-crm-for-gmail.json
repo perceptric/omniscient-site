@@ -82,7 +82,7 @@
     },
     {
       "id": "example",
-      "claim": "60 open deals, 80 more seats in the screenshot and a 20 minute test are illustrations",
+      "claim": "80 more seats in the email draft screenshot is an illustration",
       "status": "example",
       "evidence": "In the text"
     },
@@ -169,6 +169,24 @@
       "claim": "Saves up to 10 people per click; looks up work emails; fit score out of 100; people in an open Gmail email with their record; team templates in Gmail; works on LinkedIn, Sales Navigator, Gmail and company websites; not in the Chrome Web Store yet",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "five-more",
+      "claim": "5 seats: Omniscient Pro 139 = $695, which is $100 more a seat than Email; Copper Professional 59 = $295; HubSpot Starter 20 = $100, Professional 90 to 100 = $450 to $500; Nutshell Growth 25 = $125; Nimble 29.90 = $149.50; Salesflare Pro is $20 more than Growth",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot Starter from $20 a seat, Professional $90 to $100 with a $1,500 one-time onboarding fee",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (https://www.hubspot.com/pricing/sales)"
+    },
+    {
+      "id": "extra-limits",
+      "claim": "Nimble $35.90 billed monthly; Pipedrive Premium syncs 3 email accounts a user; Salesflare trial 30 days with no card, Growth has 5 lead credits; folk Standard syncs 1 account a member and WhatsApp counts as one; Clarify AI features pause when credits run out",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/blog-tool-facts.md (https://www.nimble.com/pricing/, https://support.pipedrive.com/en/article/email-sync, https://salesflare.com/pricing, https://www.folk.app/pricing, https://www.clarify.ai/pricing)"
     }
   ]
 }

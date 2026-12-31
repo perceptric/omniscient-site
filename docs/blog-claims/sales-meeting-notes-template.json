@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "c1",
-      "claim": "University with 85 rooms, six people in the room, one talks for 40 minutes, 12 rooms in the new library, Jun 4, Jun 9 at 10:00, free until 2:30, manager for the first 15 minutes",
+      "claim": "University with 85 rooms, six people in the room, 12 rooms in the new library, Jun 4, Jun 9 at 10:00, manager for the first 15 minutes",
       "status": "example",
       "evidence": "Sample situation worded as 'say you sell'"
     },
@@ -26,6 +26,12 @@
       "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams already create, with no bot in the call; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Meeting notes and briefs start on Omniscient's Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
     }
   ]
 }

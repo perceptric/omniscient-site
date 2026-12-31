@@ -5,93 +5,91 @@ target_keyword: "sales call review"
 meta_description: "How to review sales calls in 30 minutes a week: which call to pick, what to listen for, a one-page review sheet, and how to give feedback people can use."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Pick one call, listen for five things and leave with one change. Includes a marked-up call and a sheet to copy."
 ---
 
 # How to Review Sales Calls: A Step-by-Step Guide (2027)
 
-The first time you hear yourself on a sales call, you'll notice two things. Your voice sounds like someone doing a bad impression of you. And you talk an awful lot.
+Reviewing your sales calls is one of the simplest ways to get better at them. It shows you what the buyer said, what you missed, and what you could ask next time. You'll need a recording or a transcript, and about half an hour a week.
 
-The second one is worth getting over the first one for.
+This guide takes you through a review in seven steps, using one example call from start to finish. You'll also find a one-page sheet to copy, and advice on giving feedback that helps people improve.
 
-**A sales call review means going back through a real call, alone or with a colleague, to find one thing to do differently next time.** One. If you come out with eleven points, you'll change none of them.
+**A sales call review means going back through a real call, alone or with a colleague, to find one thing to do differently next time.** Keeping it to one change matters, because a long list of corrections is hard to act on.
 
-You need a recording or a transcript, about half an hour, and somebody who's willing to be a bit uncomfortable. Here's how to do it so that people come back next week.
+The short version:
 
 - Review one call per person per week, chosen for a reason.
-- Read the transcript first. It's faster than listening.
+- Read the transcript first, since it's faster than listening.
 - Let the person who made the call speak first.
-- End with one change, tried on the very next call.
+- End with one change to try on the very next call.
 
 ## Step 1: Pick the right call
 
-A random one teaches you something random. And if you only look at the disasters, reviews start to feel like a trip to the principal's office.
-
-Choose by the question you have:
+Choose a call that can answer a question you have. If you pick at random, you may not learn much, and if you only review calls that went badly, people will start to dread the meeting.
 
 | You want to know | Pick |
 |---|---|
 | Why good first calls don't lead to a second | A friendly call that went quiet afterward |
 | Why quotes don't come back | The call where the price was mentioned |
-| What to teach the new person | The best call of the month, from anyone |
+| What to teach a new team member | The best call of the month, from anyone |
 | If a change is working | The first call after you made it |
 
-And do the best ones too. If somebody in the team is great at talking about price, everyone should hear how it sounds.
+Include strong calls as well. If someone on the team explains pricing clearly, everyone can benefit from hearing how they do it.
 
-Before you start, make sure that everyone on the call knew it was being recorded, and that it's fine to use it for training. The rules differ from place to place, so check yours.
+Before you start, make sure that everyone on the call knew it was being recorded and that you're allowed to use it for training. The rules differ from place to place, so check the ones that apply to you.
 
 ## Step 2: Read before you listen
 
-Our example is a translation agency. They translate manuals for companies that build machines, and Tom has had a 32-minute first call with Annika, who runs documentation at a firm that makes packaging machines. It was a nice call. She said "send me something" and hasn't replied for two weeks.
+Say you run an agency that translates manuals for companies that build machines. Your colleague Tom had a 32-minute first call with Annika, who's in charge of documentation at a maker of packaging machines. The call was friendly, and she asked him to send some information. She hasn't replied for two weeks.
 
-Reading the transcript takes ten minutes. On the first pass, only mark where one part ends and the next begins:
+Reading the transcript takes about ten minutes. On the first pass, only mark where each part of the call begins and ends:
 
-![Tom's 32-minute call by part: 3 minutes of hello, 6 of questions, 15 of presentation, 5 on price and 3 on what's next](parts.svg "Where the 32 minutes went")
+![Tom's 32-minute call by part: 3 minutes of hello, 6 of questions, 15 of presentation, 5 on price and 3 on what's next](parts.svg "How the 32 minutes were spent")
 
-You can already see it, can't you? Nearly half of the call is Tom presenting. Six minutes went on questions, and they came before he knew what to present.
+One thing stands out already. Tom spent nearly half of the call presenting and only six minutes asking questions. He started his presentation before he knew what Annika needed.
 
-Now go back and *listen* to two short bits: the moment she got interested, and the moment she cooled down. You can't read a sigh.
+Now listen to two short sections of the recording: the point where the buyer became interested, and the point where that interest faded. Tone of voice and pauses don't show up in a transcript, so this is worth the extra few minutes.
 
-## Step 3: Look for five things
+## Step 3: Check five things
 
-You could check forty things. I'd start with these five:
+It's easy to get lost in details, so start with the points that affect the sale most:
 
-1. **Who's talking?** Count the minutes. If a transcript shows times, it's quick. Tom had 21 of the 32, so about two-thirds.
-2. **Did we find out what it costs them?** Not "they have a problem", but what happens because of it, in days or money.
-3. **What did we walk past?** The buyer says something important and the seller carries on with the next question. Look for it in every call.
-4. **How was the price said?** In one clear sentence, or with five "ums" and an apology?
-5. **What happens next, and who said so?** A date in both calendars, or "I'll send you something".
+1. **Who did most of the talking?** Add up the minutes, using the times in the transcript if it has them. Tom spoke for 21 of the 32 minutes, or about two-thirds.
+2. **Do you know what the problem costs the buyer?** Look for a consequence in days or money, beyond a general statement that there's a problem.
+3. **Did you miss something important?** Buyers often mention a key detail in passing, and the seller moves on to the next question.
+4. **How was the price presented?** It should be clear, in one sentence, without an apology.
+5. **Is there a next step with a date?** An entry in both calendars is a real next step. A promise to send information usually isn't.
 
-I'd leave out filler words, accent and whether they smiled. It makes people stiff, and buyers don't care.
+You can leave out filler words, accents and similar habits. Commenting on them makes people self-conscious, and it rarely changes whether a buyer says yes.
 
 ## Step 4: Find the moment that mattered
 
-Most calls turn on one or two exchanges. Here's Tom's, at minute seven:
+In many calls, one or two exchanges shape everything that follows. In Tom's call, it came at minute seven:
 
-> **Annika:** We had a bit of a situation with the Polish manual in spring, actually. The machine sat there for nine days.
+> **Annika:** We had a problem with the Polish manual in spring, actually. The machine stood still for nine days.
 >
-> **Tom:** Oh no. Yeah, that happens. So, how many languages do you do at the moment?
+> **Tom:** Sorry to hear that. So, how many languages do you need at the moment?
 >
 > **Annika:** Eleven. Twelve with Czech.
 >
-> **Tom:** Perfect. So let me show you how our portal works.
+> **Tom:** Great. Let me show you how our portal works.
 
-Nine days. A packaging line at a customer's factory stood still for nine days because of a manual, and Tom asked how many languages there were.
+Annika had just described a serious problem. A customer's packaging line stopped for nine days because of a manual, and the conversation moved straight on to the number of languages.
 
-He wasn't being careless. He had a list of questions, and "languages" was next. That's what makes it useful. You'd never catch it in your own notes, because you'd have written "11 languages, wants portal".
+This is a common mistake, and it's understandable. Tom had a list of questions, and languages came next. It also shows why a transcript is so useful: his own notes might only have said "11 languages, interested in the portal".
 
-What could he have said?
+A better response could have been:
 
 > "Nine days? What happened?"
 
-That's it. Four words, and Annika would've told him who shouted at her, what it cost and who else at the firm still talks about it. Everything after that would've been a different call.
+That question invites Annika to explain what the delay cost, who was affected and how the company handled it. Those answers would have helped Tom present the right things later in the call.
 
-When you review, look for that place and stop there. Rewind, play it again, and work out the better sentence together. It should be one that the person would really say, in their own words.
+When you review a call, look for a moment like this and spend most of your time on it. Play it again, then work out a better response together. Use words the person would naturally say, so they'll remember them on a real call.
 
 ## Step 5: Fill in one sheet
 
-This fits on a page and takes five minutes. Keep them together, because after six weeks you'll see patterns.
+This sheet fits on a page and takes about five minutes. Keep them together, because after six weeks you'll start to see patterns.
 
 ```
 SALES CALL REVIEW
@@ -107,7 +105,7 @@ What it costs them (their words):
 Next step, with a date?      yes / no
 Who set it?                  them / us
 
-THE MOMENT
+THE KEY MOMENT
 At minute:
 They said:
 We said:
@@ -119,79 +117,99 @@ TRY NEXT TIME (one thing)
 On which call:
 ```
 
-You'll notice there's no score. I'd rather not give marks out of ten. People argue about whether it was a six or a seven, and nobody's sales go up from it. If you've got 30 reps and three people reviewing, you do need some shared scale so that they judge alike. With five, talk.
+The sheet leaves out a score on purpose. In a small team, discussing whether a call was a six or a seven takes time away from the change you want to make. Larger teams are different: with 30 reps and three reviewers, a shared scale helps everyone judge calls in the same way.
 
-## Step 6: Talk about it so it helps
+## Step 6: Give feedback that helps
 
-The half hour with Tom goes like this:
+A half-hour review with Tom could follow this plan:
 
 ```steps
-1. Tom goes first (minute 0 to 5): "What would you do again, and what would you change?" He'll often name it himself, and then you can just agree.
-2. One good thing (5 to 10): A real one, with the place. "At minute two you asked how she got into documentation, and she relaxed."
-3. The moment (10 to 20): Play the 30 seconds. Say nothing. Ask "what do you hear?"
-4. Try it out loud (20 to 27): You're Annika. He does it again, twice. It'll feel silly the first time.
-5. One change (27 to 30): "On Thursday's call with the pump company, when they mention a problem, I'll ask what happened."
+1. Let him go first (minute 0 to 5): Ask "What would you do again, and what would you change?" People often spot the main point themselves.
+2. Name one strength (5 to 10): Be specific. "At minute two you asked how she got into documentation, and she opened up."
+3. Look at the key moment (10 to 20): Play the 30 seconds, then ask what he notices before you share your view.
+4. Practice it (20 to 27): Take the buyer's role and let him try the new response twice. It can feel awkward at first, and it gets easier.
+5. Agree on one change (27 to 30): For example, on Thursday's call, he'll ask what happened whenever the buyer mentions a problem.
 ```
 
-Some things make people dread this meeting. Playing the bad bit in front of the whole team without asking. Bringing up a call from three months ago. And turning the review into a report for the boss. If it goes into someone's bonus, they'll bring you only their good calls, and you'll learn nothing.
+How you run the meeting matters as much as what you say in it. A few points will help people feel comfortable:
 
-Show one of your own first. Ideally a poor one. It buys you a lot of goodwill.
+- **Ask before you share a call with the team,** especially if it shows a mistake.
+- **Review recent calls,** while the person still remembers what they were thinking.
+- **Keep reviews separate from pay and performance ratings.** If a review affects someone's bonus, they'll naturally bring only their best calls.
+- **Share one of your own calls first.** Choose one that could have gone better, so the team sees that everyone is learning.
 
-## Step 7: Repair the call you just reviewed
+## Step 7: Follow up with the buyer
 
-This is the bit people forget. You've found out what went wrong, and Annika's still there. So Tom writes to her:
+A review can also help the deal you've just discussed. Tom now knows what he missed, so he has a good reason to contact Annika again:
 
-```
-Subject: The nine days
+> **Subject:** The nine-day delay in spring
+>
+> Hi Annika,
+>
+> I went back over our call and noticed that I didn't ask about something important. You said a machine stood still for nine days in spring because of the Polish manual.
+>
+> Could you tell me what happened? I'd like to understand it before I send you anything else.
+>
+> Tom
 
-Hi Annika,
+This message is about her problem, and it gives her an easy question to answer. That makes it more useful than a general check-in. Not every buyer will reply, but you'll have shown that you were paying attention.
 
-I went back over our call and noticed I skipped
-past something. You said a machine stood still
-for nine days in spring because of the Polish
-manual.
+## How to tell whether reviews are working
 
-What happened there? I'd like to understand it
-before I send you anything else.
-
-Tom
-```
-
-It's honest, it's short, and it's about her. Compare it with "just following up on the information I sent". Not every silent buyer will answer. But you've got a real reason to write, and you got it out of the review.
-
-## How do you know it's working?
-
-Look at the calls and not only at the sales, which take longer to move. After six weeks, compare Tom's numbers:
+Sales results take a while to change, so look at the calls themselves first. After six weeks, you could compare numbers like these for Tom:
 
 | | First two weeks | Six weeks later |
 |---|---|---|
 | Tom's share of the talking | 66% | 48% |
 | Calls that end with a date | 3 of 10 | 6 of 10 |
-| Calls where he knows what it costs them | 2 of 10 | 7 of 10 |
+| Calls where he knows what the problem costs the buyer | 2 of 10 | 7 of 10 |
 
-Those are the kind of changes to hope for. If nothing's moved, the "one thing" was probably too vague. "Listen more" can't be practiced. "When they mention a problem, ask what happened" can.
+If nothing has changed, the action may have been too general. "Listen more" is difficult to practice. "When they mention a problem, ask what happened" gives the person something specific to do.
 
-## What if you work alone?
+## How to review calls on your own
 
-Do it anyway. Pick one call a week and read it on a Friday with the sheet. Ask an AI tool to help with the counting: give it the transcript and ask *"How many questions did I ask? Which things did the customer mention that I didn't follow up on? Quote them."* It's good at this, and it's kinder than your colleagues. Check the quotes against the transcript, though, since these tools sometimes tidy up what people said.
+You can use the same method without a colleague. Choose one call a week, read the transcript and fill in the sheet.
 
-What it can't tell you is whether Annika sounded annoyed. For that, you have to listen.
+An AI tool can help with the counting. Give it the transcript and ask: *"How many questions did the seller ask? Which points did the customer raise that the seller didn't follow up on? Quote them."* Check each quote against the transcript, since AI tools sometimes reword what people said.
 
-## Where a CRM helps
+AI is less reliable at judging how someone felt. For that, listen to the key moment yourself.
 
-Most of this needs a transcript and a chair. A CRM saves you the hunting around.
+## Tools that can help
 
-In [Omniscient](/product/meetings/), the one we build, the transcripts from Zoom, Google Meet or Teams turn into notes on the deal, with the key points and what was agreed. You can also upload a recording. Then you can ask questions across calls: "Which customers mentioned a delay in the last month, and what did they say?" You get the quotes, with dates.
+A transcript and the sheet above are enough to begin. Zoom, Google Meet and Teams can create transcripts, so you may not need to buy anything. A dedicated tool becomes useful when finding the right call or the right quote starts to take too long.
 
-![Otto in Omniscient answering what was agreed on a call, with the points listed and linked to the source](/assets/blog/product/otto-what-they-agreed.webp "Ask about a call and go straight to what was said")
+```graphic
+kind: rows
+# What to use, by situation
+You review a few calls a week | [+ Transcript] | Your meeting app and the review sheet are enough
+You want notes and quotes on each deal | [= CRM with call notes] | {tryomniscient.com} Omniscient covers this on its Pro plan
+You coach a large team with several reviewers | [= Coaching tool] | Look for scorecards, talk-time reports and shared call libraries
+```
 
-To be clear about what it isn't: there are no scorecards, no talk-time charts and no view for coaches. It doesn't record calls itself either. If you manage a big team and reviewing calls is half your job, look for a tool made for call coaching. If you're five people and want to remember what Annika said about Poland, a CRM will do nicely.
+### Omniscient
+
+[Omniscient](/product/meetings/) is an agentic CRM that turns transcripts from Zoom, Google Meet or Teams into notes on the deal, with a summary, action items and key quotes from the buyer. You can also upload a recording. You can then ask questions about your customers, such as "Which customers mentioned a delay in the last month, and what did they say?", and see the source behind each answer.
+
+![Otto in Omniscient answering what was agreed on a call, with the points listed and linked to the source](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto in Omniscient what was agreed on a call")
+
+**Pros**
+
+- **Notes are saved to the deal:** You can find a call from the customer's record, along with the emails around it.
+- **Easy to find what a buyer said:** Answers include the quote and the date, which helps you locate the moment to review.
+
+**Cons**
+
+- **No coaching features:** It doesn't have rep scorecards, talk-time charts or a manager's coaching view.
+- **No recording of its own:** It reads the transcripts your meeting app creates, so transcription has to be switched on there.
+- **Requires the Pro plan:** Call notes and questions about deals cost $139 per seat a month, billed yearly.
+
+It suits small teams that want call notes as part of their CRM. If you manage a large team and reviewing calls is a big part of your job, choose a tool made for call coaching.
 
 ## Conclusion
 
-Pick one call this week that went well and then went quiet. Read it, find the place where the buyer said something and you moved on, and write down what you wish you'd said.
+A useful sales call review is short and focused. Pick one call for a reason, find the moment that mattered, and agree on one thing to try next time.
 
-Then send that sentence to them. It might not be too late.
+To get started this week, choose a call that went well and then went quiet. Read it, find a point you didn't follow up on, and send the buyer a short question about it. We hope it opens the conversation again.
 
 ```faq
 Q: What is a sales call review?
@@ -199,7 +217,7 @@ A: It's a short session where you go back through a recorded or transcribed sale
 Q: How do you review a sales call?
 A: Pick a call for a reason, read the transcript, mark the parts, and check who talked, what the problem costs the buyer, what was missed, how the price was said and what the next step is. Then agree on one change for the next call.
 Q: How often should you review sales calls?
-A: One call per person each week is a good rhythm for a small team. New people may need two. Less often than every two weeks, and it's hard to see if anything's changing.
+A: One call per person each week is a good rhythm for a small team. New people may need two. If you do it less often than every two weeks, it's hard to see whether anything is changing.
 Q: Who should review sales calls?
 A: The person who made the call goes first, together with a manager or a colleague. Reviewing each other's calls in pairs works well and takes the pressure off.
 Q: What should a sales call review checklist include?
@@ -207,5 +225,5 @@ A: The length and who talked, the buyer's problem in their own words, the most i
 ```
 
 ```cta
-Turn your call transcripts into notes on the deal, and ask what they really said.
+Turn your call transcripts into notes on the deal, and ask what your buyers said.
 ```

@@ -11,35 +11,29 @@ summary: "The 9 best CRMs for Apollo and Clay, how each one connects, what four 
 
 # 9 Best CRMs for Apollo and Clay Users (2027)
 
-Your first Apollo search is a lot of fun. You type in "operations managers at hotels", press enter, and there they all are. Thousands of them, with job titles and everything.
+Apollo and Clay are very good at finding people to contact. A CRM has a different job: it keeps track of the people you've already spoken to and what you agreed. Teams that use all three need them connected in a way that brings over real conversations and leaves the cold names behind.
 
-Then you find the button that sends them all to your CRM.
+That second part matters more than it sounds. If one broad search sends 9,400 strangers to your CRM, your reports stop meaning much, and the few people who replied become hard to find.
 
-I get it. It feels like progress! But on Monday you've got 9,400 new contacts who have never heard of you. Your reports say the pipeline has exploded. And the hotel manager who replied last week, the one person who wanted to talk, is on page 212.
-
-Apollo and Clay are great at finding people. Your CRM has a different job, which is remembering the ones you've talked to. So you want a CRM that connects to them nicely and doesn't fill up with strangers.
-
-In this post, I'll go over the 9 best CRMs for Apollo and Clay, how each one connects, and what it costs. I'll also share a simple rule for who gets in.
-
-One more thing before we start. We make Omniscient, and it finds leads too, so in a way we compete with Apollo. I'll point out when you're better off keeping what you have.
+This guide compares the 9 best CRMs for Apollo and Clay. You'll see how each one connects, what it does well, where it falls short and what it costs, along with a simple rule for deciding who belongs in your CRM.
 
 ## What do Apollo and Clay do?
 
-If you just joined a sales team and everyone keeps saying these two names, here's the short version.
+If you're new to these tools, here's a short explanation of each.
 
-**Apollo** is a big database of people and companies. You search it, get their emails, and send them a sequence. That's a set of emails that go out over a few days until someone answers.
+**Apollo** is a large database of people and companies. You search it, get work emails, and send a sequence, which is a set of emails that goes out over several days until someone answers.
 
-**Clay** looks like a spreadsheet, but each column can go and find something out for you. One column might look up a company's size, and the next might write a line about why you're contacting them.
+**Clay** looks like a spreadsheet, but each column can look something up for you. One column might find a company's size, and the next might write a line about why you're contacting them.
 
-You wouldn't want to look after a customer in either one for three years. That's where the CRM comes in.
+Neither is designed to look after a customer relationship over several years, which is why most teams pair them with a CRM.
 
 ## Who should you let into your CRM?
 
-Let's say there are four of you, and you sell maintenance software to hotels. You find 1,000 names a month, email 600 of them, and end up talking to 25.
+Say four of you sell maintenance software to hotels. In a month you find 1,000 names, email 600 of them, and end up talking to 25.
 
-You need to remember those 25. The other 975 can stay where they are for now.
+Those 25 are the ones you need a record of. The other 975 can stay in Apollo or Clay for now, where they cost you nothing and don't affect your reports.
 
-So here's the rule I'd use. People get into the CRM once there's been a conversation:
+A good rule is to add people once there's been a conversation:
 
 ```graphic
 kind: rows
@@ -48,25 +42,23 @@ Found, but nobody's written | [= Apollo or Clay] | It's only a name so far
 Emailed, no answer yet | [= Apollo or Clay] | The sequence is still going
 Replied, even with a no | [+ CRM] | Now there's something to remember
 Booked a meeting | [+ CRM, as a deal] | Bring the email that got the reply
-Became a customer | [+ CRM, then tell Apollo] | So nobody sends them a "Quick question"
+Became a customer | [+ CRM, then tell Apollo] | So they don't get another cold email
 ```
 
-That last row is easy to forget, and it's the embarrassing one. Nobody wants to be a happy customer who gets a cold email from the company they just paid.
+The last row is easy to forget. Mark new customers in Apollo as soon as they sign, because a cold email from a company they already pay makes a poor impression.
 
 ## What to look for in a CRM for Apollo and Clay
 
-"It integrates with Apollo" can mean a few things, so here's what I'd check:
+"Integrates with Apollo" can mean several things, so check these four points:
 
 - **Which way the data goes:** Some CRMs only pull details in. Others can send changes back as well.
-- **What gets through:** You want to choose who comes over. If every new Apollo contact turns up by itself, your rule won't last a week.
-- **Your Apollo and Clay plans:** Both run on credits, and a CRM that looks people up through Apollo is spending yours. Clay also lists syncing CRM records from its Growth plan.
-- **Whether you still need both:** A few of these CRMs find people themselves. You might be able to cancel something.
-
-Okay, here's the list.
+- **What gets through:** You want to choose who comes over. If every new Apollo contact is copied automatically, you'll lose the benefit of the rule above.
+- **Your Apollo and Clay plans:** Both run on credits, and a CRM that looks people up through Apollo uses yours. Clay also lists syncing CRM records from its Growth plan.
+- **Whether you still need both:** A few of these CRMs find people themselves, so you may be able to cancel a subscription.
 
 ## 9 best CRMs for Apollo and Clay in 2027
 
-These are the best CRMs to use with Apollo and Clay:
+Here's how the nine compare. Prices are each tool's lowest plan, and paid plans are shown at the yearly rate where there's a choice:
 
 ```tools
 Tool | Domain | With Apollo | With Clay | Starting price
@@ -81,19 +73,18 @@ Nutshell | nutshell.com | New contacts come over | Not listed | [$13/user/month]
 Salesforce | salesforce.com | Listed by Apollo | Import and update | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 ```
 
-"Not listed" means the integration page I read didn't mention it. It could still be possible with Zapier or a bit of code.
+"Not listed" means the vendor's integration page didn't mention Clay in December 2026. A connection may still be possible through Zapier or the API.
 
 ### 1. Attio
 
 - **Best for:** Teams that want to keep both Apollo and Clay
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** It has an app for each of them
+- **Pricing:** Free for three seats. Plus is [$40 a month with one seat](https://attio.com/pricing), then $35 for each extra seat, billed yearly
 
-If you love your Apollo and Clay setup and you only need a home for the results, I'd look at Attio first.
+Attio is a flexible CRM that builds contact and company records from your email and calendar. It has its own app for each tool, one for Apollo and one for Clay, so it fits easily into a setup you already like.
 
-The Clay connection works in both directions. You can pull a list of hotels from Attio into Clay, fill in what's missing, and send the answers back to the same records. So you don't end up with a fresh copy of every hotel each time.
+The Clay connection works in both directions. You can pull a list of hotels from Attio into Clay, fill in what's missing, and send the answers back to the same records, which avoids creating duplicates.
 
-The Apollo app adds steps to Attio's workflows. A workflow is a set of actions that run by themselves. Say a hotel replies to you. Attio can ask Apollo for the group's size and find the head of maintenance, all before you've finished your coffee.
+The Apollo app adds steps to Attio's workflows, which are sets of actions that run automatically. A workflow could look up the size of a hotel group in Apollo, then find the people who work there, and save both to the record for your next call.
 
 Here are Attio's main features:
 
@@ -107,33 +98,30 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Clay can update records you already have
-- Apollo's data can be used inside your workflows
-- You can start for free with three people
+- **Two-way Clay sync:** Clay can create records or update the ones you already have.
+- **Apollo inside your workflows:** You can look up companies, people and phone numbers as part of an automation, with no export.
+- **Useful free plan:** Three people can try enrichment, workflows and email sync at no cost.
 
-Here are some cons:
+**Cons**
 
-- Sequences start on Pro, at $100 a month with one seat
-- Workflows use credits, so a busy month can cost more
-- It's fun to customize, and you can lose a whole Thursday to it
+- **Sequences start on Pro:** That's $100 a month with one seat, so on Plus you'd keep sending from Apollo.
+- **Workflows use credits:** A busy month of automations can add to the bill.
+- **Setup takes thought:** You choose how your records and pipeline are structured, and that takes longer than using a ready-made layout.
 
-Overall, it's the best match for people who already like building things in Clay. If you want something that's ready on day one, keep reading.
+Attio is the strongest match for people who already enjoy building tables in Clay. Four people pay $145 a month on Plus. If you'd rather have a pipeline that's ready on the first day, Pipedrive or Nutshell will be easier.
 
 ### 2. Clarify
 
-- **Best for:** Using Apollo without opening Apollo
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
-- **What I like:** You don't pay per person
+- **Best for:** Small teams that want to search Apollo from inside the CRM
+- **Pricing:** Free with 1,000 credits a month, then [$40 a month for the whole workspace](https://www.clarify.ai/pricing), billed yearly
 
-Clarify has an AI assistant, and it can search Apollo for you. You ask for maintenance managers at hotels in Lisbon, and it can look them up, fill in their details, and add them to a sequence.
+Clarify is a CRM with an AI assistant that takes requests in plain language. You can ask for maintenance managers at hotels in Lisbon, and it can search Apollo, fill in their details and add them to an Apollo sequence.
 
-It uses the credits from your own Apollo plan to do that. Clarify also says you may need a paid Apollo plan for all of it, so don't cancel that yet.
+Those searches use the credits on your own Apollo account. Clarify also says you may need a paid Apollo plan for all of it, so keep your subscription until you've checked.
 
-The pricing is unusual in a nice way. Four people or fourteen, it's $40 a month for the workspace. What you can run out of is credits. A meeting summary uses 30, for example.
-
-I didn't see Clay on its list of integrations. If Clay is where your magic happens, Attio or Close would be easier.
+The price covers the workspace, with no charge per person. What you can run out of is AI credits. A meeting summary uses 30, for example.
 
 Here are Clarify's main features:
 
@@ -146,31 +134,30 @@ Here are Clarify's main features:
 - **Deal and meeting intelligence:** keeps your deals up to date from what was said
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Search, enrich, and start a sequence from one place
-- Unlimited seats, even for free
-- Calls are recorded on every plan
+- **Apollo without switching tabs:** You can search, enrich and start a sequence from one place.
+- **Unlimited seats:** Everyone can join on every plan, including Free.
+- **Calls recorded on every plan:** The conversation that follows a reply is saved next to the contact.
 
-Here are some cons:
+**Cons**
 
-- The AI features pause when you run out of credits
-- Workflow automation starts at $1,000 a month
-- No Clay connection that I could find
+- **AI stops when credits run out:** On Free, those features pause until the next billing cycle.
+- **Workflow automation is expensive:** It starts on Growth, at $1,000 a month.
+- **No listed Clay connection:** Its integrations page doesn't mention Clay, so a team that depends on Clay tables should look at Attio or Close.
 
-Overall, it's a great deal for a small team that likes asking for things in plain words. Try the free plan with one Apollo search and see how many credits you use.
+At $40 a month for any number of people, Clarify costs less than most of this list. It suits a small team that mainly uses Apollo. Start on the free plan with one real search, and check how many credits it used before you upgrade.
 
 ### 3. Close
 
 - **Best for:** Teams that call the people they find
-- **Pricing:** Essentials is $35 a user, and Growth is $99, billed yearly
-- **What I like:** Clay can put someone straight into a sequence
+- **Pricing:** [Essentials is $35 a user a month](https://www.close.com/pricing) and Growth is $99, billed yearly
 
-Close is a CRM with a phone built in. So Clay finds the hotel, and Close helps you ring it.
+Close is a CRM with calling and texting built in. It works well as the second half of a phone-led process, where Clay prepares the list and your reps call it from the CRM.
 
-The Clay integration covers the useful stuff. It can check if a lead exists, create or update it, and enroll that person in a sequence. You could have Clay score 1,000 hotels and only send the best 60 to Close. Your team starts the morning with a short, good list.
+The Clay integration can check whether a lead exists, create or update it, and enroll that person in a sequence. You could have Clay score 1,000 hotels and send only the best 60 to Close, so the team starts with a short list worth calling.
 
-For Apollo, you'd go through Zapier, which passes information from one app to another. Set it up so a person comes over when they reply. Please don't pick "new contact" as the trigger, or we're back to page 212.
+Apollo connects through Zapier, a service that passes information between apps. Set it to bring a person over when they reply. A "new contact" trigger would copy every name you save.
 
 Here are Close's main features:
 
@@ -182,37 +169,36 @@ Here are Close's main features:
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Clay can create, update, and enroll leads
-- You can call from the CRM on every plan
-- They'll move your old CRM data over for free
+- **Clay can start the follow-up:** It creates and updates leads, and it can also enroll them in a sequence.
+- **Calling on every plan:** You don't need a separate phone system.
+- **Free data migration:** Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for you.
 
-Here are some cons:
+**Cons**
 
-- Automated follow-ups need Growth, at $99 a user
-- Calls and texts are billed on top
-- The Apollo connection needs Zapier
+- **Automated follow-ups need Growth:** Workflows cost $64 more per user a month than Essentials.
+- **Usage is billed separately:** Calls and texts come on top of the seat price.
+- **Apollo needs Zapier:** That's one more connection to set up and keep an eye on.
 
-Overall, choose Close if your leads pick up the phone. If you only ever send emails, you'd be paying for a dialer that sits there looking at you.
+If your buyers answer the phone, Close is the best choice here. Four people pay $140 a month on Essentials or $396 on Growth, before calls. A team that only sends email would be paying for calling tools it doesn't use.
 
 ### 4. Omniscient
 
-- **Best for:** Teams that would like to find leads and keep customers in one place
-- **Pricing:** From $39 per seat a month billed yearly, with 750 verified contacts
-- **What I like:** There's no list to move
+- **Best for:** B2B teams that want to find leads and manage customers in one CRM
+- **Pricing:** From [$39 per seat a month, billed yearly](/pricing/), with 750 verified contacts per seat. Call notes and deal updates are on Pro, at $139
 
-With [Omniscient](/), you may not need the first tool at all. You describe who you're looking for, in a normal sentence, and Otto finds them. Otto is our AI agent.
+[Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. It has its own lead search, so some teams won't need Apollo alongside it. You describe who you're looking for in a sentence, and its AI agent, Otto, builds the list.
 
 ![Otto's list of heads of operations at logistics companies in the Midwest, ready to save](/assets/blog/product/otto-find-leads.webp "Say who you're looking for, then save the people you want")
 
-Then you can email them from your own mailbox. If they reply, the follow-ups stop, and the conversation is already on their record. People who are in your CRM get marked in the search too, which helps with that "Quick question" problem.
+You can then email those people from your own mailbox. Follow-ups stop when someone replies, and the conversation is already on their record. The search also marks people who are in your CRM, which helps you avoid sending a customer a cold email.
 
-If you like Apollo's Chrome extension, we have one as well. It saves up to 10 people at a time from LinkedIn or Sales Navigator and looks up their work emails:
+There's a Chrome extension too. It saves up to 10 people at a time from LinkedIn or Sales Navigator and looks up their work emails:
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "One of them is already in Omniscient, so she isn't picked again")
 
-Now for the honest part. There's no ready-made Apollo or Clay connection. You can import a file, or a developer can link Clay through our API. And Clay can do some wonderfully odd research that we don't try to copy. If your team has built something clever in there, keep it.
+If you plan to keep Apollo or Clay, look closely at the connection. Omniscient has no ready-made link to either one. You can import a file, or a developer can connect Clay through the API. It also doesn't try to match the custom research that Clay can do.
 
 Here are Omniscient's main features:
 
@@ -234,19 +220,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Leads, emails, and deals are in the same place
-- 750 verified contacts a month come with the smallest plan
-- Contacts you don't use stay with you
+- **No list to move:** Leads, emails and deals are in the same system from the start.
+- **Contacts included:** The smallest plan has 750 verified contacts per seat a month, and unused ones stay with you.
+- **Replies are sorted:** Interested, not interested and out of office replies are separated for you on every plan.
 
-Here are some cons:
+**Cons**
 
-- No ready-made connection to Apollo or Clay
-- No phone dialer
-- Call notes and Ask Otto start on Pro, at $139 a seat
+- **No ready-made Apollo or Clay connection:** You'd use a file import or the API.
+- **No phone dialer:** Close is a better fit for teams that call.
+- **Call notes and Ask Otto cost more:** Both start on Pro, at $139 a seat.
+- **Shorter track record:** It's a newer product than HubSpot, Salesforce or Pipedrive.
 
-Overall, it's a good choice if you bought Apollo mostly to get names and emails. If you're attached to your Clay tables, go with Attio.
+Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $156 a month on Email or $556 on Pro. If your process depends on Clay tables, choose Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-apollo&start=crm
@@ -255,14 +242,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 5. HubSpot
 
 - **Best for:** Companies where marketing uses the same contacts
-- **Pricing:** Free for two users, then from $20 a seat
-- **What I like:** Clay works with your custom fields too
+- **Pricing:** Free for two users, then [from $20 a seat a month](https://www.hubspot.com/products/sales). Professional is $90 to $100, depending on how you pay, with a one-time $1,500 onboarding fee
 
-Apollo names two CRMs on its integrations page, and HubSpot is one of them. Apollo's CRM integrations come with its paid plans, so you'd want at least Basic for that.
+HubSpot keeps sales and marketing on one database, and it's one of the two CRMs that Apollo names on its integrations page. Apollo includes CRM integrations with its paid plans, so you'd need at least Basic to connect them.
 
-Clay can import your HubSpot contacts, look them up, create new ones, and update them. It sees your own custom fields as well. One setting I like is that blank answers from Clay don't overwrite what you've already got in HubSpot, unless you tell it to.
+Clay can import your HubSpot contacts, look up missing details, create new records and update existing ones, custom fields included. By default, a blank answer from Clay won't overwrite a value you already have in HubSpot. That's a sensible setting, since lookups don't always find something.
 
-Just keep an eye on the numbers. The free plan stops at 1,000 contacts, so that big export would fill it up more than nine times.
+Watch the contact limit if you start for free. The free plan holds 1,000 contacts, so an export of 9,400 names is more than nine times what it allows.
 
 Here are HubSpot's main features:
 
@@ -274,31 +260,30 @@ Here are HubSpot's main features:
 - **Email templates:** save your best emails and share them with your team
 - **App marketplace:** connects to over 2,000 apps
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Both Apollo and Clay can work with it
-- Sales and marketing share one database
-- Two people can use it for free
+- **Works with both tools:** Apollo lists it, and Clay has its own integration.
+- **One database for two teams:** Marketing can see which leads sales is already talking to.
+- **Free for two people:** You can test the connection before you pay for HubSpot seats.
 
-Here are some cons:
+**Cons**
 
-- Sequences need Professional, from $100 a seat
-- Professional also has a one-time $1,500 onboarding fee
-- The free plan's 1,000 contacts go quickly with imported lists
+- **Sequences need Professional:** They cost $90 to $100 a seat, so a Starter team would keep sending from Apollo.
+- **Onboarding fee:** Professional adds $1,500 once.
+- **Small contact limit on Free:** Imported lists fill the 1,000 places quickly.
 
-Overall, it's a safe pick if marketing is part of the picture. For four people who only do outbound, it can get expensive once you want sequences.
+HubSpot is a dependable choice when marketing is part of the plan. Four seats on Professional cost $360 to $400 a month plus the onboarding fee, which is a lot for a team that only does outbound.
 
 ### 6. folk
 
-- **Best for:** Short lists of people you picked yourself
-- **Pricing:** Standard is $24 a user, and Premium is $48, billed yearly
-- **What I like:** Apollo is already working behind the scenes
+- **Best for:** People who choose each contact by hand
+- **Pricing:** [Standard is $24 a user a month](https://www.folk.app/pricing) and Premium is $48, billed yearly
 
-folk uses Apollo as one of its sources for finding work emails. So you save someone from LinkedIn, and folk goes looking for the address by itself.
+folk is a contact-focused CRM for teams that sell through relationships. You save someone from LinkedIn with its browser extension, and folk looks for their work email. Apollo is one of the sources it checks.
 
-That could mean you don't need your own Apollo account. If you contact 40 hotels a month and you choose each one by hand, folk finds up to 500 emails a month on Standard. That's plenty.
+For a small amount of outreach, that may mean you don't need your own Apollo account. Standard finds up to 500 emails a month, which is plenty if you contact 40 carefully chosen hotels.
 
-It won't replace Apollo's search, though. You have to know who you want first. I also didn't find Clay on its integrations page.
+It isn't a replacement for Apollo's search, because you need to know who you want before you start. Clay isn't mentioned on its integrations page either.
 
 Here are folk's main features:
 
@@ -306,35 +291,34 @@ Here are folk's main features:
 - **Pipeline views:** a board of your contacts, on every plan
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and custom objects:** from Premium
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It fills in emails without you asking
-- The extension works on LinkedIn, Gmail, and other websites
-- You get unlimited contacts on every plan
+- **Emails found for you:** The lookup is part of saving a contact, so there's no separate export.
+- **Works where you browse:** The extension covers LinkedIn, Gmail and other websites.
+- **Unlimited contacts:** Your list can grow without a plan change.
 
-Here are some cons:
+**Cons**
 
-- Sequences and deals start on Premium
-- So does Zapier, if you want to connect more tools
-- Standard only shows the last 30 interactions with someone
+- **Sequences and deals need Premium:** That doubles the price per user.
+- **Zapier needs Premium too:** Standard has no way to connect other tools through Zapier, Make or the API.
+- **Short history on Standard:** You only see the last 30 interactions with each person.
 
-Overall, folk is lovely if your outreach is personal. If you send 600 emails a month from a big search, it's going to feel small.
+Choose folk if your outreach is personal and your lists are short. Four people pay $96 a month on Standard or $192 on Premium. If you email 600 people a month from a large search, you'll need a tool with its own lead database or a proper Apollo connection.
 
 ### 7. Pipedrive
 
-- **Best for:** People who want a simple board for the deals that come out of it
+- **Best for:** Teams that want a simple board for the deals Apollo and Clay produce
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing), with a 14-day free trial
-- **What I like:** There's a separate place for leads
 
-Pipedrive has a Leads Inbox that's apart from your deals. I'd use it as a waiting room. A hotel that wrote back "maybe in spring" can sit there, and it won't mess up your forecast.
+Pipedrive is a sales CRM built around a visual pipeline that you drag deals across. Leads have their own inbox, separate from the deals. A hotel that wrote back "maybe in spring" can wait there without affecting your forecast.
 
-Clay can look up, create, and update people and organizations in Pipedrive, including your custom fields. For Apollo, you'd use Zapier.
+Clay can look up, create and update people and organizations in Pipedrive, including custom fields. For Apollo, you'd use Zapier.
 
-There's a limit to know about, though. Lite gives you 2,500 leads and deals per seat, so 10,000 for four people. That big export would use up nearly all of it in one weekend.
+Keep the plan limits in mind before a large import. Lite allows 2,500 leads and deals per seat, which is 10,000 for four people, so bringing in 9,400 names as leads would use nearly all of it.
 
 Here are Pipedrive's main features:
 
@@ -346,31 +330,30 @@ Here are Pipedrive's main features:
 - **Unlimited contacts:** no cap on any plan
 - **Forecast view:** your expected revenue by stage, from Growth
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Leads and deals are kept apart
-- Clay has a proper connection to it
-- There's no limit on contacts
+- **Leads kept apart from deals:** Early interest doesn't distort the pipeline.
+- **Direct Clay integration:** It covers people, organizations and your own fields.
+- **No contact limit:** Only leads and deals count toward your plan's allowance.
 
-Here are some cons:
+**Cons**
 
-- Apollo needs Zapier
-- Email sync, sequences, and automations start on Growth
-- Growth only includes five sequences for the whole company
+- **Apollo needs Zapier:** There's no direct connection on Apollo's own integrations page.
+- **Lite is basic:** Email sync, sequences and automations all start on Growth.
+- **Few sequences on Growth:** The whole company shares five.
 
-Overall, choose Pipedrive if you want something the team will understand in ten minutes. Let Apollo do the sending, and use this for what happens after someone says yes.
+Pipedrive is a good fit if you want a pipeline that's easy to read. You can let Apollo handle the sending and use Pipedrive from the first reply onward. Teams that want outreach and deals in one tool should compare Growth's sequence limit with what they send now.
 
 ### 8. Nutshell
 
-- **Best for:** Small teams that don't want to set up the connection themselves
-- **Pricing:** From $13 a user billed yearly
-- **What I like:** Their team looks after the Zapier part
+- **Best for:** Small teams that don't want to maintain the connection themselves
+- **Pricing:** From [$13 a user a month](https://www.nutshell.com/pricing), billed yearly
 
-Nutshell has a kind offer. If an app connects through Zapier, they'll set it up, maintain it, and pay for it. Apollo is one of those apps, and you'll need a paid Apollo account.
+Nutshell is a sales CRM for small businesses, with free support and onboarding. If an app connects through Zapier, Nutshell's team will set up the connection, maintain it and pay for it. Apollo is one of those apps, and you'll need a paid Apollo account.
 
-It does one thing, which is to create a Nutshell contact for each new Apollo contact. And yes, that's the button from the introduction wearing a hat. So agree with your team that you only save someone in Apollo once they've written back.
+The connection does one thing: it creates a Nutshell contact for each new Apollo contact. That means your rule has to be applied in Apollo. Agree with your team to save someone there only after they've written back.
 
-Contacts are unlimited here, so a mess won't cost you extra. The smallest plan does stop at 100 open leads, though.
+Contacts are unlimited, so extra names won't raise the bill. The smallest plan does stop at 100 open leads.
 
 Here are Nutshell's main features:
 
@@ -383,31 +366,30 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Somebody else fixes the connection if it breaks
-- It's the cheapest paid plan here for a team
-- Support and onboarding are free
+- **Connection handled for you:** If the Zapier link breaks, their team fixes it.
+- **Low starting price:** At $13 a user, it has the lowest per-user price in the table above.
+- **Free onboarding and support:** You also get help moving your existing data.
 
-Here are some cons:
+**Cons**
 
-- Every new Apollo contact comes over
-- Clay isn't on its integrations page
-- Sales automation starts on Pro, at $42 a user
+- **Every new Apollo contact comes over:** You can't rely on the connection to filter them.
+- **No listed Clay connection:** Clay isn't on its integrations page.
+- **Sales automation starts on Pro:** That's $42 a user.
 
-Overall, it's good for a team without a technical person. You just have to be tidy in Apollo.
+Nutshell works well for a team with no technical person. Four people pay $52 a month on Foundation, or $168 on Pro with automation. If you save hundreds of cold contacts in Apollo each week, pick a CRM that lets you choose who comes across.
 
 ### 9. Salesforce
 
-- **Best for:** Bigger teams with someone who looks after the data
-- **Pricing:** From $25 a user, and Pro Suite is $100 billed yearly
-- **What I like:** Clay can start from a Salesforce report
+- **Best for:** Larger teams with someone who looks after the data
+- **Pricing:** From [$25 a user a month](https://www.salesforce.com/sales/pricing/). Pro Suite is $100, billed yearly
 
-Salesforce is the other CRM on Apollo's integrations page. And with Clay, you can import a list or a report from Salesforce, then clean it up and send it back.
+Salesforce is a CRM that an administrator can adapt to complex sales processes. It's the other CRM named on Apollo's integrations page, and Clay can import a Salesforce list or report, fill in the gaps and send the results back.
 
-So your admin could make a report of every hotel without a phone number, and Clay works through it overnight. That's a very satisfying Tuesday morning.
+Starting from a report is useful for cleaning up older data. An admin could build a report of every hotel with no phone number and run just those records through Clay.
 
-You do need that admin, because connecting Clay can require permissions that only they can give.
+You'll probably need that admin from the start, because connecting Clay can require permissions that only they can give.
 
 Here are Salesforce's main features:
 
@@ -418,62 +400,60 @@ Here are Salesforce's main features:
 - **Slack:** included with Starter at no extra cost
 - **Deal scoring and call insights:** from Core, at $195 a user
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Both tools can work with it
-- You can grow for years without moving again
-- Slack is included with Starter
+- **Works with both tools:** Apollo lists it, and Clay can read from and write to it.
+- **Room to grow:** There are plans well above Pro Suite when your needs get more complex.
+- **Slack included:** Starter comes with it at no extra cost.
 
-Here are some cons:
+**Cons**
 
-- Starter doesn't come with automations or API access
-- On Pro Suite, API access costs extra
-- It takes more work to set up than the others here
+- **Limited Starter plan:** It has no Flow Builder automations or API access.
+- **API access costs extra on Pro Suite:** Budget for it if you plan custom connections.
+- **More setup:** It takes more work to configure and maintain than the other tools here.
 
-Overall, it makes sense when you have lots of reps and someone whose job is keeping it clean. For four people, I'd start with something lighter.
+Salesforce suits companies with many reps and someone responsible for data quality. Four people pay $100 a month on Starter or $400 on Pro Suite. At that size, one of the lighter CRMs above will usually be running sooner.
 
 ## Do you need Apollo, Clay, and a CRM?
 
-Maybe! But add it up first. Here's what four people would pay each month, billed yearly:
+Some teams do, and some can manage with fewer tools. Adding up the cost makes the decision easier. Here's what four people would pay each month, billed yearly:
 
 | Setup | The math | Total |
 |---|---|---|
 | Apollo Basic and Attio Plus | $196 + $145 | $341 |
 | Omniscient on Email | 4 × $39 | $156 |
 
-Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing). And the $156 comes with 3,000 verified contacts a month, so our hotel team's 1,000 names would fit. Clay would be on top of the first one.
+Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing). The $156 includes 3,000 verified contacts a month, so the example team's 1,000 names would fit. Clay would be an extra cost on top of the first setup.
 
-That doesn't mean everyone should switch. If your team knows Apollo's filters by heart, or if someone has built a beautiful Clay table that books you meetings, keep it. That's worth more than the difference.
-
-But if you bought three tools because a video told you to, it's worth asking what each one does for you.
+A lower price isn't always a reason to switch. If your team knows Apollo's filters well, or one of your Clay tables regularly books meetings, that's likely worth more than the difference. If you're not sure what each tool adds, list the last ten deals you won and note where each one started.
 
 ## What should you bring over from Apollo?
 
-Apollo can send dozens of fields. You'll use about five of them:
+Apollo can send dozens of fields, but five cover most of what you'll use:
 
 ```steps
 1. Where they came from: Something like "Apollo, hotels, October". Later you'll see which search was worth it.
 2. The message they answered: Bring the whole text, since it's the start of your conversation.
-3. Why you picked them: "Opened a third hotel in June."
+3. Why you picked them: For example, "Opened a third hotel in June."
 4. The company's website: It helps your CRM spot that you already have this hotel.
 5. Do not contact: If they say no, every tool needs to know about it.
 ```
 
-You can leave the revenue estimates and the list of software they use. I doubt you'll bring them up on a call.
+Revenue estimates and the list of software a company uses can usually stay in Apollo, since they rarely come up in a conversation and go out of date.
 
-Then you have a record that's useful to the next person who opens it:
+With those five in place, the next person to open the record can see what's going on:
 
 ![A company record in Omniscient with an open deal, a short brief by Otto and the emails behind it](/assets/blog/product/company-record.webp "What they want, what's next, and the emails that say so")
 
 ## Which CRM is best for Apollo and Clay?
 
-If you want to keep both, go with Attio. If your team calls people, go with Close. And if you mostly use Apollo and like the idea of asking an assistant to search it, try Clarify's free plan.
+Attio is the best choice if you want to keep both tools, and Close is the best one for teams that call. If you mostly use Apollo and like the idea of searching it through an assistant, start with Clarify's free plan.
 
-If you'd like one tool that finds people, writes to them, and remembers what they said, give [Omniscient](/) a try.
+If you'd prefer one tool that finds people, emails them and keeps the history, [Omniscient](/) is worth a trial.
 
-Whatever you pick, start with the people who've replied. You've only got 25 of them this month, and they deserve a proper answer.
+Whichever you choose, begin with the people who've already replied. It's a small list, so you can move it by hand in an afternoon and see how the new CRM feels before you connect anything. Good luck with the setup!
 
-Here are a few more posts you might like:
+These posts may help with the next step:
 
 - [Attio review](/blog/attio-review/)
 - [Close CRM review](/blog/close-crm-review/)
@@ -483,13 +463,13 @@ Here are a few more posts you might like:
 Q: Is Apollo a CRM?
 A: It has contacts, deals and tasks, and some small teams use it as one. It's strongest at finding people and sending sequences, so many teams keep their customers in a separate CRM.
 Q: Which CRM works best with Clay?
-A: Attio syncs with Clay in both directions. Close is great too, because Clay can create leads, update them and add them to a sequence. Clay also has integrations for HubSpot, Salesforce and Pipedrive.
-Q: Should I import all my Apollo contacts into my CRM?
-A: I wouldn't. Bring in the people who reply, and leave the rest in Apollo. Your reports will make sense, and you won't run into contact limits.
-Q: What can I use instead of Apollo?
+A: Attio syncs with Clay in both directions. Close is also strong, because Clay can create leads, update them and add them to a sequence. Clay has integrations for HubSpot, Salesforce and Pipedrive too.
+Q: Should you import all your Apollo contacts into your CRM?
+A: It's better to bring in only the people who reply and leave the rest in Apollo. Your reports stay accurate, and you're less likely to reach a contact limit.
+Q: What can you use instead of Apollo?
 A: A CRM that finds leads itself can be enough for a small team. With Omniscient, you describe your buyer, get people with work emails, and keep the conversation in the same place.
 ```
 
 ```cta
-Find them, write to them, and remember what they said, all in one place.
+Find leads, email them and keep every reply in one CRM. Try Omniscient free for 14 days.
 ```

@@ -5,131 +5,125 @@ target_keyword: "contact management"
 meta_description: "Contact management is keeping track of the people you deal with and what you've talked about. See how to set it up, what to write down and when you need a CRM."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "How to organize the people you work with, from a simple list to a tool that remembers for you."
+updated: 2026-12-30
+summary: "How to organize the people you work with, what to write down about them, and how to choose between a spreadsheet, a contact app and a CRM."
 ---
 
 # What Is Contact Management? Definition and Examples
 
-Someone calls. "Hi, it's Anne!"
+When a customer calls, it helps to know who they are, what you last talked about and what you promised them. That's hard when the details are spread across your phone, your inbox, a spreadsheet and a notebook.
 
-You know four Annes. She sounds pleased to talk to you. You say, "Anne! How are you?" and start typing her name into everything you own. Phone. Email. That spreadsheet. The notebook from the trade fair.
+This guide explains what contact management covers and shows you a sample record. You'll also find six steps to set up your own list, and advice on when a spreadsheet is enough and when a CRM makes more sense.
 
-By the time you've worked out that it's Anne from the brewery, she's asked you something and you've missed it.
-
-**Contact management is keeping the details of the people you deal with in one place, along with a record of what you've talked about, so you can find them and pick up where you left off.** At its simplest it's an address book with a memory.
-
-You're doing it already. The only question is how many places you're doing it in.
+**Contact management is keeping the details of the people you deal with in one place, along with a record of what you've talked about, so you can find them and continue the conversation where you left off.** An address book covers the first half. The conversation history is what makes it useful for work.
 
 ## What contact management includes
 
-- **Storing** names, companies, phone numbers and emails
-- **Remembering** what was said and when
-- **Grouping** people, so you can find "all breweries in Ohio"
-- **Reminding** you to get in touch
-- **Sharing**, so that a colleague can find Anne as well
+- **Storing details:** names, companies, phone numbers and email addresses
+- **Recording conversations:** what was said, and when
+- **Grouping people:** so you can find "all breweries in Ohio", for example
+- **Following up:** a reminder of whom to contact next, and why
+- **Sharing:** so a colleague can help the same customer when you're away
 
-An address book does the first. The rest is what makes it useful.
+## A contact record example
 
-## A contact record: example
-
-Say you sell labels to breweries and small drinks makers. Here's what's worth having when Anne calls:
+Say you sell labels to breweries and small drinks makers, and one of your customers is Anne Doyle at Low Tide Brewing. This is what a helpful record might contain:
 
 ```graphic
 kind: rows
 # Anne Doyle, Low Tide Brewing
-Job | [= Head brewer] | She decides on labels, her brother pays
-Reach her | [= Phone, after 2 PM] | Mornings she's brewing, never answers email
-Last time | [= January 12] | Wants a waterproof label for the summer ale
+Role | [= Head brewer] | She chooses the labels, and her brother approves payment
+Best way to reach her | [= Phone, after 2 PM] | She's brewing in the mornings and rarely answers email
+Last conversation | [= January 12] | Wants a waterproof label for the summer ale
 Promised | [~ Samples by Friday] | Three kinds of film
-Good to know | [= The other Anne] | Not Anne Dole from Dole Cider
+Next step | [= Call after the samples arrive] | Ask which film held up best
 ```
 
-It takes 20 seconds to read. You'd say "Anne! Did the samples arrive?" before she's finished her sentence.
+You can read it in about 20 seconds, and then you're ready to ask whether the samples arrived.
 
-Notice what does the work there. It isn't the phone number. It's "after 2 PM" and "Three kinds of film".
+The most useful details here are the ones you couldn't look up online. Her phone number is easy to find. Knowing when she's free to talk, and what you've promised to send, takes a note from an earlier conversation.
 
 ## How to set up contact management
 
-### 1. Collect them
+### 1. Bring your contacts into one list
 
-Get everybody into one list. Export your phone contacts and your email contacts, gather the business cards out of the drawer. It'll be a mess. That's the point of doing it once.
+Export the contacts from your phone and email account, and add any business cards you've kept. Expect the first version to be untidy. Having everything in one place makes the next step possible.
 
-### 2. Throw out
+### 2. Remove the people you don't need
 
-The plumber from two apartments ago. The hotel. People you can't place. If you have 900 and 400 are left, that's a good evening's work.
+Delete old service providers, one-time contacts and anyone you no longer recognize. If you start with 900 contacts and end with 400, the list will be quicker to search and easier to keep up to date.
 
-### 3. Pick your columns
+### 3. Choose your columns
 
-Name, company, role, phone, email, group, last contact, next step, notes. Nine is enough for almost anybody.
+Nine columns are a good start: name, company, role, phone, email, group, last contact, next step and notes. Each extra column is one more thing to fill in, so add others only when you have a clear use for them.
 
-### 4. Make groups you'll use
+### 4. Create groups you'll use
 
-*Customer, might become one, supplier, friend of the business.* If you can't imagine ever wanting to see a group on its own, you don't need it.
+Four simple groups work well for many small businesses: *customer, prospect, supplier* and *partner*. A group is worth having if you'd want to see or contact those people together.
 
 ### 5. Write one line after each conversation
 
-Straight away, before the next thing. What did they say, what did you promise? "Wants waterproof, samples by Friday." Don't write an essay. You won't keep it up.
+Note what the person said and what you promised, such as "Wants waterproof labels, samples by Friday." Do it right after the call while the details are fresh. A single line is short enough to keep up on a busy day.
 
 ### 6. Add a next step with a date
 
-This turns a list of people into a list of things to do. Without it, you've got a very tidy museum.
+A date turns your contact list into a plan. You can sort by it each morning and see who's expecting to hear from you.
 
-## Spreadsheet, app or CRM?
+## Spreadsheet, contact app or CRM?
 
-| | Good for | Until |
+The right tool depends on how many people you deal with, and how many colleagues share the list:
+
+| Tool | Works well for | When to move on |
 |---|---|---|
 | Phone contacts | Up to 50 people | You need to remember what was said |
-| Spreadsheet | A few hundred, one person | A second person opens it |
-| Contact app | Keeping in touch with a network | You start tracking deals and money |
-| CRM | Customers, deals, a team | You outgrow it, which takes a while |
+| Spreadsheet | A few hundred contacts and one user | A second person starts editing it |
+| Contact app | Keeping in touch with a network | You start tracking deals and revenue |
+| CRM | Customers, deals and a team | Your needs change, or you outgrow the plan |
 
-The spreadsheet's a perfectly respectable place to start. Here's when it starts to creak:
+A spreadsheet is a good place to start, because many people already know how to use one. It's probably time for something else when two or more of these apply:
 
-- Two of you edit it, and one version disappears
-- You're looking for something that was in an email
-- You forget to update it for two weeks and then stop trusting it
-- You want to know what Anne's *worth*, and not only how to spell her
-
-If two of those sound familiar, it's time for something else.
+- Two people edit it, and changes get lost
+- You often need details that are buried in an email
+- It hasn't been updated for weeks, so you no longer rely on it
+- You want to see how much each customer is worth, as well as how to reach them
 
 ## Contact management vs CRM
 
-**Contact management** is about people: who they are and what you talked about. A **CRM** does that as well, and adds the sales: deals, stages, values, forecasts, tasks for the team.
+**Contact management** is about people and conversations. A **CRM** includes that and adds the sales process, with deals, stages, values and forecasts for the whole team.
 
-Every CRM includes contact management. Not every contact manager is a CRM. If all you need is to remember 200 people well, an app will do it. If those people buy things from you and more than one of you talks to them, you want a CRM.
+If you mainly want to stay in touch with 200 people, a contact app will do the job at a lower cost. A CRM is the better choice when those people buy from you and more than one colleague speaks to them.
 
-## How to keep it from going stale
+## How to keep your contacts up to date
 
-A contact list is at its best on the day you make it. Three small habits help:
+People change jobs and phone numbers, so even a careful list needs some attention. Three habits keep the work small:
 
-**Fix it when you notice it.** Email bounced? Correct it now, not on the day you'll "go through everything".
+- **Correct errors when you notice them.** If an email bounces, look up the new address that day. It's easy to forget later.
+- **Set aside ten minutes a week.** Look at whom you spoke to, and check that each person has a note.
+- **Automate what you can.** Manual updates often stop during busy periods, so it helps to have software record emails and meetings for you.
 
-**Ten minutes on Friday.** Who did you speak to this week? Is there a line for each of them?
+[Omniscient](/product/email-sync/) is an agentic CRM that handles much of the last point. Connect your inbox and calendar, and the people you write to and meet are added with their conversation history. You can [merge duplicates](/product/clean-data/) in it, and it fills in missing details as well.
 
-**Don't let it depend on you.** This is the big one. Habits one and two work for about six weeks. Then there's a busy patch, and that's that.
+Plans start at $39 a seat a month billed yearly. On Pro, at $139, you also get notes after calls, and you can ask a question such as "Who's Anne from the brewery?" and [get an answer](/product/ask-ai/) from past emails and meetings.
 
-That's why it's nice when the software keeps the notes. In [Omniscient](/product/email-sync/) you connect your inbox and calendar, and people you write to and meet show up by themselves, along with what's been said. After a call you've got a summary. If two Annes turn out to be one, it [merges them](/product/clean-data/). And when she's on the phone and you can't place her, you can type "who's Anne from the brewery?" and [get an answer](/product/ask-ai/).
+![A list of people in Omniscient with their company, job title and contact details](/assets/blog/product/people-list.webp "Contacts in Omniscient, with each person's company, title and details")
 
-![A list of people in Omniscient with their company, job title and contact details](/assets/blog/product/people-list.webp "One list, for all four Annes")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Earlier emails and meetings with one contact")
 
-## Common mistakes
+It's designed for B2B teams that want to find leads and manage deals too. If all you want is an organized address book, a contact app or a spreadsheet will be simpler.
 
-**Saving everyone.** Somebody who sent you one newsletter isn't a contact.
+## Common contact management mistakes
 
-**Only saving the facts.** Phone and email you can find again. What she's worried about, you can't.
-
-**A category for everything.** 31 tags, and you can't remember whether she's "beer", "brewery" or "drinks".
-
-**Keeping it private.** Your colleague has been talking to Anne's brother about invoices. You'd both like to know.
-
-**Writing things you shouldn't.** Keep it professional. If she asked to see it, you'd want to be fine with that.
+- **Saving everyone.** People you'll never contact make it slower to find the ones you will.
+- **Saving only the basic facts.** You can look up a phone number again. A customer's worries and preferences are much harder to recover, so write them down.
+- **Creating too many tags.** With 31 tags, it's hard to remember whether someone is under "beer", "brewery" or "drinks". A short list is easier to use consistently.
+- **Keeping the list private.** A colleague may be talking to the same company about invoices. A shared record helps you both give the same answer.
+- **Writing unprofessional notes.** Keep notes factual and polite, and write each one as if the contact might read it.
 
 ## Conclusion
 
-Contact management comes down to never having to bluff on the phone. One place, one line after each conversation, one next step.
+Good contact management comes down to three things: one place for everyone you deal with, a short note after each conversation, and a next step with a date.
 
-Pick the last five people you spoke to for work. Write a line about each: what they said, what you promised. That took you three minutes. If you did it every day, you'd know every Anne.
+To try it, take the last five people you spoke with for work. Write one line on what each of them said and what you promised. If that already feels useful, you have the start of a good system, and we hope it makes your next call an easy one.
 
 ```faq
 Q: What is contact management?
@@ -138,12 +132,12 @@ Q: What is an example of contact management?
 A: A record that says "Anne Doyle, head brewer, call after 2 PM, wants waterproof labels, samples promised by Friday." When she calls, you know straight away where you left off.
 Q: What is the difference between contact management and CRM?
 A: Contact management looks after people and conversations. A CRM includes that and adds deals, sales stages, forecasts and teamwork.
-Q: Can I use a spreadsheet for contact management?
+Q: Can you use a spreadsheet for contact management?
 A: Yes, for a few hundred contacts and one user. When several people need it, or you want emails and calls included, a contact app or CRM works better.
 Q: What information should a contact record have?
 A: Name, company, role, phone, email, group, date of last contact, next step and a short note on what matters to them.
 ```
 
 ```cta
-Know who's calling, and what you promised them last time.
+Keep every contact and conversation in one place. Try Omniscient free.
 ```

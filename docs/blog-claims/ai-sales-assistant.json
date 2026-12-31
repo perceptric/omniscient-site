@@ -1,11 +1,72 @@
-{"evidence_scope":"HubSpot, Close, Apollo, Attio, Fireflies and Claude pages, tryomniscient.com/pricing, /product/ask-ai and /product/meetings, and a sample playground equipment seller","checked":"2026-12-27","claims":[
-{"id":"omniscient","claim":"From $39 per seat a month billed annually; questions about deals, briefs and call notes from Pro at $139; answers with quote and date, briefs, notes, follow-up drafts in Gmail, suggested updates, lead lists; no dialer, no call bot, no LinkedIn messages","status":"supported","evidence":"https://tryomniscient.com/pricing/, https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/"},
-{"id":"hubspot","claim":"Breeze Assistant is on all products and plans, summarizes records, prepares meetings, stores preferences as memories; triggering agents may cost credits","status":"supported","evidence":"https://knowledge.hubspot.com/ai/use-breeze-assistant"},
-{"id":"close","claim":"Close from $9 a month billed annually; Chloe included on every plan with a weekly chat allowance, then AI credits; briefs, summaries, drafts, reports, web search, asks for approval","status":"supported","evidence":"https://www.close.com/pricing and https://help.close.com/feature-guide/chloe/chat"},
-{"id":"apollo","claim":"Free plan includes up to 5 chats a month; list building, research, sequences; actions may use credits and it should show the cost first","status":"supported","evidence":"https://www.apollo.io/ai/assistant"},
-{"id":"attio","claim":"Ask Attio is on Free and has more usage on higher plans; custom objects","status":"supported","evidence":"https://attio.com/pricing"},
-{"id":"fireflies","claim":"Free plan with unlimited transcription and limited summaries and storage; Zoom, Google Meet, Teams; AskFred","status":"supported","evidence":"https://fireflies.ai/pricing"},
-{"id":"claude","claim":"Free plan with web search and app connections","status":"supported","evidence":"https://claude.com/pricing"},
-{"id":"count","claim":"7 tools","status":"math","evidence":"Seven numbered tools"},
-{"id":"example","claim":"Playground equipment seller with 34 open deals; day from 8:15, 9:50, 10:45, 11:00, 2:30 to 4:40; budget of $60,000; 80 cold calls; minutes by hand 20, 40, 30, 20 and 8, with an assistant 5, 10, 8, 9 and 2","status":"example","evidence":"Sample day worded as 'say you sell playground equipment'"},
-{"id":"math","claim":"118 minutes against 34 minutes, about an hour and twenty minutes saved","status":"math","evidence":"20+40+30+20+8 = 118; 5+10+8+9+2 = 34; 118-34 = 84"}]}
+{
+  "evidence_scope": "HubSpot, Close, Apollo, Attio, Fireflies and Claude pages, tryomniscient.com/pricing, /product/ask-ai and /product/meetings, and a sample playground equipment seller",
+  "checked": "2026-12-30",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "From $39 per seat a month billed yearly with lead lists and email outreach; questions about deals, briefs, call notes and deal updates from Pro at $139; five Pro seats $695 a month; 14-day trial; answers with quote and date; transcripts from Zoom, Google Meet and Teams with no bot; no dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/, docs/omniscient-description.md"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Breeze Assistant is on all products and plans, summarizes records, prepares meetings, researches companies, creates records and updates properties, stores preferences as memories; doesn't use HubSpot Credits, but triggering an AI agent run may; creating agents or using workflows needs Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/ai/use-breeze-assistant (read December 30, 2026)"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9 a month for 1 user and Essentials $35 a user, billed yearly; Chloe on every plan with a weekly chat allowance, then AI credits if an admin allows it; briefings, summaries, drafts, reports, web search; Allow, Always allow or Deny; calls and texts billed on top; Call Assistant $50 a month plus $0.02 per recorded minute",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing and https://help.close.com/feature-guide/chloe/chat (read December 30, 2026)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free plan includes up to 5 chats a month; list building, research, sequences; three scheduled agents; introductory free use on paid plans, may change; actions may use credits and it should show the cost first; Basic $49 a seat billed yearly; free plan has no time limit; unused credits expire each cycle",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ai/assistant (read December 30, 2026) and https://www.apollo.io/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Ask Attio credits per user a month: 200 Free, 1,000 Plus, 3,000 Pro, 5,000 Ultra; Free up to 3 seats; Plus $40 with 1 seat then $35, Pro $100 then $79, billed yearly; custom objects and call intelligence from Pro; MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "fireflies",
+      "claim": "Free: unlimited transcription, limited AI summaries, 400 minutes of storage a team, 100+ languages, Zoom, Google Meet and Teams; Pro $10 a seat billed yearly or $18 monthly, unlimited AI summaries, 8,000 minutes a seat; AskFred; five Pro seats $50; the free card says 'Unlimited transcription*' while the comparison table lists Free transcripts as Limited",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "claude",
+      "claim": "Free plan with web search, connectors and memory; Pro $17 a month billed yearly or $20 monthly; usage limits every five hours and weekly on all plans",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "7 tools",
+      "status": "math",
+      "evidence": "Seven numbered tools"
+    },
+    {
+      "id": "example",
+      "claim": "Playground equipment seller with 34 open deals; day from 8:15, 9:50, 10:45, 11:00, 2:30 to 4:40; budget of $60,000; 80 cold calls; minutes by hand 20, 40, 30, 20 and 8, with an assistant 5, 10, 8, 9 and 2",
+      "status": "example",
+      "evidence": "Sample day worded as 'say you sell playground equipment'"
+    },
+    {
+      "id": "math",
+      "claim": "118 minutes against 34 minutes, about an hour and twenty minutes saved",
+      "status": "math",
+      "evidence": "20+40+30+20+8 = 118; 5+10+8+9+2 = 34; 118-34 = 84"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "HubSpot free for up to 2 users; Starter from $20 a seat a month, with lower prices for new customers; Professional $90 to $100 plus $1,500 one-time onboarding; sequences from Professional",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (https://www.hubspot.com/pricing/sales, re-read December 30, 2026)"
+    }
+  ]
+}

@@ -11,51 +11,45 @@ summary: "The 9 best CRMs for private equity firms and search funds, compared on
 
 # 9 Best CRMs for Private Equity in 2027
 
-A banker sends you a CIM called Project Falcon. (That's a confidential information memorandum, the long document about a company for sale.) You're on page four when you get a funny feeling.
+A private equity firm that looks at 412 companies in a year and buys two has passed on 410. Some of those will come back to market, often with a new banker and a new project name, and the firm will want to know why it said no the first time.
 
-You know this company. It had a different project name two years ago, but it's the same warehouse in the same photo.
+That history is easy to lose when it lives in spreadsheets and in the memory of associates who move on. A good CRM keeps the reasons, the people involved, and the date when it's worth looking again.
 
-So you ask around. Yes, your firm looked at it. Someone even visited! You passed, and nobody can remember why. The associate who'd know is at business school now, and the spreadsheet has one word next to the name: "Passed".
-
-If your firm looks at 412 companies in a year and buys two, that's 410 stories like this one waiting to happen. A good CRM keeps the reasons, the people, and the date when you should look again.
-
-I've put together the 9 best CRMs for private equity, with what each one is good at, where it falls short, and what a team of eight would pay for a year. If you're a search fund of two, there's something here for you too.
-
-You'll see Omniscient on this list, and that's our product. There's no fund accounting in it and no investor portal, so you'd keep your other tools for those.
+This guide compares the 9 best CRMs for private equity on how they handle sourcing, banker relationships and deal history. Each review covers the main features, the pros and cons, and the yearly cost for a team of eight. There are also options for search funds of one or two people and for family offices.
 
 ## What does a private equity CRM keep track of?
 
-You've got more kinds of relationships than a sales team does. There are four big ones:
+A firm manages more kinds of relationships than a typical sales team. There are four main groups:
 
 ```graphic
 kind: cards
-# Four lists that need to talk to each other
+# Four lists that need to connect
 check | Companies | Targets, passed deals, portfolio companies and their possible add-ons
 mail | Bankers and brokers | Who sends you deals, and whether you answered the last one
 clock | Owners | People who aren't selling yet
 doc | Investors | What each fund investor asked for, and what you promised
 ```
 
-An add-on, by the way, is a smaller company you buy and join to one you already own.
+An add-on is a smaller company you buy and join to one you already own.
 
-You could keep these in four spreadsheets. But then you'd miss the good stuff, like "this banker sent us four companies, we said no to all of them, and now he's stopped calling".
+You could keep these in four spreadsheets, but you'd miss the connections between them. For example, a banker who has sent you four companies and received four rejections may stop calling, and no single list would show you that.
 
 ## What to look for in a private equity CRM
 
-Here's what I think matters most:
+Six things matter most when you compare them:
 
-- **Sourcing:** Can it find companies and owners for you, or does it only store the ones you've found?
+- **Sourcing:** Check whether it can find companies and owners for you, or only stores the ones you've found.
 - **Banker coverage:** You want to see who sends you good deals and when you last spoke.
-- **Memory:** Every pass needs a reason and a date. If people join and leave your firm, this matters even more.
+- **Deal history:** Every pass needs a reason and a date, especially if people join and leave your firm often.
 - **Links between records:** One company can be a target, then a portfolio company, then the buyer of an add-on.
 - **Privacy:** Some deals should only be seen by a few people. Check which plan lets you do that.
-- **The yearly price:** Eight people can cost under $2,000 or over $30,000. It's a big range.
+- **The yearly price:** The range is wide. Eight people can cost under $2,000 or over $30,000.
 
-Let's say your firm has eight people and buys companies that service heating systems, elevators, and that kind of thing. I'll use that for the prices.
+The prices here are for a firm of eight that buys service businesses, such as heating and elevator maintenance companies.
 
 ## 9 best CRMs for private equity in 2027
 
-These are the best CRMs for private equity firms:
+This table compares the nine on sourcing and yearly cost:
 
 ```tools
 Tool | Domain | Best for | Finds companies for you | Price for 8 people
@@ -70,19 +64,18 @@ Pipedrive | pipedrive.com | Deals from brokers | Prospector, from Premium | [See
 Copper | copper.com | Family offices on Google | Not listed | [$5,664/year](https://www.copper.com/pricing)
 ```
 
-"Not listed" means the pages I read didn't mention it. And if you've got several funds, look at DealCloud and Dynamo too. They're specialist tools that I haven't compared here.
+"Not listed" means the vendor's product and pricing pages didn't mention it in December 2026. Firms with several funds should also look at DealCloud and Dynamo, two specialist tools that aren't reviewed here.
 
 ### 1. Affinity
 
 - **Best for:** Firms whose deals come from people they know
-- **Pricing:** Starts at $2,000 per user a year, with a minimum contract
-- **What I like:** It was built for private equity, so you won't have to explain what a CIM is
+- **Pricing:** [Starts at $2,000 per user a year](https://www.affinity.co/pricing), with a minimum contract
 
-Remember Project Falcon? Affinity keeps a record of why a deal died, so the next person can look it up. It also follows your bankers automatically, because it reads your team's email and calendar.
+Affinity is a CRM built for private capital, and private equity is one of its main markets. It reads your team's email and calendar, so banker conversations are recorded automatically. It also keeps the reason a deal moved forward or stopped, which helps when a company comes back to market.
 
-And when you're interested in a company, it shows you the warmest way in. Maybe your operating partner used to work with their CFO. You'd want to know that before you send a cold email.
+When you're interested in a target, it shows the warmest route in. If your operating partner once worked with the company's CFO, you'd see that before anyone sends a cold email.
 
-From Scale, you also get AI agents that can read a CIM, sum it up, and get you ready for a meeting. After you buy a company, Affinity can point out when it's gone quiet.
+From Scale, AI agents can sum up a CIM (the confidential information memorandum, a long document about a company for sale) and prepare you for a meeting. After an acquisition, Affinity can point out when a portfolio company has gone quiet.
 
 Here are Affinity's main features:
 
@@ -95,39 +88,38 @@ Here are Affinity's main features:
 - **PitchBook data:** from Advanced, if you have your own PitchBook subscription
 - **Single sign-on:** on Enterprise
 
-Here are some things I like about Affinity:
+**Pros**
 
-- Nobody has to log anything
-- It covers you from the first call with a banker through to the exit
-- Read-only seats for people outside the deal team are available as an add-on
+- **No manual logging:** Email and calendar activity is captured on every plan.
+- **Covers the full cycle:** It follows a deal from the first banker call through to the exit.
+- **Access for outsiders:** Read-only seats for people outside the deal team are available as an add-on.
 
-Here are some cons:
+**Cons**
 
-- It's the priciest one here to start with
-- Limiting a deal to a few named people is only ticked on Enterprise, which has a custom price
-- You need your own PitchBook subscription to see PitchBook data in it
+- **High starting price:** Essential costs more per year than most tools here, and there's a minimum contract.
+- **Restricted deals need Enterprise:** Limiting a deal to named people is only on that plan, at a custom price.
+- **PitchBook isn't included:** You need your own subscription and the Advanced plan to see its data.
 
-Overall, it's my first pick if bankers bring you most of your deals and the budget is there. Eight people pay $16,000 a year on Essential, or $18,400 on Scale if you want the AI agents and the phone app.
+Affinity is the first choice if bankers bring you most of your deals and the budget is there. Eight people pay $16,000 a year on Essential, or $18,400 on Scale with the AI agents and mobile app. Smaller firms that find their own targets can spend much less with Omniscient or Attio.
 
 ### 2. Omniscient
 
-- **Best for:** Firms that want to meet owners before a banker does
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It finds the owners and helps you write to them
+- **Best for:** Firms that want to reach owners directly
+- **Pricing:** [Starts at $39 per seat a month](/pricing/), billed yearly. Pro is $139
 
-Buying a company nobody else is bidding on is the dream, right? The hard part is finding it.
+[Omniscient](/) is an agentic CRM for B2B teams, and in private equity its main strength is sourcing. It helps you find and contact owners before a sale process starts, when there's less competition.
 
-With [Omniscient](/), you describe what you're after, like "owners of HVAC service companies in Texas with 40 to 150 staff". You get a list of people with their job title, company, and work email. If you bought a great company last year, you can also ask for others that look like it, which is a nice way to find add-ons.
+You describe the kind of company you want, such as "owners of HVAC service companies in Texas with 40 to 150 staff", and get a list of people with their job title, company and work email. If a past acquisition went well, you can also ask for similar companies, which is a practical way to find add-ons.
 
-Here's a search like that, for a different kind of company:
+This example shows a search for a different kind of company:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 people out")
 
-Then you write to them from your own mailbox, and every reply stays on the company's page. Most owners will say "not now". That's fine. You're building a list of people who already know your name in three years.
+You then write to them from your own mailbox, and every reply is saved on the company's record. Most owners will say they're not selling yet. Over a few years, that becomes a list of people who already know your firm.
 
-If you hear about a company while you're reading the news, open its website. The Chrome extension shows you any history your firm has with it, and it can look for people who work there:
+When you read about a company, the Chrome extension opens beside its website. It shows any history your firm has with it and can look for people who work there:
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Has anyone here talked to them before?")
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your firm's history with a company, beside its website")
 
 Here are Omniscient's main features:
 
@@ -149,19 +141,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can look for owners, write to them, and track the deal in one tool
-- Each seat comes with 750 verified contacts a month on the first plan
-- On Pro, you can ask why you passed on a company and see the email behind the answer
+- **Sourcing and tracking together:** You can find owners, write to them and manage the deal in one tool.
+- **Contacts included:** Each seat has 750 verified contacts a month on the first plan.
+- **Searchable deal history:** On Pro, you can ask why you passed on a company and see the email behind the answer.
 
-Here are some cons:
+**Cons**
 
-- It has no fund accounting and no investor portal
-- Roles and field permissions are on Enterprise, and there's no wall between deal teams
-- Call notes and meeting briefs need Pro
+- **No fund tools:** It has no fund accounting and no investor portal, so you'd keep separate software for those.
+- **Limited deal privacy:** Roles and field permissions are on Enterprise, and there's no formal wall between deal teams.
+- **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it if your investors or compliance team expect to see one.
+- **Meeting features need Pro:** Call notes and briefs aren't on the $39 plan.
+- **Shorter track record:** It's newer than Affinity and Salesforce, and it isn't built only for private capital.
 
-Overall, get this if you'd like to find deals yourself. Eight people pay $3,744 a year on Email, which covers finding and writing to owners, or $13,344 on Pro. If all of your deals come from bankers, Affinity knows that world better.
+Omniscient is a good choice if you want to generate your own deals. Eight people pay $3,744 a year on Email, which covers finding and writing to owners, or $13,344 on Pro. If all of your deals come from bankers, Affinity is designed more closely around that work.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-private-equity&start=crm
@@ -169,15 +163,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. Attio
 
-- **Best for:** Younger firms that want to set things up their way
-- **Pricing:** Free for three seats. Pro is $100 a month with one seat, then $79 for each extra one
-- **What I like:** You can build those four lists and link them all together
+- **Best for:** Younger firms that want to design their own system
+- **Pricing:** Free for three seats. [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 for each extra one, billed yearly
 
-Give Attio an afternoon and a whiteboard. You could have one table for companies, one for bankers, one for funds, and one for investors, with links between them. Open a banker, and you'd see every company he's ever sent you.
+Attio is a flexible CRM that lets you build the four lists above and link them. You could have a table each for companies, bankers, funds and investors. Opening a banker's record would then show every company they've ever sent you.
 
-Then add a "look again in" date. That's the column that saves you from the next Project Falcon.
+Add a "look again in" date to each company you pass on, and the CRM will help you return to it at the right time.
 
-You'll need one person who enjoys this. And have them write down how it works before they leave for business school.
+You'll need one person who enjoys this kind of setup. Ask them to document how it works, so the system survives if they leave.
 
 Here are Attio's main features:
 
@@ -190,29 +183,28 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- It adapts to how your firm thinks about deals
-- Company details fill in by themselves
-- Reports get a lot better on Pro
+- **Matches how your firm works:** You decide the records, fields and stages.
+- **Details filled in automatically:** Company information is added on every plan.
+- **Access control on Pro:** You can set what each person or team sees.
 
-Here are some cons:
+**Cons**
 
-- Your own record types start on Pro
-- Single sign-on and audit logs cost extra on Pro
-- Its pricing page doesn't mention a way to find new companies
+- **Custom records need Pro:** Without them, you can't build separate tables for bankers or funds.
+- **Security features cost extra:** Single sign-on and audit logs are a paid add-on for Pro.
+- **No company search listed:** Its pricing page doesn't mention a way to find new targets.
 
-Overall, it's a lovely tool for a firm with someone who likes to tinker. Eight people pay $7,836 a year on Pro. Plus is $3,420, but you'd be missing the part that makes it good for private equity.
+Attio is an excellent option for a firm that has someone willing to own the setup. Eight people pay $7,836 a year on Pro. Plus is $3,420, but it lacks the custom records that make Attio useful for private equity. If you'd prefer a system that's ready on the first day, look at Affinity.
 
 ### 4. Salesforce
 
 - **Best for:** Firms with several funds and a systems team
-- **Pricing:** Pro Suite is $100 per user a month, billed yearly
-- **What I like:** If you can describe it, someone can build it
+- **Pricing:** [Pro Suite is $100 per user a month](https://www.salesforce.com/sales/pricing/), billed yearly
 
-You've got three funds, four offices, and an investment committee that wants the same report every Tuesday. That's when Salesforce starts to make sense.
+Salesforce is a general CRM that a specialist can configure for a complex firm. It becomes a realistic option when you have several funds and offices, and an investment committee that expects consistent reports.
 
-You'd hire a partner to build it around your process, or start from Financial Services Cloud, which already has records made for financial firms. My advice is to ask what the build costs before you ask what the seats cost. It'll be the bigger number.
+Most firms hire a partner to build it around their process. Another route is Financial Services Cloud, which comes with records made for financial firms. Ask for the cost of the build before you focus on seat prices, because the build may be the larger figure.
 
 Here are Salesforce's main features:
 
@@ -224,29 +216,28 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It can grow with every fund you raise
-- Lots of consultants know how to work on it
-- You can try it free for 30 days
+- **Grows with the firm:** You can add funds, offices and teams over time.
+- **Highly configurable:** Reports and processes can follow your committee's requirements.
+- **Free 30-day trial:** You can explore it before you speak to a partner.
 
-Here are some cons:
+**Cons**
 
-- Nothing is set up for private equity on day one
-- You're limited to 5 flows on Pro Suite, so automation runs out early
-- Every change needs somebody who knows how
+- **Not ready for private equity by default:** Stages, banker coverage and fund records all have to be set up.
+- **Limited automation on Pro Suite:** It allows 5 flows for the whole firm.
+- **Changes need a specialist:** Even small adjustments usually go through someone trained on it.
 
-Overall, it's for bigger firms that have outgrown everything else. Eight people pay $9,600 a year on Pro Suite, or $33,600 for Financial Services Cloud. I wouldn't do it with fewer than two funds.
+Salesforce suits larger firms that need detailed control. Eight people pay $9,600 a year on Pro Suite, or $33,600 for Financial Services Cloud, before the build. A single-fund firm will usually find Affinity or Attio a better use of its budget.
 
 ### 5. Dynamics 365 Sales
 
-- **Best for:** Firms where everything is Microsoft
-- **Pricing:** Professional is $65 per user a month, paid yearly
-- **What I like:** Your reports can go straight into Excel
+- **Best for:** Firms that work entirely in Microsoft's apps
+- **Pricing:** [Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), paid yearly
 
-Private equity runs on Excel. I don't think anyone would argue with that. Dynamics can export to it, and it works with the other Microsoft apps your firm already pays for.
+Dynamics 365 Sales is Microsoft's CRM. It connects to the Office apps your firm already uses, and its reports export to Excel, where much of private equity's analysis is done.
 
-You'd set it up so each target company moves through your own stages, from first look to closing. The better AI help, like summing up a long email thread with a banker in Outlook, starts on Enterprise.
+You'd set it up so each target moves through your own stages, from first look to closing. The more advanced AI help, such as summing up a long email thread with a banker in Outlook, starts on Enterprise.
 
 Here are Dynamics 365 Sales's main features:
 
@@ -259,59 +250,59 @@ Here are Dynamics 365 Sales's main features:
 - **Custom apps:** built with Power Apps, from Enterprise, with extra licenses
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise, with more on Premium
 
-Here are some things I like about Dynamics:
+**Pros**
 
-- It feels familiar if you use Microsoft all day
-- You can start on a cheaper plan and move up
+- **Familiar to Microsoft users:** Your team can work with Outlook and Excel as they do now.
+- **Excel export on every plan:** Pipeline data is easy to bring into your own models.
+- **Introductions from colleagues:** From Enterprise, it suggests who in your firm knows someone at a target.
 
-Here are some cons:
+**Cons**
 
-- Professional leaves out Copilot and custom apps
-- You'll need an IT partner to shape it around deals
+- **Professional is basic:** It leaves out Copilot, forecasting and custom apps.
+- **Built around sales:** An IT partner will need to adapt it to deals, bankers and funds.
 
-Overall, it's a sensible choice for a Microsoft firm, and I'd bring in help for the setup. Eight people pay $6,240 a year on Professional and $10,080 on Enterprise.
+Dynamics is a sensible choice for a firm that's committed to Microsoft and has technical help. Eight people pay $6,240 a year on Professional and $10,080 on Enterprise, plus the setup. Without an IT partner, choose something that needs less adaptation.
 
 ### 6. folk
 
 - **Best for:** Search funds and independent sponsors
-- **Pricing:** Starts at $24 per user a month, billed yearly. Deals start on Premium, at $48
-- **What I like:** It keeps things small, on purpose
+- **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly. Deals start on Premium, at $48
 
-A search fund is one or two people who raise money to find a single company, buy it, and run it. If that's you, you don't need a system for 40 people. You need to write 300 good letters and remember who answered.
+folk is a light, contact-focused CRM. It's a natural fit for a search fund, where one or two people raise money to find a single company, buy it and run it. That work needs careful outreach far more than it needs a large system.
 
-folk does that well. You put the owners in a group, send each of them a personal email, and see who's gone quiet. When someone says "call me after the summer", you set a reminder and get on with your day.
+Say you plan to contact 300 owners. You can put them in a group, send each one a personal email, and see which conversations have gone quiet. When someone asks you to call after the summer, their record shows what was said last time.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Email sequences:** automated follow-ups, from Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- You can start today without asking anyone for help
-- It can find an owner's email address
-- Contacts are unlimited, so add everyone
+- **Fast to set up:** You can start without technical help.
+- **Finds email addresses:** Once you know the owner, folk can look for their work email.
+- **Unlimited contacts:** You can keep every owner you've ever approached.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups and deals both need Premium
-- It gets tight once you've got portfolio companies and investors to track
+- **Outreach needs Premium:** Automatic follow-ups and deals both start there.
+- **Limited room to grow:** Tracking portfolio companies and investors as well will stretch it.
+- **Short history on Standard:** You see only the last 30 interactions with each person.
 
-Overall, this is where I'd start with a search fund. Two people pay $1,152 a year on Premium. Eight people pay $4,608, and at that size I'd compare it with Attio.
+folk is the best starting point here for a search fund. Two people pay $1,152 a year on Premium. Eight people pay $4,608, and at that size it's worth comparing with Attio, which handles more complex records.
 
 ### 7. HubSpot
 
 - **Best for:** Firms that want owners to come to them
-- **Pricing:** Free for two users, then Starter from $20 per seat a month
-- **What I like:** You see who's been reading about selling their company
+- **Pricing:** Free for two users, then [Starter from $20 per seat a month](https://www.hubspot.com/products/sales)
 
-Selling a company is scary. Most owners do it once, and they've got questions they're too shy to ask. What happens to my staff? How long does it take? Do I have to stay?
+HubSpot combines a CRM with website and marketing tools, which supports a different kind of sourcing. Most owners sell a company only once, and they have questions they may not want to ask a buyer directly. What happens to the staff? How long does it take? Do they have to stay?
 
-You could answer those on your website, honestly, and very few firms do. Add a short guide people can download, and HubSpot will save the ones who do and let you know when they open your email.
+If you answer those questions on your website and offer a short guide to download, HubSpot saves the people who request it and tells you when they open your emails. You can then follow up with owners who are already thinking about a sale.
 
 Here are HubSpot's main features:
 
@@ -322,28 +313,27 @@ Here are HubSpot's main features:
 - **Meeting links:** let people book a time on your calendar
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It turns your website into a way to find deals
-- The first two people are free
-- Owners can book a call with you directly
+- **Your website becomes a source of deals:** Forms add interested owners to the CRM.
+- **Direct booking:** An owner can choose a time to speak with you.
+- **Free for two people:** A small firm can try the approach at no cost.
 
-Here are some cons:
+**Cons**
 
-- It works best when owners come to you
-- Follow-up sequences need Professional, at $100 a seat plus $1,500 for onboarding
+- **Depends on content:** It takes time to write useful guides and attract readers.
+- **Sequences are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, it's great if someone at your firm likes to write. Eight people pay $1,920 a year on Starter. If your website is a logo and a phone number, fix that first.
+HubSpot is a good option if someone at your firm likes to write and you're willing to publish regularly. Eight people pay $1,920 a year on Starter. If your deals come from bankers or direct outreach, one of the tools above will be more useful.
 
 ### 8. Pipedrive
 
 - **Best for:** Small firms that get their deals from brokers
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Everyone can see what's stuck
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-If brokers send you ten teasers a week, your problem isn't finding companies. It's answering all of them. Pipedrive gives you a board where each company is a card, and you drag it from "teaser" to "call" to "offer".
+Pipedrive is a visual sales CRM. It works well when brokers send you a steady stream of teasers and the challenge is replying to all of them. Each company is a card on a board, and you move it from "teaser" to "call" to "offer".
 
-Turn on rotting deals, and a card goes red if nobody's touched it in, say, five days. That's a good moment to call the broker.
+You can also switch on rotting deals. A card then turns red when nobody has worked on it for a set time, such as five days, which is a useful prompt to call the broker.
 
 Here are Pipedrive's main features:
 
@@ -355,28 +345,28 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can set it up before lunch
-- You'll spot a slow deal right away
-- Its Prospector tool can look for new contacts, from Premium
+- **Clear view of the pipeline:** Everyone can see which deals are waiting for a decision.
+- **Quick to set up:** The stages are easy to change, and there's little to configure.
+- **Contact search on Premium:** The Prospector tool can look for new people.
 
-Here are some cons:
+**Cons**
 
-- Email sync isn't on the cheapest plan
-- It isn't built to follow a company after you've bought it
+- **No email sync on Lite:** It starts on Growth, with one account a user.
+- **Limited after the purchase:** It isn't designed to follow portfolio companies.
+- **Privacy needs Premium:** Visibility groups for different teams start on that plan.
 
-Overall, it might be all you need if you're small and the deals come to you. The pricing page wouldn't load for me, so have a look at it yourself.
+Pipedrive may be all a small firm needs if deals come to you. Its prices vary by plan and region, so check the page. Firms that track bankers, investors and portfolio companies together will need something more flexible.
 
 ### 9. Copper
 
 - **Best for:** Family offices that use Gmail
-- **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
-- **What I like:** It's the least work of any tool here
+- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), billed yearly, and Professional is $59
 
-A family office might do one deal a year. Nobody there wants to learn a big system for that, and I don't blame them.
+Copper is a CRM that works inside Gmail and Google Calendar. It's a good match for a family office that completes perhaps one deal a year and doesn't want to learn a large system.
 
-Copper lives inside Gmail. You email a banker, and the conversation is on his record. Two years later your cousin asks, "Didn't we talk to someone about that hotel?" You did, and it takes ten seconds to find.
+When you email a banker, the conversation is saved on their record. If a family member asks two years later whether you ever discussed a particular company, you can find the answer from your inbox.
 
 Here are Copper's main features:
 
@@ -389,56 +379,57 @@ Here are Copper's main features:
 - **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
 - **Workflow automation:** from Professional
 
-Here are some things I like about Copper:
+**Pros**
 
-- It's right there in your inbox
-- Files in Google Drive stay linked to the company
+- **Works inside Gmail:** There's very little new to learn.
+- **Drive files stay linked:** Documents remain connected to the people they relate to.
+- **Light upkeep:** Contacts sync from Google, and task automation is on every plan.
 
-Here are some cons:
+**Cons**
 
-- Tracking won and lost deals needs Professional
-- It's only for Google Workspace, really
-- Its page doesn't mention a way to find new companies
+- **Basic has no deal results:** Tracking won and lost deals needs Professional.
+- **Google Workspace only in practice:** An Outlook office should choose another tool.
+- **No company search listed:** Its pricing page doesn't mention a way to find new targets.
 
-Overall, it's a calm, tidy option for a small office on Google. Eight people pay $5,664 a year on Professional. If there are only three of you, it's $2,124.
+Copper is a tidy, low-effort option for a small office on Google. Eight people pay $5,664 a year on Professional, and three people pay $2,124. If you source deals actively, you'll want a CRM with stronger search or outreach tools.
 
 ## What should you write instead of "Passed"?
 
-You can fix this one today, in whatever you're using now. Stop writing "Passed" and pick one of these:
+You can improve your deal history today, in whatever system you use now. Replace "Passed" with one of these four labels:
 
 ```graphic
 kind: rows
-# Four better words than "Passed"
+# Four better labels than "Passed"
 Too early | [+ Look again] | Set a month. "Under 2M profit, look in May next year"
 Wrong price | [+ Look again] | Write your number and theirs. Prices come down
-Wrong for us | [= Give away] | Name a firm it suits, and send it there
-Never | [- Closed] | And one honest sentence, so nobody opens it again
+Wrong for us | [= Refer] | Name a firm it suits, and send it there
+Never | [- Closed] | Add one honest sentence, so nobody reopens it by mistake
 ```
 
-Then on the first of each month, someone opens the "look again" list and makes a few calls. They're some of the easiest calls you'll make, because the owner has already met you.
+On the first of each month, ask someone to open the "look again" list and make a few calls. These are easier than cold calls, because the owner has already met you.
 
 ## How do you say no to a banker?
 
-Quickly, and with a reason. A banker with a company to sell will remember if you took three weeks to answer. They'll also remember if you were helpful.
+Reply quickly and give a reason. A banker will remember a slow answer, and they'll also remember a helpful one.
 
-Here's an example you can borrow:
+Here's an example you can adapt:
 
-> Hi Laura, thanks for sending the elevator company. It's a no from us, because too much of it depends on one customer. We'd look at anything in fire safety under 5M profit, and I'll always answer you within two days. Who else should see this one? I can think of a firm in Dallas.
+> Hi Laura, thanks for sending the elevator company. It's a no from us, because too much of it depends on one customer. We'd look at anything in fire safety under 5M profit, and I'll always answer you within two days. Are you still looking for buyers for this one? I can suggest a firm in Dallas.
 
-You said no, and Laura still got three useful things out of it. She'll send you the next one.
+Laura now knows why you passed, what you'd like to see next, and who else might be interested. That gives her a good reason to send you the next deal.
 
-I'd also track how many days it takes you to answer each banker. If it's creeping up, you'll see it before they do.
+It also helps to track how many days you take to answer each banker. If the number starts to rise, you can fix it before the relationship suffers.
 
 ## What should you know before you call an owner?
 
-An owner can tell in about a minute if you've read up on their company or only on "the sector". So get one page together first:
+Owners can usually tell whether you've read about their company or only about its sector. Put these details on one page before you call:
 
 - How they started, in one line
 - The last thing they told anyone at your firm
 - Who else in the family works there
 - One question that isn't about money
 
-You can write that by hand. On Omniscient's Pro plan, you get a page like this before each meeting:
+You can prepare that by hand. On Omniscient's Pro plan, a page like this is created before each meeting:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Why you're meeting, who's coming, and three things to ask")
 
@@ -446,17 +437,17 @@ You can write that by hand. On Omniscient's Pro plan, you get a page like this b
 
 - **Most of your deals come from bankers:** Affinity
 - **You want to find owners yourself:** Omniscient
-- **You've got a clear picture of your perfect system:** Attio
+- **You want to design your own system:** Attio
 - **You run several funds:** Salesforce
 - **You're a Microsoft firm with an IT partner:** Dynamics 365 Sales
 - **You're searching for one company to buy:** folk
 - **You'd like owners to find you:** HubSpot
-- **You're buried in teasers from brokers:** Pipedrive
+- **You receive many teasers from brokers:** Pipedrive
 - **You're a family office on Gmail:** Copper
 
-Before you choose, take five companies you passed on last year and put them into a trial with the reasons. If you can find them again in a week without thinking, you've got the right tool.
+Before you commit, add five companies you passed on last year to a trial, each with its reason and a date to look again. A week later, ask a colleague to find them. If they can do it without help, the tool is a good fit, and you'll already have five calls worth making.
 
-Here's some more reading if you've narrowed it down:
+These posts can help if you've narrowed it down:
 
 - [Attio review](/blog/attio-review/)
 - [Salesforce pricing](/blog/salesforce-pricing/)
@@ -474,5 +465,5 @@ A: Usually not. Most firms use separate tools for accounting, reporting and inve
 ```
 
 ```cta
-Meet the owner before the banker does. Try Omniscient free for 14 days.
+Find owners, contact them and keep every conversation in one CRM. Try Omniscient free for 14 days.
 ```

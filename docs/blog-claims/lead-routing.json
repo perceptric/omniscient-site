@@ -1,7 +1,49 @@
-{"evidence_scope":"Pipedrive and HubSpot help pages, calendly.com/pricing, tryomniscient.com/product/workflows and /solutions/inbound, and a sample payroll service","checked":"2026-12-27","claims":[
-{"id":"pipedrive","claim":"Automatic assignment to a user, a team by round robin, or the organization or person owner; Professional and higher; up to 50 rules per entity type","status":"supported","evidence":"https://support.pipedrive.com/en/article/automatic-assignment"},
-{"id":"hubspot","claim":"Rotate record to owner workflow action, with load balanced, round robin and random options; Professional and Enterprise; users need paid seats","status":"supported","evidence":"https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows"},
-{"id":"calendly","claim":"Teams plan: round robin and team scheduling; qualify, route and schedule leads","status":"supported","evidence":"https://calendly.com/pricing"},
-{"id":"omniscient","claim":"Owner set by round robin or territory, Slack alert, first email from the owner's mailbox, website forms and Facebook and Instagram lead ads, duplicates merged","status":"supported","evidence":"https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/solutions/inbound/"},
-{"id":"example","claim":"Payroll service with seven salespeople in three regions and 130 leads a month; 18, 13, 9, 84 and 6 leads by rule; over 200 employees; 25 rules is too many; 30 days without contact; 300 reps; 4:52 PM","status":"example","evidence":"Sample company worded as 'say you run a payroll service'"},
-{"id":"math","claim":"18+13+9+84+6 = 130; 14 each for six people; if South got 50; one in ten isn't a lead","status":"math","evidence":"84/6 = 14; 13/130 = 0.10"}]}
+{
+  "evidence_scope": "Pipedrive and HubSpot help pages, calendly.com/pricing, docs/blog-prices.md for HubSpot Sales Hub, tryomniscient.com product, solutions and pricing pages, and a sample payroll service",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "pipedrive",
+      "claim": "Automatic assignment of leads and deals to a user, a team by round robin, or the organization or person owner; Professional and higher; up to 50 rules per entity type; rules run by priority and stop at the first match; history kept for seven days; Professional became Premium in the new plans",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/automatic-assignment and https://support.pipedrive.com/en/article/new-pipedrive-plans (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Rotate record to owner workflow action, with load balanced (counts open assigned tickets), round robin and random options for leads and deals; choice to overwrite an existing owner; Professional and Enterprise; users need paid Sales or Service seats, core and view-only seats can't be picked",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows"
+    },
+    {
+      "id": "calendly",
+      "claim": "Teams plan $16 per seat a month billed yearly: round robin and team scheduling; qualify, route and schedule leads; route by HubSpot assignment on Teams, by Salesforce assignment on Enterprise only, which starts at $15,000 a year",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Owner set by round robin or territory, Slack alert, first email from the owner's mailbox, website forms, webhooks and Facebook and Instagram lead ads, duplicates merged; workflows and website forms from the Email plan at $39 per seat a month billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/ , https://tryomniscient.com/solutions/inbound/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "Payroll service with seven salespeople in three regions and 130 leads a month; 18, 13, 9, 84 and 6 leads by rule; over 200 employees; 25 rules is too many; 30 days without contact",
+      "status": "example",
+      "evidence": "Sample company worded as 'say you run a payroll service'"
+    },
+    {
+      "id": "math",
+      "claim": "18+13+9+84+6 = 130; 14 each for six people; if South got 50; one in ten isn't a lead; seven HubSpot seats at $90 = $630; seven Calendly seats at $16 = $112",
+      "status": "math",
+      "evidence": "84/6 = 14; 13/130 = 0.10; 7 x 90 = 630; 7 x 16 = 112"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "HubSpot Sales Hub Professional $90 to $100 per seat a month plus $1,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026)"
+    }
+  ],
+  "prices": true
+}

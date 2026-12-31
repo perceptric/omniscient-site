@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "The forklift leasing company with 30 contracts a month, the nine days and the dates 1st and 20th are illustrations",
+      "claim": "The forklift leasing company, 3 and 30 contracts a month and the dates 1st and 20th are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -181,6 +181,30 @@
       "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "extra-sums",
+      "claim": "5 seats on Copper Professional: 5 x 59 = $295; 5 on Salesforce Pro Suite: 5 x 100 = $500; one Day AI Professional agent: 12 x 60 = $720 upfront",
+      "status": "math",
+      "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "extra-facts",
+      "claim": "Copper lists the DocuSign integration from Professional, with 15,000 contacts; HubSpot Professional is $90 to $100 a seat depending on how you pay",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/blog-tool-facts.md (https://www.copper.com/pricing, https://www.hubspot.com/pricing/sales)"
+    },
+    {
+      "id": "attio-5",
+      "claim": "5 seats on Attio Plus: 40 + 4 x 35 = $180",
+      "status": "math",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hs-workflow-plan",
+      "claim": "Using DocuSign events in HubSpot workflows needs a Professional or Enterprise plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/use-the-docusign-integration (read December 30, 2026)"
     }
   ]
 }

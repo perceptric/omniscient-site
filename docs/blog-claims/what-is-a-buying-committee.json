@@ -17,9 +17,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Shows champion, final say and missing finance contact; briefs before meetings",
+      "claim": "Shows champion, final say and missing finance contact; briefs before meetings from the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/omniscience/, https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
     }
   ]
 }

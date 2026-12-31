@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "c1",
-      "claim": "Coffee machine company: three sellers, $8,000 contracts, $120,000 quarter target; 14, 9, 11 and 3 deals; won 24 of 80; deals over $10,000; quotes take 18 days, look at day 19, call at day 40; nearly $300,000",
+      "claim": "Coffee machine company: three sellers, $8,000 contracts, $120,000 quarter target; 14, 9, 11 and 3 deals; won 24 of 80; deals over $10,000; quotes take 18 days, look at day 19, call at day 40; nearly $300,000; six weeks to close, so week seven is the last useful start",
       "status": "example",
       "evidence": "Sample situation worded as 'say you run'"
     },
@@ -68,6 +68,12 @@
       "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
       "status": "supported",
       "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "The pipeline board is on every Omniscient plan; asking about deals and suggested deal updates start on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
     }
   ]
 }

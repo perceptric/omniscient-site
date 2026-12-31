@@ -5,21 +5,21 @@ target_keyword: "buyer persona"
 meta_description: "A buyer persona is a short portrait of the kind of person who buys from you, built from real conversations. Copy the example and create yours in one afternoon."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to write a one-page buyer persona that helps you sell, starting from five real conversations."
 ---
 
 # What Is a Buyer Persona? How to Create One
 
-You may have seen one of these on an office wall. "Marketing Mary, 38, likes yoga and lattes, drives a Volvo." There's a stock photo of a woman laughing at a salad.
+A good buyer persona helps you write clearer emails, ask better questions on calls and put the right words on your website. It does this by showing what a buyer's day looks like and what they need before they say yes.
 
-And everyone wonders what they're supposed to do with the Volvo.
-
-It's a shame, because the idea underneath is a good one. If you know what goes on in a buyer's day, you'll write better emails, ask better questions and stop saying things nobody cares about. You just need the right details, and the car isn't one of them.
+This guide explains what belongs in a persona and what you can leave out. You'll see a finished example, then six steps to create your own in an afternoon from five short customer conversations.
 
 **A buyer persona is a short description of a typical person who buys from you: their job, what they're trying to get done, what gets in the way and how they decide.** The person is a composite. The details come from real conversations with real customers.
 
 ## Buyer persona vs ideal customer profile
+
+These two are easy to mix up because you use them together. One describes the company, and the other describes a person who works there.
 
 | | Ideal customer profile | Buyer persona |
 |---|---|---|
@@ -27,37 +27,37 @@ It's a shame, because the idea underneath is a good one. If you know what goes o
 | Example | Hotels with 50 to 150 rooms, near an airport | The housekeeping manager |
 | Helps you | Choose who to contact | Know what to say |
 
-You need the company first, then the people in it. One type of company usually has two or three personas: somebody who uses it, somebody who pays, sometimes somebody who has to approve it.
+Start with the company, then look at the people in it. One type of company can have two or three personas: somebody who uses the product, somebody who pays for it, and sometimes somebody who has to approve it.
 
 ## A buyer persona example
 
-Say you make an app that tells hotel housekeepers which rooms are ready to clean.
+Say you make an app that tells hotel housekeepers which rooms are ready to clean. Your main buyer is the housekeeping manager, and we'll call her Rosa.
 
 ```graphic
 kind: rows
 # Rosa, housekeeping manager, 90-room hotel
 Her job | [= 14 housekeepers] | Every room ready by three o'clock, every day
-A good day | [+ Quiet radio] | Nobody has to run up and down to ask
-What gets in the way | [- Late checkouts] | And hearing about them from the guest
-Judged by | [= Reviews] | One hair in a shower and it's online
+A good day | [+ Few interruptions] | The team knows which rooms are free without calling her
+What gets in the way | [- Late checkouts] | She often hears about them from the guest
+Judged by | [= Reviews] | One complaint about cleaning is visible to every future guest
 How she buys | [= Asks around] | Calls a friend at another hotel, then her boss
 Worried about | [- Another system] | "Half my team doesn't read English"
-What she says | [= "Which floor?"] | On the radio, about forty times a day
+What she says | [= "Which floor?"] | She answers this on the radio all day
 ```
 
-You could write Rosa an email right now. You'd do it before three or after four. You'd mention late checkouts in the first line. You'd say it works with pictures in place of text. And you'd never use the word "platform".
+This page already tells you how to write to Rosa. You'd avoid the hour before three, when every room is due. You'd mention late checkouts in the first line, and you'd explain that the app works with pictures, because reading English is a real concern for her team.
 
-Now see what's missing: her age, her hobbies, where she went to school. If a detail wouldn't change anything you write or say, leave it out.
+Notice what isn't here: her age, her hobbies and where she went to school. Many persona templates ask for these. If a detail wouldn't change anything you write or say, leave it out, so the useful parts are easier to find.
 
 ## How to create a buyer persona in an afternoon
 
 ### 1. Pick five customers you'd like more of
 
-Good ones, who bought in the past year, so they still remember it. If you've got few customers, talk with people who *could* be.
+Choose good customers who bought in the past year, because they still remember how they decided. If you only have a few customers, talk with people who *could* become one.
 
 ### 2. Talk to them for 15 minutes
 
-Call, and ask if they'd help you. Most people like being asked. Then:
+Call and ask whether they'd help you understand customers like them. Many people are happy to be asked. These questions work well:
 
 - What does a normal day look like?
 - What was going on when you started looking for something like this?
@@ -66,67 +66,82 @@ Call, and ask if they'd help you. Most people like being asked. Then:
 - What almost stopped you?
 - What do you tell other people about it?
 
-Let them ramble. The late checkouts came up while Rosa was telling you about something else.
+Give them time to talk, and don't rush to the next question. Useful details often come up on the side. In our example, Rosa mentions late checkouts while she's describing her afternoon.
 
 ### 3. Write down their exact words
 
-"I'm running up and down like a lunatic" is worth more than "seeks operational efficiency". You'll be using these sentences in emails and on your website.
+"My day goes on asking which rooms are free" tells you more than "seeks operational efficiency". It's also language you can use in emails and on your website, because other buyers will recognize their own day in it.
 
 ### 4. Look for what comes up three times
 
-One person who's worried about language is one person. If it's three out of five, it belongs in the persona. Anything that came up only once goes in a drawer.
+If one person is worried about language, that may be specific to them. If three out of five mention it, it belongs in the persona. Keep the points that came up only once in a separate note, in case later conversations confirm them.
+
+If you're unsure about a detail, this guide can help you decide:
+
+```graphic
+kind: rows
+# Does this detail belong in the persona?
+Three of five customers mention it | [+ Keep] | It's a pattern, so write it in their words
+Only one customer mentions it | [~ Set aside] | Put it in a separate note until others confirm it
+Your team believes it, but no customer said it | [~ Label it] | Mark it as a guess and ask in the next call
+It wouldn't change what you write or say | [- Leave out] | Age, hobbies and school often fall here
+```
 
 ### 5. Fill one page
 
-Seven rows, as above. Give them a normal name, so people can say "would Rosa understand this?" in a meeting. That question alone makes the page worth it.
+Use the seven rows from the example above. Give the persona an ordinary first name, so colleagues can ask "would Rosa understand this?" when they review an email or a web page.
 
 ### 6. Show it to someone who talks to customers daily
 
-They'll say "yes, that's them" or "no, they'd never say that". Fix it and you're done.
+Ask a salesperson or somebody in support what sounds right and what doesn't. They've heard far more than five conversations, so they'll spot a wrong detail quickly. Correct it, and your first version is ready.
 
 ## How to use it
 
-A persona that lives in a folder is a diary entry. Here's where it earns its place:
+A persona is worth the effort once it changes your daily work. Here's where it helps most:
 
-- **Emails.** Start with what's in the way. "Late checkouts, and you're the last to know?"
-- **Calls.** You know which questions to ask and when not to call.
-- **Website.** Use their words in the headlines.
-- **Product.** "Half the team doesn't read English" is a decision about buttons.
-- **Saying no.** If it wouldn't help Rosa, why are we doing it?
+- **Emails:** Open with the problem that gets in their way. For Rosa, that's "Do you find out about late checkouts before your team reaches the room?"
+- **Calls:** Prepare questions about their day, and call at a time that suits them.
+- **Website:** Use the words customers used in your headlines.
+- **Product:** "Half my team doesn't read English" is a reason to put pictures on the buttons.
+- **Priorities:** When someone suggests a new feature, ask whether it would help Rosa. If it wouldn't, it can probably wait.
 
 ## How many do you need?
 
-Start with one, for the person you talk to most. Add a second when you notice you're saying quite different things to somebody else, such as Rosa's general manager, who wants to know what it does for reviews and what it costs per room.
+Start with one, for the person you talk to most. Add a second when you notice you're saying quite different things to somebody else. Rosa's general manager is a good example, since that person wants to know what the app does for guest reviews and what it costs per room.
 
-With more than four, nobody can remember them, and people begin asking which one was the Volvo.
+Try to stay at four or fewer. Beyond that, people struggle to remember them, and the personas stop shaping what the team writes.
 
 ## Negative personas
 
-It's useful to write down who you *don't* sell to, as well. For the hotel app: "Bed and breakfast owner, 6 rooms, cleans them himself. Friendly, curious, will never need this." It takes five minutes and saves a lot of lovely, pointless calls.
+It also helps to describe who you *don't* sell to. For the hotel app, that could be: "Bed and breakfast owner, 6 rooms, cleans them himself. Interested, but doesn't have a team to coordinate."
+
+This takes about five minutes to write. It saves time on both sides, because you can tell a poor match early and point them to something that suits them better.
 
 ## Common mistakes
 
-**Making it up in a meeting room.** Four colleagues and a whiteboard give you a portrait of four colleagues. If you haven't talked to anyone, call it a guess and go and check.
+**Writing it without talking to customers.** A persona made in a meeting shows what your team assumes. That's fine as a starting point, as long as you label it a guess and then check it with real buyers.
 
-**Describing the customer you'd like.** Rosa who reads industry reports and has a big budget. Would be nice.
+**Describing the customer you'd like.** It's tempting to give Rosa a large budget and plenty of time. Your emails will only work if they're written for the pressure she's really under.
 
-**Adding decoration.** Pets, cars, favorite coffee.
+**Adding personal details that don't matter.** Pets, cars and favorite coffee fill the page and don't help anyone sell.
 
-**Never looking at it again.** Go through it twice a year. A lot can change in twelve months, including what Rosa's boss is nervous about.
+**Never updating it.** Review the persona twice a year. A new competitor, a new budget or a new manager can change what your buyers worry about.
 
 ## Use the conversations you've had already
 
-You may not need the five interviews. If your sales calls from the last six months are saved, you've got dozens.
+You may already have what you need. If your sales calls from the last six months are saved, there could be dozens of conversations to learn from.
 
-In [Omniscient](/product/ask-ai/) you can ask: "What do housekeeping managers complain about most?" or "What almost stopped people from buying?" The answers come with quotes, so you'll get "running up and down like a lunatic" in the original. It's still worth having a chat with two or three people afterwards, since a sales call isn't the place where they tell you everything.
+In [Omniscient](/product/ask-ai/), you can ask "What do housekeeping managers complain about most?" or "What almost stopped people from buying?" The answers come with quotes, so you can copy your customers' own words into the persona. Asking about customers starts on the Pro plan.
 
-![A person's record in Omniscient with facts from calls and emails](/assets/blog/product/facts-with-quotes.webp "What people really said is better than what we'd guess")
+It's still worth talking with two or three people afterwards. On a sales call, buyers tend to hold some things back, such as what their boss thinks or how close they came to choosing someone else.
+
+![A person's record in Omniscient with facts from calls and emails](/assets/blog/product/facts-with-quotes.webp "Facts in Omniscient, each with the customer's own words")
 
 ## Conclusion
 
-A good buyer persona is one page about one person, with their words in it. If it helps you write an email in half the time, it's working. If it tells you what they drive, start over.
+A good buyer persona fits on one page, describes one person and uses their own words. You'll know it's working when emails get quicker to write and calls start with better questions.
 
-Call one customer today and ask what was going on when they first got in touch. Write down the first sentence they say. That's the top of your page.
+To begin, call one customer today and ask what was going on when they first got in touch. Write down what they say, word for word, and use it as the first line of your page. Good luck with your five conversations. They'll give you plenty to work with in your next emails and calls.
 
 ```faq
 Q: What is a buyer persona?
@@ -137,8 +152,8 @@ Q: How do you create a buyer persona?
 A: Talk to five good customers for 15 minutes each, write down their exact words, keep what at least three of them mention, and put it on one page.
 Q: What is the difference between a buyer persona and an ideal customer profile?
 A: An ideal customer profile describes the type of company you want to sell to. A buyer persona describes a person who works there.
-Q: How many buyer personas should I have?
-A: Start with one and add others only when you notice you need to say different things. Two to four is enough for most companies.
+Q: How many buyer personas do you need?
+A: Start with one and add others only when you notice you need to say different things. A good rule is to stay at four or fewer.
 ```
 
 ```cta

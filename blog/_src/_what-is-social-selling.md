@@ -5,122 +5,148 @@ target_keyword: "social selling"
 meta_description: "Social selling means using networks like LinkedIn to meet and help future customers before you sell. Try a 20-minute daily routine and copy two messages."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What social selling is, a 20-minute daily routine, and messages that don't make people close the tab."
+updated: 2026-12-30
+summary: "What social selling is, a 20-minute daily routine, and sample messages that lead to real conversations."
 ---
 
 # What Is Social Selling? Definition and Examples
 
-You accept a connection request on LinkedIn. Eleven seconds later: "Thanks for connecting! I help companies like yours unlock 10x growth. Do you have 15 minutes this week?"
+Social selling helps you get to know future customers before you ask for a meeting, so your first sales message comes from a name they recognize. It takes about 20 minutes a day, and it works alongside the calls and emails you already do.
 
-You feel a bit used. You also feel a bit silly, because you knew it was coming.
+This guide gives you a daily routine, sample LinkedIn messages to adapt, and a simple way to check whether the time is paying off.
 
-That's selling on social media. Social selling is nearly the opposite.
-
-**Social selling is using social networks, mostly LinkedIn in B2B, to find the right people, get to know them, and be helpful in public, so that a sales conversation comes naturally later.** You're not pitching in the comments. You're becoming someone they recognize.
-
-Picture a trade fair where you go every day for 20 minutes and never have to pay for parking. If you'd act a certain way at a fair, act that way here.
+**Social selling is using social networks, such as LinkedIn in B2B, to find the right people, get to know them, and be helpful in public, so that a sales conversation comes naturally later.** It's different from sending a sales pitch as soon as someone accepts your connection request, which many buyers have learned to ignore.
 
 ## Why does social selling work?
 
-People prefer to buy from someone they know a little. If you've commented sensibly on somebody's posts for two months and then write to them, you aren't a stranger. You're "oh yes, the packaging person".
+People are more comfortable buying from someone they know a little. If you've left thoughtful comments on a person's posts for two months, your name is familiar when you write to them.
 
-And when they do look you up, which they will, they find something. A profile that says what you do, and a handful of posts that show you know about it.
+It also helps when a buyer looks you up. They'll find a profile that explains what you do, and a few posts that show you understand their field.
 
-It's slow, though. If you need customers by the 30th, call people. Social selling is for the ones you'll get in the summer.
+The drawback is speed, since it can take a few months to bring in customers. If you need sales by the end of this month, put your time into calls and emails first, and use social selling to build next season's pipeline.
 
 ## The four parts of social selling
 
-LinkedIn used to score people on it with something called the Social Selling Index, and the four parts it looked at make a decent checklist:
+The Social Selling Index, a score from LinkedIn, is built on four parts. Together they make a useful checklist:
 
-1. **Your profile.** Does it make sense to a customer?
+1. **Your profile.** Can a customer tell what you do and who you help?
 2. **The right people.** Are you connected to those you want to know?
-3. **Being useful.** Do you share and comment on things that help?
-4. **Relationships.** Do you talk to people, or only at them?
+3. **Being useful.** Do you share and comment on things that help them?
+4. **Relationships.** Do your messages start conversations?
 
-LinkedIn itself [now says](https://business.linkedin.com/sell/resources/SSI) that a high score doesn't always go along with sales, so use the four parts and forget about the points.
+Use the list as a guide and don't worry much about the number. LinkedIn itself [now says](https://business.linkedin.com/sell/resources/SSI) that a high score doesn't always go along with sales.
 
 ## How to do social selling: a 20-minute routine
 
-Say you sell packaging that can be composted, to small food brands.
+Say you sell compostable packaging to small food brands. Here's how you could set things up.
 
-### First, once: fix your profile
+### First, update your profile
 
-Swap "Senior Sales Executive at GreenBox" for "Packaging for small food brands. Ask me why your labels peel." Add a photo where you look like you. In the about section, write three sentences a customer would care about. It takes half an hour.
+You only need to do this once, and it takes about half an hour:
 
-### Then, each morning
+- **Headline:** Say who you help. "Compostable packaging for small food brands" tells a customer more than "Senior Sales Executive".
+- **Photo:** Use a clear, recent picture, so people recognize you on a call.
+- **About section:** Write three sentences on the problems you solve for customers.
+
+### Then follow the same steps each morning
+
+Make a list of about 50 people you'd like as customers, and spend your time on them.
 
 ```graphic
 kind: table
-# 20 minutes with coffee
+# A 20-minute daily routine
 Minutes | Do this | Example
-5 | Read what your 50 people posted | A jam maker shows a new jar
-7 | Leave two or three real comments | "How do you stop the lid from sticking? We see that a lot with honey."
-5 | Send one or two connection requests | With a line about why
-3 | Answer whoever wrote to you | Properly, not with a thumbs up
+5 | Read what the 50 people on your list posted | A jam maker shows a new jar
+7 | Leave two or three thoughtful comments | "How do you stop the lid from sticking? We see that a lot with honey."
+5 | Send one or two connection requests | Include a line about why
+3 | Answer whoever wrote to you | Write a full reply
 ```
 
-And once a week, write a post of your own. A question a customer asked. A photo of something that went wrong and how you fixed it. "We tested six glues in a freezer. Four gave up." You don't need a studio or a personal brand. You need to have noticed something at work.
-
-(If you say you tested six glues, do test six glues.)
+Once a week, write a post of your own. Good topics include a question a customer asked, or a problem at work and how you solved it. If your team compared several glues in a freezer, for example, share what held and what didn't. Real details from your job are more useful to readers than general advice.
 
 ## Messages that work, and ones that don't
 
 **The connection request**
 
-- ✗ "I'd like to add you to my professional network."
-- ✓ "Hi Joel, your post about the leaking lids made me laugh, we've all been there. I work in food packaging. Would be nice to follow what you're doing."
+A standard request gives the person no reason to accept:
+
+> I'd like to add you to my professional network.
+
+This one works better:
+
+> Hi Joel, your post about leaking lids was helpful. I work in food packaging and we see the same problem. It'd be good to follow what you're doing.
+
+It mentions something specific, so Joel can see why you're writing to him.
 
 **The first message, a few weeks later**
 
-- ✗ "Just wanted to see if you had 15 minutes to explore synergies."
-- ✓ "Hi Joel, you mentioned you're moving to pouches in spring. We've seen a couple of brands get caught out by the zipper sticking in the cold. Want me to send you a photo of what to look for?"
+Avoid asking for time before you've offered anything:
 
-In the second one he can say yes to a photo. It's about his spring, and it's something you know. If he says yes and it's helpful, the next message can be "want to have a quick call about it?"
+> Just wanted to see if you had 15 minutes to explore how we could work together.
 
-When do you move from chatting to selling? When they mention a problem you can solve, or ask what you do. Then don't be coy. "Actually, that's what we make. Shall I show you?" is completely fine.
+Offer something small and useful first:
+
+> Hi Joel, you mentioned you're moving to pouches in spring. Some brands find that the zipper sticks in the cold. Would a photo of what to look for be useful?
+
+The second message is about Joel's own plans, and saying yes takes him very little effort. If the photo helps, it's natural to suggest a short call next.
+
+You can move on to selling when someone mentions a problem you can solve, or asks what you do. Be direct about it, so they know what you're offering: "That's something we make. Would you like to see it?"
+
+This guide sums up when to write and when to hold back:
+
+```graphic
+kind: rows
+# Should you send a message now?
+They just accepted your request | [- Wait] | Give it a few weeks, and comment on their posts first
+They posted about something you know | [= Comment] | Answer in public, with a detail from your own work
+They mentioned a plan or a change | [+ Write] | Offer something small, such as a photo or a tip
+They asked what you do | [+ Be direct] | Tell them, and ask if they'd like to see it
+You need sales this month | [~ Use another way] | Call or email first, and keep this for next season
+```
 
 ## What to measure
 
-Likes are pleasant and pay nothing. Count these once a month:
+Likes show that people saw a post, but they don't tell you whether it's helping sales. Count these once a month instead:
 
 - Conversations you started that got a reply
 - Meetings that came out of them
-- Customers who say "I've seen your posts" when you call
+- New customers who say they'd seen your posts
 
-If you talk with 20 people in a month, 4 agree to a call and 1 becomes a customer by summer, that's 1 in 20. For about seven hours of coffee (20 minutes × 21 working days), that isn't bad.
+Say you talk with 20 people in a month, 4 agree to a call, and 1 becomes a customer a few months later. That's 1 in 20, for about seven hours of work (20 minutes × 21 working days). Compare it with what the same seven hours bring in from calls or email, and adjust your week to match.
 
 ## Social selling vs social media marketing
 
-**Social media marketing** is a company talking to many people: ads, a company page, campaigns. **Social selling** is one person talking to a few people they'd like to know. The first one reaches further. The second gets answers.
+**Social media marketing** is a company talking to many people through ads, a company page and campaigns. **Social selling** is one person getting to know a smaller group of potential customers. The first reaches more people, and the second leads to more direct conversations.
 
-They help each other. When your company posts something good, share it with a line of your own. "This is the freezer test I was talking about."
+They support each other. When your company publishes something helpful, share it with a sentence of your own on why it matters to your customers.
 
 ## Common mistakes
 
-**Pitching right after connecting.** We covered this. Eleven seconds.
+**Pitching right after connecting.** The person hasn't had a chance to see how you can help, so they're likely to ignore the message. Give it a few weeks first.
 
-**Automating it.** Tools that send requests and comments for you are easy to spot, and LinkedIn doesn't permit unauthorized software that does this. One "Great insights, Joel!" under a post about his dog, and you're done.
+**Using tools LinkedIn doesn't allow.** LinkedIn doesn't permit unauthorized software that sends requests or comments for you. Automatic comments can also miss the point of a post, which harms the impression you're trying to make.
 
-**Collecting contacts.** 3,000 connections that you've never talked to is a phone book.
+**Collecting contacts without talking to them.** A network of 3,000 people won't bring in sales if you never speak with them. A list of 50 that you follow closely is more useful.
 
-**Posting for other salespeople.** If all your likes come from people who also sell packaging, you're at the wrong table.
+**Writing for other salespeople.** Look at who comments on your posts. If most of them sell what you sell, choose topics your customers would care about.
 
-**Leaving it there.** You had a good chat in March and there's no trace of it anywhere. In June your colleague cold-calls Joel.
+**Keeping the conversation on LinkedIn.** If you have a good chat in March and don't record it, a colleague may contact the same person in June without knowing.
 
-## Bring the good ones into your CRM
+## Add promising contacts to your CRM
 
-As soon as someone's more than a name, put them where your team keeps customers, with a line about what you talked about.
+Once someone becomes a real prospect, add them to the place where your team keeps customers, with a line about what you discussed. You can do this by hand in any CRM.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) lets you do that while you're on somebody's LinkedIn profile, and shows whether they're in your CRM already. If you plan a few steps, say a comment, a message and an email, [outreach](/product/outreach/) sends the emails, and the LinkedIn steps can wait on your list for you to do yourself. The Multichannel plan can send them for you too, from your own account. For social selling I'd do them by hand, since the whole thing only works if it's you.
+The [Omniscient Chrome extension](/product/chrome-extension/) lets you save someone while you're on their LinkedIn profile, and it shows whether they're in your CRM already. If you're planning a comment, a message and then an email, its [outreach](/product/outreach/) feature sends the emails and lists the LinkedIn steps for you to do yourself. It can also send connection requests and messages automatically from your own account, though LinkedIn's rule on automation is a good reason to think that through first. One LinkedIn account is included from the Multichannel plan, and it's a paid extra on the Email plan.
 
-![A person list in Omniscient with contacts, companies and latest activity](/assets/blog/product/people-list.webp "Joel, before your colleague calls him cold")
+For social selling, it's better to write the LinkedIn messages yourself. The approach relies on a personal connection, and you'll notice details that a prepared message would miss.
+
+![A person list in Omniscient with contacts, companies and latest activity](/assets/blog/product/people-list.webp "A list of people in Omniscient, with company and latest activity")
 
 ## Conclusion
 
-Social selling is being good company where your customers already spend time. Twenty minutes a day, helpful comments, and patience.
+Social selling means being helpful where your customers already spend time, and being patient about the results. Twenty minutes a day is enough to keep it going.
 
-Tomorrow, before you open your email, find three people you'd like as customers and read what they've posted. Leave one comment that you'd be happy to say to their face.
+Tomorrow, choose three people you'd like as customers and read what they've posted recently. Leave one helpful comment on a post you know something about. It's an easy start, and it may lead to a conversation you'll enjoy.
 
 ```faq
 Q: What is social selling?
@@ -128,11 +154,11 @@ A: It's using social networks such as LinkedIn to find potential customers, get 
 Q: What is an example of social selling?
 A: A packaging seller comments on a jam maker's posts for a few weeks, then offers a photo that shows a common problem with the pouches the jam maker is planning to use.
 Q: Is social selling only for LinkedIn?
-A: No. LinkedIn is the usual place for B2B, but it works wherever your customers talk, such as Instagram for restaurants or a forum for engineers.
+A: No. LinkedIn is a common place to start in B2B, but it works wherever your customers talk, such as Instagram for restaurants or a forum for engineers.
 Q: How long does social selling take to work?
-A: Usually a few months, because you're building familiarity. Use it next to calls and emails, which bring faster results.
-Q: How much time should I spend on social selling?
-A: About 20 minutes a day is enough. Doing a little each day works better than an afternoon once a month.
+A: Plan for a few months, because you're building familiarity. Use it next to calls and emails, which bring faster results.
+Q: How much time should you spend on social selling?
+A: About 20 minutes a day is enough. A little each day keeps your name familiar, which is harder to do with one afternoon a month.
 ```
 
 ```cta

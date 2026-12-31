@@ -11,21 +11,15 @@ summary: "The 9 best CRMs for venture funds, angels and syndicates, from free to
 
 # 9 Best Venture Capital CRMs in 2027
 
-You're at a startup event, holding a tiny sandwich, when a founder walks up and says, "Hi! We met last year."
+A seed fund might look at 1,400 companies in a year and invest in ten. The other 1,390 still matter, because many of those founders will raise again, and you'll want to remember what you discussed and why you passed.
 
-You smile. You say "of course!" You try to read her name badge without moving your eyes.
+A venture capital CRM keeps that history. It records who introduced each founder, what you thought at the time, and what would change your mind.
 
-She tells you she's got 40 customers now and she's raising again. And you've got no idea if you turned her down because of the market, the price, or the fact that it was a Friday afternoon.
-
-Don't feel bad about it. A seed fund might look at 1,400 companies in a year and back ten. Nobody can keep the other 1,390 in their head, and those are the people you'll keep running into for the next decade.
-
-That's what a venture capital CRM is for. So let's look at the 9 best ones for funds, angels, and syndicates. You'll see what each is good at, what a team of five would pay for a year, and which ones are free or close to it if you're investing alone.
-
-Before we start: Omniscient is made by us. It's third here, since two other tools will suit a lot of funds better, and I'll tell you when that's the case.
+This guide compares the 9 best CRMs for funds, angels and syndicates. You'll see what each one does well, where it falls short, and what a team of five would pay for a year. Several are free or inexpensive if you invest alone.
 
 ## How is a venture capital CRM different from a sales CRM?
 
-They look alike. Both have a board with columns and cards. But you're asking different questions:
+They look similar, since both show deals as cards moving across a board. The questions you need to answer are different:
 
 ```graphic
 kind: cols
@@ -36,27 +30,27 @@ col: A sales CRM asks
 - Who's the decision maker?
 - Won or lost?
 col: A venture CRM asks
-+ Who introduced them, and is that person usually right?
++ Who introduced them, and how good are that person's referrals?
 + What did we believe when we passed?
 + What would change our mind?
 + Which of us knows somebody they need?
 ```
 
-If you can save the answers to those four questions and find them again, you've got a venture CRM. It doesn't matter what the website calls it.
+If a tool lets you save the answers to those four questions and find them again, it can work for a fund, even if it was made for sales.
 
 ## What to look for in a venture capital CRM
 
-Here's what I'd pay attention to:
+These points will help you narrow the list:
 
-- **How decks get in:** Founders will email you. The less you have to copy and paste, the better.
-- **Warm intros:** Some tools show who at your fund knows a founder, or knows someone who does.
-- **Room for reasons:** You need a place for why you passed and what would change your mind.
-- **Sourcing:** Do you want to go out and find companies, or do enough of them come to you?
-- **Size:** An angel and a 40-person growth fund don't need the same thing, and shouldn't pay the same.
+- **How decks get in:** Most founders will email you. Look for a CRM that creates the record from that email, so nobody has to copy it over.
+- **Warm introductions:** Some tools show who at your fund knows a founder, or knows someone who does.
+- **Room for reasons:** You need a place to note why you passed and what would bring you back.
+- **Sourcing:** If you search for companies yourself, lead finding matters more than it does for a fund with steady inbound.
+- **Size and budget:** An angel and a 40-person growth fund need different tools, and their prices reflect that.
 
-None of these replace your portfolio tool, by the way. Cap tables, company numbers, and investor reports usually have their own software.
+You'll probably need a separate portfolio tool too. Cap tables, company metrics and investor reports are usually handled by their own software.
 
-I'll use a seed fund with five people for the prices.
+The prices below are for a seed fund with five people, over a full year.
 
 ## 9 best venture capital CRMs in 2027
 
@@ -75,19 +69,18 @@ HubSpot | hubspot.com | Accelerators | From forms | [$1,200/year](https://www.hu
 Twenty | twenty.com | Technical funds | Not listed | [$540/year](https://twenty.com/pricing)
 ```
 
-"Not listed" means I didn't see it on the pages I read.
+"Not listed" means the vendor pages used for this guide don't mention it.
 
 ### 1. Affinity
 
 - **Best for:** Funds with a team and a budget
-- **Pricing:** Starts at $2,000 per user a year, with a minimum contract
-- **What I like:** It shows who on your team can introduce you
+- **Pricing:** Starts at $2,000 per user a year, billed annually, with a minimum contract
 
-Let's say you want to meet a founder who isn't raising yet. Affinity looks at everyone's email and calendar and tells you that your platform manager had coffee with her in March. One text later, you've got a proper introduction.
+Affinity is built for private capital, so it already understands rounds, introductions and investors. It reads your team's email and calendar, then scores how well each person knows each contact.
 
-It was made for private capital, so it already knows what a round is. It keeps your reasons for passing, and it can warn you when a relationship is about to go cold.
+That's most useful when you want to reach a founder who isn't raising yet. Affinity can show that a colleague met her in March, so you can ask for an introduction instead of writing cold. It also records why you passed on a company and alerts you when a relationship is going cold.
 
-From Scale, there are AI agents too. They can put together a page on the founder before you meet and write the first draft of an investment memo from your notes. You'll still have to have the opinion.
+From Scale, its AI agents can prepare a brief on a founder before you meet and draft an investment memo from your notes.
 
 Here are Affinity's main features:
 
@@ -100,31 +93,28 @@ Here are Affinity's main features:
 - **PitchBook data:** from Advanced, if you have your own PitchBook subscription
 - **Single sign-on:** on Enterprise
 
-Here are some things I like about Affinity:
+**Pros**
 
-- You don't have to log a thing
-- You can see the warmest intro on every plan
-- It covers fundraising from your own investors too
+- **Warm introductions on every plan:** Relationship scores aren't kept for the higher tiers.
+- **Very little logging:** Emails and meetings are captured for the whole team.
+- **Covers fundraising too:** You can track your own investors alongside founders.
 
-Here are some cons:
+**Cons**
 
-- It costs a lot for a small, new fund
-- The mobile app, Chrome extension, and Outlook add-in all start on Scale
-- You have to talk to sales to buy it
+- **A high cost for a new fund:** Five people pay at least $10,000 a year.
+- **Everyday tools start on Scale:** The mobile app and the Gmail, Outlook and Chrome add-ins aren't on Essential.
+- **Sold through a sales team:** Every plan has a contract minimum, and the amount isn't published.
 
-Overall, if you've got the budget, look here first. Five people pay $10,000 a year on Essential, $11,500 on Scale, and $13,500 on Advanced. I'd skip Essential, because you'll want the app when you're holding that sandwich.
+Affinity is the first one to consider if introductions drive your deals and you have the budget. Five people pay $10,000 a year on Essential, $11,500 on Scale and $13,500 on Advanced. Scale is the more practical starting point, since it includes the mobile app and inbox add-ins.
 
 ### 2. Attio
 
-- **Best for:** New funds, up to ten people or so
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one
-- **What I like:** Three partners can run a fund on it for nothing
+- **Best for:** New funds with up to about ten people
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Two partners, one associate, first fund. You don't want to spend $10,000 on software before you've written a check.
+Attio is a flexible CRM that a small fund can shape to its own process. When a founder emails you, she's added as a contact and her company's details are filled in. You can add fields for who introduced her and why you passed.
 
-Attio gives you three free seats. When a founder emails, she shows up in your CRM on her own, with her company's details filled in. You add a column for who introduced her and another for why you passed, and that's most of the job done.
-
-Later on, you can make separate tables for funds, rounds, and your own investors, and link everything together.
+For a first fund with two partners and an associate, the free plan covers all three seats. As you grow, Pro lets you create separate objects for funds, rounds and your own investors, and link them together.
 
 Here are Attio's main features:
 
@@ -138,35 +128,34 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- The free plan is good enough to start a fund with
-- You can change it whenever your process changes
-- It's nice to look at, which matters more than people admit
+- **Free for a three-person fund:** You can run early deal flow on it before spending anything.
+- **Adapts as you do:** Fields, views and lists can change when your process does.
+- **Founders are added for you:** Anyone who emails you a deck can appear in the CRM without data entry.
 
-Here are some cons:
+**Cons**
 
-- On Free, your partners see an email's subject line but not the email
-- Separate tables for things like funds or rounds need Pro
-- Plus stops at 10 seats
+- **Partners can't read each other's emails on Free:** They see subject lines only.
+- **Funds and rounds need Pro:** Custom objects aren't included on Free or Plus.
+- **Ten seats at most on Plus:** An eleventh person moves the whole team to Pro.
 
-Overall, this is where I'd start with a new fund. Five people pay $2,160 a year on Plus and $4,992 on Pro.
+Attio is a strong starting point for a new fund. Five people pay $2,160 a year on Plus and $4,992 on Pro. If you depend on knowing who can introduce you to whom, Affinity does that better.
 
 ### 3. Omniscient
 
-- **Best for:** Funds that go looking for founders
+- **Best for:** Funds that search for founders before they raise
 - **Pricing:** Starts at $39 per seat a month, billed yearly. Pro is $139
-- **What I like:** You can ask it what you said to someone last year
 
-Back to the event. With [Omniscient](/) on Pro, you could step outside and ask, "What did we tell her last spring?" You'd get an answer with the email or call it came from.
+[Omniscient](/) is an agentic CRM that finds people, contacts them and keeps every conversation in one shared memory. For a fund, that covers both sourcing and looking back at past discussions.
 
-It works for bigger questions as well, and here's how an answer looks:
+On Pro, you can ask its AI agent, Otto, a question such as "What did we tell her last spring?" The answer comes with the email or call it's based on. Here's how one looks:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Ask what was said on a call, and get it in a few lines")
 
-The other half is finding companies before their deck gets to you. You describe who you're after, like "founders of logistics software companies in Spain with under 20 people", and you get a list with work emails. You can also name three companies you wish you'd backed and look for similar ones.
+To source companies, you describe who you're looking for, such as "founders of logistics software companies in Spain with under 20 people". You get a list with work emails. You can also name three companies you admire and search for similar ones.
 
-And when you come across someone on LinkedIn, you can save them without leaving their profile. Omniscient fills in their work email and keeps track of job changes after that.
+If you find someone on LinkedIn, the Chrome extension saves them from their profile and looks up their work email. Omniscient then tracks job changes.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving someone takes one click")
 
@@ -190,19 +179,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can find founders, write to them, and remember them in one tool
-- It notices when someone you've saved changes jobs
-- Answers come with the words behind them
+- **Sourcing and history together:** You can find founders, write to them and keep the conversation in one tool.
+- **Job changes are tracked:** You'll know when someone you saved moves, which can be an early sign of a new company.
+- **Answers include their source:** You can read the original email or call before you rely on it.
 
-Here are some cons:
+**Cons**
 
-- It wasn't built for venture funds, so you'd set up your own stages and fields
-- There are no cap tables, portfolio numbers, or investor portal
-- Asking questions and call notes need Pro
+- **Not made for venture funds:** You'd set up your own stages and fields, such as a reason for passing.
+- **No portfolio features:** There are no cap tables, company metrics or investor portal.
+- **Questions and call notes need Pro:** The $39 plan covers sourcing, outreach and the pipeline.
 
-Overall, choose it if you want to reach founders early and you'd like a better memory. Five people pay $8,340 a year on Pro. If warm intros are your whole strategy, Affinity is stronger at those, and Attio costs less.
+Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $8,340 a year on Pro. If introductions are your main source of deals, choose Affinity, and if cost matters most, Attio is cheaper.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-vcs&start=crm
@@ -210,51 +199,49 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 4. folk
 
-- **Best for:** Angels, scouts, and syndicates
+- **Best for:** Angels, scouts and syndicates
 - **Pricing:** Starts at $24 per user a month, billed yearly
-- **What I like:** Writing to 20 co-investors feels personal
 
-If you invest your own money with a group of friends, you've got two lists: founders you like and people who might join the round. folk is lovely for that.
+folk is a contact-first CRM that works well for people who invest their own money. You can keep one group for founders and another for people who might join a round.
 
-Say there's space for another $50,000 in a deal. You pick 20 people from your list, write one message, and folk puts in each person's name and details. You'll see who opened it. Then you go and make dinner.
+Say there's $50,000 left to fill in a deal. You choose 20 co-investors from your list and write one message, and folk adds each person's name and details.
 
-WhatsApp chats sync as well, which is handy, because I'm fairly sure half of angel investing happens there.
+It also syncs WhatsApp, which helps if you discuss deals there. Its Follow-up Assistant shows when a conversation has gone quiet and drafts a reply.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Pipeline views:** a board of your contacts, on every plan
 - **Unlimited contacts:** on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- One person can set it up in an evening
-- It reminds you to get back to people
-- You can keep an unlimited number of contacts
+- **Quick to set up alone:** Groups and views are simple enough to arrange in an evening.
+- **Helps you follow up:** Quiet conversations are pointed out on every plan.
+- **No contact limit:** You can keep every founder and co-investor you meet.
 
-Here are some cons:
+**Cons**
 
-- You only see the last 30 interactions with someone on Standard
-- Deals as their own records need Premium, at $48
-- There's a trial, but no free plan
+- **Limited history on Standard:** You see only the last 30 interactions with each person, which is short for relationships that last years.
+- **Deals cost more:** Tracking a deal as its own record needs Premium, at $48.
+- **No free plan:** There's a 14-day trial.
 
-Overall, it's my favorite for a solo angel. That's $288 a year on Standard. A team of five pays $2,880 on Premium.
+folk is an excellent choice for a solo angel, at $288 a year on Standard. A team of five pays $2,880 a year on Premium. Funds that need access rules for sensitive deals should look at Affinity or Attio, because folk keeps group permissions for Enterprise.
 
 ### 5. Streak
 
-- **Best for:** Investors who do everything from Gmail
+- **Best for:** One or two investors who work from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
-- **What I like:** The deck is already in your inbox, and so is your CRM
 
-Think about how a deck reaches you. It's an email. With Streak, you turn that email into a card on a board, and the board is inside Gmail.
+Streak adds a CRM to your Gmail inbox. Since most decks arrive by email, you can turn the message into a card on a board without opening another app.
 
-You can have one board for new companies and another for your own fundraising. Everyone at the fund sees the full email history for each deal, so nobody replies to the same founder twice.
+You might keep one board for new companies and another for your own fundraising. Everyone at the fund can see the email history for a deal, which prevents two people from replying to the same founder.
 
-There's a free version, but it only has the email tools. The boards start on Pro.
+The free version includes email tools only. Boards start on Pro.
 
 Here are Streak's main features:
 
@@ -267,29 +254,28 @@ Here are Streak's main features:
 - **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
 - **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 
-Here are some things I like about Streak:
+**Pros**
 
-- You never have to leave your inbox
-- There's no limit on contacts or boards on the paid plans
-- Your whole team sees the emails for each deal
+- **Works where decks arrive:** You can file and track a company from the email itself.
+- **Unlimited boards and contacts:** Paid plans don't limit how many companies you track.
+- **Shared email history:** Partners can see what's already been said to a founder.
 
-Here are some cons:
+**Cons**
 
-- It only works with Gmail
-- Automations and Zapier need Pro+, at $69
-- Everybody pays, even a partner who only wants to look
+- **Gmail only:** Anyone on Outlook would need a different tool.
+- **Automations cost more:** They start on Pro+, at $69, along with Zapier.
+- **No view-only seats:** A partner who just checks the board pays the same as everyone else.
 
-Overall, it's great for one or two people who live in Gmail. Five people pay $2,940 a year on Pro. At that point I'd compare it with Attio, which costs less and gives you more room.
+Streak is a good match for a solo investor or a pair who already live in Gmail. Five people pay $2,940 a year on Pro. At that size, compare it with Attio Plus, which costs less and also creates records from your inbox.
 
 ### 6. Copper
 
-- **Best for:** Corporate venture teams on Google
+- **Best for:** Corporate venture teams on Google Workspace
 - **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
-- **What I like:** Each company gets a proper page, and you still never leave Gmail
 
-Copper has the same idea as Streak. The difference is that it feels more like a full CRM, with pages for people and companies, and Gmail wrapped around it.
+Copper also works inside Gmail, but it's closer to a full CRM. Each person and company has its own page, with emails, files and tasks attached.
 
-That's useful if you invest for a bigger company. You'll be asked who you've met in a certain industry, and by whom, and you'll want to answer without scrolling through email.
+That structure helps a corporate venture team that has to report back to the business. When someone asks which companies you've met in an industry and who met them, you can look it up on the company page or run an activity report.
 
 Here are Copper's main features:
 
@@ -302,29 +288,28 @@ Here are Copper's main features:
 - **Workflow automation:** from Professional
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- People you email get saved as contacts
-- Decks in Google Drive stay linked to the company
-- The help team runs live sessions where you can ask questions
+- **Google contacts sync:** People you email are saved without extra work.
+- **Decks stay with the company:** Files in Google Drive are linked to the right record.
+- **Reports for the wider business:** Professional shows activity and pipeline, which helps with internal updates.
 
-Here are some cons:
+**Cons**
 
-- Basic can't track deals as won or lost
-- Basic also stops at 2,500 contacts, and you'll meet more founders than that
-- You need Google Workspace
+- **Basic can't record outcomes:** Won and lost tracking starts on Professional.
+- **A small contact limit on Basic:** 2,500 contacts won't last long for a team that meets many founders.
+- **Google Workspace only:** Companies on Outlook should look at Affinity, which has an Outlook add-in from Scale.
 
-Overall, it's a tidy pick for a corporate team that's already on Google. Five people pay $3,540 a year on Professional.
+Copper is a tidy option for a corporate team that already uses Google. Five people pay $3,540 a year on Professional, the plan most funds would need. It has no tools for warm introductions, so a fund that relies on them should consider Affinity.
 
 ### 7. Salesforce
 
-- **Best for:** Big funds with an operations team
+- **Best for:** Large firms with an operations team
 - **Pricing:** Pro Suite is $100 per user a month, billed yearly
-- **What I like:** It can hold everything a large firm does
 
-Once you've got 40 people, offices in three countries, and a team that looks after investors, the smaller tools start to creak. Salesforce doesn't.
+Salesforce suits firms that have outgrown smaller tools. If you have 40 people, offices in three countries and a team for investor relations, you can give each group its own process on one system.
 
-It also doesn't know what a seed round is until somebody teaches it. So you'll need an admin, either on staff or from an agency, and that person will become very popular.
+It isn't set up for venture capital, so someone has to add rounds, introductions and reasons for passing. Plan for an admin, either on staff or from an agency, and include that cost in your budget.
 
 Here are Salesforce's main features:
 
@@ -336,28 +321,27 @@ Here are Salesforce's main features:
 - **Quotes and forecasting:** from Pro Suite
 - **API access:** a paid extra on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- You can build exactly the process you want
-- There's a 30-day free trial
-- Slack is included from Starter
+- **Built to your process:** An admin can model almost any structure a large firm needs.
+- **A full month to test it:** The 30-day trial doesn't ask for a card.
+- **Slack is included:** Deal discussions can take place there from Starter up.
 
-Here are some cons:
+**Cons**
 
-- It takes real work to turn it into a venture CRM
-- Pro Suite only allows 5 flows, which are its automations
+- **Significant setup work:** Nothing is ready for a venture fund on the first day.
+- **Few automations on Pro Suite:** The limit is 5 flows, so larger firms should price Core.
 
-Overall, I wouldn't give this to a small fund. If you're large and you've got the staff, five seats are $6,000 a year on Pro Suite, and you'll need a lot more than five.
+Salesforce is worth considering if you have the staff to run it. Five seats cost $6,000 a year on Pro Suite, though a firm that needs it will usually have many more. A small fund will get value sooner from Affinity or Attio.
 
 ### 8. HubSpot
 
 - **Best for:** Accelerators, and funds that run events
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
-- **What I like:** It's good with crowds
 
-An accelerator might get 900 applications for 12 places. You need a form, a way to sort the answers, and a kind email to 888 people. HubSpot is made for that sort of thing.
+HubSpot is strongest when a lot of people contact you at once. An accelerator might get 900 applications for 12 places. It needs a form, a way to sort the answers, and a considerate email to the 888 who weren't selected, and HubSpot handles all three.
 
-It works for a fund with a newsletter or a podcast too. A founder signs up in January, comes to your event in May, and sends a deck in October. You'll see all three on one page.
+It also suits a fund with a newsletter or regular events. If a founder signs up in January, attends in May and sends a deck in October, you'll see the whole history on one page.
 
 Here are HubSpot's main features:
 
@@ -370,28 +354,27 @@ Here are HubSpot's main features:
 - **App marketplace:** connects to over 2,000 apps
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Applications go straight from your website into the CRM
-- Founders can book their own slot with you
-- It connects to more than 2,000 other apps
+- **Applications go straight in:** A form on your website creates the founder's record.
+- **Easy scheduling:** Founders can book their own meeting time.
+- **Connects widely:** With more than 2,000 apps, event and newsletter tools are likely covered.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, at $100 a seat plus $1,500 for onboarding
-- Its page doesn't mention warm intros, so you'd ask around the old way
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **No warm introduction feature listed:** You'd need to ask your team who knows a founder.
 
-Overall, pick it if lots of founders come to you at once. Five people pay $1,200 a year on Starter. For a small fund with no events and no newsletter, it's more than you need.
+Choose HubSpot if applications, events or a newsletter bring you founders. Five people pay $1,200 a year on Starter. A small fund that works through referrals won't use most of it, and Attio would suit it better.
 
 ### 9. Twenty
 
 - **Best for:** Funds with an engineer on the team
-- **Pricing:** $9 per user a month in the cloud, billed yearly, or free if you host the basic version yourself
-- **What I like:** It's open source, so you can look inside
+- **Pricing:** $9 per user a month in the cloud, billed yearly, or free if you host the Pro version yourself
 
-Some funds have a partner who used to be an engineer and misses it. This is for them.
+Twenty is an open source CRM, so anyone can read its code, run it on their own server and change it. You can add as many custom objects as you like, including funds, rounds and co-investors.
 
-Twenty is open source, which means anyone can read the code and run it on their own server. You can add whatever tables you like, and connect it to Claude or ChatGPT to ask about your companies.
+It connects to Claude or ChatGPT through MCP, which lets you ask questions about your companies from the AI app you already use.
 
 Here are Twenty's main features:
 
@@ -405,75 +388,79 @@ Here are Twenty's main features:
 - **Call recording:** 10 free hours per user a month, from Organization
 - **Detailed permissions and validation rules:** from Organization
 
-Here are some things I like about Twenty:
+**Pros**
 
-- It costs less than lunch
-- Custom tables are on every plan
-- Your data can stay on your own server
+- **The lowest price for five people here:** The cloud version is $540 a year.
+- **Custom objects on every plan:** Attio charges more for the same thing.
+- **You can host the data yourself:** That may matter to a fund with strict rules on confidential information.
 
-Here are some cons:
+**Cons**
 
-- Detailed permissions start on Organization, at $19
-- Hosting it yourself means fixing it yourself
-- There's nothing in it made for venture funds
+- **Permissions cost more:** Detailed access rules start on Organization, at $19 per user, even if you host it yourself.
+- **Self-hosting is your responsibility:** Someone has to handle updates, backups and problems.
+- **Nothing made for funds:** You'll design the fields, stages and views yourself.
 
-Overall, it's a fun choice if someone on your team wants to build. Five people pay $540 a year in the cloud. If nobody lit up while reading this section, go with Attio.
+Twenty is a good option if someone on your team enjoys building tools and has time to maintain them. If not, Attio gives you similar flexibility with less work.
 
 ## How do you keep track of why you passed?
 
-Give every "no" one sentence with "because" and one with "unless". That's all. Here's how it looks for a few companies:
+For every company you turn down, write one sentence that starts with "because" and one that starts with "unless". Here's how that could look for four companies:
 
 ```graphic
 kind: rows
 # Four pass notes
 Farm robots | [~ Look in October] | Because only two paying farms. Unless ten pay by autumn
 Payroll for bands | [~ Look in a year] | Because the market's small. Unless venues want it too
-AI for dentists | [= Send to a friend] | Because we already own a rival. Told her, and introduced another fund
-A very big idea | [- No] | Because the founders were arguing in the meeting
+AI for dentists | [= Refer to another fund] | Because we already back a competitor. Told her, and introduced another fund
+A large platform idea | [- No] | Because the founders disagreed on the plan
 ```
 
-"Because" helps you at events. "Unless" is the one that makes you money, since it tells you what to watch for. When the robot people sign their tenth farm, you want to be the first call they get.
+"Because" gives you the context when you meet the founder again. "Unless" tells you what to watch for. If the farm robot company signs its tenth customer, you'll want to get in touch before other investors do.
 
-Set a reminder for the date and look at those notes each month. It goes well with whatever else you check in the morning. In Omniscient, that's an email like this one:
+Set a reminder for each date, and review the notes once a month. It's easier to keep up if it's part of something you already check. Omniscient sends a morning email like this one:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, replies and deals in one email")
 
 ## How should you say no to a founder?
 
-Fast, and with a real reason. Founders talk to each other, and a lot of them have a story about a fund that went silent for three weeks. You don't want to be in that story.
+Reply soon and give a real reason. Founders often compare notes about investors, and a clear answer helps your reputation even when it's a no.
 
-You could write something like this:
+Here's an example you can adapt:
 
-> Hi Noor, it's a no for this round, and I'd rather tell you today than in a month. We couldn't see how you'd reach the second hundred clinics without a sales team. If you find a cheaper way, I'd love to be your first call. Two people might help you now. May I introduce you?
+> Hi Noor,
+>
+> We've decided not to invest in this round, and I wanted to tell you today so you can plan. We couldn't see how you'd reach the second hundred clinics without a sales team.
+>
+> If you find a less expensive way to grow, I'd really like to hear about it. I also know two people who might be able to help now. May I introduce you?
 
-It takes five minutes. Noor knows what to work on, she's got two new people to talk to, and she'll probably say something nice about you to her founder friends.
+It takes about five minutes. Noor learns what to work on, gains two useful contacts, and knows you'd welcome an update.
 
-## Who sends you the good ones?
+## Who sends you the best companies?
 
-Once a year, it's worth finding out who your best introducers are. It's rarely who you'd guess.
+Once a year, review which introductions led somewhere. The results can be surprising, because the people who send the most companies don't always send the best ones.
 
 ```steps
-1. Make a list: Write down the 30 people who sent you the most companies this year.
-2. Count the second meetings: How many of their companies got one? Ignore how many they sent.
-3. Thank the top five: Take them to dinner, together if you can.
-4. Ask what they'd like from you: My bet is faster answers.
+1. Make a list: Write down the 30 people who introduced the most companies this year.
+2. Count the second meetings: Note how many of their companies got one, because quality tells you more than volume.
+3. Thank the top five: A personal note or a dinner shows that you noticed.
+4. Ask what they'd like from you: Often it's a faster answer for the founders they send.
 ```
 
-This only works if you've saved who introduced each company, so make that field required from day one.
+This only works if you've saved who introduced each company, so make that field required from the start.
 
 ## Which CRM is best for your fund?
 
-- **You've got a team, a budget, and lots of connections:** Affinity
+- **You have a team, a budget and a wide network:** Affinity
 - **You're starting your first fund:** Attio
 - **You want to find founders before they raise:** Omniscient
 - **You're an angel, or you run a syndicate:** folk
-- **You're on your own and live in Gmail:** Streak
+- **You invest alone and work in Gmail:** Streak
 - **You invest for a company that uses Google:** Copper
 - **You're a large firm with an operations team:** Salesforce
 - **You run an accelerator:** HubSpot
-- **You've got an engineer who can't sit still:** Twenty
+- **You have an engineer who'd like to build it:** Twenty
 
-Still not sure? Take the last 20 companies you passed on, put them in a trial with a "because" and an "unless", and see how it feels. You'll be ready for the next tiny sandwich.
+To decide between two, take the last 20 companies you passed on and add them to both trials with a "because" and an "unless". The one that makes those notes easiest to write and find is probably right for your fund. We hope it helps you catch a great company the second time around.
 
 If you want to read more about these tools, try:
 
@@ -485,13 +472,13 @@ If you want to read more about these tools, try:
 Q: What is a venture capital CRM?
 A: It's a system for keeping track of founders, companies, co-investors and the people who invest in your fund. It remembers who introduced whom, what you decided and why.
 Q: What CRM do VC firms use?
-A: Affinity is made for private capital, so it's on many shortlists. Attio suits newer funds, and Salesforce makes sense for large firms with an operations team.
+A: Affinity is made for private capital, so it's a common one to consider. Attio suits newer funds, and Salesforce makes sense for large firms with an operations team.
 Q: What is the best CRM for angel investors?
-A: folk or Streak if it's only you, or Attio's free plan. As an angel, you mostly need a list, a place for notes and a reminder to look again.
+A: folk or Streak if you invest alone, or Attio's free plan. As an angel, you mostly need a list, a place for notes and a reminder to look again.
 Q: Does a VC CRM track portfolio performance?
 A: Usually not in much depth. Most funds use a separate portfolio tool for company numbers, cap tables and investor reports.
 ```
 
 ```cta
-Remember every founder you said "not yet" to. Try Omniscient free for 14 days.
+Keep track of every founder you'd like to meet again. Try Omniscient free for 14 days.
 ```

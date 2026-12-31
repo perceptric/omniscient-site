@@ -29,7 +29,7 @@
     },
     {
       "id": "hosting",
-      "claim": "Community edition is free with almost the complete feature set; Cloud trial 14 days, 1,000 executions, instance deleted afterwards",
+      "claim": "Community edition is free with almost the complete feature set; Cloud trial 14 days with Pro features, 1,000 executions, instance deleted afterwards; n8n handles hosting, updates and scaling on Cloud (read December 30, 2026)",
       "status": "supported",
       "evidence": "https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial and https://docs.n8n.io/choose-how-to-use-n8n"
     },
@@ -65,9 +65,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "API with webhooks, workflows, saves emails and meetings",
+      "claim": "API with webhooks, workflows that assign leads, send emails and alert in Slack, website forms, saves emails and meetings; no n8n node",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/integrations/"
+      "evidence": "https://tryomniscient.com/integrations/ , https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/solutions/inbound/"
     },
     {
       "id": "math",
@@ -77,7 +77,7 @@
     },
     {
       "id": "example",
-      "claim": "A six-person sauna builder, two or forty saunas, quiet quotes after 14 days on Monday at 8, a person checks the first 30, the joke about 2019",
+      "claim": "A six-person sauna builder, open quotes with no activity after 14 days on Monday at 8, a person checks the first 30",
       "status": "example",
       "evidence": "Sample business"
     },
@@ -92,6 +92,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zapier-free",
+      "claim": "Zapier's free plan has two-step Zaps and 100 tasks a month",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
     }
   ]
 }

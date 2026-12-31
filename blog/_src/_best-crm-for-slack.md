@@ -2,7 +2,7 @@
 title: "9 Best CRMs for Slack Users (2027)"
 slug: best-crm-for-slack
 target_keyword: "slack crm"
-meta_description: "9 CRMs for teams that live in Slack. Compare which ones post alerts, which answer questions in a channel and which let you update a deal without leaving Slack."
+meta_description: "Compare 9 CRMs for teams that work in Slack: which ones post alerts, which answer questions in a channel and which let you update a deal without leaving Slack."
 type: best-of
 topic: crm
 updated: 2026-12-30
@@ -11,23 +11,15 @@ summary: "The 9 best CRMs for Slack, what each one can do from a channel, and wh
 
 # 9 Best CRMs for Slack Users (2027)
 
-"Hey, does anyone know where we are with the Harborview deal?"
+If your team runs on Slack, customer questions get asked there first: "Does anyone know where we are with the Harborview deal?" The answer may already be in your CRM, but few people want to open another tool to find it.
 
-If your team uses Slack, you've seen this message. You've probably sent it.
+A CRM with a good Slack connection solves this by bringing the information into the channel. How much it can do varies widely. Some tools answer that question for you, some let you update the deal from a message, and others only post alerts.
 
-Then three people start typing. One of them is on a train. Someone adds the eyes emoji, which helps nobody. Forty minutes later you get an answer, and it's from last week.
-
-The funny part is that you have a CRM. The answer might even be in it. But nobody wants to open another tab, log in, and dig around when they can just ask in the channel.
-
-So the best CRM for a team like yours is one that comes to Slack. Some will answer that question for you. Some let you update a deal right from a message. And others just post "New deal created!" 90 times a day until you mute them.
-
-I'll go over the 9 best CRMs for Slack, what each one can really do in there, and what it costs. I'll also show you how to set up your channels so people keep reading them.
-
-You should also know that we make Omniscient, which is first on the list. I'll tell you what it can't do in Slack too.
+This guide compares the 9 best CRMs for Slack on what they can do from a channel, which plan you'd need and what a team of five would pay. It also covers how to set up alerts that people keep reading.
 
 ## What can a CRM do in Slack?
 
-"Works with Slack" can mean three very different things:
+"Works with Slack" can mean three different things:
 
 ```graphic
 kind: cols
@@ -35,10 +27,10 @@ kind: cols
 col: It posts
 + Tells you about won deals, stage changes, and new leads
 + You set it up once
-- Post too much and people mute it
+- Too many alerts and people mute the channel
 col: It answers
 + "Where are we with Harborview?" gets a reply
-+ Works from your phone on a train
++ Works from the Slack app on your phone
 - You have to think about who can see the answer
 col: It makes changes
 + Move a deal or add a task from a message
@@ -50,15 +42,13 @@ All 9 CRMs on this list can post, although Capsule needs Zapier to do it. About 
 
 ## What to look for in a CRM for Slack
 
-Here's what I'd check before you pick one:
+These questions will help you narrow the list:
 
-- **What you need most:** If you only want to celebrate won deals, almost any CRM will do. If you want answers, you've got fewer options.
-- **Which plan it's on:** The Slack connection might be free, while the AI that answers questions is on a bigger plan.
-- **Control over alerts:** You should be able to choose what gets posted, and in which channel.
-- **Who has to install it:** Some apps need your Slack admin to set them up. Find out who that is before Friday afternoon.
-- **Where the answers come from:** A CRM can only tell you what it knows. If nobody logs their calls, Slack won't magically fix that.
-
-Alright, here's the list.
+- **What do you need most?** Almost any CRM can announce a won deal. Far fewer can answer questions.
+- **Which plan is it on?** The Slack connection may be free, while the AI that answers questions sits on a higher plan.
+- **Can you control the alerts?** You should be able to choose what gets posted and in which channel.
+- **Who has to install it?** Some apps need your Slack admin, so find out who that is before you start a trial.
+- **Where do the answers come from?** A CRM can only report what it knows. If calls and emails aren't captured, the answers in Slack will be incomplete too.
 
 ## 9 best CRMs for Slack in 2027
 
@@ -73,35 +63,32 @@ Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshe
 Salesforce | salesforce.com | Depends on the plan | Depends on the plan | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Clarify | clarify.ai | Sends summaries | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Pipedrive | pipedrive.com | Not listed | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Copper | copper.com | Not listed | Not listed | [$23/seat/month](https://www.copper.com/pricing)
+Copper | copper.com | Not listed | Not listed | [$59/seat/month on Professional](https://www.copper.com/pricing)
 Capsule | capsulecrm.com | Not listed | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 ```
 
-"Not listed" means the Slack page I read didn't mention it.
+"Not listed" means the company's Slack page doesn't mention it.
 
 ### 1. Omniscient
 
 - **Best for:** Teams that keep asking each other for updates in Slack
 - **Pricing:** Pro is $139 per seat a month billed yearly, and alerts work from $39
-- **What I like:** It answers from your real emails and calls
 
-With [Omniscient](/), you type "@Omniscient where are we with Harborview?" in a channel, and you get an answer. You'll see the stage, the last thing they said, and what's still open.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. In Slack, you can type "@Omniscient where are we with Harborview?" and get the deal's stage, the last thing the customer said and what's still open.
 
-It knows because it reads your team's synced emails and call transcripts. So it can tell you about yesterday's call even if the rep never wrote anything down.
+The answers come from your team's synced emails and call transcripts. That means it can tell you about yesterday's call even if the rep hasn't written it up.
 
-You can ask bigger questions as well, like which deals need attention this week. You get the same answer in the app:
+You can ask broader questions as well, such as which deals need attention this week. The same answer is available in the app:
 
-![Otto answering which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "Ask which deals need you this week, in the app or in Slack")
+![Otto answering which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "Ask which deals need attention, in the app or in Slack")
 
-And if someone says "I think they agreed to two years", you can check. Omniscient shows you the email or the call it came from:
+Each answer links to its source. If a teammate isn't sure a customer agreed to a two-year term, they can open the email or call and confirm it:
 
-![Otto explaining what a customer agreed to, with links to the email and the call](/assets/blog/product/otto-what-they-agreed.webp "The answer, with the email and the call behind it")
+![Otto explaining what a customer agreed to, with links to the email and the call](/assets/blog/product/otto-what-they-agreed.webp "An answer with the email and the call behind it")
 
-It can also post when a deal moves to a new stage.
+Omniscient can also post when a deal moves to a new stage. In Gmail, its Chrome extension shows who's in an email and opens their record beside it:
 
-For the times you're in your inbox, there's a Chrome extension. It shows you who's in an email and opens their record next to it, so you don't have to ask Slack who "Ben from procurement" is.
-
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "See who's in the email and who you already know")
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in the email, and which of them your team already knows")
 
 Here are Omniscient's main features:
 
@@ -123,19 +110,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can ask it about any customer from a channel
-- Answers come with the email or call they're based on
-- Slack alerts are included on every plan
+- **Questions answered in the channel:** Anyone on the team can ask about a customer without opening the CRM.
+- **Sources attached:** Each answer links to the email or call behind it, so it can be checked.
+- **Alerts on every plan:** Stage changes can be posted to Slack from $39 a seat.
 
-Here are some cons:
+**Cons**
 
-- Asking questions needs Pro, at $139 a seat
-- You make changes to a deal in the app
-- Everyone in the channel can see the answer, so be careful where you ask
+- **Questions need Pro:** At $139 a seat, this is the highest price shown in the table above.
+- **No deal changes from Slack:** You update the deal in the app.
+- **Answers are visible to the channel:** Think about who's in it before you ask about price or terms.
 
-Overall, get this one if your team asks "where are we with them?" all day long. If you only want a message when a deal is won, you don't need Pro. And if you want to move deals from Slack, look at Attio or Nutshell.
+Choose Omniscient if "where are we with them?" is a daily question for your team. Five people pay $695 a month on Pro. If you only want won-deal alerts, the Email plan is enough at $195. To move deals from Slack itself, choose Attio or Nutshell.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-slack&start=crm
@@ -144,14 +131,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Attio
 
 - **Best for:** Startups that like building their own workflows
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You can put buttons in Slack messages
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra, billed yearly
 
-Attio does all three things from the graphic above. You tag @attio in a channel or send it a private message, and it can answer a question or update a record.
+Attio is a flexible CRM, and its Slack app covers all three uses above. You tag @attio in a channel or send it a private message, and it can answer a question or update a record.
 
-But the buttons are the fun part. Let's say you sell scheduling software to hotels, and you just won a new one. A workflow can post the news with a "Start onboarding" button under it. Your setup person clicks it, and the next workflow begins. Nobody has to remember to tell them.
+Workflows can also post messages with buttons. Suppose you sell scheduling software to hotels. When a deal is won, a workflow can post the news with a "Start onboarding" button. Your setup person clicks it, and the next workflow begins.
 
-One thing to know is that it can't read messages that were already in the channel. That's nice for privacy. It also means it won't know about the long chat you had yesterday.
+There's one limit to know about. Attio can't read messages that were already in the channel. This protects privacy, but it won't have the context from an earlier discussion.
 
 Here are Attio's main features:
 
@@ -166,29 +152,30 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Answers questions and updates records from Slack
-- Buttons that start a workflow
-- Free for three people
+- **Answers and updates:** It's one of the few tools here that does both from Slack.
+- **Buttons start real work:** Handing a new customer to another team takes one click.
+- **Free for three people:** A small team can test the Slack app at no cost.
 
-Here are some cons:
+**Cons**
 
-- It can't see older messages in a channel
-- AI answers use credits, and each plan has a limit
-- Sequences and call recording need Pro, at $100 a month with one seat
+- **No access to earlier messages:** You have to include the context in your question.
+- **AI runs on credits:** Each plan has a monthly allowance, so frequent questions use it up.
+- **Sales features need Pro:** Sequences and call recording start at $100 a month with one seat.
 
-Overall, this is the one that does the most in Slack for the least money. You'll just need someone on the team who enjoys setting it up.
+Attio offers the most Slack features at a low price. Five people on Plus pay $180 a month. You'll need someone who enjoys setting up workflows to get the best from it. Without that person, Nutshell is quicker to put in place.
 
 ### 3. HubSpot
 
-- **Best for:** Teams with really long Slack threads
+- **Best for:** Teams with long Slack threads
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It sums up a whole thread for you
 
-You know those threads. Someone asks if you can give a customer a discount, and 60 messages later there's a debate about the pricing page, two jokes, and maybe an answer somewhere in the middle.
+HubSpot is a shared platform for sales, marketing and support. Its most useful Slack feature is the thread summary. When a discussion about a discount runs to 60 messages, HubSpot can sum it up so the next person doesn't have to read it all.
 
-HubSpot can sum up a long thread for you. You can also look up and manage records from Slack, and get alerts when something changes.
+You can also look up and manage records from Slack, and get alerts when something changes.
+
+Setup takes a Slack admin, and the integration connects to one Slack workspace.
 
 Here are HubSpot's main features:
 
@@ -204,29 +191,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Summaries for long threads
-- You can manage records without leaving Slack
-- There's a free plan for two users
+- **Thread summaries:** People can catch up on a long discussion quickly.
+- **Record updates from Slack:** Small changes don't require opening HubSpot.
+- **Available on a free CRM:** Two people can start without paying.
 
-Here are some cons:
+**Cons**
 
-- A Slack admin has to install it
-- It connects to one Slack workspace
-- Sequences and forecasting are on Professional, from $100 a seat plus $1,500 for onboarding
+- **Admin install:** You may have to wait for approval before you can test it.
+- **One workspace only:** This is a real limit for agencies with a Slack workspace per client.
+- **Automated follow-ups cost more:** Sequences are on Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 
-Overall, if you're already on HubSpot, turn this on today. If you run a separate Slack workspace for each client, that one-workspace limit is going to hurt.
+If your company already uses HubSpot, the Slack app is well worth turning on. Five seats on Starter cost $100 a month. If you're choosing a new CRM mainly for Slack, Attio lets you ask questions as well as update records.
 
 ### 4. Nutshell
 
 - **Best for:** Small sales teams that want to update leads from Slack
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** The Slack features are on every plan
 
-Paste a link to a lead in Slack, and Nutshell shows the details right below it. So when someone drops a link and writes "thoughts?", you can have thoughts without clicking anything.
+Nutshell is a low-cost sales CRM with a practical Slack integration. When you paste a link to a lead, the key details appear below it, so teammates can comment without opening the CRM.
 
-You can also move a lead to its next stage or add a task from a message. And you get all of this on the $13 plan, which is pretty generous.
+You can also move a lead to its next stage or add a task from a message. All of this is included on the $13 plan.
 
 Here are Nutshell's main features:
 
@@ -241,30 +227,31 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Lead details show up when you paste a link
-- Stages and tasks can be updated from Slack
-- No extra charge for any of it
+- **Link previews:** Everyone in the thread sees the lead's details right away.
+- **Quick updates:** Stages and tasks can be changed from Slack.
+- **Included on every plan:** You don't have to upgrade for the integration.
+- **Free setup help:** Onboarding and data migration cost nothing.
 
-Here are some cons:
+**Cons**
 
-- Foundation only holds 100 open leads
-- Sales automation needs Pro, at $42
+- **Small lead limit on Foundation:** It holds 100 open leads.
+- **No question answering listed:** Its Slack page doesn't mention an assistant you can ask.
+- **Sales automation needs Pro:** That starts at $42.
 
-Overall, it's my pick for a small team on a budget. It won't have a conversation with you like Attio or Omniscient, but it covers the everyday stuff.
+Nutshell is the best value here for everyday updates. Five people pay $65 a month on Foundation. If your team wants to ask questions in plain language, look for a tool with an assistant in Slack, such as Attio.
 
 ### 5. Salesforce
 
 - **Best for:** Larger sales teams with an admin
-- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
-- **What I like:** You get Slack with it
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
 
-Salesforce owns Slack, so they're about as close as two products can get. Even Starter Suite includes Slack.
+Salesforce owns Slack, and even its Starter Suite includes Slack at no extra cost. The CRM itself covers sales, service, marketing and commerce, and an admin can adapt it to complex processes.
 
-If you've got 80 salespeople and someone whose full-time job is Salesforce, that's a strong reason to go with it.
+What you can do from Slack depends on your plan. Ask to see the exact features on the plan you're considering.
 
-But if there are 15 of you and you chose Slack because it was easy, be prepared. Salesforce is a lot of things, and "easy" isn't usually the first word people use.
+Company size matters here. With 80 salespeople and a full-time administrator, the depth is useful. A team of 15 without one may find the setup takes more time than it can spare.
 
 Here are Salesforce's main features:
 
@@ -279,31 +266,28 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- The company behind it also makes Slack
-- Slack is included from the $25 plan
-- It'll still fit when you have hundreds of people
+- **Slack is included:** You get it with the $25 plan, which could replace a separate bill.
+- **One vendor:** The CRM and the chat tool come from the same company.
+- **Room for a large company:** Higher plans add scoring, forecasting and AI agents.
 
-Here are some cons:
+**Cons**
 
-- Quotes and forecasting need Pro Suite, at $100
-- What you can do from Slack depends on your plan, so ask before you buy
-- You'll want someone to look after it
+- **Forecasting starts at $100:** Quotes and forecasts need Pro Suite.
+- **Unclear Slack features by plan:** You'll have to confirm the details with sales.
+- **Needs an owner:** Someone has to maintain it as your process changes.
 
-Overall, it's a good choice for a big team that's planning to grow into it. For a small one, I'd start with something lighter.
+Salesforce is a good choice for a big team, or one that expects to be big soon. Five users pay $125 a month on Starter or $500 on Pro Suite. A small team will be up and running sooner with one of the lighter tools here.
 
 ### 6. Clarify
 
-- **Best for:** People who want to be told what to do first
-- **Pricing:** Free, or Starter at $40 a month for the whole team
-- **What I like:** The morning message
+- **Best for:** Teams that want daily guidance on each deal
+- **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly
 
-Most CRMs wait for you to open them. Clarify can send you a Slack message in the morning with the most important thing to do on each deal.
+Clarify is an AI CRM with unlimited seats. In Slack, it can send a morning message with the most important action for each deal, so reps know where to begin.
 
-It's like having a very organized coworker who gets up at five and doesn't make a big deal out of it.
-
-It'll also post summaries from its agents, so the rest of the team can catch up without joining every call.
+It can also post summaries from its AI agents. The rest of the team can follow a deal that way without joining every call.
 
 Here are Clarify's main features:
 
@@ -318,28 +302,28 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Tells you what to do on each deal
-- You don't pay per person
-- Records your calls on every plan
+- **Clear daily priorities:** The morning message suggests an action, which is more helpful than a list of changes.
+- **No per-person pricing:** Everyone in the channel can have a login.
+- **Call recorder on every plan:** The summaries it posts are based on real conversations.
 
-Here are some cons:
+**Cons**
 
-- The AI runs on credits, and Free comes with 1,000 a month
-- Workflow automation starts on Growth, from $1,000 a month
+- **Credits limit the AI:** Free includes 1,000 a month, and each meeting summary uses 30.
+- **Expensive automation:** Workflows start on Growth, from $1,000 a month.
+- **No updates from Slack listed:** You'd make changes in Clarify.
 
-Overall, it's a great deal for a team that wants good alerts and doesn't want to pay for 15 seats. Keep an eye on your credits in the first month, since each meeting summary uses 30.
+Clarify is excellent value for a team that wants thoughtful alerts at a fixed price. Five people pay the same $40 as one. Watch your credit use in the first month to see whether Starter is enough.
 
 ### 7. Pipedrive
 
-- **Best for:** Sales teams that love a visual pipeline
+- **Best for:** Sales teams that prefer a visual pipeline
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You decide which updates go where
 
-Pipedrive has a bot called Dealbot. It posts to a Slack channel when your deals or contacts change.
+Pipedrive is a sales CRM built around a drag-and-drop pipeline. Its Slack bot, Dealbot, posts to a channel when your deals or contacts change.
 
-So you could send won deals to one channel and leave everything else out. That's really all it's for, and it does the job. When you want to do something about a deal, you'll open Pipedrive.
+You choose which updates go to which channel. For example, you could send won deals to one channel and leave everything else out. Dealbot only posts updates, so you'll open Pipedrive to act on them.
 
 Here are Pipedrive's main features:
 
@@ -355,28 +339,27 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Deal updates go to the channel you want
-- The pipeline is really easy to read
-- No limit on contacts
+- **Channel control:** You can keep alerts focused and avoid noise.
+- **A pipeline people understand:** The board shows every deal's stage at a glance.
+- **AI meeting help on every plan:** Nova writes briefings and summaries.
 
-Here are some cons:
+**Cons**
 
-- The Slack bot is for updates only
-- Email sync and automations start on Growth
+- **Alerts only:** You can't ask questions or change deals through Dealbot.
+- **Lite is limited:** Email sync and automations start on Growth.
 
-Overall, choose it because you like the pipeline, and think of Slack as a nice extra. I couldn't read its prices because the page blocks automated readers, so check those yourself.
+Choose Pipedrive for its pipeline, and treat Slack as a useful extra. If working from Slack is your main goal, Attio and Nutshell both do more there.
 
 ### 8. Copper
 
 - **Best for:** Teams that use Slack to talk and Gmail to work
-- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
-- **What I like:** There's hardly anything to set up
+- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59. Slack needs Professional
 
-Copper sends news about your leads and opportunities to a Slack channel you choose. That's the whole feature.
+Copper is a CRM that works inside Gmail and Google Calendar, which is the main reason to choose it. The Slack integration sends news about your leads and opportunities to a channel you pick.
 
-You'd really pick Copper for Gmail and Google Calendar, because it works right inside them. Slack just keeps everyone else in the loop.
+There's little to configure. It keeps colleagues informed while the sales team does its work in Google.
 
 Here are Copper's main features:
 
@@ -393,29 +376,28 @@ Here are Copper's main features:
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- Simple alerts in the channel you choose
-- Works inside Gmail
-- Keeps your Google files and contacts connected
+- **Simple alerts:** You choose a channel and Copper posts there.
+- **Strong Google connection:** Records can be updated without leaving Gmail.
+- **Files stay with customers:** Google Drive and Contacts sync on every plan.
 
-Here are some cons:
+**Cons**
 
-- The Slack integration needs Professional, at $59
-- Basic doesn't track won and lost deals, so there's nothing to celebrate in Slack
-- Basic stops at 2,500 contacts
+- **Slack isn't on Basic:** You need Professional, at $59 a seat.
+- **No won or lost tracking on Basic:** That also starts on Professional.
+- **Contact limit on Basic:** It stops at 2,500.
 
-Overall, get it if your team is deep into Google Workspace. I wouldn't choose it for Slack alone.
+Copper is a good fit for a company that relies on Google Workspace. Five people on Professional pay $295 a month. For Slack alone, it's hard to justify, since Nutshell does more there for much less.
 
 ### 9. Capsule
 
-- **Best for:** Very small teams that don't mind Zapier
+- **Best for:** Very small teams that are comfortable with Zapier
 - **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** You write the Slack message yourself
 
-Capsule can post to Slack when an opportunity or a project gets updated. It goes through Zapier, which is a tool that passes information from one app to another.
+Capsule is a simple CRM for contacts, deals and projects. It can post to Slack when an opportunity or project is updated, using Zapier, a service that passes information between apps.
 
-That takes a bit more work. But you do get to decide what each message says. "We won Harborview, go hug Nadia" is a lot better than "Opportunity #482 updated".
+The setup takes more work, but it gives you control over the wording. A message such as "We won Harborview, thanks to Nadia" tells people more than "Opportunity updated".
 
 Here are Capsule's main features:
 
@@ -431,56 +413,54 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Free for two people
-- Project updates can go to Slack too
-- It's simple to use
+- **You write the message:** Alerts can include exactly the details your team needs.
+- **Covers projects too:** Delivery teams can follow progress after the sale.
+- **Free for two people:** You can try the CRM without a time limit.
 
-Here are some cons:
+**Cons**
 
-- You need Zapier in the middle, so there are two places to check when something breaks
-- Email sync and automations need Growth, at $36
-- The free plan stops at 250 contacts
+- **Depends on Zapier:** If an alert stops working, there are two places to check.
+- **Key features need Growth:** Email sync and automations cost $36 a user.
+- **Small free plan:** It holds 250 contacts.
 
-Overall, it's fine for a small team that wants one or two alerts. If Slack is where you spend your whole day, go with something higher up on this list.
+Capsule works for a small team that wants one or two alerts. Five people pay $90 a month on Starter or $180 on Growth. If your team spends the whole day in Slack, one of the tools higher on this list will help you more.
 
 ## How to set up Slack alerts people will read
 
-It's really tempting to switch on every alert. You're excited, everything is new, and you want to see it work.
+It's tempting to switch on every alert at first. The trouble is that a busy channel gets muted, and the important messages are lost with the rest.
 
-Then it's lunchtime, #sales has 90 new messages, and everyone has muted it. Including you.
+A smaller setup works better:
 
-Here's what I'd set up instead:
-
-- **#wins:** Only won deals. Add who closed it and one line about the customer. This is the channel people will actually enjoy.
-- **#deals-stuck:** One message a day, with the deals that haven't moved in two weeks.
-- **Private messages:** When a customer finally writes back after a long silence, tell the person who owns the deal. Nobody else needs to know.
+- **#wins:** Post only won deals, with who closed it and one line about the customer.
+- **#deals-stuck:** Send one message a day that lists the deals that haven't moved in two weeks.
+- **Private messages:** When a customer replies after a long silence, tell only the person who owns the deal.
 - **One channel per big deal:** Put the customer's name in it, and archive it when the deal is done.
 
-And please skip "new lead created". It'll happen 30 times a week, and nobody will ever do anything about it.
+Leave out "new lead created". It could appear 30 times a week, and it rarely tells anyone what to do.
 
 Start with #wins. If people still read it after two weeks, add the next one.
 
 ## Save your decisions outside of Slack
 
-One more thing, and it works with any CRM.
+This habit helps with any CRM. Slack is built for conversation, so a decision made in a thread is hard to find a few months later. When you agree on a discount, a delivery date or a price, add it to the deal the same day.
 
-Slack is great for talking. It's terrible for finding out what you decided in March. So if you agree on a discount, a delivery date, or a price in a thread, put it on the deal the same day.
-
-An easy way to do that is to end the thread with one line:
+A simple way is to end the thread with one line:
 
 > Decided: Harborview gets 10% off for a two-year contract, if they sign by the 30th. Nadia sends it today.
 
-Then copy that line into the CRM. It takes ten seconds. And when Harborview asks for the same discount next year, you'll know exactly what you said and why.
+Then copy that line into the CRM. When the customer asks about the discount next year, anyone on the team can see what was agreed and why.
 
 ## Which CRM is best for Slack?
 
-If you want to ask questions and make changes from Slack, Attio does both, and it's free for three people. If you're on a budget and just want to update leads, get Nutshell. And if you're already on HubSpot, use what you have.
+If you want to ask questions and make changes from Slack, start with Attio, which is free for three people. Nutshell is the best value for simple updates. If you already use HubSpot, turn on its Slack app before you look at anything new.
 
-If the message you see the most is "where are we with this one?", try [Omniscient](/). It has read the emails and the calls, so the person on the train can put their phone away.
+For a team that mostly needs quick, reliable answers about customers, consider [Omniscient](/). It reads your emails and calls, so the answers reflect what was said.
 
-You might also like these posts:
+To decide between two, connect both to a test channel and ask each the last three customer questions your team asked in Slack. The replies will show you which one understands your deals. We hope it saves your team a lot of searching.
+
+These posts go deeper on some of the options:
 
 - [Attio review](/blog/attio-review/)
 - [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/)
@@ -488,7 +468,7 @@ You might also like these posts:
 
 ```faq
 Q: Can you use Slack as a CRM?
-A: If you only have a handful of customers, a channel for each one can work for a while. But you can't see a pipeline, add up your deals or track next steps, so most teams connect a CRM once things get busy.
+A: If you only have a handful of customers, a channel for each one can work for a while. But you can't see a pipeline, add up your deals or track next steps, so it helps to connect a CRM before things get busy.
 Q: What is the best free CRM for Slack?
 A: Attio is free for three seats and HubSpot is free for two users. Clarify is free for any number of people, with 1,000 credits a month.
 Q: Does Salesforce own Slack?
@@ -498,5 +478,5 @@ A: Look at who's in each channel first, because everyone in it can see the answe
 ```
 
 ```cta
-Ask "where are we with them?" in Slack and get a real answer. Try Omniscient free for 14 days.
+Ask "where are we with them?" in Slack and get an answer with its sources. Try Omniscient free for 14 days.
 ```

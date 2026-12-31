@@ -29,9 +29,10 @@
     },
     {
       "id": "omniscient",
-      "claim": "Connects inboxes and calendars; imports from HubSpot, Salesforce, Attio, Pipedrive or CSV; merges duplicates",
+      "claim": "Connects inboxes and calendars; imports from HubSpot, Salesforce, Attio, Pipedrive or CSV; imported records are matched with existing ones",
       "status": "supported",
       "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/"
-    }
-  ]
+    },
+{"id":"omniscient-price","claim":"Email plan $39 a seat a month billed yearly; Pro, with call notes and forecast, $139 a seat a month billed yearly","status":"supported","evidence":"https://tryomniscient.com/pricing (read December 29, 2026)"}
+]
 }

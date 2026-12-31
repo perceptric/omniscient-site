@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Product and pricing pages of Google Sheets, Notion, Streak, folk, Woodpecker, monday CRM, HubSpot and Omniscient, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of Google Sheets, Notion, Streak, folk, Woodpecker, monday CRM, HubSpot and Omniscient, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "notion-plans",
@@ -40,15 +40,15 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly with 750 verified contacts a seat a month; Multichannel $79 with 1,000 contacts and one LinkedIn account; Pro $139 with 1,500 contacts; Enterprise custom price; LinkedIn on Email $25 a month per account; 14-day trial of Pro with 300 verified contacts, no card; no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "gsh",
-      "claim": "Free with a Google account, shared editing",
+      "claim": "Free with a Google account; shared editing, permissions, revision history, any device and offline, HubSpot and Salesforce connections; Gemini in Sheets with some features only on Workspace plans",
       "status": "supported",
-      "evidence": "https://workspace.google.com/products/sheets/"
+      "evidence": "https://workspace.google.com/products/sheets/ (read December 30, 2026)"
     },
     {
       "id": "nott",
@@ -58,9 +58,9 @@
     },
     {
       "id": "str3",
-      "claim": "Magic fields such as last reply and time in stage; pipelines from Pro",
+      "claim": "Magic fields such as last reply and time in stage; pipelines from Pro; 50 mail merge sends a day on Free and 1,500 on paid plans; enrichment on paid plans; no view-only price",
       "status": "supported",
-      "evidence": "https://www.streak.com/pricing"
+      "evidence": "https://www.streak.com/pricing (read December 30, 2026) and docs/blog-tool-facts.md"
     },
     {
       "id": "fol2",
@@ -70,19 +70,19 @@
     },
     {
       "id": "woo2",
-      "claim": "Unlimited team members and mailboxes, address checks",
+      "claim": "Unlimited team members and mailboxes; priced by emails sent; free email verification; warm-up, inbox rotation, domain audit; A/B tests up to 5 versions; reply sorting by interest; LinkedIn on Multichannel; integrations and API as a paid add-on; 100 Lead Finder credits; trial of 14 days or 500 emails",
       "status": "supported",
-      "evidence": "https://woodpecker.co/pricing/"
+      "evidence": "https://woodpecker.co/pricing/ (read December 30, 2026)"
     },
     {
       "id": "own",
-      "claim": "Email sync puts messages on each person; ask Otto who hasn't answered",
+      "claim": "Email sync puts messages on each person; ask Otto who has not answered, on Pro",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync/"
     },
     {
       "id": "example",
-      "claim": "60 podcasts, 40 sponsors, 100 shops, Ben and Amira, 3, 5, 10 and 12 March or June, row 214, 40 opens, 12 answers, 2, 3 and 5 answers, seven columns",
+      "claim": "60 podcasts, 40 sponsors, 100 shops, Ben and Amira, 3, 5, 10 and 12 March or June, 40 opens, 12 answers, 2, 3 and 5 answers, seven columns",
       "status": "example",
       "evidence": "the example campaign"
     },
@@ -97,6 +97,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "lirule",
+      "claim": "LinkedIn doesn't allow software that automates activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "notion3",
+      "claim": "$10 and $20 a seat are for yearly billing; Notion Agent on Business; basic forms on Free; guests",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "sums",
+      "claim": "3 x $10 = $30; 2 x $24 = $48; 3 x $12 = $36; 3 x $17 = $51",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "Standard syncs one account per person and Premium five; a WhatsApp account counts as one, so email or WhatsApp on Standard",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

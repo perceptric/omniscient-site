@@ -3,13 +3,53 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "share", "claim": "People > folder > Home > Share Contacts; Exchange account needed; outside sharing depends on policy; Open this Contacts folder; not supported in Outlook on the web; Folder Permissions, levels, None to revoke", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/share-a-contacts-folder-with-others"},
-    {"id": "shared-list", "claim": "Shared folders show under Shared Contacts", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/open-another-person-s-exchange-contacts"},
-    {"id": "error", "claim": "Error when sharing the default Contacts folder, fix rolling out, notice updated November 4, 2026, workaround through Properties > Permissions and Other User's Folder", "status": "supported", "evidence": "https://support.microsoft.com/en-us/support/known-issues/error-when-share-contacts"},
-    {"id": "cards", "claim": "Forward Contact > As a Business Card or As an Outlook Contact; one folder at a time; Map Custom Fields; recipients can import in Gmail and Apple Mail", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/share-contacts-as-vcards"},
-    {"id": "csv", "claim": "Export and import steps for new, classic and web Outlook; File tab marks classic; UTF-8; duplicates options and default; no completion message; close the file without saving", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/people/import-or-export-contacts-in-outlook-using-a-csv-file"},
-    {"id": "google", "claim": "Google Contacts imports CSV files, unplaced details go to notes", "status": "supported", "evidence": "https://support.google.com/contacts/answer/15147365"},
-    {"id": "omniscient", "claim": "Outlook and Gmail sync to one shared record", "status": "supported", "evidence": "https://tryomniscient.com/product/email-sync/"},
-    {"id": "example", "claim": "A property office with six people, Ingrid retires in May, twenty people who matter most, number 14, three contacts", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "share",
+      "claim": "People > folder > Home > Share Contacts; Exchange account needed; outside sharing depends on policy; Open this Contacts folder; not supported in Outlook on the web; Folder Permissions, levels, None to revoke",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/share-a-contacts-folder-with-others"
+    },
+    {
+      "id": "shared-list",
+      "claim": "Shared folders show under Shared Contacts",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/open-another-person-s-exchange-contacts"
+    },
+    {
+      "id": "error",
+      "claim": "Error when sharing the default Contacts folder, fix rolling out, notice updated November 4, 2026, workaround through Properties > Permissions and Other User's Folder",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/support/known-issues/error-when-share-contacts"
+    },
+    {
+      "id": "cards",
+      "claim": "Forward Contact > As a Business Card or As an Outlook Contact; one folder at a time; Map Custom Fields; recipients can import in Gmail and Apple Mail",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/share-contacts-as-vcards"
+    },
+    {
+      "id": "csv",
+      "claim": "Export and import steps for new, classic and web Outlook; File tab marks classic; UTF-8; duplicates options and default; no completion message; close the file without saving",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/people/import-or-export-contacts-in-outlook-using-a-csv-file"
+    },
+    {
+      "id": "google",
+      "claim": "Google Contacts imports CSV files, unplaced details go to notes",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/15147365"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Outlook and Gmail sync to one shared record",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "example",
+      "claim": "A property management office with six people, a colleague who retires in May, twenty main contacts, three contacts sent as cards",
+      "status": "example",
+      "evidence": "Sample business"
+    }
   ]
 }

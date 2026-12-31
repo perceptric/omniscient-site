@@ -27,7 +27,7 @@ Source: https://www.apollo.io/pricing
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **Call recording:** on every plan, with more minutes from Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 - **AI notes on your calls:** from Professional
 
 ## Attio
@@ -175,7 +175,7 @@ Source: https://learn.microsoft.com/en-us/dynamics365/sales/overview
 Source: https://www.folk.app/pricing
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -445,7 +445,7 @@ Source: https://www.apollo.io/pricing
 - **Email campaigns:** included on the free plan, sent from Gmail
 - **Pipeline tools:** manage deals and see who's engaging
 - **On paid plans:** connect Outlook or another email provider
-- **On Professional:** AI features, call recording, and advanced CRM connections
+- **On Professional:** AI features, advanced CRM connections, and the plan Apollo suggests for call recording
 
 ## Attio (free plan)
 

@@ -17,7 +17,7 @@
     },
     {
       "id": "example",
-      "claim": "Going through your last 20 calls; only 40 possible customers and 40 lunches; Petra's cold-store email with a video section at 1:30 and 50 viewers are illustrations",
+      "claim": "Going through your last 20 calls; only 40 possible customers; the cold-store email with a video section at 1:30 and 50 viewers are illustrations",
       "status": "example",
       "evidence": "Advice and sample cases in the text"
     },
@@ -32,6 +32,12 @@
       "claim": "Search Console shows the queries people use to find a site",
       "status": "supported",
       "evidence": "https://support.google.com/webmasters/answer/7576553"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "Asking about customers and call notes start on Pro; no bulk marketing email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md, Honest trade-offs"
     }
   ]
 }

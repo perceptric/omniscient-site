@@ -1,10 +1,10 @@
 {
-  "evidence_scope": "Product and pricing pages of Google Sheets, Less Annoying CRM, Pipedrive, Zoho CRM, Nutshell, HubSpot, monday CRM and Omniscient, read December 27, 2026",
+  "evidence_scope": "Product and pricing pages of Google Sheets, Less Annoying CRM, Pipedrive, Zoho CRM, Nutshell, HubSpot, monday CRM and Omniscient, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
       "id": "lacrm-plans",
-      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. Unlimited pipelines and custom fields. The page lists no sales forecast or quotas. HIPAA-compliant with a BAA",
       "status": "supported",
       "evidence": "https://www.lessannoyingcrm.com/pricing"
     },
@@ -40,19 +40,19 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, forecast and deal reviews start on Pro. No phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "gsh2",
-      "claim": "Free with a Google account; Gemini in Sheets on eligible plans",
+      "claim": "Free with a Google account; co-editing, revision history, sharing controls, pivot tables and charts; Gemini in Sheets on eligible plans",
       "status": "supported",
       "evidence": "https://workspace.google.com/products/sheets/"
     },
     {
       "id": "pdash",
-      "claim": "Customizable dashboards that show bottlenecks",
+      "claim": "Customizable dashboards that show bottlenecks, win rates, sales cycle length and deals per stage; AI report generation; team goals",
       "status": "supported",
       "evidence": "https://www.pipedrive.com/en/crm/features/sales-dashboard"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "nurep",
-      "claim": "Activity reports and sales quotas from Growth at $25",
+      "claim": "Activity reports and sales quotas from Growth at $25; advanced reporting from Pro at $42",
       "status": "supported",
       "evidence": "https://www.nutshell.com/pricing"
     },
@@ -76,7 +76,7 @@
     },
     {
       "id": "six",
-      "claim": "6 x $15 = $90; 6 x $20 = $120; 6 x $100 = $600; 10 x $12 = $120; 6 x $25 = $150; 5 x $69 = $345",
+      "claim": "6 x $15 = $90; 6 x $20 = $120; 6 x $100 = $600; 10 x $12 = $120; 6 x $25 = $150; 6 x $14 = $84",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "$84,000 or $91,000, 4:30 on Friday, Dan at 90 percent, 60 charts, twenty sales a month, 8 in 10, 3 in 10, the hotel, 15 minutes",
+      "claim": "$84,000 or $91,000, a deal at 90 percent, twenty sales a month, 8 in 10, 3 in 10, a trade show lead who buys in May, 15 minutes",
       "status": "example",
       "evidence": "the example team"
     },
@@ -115,6 +115,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features",
+      "claim": "Pipedrive: forecast view and email sync from Growth, rotting deals, unlimited contacts. Zoho: workflow automation on every plan, cadences, calling and forecasts from Standard, Blueprint from Professional, 10 custom fields a module on Standard. Nutshell: 100 open leads on Foundation, phone support on Enterprise, free onboarding. Less Annoying CRM: one price, daily email, free phone support. monday: 1,000, 10,000 and 100,000 contacts and deals, free viewers. HubSpot: free view-only seats on paid plans",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Standard $14 a user a month billed yearly or $20 monthly; Professional $23 or $35; Enterprise $40 or $50",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md and docs/blog-checks.md)"
     }
   ]
 }

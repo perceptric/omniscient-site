@@ -1,1 +1,90 @@
-{"evidence_scope": "HubSpot, Attio, Calendly, Fireflies, Apollo, Claude, lemlist, Close and Omniscient pricing pages, and a sample vet software startup", "checked": "2026-12-27", "claims": [{"id": "attio", "claim": "Attio Plus $40 a month for the workspace billed annually, additional seats $35; free plan", "status": "supported", "evidence": "https://attio.com/pricing"}, {"id": "lemlist", "claim": "lemlist Email $55 a month billed annually, unlimited users; credits for 400 emails $16 a month", "status": "supported", "evidence": "https://www.lemlist.com/pricing"}, {"id": "fireflies", "claim": "Fireflies Free: unlimited transcription, limited summaries; Pro $10 per seat billed annually", "status": "supported", "evidence": "https://fireflies.ai/pricing"}, {"id": "calendly", "claim": "Calendly Free: one event type, one calendar; Standard $10 per seat billed yearly", "status": "supported", "evidence": "https://calendly.com/pricing"}, {"id": "close", "claim": "Close Essentials from $35 per user a month billed annually, calling built in", "status": "supported", "evidence": "https://www.close.com/pricing"}, {"id": "free", "claim": "HubSpot, Apollo and Claude have free plans ($0)", "status": "supported", "evidence": "https://www.hubspot.com/pricing/sales, https://www.apollo.io/pricing, https://claude.com/pricing"}, {"id": "omniscient", "claim": "Omniscient Pro $139 per seat billed yearly, 1,500 verified contacts a seat a month included; notes from Google Meet, Zoom and Teams; no dialer", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}, {"id": "math", "claim": "Option A: $75 + $55 + $16 + $20 + $20 = $186, under $190; option B: $278 + $20 = $298; $112 apart; Email for two $78 + $20 = $98; a year $2,232 and $3,576", "status": "math", "evidence": "40+35=75; 2x10=20; 2x139=278; 2x1,500=3,000 contacts; 298-186=112; 2x39=78; 186x12=2,232; 298x12=3,576"}, {"id": "example", "claim": "Vet clinic software with four people, clinics paying $3,000 a year; stages at 0 to 10 and 10 to 30 customers; 60 leads; 500 leads a month", "status": "example", "evidence": "Sample startup worded as 'say you're four people making software for vet clinics'"}, {"id": "omniscient-new-sums", "claim": "Omniscient sums on the new plans: $186 x 12 = $2,232, a little over $2,200; $298 x 12 = $3,576, about $3,600", "status": "math", "evidence": "$186 x 12 = $2,232, a little over $2,200; $298 x 12 = $3,576, about $3,600. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"}]}
+{
+ "evidence_scope": "HubSpot, Attio, Calendly, Fireflies, Apollo, Claude, lemlist, Close and Omniscient pricing pages, and a sample vet software startup",
+ "checked": "2026-12-30",
+ "claims": [
+  {
+   "id": "attio",
+   "claim": "Attio Plus $40 a month for the workspace billed annually, additional seats $35; free plan",
+   "status": "supported",
+   "evidence": "https://attio.com/pricing"
+  },
+  {
+   "id": "lemlist",
+   "claim": "lemlist Email $55 a month billed annually, unlimited users; credits for 400 emails $16 a month",
+   "status": "supported",
+   "evidence": "https://www.lemlist.com/pricing"
+  },
+  {
+   "id": "fireflies",
+   "claim": "Fireflies Free: unlimited transcription, limited summaries; Pro $10 per seat billed annually",
+   "status": "supported",
+   "evidence": "https://fireflies.ai/pricing"
+  },
+  {
+   "id": "calendly",
+   "claim": "Calendly Free: one event type, one calendar; Standard $10 per seat billed yearly",
+   "status": "supported",
+   "evidence": "https://calendly.com/pricing"
+  },
+  {
+   "id": "close",
+   "claim": "Close Essentials from $35 per user a month billed annually, calling built in",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "free",
+   "claim": "HubSpot, Apollo and Claude have free plans ($0)",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/pricing/sales, https://www.apollo.io/pricing, https://claude.com/pricing"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Omniscient Pro $139 per seat billed yearly, 1,500 verified contacts a seat a month included; notes from Google Meet, Zoom and Teams; no dialer",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/"
+  },
+  {
+   "id": "math",
+   "claim": "Option A: $75 + $55 + $16 + $20 + $20 = $186, under $190; option B: $278 + $20 = $298; $112 apart; Email for two $78 + $20 = $98; a year $2,232 and $3,576",
+   "status": "math",
+   "evidence": "40+35=75; 2x10=20; 2x139=278; 2x1,500=3,000 contacts; 298-186=112; 2x39=78; 186x12=2,232; 298x12=3,576"
+  },
+  {
+   "id": "example",
+   "claim": "Vet clinic software with four people, clinics paying $3,000 a year; stages at 0 to 10 and 10 to 30 customers; 60 leads; 500 leads a month",
+   "status": "example",
+   "evidence": "Sample startup worded as 'say you're four people making software for vet clinics'"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: $186 x 12 = $2,232, a little over $2,200; $298 x 12 = $3,576, about $3,600",
+   "status": "math",
+   "evidence": "$186 x 12 = $2,232, a little over $2,200; $298 x 12 = $3,576, about $3,600. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+  },
+  {
+   "id": "free-limits",
+   "claim": "HubSpot's free CRM covers up to 2 users with forms, live chat and a shared inbox; Attio's covers up to 3, creates contacts from email and calendar, and shares only subject lines; full email sharing starts on Plus",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (https://www.hubspot.com/products/crm, https://attio.com/pricing)"
+  },
+  {
+   "id": "monthly-prices",
+   "claim": "Billed monthly: Attio Plus $50 then $44; lemlist Email $69 and credits $20; Fireflies Pro $18; Calendly Standard $12; Omniscient Pro $167",
+   "status": "supported",
+   "evidence": "https://attio.com/pricing, https://www.lemlist.com/pricing, https://fireflies.ai/pricing, https://calendly.com/pricing (last three read 2026-12-30), https://tryomniscient.com/pricing/"
+  },
+  {
+   "id": "monthly-math",
+   "claim": "Month to month, option A is $243 and option B is $358",
+   "status": "math",
+   "evidence": "50+44+69+20+2x18+2x12 = 243; 2x167+2x12 = 358"
+  },
+  {
+   "id": "close-plans",
+   "claim": "Close Solo is for 1 user; Essentials is $35 per user a month billed yearly; calls are billed on top",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md (https://www.close.com/pricing)"
+  }
+ ]
+}

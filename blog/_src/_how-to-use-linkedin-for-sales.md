@@ -5,52 +5,50 @@ target_keyword: "linkedin for sales"
 meta_description: "LinkedIn helps long after the first message. See what to check before a call, how to meet the rest of the buying team, and what to do when your contact leaves."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Most sellers use LinkedIn to find people and stop there. Here's what it can do for the deals you already have."
+updated: 2026-12-30
+summary: "How LinkedIn helps with the deals you already have, from the first call to the months after signing, with a weekly checklist."
 ---
 
 # How to Use LinkedIn for Sales at Every Stage of a Deal (2027)
 
-Six weeks into a good deal, your contact stops answering. You send a nudge. You send a friendlier nudge. On day nineteen you look her up on LinkedIn, and there it is: "Excited to start a new role at..."
+LinkedIn is well known as a place to find new prospects. It can be just as useful for the deals you already have, because the people in them often share job changes, company news and plans there.
 
-She left a fortnight ago. Everybody in her network knew except the person with a proposal on her desk.
-
-Most sales advice about LinkedIn covers the very start, which is finding strangers and writing to them. Useful, but the later part is where the money already is. You have open deals, and the people in them are putting information in public every week.
+This guide goes through a deal from the first call to the months after signing. For each stage you'll see what to look for on LinkedIn, what to write and what to leave alone. There's also a weekly checklist at the end that takes less than half an hour.
 
 **To use LinkedIn for sales, use it at every stage of a deal: read the buyer's profile before the first call, find the other people who'll decide, connect with each of them after you've met, watch for job changes while the deal is open, and stay in touch after they sign. A couple of minutes per open deal each week covers it.**
 
-Our example is Rob, who sells maintenance contracts for elevators to property managers. He has 14 open deals. They take about three months, there are usually four people involved, and at least one of them is hard to find.
+The examples follow Rob, who sells elevator maintenance contracts to property managers. He has 14 open deals. Each one takes about three months and usually involves four people.
 
 ![What LinkedIn is good for at each stage of a deal: before the call, after it, mid-deal, before signing and after signing](/assets/blog/how-to-use-linkedin-for-sales/stages.svg)
 
-## Before the first call: five minutes, four questions
+## Before the first call: read the profile
 
-Open the profile of the person you're about to meet, and look for four things:
+Five minutes is enough. Open the profile of the person you're about to meet and look for four things:
 
-1. **How long have they been in the job?** Someone eight weeks in wants quick wins. Someone twelve years in wants no surprises.
-2. **What did they do before?** Rob's next call is with a property manager who used to run a hotel. Hotels care about waiting times. That's his first question sorted.
-3. **What have they posted or commented on?** Nothing is an answer as well. Move on.
-4. **Who do you both know?** If it's a customer of yours, ring the customer first.
+1. **How long have they been in the job?** Someone eight weeks in may want an early success. Someone with twelve years in the role may care more about a smooth change.
+2. **What did they do before?** Rob's next call is with a property manager who used to run a hotel. Hotels care about waiting times, so that gives him a good first question.
+3. **What have they posted or commented on?** Recent posts can show what they're working on now. If there's nothing, move on.
+4. **Who do you both know?** If you share a contact who is your customer, call that customer first and ask what matters to this buyer.
 
-Then use one of those, lightly. "I saw you came from hotels, so I'm guessing you've had guests stuck in one of these" is friendly. "I noticed that in 2017 you attended Leeds" is a detective.
+Then use one of these in the conversation. "Were elevator waiting times a big topic in your hotel years?" is friendly and leads to a useful answer. Mentioning small details from years ago can make people uncomfortable, so keep to what's relevant to the call.
 
-## After the first call: connect while they remember you
+## After the first call: connect the same day
 
-Same day. You've met, so you're exactly the sort of person LinkedIn suggests they connect with.
+The buyer remembers you best right after the call, so that's a good time to send a connection request.
 
-You may not have a note to spend, since free accounts only get three a month on connection requests. That's fine here. They know who you are. If you do have one left:
+A free account only includes three personal notes a month on connection requests. You can usually save them here, because the buyer already knows your name. If you do have one left, confirm the next step:
 
-> Good to talk today, Priya. I'll send the inspection dates for the three towers by Thursday. Easier to find me here if anything comes up. Rob
+> Good to talk today, Priya. I'll send the inspection dates for the three towers by Thursday. You can also reach me here if anything comes up. Rob
 
-Now her updates turn up in your feed, and yours in hers. When you share a photo of an engineer elbow-deep in a motor room, she'll see it in week five, when she's thinking about you anyway.
+Once you're connected, you can see each other's updates. If Rob shares a photo and a short note from a repair, Priya may see it while she's comparing offers.
 
-## Mid-deal: find the other three people
+## Mid-deal: find the other people who decide
 
-One friendly contact feels like a deal. It's closer to a rumor. Someone in finance has to agree, someone in the building has to live with it, and someone nobody mentioned can say no.
+A purchase like this usually needs more than one person's approval. Someone in finance has to agree to the cost, and someone in the building has to work with your team. If you only talk to one of them, a late objection can take you by surprise.
 
-Start with Priya herself and ask: "Who else will want to look at this?" Then use LinkedIn to fill in the picture. Search the company and roles such as `finance director at Marlow Estates`, and read who comes up.
+Start by asking your contact, "Who else will want to look at this?" Then use LinkedIn to fill in the rest. Search the company with roles such as `finance director at Marlow Estates` and read the profiles that come up.
 
-For one of Rob's deals it might look like this:
+For one of Rob's deals, the result might look like this:
 
 ```graphic
 kind: table
@@ -58,110 +56,119 @@ kind: table
 Who | What they care about | How Rob meets them
 Priya, property manager | Fewer complaints from tenants | [+ Already talking]
 Dev, finance director | One bill in place of four | [~ Ask Priya to bring him in]
-Carol, building supervisor | Who turns up at 6 AM | [~ Site visit]
-Mr. Aldous, owner | Nobody getting hurt | [- Nobody's mentioned him]
+Carol, building supervisor | When engineers arrive on site | [~ Site visit]
+Mr. Aldous, owner | Safety | [- Not yet mentioned]
 ```
 
-That last row is the reason to do this. Rob found the owner's name on LinkedIn, and brought him up himself: "Will Mr. Aldous want to see the safety record?" Priya went quiet for a second and said yes, he would.
+Nobody had mentioned the owner. Because Rob found the name on LinkedIn, he can ask Priya, "Will Mr. Aldous want to see the safety record?" It's better to have that conversation now than in the week the contract is due.
 
-**Don't go around your contact.** Writing to the finance director behind Priya's back might get you a meeting, and it'll cost you Priya. Ask her first. If she'd rather handle it, give her a page she can forward.
+**Speak to your contact before you approach anyone else.** If you write to the finance director without telling Priya, you could damage the relationship that started the deal. Ask her first. If she'd prefer to handle it herself, give her a one-page summary to forward.
 
-The exception is when you have a real link to the other person. If you and Dev both worked for the same landlord, tell Priya and say hello to him.
+It's different when you already know the other person. If you and Dev once worked for the same company, tell Priya, and then say hello to him.
 
-## While you wait: watch, don't pester
+## While the deal is open: watch for changes
 
-Every deal has a stretch where nothing happens. Budget round, holiday, "waiting on legal". This is when sellers send "just checking in", and buyers learn to ignore them.
+Most deals have a quiet period, such as a budget round, a holiday or a legal review. Messages that say "just checking in" rarely help then, because they don't give the buyer anything new.
 
-Follow the company's Page and the people in the deal. Then look at your deals once a week and see if anything has changed:
+Try following the company's Page and the people involved, and look at each deal once a week. These changes are worth a response:
 
 | What you see | What it could mean | What to do |
 |---|---|---|
-| Your contact has a new job | The deal has no owner inside | Call the office today, and write to her at the new place next week |
-| They're hiring a facilities manager | A new voice, or more work for the current one | Ask Priya how the role affects the timing |
-| They bought two more buildings | The contract just got bigger | Offer to price them together |
-| Dev liked a competitor's post | Probably nothing | Nothing. Don't mention it, ever |
-| A post about a tenant complaint | It's urgent this week | Send the thing that helps, without a sales line |
+| Your contact has a new job | The deal has no owner inside the company | Call the office today, and write to your contact at the new company in a week or two |
+| They're hiring a facilities manager | A new person may join the decision | Ask Priya how the role affects the timing |
+| They bought two more buildings | The contract may grow | Offer to price them together |
+| Dev liked a competitor's post | Probably nothing | Leave it, and don't mention it |
+| A post about a tenant complaint | The problem is urgent this week | Send information that helps, without a sales message |
 
-When there's a real reason to write, use it. "Saw you've taken on Harbour Court. Same elevators as the other two, so I can add it without another site visit. Shall I?" That's a check-in with a point.
+When there's a real reason to write, use it:
 
-And if there's nothing, wait. Nobody has ever signed because of the fourth "bumping this up".
+> Hi Priya, I saw you've taken on Harbour Court. It has the same elevators as the other two, so I can add it without another site visit. Would you like me to?
 
-## Your contact left. Now what?
+If nothing has changed, it's fine to wait. A message with something useful in it next week will do more than a reminder today.
 
-Back to the woman with the new role. You have two jobs, and the order matters.
+## When your contact leaves the company
 
-**First, save the deal.** Ring the company, ask who's taken over her buildings, and start again without sulking:
+A deal can stall when the person behind it changes jobs, and you may see the news on LinkedIn first. There are two things to do, in this order.
 
-> Hi Martin, I was working with Priya on the elevator contract for the three towers. You've probably inherited a folder with my name in it. I can give you the short version in ten minutes, and you can tell me if it still makes sense.
+**First, keep the deal moving.** Call the company, ask who has taken over and offer a short introduction:
 
-**Then, congratulate her.** Give it a week or two, and leave the pitch out:
+> Hi Martin, I was working with Priya on the elevator contract for the three towers. I can give you a short summary in ten minutes, and you can tell me whether it still fits your plans. Would Thursday suit you?
 
-> Congratulations on Kestrel Homes, Priya. I hope they've given you fewer buildings. Martin's looking after the towers now, so you're free of me for the moment.
+**Then write to your old contact.** Give it a week or two, and leave out any sales message:
 
-She knows you, she liked your work, and in two months she'll find out what the elevators are like at Kestrel Homes. A buyer who moves is one of the best leads you'll ever get. You just have to notice.
+> Congratulations on your new role at Kestrel Homes, Priya. I enjoyed working with you. Martin and I are in touch about the towers, so that's in good hands. I hope the first weeks go well.
 
-LinkedIn shows job changes under **My Network**, in the **Catch up** tab, for people you're connected with. So that connection request after the first call pays off a second time.
+Priya knows Rob and has seen how he works. If Kestrel Homes needs elevator maintenance one day, she already has someone to ask, so it's worth keeping that relationship.
 
-## Before they sign: make it easy to check you
+LinkedIn shows job changes under **My Network**, in the **Catch up** tab, for people you're connected with. That's one more reason to send the connection request after the first call.
 
-At the end, somebody who's never met you will look you up. Usually the one with the signature.
+## Before they sign: check your own profile
 
-Give your profile five minutes with their eyes. Does the first line say what you do for people like them? Is there a recommendation from a customer in their trade? Rob's reads "I look after elevators in 60 apartment buildings, and I answer the phone." Mr. Aldous liked that.
+Near the end of a deal, someone who hasn't met you may look you up, and it's often the person who signs. Spend five minutes reading your profile as they would.
 
-If you haven't got a recommendation, ask a customer who's connected with you and has worked with you. Tell them what would help. "A line about response times would be great."
+- **The first line** should say what you do for customers like them. Rob's reads "Elevator maintenance for 60 apartment buildings, with a person who answers the phone."
+- **A recommendation** from a customer in the same field gives them a reason to trust you.
 
-## After they sign: don't vanish
+To get a recommendation, ask a customer you're connected with and have worked with. It helps to suggest a topic, because a blank page is hard to fill: "A line about our response times would be great."
 
-Plenty of sellers go silent the day the contract comes back. Then they show up eleven months later, all smiles, with a renewal.
+## After they sign: stay in touch
 
-Stay connected. Answer when Carol asks a question in the comments. Congratulate people on the things worth it. Once or twice a year, ask your happy customer the simplest question in sales:
+It's easy to move on to the next deal once a contract is signed. If the customer only hears from you again at renewal, though, you'll have missed eleven months of questions and changes.
 
-> You mentioned your brother-in-law manages the block on Quay Street. Is he happy with his elevator people?
+Stay connected, answer questions in the comments and congratulate people on news that matters to them. Once or twice a year, you can also ask a happy customer for an introduction:
 
-That's worth more than any search filter.
+> You mentioned that your brother-in-law manages the building on Quay Street. Would he be open to a short call about his elevator contract?
 
-## The Monday half hour
+An introduction from someone they trust usually gets a warmer welcome than a message from a stranger.
 
-Fourteen deals at about two minutes each is under half an hour. Put it before your pipeline meeting, and go down the list of open deals:
+## A weekly checklist for open deals
+
+At about two minutes each, 14 deals take less than half an hour. It works well just before your pipeline meeting, since you'll arrive with up-to-date information.
 
 ```
 For each open deal:
-[ ] Is my contact still in the job?
+[ ] Is your contact still in the job?
 [ ] Has the company announced anything?
-[ ] Do I know everyone who decides? Who's missing?
-[ ] Am I connected with everyone I've met?
+[ ] Do you know everyone who decides? Who's missing?
+[ ] Are you connected with everyone you've met?
 [ ] One reason to write this week, or leave it
 ```
 
-Write what you find on the deal, where the next person can see it. "Priya left on the 3rd, Martin takes over" is no good in your head. It's no good in your LinkedIn messages either, because your manager can't read those.
+Write what you find on the deal record, for example "Priya left on the 3rd, Martin takes over". That way, a colleague or your manager can see it too.
 
-Do the typing by hand. LinkedIn doesn't allow unauthorized extensions and bots that copy data or act for you, and one line per deal isn't much typing.
+Add these notes by hand. LinkedIn doesn't allow unauthorized extensions and bots that copy data or act for you, and one line per deal is quick to type.
 
-## How LinkedIn and your CRM share the work
+## How LinkedIn and your CRM work together
 
-I'd split it like this. LinkedIn tells you about people: where they work, who they know, what changed. Your CRM remembers the deal: what was said, what's promised, what's next.
+LinkedIn tells you about people: where they work, who they know and what has changed. A CRM keeps the history of the deal, including what was said, what you promised and what comes next. You'll usually want both.
 
-[Omniscient](/) is the CRM we make, and it doesn't follow what people post on LinkedIn. It handles the second half. Emails and calls land on the deal by themselves, you get [a brief before each meeting](/product/meetings/), and once you've saved a person it can [track their job changes](/product/find-leads/) from its own data, so you may hear about Priya before day nineteen. What it can't do is notice that Mr. Aldous exists. That part's still yours.
+[Omniscient](/) is an agentic CRM for B2B teams that covers the second part. Emails and call notes are added to the right deal, and you get [a brief before each meeting](/product/meetings/). Once you've saved a person, it can [track their job changes](/product/find-leads/) from its own data, which gives you another chance to notice that a contact has moved.
 
 ![A deal record in Omniscient with the stage, next meeting, people and a suggested next step](/assets/blog/product/deal-record.webp "Who's in the deal, what's next, and what changed")
 
-If you have five deals and a good memory, you don't need any of this. A notebook and the Monday list will do.
+It won't show you what buyers post on LinkedIn, so the weekly checklist is still worth doing. Call notes and meeting briefs come with the Pro plan. If you have about five deals at a time, a notebook and the checklist may be all you need.
 
 ## Do you need Sales Navigator?
 
-Not for what's in this article. Free LinkedIn lets you read profiles, search, follow and connect.
+You can do everything in this guide with a free LinkedIn account, including reading profiles, searching, following and connecting.
 
-It starts to make sense when you follow a lot of accounts at once, because it alerts you to things like job changes and new content at the accounts you've saved, and gives you more search filters. If Monday's half hour turns into two hours, have a look at the trial.
+Sales Navigator, LinkedIn's paid product for sellers, helps when you follow many accounts at once. It alerts you to job changes and new content at the accounts you've saved, and it has more search filters. If your weekly check starts taking two hours, try the free trial and see how much time it saves.
+
+## Conclusion
+
+Finding a prospect is only the first use of LinkedIn. Reading a profile before a call, meeting the other decision makers and noticing a job change early can all help you close the deals you already have.
+
+Try the checklist on your open deals this week. Start with the one that has been quiet the longest, and check whether your contact is still there. Good luck with your deals.
 
 ```faq
 Q: How do salespeople use LinkedIn?
-A: To find buyers, read up on them before calls, see who else is involved in a decision, spot job changes and stay in touch after the sale. The last four are where most sellers leave money behind.
+A: They use it to find buyers, prepare for calls, see who else is involved in a decision, notice job changes and stay in touch after the sale. The last four help with deals you already have.
 Q: Is LinkedIn good for sales?
-A: Yes, if your buyers are professionals with a job title and the deal takes more than one conversation. For quick, low-price sales or trades that rarely log in, the phone and email work better.
-Q: Should I connect with a prospect on LinkedIn before or after a call?
-A: After is easier. They know your name, so you don't need a note, and it's a natural thing to do on the same day.
+A: Yes, if your buyers are professionals with a job title and the deal takes more than one conversation. For quick, low-price sales or trades that rarely log in, the phone and email usually work better.
+Q: Should you connect with a prospect on LinkedIn before or after a call?
+A: After is usually easier. They know your name, so you don't need a note, and it's a natural thing to do on the same day.
 Q: What should a salesperson's LinkedIn profile say?
-A: Who you help and what you do for them, in the first line, in plain words. Add one recommendation from a customer in the trade you sell to. Leave out your sales awards, since a buyer reads those as a warning.
+A: Say who you help and what you do for them in the first line, in plain words. Add one recommendation from a customer in the field you sell to, because buyers trust that more than sales awards.
 ```
 
 ```cta

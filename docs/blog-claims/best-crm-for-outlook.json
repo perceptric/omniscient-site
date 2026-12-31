@@ -10,7 +10,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -142,7 +142,7 @@
     },
     {
       "id": "example",
-      "claim": "The packaging company, 400 wineries, 9,000 newsletters and 30 deals are illustrations; Microsoft 365 is a product name",
+      "claim": "The wineries in Oregon search and the sample message to an admin are illustrations; Microsoft 365 is a product name",
       "status": "example",
       "evidence": "In the text"
     },
@@ -229,6 +229,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "pipedrive-mailboxes",
+      "claim": "Pipedrive Growth syncs 1 email account a user and Premium 3",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "folk-accounts",
+      "claim": "folk Standard syncs 1 account a member and Premium 5, and a WhatsApp account counts as one",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "lacrm-contract",
+      "claim": "Less Annoying CRM includes every feature in one price, has no contract and can be cancelled at any time",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "nutshell-addin",
+      "claim": "Nutshell has an Outlook add-in on every plan; reps view contact details, create tasks and check scheduled activities; email templates in the Outlook composer need Business or above",
+      "status": "supported",
+      "evidence": "https://support.nutshell.com/en/articles/8428902-microsoft-outlook-add-in (search extract) and https://www.nutshell.com/crm/email-calendar-sync (read December 30, 2026)"
+    },
+    {
+      "id": "freshsales-addin",
+      "claim": "Freshsales has an Outlook add-in that shows lead or contact details for the open email and lets you create leads and add notes and activities",
+      "status": "supported",
+      "evidence": "https://support.freshsales.io/support/solutions/articles/50000000071-how-to-use-freshsales-outlook-add-in- (search extract, December 30, 2026)"
+    },
+    {
+      "id": "lacrm-trial",
+      "claim": "Less Annoying CRM: 30-day trial with no card, one $15 price for every user, best under 50,000 contacts and companies",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing (docs/blog-tool-facts.md)"
     }
   ]
 }

@@ -177,30 +177,6 @@
       "evidence": "https://salesflare.com/pricing"
     },
     {
-      "id": "streak-price",
-      "claim": "Pro $49 and Pro+ $69 a user a month billed yearly; 20 and 150 AI credits a user a month; autofill and contact enrichment on Pro; automations on Pro+",
-      "status": "supported",
-      "evidence": "https://www.streak.com/pricing"
-    },
-    {
-      "id": "streak-auto",
-      "claim": "Autofill reads email history, call notes and meeting records; custom instruction per field; shows reasoning; manual unless in an automation; 1 credit a run from the timeline",
-      "status": "supported",
-      "evidence": "https://www.streak.com/features/ai-autofill"
-    },
-    {
-      "id": "streak-ws",
-      "claim": "Quick Add suggests people from the inbox and you choose; emails and calendar events log to the right deal; recordings and summaries log to deals",
-      "status": "supported",
-      "evidence": "https://www.streak.com/google-workspace-crm"
-    },
-    {
-      "id": "streak-math",
-      "claim": "20 credits is one field on 20 deals",
-      "status": "math",
-      "evidence": "20 / 1 = 20"
-    },
-    {
       "id": "folk-price",
       "claim": "Standard $24, Premium $48 a member a month billed yearly; one synced account on Standard, WhatsApp counts; last 12 months; phone call recording with transcript and summary and business card scan in the app; deals from Premium; AI fields; voice notes in the app saved as written notes",
       "status": "supported",
@@ -253,30 +229,6 @@
       "claim": "Five people a month: Clarify $40, Day AI $60, HubSpot $100, folk $120, Streak $245, Attio $416, Omniscient $695, Affinity $958, Salesforce $975",
       "status": "math",
       "evidence": "5x20=100; 5x24=120; 5x49=245; 100+4x79=416; 5x139=695; 5x2,300/12=958; 5x195=975"
-    },
-    {
-      "id": "example-visit",
-      "claim": "Dock door company, five sellers, Carla Boone at Tidewater Cold Storage, six doors, two don't seal, $6,400 each, $38,400, door 4",
-      "status": "example",
-      "evidence": "6 x $6,400 = $38,400"
-    },
-    {
-      "id": "example-time",
-      "claim": "8 minutes a write-up, three a day, 24 minutes each, two hours a day for five, ten hours a week, a quarter of a person; at $30 an hour $300 a week and about $1,300 a month",
-      "status": "math",
-      "evidence": "3x8=24; 24x5=120 min; 2x5=10 h; 10/40=1/4; 10x30=300; 300x52/12=1,300"
-    },
-    {
-      "id": "example-hook",
-      "claim": "Friday 4:50 pm, ten minutes later 14 deals have a new note",
-      "status": "example",
-      "evidence": "scene in the introduction"
-    },
-    {
-      "id": "test",
-      "claim": "Five-step test with a five-minute answer key",
-      "status": "example",
-      "evidence": "advice"
     },
     {
       "id": "count",
@@ -415,6 +367,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "m-verdicts",
+      "claim": "Five people a month: Omniscient Email $195, Salesflare Growth $145, Copper Basic $115 and Professional $295, folk Premium $240; Affinity Essential for five is $10,000 a year; one extra Lightfield capture seat is $2,400 a year",
+      "status": "math",
+      "evidence": "5x39, 5x29, 5x23, 5x59, 5x48, 5x2,000, 12x200"
+    },
+    {
+      "id": "copper-pro",
+      "claim": "Copper Professional $59 has won and lost tracking",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (copper.com/pricing)"
+    },
+    {
+      "id": "sf-starter-ai",
+      "claim": "Salesforce Starter Suite ($25) includes Agentforce Coworker, which updates records after you confirm, and AI that transcribes and summarizes video calls; custom objects start on Pro Suite and approval processes on Core",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ and docs/blog-claims/salesforce-pricing.json (read December 30, 2026)"
     }
   ]
 }

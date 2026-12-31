@@ -5,205 +5,207 @@ target_keyword: "crm features"
 meta_description: "The 20 CRM features that matter, sorted by when you need them, with a question to ask in the demo for each one and a short list of features you can ignore."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Twenty CRM features sorted by when you need them, each with a question to ask in the demo, plus the ones you can safely ignore."
 ---
 
 # CRM Features: 20 Must-Haves in 2027
 
-A CRM demo is a lovely thing to watch. The data is clean, the charts go up, and the person clicking has never once forgotten a password.
+Most CRM websites list the same features, so it's hard to tell from a comparison page which product will suit your team. The differences show up when you ask to see a feature work.
 
-Then you buy it, and find out in week three that you can't see which emails your colleague already sent.
-
-Feature lists don't help much, because each vendor has a green check in every box. What helps is a question the salesperson has to answer live. So here are twenty features with a question for each.
+This guide covers 20 CRM features, in the order you're likely to need them. For each one, you'll learn what it does, why it matters and what to ask in a demo. At the end, a simple scoring method helps you compare the CRMs on your shortlist.
 
 **The CRM features everyone needs are contact and company records, email and calendar sync, a pipeline, search, a clean import and a way to get your data out. Automation, AI notes, reports and permissions come next, as the team grows.** Everything else depends on how you sell.
 
-Say you supply uniforms to hotels, clinics and restaurants. Eight people, four of them in sales, about 600 customers in a spreadsheet with eleven colors. We'll test each feature on that company.
+To keep the examples practical, say you supply uniforms to hotels, clinics and restaurants. You have eight people, four of them in sales, and about 600 customers in a spreadsheet.
 
 ```graphic
 kind: rows
-# The 20, by when you'll miss them
-On day one | [+ 1 to 7] | Without these, it's an address book
-By the end of month one | [+ 8 to 13] | These decide whether people keep using it
-When the team grows | [~ 14 to 17] | Reports, permissions and the rest
+# The 20 features, by when you'll need them
+On day one | [+ 1 to 7] | The basics that keep your customer records complete
+By the end of month one | [+ 8 to 13] | Features that save time and help people keep using the CRM
+When the team grows | [~ 14 to 17] | Reports, forecasts, permissions and connections
 Depends on how you sell | [= 18 to 20] | Calling, lead lists and your own record types
 ```
 
-## Day one: the features you can't do without
+## Features you need from day one
 
-### 1. People and companies, linked
+### 1. Contact and company records
 
-A clinic isn't one contact. It's a head nurse who picks the sizes, an office manager who orders and an accountant who pays. All three belong to one company, and one of them will move to another clinic.
+A CRM should keep people and the companies they work for as separate, linked records. One clinic may have a head nurse who picks the sizes, an office manager who orders and an accountant who pays. You want to see all three together, and to keep the history when one of them moves to another clinic.
 
-**Ask:** "Show me a person who changed jobs. Where did their history go?"
+**Ask in the demo:** "Can you show me a person who changed jobs, and where their history went?"
 
 ### 2. A pipeline you can change yourself
 
-A board with your deals on it and the stages you use. The uniform company has "Samples sent" as a stage. No software comes with that, so you need to be able to add it.
+A pipeline shows your open deals by stage. The stages should match the way you sell, so you need to be able to edit them without paying for help. The uniform company, for example, would want a stage called "Samples sent".
 
-**Ask:** "Add a stage called Samples sent. Go on, I'll wait."
+**Ask in the demo:** "Can you add a stage called Samples sent while we're looking at it?"
 
-### 3. Email sync, both ways
+### 3. Two-way email sync
 
-Every email to and from a customer lands on their record without anyone pressing a button. This is the most important item on the list. A CRM without it depends on people remembering to log things, and people don't.
+Emails to and from a customer should land on their record automatically. This may be the most valuable feature on the list, because so much else depends on a complete history. Without it, your team has to log each email by hand, and some will be missed.
 
-**Ask:** "I'll email your test customer from my phone right now. Where does it show up?"
+**Ask in the demo:** "If we email your test customer from a phone now, where will it show up?"
 
 ### 4. Calendar sync
 
-The same for meetings. You should see when someone last met a customer, and when they'll meet next.
+Calendar sync does the same for meetings. You can see when someone last met a customer and when they'll meet next, which makes it easier to notice accounts that need attention.
 
-**Ask:** "Which customers have no meeting booked?"
+**Ask in the demo:** "Which customers have no meeting booked?"
 
-### 5. Search that forgives
+### 5. Search that works with partial details
 
-You remember that somebody at a hotel with "Bay" in the name wanted aprons. That should be enough.
+You won't always remember a full name. If you recall that a hotel with "Bay" in its name asked about aprons, that should be enough to find the record and the email.
 
-**Ask:** "Find the one about aprons." Then watch what they type.
+**Ask in the demo:** "Can you find the customer who asked about aprons?" Notice whether the search covers emails and notes or only names.
 
-### 6. An import that doesn't make a mess
+### 6. A clean import
 
-Your spreadsheet has duplicates, phone numbers in the notes and one row that says "ask Mike". A good import shows you what goes where, finds doubles and lets you undo it.
+Many teams start from a spreadsheet, and it often contains duplicates or phone numbers in the wrong column. A good import shows where each column will go, finds duplicates and lets you undo the result if something looks wrong.
 
-**Ask:** "Can I try the import with my own file, today?"
+**Ask in the demo:** "Can we try the import with our spreadsheet today?"
 
-![Matching the columns of a spreadsheet to fields during an import in Omniscient](/assets/blog/product/import-csv.webp "You should see where every column lands before anything is saved")
+![Matching the columns of a spreadsheet to fields during an import in Omniscient](/assets/blog/product/import-csv.webp "Matching spreadsheet columns to CRM fields before an import")
 
-### 7. A way out
+### 7. A full export
 
-Export of everything, notes and emails included, without asking support. You'll probably never use it. A vendor that makes it hard is telling you something.
+You should be able to export everything, including notes and emails, without asking support. Check this before you buy, even if you expect to stay for years. It's your backup, and it keeps you free to change tools later.
 
-**Ask:** "How do I leave?" It's a wonderful question. Enjoy the pause.
+**Ask in the demo:** "How would we export all our data, and what's left out?"
 
-## Month one: the features that keep people using it
+## Features that keep people using the CRM
 
 ### 8. A next step on every deal
 
-Each deal shows what happens next and when, and you can list those with nothing planned. If you only check one thing about a pipeline each week, check that.
+Each deal should show what happens next and when. It's just as useful to list the deals with nothing planned, since those are the ones most likely to be forgotten. That list alone can make a good weekly check.
 
-**Ask:** "Show me every deal with no next step."
+**Ask in the demo:** "Can you show me every deal with no next step?"
 
 ### 9. Simple automation
 
-If a deal sits in "Samples sent" for five days, remind the owner. If a form comes in, give it to somebody. You don't need fifty rules. You need three that work.
+Automation handles routine actions, such as reminding the owner when a deal has been in "Samples sent" for five days, or assigning a new form entry to a salesperson. Three rules that your team relies on will help more than fifty that nobody checks.
 
-**Ask:** "Build that five-day reminder in front of me." If it takes them ten minutes, it'll take you an hour.
+**Ask in the demo:** "Can you build that five-day reminder now?" You'll see how hard it is to set up, and whether you could do it yourself.
 
 ### 10. Web forms and lead alerts
 
-An inquiry from your website becomes a contact with an owner, and that owner gets a message right away.
+An inquiry from your website should become a contact with an owner, and the owner should be told right away. Quick replies matter here, because the person may be contacting other suppliers too.
 
-**Ask:** "I've just filled in the form. Who knows about it?"
+**Ask in the demo:** "If we fill in the form now, who gets told, and how?"
 
-### 11. Meeting notes that write themselves
+### 11. AI meeting notes
 
-AI turns the call into notes, next steps and suggested changes to the deal. A few years ago it was a luxury. Now I'd expect it, though often on a higher plan.
+AI can turn a call into notes, next steps and suggested changes to the deal. It saves time after each meeting and gives the rest of the team a record of what was said. This feature is often limited to a higher plan, so check which one includes it.
 
-**Ask:** "Does it need a bot in the call? Where do the notes end up?"
+**Ask in the demo:** "Does it need a bot in the call, and where do the notes end up?"
 
 ### 12. Answers in plain words
 
-"What did the Bay Hotel say about aprons?" You should get the sentence, the date and a link to the email.
+Some CRMs let you ask a question, such as "What did the Bay Hotel say about aprons?" A helpful answer includes the sentence, the date and a link to the email, so you can check it yourself.
 
-**Ask:** that question, about a customer in the demo. Then ask something it can't know, and see if it admits it.
+**Ask in the demo:** Try that question about one of their sample customers. Then ask about something that isn't in the records, and see whether it says it doesn't know.
 
-### 13. Duplicates found and merged
+### 13. Duplicate detection and merging
 
-Two reps, two spellings, one hotel. The CRM should spot it, let you merge and keep the history from both.
+Two salespeople can easily create the same hotel with different spellings. The CRM should find the match, let you merge the two and keep the history from both. An undo is important as well, since similar names can belong to different customers.
 
-**Ask:** "What happens if I merge the wrong two?"
+**Ask in the demo:** "What happens if we merge the wrong two records?"
 
-## When the team grows
+## Features you need as the team grows
 
-### 14. Reports you can read
+### 14. Clear reports
 
-Deals won, deals lost and why, what's likely to close. Three good ones are plenty. A dashboard with 24 tiles is wallpaper.
+Start with a few that lead to decisions: deals won, deals lost and why, and what's likely to close. Three reports your team discusses every week are more useful than a dashboard with 24 charts.
 
-**Ask:** "Why did we lose deals last quarter?"
+**Ask in the demo:** "Can you show me why deals were lost last quarter?"
 
-### 15. A forecast
+### 15. A sales forecast
 
-An honest guess at what will close this month, based on your deals. It matters once somebody orders fabric because of it.
+A forecast estimates what will close in a given period, based on your open deals. It matters most when other decisions depend on it, such as how much fabric to order.
 
-**Ask:** "Which deals are in this number?"
+**Ask in the demo:** "Which deals are included in this number?"
 
 ### 16. Permissions and private email
 
-Who sees what. The new intern probably shouldn't be able to delete the clinics. And each person should have a say in which of their emails the team can read, or they won't connect their inbox at all.
+Permissions control who can see, edit or delete records. A new starter probably shouldn't be able to delete customers. Email privacy matters just as much, because people are more willing to connect their inbox when they can choose what the team sees.
 
-**Ask:** "What can my colleagues see in my mailbox?"
+**Ask in the demo:** "What will my colleagues see from my mailbox?"
 
-![Inbox sharing settings in Omniscient, where each person chooses what the team can see from their email](/assets/blog/product/inbox-sharing.webp "People connect their inbox more happily when they get to choose")
+![Inbox sharing settings in Omniscient, where each person chooses what the team can see from their email](/assets/blog/product/inbox-sharing.webp "Inbox sharing settings, where each person chooses what the team can see")
 
 ### 17. Connections to your other tools
 
-Accounting, chat, support, and these days your AI app. Check the two you use daily, not the total number on the website.
+A CRM often needs to share data with accounting, chat, support or AI tools. Look closely at the two connections you'd use every day. The total number on the vendor's website tells you very little about how well those two work.
 
-**Ask:** "Show me the QuickBooks one working. What goes across, and in which direction?"
+**Ask in the demo:** "Can you show the QuickBooks connection working? What does it send, and in which direction?"
 
-## Depends on how you sell
+## Features that depend on how you sell
 
 ### 18. Built-in calling
 
-If your team makes forty calls a day, you want to call, record and log from the same screen. If they make four, a cell phone is fine.
+If each salesperson makes around forty calls a day, it helps to call, record and log from one screen. If they make four, an ordinary phone is fine and you can save the cost.
 
-**Ask:** "What does a minute cost, and in which countries?"
+**Ask in the demo:** "What does a minute cost, and in which countries does it work?"
 
 ### 19. Finding new customers
 
-Some CRMs come with a database of companies and people, so you can ask for "hotels with over 80 rooms in Ohio" and get names. It's handy if you go looking for customers, and useless if they all come to you.
+Some CRMs include a database of companies and people. You can search for something like "hotels with over 80 rooms in Ohio" and get names and contact details. It's valuable if you do outbound sales, and you can skip it if customers mostly come to you.
 
-**Ask:** "Find me ten. How many of those emails work?"
+**Ask in the demo:** "Can you find ten that match, and show which emails are verified?"
 
 ### 20. Your own record types
 
-Most CRMs know people, companies and deals. You may also need "locations" or "uniform programs", with their own fields and links. If you've ever put important information in a field called "Misc 2", you need this.
+Most CRMs come with people, companies and deals. You may also need records for locations or uniform programs, with their own fields and links. If your spreadsheet has columns that wouldn't fit any standard record, this feature is worth paying for.
 
-**Ask:** "Can I add a Location that belongs to a hotel group, on the plan you're quoting me?"
+**Ask in the demo:** "Can we add a Location that belongs to a hotel group, on the plan you're quoting?"
 
-## The features you can ignore
+## CRM features you can usually ignore
 
-- **Badges and leaderboards.** Fun for a week.
-- **A score nobody can explain.** If the salesperson can't say why it's 87, neither will you.
-- **"400+ integrations".** You have six tools.
-- **A built-in version of something you already like.** You won't switch from your chat app. Nobody does.
+- **Badges and leaderboards.** They can be motivating at first, but they rarely affect whether a CRM is useful day to day.
+- **Scores without an explanation.** If a lead is rated 87 and nobody can tell you why, your team won't know what to do with it.
+- **A very large number of integrations.** A list of "400+ integrations" only helps if it includes the handful of tools you use.
+- **A second version of a tool you already like.** If your team is happy with its chat app, it probably won't move to one inside the CRM.
 
-## How to choose with this list
+## How to compare CRMs with this list
 
-Give each feature a 2 if you can't work without it, a 1 if it'd be nice and a 0 if you don't care. The uniform company's version is short:
+Give each feature 2 points if you can't work without it, 1 if it would be nice to have and 0 if you don't need it. Here's how the uniform company might score them:
 
 | | Features | Points each |
 |---|---|---|
 | Can't work without | 1, 2, 3, 5, 6, 8, 10, 16 | 2 |
 | Would be nice | 4, 7, 9, 11, 12, 13, 14, 20 | 1 |
-| Don't care | 15, 17, 18, 19 | 0 |
+| Don't need | 15, 17, 18, 19 | 0 |
 
-That's 24 points at most. Try two or three CRMs with your own data, mark what you've seen work with your own eyes, and add up. "It's on the roadmap" is zero.
+Permissions score 2 here because four salespeople would share the same 600 customers. That's 24 points at most. Try two or three CRMs with your own data, and give points only for features you've seen working. A feature that's planned for later scores 0 for now.
 
-Then check the price of the plan that has your 2s in it, because that's your price. The number in large type on the pricing page usually belongs to a plan without number 9.
+Then find the plan that includes all your 2-point features and compare those prices. The lowest price on a pricing page often belongs to a plan that leaves out something you need, such as permissions.
 
-**[Omniscient](/)** is ours, so here's our own answer sheet. Calling is the one it doesn't have. There's no dialer, so a team that sells by phone should look at Close. Some of the others depend on the plan: notes, answers about deals and the forecast start on Pro, and permissions by role are on Enterprise, although every plan lets people choose what the team sees of their email. The [pricing page](/pricing/) lists which is where. Do ask us how to leave.
+### How Omniscient measures up
+
+**[Omniscient](/)** is an agentic CRM for B2B sales teams, and it's worth running through the same list. It covers finding new customers, email sync, a pipeline board, imports and custom record types on every plan.
+
+There are gaps to know about. It has no phone dialer, so a team that sells mainly by phone would do better with Close, which has built-in calling. AI notes, answers about deals and the forecast start on Pro, and permissions by role are only on Enterprise. Every plan does let each person choose what the team sees of their email. The [pricing page](/pricing/) shows which plan includes each feature.
 
 ## Conclusion
 
-You'll use about eight of these every day. They'll be the dull ones: email, search, next steps.
+The features you'll use most are the everyday ones, such as email sync, search and next steps. Give those the most weight, and pay for the more advanced ones when your team is ready for them.
 
-So bring your own spreadsheet to the demo, eleven colors and all, and ask to see number 3 and number 6 with it. If those two work, most of the rest will follow. If you'd like some candidates, start with our [list of AI CRMs](/blog/best-ai-crm/) or the one [for startups](/blog/best-crm-for-startups/).
+Bring your own spreadsheet to the demo and ask to see the import and the email sync working with it. If both go well, you have a solid base to build on. For products to put on your shortlist, see our [list of AI CRMs](/blog/best-ai-crm/) or our guide to [CRMs for startups](/blog/best-crm-for-startups/). We hope the questions here make your next demo more useful.
 
 ```faq
 Q: What are the main features of a CRM?
-A: Contact and company records, email and calendar sync, a sales pipeline, search, import and export. Most CRMs add automation, reports, web forms, integrations and AI help with notes and answers.
+A: The main ones are contact and company records, email and calendar sync, a sales pipeline, search, import and export. Most CRMs add automation, reports, web forms, integrations and AI help with notes and answers.
 Q: Which CRM feature is the most important?
-A: Automatic email sync. It keeps the customer's history complete without anyone logging things by hand, and most other features depend on that history being right.
+A: For most teams, it's automatic email sync. It keeps the customer's history complete without anyone logging things by hand, and many other features depend on that history being right.
 Q: What CRM features does a small business need?
-A: People and companies, a simple pipeline, email sync, a next step on each deal and a decent import. Permissions, forecasts and custom records can usually wait.
+A: Start with people and companies, a simple pipeline, email sync, a next step on each deal and a good import. Permissions, forecasts and custom records can usually wait.
 Q: Which AI features are useful in a CRM?
-A: Meeting notes, answers about a customer with the source shown, suggested updates to deals and drafts of follow-up emails. Be careful with scores that come without a reason.
+A: Look for meeting notes, answers about a customer with the source shown, suggested updates to deals and drafts of follow-up emails. Be careful with scores that come without a reason.
 Q: How do you compare CRM features?
 A: Decide which features you can't work without, then test those with your own data during a trial. Compare the price of the plan that includes them all, since that's what you'll pay.
 ```
 
 ```cta
-Bring your messiest spreadsheet and see where every column lands.
+Bring your own spreadsheet and see where every column goes.
 ```

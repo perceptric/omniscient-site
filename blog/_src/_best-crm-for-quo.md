@@ -11,31 +11,27 @@ summary: "The 9 best CRMs for Quo, what each one saves from your calls and texts
 
 # 9 Best CRMs for Quo (Formerly OpenPhone) Users (2027)
 
-A text comes in on the work phone: "Perfect, see you at 3! Side gate is open."
+Quo, which was called OpenPhone until it changed its name, keeps your team's calls, texts and voicemails in one shared place. It doesn't hold the rest of the customer's story, such as open quotes, past jobs and email history. That's what a CRM is for.
 
-That's great. You've got a customer, a time, and a gate. What you don't have is a name, because the number isn't saved, and whoever made this plan is currently on a ladder.
+With the two connected, each call and text is saved on the right customer, and the person's name appears when they ring. Anyone on the team can pick up the conversation without asking around.
 
-If your team uses Quo (it was called OpenPhone until it changed its name), the rest of that conversation is in there somewhere. The calls are there, and so are the texts and the voicemails. But the customer's address, their quote, and the fact that they have a very large dog are all in some other app.
-
-Connect a CRM to Quo, and they end up on the same page. Your calls and texts get saved on the right customer, and the person's name shows up when they ring.
-
-So I'll go over the 9 best CRMs for Quo, what each one really saves, and what it costs for a team of three. Our own CRM, Omniscient, is on here as well. It's in last place, and I put it there on purpose, because it has no phone and no Quo connection. I'll tell you who it's still good for when we get to it.
+This guide compares the 9 best CRMs for Quo users. You'll see what each one saves from your calls, the main features, the pros and cons, and the price for a team of three. Seven have a direct Quo connection and one connects through Zapier. The last, Omniscient, doesn't connect at all, and its section explains which teams it still suits.
 
 ## What to look for in a CRM for Quo
 
-Most of these connections save your calls, texts, and voicemails with a short AI summary. The differences are in the details:
+Most of these connections save calls, texts and voicemails with a short AI summary. They differ in these ways:
 
-- **Which way contacts travel:** If you fix a phone number in Quo, does the CRM find out? With a two-way sync, yes. With a one-way sync, you make changes in the CRM.
-- **Calling from the CRM:** Some let you click a number and call from your Quo line. That's called click-to-call.
-- **Recordings:** A summary is quick to read, but sometimes you need to hear what they said about the gate.
-- **Which lines get saved:** You probably want the sales line in your CRM and your own private line out of it.
+- **Which way contacts sync:** With a two-way sync, a corrected phone number in Quo also updates the CRM. With a one-way sync, you make changes in the CRM and they flow to Quo.
+- **Calling from the CRM:** Some let you click a number and call from your Quo line. This is known as click-to-call.
+- **Recordings:** A summary is quick to read, but a recording lets you check exactly what was agreed.
+- **Which lines are saved:** You'll usually want the sales line in your CRM and private lines left out.
 
-Here's how the seven direct connections compare, based on Quo's own pages:
+This is how the seven direct connections compare, based on Quo's own pages:
 
 ```graphic
 kind: table
 # Who keeps your contacts up to date?
-> You fix a name in Quo. Does the CRM know?
+> What happens when you change a contact's name in Quo
 CRM | Contacts go | Call from the CRM
 HubSpot | [+ Both ways] | [+ Yes]
 Attio | [+ Both ways] | [+ Yes]
@@ -48,9 +44,9 @@ Zoho CRM | [~ CRM to Quo] | [= Not listed]
 
 ### Which Quo plan do you need?
 
-All seven of those need Quo's Business or Scale plan. [Business](https://www.quo.com/pricing) is $23 per user a month if you pay yearly, or $33 monthly. It's also the plan where you get AI summaries and transcripts for all of your calls.
+All seven direct connections need Quo's Business or Scale plan. [Business](https://www.quo.com/pricing) costs $23 per user a month billed yearly, or $33 monthly. It's also the plan where AI summaries and transcripts start to cover all your calls.
 
-For the prices in this post, let's say you run a pool cleaning company with three people. Everybody answers the phone, and everybody has a van. Quo Business would be $69 a month for the three of you, and the CRM comes on top.
+The prices in this guide are for a pool cleaning company with three people who all answer the phone. Quo Business would cost them $69 a month, and the CRM is on top of that.
 
 ## 9 best CRMs for Quo in 2027
 
@@ -63,25 +59,22 @@ Pipedrive | pipedrive.com | Those plus recordings | [See Pipedrive](https://www.
 Attio | attio.com | Calls, texts, voicemails, summaries | [$0](https://attio.com/pricing) | Startups
 HighLevel | gohighlevel.com | Those plus recordings | [$97 in total](https://www.gohighlevel.com/pricing) | Agencies
 monday CRM | monday.com | Calls, texts, summaries, recording links | [$36](https://mondaycrm.ai/pricing) | Jobs that start with a call
-Zoho CRM | zoho.com | Calls, texts, voicemails, summaries, recordings | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
+Zoho CRM | zoho.com | Calls, texts, voicemails, summaries, recordings | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Very small budgets
 Salesforce | salesforce.com | Calls, texts, voicemails, summaries | [$75](https://www.salesforce.com/sales/pricing/) | Larger companies
 Nutshell | nutshell.com | Finished calls | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Omniscient | tryomniscient.com | Nothing directly | [$417](/pricing/) | Selling by video and email
 ```
 
-Alright, here's what each one is best for.
-
 ### 1. HubSpot
 
-- **Best for:** Most small teams that live on the phone
-- **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Contacts stay in sync in both directions
+- **Best for:** Most small teams that serve customers by phone and text
+- **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
 
-With HubSpot, your calls, texts, and voicemails get saved on the right contact, company, or deal, along with a summary. If you fix a number in Quo, HubSpot gets the update, and it works the other way around too.
+HubSpot is a CRM that covers sales, marketing and support in one database. Quo saves your calls, texts and voicemails on the matching contact, company or deal, along with a summary. Contacts sync in both directions, so a number corrected in either tool is updated in the other.
 
-You can also click a number in HubSpot to call from your Quo business line. So your customers see the number they know, and you don't have to pick up a second phone.
+You can also click a number in HubSpot to call from your Quo business line. Customers see the number they already know, and the call is logged for you.
 
-And you choose which of your Quo numbers sync. The main line goes in, and the one your chlorine supplier calls can stay out.
+You choose which Quo numbers sync, so the main customer line can go into the CRM while a line for suppliers stays out of it.
 
 Here are HubSpot's main features:
 
@@ -96,31 +89,31 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Two-way contacts and click-to-call
-- You pick which lines are saved
-- Two people can start for free
+- **Two-way contact sync:** Your team can update a customer in whichever app they have open.
+- **Click-to-call:** Outgoing calls use your Quo number and are saved on the record.
+- **Control by phone line:** You decide which numbers send their activity to the CRM.
+- **Free for two people:** A pair can try the full connection with only the Quo bill to pay.
 
-Here are some cons:
+**Cons**
 
-- Your third person needs a paid plan
-- Recordings aren't mentioned on Quo's page for this one
-- Automated follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
+- **Third person needs a paid plan:** The free plan covers two users.
+- **Recordings aren't mentioned:** Quo's page for this connection lists summaries, so ask if you need the audio in HubSpot.
+- **Automated follow-ups cost more:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, it's the one I'd look at first. For three people on Starter, you'd pay $60 a month, plus Quo.
+HubSpot is the best starting point for most Quo users. Three people on Starter pay $60 a month, plus Quo. If call recordings on the customer's record matter most to you, choose Pipedrive or Zoho CRM.
 
 ### 2. Pipedrive
 
-- **Best for:** Teams that call their way through a list of deals
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Recordings are saved as well
+- **Best for:** Teams that follow up on a lot of quotes by phone
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive gets the calls, texts, voicemails, and summaries, and it gets the recordings too. So if you and a customer remember a price differently, you can go back and listen.
+Pipedrive is a sales CRM that shows your deals on a visual board. It receives calls, texts, voicemails and summaries from Quo, and recordings as well. If you and a customer remember a price differently, you can listen to the call and check.
 
-Contacts travel from Pipedrive to Quo. When somebody on your list calls, you see who it is before you say hello. Just remember that it only goes one way, so new customers should be added in Pipedrive first.
+Contacts travel from Pipedrive to Quo, so callers on your list are identified when they ring. Because the sync is one-way, new customers should be added in Pipedrive first.
 
-If you do bigger jobs, like putting in a whole new pump system, the pipeline is handy. You can see at a glance who's waiting for a quote and who you should call today.
+The board is most helpful for larger jobs, such as installing a new pump system. You can see who's waiting for a quote and who's due a call.
 
 Here are Pipedrive's main features:
 
@@ -135,31 +128,29 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Call recordings are saved with everything else
-- Your customers' names show up in Quo
-- It's quick to learn
+- **Recordings included:** You can review what was said without opening Quo.
+- **Caller names in Quo:** Your team knows who's ringing before they answer.
+- **Clear view of open quotes:** Every deal is visible by stage, and slow ones can be flagged.
+- **Unlimited contacts:** Past customers can stay in the CRM on any plan.
 
-Here are some cons:
+**Cons**
 
-- Contact changes in Quo don't go back to Pipedrive
-- Email sync starts on Growth
-- It has a 14-day trial, but I couldn't confirm the prices because its page blocks automated readers
+- **One-way contacts:** A change made in Quo doesn't reach Pipedrive.
+- **Email sync starts on Growth:** The first plan doesn't log your emails for you.
+- **No free plan:** After the trial you'll pay for the CRM and Quo.
 
-Overall, it's a great pick if you're chasing quotes as well as answering calls.
+Pipedrive is a strong choice if you spend as much time following up on quotes as answering calls. Its prices are on its own site, and Growth is the plan to compare if you also want email. If most calls are simple bookings, HubSpot or monday CRM will suit you better.
 
 ### 3. Attio
 
-- **Best for:** Startups where everyone picks up the phone
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** Three people can use it for free
+- **Best for:** Startups of up to three people that want a free, flexible CRM
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each one after, billed yearly
 
-In Attio, you can call someone from their page with your Quo number, and the call, the texts, and the summary are saved right there afterward. You choose which Quo numbers it does this for.
+Attio is a CRM you can shape around your own process, with contacts and companies created from your email and calendar. You can call someone from their page with your Quo number, and the call, texts and summary are saved there afterward. You also choose which Quo numbers it applies to.
 
-Quo's page says contacts sync in both directions. Attio's own app page only talks about contacts going from Attio to Quo, so I'd try changing one and see what happens.
-
-For a team of three, the price is hard to argue with. You'd pay for Quo and nothing for the CRM.
+The two companies describe contact sync differently. Quo's page says it runs both ways, while Attio's app page only mentions contacts going from Attio to Quo. Change one contact as a test before you rely on it.
 
 Here are Attio's main features:
 
@@ -172,31 +163,31 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Free for exactly three people
-- You can call from the customer's page
-- You decide which phone lines are saved
+- **Free for a team of three:** You'd only pay for Quo.
+- **Calls from the record:** Reps can dial with their Quo number without leaving the page.
+- **Line-by-line control:** You pick the phone numbers that are saved.
+- **Less data entry:** Records and company details are filled in on every plan.
 
-Here are some cons:
+**Cons**
 
-- Only an owner or admin of your Quo account can connect it
-- You'll spend some time setting it up the way you like
-- A fourth person moves everybody to Plus
+- **Needs a Quo owner or admin:** Other users can't set up the connection.
+- **More decisions at the start:** Its flexibility means you'll spend time choosing how to organize it.
+- **A fourth person changes the price:** The whole team moves to Plus, which would be $145 a month for four.
 
-Overall, if there are three of you and you like shaping your own tools, start here. If you'd rather have it ready on day one, HubSpot is easier.
+Attio is the best free option for up to three people, as long as someone enjoys setting it up. If you'd like something ready to use on the first day, HubSpot is easier.
 
 ### 4. HighLevel
 
-- **Best for:** Agencies that handle calls for their clients
-- **Pricing:** Starts at $97 a month for up to three client accounts
-- **What I like:** Every client's calls stay in their own account
+- **Best for:** Marketing agencies that handle calls for their clients
+- **Pricing:** Starts at $97 a month for up to three client accounts, and $297 for unlimited accounts
 
-HighLevel (some people call it GoHighLevel) is made for marketing agencies. Each of your clients gets a separate account inside it, and you connect Quo to those one at a time. So the dentist's calls won't end up with the gym's.
+HighLevel, also known as GoHighLevel, is a sales and marketing platform for agencies. Each client gets a separate account inside it, and you connect Quo to those accounts one at a time. That keeps one client's calls apart from another's.
 
-Calls, texts, voicemails, recordings, and summaries all go into the conversation with that customer. The AI's suggested next steps show up there too.
+Calls, texts, voicemails, recordings and summaries go into the conversation with each customer. Next steps suggested by the AI appear there too.
 
-For one pool company, it's way too much. But if you're the agency that does the marketing for nine pool companies, it's probably just right.
+An agency that does the marketing for nine pool companies could manage all of them from one login. A single pool company would be paying for a lot of features it doesn't need.
 
 Here are HighLevel's main features:
 
@@ -209,31 +200,31 @@ Here are HighLevel's main features:
 - **AI assistants:** help agency users write and build things, on every plan
 - **AI agents:** answer calls and chats, and are paid separately
 
-Here are some things I like about HighLevel:
+**Pros**
 
-- Clients are kept apart
-- Contacts sync both ways with Quo
-- The price isn't per person
+- **Separate client accounts:** Each client's contacts and calls stay in their own space.
+- **Two-way contact sync:** Changes made in Quo or HighLevel reach the other.
+- **Price isn't per person:** Adding staff doesn't raise the monthly fee.
+- **Many channels in one view:** Texts, WhatsApp, Instagram and Messenger share a conversation screen.
 
-Here are some cons:
+**Cons**
 
-- It has its own phone system, so check that you aren't paying for two
-- Calls, texts, and emails you send through it cost extra
-- There's a lot to learn
+- **Has its own phone system:** Check whether you'd still need Quo, so you don't pay for both.
+- **Usage charges:** Calls, texts and emails sent through HighLevel are billed on top.
+- **Takes time to learn:** It includes far more than a CRM, so allow for training.
 
-Overall, it's a strong choice for an agency and a strange one for almost anybody else.
+HighLevel is a strong choice for agencies, at $97 a month for three clients or $297 for more. Any business that only needs to track its own customers should pick one of the simpler tools here.
 
 ### 5. monday CRM
 
-- **Best for:** Teams that send somebody out after the call
+- **Best for:** Service teams that send someone out after the call
 - **Pricing:** Starts at $12 per seat a month, billed yearly, from three seats
-- **What I like:** The call and the job can live in the same tool
 
-A lot of phone calls turn into a job. Somebody calls about a green pool, you agree on Thursday, and a van goes out. In monday CRM, you can keep the customer on one board and the job on another.
+monday CRM combines customer records with work boards, so you can keep the customer on one board and the job on another. That fits businesses where a phone call turns into a visit. When someone rings about a pool problem and you agree on Thursday, the booking and the call history stay connected.
 
-Contacts sync from monday to Quo, and if you update one of them in Quo, the change goes back. Your calls and texts are saved on the contact's timeline with a summary and a link to the recording.
+Contacts sync from monday CRM to Quo, and edits you make to them in Quo go back. Calls and texts are saved on the contact's timeline with a summary and a link to the recording.
 
-Basic allows five columns per board, which is a bit tight. I'd have a look at Standard as well, at $17 a seat, because that's where automations start.
+Basic allows five columns per board, which is limiting once you track an address, a date and a price. Compare Standard too, at $17 a seat, since that's where automations start.
 
 Here are monday CRM's main features:
 
@@ -246,29 +237,29 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Good for work that starts with a call
-- Updates to contacts go both ways
-- Three seats is the smallest pack, so you don't pay for empty ones
+- **Calls and jobs together:** The person doing the work can see what the customer asked for.
+- **Edits sync back:** A number corrected in Quo is also fixed in monday CRM.
+- **Three-seat pack:** A team of three doesn't pay for unused seats.
+- **Free viewers:** An office helper or accountant can look things up at no cost.
 
-Here are some cons:
+**Cons**
 
-- Basic stops at 1,000 active contacts and deals
-- Voicemails aren't mentioned on Quo's page for this one
-- Email sequences need Pro, at $28 a seat
+- **Limits on Basic:** You get 1,000 active contacts and deals, and five columns per board.
+- **Voicemails aren't mentioned:** Quo's page for this connection doesn't list them, so ask before you buy.
+- **Email sequences need Pro:** That's $28 a seat, billed yearly.
 
-Overall, it's my pick for our pool cleaners. Three people would pay $36 a month on Basic or $51 on Standard.
+monday CRM is the best fit for the pool cleaning company in this example. Three people pay $36 a month on Basic or $51 on Standard. If your calls lead to a sale with no work to schedule afterwards, HubSpot is simpler.
 
 ### 6. Zoho CRM
 
-- **Best for:** Three people who don't want to pay for a CRM
-- **Pricing:** Free for up to three users
-- **What I like:** You get the recordings too
+- **Best for:** Teams of three that want full call records without paying for a CRM
+- **Pricing:** Free for up to three users and 5,000 records. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho is free for three people and 5,000 records, and Quo makes its own connection for it. It saves calls, texts, voicemails, recordings, and summaries on the right record. That's as complete as it gets on this list.
+Zoho CRM is a full-featured CRM with a useful free plan. Quo makes its own connection for it, which saves calls, texts, voicemails, recordings and summaries on the right record. That's the most complete set of activity on this list, along with Pipedrive and HighLevel.
 
-Contacts only go from Zoho to Quo, so add new customers in Zoho. And I'd ask Quo if the connection works with Zoho's free plan before you move everything over, because its page doesn't say.
+Contacts only travel from Zoho to Quo, so add new customers in Zoho. Quo's page doesn't say if the connection works with Zoho's free plan, so ask Quo about that before you move your data.
 
 Here are Zoho CRM's main features:
 
@@ -280,31 +271,30 @@ Here are Zoho CRM's main features:
 - **Built-in calling:** from Standard
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Free for three
-- It saves everything from the call
-- There's a lot of room to grow
+- **Free for three people:** The plan includes workflow automation and web forms.
+- **Saves everything from a call:** You get the recording and the summary along with texts and voicemails.
+- **Room to grow:** Paid plans add forecasting, cadences and AI.
 
-Here are some cons:
+**Cons**
 
-- Contact changes in Quo don't come back
-- There are plenty of settings you'll never use
-- Built-in calling and email cadences start on Standard
+- **One-way contacts:** Corrections made in Quo don't reach Zoho.
+- **A lot of settings:** You'll need to choose what to use and what to hide.
+- **Follow-up tools are paid:** Email cadences start on Standard.
 
-Overall, it's a great deal if you've got more patience than budget. Give yourself a weekend to set it up.
+Zoho CRM is excellent value if you have time to configure it. Three people may pay nothing beyond Quo, or $42 a month if they need Standard. If you'd prefer a shorter setup, Attio is also free for three.
 
 ### 7. Salesforce
 
-- **Best for:** A phone team inside a bigger company
-- **Pricing:** Starter is $25 per user a month, Pro Suite is $100
-- **What I like:** You can call without leaving Salesforce
+- **Best for:** Phone teams inside a larger company that already uses Salesforce
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Quo saves your calls, texts, voicemails, and summaries to the right contact, lead, or opportunity in Salesforce. You can click to call from there, and choose if you'd like to save calls for all your numbers or only some.
+Salesforce is a CRM that an administrator can tailor to detailed sales processes. Quo saves calls, texts, voicemails and summaries on the right contact, lead or opportunity. You can click to call from Salesforce, and choose whether to log all your numbers or only some.
 
 Contacts travel one way, from Salesforce to Quo.
 
-One thing to check before you pay: Salesforce's comparison table marks API access as not included on Starter. The API is what outside apps usually connect through, so ask Quo which Salesforce plan you'd need.
+Before you pay, ask Quo which Salesforce plan you'd need. Salesforce's comparison table marks API access as not included on Starter, and outside apps usually connect through the API.
 
 Here are Salesforce's main features:
 
@@ -318,31 +308,31 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Deal scoring and call insights:** from Core, at $195 a user
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Click-to-call with your Quo number
-- Calls can be saved on leads as well as customers
-- Starter can be paid monthly
+- **Click-to-call with your Quo line:** Reps can work through their leads without switching apps.
+- **Calls saved on leads:** New inquiries keep their history before they become customers.
+- **Monthly billing on Starter:** You can start without a yearly contract.
+- **Detailed reporting as you grow:** Forecasting arrives with Pro Suite.
 
-Here are some cons:
+**Cons**
 
-- Contacts only go one way
-- You may need a bigger plan to connect Quo
-- Somebody has to look after it
+- **One-way contacts:** Updates have to be made in Salesforce.
+- **You may need a higher plan:** Starter doesn't include API access, so ask Quo whether the connection works there before you subscribe.
+- **Needs someone to run it:** Fields, users and reports all have to be maintained.
 
-Overall, choose it if the rest of your company is already on Salesforce. If it's up to you and there are three of you, get something smaller.
+Choose Salesforce if the rest of your company already works in it. Three people pay $75 a month on Starter. A small business choosing its first CRM will be better served by HubSpot or Attio.
 
 ### 8. Nutshell
 
-- **Best for:** People who'd like someone else to connect it
+- **Best for:** Small teams that want the connection set up for them
 - **Pricing:** Foundation is $13 per user a month, billed yearly
-- **What I like:** They run the connection and pay for it
 
-This one doesn't come from Quo. It's in Nutshell's own marketplace, and it uses Zapier, a tool that passes information between apps. Nutshell sets it up, keeps an eye on it, and covers the cost. You just sign in to both accounts.
+Nutshell is a sales CRM for small businesses, with free support on every plan. This connection comes from Nutshell's own marketplace and runs on Zapier, a service that links apps. Nutshell sets it up, maintains it and covers the cost, so you only sign in to both accounts.
 
-When you finish a call, it gets saved as an activity on the contact's timeline. And when you add somebody to Nutshell, they're created in Quo.
+When you finish a call, it's saved as an activity on the contact's timeline. When you add someone to Nutshell, they're created in Quo.
 
-Its page doesn't mention texts, though. If your customers mostly text you, I'd pick another one.
+Its page only mentions calls. If your customers mostly send texts, one of the direct connections will be more useful.
 
 Here are Nutshell's main features:
 
@@ -356,35 +346,35 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- The setup only takes a few minutes
-- It works on every Nutshell plan
-- Support is free
+- **Very little setup:** Connecting the two accounts takes a few minutes.
+- **On every plan:** You don't have to upgrade to use Quo with it.
+- **Free support and onboarding:** You can get help moving your contacts across.
+- **Low price:** Three people pay $39 a month on Foundation, billed yearly.
 
-Here are some cons:
+**Cons**
 
-- Only calls are mentioned, with no texts or voicemails
-- Foundation holds 100 open leads
-- The meeting scheduler starts on Pro, at $42
+- **No texts or voicemails listed:** Only completed calls are described.
+- **100 open leads on Foundation:** A busy service company could reach that quickly.
+- **Scheduling costs more:** The meeting scheduler starts on Pro, at $42 a user.
 
-Overall, it's a good low-cost choice if you mostly talk and don't text much. Three people pay $39 a month.
+Nutshell is a good low-cost option if you talk to customers more than you text them. If texts are part of every job, HubSpot or monday CRM will give you a fuller record.
 
 ### 9. Omniscient
 
-- **Best for:** Teams that sell in video meetings and by email
-- **Pricing:** Pro is $139 per seat a month, billed yearly, and plans start at $39
-- **What I like:** It writes up your meetings and finds your next customers
+- **Best for:** B2B teams that sell in video meetings and by email
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Meeting notes are on Pro, at $139
 
-[Omniscient](/) has no phone line and no Quo connection. If your day is mostly calls and texts, any of the eight above will suit you better.
+[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It has no phone line and no Quo connection. If most of your day is calls and texts, any of the eight CRMs above will suit you better.
 
-So who is it for? Lots of companies have Quo as their front door. Somebody calls with a question, and then the real selling happens on Zoom and over email. If that's you, this is where we can help.
+It's worth considering if Quo only handles first contact. In many B2B companies, someone calls with a question, and the sale then moves to video meetings and email.
 
-On Pro, Omniscient writes notes from your Zoom, Google Meet, and Teams meetings, and suggests what to change on the deal. If there was an important phone call, you can upload the recording and get notes from that one too.
+On Pro, Omniscient writes notes from Zoom, Google Meet and Teams meetings and suggests what to change on the deal. If an important conversation happened by phone, you can upload the recording and get notes from that too.
 
 ![Notes and next steps on a deal after a meeting in Omniscient](/assets/blog/product/deal-timeline.webp "Meetings, emails and call notes on one deal")
 
-It also finds people to sell to. You describe your ideal customer, like "property managers with more than five buildings in Tampa", and get a list with work emails. When you want to know who somebody is, you open their LinkedIn profile and see your history with them beside it.
+It also finds new customers. You describe who you're looking for, such as "property managers with more than five buildings in Tampa", and get a list with work emails. When you open someone's LinkedIn profile, your history with them appears beside it.
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Your history with someone, next to their profile")
 
@@ -408,19 +398,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [Meetings](/product/meetings/) turn into notes and suggested updates, on Pro
-- You can upload a call recording
-- [Finds new customers](/product/find-leads/) on every plan
+- **Meetings become updates:** [Notes and suggested deal changes](/product/meetings/) save reps from typing up calls, on Pro.
+- **Accepts uploaded recordings:** A phone call can still be added to the deal.
+- **Lead finding on every plan:** You can [build a list of new customers](/product/find-leads/) from $39 a seat.
 
-Here are some cons:
+**Cons**
 
-- It doesn't connect to Quo
-- It has no phone line, and texts are only a step in your outreach
-- Three people on Pro pay $417 a month, the highest price here
+- **No Quo connection:** Calls and texts won't be logged automatically.
+- **No phone line:** You can't call from it, and texts are only a step in an outreach sequence.
+- **Highest price here:** Three people on Pro pay $417 a month.
+- **No free plan:** There's a 14-day trial, with no card needed.
 
-Overall, it's the wrong tool for our pool cleaners and a good one for a B2B team that books meetings. If you're the second kind, the 14-day trial doesn't need a card.
+Omniscient isn't suited to a local service business like the pool company in this guide. It's a better match for a B2B team that books meetings and wants more of them.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-quo&start=crm
@@ -428,47 +419,47 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## How much do Quo and a CRM cost together?
 
-Here are both bills added up for three people, with Quo Business at $69:
+This chart adds both bills for three people, with Quo Business at $69:
 
 ![Quo Business plus the CRM for three people: Attio $69, Zoho CRM $69, monday CRM $105, HubSpot $129, Salesforce $144](/assets/blog/best-crm-for-quo/with-quo.svg)
 
-That's with monday CRM on Basic, HubSpot on Starter, and Salesforce on Starter. HighLevel would bring it to $166.
+It uses monday CRM on Basic, HubSpot on Starter and Salesforce on Starter. With HighLevel, the total would be $166.
 
-Quo adds taxes and fees at checkout. If you text customers in the US, there's also a one-time $19.50 registration fee and a small monthly one, so leave a little room.
+Quo adds taxes and fees at checkout. If you text customers in the US, there's also a one-time $19.50 registration fee and a small monthly one, so leave some room in the budget.
 
 ## How to connect Quo to your CRM
 
-You'll need to be an owner or admin in Quo for some of these. The steps are pretty much the same for all seven:
+You'll need to be an owner or admin in Quo for some of these connections. The steps are similar for all seven:
 
-1. **Clean up your numbers.** Add the country code to each one in your CRM. If a number is missing it, the call might not find its person.
-2. **Open Quo on the web or your computer.** Go to your workspace settings, then Integrations, and pick your CRM.
-3. **Choose your lines.** Start with only your main number.
-4. **Make a test call.** Call from your own phone, leave a voicemail, and send a text. Then see what shows up.
+1. **Clean up your numbers.** Add the country code to each one in your CRM. Without it, a call may not be matched to the right person.
+2. **Open Quo on the web or your computer.** Go to your workspace settings, then Integrations, and choose your CRM.
+3. **Choose your lines.** Start with only your main number, so problems are easier to spot.
+4. **Make a test call.** Call from your own phone, leave a voicemail and send a text. Then check what appears in the CRM.
 5. **Tell your team where to add people.** With a one-way sync, that's in the CRM.
 
-After about ten real calls, sit down for five minutes and check these:
+After about ten real calls, take five minutes to review these points:
 
 ```graphic
 kind: rows
-# After ten calls, take a look
-> Bring a coffee
+# After ten calls, check these four things
+> A five-minute review
 Did every call find the right person? | [~ Fix the numbers] | Look for missing country codes first
 Is the summary useful? | [+ Keep going] | If it isn't, listen to one call and find out why
-Are there private calls in there? | [- Turn that line off] | Nobody needs to know about your knee
+Are there private calls in there? | [- Turn that line off] | Personal conversations don't belong in the CRM
 Did anybody call back? | [= Give it an owner] | A saved voicemail still needs an answer
 ```
 
-If you record your calls, let people know at the start. The rules depend on where you and your customer are, so look up yours. A short greeting is an easy way to do it.
+If you record calls, tell people at the start. The rules depend on where you and your customer are, so check the ones that apply to you. A short recorded greeting is an easy way to do it.
 
 ## Which CRM is best for Quo?
 
-For most small teams, HubSpot is the easiest choice. If there are exactly three of you, Attio does nearly the same job for free. And if every call turns into a visit, go with monday CRM.
+HubSpot is the best CRM for Quo for most small teams, thanks to its two-way contacts and click-to-call. If there are exactly three of you, Attio offers a similar connection for free. For calls that turn into visits, monday CRM is the better choice.
 
-Pick Pipedrive if you've got a lot of quotes to chase, HighLevel if you're an agency, and Nutshell if you'd like the setup done for you.
+Choose Pipedrive if you follow up on a lot of quotes, HighLevel if you run an agency, and Nutshell if you'd like the setup done for you. If the phone is only the first step and you sell through meetings, consider [Omniscient](/).
 
-And if the phone is just how people say hello, and you win them over in meetings, give [Omniscient](/) a try. Somebody else can go and find out about the side gate.
+Once you've picked one, connect your main line only and make a few test calls this week. It's a small start, and it will show you quickly whether your team has what it needs.
 
-Here are a few more posts you might like:
+You may also want to read:
 
 - [Attio review](/blog/attio-review/)
 - [Best CRMs for startups](/blog/best-crm-for-startups/)
@@ -485,5 +476,5 @@ A: Attio and Zoho CRM are both free for three people, and HubSpot is free for tw
 ```
 
 ```cta
-Let Otto write up your next meeting and find your next customers. Try everything in Pro free for 14 days.
+Turn your next meeting into notes and find your next customers. Try everything in Pro free for 14 days.
 ```

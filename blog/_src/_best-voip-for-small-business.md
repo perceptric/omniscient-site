@@ -5,295 +5,408 @@ target_keyword: "voip small business"
 meta_description: "Compare 8 VoIP phone systems for small businesses with real prices for four people. Pick a number, share it with the team and stop giving out your mobile."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "A customer rang your mobile at your daughter's birthday. It's time for a business number. We compare 8 VoIP systems for a team of four."
+updated: 2026-12-30
+summary: "The 8 best VoIP phone systems for a small business, with prices for a team of four, main features, and pros and cons."
 ---
 
 # 8 Best VoIP Phone Systems for Small Business (2027)
 
-It starts so innocently. You write your mobile number on the first invoice. It's just quicker.
+Many small businesses start out by printing an owner's mobile number on the first invoice. It works until customers call in the evening, or until a second person needs to answer and has no way to see what was said.
 
-Two years later you're cutting a birthday cake and a man called Geoff is asking about gutters.
+A VoIP system fixes both problems. VoIP means phone calls over the internet. Your business gets its own number, it rings on the phones and computers you choose, and it can send callers to a message when you're closed.
 
-VoIP means phone calls over the internet. In practice it means your business gets its own number, it rings on whichever phones you like, and it can *stop* ringing at six. Geoff gets a friendly message. You get cake.
+This guide compares 8 systems for a business with four people. For each, you'll find the main features, what four people pay, and who it suits. After the reviews, we'll cover how to move your current number safely and what callers should hear when nobody can answer.
 
-We compared 8 for a small business with four people, one of whom is usually on a ladder. There's nothing from us on this list, by the way. We make a CRM, not a phone. We'll say where it fits at the end, in one paragraph, and then leave you to it.
+## Which type of phone system do you need?
 
-## Start with how you use the phone
+Start with how your customers reach you, since that narrows the list quickly:
 
 ```graphic
 kind: rows
-# Which one's you?
-"Customers ring us, we share the number" | [+ Quo] | Calls and texts in one shared inbox
-"We've got Google for everything" | [+ Google Voice] | From $10, in the same account
-"We need desk phones and a fax" | [+ RingCentral] | The full office kit
-"We ring people all day" | [+ JustCall] | Or Kixie, or Close
-"I'd like it to take notes" | [+ Dialpad] | It writes while you talk
+# Match the system to the way you use the phone
+Customers call and text one number that the team shares | [+ Quo] | Calls and texts in one shared inbox
+Your business runs on Google Workspace | [+ Google Voice] | From $10, in the same account
+You need desk phones and fax | [+ RingCentral] | A full office phone system
+Your team calls or texts customers all day | [+ JustCall] | Kixie and Close are worth a look too
+You want notes from every call | [+ Dialpad] | It transcribes while you talk
 ```
 
 ## The 8 best VoIP systems for a small business
 
 ### 1. Quo
 
-**Best for:** most small businesses, honestly
+- **Best for:** Small teams that share one business number
+- **Pricing:** [From $15 per user a month](https://www.quo.com/pricing), billed yearly
 
-One number, four people. When a customer texts, everyone can see it, and you can whisper to each other underneath ("I've got this one", "she's the one with the llama"). It works on your own phone, next to your own number. There's an AI called Sona that can answer when nobody's free, and take a message like a sensible person.
+Quo puts a business number on the phones your team already carries, next to their personal one. When a customer texts or calls, everyone with access sees it in one inbox. Colleagues can leave internal notes under the conversation, so two people don't answer the same request.
 
-**Pros:**
+If nobody's free, an AI agent called Sona can answer and take a message. A small number of Sona calls is included, and you can buy more.
 
-- Shared calls and texts
-- Set up over lunch
-- Someone always answers
+Here are Quo's main features:
 
-**Cons:**
+- **Shared inbox:** calls, texts and voicemails for one number, seen by the team
+- **Internal notes:** discuss a customer without leaving the thread
+- **Sona AI agent:** answers when you can't, with credits for 10 calls included
+- **Phone menus and ring orders:** from Business
+- **Automatic recording, summaries and transcripts:** from Business
+- **HubSpot and Salesforce integrations:** from Business
 
-- Written call notes from Business, $23
-- Included calls are to the US and Canada
-- Not for desk phones
+**Pros**
+
+- **Simple shared access:** Up to 10 people can use the same number on the lowest plan.
+- **Quick to start:** There's no hardware to install, only an app.
+- **Fewer missed calls:** Sona gives callers an answer when the team is busy.
+
+**Cons**
+
+- **Menus need Business:** "Press 1 for bookings" isn't part of Starter.
+- **US and Canada only:** Calls and texts to other countries are charged separately.
+- **A fee to send texts:** Carriers require a $19.50 registration, plus $1.50 to $3 a month.
 
 **Pricing (per user, billed yearly):**
 
-- Starter: [$15/month](https://www.quo.com/pricing)
+- Starter: $15/month
 - Business: $23/month
 - Scale: $35/month
 - 7-day trial
+
+Quo is a good first one to try for small teams in the US and Canada, especially if customers text you. Offices with desk phones on every table should look at RingCentral.
 
 **Four people pay:** $60 a month on Starter
 
 ### 2. Google Voice
 
-**Best for:** if you already pay for Google Workspace
+- **Best for:** Businesses that already use Google Workspace
+- **Pricing:** [From $10 per user a month](https://workspace.google.com/products/voice/), plus a Google Workspace plan
 
-It's plain and it's cheap. A number, a voicemail that gets typed out and lands in Gmail, and it won't ring outside your hours, because it reads your Google Calendar. Ringing four people at once needs Standard, which has groups and a "press 1 for" menu.
+Google Voice adds a phone number to your Google account. Voicemails are transcribed and sent to Gmail, and calls follow the working hours in your Google Calendar, so your phone stays quiet when you're closed.
 
-**Pros:**
+The Starter plan gives each person their own number. If you want one call to ring several people, or a menu for callers, you'll need Standard.
 
-- $10 a person
-- Voicemail as text in Gmail
-- Knows when you're closed
+Here are Google Voice's main features:
 
-**Cons:**
+- **Voicemail transcripts:** readable in Gmail
+- **Working hours:** taken from Google Calendar
+- **Unlimited US texting:** where the service is available
+- **Call recording:** manual on Starter and Standard, automatic on Premier
+- **Ring groups and auto attendants:** from Standard
+- **Desk phone support:** if some staff prefer a handset
 
-- Few connections to other tools
-- Shared numbers from Standard, $20
-- Not in every country
+**Pros**
+
+- **The lowest published price here:** $10 a person is hard to beat if you already pay for Workspace.
+- **Nothing new to manage:** Users and billing sit in your existing Google admin.
+- **Respects your hours:** Calls stop at closing time without anyone changing a setting.
+
+**Cons**
+
+- **Shared calls cost twice as much:** Ring groups start on Standard, at $20.
+- **Limited connections to other tools:** Check that your CRM is supported before you choose it.
+- **Available in 14 countries:** Teams elsewhere can't use it.
 
 **Pricing (per user):**
 
-- Starter: [$10/month](https://workspace.google.com/products/voice/), up to ten users
+- Starter: $10/month, up to ten users
 - Standard: $20/month
 - Premier: $30/month
 - Google Workspace costs extra
+
+Go with Google Voice if your needs are basic and your team works in Google all day. If several people have to handle the same customers, Quo gives you a better shared view at a lower price than Standard.
 
 **Four people pay:** $40 a month on Starter, or $80 on Standard
 
 ### 3. RingCentral
 
-**Best for:** offices with a front desk
+- **Best for:** Offices with a front desk, desk phones or fax
+- **Pricing:** [From $20 per user a month](https://www.ringcentral.com/pricing/business-phone), billed yearly
 
-If you've got a reception, desk phones, and someone who still gets faxes, RingCentral has it all. "Press 1 for bookings." Video meetings are in there too. It's been doing this for ages, and it can grow with you to a size you don't want to think about.
+RingCentral is a complete office phone system. Callers can go through a menu with several levels, such as bookings, then a location, then a person. Video meetings for up to 300 people are included, and you can rent desk phones.
 
-**Pros:**
+It has more settings than the other tools here. That's helpful for a growing office, though a four-person team may never touch most of them.
 
-- Everything an office needs
-- Desk phones to rent
-- Very grown-up menus
+Here are RingCentral's main features:
 
-**Cons:**
+- **Multi-level phone menus:** on every plan
+- **Unlimited calling:** within the US and Canada
+- **Video meetings:** up to 300 participants
+- **Internet fax:** unlimited from Advanced
+- **Automatic call recording:** from Advanced. Core records on demand
+- **CRM integrations:** from Advanced
 
-- 25 texts a person on Core
-- Lots of settings
-- More than three people and a van need
+**Pros**
+
+- **Covers the whole office:** Calls, menus, video and desk phones come from one supplier.
+- **Room to grow:** You can add locations and departments without changing system.
+- **Menus on the lowest plan:** Several competitors charge more for them.
+
+**Cons**
+
+- **Few texts on Core:** Each user gets 25 a month, then 100 on Advanced.
+- **More to set up:** Expect to spend time on menus, users and rules.
+- **Fax needs Advanced:** Core's plan doesn't list it.
 
 **Pricing (per user, billed yearly):**
 
-- Core: [$20/month](https://www.ringcentral.com/pricing/business-phone)
+- Core: $20/month
 - Advanced: $25/month
 - Ultra: $35/month
+
+RingCentral is a sound choice for a clinic, a law office or any business with a reception. Texting businesses will run into the monthly limits quickly, so JustCall or Quo suits them better.
 
 **Four people pay:** $80 a month on Core
 
 ### 4. Dialpad
 
-**Best for:** people who forget what was said
+- **Best for:** Owners who want written notes from every call
+- **Pricing:** [From $15 per user a month](https://www.dialpad.com/pricing/), billed yearly
 
-Dialpad writes the call down as it happens. Hang up, and there's a short recap with what you said you'd do. For a small business that's a lot, for $15. No more numbers on the back of your hand.
+Dialpad transcribes your calls as they happen. When you hang up, there's a short summary with the actions you agreed, which is useful if you take calls between jobs and can't write anything down.
 
-**Pros:**
+Transcripts are part of the cheapest plan. You can use Dialpad on a mobile, a computer or a desk phone.
 
-- Notes from every call
-- From $15 a person
-- Phone, laptop or desk phone
+Here are Dialpad's main features:
 
-**Cons:**
+- **Real-time transcripts:** on every plan
+- **Call summaries:** ready as soon as the call ends
+- **Video meetings:** included in Connect
+- **CRM integrations:** from Connect Pro
+- **24/7 support:** from Connect Pro
+- **Call recording and coaching:** on Dialpad Sell, a separate product
 
-- Recording and CRM links are on another product, at $39
-- Can take a minute to work out which plan is which
-- Some plans want a minimum number of people
+**Pros**
+
+- **Notes without extra cost:** Quo and Aircall keep AI summaries for a higher plan.
+- **Less to remember:** You can look up an address or a price after the call.
+- **Choice of device:** Each person can use the phone they're comfortable with.
+
+**Cons**
+
+- **Recordings aren't in Connect:** They're listed on Sell, which starts at $39.
+- **Plans can be confusing:** There are separate products for communication, sales and support.
+- **Connecting a CRM costs $10 more:** It moves each user from Standard to Pro.
 
 **Pricing (per user, billed yearly):**
 
-- Connect Standard: [$15/month](https://www.dialpad.com/pricing/)
+- Connect Standard: $15/month
 - Connect Pro: $25/month
 - Sell: from $39/month
+
+Dialpad costs the same as Quo's Starter plan, so the decision comes down to what you need. Pick Dialpad for call notes and Quo for shared texts.
 
 **Four people pay:** $60 a month on Connect Standard
 
 ### 5. Aircall
 
-**Best for:** a small team that's mostly on the phone
+- **Best for:** Small teams that answer calls for most of the day
+- **Pricing:** [From $30 per license a month](https://aircall.io/pricing/), billed yearly, with at least three licenses
 
-A clinic's front desk. A booking office. Aircall sends each call to the right person, lets others wait nicely, and puts what happened into your CRM. It's a step up in price and in seriousness.
+Aircall is designed for booking offices, support desks and sales teams. It routes each caller to the right person or group and holds others in a queue. After the call, the details are passed to your CRM.
 
-**Pros:**
+All plans include recordings and transcripts, so a manager can check how a difficult call went.
 
-- Sends callers to the right person
-- Recordings and transcripts on every plan
-- Connects to most CRMs
+Here are Aircall's main features:
 
-**Cons:**
+- **Call routing and phone menus:** on every plan
+- **Recording and transcription:** on every plan
+- **250+ integrations:** CRMs, help desks and other business apps
+- **Basic analytics:** up to 6 months of data on Essentials
+- **Live monitoring and call coaching:** from Professional
+- **Power Dialer:** from Professional
 
-- Three people at least
-- $30 each
-- Overkill for ten calls a day
+**Pros**
+
+- **Good call handling:** Callers reach the right person sooner, which matters on a busy line.
+- **Recordings as standard:** You don't have to upgrade to review a call.
+- **Broad CRM support:** Your team spends less time copying call notes.
+
+**Cons**
+
+- **Costs twice as much as Quo or Dialpad:** Essentials is $30 a license.
+- **Not for one or two people:** You pay for three licenses at least.
+- **Coaching is on Professional:** Live monitoring raises the price to $50.
 
 **Pricing (per license, billed yearly):**
 
-- Essentials: [$30/month](https://aircall.io/pricing/)
+- Essentials: $30/month
 - Professional: $50/month
-- At least three people
+- Three licenses at least
+
+Aircall earns its price if calls are the main part of your team's day. If you get around ten calls a day, one of the simpler systems will do the job for half the cost.
 
 **Four people pay:** $120 a month on Essentials
 
 ### 6. JustCall
 
-**Best for:** calling *and* texting customers a lot
+- **Best for:** Businesses that text customers as often as they call
+- **Pricing:** [From $29 per user a month](https://justcall.io/pricing/), billed yearly, with at least two users
 
-Some businesses run on texts. "We're ten minutes away." "Your car's ready." JustCall is good at those, one by one or to many, and WhatsApp's there if you need it.
+Some businesses rely on short updates, such as "We're ten minutes away" or "Your car is ready". JustCall handles those alongside calls, with texts, picture messages and WhatsApp in one inbox.
 
-**Pros:**
+On higher plans, you can send bulk texts and work through call lists with a dialer. It offers local and toll-free numbers in more than 70 countries, which helps if your customers aren't all in one place.
 
-- Calls, texts and WhatsApp
-- Numbers in many countries
-- Writes up the calls
+Here are JustCall's main features:
 
-**Cons:**
+- **Calls, texts and WhatsApp:** in one inbox
+- **Unlimited inbound and outbound minutes:** on the paid plans listed here
+- **Text allowance:** 500 segments on Team and 1,000 on Pro
+- **AI transcription:** unlimited minutes from Team
+- **Bulk texting and Power Dialer:** from Pro
+- **100+ integrations:** including CRMs, from Team
 
-- Two people at least
-- Bulk texts and the dialer on Pro, $49
-- Many add-ons
+**Pros**
+
+- **Strong messaging:** Customers can reply in the way they find easiest.
+- **International numbers:** You can have a local number in many countries.
+- **Transcripts on the first plan:** Every call can be checked later.
+
+**Cons**
+
+- **Outbound tools need Pro:** Bulk texts and the dialer start at $49.
+- **Add-ons raise the bill:** AI voice agents and some AI reviews are charged separately.
+- **A two-user minimum:** A sole trader would pay for a second seat.
 
 **Pricing (per user, billed yearly):**
 
-- Team: [$29/month](https://justcall.io/pricing/), at least two people
+- Team: $29/month, at least two people
 - Pro: $49/month
 - Pro Plus: $89/month
+- 14-day trial
+
+JustCall fits delivery, repair and appointment businesses that send many updates. If you only exchange a few texts a day, Quo costs about half as much.
 
 **Four people pay:** $116 a month on Team
 
 ### 7. Kixie
 
-**Best for:** small teams who sell by phone
+- **Best for:** Small sales teams that call from a CRM
+- **Pricing:** Not shown. [Ask Kixie for a quote](https://www.kixie.com/pricing/). There's a 7-day trial with no card
 
-Kixie sits on top of your CRM. You click a number in HubSpot or Pipedrive, and it dials. Then the next. It leaves the same voicemail for you, so you don't have to say "Hi, it's Dan from Gutters" eighty times. Your voice will be glad.
+Kixie adds calling to a CRM you already use, such as HubSpot, Salesforce or Pipedrive. Reps click a number to call, and with a PowerDialer plan the next call starts by itself.
 
-**Pros:**
+If a call goes to voicemail, Kixie can leave a recorded message for the rep. Over a day with eighty voicemails, that saves a lot of time and repetition.
 
-- Very quick for lists
-- Leaves voicemails for you
-- Works from inside your CRM
+Here are Kixie's main features:
 
-**Cons:**
+- **Click to call:** from inside your CRM
+- **PowerDialer:** one line, or up to four at once on the Multi-Line plan
+- **Voicemail drop:** leaves a recorded message, on every plan
+- **Call recording and texting:** on every plan
+- **ConnectionBoost:** calls from a local number, with spam-label prevention
+- **Unlimited US and Canada calling:** on every plan
 
-- No prices on the page
-- Not a front-desk phone
-- You need a CRM first
+**Pros**
 
-**Pricing:**
+- **Fast for call lists:** Reps spend more of their time in conversations.
+- **Wide CRM support:** It works with Zoho, Copper, monday and Close as well.
+- **Useful basics on every plan:** Recording, texts and voicemail drop don't need an upgrade.
 
-- [Ask Kixie](https://www.kixie.com/pricing/)
+**Cons**
 
-**Four people pay:** you'll have to ask
+- **No public prices:** You can't compare costs until you've spoken to sales.
+- **Not a reception phone:** It's designed for outgoing sales calls.
+- **You need a CRM first:** Most of its value comes from that connection.
+
+Kixie is worth a quote if your reps call through long lists and you're happy with your CRM. If you don't have a CRM yet, look at Close below.
+
+**Four people pay:** ask Kixie for a price
 
 ### 8. Close
 
-**Best for:** getting the phone and the CRM in one go
+- **Best for:** Getting a phone system and a CRM in one purchase
+- **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Calls and texts are billed on top
 
-No CRM yet, and your people sell on the phone? Then don't buy two things. In Close, the phone's part of it. Everyone you've ever rung is there, with what they said.
+If you sell by phone and don't have a CRM, Close saves you from buying two tools. Calling, texting and email are built into the customer record, and each conversation is saved there automatically.
 
-**Pros:**
+You pay for minutes as you use them. US and Canada calls start at $0.014 a minute outbound.
 
-- One tool, one bill
-- Call history without any setup
-- Texts and emails as well
+Here are Close's main features:
 
-**Cons:**
+- **Built-in calling and texting:** on every plan
+- **Email and calendar sync:** alongside your calls
+- **Power Dialer:** from Growth
+- **Automated follow-ups:** emails, texts and next steps, from Growth
+- **Call transcripts and summaries:** an add-on at $50 a month plus $0.02 a minute
+- **Free data move:** from HubSpot, Salesforce, Pipedrive and others
 
-- Minutes are extra
-- For selling, not for reception
-- Costs more than a plain phone
+**Pros**
+
+- **One system for sales:** Reps don't switch between a phone app and a CRM.
+- **Complete history:** Calls, texts and emails appear in order on each lead.
+- **A 14-day trial without a card:** Calling credit is included, so you can test real calls.
+
+**Cons**
+
+- **Usage adds up:** Minutes, texts and phone numbers are all extra.
+- **Built for selling:** It isn't meant to run a reception or a support queue.
+- **The dialer is expensive:** Growth costs $99 a user, and the whole team has to be on the same plan.
 
 **Pricing (per user, billed yearly):**
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
+- Solo: $9/month for one person
 - Essentials: $35/month
 - Growth: $99/month
 - Scale: $139/month
 
+Close is good value when it replaces both a phone and a CRM. If customers mostly call you for service or bookings, a plain phone system is cheaper and easier.
+
 **Four people pay:** $140 a month on Essentials, plus minutes
 
-## All 8 compared
+## The 8 systems compared
 
 ```tools
 Tool | Domain | Main use | Four people a month | Best for
-Google Voice | workspace.google.com | Being reached | $40 | Google users
-Quo | quo.com | Sharing a number | $60 | Most small businesses
-Dialpad | dialpad.com | Notes from calls | $60 | Forgetful people
+Google Voice | workspace.google.com | Basic business number | $40 | Google Workspace users
+Quo | quo.com | Sharing a number | $60 | Shared calls and texts
+Dialpad | dialpad.com | Notes from calls | $60 | Written call records
 RingCentral | ringcentral.com | The whole office | $80 | Front desks
 JustCall | justcall.io | Calls and texts | $116 | Texting customers
-Aircall | aircall.io | Sharing out calls | $120 | Busy phone lines
+Aircall | aircall.io | Routing calls | $120 | Busy phone lines
 Close | close.com | Selling | $140 plus minutes | Phone and CRM in one
-Kixie | kixie.com | Selling | Ask | Calling lists
+Kixie | kixie.com | Selling | Ask Kixie | Calling lists
 ```
+
+This chart shows the same totals, on each tool's first plan for a team:
 
 ![Four people a month: Google Voice $40, Quo $60, Dialpad $60, RingCentral $80, JustCall $116, Aircall $120, Close $140](/assets/blog/best-voip-for-small-business/four-people.svg)
 
-## Moving house without losing the post
+## How to move your existing number
 
-You can nearly always take your number with you. It's called porting. It's dull, and it goes wrong for one reason: people cancel the old phone first. Don't.
+You can usually keep your number when you switch. This is called porting, and your new provider handles most of it. A common slip is canceling the old service too early, which can cost you the number. This order keeps it safe:
 
 ```steps
-1. Try it with a new number: A week, with friends ringing in.
-2. Check the internet: Make a call while someone uploads a video. Choppy? Fix that before anything else.
-3. Ask to move your number: Your new company does it. Have your last bill ready, the name must match exactly.
-4. Keep paying the old one: Until calls really arrive in the new place.
-5. Then cancel: Not a minute before.
+1. Try the system with a new number: Use it for a week and ask friends to call in.
+2. Check your internet: Make a call while someone uploads a video. If the sound breaks up, fix the connection first.
+3. Ask your new provider to move the number: Have your latest bill ready, because the name must match exactly.
+4. Keep paying for the old service: Wait until calls really arrive in the new system.
+5. Cancel the old service: Do this last, once everything works.
 ```
 
-## What should happen when nobody picks up?
+## What should happen when nobody answers?
 
-This matters more than any feature in the tables above. Decide it now, not when Geoff rings.
+Plan this before you go live. For many small businesses, it affects customers more than any feature in the reviews above.
 
 ```graphic
 kind: table
-# Your phone, all day
+# A simple call plan for the day
 When | What happens
-Working hours | Everyone's phone rings, first one takes it
-All busy | Offer to text them back
-Lunch | One person has it, take turns
-After six | "We're closed. Text us, we'll answer at eight"
-Real emergencies | One number, and it does ring
+Working hours | Everyone's phone rings, and the first person answers
+Everyone is busy | Offer to text the caller back
+Lunch | One person covers, and you take turns
+After six | "We're closed. Text us and we'll answer at eight"
+Emergencies | One number that rings at any time
 ```
 
-Say the message yourself, in your own voice. A small business with a robot voice sounds like a big business that doesn't care.
+Record the message yourself if you can. A familiar voice reassures customers that they've reached the right place.
 
-And one thing you mustn't skip: put your *address* in. If someone calls an ambulance from that number, it's how they'll know where to come.
+Add your business address in the system's emergency settings as well. If someone calls emergency services from that number, the address tells them where to come.
 
-## Where we come in, briefly
+## Where a CRM fits in
 
-Omniscient isn't a phone. No numbers, no dialer. If your customers are other businesses, though, and calls keep turning into "who said they'd send the quote?", we're the place that remembers. Bring us your meetings, emails and WhatsApp Business chats, and [Otto keeps track of what was promised](/product/calls-email-intelligence/). Use it next to any phone on this page.
+A phone system handles the call. It doesn't always keep track of what was agreed afterwards, such as who promised to send the quote. If your customers are other businesses, a CRM can do that part.
 
-For customers who email, there's a Chrome extension that shows their history next to the message in Gmail.
+Omniscient isn't on the list because it has no phone numbers or dialer. It works next to a phone system. It brings in your emails, meetings and WhatsApp Business chats, and [Otto, its AI agent, keeps track of what was promised](/product/calls-email-intelligence/). Plans start at $39 per seat a month billed yearly, and call notes are on Pro, at $139.
+
+For customers who email, the Chrome extension shows their history beside the message in Gmail:
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The side panel, open next to Gmail")
 
@@ -321,28 +434,30 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-voip-for-small-business&start=crm
 ```
 
-## Conclusion
+## Which VoIP system should you choose?
 
-Quo for most. Google Voice if you want cheap and you're on Google. RingCentral for a proper office, Dialpad for the notes. Kixie, JustCall or Close if the phone is how you sell.
+Quo is a good starting point for many small businesses, because it makes one number easy to share. Google Voice costs less if you already pay for Workspace. RingCentral is the better fit for an office with a reception, and Dialpad is the one for automatic call notes.
 
-Then take your mobile number off the invoice. Go on. There's cake.
+If calls are how you win or serve customers, compare Aircall for routing, JustCall for texts, Kixie for calling lists and Close for a phone and CRM together.
+
+Start a trial with a new number this week and run it beside your current phone. Once you're happy with it, move your main number over and update your invoices. Your customers will still reach you, and your evenings will be your own again.
 
 **Read more:** [Close pricing](/blog/close-crm-pricing/) and [CRMs for founders](/blog/best-crm-for-founders/).
 
 ```faq
 Q: What is VoIP?
-A: Phone calls over the internet. You get a normal phone number that works in an app on your mobile or computer, and on desk phones with some systems.
+A: It's phone calls over the internet. You get a normal phone number that works in an app on your mobile or computer, and on desk phones with some systems.
 
 Q: What is the best VoIP for a small business?
-A: Quo suits most small teams that share a number. Google Voice is the cheapest if you already use Google Workspace. RingCentral is better for an office with desk phones.
+A: Quo suits small teams that share a number. Google Voice has the lowest published price here if you already use Google Workspace, and RingCentral is better for an office with desk phones.
 
-Q: Can I keep my number?
+Q: Can you keep your existing number?
 A: Usually, yes. Your new provider moves it for you. Don't cancel the old service until calls arrive at the new one.
 
 Q: What happens if the internet goes down?
-A: Most apps carry on over mobile data, and you can set calls to go to another number. Set that up on day one.
+A: Most apps carry on over mobile data, and you can set calls to forward to another number. It's a good idea to set that up on day one.
 ```
 
 ```cta
-Geoff's gutters can wait till eight. The follow-up won't forget.
+Keep track of what every customer was promised. Try Omniscient free for 14 days.
 ```

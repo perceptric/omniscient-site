@@ -5,42 +5,45 @@ target_keyword: "linkedin pixel"
 meta_description: "Set up the LinkedIn pixel, now called the Insight Tag, in about 20 minutes. Install it, check it works, track a conversion and build an audience of visitors."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Install LinkedIn's Insight Tag, confirm it's working, count one conversion and start building a retargeting audience."
 ---
 
 # LinkedIn Pixel: How to Set Up the Insight Tag (2027)
 
-You're going to look for the word "pixel" in LinkedIn's ad manager, and you won't find it where you expect. LinkedIn calls it the **Insight Tag**. Same idea, different name, and that's ten minutes of clicking around I can save you.
+The LinkedIn pixel shows you which of your LinkedIn ads bring real leads, and it lets you show ads to people who've already visited your website. In LinkedIn's ad manager it's called the **Insight Tag**, so that's the name to look for.
 
-The next thing to know is when to do it. Install it today, and make your first audience the same day, even if your first ad is two months away. LinkedIn only starts collecting visitors from then on. Everyone who came by last month is gone.
+This guide takes you through the setup: installing the tag, checking that it works, tracking your first conversion and building an audience. It's a good idea to do this early, even if your first ad is two months away, because LinkedIn only starts collecting visitors from the day you set it up.
 
 **The LinkedIn pixel is a small piece of code called the LinkedIn Insight Tag. To set it up, open Campaign Manager, go to Measure, then Signals manager, click Insight Tag, copy the code and paste it in your website's footer, or use a tag manager. It can take up to 24 hours to show as Active. It then counts conversions, builds retargeting audiences and shows what kinds of people visit your site.**
 
-We'll follow Tilda, who does the marketing for a company selling software that keeps employee handbooks up to date. Her site gets about 3,000 visits a month, and she'd like to know which of her LinkedIn ads bring people who book a demo.
+The examples follow a company that sells software for keeping employee handbooks up to date. Its website gets about 3,000 visits a month, and it wants to know which LinkedIn ads bring people who book a demo.
 
 ## What the Insight Tag does for you
 
-| It lets you... | Which answers | Do you need to run ads? |
+| What it does | The question it answers | Do you need to run ads? |
 |---|---|---|
-| Count conversions | "Did that ad bring a demo, or only clicks?" | Yes |
-| Retarget visitors | "Can I show an ad to people who read our pricing page?" | Yes |
-| See who visits | "Are these HR managers, or students?" | No, this part is free |
+| Counts conversions | "Did that ad bring a demo, or only clicks?" | Yes |
+| Retargets visitors | "Can we show an ad to people who read our pricing page?" | Yes |
+| Shows who visits | "Are these HR managers, or students?" | No, this part is free |
 
-What it won't do is tell you **who** visited. You'll see groups, such as job titles, industries and companies, and never "Karen from Dover". LinkedIn says it doesn't share members' personal data with site owners. If somebody sells you a trick around that, walk away.
+A conversion is an action you want visitors to take, such as booking a demo. Retargeting means showing ads to people who've already been to your site.
 
-It also doesn't track everybody. It works by matching visitors to LinkedIn accounts with cookies. People without LinkedIn, or who said no to cookies, aren't in there. Treat the numbers as a good sample.
+There are two limits to keep in mind:
+
+- **It doesn't show you individual people.** You'll see groups, such as job titles, industries and companies. LinkedIn says it doesn't share members' personal data with site owners.
+- **It doesn't count every visitor.** The tag matches visitors to LinkedIn accounts with cookies. People without a LinkedIn account, or who declined cookies, aren't included, so treat the numbers as a sample.
 
 ## Before you start
 
-You need three things, and it's worth finding them first:
+It helps to have these three things ready:
 
 1. **Access to Campaign Manager,** with an ad account. You don't need a running ad to install the tag.
-2. **A way to edit your website's footer,** or a tag manager such as Google Tag Manager. If your site was built by someone else, this is the moment to write to them.
-3. **A list of pages it must stay off.** LinkedIn doesn't allow the tag on pages that collect or show sensitive data, such as personal health or financial details. A company homepage is fine. A patient login page isn't.
+2. **A way to edit your website's footer,** or a tag manager such as Google Tag Manager. If someone else built your site, get in touch with them now so you aren't waiting later.
+3. **A list of pages to leave out.** LinkedIn doesn't allow the tag on pages that collect or show sensitive data, such as personal health or financial details. For example, a company homepage is fine, but a patient login page isn't.
 
 ```callout
-**Ask about cookies before you paste.** Depending on where you and your visitors are, privacy law such as GDPR may mean you need permission before a tag like this runs. If you have a cookie banner, put the Insight Tag behind the "marketing" choice. Check with whoever looks after privacy at your company. This is a good question for a lawyer and a bad one for a blog.
+**Check your cookie rules before you add the tag.** Depending on where you and your visitors are, privacy law such as GDPR may mean you need permission before a tag like this runs. If you have a cookie banner, put the Insight Tag behind the "marketing" choice. Check with whoever looks after privacy at your company, or with a lawyer, since the rules differ by country.
 ```
 
 ## How to install the Insight Tag
@@ -52,75 +55,73 @@ You need three things, and it's worth finding them first:
 1. Go to your ad account in Campaign Manager.
 2. Click **Measure** in the left menu, then **Signals manager**.
 3. Click **Insight Tag**. If you haven't made one yet, find it in the **Sources catalog** on the same page and create it.
-4. Open **I will install the tag myself**, and click the code to copy it.
+4. Open the option to install the tag yourself, and click the code to copy it.
 5. Paste it into your site's shared footer, right before the closing `</body>` tag. That puts it on every page at once.
 6. Save, and publish your site.
 
-LinkedIn warns about one boring thing here: quotation marks. If you paste the code into a document or an email first, straight quotes can turn into curly ones, and the tag stops working. Copy it straight from LinkedIn to your site.
+Copy the code straight from LinkedIn to your site. If you paste it into a document or an email first, straight quotation marks can turn into curly ones, and LinkedIn warns that this stops the tag from working.
 
-You may see older guides, and even some LinkedIn pages, that say **Analyze** or **Data** in place of **Measure**. The menu has moved around. Look for Signals manager.
+Some guides, and even some LinkedIn pages, say **Analyze** or **Data** in place of **Measure**. The menu name has changed over time, so look for Signals manager.
 
 ### Option 2: Use a tag manager
 
-If your site already has Google Tag Manager, use it. You won't need to touch the code, and your cookie banner is probably connected to it.
+If your site already has Google Tag Manager, this is usually the easier route. You won't need to edit your site's code, and your cookie banner may already be connected to it.
 
 1. In the Insight Tag page, choose the tag manager option and copy your **partner ID**.
 2. In your tag manager, add the LinkedIn Insight Tag and paste the partner ID.
-3. Set it to run on all pages, except the ones on your "stay off" list, and only after consent.
+3. Set it to run on all pages, except the ones on your list of pages to leave out, and only after consent.
 4. Publish.
 
 LinkedIn lists Google, Tealium, Adobe, Ensighten and Floodlight as tag managers it works with.
 
-**Pick one option.** With both, the same tag runs twice on every page, and you'll spend an afternoon wondering why.
+**Choose only one of these options.** If you use both, the same tag runs twice on every page, which makes your numbers harder to trust.
 
 ### Option 3: Send it to your developer
 
-There's a choice for that as well, right next to the first one. Add one line of your own: "On all pages except the login and the application form, after cookie consent, please. Tell me when it's live and I'll check it."
+Next to the first option, there's also a choice to send the code to a developer. It's helpful to add a short note of your own: "Please add this to all pages except the login and the application form, and run it after cookie consent. Let me know when it's live so we can check it."
 
 ## Check that it works
 
-Open your own website in a new tab, accept the cookies, and click around a little. Then go back to **Measure**, **Signals manager**, **Insight Tag**, and look at the status:
+Open your own website in a new tab, accept the cookies and visit a few pages. Then go back to **Measure**, **Signals manager**, **Insight Tag**, and look at the status:
 
 ```graphic
 kind: rows
-# What the status is telling you
-Signal in the past seven days | [+ Active] | You're done. Go and have lunch
-Nothing for over seven days | [= No recent activity] | Did someone rebuild the site?
+# What each status means
+Signal in the past seven days | [+ Active] | The tag is working
+Nothing for over seven days | [= No recent activity] | Check whether the site has changed
 Nothing received, ever | [- Unverified] | Wait a day, then check the code
 ```
 
-It can take up to 24 hours. If it's still **Unverified** tomorrow, go through these in order:
+It can take up to 24 hours. If the tag is still **Unverified** after that, go through these questions in order:
 
-- Did you publish the site, or only save it?
-- Is the whole code there, first line to last?
-- Are the quotes straight?
-- Did your cookie banner block it, because you clicked "Reject" on your own site? It happens to everyone once.
+- Did you publish the site after saving it?
+- Is the whole code there, from the first line to the last?
+- Are the quotation marks straight?
+- Did your cookie banner block it, because you declined cookies on your own site?
 
-Look at the status again whenever your website gets a redesign. A tag that vanished in March and was noticed in June is a very common story.
+Check the status again whenever your website is redesigned. It's easy to lose the tag during a rebuild, and any visits in the meantime aren't recorded.
 
 ## Count your first conversion
 
-A conversion is the thing you want a visitor to do. Start with **one**. For Tilda, it's booking a demo.
+Start with **one** conversion, so the setup is simple and the results are easy to read. For the handbook software company, that's booking a demo.
 
 1. In Campaign Manager, click **Measure**, then **Conversion tracking**.
 2. Click **Create conversion** and choose **Website conversion**.
-3. Give it a name you'll understand in a year. "Demo booked, thank-you page" is good. "Test 2" isn't.
+3. Give it a name you'll still understand in a year, such as "Demo booked, thank-you page".
 4. Choose a category, such as Lead, and a value.
 5. Set how many days after a click or a view should still count.
 6. Choose how to track it, pick the ads it belongs to, and click **Create**.
 
-For step 6, you've got two easy choices:
+For step 6, there are two simple choices:
 
-- **Website actions.** LinkedIn has already noticed the buttons and pages on your site. Tick the one you want. There's no code.
-- **Page load.** Give it the address people land on **after** they've booked, such as `/demo/thank-you`. This is the one I'd use when you have such a page, because nobody gets there by accident.
+- **Website actions.** LinkedIn lists the buttons and pages it has already found on your site, and you tick the one you want. There's no code.
+- **Page load.** You enter the address people reach **after** they've booked, such as `/demo/thank-you`. If you have a page like this, it's the better choice, because people normally only see it once they've finished.
 
-**What value should you enter?** LinkedIn advises against leaving it empty. Do a rough sum. One in five of Tilda's demos becomes a customer, and a customer brings in $2,000 in the first year. So a booked demo is worth about $400. It doesn't have to be perfect. It has to be the same every month.
+**What value should you enter?** LinkedIn advises against leaving it empty, and a rough estimate is fine. In the example, one in five demos becomes a customer, and a customer brings in $2,000 in the first year. So a booked demo is worth about $400. Use the same value every month, because that lets you compare results over time.
 
-Then turn on **enhanced conversion tracking** if it isn't already on. It's in **Manage Insight Tag**, under **Settings**. It lets the tag use first-party cookies, and LinkedIn says you may lose some conversions without it.
+Next, turn on **enhanced conversion tracking** if it isn't already on. It's in **Manage Insight Tag**, under **Settings**. It lets the tag use first-party cookies, which are set by your own site, and LinkedIn says you may lose some conversions without it.
 
 ## Build an audience from your visitors
-
-Now the part you installed it early for.
 
 1. Click **Plan**, then **Audiences**.
 2. Click **Create audience**, then **Matched Audience**, then **Website**.
@@ -128,53 +129,55 @@ Now the part you installed it early for.
 4. Choose the pages or buttons that count.
 5. Click **Agree & create**.
 
-Two numbers matter here. The audience needs at least **300 matched LinkedIn accounts** before you can use it. And it starts **empty on the day you make it**, even if the tag has been on your site for a year. Choose 30 days today, and it takes 30 days to be complete.
+Two rules affect your timing. The audience needs at least **300 matched LinkedIn accounts** before you can use it. It also starts **empty on the day you make it**, even if the tag has been on your site for a year. If you choose 30 days today, it takes 30 days to be complete.
 
-So make your audiences now, all of them, and let them fill up while you do something else. Tilda makes three:
+For that reason, it's worth creating your audiences now so they can fill up before you need them. Here are three to start with:
 
 | Audience | Pages | What they'd see |
 |---|---|---|
-| Curious | Any blog page | A checklist for updating a handbook |
-| Serious | Pricing or a product page | A two-minute look at the product |
-| Already booked | The thank-you page | Nothing. She **leaves them out** of the ads |
+| Early interest | Any blog page | A checklist for updating a handbook |
+| Close to buying | Pricing or a product page | A two-minute look at the product |
+| Already booked | The thank-you page | No ads. You **leave them out** of the campaign |
 
-That last one saves money from the first day. Nothing says "we don't know you" like an ad asking you to book the demo you had on Tuesday.
+The third audience helps from the first day, because you stop paying to show a demo ad to people who've already booked one.
 
-If your site is small, don't cut it too fine. With 3,000 visits a month, "everyone, past 90 days" might reach 300. "People who read the page about parental leave twice" never will.
+If your site is small, keep your audiences broad. With 3,000 visits a month, "everyone, past 90 days" might reach 300 matched accounts. A narrow group, such as people who read one page twice, is unlikely to.
 
-## Read the results like a grown-up
+## Read the results
 
-After six weeks, Tilda has this:
+Here's what the handbook company's results could look like after six weeks:
 
 | Ad | Clicks | Demos booked | Customers |
 |---|---|---|---|
-| "The handbook nobody reads" | 310 | 2 | 0 |
+| "A simpler way to update your handbook" | 310 | 2 | 0 |
 | "New leave rules: is yours out of date?" | 140 | 7 | 2 |
 
-By clicks, the first ad wins easily. The Insight Tag filled in the third column, and it changed her mind.
+The first ad gets more than twice as many clicks, but the second one brings more demos. You can only see that because the Insight Tag fills in the third column. In this case, it makes sense to move more of the budget to the second ad.
 
-But look at the fourth. The tag can't see it. It knows a demo was booked, and it has no idea what happened on the call. For that, you need to match the demos to your sales records, and the simplest way is a "Where did this come from?" field that somebody fills in every time.
+The tag can't fill in the last column. It knows that a demo was booked, but it can't see what happened after the call. For that, match the demos to your sales records. The simplest way is a "Where did this come from?" field that your team fills in for every new deal.
 
-## What to do with the people who raise a hand
+## Follow up on the leads you get
 
-A pixel is good at finding interest. It isn't good at answering an email.
+The tag finds interest, and your team does the rest. When a demo request comes in, try to reply the same day and note the ad that brought it on the deal. Any CRM can store that.
 
-When a demo comes in, somebody should reply that day, and the ad that brought it should be written on the deal. Any CRM can do it. Ours is [Omniscient](/). Emails and calls with that person then collect on the deal by themselves, so in three months you can see which ads led to customers.
+[Omniscient](/) is an agentic CRM, so once the deal is there, emails and calls with that person collect on it automatically. That way, you can look back in three months and see which ads led to customers.
 
-It also has [its own way to spot visitors](/product/prospecting/): it matches some website visits to **companies**, on our Pro and Enterprise plans, so you can see that a firm came back four times this week. That's different from the Insight Tag. It won't build LinkedIn audiences or count your ad conversions, so if you advertise on LinkedIn, you still want the tag.
+It also has [its own way to identify visitors](/product/prospecting/). On the Pro and Enterprise plans, it matches some website visits to **companies**, so you can see, for example, that a firm came back four times this week. Pro costs $139 a seat a month, billed yearly.
 
-![Companies that visited a website, listed in Omniscient with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Matched to companies, so a salesperson can follow up. No personal names")
+This feature does a different job from the Insight Tag. It doesn't build LinkedIn audiences or count your ad conversions, so if you advertise on LinkedIn, you'll still want the tag.
+
+![Companies that visited a website, listed in Omniscient with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Website visits matched to companies in Omniscient, with the pages each one viewed")
 
 ## If you only have 20 minutes
 
-Do these four, and leave the rest for later:
+These four steps give you the most value first, and you can leave the rest for later:
 
 1. Install the tag, behind the cookie banner.
-2. Check it says Active tomorrow.
+2. Check that it says Active tomorrow.
 3. Create one conversion on your thank-you page.
 4. Create one audience: all visitors, 90 days.
 
-In three months you'll be glad you did. It's the closest thing in advertising to planting a tree.
+By the time you're ready to run your next ad, you'll have an audience to show it to and a way to measure the result. We hope the setup goes smoothly.
 
 ```faq
 Q: What is the LinkedIn pixel?
@@ -183,9 +186,9 @@ Q: Is the LinkedIn Insight Tag free?
 A: Yes. The tag and its information about your visitors are free. You pay for ads if you decide to run them.
 Q: How long does the LinkedIn Insight Tag take to work?
 A: From a few minutes to 24 hours after someone visits a page with the tag on it. A retargeting audience takes longer, because it starts empty and needs at least 300 matched LinkedIn accounts.
-Q: Can I see which people visited my website?
+Q: Can you see which people visited your website?
 A: No. You see groups, such as job titles, industries and companies. LinkedIn doesn't share the names of individual visitors with you.
-Q: Does the Insight Tag slow down my website?
+Q: Does the Insight Tag slow down your website?
 A: LinkedIn says it loads alongside the rest of the page and shouldn't slow it down. If speed matters a lot to you, test your page before and after.
 ```
 

@@ -118,13 +118,13 @@
     },
     {
       "id": "five",
-      "claim": "5 x $139 = $695; 5 x $20 = $100; $40 + 4 x $35 = $180; 5 x $25 = $125; 5 x $35 = $175; 5 x $48 = $240; 5 x $14 = $70; 5 x $2,000 = $10,000 a year, $833 a month; Fireflies 5 x $10 = $50",
+      "claim": "5 x $139 = $695; 5 x $20 = $100; $40 + 4 x $35 = $180; 5 x $25 = $125; 5 x $35 = $175; 5 x $48 = $240; 5 x $14 = $70; 5 x $2,000 = $10,000 a year, $833 a month; Fireflies 5 x $10 = $50; Salesforce Pro Suite 5 x $100 = $500, and $100 is four times $25",
       "status": "math",
       "evidence": "Prices in this log"
     },
     {
       "id": "setup",
-      "claim": "Booking software for climbing gyms, Ilse with three gyms who starts with two in March, 5:40, eight founder calls a week, three calls to check, one week with new contacts off",
+      "claim": "Booking software for gyms, a customer with three locations who starts with two in March, eight founder calls a week, three calls to check and one week with new contacts off are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -205,6 +205,18 @@
       "claim": "Feature list: Automatic email and calendar capture: on every plan; Relationship scoring: shows who can make the warmest introduction, on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced",
       "status": "supported",
       "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

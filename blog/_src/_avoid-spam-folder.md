@@ -5,83 +5,91 @@ target_keyword: "avoid spam"
 meta_description: "Emails landing in spam? Run a two-minute check on your own message, fix SPF, DKIM and DMARC, clean up your list and habits, and get out of spam step by step."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to find out why your emails go to spam, fix the technical part once, and keep the habits that hold you in the inbox."
 ---
 
 # How to Keep Emails Out of Spam? (2027)
 
-"Did you get my email?"
+When your emails go to spam, there's usually a cause you can find and fix. This guide starts with a two-minute check of your own email. It then takes you through the five fixes that matter most, and shows you how to recover if you're already in the spam folder.
 
-"No, I don't think so... oh. It's in spam."
+Many people begin by removing words such as "free" from their emails. That rarely solves the problem, because spam filters look mainly at two other things: **whether they can confirm who sent the email, and whether people want to receive it.**
 
-There's a particular silence after that sentence. You're a small accounting firm, the email was a reminder about a tax deadline, and Gmail filed it between a lottery win and some pills.
-
-People usually react by looking at the words. They take out "free", they remove an exclamation mark, they wonder if "deadline" is dangerous. It's almost never the words. Spam filters mostly care about two other things: **can they tell it's really you, and do people want your email?**
-
-**To keep emails out of spam, set up SPF, DKIM and DMARC on your domain so mailboxes can verify you, write only to people who expect to hear from you, remove addresses that bounce, and raise your sending volume slowly. Google wants fewer than 1 in 1,000 of your emails reported as spam, and trouble starts at 3 in 1,000.**
+**To keep emails out of spam, set up SPF, DKIM and DMARC on your domain so mailboxes can verify you, write only to people who expect to hear from you, remove addresses that bounce, and raise your sending volume slowly. Google wants fewer than 1 in 1,000 of your emails reported as spam, and asks you never to reach 3 in 1,000.**
 
 ## Start with a two-minute check
 
-Before you change anything, find out if mailboxes can tell who you are. Send a normal email from your work address to a personal Gmail address. Then, on a computer:
+First, find out whether mailboxes can verify you. Send a normal email from your work address to a personal Gmail address. Then, on a computer:
 
 1. Open the email in Gmail.
 2. Click the small arrow under the sender's name.
 3. Look for **Mailed by** and **Signed by**, with your own domain next to them.
 4. For more detail, click the three dots next to Reply, then **Show original**. Look for "spf=pass" and "dkim=pass".
 
-If there's a question mark next to your name, or one of those doesn't say pass, you've found something. Fix that first. Everything further down helps less until it's done.
+If there's a question mark next to your name, or one of those doesn't say pass, begin with Fix 1. The other steps help less until Gmail can confirm that the email is from you.
 
-And if the email landed in Spam, open it there. Gmail puts a line at the top saying why.
+If your email landed in Spam, open it there. Gmail explains the reason in a line at the top.
 
-## Fix 1: Prove that it's you
+Your result tells you which fix to start with:
 
-Anyone can type your address in the "From" field. It's a bit like writing somebody else's name on the back of an envelope. Three records on your domain sort it out.
+```tree
+# Which fix should you start with?
+Do SPF and DKIM both pass?
+  No: Fix 1: verify your domain
+  Yes: Which emails go to spam?
+    Only those from another tool: Fix 1: allow that service
+    Large mailings: Do many of them bounce?
+      Yes: Fix 3: clean your list
+      No: Fix 2: check who expects it | Then slow down with Fix 4
+    One particular email: Fix 5: check the email itself
+```
 
-| Record | What it says | In plain words |
+## Fix 1: Set up SPF, DKIM and DMARC
+
+Anyone can put your address in the "From" field of an email. Three records on your domain let mailboxes tell your real emails from fake ones.
+
+| Record | What it does | Example in plain words |
 |---|---|---|
-| SPF | Which services may send for your domain | "Our mail comes from Google and from our invoice program" |
-| DKIM | A signature on every email | "This one's from us, and nobody changed it on the way" |
-| DMARC | What to do when the other two fail | "If it doesn't check out, here's what we'd like you to do" |
+| SPF | Lists the services that may send for your domain | "Our mail comes from Google and from our invoice program" |
+| DKIM | Adds a signature to every email | "This email is from us, and nobody changed it on the way" |
+| DMARC | Says what to do when the other two fail | "If the check fails, here's how we'd like you to handle the email" |
 
-Google asks for SPF or DKIM from everybody who writes to personal Gmail addresses, and for all three from anyone sending more than 5,000 a day. Microsoft asks for the same three from senders of that size to Outlook.com and Hotmail. I'd set up all three at any size. You do it once.
+Google asks for SPF or DKIM from everybody who writes to personal Gmail addresses, and for all three from anyone sending more than 5,000 emails a day. Microsoft asks for the same three from senders of that size to Outlook.com and Hotmail. It's worth setting up all three at any size, because you only need to do it once.
 
-You add them where your domain is managed, which is usually the company you bought it from. Your email provider has a page with the exact text to paste. If you've never opened those settings, ask whoever made your website. It's a small job.
+You add the records where your domain is managed, which is usually the company you bought it from. Your email provider has a page with the exact text to paste. If you've never opened those settings, the person who built your website can probably help.
 
-**The part people miss is the other senders.** Your email comes from Google, but your invoices come from the accounting program, the reminders from the booking tool and the newsletter from somewhere else. Each has to be allowed. If your normal emails arrive and your invoices don't, that's where I'd look.
+**Remember every service that sends for you.** Your email may come from Google, while invoices come from your accounting program, reminders from a booking tool and newsletters from somewhere else. Each one needs to be allowed. If your normal emails arrive and your invoices don't, check the invoice program first.
 
 ## Fix 2: Write to people who expect it
 
-The filter watches what people do. If they open and answer, good. If they click "Report spam", bad, and it takes very few of them.
+Filters watch how people react to your emails. Opens and replies help you, and each click on "Report spam" counts against you.
 
-Google asks senders to stay under 0.1% and never to reach 0.3%. In real numbers:
+Google asks senders to stay under 0.1% and never to reach 0.3%. Here's what that means for every 1,000 emails:
 
-![How many spam reports are too many, out of 1,000 emails: below 1 is where Google wants you, and 3 is where the trouble starts](/assets/blog/avoid-spam-folder/reports.svg "It takes very few people")
+![How many spam reports are too many, out of 1,000 emails: below 1 is where Google wants you, and 3 is the line it says never to reach](/assets/blog/avoid-spam-folder/reports.svg "Google's limits for spam reports, per 1,000 emails")
 
-Say the firm emails its 380 clients about the deadline. One annoyed person is 0.26%. Two are 0.53%. A single email to a list this small can't tell you much, but it shows how little room there is.
+Say you run an accounting firm and email your 380 clients about a tax deadline. One spam report is 0.26%, and two are 0.53%. A single email to a small list doesn't decide your reputation, but it shows how few reports it takes to pass the limit.
 
-So:
+These habits keep reports low:
 
-- **Don't buy lists.** Google says so directly, and it's right. Nobody on it asked for you.
-- **Make stopping easy.** For anything like a newsletter, put an unsubscribe link where people can see it. Somebody who can't find it will find the spam button.
-- **Stop when they say so.** The first time.
-- **Look like yourself.** Same name and same address, every time. "Hanne at Bergmann Accounting" beats "noreply".
+- **Build your own list.** Google advises against buying lists, because the people on them never asked to hear from you.
+- **Make it easy to unsubscribe.** In newsletters and other bulk emails, put the link where people can see it. Someone who can't find it may report the email as spam to make it stop.
+- **Act on the first request.** When someone asks you to stop, remove them right away.
+- **Use the same name and address every time.** A sender such as "Hanne at Bergmann Accounting" is easier to recognize than "noreply".
 
-If your emails are read, answered and looked for, you'll survive the word "free".
+## Fix 3: Remove addresses that bounce
 
-## Fix 3: Clear out the dead addresses
+Addresses stop working when people change jobs or companies close, and some were typed wrong from the start. If you write to many addresses that don't exist, your list looks like a bought one to the filter.
 
-Clients change jobs, companies close, somebody wrote "gmial.com" on a form in 2022. Writing to a lot of addresses that don't exist makes you look like someone who bought a list, because that's what a bought list does.
+After each email to a large group, go through the bounces and remove those addresses. If you haven't written to a list for over a year, start with the people you know are active.
 
-Every time you send to many people, go through the bounces and remove them. It takes ten minutes. If you haven't written to a list for over a year, start with the people you know are active.
+A good rule of thumb is to stop when more than 3 in 100 emails bounce, and to clean the list before you continue.
 
-My own rule of thumb is to stop when more than 3 in 100 bounce, and to clean the list before going on.
+## Fix 4: Increase your volume slowly
 
-## Fix 4: No sudden moves
+Say your mailbox has sent about 20 emails a day for two years, and one morning it sends 380. The filter can't tell a tax deadline from a hacked account, so it may treat the change as a risk.
 
-A mailbox that sends 20 emails a day for two years and then 380 before lunch has done something odd. Perhaps it's a tax deadline. Perhaps it's been hacked. The filter can't know.
-
-Google's advice is to increase slowly, keep a steady pace and avoid bursts. For the deadline email, four days at 95 would do nicely:
+Google's advice is to increase slowly, keep a steady pace and avoid bursts. For the 380 deadline emails, you could send 95 a day over four days:
 
 | Day | Who | Emails |
 |---|---|---|
@@ -90,13 +98,11 @@ Google's advice is to increase slowly, keep a steady pace and avoid bursts. For 
 | Wednesday | The rest, A to M | 95 |
 | Thursday | The rest, N to Z | 95 |
 
-Start with the people most likely to answer. Their replies are the best thing that can happen to your sender name.
+It helps to start with the people most likely to answer, because their replies show the filter that your emails are wanted. Spreading the emails out also gives you a steadier flow of questions to handle.
 
-It also means that the phone rings 20 times a day and not 80 times on Monday.
+## Fix 5: Check the email itself
 
-## Fix 5: Look at the email itself
-
-I said it's almost never the words, and I'll stand by that. But an email can still look suspicious:
+Single words rarely send an email to spam, but the way it's put together can raise suspicion. Compare these two versions of the same reminder:
 
 ```graphic
 kind: cols
@@ -106,57 +112,57 @@ col: Looks like spam | [- Risky]
 - Subject: RE: URGENT ACTION REQUIRED
 - One big picture with all the text in it
 - "Click here", going to a shortened link
-col: Looks like Hanne | [+ Fine]
+col: Easy to trust | [+ Fine]
 + From: Hanne at Bergmann Accounting
 + Subject: Your tax papers by April 1
 + Three sentences you can read
 + A link that says where it goes
 ```
 
-Google's guidelines have a few of these in writing: no fake "Re:", no misleading subject lines or sender names, no hidden text, and links where people know what to expect. If your email would make your aunt suspicious, it'll make the filter suspicious.
+Google's guidelines cover several of these points. They ask you to avoid a fake "Re:", misleading subject lines or sender names, and hidden text. They also ask for links that tell people what to expect.
 
-## Already in spam? How to get out
+## How to get out of the spam folder
 
-It takes a while, so start today.
+If your emails already go to spam, these steps can bring you back to the inbox. It usually takes some time, so it helps to start soon.
 
-1. **Do the check at the top** and fix whatever fails.
-2. **Stop the big emails** for a week or two. Keep writing normal ones, one at a time.
+1. **Run the two-minute check** and fix whatever fails.
+2. **Pause your large mailings** for a week or two. Keep writing normal emails, one at a time.
 3. **Ask a few clients for help.** If they open Spam, select your email and click **Not spam**, Gmail will deliver your next ones to their inbox. Adding you to their contacts does the same.
 4. **Look at your numbers.** Google's Postmaster Tools is free and shows your spam rate and errors for personal Gmail addresses. If you send only a few emails, it may have little to show.
-5. **Start again small**, with the people who answer.
+5. **Start again with a small group,** beginning with the people who usually answer.
 
-Here's something you can send to clients for number 3. By text or on the phone, obviously:
+For step 3, contact people by text or phone, since your emails may not reach them. You could write:
 
 > Hi Tom, Hanne here. I've sent you the list for your tax papers, and I think Gmail put it in Spam. Could you look there, and click "Not spam" if you find it? Then the next one will come through.
 
-## What doesn't help
+## What usually doesn't help
 
-- **Lists of forbidden words.** They're a relic. You'll find "free" in plenty of the normal emails you get.
-- **A new domain.** It's tempting to start fresh. But a new domain has no history at all, and strangers get watched more closely. If the habits are the same, you'll be back here in a month.
-- **Sending it again.** If it went to spam on Monday, the same email on Tuesday will find its friend.
-- **Paying someone who promises 100% inbox.** Nobody can promise that. The mailbox belongs to Google or Microsoft, and they decide.
+- **Lists of forbidden words.** Plenty of normal emails contain "free" and reach the inbox. Your time is better spent on the checks above.
+- **A new domain.** A new domain has no sending history, so it has to earn trust from the beginning. The old problem can also return if your habits stay the same.
+- **Sending the same email again.** Until you've fixed the cause, the second copy is likely to go to spam as well.
+- **Paying for a promise of 100% inbox delivery.** The mailbox provider, such as Google or Microsoft, decides where each email goes, so nobody else can guarantee it.
 
-## Help from your tools
+## Tools that can help
 
-A small office can do all of this by hand. Once, for the records, and then a bit of discipline.
+A small office can do all of this by hand: set up the records once, then check bounces after each large mailing.
 
-If you send sales emails regularly, it's handy when the tool keeps an eye on it. [Omniscient](/product/outreach/), our CRM, checks SPF, DKIM and DMARC on your sending domain, grades addresses before you write to them, starts new mailboxes slowly, and pauses when bounces go up. It can't make people want your email, though. That bit's still yours.
+If you send sales emails regularly, software can take over some of the checks. [Omniscient](/product/outreach/) is an agentic CRM for B2B teams. It checks SPF, DKIM and DMARC on your sending domain, grades addresses before you write to them, starts new mailboxes slowly, and pauses when bounces go up. Choosing the right people and writing something useful is still your part, and those two things affect spam reports the most.
 
-For newsletters, use a newsletter tool and connect it to your domain, so the emails are signed as you.
+Omniscient doesn't send bulk marketing email. For newsletters, use a newsletter tool and connect it to your domain, so the emails are signed as you.
 
 ## Conclusion
 
-Prove it's you, write to people who expect it, clear out the dead addresses and don't make sudden moves. The words come last.
+Set up the three records, write to people who expect to hear from you, remove addresses that bounce and keep your volume steady. Together, those habits do far more than changing a few words.
 
-Do the two-minute check now. If both say pass, you can stop worrying about the technical part, and go and find out who's been getting reminders they never asked for.
+Try the two-minute check today. If SPF and DKIM both pass, the main technical part is working, and you can turn to your list and your sending pace. We hope your next email lands right where it should.
 
 ```faq
-Q: Why are my emails going to spam?
-A: Most often because the mailbox can't verify your domain (SPF, DKIM or DMARC is missing), because people have reported your emails, or because you suddenly sent many more than usual. Start with the check in Gmail under Show original.
-Q: How do I stop my emails from going to spam in Gmail?
+Q: Why are your emails going to spam?
+A: The most common reasons are that the mailbox can't verify your domain (SPF, DKIM or DMARC is missing), that people have reported your emails, or that you suddenly sent many more than usual. Start with the check in Gmail under Show original.
+Q: How do you stop emails from going to spam in Gmail?
 A: Set up SPF, DKIM and DMARC, keep spam reports below 0.1%, remove addresses that bounce and raise your volume slowly. Ask people who find you in Spam to click "Not spam".
 Q: Do words like "free" send emails to spam?
-A: Rarely on their own. Being verified and being wanted matter far more. A misleading subject line, on the other hand, is a real problem.
+A: Rarely on their own. Whether you're verified and whether people want your email matter far more. A misleading subject line is a real problem, though, and Google's guidelines warn against it.
 Q: How long does it take to get out of spam?
 A: Fixing the records can help quickly. Repairing a poor reputation takes longer, often a few weeks of small, steady sending to people who reply.
 Q: What spam rate is too high?

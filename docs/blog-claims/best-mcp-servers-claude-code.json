@@ -3,10 +3,10 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "id": "omniscient-prices",
+      "claim": "Email is $39 a seat a month billed yearly and Pro is $139 a seat billed yearly. 14-day trial, no Free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
     },
     {
       "id": "cc-add",
@@ -106,9 +106,15 @@
     },
     {
       "id": "example",
-      "claim": "A booking app for dog groomers: PR 212, a poodle on Friday at 10, a 4 MB photo, 60 pages of docs, 24 and 48 hours, a wait of three seconds, 20 minutes lost, an audit on the 18th",
+      "claim": "A booking app for pet groomers: PR 212, an appointment on Friday at 10, a 4 MB photo, 60 pages of docs, a 24 hour cancellation rule, a wait of three seconds, an audit on the 18th",
       "status": "example",
       "evidence": "the example project"
+    },
+    {
+      "id": "crm-mcp",
+      "claim": "HubSpot, Attio, Close and Pipedrive have MCP servers",
+      "status": "supported",
+      "evidence": "docs/blog-claims/best-mcp-servers.json (vendor pages read December 30, 2026)"
     }
   ]
 }

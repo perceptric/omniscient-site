@@ -58,7 +58,7 @@
     },
     {
       "id": "example",
-      "claim": "The coach with 14 clients a week and 40 past clients, 20 people, 24 hours, 80 words and the 12-month habit are illustrations",
+      "claim": "The coach with 14 clients a week, ten enquiries a month and 40 past clients, 20 people, 24 hours, 80 words and the four reminders are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -118,7 +118,7 @@
     },
     {
       "id": "example-2",
-      "claim": "Heads of people at companies with 100 to 500 employees, three sessions, Thursday at 8 and the sixth call of the day are illustrations",
+      "claim": "Heads of people at companies with 100 to 500 employees, three sessions and Thursday at 8 are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -169,6 +169,18 @@
       "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
       "status": "supported",
       "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "math-year",
+      "claim": "A year for one person: Dex 12 x 12 = $144, Less Annoying CRM 12 x 15 = $180, Streak 12 x 49 = $588; three seats of Copper: 3 x 23 = $69, 3 x 59 = $177; HubSpot's 1,000 free contacts are 4 x Capsule's 250",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

@@ -11,48 +11,42 @@ summary: "The 9 best CRMs for nonprofits, who offers free licenses or a discount
 
 # 9 Best CRMs for Nonprofits in 2027
 
-Your head of fundraising retires on Friday. There's cake, there's a card, and somebody's already crying by the coffee machine.
+A nonprofit depends on relationships that often last longer than any one person's job. When a fundraiser retires, the history of a foundation that has supported you for eleven years can leave with them, including what you promised and when you last said thank you.
 
-Then on Monday, the phone rings. It's the director of a foundation that's supported you for eleven years, and she's asking about "the thing we discussed in the spring".
+A CRM keeps that history in one place, so the next person can pick up the conversation.
 
-Nobody knows what the thing is. It's in the head of a woman who's currently on a boat.
-
-This is why nonprofits need a CRM. It keeps track of who gives, who helps, what you promised them, and when you last said thank you. That way it's all still there when someone retires, moves, or has a baby.
-
-I'll go over the 9 best CRMs for nonprofits, including which ones give you free licenses or a discount. Some of those offers have small print that'll save you an awkward budget meeting, so I read it for you. For prices, I'll use a team of four.
-
-A quick heads up: one of these, Omniscient, is ours. It's only right for one part of a nonprofit's work, and I'll explain which.
+Below are the 9 best CRMs for nonprofits. For each one, you'll see what it does, its pros and cons, and what a team of four would pay. You'll also see which vendors offer free licenses or a discount, with the conditions that decide whether you qualify.
 
 ## Do you need a CRM or donor software?
 
-It's easy to buy the wrong one here, because both get called a "nonprofit CRM":
+Both are sold as a "nonprofit CRM", so it helps to know which one you're looking at:
 
-- **Donor software** takes donations, sends receipts, and looks after monthly giving. Bloomerang, DonorPerfect, and Little Green Light are three names you'll run into.
-- **A CRM** looks after relationships. That's your big donors, foundations, companies, volunteers, and the nice man at city hall.
+- **Donor software** takes donations, sends receipts, and looks after monthly giving. Bloomerang, DonorPerfect, and Little Green Light are three well-known names.
+- **A CRM** looks after relationships with major donors, foundations, companies, volunteers, and local officials.
 
-Think about where your money comes from. If it's mostly lots of small gifts, start with donor software. If it's 20 grants and a few generous companies, start with a CRM.
+Your income is the best guide. If most of it comes from many small gifts, start with donor software. If it comes from 20 grants and a few generous companies, start with a CRM.
 
-Plenty of nonprofits end up with both. This list is about the second kind.
+Plenty of nonprofits end up with both. This list covers the second kind.
 
 ## What to look for in a CRM for nonprofits
 
-These are the things I'd check first:
+Check these five things before you compare prices:
 
-- **The nonprofit offer:** Ask who qualifies, which plans it covers, and whether it lasts.
-- **How easy it is to learn:** Staff change and volunteers come and go. The next person should get it in a morning.
-- **Who'll look after it:** Some of these need a person in charge. If you don't have one, pick something simpler.
-- **How it handles contacts:** 1,300 donors is nothing for some tools and way over the limit for others.
-- **Dates and reminders:** Grant deadlines, report deadlines, thank-you calls. You want the CRM to remember them for you.
+- **The nonprofit offer:** Ask who qualifies, which plans it covers, and how long it lasts.
+- **How easy it is to learn:** Staff change and volunteers come and go, so a new person should be able to use it within a morning.
+- **Who'll look after it:** Some of these need an administrator. If you don't have one, pick something simpler.
+- **How it handles contacts:** 1,300 donors is a small list for some tools and over the limit for others.
+- **Dates and reminders:** Applications, grant reports and thank-you calls all have deadlines, and the CRM should remind you of them.
 
 ## 9 best CRMs for nonprofits in 2027
 
-These are the best CRMs for nonprofits:
+Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Brevo works differently, because it charges by emails sent:
 
 ```tools
 Tool | Domain | Best for | Nonprofit offer | Price for 4 people
 Salesforce | salesforce.com | Nonprofits with someone technical | 10 free licenses | [$0, plus setup](https://www.salesforce.com/nonprofit/)
 HubSpot | hubspot.com | Stories and newsletters | 40% off the bigger plans | [$80/month on Starter](https://www.hubspot.com/nonprofits)
-Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$56/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Teams that change a lot | Not listed | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | Grants with deadlines | 30% off | [$72/month before the discount](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$156/month](/pricing/)
@@ -61,21 +55,18 @@ folk | folk.app | Press and local allies | Not listed | [$96/month](https://www.
 Attio | attio.com | Building your own setup | Not listed | [$145/month](https://attio.com/pricing)
 ```
 
-"Not listed" means I didn't see an offer on the pages I read. It never hurts to send an email and ask.
+"Not listed" means the vendor's pricing page didn't mention a nonprofit offer in December 2026. It's still worth emailing to ask.
 
 ### 1. Salesforce
 
 - **Best for:** Nonprofits with someone technical on the team
-- **Pricing:** 10 free licenses if you qualify, then from $70 per user a month billed yearly
-- **What I like:** Free licenses for your whole office
+- **Pricing:** [10 free licenses if you qualify](https://www.salesforce.com/nonprofit/), then from $70 per user a month, billed yearly
 
-Salesforce has a program called Power of Us. If your nonprofit is eligible, you get 10 licenses for free. For a team of four, that's everyone, plus a few to spare for volunteers.
+Salesforce is a large, customizable CRM with a version made for this sector, called Nonprofit Cloud. It covers fundraising, programs, volunteers and grantmaking, so one system can hold most of your records.
 
-You can choose Nonprofit Cloud, which is a version made for this kind of work. It covers fundraising, programs, volunteers, and even giving out grants, if that's what you do.
+The free licenses come through a program called Power of Us. An eligible nonprofit gets 10, which covers a team of four and leaves some for volunteers or board members. You can use them for Nonprofit Cloud or for the standard sales and service products.
 
-The catch is the setup. Salesforce itself strongly recommends that you pick an administrator and a consulting partner before you ask for the licenses. So the software is free, but the help may not be.
-
-And have a backup person. If one volunteer sets it all up and then moves to Portugal, you'll have a very powerful system that nobody can open a report in.
+Setup is where the cost comes in. Salesforce strongly recommends that you choose an administrator and a consulting partner before you ask for the licenses. It also helps to train a second person, so your reports don't depend on one volunteer staying.
 
 Here are the main features of Salesforce for nonprofits:
 
@@ -88,33 +79,30 @@ Here are the main features of Salesforce for nonprofits:
 - **Agentforce:** AI agents, sold at different levels
 - **Discounts on extra licenses:** once you've used your free 10
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- 10 free licenses is the most generous offer on this list
-- It has tools made for nonprofits
-- It can grow with you for as long as you like
+- **The most generous offer here:** Ten free licenses can cover a small office completely.
+- **Made for nonprofit work:** Donors, volunteers, programs and grants each have their own tools.
+- **Room to grow:** You're unlikely to outgrow it, and extra licenses are discounted.
 
-Here are some cons:
+**Cons**
 
-- You'll need someone to run it, and probably some paid help
-- It's a lot of software for a small office
-- The trial can't be turned into your real account, so don't build anything in it that you want to keep
+- **Needs an administrator:** You should plan for paid help during setup, even though the licenses are free.
+- **More than a small office needs:** If you only track 20 grants, much of it will go unused.
+- **Trials don't carry over:** A trial account can't become your real one, so avoid building anything in it that you want to keep.
 
-Overall, take the free licenses if you have a technical person who plans to stay. If you don't, one of the simpler tools will get used a lot more.
+Salesforce is a good choice if you have a technical person who plans to stay. Four people can pay $0 for software, with setup and support on top. Without that person, a simpler tool such as Less Annoying CRM is more likely to be used every day.
 
 ### 2. HubSpot
 
-- **Best for:** Nonprofits that share their story online
-- **Pricing:** Free for two users, Starter is from $20 per seat a month, and Professional is from $100
-- **What I like:** Your website, your newsletter, and your contacts are all in one place
+- **Best for:** Nonprofits that find supporters online
+- **Pricing:** Free for two users. Starter is from $20 per seat a month, and Professional is $90 to $100, depending on how you pay. Eligible nonprofits get [40% off Professional and Enterprise](https://www.hubspot.com/nonprofits)
 
-Let's say you run a music program that lends instruments to kids. You've got photos, stories, and a very sweet video of a nine-year-old with a tuba. HubSpot helps you get those in front of people, and then see who's paying attention.
+HubSpot brings your website forms, newsletters and contacts together. Say you run a music program that lends instruments to children. You can publish a landing page with their stories, collect sign-ups, send updates, and see which supporters are reading them.
 
-You can build pages and forms, send newsletters, and keep a record of every supporter. Tools like Donorbox and Fundraise Up connect to it, so gifts can show up there too.
+Donation tools such as Donorbox and Fundraise Up connect to it, so a gift can be recorded next to the rest of a supporter's history.
 
-Now for the small print on the 40% discount. It's for new customers, on Professional or Enterprise, with a one-year contract. Starter isn't included. And your nonprofit has to be registered in North America, Australia, or New Zealand.
-
-So four people on Starter would pay the normal $80 a month. On Professional, the discount brings $100 a seat down to $60, which is $240 a month for four.
+Read the terms of the discount closely. It's for new customers on Professional or Enterprise with a one-year contract, and your nonprofit has to be registered in North America, Australia or New Zealand. Starter isn't included.
 
 Here are HubSpot's main features on the free plan:
 
@@ -128,31 +116,30 @@ Here are HubSpot's main features on the free plan:
 - **Mobile app:** for iPhone and Android
 - **Over 2,000 app connections:** through the HubSpot marketplace
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It's great for newsletters and landing pages
-- The free plan could cover a tiny team's first year
-- It connects to several donation tools
+- **Strong for storytelling:** Pages, forms and newsletters share one contact list.
+- **A capable free plan:** Two people can manage up to 1,000 contacts at no cost.
+- **Connects to donation tools:** You can keep your current donation page and still see gifts in the CRM.
 
-Here are some cons:
+**Cons**
 
-- The nonprofit discount doesn't cover Starter
-- You can't add it to a subscription you already have, so apply first
-- Professional has a one-time $1,500 onboarding fee, so ask how that works for nonprofits
+- **No discount on Starter:** The plan most small nonprofits would choose is full price.
+- **New customers only:** You can't add the discount to a subscription you already have, so apply before you buy.
+- **Onboarding fee:** Professional adds $1,500 once. Ask whether it's reduced for nonprofits.
 
-Overall, it's a strong choice if people find you through your stories. Just talk to them about the discount before you sign up for anything.
+HubSpot fits nonprofits that grow through content and email. Four people on Starter pay $80 a month. On Professional, the discount brings a seat down to between $54 and $60, or $216 to $240 for four. If most of your income comes from a few grants, you'd be paying for marketing tools you don't need.
 
 ### 3. Zoho CRM
 
-- **Best for:** Small offices that want all their tools from one company
-- **Pricing:** Free for three users, and nonprofits can apply for $5,000 in credits
-- **What I like:** The credits work for other Zoho apps too
+- **Best for:** Small offices that want most of their tools from one company
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40. Nonprofits can apply for $5,000 in credits
 
-Zoho makes a bit of everything. There's a CRM, but also forms, surveys, accounting, and email. For a small nonprofit, that can mean one login and one bill.
+Zoho sells a wide range of business apps, and Zoho CRM connects to its forms, surveys, accounting and email tools. For a small nonprofit, that can mean one login and one bill.
 
-If you're approved, you get a one-time $5,000 credit. Zoho takes half off each purchase until it runs out. So a $500 bill costs you $250, and the other $250 comes out of your credits.
+Approved nonprofits get a one-time credit of $5,000, and Zoho takes half off each purchase until it's used up. On a $500 bill, you'd pay $250 and the other $250 would come from your credits.
 
-You can apply through TechSoup, or directly in a few countries, including the US, Canada, and the UK. They say it takes about 7 to 10 business days. A few of their apps aren't part of the program, so check the list first.
+You can apply through TechSoup, or directly in a few countries, including the US, Canada and the UK. Zoho says approval takes about 7 to 10 business days. Some of its apps aren't part of the program, so check the list first.
 
 Here are Zoho CRM's main features:
 
@@ -163,31 +150,30 @@ Here are Zoho CRM's main features:
 - **Sales forecasting:** from Standard
 - **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Free for three people
-- $5,000 goes a long way when your bill is small
-- You could run most of the office on Zoho apps
+- **Free for three people:** The free plan includes web forms and workflow automation.
+- **Credits last a while:** Half off each bill goes a long way when your costs are small.
+- **Credits cover other Zoho apps:** You can put them toward tools for the rest of the office, such as accounting.
 
-Here are some cons:
+**Cons**
 
-- With four people, you'll need a paid plan
-- You can't connect your inbox on the free plan
-- It has a lot of settings, and it can take a while to find your way around
+- **A fourth user means paying:** The free plan stops at three.
+- **No inbox connection on Free:** Emails to donors have to be logged by hand.
+- **Many settings to learn:** It takes longer to set up than Capsule or Less Annoying CRM.
 
-Overall, it's great value if you're happy to spend a few afternoons learning it. I couldn't read its US prices, so check those on its site.
+Zoho CRM offers very good value to a small team that's willing to spend a few afternoons on setup. Four people pay $56 a month on Standard before any credits. If volunteers will use the CRM only occasionally, a simpler screen will suit them better.
 
 ### 4. Less Annoying CRM
 
-- **Best for:** Teams where people come and go
-- **Pricing:** $15 per user a month plus tax
-- **What I like:** The next person can learn it before lunch
+- **Best for:** Teams where staff and volunteers change often
+- **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
 
-Remember our retiring fundraiser? With this one, handing over is easy. There's one page for each contact, with every note, email, and meeting on it. The new person reads it and picks up the phone.
+Less Annoying CRM is a simple contact manager with a single plan. Each person has one page that holds every note, email and meeting, which makes it easy to hand a relationship to a new colleague.
 
-It won't take donations or print receipts. But for foundations, volunteers, and "call them back in May", it's just what you need.
+It emails you a list each morning of who to follow up with. That's useful for foundations and volunteers who've asked you to get back to them in a particular month.
 
-You also get an email each morning with who to follow up with. And if a volunteer gets stuck, they can call support and talk to a person for free.
+It doesn't take donations or produce receipts, so you'd use it alongside a donation tool.
 
 Here are Less Annoying CRM's main features:
 
@@ -202,31 +188,30 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- One plan with everything included
-- Free phone and email support, even before you pay
-- 30 days to try it without a card
+- **Quick to learn:** There's one plan and no feature tiers, so everyone sees the same thing.
+- **Free phone and email support:** Volunteers can call a person when they're stuck, even during the trial.
+- **A long trial:** You have 30 days to test it, with no card required.
 
-Here are some cons:
+**Cons**
 
-- I didn't see a nonprofit discount on its pricing page
-- It isn't made for handling donations
-- Every volunteer who needs a login is another $15 a month
+- **No nonprofit discount listed:** Its pricing page doesn't mention one.
+- **Not built for donations:** You'll need another tool for gifts and receipts.
+- **Every login costs the same:** Each volunteer who needs access adds $15 a month.
 
-Overall, if nobody in your office wants to be "the CRM person", go with this one. Four people pay $60 a month, plus tax.
+Less Annoying CRM is the easiest one here to hand over, and it suits an office where nobody wants to be the administrator. Four people pay $60 a month plus tax. If you need newsletters or detailed fundraising reports, look at HubSpot or Salesforce.
 
 ### 5. Capsule
 
-- **Best for:** Nonprofits that live from grant to grant
-- **Pricing:** Free for two users, then from $18 per user a month, with 30% off for nonprofits
-- **What I like:** A grant can be a deal first and a project later
+- **Best for:** Nonprofits funded mainly by grants
+- **Pricing:** Free for two users, then [from $18 per user a month](https://capsulecrm.com/pricing/), with 30% off for nonprofits
 
-Grants have two halves. First you try to win the money, and then you have to do the work and write the report. A lot of tools only help with the first half.
+Capsule is a straightforward CRM that also manages projects. That suits grants, where you first apply for the money and then have to deliver the work and report on it.
 
-In Capsule, you can track the application on a pipeline, with a deadline and an amount. Once you win it, a project board can take over for the instruments to buy, the lessons to plan, and the report that's due in November.
+You can track an application on a pipeline with its amount and deadline. Once it's won, a project board takes over for the tasks that follow, such as buying instruments, planning lessons, and writing the report that's due in November.
 
-It also has a page just for nonprofits, where it offers 30% off. Four people on Starter would normally pay $72 a month, so that'd be about $50.
+Capsule has a page for nonprofits that offers 30% off. Four people on Starter would normally pay $72 a month, so the discount brings it to about $50.
 
 Here are Capsule's main features:
 
@@ -241,41 +226,36 @@ Here are Capsule's main features:
 - **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- 30% off for nonprofits
-- It connects to Xero and QuickBooks
-- It's simple enough for a volunteer to pick up
+- **Covers both halves of a grant:** The application and the work after it are kept together.
+- **30% nonprofit discount:** It lowers the cost without requiring one of the bigger plans that HubSpot's offer does.
+- **Accounting connections:** Xero and QuickBooks both link to it.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth, at $36 per user before the discount
-- The free plan stops at 250 contacts
-- You only get one pipeline on Free
+- **Email sync starts on Growth:** That's $36 per user before the discount, twice the price of Starter.
+- **Small free plan:** It stops at 250 contacts and one pipeline.
+- **Project boards need Growth too:** On Starter, you'd track the application and manage the follow-up work elsewhere.
 
-Overall, it's my favorite here for a small team with a lot of deadlines. Ask them how to claim the 30% before you pay.
+Capsule is the best match on this list for a small team with many deadlines. Because project boards start on Growth, price that plan as well: four people pay $144 a month before the discount and about $101 after it. Ask how to claim the 30% before you pay.
 
 ### 6. Omniscient
 
-- **Best for:** Nonprofits that depend on partners and a few big donors
-- **Pricing:** Email is $39 per seat a month billed yearly, and Pro is $139
-- **What I like:** It remembers what everyone said
+- **Best for:** Nonprofits that depend on partners and a few major donors
+- **Pricing:** [Email is $39 per seat a month](/pricing/), billed yearly. Pro, with meeting briefs and call notes, is $139
 
-Let me start with what [Omniscient](/) won't do. It can't take a donation, print a receipt, or send your newsletter. We also don't list a nonprofit discount.
+[Omniscient](/) is an agentic CRM built for B2B sales teams. In a nonprofit, it fits one part of the work: looking after companies and foundations through email and meetings. It doesn't take donations, produce receipts or send newsletters, and its pricing page doesn't list a nonprofit discount.
 
-It's for the other part of the job, which is the 40 companies and foundations who keep the lights on. Those relationships run on emails and meetings, and that's what Omniscient keeps track of.
-
-So when that foundation director calls about "the thing we discussed in the spring", you can look it up. On the Pro plan, you can just ask Otto, and it shows you the email or call it came from. You'll also get a page to read before each meeting:
+If 40 partners provide most of your funding, the details of those relationships sit in your inbox and calendar. Omniscient saves that history to the right record automatically. On Pro, you can ask its AI agent, Otto, what was agreed with a foundation last spring, and the answer links to the email or call it came from. You also get a brief before each meeting:
 
 ![A brief before a meeting in Omniscient, with past conversations and open questions](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and what to ask them")
 
-It can also help you find new partners. You could ask for "family-owned companies near Pittsburgh with 50 to 200 people" and get names and work emails to start with.
+It can help you find new partners too. You could ask for "family-owned companies near Pittsburgh with 50 to 200 people" and get names and work emails to start with.
 
-And if you're reading about a company that might sponsor you, the Chrome extension shows if someone on your team already knows them:
+When you're reading about a possible sponsor, the Chrome extension shows whether someone on your team already knows them:
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The people and deals you already have with a company, right next to its website")
-
-You don't need it for the whole office. If one person looks after partners, that's one seat.
 
 Here are Omniscient's main features:
 
@@ -291,102 +271,100 @@ Here are Omniscient's main features:
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Emails and meetings land on the right person without anyone typing
-- It's good at finding companies like the ones that already support you
-- You can start with one seat
+- **Less typing:** Emails and meetings are saved to the right person automatically.
+- **Finds similar supporters:** You can search for companies like the ones that already fund you.
+- **You can start with one seat:** If one person looks after partners, only that person needs a license.
 
-Here are some cons:
+**Cons**
 
-- It doesn't handle donations at all
-- Meeting briefs and call notes start on Pro
-- There's no free plan, and no nonprofit offer on our pricing page
+- **No donation tools:** You'll need separate software for gifts and receipts.
+- **Meeting features cost more:** Briefs and call notes start on Pro, at $100 more per seat.
+- **No free plan or listed nonprofit discount:** Salesforce, HubSpot, Zoho and Capsule all offer one or the other.
+- **Shorter track record:** It's a newer product, so try it with a few real partners first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-nonprofits&start=crm
 ```
 
-Overall, use it for partners and major donors, next to whatever handles your gifts. If most of your income is small donations, pick something else on this list.
+Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. One seat costs $39 a month on Email, and four cost $156. If most of your income is small donations, another option on this list will serve you better.
 
 ### 7. Brevo
 
-- **Best for:** Writing to a lot of donors for very little money
-- **Pricing:** Free plan, then Starter is from $9 a month
-- **What I like:** You pay for the emails you send, so a big list is fine
+- **Best for:** Writing to a large donor list on a small budget
+- **Pricing:** Free plan, then [Starter from $9 a month](https://www.brevo.com/pricing/)
 
-With most tools, more people means a bigger bill. Brevo looks at how many emails you send.
+Brevo is an email marketing platform with a simple sales pipeline included. Its price depends on how many emails you send, so a long list of supporters doesn't raise the bill by itself.
 
-Say you've got 1,300 donors and you write to all of them once a month. That's 1,300 emails, and Starter comes with 5,000. You could write three times a month and still have some left, although your donors might have opinions about that.
+Say you have 1,300 donors and write to all of them once a month. That's 1,300 emails, and Starter begins at 5,000, so you could send up to three letters a month and stay within the plan.
 
-There's a simple pipeline too, even on the free plan. It's enough for a few sponsors.
+The pipeline is available on the free plan, and it's enough to keep track of a few sponsors.
 
 Here are Brevo's main features:
 
-- **Email campaigns:** up to 300 emails a day
+- **Email campaigns:** up to 300 emails a day on the free plan
 - **Custom sales pipeline:** track your deals at every stage, on the free plan
 - **More sales tools:** phone calls, meeting booking, a shared inbox, sales reports, and an AI sales assistant, but check which plan you need for each
 - **On Standard:** marketing automation, A/B testing, and landing pages
 
-Here are some things I like about Brevo:
+**Pros**
 
-- Very cheap for a big list
-- You can send up to 300 emails a day for free
-- Forms help you grow your list from your website
+- **Low cost for a long list:** You pay by email volume, starting at $9 a month.
+- **Free sending every day:** The free plan allows up to 300 emails a day.
+- **Forms included:** You can add supporters to your list straight from your website.
 
-Here are some cons:
+**Cons**
 
-- Automatic email series need Standard, from $18 a month
-- With 300 a day on the free plan, a letter to 1,300 people takes five days
-- It's an email tool first, so it's not the best home for long relationships
+- **Automatic email series need Standard:** It starts at $18 a month.
+- **The free plan is slow for a full mailing:** At 300 a day, a letter to 1,300 people takes five days.
+- **Light on relationship history:** It's designed around campaigns, so it's a weaker home for long-term partners.
 
-Overall, it's hard to beat for newsletters. I'd pair it with something from higher up on this list for your partners.
+Brevo is a sensible choice for newsletters, and $9 a month is easy to fit into most budgets. For foundations and major donors, pair it with a CRM such as Capsule or Less Annoying CRM.
 
 ### 8. folk
 
-- **Best for:** Campaigns that depend on people who know people
-- **Pricing:** Standard is $24 per user a month billed yearly
-- **What I like:** 30 personal emails don't take you all day
+- **Best for:** Campaigns that rely on personal outreach
+- **Pricing:** [Standard is $24 per user a month](https://www.folk.app/pricing), billed yearly
 
-Let's say you're trying to save the music room at the local library. You need journalists, council members, school principals, and that one retired violinist everybody listens to.
+folk is a contact-focused CRM for people who work through their network. It suits advocacy. If you're campaigning to keep a library's music room open, you may need to stay in touch with journalists, council members and school principals at the same time.
 
-folk lets you keep them in groups, and write to a whole group with a message that's adjusted for each person. You can add people from LinkedIn, Gmail, or any website in a click.
+You can keep each group separate and send all of its members a message that's adjusted for each person. The browser extension adds people from LinkedIn, Gmail or any website in a click.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
 - **Email sequences:** automated follow-ups, from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It's a friendly way to manage lots of different people
-- WhatsApp is included, which is where many volunteers are anyway
-- There's no limit on contacts
+- **Easy to organize different groups:** Press, officials and local allies can each have their own list.
+- **WhatsApp sync:** Conversations with volunteers can be kept with your emails.
+- **Unlimited contacts:** A growing campaign won't push you to a higher plan.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Premium, at $48 per user
-- Standard only shows the last 30 interactions with each contact
-- Its pricing page doesn't mention a nonprofit discount
+- **Automatic follow-ups need Premium:** That's $48 per user, twice the price of Standard.
+- **Short history on Standard:** It shows only the last 30 interactions with each contact.
+- **No nonprofit discount listed:** Its pricing page doesn't mention one.
 
-Overall, it's a good pick for community campaigns. For eleven years of history with a foundation, that limit of 30 would bother me.
+folk is a good pick for community campaigns and press outreach. Four people pay $96 a month on Standard or $192 on Premium. For foundation relationships that go back many years, the limit of 30 interactions on Standard is a real drawback.
 
 ### 9. Attio
 
-- **Best for:** Nonprofits with someone who loves building things
-- **Pricing:** Free for 3 seats, and $145 a month for four people on Plus
-- **What I like:** It adds your contacts from your email by itself
+- **Best for:** Nonprofits with someone who enjoys building systems
+- **Pricing:** Free for 3 seats. Four people pay [$145 a month on Plus](https://attio.com/pricing), billed yearly
 
-Attio can turn into almost anything. You could track instruments, students, schools, and sponsors, and link them all together. That takes custom objects, which start on the Pro plan. The free plan gives you three objects to work with.
+Attio is a flexible CRM that creates contacts from your email and calendar, then lets you design the rest. You could track instruments, students, schools and sponsors, and link them all together. That takes custom objects, which start on Pro. The free plan gives you three objects to work with.
 
-It's free for three people, so a small team could start today. The fourth person is the expensive one, because you'd all move to a paid plan.
+A team of three can start at no cost. Adding a fourth person means moving everyone to a paid plan, so think about your headcount before you commit.
 
-If you go for it, ask whoever builds it to write down how it works. One page is enough. Think of the boat.
+Ask whoever builds it to write a one-page guide to how it works. That will help the next person look after it.
 
 Here are Attio's main features:
 
@@ -397,73 +375,71 @@ Here are Attio's main features:
 - **Workflows:** automations that run on monthly credits, on every plan
 - **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
 
-Here are some things I like about Attio:
+**Pros**
 
-- Contacts fill themselves in from your inbox
-- Free for three people, with 50,000 records
-- You can ask it questions in plain words
+- **Contacts created for you:** People you email are added from your inbox.
+- **Generous free plan:** Three people get 50,000 records.
+- **Plain-language questions:** Ask Attio can find an answer without a report being built.
 
-Here are some cons:
+**Cons**
 
-- Someone has to design it before it's useful
-- On the free plan, your team only sees the subject lines of each other's emails
-- Its pricing page mentions a startup discount and nothing for nonprofits
+- **Design work comes first:** Someone has to plan the structure before the team can rely on it.
+- **Limited email sharing on Free:** Teammates see only the subject lines of each other's emails.
+- **No nonprofit discount listed:** Its pricing page mentions an offer for startups but none for nonprofits.
 
-Overall, it's lovely in the right hands. If nobody on your team just volunteered in their head, choose Capsule.
+Attio is a strong option if someone on your team likes this kind of project and will be around to maintain it. If you need your own record types, budget for Pro, which costs four people $337 a month. If nobody comes to mind, Capsule gives you a working pipeline with far less setup.
 
 ## How do you track a grant in a CRM?
 
-A grant works a lot like a sale. You find it, you talk, you apply, and you wait. So you can use a pipeline, which is a board with a column for each step:
+A grant follows steps much like a sale: you find it, talk to the funder, apply, and wait for a decision. That means you can track it on a pipeline, which is a board with a column for each step:
 
 ![A pipeline board in Omniscient with stages from first talk to won](/assets/blog/product/pipeline-board.webp "Each card is one conversation, and you move it along as things happen")
 
-I'd use these five columns:
+These five columns work for most nonprofits:
 
 ```steps
-1. Found: You've seen the grant. Does your work really fit, or are you bending it to fit?
+1. Found: You've seen the grant. Check that it fits work you already do before you spend time on it.
 2. Talking: Call them before you apply. Many foundations are happy to tell you if it's worth your time.
 3. Applied: Write down who reads it and when they'll decide.
 4. Won: Call and say thank you the same day.
 5. Report due: Set the reminder three weeks before the real date.
 ```
 
-That last column is the one people forget. The grant gets marked as won, everyone celebrates, and eleven months later someone says "wait, wasn't there a report?"
+The last column is the one teams most often leave out. A grant is marked as won, and eleven months later the report is due with nobody assigned to it.
 
-Send it on time, and be honest about something that didn't work. It's a nice way to start the conversation about next year.
+Send the report on time, and be honest about anything that didn't go to plan. Funders tend to appreciate it, and it's a natural way to start talking about next year.
 
 ## Which donors should you call this week?
 
-Whatever tool you choose, this little list is worth setting up. Look at it every Monday:
+Whichever tool you choose, set up this short list and look at it every Monday:
 
 ```graphic
 kind: rows
 # Your Monday phone list
-Their payment failed | [+ This week] | "Your card expired. Would you like me to send you a link?"
+Their payment failed | [+ This week] | Offer to send a link to update the card
 Their first gift ever | [+ In two days] | Say thank you, and ask what made them give
-A much bigger gift than usual | [+ Today] | Something happened. Be kind and curious
+A much bigger gift than usual | [+ Today] | Thank them and ask what prompted it
 No gift for 14 months | [~ This month] | Tell them what their last one did
 ```
 
-The first one matters more than you'd think. Say Mrs. Ferreira has given $50 a month for nine years, and then her card expires. She doesn't notice. Nobody calls. After a while, she figures you're doing fine without her.
+Failed payments deserve the most attention. Imagine a supporter who's given $50 a month for nine years, and whose card expires without them noticing. If nobody calls, you lose $600 a year from someone who never meant to stop, and one friendly phone call could bring it back.
 
-That's $600 a year, and one friendly phone call could bring it back.
-
-When you do call, ask why she gives, and write down the answer. Maybe her son learned the cello with you. No receipt will ever tell you that, and it's the most useful thing you'll put in your CRM all year.
+When you call, ask why they give and write down the answer. It helps whoever speaks to them next, and it tells you which stories to share with them.
 
 **Read more:** [Salesforce pricing](/blog/salesforce-pricing/), [HubSpot CRM review](/blog/hubspot-crm-review/) and [folk CRM review](/blog/folk-crm-review/).
 
 ## Which CRM is best for nonprofits?
 
-If you have someone technical who's staying, take the 10 free licenses from **Salesforce**. It's a really good deal.
+If you have someone technical who plans to stay, the 10 free licenses from **Salesforce** are the best offer available.
 
-For everyone else:
+For everyone else, it depends on how you raise money:
 
-- If you want the easiest one to hand over, get **Less Annoying CRM**.
-- If you live from grant to grant, go with **Capsule** and ask for the 30%.
-- If you're growing through stories and newsletters, look at **HubSpot** or **Brevo**.
-- If a handful of partners keep you going, try [**Omniscient**](/) for them.
+- For the easiest handover between people, choose **Less Annoying CRM**.
+- For grants with deadlines and reports, choose **Capsule** and ask for the 30%.
+- For growth through stories and newsletters, look at **HubSpot** or **Brevo**.
+- For a small group of partners who provide most of your funding, try [**Omniscient**](/).
 
-And before anyone else retires, take them out for lunch. Bring a laptop, order dessert, and type while they talk.
+A good first step is to pick your ten most important relationships and add them to a trial account, with the last thing you promised each one. If a colleague is about to leave, sit down with them now and record what they know. Your supporters will notice the difference, and so will the person who takes over.
 
 ```faq
 Q: What is a nonprofit CRM?
@@ -473,9 +449,9 @@ A: Eligible nonprofits get 10 licenses for free. You may still pay for setup, fo
 Q: Does HubSpot have a nonprofit discount?
 A: Yes, it's 40% off list prices for eligible nonprofits. It's only for new customers on Professional or Enterprise with a one-year contract, so it doesn't cover the Starter plan.
 Q: What is the best CRM for a very small charity?
-A: Less Annoying CRM is the easiest to learn. If you need something free, HubSpot and Capsule cover two users and Zoho CRM covers three. Pick the one your next volunteer could figure out alone.
+A: Less Annoying CRM is the easiest to learn. If you need something free, HubSpot and Capsule cover two users and Zoho CRM covers three. Choose the one your next volunteer could learn without much help.
 ```
 
 ```cta
-Remember every promise you've made to the partners who keep you going.
+Keep every promise to your partners in one place. Try Omniscient free for 14 days.
 ```

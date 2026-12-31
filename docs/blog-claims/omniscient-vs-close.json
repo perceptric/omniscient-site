@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Close, folk, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "close-prices",
@@ -291,12 +291,6 @@
       "evidence": "594 + 482 = 1,076"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: $22,000, 29, 31, 48",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "features-close",
       "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Calendar search: finds past and upcoming meetings with your contacts; Zoom recordings: pulls in cloud recordings if you have a paid Zoom plan; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
       "status": "supported",
@@ -313,6 +307,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and product screenshots: $22,000, $30,000, Aug 31, May 29, 14 conversations, 48 people, a 30-minute call",
+      "evidence": "Shown in the product screenshots and the quote graphic"
+    },
+    {
+      "status": "supported",
+      "id": "close-reread",
+      "claim": "Voicemail Drop leaves a prerecorded voicemail in one click and text scheduling is on Growth and Scale; AI Notetaker doesn't use AI credits; managers can listen, coach and join calls on Scale; the 30-day refund excludes calling, SMS and AI usage; extra AI credits can be bought",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
     }
   ]
 }

@@ -28,7 +28,7 @@
     },
     {
       "id": "omni",
-      "claim": "Basic $39 plus $0.04, Pro $69 plus $0.03, call notes, briefs and free non-seller seats on Pro, 14-day trial, no newsletters or dialer",
+      "claim": "Email $39 a seat a month billed yearly with extra contacts at $0.04; call notes and briefs on Pro; 14-day trial without a card; no newsletters or dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
@@ -100,7 +100,7 @@
     },
     {
       "id": "example",
-      "claim": "A fundraising consultancy with four people; 3,000 acquaintances; planning to be forty people",
+      "claim": "A fundraising consultancy with four people",
       "status": "example",
       "evidence": "Sample business"
     },
@@ -127,6 +127,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-dec30",
+      "claim": "Feature lists for folk, Dex (10 research credits), Capsule (60,000 contacts on Growth), Less Annoying CRM (25GB a user), Copper, Salesflare (5 and 100 lead credits), Clarify, Nutshell (email marketing $25 a month for 1,000 contacts), HubSpot (2,000 apps), Brevo and Nimble",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md, read on the vendors' pages December 26 and 29, 2026"
     }
   ]
 }

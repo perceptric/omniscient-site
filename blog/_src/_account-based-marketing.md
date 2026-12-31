@@ -5,97 +5,97 @@ target_keyword: "account based marketing"
 meta_description: "Account-based marketing picks a short list of companies and gives each one real attention. See a worked example, a one-page account plan and a six-week plan."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How account-based marketing works, shown with thirty hospitals, a one-page account plan you can copy and a first six weeks."
 ---
 
 # Account-Based Marketing 101: How It Works, With an Example
 
-Most marketing works like fishing with a net. You throw it wide, pull it in and see what you've got. Account-based marketing is closer to deciding that you want *that* fish, learning what time it eats, and showing up with the right sandwich.
+If only a few hundred companies could ever buy from you, reaching as many people as possible isn't the best use of your time. You'll usually do better by choosing the companies that matter most and preparing something specific for each one. That's the idea behind account-based marketing.
 
-It's slower. It's also the only thing that makes sense if there are 200 companies in the world that could buy from you, and each one is worth a year of your attention.
+This guide will help you decide whether it suits your business. It follows one small company from choosing its list to measuring the results, and it includes an account plan to copy and a schedule for your first six weeks.
 
-**Account-based marketing (ABM) is a way of working where sales and marketing pick a short list of companies together, then make content, ads, emails and meetings for those companies in particular.** The list comes first. Everything else is made for the people on it.
+**Account-based marketing (ABM) is a way of working where sales and marketing pick a short list of companies together, then make content, ads, emails and meetings for those companies in particular.** The list comes first, and everything else is made for the people on it.
 
 - It pays off when a single customer is worth a lot and several people have to say yes.
 - It starts with a list of 20 to 50 companies, agreed on by sales and marketing.
-- You measure it by company ("are they talking to us?"), and lead counts matter much less.
+- You measure progress by company, so the number of leads matters much less.
 
 ## ABM vs regular marketing
 
 | | Regular B2B marketing | Account-based marketing |
 |---|---|---|
 | First question | How do we reach more people? | Which companies do we want? |
-| Who you talk to | Anyone who fits and fills in the form | Five to ten people at each company |
+| Who you talk to | Anyone who fits and fills in the form | Several people at each company |
 | What you make | One guide for everyone | A page about their situation |
 | Sales gets involved | When a lead is handed over | On day one, when the list is made |
-| Good news looks like | 300 downloads | The head of nursing replied, and copied in IT |
+| A good result looks like | 300 downloads | The head of nursing replied, and copied in IT |
 
-You don't have to choose one for good. Plenty of companies keep the net in the water for smaller customers and run ABM for the thirty that would change their year.
+You don't have to choose only one. Many companies use regular marketing for smaller customers and keep ABM for the few accounts that would make the biggest difference.
 
 ## An example with thirty hospitals
 
-Say you make software that helps hospitals see which beds are free. A customer is worth about $60,000 a year. There are perhaps 400 hospitals you could sell to, and you're four people: two in sales, one in marketing, and a founder who used to be a nurse.
+Say you make software that helps hospitals see which beds are free. A customer is worth about $60,000 a year. There are perhaps 400 hospitals you could sell to, and your team has four people: two in sales, one in marketing, and a founder who used to work as a nurse.
 
-You can't get to 400. So you pick 30 and split them by how much attention each one gets.
+You can't give 400 hospitals personal attention, so you pick 30 and split them into three tiers:
 
 ```graphic
 kind: cards
 # Thirty hospitals, three levels of attention
-person | Tier 1: 5 hospitals | A plan for each. Visits, a report about their own wards, the founder calls | [= 4 hours a month each]
+person | Tier 1: 5 hospitals | A plan for each. Visits, a report about their own wards, a call from the founder | [= 4 hours a month each]
 team | Tier 2: 10 hospitals | Grouped by problem, such as "new emergency wing". One guide per group, with a personal note | [= 1.5 hours a month each]
-mail | Tier 3: 15 hospitals | The same good emails and events as everyone, with a hospital name in them | [= Half an hour a month each]
+mail | Tier 3: 15 hospitals | The same emails and event invitations as everyone, addressed to the hospital by name | [= Half an hour a month each]
 ```
 
-Do the sum before you commit: 20 hours, plus 15, plus 7.5. That's 42.5 hours a month, or around ten a week, shared by two or three people. It fits. If you'd put 15 hospitals in tier 1, it would be 60 hours for that tier alone, and by March nobody would be doing any of it.
+Add up the hours before you commit. Here it's 20 hours for tier 1, 15 for tier 2 and 7.5 for tier 3, or 42.5 hours a month. That's around ten a week, shared by two or three people, which is realistic.
 
-This is the mistake I'd worry about most. Tier 1 is flattering, so everything ends up in it.
+Be careful with the size of tier 1. If you put 15 hospitals there, that tier alone would take 60 hours a month, and a small team is unlikely to keep that up. Every company on the list can seem important, so set the number first and then decide who gets a place.
 
 ## How to start with account-based marketing
 
 ### 1. Pick the list together
 
-Put sales and marketing in one room for two hours. Start from what your best customers have in common and look for more of the same, with one extra ingredient: *a reason they might need it this year*. A new wing. A merger. A bad week in the local newspaper about waiting times.
+Set aside two hours with sales and marketing in the same meeting. Start from what your best customers have in common and look for similar companies. Then add one more condition: a reason they might need you this year, such as a new wing, a merger or news about long waiting times.
 
-If sales didn't help choose the list, they'll ignore it. It really is that simple.
+Sales needs to be part of this meeting, because they'll be the ones making the calls. A list they helped choose is one they're far more likely to work on.
 
 ### 2. Find the people who have to agree
 
-Hospitals don't buy software. Six people at a hospital do, and they want different things.
+A hospital purchase often involves several people, and each of them is looking for something different:
 
 | Person | What they care about | What would make them say no |
 |---|---|---|
 | Head of nursing | Fewer phone calls about beds | One more screen to update |
 | Operations director | Patients moving through faster | It takes a year to set up |
-| IT lead | Security, and what it connects to | A surprise at the end |
-| Finance | When it pays for itself | A price with footnotes |
-| Ward nurse | Getting home on time | Nobody asked her |
+| IT lead | Security, and what it connects to | Being told about it at the last minute |
+| Finance | When it pays for itself | Costs that aren't clear from the start |
+| Ward nurse | Less time spent on admin | Nobody asked for her opinion |
 
-That last one doesn't sign anything. She can still sink it with one sentence in the break room.
+Include the people who will use the product every day, even if they don't sign anything. Their opinion can decide whether a project goes ahead, and they often know about problems nobody else has mentioned.
 
-### 3. Learn one true thing about each
+### 3. Learn something specific about each company
 
-For tier 1, spend an hour reading. Board minutes, job ads, local news, their annual report. You're looking for something specific enough that it couldn't have been sent to anyone else.
+For tier 1, spend about an hour on each company. Read board minutes, job ads, local news and the annual report. You're looking for a detail that only applies to them.
 
-"I saw you're hiring four bed managers" beats "I help hospitals like yours" every single day.
+An opening such as "You're hiring four bed managers this month" shows that you've done your research. "We help hospitals like yours" could have gone to anyone.
 
 ### 4. Make one useful thing per account
 
-It doesn't have to be fancy. For the hospital with the new wing, the founder writes a two-page note called "What tends to go wrong with beds in the first month of a new emergency wing". It names no product until the last line.
+It can be simple. For the hospital with the new wing, the founder could write a two-page note called "What tends to go wrong with beds in the first month of a new emergency wing". The advice comes first, and the product is only mentioned at the end.
 
-One person will read it properly. They'll forward it, because it makes them look well prepared.
+A useful note is easy to pass on to colleagues, which helps it reach people you haven't met.
 
-### 5. Show up in several places at once
+### 5. Reach people in more than one place
 
-Over a few weeks, the same hospital sees the note by email, an invitation to a small dinner with other nursing directors, and a call from someone who has read their annual report. Nobody repeats themselves.
+Over a few weeks, the same hospital might get the note by email, an invitation to a small dinner with other nursing directors, and a call from someone who has read their annual report. Give each contact something new, so the messages build on each other.
 
 ### 6. Meet every two weeks about the companies
 
-Go through the list, company by company. Who replied? Who's new there? What do we do next, and who does it? Twenty minutes for tier 1, five for the rest.
+Go through the list company by company. Who replied? Who's new there? What happens next, and who does it? Plan about twenty minutes for tier 1 and five for the rest.
 
 ## A one-page account plan to copy
 
-Fill in one of these for each tier 1 company. If it takes more than a page, you're writing it for your boss.
+Fill in one of these for each tier 1 company, and keep it to a page so it stays easy to update.
 
 ```graphic
 kind: table
@@ -103,7 +103,7 @@ kind: table
 Question | Answer
 Why them | Opening a new emergency wing in May
 Why now | Four bed manager jobs posted this month
-Who we know | A ward nurse who used our product at her last hospital
+Who we know | A ward nurse who used the software at her last hospital
 Who we need | Operations director, IT lead
 What we'll send | The two-page note about new wings
 Who does what | Rosa writes to operations. Ike calls the nurse first
@@ -111,28 +111,28 @@ What we want by March | A 30-minute call with nursing and operations together
 We stop if | They sign a long contract with someone else
 ```
 
-The nurse is the best line on that page. Start with whoever already likes you.
+The nurse is the best place to start in this plan. Someone who already knows your product can tell you how decisions are made and may introduce you to the others.
 
 ## Your first six weeks
 
 ```steps
 1. Week 1: Agree on 30 companies and the three tiers. Write the reason next to each one.
 2. Week 2: Find three to five people at each tier 1 company, and research them.
-3. Week 3: Write the first useful piece. Ask a friendly customer whether it's any good.
+3. Week 3: Write the first useful piece. Ask a customer you know well for honest feedback.
 4. Week 4: Start with tier 1, from a person's own mailbox. Tier 2 gets the group version.
-5. Week 5: Call the ones who opened up. Invite them to something small.
-6. Week 6: Look at the list together. Move two companies up, two down, and drop any that were wrong.
+5. Week 5: Call the people who responded or showed interest. Invite them to a small event.
+6. Week 6: Look at the list together. Move two companies up, two down, and drop any that don't fit.
 ```
 
-## Watch out with LinkedIn ads
+## Check the minimum size for LinkedIn ads
 
-Ads aimed only at your target companies are the first thing people think of when they hear ABM. There's a catch if your list is short. LinkedIn's help page says a company list needs at least 300 rows to upload, and the audience has to match at least 300 members before the ads can run.
+Ads aimed only at your target companies are a common part of ABM, but a short list may be too small for them. LinkedIn's help page says a company list needs at least 300 rows to upload, and the audience has to match at least 300 members before the ads can run.
 
-Thirty hospitals won't get you through that door. You could target by job title and industry instead, which also reaches the other 370, or you could spend the same money on ten train tickets. I know which one I'd pick for tier 1.
+A list of thirty hospitals doesn't meet the first requirement. You could target by job title and industry instead, though that also reaches the other 370 hospitals. For tier 1, visits and personal messages are often a better use of the same budget.
 
 ## How to measure ABM
 
-Forget the number of leads. Count companies, and how far along they are:
+Count companies and how far along they are. Here's how the first year might look:
 
 | After a year | Hospitals |
 |---|---|
@@ -141,40 +141,48 @@ Forget the number of leads. Count companies, and how far along they are:
 | Asked for a proposal | 8 |
 | Became customers | 3 |
 
-Three customers at $60,000 is $180,000 a year. If your team's time, travel and content came to $45,000, that's a good year, and those three will probably still be there for the next one.
+Three customers at $60,000 is $180,000 a year. If your team's time, travel and content came to $45,000, that's four times what you spent, and customers who renew add to it next year.
 
-The second row is your early warning. One friendly contact at a company feels like progress, and it's often a dead end. Two people who've talked to each other about you is where deals start.
+Watch the second row most closely, because it's an early sign of what's coming. One friendly contact can leave the company or lose interest. When two or more people are talking with you, the deal has a better chance of moving forward.
 
-## When ABM is the wrong idea
+## When ABM isn't the right choice
 
-- **Your customers are small.** At $50 a month, an hour of research costs more than the customer brings in.
-- **One person decides, quickly.** Then a good website and a fast reply will do more.
-- **You don't know who buys yet.** Betting your year on 30 companies takes some evidence. Get ten customers first.
-- **Sales isn't interested.** Without them you have a very expensive newsletter.
+- **Your customers are small.** At $50 a month, an hour of research can cost more than the customer brings in.
+- **One person decides quickly.** A clear website and a fast reply will do more for you.
+- **You don't know who buys yet.** Choosing 30 companies takes some evidence, so win about ten customers first.
+- **Sales isn't on board.** ABM depends on calls and meetings, and marketing can't do those alone.
 
 ## Tools for account-based marketing
 
-You can run your first list from a shared spreadsheet, and I'd start there. Once two people are writing to six people at each of 30 companies, you'll want a CRM, so that Rosa can see what Ike promised.
+A shared spreadsheet is enough for your first list. Once two people are writing to several contacts at 30 companies, a CRM helps, because everyone can see what colleagues have already sent and promised.
 
-**HubSpot** has the most complete set of ABM tools we've read about. You can mark target accounts, sort them into three tiers, record who has which buying role, and sync the list to LinkedIn. They come with its Professional and Enterprise plans.
+### HubSpot
 
-**[Omniscient](/)** is ours. It fits the research and the conversations. You can ask for [companies that look like your best customers](/product/find-leads/), then find the people at each one. Every email and call lands on the right company, and [Omniscience](/product/omniscience/) shows who's on your side, who signs off and when nobody from finance has turned up yet. It doesn't run ads. If ads are a big part of your plan, HubSpot is the better home.
+HubSpot has dedicated ABM tools. You can mark target accounts, sort them into three tiers, record who has which buying role, and sync the list to LinkedIn for ads. It's a strong choice if your marketing team already works in HubSpot.
+
+**The drawback** is that these tools come with the Professional and Enterprise plans, which cost far more than the entry plan. For a list of 30 companies, check that you'd use enough of the rest to justify it.
+
+### Omniscient
+
+[Omniscient](/) is an agentic CRM that suits the research and conversation side of ABM. You can ask for [companies that look like your best customers](/product/find-leads/) and then find the right people at each one. Emails and calls are filed under the right company. [Omniscience](/product/omniscience/), its shared memory of customer conversations, shows who supports you, who signs off and whether anyone from finance has been involved yet.
+
+**The drawback** is that Omniscient doesn't run ads. If ads are a big part of your plan, HubSpot is the better choice. Call notes also start on Omniscient's Pro plan, so price that one if your team sells mainly on calls.
 
 ![A company page in Omniscient with a short brief at the top and facts from past conversations, each with the quote it came from](/assets/blog/product/company-record.webp "One page per account, with what each person said")
 
 ## Conclusion
 
-Account-based marketing is what good salespeople have always done with their favorite prospects, written down and shared with marketing. A short list, real homework, and something useful to say.
+Account-based marketing works well when each customer is worth a lot, several people are involved in the decision, and sales and marketing are ready to work from the same list. If that sounds like your company, you can start without buying anything.
 
-Make the list this week. If you can write a reason next to each of 30 names, you're ready. If you get stuck at 12, start with 12.
+Set up the two-hour meeting this week and write a reason next to each company you choose. If you only have good reasons for 12 of them, begin with 12, and add more as you learn what works. We hope it opens the right doors.
 
 ```faq
 Q: What is account-based marketing in simple terms?
-A: You choose a short list of companies you'd love to have as customers, and then make your marketing and sales for those companies in particular. Regular marketing casts wide and sees who turns up.
+A: You choose a short list of companies you'd love to have as customers, and then make your marketing and sales for those companies in particular. Regular marketing aims at a wider audience and follows up with whoever responds.
 Q: What are the three types of ABM?
 A: They're usually called one-to-one, one-to-few and one-to-many. One-to-one gives each company its own plan. One-to-few groups companies with the same problem. One-to-many covers a longer list with lighter personal touches.
 Q: What is the difference between ABM and account-based selling?
-A: They describe the same idea from two desks. Account-based selling is the sales team's part, such as the calls, meetings and proposals. ABM adds marketing to it. In a small company it's the same three people either way.
+A: Account-based selling is the sales team's part of the same idea, such as the calls, meetings and proposals. ABM adds marketing to it. In a small company, the same few people often do both.
 Q: How many accounts should you start with?
 A: Between 20 and 50 for a small team, with about five getting the full treatment. Work out the hours each tier needs before you agree on the number.
 Q: How long does account-based marketing take to work?

@@ -16,7 +16,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -34,7 +34,7 @@
     },
     {
       "id": "bigin",
-      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI; US prices don't load",
+      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "example",
-      "claim": "Ingrid, 350 people, 15 years, choosing 15, companies with 100 to 500 people, 501, the weekly hour at 4 with 10, 15 and 25 minutes, 8:55, 50 people and half an hour of a day rate are illustrations or advice",
+      "claim": "Companies with 100 to 500 people, 20 fields, about five referrers, 50 people, the weekly hour with 10, 15 and 25 minutes and the 15 minute call are illustrations or advice",
       "status": "example",
       "evidence": "In the text"
     },
@@ -139,6 +139,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "extra-facts",
+      "claim": "HubSpot Professional $90 to $100 a seat plus $1,500 onboarding; folk Standard syncs 1 account a member; Dex trial lasts 7 days with a card and Outlook is listed on Professional at $20; Bigin email connection from Express; Clarify keeps recording when credits run out",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (https://www.hubspot.com/pricing/sales, https://www.folk.app/pricing, https://getdex.com/pricing, https://www.bigin.com/pricing.html, https://www.clarify.ai/pricing)"
+    },
+    {
+      "id": "omniscient-pro-gap",
+      "claim": "Omniscient Pro costs $100 more a month than Email: 139 - 39",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "bigin-prices",
+      "claim": "Bigin billed yearly: Express $7 a user a month, Premier $12 (monthly billing $9 and $15); Express holds 50,000 records",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
     }
   ]
 }

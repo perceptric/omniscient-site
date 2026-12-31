@@ -1,20 +1,85 @@
 {
   "evidence_scope": "Pipedrive Knowledge Base and Marketplace listings, LinkedIn Help and business.linkedin.com, opened on Dec 27, 2026; tryomniscient.com product pages",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
-    {"id": "forms", "claim": "Lead Gen Form sync via Settings, Tools & apps, Marketing sync; all plans from Lite; ad account and Page roles; required fields; base contact plus lead, deal, activity, note; test lead; one LinkedIn account per shared space; fair-use cap; CSV download otherwise", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-linkedin"},
-    {"id": "enrich", "claim": "Data enrichment on Premium, Ultimate and Enterprise, powered by Surfe, only empty fields, starts from email, website or LinkedIn profile, person data on Ultimate or an add-on on Premium, credits 1, 2 and 5", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/data-enrichment"},
-    {"id": "snap", "claim": "Sales Navigator partner list has Freshworks, HubSpot, Dynamics, Oracle, Pega, Salesforce, SAP, SugarCRM and Zoho as CRMs; Pipedrive isn't on it", "status": "supported", "evidence": "https://business.linkedin.com/sell/sales-integrations/sales-partners"},
-    {"id": "snap-apps", "claim": "LinkedIn isn't accepting new partner applications; embedded CRM features come with the Advanced Plus plan", "status": "supported", "evidence": "https://business.linkedin.com/sell/sales-integrations"},
-    {"id": "surfe", "claim": "Surfe adds LinkedIn contacts in 1 click", "status": "supported", "evidence": "https://www.pipedrive.com/en/marketplace/app/surfe/97c68091c72b436b"},
-    {"id": "linkmatch", "claim": "LinkMatch imports profiles and syncs messages", "status": "supported", "evidence": "https://www.pipedrive.com/en/marketplace/app/link-match-for-pipedrive/6ceb1e3f05f1745a"},
-    {"id": "l2p", "claim": "LinkedIn To Pipedrive saves profiles and is an independent app not made by LinkedIn or Pipedrive", "status": "supported", "evidence": "https://www.pipedrive.com/en/marketplace/app/linked-in-to-pipedrive/9b16438f46fb3b54"},
-    {"id": "rules", "claim": "LinkedIn's page on prohibited software and extensions, restricted accounts, official APIs and approved partners allowed", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "leads", "claim": "Leads Inbox, + Lead, linked person or organization, source, convert to deal, spreadsheet import", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/leads-inbox"},
-    {"id": "fields", "claim": "Account menu, Personal preferences, Data fields, + Custom field; permissions and plan limits; leads and deals share fields", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/custom-fields"},
-    {"id": "activities", "claim": "Activities link to people, leads and deals", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/activities"},
-    {"id": "omniscient", "claim": "Emails and call notes land on the record, suggested stage and next step, no LinkedIn reading in the background, LinkedIn steps in To do, extension saves the person on click", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ , https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/find-leads/"},
-    {"id": "example", "claim": "A translation agency of four, five new people a week, and a source table of 38, 6 and 1 for ads, 21, 9 and 4 for messages, 8, 6 and 4 for referrals; six languages, tender in March", "status": "example", "evidence": "Sample team and three-month table"}
+    {
+      "id": "forms",
+      "claim": "Lead Gen Form sync via Settings, Tools & apps, Marketing sync; all plans from Lite; ad account and Page roles; required fields; base contact plus lead, deal, activity, note; test lead; one LinkedIn account per shared space; fair-use cap; CSV download otherwise",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-linkedin"
+    },
+    {
+      "id": "enrich",
+      "claim": "Data enrichment on Premium, Ultimate and Enterprise, powered by Surfe, only empty fields, starts from email, website or LinkedIn profile, person data on Ultimate or an add-on on Premium, credits 1, 2 and 5",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/data-enrichment"
+    },
+    {
+      "id": "snap",
+      "claim": "Sales Navigator partner list has Freshworks, HubSpot, Dynamics, Oracle, Pega, Salesforce, SAP, SugarCRM and Zoho as CRMs; Pipedrive and Omniscient aren't on it",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-integrations/sales-partners"
+    },
+    {
+      "id": "snap-apps",
+      "claim": "LinkedIn isn't accepting new partner applications; embedded CRM features come with the Advanced Plus plan",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-integrations"
+    },
+    {
+      "id": "surfe",
+      "claim": "Surfe adds LinkedIn contacts in 1 click, syncs messages, finds professional emails, exports lead lists from Sales Navigator; free or some features free with limits",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/marketplace/app/surfe/97c68091c72b436b"
+    },
+    {
+      "id": "linkmatch",
+      "claim": "LinkMatch imports profiles, including in bulk, syncs messages, creates leads and deals, shows profile status, supports custom fields; no price on the listing",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/marketplace/app/link-match-for-pipedrive/6ceb1e3f05f1745a"
+    },
+    {
+      "id": "l2p",
+      "claim": "LinkedIn To Pipedrive saves profiles in one click, shows who is in the CRM, adds messages as notes; free for 5 new contacts a month, then €3.90 a month; one review; an independent app not made by LinkedIn or Pipedrive (read December 30, 2026)",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/marketplace/app/linked-in-to-pipedrive/9b16438f46fb3b54"
+    },
+    {
+      "id": "rules",
+      "claim": "LinkedIn's page on prohibited software and extensions, restricted accounts, official APIs and approved partners allowed",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "leads",
+      "claim": "Leads Inbox, + Lead, linked person or organization, source, convert to deal, spreadsheet import",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/leads-inbox"
+    },
+    {
+      "id": "fields",
+      "claim": "Account menu, Personal preferences, Data fields, + Custom field; permissions and plan limits; leads and deals share fields",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/custom-fields"
+    },
+    {
+      "id": "activities",
+      "claim": "Activities link to people, leads and deals",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/activities"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails and meetings land on the record on every plan; call notes, suggested stage and next step on Pro; no LinkedIn reading in the background; LinkedIn steps in To do; automatic requests and messages and LinkedIn replies in the inbox from Multichannel; extension saves the person on click",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ , https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "A translation agency of four, five new people a week, and a source table of 38, 6 and 1 for ads, 21, 9 and 4 for messages, 8, 6 and 4 for referrals; six languages, tender in March",
+      "status": "example",
+      "evidence": "Sample team and three-month table"
+    }
   ]
 }

@@ -1,4 +1,4 @@
-[{"file":"three-callers.svg","svgTitle":"What three cold callers pay for software","desc":"Monthly price for three callers before call charges: Freshsales Growth $27, Omniscient Email for one person $39, HubSpot Starter $60, HighLevel Starter $97, Aircall Professional $150 without Pipedrive, Close Growth $297. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three callers, a month","title":"Before you've dialed a number","rows":[
+[{"file":"three-callers.svg","svgTitle":"What three cold callers pay for software","desc":"Monthly price for three callers before call charges: Freshsales Growth $27, Omniscient Email for one person $39, HubSpot Starter $60, HighLevel Starter $97, Aircall Professional $150 without Pipedrive, Close Growth $297. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three callers, a month","title":"Before call charges","rows":[
 {"label":"Freshsales","logo":"freshworks.com","value":27,"display":"$27"},
 {"label":"Omniscient","logo":"tryomniscient.com","value":39,"display":"$39","hero":true},
 {"label":"HubSpot","logo":"hubspot.com","value":60,"display":"$60"},

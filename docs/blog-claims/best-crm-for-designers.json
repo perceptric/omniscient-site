@@ -52,7 +52,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 a seat plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -61,12 +61,6 @@
       "claim": "Three people: Capsule 3 x 18 = $54, Growth 3 x 36 = $108; Omniscient 3 x 39 = $117; folk 3 x 24 = $72, 3 x 48 = $144; monday 3 x 12 = $36, 3 x 17 = $51; Copper 3 x 23 = $69, 3 x 59 = $177; Streak 3 x 49 = $147; LACRM 3 x 15 = $45; HubSpot 3 x 20 = $60; 5 messages x 50 weeks = 250, one in 50 is 5",
       "status": "math",
       "evidence": "docs/blog-prices.md"
-    },
-    {
-      "id": "example",
-      "claim": "The studio of three, 30 contacts, 14 dials, budgets of 400 and 6,000 are illustrations",
-      "status": "example",
-      "evidence": "In the text"
     },
     {
       "id": "count",
@@ -109,12 +103,6 @@
       "claim": "25GB of file storage a user; a daily email of who to get back to",
       "status": "supported",
       "evidence": "https://www.lessannoyingcrm.com/ (read December 30, 2026)"
-    },
-    {
-      "id": "example-2",
-      "claim": "The hotel rebrand, 30 messages, nine open apps and a weekend of ideas are illustrations",
-      "status": "example",
-      "evidence": "In the text"
     },
     {
       "id": "features-capsule",
@@ -163,6 +151,24 @@
       "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "The studio of three, the hotel photo job, 30 contacts for a restaurant film, about 30 past clients, budgets of 400 and 6,000 and the half hour a week are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "math-attio",
+      "claim": "Attio Plus for three people: $40 + 2 x $35 = $110 a month",
+      "status": "math",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

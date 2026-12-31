@@ -1,3 +1,3 @@
-[{"file":"ask-or-tell.svg","svgTitle":"An API asks, a webhook tells","desc":"With an API your tool asks again and again. With a webhook the CRM sends one message when the deal is won.","type":"compare","label":"Two ways to hear the news","title":"Keep asking, or wait for the doorbell","cols":[
+[{"file":"ask-or-tell.svg","svgTitle":"An API asks, a webhook tells","desc":"With an API your tool asks again and again. With a webhook the CRM sends one message when the deal is won.","type":"compare","label":"Two ways to find out","title":"An API asks for news, a webhook delivers it","cols":[
 {"name":"API: you ask","sub":"Good for fetching details","mark":"dash","items":["9:00  Anything new? No","9:05  Anything new? No","9:10  Anything new? No","9:15  Anything new? Yes, since 9:11"]},
-{"name":"Webhook: you're told","sub":"Good for news","hero":true,"items":["9:11  Deal 4417 was won"]}]}]
+{"name":"Webhook: you're told","sub":"Good for updates","hero":true,"items":["9:11  Deal 4417 was won"]}]}]

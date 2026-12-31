@@ -11,28 +11,28 @@ summary: "The 12 best MCP servers for Claude Code, the exact command for each on
 
 # 12 Best MCP Servers for Claude Code (2027)
 
-On a good day with Claude Code, you feel like a very productive manager. On a bad day, you're its intern.
+If you often paste stack traces, table names or documentation into Claude Code, an MCP server can save you that step. It gives Claude direct access to a tool, so it can look at an error in Sentry, check a table in your database or test a page in a real browser.
 
-"Can you paste the stack trace?" Sure, one second. "What columns does the bookings table have?" Let me look. "Does the button work now?" You click it. It doesn't. You report back, like a kid sent to check if the oven's hot.
+There are far more servers available than you need. This guide covers 12 that solve common development problems. For each one, you'll get the command to add it, the main features, the pros and cons, what it costs, and when you can do without it. You'll also learn how scopes work and how to keep secrets and production data safe.
 
-MCP servers get you out of that job. Each one lets Claude Code go and look for itself, whether that's in Sentry, your database, or a real browser.
+These three are good places to start:
 
-It's tempting to install every one you see on GitHub. I wouldn't. So here are 12 that solve a problem you probably have, with the command for each, what it costs, and when you can skip it. I'll also cover scopes, secrets, and staying safe around production.
-
-One heads up: we make a CRM called Omniscient, and it's number 12. That's an odd thing to find in your terminal, I know. I'll explain when we get there.
+- **Context7** for current library documentation
+- **Sentry** for errors in a live app
+- **Playwright** for checking that a feature works in the browser
 
 ## Do you need an MCP server at all?
 
-Maybe not. Claude Code can already read your files, run commands, and use git. If a tool has a good command line and you're logged in, Claude can often just use that.
+Not always. Claude Code can already read your files, run commands and use git. If a tool has a good command line and you're logged in, Claude can often use that directly.
 
-Even the Playwright team says so. Their README points out that a CLI with skills uses fewer tokens than their own MCP server, and suggests it for coding agents.
+The Playwright team makes the same point. Its README says a CLI with skills uses fewer tokens than its MCP server, and suggests that route for coding agents.
 
-Here's how I'd decide:
+This comparison can help you decide:
 
 ```graphic
 kind: cols
 # MCP server or command line?
-> Worth ten seconds before every install
+> Worth checking before every install
 col: Use the command line | [= Skip the server]
 + Files, folders, and git
 + A tool with a good CLI you're logged in to
@@ -43,19 +43,19 @@ col: Add the server | [+ Worth it]
 + You copy and paste from it every day
 ```
 
-And don't worry too much about filling up your context. Claude Code has tool search on by default, so it looks up a server's tools when it needs them. The answers still take up room, though, so ask narrow questions.
+Context use is less of a concern than it might seem. Claude Code has tool search on by default, so it looks up a server's tools when it needs them. The answers still take up room, though, so ask narrow questions.
 
 ## What to look for in an MCP server for Claude Code
 
-- **Who runs it:** I'd pick the vendor's own server over somebody's weekend project with the same name.
+- **Who runs it:** Choose the vendor's own server where there is one. The company that makes the tool is responsible for it, and you already trust them with your data.
 - **Remote or local:** A remote (HTTP) server is just a URL. A local (stdio) one runs on your machine, usually through `npx`, with your permissions.
-- **How you sign in:** OAuth through your browser is the nicest. If it needs a token, you'll have to keep that somewhere safe.
-- **How small you can make it:** Look for read-only modes, one project at a time, and limited tokens.
-- **Whether it's looked after:** A few well-known packages have been retired, and old tutorials still recommend them.
+- **How you sign in:** OAuth through your browser is the simplest. If a server needs a token, you'll have to store that safely.
+- **How far you can limit it:** Look for read-only modes, access to one project at a time, and restricted tokens.
+- **Whether it's still maintained:** Some packages have been retired, such as Stripe's and Notion's older ones, and tutorials may still recommend them.
 
 ## 12 best MCP servers for Claude Code in 2027
 
-Here's the whole list at a glance:
+Here's the full list, with where each server runs and how you sign in:
 
 ```tools
 Tool | Domain | Best for | Where it runs | How you sign in
@@ -73,24 +73,23 @@ Slack | slack.com | Old decisions | Cloud | Browser
 Omniscient | tryomniscient.com | What customers need | Cloud | Browser
 ```
 
-To make this less abstract, let's say you're building a booking app for dog groomers. I'll use it for the examples below.
+The examples in the reviews use one project: an appointment booking app for pet groomers.
 
 ### 1. GitHub
 
 - **Best for:** Reviewing pull requests and turning bugs into issues
 - **Pricing:** You use your own GitHub account and a personal access token
-- **What I like:** GitHub makes and runs it
 
-You can say "Review PR 212 and check if it handles two bookings at the same time", and Claude reads the diff, the comments, and the code around it.
+GitHub's official MCP server lets Claude work with your repositories, issues and pull requests. You can ask, "Review PR 212 and check if it handles two bookings at the same time", and Claude reads the diff, the comments and the surrounding code.
 
-You'll need a [fine-grained token](https://github.com/settings/personal-access-tokens). Only give it the repositories you're working on. Then run this in your terminal:
+You'll need a [fine-grained token](https://github.com/settings/personal-access-tokens). Give it access only to the repositories you're working on, then run this in your terminal:
 
 ```
 claude mcp add --transport http github https://api.githubcopilot.com/mcp/ \
   --header "Authorization: Bearer YOUR_GITHUB_PAT"
 ```
 
-Claude Code doesn't check the token when you add it, so type `/mcp` afterward and look for the checkmark.
+Claude Code doesn't check the token when you add it, so type `/mcp` afterward to confirm the connection works.
 
 Here are GitHub's main features:
 
@@ -101,33 +100,34 @@ Here are GitHub's main features:
 - **Toolsets:** switch groups of tools on or off
 - **Read-only mode:** look without touching
 
-Here are some things I like about GitHub:
+**Pros**
 
-- You can limit it to a few repositories
-- It comes from GitHub, so it knows GitHub
+- **Maintained by GitHub:** You don't have to trust a third-party package with your code.
+- **Access per repository:** A fine-grained token keeps the server away from everything else.
+- **Read-only mode:** Claude can review work without being able to change it.
+- **Tools you can switch off:** Toolsets let you keep only the parts you use.
 
-Here are some cons:
+**Cons**
 
-- You have to create and look after a token
-- If you already use the `gh` command, you might not notice a difference
+- **A token to manage:** You have to create it, store it safely and replace it when it expires.
+- **Overlaps with the CLI:** If Claude already uses the `gh` command, you may notice little difference.
 
-Overall, add it if you review a lot or work across several repositories. If `gh` is installed and doing the job, leave it alone.
+Add GitHub's server if you review often or work across several repositories. If `gh` is installed and covers what you need, you can skip this one.
 
 ### 2. Context7
 
-- **Best for:** Libraries that change faster than AI models do
+- **Best for:** Projects that use fast-changing libraries
 - **Pricing:** Free with 1,000 calls a month, then Pro is $10 per seat a month
-- **What I like:** It gets the docs for the version you're using
 
-You know this one. Claude writes a beautiful function, very confident, for a version of the library from two years ago. You then spend 20 minutes finding out that the method doesn't exist anymore.
+AI models can suggest a function that was removed or renamed in a newer version of a library. Context7 reduces that problem by giving Claude current documentation and code examples for the version you use.
 
-Context7 gives Claude the current docs and code examples instead. Add "use context7" to your prompt, or put a line in your `CLAUDE.md` so you never have to think about it.
+Add "use context7" to a prompt when you want it, or put a line in your `CLAUDE.md` so it's used automatically.
 
 ```
 claude mcp add --scope user --transport http context7 https://mcp.context7.com/mcp
 ```
 
-That works without a key until you reach a monthly limit. For the full 1,000 calls, sign in or add a free API key. They also have a setup command, `npx ctx7 setup --claude`, that does it all for you.
+That works without a key until you reach a monthly limit. For the full 1,000 calls, sign in or add a free API key. There's also a setup command, `npx ctx7 setup --claude`, that handles the steps for you.
 
 Here are Context7's main features:
 
@@ -137,28 +137,29 @@ Here are Context7's main features:
 - **Private repositories:** from Pro, at $1 per 100 pages
 - **A CLI:** if you'd rather not use MCP
 
-Here are some things I like about Context7:
+**Pros**
 
-- It fixes one annoying problem really well
-- You can start without an account
-- It's useful in nearly every project
+- **Docs for your version:** Claude is less likely to write code for an old release.
+- **No account to start:** One command is enough to try it.
+- **Public libraries are free:** You can look up any of them on the Free plan.
+- **A CLI option:** You can use it without MCP if you prefer.
 
-Here are some cons:
+**Cons**
 
-- When Free runs out, you get 20 calls a day until next month
-- It can only help with libraries it knows about
+- **Low allowance after the limit:** Once you've used the free calls, you get 20 a day until the next month.
+- **Limited to indexed libraries:** It can't help with documentation it doesn't have.
+- **Private code costs extra:** Private repositories need Pro and cost $1 per 100 pages.
 
-Overall, this is the one I'd add first. If your stack is old, stable, and a bit boring, you may never need it. (I'm jealous.)
+Context7 is the best first server if you use libraries that change often, because it helps Claude avoid outdated API calls. If your project uses older, stable libraries that rarely change, you may not need it.
 
 ### 3. Playwright
 
-- **Best for:** Checking if a feature works in a real browser
+- **Best for:** Checking that a feature works in a real browser
 - **Pricing:** Free to run from npm
-- **What I like:** It reads the page's structure, so it finds the right button
 
-Tell Claude, "Open the app, book a poodle for Friday at 10, and check that the confirmation shows up." It opens a browser and does it, and you watch it happen in the window.
+Microsoft's Playwright server lets Claude control a browser. You can say, "Open the app, book an appointment for Friday at 10, and check that the confirmation shows up." Claude goes through the steps while you watch in the browser window.
 
-It works from the accessibility tree, which is the same description of the page a screen reader uses. That's more reliable than guessing from a screenshot. It also gives you a gentle hint when your buttons have no labels.
+It reads the page through the accessibility tree, the same structure a screen reader uses. That's more dependable than working from screenshots. It can also point you to buttons and fields that are missing labels.
 
 ```
 claude mcp add playwright -- npx @playwright/mcp@latest
@@ -172,28 +173,28 @@ Here are Playwright's main features:
 - **Headless mode:** run it without a window
 - **Extra tools:** network mocking, storage, tracing, and PDFs, when you switch them on
 
-Here are some things I like about Playwright:
+**Pros**
 
-- You can see what it's doing
-- Logins are remembered between sessions
-- It catches the bug before your users do
+- **Tests the real interface:** You find out whether a feature works for a user, beyond whether the code compiles.
+- **Reliable clicks:** It identifies elements by structure, so it doesn't have to guess from an image.
+- **Keeps you logged in:** Sessions are remembered, which saves time on apps with accounts.
+- **Shows errors as they happen:** Console messages and network requests are available during the run.
 
-Here are some cons:
+**Cons**
 
-- Long pages use a lot of tokens
-- For everyday agent work, the team itself suggests the CLI with skills
+- **Long pages use many tokens:** Each snapshot describes the whole page.
+- **The CLI may suit agents better:** Playwright's own team recommends it with skills for everyday coding work.
 
-Overall, it's great for exploring and for "does this work now?" If you want tests that run on every push, have Claude write normal Playwright tests instead.
+Playwright is a strong choice for exploring an app and confirming a change. For checks that should run on every push, ask Claude to write standard Playwright tests, because those don't depend on an AI session.
 
 ### 4. Chrome DevTools
 
 - **Best for:** Finding out why a page is slow
 - **Pricing:** Free to run from npm
-- **What I like:** It uses the same performance traces you'd record yourself
 
-Reading a performance trace is a skill, and it's one most of us keep meaning to learn. With this server, Claude records the trace and tells you what's holding things up.
+This server comes from the Chrome DevTools team. Claude can record a performance trace, read it and explain what's slowing the page down. That's especially useful if you don't read traces often. On the booking app, for example, it might point to a 4 MB photo on the home page.
 
-On our dog grooming app, it might point to the 4 MB photo of a golden retriever on the home page. It's a very good photo. It still has to go.
+It also shows console errors and network requests, so you can use it for general debugging.
 
 ```
 claude mcp add chrome-devtools --scope user -- npx chrome-devtools-mcp@latest
@@ -208,33 +209,31 @@ Here are Chrome DevTools' main features:
 - **Automation:** clicks and typing that wait for the result
 - **A CLI:** control the browser from your terminal without MCP
 
-Here are some things I like about Chrome DevTools:
+**Pros**
 
-- It's made by the Chrome DevTools team
-- It covers speed, errors, and network problems in one place
+- **Made by the Chrome team:** It uses the same performance tools you'd open yourself.
+- **Speed, errors and network in one place:** You can investigate slow pages, failed requests and error messages with a single server.
+- **Readable stack traces:** Source maps point Claude to your original code.
 
-Here are some cons:
+**Cons**
 
-- It can see everything in that browser, so don't log in to your bank there
-- It sends usage statistics to Google unless you add `--no-usage-statistics` to the end of the command
+- **It sees everything in that browser:** Use a separate profile, and don't sign in to personal accounts there.
+- **Sends usage statistics to Google:** Add `--no-usage-statistics` to the end of the command to turn that off.
 
-Overall, choose this for speed and debugging, and Playwright for clicking through your app. You can have both, but start with the one you need today.
+Choose Chrome DevTools for performance and debugging, and Playwright for walking through your app. You can run both, but it's simpler to start with the one that matches today's problem.
 
 ### 5. Sentry
 
-- **Best for:** Fixing errors that are happening to real people
+- **Best for:** Fixing errors in a live app
 - **Pricing:** Free for one user, or $29 a month for a team
-- **What I like:** You can go from the error to the fix without leaving the terminal
 
-It's Saturday morning, bookings are failing, and you've got a stack trace on your phone and a toddler on your arm.
-
-With Sentry connected, you can ask "What's the most common error since yesterday's deploy?" Claude finds it, opens the file it came from, and suggests a fix.
+Sentry records errors from your app, and its MCP server lets Claude read them. You could ask, "What's the most common error since yesterday's deploy?" Claude finds the issue, opens the file it came from and suggests a fix.
 
 ```
 claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
 ```
 
-Then type `/mcp` and sign in. Sentry recommends limiting the connection to one project when you can. Just add your organization and project to the end, like `https://mcp.sentry.dev/mcp/my-org/my-project`.
+Then type `/mcp` and sign in. Sentry recommends limiting the connection to one project when you can. To do that, add your organization and project to the end of the address, like `https://mcp.sentry.dev/mcp/my-org/my-project`.
 
 Here are Sentry's main features:
 
@@ -244,34 +243,33 @@ Here are Sentry's main features:
 - **Limited access:** connect one organization or one project
 - **MCP and CLI access:** included on the free Developer plan
 
-Here are some things I like about Sentry:
+**Pros**
 
-- There's no token to copy, since you sign in through your browser
-- Limiting it to one project also hides tools you don't need
+- **From error to fix in one place:** Claude can read the stack trace and your code together.
+- **No token to store:** You sign in through your browser.
+- **Easy to limit:** Connecting one project also hides tools you don't need.
+- **On the free plan:** One developer can use it at no cost.
 
-Here are some cons:
+**Cons**
 
-- It's only useful if your app already reports to Sentry
-- The free plan is for one user
+- **Needs Sentry in your app:** It has nothing to show until your app reports errors there.
+- **Free covers one user:** A team needs the $29 plan.
 
-Overall, if you use Sentry, connect it today. I think it's the quickest win on this list after Context7.
+If your app already uses Sentry, this is one of the most valuable servers you can add. If you haven't launched yet, wait until you have real errors to look at.
 
 ### 6. DBHub
 
 - **Best for:** Letting Claude see your real tables
 - **Pricing:** Free to run from npm
-- **What I like:** It works with a lot of databases
 
-Claude can guess your schema from your code. It'll be mostly right, and then you find out the column is called `groomer_id2` for reasons nobody remembers.
-
-DBHub lets it look. It can explore your tables, columns, and indexes, and run queries to check its work.
+Claude can guess your database structure from your code, but the guess may miss a renamed column or an old index. DBHub lets it check. It can explore tables, columns and indexes, and run queries to confirm its work.
 
 ```
 claude mcp add --transport stdio db -- npx -y @bytebase/dbhub@latest \
   --dsn "postgresql://readonly:pass@localhost:5432/app"
 ```
 
-Please notice the user in that address. DBHub can write to your database when you connect it like this, so create a database user that can only read. A read-only setting exists too, but DBHub's own docs say it can't replace real permissions.
+The user in that address matters. Connected this way, DBHub can write to your database, so create a database user that can only read. There's a read-only setting too, but DBHub's docs say it can't replace real permissions.
 
 If you'd like that setting on from the start, use their Claude Code plugin. Run `/plugin marketplace add bytebase/dbhub`, and then `/plugin install dbhub@dbhub`.
 
@@ -283,33 +281,35 @@ Here are DBHub's main features:
 - **Custom tools:** save a query and let Claude run only that
 - **Several databases at once:** from one config file
 
-Here are some things I like about DBHub:
+**Pros**
 
-- It's one server for everything from SQLite to Oracle
-- The docs are honest about what read-only mode can't do
+- **Works with ten databases:** You can use the same server for SQLite, PostgreSQL, Oracle and others.
+- **Limits you can set:** Row limits and timeouts help prevent a slow or oversized query.
+- **Custom tools:** You can let Claude run only the queries you've saved.
+- **Clear documentation:** It explains what read-only mode can and can't protect.
 
-Here are some cons:
+**Cons**
 
-- You need Node 22.5 or newer
-- Safety is up to you, because the simple setup can write
+- **Writes are possible by default:** With the simple setup, safety depends on the database user you create.
+- **Needs a recent Node version:** You'll need 22.5 or newer.
+- **Credentials on your machine:** The connection address includes a password, so keep it out of shared files.
 
-Overall, it's really helpful for debugging and writing queries. Point it at a local or test database first. Your production customers can wait to meet Claude.
+DBHub is very helpful for debugging and for writing accurate queries. Start with a local or test database. If you do need production, use a copy or a user with read access only.
 
 ### 7. Stripe
 
 - **Best for:** Building and debugging payments
 - **Pricing:** You use your Stripe account
-- **What I like:** It can search Stripe's docs while it writes the code
 
-"Why was this customer charged twice?" is a terrible question to get on a Monday. Claude can look up the customer, their invoices, and their subscription, and walk you through what happened.
+Stripe's MCP server gives Claude access to your Stripe data and documentation. If a customer was charged twice, Claude can look up their invoices and subscription and explain what happened. While you're building, it can search Stripe's docs and suggest which products fit your integration.
 
 ```
 claude mcp add --transport http stripe https://mcp.stripe.com/
 ```
 
-Type `/mcp` to sign in. Stripe lets you choose which accounts and sandboxes to connect, and what's allowed in each. While you're building, I'd only connect a sandbox.
+Type `/mcp` to sign in. You can choose which accounts and sandboxes to connect and what's allowed in each. During development, connect only a sandbox.
 
-If you've been using an API key here, check it now. From January 11, 2027, Stripe's server won't accept full-access secret keys or normal restricted keys. You'll need to sign in, or create one of their new agent keys.
+If you use an API key with this server, check it now. From January 11, 2027, Stripe's server won't accept full-access secret keys or normal restricted keys. You'll need to sign in or create one of the new agent keys.
 
 Here are Stripe's main features:
 
@@ -319,27 +319,27 @@ Here are Stripe's main features:
 - **Integration planner:** helps you choose the right Stripe products
 - **Permissions per environment:** separate ones for live mode and sandboxes
 
-Here are some things I like about Stripe:
+**Pros**
 
-- No API key needed when you sign in
-- You can keep it in a sandbox
+- **Account data and docs together:** Claude can compare what happened with how Stripe says it should work.
+- **Separate permissions:** Live mode and sandboxes can have different access.
+- **No key needed:** Signing in through the browser avoids storing a secret.
 
-Here are some cons:
+**Cons**
 
-- You'll have to sign in again every 14 days
-- It can change real payments data if you let it, so turn on approvals
+- **You sign in again every 14 days:** Sessions don't last longer than that.
+- **It can change payment data:** If you allow changes in live mode, turn on approvals and read each one.
 
-Overall, get it if you're working on billing. If a tutorial tells you to install the `@stripe/mcp` package, close the tab, because that one isn't maintained anymore.
+Add Stripe's server while you're working on billing, and keep it in a sandbox where possible. Avoid tutorials that use the `@stripe/mcp` package, because it's no longer maintained.
 
 ### 8. Firecrawl
 
 - **Best for:** Turning websites into text Claude can read
 - **Pricing:** Free with 1,000 credits a month, then from $16 a month billed yearly
-- **What I like:** You can try it without an account
 
-Let's say our groomers want to import appointments from some older calendar tool. Its docs are spread over 60 pages, and there's no client library.
+Firecrawl reads web pages and returns clean text. It's useful when documentation is spread over many pages. If the booking app needed to import data from an older calendar tool, Firecrawl could collect its 60 pages of docs for Claude to work from.
 
-Firecrawl can read those pages and hand Claude clean text to work from. Without a key, you can search, read single pages, and parse files.
+Without a key, you can search, read single pages and parse files:
 
 ```
 claude mcp add --transport http firecrawl https://mcp.firecrawl.dev/v2/mcp
@@ -355,27 +355,26 @@ Here are Firecrawl's main features:
 - **Map:** list the pages on a site, with an account
 - **Crawl:** go through a whole site or section, with an account
 
-Here are some things I like about Firecrawl:
+**Pros**
 
-- You're up and running with one command
-- 1,000 free credits covers about 1,000 basic pages
+- **Quick to try:** One command is enough, with no account.
+- **Handles whole sites:** Map and crawl can collect documentation that has no single download.
+- **Reads files as well:** PDFs, spreadsheets and documents are supported.
+- **A useful free plan:** 1,000 credits cover about 1,000 basic pages a month.
 
-Here are some cons:
+**Cons**
 
-- Free allows two requests at the same time
-- Some formats cost extra credits per page
+- **Two requests at a time on Free:** Large crawls will be slow.
+- **Some formats use more credits:** Your allowance may not go as far as the page count suggests.
 
-Overall, it's the best pick here for reading a lot of pages. For just one page, try Claude Code's own web fetch first.
+Firecrawl is the best choice here for reading many pages. For a single page, try Claude Code's built-in web fetch first, since it doesn't need another server.
 
 ### 9. Exa
 
-- **Best for:** Looking things up before you build
+- **Best for:** Researching a problem before you build
 - **Pricing:** Free to start, with $10 of credits a month on the Starter plan
-- **What I like:** You get the content of the page along with the search result
 
-"Has anyone else had this exact error with time zones?" Yes. Somebody always has. Exa helps Claude find them.
-
-It's a search engine for AI, so it sends back text Claude can use straight away.
+Exa is a search engine designed for AI tools. It returns the content of each page along with the search result, so Claude can use it right away. It works well for finding out how other developers solved an error, or for comparing libraries.
 
 ```
 claude mcp add --transport http exa https://mcp.exa.ai/mcp
@@ -389,33 +388,31 @@ Here are Exa's main features:
 - **Exa Agent:** research with several steps, once you've signed in
 - **Free to try:** search and fetch work without a key, with a rate limit
 
-Here are some things I like about Exa:
+**Pros**
 
-- It starts with only two tools, so it's easy to understand
-- You don't need a payment method for the free plan
+- **Search and content in one step:** Claude doesn't need a second request to read each result.
+- **Simple by default:** It starts with only two tools, which keeps it easy to manage.
+- **No payment method for Starter:** You can use the free credits without a card.
 
-Here are some cons:
+**Cons**
 
-- There's a lot of overlap with Firecrawl
-- You'll run into the rate limit without an account
+- **Overlaps with Firecrawl:** Both can search and read pages.
+- **Rate limit without an account:** You'll need to sign in for regular use.
 
-Overall, choose Exa if you mostly search, and Firecrawl if you mostly read. You don't need both.
+Choose Exa if you mainly search, and Firecrawl if you mainly read known sites. Since they overlap, start with one.
 
 ### 10. Notion
 
 - **Best for:** Teams that write their specs in Notion
 - **Pricing:** Free plan available, and Plus is $10 per seat a month
-- **What I like:** Claude can write down what it built when it's done
 
-The spec says cancellations are free up to 24 hours before. You remembered 48. So Claude built 48, and nobody noticed until a customer with a very muddy labradoodle did.
-
-With Notion connected, Claude can read the page itself, build it, and then update the docs in the same session.
+Notion's server lets Claude read a specification directly, so it always works from the current text. If the spec says cancellations are free up to 24 hours before an appointment, Claude can build exactly that. It can then update the page to describe what changed.
 
 ```
 claude mcp add --transport http notion https://mcp.notion.com/mcp
 ```
 
-Type `/mcp` and sign in, and that's it.
+Type `/mcp` and sign in to finish the setup.
 
 Here are Notion's main features:
 
@@ -425,27 +422,26 @@ Here are Notion's main features:
 - **A Claude Code plugin:** adds skills and slash commands along with the server
 - **Admin controls:** choose which AI apps can connect, on Enterprise
 
-Here are some things I like about Notion:
+**Pros**
 
-- The docs might finally match the code
-- You sign in with your normal account
+- **Works from the current spec:** There's less risk of building an old requirement.
+- **Documentation gets updated:** Claude can write up its work in the same session.
+- **Finds pages by meaning:** You don't need to know the exact title.
+- **Normal sign-in:** You use your existing account and permissions.
 
-Here are some cons:
+**Cons**
 
-- It has all of your access, so it can also edit pages you'd rather it didn't
-- An outdated spec gets built just as carefully as a good one
+- **It has all of your access:** That includes editing pages you may not want it to change.
+- **It can't spot an outdated spec:** Check the page first, or Claude will follow it as written.
 
-Overall, it's an easy yes if your specs live there. Use this hosted version, since Notion has stopped maintaining the package you run yourself.
+Notion is an easy addition if your specs are already there. Use this hosted version, because Notion no longer maintains the package you run yourself. If your docs are Markdown files in the repository, Claude Code can read them without a server.
 
 ### 11. Slack
 
-- **Best for:** Finding out why something was built that way
+- **Best for:** Finding out why something was built a certain way
 - **Pricing:** Free plan available, and Pro is $7.25 per user a month billed yearly
-- **What I like:** It can read a whole thread, including the part where everyone changed their mind
 
-There's a strange line in the code that waits three seconds before sending a reminder. Should you delete it?
-
-Ask Claude to look for it in Slack first. Somebody probably explained it in a thread last March, right before going on vacation.
+The reason for an unusual line of code may be in an old Slack thread. With this server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
 
 Slack comes as a plugin for Claude Code:
 
@@ -453,7 +449,7 @@ Slack comes as a plugin for Claude Code:
 claude plugin install slack
 ```
 
-It'll ask you to sign in to your workspace.
+You'll then be asked to sign in to your workspace.
 
 Here are Slack's main features:
 
@@ -463,41 +459,39 @@ Here are Slack's main features:
 - **Canvases:** create and read longer documents
 - **Skills:** included in the plugin, next to the server
 
-Here are some things I like about Slack:
+**Pros**
 
-- It finds decisions that never made it into the docs
-- One command sets it up
+- **Finds undocumented decisions:** It can search messages, files and whole threads.
+- **One command to install:** The plugin includes skills as well as the server.
+- **Drafts are possible:** You can review a message before it's posted.
 
-Here are some cons:
+**Cons**
 
-- Your workspace admin has to approve it first
-- It can post as you, so read what it wrote before it goes out
+- **Needs admin approval:** Your workspace admin has to allow it first.
+- **It can post as you:** Read anything it writes before you let it send.
 
-Overall, add it if your team decides things in Slack. And when Claude finds the reason for those three seconds, ask it to leave a comment in the code.
+Slack is worth adding if your team makes technical decisions in chat. When Claude finds the answer, ask it to add a comment to the code, so the next person doesn't need to search for it.
 
 ### 12. Omniscient
 
 - **Best for:** Developers at companies that sell to other businesses
 - **Pricing:** From $39 per seat a month billed yearly, with MCP on every plan
-- **What I like:** You can see who's waiting for the feature you're building
 
-Okay, so what's a CRM doing here? If you're working on a side project, nothing. Skip this one.
+Omniscient is an agentic CRM for B2B sales teams, so it's a different kind of tool from the others here. It won't help you write or test code. It can tell you who a feature is for and why they need it.
 
-But say you get a ticket that reads "improve export", and that's the whole ticket. Somebody in sales knows exactly who asked for it and why. It's just not in the ticket.
-
-[Omniscient](/product/mcp/) is where your sales team keeps its customers. With the MCP server, you can ask Claude to look up an account and read its record, right from your terminal. If the record says a customer needs the export as a CSV for an audit on the 18th, you'll build something quite different.
+Suppose you receive a ticket that only says "improve export". Your sales team may already know which customer asked and what they need. With [Omniscient's MCP server](/product/mcp/), Claude can look up that account and read its record from your terminal. If the customer needs a CSV for an audit on the 18th, that changes what you build and when.
 
 ```
 claude mcp add --transport http omniscient https://app.tryomniscient.com/api/mcp
 ```
 
-An owner or admin has to approve it. Ask them to make it read only, since you're just there to look.
+An owner or admin has to approve the connection. Ask for read-only access, since you only need to look things up.
 
-Inside the app, your team also gets each fact with the customer's own words behind it. That's worth a look before you start on a big feature:
+In the CRM itself, on Pro, your team can see facts from calls with the customer's own words. It's useful to read before you start a large feature:
 
 ![Quotes from a customer's calls and emails in Omniscient](/assets/blog/product/facts-with-quotes.webp "What the customer said, in their own words")
 
-Your sales team also gets it next to their inbox, with the Chrome extension:
+Your sales team sees the same records next to their inbox, through the Chrome extension:
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in this email, and who you already know")
 
@@ -510,46 +504,45 @@ Here are Omniscient's main features:
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can connect it as read only
-- MCP and the API are on every plan
-- It gives a two-word ticket some context
+- **Customer context in your terminal:** You can find out who asked for a feature without waiting for a meeting.
+- **Read-only access:** You can look up accounts with no risk of changing sales data.
+- **On every plan:** MCP and the API don't need an upgrade.
 
-Here are some cons:
+**Cons**
 
-- It's built for sales teams, so it won't help with the code itself
-- Notes from calls need Pro, at $139 a seat
-- Your company has to use it as its CRM
-
-Overall, it's a good idea if your sales team is on Omniscient, or looking for a CRM. If they use another one, check whether it has an MCP server too. Lots of them do.
+- **Not a developer tool:** It has nothing to offer a side project or a consumer app.
+- **Your company has to use it:** It only works if sales keeps its customers there.
+- **Notes from calls need Pro:** That's $139 a seat, billed yearly.
+- **No free plan:** There's a 14-day trial, then a paid seat.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-servers-claude-code&start=crm
 ```
 
+Add it if your sales team uses Omniscient or is choosing a CRM. If they use a different one, check whether it has an MCP server, because HubSpot, Attio, Close and Pipedrive do.
+
 ## Which MCP server should you add first?
 
-Think about the last three things you pasted into Claude Code. That's your answer.
+Think about the last few things you pasted into Claude Code. They'll point you to the right one:
 
 ```tree
 # Which one first?
 What do you paste into Claude the most?
   Error messages: Sentry
   Library docs: Context7
-  "It still doesn't work": Is it broken or slow?
+  Reports that something doesn't work: Is it broken or slow?
     Broken: Playwright
     Slow: Chrome DevTools
   Table names: DBHub
 ```
 
-Add one and use it for a week before you add the next. If you haven't touched a server in a month, remove it with `claude mcp remove` and its name. Nobody will be offended.
+Add one and use it for a week before you add the next. If you haven't used a server in a month, remove it with `claude mcp remove` and its name. A shorter list is easier to keep secure.
 
 ## Where should you add an MCP server?
 
-This catches nearly everyone once. You add a server, switch to another project, and it's gone.
-
-That's because Claude Code has three scopes, and the default is only for the project you're in:
+A server you add in one project may not appear in another. That's because Claude Code has three scopes, and the default covers only the project you're in:
 
 ```graphic
 kind: table
@@ -562,7 +555,7 @@ user | You, in all your projects | Context7, GitHub
 
 You choose one with `--scope`. A project server is saved in a file called `.mcp.json`, which you commit so your team gets it too. Claude Code asks each person to approve it before using it.
 
-Since that file ends up in git, never put a real token in it. Use a variable like this:
+Because that file goes into git, never put a real token in it. Use a variable instead:
 
 ```
 {
@@ -576,36 +569,40 @@ Since that file ends up in git, never put a real token in it. Use a variable lik
 }
 ```
 
-Everyone sets `GITHUB_PAT` on their own machine, and your token stays out of the commit history, where tokens love to end up.
+Each person sets `GITHUB_PAT` on their own machine, and the token stays out of your commit history.
 
 ## How to keep MCP servers safe
 
-An MCP server gives an agent real access to real things. A few habits go a long way:
+An MCP server gives an agent real access to your tools, so a few habits are worth keeping:
 
-- **Give it the minimum.** One project, a few repositories, and a database user that can only read.
-- **Be careful with text from strangers.** A web page or a GitHub issue can hide instructions for your agent. That's called prompt injection.
-- **Don't mix the two.** If Claude is reading random websites, that's not the session to have production connected.
-- **Read before you approve.** Especially when you're tired and it's the tenth prompt in a row.
-- **Check what's connected.** Run `claude mcp list` once in a while. You might find a few old friends in there.
+- **Give it the minimum access.** Connect one project, a few repositories, and a database user that can only read.
+- **Be careful with outside text.** A web page or GitHub issue can contain hidden instructions for your agent, which is called prompt injection.
+- **Keep risky work separate.** If Claude is reading unknown websites, don't have production connected in the same session.
+- **Read each approval.** It's easy to accept requests without looking after the first few.
+- **Review what's connected.** Run `claude mcp list` from time to time, and remove anything you no longer use.
 
 ## Which MCP server is best for Claude Code?
 
-For most people, it's Context7 first, and then Sentry if you've got an app in production. Add Playwright if you build anything with buttons. That's already enough to stop being the intern.
+Context7 is the best first choice if you work with libraries that change often. Add Sentry once you have an app in production, and Playwright if you build user interfaces. Together, they cover documentation, errors and what happens in the browser.
 
-If you work at a company with customers and vague tickets, ask your sales team where they keep their notes. And if they're still looking for a good place, [show them Omniscient](/).
+After that, choose by task: DBHub for databases, Stripe for payments, Chrome DevTools for speed, and Notion or Slack for team knowledge.
 
-You might also like these posts:
+If you build features for business customers and want more context on what they need, [Omniscient keeps that in one CRM](/) that you can query from the terminal.
+
+For the business side of AI tools, these guides may be useful:
 
 - [What is an AI-native CRM?](/blog/ai-native-crm/)
 - [Best CRMs for founders](/blog/best-crm-for-founders/)
 
+Pick the one problem that interrupts you most this week and add the server that solves it. We hope it gives you more time for the work you enjoy.
+
 ```faq
-Q: How do I add an MCP server to Claude Code?
+Q: How do you add an MCP server to Claude Code?
 A: Run `claude mcp add` in your terminal with a name and an address, or a name and a command. For example: claude mcp add --transport http notion https://mcp.notion.com/mcp. Then type /mcp inside Claude Code to sign in.
 Q: Do MCP servers use up context in Claude Code?
-A: Less than you'd think. Tool search is on by default, so Claude Code loads tools when it needs them. The answers still take up room, so ask narrow questions.
-Q: How many MCP servers should I use?
-A: Three to five is plenty for most projects. More than that is harder to keep safe, and you'll forget what some of them do.
+A: Less than you might expect. Tool search is on by default, so Claude Code loads tools when it needs them. The answers still take up room, so ask narrow questions.
+Q: How many MCP servers should you use?
+A: There's no fixed number. Start with one, and add another when you have a clear use for it. A short list is easier to review and keep safe.
 Q: What's the difference between an MCP server and a skill?
 A: A server gives Claude access to something, such as your database. A skill tells it how to do something, such as your release steps. You can use both together.
 Q: Are MCP servers for Claude Code free?
@@ -613,5 +610,5 @@ A: Many are. Playwright, Chrome DevTools and DBHub are packages you run yourself
 ```
 
 ```cta
-Find out which customer is behind that two-word ticket.
+See which customers asked for the feature you're building, from your terminal.
 ```

@@ -27,12 +27,6 @@
       "evidence": "3 x 12 = 36; 36 x 20 = 720; 720 / 60 = 12; 12 x $40 = $480"
     },
     {
-      "id": "example",
-      "claim": "A trade show booth builder with three sellers; the ten-deal test with eight or four right; 40 fields; 20 or 2,000 records; three hours to build; five views, not fifty; hundreds of leads; a day or two and two weeks",
-      "status": "example",
-      "evidence": "Sample situation and advice"
-    },
-    {
       "id": "omniscient",
       "claim": "Email $39 with 750 verified contacts, Multichannel $79 and Pro $139 a seat a month billed yearly, 14-day trial, no free plan; table, board, calendar views, custom objects, formulas on every plan; call notes and deal updates on Pro; lead lists and outreach from Email; import from a file",
       "status": "supported",
@@ -103,6 +97,48 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "example-team",
+      "claim": "A trade show booth builder with three sellers; the ten-deal check with eight or four right; 40 fields; 20 or 2,000 records; an afternoon to build a base; five views; hundreds of leads; a day or two and two weeks",
+      "status": "example",
+      "evidence": "Sample situation and advice"
+    },
+    {
+      "id": "notion-features",
+      "claim": "Notion: database automations from Plus, Notion Agent and AI meeting notes on Business, basic forms on Free",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat a month depending on how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md)"
+    },
+    {
+      "id": "twenty-permissions",
+      "claim": "Twenty: detailed permissions start on Organization at $19, self-hosted too; Pro has 1 AI credit per user a month",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "folk-account",
+      "claim": "folk Standard syncs one account per person",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "three-more",
+      "claim": "Three people a month: Omniscient Pro $417, Attio Pro $258, folk Premium $144, Notion Business $60",
+      "status": "math",
+      "evidence": "3x139, 100+2x79, 3x48, 3x20"
+    },
+    {
+      "id": "features",
+      "claim": "Attio: 200 Ask Attio credits per user a month on Free. monday CRM: 1,000 contacts and deals on Basic, 10,000 on Standard, 100,000 on Pro; 250 automations a month on Standard, 25,000 on Pro; 6,000 one-time AI credits; sequences on Pro. Streak: 50 mail merge sends a day free; 20 AI credits a user on Pro, 150 on Pro+. Twenty, folk, HubSpot and Less Annoying CRM features and plans as listed",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md, with each vendor's page (https://attio.com/pricing, https://www.folk.app/pricing, https://mondaycrm.ai/pricing, https://twenty.com/pricing, https://www.hubspot.com/products/crm, https://www.streak.com/pricing, https://www.lessannoyingcrm.com/)"
     }
   ]
 }

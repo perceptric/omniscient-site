@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "Seven touches on days 1, 1, 3, 6, 9, 12 and 15 to hotels with 140 rooms, a 15-second voicemail, a reply at 11 PM",
+      "claim": "Seven touches on days 1, 1, 3, 6, 9, 12 and 15 to hotels with 140 rooms, a 15-second voicemail",
       "status": "example",
       "evidence": "A sample cadence, worded as 'say you sell'"
     },
@@ -29,7 +29,7 @@
     },
     {
       "id": "omniscient-outreach",
-      "claim": "Emails go from your own mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps wait in To do and are sent by hand",
+      "claim": "Emails go from your own mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps can wait in To do",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
     },
@@ -50,6 +50,12 @@
       "claim": "LinkedIn steps can wait in To do to be sent by hand, or go out from your own account, included from Multichannel; there is no phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md"
+    },
+    {
+      "id": "omniscient-li-price",
+      "claim": "LinkedIn costs $25 a month per account on the Email plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
     }
   ]
 }

@@ -5,23 +5,23 @@ target_keyword: "affinity mcp"
 meta_description: "Affinity MCP connects your deal data to Claude, ChatGPT, Gemini and Copilot. See which plans have it, how to set it up, what to ask first, and 3 alternatives."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What Affinity's MCP server can look up and write, how a fund sets it up, and the questions that make a Monday partner meeting shorter."
+updated: 2026-12-30
+summary: "What Affinity's MCP server can look up and write, how a fund sets it up, and four prompts for preparing a weekly partner meeting."
 ---
 
 # Affinity MCP: Features, Setup and 3 Alternatives
 
-Every fund has the same Monday meeting. Someone reads the deal list aloud. Someone asks "didn't we meet them last year?" Three people look at the ceiling. Then a partner says "I think Priya knew their old CFO", Priya is on a plane, and the item moves to next Monday.
+If your fund runs on Affinity, much of what you need for a partner meeting is already recorded there: who met a company, what they thought and who knows the founder best. Affinity MCP lets you ask for it in plain words from the AI app you already use.
 
-The answer was in Affinity the whole time. It records who met whom and how well they know each other, which is the reason funds buy it. It's only that nobody searches a CRM while eight people are waiting.
-
-Affinity MCP lets you put that question to Claude, ChatGPT, Gemini or Copilot in one sentence, and get it answered before the coffee arrives.
+This guide covers what the server can read and write, which plans include it, how to connect it safely, and four prompts to use around a weekly meeting. At the end, you'll find three alternatives in case Affinity isn't the right CRM for you.
 
 **Affinity MCP is a server run by Affinity that connects your firm's deals, notes, meetings and relationship scores to AI apps. It's included from the Scale plan up. Add `https://mcp.affinity.co/mcp` to your AI app, or find Affinity in Claude's directory, and sign in. The AI sees what your own Affinity permissions allow.**
 
-## What It Can Do
+MCP stands for Model Context Protocol, a shared standard that lets AI apps use other software.
 
-Affinity lists 31 tools for Claude. Sorted by what you'd use them for, the ones on show look like this:
+## What Affinity MCP can do
+
+Affinity's listing in Claude's directory shows 31 tools. Grouped by what you'd use them for, the main ones are:
 
 ```graphic
 kind: rows
@@ -33,19 +33,30 @@ Work with lists | [~ Read and add] | See a list, its fields and entries, and add
 Write | [~ Add] | Create a note or a reminder
 ```
 
-The first row is the one you can't get elsewhere. Any CRM server can tell you a company's stage. Affinity's can tell you that Priya has the strongest tie to their old CFO, because it has been scoring your firm's emails and meetings all along.
+**Relationship strength** is the most distinctive one. Affinity scores how well people at your firm know a contact, based on the emails and meetings it captures. Through MCP, you can ask who has the strongest tie to a founder and plan the introduction from there.
 
-The rows about writing are modest, and I think that's right for a fund. Affinity's own page says more write actions are coming. For now, think of it as a very good analyst who's allowed to leave notes.
+**Meeting history** is the other big time saver. The AI can read your notes, past meetings and parts of transcripts, then sum up what your firm already knows about a company.
 
-On plans with MCP you also get 12 ready-made skills from Affinity Ascend, its set of AI agents. Those are recipes for common jobs, so you don't start from an empty box.
+**Writing is more limited.** The tools shown can create notes, reminders and list entries. Affinity says more write actions are coming, so check the tool list in your AI app before you plan a process around them.
 
-## Before You Start: Check Your Plan
+Plans with MCP also include 12 ready-made skills from Affinity Ascend, its set of AI agents. They're instructions for common jobs, which gives your team a starting point.
 
-This catches people. Affinity has four plans, and **the smallest one, Essential, doesn't include the MCP server**. Scale, Advanced and Enterprise do. [Affinity's pricing page](https://www.affinity.co/pricing) lists what else comes with each.
+## Before you start: check your plan
 
-There's also an allowance. On Scale and Advanced, MCP questions count toward the monthly number of API calls your firm gets. On Enterprise there's no ceiling. People asking questions in a chat are unlikely to notice it. A data team that syncs everything to a warehouse each night, plus an eager AI, might. If that's you, ask Affinity how much you're using today.
+Affinity has four plans, and **the smallest one, Essential, doesn't include the MCP server**.
 
-## How to Set Up Affinity MCP
+| Plan | Price, billed annually | MCP server | API calls a month |
+|---|---|---|---|
+| Essential | $2,000 per user a year | No | Not stated |
+| Scale | $2,300 per user a year | Yes | 100,000 |
+| Advanced | $2,700 per user a year | Yes | 100,000 |
+| Enterprise | Custom | Yes | Unlimited |
+
+For a team of seven, moving from Essential to Scale adds $2,100 a year. Every plan also has a contract minimum, so ask for that figure too. [Affinity's pricing page](https://www.affinity.co/pricing) lists what else each plan adds.
+
+On Scale and Advanced, questions asked through MCP count toward the monthly API calls. A team asking questions in a chat is unlikely to use them up. If you also sync Affinity to a data warehouse every night, ask Affinity how much you're using before you roll MCP out.
+
+## How to set up Affinity MCP
 
 ### In Claude, for one person
 
@@ -60,9 +71,9 @@ There's also an allowance. On Scale and Advanced, MCP questions count toward the
 
 On a Team or Enterprise plan, an owner goes first: Organization settings, Connectors, Browse connectors, pick Affinity, **Add to your team**. Then each person signs in with their own Affinity account.
 
-Don't skip the "own account" part to save time. Funds have deals that half the firm shouldn't see, and with separate logins the AI follows the same walls you've already built.
+Separate accounts matter here. Many funds have deals that only some people may see, and the AI follows the permissions of whoever signed in. A shared login would remove that protection.
 
-While you're there, the owner can open the connector's Tools tab and set each action to Always allow, Always ask or Blocked. I'd allow the reading ones and put creating notes and list entries on Always ask.
+The owner can also open the connector's Tools tab and set each action to Always allow, Always ask or Blocked. A sensible start is to allow the reading tools and set the ones that create notes and list entries to Always ask.
 
 ### In ChatGPT, Gemini and Copilot
 
@@ -70,77 +81,91 @@ Affinity supports all three. You paste its server address into the app:
 
 `https://mcp.affinity.co/mcp`
 
-Where you paste it depends on the app, and those menus change every few months. Affinity's help center has the current clicks for each, linked from [its announcement](https://www.affinity.co/blog/affinity-is-building-the-best-mcp-for-private-capital).
+Where you paste it depends on the app, and those menus change often. [Affinity's announcement](https://www.affinity.co/blog/affinity-is-building-the-best-mcp-for-private-capital) links to the current steps for each one.
 
 ### The first question
 
-Ask something a partner can check from memory:
+Start with something a partner can confirm from memory, so you know the connection works:
 
 > Using Affinity, who at our firm has the strongest relationship with [person], and when did we last meet them?
 
-## A Monday Meeting With It On
+## How to use it around a weekly partner meeting
 
-Say you're a seven-person fund that backs food companies. Forty names on the active list, three partners, one associate who prepares the meeting every Sunday night and would like her Sundays back.
-
-Here's what she could run instead, in this order:
+Say you're a seven-person fund that backs food companies. You have forty names on the active list, and an associate spends every Sunday preparing the Monday partner meeting. These four prompts can shorten that work:
 
 ![Four questions to ask Affinity MCP around a Monday partner meeting: before, during, after and mid-week](/assets/blog/affinity-mcp/monday.svg)
 
-**Sunday, five minutes, before the meeting:**
+**Before the meeting:**
 
 > Go through our "Active deals" list in Affinity. For each company in Diligence or Partner Meeting, give me: what changed since last Monday, the last meeting and who was in it, and one open question from our notes. One line each. Say "nothing new" if there's nothing new.
 
-"Nothing new" is the useful answer. Out of forty companies, perhaps nine have moved. You can talk about nine companies.
+Allowing "nothing new" keeps the summary short and discourages the AI from padding it. If nine of the forty companies have changed, you can spend the meeting on those nine.
 
-**In the room, when someone says "didn't we meet them?":**
+**During the meeting, when someone asks if you've met a company:**
 
 > Have we ever met anyone from [company]? List the dates, who was there, and what we wrote down. Quote the note about why we passed, if we did.
 
-A pass from two years ago, in the partner's own words, settles more arguments than any model.
+Asking for the quote matters, because the original reason for passing is more useful than a summary of it. You can see right away whether that reason still applies.
 
 **After the meeting:**
 
 > Create a note on [company]: [what was decided]. Add a reminder for me to call the founder on Thursday. Show me both before you save.
 
-**On a slow Wednesday:**
+**Later in the week:**
 
 > Which founders did we meet in the last year, liked, and haven't spoken to for four months? Use the notes to judge "liked". Tell me who on our team knows each one best.
 
-That last one is my pick. Funds don't lose deals because nobody knew the company. They lose them because everyone meant to stay in touch.
+This one helps you stay in touch with promising founders before they raise again. Read the list yourself before you act on it, since "liked" is the AI's reading of your notes.
 
-## Where It Falls Short
+## Limits to plan for
 
-**It answers from what was captured.** If a partner keeps their notes in a paper notebook, and there's always one, those meetings exist only as calendar entries.
+- **It can only use what was captured.** If a partner keeps notes on paper, those meetings show up as calendar entries with no detail.
+- **Relationship scores are estimates.** Forty emails with a lawyer can look like a close relationship. Ask your colleague before you request an introduction based on a score.
+- **Other tools in the chat can expose names.** If Affinity and web search are both on, a confidential deal name could end up in a search query. Turn off what you don't need for that conversation.
+- **Some deal information is restricted.** Confidentiality agreements may limit who can process it, so talk to your compliance lead before you open this to the whole firm.
 
-**Relationship scores aren't opinions.** Forty emails with a lawyer can look like a warm friendship. Before you ask someone for an introduction based on a score, ask them.
+## 3 Affinity MCP alternatives
 
-**Mind the other tools in the chat.** If the same chat has Affinity, your inbox and web search all switched on, a confidential deal name can end up in a search query. Turn off what you don't need for that conversation.
-
-**Ask your compliance person.** Some deal information comes with a signed agreement about who may process it. Better to have that chat before a demo to the whole firm.
-
-## 3 Affinity MCP Alternatives
-
-If you run a private fund and Affinity fits, stay. We don't know of a CRM server with relationship strength built in the same way. These are for people who want something Affinity isn't made for, or who are on Essential and wondering whether to move up or move on.
+Affinity is a strong choice for private capital firms, and its relationship scoring is hard to replace. The options below suit you if you want something lighter, more flexible or made for selling, or if you're on Essential and deciding whether to upgrade.
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | A CRM that fills itself in | Every plan | A company that sells to customers
-Affinity | affinity.co | A CRM for private capital | Scale and up | A fund that lives on who knows whom
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Every plan | A company that sells to customers
+Affinity | affinity.co | A CRM for private capital | Scale and up | A fund that relies on introductions
 folk | folk.app | A light CRM built around people | Every plan | A small fund or studio
 Attio | attio.com | A CRM you shape yourself | Every plan | A fund that wants its own data model
 ```
 
-**folk** thinks in people rather than deals, which suits small investors, studios and agencies. Its MCP server is on every plan, at `https://mcp.folk.app/mcp`. It's lighter: you get contacts, notes and history, and less of the fund machinery.
+### folk
 
-**Attio** is for the person at the fund who enjoys building things. You can model funds, companies and people as you like, and its server can search notes by meaning, read call transcripts and even add fields. It's included on all plans. Expect to spend a week deciding how your data should look.
+- **Best for:** small investors, studios and agencies that manage relationships
+- **Pricing:** from $24 per user a month, billed yearly
 
-**[Omniscient](/)** is ours, and I'll be plain: it isn't made for investing. There's no relationship score and no fund setup. Look at it if you're here because you sell something, or if you're a portfolio company whose investor swears by Affinity. It finds leads from a description, keeps every email and meeting on the right account, and on Pro it writes up your calls and suggests the next step. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, with read only as an option.
+folk is a CRM organized around contacts. It syncs email, calendar and WhatsApp on every plan, and its Chrome extension saves people from LinkedIn, Gmail and other websites. The MCP server, at `https://mcp.folk.app/mcp`, lets you search and update folk from Claude or ChatGPT.
 
-![Call notes in Omniscient with a summary, what was learned and the next steps for each side](/assets/blog/product/call-notes.webp "What a sales team gets after a call: who signs, what they compared, and who owes what")
+**The drawback** is that deals and custom objects start on Premium, at $48 per user a month billed yearly. It also isn't designed for funds the way Affinity is, so choose it when you mainly need shared contacts and history.
 
-If you also use Omniscient, its Chrome extension shows a company's record next to its website, so you can check a fact without a prompt.
+### Attio
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "See your history with a company while you read about it")
+- **Best for:** funds that want to design their own data model
+- **Pricing:** free for up to 3 people, then from $40 a month for the workspace and first user, billed yearly
+
+Attio lets you decide how funds, companies and people relate to each other. Its MCP server is on every plan. It can search notes by meaning, read call transcripts and create new fields.
+
+**The drawback** is setup time, since you design the structure yourself. Custom objects start on Pro, at $100 a month for the workspace and first user, then $79 for each extra user, billed yearly. Pick Attio if someone on your team enjoys that kind of work and will own it.
+
+### Omniscient
+
+- **Best for:** B2B companies that want one CRM for finding leads, outreach and deals
+- **Pricing:** from $39 a seat a month, billed yearly
+
+[Omniscient](/) is an agentic CRM for sales teams. It finds leads from a description, sends outreach from your own mailbox, and keeps each email and meeting on the right account. Its [MCP server](/product/mcp/) connects to Claude, ChatGPT and Cursor on every plan, and you can choose read-only access.
+
+![Call notes in Omniscient with a summary, what was learned and the next steps for each side](/assets/blog/product/call-notes.webp "Call notes with a summary, what the buyer said and the next steps for each side")
+
+There's also a Chrome extension that shows a company's record next to its website, so you can check your history with a company while you read about it.
+
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record beside its own website")
 
 Here are Omniscient's main features:
 
@@ -154,15 +179,17 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+**The drawback** for investors is that Omniscient isn't made for investing. It has no relationship score and no fund setup, so a fund is better served by Affinity, folk or Attio. Call notes and deal updates start on Pro, at $139 a seat a month billed yearly. It fits portfolio companies and other teams that sell to customers.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-mcp&start=crm
 ```
 
 ## Conclusion
 
-Affinity MCP is worth switching on if you're on Scale or above, because it puts the most valuable thing Affinity knows, who knows whom, one sentence away. Connect it for one associate this week, run the Sunday prompt, and bring the result to the meeting without saying where it came from.
+If your firm is on Affinity's Scale plan or above, the MCP server is already included and worth trying. It makes your meeting history and relationships much quicker to search. On Essential, compare the cost of upgrading with the hours your team spends preparing for meetings.
 
-When somebody asks how you knew all that, you'll have your rollout.
+To begin, connect one person, run the prompt for the weekly meeting and check the answers against Affinity itself. Once you trust the results, add the rest of the firm with their own logins. We hope it makes your next partner meeting easier to prepare.
 
 ```faq
 Q: Does Affinity have an MCP server?
@@ -172,11 +199,11 @@ A: Scale, Advanced and Enterprise. Essential doesn't include the hosted MCP serv
 Q: What is the Affinity MCP server URL?
 A: It's https://mcp.affinity.co/mcp. In Claude you can also find Affinity in the directory and connect from there.
 Q: Can Affinity MCP update deals?
-A: It can create notes, reminders and list entries, and Affinity describes updating records as deals progress. Affinity says it's adding more write actions over time, so check the tool list in your AI app for what's on today.
+A: It can create notes, reminders and list entries, and Affinity describes updating records as deals progress. Affinity says it's adding more write actions over time, so check the tool list in your AI app for what's available today.
 Q: Is confidential deal data safe with it?
 A: The AI gets the same access as the person who signed in. The rest is up to your firm: use a business plan of your AI app, keep separate logins, and check any confidentiality agreements that limit who may process the information.
 ```
 
 ```cta
-Selling rather than investing? See what Omniscient does with your own inbox and calendar.
+Does your company sell to other businesses? See what Omniscient does with your own inbox and calendar.
 ```

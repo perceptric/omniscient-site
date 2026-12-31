@@ -5,35 +5,35 @@ target_keyword: "attio reporting"
 meta_description: "What Attio's five report types answer, which plan each needs, how many you get, and a five-report sales dashboard with every setting to copy into your own."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Attio's five report types, the limits on each plan, and a sales dashboard with the exact settings to copy."
 ---
 
 # Attio Reporting: Dashboards, Reports and Limits (2027)
 
-Monday, nine o'clock. The boss asks why January looks thin. Everyone turns to the dashboard, which has fourteen charts, and all fourteen of them are lovely. Nobody can answer her.
+Attio can show you how much is in your pipeline, where deals drop out and how long they wait at each stage. What you can see depends on your plan, because both the report types and the number of reports are limited on the lower ones.
 
-It's an easy thing to do in Attio, because building a chart takes about a minute and it's quite fun. Then you do it thirteen more times.
-
-I'd rather you built five. This guide has the five, with the settings to copy, plus the limits you'll run into on each plan. There are a few that Attio only mentions quite far down the page.
+This guide explains what each report type is for and which plan includes it, so you can tell whether your current plan is enough. You'll also find a five-report sales dashboard with the settings to copy, and the limits to know about before you rely on the numbers.
 
 **Attio has five report types: Insight, Funnel, Historical values, Time in stage and Stage changed. Insight reports are on every plan, Funnel starts at Plus, and the other three need Pro or higher. You can have 3 reports on Free, 15 on Plus, 100 on Pro and as many as you like on Ultra. Reports live on dashboards, and they show live data each time you open them.**
 
-## The Five Types, in Plain Words
+## The five Attio report types
 
-Attio's names are fine once you know them. Here's what each one is really for.
+Each type answers a different kind of question.
 
 | Report | The question it answers | Plan |
 |---|---|---|
 | **Insight** | How many, or how much, right now? | All plans |
 | **Funnel** | How many make it from one stage to the next? | Plus and up |
 | **Historical values** | What did this number look like last month, and the month before? | Pro and up |
-| **Time in stage** | Where do deals sit and gather dust? | Pro and up |
+| **Time in stage** | How long do deals wait at each stage? | Pro and up |
 | **Stage changed** | What entered this stage in March, and what was it worth? | Pro and up |
 
-Two of these get mixed up all the time. *Historical values* is a photo taken every week: how many deals were in Quoted on each Monday. *Stage changed* counts the traffic: how many went into Quoted during the week. A busy team can have a flat line in the first and big bars in the second. Deals came in and went out again.
+Historical values and Stage changed are easy to confuse. *Historical values* shows the total at regular points in time, such as how many deals were in Quoted each Monday. *Stage changed* counts movement, such as how many deals entered Quoted during the week.
 
-## What Each Plan Gives You
+The two can look very different for the same team. If ten deals enter Quoted and ten leave it in a week, the first report stays flat and the second shows a busy week.
+
+## What each plan includes
 
 ```graphic
 kind: rows
@@ -44,28 +44,28 @@ Pro | [+ 100 reports] | Adds targets, trends and the other three types
 Ultra | [+ No limit] | Everything in Pro
 ```
 
-Three reports sounds stingy. For a founder with 20 deals, it's actually the right number. I'd make them: deals by stage, value by owner, deals won per month.
+Three reports can be enough for a founder with about 20 deals. Good choices are deals by stage, value by owner and deals won per month.
 
-If you're wondering whether to go from Plus to Pro for the reporting alone, ask yourself one question. Do you need to know *why* or only *how many*? Plus tells you how many get through. Time in stage, on Pro, tells you where they got stuck. The [prices are here](/blog/attio-pricing/).
+If you're deciding between Plus and Pro for reporting alone, think about the question you need answered. Plus shows how many deals get through each stage. Pro adds Time in stage, which shows where they slow down, so you have a better idea of why. You can compare the costs in our guide to [Attio's prices](/blog/attio-pricing/).
 
-## Make Your First Dashboard
+## How to make your first dashboard
 
 ```steps
-1. Create it: Click Reports in the sidebar, then New dashboard. Name it for the meeting it's for, such as "Monday sales".
+1. Create it: Click Reports in the sidebar, then New dashboard. Name it after the meeting it's for, such as "Monday sales".
 2. Add a report: Click + Add report and pick the type.
-3. Choose the source: Deals, or whichever object or list you track sales in.
-4. Set the metric and the group: Count of records, or the sum of a value. Then group by stage, owner or date.
-5. Filter it: Leave out the noise, like deals marked as paused.
-6. Save: Until you click Save, only you can see it.
+3. Choose the source: Pick Deals, or whichever object or list you track sales in.
+4. Set the metric and the group: Use a count of records or the sum of a value. Then group by stage, owner or date.
+5. Filter it: Leave out records that would distort the picture, such as deals marked as paused.
+6. Save: Until you click Save, only you can see your changes.
 ```
 
-A new dashboard is private to begin with. Nobody else can open it until you click **Share** and give them access. So when a colleague says the link is broken, it's usually this.
+A new dashboard is private at first. Other people can open it once you click **Share** and give them access, so check this first if a colleague can't see it. The Free plan doesn't include these access controls.
 
-## Five Reports Worth Having
+## Five reports for a sales dashboard
 
-Say you run safety courses for building firms: first aid, scaffolding, working at height. Five people sell, and about 120 inquiries come in each quarter. Here's the whole dashboard.
+Say you run safety courses for building firms. You have five salespeople and about 120 inquiries each quarter. These five reports cover the questions you'd bring to a weekly sales meeting. The first and fourth work on every plan, the second needs Plus, and the third and fifth need Pro.
 
-### 1. What's Open Right Now
+### 1. Open pipeline by stage
 
 - **Type:** Insight
 - **Source:** Deals
@@ -73,9 +73,9 @@ Say you run safety courses for building firms: first aid, scaffolding, working a
 - **Grouped by:** Deal stage
 - **Leave out:** Won and Lost
 
-Look at this one first and spend the least time on it. It tells you the size of the pile and nothing about whether the pile is moving.
+This shows how much possible business is open and which stage it's in. It's a useful starting point, but it can't tell you whether deals are moving. The next two reports do that.
 
-### 2. Where They Drop Out
+### 2. Where deals drop out
 
 - **Type:** Funnel
 - **Source:** Deals
@@ -83,13 +83,13 @@ Look at this one first and spend the least time on it. It tells you the size of 
 - **Metric:** Count of records
 - **Filter:** Created in the last quarter
 
-For the training company it comes out like this:
+For the training company, one quarter looks like this:
 
-![A funnel of 120 inquiries, 72 quoted, 36 dates agreed and 27 paid, with half of all quotes going nowhere](/assets/blog/attio-reporting/funnel.svg)
+![A funnel of 120 inquiries, 72 quoted, 36 dates agreed and 27 paid, with half of the quotes leading to an agreed date](/assets/blog/attio-reporting/funnel.svg)
 
-Half the quotes go nowhere. That's the number for the meeting. The 27 paid out of 120 is a 22.5% win rate, and you can put it on a slide, but it won't tell anybody what to do on Tuesday.
+The overall win rate is 27 out of 120, or 22.5%. The more useful finding is between the second and third bars, where only half of the quotes lead to an agreed date. That tells the team where to look first: what happens after a quote goes out.
 
-### 3. Where They Wait
+### 3. How long deals wait
 
 - **Type:** Time in stage
 - **Source:** Deals
@@ -97,11 +97,11 @@ Half the quotes go nowhere. That's the number for the meeting. The 27 paid out o
 - **Calculate:** Average
 - **Group by:** Deal owner
 
-They find that a won deal spends 8 days in Quoted with Priya and 31 days with Tom. Now you've got something. Tom isn't lazy. It turns out he sends the quote and waits politely, and Priya sends the quote with two course dates in it.
+Say this report shows that won deals spend 8 days in Quoted with one salesperson and 31 days with another. The number alone doesn't explain the gap, so ask both how they handle a quote. You may learn that the faster one offers two course dates with every quote, which gives the customer something easy to reply to.
 
-That's the best thing a report can do. It should end in a conversation between two people, and then a small change.
+The rest of the team can then try the same thing, and you can check next quarter whether the average came down.
 
-### 4. What We Won, by Month
+### 4. Won deals by month
 
 - **Type:** Insight
 - **Source:** Deals
@@ -109,9 +109,9 @@ That's the best thing a report can do. It should end in a conversation between t
 - **Grouped by:** Close date, by month
 - **Filter:** Deal stage is Won
 
-It works on the Free plan. It also only works if someone fills in the close date, so make that field required, or have a workflow set it when the deal is won.
+This one works on the Free plan. It relies on the close date being filled in, so make that field required, or have a workflow set it when a deal is won.
 
-### 5. Is New Business Slowing Down?
+### 5. New quotes each month
 
 - **Type:** Stage changed
 - **Source:** Deals
@@ -119,45 +119,45 @@ It works on the Free plan. It also only works if someone fills in the close date
 - **Metric:** Count of records
 - **Target:** The number you need each month
 
-If 27 wins come from 72 quotes, then 40 wins need about 107 quotes. Put 36 a month on the chart as the target line. When the bars dip under it in October, you'll know about January before January does.
+This report gives you an early warning, because a drop in quotes today becomes a drop in sales later. To set the target, work back from your goal. If 27 wins come from 72 quotes, then 40 wins in a quarter need about 107 quotes, or 36 a month.
 
-And that's the answer to the boss's question, by the way. It was sitting there three months ago.
+Add 36 as the target line. If the bars fall below it for a month or two, you still have time to find more inquiries before sales are affected.
 
-## Limits Nobody Mentions Until It Hurts
+## Limits of Attio reporting
 
-**No reports on notes or tasks.** Attio says it isn't supported. If you want "tasks finished per rep", you won't get it here.
+**There are no reports on notes or tasks.** Attio says it doesn't support this. If you need a count of tasks finished per salesperson, you'll have to track it somewhere else.
 
-**Very little on emails, meetings and sequences.** You can use first and last interaction, for example the number of companies you met for the first time each month. Past that, Attio suggests workarounds: an object of your own for interactions, or a workflow that writes to a field. Both work, and both are something you'll have to look after.
+**Reports on emails, meetings and sequences are limited.** You can use first and last interaction, for example to count the companies you met for the first time each month. For anything further, Attio suggests a workaround: a custom object for interactions, or a workflow that writes to a field. Someone on your team will need to maintain either one.
 
-**Your history starts when you arrive.** Stage changes from your old CRM can't all come across. So a funnel over last year will look odd for your first few months. Attio's advice is sensible: tick a box on every migrated deal, keep the two groups apart, and save your old reports before you close the old account.
+**Older stage history doesn't fully move over.** Stage changes from your previous CRM can't all be imported, so a funnel covering last year may look wrong at first. Attio recommends marking every migrated deal with a checkbox and reporting on the two groups separately. Save your old reports before you close the previous account.
 
-**Deleting changes the past.** Delete a record and it's gone from the reports too, last year's included. If you're tidying, filter old deals out instead.
+**Deleted records disappear from past reports.** If you remove a deal, last year's totals change too. When you're tidying up, filter old deals out so the history stays correct.
 
-**Lost deals don't say where they were lost.** There's no built-in report for it. Attio suggests a field called "Lost stage" that a workflow fills in when a deal moves to Lost. It takes ten minutes, and I'd do it on the first day.
+**There's no built-in report on where deals were lost.** Attio suggests a field called "Lost stage" that a workflow fills in when a deal moves to Lost. It's worth setting up early, because it can only record deals from that day on.
 
-**You can export the numbers, not the picture's data.** The table of calculated values downloads as a CSV. The chart itself downloads as an image. The list of records behind it doesn't export from the report, so make a view for that.
+**Exports cover the results only.** You can download the calculated values as a CSV and the chart as an image. The list of records behind a report doesn't export from there, so create a view if you need it.
 
-## The Report That's Always Wrong
+## Check your data before you trust a report
 
-It's the one built on fields that people forget.
+A report is only as accurate as the fields behind it. Before you share a dashboard, create a list view of open deals that have no value, no close date or no owner.
 
-Before you trust any of this, make one more view. Not a report, only a list: open deals with no value, no close date or no owner. If that list has 3 deals in it, wonderful. If it has 40, no chart on earth will help you, and the boss will spot it before you do.
+If 3 deals are on that list, you can fix them in a few minutes. If there are 40, clean those up first, because the totals and dates in your charts may be wrong until you do.
 
 ```callout
-Try this on Friday: open five deals at random and ask the person who owns each one, "Is this right?" If two of the five are wrong, fix how the data gets in before you build another chart.
+Once a week, open five deals at random and ask the owner of each one whether the details are right. If two of the five are wrong, improve how the data gets in before you build another chart.
 ```
 
-## If You'd Rather Ask Than Build
+## When a question works better than a report
 
-Sometimes you don't want a dashboard. You want to know which quotes over 5,000 have gone quiet, once, right now. In Attio you can ask Ask Attio, or connect Claude or ChatGPT. On Ultra they can also run SQL over your data, which helps when the answer has to be exact.
+A dashboard suits numbers you check every week. For a one-time question, such as which quotes over 5,000 haven't had a reply, asking an AI assistant can be quicker. In Attio you can use Ask Attio, or connect Claude or ChatGPT. On Ultra they can also run SQL over your data, which helps when the answer has to be exact.
 
-We make [Omniscient](/), and it leans that way. You [ask Omniscient](/product/ask-ai/) in a sentence and get the deals, with the email or call each fact came from. It also fills in the next step and the close date from your conversations, so there's less of the forgetting that spoils reports in the first place. If your board wants a wall of trend lines with targets on them, though, Attio's Pro plan gives you more to play with there.
+[Omniscient](/) is another CRM to consider if you prefer asking questions. It's an agentic CRM, which means an AI agent called Otto does part of the work for you. You can [ask Otto](/product/ask-ai/) about your deals in plain words and get an answer with the email or call behind each fact. Otto also suggests the next step and the close date from your conversations, which helps keep those fields up to date.
 
-![Otto listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "A question instead of a chart: which deals need me this week?")
+![Otto listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto's answer to a question about which deals need attention this week")
 
-If a report turns up an old amount, you can fix it from your browser. Omniscient's Chrome extension shows the deal next to a LinkedIn profile.
+If you find an outdated amount, you can correct it from your browser. Omniscient's Chrome extension shows the deal next to a LinkedIn profile.
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal without leaving the page")
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Editing a deal in the side panel")
 
 Here are Omniscient's main features:
 
@@ -171,29 +171,31 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+The main thing to weigh is the plan, since asking about deals, deal updates and the forecast all start on Omniscient's Pro. If your team or board wants detailed charts with trends and targets, Attio Pro is the stronger choice for reporting.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-reporting&start=crm
 ```
 
 ## Conclusion
 
-Start with the list of deals that are missing something, and clean it. Then build number 1 and number 2, and use them in one Monday meeting before you add a third.
+Attio's reporting covers what many small sales teams need, as long as you know what your plan includes. Free is enough for simple totals, Plus shows where deals drop out, and Pro adds the time and history reports that help explain why.
 
-For each chart, finish this sentence: "If this goes down, we'll…" If you can't, delete the chart. It'll be missed by nobody, including the person who made it.
+Begin with the list of deals that are missing details, and fix those. Then build the first two reports and use them in one meeting before you add more. It also helps to write down what you'd do if each number fell, because that shows you which charts are worth keeping. We hope your next sales meeting is easier for it.
 
 ```faq
 Q: Does Attio have reporting on the Free plan?
 A: Yes. You can have 3 Insight reports. Funnels start on Plus, and the reports about time and history start on Pro.
 Q: Can Attio do forecasting?
 A: Attio shows a weighted pipeline, which multiplies each deal by how likely it is, and you can add a target line to charts on Pro and up.
-Q: Can I export a report from Attio?
+Q: Can you export a report from Attio?
 A: You can download the calculated values as a CSV and the chart as an image.
-Q: Can I share a dashboard with someone outside Attio?
+Q: Can you share a dashboard with someone outside Attio?
 A: Attio's help pages only describe sharing with members and teams in your workspace. For anyone else, send the image or the CSV.
-Q: How do I see my win rate in Attio?
+Q: How do you see your win rate in Attio?
 A: Make a Funnel report with two stages, All records and Won, and choose the Funnel Metric view. It needs Plus or higher.
 ```
 
 ```cta
-Want the answer without the chart? Ask a question about your deals.
+Ask a question about your deals and see the email or call behind each answer.
 ```

@@ -5,214 +5,271 @@ target_keyword: "outreach tracker"
 meta_description: "Compare 8 outreach trackers for people who write to journalists, partners, sponsors or buyers. Get a free sheet layout, prices and the columns to skip."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Who did we write to, when, and what did they say? We compare 8 outreach trackers, starting with the one you can make in ten minutes for free."
+updated: 2026-12-30
+summary: "Compare 8 outreach trackers, from a free spreadsheet to a full CRM, with prices, pros and cons, and a seven-column layout you can copy in ten minutes."
 ---
 
 # 8 Best Outreach Trackers in 2027
 
-Not everyone who does outreach is in sales.
+Outreach takes many forms. You might be asking 60 podcasts to interview your founder, 40 companies to sponsor a charity run or 100 shops to stock your product. In each case, you need to know who you've contacted, what they said and what to do next.
 
-Maybe you're asking 60 podcasts if your founder can come on. Or 40 companies if they'd sponsor your charity run. Or 100 shops if they'd stock your hot sauce. It's all the same job. You write to people who don't owe you anything, and you try not to write to the same one twice.
+Without a record, it's easy to write to the same person twice or miss a reply that needed an answer. An outreach tracker prevents both.
 
-You will write to the same one twice. "Hi! I'd love to introduce our hot sauce." "Yes, you did, on Monday." Lovely. Now you're *that* person.
+This guide compares eight of them, beginning with free options, because a spreadsheet is enough for many projects. You'll also get a simple layout to copy and a way to read your results, so each round of outreach goes better than the last.
 
-An outreach tracker's a list that stops this. Who, when, what they said, what's next. We compared 8, starting with free ones, because for 60 podcasts you may not need more. One is ours.
+## Do you need a spreadsheet or software?
 
-## Sheet or software?
+It mostly depends on how many people you'll contact and whether you work alone. This chart gives you a starting point:
 
 ```tree
-# Which kind of tracker?
-How many people will you write to?
-  Under 100: Are you doing it alone?
+# Which kind of tracker do you need?
+How many people will you contact?
+  Under 100: Are you working alone?
     Yes: Google Sheets
     With others: Notion
-  100 or more: Do you want it to send as well?
-    No, just track: folk
-    Yes: Do replies turn into customers?
-      Not really: Woodpecker
-      That's the idea: Omniscient
+  100 or more: Should it send the emails too?
+    No, only track them: folk
+    Yes: Will replies become customers?
+      Not usually: Woodpecker
+      Yes, that's the goal: Omniscient
 ```
 
 ## The 8 best outreach trackers
 
 ### 1. Google Sheets
 
-**Best for:** your first 100
+- **Best for:** Your first 100 contacts
+- **Pricing:** [Free](https://workspace.google.com/products/sheets/) with a Google account
 
-Make it yourself. We've put the columns further down. It's free, everyone can open it, and you'll learn what you want from a real tool, in case you ever need one.
+A Google Sheet is the quickest way to begin. You choose the columns, share the file and sort it by date. There's a layout you can copy further down this page.
 
-It has one flaw. It doesn't know anything. You wrote to Ben on Tuesday? The sheet only knows if you told it.
+It also teaches you what you need. After a few weeks, you'll know which columns you use every day, and that makes it easier to choose paid software later.
 
-**Pros:**
+Here are Google Sheets's main features for outreach:
 
-- Free and instant
-- Share it with anyone
-- Sort by date, done
+- **Shared editing:** several people can work in the file at once
+- **Sharing permissions:** choose who can view, comment or edit
+- **Revision history:** restore an earlier version if something is deleted
+- **Works on any device:** including a phone, and offline
+- **HubSpot and Salesforce connections:** bring in CRM data
+- **Gemini in Sheets:** builds tables and explains formulas, with some features on Workspace plans
 
-**Cons:**
+**Pros**
 
-- You type every line
-- Nothing reminds you
-- Row 214 will be a mess
+- **Free and immediate:** You can start in ten minutes.
+- **Fits any project:** The columns can match podcasts, sponsors or shops.
+- **Simple to share:** Partners don't need a new account or training.
 
-**Pricing:**
+**Cons**
 
-- [$0](https://workspace.google.com/products/sheets/) with a Google account
+- **Everything is entered by hand:** The sheet doesn't know when you send an email or get a reply.
+- **No built-in follow-up list:** You need to sort by date and check it each day.
+- **Harder to use as it grows:** After a few hundred rows, notes and dates become difficult to follow.
+
+Use Google Sheets for a single project with up to about 100 people. Consider another tool when two people contact the same person, or when updates start to fall behind.
 
 ### 2. Notion
 
-**Best for:** small teams with pitches to keep
+- **Best for:** Small teams that keep notes and pitches with each contact
+- **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
 
-A tracker, but each row opens into a page. So the podcast's page has the pitch, the questions they sent, and the photo they asked for. Look at it as a list, a board or a calendar. There are more than 2,000 ready-made CRM templates. You need one.
+Notion works like a spreadsheet in which every row opens into a full page. For a podcast, that page could hold your pitch, the host's questions and the photo they asked for.
 
-**Pros:**
+You can view the same contacts as a table, a board or a calendar. Notion's template gallery has more than 2,000 CRM templates, so you don't have to build one from nothing.
 
-- Everything about one person on one page
-- Board, list or calendar
-- Free to start
+Here are Notion's main features:
 
-**Cons:**
+- **Databases:** with a page for every contact
+- **Several views:** table, board and calendar
+- **CRM templates:** more than 2,000 in the gallery
+- **Comments and guests:** work on a pitch with others
+- **Forms:** collect replies or applications, with basic ones on Free
+- **Notion Agent:** answers questions and updates pages, on Business
 
-- Doesn't see your emails
-- Easy to over-decorate
-- AI's on Business
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Room for detail:** Pitches, files and notes stay with the person they're for.
+- **Flexible views:** A calendar helps with interview dates, and a board shows progress.
+- **Low cost:** Many small projects can run on the free plan.
 
-- Free: [$0](https://www.notion.com/pricing)
-- Plus: $10/month
-- Business: $20/month, with the AI in it
+**Cons**
+
+- **It doesn't record your emails:** You copy in the important replies yourself.
+- **Easy to overbuild:** Begin with a few fields and add more only when you need them.
+- **AI costs more:** It's on Business, at twice the price of Plus.
+
+Notion is a good choice if each contact needs preparation. Three people pay $30 a month on Plus. If you'd rather have emails recorded automatically, look at Streak.
 
 ### 3. Streak
 
-**Best for:** outreach from Gmail
+- **Best for:** Press and partnership outreach from Gmail
+- **Pricing:** [Free for email tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
 
-Each person's a row above your inbox, and every email to and from them is attached, without you doing it. "Last reply" fills itself in. For press and partnerships, where every email's different, it's just right.
+Streak turns your Gmail inbox into a tracker. Each contact is a row in a pipeline, and the emails you exchange are attached. Columns such as last reply update by themselves.
 
-**Pros:**
+That suits outreach where every message is personal, since you write as usual and the tracker follows along.
 
-- The emails file themselves
-- See who's opened
-- Works for any kind of outreach
+Here are Streak's main features:
 
-**Cons:**
+- **Pipelines in Gmail:** with your own stages and columns, from Pro
+- **Automatic columns:** such as last reply and time in stage, on paid plans
+- **Email and link tracking:** on every plan
+- **Mail merge:** 50 sends a day on Free and 1,500 on paid plans
+- **Contact enrichment:** on paid plans
+- **Automations and Zapier:** from Pro+
 
-- Tracking in rows starts at $49
-- Gmail only
-- The free plan has no pipelines
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Emails are recorded for you:** You spend far less time updating the tracker.
+- **Clear next steps:** Sort by last reply to see who needs attention.
+- **Works for any type of outreach:** You name the stages yourself.
 
-- Free: [$0](https://www.streak.com/pricing) for Gmail tools, no pipelines
-- Pro: $49/month
-- Pro+: $69/month
-- Enterprise: $129/month
+**Cons**
+
+- **Tracking starts at $49:** The free plan doesn't include pipelines.
+- **Gmail only:** Everyone on the project needs Google email.
+- **Everyone needs a paid seat:** There's no lower price for people who only view.
+
+Streak is worth paying for if outreach is a regular part of your work and it all happens in Gmail. One person pays $49 a month. For an occasional project, a sheet is enough.
 
 ### 4. folk
 
-**Best for:** PR, partnerships and fundraising
+- **Best for:** PR, partnerships and fundraising teams that share contacts
+- **Pricing:** [From $24 per user a month](https://www.folk.app/pricing) on Standard, then Premium at $48 and Enterprise from $80, billed yearly
 
-folk thinks in groups of people, not in deals. "Food journalists." "Sponsors, last year." "Shops in Leeds." Write to a whole group, with each name filled in, and see on each person who in your team spoke to them last. No double hot sauce.
+folk is a CRM organized around people and groups. You might have one group for food journalists and another for last year's sponsors, and the same person can be in both.
 
-**Pros:**
+You can write to a group with each person's name and details filled in. When you sync your email, your team can see who spoke to someone last, which helps you avoid contacting them twice.
 
-- Groups, and people can be in several
-- See who on the team knows them
-- Saves people from LinkedIn in a click
+Here are folk's main features:
 
-**Cons:**
+- **Groups:** organize contacts by project or relationship
+- **folkX extension:** saves people from LinkedIn, Gmail and websites, on every plan
+- **Group messages:** personalized with contact details
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Email sequences:** automatic follow-ups, from Premium
 
-- Follow-ups in steps on Premium, $48
-- No free plan
-- History is short on Standard
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Built for relationships:** Groups make more sense than sales stages for press and partners.
+- **Shared history:** Teammates can see past contact before they write.
+- **Quick to build a list:** You can add people while you browse.
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+**Cons**
+
+- **Automatic follow-ups need Premium:** That's $48 per user.
+- **One synced account on Standard:** Each person chooses between syncing email and WhatsApp.
+- **Limited history on Standard:** You see the last 30 interactions with each contact.
+- **No free plan:** You get 14 days to try it.
+
+Choose folk if several people share the same network. Two people pay $48 a month on Standard. If your list is long and the message is similar for everyone, Woodpecker is a better fit.
 
 ### 5. Woodpecker
 
-**Best for:** when tracking means "did they answer?"
+- **Best for:** Sending to a longer list and tracking replies automatically
+- **Pricing:** [From $29 a month](https://woodpecker.co/pricing/), with unlimited team members and a 14-day trial. The price depends on how many emails you send, so confirm yours on its pricing page
 
-Woodpecker sends the emails, so it knows. Sent, opened, answered, bounced, sorted by itself. Use as many mailboxes as you've got, and bring the whole team for the same price.
+Woodpecker is an email outreach tool, so tracking happens as part of the sending. It records which emails were opened, answered or returned, and sends follow-ups to people who haven't replied.
 
-**Pros:**
+You can add your whole team and as many mailboxes as you like, which helps if several people share the work.
 
-- No typing at all
-- Follows up until they answer
-- Checks addresses first
+Here are Woodpecker's main features:
 
-**Cons:**
+- **Email campaigns:** with follow-ups based on what each person does
+- **Reply sorting:** groups answers by interest
+- **Free email verification:** checks addresses before you send
+- **Deliverability tools:** warm-up, inbox rotation and domain checks
+- **A/B tests:** up to five versions of an email
+- **LinkedIn steps:** on the Multichannel plan
+- **100 Lead Finder credits:** for finding new contacts
 
-- For lists, not for close friends
-- Doesn't keep a long history
-- You'll need decent text, since it goes to everyone
+**Pros**
 
-**Pricing:**
+- **No manual updates:** Sent emails and replies are recorded as they happen.
+- **One price for the team:** Extra people and mailboxes don't add to the bill.
+- **Protects your sending:** Checks and warm-up help your emails reach the inbox.
 
-- From [$29/month](https://woodpecker.co/pricing/), any number of teammates
-- 14-day trial
+**Cons**
+
+- **Made for campaigns:** It's less natural for one-to-one press or partner relationships.
+- **Connections cost extra:** The API and integrations such as HubSpot are a paid add-on.
+- **LinkedIn automation carries risk:** LinkedIn doesn't allow software that automates activity, so read its rules before you use those steps.
+
+Woodpecker is a good match if you're contacting a few hundred people with a similar message. The trial ends after 14 days or 500 emails, whichever comes first. If you only have 40 names on your list, write to them personally and use a sheet.
 
 ### 6. monday CRM
 
-**Best for:** outreach with a team and a deadline
+- **Best for:** Outreach that's part of a larger project
+- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
 
-A charity run has sponsors, posters, permits and T-shirts. In monday, the sponsor list sits beside the rest of it. When a sponsor says yes, the T-shirt people know. There's something satisfying about the row going green.
+monday CRM is part of a work management platform. That's helpful when outreach is only one piece of the plan. For a charity run, your list of sponsors can sit next to the tasks for permits, posters and volunteers.
 
-**Pros:**
+Everyone can see when a sponsor agrees, and the person who prepares the banners can begin without waiting for an update.
 
-- Colorful, clear, shared
-- Next to all your other plans
-- Reminders when dates pass
+Here are monday CRM's main features:
 
-**Cons:**
+- **Custom boards and pipelines:** unlimited, on every plan
+- **Free viewers:** share progress with anyone, on every plan
+- **Contacts and deals:** 1,000 on Basic and 10,000 on Standard
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** such as date reminders, with 250 a month on Standard
+- **Email sequences:** on Pro
 
-- Three seats at least
-- Sending in steps on Pro
-- Can turn into a hobby
+**Pros**
 
-**Pricing (per seat, billed yearly):**
+- **Outreach and tasks together:** The team works from one plan.
+- **Easy to understand:** Colors and columns show the status of each contact.
+- **Free access for viewers:** Sponsors or board members can follow along.
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Seats come in packs of 3, 5, 10, 15 and up
+**Cons**
+
+- **Three seats at least:** The smallest bill is $36 a month.
+- **Email tracking needs Standard:** On Basic, you enter replies by hand.
+- **Automatic follow-ups need Pro:** That's $28 a seat.
+
+monday CRM suits a team with a deadline and several kinds of work. Three people pay $36 a month on Basic, or $51 on Standard with email sync. For outreach on its own, folk is more focused.
 
 ### 7. HubSpot
 
-**Best for:** free, and better than a sheet
+- **Best for:** A free tracker that records your emails
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
-Two people, 1,000 contacts, no bill. Connect your inbox and it logs what you send. If Sheets is annoying you and you've no budget, go here next.
+HubSpot's free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
 
-**Pros:**
+It's designed for sales, so you'll see words like "deal" and "lead" even if you're contacting podcasts. That takes a little getting used to, but the tracking works the same way.
 
-- Free for two
-- Logs your emails
-- Tells you when someone opens one
+Here are HubSpot's main features for outreach:
 
-**Cons:**
+- **Contact records:** emails, calls and notes, on the free plan
+- **Pipeline board:** see the stage of each contact
+- **Email tracking:** open notifications
+- **Email templates:** reuse your best pitch
+- **Meeting links:** let people choose a time
+- **Sequences:** automatic follow-ups, on Professional
 
-- Automatic follow-ups cost $100 a person
-- Speaks "sales", even about podcasts
-- Lots of pop-ups about upgrading
+**Pros**
 
-**Pricing (per seat):**
+- **More automatic than a sheet:** Emails can be saved to the contact without copying.
+- **Free for two people:** You can run a full project before you spend anything.
+- **Plenty of room to grow:** Marketing and sales features are there if you need them.
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+**Cons**
+
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat.
+- **Sales language:** It takes some setup for press or charity work.
+- **1,000 contacts on Free:** Larger lists need a paid plan.
+
+HubSpot is the best next step if a sheet takes too much time and you have no budget. If a third person joins, compare the cost of Starter with folk.
 
 ### 8. Omniscient
 
-**Best for:** when the shops should become customers
+- **Best for:** Outreach to businesses you want as customers
+- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
 
-If you're writing to 100 shops about hot sauce, tracking is only half of it. You also need to find the shops, write something that isn't copy and paste, and remember that Ben said, "Not before our refit in June."
+[Omniscient](/) is an agentic CRM for B2B sales. It covers the steps around tracking as well: finding companies, writing to them and managing the deals that follow.
 
-Otto does those. He finds shops like the ones that already stock you, writes to each, keeps every answer on their page, and brings Ben back in June with a draft. You never fill in a "status" column. On Pro, you can ask instead: "Who hasn't answered?"
+Say you want 100 more shops to stock your product. You describe the shops that already sell it, and its agent, Otto, finds similar ones with work emails. A workflow sends your messages, and every reply is recorded on the shop's page. If an owner asks you to come back in June after a renovation, that's saved there too.
 
 ![A list of people in Omniscient](/assets/blog/product/people-list.webp "Who they are, and when you last spoke")
 
@@ -240,100 +297,97 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Updates itself:** [Email sync](/product/email-sync/) records messages and meetings, so there's no status column to maintain.
+- **Finds the next contacts:** [Lead lists](/product/find-leads/) are included on every plan.
+- **Answers questions:** On Pro, you can [ask Otto](/product/ask-ai/) who hasn't replied yet or what someone said about price.
+
+**Cons**
+
+- **More than a short project needs:** For 60 podcasts, a sheet or Notion is a better choice.
+- **No free plan:** You can try Pro for 14 days with 300 verified contacts and no card.
+- **LinkedIn costs more:** Automatic steps are included from Multichannel, at $79, or cost $25 a month per account on Email.
+- **Focused on businesses:** It won't help you find journalists or volunteers as easily as companies.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-outreach-trackers&start=crm
 ```
 
-**Pros:**
-
-- [Tracks itself](/product/email-sync/)
-- [Finds the next 100](/product/find-leads/)
-- [Answers questions about your outreach](/product/ask-ai/), on Pro
-
-**Cons:**
-
-- Too much for 60 podcasts
-- No free plan
-- LinkedIn messages need Multichannel, at $79
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
+Choose Omniscient if the people you contact could become long-term customers. One person pays $39 a month on Email. Multichannel includes 1,000 contacts and Pro 1,500, along with call notes. For press, events or partnerships, folk and Streak are a more natural fit.
 
 ## All 8 compared
 
 ```tools
-Tool | Domain | Who fills it in? | Starts at | Best for
-Google Sheets | workspace.google.com | You | $0 | Your first 100
-Notion | notion.com | You | $0 | Pitches with details
-Streak | streak.com | Gmail does | $49 for rows | Press and partners
-folk | folk.app | Your inbox does | $24 | Groups of people
-Woodpecker | woodpecker.co | It sends, so it knows | $29 | Long lists
-monday CRM | monday.com | You | $12, three seats | Events
-HubSpot | hubspot.com | Your inbox does | $0 | Free for two
-Omniscient | tryomniscient.com | Your inbox does | $39 | Winning customers
+Tool | Domain | Who updates it? | Starts at | Best for
+Google Sheets | workspace.google.com | You | $0 | Your first 100 contacts
+Notion | notion.com | You | $0 | Detailed pitches
+Streak | streak.com | Gmail | $49 for tracking | Press and partnerships
+folk | folk.app | Your inbox | $24 | Shared networks
+Woodpecker | woodpecker.co | The tool, as it sends | $29 | Longer lists
+monday CRM | monday.com | You | $12, three seats | Projects and events
+HubSpot | hubspot.com | Your inbox | $0 | Two people, no budget
+Omniscient | tryomniscient.com | Your inbox | $39 | Winning business customers
 ```
 
-## The ten-minute sheet
+## A simple outreach tracker you can copy
 
-Seven columns. Copy them.
+This layout takes about ten minutes to set up. It uses seven columns, and the example is for a company asking shops to stock its hot sauce.
 
 ```graphic
 kind: table
-# Hot sauce, shops in Leeds
-Shop | Person | Wrote on | They said | Next | When
-Corner Deli | Ben | 3 March | "After our refit" | Send a bottle | [~ 10 June]
-Green's | Amira | 3 March | Nothing yet | Pop in | [+ 12 March]
-Mill Street | Jo | 5 March | "We make our own" | Nothing | [- Closed]
+# An outreach tracker for shops
+Shop | Person | Contacted | What they said | Next step | When
+Corner Deli | Ben | 3 March | "After our renovation" | Send a sample | [~ 10 June]
+Green's | Amira | 3 March | No reply yet | Visit the shop | [+ 12 March]
+Mill Street | Jo | 5 March | "We have a supplier" | None | [- Closed]
 ```
 
-The seventh is "who's writing to them", if there's more than one of you. Sort by "When" each morning. Do the ones that say today. That's the system.
+The seventh column is the person responsible, which you'll need when more than one of you is writing. Sort the sheet by "When" each morning and start with today's date.
 
-And here's what to leave out. "Priority." "Status", with nine colors. "Number of touches." "Source." You'll fill them in for a week, feel organized, and never look at them again.
+Try to write down what people said in their own words. "After our renovation" tells you when to return and what to mention, while a label like "warm" doesn't help much a few months later.
 
-"They said" is the one people forget, and it's the most useful. Use their words. "After our refit" tells you what to write in June. "Warm" tells you nothing.
+You can leave out columns for priority, source and number of touches at first. They take time to fill in and rarely change what you do next. Add one later if you find a real use for it.
 
-## What's a good result?
+## How to read your results
 
-It depends who you ask and what for. So compare with yourself. In this example, you wrote to 100 shops.
+Your tracker can also show you what to improve. Response rates vary a lot by audience, so compare each round with your previous one. Here's how to interpret four outcomes after writing to 100 shops:
 
 ```graphic
 kind: rows
-# After 100 shops
-40 opened, 2 answered | [- The email] | They were curious, then bored. Rewrite it
-12 answered, 0 said yes | [- The offer] | Nice people, wrong deal. Offer a free first box
-12 answered, 5 said yes | [+ Go on] | Write to 100 more, exactly the same
-3 answered, 3 said yes | [~ The list] | Find more shops like those three
+# After contacting 100 shops
+40 opened, 2 answered | [- Improve the email] | People were interested enough to open it, but the message didn't lead to a reply
+12 answered, 0 agreed | [- Improve the offer] | Try a smaller first step, such as a free trial box
+12 answered, 5 agreed | [+ Keep going] | Contact 100 more shops with the same approach
+3 answered, 3 agreed | [~ Improve the list] | Find more shops like the three that agreed
 ```
 
-So a tracker isn't only for being tidy. It tells you which part to fix. Without one, you'll only remember the rude reply.
+Change one thing at a time. If you rewrite the email and the offer together, you won't know which one made the difference.
 
-## Conclusion
+## Which outreach tracker should you choose?
 
-Start with the sheet. Move to Streak or folk when typing it in annoys you, or to Woodpecker when the list's long.
+Start with Google Sheets, or with Notion if you need space for pitches and files. When keeping it up to date takes too long, HubSpot is a good free step, and Streak or folk will suit regular outreach better. Choose Woodpecker for longer lists and monday CRM when outreach belongs to a bigger project.
 
-When the people you write to are supposed to become customers, [ours finds them, writes and keeps track](/product/outreach/).
+If your outreach is meant to bring in business customers, see how [Omniscient finds, contacts and tracks them](/product/outreach/).
+
+Copy the seven columns today and add the last ten people you wrote to. You may find one or two replies waiting for an answer, and that's a great place to begin.
 
 **Read more:** [folk pricing](/blog/folk-crm-pricing/) and [HubSpot alternatives](/blog/hubspot-crm-alternatives/).
 
 ```faq
 Q: What is an outreach tracker?
-A: A list of everyone you've contacted, with when you wrote, what they said and what happens next.
+A: It's a record of everyone you've contacted, with the date you wrote, what they said and what happens next.
 
 Q: Is there a free outreach tracker?
-A: Yes. Google Sheets and Notion are free to start, and HubSpot is free for two people and logs your emails for you.
+A: Yes. Google Sheets and Notion are free to start, and HubSpot is free for two people and can log your emails.
 
 Q: What columns should an outreach tracker have?
-A: Company, person, date you wrote, what they said, next step, date of the next step, and who's responsible.
+A: Company, person, date contacted, what they said, next step, date of the next step and the person responsible.
 
-Q: When should I stop using a spreadsheet?
-A: When you've written to more than about 100 people, when two of you contact the same person, or when you stop filling it in.
+Q: When should you stop using a spreadsheet?
+A: Consider switching when you've contacted more than about 100 people, when two of you write to the same person, or when the sheet is often out of date.
 ```
 
 ```cta
-Never sell Ben the same hot sauce twice.
+Find your next customers and keep every reply in one place. Try Omniscient free for 14 days.
 ```

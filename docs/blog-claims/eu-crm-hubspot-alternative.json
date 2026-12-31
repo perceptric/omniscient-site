@@ -1,156 +1,216 @@
 {
- "evidence_scope": "Legal, privacy, security, help and pricing pages of the six vendors, HubSpot, Attio, Capsule and Omniscient",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "brevo-legal",
-   "claim": "Registered with the Paris register, office at rue Salneuve, 75017 Paris (17th arrondissement)",
-   "status": "supported",
-   "evidence": "https://www.brevo.com/legal/termsofuse/"
-  },
-  {
-   "id": "brevo-data",
-   "claim": "Servers located in the EU",
-   "status": "supported",
-   "evidence": "https://www.brevo.com/features/data-security/"
-  },
-  {
-   "id": "brevo-price",
-   "claim": "Free plan $0; Starter $9, Standard $18 a month, by emails; Sales Essentials is an extra",
-   "status": "supported",
-   "evidence": "https://www.brevo.com/pricing/"
-  },
-  {
-   "id": "brevo-sales",
-   "claim": "Pipelines, phone, meetings, automation",
-   "status": "supported",
-   "evidence": "https://www.brevo.com/products/sales-platform/"
-  },
-  {
-   "id": "salesflare-legal",
-   "claim": "Salesflare BVBA, registered office in Antwerp, Belgium; hours in CET",
-   "status": "supported",
-   "evidence": "https://salesflare.com/terms"
-  },
-  {
-   "id": "salesflare-price",
-   "claim": "Growth $29, Pro $49 a user a month yearly; 30-day trial; multi-step workflows on Pro",
-   "status": "supported",
-   "evidence": "https://salesflare.com/pricing"
-  },
-  {
-   "id": "pipedrive-legal",
-   "claim": "Pipedrive OÜ, Tallinn; Estonian garage; Vista Equity Partners",
-   "status": "supported",
-   "evidence": "https://www.pipedrive.com/en/about"
-  },
-  {
-   "id": "pipedrive-privacy",
-   "claim": "Pipedrive, Inc. and affiliates",
-   "status": "supported",
-   "evidence": "https://www.pipedrive.com/en/privacy"
-  },
-  {
-   "id": "pipedrive-data",
-   "claim": "Frankfurt, Dublin for EU clients; accounts can be hosted elsewhere because of IP mappings; support can confirm",
-   "status": "supported",
-   "evidence": "https://support.pipedrive.com/en/article/how-secure-is-my-data-in-pipedrive"
-  },
-  {
-   "id": "pipedrive-sync",
-   "claim": "Email sync from Growth",
-   "status": "supported",
-   "evidence": "https://support.pipedrive.com/en/article/email-sync"
-  },
-  {
-   "id": "twenty-legal",
-   "claim": "Public benefit corporation in Delaware",
-   "status": "supported",
-   "evidence": "https://twenty.com/terms"
-  },
-  {
-   "id": "twenty-data",
-   "claim": "AWS in Frankfurt; self-hosting",
-   "status": "supported",
-   "evidence": "https://docs.twenty.com/user-guide/legal/how-tos/legal-faq and https://docs.twenty.com/developers/self-host/self-host"
-  },
-  {
-   "id": "twenty-price",
-   "claim": "$9, $19, $39 a user a month yearly; self-hosted Pro free; record permissions on Organization",
-   "status": "supported",
-   "evidence": "https://twenty.com/pricing"
-  },
-  {
-   "id": "folk",
-   "claim": "Folk Inc., Delaware; AWS in the EU; table of suppliers with regions incl. OpenAI and Apollo in the USA; some opt-outs",
-   "status": "supported",
-   "evidence": "https://www.folk.app/privacy-policy"
-  },
-  {
-   "id": "folk-price",
-   "claim": "Standard $24, Premium $48 a user a month yearly; deals from Premium",
-   "status": "supported",
-   "evidence": "https://www.folk.app/pricing"
-  },
-  {
-   "id": "zoho",
-   "claim": "Amsterdam primary, Dublin secondary; region follows chosen country, preselected from IP",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/know-your-datacenter.html"
-  },
-  {
-   "id": "zoho-offices",
-   "claim": "Chennai and Netherlands offices",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/contactus.html"
-  },
-  {
-   "id": "zoho-free",
-   "claim": "$0 for up to 3 users",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
-  },
-  {
-   "id": "hubspot-data",
-   "claim": "Data center in Germany; paid accounts can change data center; usage data to the US; sub-processors",
-   "status": "supported",
-   "evidence": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
-  },
-  {
-   "id": "hubspot-hq",
-   "claim": "Headquartered in Cambridge, Massachusetts",
-   "status": "supported",
-   "evidence": "https://www.hubspot.com/company/contact"
-  },
-  {
-   "id": "hubspot-price",
-   "claim": "Sales Hub Professional $100 a seat a month, $1,500 onboarding",
-   "status": "supported",
-   "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
-  },
-  {
-   "id": "uk",
-   "claim": "Attio Limited covers UK transfers; Capsule run by Zestia Limited, Manchester",
-   "status": "supported",
-   "evidence": "https://attio.com/legal/privacy and https://capsulecrm.com/terms/"
-  },
-  {
-   "id": "omniscient",
-   "claim": "The app and its database run in Canada",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/privacy/"
-  },
-  {
-   "id": "math",
-   "claim": "5 x $100 = $500; 5 x $49 = $245; 5 x $19 = $95; 5 x $48 = $240; $245 is about half of $500",
-   "status": "math",
-   "evidence": "Arithmetic"
-  },
-  {
-   "id": "example",
-   "claim": "Nurse staffing agency in Utrecht with five users, question 14, 2,000 ward managers, asked a hundred times",
-   "status": "example",
-   "evidence": "Sample company"
-  }
- ]
+  "evidence_scope": "Legal, privacy, security, help and pricing pages of the six vendors, HubSpot, Attio, Capsule and Omniscient",
+  "checked": "2026-12-30",
+  "claims": [
+    {
+      "id": "brevo-legal",
+      "claim": "Registered with the Paris register, office at rue Salneuve, 75017 Paris (17th arrondissement)",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/legal/termsofuse/"
+    },
+    {
+      "id": "brevo-data",
+      "claim": "Servers located in the EU",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/features/data-security/"
+    },
+    {
+      "id": "brevo-price",
+      "claim": "Free plan $0; Starter $9, Standard $18 a month, by emails; Sales Essentials is an extra",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "brevo-sales",
+      "claim": "Pipelines, phone, meetings, automation",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/products/sales-platform/"
+    },
+    {
+      "id": "salesflare-legal",
+      "claim": "Salesflare BVBA, registered office in Antwerp, Belgium; hours in CET",
+      "status": "supported",
+      "evidence": "https://salesflare.com/terms"
+    },
+    {
+      "id": "salesflare-price",
+      "claim": "Growth $29, Pro $49 a user a month yearly; 30-day trial; multi-step workflows on Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "pipedrive-legal",
+      "claim": "Pipedrive OÜ, Tallinn; Estonian garage; Vista Equity Partners",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/about"
+    },
+    {
+      "id": "pipedrive-privacy",
+      "claim": "Pipedrive, Inc. and affiliates",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/privacy"
+    },
+    {
+      "id": "pipedrive-data",
+      "claim": "Frankfurt, Dublin for EU clients; accounts can be hosted elsewhere because of IP mappings; support can confirm",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/how-secure-is-my-data-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-sync",
+      "claim": "Email sync from Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync"
+    },
+    {
+      "id": "twenty-legal",
+      "claim": "Public benefit corporation in Delaware",
+      "status": "supported",
+      "evidence": "https://twenty.com/terms"
+    },
+    {
+      "id": "twenty-data",
+      "claim": "AWS in Frankfurt; self-hosting",
+      "status": "supported",
+      "evidence": "https://docs.twenty.com/user-guide/legal/how-tos/legal-faq and https://docs.twenty.com/developers/self-host/self-host"
+    },
+    {
+      "id": "twenty-price",
+      "claim": "$9, $19, $39 a user a month yearly; self-hosted Pro free; record permissions on Organization",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "Folk Inc., Delaware; AWS in the EU; table of suppliers with regions incl. OpenAI and Apollo in the USA; some opt-outs",
+      "status": "supported",
+      "evidence": "https://www.folk.app/privacy-policy"
+    },
+    {
+      "id": "folk-price",
+      "claim": "Standard $24, Premium $48 a user a month yearly; deals from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "zoho",
+      "claim": "Amsterdam primary, Dublin secondary; region follows chosen country, preselected from IP",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/know-your-datacenter.html"
+    },
+    {
+      "id": "zoho-offices",
+      "claim": "Chennai and Netherlands offices",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/contactus.html"
+    },
+    {
+      "id": "zoho-free",
+      "claim": "$0 for up to 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "hubspot-data",
+      "claim": "Data center in Germany; paid accounts can change data center; usage data to the US; sub-processors",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
+    },
+    {
+      "id": "hubspot-hq",
+      "claim": "Headquartered in Cambridge, Massachusetts",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/company/contact"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Sales Hub Professional $90 to $100 a seat a month by how you pay, $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "uk",
+      "claim": "Attio Limited covers UK transfers; Capsule run by Zestia Limited, Manchester",
+      "status": "supported",
+      "evidence": "https://attio.com/legal/privacy and https://capsulecrm.com/terms/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "The app and its database run in Canada",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/privacy/"
+    },
+    {
+      "id": "math",
+      "claim": "5 x $100 = $500; 5 x $49 = $245; 5 x $19 = $95; 5 x $48 = $240; $245 is about half of $500",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "example",
+      "claim": "Staffing agency in Utrecht with five people and 2,000 ward managers",
+      "status": "example",
+      "evidence": "Sample company"
+    },
+    {
+      "id": "brevo-features",
+      "claim": "Free 300 emails a day; Starter from 5,000 emails a month; free sales package has 1 pipeline and 50 open deals; booking pages and live chat in every sales package; phone in Sales Advanced; AI content generator on every plan; landing pages and automation from Standard at $18; SMS sold separately; sales packages priced separately",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ and https://www.brevo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "salesflare-features",
+      "claim": "Feature list and limits: $99 Enterprise yearly; no credit card; no hidden limits on contacts or pipelines; permissions, dashboards and reports from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "pipedrive-features",
+      "claim": "Feature list: 50 and 150 automations, 5 and 25 sequences a company on Growth and Premium; unlimited contacts; Nova on every plan; forecast from Growth; LeadBooster from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "twenty-features",
+      "claim": "Feature list: unlimited custom objects; Google and Microsoft sync and AI agents from Pro; validation rules from Organization; SSO on Enterprise in the cloud; MCP on every cloud plan",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "folk-features",
+      "claim": "Feature list: 30 interactions a contact on Standard; sequences, deals, dashboards, API, Zapier and Make from Premium; WhatsApp sync, call recording and unlimited contacts on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zoho-features",
+      "claim": "5,000 records on Free, 100,000 on Standard; 10 custom fields a module on Standard; cadences, forecasting and calling from Standard; Blueprint, AI agents and call transcripts from Professional; separate apps for campaigns, support, invoices and signatures",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "hubspot-seq",
+      "claim": "HubSpot sequences need Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "followup-diff",
+      "claim": "$49 - $29 = $20 more a user on Salesflare Pro",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "folk-sync-accounts",
+      "claim": "folk: each person can sync 1 account on Standard and 5 on Premium, and WhatsApp counts as one",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "twenty-self-host-permissions",
+      "claim": "Twenty: detailed permissions need Organization at $19, even when self-hosted",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    }
+  ]
 }

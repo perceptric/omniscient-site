@@ -5,19 +5,17 @@ target_keyword: "share outlook contacts"
 meta_description: "Share an Outlook contacts folder with a coworker, fix the current sharing error, send contact cards, or export a CSV from new, classic and web Outlook."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Which Outlook you have decides how sharing works. Steps for classic, new and web, plus the workaround for the current sharing error."
 ---
 
 # How to Share and Export Outlook Contacts (2027)
 
-The first question isn't how. It's which Outlook.
+You can give a coworker your Outlook contacts in three ways: share a folder that stays up to date, send a few contact cards, or export a file. This guide has the steps for each one, along with a workaround for an error that currently affects sharing in classic Outlook.
 
-There are three of them now, all called Outlook, all blue, all with an envelope. Two people at neighboring desks can follow the same instructions and one of them won't have the button. A lot of the frustration around sharing Outlook contacts comes from that.
+The steps depend on your version of Outlook, so check that first. If you see a **File** tab at the top left, you have classic Outlook. If there's no File tab, you have new Outlook. If you open your email in a browser, you're using Outlook on the web.
 
-So look at the top left of your window. If you see a **File** tab, you're in classic Outlook. If there isn't one, you're in new Outlook. If you're in a browser, that's Outlook on the web.
-
-**To share Outlook contacts with a coworker, use classic Outlook: open People, click your contacts folder, then Home > Share Contacts, add the person and send. Both of you need a Microsoft Exchange account, which is what a lot of company accounts are. In new Outlook, open People and choose Export contacts to save a CSV file you can send. Outlook on the web can export too, but it can't open a shared contacts folder.**
+**To share Outlook contacts with a coworker, use classic Outlook: open People, click your contacts folder, then Home > Share Contacts, add the person and send. Both of you need a Microsoft Exchange account, which many company accounts are. In new Outlook, open People and choose Export contacts to save a CSV file you can send. Outlook on the web can export too, but it can't open a shared contacts folder.**
 
 ## What You Can Do in Each Outlook
 
@@ -31,13 +29,24 @@ Export a CSV file | [+ Yes] | [+ Yes] | [+ Yes]
 Import a CSV file | [+ Yes] | [+ Yes] | [+ Yes]
 ```
 
-"Use classic" there means Microsoft's guide for it is written for classic Outlook. If your company has moved you to the new one, ask IT whether classic is still installed. It often is: press Start, type Outlook and look for **Outlook (classic)**.
+"Use classic" means that Microsoft's guide for the task is written for classic Outlook. If your company has moved you to new Outlook, classic may still be installed. Press Start, type Outlook and look for **Outlook (classic)**, or ask your IT team.
+
+If you're not sure which method you need, start with what your coworker will do with the contacts:
+
+```tree
+# Choose how to share your contacts
+Do they need a list that stays current?
+  Yes: Do you both have Exchange accounts?
+    Yes: Share a folder from classic Outlook
+    No: Export a CSV file
+  No: How many contacts do they need?
+    A few: Send contact cards
+    The whole list: Export a CSV file
+```
 
 ## Share a Contacts Folder in Classic Outlook
 
-Picture a property management office with six people. Contractors, tenants, owners, the man who knows where the water main is. Most of it lives in Ingrid's Outlook, and Ingrid retires in May.
-
-Sharing her folder now means the others see the real list, with her corrections in it, for as long as she's there.
+Say you work in a property management office with six people. Most of the contractor, tenant and owner contacts are in one colleague's Outlook, and she retires in May. If she shares her folder now, everyone sees the same list, including any corrections she makes.
 
 ```steps
 1. Open People: Click People in the navigation bar.
@@ -47,17 +56,17 @@ Sharing her folder now means the others see the real list, with her corrections 
 5. Send: You can ask to see their contacts too, if you tick that box. Click Send, then OK.
 ```
 
-They get an email and click **Open this Contacts folder**. From then on Ingrid's list sits under **Shared Contacts** in their People view.
+The other person gets an email and clicks **Open this Contacts folder**. From then on, the list appears under **Shared Contacts** in their People view.
 
-To share with somebody outside the company, the steps are the same, but your company's sharing policy has to allow it. If you get an error straight away, that's usually why, and only an administrator can change it.
+The steps are the same for someone outside your company, but your company's sharing policy has to allow it. If you get an error right away, the policy may be the reason, and an administrator can change it.
 
-Before you share, scroll through the folder once and move out anyone private. Ingrid's sister doesn't need to be in the office system.
+Before you share, look through the folder and move any private contacts to another one, because the other person will see everything in it.
 
 ### If you get an error when you share
 
-This one's current, and it isn't you. Some people get an error when they send the sharing invitation for their main Contacts folder in classic Outlook, because of a change on Microsoft's side. Microsoft listed the fix as rolling out when we read its notice, last updated on November 4, 2026.
+Some people currently get an error when they send the sharing invitation for their main Contacts folder in classic Outlook. Microsoft says a change on its side causes it. Its notice, last updated on November 4, 2026, lists the fix as rolling out.
 
-Until it reaches you, give the permission by hand:
+Until the fix reaches you, you can give the permission by hand:
 
 1. Right-click the **Contacts** folder and choose **Properties**.
 2. Open the **Permissions** tab.
@@ -68,32 +77,32 @@ The other person then opens it with **File > Open & Export > Other User's Folder
 
 ### Decide what they may do
 
-You'll see a list of permission levels. For most offices the choice comes down to two:
+Outlook shows a list of permission levels. For many offices, these two are enough:
 
-- **Reviewer** can look. Give this to everyone who only needs the phone numbers.
-- **Editor** can add, change and delete. Give this to one or two people.
+- **Reviewer** can only look. It suits everyone who just needs the phone numbers.
+- **Editor** can add, change and delete. It's safest to give this to one or two people, so the list stays consistent.
 
-To change or remove access later, click the folder in People, then **Folder > Folder Permissions**. Choose the person and set the level to **None** to take it away.
+To change or remove access later, click the folder in People, then **Folder > Folder Permissions**. Choose the person and pick a new level, or set it to **None** to take their access away.
 
 ## Send a Few Contacts as Cards
 
-For three contacts, a shared folder is overkill. In classic Outlook:
+If you only need to pass on three contacts, cards are quicker than a shared folder. In classic Outlook:
 
 1. Open **People** and select the contact. Hold Ctrl to select several.
 2. In the Share group, click **Forward Contact > As a Business Card**.
 3. Outlook puts them in a new email. Add the address and send.
 
-The other person can save them in Outlook, Gmail or Apple Mail. If you'd rather not have pictures of the cards in the email, choose **As an Outlook Contact** instead.
+The other person can save them in Outlook, Gmail or Apple Mail. If you'd prefer an email without pictures of the cards, choose **As an Outlook Contact** instead.
 
 ## Export Outlook Contacts to a CSV File
 
-Use this for a move, a backup, a mail merge, or a coworker on new Outlook. It's a copy, so changes you make tomorrow won't be in it.
+A CSV is a plain table that most contact apps can read. It's useful for a move, a backup, a mail merge or a coworker who uses new Outlook. Keep in mind that it's a copy, so changes you make later won't appear in it.
 
 **New Outlook**
 
 1. Click **People** on the left. If it isn't there, look under **More apps**.
 2. Click **Export contacts** at the top.
-3. Choose the folder and click **Export**. The file lands in Downloads.
+3. Choose the folder and click **Export**. You'll find the file in Downloads.
 
 **Outlook on the web and Outlook.com**
 
@@ -108,50 +117,50 @@ Use this for a move, a backup, a mail merge, or a coworker on new Outlook. It's 
 3. Select the contacts folder. The wizard does one folder at a time.
 4. Choose where to save it, then click **Finish**.
 
-There's no "done" message in classic Outlook. The little progress window closes, and that's it. Look in the folder you chose before you do it a second time.
+Classic Outlook doesn't show a message when it's done. The progress window closes, and the file is in the folder you chose.
 
-In classic Outlook you can also choose which details leave the building. On the last screen, click **Map Custom Fields**, then **Clear Map**, and drag over only the ones you want: name, company, email, phone. It's worth the minute if there are private notes in there.
+You can also choose which details to include, which helps if your contacts have private notes. On the last screen in classic Outlook, click **Map Custom Fields**, then **Clear Map**, and drag over only the fields you want, such as name, company, email and phone.
 
 ## Import the File on the Other Side
 
-In new Outlook: **People > Import contacts > Browse**, pick the file, then **Import**. On the web it's **People > Manage contacts > Import contacts**.
+In new Outlook, go to **People > Import contacts > Browse**, pick the file, then click **Import**. On the web, the path is **People > Manage contacts > Import contacts**.
 
-Two things go wrong here, and both are easy to avoid.
+Two problems are common here, and both can be avoided.
 
-**Broken letters.** If "Jürgen" arrives as "JÃ¼rgen", the file isn't in UTF-8, a text format that knows all alphabets. Outlook shows you a few sample names before it imports, so read them. If they look wrong, cancel, open the file in Excel through **Data > From Text/CSV**, and save it as **CSV UTF-8**.
+**Broken letters.** If "Jürgen" arrives as "JÃ¼rgen", the file isn't saved as UTF-8, a text format that covers all alphabets. Outlook shows a few sample names before it imports, so read those first. If they look wrong, cancel and open the file in Excel through **Data > From Text/CSV**. Then save it as **CSV UTF-8**.
 
-**Doubles.** Classic Outlook asks what to do about people who are already there. Its default is to allow duplicates. Choose **Do not import duplicate items** if the list you have is the better one, or **Replace duplicates** if the file is newer.
+**Duplicates.** Classic Outlook asks what to do about people who are already in the folder, and its default is to allow duplicates. Choose **Do not import duplicate items** if your existing list is the better one, or **Replace duplicates** if the file is newer.
 
-And don't "just quickly" fix something in the CSV and save it. Microsoft itself recommends closing the file without saving, because Excel can change it enough to break the import. Work on a copy.
+If you open the CSV to check it, close it without saving. Microsoft recommends this because Excel can change the file enough to break the import. When you need to correct something, work on a copy.
 
-## What Happens When Ingrid Retires?
+## Keep Contacts When Someone Leaves
 
-A shared folder belongs to a mailbox. When the mailbox goes, the folder tends to go with it, and so does everything around it: the emails, the calls, and why the roofer won't work for number 14 anymore.
+A shared folder belongs to a mailbox, so it can disappear when that mailbox is removed. The emails that explain each relationship can go with it.
 
-So before May, the office should export her contacts, import them into a mailbox that stays, and have her spend an hour adding notes to the twenty people who matter most. No software required.
+In the property office example, it helps to do three things before May. Export the colleague's contacts, import them into a mailbox that will stay, and ask her to add notes to the twenty people the office works with most. This takes an hour or so and needs no extra software.
 
-If your contacts are customers, and several people sell to them, that's where a CRM comes in. [Omniscient](/) is ours. It connects to [Outlook as well as Gmail](/product/email-sync/), and the people each of you writes to end up on one shared record with the emails and meetings on it. When someone leaves, that history stays with the team.
+If your contacts are customers, and several people sell to them, a CRM can keep that history for you. [Omniscient](/) is an agentic CRM for teams that sell to other businesses. It connects to [Outlook and Gmail](/product/email-sync/), and the people each of you writes to are kept on one shared record with their emails and meetings. When someone leaves, the history stays with the team.
 
 ![A person's record in Omniscient's people list](/assets/blog/product/people-list.webp "Everyone's contacts in one list")
 
-It's for teams that sell to other businesses. For a property office with a contractor list, a shared folder and a decent handover are plenty. If you do want to compare CRMs, start with [CRMs that fill themselves in](/blog/crm-with-automatic-data-entry/), because a CRM people have to type into ends up emptier than Ingrid's folder.
+For an office that mainly needs a contractor list, a shared folder and a careful handover are enough. If you'd like to compare CRMs, start with [CRMs that fill themselves in](/blog/crm-with-automatic-data-entry/), because they keep contacts up to date without extra typing.
 
 ## Conclusion
 
-Check which Outlook you have, then choose. A coworker who needs a living list gets a shared folder from classic Outlook. Everyone else gets a CSV.
+Check which Outlook you have, then choose the method that fits. A shared folder from classic Outlook is best for a coworker who needs a list that stays current, and a CSV file covers most other cases.
 
-If the Share button throws an error, use the Permissions tab and carry on with your day.
+If Share Contacts shows an error, use the Permissions tab until Microsoft's fix reaches you. Once your coworker has access, ask them to look up one or two people, so you both know it worked. We hope the handover goes smoothly.
 
 ```faq
-Q: Can I share contacts in new Outlook?
+Q: Can you share contacts in new Outlook?
 A: Microsoft's guide for sharing a contacts folder is written for classic Outlook. In new Outlook, you can export your contacts to a CSV file and send that, or open classic Outlook to share the folder.
-Q: Why can't my coworker see the contacts I shared?
+Q: Why can't your coworker see the contacts you shared?
 A: They may be using Outlook on the web, which doesn't support shared contacts folders. Ask them to open classic Outlook and look under Shared Contacts.
-Q: Do I need Exchange to share Outlook contacts?
+Q: Do you need Exchange to share Outlook contacts?
 A: Yes, both people need a Microsoft Exchange account to share a contacts folder. If you don't have one, export a CSV file or send contact cards.
-Q: How do I export Outlook contacts to Gmail?
-A: Export a CSV file from Outlook, then open Google Contacts and click Import. Check a few people afterwards, because some details may land in the notes.
-Q: Can I export only one contact?
+Q: How do you export Outlook contacts to Gmail?
+A: Export a CSV file from Outlook, then open Google Contacts and click Import. Check a few people afterwards, because some details may end up in the notes.
+Q: Can you export only one contact?
 A: The export wizard in classic Outlook works on whole folders. For a single person, use Forward Contact and send them as a business card.
 ```
 

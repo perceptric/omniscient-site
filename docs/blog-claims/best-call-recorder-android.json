@@ -1,72 +1,84 @@
 {
-  "evidence_scope": "Google Play listings, Google's Phone app help and the pricing pages of Quo, Dialpad, Otter, read December 27, 2026",
+  "evidence_scope": "Google Play pages of Cube ACR, TapeACall, callX, Easy Voice Recorder and Otter, Google's Phone help page, and the pricing pages of Quo, Dialpad, Otter and Omniscient, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
       "id": "quo-plans",
-      "claim": "Starter $15 a user billed yearly, Business $23 with AI call summaries and transcripts, Scale $35; one number per user; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
+      "claim": "Starter $15 a user billed yearly with manual recording, Business $23 with automatic recording, AI call summaries and transcripts, HubSpot and Salesforce, Scale $35; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
       "status": "supported",
-      "evidence": "https://www.quo.com/pricing"
+      "evidence": "https://www.quo.com/pricing (read December 30, 2026)"
     },
     {
       "id": "dialpad-plans",
-      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "claim": "Connect Standard $15 a user billed yearly with real-time transcripts, summaries and meetings, Pro $25 with CRM integrations; Sell from $39 with call recording",
       "status": "supported",
-      "evidence": "https://www.dialpad.com/pricing/"
+      "evidence": "https://www.dialpad.com/pricing/ (read December 30, 2026)"
     },
     {
       "id": "otter-plans",
-      "claim": "Free 300 minutes a month; Pro $16.99 monthly with 1,200 (1200) minutes, less yearly; Business $30 monthly; iOS and Android apps; MCP",
+      "claim": "Free 300 minutes a month, 30 minutes a conversation; Pro $16.99 monthly with 1,200 minutes, less yearly; Business $30 monthly; iOS and Android apps",
       "status": "supported",
-      "evidence": "https://otter.ai/pricing"
+      "evidence": "https://otter.ai/pricing (read December 30, 2026)"
     },
     {
       "id": "gph",
-      "claim": "Phone app is free ($0) and records individual calls, selected contacts or unknown numbers; certain devices and carriers only; participants are notified",
+      "claim": "Phone app is free ($0) and records individual calls, selected contacts or unknown numbers; Pixel 6 and up with Android 14, other phones with Android 9 and up, in supported countries; both parties are notified; recordings stay on the device and aren't backed up; automatic deletion; sharing",
       "status": "supported",
-      "evidence": "https://support.google.com/phoneapp/answer/9803950"
+      "evidence": "https://support.google.com/phoneapp/answer/9803950 (read December 30, 2026)"
     },
     {
       "id": "cub",
-      "claim": "4.1 stars, 50M+ (50 million) downloads, automatic recording, WhatsApp and Viber, cloud copies, uses Accessibility services",
+      "claim": "4.2 stars, 50M+ (50 million) downloads, automatic recording, WhatsApp, Google Meet and Viber, voice memos, cloud copies, uses Accessibility services, recording source and auto-on speaker settings, ads and in-app purchases; updated December 30, 2026",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder"
+      "evidence": "https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder (read December 30, 2026)"
     },
     {
       "id": "tap",
-      "claim": "3.6 stars, recordings of any length, transcription, needs 3-way calling, 7-day free trial then a subscription; reviews mention missing recordings",
+      "claim": "3.6 stars, recordings of any length, unlimited storage, transcription in the device's language, exports to Dropbox, Evernote and Google Drive, needs 3-way calling, which SimpleTalk and H2o Wireless don't offer in the US; 7-day free trial then a subscription that renews; reviews mention missing recordings",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.tapeacall.com"
+      "evidence": "https://play.google.com/store/apps/details?id=com.tapeacall.com (read December 30, 2026)"
     },
     {
       "id": "cx",
-      "claim": "4.0 stars, 10M+ (10 million) downloads, rules per contact, Dropbox and Drive, ads",
+      "claim": "4.0 stars, 10M+ (10 million) downloads, rules per contact or number, caller ID, MP3 and WAV, Dropbox and Drive, ads; last updated October 31, 2022",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.smsrobot.callrecorder"
+      "evidence": "https://play.google.com/store/apps/details?id=com.smsrobot.callrecorder (read December 30, 2026)"
     },
     {
       "id": "ott3",
-      "claim": "Free plan $0; 4.8 stars on Google Play; records in-person talks",
+      "claim": "4.8 stars on Google Play; records in-person talks, identifies speakers, photos, imports from call recorder apps, exports text and MP3; needs an internet connection for transcribing",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.aisense.otter"
+      "evidence": "https://play.google.com/store/apps/details?id=com.aisense.otter (read December 30, 2026)"
     },
     {
       "id": "evr",
-      "claim": "4.7 stars, 100M+ (100 million) downloads, no time limits, on-device transcripts, ads",
+      "claim": "4.7 stars, 100M+ (100 million) downloads, no time limits, on-device transcripts in seven languages with a time limit in the free version, ads, Pro version with uploads, trimming and folders; not a call recorder; no sign-up",
       "status": "supported",
-      "evidence": "https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder"
+      "evidence": "https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder (read December 30, 2026)"
     },
     {
       "id": "own",
-      "claim": "Upload recordings on Pro; no recorder, no mobile app",
+      "claim": "Upload recordings on Pro; no recorder",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
     },
     {
       "id": "example",
-      "claim": "The insurance call (it's always covered), four minutes, forty minutes, six weeks",
+      "claim": "The insurance call, forty minutes, six weeks",
       "status": "example",
       "evidence": "the example call"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Pro $139 a seat a month billed yearly; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $23 = $69",
+      "status": "math",
+      "evidence": "Quo Business for three users"
     }
   ]
 }

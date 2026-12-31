@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "c1",
-      "claim": "50 questions, numbered 1 to 50, in groups 1 to 8, 9 to 16, 17 to 24, 25 to 32 (and to 38 with timing 33 to 38), 39 to 45 and 46 to 50; question 51; numbers 18 and 30 are discussed",
+      "claim": "50 questions, numbered 1 to 50, in groups 1 to 8, 9 to 16, 17 to 24, 25 to 32 (and to 38 with timing 33 to 38), 39 to 45 and 46 to 50; numbers 17, 18, 30, 38 and 50 are discussed",
       "status": "math",
       "evidence": "8+8+8+8+6+7+5=50"
     },
@@ -38,6 +38,18 @@
       "claim": "Emails that need an answer move to the top, Omniscient drafts replies in your tone and you send them",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Call notes, asking about deals and follow-up drafts start on Omniscient's Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
+    },
+    {
+      "id": "omniscient-noscore",
+      "claim": "Omniscient has no phone dialer",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
     }
   ]
 }

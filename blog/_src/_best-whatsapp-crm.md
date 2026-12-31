@@ -11,21 +11,19 @@ summary: "The 8 best WhatsApp CRMs, which number each one needs, what a team of 
 
 # 8 Best WhatsApp CRMs in 2027
 
-A customer sends you a voice note. It's four minutes long. You're in the supermarket, holding the phone to your ear next to the yogurts, and he's telling you about his brother-in-law's roof.
+Selling on WhatsApp is convenient, because customers can ask a question and place an order in the same chat. It becomes harder as your team grows. Orders, prices and promises stay on one person's phone, so nobody else can help when that person is away.
 
-Around minute three, he orders 400 square meters of tile.
+A WhatsApp CRM puts each chat next to the customer's name, details and orders, where your whole team can see it. This guide will help you choose one. It covers the main features, pros, cons and prices of the 8 best options, along with the type of number you need, the 24-hour rule, and the fees WhatsApp itself charges, which changed in October 2026.
 
-If you sell on WhatsApp, this is just a normal Tuesday. It's friendly, it's fast, and people answer. The trouble is that the whole sale now lives on your phone. Your team can't see it. And if you go on vacation, so does the order.
+These three cover the most common needs:
 
-A WhatsApp CRM fixes that. It puts your chats next to each customer's name, details, and orders, so anyone on your team can pick up the conversation.
-
-In this post, I'll go over the 8 best WhatsApp CRMs and who each one is good for. I'll also explain which kind of number you need, the 24-hour rule, and what WhatsApp charges you, because that changed in October.
-
-One of the eight is Omniscient. We build it, so I'm biased, and I'll tell you when Kommo or respond.io is the smarter choice.
+- **Kommo** if you do most of your selling in chat
+- **respond.io** if your team handles a large number of messages
+- **folk** if you want to keep your personal number and save the chats you already have
 
 ## Which kind of WhatsApp number do you have?
 
-Figure this out first, because it decides which tools you can use.
+Start with your number, because it decides which tools you can use:
 
 ```graphic
 kind: cols
@@ -42,32 +40,32 @@ col: A WhatsApp Business number | [+ Made for teams]
 - WhatsApp charges for some messages
 ```
 
-Meta is the company that owns WhatsApp, so you'll see their name a lot during the setup.
+Meta owns WhatsApp, so you'll see its name often during setup.
 
-If it's only you, your own number might be all you need. If three people answer customers, get a business number.
+If you work alone, your own number may be enough. If several people answer customers, a business number is worth the extra setup.
 
 ## What is the 24-hour rule?
 
-When a customer writes to you, you've got 24 hours to answer with whatever you like. Every time they write again, the clock starts over.
+When a customer writes to you, you have 24 hours to reply with any message you like. The 24 hours start again each time they write.
 
-After that, you can only send a **template**. That's a message WhatsApp has approved in advance, such as "Hi Ana, your samples are ready to pick up." You can't send "so... any news?" on day three. It's probably for the best.
+After that, you can only send a **template**, which is a message WhatsApp has approved in advance. "Hi Ana, your samples are ready to pick up" is a typical one. A casual follow-up on day three wouldn't be allowed unless it's an approved template.
 
-This goes for every CRM that uses the business version.
+The rule applies to every CRM that uses the business version of WhatsApp, so plan your follow-ups around it.
 
 ## What to look for in a WhatsApp CRM
 
-A few more things to check before you pay:
+A few more points are worth checking before you pay:
 
-- **Is it an inbox or a CRM?** Some tools are great at sharing chats between people but don't do much with deals. Others are the opposite.
-- **Do old chats come over?** With many tools, you start from zero on the day you connect.
-- **Can you still use the phone app?** With some setups, new messages stop showing up on your phone. Ask before you connect anything.
-- **How many numbers do you get?** One might be plenty, or you might need one for each shop.
+- **Whether it's mainly an inbox or a CRM:** Some tools are good at sharing chats but do little with deals. Others work the other way around.
+- **Whether old chats come over:** With many tools, your history starts on the day you connect.
+- **Whether the phone app keeps working:** With some setups, new messages stop appearing on your phone. Ask before you connect anything.
+- **How many numbers you get:** One may be enough, or you might need one for each shop.
 
-For the examples, let's say you sell tiles to builders and hotels, and there are four of you.
+The examples follow a company of four people that sells tiles to builders and hotels.
 
 ## 8 best WhatsApp CRMs in 2027
 
-Here are the best CRMs for WhatsApp:
+The table shows which number each tool uses and what four people would pay:
 
 ```tools
 Tool | Domain | Number it uses | Four people a month | Best for
@@ -83,19 +81,16 @@ folk | folk.app | Personal | [$96](https://www.folk.app/pricing) | Saving your o
 
 ![Monthly price for a team of four: respond.io $79, folk $96, Kommo $100, NetHunt $136, Omniscient $156](/assets/blog/best-whatsapp-crm/team-of-four.svg)
 
-These are the prices for the tools. WhatsApp's own fees can come on top, and I'll get to those below.
+Kommo's price is for six months paid at once, and the others are for yearly billing. WhatsApp's own fees can come on top, and they're explained after the reviews.
 
 ### 1. Kommo
 
-- **Best for:** Companies that sell almost everything in chats
-- **Pricing:** Base is $25 per user a month, and you pay for six months at once
-- **What I like:** Every chat is a card on your sales board
+- **Best for:** Companies that sell almost everything in chat
+- **Pricing:** Base is $25 per user a month, paid six months at a time. Advanced is $35
 
-Most CRMs started with email and added WhatsApp later. Kommo was built around chat, and it feels like it.
+Kommo is a CRM built around messaging. Each conversation becomes a card on your sales board. When a builder sends a photo and asks for advice, you can move that card from "asked" to "samples sent" to "ordered" while you're chatting. Instagram and Facebook messages arrive in the same place.
 
-A builder sends a photo of a bathroom and asks what would look good. That chat becomes a card. You drag it from "asked" to "samples sent" to "ordered" while you're talking to him. Instagram and Facebook messages land in the same place.
-
-On the Advanced plan, you can also have a bot ask the boring questions first. How many square meters? Which city? When do you need it? By the time you join in, you know if it's a bathroom or a hotel.
+On Advanced, you can add a no-code bot that asks the first questions, such as how many square meters are needed, in which city and by when. Your salesperson then joins with the details already collected.
 
 Here are Kommo's main features:
 
@@ -109,31 +104,29 @@ Here are Kommo's main features:
 - **AI agents:** up to 3 on Advanced and 50 on Pro
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about Kommo:
+**Pros**
 
-- You can run a whole sale without leaving the chat
-- It covers Instagram and Facebook too
-- There's a 14-day trial, and you don't need a card
+- **Chats and deals are one thing:** You can manage a whole sale without leaving the conversation.
+- **Covers several channels:** Instagram, Facebook, Telegram and email sit beside WhatsApp on every plan.
+- **AI help from the first plan:** Suggested replies and summaries are included on Base.
+- **Easy to try:** The 14-day trial doesn't need a card.
 
-Here are some cons:
+**Cons**
 
-- Four people pay $600 up front for six months of Base
-- Bots and broadcasts need Advanced, at $35
-- Everyone on the team has to be on the same plan
+- **Six months up front:** Four people pay $600 at once for Base.
+- **Bots and broadcasts need Advanced:** That's $35 a user, also paid for six months.
+- **One plan for everyone:** You can't put a single power user on a higher plan.
 
-Overall, if WhatsApp is where you sell, start here. Four people pay $100 a month on Base.
+Kommo is the best choice if WhatsApp is where most of your sales happen. Four people pay $100 a month on Base. If much of your selling is by email or in meetings, look at Zoho CRM, Pipedrive or Omniscient instead.
 
 ### 2. respond.io
 
-- **Best for:** Teams that get a lot of messages
-- **Pricing:** Starter is $79 a month for five users, billed yearly
-- **What I like:** One price covers the whole small team
+- **Best for:** Teams that receive a lot of messages
+- **Pricing:** Starter is $79 a month for five users, billed yearly. Growth is $159
 
-Say you ran an ad on Thursday, and on Friday there are 200 new chats. Who's answering which one? Did anybody reply to the hotel?
+respond.io is a shared inbox for customer messages. If an ad brings in 200 new chats in a day, the team works through them in one place, and each chat has an owner. That way, it's clear who should answer each customer. It handles calls too.
 
-respond.io is made for days like that. Everyone works from a shared inbox, and each chat gets an owner. It handles calls as well, so you can talk to a customer without switching apps.
-
-It's more of an inbox than a sales CRM. You can see where someone is, from first message to customer, but I wouldn't plan next quarter with it.
+It's closer to an inbox than a sales CRM. You can follow each contact from first message to customer, but it isn't designed for detailed deal tracking or forecasting. Some teams will want a separate CRM beside it, and it connects to HubSpot and Salesforce.
 
 Here are respond.io's main features:
 
@@ -147,29 +140,31 @@ Here are respond.io's main features:
 - **Workflows and AI agents:** answer and pass on chats automatically, from Growth
 - **Zapier and Make:** connect other apps, from Growth
 
-Here are some things I like about respond.io:
+**Pros**
 
-- Four people fit on the smallest plan, with one seat to spare
-- It's clear who's looking after each chat
-- Support is there around the clock
+- **One price for five users:** A team of four fits on Starter with a seat to spare.
+- **Clear ownership:** Everyone can see who's looking after each chat.
+- **Many channels together:** Messenger, Instagram, email and calls share the same inbox.
+- **Support at any hour:** Help is available 24/7.
 
-Here are some cons:
+**Cons**
 
-- Automation and broadcasts need Growth, at $159 a month
-- The price also depends on how many people you talk to each month
-- WhatsApp's own fees aren't included
+- **Automation needs Growth:** Workflows, AI agents and broadcasts cost $159 a month, billed yearly.
+- **The price can rise:** It also depends on how many contacts you talk to each month.
+- **Limited sales tools:** You may need another product to manage deals and forecasts.
 
-Overall, it's the best choice here when there are more messages than people. Your team pays $79 a month on Starter.
+respond.io is the strongest option here for a high volume of chats. Your team of four would pay $79 a month on Starter. If you have fewer chats but longer sales, Kommo gives you a proper pipeline.
 
 ### 3. Zoho CRM
 
 - **Best for:** Sending order updates automatically
 - **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-- **What I like:** It's a full CRM, and WhatsApp is one part of it
 
-If your customers mostly ask "where's my order?", have a look at this one. You can set a rule so that when an order ships, the customer gets a WhatsApp template by itself. That's a lot of "where's my order?" you'll never have to read.
+Zoho CRM is a full sales CRM, and WhatsApp is one of the channels it supports. You can set a rule that sends a customer an approved template when their order ships, so they don't have to ask for an update.
 
-When someone writes to you, you get a notification in the CRM, and you can answer with a saved message. The chat stays with the customer's details.
+When someone writes to you, a notification appears in the CRM. You can answer with a saved message, and the chat stays with the customer's details. There's also a filter for messages nobody has answered.
+
+Zoho's WhatsApp page doesn't say which plan you need, so confirm that before you buy.
 
 Here are Zoho CRM's main features:
 
@@ -183,31 +178,29 @@ Here are Zoho CRM's main features:
 - **Blueprint:** guides every deal through the same steps, from Professional
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Templates can go out by themselves
-- You can filter for messages nobody has answered
-- It's one of the cheapest full CRMs on this list
+- **Automatic updates:** Templates can go out when an order or deal changes.
+- **Low price for a full CRM:** Four people pay $56 a month on Standard, billed yearly.
+- **Follow-ups across channels:** Cadences can combine WhatsApp, email, calls and tasks.
+- **Unanswered messages are easy to find:** A filter shows who's still waiting.
 
-Here are some cons:
+**Cons**
 
-- Zoho's WhatsApp page doesn't say which plan you need, so ask first
-- The free plan is for three people, and there are four of you
-- The screen is busy
+- **The WhatsApp plan isn't clear:** You'll have to ask Zoho which one includes it.
+- **Free covers three people:** A team of four needs a paid plan.
+- **A busy screen:** There are many modules and settings to learn.
 
-Overall, it's a good deal if you want one system for everything and you like to tinker. Four people pay $56 a month on Standard.
+Zoho CRM is good value if you want sales, calling and WhatsApp in one system and have time to set it up. If you'd like something simpler that's centered on chat, choose Kommo.
 
 ### 4. NetHunt CRM
 
-- **Best for:** Teams that write offers in Gmail and close them on WhatsApp
+- **Best for:** Teams that send offers in Gmail and close them on WhatsApp
 - **Pricing:** Basic Plus is $34 per user a month, billed yearly
-- **What I like:** It can connect personal messengers
 
-NetHunt lives in Gmail. You've got your email, your customers, and a tab for your chats, and you can answer WhatsApp messages from there.
+NetHunt is a CRM that works inside Gmail. Your email, customer records and a tab for chats are all in the same window, and you can answer WhatsApp messages from there. When someone new writes, you can turn them into a customer in a few clicks, and the chat is saved on their record.
 
-When a new builder writes, you make them a customer in a few clicks, and the chat gets saved on their page.
-
-It can also connect personal messengers, which most of these tools can't do. So you might be able to start before you've sorted out a business number.
+It can also connect personal messengers, which most tools on this list can't do. That may let you start before you've set up a business number.
 
 Here are NetHunt CRM's main features:
 
@@ -220,31 +213,29 @@ Here are NetHunt CRM's main features:
 - **Multi-channel sequences:** follow-ups by email and chat, from Business
 - **API and MCP:** connect other tools or an AI app, on every plan
 
-Here are some things I like about NetHunt CRM:
+**Pros**
 
-- Gmail and WhatsApp are side by side
-- The whole team can see chats from the business number
-- A new chat turns into a customer quickly
+- **Gmail and WhatsApp together:** You can write an offer and answer a chat without changing tools.
+- **Personal numbers are supported:** You aren't forced to set up a business number first.
+- **Shared history:** The whole team can see chats from the business number.
+- **API and MCP on every plan:** You can connect other tools without upgrading.
 
-Here are some cons:
+**Cons**
 
-- You need Basic Plus for WhatsApp, so the $24 plan won't do
-- Automation starts on Business, at $60 billed monthly
-- It's made for Google
+- **WhatsApp needs Basic Plus:** The $24 Basic plan doesn't include it.
+- **Automation is expensive:** Sales automation starts on Business, at $60 a user billed monthly.
+- **Made for Google:** Teams on Outlook should look elsewhere.
 
-Overall, it's an easy fit for a Gmail team. Four people pay $136 a month on Basic Plus.
+NetHunt is a natural fit for a team that works in Gmail. Four people pay $136 a month on Basic Plus. If you don't use Gmail much, Kommo costs less and does more with chats.
 
 ### 5. Pipedrive
 
-- **Best for:** People who think in deals
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You can open a deal and read the chat
+- **Best for:** Teams that organize their work around deals
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). WhatsApp needs Growth or higher
 
-Pipedrive is all about the board. You see every deal, and you drag it to the next step. Now it has WhatsApp as well, and it made the connection itself.
+Pipedrive is a sales CRM known for its visual pipeline, where you drag each deal from one stage to the next. It now has its own WhatsApp connection. Chats are listed in the Sales Inbox, and you can link each one to a deal or person. The deal then has a WhatsApp tab with the full conversation, including photos and voice notes.
 
-You get a list of chats in the Sales Inbox, and each one can be linked to a deal or a person. So when you open the Lisbon hotel, there's a WhatsApp tab with the whole conversation, photos and voice notes included.
-
-It's still new, though. Pipedrive calls it a beta and says not every customer has it yet. And only messages from the day you connect will show up.
+The connection is still in beta, and Pipedrive says not every customer has it yet. Only messages from the day you connect will appear.
 
 Here are Pipedrive's main features:
 
@@ -261,37 +252,37 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Chats sit right on the deal
-- You get a notification when a customer on one of your deals writes back
-- The board is easy to understand
+- **Chats on the deal:** You can read the whole conversation before you decide on the next step.
+- **Notifications:** You're told when a customer on a linked deal writes back.
+- **A clear pipeline:** The board is easy to understand, which helps new users.
+- **Unlimited contacts:** Every customer who writes in can be saved, on any plan.
 
-Here are some cons:
+**Cons**
 
-- WhatsApp is a beta, and it needs Growth
-- Templates with pictures or buttons aren't available
-- I couldn't read its prices, because the page blocks automated readers
+- **WhatsApp is in beta:** Your account may not have it, and features could change.
+- **Text templates only:** Templates with pictures or buttons aren't available.
+- **No earlier messages:** Chats from before you connect don't come over.
 
-Overall, choose it if you mainly want a great pipeline, and WhatsApp is a nice extra. If you can't live without WhatsApp, check that your account has it before you pay.
+Choose Pipedrive if a strong pipeline is your priority and WhatsApp is a useful extra. If WhatsApp is essential, confirm that your account has access before you pay, or choose Kommo.
 
 ### 6. Omniscient
 
-- **Best for:** Sales that jump between email, calls, and WhatsApp
+- **Best for:** B2B sales that move between email, calls and WhatsApp
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** All of it ends up on one page
 
-Selling to a hotel chain is a different story than selling to a builder. You email the architect. You meet the buyer on Zoom. And then the site manager sends you a voice note from inside a shower.
+[Omniscient](/) is an agentic CRM that keeps every conversation with a customer in one shared memory. That's useful for longer sales. With a hotel chain, for example, you might email the architect, meet the buyer on Zoom, and then get a WhatsApp message from the site manager.
 
-[Omniscient](/) keeps those together. You connect your [WhatsApp Business number](/product/whatsapp/), and each chat lands on the right person by their phone number, next to their emails and meetings. Here's what a deal looks like with its history:
+You connect your [WhatsApp Business number](/product/whatsapp/), and each chat is matched to the right person by phone number, next to their emails and meetings. A deal then shows its full history:
 
 ![A deal in Omniscient with its history of conversations](/assets/blog/product/deal-timeline.webp "Meetings, emails, and call notes on one deal")
 
-You can answer WhatsApp messages from the person's page. After 24 hours, you pick one of your approved templates. Your old chats come over when you connect, too.
+You can answer WhatsApp messages from the person's page. After 24 hours, you choose one of your approved templates. Your old chats are also brought in when you connect.
 
-On Pro, you can also [ask questions](/product/ask-ai/). "What did we promise the Lisbon hotel?" gets you an answer, with the words it came from.
+On Pro, you can [ask questions](/product/ask-ai/) such as "What did we promise the Lisbon hotel?" and get an answer with the words it came from.
 
-The Chrome extension shows you the same history when you're looking at someone's LinkedIn profile:
+The Chrome extension shows the same record beside a LinkedIn profile:
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Read up on someone before you message them")
 
@@ -316,35 +307,36 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- A new number that writes in becomes a new person in your CRM
-- You can see emails, meetings, and chats without switching tabs
-- It can [find new customers](/product/find-leads/), like architects in Porto
+- **Every channel on one record:** Emails, meetings and WhatsApp chats appear together, so you don't have to piece the story together.
+- **Old chats come over:** You start with your history, which Pipedrive and HubSpot don't offer.
+- **New contacts are added:** A new number that writes in becomes a person in the CRM.
+- **Finds customers as well:** It can [build a list of buyers](/product/find-leads/), such as architects in Porto, on every plan.
 
-Here are some cons:
+**Cons**
 
-- It doesn't send WhatsApp messages in bulk, and there's no chatbot
-- You need a WhatsApp Business number, so a personal one won't work
-- Asking questions and call notes need Pro, at $139 a seat
-
-Overall, get this if WhatsApp is one of several places where you talk to a customer. Four people pay $156 a month on Email, or $556 on Pro. If you do nearly everything in chat, Kommo is a better fit, and respond.io is better for a flood of messages.
+- **No bulk WhatsApp messages or chatbot:** Kommo and respond.io have both.
+- **Business number required:** A personal WhatsApp number won't work.
+- **Questions and call notes need Pro:** That's $139 a seat, billed yearly.
+- **No free plan:** You get a 14-day trial, then pay for each seat.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-whatsapp-crm&start=crm
 ```
 
+Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $156 a month on Email, or $556 on Pro. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
+
 ### 7. HubSpot
 
 - **Best for:** Answering support questions as a team
 - **Pricing:** WhatsApp needs Marketing Hub or Service Hub Professional, so [check the price](https://www.hubspot.com/pricing/sales) for those
-- **What I like:** WhatsApp sits in the same inbox as email and website chat
 
-If people write to you after they've bought, HubSpot is good at that. Your team answers WhatsApp, email, and the chat on your website from one place. You can turn a message into a ticket, so nothing gets lost.
+HubSpot is a CRM for sales, marketing and support, and it connects WhatsApp to a shared inbox. Your team can answer WhatsApp messages, email and website chat from one place, and turn a message into a support ticket so it gets followed up.
 
-Please read the setup page before you connect your number. HubSpot says that messages stop showing up in the phone app after that, and that older chats don't come over. It also mentions a setup called coexistence, where the app and HubSpot share the number. Ask them which one you'd get.
+Read the setup page before you connect your number. HubSpot says messages stop appearing in the phone app afterward and that older chats don't come over. It also mentions a setup called coexistence, where the app and HubSpot share the number, so ask which one applies to you.
 
-Then tell whoever's holding the phone. It's not a fun surprise.
+Let anyone who uses that phone know about the change in advance.
 
 Here are HubSpot's main features:
 
@@ -360,33 +352,34 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- One inbox for the whole team
-- You can start a WhatsApp chat from a customer's page
-- It covers marketing, sales, and support
+- **One inbox for support:** WhatsApp, email and website chat are answered in the same place.
+- **Messages become tickets:** Customer problems can be tracked until they're solved.
+- **Chat from the record:** You can start a WhatsApp conversation from a customer's page.
+- **Marketing, sales and support together:** All three teams see the same customer.
 
-Here are some cons:
+**Cons**
 
-- It isn't on the free or Starter plan
-- The 1,000 templates are shared by all your numbers
-- Old chats don't come over
+- **Needs a Professional plan:** WhatsApp isn't included with Free or Starter.
+- **Shared template limit:** The account gets 1,000 template messages a month across all its numbers.
+- **History doesn't come over:** You start fresh on the day you connect.
+- **The phone app may stop showing messages:** That's a big change for people used to replying from their phone.
 
-Overall, it makes sense if you're already on one of those Professional plans. I wouldn't buy it only for WhatsApp.
+HubSpot makes sense if you already pay for Marketing Hub or Service Hub Professional. If WhatsApp is the main reason you're buying, respond.io and Kommo are built around chat and are simpler to start with.
 
 ### 8. folk
 
-- **Best for:** Saving your own chats without changing a thing
+- **Best for:** Saving your own chats without changing how you use WhatsApp
 - **Pricing:** Standard is $24 per user a month, billed yearly
-- **What I like:** You keep using WhatsApp the way you do now
 
-With folk, you don't need a business number, and you don't have to fill in anything for Meta. You connect your WhatsApp, and it saves your direct chats from the last 12 months on each contact.
+folk is a contact-focused CRM that works with your existing WhatsApp. There's no business number to register and no setup with Meta. Once you connect, it saves your direct chats from the last 12 months on each contact.
 
-So you keep typing on your phone like a normal person. And before you call that builder, you can look up what you agreed on in March.
+You keep replying from your phone as usual. Before you call a builder, you can open their record in folk and check what you agreed on earlier in the year.
 
 Here are folk's main features:
 
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Pipeline views:** a board of your contacts, on every plan
@@ -396,25 +389,26 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It works with the WhatsApp you already have
-- You get a year of chats from the start
-- Contacts are unlimited on every plan
+- **Works with your current number:** You don't have to change how you or your customers chat.
+- **A year of history:** Your last 12 months of direct chats are there from the start.
+- **Unlimited contacts:** Your list can grow without affecting the price.
+- **Calls recorded too:** The mobile app records calls and saves a transcript and summary, on every plan.
 
-Here are some cons:
+**Cons**
 
-- It isn't a team inbox
-- On Standard, each person connects one account, so it's WhatsApp or email
-- Deals and email sequences need Premium, at $48
+- **Not a team inbox:** Several people can't share one number.
+- **One account each on Standard:** A person has to choose between syncing WhatsApp and syncing email.
+- **Deals need Premium:** Deals and email sequences cost $48 a user, billed yearly.
 
-Overall, it's lovely for one person or a small team where everyone has their own customers. Four people pay $96 a month on Standard.
+folk is a good choice for one person, or a small team where each salesperson has their own customers. Four people pay $96 a month on Standard. If several people need to answer the same number, choose Kommo or respond.io.
 
 ## How much does WhatsApp charge?
 
-Your CRM has a price, and WhatsApp has one too. If you read an older article about this, it's probably out of date, because the rules changed on October 1, 2026.
+WhatsApp charges its own fees on top of your CRM. The rules changed on October 1, 2026, so older articles may be out of date.
 
-This is how it works now on the business platform, which is the version that CRMs connect to:
+Here's how charges work on the business platform, which is the version CRMs connect to:
 
 | What happens | Does WhatsApp charge you? |
 |---|---|
@@ -423,51 +417,53 @@ This is how it works now on the business platform, which is the version that CRM
 | You send a template | Yes, per message, except after a click on certain ads |
 | You send it to another country | The price depends on the customer's country |
 
-Marketing templates and order updates have different prices, so look at Meta's price list. Some CRMs may add a bit on top, so ask.
+Marketing templates and order updates have different prices, so check Meta's price list. Some CRMs may add their own charge, so ask about that as well.
 
-Let's see what that means for the tile company. Say you send 900 replies in a month. Those are free. If you send 1,300, you pay for 300 of them. So one clear answer beats "Yes!" "One sec" "Sorry" "Phone rang".
+For the tile company, 900 replies in a month would be free. If it sent 1,300, it would pay for 300 of them. Putting your answer in one complete message, instead of several short ones, helps you stay under the limit.
 
-If you only use the free WhatsApp Business app, with no CRM connected, these fees don't apply to you.
+If you only use the free WhatsApp Business app with no CRM connected, these fees don't apply to you.
 
 ## How to move your chats from one phone to the whole team
 
-The software part takes an afternoon. The people part takes longer.
+Setting up the software is only the first step. Your team and customers will need some time to get used to it.
 
-Let's say Nour has been your best salesperson for nine years, and every builder in town has her number. She's proud of that, and she should be. So don't start with "we're taking your chats." Try this:
+One of your salespeople may have built up years of relationships on their own phone. They may worry about losing those customers, so involve them from the beginning:
 
 ```steps
-1. Get a number for the company: Put it on your website, your invoices, and the van. New customers can start there.
-2. Let Nour introduce it: Her customers trust her, so the message should come from her.
-3. Save her top ten by hand: What they buy, the last price, and whose daughter is getting married.
+1. Get a number for the company: Put it on your website and invoices. New customers can start there.
+2. Let your salesperson introduce it: Their customers trust them, so the message should come from them.
+3. Save their top ten customers by hand: Note what each one buys, the last price and anything you've promised.
 4. Write five templates: Samples ready, order confirmed, on its way, invoice, and "are you still interested?"
-5. Decide who answers when: Pick one name for each part of the day. If it's everyone's job, nobody does it.
+5. Decide who answers when: Name one person for each part of the day, so every message has an owner.
 ```
 
-For step two, Nour could send something like this:
+For step two, a salesperson named Nour could send something like this:
 
-> Hi Marco! We've got a team number now, so there's always someone to help you when I'm driving. I'm on it too. Could you save it and send me a tile emoji so I know it works?
+> Hi Marco, we now have a team number, so there's always someone to help you when I'm driving. I'm on it too. Could you save it and send me a quick message there so I know it works?
 
-There's no tile emoji. He'll send you a brick, and that's fine.
-
-Some customers will keep writing to Nour's own phone for years. That's okay. She can answer, and add a short note to the CRM when it matters.
+Some customers will keep writing to Nour's own phone, and that's fine. She can answer them there and add a short note to the CRM when something matters.
 
 ## Which WhatsApp CRM is best?
 
-If chat is how you sell, get Kommo. If you've got more messages than hands, try respond.io. And if you just want your own chats saved somewhere safe, folk is the easiest way to do it.
+Kommo is the best choice if you sell mainly through chat, since it combines the inbox with a sales pipeline from $25 a user.
 
-If your customers email you, meet you, and then send you a voice note from a shower, [try Omniscient](/product/whatsapp/).
+If you have more messages than your team can easily handle, choose respond.io. folk is the simplest way to save your own chats, and Zoho CRM is good value if you want automatic order updates in a full CRM. NetHunt suits Gmail teams, Pipedrive is best for managing deals, and HubSpot works well for support.
 
-You might also enjoy these posts:
+If your customers also email you and meet you on calls, [Omniscient brings WhatsApp together with the rest](/product/whatsapp/).
+
+These guides may help you decide:
 
 - [folk CRM review](/blog/folk-crm-review/)
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
+
+Before you move your main number, try your chosen tool with a spare one for a few days. It's a low-risk way to make sure your team is comfortable first.
 
 ```faq
 Q: What is a WhatsApp CRM?
 A: It's a CRM that shows WhatsApp chats on each customer's page, so your whole team can see them. Some are built around chat, and others add WhatsApp to email and calls.
 Q: Is there a free WhatsApp CRM?
-A: The WhatsApp Business app is free, and it's enough for a lot of one-person businesses. The tools on this list with a WhatsApp connection are mostly paid, and folk starts at $24 per user a month.
-Q: Can I use my personal WhatsApp number with a CRM?
+A: The WhatsApp Business app is free, and it may be all you need if you work alone. The tools on this list with a WhatsApp connection are mostly paid, and folk starts at $24 per user a month, billed yearly.
+Q: Can you use a personal WhatsApp number with a CRM?
 A: With a few of them. folk saves your own direct chats, and NetHunt can connect personal messengers. Most CRMs need a WhatsApp Business number.
 Q: What is the 24-hour rule?
 A: After a customer's last message, you can answer freely for 24 hours. After that, you need a template that WhatsApp has approved.

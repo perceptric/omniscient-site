@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "50 companies, 80 people in an old factory, five tries over three weeks, 15 minutes on Thursday, asking for thirty minutes, 100 on Monday or 15 a day, 10 to 20 people a day, 4,000 unread emails, ten hotels, Lena and Tom",
+      "claim": "50 companies, 80 people in an old factory, five tries over three weeks, 15 minutes on Thursday, asking for thirty minutes, 100 on Monday or 15 a day, 10 to 20 people a day, ten hotels, Lena and Tom",
       "status": "example",
       "evidence": "Advice and sample messages"
     },
@@ -26,6 +26,12 @@
       "claim": "Finds people who match a description, drafts emails, follows up from your own mailbox, stops on a reply or booked meeting; LinkedIn steps by hand or sent from your own account",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "dialer",
+      "claim": "Omniscient has no phone dialer; Close has calling built in",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (Close) and .claude/skills/omniscient-positioning/SKILL.md (honest trade-offs)"
     }
   ]
 }

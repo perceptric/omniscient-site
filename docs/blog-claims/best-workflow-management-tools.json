@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Product and pricing pages of monday CRM, Notion, Zapier, n8n, Slack, HubSpot, Kommo and Omniscient, read December 27, 2026",
+  "evidence_scope": "Product and pricing pages of monday CRM, Notion, Zapier, n8n, Slack, HubSpot, Kommo and Omniscient, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "id": "notion-plans",
-      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "claim": "Free $0; Plus $10 a seat billed yearly or $12 monthly; Business $20 a seat billed yearly with Notion Agent and 1,500 credits, meeting notes; Custom Agents. Free has buttons only, database automations from Plus. Page history 7, 30 and 90 days",
       "status": "supported",
       "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
     },
@@ -22,7 +22,7 @@
     },
     {
       "id": "slack-plans",
-      "claim": "Free $0; Pro $7.25 a user billed yearly or $8.75 monthly; Business+ $15 or $18 with search and AI; 50% off for 3 months for new teams",
+      "claim": "Free $0 with 90 days of message history; Pro $7.25 a user billed yearly or $8.75 monthly; Business+ $15 or $18 with search and AI; 50% off for 3 months for new teams",
       "status": "supported",
       "evidence": "https://slack.com/pricing"
     },
@@ -75,12 +75,6 @@
       "evidence": "https://tryomniscient.com/product/workflows/"
     },
     {
-      "id": "example",
-      "claim": "Marco, Sardinia, a 19th column, 10 p.m., seven steps, ten times wrong",
-      "status": "example",
-      "evidence": "the example company"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -91,6 +85,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "monday-limits",
+      "claim": "250 automations a month over about 21 working days is about 12 a day; 5 columns a board on Basic, 15 on Standard; free viewers, unlimited pipelines and 24/7 support on every plan; two-way email from Standard; 7 people need a pack of 10",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md"
+    },
+    {
+      "id": "zapier-features",
+      "claim": "Free: two-step Zaps, 15 minute polling, Copilot with a daily limit. Professional: multi-step Zaps, filters, paths, 2 minute polling. Team: 25 users. Tables on every plan. MCP works with Claude and ChatGPT. More than 10,000 apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing and https://zapier.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "n8n-cloud",
+      "claim": "Starter €20 a month with 2,500 executions, Pro €50 with 10,000, both billed annually. One execution is one run of the whole workflow, whatever the number of steps. Unlimited users and workflows. SSO and Git from Business",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "n8n-community",
+      "claim": "Community edition leaves out sharing, team projects and SSO",
+      "status": "supported",
+      "evidence": "https://docs.n8n.io/deploy/host-n8n/community-edition-features (read December 30, 2026)"
+    },
+    {
+      "id": "n8n-steps",
+      "claim": "A run with 20 steps against a run with 2",
+      "status": "example",
+      "evidence": "an example of the per-run pricing"
+    },
+    {
+      "id": "slack-workflows",
+      "claim": "Workflow Builder is a paid feature on Pro, Business+ and Enterprise; AI builds a workflow from a description; over 70 apps with connectors, including Jira, Salesforce and Google Sheets; conditions; forms",
+      "status": "supported",
+      "evidence": "https://slack.com/features/workflow-automation (read December 30, 2026)"
+    },
+    {
+      "id": "kommo-features",
+      "claim": "No bots or pipeline automation on Base; automation, broadcasting, no-code bots and up to 3 AI agents on Advanced; up to 50 AI agents and booking pages on Pro; no monthly payment, 6 months at least",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-workflows",
+      "claim": "Visual workflow editor with if/then branches, form triggers and alerts to sales reps; over 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/marketing/marketing-automation (read December 30, 2026) and docs/blog-features.md"
+    },
+    {
+      "id": "team-of-5",
+      "claim": "Five seats a month: monday 5 x 17 = $85, 5 x 28 = $140; Notion 5 x 10 = $50, 5 x 20 = $100; Slack 5 x 7.25 = $36.25, about $36; HubSpot 5 x 100 = $500; Kommo 5 x 35 = $175, x 6 = $1,050; Omniscient 5 x 39 = $195, 5 x 139 = $695",
+      "status": "math",
+      "evidence": "arithmetic on the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "A customer signs on Monday and hears nothing by Thursday; a message at 10 p.m.; seven steps; ten times wrong; ten minutes with a pen",
+      "status": "example",
+      "evidence": "example figures for the reader"
     }
   ]
 }

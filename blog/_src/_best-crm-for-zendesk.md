@@ -11,46 +11,46 @@ summary: "The 7 best CRMs for Zendesk users, how each one shows support tickets 
 
 # 7 Best CRMs for Zendesk Users in 2027
 
-Imagine you walk into the dentist with your cheek swollen up like a tennis ball. You can't really talk. And the receptionist smiles and says, "While you're here, have you thought about whitening?"
+When support works in Zendesk and sales works in a separate CRM, each team sees only half of the customer. A salesperson can send an upgrade offer to someone who's been waiting nine days for a reply to a ticket, simply because nothing in the CRM mentioned it.
 
-She's not a mean person. Nobody told her about the tooth.
+Connecting the two tools solves that. This guide compares the 7 best CRMs for Zendesk users and explains how each one shows tickets to sales, which plan includes the connection, and what a team of five would pay.
 
-This happens between sales and support teams all the time. A customer has been waiting on a ticket for nine days, and their salesperson sends a cheerful email about upgrading. The ticket is in Zendesk, the salesperson is in the CRM, and the two have never been introduced.
+There's one important date to know before you start. Zendesk is retiring its own CRM, Zendesk Sell, on August 31, 2027, so this guide also has advice for teams that need to move.
 
-So let's introduce them. I'll go over the 7 best CRMs for Zendesk users, how each one shows tickets to your sales team, and what five salespeople would pay. There's also some news about Zendesk's own CRM that you should know before you buy it.
+If you want a short answer:
 
-Full disclosure, Omniscient is made by us. It's third on this list, and it isn't the best one for reading tickets.
+- **Nutshell** is the best fit for most small teams, with tickets on the customer's timeline on every plan
+- **Copper** has the most flexible ticket view, and it's made for teams that use Gmail
+- **HubSpot** is a good choice if marketing and sales share one CRM
 
 ## What should sales see from Zendesk?
 
-A lot less than you'd think. Your salespeople don't need all 34 messages about a broken export button. They need to know four things before they call someone:
+Salespeople may not need the full thread of a support ticket. Before a call, these four facts are the most helpful:
 
 ```graphic
 kind: cards
 # Four things sales should know before a call
 clock | Is a ticket open? | And how long has it been open?
-mail | Is the customer upset? | The last message usually tells you
+mail | Is the customer upset? | Check the last message
 team | Who's helping them? | A name you can ask before you call
 spark | Do they want more? | "Can we add people?" is a sales question
 ```
 
-It helps in the other direction too. When a ticket comes in, your support team would like to know that this customer is about to renew, or that they've been with you for eight years.
+The connection helps support as well. When a ticket arrives, it's useful to know that the customer renews next month or has been with you for eight years.
 
 ## What to look for in a CRM for Zendesk
 
-Here's what I'd check:
+- **Where tickets appear:** They may show on the person, the company or the deal. If they only show on the person, you could miss a problem that a colleague at the same company has reported.
+- **Which plan includes it:** The connection may need a higher plan in the CRM, in Zendesk or in both.
+- **Who maintains it:** An integration from the CRM company or from Zendesk should need less attention than one you build in Zapier.
+- **What support can see:** Some integrations also show customer details inside Zendesk, which gives your support team context.
+- **How people are matched:** Most use the email address. If a customer writes in from a personal account, there may be no match.
 
-- **Where the tickets show up:** On the person, on the company, or on the deal? If tickets only show up on one person, you might miss the angry colleague next to them.
-- **Which plan it's on:** The Zendesk connection may need a bigger plan, on the CRM side or the Zendesk side.
-- **Who built it:** A connection from the CRM company or from Zendesk usually means less to look after than one you put together yourself.
-- **What support gets out of it:** If your support team can see customer details in Zendesk, they'll be on your side.
-- **How it matches people:** It's often by email address. If your customer wrote in from their Gmail, there might be no match.
-
-For the examples, let's say you sell scheduling software to gyms. You've got five people in sales and three in support, and support loves Zendesk and isn't going anywhere.
+The examples below follow a company that sells scheduling software to gyms, with five people in sales and three in support.
 
 ## 7 best CRMs for Zendesk in 2027
 
-These are the best CRMs for Zendesk users:
+Here's how each CRM connects to Zendesk and what five salespeople would pay, with yearly billing where there's a choice:
 
 ```tools
 Tool | Domain | Zendesk connection | Five people a month | Best for
@@ -59,7 +59,7 @@ HubSpot | hubspot.com | Two apps, or Zapier | [$100](https://www.hubspot.com/pro
 Omniscient | tryomniscient.com | One of about 100 apps | [$695 on Pro](/pricing/) | Finding out who's ready for more
 Capsule | capsulecrm.com | Its own, paid plans | [$90](https://capsulecrm.com/pricing/) | Small teams
 Copper | copper.com | Its own, from Professional | [$295](https://www.copper.com/pricing) | Teams in Gmail
-Salesforce | salesforce.com | Zapier | [$500](https://www.salesforce.com/sales/pricing/) | Big teams with rules
+Salesforce | salesforce.com | Zapier | [$500](https://www.salesforce.com/sales/pricing/) | Big teams with approvals
 Zendesk Sell | zendesk.com | Same company | [From $19](https://www.zendesk.com/sell/) | Teams already on it, until August 2027
 ```
 
@@ -69,13 +69,12 @@ Zendesk Sell | zendesk.com | Same company | [From $19](https://www.zendesk.com/s
 
 - **Best for:** Seeing tickets on the customer's timeline
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** It works both ways, and it's on every plan
 
-Say Dana runs a chain of gyms, and her front desk can't log in. She writes to support. With Nutshell, that ticket shows up on Dana's page in the CRM, along with every update and every reply from your support team. You open her page to talk about renewing, and you see it right away.
+Nutshell is a sales CRM for small teams, and its own Zendesk integration works in both directions. When a customer writes to support, the ticket appears on their timeline in Nutshell, along with updates and each reply from your support team. A salesperson who opens the record to discuss a renewal sees it right away.
 
-Your support team gets something too. When they open the ticket in Zendesk, they see who Dana is from Nutshell. If she's new, they can add her from there.
+Support gets something in return. When they open a ticket in Zendesk, they can see that person's details from Nutshell. If the person is new, they can add them from the same screen.
 
-Nutshell says setup takes about 10 to 15 minutes. It matches people by email address, so spend a bit of time cleaning those up first.
+Nutshell says setup takes about 10 to 15 minutes. It matches people by email address, so it's worth cleaning those up before you connect the two.
 
 Here are Nutshell's main features:
 
@@ -90,31 +89,31 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Tickets, updates, and support's replies are all on the timeline
-- No extra charge for the Zendesk part
-- You get live support while you set it up
+- **Full ticket history for sales:** Tickets, updates and support's replies all appear on the timeline.
+- **Included on every plan:** There's no extra charge for the Zendesk integration, even at $13 a user.
+- **Useful to both teams:** Support can see and add contacts without leaving Zendesk.
+- **Free live help:** Support, onboarding and data migration are included if you get stuck during setup.
 
-Here are some cons:
+**Cons**
 
-- Someone who writes in from another email address won't be matched
-- Foundation only holds 100 open leads
-- Sales automation needs Pro, at $42
+- **Matches by email only:** Someone who writes from a different address won't be linked to their record.
+- **100 open leads on Foundation:** A team that's actively prospecting may need Growth, at $25 a user billed yearly.
+- **Automation starts on Pro:** Sales automation costs $42 a user, billed yearly.
 
-Overall, this is the one I'd try first. Five people pay $65 a month on Foundation, which is hard to argue with.
+Nutshell is the first one to try for most small teams. Five people pay $65 a month on Foundation and see full ticket activity. Larger teams that need approvals or detailed permissions should compare it with Salesforce.
 
 ### 2. HubSpot
 
-- **Best for:** Teams that do marketing and sales in one place
+- **Best for:** Teams that run marketing and sales in one place
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** You've got a few ways to connect it
 
-Zendesk has made an app for HubSpot. It puts ticket activity on the contact's timeline, so you can see when a ticket was opened and when it was solved. If the person isn't in HubSpot yet, it adds them.
+HubSpot is a CRM for sales, marketing and support, and there are two apps for connecting it to Zendesk. The one made by Zendesk puts ticket activity on the contact's timeline, showing when each ticket was opened and solved. It also adds people who aren't in HubSpot yet.
 
-HubSpot has made one of its own as well. That one syncs people and companies in both directions, and tickets from Zendesk into HubSpot.
+HubSpot's own app syncs people and companies in both directions, and brings tickets from Zendesk into HubSpot.
 
-The ratings on HubSpot's marketplace aren't great, to be honest: 2.2 out of 5 for Zendesk's app and 2.7 for HubSpot's. So test it with a handful of customers before you tell everyone it's ready.
+Neither app is rated highly on HubSpot's marketplace. Zendesk's has 2.2 out of 5 and HubSpot's has 2.7, so test the one you choose with a few customers before the whole team relies on it.
 
 Here are HubSpot's main features:
 
@@ -130,39 +129,38 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Emails, calls, and website visits sit next to the tickets
-- It's pretty easy to learn
-- You can start for free with two people
+- **More than one way to connect:** You can choose between two apps, or build your own flow with Zapier.
+- **Support activity beside marketing activity:** Tickets sit next to emails, calls and website visits.
+- **A free way to test:** Two people can try the CRM without paying.
+- **Company records stay in step:** HubSpot's app syncs people and companies both ways.
 
-Here are some cons:
+**Cons**
 
-- Both apps ask for a Zendesk Suite plan
-- With Zendesk's app, tickets go on the person and not on the company or the deal
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
+- **Low app ratings:** Both score under 3 out of 5, so allow time for testing.
+- **Needs Zendesk Suite:** Both apps list a Zendesk Suite plan as a requirement.
+- **Tickets only show on the person:** Zendesk's app doesn't add them to the company or the deal.
+- **Follow-ups cost much more:** Sequences are on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, it's a good home for sales and marketing, and the Zendesk part is good enough for a quick look. Five people pay $100 a month on Starter. HubSpot also sells its own help desk, so you may get asked to move. Let your support team answer that one.
+HubSpot suits teams that want marketing and sales on one database and only need a quick view of tickets. Five people pay $100 a month on Starter. If ticket detail is your main concern, Nutshell or Copper shows more.
 
 ### 3. Omniscient
 
-- **Best for:** Finding out which customers are ready for more
+- **Best for:** Finding out which customers are ready to buy more
 - **Pricing:** Pro is $139 per seat a month billed yearly, and plans start at $39
-- **What I like:** You can ask who to call and who to leave alone
 
-On Friday afternoon you've got time for three calls. Who should they be?
+[Omniscient](/) is an agentic CRM that manages the sale from first lead to closed deal. For teams with existing customers, its most useful feature is asking questions about them. On Pro, you could ask its AI agent, Otto, "Which gyms asked about adding locations this month?" It reads your team's emails and meeting notes and replies with names and the message behind each one.
 
-With [Omniscient](/) on Pro, you'd ask Otto, our AI agent, something like "Which gyms asked about adding locations this month?" It reads your team's emails and meeting notes, and gives you names, with the message behind each one.
-
-You can do it before a call too. Here, someone wanted to know what a customer had agreed to:
+You can also check one customer before a call. Here, someone asked what a customer had agreed to:
 
 ![Otto summing up what a customer agreed to](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
 
-That "still waiting for" part is what you want to know before you bring up an upgrade.
+The items they're still waiting for are worth settling before you mention an upgrade.
 
-Zendesk is on our list of about 100 apps you can connect, on every plan. If you want every ticket and reply laid out on a timeline, though, Nutshell or Copper describe that much more clearly on their pages. During the trial, connect your Zendesk and see if it covers what you need.
+Zendesk is one of about 100 apps you can connect, on every plan. Omniscient's site doesn't describe a ticket timeline the way Nutshell and Copper do, so connect your Zendesk account during the trial and check that it shows what you need.
 
-And when a customer writes to you directly, the Chrome extension shows who's in the email, right there in Gmail:
+When a customer writes to you directly, the Chrome extension lists the people in the email beside it in Gmail:
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Check who you're writing to before you reply")
 
@@ -186,35 +184,33 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can [ask about any customer](/product/ask-ai/) and see where the answer came from
-- It can [find more companies](/product/find-leads/) like your happiest customers
-- Email outreach, lead lists, and the CRM are in one seat
+- **Answers with sources:** You can [ask about any customer](/product/ask-ai/) and see the message each answer came from.
+- **Finds new customers too:** It can [look for companies](/product/find-leads/) similar to the ones you serve best.
+- **Outreach included:** Lead lists and email follow-ups are part of every seat, so you may not need another tool.
 
-Here are some cons:
+**Cons**
 
-- Asking Otto needs Pro, and that's the highest price in our chart
-- It isn't a help desk, so your support team stays in Zendesk
-- Newer than most tools here
-
-Overall, get this if you want to grow the customers you have and find new ones too. Five people pay $695 a month on Pro, or $195 on Email without the questions and call notes. If you just need to see open tickets, Nutshell costs a tenth of that.
+- **A high price for asking questions:** Otto needs Pro, which is $695 a month for five people.
+- **Less detail about tickets:** Its Zendesk connection isn't documented as clearly as Nutshell's or Copper's.
+- **Doesn't replace a help desk:** Your support team will still need Zendesk.
+- **Shorter track record:** It's newer than most tools here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zendesk&start=crm
 ```
 
+Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $695 a month on Pro, or $195 on Email without the questions and call notes. If you only need to see open tickets, Nutshell costs about a tenth of the Pro price.
+
 ### 4. Capsule
 
-- **Best for:** Small teams that know most customers by name
+- **Best for:** Small teams that want a simple CRM
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
-- **What I like:** It's small, and it's easy to keep tidy
 
-Capsule connects to Zendesk itself, and you get that from the first paid plan. Apart from that, it's a simple CRM with contacts, deals, and tasks.
+Capsule is a straightforward CRM for contacts, deals and tasks, with its own Zendesk integration from the first paid plan. It also has a shared mailbox, so the team can answer from an address like sales@. That helps keep buying questions out of the support queue.
 
-I couldn't find much detail about what the Zendesk part shows. So during the 14-day trial, open one ticket and see where it lands. It'll take you two minutes, and you'll know more than I do.
-
-One other nice thing is the shared mailbox. Your whole team can answer from an address like sales@, so questions about buying don't end up in the support queue.
+Capsule's site gives little detail on how tickets appear in the CRM. During the 14-day trial, open a test ticket in Zendesk and check where it shows up before you decide.
 
 Here are Capsule's main features:
 
@@ -229,29 +225,29 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- You can learn it in a morning
-- The Zendesk connection is included from Starter
-- Sales questions can have their own mailbox
+- **Zendesk from the first paid plan:** Copper needs its $59 plan for this, while Capsule includes it at $18.
+- **Shared sales mailbox:** Anyone on the team can answer a buying question.
+- **Plenty of contacts:** Starter holds 30,000, so a small company has a lot of room to grow.
+- **Simple to look after:** The feature list is short, so there's less to set up and maintain.
 
-Here are some cons:
+**Cons**
 
-- Zendesk isn't on the free plan
-- Email sync and automations need Growth, at $36
-- Its site doesn't say much about how tickets show up
+- **Little information about tickets:** You'll have to test the integration to see what it shows.
+- **Not on the free plan:** Zendesk needs Starter or higher.
+- **Email sync needs Growth:** Automations do too, at $36 a user billed yearly.
 
-Overall, it's a good fit if you'd like things calm and simple. Five people pay $90 a month on Starter.
+Capsule is a good option for a small team that values simplicity over depth. Five people pay $90 a month on Starter. If seeing support's replies matters, Nutshell documents that clearly and costs less.
 
 ### 5. Copper
 
 - **Best for:** Teams that work in Gmail all day
 - **Pricing:** Professional is $59 per seat a month, billed yearly
-- **What I like:** Tickets can show up on the person, the company, and the deal
 
-Remember Dana's front desk? Now imagine you're about to email Dana's boss, who owns the gyms. He never wrote a ticket. But Copper can show it on the company as well, so you'd still see it.
+Copper is a CRM built for Google Workspace, and it works inside Gmail and Google Calendar. Its Zendesk integration can show tickets on the lead, person, company or deal. That matters when you're writing to a manager who never opened a ticket, because you'd still see the one their colleague sent.
 
-It brings over new, open, pending, and solved tickets. You can click one to open it in Zendesk, and you choose which teams get to see them. Since Copper lives in Gmail, you see all this while you're writing.
+It brings over new, open, pending and solved tickets. You can choose which teams see them and click one to open it in Zendesk. Because Copper sits beside your inbox, you can check for tickets while you're writing an email.
 
 Here are Copper's main features:
 
@@ -266,29 +262,29 @@ Here are Copper's main features:
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You can see a ticket from the lead, the person, the company, or the deal
-- Solved tickets stay in the history
-- You don't have to leave your inbox to check
+- **Tickets where you need them:** They can appear on the lead, person, company or deal.
+- **Solved tickets are kept:** You can see past problems as well as current ones.
+- **No need to leave Gmail:** Ticket information is available beside the message you're writing.
+- **Access controls:** You decide which teams can see support tickets.
 
-Here are some cons:
+**Cons**
 
-- The Zendesk connection needs Professional or Business
-- It's made for Google Workspace, so Outlook teams should look elsewhere
-- To open the full ticket, you need a Zendesk account
+- **Zendesk needs Professional:** Basic, at $23 a seat billed yearly, doesn't include it.
+- **Best for Google users:** Teams on Outlook won't get the main benefit.
+- **Full tickets need a Zendesk account:** Sales can see the summary, but not open the thread without one.
 
-Overall, it's the best ticket view on this list if you use Gmail. Five people pay $295 a month on Professional.
+Copper has the most flexible ticket view on this list, and it's the best choice if your team lives in Gmail. Five people pay $295 a month on Professional. If you use Outlook or want to spend less, choose Nutshell.
 
 ### 6. Salesforce
 
-- **Best for:** Bigger teams with approvals and rules
+- **Best for:** Bigger teams with approvals and complex processes
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100, billed yearly
-- **What I like:** You can make it follow almost any process
 
-Maybe a gym chain with 80 locations wants a discount, and three people have to approve it. Salesforce is made for that kind of thing.
+Salesforce is designed for companies whose sales process has many steps. If a gym chain with 80 locations asks for a discount that three people must approve, Salesforce can be set up to handle that.
 
-You can connect it to Zendesk with Zapier, which passes information from one app to another. For example, a new ticket could create a task for the person who looks after that customer. That's fine for a warning light. If you want more, plan it as a small project and ask someone who does this for a living.
+You can connect it to Zendesk with Zapier, which passes information from one app to another. For example, a new ticket could create a task for the person who manages that customer. That works well as an alert. A deeper connection is a larger project, and it's best to involve a Salesforce specialist.
 
 Here are Salesforce's main features:
 
@@ -303,33 +299,31 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It can handle approvals, regions, and lots of teams
-- Plenty of people know how to set it up
-- Slack comes with it, so sales and support can talk
+- **Handles complex sales:** It can support approvals, regions and several teams.
+- **Slack included:** Sales and support can discuss a customer there at no extra cost.
+- **Room to grow:** There are plans well beyond Pro Suite if your needs expand.
 
-Here are some cons:
+**Cons**
 
-- Automations need Pro Suite, and you get 5 flows there
-- Connecting other software through its API costs extra on Pro Suite
-- Someone has to look after it
+- **Tickets come through Zapier:** You'll need to set up and maintain each alert yourself.
+- **Limited automation:** Pro Suite is the first plan with Flow Builder, and it allows 5 flows.
+- **API access costs extra:** It's $25 more per user on Pro Suite.
+- **Needs an administrator:** Someone has to manage the setup as your process changes.
 
-Overall, pick it if you've got 50 salespeople or you're about to. Five people pay $500 a month on Pro Suite, which is a lot for a warning light.
+Salesforce makes sense for companies with around 50 salespeople, or that expect to reach that size soon. Five people pay $500 a month on Pro Suite, which is high if all you need is a ticket alert. Small teams will be better served by Nutshell or Capsule.
 
 ### 7. Zendesk Sell
 
-- **Best for:** Teams that already use it, for now
+- **Best for:** Teams that already use it, until August 2027
 - **Pricing:** Its product page lists plans from $19 a month
-- **What I like:** Sales and support share the same customer
 
-You'd think Zendesk's own CRM would be number one. It might have been. But Zendesk is retiring Sell on August 31, 2027.
+Zendesk Sell is Zendesk's own sales CRM, and it shares customer details with the support tool directly. It would be a natural choice, but Zendesk is retiring it on August 31, 2027. For that reason, it isn't a good option for a new team.
 
-So if you're choosing a new CRM today, please don't choose this one. You'd spend the spring moving in and the summer moving out.
+Current customers can keep using it as usual until that date. Your data is deleted after that, or earlier if your subscription ends first. Export it well in advance, and check that your notes and emails are included.
 
-If you're already on it, you've got some time. Zendesk says customers can keep using it as usual until that date. After that, your data gets deleted, or earlier if your subscription ends first. Export it well before then, and check that your notes and emails came along.
-
-Zendesk has teamed up with Pipedrive to help people move, and Pipedrive has a step-by-step guide for it. Pipedrive also has its own Zendesk app, which shows a ticket's number, subject, and status on the deal.
+Zendesk has partnered with Pipedrive to help customers move, and Pipedrive has a step-by-step migration guide. Pipedrive also has a Zendesk app that shows a ticket's number, subject and status on the deal.
 
 Here are Zendesk Sell's main features:
 
@@ -342,60 +336,64 @@ Here are Zendesk Sell's main features:
 - **Forecasting and reports:** with dashboards you can change
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about Zendesk Sell:
+**Pros**
 
-- It was made to work with Zendesk's support tool
-- Calling is part of it
-- You've still got months to plan your move
+- **Built for Zendesk:** Sales and support share customer details without a separate integration.
+- **Calling included:** You can make and log calls, and work through a list with the power dialer.
+- **Time to plan a move:** Full access continues until the retirement date.
 
-Here are some cons:
+**Cons**
 
-- It's going away on August 31, 2027
-- Your data gets deleted after that
-- Zendesk's main price list doesn't show Sell, so ask before you count on a price
+- **Closing on August 31, 2027:** Any setup work you do now will have to be repeated elsewhere.
+- **Data is deleted:** You need to export everything before the deadline.
+- **Unclear pricing:** Zendesk's main price list no longer shows Sell, so confirm the price before you rely on it.
 
-Overall, use the time you have to pick something else and move without a rush. Nutshell and Pipedrive would be the first two I'd look at.
+If you use Zendesk Sell today, start comparing replacements now so you can move without rushing. Nutshell and Pipedrive are good places to begin. New teams should choose something else.
 
 ## What to do before you contact a customer
 
-Even the best connection won't help if nobody looks. So agree on something simple with your team. This would fit on a sticky note:
+An integration only helps if people check it. Agree on a simple rule that every salesperson can follow before they write or call:
 
 ```graphic
 kind: rows
 # Check for tickets before you write
 > It takes about ten seconds
 No open tickets | [+ Go ahead] | Send your email or make the call
-Open for a day or two | [~ Mention it] | "I see Luis is helping you with the login"
+Open for a day or two | [~ Mention it] | Say that you know support is helping them
 Open for longer than that | [- Wait] | Talk to support first, then call and ask how you can help
-Solved this week | [+ Great time] | "Is everything working again?" is a lovely first line
+Solved this week | [+ Good time] | Ask whether everything is working again
 ```
 
-The last one's my favorite. When you've just fixed something for a person, and you were quick and kind about it, they tend to like you. It's a much better time to talk about new locations than some random Tuesday.
+A recently solved ticket can be a good moment to get in touch, because the customer has just had a helpful experience with your team.
 
-If it's a bad week and the ticket's been open for nine days, try this:
+When a ticket has been open for several days, hold the sales message and help first. You could write something like this:
 
 > Hi Dana, I saw your front desk still can't log in. I talked to Luis this morning, and he expects to have it fixed by 3. I'll call you at 4 to make sure it worked. Everything else can wait.
 
-There's no pitch in there at all. And when you do call about renewing in May, she'll remember that you called about the login.
+The message doesn't try to sell anything. It shows that your teams talk to each other, which makes the renewal conversation easier later on.
 
 ## How to get sales and support to talk to each other
 
-Software can only do part of this. Here are three things that don't cost anything:
+Software covers part of this. These three habits help with the rest:
 
-1. **Give support an easy way to pass on good news.** A tag in Zendesk like "wants-more" is enough. Then sales can check that tag every morning.
-2. **Look at your ten biggest customers together once a month.** Support knows who's struggling, and sales knows who's renewing. Put the two lists next to each other.
-3. **Say thank you.** If Luis's tip turns into a sale, tell him. Tell his manager, too. You'll get a lot more tips.
+1. **Give support an easy way to pass on interest.** A Zendesk tag such as "wants-more" is enough. Sales can then check it each morning.
+2. **Review your ten biggest customers together once a month.** Support knows who's having trouble, and sales knows who's renewing.
+3. **Share the results.** When a tip from support leads to a sale, tell the person who passed it on and their manager. People are more likely to keep helping when they can see it worked.
 
 ## Which CRM is best for Zendesk?
 
-For most small teams, it's Nutshell. You get the tickets, the updates, and the replies on the customer's page, on every plan. If you're in Gmail all day and can pay a bit more, Copper's ticket view is great. And if you're on Zendesk Sell, start looking around now.
+Nutshell is the best choice for most small teams. Tickets, updates and replies appear on the customer's page on every plan, and five people pay $65 a month.
 
-If you'd like to know which of your happy customers want more, [ask Otto](/).
+Copper is worth the higher price if you work in Gmail and want tickets on companies and deals. HubSpot fits teams that share a database with marketing, Capsule keeps things simple, and Salesforce handles complex approvals. If you're on Zendesk Sell, begin planning your move now.
 
-Here are two more posts you might like:
+If you'd also like to know which customers are ready for more, [Omniscient can answer that from your emails and meetings](/).
+
+You can read more in these guides:
 
 - [Copper CRM review](/blog/copper-crm-review/)
 - [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
+
+Whichever CRM you choose, connect it to Zendesk during the trial and look up three customers you know well. You'll soon see whether it gives your team the full picture.
 
 ```faq
 Q: Is Zendesk a CRM?
@@ -404,7 +402,7 @@ Q: Which CRM works best with Zendesk?
 A: Nutshell, for most small teams. Its own integration puts tickets and replies on the customer's page, and it shows customer details inside Zendesk.
 Q: Can salespeople see tickets without a Zendesk seat?
 A: Yes, if the CRM shows them. Nutshell adds tickets to the timeline, and Copper shows them on people, companies and deals. To open the full ticket in Zendesk, you need an account there.
-Q: What should I use instead of Zendesk Sell?
+Q: What can you use instead of Zendesk Sell?
 A: Zendesk has partnered with Pipedrive to help its Sell customers move, and Pipedrive has an app for Zendesk. Nutshell is worth a look too. Whatever you pick, export your data from Sell before August 31, 2027.
 ```
 

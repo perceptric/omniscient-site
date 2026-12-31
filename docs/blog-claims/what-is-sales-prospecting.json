@@ -11,7 +11,7 @@
     },
     {
       "id": "example",
-      "claim": "Shift-planning app for restaurants, 85 staff, groups with 3 to 10 locations, fifty companies, 25 companies on Monday",
+      "claim": "Shift-planning app for restaurants, 85 staff, groups with 3 to 10 locations, fifty companies, 15 companies on Monday",
       "status": "example",
       "evidence": "Sample business and list sizes"
     },
@@ -38,6 +38,12 @@
       "claim": "Omniscient builds a lead list with work emails from a description, and you choose who to save",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "fifteen",
+      "claim": "15 companies at three minutes each is 45 minutes of research, inside the hour a day",
+      "status": "math",
+      "evidence": "15 x 3 = 45"
     }
   ]
 }

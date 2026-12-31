@@ -11,6 +11,6 @@
     {"id": "outlook-com", "claim": "Outlook.com with a Microsoft 365 subscription: 5,000 daily recipients, 1,000 daily non-relationship recipients, lower for non-subscribers and new accounts", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/sending-limits-in-outlook-com"},
     {"id": "gmail", "claim": "Gmail mail merge on Business Standard, Workspace Individual and other plans; Google Sheet as source; automatic unsubscribe link; up to 1,500 recipients a day; no merge tags in subject lines", "status": "supported", "evidence": "https://support.google.com/mail/answer/12921167?hl=en"},
     {"id": "omniscient", "claim": "Omniscient sends from your own Gmail or Microsoft 365 mailbox, fills in details such as first names, stops when someone replies; no bulk newsletters", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and .claude/skills/omniscient-positioning/SKILL.md"},
-    {"id": "example", "claim": "A flooring supplier inviting 140 fitters on May 6; a test range of 1 to 20; a newsletter to 4,000 people; a product code OAK-HB-14MM", "status": "example", "evidence": "Sample list used through the guide"}
+    {"id": "example", "claim": "A flooring supplier inviting 140 fitters on May 6; a test range of 1 to 20; a newsletter to 4,000 people; a product code OAK-HB-14MM; three test rows; ten minutes for a test", "status": "example", "evidence": "Sample list used through the guide"}
   ]
 }

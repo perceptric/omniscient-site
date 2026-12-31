@@ -136,9 +136,9 @@
     },
     {
       "id": "example",
-      "claim": "A team selling irrigation equipment, Mr. Hollis, a phone at 11%, a call at 2 that shows at 4:30, a phone from 2019, 5 PM, ten seconds",
+      "claim": "A reminder set for 2 PM that shows at 4:30; a battery check at 5 PM; finding a customer in ten seconds; two pumps before May",
       "status": "example",
-      "evidence": "a sample team of five on the road"
+      "evidence": "a sample team of five on the road that sells irrigation equipment"
     },
     {
       "id": "features-zoho-crm",
@@ -187,6 +187,18 @@
       "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Mobile apps: for iPhone and Android; Email campaigns: personalized emails to a list, on every plan; Relationship view: see who on your team knows whom; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; No hidden limits: on contacts, custom fields, or pipelines; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro",
       "status": "supported",
       "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "5 x $14 = $70; 5 x $7 = $35"
     }
   ]
 }

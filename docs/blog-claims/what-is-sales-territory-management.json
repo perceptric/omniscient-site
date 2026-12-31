@@ -38,6 +38,12 @@
       "claim": "Workflows set an owner and send Slack alerts; companies have an owner field",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "whatif",
+      "claim": "Three people 792 visits, two people 528; group B at 3 visits: 360 + 540 = 900; group B at 1 visit: 360 + 180 = 540",
+      "status": "math",
+      "evidence": "From the sample workload"
     }
   ]
 }

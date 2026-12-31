@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Own pages of Attio, HubSpot, Pipedrive, Salesforce Sales Cloud, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "evidence_scope": "Own pages of Attio, HubSpot, Pipedrive, Salesforce (pricing, Agentforce, Starter Suite, Free Suite, help and Trailhead), and tryomniscient.com/pricing",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "attio-prices",
@@ -246,7 +246,7 @@
       "id": "salesforce-prices",
       "claim": "Salesforce Sales Cloud: Free Suite: $0/user/month (comparison table, no billing label); Starter Suite: $25/user/month, billed monthly or annually; Pro Suite: $100/user/month billed annually; Core: $195/user/month billed annually; Advanced: $395/user/month billed annually; Max: $550/user/month billed annually",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/sales/pricing/"
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026)"
     },
     {
       "id": "salesforce-trial",
@@ -378,7 +378,7 @@
       "id": "sf-flex",
       "claim": "Flex Credits: 500,000 on Core, 1 million on Advanced and 2.75 million on Max per org; $500 per 100,000 more; $2 a conversation for customer-facing agents",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/agentforce/pricing/ and https://www.salesforce.com/sales/pricing/ (already in the post; the $500 and $2 prices weren't re-read on 2026-12-26)"
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ and https://www.salesforce.com/sales/pricing/ (both read December 30, 2026)"
     },
     {
       "id": "attio-team-of-6",
@@ -394,9 +394,9 @@
     },
     {
       "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: 20, $20,000, $40,000",
+      "claim": "Sample figures in the example graphics and product screenshots: 20 units, $20,000, $40,000",
       "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+      "evidence": "Example figures"
     },
     {
       "id": "features-salesforce",
@@ -415,6 +415,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "sf-free-suite-users",
+      "claim": "Free Suite is $0 for up to two users",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/free-crm/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-starter-ai",
+      "claim": "Starter Suite includes the Agentforce Coworker assistant, which answers questions, drafts emails and updates records after you confirm, and AI that transcribes and summarizes video calls",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-starter-emails",
+      "claim": "Starter includes 2,000 marketing emails a month; another 1,000 cost $10 a month",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-custom-objects",
+      "claim": "Custom objects, custom apps and AgentExchange access start on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 30, 2026); https://www.salesforce.com/sales/pricing/ (comparison table read December 30, 2026)"
+    },
+    {
+      "id": "sf-table-new",
+      "claim": "Approval processes, Pipeline Inspection, territories, conversation intelligence, API access, Slack Business+ and Tableau Next are included from Core; call summaries, sales signals and the prospecting and pipeline agents are paid extras on Core and Advanced; Slack's free plan comes with Free, Starter and Pro, Slack Enterprise+ with Max; reports and dashboards are on every edition; Momentum is listed twice, as included from Core and as a paid extra",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (comparison table read December 30, 2026)"
+    },
+    {
+      "id": "sf-names",
+      "claim": "Core replaces Enterprise, Advanced replaces Unlimited, Max replaces Agentforce 1",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (comparison table read December 30, 2026)"
+    },
+    {
+      "id": "sf-foundations",
+      "claim": "Salesforce Foundations is $0 and includes limited Flex Credits",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ (read December 30, 2026); https://www.salesforce.com/sales/pricing/ (comparison table read December 30, 2026)"
+    },
+    {
+      "id": "sf-agentexchange",
+      "claim": "AgentExchange has more than 12,000 apps and integrations",
+      "status": "supported",
+      "evidence": "https://trailhead.salesforce.com/content/learn/modules/agentexchange-quick-look/experience-the-new-agentexchange (read December 30, 2026)"
+    },
+    {
+      "id": "sf-custom-object-layout",
+      "claim": "Salesforce builds the page layout automatically when you create a custom object",
+      "status": "supported",
+      "evidence": "https://trailhead.salesforce.com/content/learn/modules/data_modeling/objects_intro (read December 30, 2026)"
+    },
+    {
+      "id": "sf-scoring",
+      "claim": "Opportunity scores run from 1 to 99 with the factors behind them. Building your own model needs at least 200 won and 200 lost deals in the last 24 months; otherwise a global model built on anonymous data is used",
+      "status": "supported",
+      "evidence": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/sales_ai_for_everyone.pdf (updated July 22, 2026, read December 30, 2026)"
+    },
+    {
+      "id": "sf-pipeline-inspection",
+      "claim": "Pipeline Inspection shows changes to amounts, stages and close dates",
+      "status": "supported",
+      "evidence": "https://trailhead.salesforce.com/content/learn/modules/pipeline-inspection-quick-look/get-to-know-pipeline-inspection (read December 30, 2026)"
+    },
+    {
+      "id": "sf-agents",
+      "claim": "Agentforce for Sales researches and ranks prospects, replies to inbound leads, books meetings and updates deals, in suggestive or autonomous mode",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/ai-sales-agent/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-ci-recording",
+      "claim": "Conversation Insights doesn't record calls; it processes recordings",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/conversation-intelligence/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-headless",
+      "claim": "Headless Sales lets people look up accounts and update deals in Slack, Teams, ChatGPT and Claude",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-agentforce-of-6",
+      "claim": "Six Core seats with Agentforce for Sales cost at least $2,070 a month, $24,840 a year",
+      "status": "math",
+      "evidence": "6 x ($195 + $150); x 12"
     }
   ]
 }

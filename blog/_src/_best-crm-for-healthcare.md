@@ -11,23 +11,21 @@ summary: "The 8 best healthcare CRMs, which ones sign a HIPAA agreement and on w
 
 # 8 Best CRMs for Healthcare in 2027
 
-Behind the front desk of a physical therapy clinic, there's a yellow notepad. The first line says, "Dr. Osei sent 3 this month. Send cookies."
+Choosing a CRM for healthcare starts with a question most other businesses don't face: will it hold patient information? Your answer decides which tools you can use, which plan you need and how much you'll pay.
 
-That notepad might be the most valuable thing in the building. It knows which doctors send you patients, how many, and who likes oatmeal raisin. It's a CRM, really. It just can't remind you of anything, and it's sitting very close to somebody's coffee.
+This guide compares the 8 best healthcare CRMs. Some help clinics bring in patients and keep track of referring doctors, and others suit hospital groups or companies that sell to clinics. For each one, you'll find what the vendor's own pages say about HIPAA, the main features, the pros and cons, and the monthly price for six people.
 
-A healthcare CRM does the same job, with backups. It keeps track of the people around your clinic: referring doctors, new patients who called, and partners you'd like to hear from again.
+If you'd like a short list:
 
-There are 8 of them below. Some are for clinics that want more patients or more referrals. Others are for companies that sell to clinics. For each one, I'll go over what it does, what six people would pay, and what the vendor itself says about HIPAA.
-
-We make one of the eight, Omniscient. It's only for that second group, the companies selling to clinics, and patient information shouldn't go in it.
+- **Less Annoying CRM** for a small clinic that wants a HIPAA agreement at a low price
+- **Nutshell** for a clinic that grows through referrals and keeps patient details elsewhere
+- **Salesforce Health Cloud** for hospitals and groups with many locations
 
 ## Will you keep patient information in your CRM?
 
-Please answer this one first, because it changes your whole list.
+HIPAA is the US law that protects people's health information. If a vendor stores that information for you, you need a signed contract with them called a business associate agreement (BAA). Some CRMs offer one on every plan, some only on the highest plan, and some don't mention it.
 
-HIPAA is the US law that protects people's health information. If a vendor is going to store that information for you, you need a signed agreement with them. It's called a business associate agreement, or BAA. Some CRMs offer one on every plan, some only on the biggest plan, and some don't mention it at all.
-
-This is what each company's own pages say:
+Here's what each company's own pages say:
 
 ```graphic
 kind: rows
@@ -42,23 +40,23 @@ Salesforce Health Cloud | [~ Ask] | Its page calls it HIPAA-ready, so ask about 
 Nutshell | [= Not listed] | Its healthcare page doesn't mention a BAA
 ```
 
-There's an easier road, and lots of small clinics could take it. Keep patients out of your CRM and only track the people who send them. "Dr. Osei, three referrals in May, likes cookies" doesn't tell anyone a thing about a patient.
+There's also a simpler approach that can suit a small clinic: keep patients out of the CRM and only track the people who refer them. A note such as "Dr. Osei, three referrals in May" helps you follow up and doesn't identify a patient.
 
-I'm not a lawyer, and a signed BAA doesn't cover everything you have to do. So check your plan with whoever looks after compliance before anybody types in a diagnosis.
+A signed BAA is only one of your duties under HIPAA. Ask whoever handles compliance for you to check your plan before anyone enters health details.
 
 ## What to look for in a healthcare CRM
 
-- **The right agreement, on a plan you can afford:** Look at the price of the plan with the BAA, since that's the one you'd be buying.
-- **Referral tracking:** Can you link a new patient or a visit to the practice that sent them?
-- **Reminders:** Your front desk is busy. The CRM should be the one that remembers to call back on Thursday.
-- **Something people can learn in a morning:** Nobody at a clinic has a free week for training.
-- **What it isn't:** A CRM won't replace your medical records system (your EHR). It sits next to it.
+- **The agreement you need, on a plan you can afford:** Compare the prices of the plans that include a BAA, since those are the ones you'd buy.
+- **Referral tracking:** You should be able to link a new patient or lead to the practice that sent them.
+- **Reminders:** A busy front desk needs the CRM to flag who's due a call back.
+- **Quick training:** Clinics rarely have a free week to learn software, so a simple layout helps.
+- **A clear role next to your EHR:** An EHR holds medical records. A CRM works alongside it and can't replace it.
 
-I'll use a clinic with six people for the prices.
+The prices below are for a clinic with six people.
 
 ## 8 best healthcare CRMs in 2027
 
-Here are the best CRMs for healthcare:
+Here are the best CRMs for healthcare, with each one's position on patient information:
 
 ```tools
 Tool | Domain | BAA for patient information | Best for | Price for 6 people
@@ -76,11 +74,10 @@ HighLevel | gohighlevel.com | $297 a month extra | Texting | [$97/month](https:/
 
 - **Best for:** Small clinics that want a BAA without a big plan
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** The HIPAA agreement is included for everyone
 
-This is the yellow notepad's nice, organized cousin. Each doctor who refers to you gets a page with notes, emails, and a reminder for the next call. And every morning, you get an email with the people you need to get back to.
+Less Annoying CRM is a simple contact manager with one plan. Each doctor who refers patients to you gets a page with notes, emails and a reminder for the next call. A daily email then lists everyone you need to get back to.
 
-Its HIPAA page is refreshingly short. You sign the BAA on their help site, and you only put protected health information in the fields that are listed in it. That second bit is important, so show those fields to everyone at the front desk. It's easy to type something into the wrong box when the phone's ringing.
+It's the most straightforward option here for HIPAA. You sign the BAA on its help site, and protected health information may only go in the fields the agreement lists. Show your front desk staff which fields those are, because the rule depends on everyone following it.
 
 Here are Less Annoying CRM's main features:
 
@@ -95,31 +92,30 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- You don't pay more to get a BAA
-- You can learn it in a morning
-- Real people answer the phone, even during the trial
+- **BAA on every account:** You don't have to move to a higher plan to get the agreement.
+- **Simple to explain:** Every feature is in one plan, and each contact's history is on one page.
+- **Free phone support:** You can call for help even during the trial.
 
-Here are some cons:
+**Cons**
 
-- Its pages don't mention automatic follow-up series, so you'd work from reminders
-- It's not a medical records system
-- It looks pretty plain
+- **Automatic follow-up series aren't listed:** Its pages don't mention them, so plan for staff to send each message.
+- **Limited fields for health data:** Protected information is only allowed in the places the BAA names.
+- **No view-only price:** Everyone pays $15, including staff who only look something up now and then.
 
-Overall, it's where I'd start with a small clinic. Six people pay $90 a month before tax, and the 30-day trial doesn't need a card.
+Less Annoying CRM is the best starting point for a small clinic. Six people pay $90 a month before tax, and the 30-day trial doesn't need a card. If you want automatic email series or heavy advertising tools, consider HubSpot.
 
 ### 2. Nutshell
 
 - **Best for:** Clinics that grow through referrals
-- **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** You can see who's really sending you patients
+- **Pricing:** Starts at $13 per user a month, billed yearly. Growth is $25
 
-Nutshell has a page for healthcare, and most of it is about referrals. You make a pipeline for them, and you link each new lead to the practice that sent it.
+Nutshell is a sales CRM with email marketing available as an add-on, and its healthcare page focuses on referrals. You set up a pipeline for them and link each new lead to the practice that sent it.
 
-Give that three months and you might be surprised. Maybe the big hospital everyone fusses over sent you two people, and a tiny running shop down the road sent nine. That shop deserves some cookies.
+After a few months, you'll have a clear picture of who sends you patients. The results can be surprising: a large hospital might have referred two people while a local running shop sent nine. That tells you where to spend your time.
 
-The page also describes encryption, access by role, and a SOC 2 Type II certification (that's an outside check of a company's security). It doesn't mention HIPAA or a BAA. So ask Nutshell before any patient details go in, and use it for the doctors and partners until you have an answer.
+The same page describes encryption, access by role and SOC 2 Type II certification, which is an outside check of a company's security. It doesn't mention HIPAA or a BAA. Ask Nutshell before entering patient details, and limit it to doctors and partners until you have an answer.
 
 Here are Nutshell's main features:
 
@@ -134,31 +130,30 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- It's easy to compare referral sources
-- They'll set you up and move your data for free
-- There's no limit on contacts
+- **Clear referral sources:** Linking leads to the practice that sent them makes sources easy to compare.
+- **Free onboarding:** The team helps you set up and moves your data across.
+- **Unlimited contacts:** You can add every local practice without watching a limit.
 
-Here are some cons:
+**Cons**
 
-- You'd have to ask about a BAA
-- The $13 plan stops at 100 open leads
-- Automated follow-ups start on Pro, at $42
+- **No BAA listed:** You'll need a direct answer from the company before storing patient information.
+- **Small lead limit on Foundation:** The $13 plan stops at 100 open leads.
+- **Follow-ups start on Pro:** Automated ones cost $42 a user.
 
-Overall, it's a really good fit if referrals keep your lights on. Six people pay $150 a month on Growth, which gets rid of that lead limit and adds activity reports.
+Nutshell is a very good fit when referrals bring in most of your patients. Six people pay $150 a month on Growth, which removes the lead limit and adds activity reports. If you need to store health details, choose a tool with a published BAA.
 
 ### 3. HubSpot
 
 - **Best for:** Clinics that advertise for new patients
-- **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** The forms and booking links are great
+- **Pricing:** Free for two users, then from $20 per seat a month. Enterprise starts at $150
 
-Say you run ads for back pain. People land on your site, fill in a form, and pick a time for a first call. HubSpot is really good at that part, and it'll remind you about the ones who never booked.
+HubSpot is a CRM with strong tools for turning website visitors into appointments. Say you run ads for back pain treatment. People reach your site, fill in a form and book a first call from a link, and you can set tasks for the ones who never booked.
 
-Storing health details is another matter. HubSpot's Sensitive Data settings need an Enterprise plan. An admin turns them on, chooses health data, ticks the box that says you're covered by HIPAA, and accepts the BAA. Then you mark the exact fields that will hold protected information.
+Storing health details takes a higher plan. HubSpot's Sensitive Data settings need Enterprise. An admin turns them on, chooses health data, confirms that HIPAA applies to you and accepts the BAA. You then mark the exact fields that will hold protected information.
 
-On the cheaper plans, keep your forms friendly and vague. "I'd like an appointment, please call after five" is all you need to get started.
+On lower plans, keep your forms general. A name, a phone number and a preferred time to call are enough to get started.
 
 Here are HubSpot's main features:
 
@@ -172,30 +167,28 @@ Here are HubSpot's main features:
 - **Mobile app:** for iPhone and Android
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It catches people who find you online
-- You can start for free with two people
-- It can hold health data, if you're on Enterprise and set it up
+- **Strong online lead capture:** Forms, chat and booking links all create contacts automatically.
+- **Free for two people:** You can test the forms before you pay.
+- **Can store health data:** Enterprise includes the settings and the agreement to do it.
 
-Here are some cons:
+**Cons**
 
-- Enterprise starts at $150 a seat, plus $3,500 for onboarding
-- Automatic follow-ups need Professional
+- **HIPAA support is expensive:** Enterprise is $150 a seat plus $3,500 for onboarding.
+- **Automatic follow-ups cost more:** Sequences start on Professional, at $90 to $100 a seat.
+- **Setup matters:** Each protected field has to be marked by an admin, so mistakes are possible.
 
-Overall, go with it if your website brings in most of your new patients. Six people pay $120 a month on Starter. If you need patient details in there, it's $900 on Enterprise.
+HubSpot is a sensible choice if your website brings in most of your new patients. Six people pay $120 a month on Starter, or $900 on Enterprise if you need to store health details. For a small clinic whose main need is the BAA, Less Annoying CRM costs far less.
 
 ### 4. Salesforce Health Cloud
 
 - **Best for:** Hospitals and groups with lots of locations
 - **Pricing:** Starts at $350 per user a month, billed yearly
-- **What I like:** It's built around patients and their care
 
-Health Cloud is a different animal from the rest of this list. You get a patient's timeline, their care team, their care plan, and their referrals, along with room for clinical and insurance data. It can connect to an EHR too.
+Health Cloud is Salesforce's version for healthcare, and it goes much further than a sales CRM. It brings together a patient's timeline, care team, care plan and referrals, with data models for clinical and insurance details. It can also connect to an EHR.
 
-Salesforce's page describes it as HIPAA-ready. I'd still ask them exactly what they'd sign and which products it covers, since you can buy a lot of extras with it.
-
-If your clinic has one waiting room and a fish tank, this is much more than you need.
+Salesforce describes it as HIPAA-ready. Ask exactly what agreement they'd sign and which products it covers, because many of the extras are sold separately.
 
 Here are Salesforce Health Cloud's main features:
 
@@ -209,37 +202,34 @@ Here are Salesforce Health Cloud's main features:
 - **Home Health:** for visits at home, as an add-on from $30 per login a month
 - **Agentforce for Health:** AI agents, sold as an extra on some plans
 
-Here are some things I like about Salesforce Health Cloud:
+**Pros**
 
-- It's made for healthcare from the ground up
-- It works for patients, members, and providers
-- There's a 30-day trial with no card
+- **Designed for care teams:** Patients, care plans and referrals are part of the product from the start.
+- **Works for several kinds of organization:** It covers patients, insurance members and providers.
+- **30-day trial:** You can explore it without a card.
 
-Here are some cons:
+**Cons**
 
-- Advanced is $525, and the biggest edition is $725
-- You'll need people to set it up and run it
-- It's too much for a single clinic
+- **High cost at every level:** Core is $350 per user, Advanced is $525 and the top edition is $725.
+- **Needs a dedicated team:** Someone has to configure, connect and maintain it.
+- **BAA details aren't on the page:** You'll have to confirm the agreement with Salesforce.
 
-Overall, it's for hospitals, insurers, and big groups. Six people would pay $2,100 a month, but if you're a team of six, I'd look at number one or two.
+Health Cloud makes sense for hospitals, insurers and large groups with an IT team. Six people would pay $2,100 a month on Core, so a single clinic is better served by Less Annoying CRM or Nutshell.
 
 ### 5. Omniscient
 
 - **Best for:** Companies that sell to clinics and hospitals
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It finds the person at the clinic who can say yes
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes are on Pro, at $139
 
-Let's switch sides for a minute. Say you sell ultrasound machines. Your buyer is a clinic manager in Ohio who's covering for the receptionist today, and she isn't filling in anyone's web form.
+[Omniscient](/) is an agentic CRM for the other side of healthcare: the companies that sell equipment, software and services to it. It isn't meant for patient information, so clinics that need to store any should choose a tool here that offers a BAA.
 
-With [Omniscient](/), you describe the clinics you'd like to work with, and you get [a list of people](/product/find-leads/) with verified work emails. Otto, the AI agent inside, writes the first email and the follow-ups, and you can send them from your own mailbox:
+Say you sell ultrasound machines, and your buyer is a clinic manager in Ohio. You describe the clinics you'd like to work with and get [a list of people](/product/find-leads/) with verified work emails. Otto, the AI agent, drafts the first email and the follow-ups, and they're sent from your own mailbox:
 
-![An Otto email draft in Omniscient, ready to check and send](/assets/blog/product/otto-email-draft.webp "A first draft from Otto, so you don't start with a blank page")
+![An Otto email draft in Omniscient, ready to check and send](/assets/blog/product/otto-email-draft.webp "A first draft from Otto, ready to edit")
 
-Maybe you've already got a clinic in mind. Open its website and the Chrome extension finds the people who work there, with a button to save them:
+If you already have a clinic in mind, open its website. The Chrome extension finds the people who work there, with a button to save them:
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Who works at this company, and how to reach them")
-
-If you're a clinic yourself and you're looking for a place to keep patient information, this isn't it. Please pick a tool from this list that offers a BAA.
+![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People at the company whose website is open")
 
 Here are Omniscient's main features:
 
@@ -261,19 +251,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can find clinics and the right person in one search
-- Outreach, replies, and deals are in the same place
-- The trial has everything in Pro for 14 days
+- **Finds the decision maker:** You can search for clinic managers and owners by role, region and type of clinic.
+- **Contact details included:** Verified work emails come with every plan, so you don't need a separate data tool.
+- **One record per account:** Emails, meetings and deals for each clinic stay together, which helps when a purchase takes months.
 
-Here are some cons:
+**Cons**
 
-- It's not a place for patient information
-- It doesn't do appointments or medical records
-- There's no built-in phone dialer
+- **Not for patient information:** It has no place in a clinic's patient workflow.
+- **No free plan:** You get a 14-day trial of Pro, and then need a paid seat.
+- **No phone dialer:** Teams that sell by phone will need another tool for calls.
 
-Overall, get this if clinics are your customers. Six people pay $234 a month on Email, or $834 on Pro with notes from your calls.
+Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people pay $234 a month on Email or $834 on Pro. If you run a clinic, look at the first three tools on this list instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-healthcare&start=crm
@@ -281,15 +271,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 6. Zoho CRM
 
-- **Best for:** Clinics with a small budget and a handy coworker
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-- **What I like:** You can mark a field as health information and it gets encrypted
+- **Best for:** Clinics on a small budget with someone to handle setup
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho lists HIPAA support on its Standard plan, which is rare at this price. You email its legal team for the BAA template, and Zoho says no patient information should go in until that's signed.
+Zoho CRM is a customizable general CRM, and it lists HIPAA support on its Standard plan. You email its legal team for the BAA template, and Zoho says no patient information should be entered until it's signed.
 
-After that, the setup is up to you. You choose which fields hold health information, decide who can see them, and turn on two-step login. Zoho is very open about this being a shared job.
-
-So pick one person, give them a quiet afternoon, and have somebody else check the result. Having the feature and having it switched on are two different things.
+The rest of the setup is your responsibility. You choose which fields hold health information so they're encrypted, decide who can see them and turn on two-step login. It's worth having one person do this and a second person check it, since the protection only works once it's switched on.
 
 Here are Zoho CRM's main features:
 
@@ -301,29 +288,28 @@ Here are Zoho CRM's main features:
 - **Blueprint:** guides every deal through the same steps, from Professional
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- A BAA is possible without a huge plan
-- You can add your own fields and record types
-- Automation is on every plan
+- **Affordable HIPAA support:** You can get a BAA without buying an enterprise plan.
+- **Encrypted health fields:** Fields you mark as health information are protected individually.
+- **Automation from the free plan:** Routine reminders and updates can run on every tier.
 
-Here are some cons:
+**Cons**
 
-- Getting the settings right is your job
-- Standard has 10 custom fields per module
-- The free plan is only for three people
+- **You configure the security:** Roles, fields and login rules all depend on your setup.
+- **Limited custom fields:** Standard allows 10 per module, which may be tight for detailed intake.
+- **Free plan covers three people:** A clinic of six needs a paid plan.
 
-Overall, it's a great price for what it can do. Six people on Standard pay $84 a month before tax. If nobody on your team enjoys settings, choose Less Annoying CRM.
+Zoho CRM is excellent value for a clinic with a careful administrator. Six people on Standard pay $84 a month before tax. If nobody has time for the settings, Less Annoying CRM costs about the same and asks less of you.
 
 ### 7. monday CRM
 
 - **Best for:** Clinics that already use monday
 - **Pricing:** From $12 per seat a month, billed yearly, with at least three seats
-- **What I like:** Partners and projects are in one place
 
-Let's say you're opening a second location. There's a lease, four people to hire, a sign to order, and forty local doctors to introduce yourself to. In monday, each of those can be a board, and everyone can see what's stuck.
+monday CRM is built on boards that you can adapt to almost any kind of work. That makes it useful for the business side of a clinic. If you're opening a second location, you could track the lease, the hiring and introductions to forty local doctors in one place.
 
-For patients, you'd need Enterprise. monday's BAA only applies to that plan, and only once the HIPAA feature is turned on. On the other plans, stick with doctors, partners, and projects.
+For patient information, you'd need Enterprise. monday's BAA only applies to that plan, and only once the HIPAA feature is turned on. On other plans, keep to doctors, partners and projects.
 
 Here are monday CRM's main features:
 
@@ -335,31 +321,30 @@ Here are monday CRM's main features:
 - **Email sequences and mass emails:** from Pro
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- It's colorful, and people get it right away
-- Free viewers can look without a paid seat
-- You can change it as your clinic grows
+- **Projects and partners together:** The same system can manage referral relationships and an office move.
+- **Free viewers:** Staff who only need to look something up don't need a paid seat.
+- **Easy to change:** You can add columns and boards yourself as the clinic grows.
 
-Here are some cons:
+**Cons**
 
-- Patient information needs Enterprise, and you have to ask for the price
-- Seats come in packs, so six people pay for ten
-- Automatic email series start on Pro
+- **HIPAA support is Enterprise only:** The price isn't public, so you'll need to talk to sales.
+- **Seats come in packs:** Six people pay for ten.
+- **Email series start on Pro:** Lower plans don't include them.
 
-Overall, it's a good choice for the business side of a clinic. Ten seats on Basic are $120 a month.
+monday CRM is a good choice for managing the operations around a clinic, especially if your team knows monday already. Ten seats on Basic cost $120 a month. If your priority is patient intake, HubSpot or HighLevel will do more.
 
 ### 8. HighLevel
 
 - **Best for:** Dental and beauty clinics that text a lot
-- **Pricing:** Starter is $97 a month for the whole business
-- **What I like:** A missed call gets a text back
+- **Pricing:** Starter is $97 a month for the whole business. HIPAA support adds $297
 
-It's Monday at 8:30, and three people are calling at once. You can only pick up one. With HighLevel, the other two get a text that says you'll be right with them, so they don't go straight to the next dentist on the map.
+HighLevel combines a CRM with texting, calls, website chat and social messages. When several patients call at once and you can only answer one, it texts the others to say you'll be in touch, so they have a reason to wait.
 
-Texts, Instagram messages, and website chats all come into one place. For a front desk that's always juggling, that's a big help.
+Texts, Instagram messages and website chats arrive in one inbox, which helps a front desk that would otherwise check each app separately.
 
-Now the important bit. HighLevel says its accounts aren't HIPAA compliant by default. You can add it on any plan for $297 a month, then you sign the BAA and turn it on for your account. It can't be turned off again, so be sure before you click.
+HighLevel says its accounts aren't HIPAA compliant by default. You can add support on any plan for $297 a month, then sign the BAA and turn it on for your account. It can't be turned off again afterwards, so confirm that you need it first.
 
 Here are HighLevel's main features:
 
@@ -374,19 +359,19 @@ Here are HighLevel's main features:
 - **AI agents:** for chats, calls, and reviews, at an extra cost
 - **Mobile app:** with your conversations, calendars, and contacts
 
-Here are some things I like about HighLevel:
+**Pros**
 
-- One price for everyone at the clinic
-- Texting is at the heart of it
-- You can try it for 14 days
+- **One price for the whole clinic:** Adding a receptionist doesn't raise the plan fee.
+- **Texting at the center:** Texts, website chats and social messages share one inbox, so fewer are missed.
+- **HIPAA support on any plan:** You can add it without moving to a higher tier.
 
-Here are some cons:
+**Cons**
 
-- The HIPAA add-on costs more than three times the Starter plan
-- Texts and calls are billed on top
-- There's a lot in it, so give yourself time to set it up
+- **The add-on costs more than the plan:** HIPAA support is about three times the price of Starter.
+- **Usage is extra:** Texts, calls and emails are billed on top.
+- **Longer setup:** There are many parts to configure before your front desk can rely on it.
 
-Overall, it's great for a busy front desk. You'd pay $97 a month, or $394 with the HIPAA add-on.
+HighLevel is a good fit for a clinic that books most appointments by phone and text. You'd pay $97 a month, or $394 with HIPAA support, plus usage. A clinic with few calls won't need this much.
 
 ## How much does a healthcare CRM cost?
 
@@ -394,33 +379,35 @@ Here's what a team of six would pay each month:
 
 ![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $234, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
 
-If you need a BAA, be careful with this chart. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support. The $90 for Less Annoying CRM does.
+If you need a BAA, read the chart with care. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support, while the $90 for Less Annoying CRM does. Zoho CRM isn't in the chart. Its Standard plan lists HIPAA support and comes to $84.
 
 ## How to get more referrals from doctors
 
-You can do this on Monday in any of these tools, and you won't need a single patient's name.
+This process works in any of these tools, and it doesn't involve a single patient's name:
 
 ```steps
-1. Write down your twenty: List every doctor, trainer, school, and employer who sent somebody in the last year.
-2. Add two numbers: How many people they sent, and when the last one came.
-3. Look for the quiet ones: Sort by the last date. Anyone who used to send people and stopped goes to the top.
+1. List your top twenty sources: Include every doctor, trainer, school, and employer who sent somebody in the last year.
+2. Add two numbers: Record how many people they sent, and when the last one came.
+3. Find the ones who stopped: Sort by the last date, and put anyone who used to refer people at the top.
 4. Visit three a week: Bring something useful, like a one-page guide to who you can help and how fast you can see them.
-5. Say thank you quickly: Send a note in the same week as the referral. It costs you a stamp.
+5. Say thank you quickly: Send a note in the same week as the referral, so they know it was appreciated.
 ```
 
-Step three is my favorite. When a practice goes quiet, it's easy to think you did something wrong. Quite often, the person who knew you has moved on, and the new one has never heard of you. That's a five-minute visit and a box of cookies.
+The third step is often the most productive. When a practice stops referring, it may be that the person who knew you has moved on, and their replacement hasn't heard of you. A short visit can fix that.
 
-Not sure what to say when you walk in? Try this:
+If you're not sure how to introduce yourself, you could say something like this:
 
 > Hi, I'm Lena from the physical therapy clinic on Mill Street. Your team used to send us people after knee surgery, and I realized I've never met you. When is it hard to get your patients an appointment? I'd like to help with that.
 
 ## Which CRM is best for healthcare?
 
-If you're a small clinic and you want a BAA from day one, get Less Annoying CRM. If you grow through referrals, look at Nutshell for tracking them. And if you're a hospital group, talk to Salesforce about Health Cloud, and take your time with it.
+For a small clinic that wants a BAA from the first day, choose Less Annoying CRM. Nutshell is the better option if tracking referrals matters most and patient details stay in your EHR. Hospital groups should talk to Salesforce about Health Cloud and allow plenty of time for setup.
 
-If you sell to clinics, try [Omniscient](/). Describe the kind of clinic you'd like to work with, and see who runs it.
+If you sell to clinics, try [Omniscient](/) and describe the kind of clinic you'd like to work with.
 
-Here are a few more posts you might like:
+Whatever you choose, settle the compliance questions first and then start with your referral list. It's quick to build, and it helps you look after the people who already trust you.
+
+You may also find these helpful:
 
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 - [Salesforce pricing](/blog/salesforce-pricing/)
@@ -430,12 +417,12 @@ Q: What is a healthcare CRM?
 A: It's a CRM for clinics, hospitals and the companies that work with them. It keeps track of new patients, referring doctors and follow-ups. It doesn't replace your medical records system.
 Q: Which CRMs offer a HIPAA agreement?
 A: Less Annoying CRM signs a BAA on every account. Zoho sends a template on request. HubSpot and monday CRM offer it on Enterprise, and HighLevel sells it as an add-on for $297 a month. Check the details with your own compliance adviser.
-Q: Can I use a normal CRM for my clinic?
+Q: Can a clinic use a normal CRM?
 A: Yes, if you only keep referring doctors, partners and general questions in it. Leave out anything about a patient's health until you've signed an agreement with the vendor.
 Q: What is the difference between a CRM and an EHR?
 A: An EHR holds medical records, such as visits, results and prescriptions. A CRM holds relationships, such as who referred someone and who you need to call back.
 ```
 
 ```cta
-Sell to clinics? Find the ones you'd like to work with and who to talk to. Try Omniscient free for 14 days.
+Do you sell to clinics? Find the ones you'd like to work with and the right person to contact. Try Omniscient free for 14 days.
 ```

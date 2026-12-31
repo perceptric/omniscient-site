@@ -23,9 +23,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails, calls and meetings logged automatically; facts with quote and date; duplicates merged, details filled in",
+      "claim": "Emails, meetings and call notes saved on the record; email sync on every plan, call notes from Pro; facts with quote and date; duplicates merged, details filled in",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/clean-data/"
+      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/pricing/"
     }
   ]
 }

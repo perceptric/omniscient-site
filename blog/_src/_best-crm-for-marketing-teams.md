@@ -11,23 +11,15 @@ summary: "The 9 best CRMs for marketing teams, which ones send campaigns, which 
 
 # 9 Best CRMs for Marketing Teams in 2027
 
-You ran a webinar. 212 people signed up, someone in the chat called it "super helpful", and you walked into Monday's meeting feeling pretty good.
+Marketing teams can often say how many people opened an email or signed up for a webinar. It's harder to say how many became customers, because the email tool knows who clicked and the CRM knows who paid.
 
-Then your CEO asks, "So how many of them became customers?"
+The right CRM connects the two. Some do it by keeping your campaigns and deals in one place. Others work alongside your current email tool and track what happens to each lead after sales takes over.
 
-And you have no idea. You know how many people opened the email. You know how many clicked. But what happened after you sent the list over to sales is a bit of a mystery.
-
-It's a really common problem. Your email tool knows who clicked, and the CRM knows who paid, and the two of them have never met.
-
-A good CRM for marketing fixes that. Some do it by putting your campaigns and your deals in one place. Others leave your email tool alone and focus on what happens to each lead afterward.
-
-I'll go over the 9 best CRMs for marketing teams, who each one is for, and what you'll pay. Then I'll show you how to answer your CEO's question with four simple fields.
-
-A quick heads-up that we make Omniscient, and it's one of the 9. It doesn't send newsletters, so I'll point you to other tools if that's what you need.
+This guide compares the 9 best CRMs for marketing teams, with the main features, pros and cons, and real costs of each. You'll also find a four-field setup that shows which campaigns bring in customers, whichever CRM you use.
 
 ## Do you need to send campaigns or prove they worked?
 
-Before you compare anything, work out which of these you're missing:
+Before you compare tools, decide which of these you're missing:
 
 ```graphic
 kind: cols
@@ -48,19 +40,19 @@ col: Both
 - You may get a weaker version of each
 ```
 
-If your campaigns go out fine and nobody knows what they earned, you need the middle one. You probably don't have to replace your email tool at all.
+If your campaigns go out smoothly and nobody knows what they earned, you need the middle column. In that case, you can probably keep your email tool.
 
 ## What to look for in a CRM for marketing
 
-Here's what I'd check on every tool:
+Check these points on every tool:
 
 - **Lead source:** Can you see where someone came from, and does it stay on their record all the way to the sale?
-- **Handing leads to sales:** Does the right salesperson find out right away, or does somebody have to email a spreadsheet?
-- **How you're charged:** CRMs often charge per person on your team. Email tools often charge by contacts or emails. Work out both with your real numbers.
-- **The plan with automation:** It's rarely the cheap one.
-- **Will sales use it?** This is the big one. If they don't update the deals, you'll never know what your campaigns earned.
+- **Handing leads to sales:** The right salesperson should be told as soon as a lead arrives, without anyone sending a spreadsheet.
+- **How you're charged:** CRMs often charge per person on your team, while email tools often charge by contacts or emails. Work out both with your own numbers.
+- **The plan with automation:** It's rarely the cheapest one, so find it before you compare prices.
+- **Whether sales will use it:** This matters most. If deals aren't updated, you can't tell what your campaigns earned.
 
-Okay, on to the list.
+The examples below use a company that sells air quality monitors to schools, with three marketers and five salespeople. Its last webinar had 212 sign-ups.
 
 ## 9 best CRMs for marketing teams in 2027
 
@@ -83,13 +75,12 @@ Salesforce | salesforce.com | Basic in Starter | Yes | [$25/user/month](https://
 
 - **Best for:** Marketing teams that want everything in one place and have the budget
 - **Pricing:** Free tools, Starter at $20 per seat a month, and Professional from $890 a month with 3 seats
-- **What I like:** Your forms, emails, and deals all share the same contact
 
-HubSpot is the one most marketers have heard of, and it deserves it. Your forms, landing pages, emails, ads, and CRM all work from one contact.
+HubSpot is an all-in-one platform where forms, landing pages, emails, ads and the CRM share one contact record. If a principal reads your blog post, downloads a guide and speaks to sales three months later, the whole path is on one page.
 
-Say you sell air quality monitors to schools. A principal reads your blog post, downloads a guide, and talks to sales three months later. In HubSpot, that's all on one page. You didn't have to match up two spreadsheets to see it.
+That shared record is its main advantage for marketing. You can connect a campaign to a sale without matching two spreadsheets.
 
-The price is where people get a surprise. The free tools and Starter are pretty friendly. But HubSpot lists content personalization on Professional, and revenue tracking on Enterprise, which starts at $3,600 a month. So look up the exact feature you want before you fall in love.
+Check which plan has the feature you need, because the steps between plans are large. HubSpot lists content personalization on Professional and revenue tracking on Enterprise, which starts at $3,600 a month.
 
 Here are HubSpot's main features:
 
@@ -102,43 +93,41 @@ Here are HubSpot's main features:
 - **Meeting links:** let people book a time on your calendar
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 - **App marketplace:** connects to over 2,000 apps
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Forecasting:** also on Professional
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Sales Hub Professional
+- **Forecasting:** also on Sales Hub Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- One contact for marketing, sales, and support
-- You can start with the free tools
-- It connects to over 2,000 apps
+- **One contact record:** Marketing, sales and support all work from the same history.
+- **Free tools to start with:** You can capture leads with forms before you commit to a plan.
+- **Wide range of integrations:** It connects to over 2,000 apps, so your existing tools are probably covered.
 
-Here are some cons:
+**Cons**
 
-- There's a huge jump from Starter to Professional
-- Tracking revenue is on Enterprise, from $3,600 a month
+- **A large jump in price:** Starter is $20 a seat, and Professional starts at $890 a month.
+- **Revenue tracking is on the top plan:** Enterprise costs from $3,600 a month.
+- **Easy to overbuy:** If you mainly send emails, much of the platform will go unused.
 
-Overall, it's the best all-in-one for marketing if you'll use most of it. If you'd only use the email part, you're better off with one of the cheaper tools below.
+HubSpot is the best all-in-one choice for marketing if you'll use most of it. Budget at least $890 a month for the plan with serious marketing tools. If you only need email campaigns, Brevo and ActiveCampaign cost far less.
 
 ### 2. Omniscient
 
 - **Best for:** Teams that already send campaigns and want to see which ones bring in customers
 - **Pricing:** Pro is $139 per seat a month billed yearly, and plans start at $39
-- **What I like:** You can ask which sources turned into deals and get an answer
 
-[Omniscient](/for/marketing/) starts where your campaign ends. Someone fills in a form or clicks on a lead ad. They get an owner, that person gets a Slack alert, and the first email can go out right away.
+[Omniscient](/for/marketing/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. For marketing, it takes over when a lead arrives. Someone fills in a form or responds to a lead ad, they're given an owner, and that person gets a Slack alert. The first email can go out right away.
 
-From then on, the emails and calls are saved on the deal. So on Monday morning you can ask, "Which lead sources turned into deals this quarter?" and have a real answer for your CEO.
+From then on, emails and calls are saved on the deal. You can ask "Which lead sources turned into deals this quarter?" and see the answer alongside your pipeline:
 
-![The Omniscient pipeline with deals by stage and amount](/assets/blog/product/pipeline-board.webp "Where your webinar leads ended up, and what they're worth")
+![The Omniscient pipeline with deals by stage and amount](/assets/blog/product/pipeline-board.webp "Deals by stage, with the amount each one is worth")
 
-It's good for finding new people too. You can name your best customers and ask for companies like them. That gives you a target list for the next campaign, with real names on it.
+It also helps you build a target list. Name your best customers and ask for similar companies. On Pro, you can see which companies visited your website, including those that never filled in a form:
 
-And since most people who visit your website never fill in a form, you can see which companies were there:
+![Companies that visited the website, listed in Omniscient](/assets/blog/product/website-visitors.webp "Companies that visited your site, whether or not they filled in a form")
 
-![Companies that visited the website, listed in Omniscient](/assets/blog/product/website-visitors.webp "Companies that looked at your site and left without saying hello")
+If one of your LinkedIn posts does well, the Chrome extension can save the people who commented and look up their work emails:
 
-The Chrome extension is a fun one for marketers. If a LinkedIn post does well, you can save the people who commented, and it'll look up their work emails.
-
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Turn the comments on your post into contacts")
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save as contacts")
 
 Here are Omniscient's main features:
 
@@ -160,19 +149,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Shows which sources became deals
-- New leads get an owner and a Slack alert
-- Finds companies that look like your best customers
+- **Connects sources to deals:** You can see which channels produced real sales opportunities.
+- **Leads reach a person quickly:** New ones get an owner and a Slack alert.
+- **Finds similar companies:** Your best customers become the starting point for the next campaign list.
 
-Here are some cons:
+**Cons**
 
-- It doesn't send newsletters or bulk campaigns, so you'll keep your email tool
-- Asking questions and website visitors are on Pro, at $139 a seat
-- Every person who uses it needs a seat
+- **No newsletters or bulk campaigns:** You'll need to keep a separate email tool.
+- **The reporting features need Pro:** Asking questions and website visitors cost $139 a seat.
+- **Every user needs a paid seat:** That adds up if the whole marketing team wants access.
 
-Overall, get it if sales keeps telling you the leads are bad and you'd like to see for yourself. If you're looking for something to send your newsletter with, go with Brevo or ActiveCampaign.
+Omniscient suits teams whose campaigns already run well but whose results are unclear. Three seats on Pro cost $417 a month. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-marketing-teams&start=crm
@@ -180,15 +169,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. ActiveCampaign
 
-- **Best for:** People who love building email automations
+- **Best for:** Marketers who build a lot of email automations
 - **Pricing:** Starter is $15 a month, Plus is $49, and Pro is $79, billed yearly for 1,000 contacts
-- **What I like:** You can describe an automation and let the AI build it
 
-If your idea of a good afternoon is building an email flow with nine branches, you'll be very happy here.
+ActiveCampaign is an email marketing platform known for its automations. You build a flow from triggers and conditions, such as "if a school opens the email twice and looks at the pricing page, send the case study".
 
-You could set up something like "if a school opens the email twice and looks at the pricing page, send them the case study". There are over 950 ready-made automations to start from, so you don't have to begin with an empty screen.
+You don't have to begin with an empty page. There are over 950 ready-made automations, and an AI builder can create one from a description.
 
-The sales side is an add-on. You can add pipelines from the Plus plan, and that's where lead scoring is as well. So if you have a proper sales team, add that to your math.
+The sales side is a paid add-on. Pipelines and lead scoring are available from the Plus plan, so include them in your estimate if salespeople will use it.
 
 Here are ActiveCampaign's main features:
 
@@ -203,29 +191,30 @@ Here are ActiveCampaign's main features:
 - **Predictive sending:** each person gets the email at their best time, from Pro
 - **Pipelines and lead scoring:** a paid add-on, from Plus
 
-Here are some things I like about ActiveCampaign:
+**Pros**
 
-- Automations are on the cheapest plan
-- Lots of ready-made recipes to copy
-- Revenue attribution from Pro
+- **Automation on the first plan:** Starter has multi-step flows, with 5 actions in each.
+- **Plenty of templates:** You can adapt a proven flow for your own campaign.
+- **Shows what campaigns earned:** Revenue attribution starts on Pro, at $79 for 1,000 contacts.
 
-Here are some cons:
+**Cons**
 
-- Pipelines cost extra, and you can't add them to Starter
-- The price goes up with your contact list
-- Starter and Plus only include one user
+- **Pipelines cost extra:** They're an add-on, and Starter can't have them.
+- **The price follows your list size:** Every growth in contacts can raise the bill.
+- **One user on Starter and Plus:** A marketing team will need to check the cost of more.
 
-Overall, it's a great choice if email is how you make your money. If you have five salespeople who need a CRM all day, I'd pair it with a real one.
+ActiveCampaign is a great choice when email drives most of your sales. For five salespeople who work in a CRM all day, pair it with a dedicated one or choose Nutshell, which includes both sides.
 
 ### 4. Brevo
 
-- **Best for:** Teams with a lot of contacts and not a lot of budget
+- **Best for:** Teams with a lot of contacts and a small budget
 - **Pricing:** Free, then Starter is $9 a month and Standard is $18
-- **What I like:** The price is based on emails, and not on how many contacts you have
 
-Most email tools charge you more every time your list grows. Brevo's plans go by how many emails you send. So if you have a big list of schools and only write to them once a month, you won't pay for them to sit there.
+Brevo is an email marketing tool with a simple sales pipeline. Its plans are priced by the number of emails you send, where many competitors charge by the number of contacts.
 
-There's a simple sales pipeline too, even on the free plan. It's enough to see which leads are talking to you.
+This helps if you have a large list and write to it rarely. A list of schools that hears from you once a month won't raise your bill just by growing.
+
+The pipeline is available even on the free plan. It's basic, but it shows which leads are in conversation with you.
 
 Here are Brevo's main features:
 
@@ -241,28 +230,28 @@ Here are Brevo's main features:
 - **Contact scoring:** from Professional
 - **WhatsApp and push messages:** from Professional
 
-Here are some things I like about Brevo:
+**Pros**
 
-- You can really use the free plan
-- A big list doesn't cost more by itself
-- It comes with a pipeline
+- **A practical free plan:** You can send 300 emails a day and track deals.
+- **Large lists are affordable:** You pay for sending, so inactive contacts cost nothing extra.
+- **Forms that follow up:** On Starter, a new sign-up can get an email right away.
 
-Here are some cons:
+**Cons**
 
-- Marketing automation needs Standard
-- The next plan after Standard is Professional, and that's $499 a month
+- **Automation needs Standard:** Starter doesn't include unlimited workflows.
+- **A steep step after Standard:** Professional costs $499 a month.
+- **Simple deal tracking:** A sales team will probably want a fuller CRM.
 
-Overall, it's the best value here for a small marketing team. Start on the free plan, and move up when 300 emails a day isn't enough.
+Brevo is the best value here for a small marketing team. Start on the free plan and move up when 300 emails a day isn't enough. If you need to report on revenue by campaign, compare ActiveCampaign Pro.
 
 ### 5. Nutshell
 
-- **Best for:** Small companies where marketing and sales sit next to each other
-- **Pricing:** Starts at $13 per user a month, and email marketing is from $25 a month extra
-- **What I like:** Forms, landing pages, and web chat are on every plan
+- **Best for:** Small companies where marketing and sales work closely together
+- **Pricing:** Starts at $13 per user a month billed yearly, and email marketing is from $25 a month extra
 
-Nutshell is a sales CRM that also covers a good part of marketing. Someone fills in your form, and they're in the CRM. Then you can email them from the same place.
+Nutshell is a sales CRM that covers a good part of marketing too. Forms, landing pages and web chat are included on every plan. When someone fills in a form, they go straight into the CRM, and you can email them from the same place.
 
-With three marketers and five salespeople, that's eight users at $13, so $104 a month. Add $25 for email marketing with 1,000 contacts, and you're at $129 for the whole team.
+The cost is easy to work out. For three marketers and five salespeople, eight users at $13 come to $104 a month. Email marketing for 1,000 contacts adds $25, for a total of $129.
 
 Here are Nutshell's main features:
 
@@ -278,30 +267,28 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- You can catch leads on your website from the first plan
-- Marketing and sales share the same contacts
-- They'll help you set it up for free
+- **Lead capture on the first plan:** You don't need a separate form or chat tool.
+- **Shared contacts:** Marketing sees what happened after the handover.
+- **Free onboarding and migration:** You get help moving your existing data.
 
-Here are some cons:
+**Cons**
 
-- Foundation only holds 100 open leads, so one good webinar could fill it
-- Sending new leads to the right rep by rule needs Growth, at $25
+- **100 open leads on Foundation:** A webinar with 212 sign-ups wouldn't fit.
+- **Lead assignment rules need Growth:** Sending leads to the right rep automatically costs $25 a user.
+- **Email marketing is an add-on:** Its price grows with your marketing contacts.
 
-Overall, it's a really nice middle ground. You get a bit of everything without HubSpot's price tag.
+Nutshell is a good middle option, with useful marketing tools at a much lower price than HubSpot. If you run regular campaigns, price Growth, which comes to $225 a month for eight people with the email add-on.
 
 ### 6. Freshsales
 
 - **Best for:** Teams that send sales more leads than they can call
 - **Pricing:** Growth is $9 per user a month billed yearly, Pro is $39
-- **What I like:** It helps sales decide who to call first
 
-If you hand over 212 names at once, sales will call the first ten and then get distracted. That's just what happens.
+Freshsales is a sales CRM that helps reps decide which leads to contact first. When marketing hands over 212 names at once, contact scoring on the Pro plan moves the most promising ones to the top.
 
-Freshsales can score your contacts on the Pro plan, so the warmest ones go to the top. Chat, phone, and email are built in as well, so sales can get going without buying more tools.
-
-For campaigns, the same company makes Freshmarketer. That's its own product.
+Phone, chat and email are built in, so sales can start work without buying more tools. Campaigns are handled by Freshmarketer, a separate product from the same company.
 
 Here are Freshsales' main features:
 
@@ -316,28 +303,28 @@ Here are Freshsales' main features:
 - **Forecasting insights:** on Enterprise
 - **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- Scores tell sales who to call first
-- Phone and chat are included
-- Growth is only $9
+- **Scores that guide follow-up:** Sales can see who to call first.
+- **Clear lead status:** Lifecycle stages show marketing who is a lead and who has become a customer.
+- **Built-in channels:** Phone and chat come with the $9 plan.
 
-Here are some cons:
+**Cons**
 
-- Scoring needs Pro, at $39
-- Forecasting insights are on Enterprise, at $59
+- **Scoring needs Pro:** That raises the price from $9 to $39 a user.
+- **Campaigns are separate:** You'd use Freshmarketer or another email tool.
+- **Forecasting is on Enterprise:** Those insights start at $59.
 
-Overall, it's good for getting leads called. Just know that you'll be sending your newsletter from somewhere else.
+Freshsales is a strong pick when good leads aren't being called in time. Five salespeople on Pro cost $195 a month. If you'd like campaigns and sales in a single tool, look at Nutshell or HubSpot.
 
 ### 7. monday CRM
 
-- **Best for:** Marketing teams that are drowning in small tasks
+- **Best for:** Marketing teams that manage a lot of campaign tasks
 - **Pricing:** Basic is $12 per seat a month billed yearly, with at least three seats
-- **What I like:** You can shape the boards however you want
 
-Every campaign has about forty little jobs. Someone writes the email, someone checks the link, and someone has to chase the designer for the banner.
+monday CRM puts deals on flexible boards, the same kind you'd use to plan a project. You can keep one board for a campaign's copy, design and approvals, and another for the deals it brings in.
 
-monday is really good at that kind of thing. You set up a board for the campaign and another for your deals, and anyone can see what's going on. People who only need to look can do that for free.
+Anyone can follow progress at a glance. People who only need to look can be added as free viewers.
 
 Here are monday CRM's main features:
 
@@ -350,29 +337,28 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Easy to understand at a glance
-- As many free viewers as you want
-- Support around the clock on every plan
+- **Campaign work and deals together:** Both teams can see what's due and who owns it.
+- **Unlimited free viewers:** Leadership can follow along without paid seats.
+- **Support at any hour:** Help is available 24/7 on every plan.
 
-Here are some cons:
+**Cons**
 
-- You pay for at least three seats
-- Mass emails need Pro, at $28 a seat
-- Basic stops at 1,000 contacts and deals
+- **A three-seat minimum:** Even a team of two pays for three.
+- **Mass emails need Pro:** That's $28 a seat.
+- **Small limit on Basic:** It holds 1,000 contacts and deals combined.
 
-Overall, pick this one if the question you hear most is "who's doing the banner?" If you hear "what did this campaign earn?" more often, look higher up the list.
+monday CRM fits teams whose main difficulty is coordinating the work. Three seats cost $36 a month on Basic or $84 on Pro. If your main question is what each campaign earned, choose a tool with revenue attribution, such as ActiveCampaign on Pro.
 
 ### 8. Zoho CRM
 
 - **Best for:** Teams with someone who enjoys setting things up
 - **Pricing:** Free for three users, and [the paid prices are on Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html)
-- **What I like:** Web forms and automations are free
 
-Zoho makes a product for pretty much everything, including a separate one for email campaigns. The CRM is in the middle, and you add what you need around it.
+Zoho CRM is part of a large family of business apps, including a separate one for email campaigns. The CRM sits at the center, and you add other products as you need them.
 
-You can get a lot for your money that way. You can also end up with nine tabs open, wondering which Zoho you're in.
+This approach can cover a lot for a modest price. It also means several apps to learn and connect, so plan some time for setup.
 
 Here are Zoho CRM's main features:
 
@@ -387,29 +373,28 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- The free plan has forms and automation
-- You can add more Zoho products later
-- Follow-ups by email, call, or WhatsApp from Standard
+- **Forms and automation for free:** You can capture leads and route them without paying.
+- **Several follow-up channels:** Cadences cover email, tasks, calls and WhatsApp from Standard.
+- **Room to expand:** More Zoho products can be added later.
 
-Here are some cons:
+**Cons**
 
-- The free plan doesn't connect to your inbox
-- Mass email stops at 250 a day for the whole company on Standard
-- It takes some time to set up
+- **No inbox connection on Free:** Email history has to be added another way.
+- **Low mass email limit:** Standard allows 250 a day for the whole company.
+- **Setup takes time:** Campaigns, forms and sales features may sit in different apps.
 
-Overall, it's a solid pick if you're patient. If the word "settings" makes you tired, go with Nutshell or Brevo.
+Zoho CRM is a solid choice if you have the patience to configure it and want to keep costs down. If you'd like something that works well from the first day, Nutshell or Brevo will be easier.
 
 ### 9. Salesforce
 
 - **Best for:** Marketing teams whose sales team already uses it
-- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
-- **What I like:** Starter has basic marketing, sales, and service together
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
 
-You probably won't choose Salesforce yourself. Somebody two floors up already did.
+Salesforce is a large CRM that companies can shape around complex sales processes. If your sales team already works in it, your leads should go there too, because that's where you'll see which ones became customers.
 
-And that's fine. If sales is in Salesforce, your leads should go there too, because that's where you'll see which ones turned into customers. Starter Suite even includes some simple marketing tools.
+Starter Suite includes basic marketing tools together with sales and service. For larger marketing needs, expect a higher plan and someone to manage the system.
 
 Here are Salesforce's main features:
 
@@ -423,55 +408,58 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Sales and marketing look at the same customer
-- Starter covers the basics for $25
-- It can grow with a big company
+- **One view of the customer:** Marketing and sales work from the same record.
+- **Basic marketing on Starter:** You get simple tools for $25 a user.
+- **Scales to large teams:** Higher plans add scoring, more automation and AI agents.
 
-Here are some cons:
+**Cons**
 
-- Quotes and forecasting need Pro Suite, at $100
-- It can take a specialist to run once you go past the basics
+- **Quotes and forecasts cost more:** They start on Pro Suite, at $100.
+- **Limited automation:** Starter has no Flow Builder, and Pro Suite allows 5 flows.
+- **Often needs a specialist:** Going past the basics takes real expertise.
 
-Overall, use it if your company already does. I wouldn't bring it in just for marketing.
+Use Salesforce if your company already does, and ask your admin to add source and campaign fields. Three marketers on Starter cost $75 a month. If marketing is choosing its own tool, HubSpot or Nutshell is easier to run without an admin.
 
 ## How to show which campaigns bring in customers
 
-You don't need a new budget for this, and it works in any CRM. You need four fields:
+You can do this in any CRM, and it doesn't need extra budget. Add four fields:
 
 ```steps
-1. Source: Where they came from. Keep the list to eight options or fewer, or half of your leads will end up under "Other".
-2. Campaign: The name of the webinar, ad or event. Decide who names them, so you don't get "Webinar", "webinar 2" and "WEBINAR final".
+1. Source: Where they came from. Keep the list to eight options or fewer, so people choose the right one and don't fall back on "Other".
+2. Campaign: The name of the webinar, ad or event. Agree on who names them, so the same webinar isn't listed three ways.
 3. First reply: Who took the lead, and when they wrote back.
 4. Reason lost: What the customer said, in their own words.
 ```
 
-Give it a month or two, and then sort your won deals by source.
+Collect data for a month or two, then sort your won deals by source.
 
-You might be surprised. Let's say the webinar brought in 212 names and one customer. Meanwhile, that boring page you wrote about school grants brought in nine names and three customers. Now you know what to write next.
+The results can change your plans. Suppose the webinar brought in 212 names and one customer, while a page about school grants brought in nine names and three customers. That page deserves more of your time, even though the webinar looked better at first.
 
-And you've got something better than "engagement was strong" for the next meeting.
+You'll also have a clear answer when leadership asks what marketing contributed.
 
 ## How to hand leads over to sales
 
-If you send sales a spreadsheet with 212 names, don't be offended when nobody calls them. They don't know who to start with, or what to say.
+A spreadsheet of 212 names is hard for sales to act on, because it doesn't show who to call first or what to say.
 
-Pick the best ten and add a line about each one:
+Choose the best ten and add a line about each one:
 
 > Karen Doyle, facilities manager, looks after 14 schools. She asked in the webinar if the monitors work in old buildings, because two of hers are from the 1950s.
 
-Anyone could make that call. They already know what Karen cares about.
+With that note, a rep already knows what Karen cares about before the call.
 
-In return, ask sales for two things. Every lead gets a reply within a day, and every "not a fit" comes with a reason. That second one helps you a lot, because it tells you who to stop targeting.
+In return, ask sales for two things: a reply to every lead within a day, and a reason with every "not a fit". The reasons are especially useful, because they show you which audience to stop targeting.
 
 ## Which CRM is best for marketing teams?
 
-If you want one tool for everything and you've got the budget, go with HubSpot. If you mostly send emails and want to spend less, try Brevo first. ActiveCampaign is the better pick if you want fancier automations.
+HubSpot is the strongest all-in-one if you have the budget. Brevo is the best place to start for low-cost email, and ActiveCampaign is better when you need detailed automations. Nutshell is a sensible middle option for a small company.
 
-And if your campaigns are already going out and nobody knows what they earn, keep your email tool and add [Omniscient](/). Then the next time someone asks what the webinar brought in, you can tell them.
+If your campaigns already go out and you need to see what they earn, keep your email tool and consider adding [Omniscient](/).
 
-Here are some more posts that might help:
+As a first step, set up the four fields above in the CRM you have today. After a month, you'll know whether you need a new tool or just better data in the current one. Either way, the next time someone asks what a campaign brought in, you'll have an answer you can be proud of.
+
+These articles go into more detail:
 
 - [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
 - [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/)
@@ -483,8 +471,8 @@ A: Marketing automation sends messages to lots of people and reacts to what they
 Q: What is the best free CRM for marketing?
 A: Brevo's free plan sends up to 300 emails a day and has a simple pipeline. HubSpot and Zoho CRM have free plans with forms too.
 Q: Can marketing and sales use the same CRM?
-A: Yes, and I'd recommend it. Marketing finds out which leads became customers, and sales can see what someone was interested in before the first call.
-Q: Do I still need an email marketing tool with Omniscient?
+A: Yes, and it's usually a good idea. Marketing finds out which leads became customers, and sales can see what someone was interested in before the first call.
+Q: Do you still need an email marketing tool with Omniscient?
 A: Yes, for newsletters and bulk campaigns. Omniscient sends sales emails and follow-ups from your own mailbox, and shows you which sources turn into deals.
 ```
 

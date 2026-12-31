@@ -1,24 +1,24 @@
 {
-  "evidence_scope": "Product and pricing pages of Quo, Dialpad, Aircall, Close, Fireflies, Otter, Granola and tl;dv, read December 27, 2026",
+  "evidence_scope": "Pricing and product pages of Quo, Dialpad, Aircall, Close, Fireflies, Otter, Granola, tl;dv and Omniscient, read December 27 to 30, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
       "id": "quo-plans",
-      "claim": "Starter $15 a user billed yearly, Business $23 with AI call summaries and transcripts, Scale $35; one number per user; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
+      "claim": "Starter $15 a user billed yearly, Business $23, Scale $35 ($19, $33 and $47 monthly). Starter records by hand and only transcribes calls Sona handles; Business records automatically with summaries and transcripts of all calls, phone menus, ring orders, HubSpot and Salesforce. One number per user, extra numbers $5 a month; shared numbers for up to 10 users on Starter; calls and texts to US and Canada; 7-day trial; Sona has free credits for 10 calls",
       "status": "supported",
-      "evidence": "https://www.quo.com/pricing"
+      "evidence": "https://www.quo.com/pricing (read December 30, 2026)"
     },
     {
       "id": "dialpad-plans",
-      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "claim": "Connect Standard $15 a user billed yearly with real-time transcripts and instant call summaries, Pro $25 adds CRM integrations; Sell $39, $59, $79 with AI transcripts, call recording and coaching (listen in, barge in, take over). Recording isn't listed on Connect",
       "status": "supported",
-      "evidence": "https://www.dialpad.com/pricing/"
+      "evidence": "https://www.dialpad.com/pricing/ (read December 30, 2026)"
     },
     {
       "id": "aircall-plans",
-      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer and AI summaries; 3 licenses minimum; extra number $6",
+      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer, AI summaries, coaching and Salesforce; summaries are an add-on on Essentials; 3 licenses minimum; 250+ integrations; phone menus on every plan; recordings kept up to 1 year on Essentials",
       "status": "supported",
-      "evidence": "https://aircall.io/pricing/"
+      "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
     },
     {
       "id": "close-plans",
@@ -28,21 +28,21 @@
     },
     {
       "id": "fireflies-plans",
-      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "claim": "Free $0 with limited summaries and 400 minutes of storage a team; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription and summaries; Business $19 or $29 with conversation intelligence; Enterprise $39 yearly. AskFred; Chrome extension without a bot; English is the primary language and 100+ others are in beta",
       "status": "supported",
-      "evidence": "https://fireflies.ai/pricing"
+      "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
     },
     {
       "id": "otter-plans",
-      "claim": "Free 300 minutes a month; Pro $16.99 monthly with 1,200 (1200) minutes, less yearly; Business $30 monthly; iOS and Android apps; MCP",
+      "claim": "Free 300 minutes a month, 30 minutes a conversation, 20 AI Chat queries; Pro $16.99 monthly with 1,200 minutes, 90 a conversation, 10 imports a month, Zapier, HubSpot and Salesforce; Business $30 monthly, 4 hours a conversation; less yearly; 17 languages; iOS and Android apps",
       "status": "supported",
-      "evidence": "https://otter.ai/pricing"
+      "evidence": "https://otter.ai/pricing (read December 30, 2026)"
     },
     {
       "id": "granola-plans",
-      "claim": "Basic $0 with limited meeting history; Business $14 a user a month; Enterprise from $35; bot-free, records device audio; works with any meeting app; startups get 12 months of Business free",
+      "claim": "Basic $0 with 30 days of note history and Slack; Business $14 a user a month with unlimited history, Notion, Zapier, HubSpot; Enterprise from $35; bot-free, works with any meeting app; audio deleted after transcription; desktop, iOS, Android and Apple Watch; MCP",
       "status": "supported",
-      "evidence": "https://www.granola.ai/pricing"
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
     },
     {
       "id": "quo2",
@@ -52,7 +52,7 @@
     },
     {
       "id": "dia2",
-      "claim": "Real-time transcription and AI Recaps in Dialpad Connect; recording and CRM integrations on Sell; desktops, phones, desk phones",
+      "claim": "Real-time transcription and AI Recaps in Dialpad Connect; desktops, phones, desk phones",
       "status": "supported",
       "evidence": "https://www.dialpad.com/pricing/"
     },
@@ -82,7 +82,7 @@
     },
     {
       "id": "tld",
-      "claim": "Bot or no bot, in-person recording in the mobile app, works offline; free start",
+      "claim": "Bot or no bot, in-person recording in the mobile app, works offline; Zoom, Google Meet and Teams; 100+ languages, detected automatically",
       "status": "supported",
       "evidence": "https://tldv.io/ and https://tldv.io/app/pricing/"
     },
@@ -115,6 +115,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "tld-plans",
+      "claim": "Free $0 with unlimited recordings and AI notes for up to 10 meetings, no CRM integrations or Zapier; Pro $18 a seat a month billed yearly with personal CRM integrations; Business $29 adds team-wide integrations. Shareable clips on every plan",
+      "status": "supported",
+      "evidence": "https://tldv.io/app/pricing/ (read in a browser December 30, 2026, see docs/blog-claims/best-crm-for-tldv.json)"
+    },
+    {
+      "id": "close-features",
+      "claim": "Unlimited users and leads from Essentials; Workflows and Power Dialer from Growth; MCP on every plan; Call Assistant is $50 per account",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md"
+    },
+    {
+      "id": "team-of-5",
+      "claim": "Five people a month: Quo Business 5 x 23 = $115; Dialpad 5 x 15 = $75, Sell 5 x 39 = $195; Aircall 5 x 30 = $150, 5 x 50 = $250, minimum 3 x 30 = $90; Close 5 x 35 = $175; Fireflies 5 x 10 = $50, 5 x 19 = $95; Otter Business 5 x 30 = $150; Granola 5 x 14 = $70; tl;dv Pro 5 x 18 = $90",
+      "status": "math",
+      "evidence": "arithmetic on the prices above"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Pro $139 a seat a month billed yearly; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
     }
   ]
 }

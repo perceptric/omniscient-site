@@ -11,36 +11,28 @@ summary: "The 9 best CRMs that send your follow-ups for you, with the plan you n
 
 # 9 Best CRMs With Email Sequences in 2027
 
-On Monday, you write to 40 people. You're proud of it. You even spelled everyone's name right.
+If you email 40 people on Monday, you'll need to follow up with most of them later in the week. That's easy to miss when customers and meetings take over, and some of the people you don't get back to would have been interested.
 
-"I'll follow up on Thursday," you tell yourself. Then Thursday shows up with a broken printer, two long meetings, and a customer who needs something by five.
+An email sequence solves this. You write the first email and the follow-ups together, choose how many days to wait between them, and the CRM sends each one. When someone replies, it should stop so you can continue the conversation yourself.
 
-Those 40 people never hear from you again. A few of them were probably interested, too.
-
-That's what email sequences are for. You write the first email and the follow-ups in one go, choose how many days to wait in between, and the CRM sends them. When somebody writes back, it should stop so you can take over.
-
-A lot of CRMs have this now. But it's often on a more expensive plan than the one on the ad, and some of them only give your whole company five sequences.
-
-So I'll go over the 9 best CRMs with email sequences, which plan you need for each, and what a team of three would pay. There's also a three-email sequence at the end that you can copy.
-
-One of the nine is ours. We make Omniscient, and I'll say where it falls short, the same as with everybody else.
+Many CRMs offer sequences now, but often on a higher plan than the one they advertise, and some limit how many you can have. This guide covers the 9 best CRMs with email sequences, the plan you need for each, and what a team of three would pay. At the end, there's a three-email sequence you can adapt.
 
 ## What to look for in a CRM with email sequences
 
-There are four things I'd ask before paying for any of these:
+Ask these four questions before you pay for any of them:
 
 ```graphic
 kind: rows
 # Ask before you pay
-Which plan is it on? | [~ Often not the cheapest] | You might need the middle plan, so compare that price
+Which plan is it on? | [~ Often a higher one] | You might need the middle plan, so compare that price
 How many can you have? | [~ Sometimes five] | And the whole company may have to share them
-Does it stop on a reply? | [+ Must be yes] | Nobody wants a "just checking in" after they've said yes
-Whose address is it from? | [+ Yours] | It should look like you wrote it, and land in your sent mail
+Does it stop on a reply? | [+ Look for yes] | A follow-up after someone has answered looks careless
+Whose address is it from? | [+ Yours] | It should come from you and land in your sent mail
 ```
 
-The third one matters most. Imagine you've agreed on a price with someone, and two hours later your CRM asks them if they saw your last email. It's a bit like waving goodbye and then walking in the same direction.
+The third question matters most. If you've just agreed on a price with a buyer and your CRM then asks whether they saw your last email, it suggests that you aren't paying attention.
 
-For the prices, let's say you're a team of three that sells acoustic panels to noisy restaurants. You want one sequence with three emails. All the prices are for yearly billing.
+The prices below are for a team of three that sells acoustic panels to restaurants and wants one sequence with three emails. They use yearly billing, except for HubSpot, which is shown at its $100 rate. Paid for the full year, HubSpot is $90 a seat, or $270 a month for three.
 
 ![Bar chart of what three people pay each month for a plan with sequences: monday CRM $84, Nimble $90, Omniscient $117, Freshsales $117, folk $144, Attio $258, Close $297 and HubSpot $300](/assets/blog/best-crm-with-email-sequences/three.svg "What three people pay for the first plan with full sequences")
 
@@ -52,7 +44,7 @@ Here are the best CRMs that can send your follow-ups for you:
 Tool | Domain | Plan you need | Stops on a reply | Price for 3 people
 Omniscient | tryomniscient.com | Email, the first one | Yes | [$117/month](/pricing/)
 Close | close.com | Growth | Yes | [$297/month plus calls](https://www.close.com/pricing)
-HubSpot | hubspot.com | Professional | Yes | [$300/month](https://www.hubspot.com/products/sales)
+HubSpot | hubspot.com | Professional | Yes | [$270 to $300/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Growth | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Pro | Yes | [$258/month](https://attio.com/pricing)
 folk | folk.app | Premium | Not listed | [$144/month](https://www.folk.app/pricing)
@@ -61,36 +53,33 @@ Freshsales | freshsales.io | Pro | Not listed | [$117/month](https://www.freshwo
 Nimble | nimble.com | The only plan | Not listed | [$89.70/month](https://www.nimble.com/pricing/)
 ```
 
-"Not listed" means the pages I read don't say. It may well stop, so test it in the trial. Send yourself the sequence and reply to the first email.
+"Not listed" means the vendor pages used for this guide don't say. The tool may well stop, so test it during the trial by sending the sequence to yourself and replying to the first email.
 
 ### 1. Omniscient
 
-- **Best for:** Teams that need people to write to, as well as the emails
+- **Best for:** B2B teams that need to find people to contact as well as follow up with them
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** Sequences are on the first plan, and so is finding the people
 
-Most CRMs on this list will happily send your sequence. Then they wait for you to turn up with a list.
+[Omniscient](/) is an agentic CRM that covers the whole sale, and sequences are part of its first plan. It can also build the list. If you type "owners of restaurants with 50 to 200 staff in Chicago", you get people with verified work emails. Tell it what you're selling, and Otto, its AI agent, writes the first email and the follow-ups.
 
-[Omniscient](/) helps with the list first. You could type "owners of restaurants with 50 to 200 staff in Chicago" and get people with verified work emails. Then you say what you're selling, and Otto, the AI agent inside, writes the first email and the follow-ups.
-
-You put the steps in order in a workflow. The one below waits three days after a quote goes out. If the buyer has replied, it tells the owner. If they haven't, the next email goes out:
+You arrange the steps in a workflow. The one below waits three days after a quote goes out. If the buyer has replied, it tells the owner, and if they haven't, it sends the next email:
 
 ![A workflow in Omniscient with emails, waits and a stop on reply](/assets/blog/product/workflow.webp "Wait three days, check for a reply, then send the next email")
 
-It all goes out from your own mailbox. The follow-ups stop when someone replies, books a meeting, or unsubscribes. And the replies get sorted into interested, not interested, and out of office, so you can start your morning with the nice ones.
+Emails go out from your own mailbox. Follow-ups stop when someone replies, books a meeting or unsubscribes. Replies are then sorted into interested, not interested and out of office, so you can answer the most promising ones first.
 
-You can add people one at a time as well. Say you find a restaurant owner on LinkedIn. You save her with the Chrome extension and put her in the workflow from the same panel:
+You can also add people one at a time. If you find a restaurant owner on LinkedIn, the Chrome extension lets you save her and add her to a workflow from the same panel:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Start someone's follow-ups while you're still on their profile")
 
 Here are Omniscient's main features:
 
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
 - **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
 - **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
 - **Pipeline board:** drag deals from the first call to won, on every plan
@@ -99,19 +88,19 @@ Here are Omniscient's main features:
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You don't need a bigger plan to get sequences
-- 750 verified contacts a month come with every seat
-- You can mix emails and LinkedIn steps in one workflow
+- **Sequences on the first plan:** Seven of the nine tools here start them on a higher one.
+- **Contacts are included:** Each seat comes with 750 verified contacts a month, so you may not need a separate database.
+- **Email and LinkedIn in one workflow:** You can alternate between them for people who rarely answer email.
 
-Here are some cons:
+**Cons**
 
-- It's not made for newsletters
-- LinkedIn is $25 a month per account on the Email plan
-- A/B/C testing starts on Multichannel, at $79 a seat
+- **Not made for newsletters:** You'll need another tool to email a large subscriber list.
+- **LinkedIn costs extra on Email:** It's $25 a month per account until you move to Multichannel.
+- **Testing versions needs Multichannel:** A/B/C testing starts there, at $79 a seat.
 
-Overall, pick this one if you want to find new customers and follow up with them in the same place. Three people pay $117 a month on Email, with 2,250 verified contacts between them. If your team makes more calls than emails, get Close.
+Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $117 a month on Email, with 2,250 verified contacts between them. If your team makes more calls than it sends emails, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-with-email-sequences&start=crm
@@ -121,13 +110,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Teams that call as much as they write
 - **Pricing:** Growth is $99 per user a month, billed yearly
-- **What I like:** Emails, calls, and texts can go in the same sequence
 
-In Close, a sequence is called a workflow. You could send an email on Monday, get a reminder to call on Wednesday, and send a text on Friday. For a restaurant owner who never opens email but always picks up the phone, that's perfect.
+Close calls its sequences workflows, and they can combine email, texts and call tasks. You might send an email on Monday, get a reminder to call on Wednesday and send a text on Friday. That works well for buyers who answer the phone more often than their inbox.
 
-It's also careful about stopping. If the person emails, texts, or calls you back, or books a meeting, the workflow pauses. Those settings are switched on by default, so you don't have to remember them.
+It's careful about when to stop. If the person emails, texts or calls you back, or books a meeting, the workflow pauses. These settings are on by default.
 
-You can choose which days and times it's allowed to contact people. Please use that one. A text at 6 a.m. won't sell anything.
+You can also set the days and hours when it's allowed to contact people, which helps you avoid texting someone early in the morning.
 
 Here are Close's main features:
 
@@ -138,33 +126,32 @@ Here are Close's main features:
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- A phone call or a text also stops the sequence
-- The phone is built in, so there's nothing extra to connect
-- You can wait anywhere from a minute to a year between steps
+- **Any kind of reply counts:** A call or text pauses the workflow, as well as an email.
+- **The phone is built in:** You don't need to connect a separate calling service.
+- **Flexible timing:** Waits can be anywhere from a minute to a year.
 
-Here are some cons:
+**Cons**
 
-- Workflows start on Growth, and Essentials is only $35
-- Everyone in the company has to be on the same plan
-- Calls and texts are billed on top
+- **Workflows start on Growth:** Essentials costs only $35, but it doesn't include them.
+- **One plan for everyone:** If one person needs workflows, the whole company moves to Growth.
+- **Usage is billed on top:** Budget for calls and texts as well as seats.
 
-Overall, this is the one I'd get if your team is on the phone all day. Three people pay $297 a month plus calls, so it's a lot if you only want to send email.
+Close is the best choice for a team that's on the phone every day. Three people pay $297 a month plus calls, which is a lot if you only want to send email. In that case, Omniscient, Freshsales or Nimble will cost less.
 
 ### 3. HubSpot
 
 - **Best for:** Teams that already use HubSpot for marketing
-- **Pricing:** Professional starts at $100 per seat a month
-- **What I like:** It can remind you to call or connect on LinkedIn between emails
+- **Pricing:** Professional is $100 per seat a month, or $90 paid yearly, plus $1,500 once for onboarding
 
-HubSpot's sequences are really well thought out. You can mix automatic emails with reminders to call someone, or to send a LinkedIn request if you have Sales Navigator. The next step can even wait until you've finished the last one.
+HubSpot has some of the most developed sequences here. You can mix automatic emails with reminders to call someone, or to send a LinkedIn request if you have Sales Navigator. The next step can wait until you've finished the last one.
 
-When a person replies or books a meeting, the follow-ups stop. And the emails go out from your own connected address, so they look like you sent them.
+Follow-ups stop when a person replies or books a meeting, and emails are sent from your own connected address.
 
-You can also ask Breeze, HubSpot's AI, to build one for you. Its help page has an example with an email, a call three business days later, and a task at the end.
+Breeze, HubSpot's AI assistant, can build a sequence for you. The example on its help page has an email, a call three business days later, and a task at the end.
 
-The price is the sticking point. Starter is from $20 a seat, and it doesn't have sequences. Professional does, and there's a one-time fee of $1,500 for onboarding.
+Cost is the main thing to weigh. Starter begins at $20 a seat but doesn't include sequences, so you'll need Professional.
 
 Here are HubSpot's main features:
 
@@ -176,33 +163,30 @@ Here are HubSpot's main features:
 - **Deal pipelines:** see your whole sales cycle on a board and assign tasks
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Stops for a reply or a booked meeting
-- Call and LinkedIn reminders fit into the same sequence
-- You get up to 5,000 sequences on Professional
+- **Stops at the right time:** Both a reply and a booked meeting end the sequence.
+- **Calls and LinkedIn fit in:** Reminders for both can sit between your emails.
+- **A very high limit:** Professional allows up to 5,000 sequences, so every rep can have their own.
 
-Here are some cons:
+**Cons**
 
-- It's a big jump from Starter to Professional
-- The $1,500 onboarding fee is on top
-- Each sequence holds up to 10 email templates
+- **A big price increase from Starter:** Sequences take you from $20 to as much as $100 a seat.
+- **An onboarding fee as well:** The $1,500 makes the first month expensive for a small team.
+- **Ten templates per sequence:** Longer campaigns need a second one.
 
-Overall, it's great if HubSpot is already where your team works. I wouldn't move to it just for sequences, though. Three people pay $300 a month, and in the first month you'd also pay the $1,500.
+HubSpot is a strong option if your company already works in it. Three people pay $270 to $300 a month, plus the onboarding fee in the first month. If sequences are the only reason you're considering it, you can get them elsewhere for much less.
 
 ### 4. Pipedrive
 
 - **Best for:** Following up on deals you already have
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You choose which emails go out alone and which wait for you
 
-Pipedrive does this a little differently. You add deals or leads to a sequence, and each step can be an email or a task.
+In Pipedrive, you add deals or leads to a sequence, and each step can be an email or a task. Because follow-ups are linked to a deal, the reason for each message is always clear.
 
-For every email, you decide. It can go out automatically, or it can wait as a draft until you've read it over. I love that for a big deal. Let the first two go by themselves, and look at the third one before it leaves.
+You decide how each email is sent. It can go out automatically or wait as a draft until you've read it. For a large deal, you could let the first two send on their own and review the third yourself.
 
-There are some limits to know about. The whole company gets five sequences on Growth and 25 on Premium, with up to 15 steps in each. You can add up to 500 deals or leads to one.
-
-Five is fine for three people selling panels. For a team of 30, you'd be fighting over them.
+There are limits to plan for. The whole company shares five sequences on Growth and 25 on Premium, with up to 15 steps in each and up to 500 deals or leads. Five is enough for a team of three. A team of 30 would soon need more.
 
 Here are Pipedrive's main features:
 
@@ -214,33 +198,30 @@ Here are Pipedrive's main features:
 - **Unlimited contacts:** no cap on any plan
 - **Forecast view:** your expected revenue by stage, from Growth
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Mixes automatic emails with ones you check first
-- Follow-ups are tied to a deal, so you know why you're writing
-- It's one of the easier CRMs to learn
+- **Automatic and reviewed emails together:** You can keep control of the messages that matter most.
+- **Tied to real deals:** Follow-ups appear alongside the stage and value of each opportunity.
+- **Easy to learn:** The drag-and-drop board needs little training.
 
-Here are some cons:
+**Cons**
 
-- Five sequences for the whole company on Growth
-- The AI that helps you write is only on Premium and up
-- Its help page doesn't say that a reply stops the sequence, so test that first
+- **Few sequences on Growth:** Five for the whole company can be restrictive.
+- **AI writing needs Premium:** On Growth, you'll write every email yourself.
+- **Stopping on a reply isn't confirmed:** Its help page doesn't mention it, so test this before you send to customers.
 
-Overall, it's a good choice when the people you're following up with already asked for a quote. I couldn't read the prices because the page blocks automated readers, so check them before you decide.
+Pipedrive works well when the people you're following up with have already asked for a quote. For contacting new people at scale, Omniscient or HubSpot is better suited. Its pricing page couldn't be read for this comparison, so check the cost of Growth there.
 
 ### 5. Attio
 
-- **Best for:** Startups that want sequences to start on their own
-- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat
-- **What I like:** A form or a new account can kick off the first email
+- **Best for:** Startups that want sequences to begin automatically
+- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
 
-With Attio, you can have a workflow add people to a sequence for you. Say a restaurant owner fills in the "How loud is your place?" form on your website. She could get your first email without anyone lifting a finger.
+Attio can enroll people in a sequence through a workflow. When a restaurant owner fills in a form on your website, for example, she can receive your first email without anyone on your team doing anything.
 
-Every sequence stops when the person replies, and you can't switch that off. That's a good rule. You can add "Meeting booked" as a second reason to stop.
+Every sequence stops when the person replies, and that setting can't be turned off. You can add a booked meeting as a second reason to stop. Emails are sent on business days, so nobody hears from you on a Sunday.
 
-There's one small catch in the help pages. The reply has to come from the same address and in the same email thread. So if the owner answers from her personal account, Attio won't notice, and you'll need to take her out yourself.
-
-It also waits for business days, so nobody gets your follow-up on a Sunday.
+There's one detail to know from its help pages. The reply has to come from the same address, in the same email thread. If someone answers from a personal account, you'll need to remove them from the sequence yourself.
 
 Here are Attio's main features:
 
@@ -252,65 +233,61 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- A reply always stops the emails
-- You can send for a teammate who's given you permission
-- You can add up to 1,000 people at once
+- **Replies always stop the emails:** Nobody on your team can switch that off by accident.
+- **Send for a teammate:** With their permission, you can run a sequence from a colleague's address.
+- **Large groups at once:** You can enroll up to 1,000 people in one go.
 
-Here are some cons:
+**Cons**
 
-- Free and Plus don't have sequences
-- Every sequence email needs an unsubscribe link, which can look less personal
-- A reply from another address doesn't count
+- **Pro only:** Free and Plus don't include sequences.
+- **An unsubscribe link is required:** Every email needs one, which can make a personal message look more like marketing.
+- **Replies from another address are missed:** You'll have to watch for those yourself.
 
-Overall, it's a lovely tool if you'd use the rest of Pro as well, such as call notes and custom objects. Three people pay $258 a month. If you qualify for its startup program, the first year on Pro is 80% off.
+Attio is a good choice if you'd also use the call notes and custom objects on Pro. Three people pay $258 a month. If you qualify for its startup program, the first year on Pro is 80% off, which makes it far easier to justify.
 
 ### 6. folk
 
-- **Best for:** Small, careful lists
+- **Best for:** Small, carefully chosen lists
 - **Pricing:** Premium is $48 per user a month, billed yearly
-- **What I like:** The people you meet on LinkedIn are easy to add
 
-folk is more like a smart address book than a big sales machine. You save someone from LinkedIn or Gmail, put them in a group, and write to that group.
+folk is a contact-first CRM. You save people from LinkedIn or Gmail, put them in a group and write to that group. It works best when you know something about everyone on the list, such as 50 restaurant owners you met at a trade show.
 
-I like it when you know a bit about everyone. Think of 50 restaurant owners you met at a trade show, and three short emails that sound like you.
-
-It also has a follow-up assistant that tells you when a conversation goes quiet and drafts a reply in your tone. So even the people who aren't in a sequence don't get forgotten.
+After you send, you can see opens, clicks and replies. Its Follow-up Assistant also tells you when a conversation has gone quiet and drafts a reply, which covers people who aren't in a sequence.
 
 Here are folk's main features:
 
 - **Email sequences:** automated follow-ups, from Premium
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Pipeline views:** a board of your contacts, on every plan
 - **Unlimited contacts:** on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- Unlimited contacts on every plan
-- You can see opens, clicks, and replies
-- WhatsApp chats show up next to your emails
+- **Easy to build a list:** People can be saved from LinkedIn, Gmail or any website.
+- **Clear results:** Opens, clicks and replies are tracked for each campaign.
+- **WhatsApp alongside email:** You can see both when you prepare a follow-up.
 
-Here are some cons:
+**Cons**
 
-- Sequences aren't on Standard, which is $24
-- Each person can send up to 5,000 messages a month on Premium, so it isn't for huge lists
-- Deals need Premium as well
+- **Not on Standard:** The $24 plan has no sequences, so the real price is $48.
+- **A monthly sending limit:** Each person can send up to 5,000 messages on Premium, which rules out very large lists.
+- **Stopping on a reply isn't stated:** The pricing page doesn't say, so check it in the trial.
 
-Overall, it's a great fit if you'd rather write to 50 people well than 5,000 people badly. Three people pay $144 a month.
+folk is a good fit for writing thoughtful emails to a modest number of people. Three people pay $144 a month. If you need high volume or a list of new contacts each week, look at Omniscient or Nimble.
 
 ### 7. monday CRM
 
-- **Best for:** Teams on a budget that already use monday
-- **Pricing:** Pro is $28 per seat a month, billed yearly
-- **What I like:** It has the lowest price here for three people
+- **Best for:** Teams on a budget that already use monday.com
+- **Pricing:** Pro is $28 per seat a month, billed yearly, with at least three seats
 
-Maybe your panels get sold by one person and installed by another. If the installers already plan their jobs on monday, it makes sense to sell from there too. The customer moves from "said yes" to "drill holes on the 14th" without anyone copying an address.
+monday CRM is useful when one team sells and another delivers. If your installers plan their jobs on monday.com, a new customer can move from a won deal to a scheduled installation without anyone copying the details.
 
-Sequences and mass emails both come with Pro. You also get 25,000 automations a month, compared with 250 on Standard.
+Sequences and mass emails both come with Pro. That plan also includes 25,000 automations a month, compared with 250 on Standard.
 
 Here are monday CRM's main features:
 
@@ -321,29 +298,28 @@ Here are monday CRM's main features:
 - **Free viewers:** as many read-only users as you want, on every plan
 - **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- $84 a month for three people
-- Sales and project work can sit side by side
-- Plenty of automations on Pro
+- **The lowest listed price for three people:** Pro comes to $84 a month.
+- **Sales and project work together:** Both teams can follow a customer on the same boards.
+- **Sequences and mass email on one plan:** You can also send an announcement to a whole list.
 
-Here are some cons:
+**Cons**
 
-- You need at least three seats
-- Its pricing page doesn't say much about how the sequences work, so try them in the trial
-- Basic and Standard don't have them
+- **A three-seat minimum:** One or two people still pay for three.
+- **Few details about sequences:** The pricing page doesn't explain how they work, so try them in the 14-day trial.
+- **Not on Basic or Standard:** You'll need Pro even if you want nothing else from it.
 
-Overall, it's the best deal on this list for a team of exactly three. If you work alone, you'd still pay for three seats, so look at Nimble instead.
+monday CRM costs the least on this list for a team of three, as long as its sequences do what you need in the trial. If you work alone, Nimble costs less, because you'd only pay for one seat.
 
 ### 8. Freshsales
 
-- **Best for:** Teams that want a phone and chat in the same tool
+- **Best for:** Teams that want phone and chat in the same tool
 - **Pricing:** Pro is $39 per user a month, billed yearly
-- **What I like:** You also find out who to write to first
 
-Freshsales has chat, email, and phone built in from its cheapest plan. Sequences come in on Pro, along with contact scoring.
+Freshsales includes chat, email and phone from its cheapest plan. Sequences start on Pro, together with contact scoring.
 
-Those two work nicely together. A score shows you which people look most interested, so you can start with them. If you have 300 restaurants on your list and one Tuesday afternoon, that's a big help.
+Those two features support each other. Scoring shows which contacts look most interested, so if you have 300 restaurants on a list and only an afternoon to work on it, you know where to begin.
 
 Here are Freshsales' main features:
 
@@ -355,76 +331,87 @@ Here are Freshsales' main features:
 - **Basic workflows:** from Growth
 - **Forecasting insights:** on Enterprise
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- Scoring and sequences come on the same plan
-- Phone and chat are included from Growth
-- You can try everything for 14 days
+- **Scoring and sequences on one plan:** You can choose who to contact and follow up in the same place.
+- **Phone and chat from Growth:** You can call or message a lead without adding another tool.
+- **A full trial:** All features are open for 14 days.
 
-Here are some cons:
+**Cons**
 
-- The $9 plan doesn't have sequences
-- The website chatbot costs $49 per 100 sessions after your first 500
-- Forecasting insights are on Enterprise, at $59
+- **The $9 plan leaves out sequences:** They start on Pro, so the price for this use is $39 per user.
+- **The chatbot is billed by use:** After your first 500 sessions, each 100 costs $49.
+- **Forecasting insights are on Enterprise:** That raises the price to $59 per user.
 
-Overall, it's a solid pick for the middle of the budget. Three people pay $117 a month. Just don't get too excited about that $9 price, because it's for a different plan.
+Freshsales is a solid mid-priced option for a team that calls, chats and emails. Three people pay $117 a month, the same as Omniscient's Email plan. Choose Freshsales for the phone and chat, and Omniscient if you need new contacts.
 
 ### 9. Nimble
 
-- **Best for:** People who can't stand comparing plans
+- **Best for:** Small teams that want one simple price
 - **Pricing:** $29.90 per seat a month, billed yearly
-- **What I like:** There's one plan, and sequences are in it
 
-After eight tools with three or four plans each, this one feels like a holiday. Nimble has a single price and you get everything in it, including sequences.
+Nimble has a single plan, and sequences are included. You can write the follow-ups by hand or ask the AI for a first version, and they're sent from your own email address.
 
-You can build your follow-ups by hand or let the AI do a first version. They go out from your own email address. And it works with both Google and Microsoft, so it doesn't matter which one your office uses.
+It works with both Google Workspace and Microsoft 365, and its Prospector extension brings contact details into your inbox and social profiles.
 
 Here are Nimble's main features:
 
-- **AI Sequences:** automated follow-ups that still sound personal
+- **AI Sequences:** automated follow-ups that you write yourself or draft with AI
 - **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
 - **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
 - **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
 - **25,000 contacts:** plus deals, tasks, and pipelines
 - **Real people for support:** by chat and email, plus daily live Q&A sessions
 
-Here are some things I like about Nimble:
+**Pros**
 
-- No bigger plan to be talked into
-- It reminds you to stay in touch with people, too
-- Real people answer when you need help
+- **No upgrade needed:** Sequences come with the only plan, so the listed price is what you pay per seat.
+- **Works with Google and Microsoft:** It suits teams that use a mix of both.
+- **Helpful support:** You can chat with a person or join a daily Q&A session.
 
-Here are some cons:
+**Cons**
 
-- Newsletters are an add-on, from $15 a month
-- Web forms and live chat cost $12 a month extra
-- The 25,000 contacts are for the whole account
+- **Newsletters cost extra:** Email marketing is an add-on, from $15 a month.
+- **So do forms and chat:** Adding them to your website is $12 a month.
+- **A shared contact limit:** The 25,000 contacts are for the whole account.
 
-Overall, it's a really good choice for one to five people who want to set it up and get on with their day. Three people pay $89.70 a month.
+Nimble is a very good option for one to five people who want to get started quickly. Three people pay $89.70 a month. Larger teams that need detailed control over their sequences will find more in HubSpot or Close.
 
 ## An email sequence you can copy
 
-Let's write one for the panels. It's three emails over 11 days, to the owner of a very loud restaurant.
+Here's a sequence for the acoustic panel company. It has three emails over 11 days, written to a restaurant owner called Oscar.
 
-**Day 1: say why you're writing to him**
+**Day 1: explain why you're writing**
 
-> Hi Oscar, I had dinner at your place on Saturday. The octopus was wonderful, and I didn't hear a word my wife said. We make wall panels that look like art and take the echo out of a room. Would you like to see a restaurant your size, before and after?
+> Hi Oscar,
+>
+> I read a few reviews of your restaurant, and two of them praised the food but mentioned the noise on Saturdays.
+>
+> We make wall panels that look like art and reduce the echo in a room. Would you like to see a restaurant of your size, before and after?
 
-**Day 4: give him something new**
+**Day 4: share something new**
 
-> Hi Oscar, here's a 20-second recording from that restaurant. It's the same room on the same kind of Saturday, with and without the panels. Try it with the sound up: [link]
+> Hi Oscar,
+>
+> Here's a 20-second recording from that restaurant. It's the same room on a busy Saturday, with and without the panels: [link]
+>
+> It's easiest to hear the difference with headphones.
 
 **Day 11: make it easy to say yes or no**
 
-> Hi Oscar, this is my last one. If noise isn't on your list this year, no problem at all. If it is, I'm fitting panels two streets away on the 9th and could measure your ceiling in ten minutes. Should I stop by?
+> Hi Oscar,
+>
+> This is my last email about this. If noise isn't a priority this year, that's completely fine.
+>
+> If it is, I'm fitting panels two streets away on the 9th and could measure your ceiling in ten minutes. Would you like me to stop by?
 
-See how the second email doesn't say "just bumping this up"? Each one has a new reason to open it. First a story, then a sound, then a visit.
+Each email gives Oscar a new reason to open it: first a specific observation, then a recording, then a visit. That's more useful to him than a message asking whether he saw the last one.
 
-And please don't say you had the octopus if you didn't. People can tell. "I saw a review that mentioned the noise" works fine, and it's true.
+Only mention details that are true. Reading a few reviews takes a minute, and it gives you something real to write about.
 
 ## What's the difference between a sequence and a newsletter?
 
-These two get mixed up all the time, and it's an easy way to buy the wrong tool.
+The two are often confused, and they need different tools:
 
 ```graphic
 kind: cols
@@ -441,29 +428,31 @@ col: A newsletter
 + Good for thousands of people who signed up
 ```
 
-If you need the second kind, look at a tool like Brevo, Mailchimp, or ActiveCampaign. Everything on this list is for the first kind.
+If you need the second kind, look at a tool such as Brevo, Mailchimp or ActiveCampaign. The CRMs in this guide were chosen for the first kind.
 
 ## What to check before you start your first sequence
 
-You only need about ten minutes for this:
+These five checks take about ten minutes:
 
-1. **Send it to yourself.** Read it on your phone. If you'd delete it, he will too.
-2. **Look at five names.** "Hi FIRSTNAME" happens to good people every day.
-3. **Take out your customers.** It's awkward to sell someone the thing they already bought from you.
-4. **Pick a good time.** A chef might read email at four in the afternoon, and definitely won't at noon.
-5. **Reply to yourself.** Then make sure the second email doesn't show up.
+1. **Send it to yourself.** Read it on your phone, since many people will open it there.
+2. **Look at five names.** This catches missing or badly formatted names before a customer sees them.
+3. **Remove existing customers.** They shouldn't get a sales email for something they've already bought.
+4. **Pick a sensible time.** A chef may read email at four in the afternoon but is unlikely to at noon.
+5. **Reply to yourself.** Then make sure the second email doesn't arrive.
 
-Start with 20 people instead of 200. If the first email has a mistake in it, you'll have 180 fewer apologies to write.
+Start with 20 people instead of 200. If something in the first email needs fixing, you can correct it before the other 180 receive it.
 
-And when someone answers, get back to them the same day. That's the moment all of this was for. On Omniscient's Pro plan, Otto can draft the reply for you to read over:
+When someone answers, reply the same day while they're still interested. On Omniscient's Pro plan, Otto can draft that reply for you to edit:
 
-![Otto drafting a personal reply after someone answers](/assets/blog/product/otto-email-draft.webp "When Oscar writes back, you take it from here")
+![Otto drafting a personal reply after someone answers](/assets/blog/product/otto-email-draft.webp "A drafted reply, ready for you to edit")
 
 ## Which CRM is best for email sequences?
 
-If you call people as well, go with Close. If money's tight, monday CRM has the lowest price I found for a team of three, and Nimble does if you're on your own. And if your company already runs on HubSpot, sequences are a good reason to look at Professional.
+Close is the best choice if your team also sells by phone. On a tight budget, monday CRM has the lowest listed price for a team of three, and Nimble does for one person. If your company already runs on HubSpot, sequences are a good reason to consider Professional.
 
-If you want help finding the people and writing the emails, try [Omniscient](/). You'll have more time for the part where you eat octopus and call it research.
+If you'd like help finding people and writing the emails, try [Omniscient](/), which includes both on its first plan.
+
+Whichever you choose, start with one short sequence to 20 people you know something about. You'll learn from their replies, and your next one will be easier to write. Good luck with it!
 
 Here are a few more posts you might like:
 
@@ -475,7 +464,7 @@ Here are a few more posts you might like:
 Q: What is an email sequence in a CRM?
 A: It's a set of emails that goes to one person over days or weeks. You write them once, choose the waiting time, and the CRM sends them. A good one stops when the person replies.
 Q: Which CRM includes sequences on its cheapest plan?
-A: Omniscient has email outreach on its first plan, at $39 a seat, and Nimble includes sequences on its only plan. The other seven on this list start them on a bigger plan.
+A: Omniscient has email outreach on its first plan, at $39 a seat, and Nimble includes sequences on its only plan. The other seven on this list start them on a higher plan.
 Q: How many emails should a sequence have?
 A: Three is a good start for people who don't know you yet. Add another one only if you have something new to say.
 Q: Are email sequences legal?

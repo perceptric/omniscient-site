@@ -93,12 +93,6 @@
       "evidence": "https://www.gong.io/platform"
     },
     {
-      "id": "example",
-      "claim": "Lena, Bram, 14 tabs, 200 websites, 300 strangers, times of day 8:30, 9:15, 10:00, 11:30, 4:00, 5:40; the list covers 13 tools, 30 people",
-      "status": "example",
-      "evidence": "the example day"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -112,7 +106,7 @@
     },
     {
       "id": "features-claude",
-      "claim": "Free plan with web search, files, memory and app connections; Projects from Pro; Pro $17 a month billed yearly or $20 monthly; usage limits",
+      "claim": "Free plan with web search, files, memory and app connections; Projects on every plan, up to 5 on Free; Pro $17 a month billed yearly or $20 monthly; usage limits",
       "status": "supported",
       "evidence": "https://claude.com/pricing (read December 30, 2026)"
     },
@@ -189,16 +183,52 @@
       "evidence": "https://zapier.com/pricing and https://zapier.com/mcp (read December 30, 2026)"
     },
     {
+      "id": "features-apollo",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Call recording: from Professional; Outlook and other email providers: on paid plans; AI notes on your calls: from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
       "id": "example-coffee",
-      "claim": "Selling coffee machines to offices, 8:30, two hours of selling, companies with 50 to 300 people in Denver, 200 companies, 300 clinics, Ana, Marta",
+      "claim": "A rep selling coffee machines to offices, companies with 50 to 300 people in Denver, 200 companies, 300 clinics, Ana; the list covers 13 tools",
       "status": "example",
       "evidence": "examples in the post"
     },
     {
-      "id": "features-apollo",
-      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Call recording: on every plan, with more minutes from Professional; Outlook and other email providers: on paid plans; AI notes on your calls: from Professional",
+      "id": "team-math",
+      "claim": "Five people: Apollo Basic 5 x $49 = $245; Granola Business 5 x $14 = $70; Fireflies Pro 5 x $10 = $50; Mixmax 5 x $29 = $145; lemlist Multichannel 5 x $87 = $435; Calendly Standard 5 x $10 = $50 and Teams 5 x $16 = $80; Notion Business 5 x $20 = $100. Mixmax $89 / $29 is about three times",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "notion-billing",
+      "claim": "Notion's $20 Business price is for yearly billing",
       "status": "supported",
-      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+      "evidence": "https://www.notion.com/pricing"
+    },
+    {
+      "id": "clay-providers",
+      "claim": "150+ data providers. The pricing page FAQ says 150+ data partners and its comparison table says 200+; posts use 150+",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "claude-projects",
+      "claim": "Projects are on every plan, up to 5 on Free",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-digest",
+      "claim": "A morning email lists the day's meetings, emails to answer and deals that need attention",
+      "status": "supported",
+      "evidence": "the picture /assets/blog/product/morning-digest.webp and .claude/skills/omniscient-positioning/SKILL.md"
     }
   ]
 }

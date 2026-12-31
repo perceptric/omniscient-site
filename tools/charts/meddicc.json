@@ -1,10 +1,10 @@
-[{"file":"process.svg","svgTitle":"The decision process in five steps","desc":"Site visit, IT check, finance check, board meeting, signature.","type":"steps","label":"\"Hollis signs and that's it\"","title":"What \"that's it\" turned out to be","cols":5,"prefix":"Step","items":[
+[{"file":"process.svg","svgTitle":"The decision process in five steps","desc":"Site visit, IT check, finance check, board meeting, signature.","type":"steps","label":"From agreement to order","title":"Five steps in the decision process","cols":5,"prefix":"Step","items":[
 {"icon":"building","name":"Site visit","text":"Cole and Bea see one running"},
 {"icon":"plug","name":"IT check","text":"Anand tests the connection"},
 {"icon":"dollar","name":"Finance","text":"Ruth checks the payback"},
 {"icon":"calendar","name":"Board","text":"September 15, or December"},
 {"icon":"pencil","name":"Signature","text":"Hollis signs"}]},
-{"file":"letters.svg","svgTitle":"Letters of MEDDICC known by month","desc":"Two in month one, four in month two, six in month three, six in month four, seven in month five.","type":"bars","label":"Letters known, out of seven","title":"It fills up as the deal goes on","rows":[
+{"file":"letters.svg","svgTitle":"Letters of MEDDICC known by month","desc":"Two in month one, four in month two, six in month three, six in month four, seven in month five.","type":"bars","label":"Letters known, out of seven","title":"How much you know, month by month","rows":[
 {"label":"Month 1","value":2,"display":"2"},
 {"label":"Month 2","value":4,"display":"4"},
 {"label":"Month 3","value":6,"display":"6"},

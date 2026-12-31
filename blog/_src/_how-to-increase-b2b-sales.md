@@ -5,21 +5,29 @@ target_keyword: "increase b2b sales"
 meta_description: "Fifteen practical ways to increase B2B sales, sorted by how fast they work. Start with the leads you've already got and find your own best lever with one sum."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Fifteen ways to sell more to businesses, sorted into this week, this month and this quarter."
 ---
 
 # How to Increase B2B Sales: 15 Ways
 
-If you want more water from a bucket, you can turn the tap up. Or you can look at the bucket.
+When sales need to grow, the usual answer is more leads. That can work, but it's often quicker to win more of the leads you already have, because those companies know you and have a reason to talk.
 
-Most companies turn up the tap. More leads, more emails, more ads. And it pours out of the same three holes as before: the lead nobody called, the quote nobody chased, the customer nobody thanked.
+This guide helps you find the change that would make the biggest difference to your own numbers. You'll do one short calculation, then choose from 15 methods sorted by how soon you can expect to notice a result.
 
-**To increase B2B sales, you can get more leads, win more of the ones you've got, make each sale bigger, or keep customers longer. It's usually quickest to begin with the leads you already have.** Here are 15 ways, sorted by how soon you'd notice.
+**To increase B2B sales, you can get more leads, win more of the ones you've got, make each sale bigger, or keep customers longer. It's usually quickest to begin with the leads you already have.**
 
-## First, find your best lever
+```graphic
+kind: rows
+# 15 ways, by how soon you'd notice
+This week | [+ Ways 1 to 5] | Follow up on open quotes, new leads and past customers
+This month | [= Ways 6 to 11] | Improve who you sell to, your first calls and your quotes
+This quarter | [~ Ways 12 to 15] | Build steady outreach, useful content and repeat sales, and cut data entry
+```
 
-Before you do anything, do one sum. Say you sell fire doors to building firms. In a quarter:
+## First, find where you'd gain the most
+
+Start with your numbers for one quarter. Say you sell fire doors to building firms:
 
 - 200 leads
 - 50 quotes (25% of leads)
@@ -27,127 +35,133 @@ Before you do anything, do one sum. Say you sell fire doors to building firms. I
 - $8,000 each
 - **$80,000**
 
-Now see what one improvement does:
+Now change one number at a time and compare the results:
 
 ```graphic
 kind: table
-# Which lever, same $80,000 to start with
+# Three improvements to the same $80,000
 Change | Orders | Sales | Difference
 20% more leads, 240 | 12 | $96,000 | [+ $16,000]
 Win 30% of quotes, up from 20% | 15 | $120,000 | [+ $40,000]
 10% bigger orders, $8,800 | 10 | $88,000 | [+ $8,000]
 ```
 
-For the door people, chasing quotes is worth more than everything they could do with ads. Yours may look different. Put in your own numbers. It takes ten minutes and tells you which of the 15 to read first.
+For this company, winning more of its quotes adds the most, so follow-up deserves attention before advertising. Your result may be different, and moving from 20% to 30% is a bigger jump than the other two changes. Put in your own figures and use changes that seem realistic for your business. It takes about ten minutes, and it tells you which of the methods below to read first.
 
-## This week
+## What you can do this week
 
 ### 1. Follow up on every open quote
 
-Go through all the quotes from the past three months. Write to each one, today. "Hi Paula, how's the Elm Street job coming along? Still planning on March?" Many of them aren't lost. They're waiting for someone to ask.
+Go through the quotes from the past three months and write to each customer. Mention the project by name and ask a simple question, such as "Is the Elm Street job still planned for March?" Some of these deals are delayed rather than lost, and a short message can be enough to restart the conversation.
 
 ### 2. Answer new leads the same day
 
-Somebody who asks three companies for a price tends to talk longest with the one who calls first. Check how long you take. Not how long you *think* you take. Look at the last ten.
+A buyer who contacts several suppliers at once is likely to spend more time with the first one that replies. Check the last ten leads you received and note how long each one waited. The real figure may be longer than you'd guess, and a simple rule about who replies first can shorten it.
 
-### 3. Call five old customers
+### 3. Call five past customers
 
-People who bought last year and haven't been in touch. Not to sell. "How are the doors holding up?" There is a fair chance one of the five has a project coming up.
+Choose people who bought last year and haven't been in touch since. Ask how the product is working for them before you mention anything new. It's a useful service call in its own right, and one of the five may have another project coming up.
 
 ### 4. Ask for a referral
 
-Your happiest customer knows somebody with the same job at another company. Ask for one name.
+A happy customer often knows someone in the same role at another company. Ask for one name rather than for referrals in general, because a specific request is easier to answer. Offer to write the introduction for them, so it takes them only a minute.
 
 ### 5. Agree on a next step in every conversation
 
-End no call without a date. If you change one habit after reading this, make it this one.
+Before a call ends, settle on a date and what will happen then. Without one, both sides wait for the other to act and the deal slows down. If you only change one habit, this is a good choice, since it helps every deal you're working on.
 
-## This month
+## What you can do this month
 
 ### 6. Get clear on who you sell to
 
-Look at your 20 best customers. What do they have in common? For the door people: firms that build schools and clinics. They buy more, complain less and pay. Then say no more often to the others.
+List your 20 best customers and look for what they share. The fire door company might find that they're mostly firms that build schools and clinics, and that those firms order more and pay on time. Use the pattern to decide which new leads to call first and which to turn down.
 
-### 7. Ask better questions first
+### 7. Ask better questions on the first call
 
-In the first call, talk less. "What happens if the doors come a week late?" will tell you more than your brochure tells them.
+Good questions show you what the customer needs and what a delay would cost them. For example, "What happens if the doors arrive a week late?" tells you whether they care most about price or about reliable delivery. You can then build your quote around the answer.
 
 ### 8. Send shorter quotes
 
-One page: their problem, what you suggest, what it costs, when it's there. The 14 pages about your company history can go in an attachment, where they'll be left in peace.
+Aim for one page that covers their problem, your recommendation, the price and the delivery date. A buyer can then share it with a colleague and get a quick decision. If you have 14 pages of company history and certificates, send them as an attachment.
 
 ### 9. Offer three options
 
-Good, better, best. People stop asking "yes or no?" and start asking "which one?" Make sure the smallest one is something you'd be happy to sell.
+With one price, the customer's choice is yes or no. With three, they can compare and choose the level that suits their budget. Make sure the smallest option still solves the problem and earns you a fair profit, because some customers will take it.
 
-### 10. Find out why you lose
+### 10. Find out why you lose deals
 
-Call the last five who said no. "I'm not trying to change your mind, I'd like to get better." You'll hear things. If three of them mention delivery times, it was never about the price.
+Call the last five customers who said no. Explain that you aren't trying to change their decision and would like to learn from it. If three of them mention delivery times, improving delivery may win you more business than lowering your price.
 
-### 11. Talk to more than one person
+### 11. Get to know more than one person at each customer
 
-If the site manager loves you and leaves, you've got nothing. For every important customer, know two people at least.
+If your only contact changes jobs, you may lose the account with them. For every important customer, build a relationship with at least two people. A second contact also helps during a sale, when the decision usually involves more than one person.
 
-## This quarter
+## What you can do this quarter
 
 ### 12. Write to new companies every week
 
-A small, steady number. 20 a week, personal, to companies that look like your best ones. That's 260 in a quarter. It beats 2,000 in one go in January and then nothing until fall.
+Choose a number you can keep up, such as 20 personal messages a week to companies that resemble your best customers. That comes to 260 in a quarter. A steady pace gives you time to research each company, and it brings in conversations more evenly than a single batch of 2,000.
 
-### 13. Publish the answers to questions you always get
+### 13. Publish answers to common questions
 
-"What fire rating does a school corridor need?" You answer that on the phone every week. Write it down once, properly. People will find it, and they'll arrive knowing you know your stuff.
+Write down the questions customers ask you most, such as "What fire rating does a school corridor need?" Then answer each one in full on your website. Buyers who are researching the topic can find you that way, and your sales team has something helpful to send after a call.
 
-### 14. Sell something else that they need
+### 14. Sell something else your customers need
 
-The people who buy doors need them serviced every year. It's an easier conversation than any new customer. And it repeats.
+Look for a product or service that naturally follows the first sale. A company that sells fire doors could offer a yearly inspection and repair service. Existing customers already trust you, and a service like this can bring in income every year.
 
-### 15. Stop your salespeople from typing
+### 15. Reduce time spent on data entry
 
-Count how much of the week goes into looking things up, writing notes and updating systems. If it's a day out of five, that's 20% of your sales time. Give half of it back and it's as if you'd hired somebody for a tenth of the week, without the interview.
+Add up the hours your salespeople spend looking things up, writing notes and updating systems. If it comes to one day out of five, that's 20% of their week. Cutting it in half gives each person half a day more for customers, without hiring anyone.
 
-## Which should you do first?
+## Which ones should you start with?
+
+Find the description closest to your team, and begin with the methods beside it:
 
 | Your situation | Start with |
 |---|---|
 | Plenty of leads, few orders | 1, 2, 5, 7 |
 | Good win rate, too few conversations | 4, 12, 13 |
-| Lots of small orders | 6, 9, 14 |
-| Customers buy once and vanish | 3, 11, 14 |
-| Everybody's busy, nothing moves | 5, 8, 15 |
+| Many small orders | 6, 9, 14 |
+| Customers buy once and don't return | 3, 11, 14 |
+| The team is busy, but deals aren't moving | 5, 8, 15 |
 
-Pick two. Not six. Do them for a month, and look at your numbers again. A company that does two things every week does better than one that has fifteen things on a slide.
+Choose two and keep them up for a month before you add more. With only two changes running, it's much easier to see which one improved your numbers.
 
-## What doesn't work as well as people hope
+## Approaches to be careful with
 
-**Discounts.** They bring sales forward from next month and teach people to wait. On a door with a 25% margin, a 10% discount costs you 40% of what you'd have earned.
+- **Discounts.** They can bring an order forward, but they also teach customers to wait for the next one. On a door with a 25% margin, a 10% discount costs you 40% of your profit. A smaller option at a lower price is often a better answer.
+- **Heavy pressure at the end of the month.** It tends to pull in orders that would have come next month anyway, and it can strain the relationship.
+- **A new tool without a new habit.** Software can remind you to follow up, but someone still has to do it. Agree on the routine first, then choose a tool that supports it.
+- **Hiring before you know what works.** A new salesperson needs a clear process to follow. Improve your own results first, so there's something to teach.
 
-**Pushing harder at the end of the month.** You get this month's sales and lose next month's.
+## How a CRM can help you keep it up
 
-**A new tool, with old habits.** If nobody follows up now, nobody will follow up in a nicer window.
+Several of these methods depend on remembering who's waiting for an answer, which quotes are open and who hasn't heard from you in a while. A spreadsheet and a weekly reminder can cover that when you have a small number of deals. Beyond that, a CRM makes it easier.
 
-**Hiring before it's clear what works.** Two people doing the wrong thing cost twice as much.
+[Omniscient](/) is an agentic CRM that runs the whole sales motion, and it supports several of the 15 methods directly:
 
-## Making it stick
+- **Follow-up (1 and 5):** it shows emails [waiting for a reply](/product/email-sync/) and flags [deals that have gone quiet](/for/founders/).
+- **New leads (2):** each one gets an owner and a first email [as soon as it comes in](/solutions/inbound/).
+- **Outreach (12):** it [finds companies](/product/prospecting/) similar to your best customers and [sends follow-ups](/product/outreach/) that stop when someone replies.
+- **Data entry (15):** it writes notes from your calls on the Pro plan.
 
-Several of these come down to remembering: who's waiting for an answer, which quotes are open, who hasn't been called since spring. You can do that with discipline, or you can let something do it for you.
+![Otto in Omniscient listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto, Omniscient's built-in agent, listing the deals that need attention this week")
 
-[Omniscient](/) handles much of it. It shows emails [waiting for a reply](/product/email-sync/), and flags [deals that have gone quiet](/for/founders/). New leads get an owner and a first email [as soon as they come in](/solutions/inbound/). It [finds companies](/product/prospecting/) that look like your best ones and [sends follow-ups](/product/outreach/) until they answer. And it writes the notes, which is number 15.
-
-![Otto in Omniscient listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "Numbers 1, 2 and 5, on a Monday morning")
+It doesn't have a phone dialer or bulk marketing email, so a team that relies on either will need another tool for it.
 
 ## Conclusion
 
-More sales usually begin with the people you're already talking to. Do the sum, find the biggest hole, fix that one and then turn up the tap.
+The fastest way to increase B2B sales is often to do more with the conversations you already have. Work through the calculation, find the change that adds the most and give it a month of steady effort.
 
-Number one is free and takes an afternoon. Open your quotes, start at the top, and write to Paula.
+If you'd like to begin today, start with your open quotes. It costs nothing, it takes about an afternoon, and someone on that list may have been meaning to get back to you.
 
 ```faq
-Q: How can I increase B2B sales quickly?
+Q: How can you increase B2B sales quickly?
 A: Follow up on all open quotes, answer new leads the same day, call customers who haven't bought for a while, and agree on a next step in every conversation.
 Q: What are the four ways to increase sales?
 A: Get more leads, win a larger share of them, increase the value of each sale, or keep customers for longer.
-Q: How do I know what to improve first?
+Q: How do you know what to improve first?
 A: Write down your leads, quotes, orders and average order value, then work out what a small improvement in each would bring. Start with the one that makes the biggest difference.
 Q: Do discounts increase B2B sales?
 A: They can bring orders forward, but they cut profit and teach customers to wait for the next one. Offering a smaller option is often better.
@@ -156,5 +170,5 @@ A: It shows who's waiting for a reply, which deals have gone quiet and what each
 ```
 
 ```cta
-See which quotes and leads are waiting for you right now.
+See which quotes and leads are waiting for a reply today.
 ```

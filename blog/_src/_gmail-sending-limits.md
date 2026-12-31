@@ -5,19 +5,15 @@ target_keyword: "gmail sending limit"
 meta_description: "Gmail lets you send to 500 people a day on a free account and 2,000 on paid Google Workspace. See every cap, what each error means and what to do about it."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Every Gmail sending cap in one table, what the error messages mean, and how to send to more people than the limit allows."
 ---
 
 # Gmail Sending Limits: Daily Caps and Errors (2027)
 
-"You have reached a limit for sending mail."
+If Gmail has just told you "You have reached a limit for sending mail", you can relax a little: the pause is temporary. Google says you can send again within 1 to 24 hours, and trying again sooner won't shorten the wait.
 
-It usually appears at the worst possible moment, since the worst possible moment is when you're sending a lot of email. The invitations are half out. You don't know which half.
-
-First, the thing you want to know: **you're not in trouble, and it goes away by itself.** Google says you can send again within 1 to 24 hours. Trying again every five minutes won't speed it up.
-
-Now let's look at what you ran into, and how to not do it next time.
+This guide lists every Gmail sending limit in one table and explains how Google counts. You'll also see how to find out who received an email that was cut off halfway, and which options you have when you need to reach more people.
 
 **A free Gmail account can send to 500 recipients a day, and a paid Google Workspace account can send 2,000 emails a day. The day is a rolling 24 hours, so there's no reset at midnight. Every address counts, including Cc and Bcc. If you go over, you can send again within 1 to 24 hours.**
 
@@ -33,35 +29,32 @@ Now let's look at what you ran into, and how to not do it next time.
 | Sent through the Gmail API, per message | 500 | 500 |
 | Emails waiting in Schedule send | 100 | 100 |
 
-A few of these need a word.
+SMTP is the standard way other email apps send through your Gmail account, and the API is how software connects to it. A few of the limits need more explanation:
 
-**The day rolls.** Google counts the last 24 hours. If you sent 400 emails at 4 PM yesterday, they still count at 3 PM today and they're gone by 5. Waiting until midnight does nothing.
+- **The day is a rolling window.** Google counts the last 24 hours. If you sent 400 emails at 4 PM yesterday, they still count at 3 PM today and stop counting after 4 PM, so waiting until midnight doesn't help.
+- **The limit covers your whole account.** Your phone, your laptop, Outlook and any tool connected to your Gmail all draw on the same daily number.
+- **Other email apps have a lower cap per message.** If you use Apple Mail or Outlook with your Gmail address, one message can go to up to 100 people, compared with 500 in Gmail itself.
+- **Workspace has its own caps for a single message.** Google publishes them on its Workspace admin help pages, so check there before you send one email to a very large group.
 
-**It's for your whole account.** Your phone, your laptop, Outlook and any tool connected to your Gmail all take from the same number.
+## How Google counts recipients
 
-**The 100 surprises people.** If you use Apple Mail or Outlook with your Gmail address, one message can go to up to 100 people, even though it's 500 in Gmail itself.
+It's easy to assume that one email counts as one. Google counts recipients, so an email to 50 people uses 50 of your daily number.
 
-**People in one email, on Workspace.** Google publishes the numbers for one single message on its Workspace admin help pages. Look them up there before you put half a city in Bcc.
-
-## How the counting works
-
-This is where people go wrong. Google counts recipients, and one email can have a lot of them.
-
-Say you import wine and have 620 customers on a list. A new shipment of Barolo arrives, and you want to tell them all.
+Say you import wine and have 620 customers on a list. You'd like to tell them all about a new shipment. Here's how five ways of doing that work out:
 
 ```graphic
 kind: rows
 # 620 customers, five ways to write to them
 One email, all 620 in Bcc, free Gmail | [- Blocked] | Over 500 in a single email
-620 separate emails, free Gmail | [- Stops at 500] | The other 120 get theirs tomorrow
-310 today and 310 tomorrow, free Gmail | [+ Fits] | With 190 left each day for normal mail
+620 separate emails, free Gmail | [- Stops at 500] | The other 120 have to wait until the next day
+310 today and 310 tomorrow, free Gmail | [+ Fits] | Leaves 190 each day for normal mail
 Mail merge, paid Workspace | [+ Fits] | Under 1,500, and everyone gets their own email
-Mail merge with yourself in Bcc | [+ Fits, just] | You get 620 copies. That's 1,240
+Mail merge with yourself in Bcc | [+ Fits] | Your 620 copies count too, for 1,240 in total
 ```
 
-Look at the last row. In a mail merge, a Bcc address gets a copy of every single email, and each copy counts. With 800 customers, that one Bcc would make it 1,600, and it would no longer fit.
+The last row is worth a closer look. In a mail merge, an address in Bcc gets a copy of every email, and each copy counts. With 800 customers, that single Bcc would bring the total to 1,600, which is over the mail merge limit.
 
-And don't forget your ordinary work. If the shipment email uses all 500, you can't answer the first customer who writes back to order a case. That's a very annoying way to sell nothing.
+It also helps to leave room for your ordinary work. If the announcement uses all 500, you can't reply that day to a customer who writes back to place an order.
 
 ## What the errors mean
 
@@ -69,68 +62,85 @@ And don't forget your ordinary work. If the shipment email uses all 500, you can
 |---|---|---|
 | "You have reached a limit for sending mail" | Too many recipients in one email, or too many emails in a day | Stop. Send again in 1 to 24 hours |
 | "Messages you sent couldn't be delivered" | You wrote to a lot of addresses that don't exist | Clean the list. You may be able to send again after 24 hours |
-| "The user you are trying to contact is receiving mail at a rate that prevents additional messages" | It's their mailbox that's flooded, not yours | Try later, or reach them another way |
+| "The user you are trying to contact is receiving mail at a rate that prevents additional messages" | The recipient's mailbox is getting too much mail | Try later, or reach them another way |
 | A reply from mailer-daemon | One email bounced | Open it. The reason is in the text |
 
-![What to do when Gmail stops you: stop sending, wait up to 24 hours, find out who already got it, split the rest over several days](/assets/blog/gmail-sending-limits/stopped.svg "What to do when Gmail stops you")
+![What to do when Gmail stops you: stop sending, find out who already got it, wait up to 24 hours, split the rest over several days](/assets/blog/gmail-sending-limits/stopped.svg "What to do when Gmail stops you")
 
-The second one deserves some respect. It means Google saw many bad addresses at once, which is what a bought list looks like from the outside. If yours is just old, take out everyone who bounced before you try again.
+Take the second error seriously, because it means Google saw many bad addresses at once. That's typical of bought lists. If your own list is just old, remove every address that bounced before you send again.
 
-### You were cut off halfway. Who got it?
+### How to see who received your email
 
-If you sent separate emails, look in **Sent**. What's there went out. Then look for bounces, which come from mailer-daemon, because an email can be in Sent and still have been returned.
+If you were cut off partway through a set of separate emails, open **Sent**. Everything in that folder left your account. Then search for messages from mailer-daemon, because an email can appear in Sent and still have been returned.
 
-If it was one big email with everyone in Bcc, it either went or it didn't.
+If you sent one email with everyone in Bcc, there's only one message to look for in Sent.
 
-Write down the last name that worked before you do anything else. People who get the same invitation twice will tell you about it.
+Write down the last person who received it before you do anything else. That way, nobody gets the same message twice when you continue.
 
 ## How to send to more people
 
-In the order I'd try them:
+Start with the first option and move down the list as your needs grow.
 
-**1. Spread it out.** 620 customers over three days is about 207 a day. Nobody on that list knows or cares that somebody else heard about the Barolo on Tuesday. As a bonus, the replies are spread out too, and you can answer them.
+```tree
+# Which way of sending fits your list?
+Who are you writing to?
+  The same club or team each time: A Google Group
+  Customers: How often do you write to all of them?
+    Every month: A newsletter tool
+    Now and then: Do you have a paid plan with mail merge?
+      Yes: Gmail mail merge
+      No: Separate emails over several days
+```
 
-**2. Use mail merge on a paid plan.** Gmail's own mail merge sends each person a separate email, with their name in it and an unsubscribe link at the bottom. It comes with Workspace Individual, Business Standard, Business Plus and several Enterprise and Education plans. You can reach 1,500 people a day with it, and the last 500 of your 2,000 are kept free for normal mail.
+### 1. Spread the emails over several days
 
-**3. Use a Google Group for a group.** If it's always the same people, such as a club or a team, Google itself suggests creating a group. You write to one address.
+Sending to 620 customers over three days comes to about 207 a day, which fits a free account. The replies arrive over three days too, so you have more time to answer them.
 
-**4. Use a newsletter tool for a newsletter.** If you write to all 620 every month, this is the right answer. You get a proper design, unsubscribes are handled and your own mailbox stays out of it.
+### 2. Use mail merge on a paid plan
 
-What I wouldn't do is open three more free accounts and send 500 from each. It looks exactly like what spammers do, because it's what spammers do.
+Gmail's own mail merge sends each person a separate email, with their name in it and an unsubscribe link at the bottom. It comes with Workspace Individual, Business Standard, Business Plus and several Enterprise and Education plans. You can reach 1,500 people a day with it, and the last 500 of your 2,000 are kept free for normal mail.
 
-## The limit isn't a target
+### 3. Create a Google Group for people you write to often
 
-You can send 2,000 emails a day with Workspace. That doesn't mean it's wise.
+If you always write to the same people, such as a club or a team, Google suggests creating a group. You then send to one address.
 
-The cap says when Google stops you. Long before that, Gmail is deciding whether your emails belong in the inbox or in spam, and there the questions are different ones. Do people open them and answer? Do they mark them as spam? Did you send 10 a day for a year and then 1,900 on a Tuesday?
+### 4. Choose a newsletter tool for regular mailings
 
-Google asks senders to increase volume slowly and to avoid bursts. For people who don't know you yet, I'd stay at a few dozen a day from one mailbox, whatever the limit says.
+If you write to all 620 customers every month, a newsletter tool is usually the best choice. It handles unsubscribes and design for you, and your own mailbox stays free for conversations.
 
-There's one more number to know about, in case you grow: **5,000 a day to personal Gmail addresses.** From about there, Google treats you as a bulk sender, for good, with stricter rules about authentication and one-click unsubscribe. You'll only get there with a separate sending service, since no single Gmail mailbox can.
+It can be tempting to open three more free accounts and send 500 from each. Try to avoid that, because spammers do the same thing and your emails may be treated like theirs.
 
-## If you send from a CRM
+## Why it's better to stay below the limit
 
-Emails sent through your own mailbox count toward your own limit, whatever tool presses the button. Ask any tool two things: does it know my daily limit, and does it leave room for my normal email?
+The daily cap only tells you when Google will stop you. Gmail also decides whether each email goes to the inbox or to spam, and it can do that long before you reach 2,000.
 
-In [Omniscient](/product/outreach/), our CRM, each mailbox has its own daily limit, new mailboxes start slowly, and sending pauses if too many emails bounce. It's meant for sales emails and follow-ups to people you want an answer from. For the monthly Barolo newsletter, please use a newsletter tool. [HubSpot](/blog/hubspot-crm-review/) has marketing email and a CRM in one place, if you'd like both.
+Google asks senders to increase volume slowly and to avoid bursts. An account that has sent 10 emails a day for a year and then sends 1,900 in one day stands out. For people who don't know you yet, a good rule is to stay at a few dozen a day from one mailbox.
+
+If your sending grows, there's one more number to know: **5,000 a day to personal Gmail addresses.** From about that level, Google treats you as a bulk sender permanently, with stricter rules about authentication and one-click unsubscribe. A single Gmail mailbox can't reach it, so this only applies once you use a separate sending service.
+
+## Sending from a CRM
+
+A CRM keeps your customers, deals and conversations in one place, and many can send email through your own mailbox. Those emails count toward your Gmail limit. Before you choose one, ask whether it knows your daily limit and whether it leaves room for your normal mail.
+
+[Omniscient](/product/outreach/) is an agentic CRM for B2B sales teams. Each mailbox has its own daily limit, new mailboxes start slowly, and sending pauses if too many emails bounce. It suits sales emails and follow-ups to people you'd like an answer from. It doesn't send bulk marketing email, so a monthly newsletter needs another tool. [HubSpot](/blog/hubspot-crm-review/) is a good option if you want marketing email and a CRM together.
 
 ## Conclusion
 
-500 a day on free Gmail, 2,000 on paid Workspace, counted over the last 24 hours, and every recipient counts.
+You can send to 500 recipients a day on free Gmail and 2,000 on paid Workspace, counted over the last 24 hours.
 
-If you're over it right now, close the laptop. Work out who got the email, split the rest over the next few days, and leave yourself room to answer the ones who say yes.
+If you're over the limit now, check who already received your email and plan the rest over the next few days. Leave some room each day for replies, so you can answer the people who write back. We hope your next mailing goes out without interruption.
 
 ```faq
-Q: How many emails can I send per day with Gmail?
-A: 500 on a free account and 2,000 on a paid Google Workspace account. During a Workspace trial it's 500.
+Q: How many emails can you send per day with Gmail?
+A: You can send to 500 recipients on a free account and 2,000 on a paid Google Workspace account. During a Workspace trial, the limit is 500.
 Q: When does the Gmail sending limit reset?
-A: It rolls. Google counts the last 24 hours, so your allowance comes back bit by bit, 24 hours after each email. If you've hit the limit, you can send again within 1 to 24 hours.
+A: There's no fixed reset time. Google counts the last 24 hours, so your allowance comes back bit by bit, 24 hours after each email. If you've hit the limit, you can send again within 1 to 24 hours.
 Q: Do Cc and Bcc count toward the Gmail limit?
-A: Yes. Every recipient counts. One email to 50 people in Bcc uses 50 of your daily number.
-Q: Can I increase my Gmail sending limit?
+A: Yes. Every recipient counts, so one email to 50 people in Bcc uses 50 of your daily number.
+Q: Can you increase the Gmail sending limit?
 A: Moving from a free account to a paid Google Workspace plan takes you from 500 to 2,000 a day. Beyond that, use a sending service or a newsletter tool.
-Q: Will Google close my account if I hit the limit?
-A: The usual result is a pause of up to 24 hours. Repeatedly sending mail people report as spam is a different matter, and it can hurt how your mail is delivered.
+Q: Will Google close your account if you hit the limit?
+A: The usual result is a pause of up to 24 hours. Sending mail that people often report as spam is more serious, because it can affect how your future emails are delivered.
 ```
 
 ```cta

@@ -5,21 +5,21 @@ target_keyword: "ai marketing automation"
 meta_description: "AI marketing automation picks who gets a message, when and what it says. See what changes from plain rules, a full reorder example and which tools suit whom."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "What AI adds to marketing automation, one reorder campaign built from start to finish with the numbers, and which tool suits which kind of business."
 ---
 
 # What Is AI Marketing Automation? Definition, Example and Tools
 
-Somewhere there's a hotel you stayed in once, in 2016, and it still emails you on your birthday. It uses your first name. It offers you 10% off a room in a city you have no plans to return to. It will presumably outlive you.
+If your business already sends automatic emails, you may be wondering what AI would change, and whether you have enough data for it to help. This guide answers both questions.
 
-That's marketing automation. Somebody built a rule, "on birthday, send offer", and it has worked perfectly ever since.
-
-The AI kind would notice that you haven't opened one in years, and have a think about it.
+You'll see which decisions AI takes over, follow one reorder campaign from the first list to the final result, and learn how to measure what it really earned. After that, we compare four tools and the kind of business each one suits.
 
 **AI marketing automation is software that sends marketing messages by itself and uses AI to decide parts of it: who gets the message, when, through which channel and what it says.** Plain marketing automation follows rules that you wrote. The AI version learns from what people do and adjusts.
 
 ## What AI adds to marketing automation
+
+A traditional rule might say "on a customer's birthday, send an offer". It keeps running in the same way, even for someone who hasn't opened an email in years. AI can take that history into account, and it changes five decisions in particular:
 
 | Decision | With a rule | With AI |
 |---|---|---|
@@ -29,31 +29,41 @@ The AI kind would notice that you haven't opened one in years, and have a think 
 | Building it | You draw each step | You describe it, it drafts the steps, you fix them |
 | When it stops | After three emails | When someone clearly isn't interested |
 
-It's less magical than it sounds. Every line on the right is a guess made from past behavior. If you have plenty of behavior, the guesses are good. If you have 200 contacts and send four emails a year, there's nothing to learn from, and a rule will do better.
+Every item in the right-hand column is a prediction based on past behavior, so its quality depends on how much behavior you've recorded. With years of orders and email activity, the predictions can be useful. If you have 200 contacts and send four emails a year, there's very little to learn from, and a simple rule will usually do better.
 
-So ask yourself how much history you have. That matters more than which tool you buy.
+That's why it helps to look at your own history before you compare tools. It affects your results more than the product you choose.
+
+```graphic
+kind: rows
+# Rules or AI?
+> Start from the data you already have
+A few hundred contacts and a handful of emails a year | [= Rules] | There isn't enough history to predict from
+The same message for everyone, such as a receipt | [= Rules] | Nothing needs to be decided
+Years of repeat orders from many customers | [+ AI] | Past orders show who's likely to buy next
+Several products and very different customers | [+ AI] | It can match the message to each person's interest
+```
 
 ## An example from start to finish
 
-Say you sell industrial paint: floor coatings, rust primer, the yellow for lines in warehouses. You have 3,200 customers, mostly workshops and contractors. They reorder when they run out, which is when they call whoever's number is on the nearest can.
+Say you sell industrial paint, such as floor coatings, rust primer and line marking for warehouses. You have 3,200 customers, mostly workshops and contractors. They reorder when they run out, and they often buy from whichever supplier is easiest to reach at that moment.
 
-You want them to call you.
+Your goal is to contact them shortly before that point.
 
-### The old way
+### With a standard newsletter
 
-A newsletter on the first of each month, to all 3,200. Say 25 of them reorder because of it. The rest learn that your emails aren't about them.
+You send a newsletter on the first of each month to all 3,200 customers, and 25 of them reorder because of it. For most of the others, the email has little to do with what they need that month, so they gradually stop opening it.
 
-### The new way
+### With AI
 
-You start with one question: who's about to run out? You have seven years of orders. A workshop that buys primer every ten weeks and last bought nine weeks ago is a much better bet than somebody who bought one can in 2023.
+Here you start with one question: who's about to run out? You have seven years of orders to work with. A workshop that buys primer every ten weeks and last bought nine weeks ago is much more likely to order than a customer who bought one can in 2023.
 
 ```steps
 1. Pick the group: The tool looks at past orders and suggests who's likely to reorder in the next two weeks. This month that's 410 customers.
-2. Take people out: Anyone with an open complaint, an unpaid invoice or a call booked with a rep. That leaves 372.
-3. Write three versions: One for each of the main products. AI drafts them from your product pages, and somebody who knows paint corrects them.
-4. Choose the time: Contractors read email at 6 AM in the van. The office people read it at 10. The tool works it out per person.
-5. Set the brake: Stop as soon as they order, reply or call. Two emails at most.
-6. Keep a control group: 40 of the 372 get nothing at all.
+2. Take people out: Remove anyone with an open complaint, an unpaid invoice or a call booked with a rep. That leaves 372.
+3. Write three versions: One for each of the main products. AI drafts them from your product pages, and someone who knows the products corrects them.
+4. Choose the time: Contractors tend to read email at 6 AM, before they reach the site. Office staff read it at 10. The tool works out the time for each person.
+5. Set a stopping rule: Stop as soon as they order, reply or call. Send two emails at most.
+6. Keep a control group: 40 of the 372 receive nothing, so you have something to compare with.
 ```
 
 The email itself is short:
@@ -64,45 +74,47 @@ The email itself is short:
 >
 > You usually order the gray primer around now. If you'd like the same as last time (six 20-liter cans), reply "yes" and it goes out tomorrow.
 >
-> If you've got a different job on, tell me what the surface is and I'll suggest something.
+> If you've got a different job coming up, tell me what the surface is and I'll suggest something.
 >
 > Lorraine
 
-### Did it work?
+It works because it mentions a product Pedro buys, arrives when he's likely to need it, and takes one word to answer.
 
-This is why step 6 is there. Of the 332 people who got the email, 63 ordered within two weeks. That's 19%. Lovely.
+### How to measure the result
 
-But of the 40 who got nothing, 4 ordered anyway. That's 10%. So about 33 of those 63 would have ordered without you lifting a finger, and the email brought in around 30.
+Of the 332 people who got the email, 63 ordered within two weeks. That's 19%.
+
+Of the 40 who got nothing, 4 ordered anyway, which is 10%. Apply that 10% to the 332, and about 33 of the 63 orders would have come in without the email. The campaign itself brought in around 30.
 
 ![Share of customers who reordered within two weeks: 19% of those who got the reminder and 10% of those who got nothing](/assets/blog/ai-marketing-automation/control-group.svg)
 
-Thirty is still very good for one short email. It's also half of what the dashboard will tell you, because the dashboard counts all 63. Forty people is a small group, too, so treat the 10% as a hint and look again after three or four rounds.
+Thirty extra orders is a strong result for one short email. It's also about half of what a dashboard would credit to the campaign, because a dashboard that counts every order after the email would show all 63. Forty people is a small group, though, so treat the 10% as an early sign and check it again after three or four rounds.
 
-If you take one thing from this page, take the control group. Tools seldom suggest it, for reasons you can imagine.
+If you use only one idea from this guide, we'd suggest the control group. It's the simplest way to see which orders your messages created, and it takes a few minutes to set up.
 
-## Where it's worth using
+## Where AI marketing automation works well
 
-- **Reorders and refills.** There's a rhythm in the data, which is what AI is good at.
-- **Welcome emails** that change with what someone looked at first.
-- **Winning people back**, with a decent limit on how often you try.
-- **Cleaning your list.** Letting the tool stop emailing people who never open is good manners, and good for reaching the inbox.
-- **First drafts.** Six subject lines in ten seconds. Five are bad. That's normal, people do it too.
+- **Reorders and refills:** Purchases that repeat leave a clear pattern in the data, which gives AI something reliable to predict from.
+- **Welcome emails:** The content can change with what each person looked at first, so new contacts see something relevant sooner.
+- **Winning back past customers:** AI can suggest who's worth contacting again. Set a limit on how often you try.
+- **List cleaning:** The tool can stop emailing people who never open. That's considerate to them, and it helps your other emails reach the inbox.
+- **First drafts:** You can get six subject lines in ten seconds. Expect to use one of them, and edit it before it goes out.
 
-## Where it isn't
+## Where to be careful
 
-**A handful of large customers.** If 12 companies make up most of your sales, they don't need a journey. They need a phone call.
+**A small number of large customers.** If 12 companies make up most of your sales, personal calls will serve them better than an automated journey. You can learn what each one needs directly.
 
-**Facts.** AI writes "dries in two hours" with great confidence. If it's four, somebody has footprints across a new floor. Everything with a number in it needs a human who knows.
+**Product facts.** AI may write "dries in two hours" when the real figure is four, and it will sound equally sure of both. Have someone who knows the product check every line with a number or a promise in it.
 
-**Bad data.** If half your contacts have no order history connected, the tool will make its guesses from the other half and won't mention it.
+**Incomplete data.** If half your contacts have no order history connected, the tool bases its predictions on the other half, and it may not tell you so. Connect your order system before you rely on the results.
 
-**Too much of it.** Once sending is free, every department wants a flow. Decide on a maximum per person per month, across everything. Two is a good place to start.
+**Too many messages.** Once one campaign works, other teams will want their own. Agree on a maximum per person per month across all of them. Two is a sensible place to start.
 
-And consent still applies. A clever tool doesn't change who agreed to hear from you.
+**Consent.** The rules on who you may email still apply, however the message was chosen or written. Keep a record of who agreed to hear from you, and make it easy to unsubscribe.
 
 ## AI marketing automation tools
 
-They all do email. The difference is who they were built for.
+These four all send email. They differ mainly in the type of business they were built for, so start with the second column.
 
 | Tool | Built for | What the AI does | Starting point |
 |---|---|---|---|
@@ -111,25 +123,42 @@ They all do email. The difference is who they were built for.
 | [Brevo](https://www.brevo.com/ai/) | Smaller budgets, email and text | Writes content, suggests groups, picks the send time | [Free plan](https://www.brevo.com/pricing), automation listed from Standard |
 | [HubSpot](https://www.hubspot.com/products/marketing/marketing-automation) | Marketing and sales on one database | Workflows and lead scoring next to the CRM | [Plans](https://www.hubspot.com/pricing/marketing) by tier and contacts |
 
-For the paint company, I'd look at ActiveCampaign or Brevo first. If most orders came through a web shop, it'd be Klaviyo.
+**ActiveCampaign** gives you detailed control over a journey. You can start one from 45 different triggers, including page visits, purchases and deal changes, and mix email, SMS and WhatsApp steps. That depth is helpful for a long sales cycle, and more than you need if you only send one reminder.
 
-**What about [Omniscient](/for/marketing/)?** We make it, and it isn't on the list because it doesn't send newsletters to your whole customer base. It handles the next part. When Pedro replies "actually, we've got a 9,000 square foot floor coming up", that's no longer marketing. That's a deal, and somebody should own it. Omniscient gives it an owner, keeps the emails on his record, follows up from the rep's own mailbox and stops when he answers. Entries from your website forms arrive there too.
+**Klaviyo** is the natural choice when your orders come through a web shop. Its free plan includes 500 emails a month, which is enough to test a small campaign. Several of the AI features are priced separately: Composer, which drafts campaigns, is $20 a month, and the Personalization add-on with AI timing and product suggestions is $100 a month.
 
-![A workflow in Omniscient that waits, checks for a reply and then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "After the reply, it's a sales conversation, and it moves one person at a time")
+**Brevo** suits a business that wants email, text messages and AI writing without a large budget. Before you sign up, check that the plan you're considering includes automation, since it's listed from Standard.
+
+**HubSpot** makes sense if your sales team already uses its CRM, because workflows can draw on the same customer records. Basic automation is available free, and the more advanced features come with the paid Marketing Hub plans.
+
+For the paint company, ActiveCampaign or Brevo would be the first two to try, since orders arrive by phone and email. If most of them came through a web shop, Klaviyo would be the better starting point.
+
+### Where Omniscient fits
+
+[Omniscient](/for/marketing/) isn't in the table because it doesn't send newsletters or other bulk marketing emails. It's an agentic CRM for B2B sales teams, and it covers what happens after a customer answers.
+
+Suppose Pedro replies, "We have a 9,000 square foot floor coming up." That's a possible deal, and someone should be responsible for it. Omniscient assigns it an owner, keeps the emails on Pedro's record, sends follow-ups from the rep's own mailbox and stops when he answers. Entries from your website forms arrive in the same place.
+
+![A workflow in Omniscient that waits, checks for a reply and then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "A follow-up workflow in Omniscient, which stops when the person replies")
+
+You'd use it alongside one of the four tools above. If your orders are small and rarely need a salesperson, the marketing tool alone may be enough.
 
 ## How to start
 
-Pick one moment that repeats, such as a reorder, a renewal or an abandoned quote. Write the email yourself first and send it by hand to 20 people. If nobody answers, AI will only help you be ignored faster.
+1. **Choose one moment that repeats.** A reorder, a renewal or an abandoned quote all work, because you'll have past examples to learn from.
+2. **Write the email yourself and send it by hand to 20 people.** If nobody answers, improve the offer or the message first. Automation sends more of what you already have.
+3. **Automate it with a control group.** The first round gives you an early sign of whether it adds orders, and later rounds make it clearer.
+4. **Read every reply for the first month.** Replies show you quickly when the timing or the wording is wrong.
 
-If it works, automate it, keep a control group, and read every reply for the first month. Add the second one after that.
+Add a second campaign once the first one has run well for a month.
 
 ## Conclusion
 
-Good marketing automation feels like a shop that remembers you. The bad kind feels like that hotel.
+AI marketing automation is most useful when you have a good record of what customers buy and a moment that repeats. It can choose the right people and the right time, and your team still needs to check the facts and the results.
 
-The difference isn't really the AI. It's whether anybody checks that the message still makes sense to the person getting it. Start with the customers who are about to run out of something, send them two honest lines, and leave 40 of them alone so you know what you did.
+A good first step is to list the customers who are likely to reorder in the next two weeks, send them a short, specific email and leave a small group out. The comparison will tell you whether it's worth doing more.
 
-For the part after they reply, our guide to the [best AI CRMs](/blog/best-ai-crm/) picks up where this one stops.
+When those emails start to bring in conversations, our guide to the [best AI CRMs](/blog/best-ai-crm/) can help you manage them. We hope your first campaign goes well.
 
 ```faq
 Q: What is AI marketing automation?

@@ -147,12 +147,6 @@
       "evidence": "5 x $24, 5 x $48"
     },
     {
-      "id": "import-shot",
-      "claim": "The import screenshot shows 312 rows found",
-      "status": "example",
-      "evidence": "Sample data in /assets/blog/folk-crm-alternatives/import.shot.html"
-    },
-    {
       "id": "alternatives-count",
       "claim": "The folk alternatives post compares 13 more CRMs",
       "status": "math",
@@ -193,6 +187,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-whatsapp",
+      "claim": "Omniscient connects a WhatsApp Business number; a personal number can't connect",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/ (read December 30, 2026)"
     }
   ]
 }

@@ -11,19 +11,15 @@ summary: "The 9 best CRMs for Microsoft Teams, what each connection does, and wh
 
 # 9 Best CRMs for Microsoft Teams (2027)
 
-A customer calls and asks, "Didn't we agree on the 14th?"
+Microsoft Teams is where many companies talk about their customers, but it's hard to find a delivery date or a price in an old chat. A connected CRM keeps those details on the customer's record, where anyone can look them up.
 
-You're pretty sure it's in Teams somewhere. So you search the sales channel, then a chat called "Q3 pricing FINAL", and then another chat called "Q3 pricing FINAL (2)". Ten minutes later you've found a birthday GIF and no delivery date.
+Nearly every CRM says it integrates with Teams, and the connections do quite different jobs. Some post a message when a deal is won. Others write up your calls, and a few let you change CRM records without leaving Teams.
 
-Teams is a great place to talk about customers. It's a terrible place to look something up about them later. That's the CRM's job, and it works a lot better when the two are connected.
-
-The tricky part is that every CRM says it "integrates with Teams", and they can mean completely different things. One posts a message when you win a deal, and another writes up your calls.
-
-So let's go over the 9 best CRMs for Microsoft Teams, what each connection really does, and what you'll pay. We make Omniscient, and it's on this list. It's good at calls and it doesn't post alerts in Teams, so I'll send you elsewhere if alerts are what you're after.
+This guide compares the 9 best CRMs for Microsoft Teams. You'll learn what each connection does, which plan includes it and what to ask your IT admin, so you can go into a trial with no surprises.
 
 ## What to look for in a CRM for Microsoft Teams
 
-First, work out which of these you want. It'll cut the list down fast:
+First, decide which of these jobs matters most. It will shorten your list quickly:
 
 ```graphic
 kind: cards
@@ -33,14 +29,14 @@ chat | Calls | Your Teams meetings are written up and saved on the customer
 doc | Work | You open and change CRM records without leaving Teams
 ```
 
-Then look at a few practical things:
+Then check the practical details:
 
-- **Who has to approve it:** Teams is usually run by IT. Some connections can be set up by anyone, and others need a Microsoft admin.
-- **Bot or no bot:** Some CRMs send a recorder into your meeting as a guest. If your company blocks outside guests, that recorder will be stuck in the lobby.
-- **Outlook:** If you're on Teams, your email is probably there too. Check that it syncs as well, or you'll only get half of the story.
-- **The plan:** Alerts and call notes are often on a more expensive plan than the one you saw first.
+- **Who has to approve it:** Ask who manages Teams at your company. Some connections can be set up by any user, while others need a Microsoft admin.
+- **Whether it uses a bot:** Some CRMs send a recorder into your meeting as a guest. If your company blocks outside guests, it won't get past the lobby.
+- **Outlook sync:** Teams users often have their email in Outlook. If the CRM doesn't sync it, half of each customer's history will be missing.
+- **The plan:** Alerts and call notes are often on a higher plan than the advertised one.
 
-For this post, let's say you work at a company that distributes building materials. There are 40 of you, and 12 are in sales. Your IT admin is called Priya. She's lovely, and she answers tickets on Tuesdays.
+The cost examples below use a company of 40 people that distributes building materials. Twelve of them are in sales, and an IT admin approves new apps.
 
 ## 9 best CRMs for Microsoft Teams in 2027
 
@@ -63,25 +59,22 @@ Clarify | clarify.ai | Not listed | Ask first | [$0 with 1,000 credits](https://
 
 - **Best for:** Sales teams that have their customer calls on Teams
 - **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes are on Pro, at $139
-- **What I like:** You can ask what a customer said and get the answer with the quote
 
-[Omniscient](/) uses the transcript that Teams already creates for your meetings. So there's no guest to let in, and nothing in the lobby for Priya to ask about.
+[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It uses the transcript Teams already creates for your meetings, so there's no guest to admit from the lobby.
 
-After the call, the notes, action items, and key quotes are saved on the deal. Otto, the AI agent inside Omniscient, also suggests what to change, like a new delivery date or amount.
+After a call, the notes, action items and key quotes are saved on the deal. Otto, the built-in AI agent, also suggests changes such as a new delivery date or amount.
 
-And here's where that "didn't we agree on the 14th?" call gets easier. You can type "what did Halvorsen say about delivery dates?" and get an answer that shows you where it came from:
+That history is searchable. You can ask "what did Halvorsen say about delivery dates?" and get an answer that shows its sources:
 
-![Otto answering what a customer agreed to on a call, with the source of each point](/assets/blog/product/otto-what-they-agreed.webp "A better place to look than the chat history")
+![Otto answering what a customer agreed to on a call, with the source of each point](/assets/blog/product/otto-what-they-agreed.webp "An answer about what a customer agreed to, with the source of each point")
 
-Each fact on a deal sits next to the customer's own words, so you don't end up debating who remembers it better:
+The deal itself works the same way. Each fact appears next to the customer's own words, which settles questions about who agreed to what:
 
-![Facts on a deal in Omniscient, each shown next to the customer's own words](/assets/blog/product/facts-with-quotes.webp "Who said it, and when")
+![Facts on a deal in Omniscient, each shown next to the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact on the deal, with who said it and when")
 
-It connects to Outlook too, which means the emails and the calls end up on the same page.
+Outlook connects too, so emails and calls share one timeline. When you're on a company's website or LinkedIn page, the Chrome extension shows its record in a side panel:
 
-Before a call, the Chrome extension is handy. Open the company's website or LinkedIn page and you'll see its record in a panel on the side.
-
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its page")
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, shown next to the company's page")
 
 Here are Omniscient's main features:
 
@@ -103,19 +96,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- No bot in your Teams meetings
-- Answers come with the customer's words, so you can check them
-- It also finds new customers and emails them, on every plan
+- **No bot in the meeting:** This helps if your company restricts outside guests in Teams.
+- **Answers with evidence:** You can read the customer's words behind each answer before you act on it.
+- **Finds new customers too:** Lead lists and email outreach are on every plan.
 
-Here are some cons:
+**Cons**
 
-- Deal alerts go to Slack, and there aren't any for Teams channels
-- Call notes and asking Otto need Pro
-- It depends on Teams transcripts, so IT has to allow those
+- **No alerts in Teams channels:** Deal alerts go to Slack only.
+- **The call features need Pro:** Both call notes and asking Otto start at $139 a seat.
+- **Relies on Teams transcripts:** If IT doesn't allow them, the call notes won't work.
 
-Overall, it's a great fit if the important stuff happens on calls and you're tired of digging for it. If you mostly want a message in a channel when a deal is won, HubSpot or Pipedrive will do that for less.
+Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $468 a month on Email or $1,668 on Pro. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-microsoft-teams&start=crm
@@ -125,13 +118,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Bigger companies that run on Microsoft
 - **Pricing:** Professional is $65 per user a month, paid yearly. Enterprise is $105
-- **What I like:** You can work on your CRM records inside Teams
 
-This is Microsoft's own CRM, so it gets closer to Teams than anything else here. Copilot, Microsoft's AI assistant, can give you tips during a call. It can also help set up a deal room, which is a shared space where everyone working on one deal can keep up.
+Dynamics 365 Sales is Microsoft's own CRM, and it has the closest connection to Teams of any tool here. Copilot, Microsoft's AI assistant, can offer tips during a call. It can also help set up a deal room, a shared space for everyone working on one deal.
 
-There's some small print to read with your coffee, though. The pricing page says those Copilot features in Teams need additional licenses. Microsoft's documentation does say that Enterprise and Premium come with some call insights in Teams, so Enterprise is the plan I'd ask about. Either way, the number on the page may not be the number on your invoice.
+Read the licensing details carefully. The pricing page says those Copilot features in Teams need additional licenses. Microsoft's documentation says Enterprise and Premium include some call insights in Teams, so Enterprise is the plan to ask about. Request a quote that lists every license you'd need.
 
-It's also a proper project. For 12 salespeople, you'd want someone who knows the system, a plan, and a lot more of Priya than one Tuesday.
+Setup is a project of its own. You'll want someone who knows the system, a clear plan and time from IT.
 
 Here are the main features of Dynamics 365 Sales:
 
@@ -146,32 +138,30 @@ Here are the main features of Dynamics 365 Sales:
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
 - **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
-Here are some things I like about Dynamics 365 Sales:
+**Pros**
 
-- Teams, Outlook, and the CRM all come from one company
-- You can update records from the apps you already have open
-- It can show you which coworker knows a customer
+- **One vendor:** Teams, Outlook and the CRM all come from Microsoft, so IT deals with a single supplier.
+- **Work where you already are:** Reps can create and edit records from Outlook, and get help in Teams.
+- **Finds a warm introduction:** It can show which coworker already knows a customer.
 
-Here are some cons:
+**Cons**
 
-- The full set of Copilot features in Teams needs extra licenses
-- It's a lot to set up without someone technical
+- **Extra licenses:** The full set of Copilot features in Teams isn't covered by the listed price.
+- **No Copilot on Professional:** The AI starts on Enterprise, at $105.
+- **Technical setup:** Smaller companies will probably need outside help.
 
-Overall, pick this if you've got an IT department, a budget, and a bit of patience. For a team of five, I'd choose almost anything else on this list first.
+Dynamics 365 Sales suits companies with an IT department and a budget for setup. Twelve people on Enterprise pay $1,260 a month before any extra licenses. A small team will get started much faster with HubSpot or Pipedrive.
 
 ### 3. HubSpot
 
-- **Best for:** Teams that want alerts, tasks, and support tickets in Teams
+- **Best for:** Teams that want alerts, tasks and support tickets in Teams
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** You can turn a Teams message into a task
 
-Someone writes "can you send Halvorsen the new price list?" in the channel. Everyone gives it a thumbs up, and then nobody sends it. We've all been there.
+HubSpot is a shared platform for sales, marketing and support. In Teams, it can send you notifications and turn a message into a task or a ticket. If someone writes "can you send Halvorsen the new price list?", you can assign that request to a person before it's forgotten.
 
-With HubSpot, you can make that a task or a ticket without leaving Teams. You'll also get HubSpot notifications in Teams, and you can add Teams links to the meetings people book with you.
+You can also add Teams links to the meetings people book with you.
 
-There are two ways to install it. The small version needs no Microsoft admin, and it covers notifications, tasks, tickets, and meeting links. The full version needs a Global Admin, and that's the one that brings in your meeting recordings and transcripts.
-
-So you could start with the small one today and ask Priya about the big one on Tuesday. Just know that it doesn't connect to personal Teams accounts.
+There are two ways to install it. The user-level version covers notifications, tasks, tickets and meeting links, and it doesn't need a Microsoft admin. The admin-level version needs a Global Admin, and it adds your meeting recordings and transcripts. Personal Teams accounts aren't supported.
 
 Here are HubSpot's main features:
 
@@ -188,30 +178,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- You can start without waiting for IT
-- Sales and support can both use it from Teams
-- There's a free plan for two people
+- **A quick start:** One person can install the basic version without waiting for IT.
+- **Messages become tasks:** Requests made in chat get an owner and stay visible.
+- **Useful for support too:** Tickets can be created from Teams as well as sales tasks.
+- **Free for two people:** You can test the connection before you pay.
 
-Here are some cons:
+**Cons**
 
-- Recordings and transcripts need an admin install
-- Sequences and forecasting are on Professional, from $100 a seat plus $1,500 for onboarding
+- **Transcripts need an admin:** Without the full install, your calls aren't synced.
+- **Automated follow-ups cost more:** Sequences and forecasting are on Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 
-Overall, it's my pick if alerts and quick tasks are what you want from Teams. It does the most here without a big project behind it.
+HubSpot is the best choice here for alerts and quick tasks, and it doesn't need a large project to get going. Twelve seats on Starter cost $240 a month. If your reps need automated sequences, compare the Professional price with Pipedrive first.
 
 ### 4. Attio
 
-- **Best for:** Smaller teams that want a modern CRM with call recording
+- **Best for:** Smaller teams that want a flexible CRM with call recording
 - **Pricing:** Free for three seats. Call recording is on Pro, from $100 a month with one seat
-- **What I like:** Recordings link to the person, company, and deal
 
-Attio has its own recorder. It joins your scheduled Teams meetings, transcribes them, and puts the transcript where it belongs in your CRM.
+Attio lets you shape the CRM around your business. On Pro, you could add your own record types for building sites or suppliers. Contacts and companies are created from your email and calendar.
 
-There's one thing to test on your first day. Some security software rewrites the links in meeting invites, to protect you from bad ones. Attio's recorder needs the original link, so a rewritten one won't work. This is more likely in bigger companies, and you'd be scratching your head for a week if nobody told you.
+Its recorder joins scheduled Teams meetings, transcribes them, and links the transcript to the right person, company and deal.
 
-The recorder also leaves after 10 minutes if nobody lets it in.
+Test the recorder on your first day, especially at a larger company. Some security software rewrites the links in meeting invites, and Attio's recorder needs the original link to join. It also leaves after 10 minutes if nobody admits it.
 
 Here are Attio's main features:
 
@@ -226,29 +216,28 @@ Here are Attio's main features:
 - **Sequences:** automated outreach, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Contacts and companies get created from your email and calendar
-- The free plan is good enough to get a feel for it
-- It's flexible, so you could track building sites or suppliers on Pro
+- **Less data entry:** People and companies are added from your email and calendar on every plan.
+- **Organized recordings:** Each transcript is linked to the deal it belongs to.
+- **Adaptable records:** Custom objects let you track things a standard CRM has no place for.
 
-Here are some cons:
+**Cons**
 
-- Call recording and custom objects both need Pro
-- The recorder is a visible guest in your meeting
-- Rewritten meeting links stop it from joining
+- **Key features need Pro:** Both call recording and custom objects start there.
+- **A visible guest:** The recorder joins as a participant, which some companies don't allow.
+- **Rewritten links block it:** If your security tool changes invites, the recorder can't join.
 
-Overall, it's a lovely CRM for a small team without strict IT rules. If your company has a long security checklist, do a test call before you get attached.
+Attio is a very good CRM for a small team without strict IT rules. Twelve people on Pro pay $969 a month. If your company has a long security checklist, run a test call before you commit, or look at a tool that reads Teams transcripts.
 
 ### 5. Nutshell
 
 - **Best for:** Logging Teams calls on a small budget
-- **Pricing:** Starts at $13 per user a month
-- **What I like:** Meeting logging is on every plan
+- **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell connects to Teams directly and logs your meetings to the right lead, person, or company. You'll see when it happened and who was there. Even that much is useful when you're trying to remember if you've spoken to a customer since the summer.
+Nutshell is an affordable sales CRM with forms, web chat and landing pages built in. It connects directly to Teams and logs each meeting to the right lead, person or company, so you can see when you last spoke and who took part.
 
-Transcripts and AI summaries are there too, but how many you get depends on your plan. If you have a lot of calls, ask about that number before you choose.
+Transcripts and AI summaries are available as well, though the number you get depends on your plan. Ask about that figure if your team has a lot of calls.
 
 Here are Nutshell's main features:
 
@@ -264,29 +253,28 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- It logs Teams meetings even on the $13 plan
-- They'll help you set it up and move your data for free
-- No limit on contacts or storage
+- **Logging on every plan:** The $13 plan already records which Teams meetings took place.
+- **Free setup help:** Onboarding, data migration and live support are included.
+- **No contact or storage limits:** Your full customer list fits on any plan.
 
-Here are some cons:
+**Cons**
 
-- Transcripts and summaries are limited by plan
-- The $13 plan stops at 100 open leads
-- Its Teams page doesn't mention alerts in a channel
+- **Summaries are limited:** Your plan decides how many calls the AI can write up.
+- **Only 100 open leads on Foundation:** A busy team may need Growth, at $25 a user.
+- **No mention of channel alerts:** Nutshell's Teams page doesn't list them, so ask if you need them.
 
-Overall, it's a solid choice if you want a record of who met whom, and you don't need every word written down.
+Nutshell works well if you need a dependable record of who met whom and don't need every word written down. Twelve people pay $156 a month on Foundation. For full notes on every call, Pipedrive's Nova is on all plans.
 
 ### 6. Pipedrive
 
 - **Best for:** Sales teams that want deal alerts they can customize
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You decide which deals are worth a message
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-In Pipedrive, you build your own alerts with automations. So you could set one up that says "when a deal over $20,000 is won, tell the sales channel". It can message one person too, which is better for things like "your quote expires tomorrow".
+Pipedrive is a sales CRM built around a visual pipeline. Its Teams alerts come from automations that you design. For example, you could message the sales channel when a deal over $20,000 is won, or remind one person that a quote expires tomorrow.
 
-It also has an AI assistant called Nova. It writes a briefing before your meeting and a summary after, and it works with Teams. Nova can join as a guest, or you can use its desktop app, which transcribes the meeting without a bot. If your company doesn't allow guests, that second option is a nice way around it.
+It handles calls too. Nova, its AI assistant, writes a briefing before each Teams meeting and a summary afterwards. Nova can join as a guest. If your company blocks guests, a desktop app can transcribe the meeting without one.
 
 Here are Pipedrive's main features:
 
@@ -303,28 +291,29 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Alerts can go to a channel or to one person
-- Nova is included in all plans
-- New people get the hang of the pipeline quickly
+- **Alerts on your terms:** You choose the trigger and whether it goes to a channel or one person.
+- **Call summaries on every plan:** Nova doesn't require an upgrade.
+- **A way around guest rules:** The desktop app transcribes with no bot in the meeting.
+- **Simple pipeline:** New reps can learn the drag-and-drop board quickly.
 
-Here are some cons:
+**Cons**
 
-- You need Growth or higher for automations, so that's where alerts start
-- I couldn't read its prices, because the page blocks automated readers
+- **Alerts start on Growth:** They depend on automations, which Lite doesn't have.
+- **A shared limit:** Growth allows 50 automations for the whole company.
+- **One synced mailbox:** On Growth, each user can connect a single email account.
 
-Overall, it's the best mix of alerts and call summaries for a sales team that doesn't want a huge system. Build two alerts, and stop there. (More on that below.)
+Pipedrive offers the best mix of alerts and call summaries for a team that wants a focused sales tool. Price it on Growth, since that's where alerts and email sync begin. If you need marketing or support in the same system, HubSpot covers more.
 
 ### 7. Capsule
 
 - **Best for:** Small teams that want something simple
 - **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** It can tell the channel about projects too
 
-Capsule talks to Teams through Zapier, which is a separate service that passes information between apps. When a deal moves forward, your channel hears about it. The same goes for projects.
+Capsule is a small-business CRM that combines sales pipelines with project boards. It connects to Teams through Zapier, a separate service that passes information between apps. Your channel can be told when a deal moves forward or a project changes.
 
-That second one is great for a business like ours in the example. The sale closes, and then someone has to deliver 300 pallets. With an alert on the project, the warehouse knows what's going on without asking sales.
+The project updates are helpful when a sale leads to more work. If the building materials company wins an order for 300 pallets, the warehouse can follow progress in Teams without asking sales.
 
 Here are Capsule's main features:
 
@@ -340,29 +329,30 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Alerts for deals and for the work that comes after
-- It doesn't take long to understand
-- Free for two people
+- **Alerts cover delivery:** You can post project updates as well as deal changes.
+- **Easy to learn:** The features stay close to contacts, deals and projects.
+- **Free for two people:** That's enough to test your first alert.
 
-Here are some cons:
+**Cons**
 
-- Zapier is one more account to look after
-- Its Teams page doesn't mention saving your calls
-- Email sync starts on Growth, at $36 per user
+- **Needs Zapier:** That's another account to manage, and possibly another bill.
+- **No call notes listed:** Capsule's Teams page doesn't mention saving meetings.
+- **Email sync costs more:** It starts on Growth, at $36 per user.
 
-Overall, it's a good little CRM if you have a small team and a few useful alerts in mind.
+Capsule is a good match for a small team with a few alerts in mind and work to deliver after the sale. Twelve people on Growth pay $432 a month. If call notes are the priority, choose another tool on this list.
 
 ### 8. Day AI
 
 - **Best for:** Teams that want a CRM built from their conversations
 - **Pricing:** Professional is $60 a month per agent, billed yearly
-- **What I like:** Your teammates are free
 
-Day AI's notetaker joins your Teams meetings and uses them to keep the CRM up to date. You pay per AI agent, and once you have one on Professional, the rest of the team can join for free.
+Day AI uses your meetings and emails to keep the CRM up to date. Its notetaker joins Teams calls, and an AI agent turns what was said into deal updates.
 
-There's a newer connection as well, which can read and send Teams messages. It's marked as beta, which means it's still being worked on. I'd treat it as a bonus and wouldn't pick Day AI because of it.
+Pricing is per agent. Once your workspace has a Professional agent, teammates can join for free and their meetings are captured too.
+
+A newer connection can read and send Teams messages. It's labeled beta, as is the Outlook connection, so don't make either one your main reason to buy.
 
 Here are Day AI's main features:
 
@@ -375,30 +365,28 @@ Here are Day AI's main features:
 - **Contact identification:** finds the right people at a target account, from Executive
 - **Prospecting:** finds brand-new companies, on Super
 
-Here are some things I like about Day AI:
+**Pros**
 
-- It joins Teams meetings, along with Zoom and Google Meet
-- The price doesn't go up when you add teammates
-- There's hardly any typing
+- **Covers several meeting tools:** The notetaker works in Teams, Zoom and Google Meet.
+- **Free teammates:** The price stays the same as more people join.
+- **Little manual entry:** Records are built from conversations your team already has.
 
-Here are some cons:
+**Cons**
 
-- The Outlook and Teams connections are in beta
-- The listed prices are for a year, paid upfront
+- **Microsoft connections are in beta:** Outlook and Teams messaging may still change.
+- **Paid upfront:** The listed prices are for a full year.
+- **One agent has limits:** Professional has 5 automated skill slots, so a larger team may need more agents.
 
-Overall, it's worth a look if your team has given up on filling in a CRM. Since the Microsoft side is still new, ask them to show it to you with Outlook and Teams open.
+Day AI is worth considering if your team rarely updates a CRM by hand. It starts at $60 a month for one Professional agent. Because the Microsoft side is new, ask for a demo that uses Outlook and Teams.
 
 ### 9. Clarify
 
 - **Best for:** Outlook teams that want to start for free
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
-- **What I like:** Everyone can have a login on the free plan
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify syncs your Outlook email and calendar, keeps your deals up to date, and has a call recorder on every plan, including the free one.
+Clarify is an AI CRM with unlimited seats on every plan. It syncs your Outlook email and calendar, keeps deals up to date from your conversations, and includes a call recorder even on the free plan.
 
-So why is it last? Its website talks about capturing Zoom and Google Meet calls, and its integrations and pricing pages don't mention Teams. It might work. But ask before you build your week around it.
-
-If the answer is yes, it's a really cheap way to try this out with three people before you ask anyone for a budget.
+It's last on this list because of one open question. Clarify's website describes capturing Zoom and Google Meet calls, and its integrations and pricing pages don't mention Teams. Ask the company before you plan around it.
 
 Here are Clarify's main features:
 
@@ -414,22 +402,23 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- One price for the whole team
-- Outlook email and calendar come in on their own
-- Recording doesn't use up your credits
+- **A login for everyone:** Seats are unlimited, including on Free.
+- **Outlook is covered:** Email and calendar sync without manual logging.
+- **Recording doesn't use credits:** Your balance goes to summaries and other AI work.
 
-Here are some cons:
+**Cons**
 
-- You'll have to ask if it records Teams calls
-- Workflow automation starts at $1,000 a month
+- **Teams recording isn't confirmed:** You'll need a clear answer from Clarify first.
+- **A big jump for automation:** Workflows start on Growth, from $1,000 a month.
+- **Limited summaries on Free:** At 30 credits each, 1,000 credits cover about 33.
 
-Overall, it's a good free CRM for people who use Outlook. For Teams calls, get a clear yes from them first.
+Clarify is a strong free CRM for people who use Outlook, and Starter costs the same $40 for 12 people as for three. For Teams calls in particular, choose a tool that lists them, such as Attio or Pipedrive.
 
 ## What does a CRM for Teams cost?
 
-Here's what those 12 salespeople would pay per month for the plan that fits, billed yearly:
+Here's what the 12 salespeople would pay per month for the plan that fits, billed yearly:
 
 | Tool | Plan | 12 people, per month |
 |---|---|---|
@@ -439,42 +428,42 @@ Here's what those 12 salespeople would pay per month for the plan that fits, bil
 | Dynamics 365 Sales | Enterprise, before extra licenses | $1,260 |
 | Omniscient | Pro, for call notes and asking Otto | $1,668 |
 
-Omniscient costs the most here. That includes the lead lists, email outreach, and forecast as well as the call notes, so it makes sense if you'd use those too. If you only need meetings logged, please don't spend $1,668 on it.
+Omniscient costs the most in this table. The price also covers lead lists, email outreach and a forecast, so it's reasonable if you'd use those too. If you only need meetings logged, Nutshell does that for far less.
 
-You can also start smaller. Three people on Omniscient Pro is $417, and that's enough to find out if it helps.
+Starting with a smaller group keeps the risk low. Three people on Omniscient Pro cost $417 a month, which is enough to judge whether it helps.
 
 ## What to ask your IT admin before you start
 
-You can pick the perfect CRM and still get stopped by a gray box that says "Request approval". So send your version of Priya one clear message before your trial starts:
+IT approval can hold up a trial, so it helps to send one clear request before you begin:
 
 ```steps
 1. Name the app: Say who makes it, and link to its product page and its security page.
 2. Say who'll use it: Three people for two weeks is a lot easier to approve than the whole company.
 3. Ask about transcripts: Are they allowed in Teams meetings, and who can turn them on?
-4. Ask about guests: Can a notetaker join, or will it sit in the lobby forever?
+4. Ask about guests: Can a notetaker join, or will it be stopped in the lobby?
 5. Agree on how it ends: Who removes the access if you don't buy it?
 ```
 
-Number three can change your whole list. If transcripts are off and they're staying off, a CRM that reads them won't be able to help you. In that case, look at one that does its own recording.
+The answer to the third question can change your whole list. If transcripts aren't allowed, a CRM that reads them can't help, and you'd need one that does its own recording.
 
 Here's a message you can copy:
 
 > Hi Priya, three of us in sales would like to try a CRM for two weeks. It reads the transcripts from our Teams meetings. Are transcripts allowed for us, and is there anything you need from me to approve the app? If we don't go ahead, I'll let you know the same day so you can remove it.
 
-She'll probably like you more for that last sentence.
+The last sentence matters, because it shows IT that the access won't be left open and forgotten.
 
 ## Which Teams alerts should you set up?
 
-If you do want alerts, start with two:
+If alerts are what you want, begin with two:
 
-- **A deal was won.** Add the name of the person who did it, so people can congratulate them.
-- **A big deal has been silent for two weeks.** Someone will usually know why, or offer to call.
+- **A deal was won.** Include the name of the person who closed it, so the team can congratulate them.
+- **A big deal has been silent for two weeks.** Someone may know the reason or offer to call.
 
-I'd skip "a new contact was created". It sounds useful, and by Thursday the whole team will have muted the channel. Then they'll miss the good ones too.
+It's best to leave out "a new contact was created". That alert can fire so often that people mute the channel, and then they miss the important ones.
 
 ## Which CRM is best for Microsoft Teams?
 
-It depends on which of those three things you wanted at the start:
+It depends on which of the three jobs you chose at the start:
 
 ```tree
 # Which CRM fits how you use Teams?
@@ -486,11 +475,11 @@ What do you want from Teams?
     No: Omniscient, Pipedrive
 ```
 
-For the 12 people selling building materials, I'd go with [Omniscient](/). They can keep using Teams exactly like they do now, and the next time someone asks about the 14th, the answer is on the deal.
+HubSpot is the strongest option for alerts and tasks. Dynamics 365 Sales fits a company with a large Microsoft setup and people to manage it. If most of your customer details come from calls, look at [Omniscient](/), which keeps them on the deal with the customer's own words.
 
-If you mostly want alerts and tasks, get HubSpot. And if you have a big Microsoft setup and people to look after it, go with Dynamics 365 Sales.
+A good next step is to pick two, send the message above to IT, and try both with three people. We hope it helps your team find those customer details in seconds.
 
-Here are a few more posts you might like:
+If you're still comparing, these may be useful:
 
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 - [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/)
@@ -503,10 +492,10 @@ Q: Can a CRM save notes from Microsoft Teams meetings?
 A: Yes. Omniscient reads the transcript that Teams makes. HubSpot can sync your recordings and transcripts with an admin install, and Attio sends its own recorder to the meeting.
 Q: What is the best free CRM for Microsoft Teams?
 A: HubSpot, if you want alerts and tasks for up to two users. You can set up the basic version without a Microsoft admin.
-Q: Do I need an admin to connect a CRM to Teams?
-A: Often, yes. One person can sometimes add basic alerts on their own. Access to recordings and transcripts usually needs a Microsoft 365 admin.
+Q: Do you need an admin to connect a CRM to Teams?
+A: Often, yes. One person can sometimes add basic alerts on their own. Access to recordings and transcripts can take more: HubSpot, for example, needs a Global Admin for that part.
 ```
 
 ```cta
-Keep using Teams, and let Otto write up the calls. Try Omniscient free for 14 days.
+Keep talking to customers in Teams, and let Otto write up the calls. Try Omniscient free for 14 days.
 ```

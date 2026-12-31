@@ -5,174 +5,196 @@ target_keyword: "linkedin networking"
 meta_description: "Fifteen LinkedIn networking tips for people who don't love networking: a better headline, notes that get accepted, what to say next and a 15-minute week."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Fifteen tips for getting to know people on LinkedIn without feeling like a salesperson, with words you can borrow."
 ---
 
 # LinkedIn Networking Tips: 15 That Work (2027)
 
-Most of us network the way we go to the dentist. We leave it until something hurts.
+Networking on LinkedIn is easiest before you need something. If you wait until you've lost a contract or moved to a new city, you may find hundreds of connections and very few people you've spoken to lately.
 
-You lose a contract, or you move to a new city, or the one client who was sixty percent of your income "restructures". Then you open LinkedIn, look at your 412 connections and realize you haven't spoken to 390 of them since they accepted.
+You don't have to post every day or be naturally outgoing to change that. These fifteen tips help you set up a clear profile, choose who to connect with, write messages people answer and keep in touch in about 15 minutes a week.
 
-The good news is that it doesn't take charm, and it doesn't take posting every day. It takes a few small habits, started a bit before you need them. Here are fifteen.
-
-To keep it real, I'll follow one person through them. Dee designs lighting for museums. She's freelance, she's just moved from Leeds to Dublin, and in Dublin she knows four people, one of whom is her landlord.
+The examples follow one person. Dee is a freelance lighting designer for museums who has just moved from Leeds to Dublin, where she knows four people.
 
 **The best LinkedIn networking tips come down to three things: make it obvious what you do, start with people you already know, and be useful or curious before you ask for anything. Connect with people you've met or talked to, follow the rest, and write to one person a week with a real reason.**
 
-## Before you talk to anyone
+## Prepare your profile
 
-### 1. Say what you do in words your aunt would understand
+### 1. Write a headline that says what you do
 
-Your headline shows up in search results, next to your comments and on every invitation you send. For most people it's just their job title.
+Your headline shows up in search results, next to your comments and on every invitation you send. A job title alone rarely tells people how you could help them.
 
-Dee's used to say "Freelance Lighting Designer | Heritage | Culture | Experience". Now it says "I light museum exhibitions so people can read the labels and the paintings don't fade". A curator reads that and knows exactly when to call.
+Dee's headline used to be "Freelance Lighting Designer | Heritage | Culture | Experience". She changed it to "Lighting designer for museum exhibitions: clear labels, protected paintings, Dublin and Leeds". A curator who reads that can see what she does and when to call her.
 
-To change yours, click **Me**, **View Profile**, then the edit icon at the top. LinkedIn doesn't tell your network when you edit that section, so try a few versions.
+To change yours, click **Me**, **View Profile**, then the edit icon at the top. LinkedIn doesn't notify your network when you edit that section, so you can try a few versions.
 
-### 2. Change your city before you unpack
+### 2. Update your location early
 
-Dee's profile still said Leeds for two months, and she wondered why nobody in Dublin wrote back. Update your location the week you decide, along with your current position. It's in the same edit window.
+People often look for someone nearby, so an old city on your profile can cost you replies. If you're moving, update your location as soon as the move is certain, along with your current position. Both are in the same edit window as your headline.
 
-### 3. Get one recommendation from someone your next contact would respect
+### 3. Ask for a recommendation your next client will value
 
-One is enough to begin with. You can ask any 1st-degree connection you've worked with. Make it easy by telling them what to mention:
+A single relevant recommendation is a good start. You can ask any 1st-degree connection you've worked with. Tell them what to mention, because a specific request is easier to answer:
 
-> Would you write two or three lines about the Roman glass exhibition? The part about finishing the rig in one night would help me most. I'm new in Dublin and nobody here has seen my work yet.
+> Would you write two or three lines about the Roman glass exhibition? The part about finishing the installation in one night would help me most. I'm new in Dublin, and people here haven't seen my work yet.
 
-There's no limit on how many you can ask for or give. Write one for somebody else the same day, without being asked. It's the nicest message they'll get all week.
+LinkedIn doesn't limit how many you can ask for or give. Consider writing one for a colleague on the same day. It takes a few minutes, and it's a thoughtful way to get back in touch.
 
-### 4. Let people see that you looked
+### 4. Check your profile viewing settings
 
-When you view a profile, that person may see your name, depending on your settings. Leave it switched on while you're networking. A glance from "I light museum exhibitions" is a tiny hello, and on a free account you have to show yourself anyway if you want to see who's looked at you.
+When you visit someone's profile, they may see your name and headline, depending on your settings. Keeping this visible helps while you're networking, because a clear headline introduces you before you write.
 
-## Who to connect with
+There's another benefit. On a free account, you have to show your own name and headline if you want to see who has viewed your profile.
 
-### 5. Start with people who'd recognize your name
+## Choose who to connect with
 
-Old colleagues, classmates, the electrician from three jobs ago. Dee found eleven people from past projects she'd never connected with. Two of them had worked with museums in Ireland.
+### 5. Start with people who know your name
 
-Old friends of friends are how most of this works. Strangers come later.
+Former colleagues, classmates and suppliers are the best people to begin with. They already know your work, so they're likely to accept and can introduce you to others.
+
+Dee found eleven people from past projects she'd never connected with. Two of them had worked with museums in Ireland, which gave her a natural reason to write.
 
 ### 6. Know when to connect and when to follow
 
-LinkedIn's own advice is to connect with people you know, and to follow people whose posts you like but haven't met. It also suggests a note when you've just met someone at an event. I'd draw it like this:
+LinkedIn's own advice is to connect with people you know, and to follow people whose posts you like but haven't met. It also suggests adding a note when you've just met someone at an event. This table can help you decide:
 
 ```graphic
 kind: table
-# Connect, follow or write?
-Who it is | Do this | Because
-Worked or studied together | [+ Connect] | They'll know the name
-Met at an event last night | [+ Connect with a note] | Remind them which one you were
-Talked in the comments twice | [+ Connect] | You're not strangers any more
-Admire them, never met | [~ Follow] | Learn first, say something later
-Someone "influential" with no link to your work | [- Leave it] | You'd be a number in a list of numbers
+# Connect, follow or wait?
+Who it is | What to do | Why
+Someone you worked or studied with | [+ Connect] | They'll recognize your name
+Someone you met at an event | [+ Connect with a note] | The note reminds them where you met
+Someone you've talked to in comments | [+ Connect] | You've already had a conversation
+Someone you admire but haven't met | [~ Follow] | You can learn from them and comment later
+A popular account outside your field | [- Skip] | A connection is unlikely to help either of you
 ```
 
-### 7. Join the smallest group that's still alive
+### 7. Join a small, active group
 
-A group of 90,000 "creative professionals" is a noticeboard nobody reads. Dee joined one for exhibition technicians with a few hundred members, where somebody asks a real question most weeks. Search for your trade, choose **Groups**, and look at the last five posts before you ask to join.
+A very large group can have many members and little real discussion. A small one in your field is often more useful, because people recognize each other and answer questions.
 
-There's a small bonus. LinkedIn counts fellow group members as part of your network, and you can send them a message request without being connected.
+Dee passed on a group with 90,000 members and joined one for exhibition technicians with a few hundred, where someone asks a question most weeks. Search for your field, choose **Groups**, and look at what you can see of a group's activity before you ask to join.
 
-### 8. Go where they'll be in the room
+LinkedIn also counts fellow group members as part of your network. You can send them a message request without being connected.
 
-LinkedIn lists in-person events as well as online ones. Search your city and your field, then choose **Events**. One evening in the same room does more than forty invitations, and afterward tip 6 applies.
+### 8. Look for events you can attend in person
 
-## What to say
+LinkedIn lists in-person events as well as online ones. Search for your city and your field, then choose **Events**.
 
-### 9. Save your notes for the people who count
+Meeting someone for a few minutes makes the next message much easier to write. Connect within a day or two, and use your note to remind them what you talked about.
 
-On a free account you can add a personal note to **three connection requests a month**, up to 200 characters each. Three. So a former teammate who'd know you anywhere doesn't need one. The head of exhibitions you met for four minutes does.
+## Write messages people answer
 
-> Hi Aoife, we spoke by the coats at the conservation evening about LEDs and watercolors. I promised you the article on fading. Happy to send it here.
+### 9. Save your personal notes for the right people
 
-It says where, what and why now, in under 200 characters. Notice there's a little promise in it, too. She has a reason to accept.
+On a free account you can add a personal note to **three connection requests a month**, up to 200 characters each. A former teammate will recognize you without one, so use the notes for people you've only met briefly. Here's an example Dee could send:
 
-### 10. After they accept, say something small
+> Hi Aoife, we spoke at the conservation evening about LEDs and watercolors. I promised you the article on fading. Happy to send it here.
 
-A lot of networking dies right here. Two people accept each other and stand there in silence, like a school disco.
+The note says where they met and what they discussed. It also offers something useful, so Aoife has a good reason to accept.
 
-You don't need a pitch. You need one line and one easy question:
+### 10. Send a short message after they accept
 
-> Thanks for connecting, Aoife. Here's the article, page 3 is the useful bit. Are you doing the spring exhibition in-house or bringing people in?
+A new connection often goes no further because neither person writes. Send a line of thanks and one easy question while the introduction is still recent:
 
-### 11. Comment like a colleague
+> Thanks for connecting, Aoife. Here's the article, and page 3 has the part we talked about. Are you planning the spring exhibition with your own team or bringing people in?
 
-If you never want to write a post, fine. Comments do most of the same work. Pick three people in your field and, when you have something real to add, add it. A detail, a question, or "we tried that, and here's what went wrong".
+### 11. Leave comments that add something
 
-Skip "Great insights". LinkedIn may show generic or repetitive comments to fewer people, and the person who wrote the post can tell.
+Comments are a good option if you'd rather not write posts. Pick three people in your field and reply when you have something to contribute, such as a detail from your own work, a question or a problem you ran into with the same method.
 
-### 12. Ask for advice, and mean it
+Skip short praise such as "Great insights". LinkedIn may show generic or repetitive comments to fewer people, and they don't tell the author anything about you.
 
-"Can I pick your brain?" is a big, foggy favor. Ask one question that takes two minutes to answer:
+### 12. Ask for specific advice
 
-> You've worked with both national museums here. If you were new in town, which one would you write to first, and who actually reads their email?
+A general request to "pick someone's brain" is hard to answer, because the person doesn't know how much time you need. Ask one question they can answer in about two minutes:
 
-People like being asked something they know. And if they answer, tell them later how it went. Hardly anyone does, and they'll remember you for it.
+> You've worked with both national museums here. If you were new in Dublin, which one would you contact first, and who would you write to?
 
-### 13. Introduce two people who should meet
+If they answer, tell them later how it went. People appreciate hearing that their advice helped, and it gives you a natural reason to stay in touch.
 
-This is the most underrated move on LinkedIn. Dee knows a sound designer in Leeds. Aoife mentions she needs one. Dee starts a group chat with both of them, writes three lines, and leaves them to it.
+### 13. Introduce people who could help each other
 
-Ask each one first. It costs five minutes, and now two people think of Dee as somebody who makes things happen.
+A good introduction helps two people at once, and both will remember who made it. Say Aoife needs a sound designer, and Dee knows one in Leeds. Dee can start a group chat with the two of them and explain in three lines why they should talk.
 
-## Keeping it going
+Ask each person first, so nobody feels put on the spot.
 
-### 14. Use the Catch up tab once a week
+## Keep in touch
 
-Go to **My Network** and open **Catch up**. You'll see who's changed jobs, who's hiring, and whose work anniversary it is. Ignore the birthdays if you like. The new jobs are the good ones.
+Most lasting contacts grow through a few small steps. Here's how the tips fit together after you meet someone at an event:
 
-But don't click the ready-made "Congrats". Write one true sentence instead. "You always said you'd end up in a place with a proper loading dock" will get an answer.
+```graphic
+kind: rows
+# From a first meeting to regular contact
+Within a day or two | [= Connect] | Add a note that says where you met
+When they accept | [= Say thanks] | Send one line and one easy question
+When they post | [= Comment] | Add a detail or a question, if you have one
+When they have news | [= Write] | Send a personal sentence about it
+When you meet someone they should know | [+ Introduce] | Ask both people first
+```
 
-### 15. Write down who you owe a reply
+### 14. Check the Catch up tab once a week
 
-Here's the least glamorous tip, and the one that changes the most. Keep a list. Name, where you met, what they care about, when to say hello again.
+Go to **My Network** and open **Catch up**. It shows job changes, hiring, work anniversaries and birthdays. New jobs are often the most useful, because the person may be building a team or choosing new suppliers.
+
+LinkedIn may suggest a ready-made message. A sentence of your own is more personal, such as "Well done on the new role. You always wanted to work on larger exhibitions, so this sounds like a great fit."
+
+### 15. Keep a list of who to contact next
+
+This habit holds the others together. Write down each person's name, where you met, what they care about and when to get in touch again.
 
 ```graphic
 kind: table
-# Dee's list, page one
-Who | What they care about | Next hello
+# Dee's contact list
+Who | What they care about | Next contact
 Aoife, met at the conservation evening | The spring exhibition | March
 Marc, electrician | Knows both national museums | [+ Coffee this week]
 Ruth, sound designer in Leeds | Wants work in Ireland | [+ Introduce to Aoife]
 Tomas, curator from the group | His opening in May | Ask how it went
 ```
 
-A notebook does the job. So does a spreadsheet. If your contacts turn into clients and you start losing track of quotes and calls, that's the point where a [simple CRM](/blog/best-crm-for-founders/) earns its keep. We make one, [Omniscient](/), and I'd say wait until then. For twenty people and a few coffees, paper is hard to beat.
+A notebook or a spreadsheet is enough for about twenty people. If your contacts turn into clients and you start to lose track of quotes and calls, a [simple CRM](/blog/best-crm-for-founders/) becomes useful.
 
-## The 15-minute week
+[Omniscient](/) is one option for people who sell to other businesses. It keeps your emails and meetings on each person's record, and its Chrome extension saves people from their LinkedIn profiles. It starts at $39 per seat a month, billed yearly, so it's hard to justify until your network brings in regular client work.
 
-You won't do all fifteen every week, and you don't need to. Put this in your calendar for Friday, when nobody's working anyway:
+## A 15-minute weekly routine
+
+You don't need to use all fifteen tips every week. Set aside 15 minutes on a fixed day and work through this list:
 
 ```
-5 min   Catch up tab. One real message to someone with news
+5 min   Catch up tab: one personal message to someone with news
 5 min   Two useful comments
 3 min   One new connection you've met or talked to
-2 min   Look at the list. Who's due a hello?
+2 min   Your contact list: who should hear from you next?
 ```
 
-After ten weeks that's ten real messages, twenty comments and ten new people who know who you are. Dee's first Dublin job came through the electrician. I'd bet yours comes from somebody like that as well.
+After ten weeks, you'll have sent ten personal messages, left twenty comments and added ten people who know who you are. That's a much stronger base than a long list of strangers.
 
-## What to stop doing
+## Mistakes to avoid
 
-- **Connecting with everyone LinkedIn suggests.** Send too many invitations that get ignored, and LinkedIn can pause you from sending more, usually for about a week.
-- **Asking for a job in the first message.** Ask about the work. If there's a job, it comes up.
-- **Apologizing for getting in touch.** "Sorry to bother you" makes it sound like you are.
-- **Collecting.** You can have up to 30,000 connections. Dublin has fewer museums than that.
+- **Connecting with everyone LinkedIn suggests:** If too many of your invitations are ignored, LinkedIn can stop you from sending more, usually for about a week.
+- **Asking for a job in the first message:** Ask about the person's work first. If there's an opening, it's more likely to come up once they know you.
+- **Apologizing for writing:** Replace "Sorry to bother you" with the reason for your message, so the person sees right away why it's relevant.
+- **Aiming for a high number:** LinkedIn allows up to 30,000 connections, but you can only keep up with a small share of them. Focus on people you'd be glad to hear from.
+
+## Conclusion
+
+Begin with your headline, then write to one person you've worked with and ask how they're doing. Those two steps take a few minutes and don't require any new connections.
+
+Next, put the weekly routine in your calendar and try it for ten weeks. Small, regular contact is what makes a network useful, and we hope yours brings you some good people along the way.
 
 ```faq
-Q: How do I start networking on LinkedIn if I know nobody?
-A: You know more people than you think. Start with old colleagues, classmates and suppliers. Then join one small, active group in your field and answer a question in it. That gives you a reason to write to people.
-Q: Should I accept every connection request?
+Q: How do you start networking on LinkedIn if you know nobody?
+A: Start with old colleagues, classmates and suppliers, since most people have more contacts than they expect. Then join one small, active group in your field and answer a question in it. That gives you a reason to write to people.
+Q: Should you accept every connection request?
 A: No. LinkedIn recommends accepting invitations from people you know, since connections can see more of your profile. The sender isn't told if you ignore one.
-Q: How often should I post on LinkedIn to network?
+Q: How often should you post on LinkedIn to network?
 A: You can network without posting at all, through comments and messages. If you enjoy writing, LinkedIn says members who post twice a week see up to five times more profile views on average.
 Q: What do you say in a LinkedIn networking message?
 A: Say how you know them, mention one specific thing, and ask one question that's easy to answer. Two or three sentences are plenty.
 ```
 
 ```cta
-When your network starts turning into customers, keep every email, call and next step in one place. Try Omniscient free.
+When your network starts turning into customers, keep every email, call and next step in one place. Try Omniscient free for 14 days.
 ```

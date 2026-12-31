@@ -10,7 +10,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -111,12 +111,6 @@
       "evidence": "https://www.nimble.com/pricing/"
     },
     {
-      "id": "example",
-      "claim": "Joris, 26 tabs, ten people a week, 20 people or 20 minutes, 300 others, forty minutes, ninth person",
-      "status": "example",
-      "evidence": "the example"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -127,6 +121,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-salesnav",
+      "claim": "50+ filters; alerts; lead lists; Account IQ and Lead IQ; Message Assist; 50 InMails a month; Relationship Explorer; TeamLink from Advanced; CRM sync on Advanced Plus; Core $119.99 a month",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 30, 2026)"
+    },
+    {
+      "id": "features-lusha",
+      "claim": "Browser extension; 515M+ contacts; confidence scores and last-updated dates; 32 signal types; lookalikes, AI Assistant, email sequences, API and MCP on every plan; website visitors from Pro; automatic CRM sync from Premium; unused credits do not roll over on Free and Starter",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-credits",
+      "claim": "An email is 1 credit and a phone number is 5: 40 / 5 = 8 numbers on Free; 400 / 5 = 80 on Starter",
+      "status": "math",
+      "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-apollo",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Shared credits: use them for emails and phone numbers, on every plan; Email campaigns: on every plan, though Free only sends from Gmail; CRM connections: works with Salesforce and HubSpot; Deal pipelines: track deals next to your outreach; Outlook and other email providers: on paid plans; Call recording: from Professional; AI notes on your calls: from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email sequences: automated follow-ups, from Premium; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; AI Sequences: automated follow-ups that still sound personal; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Tags and saved segments: group your contacts and find them again fast; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; 25,000 contacts: plus deals, tasks, and pipelines; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "Joris hiring two drivers in Rotterdam, ten people a week, 300 similar buyers, two sessions of 20 minutes (forty minutes, 40 minutes), first hundred people",
+      "status": "example",
+      "evidence": "the example"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Unlimited seats on every plan; capture from Gmail, Outlook, calendar, Google Meet and Zoom; call recorder uses no credits; meeting summaries 30 credits; AI sales agent on every plan; enrichment uses no credits; one campaign on Free; LinkedIn and 5,000 credits from Starter; workflow automation from Growth; AI pauses when credits run out unless overages are on",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "nimble-enrichment",
+      "claim": "Enrichment is a paid add-on: credits in increments of 100 for an additional $10 a month; records can be created or edited from the inbox, LinkedIn and other sites",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-linkedin",
+      "claim": "LinkedIn on Email is $25 a month per account; one account is included from Multichannel; LinkedIn steps can also be sent by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
+    },
+    {
+      "id": "team-math",
+      "claim": "Sales Navigator Core 5 x $119.99 = $599.95; folk Standard 3 x $24 = $72; Apollo Basic 5 x $49 = $245; Nimble 3 x $29.90 = $89.70; Omniscient Multichannel 5 x $79 = $395; Lusha Premium $299.95 / Pro $52.45 is about 5.7 times; Lusha Starter 400 / 5 = 80 numbers",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     }
   ]
 }

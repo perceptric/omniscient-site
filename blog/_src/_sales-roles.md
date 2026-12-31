@@ -5,134 +5,154 @@ target_keyword: "sales roles"
 meta_description: "SDR, AE, AM, CSM, BDM: see what each sales role does, how they work together on one customer and which one to hire first, second and third in a small team."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "What the letters mean, who does what with a customer, and which role a small company should hire first."
 ---
 
 # What Are the Main Sales Roles? SDR, AE, BDM and More
 
-You're reading a job ad. "Our SDRs hand over to AEs, who work with SEs and CSMs, and report to the CRO."
+Sales job titles are full of abbreviations, and companies don't always use them the same way. That makes it hard to compare job ads, and just as hard to decide who your own team needs next.
 
-It looks like somebody dropped a bag of Scrabble tiles.
+This guide explains what each role does, how success is measured and what kind of person tends to enjoy it. It then follows one customer through the whole team and suggests an order for your first few hires.
 
-It's simpler than it sounds. In a small company one person finds customers, sells to them and looks after them. In a bigger one that's too much for anybody, so it's been cut into pieces, and each piece got three letters.
+**The main sales roles are the SDR, who finds and qualifies possible customers, the account executive (AE), who sells, and the account manager (AM) or customer success manager (CSM), who looks after customers afterwards.** Specialists and managers support them.
 
-**The main sales roles are the SDR, who finds and qualifies possible customers, the account executive (AE), who sells, and the account manager (AM) or customer success manager (CSM), who looks after customers afterwards.** Around them there are specialists and managers. Let's go through them.
+In a small company, one person often does all of this. As the number of customers grows, the work is divided so that each person can concentrate on one part of it.
 
 ## Sales roles at a glance
 
-| Letters | Stands for | Does | Measured by |
+| Role | Stands for | What they do | Usually measured by |
 |---|---|---|---|
-| SDR / BDR | Sales or business development rep | Starts conversations | Meetings booked |
-| AE | Account executive | Turns conversations into customers | Sales |
-| SE | Sales engineer | Answers the technical questions | Deals helped |
-| AM | Account manager | Grows existing customers | Renewals, extra sales |
-| CSM | Customer success manager | Makes sure customers get what they bought | Customers who stay |
+| SDR / BDR | Sales or business development representative | Starts conversations with possible customers | Meetings booked |
+| AE | Account executive | Turns those conversations into customers | Sales |
+| SE | Sales engineer | Answers technical questions during a deal | Deals supported |
+| AM | Account manager | Grows existing customers | Renewals and extra sales |
+| CSM | Customer success manager | Makes sure customers get the result they paid for | Customers who stay |
 | BDM | Business development manager | Opens new markets and partnerships | New business |
-| RevOps | Revenue operations | Keeps systems, data and process running | Everybody else's results |
-| Manager | Sales manager | Helps the team get better | The team's sales |
-| CRO | Chief revenue officer | Responsible for all of it | Total revenue |
+| RevOps | Revenue operations | Keeps systems, data and processes working | The team's overall results |
+| Manager | Sales manager | Hires, coaches and forecasts | The team's sales |
+| CRO | Chief revenue officer | Responsible for all of the above | Total revenue |
 
-## One customer, five roles
+## How the roles work together on one customer
 
-The easiest way to understand it is to follow somebody through. Say a company sells kitchen equipment tracking to hospitals. A hospital in Tulsa becomes a customer.
+It's easiest to see the differences by following a single deal. Say a company sells equipment tracking to hospitals, and one hospital becomes a customer.
 
 ```graphic
 kind: rows
-# From "who are you?" to year two
-Week 1 | [= SDR] | Lena calls the kitchen manager, finds out they lose trolleys
-Week 2 | [= AE] | Sam takes over, asks questions, shows how it works
-Week 5 | [= SE] | Ravi explains to IT how it connects
-Week 9 | [= AE] | Sam agrees on terms, they sign
-Week 10 | [= CSM] | Mia gets them set up and trains the night shift
-Month 11 | [= AM] | Tomas renews, and adds the hospital across town
+# From first contact to renewal
+Week 1 | [= SDR] | Calls the kitchen manager and learns that they keep losing trolleys
+Week 2 | [= AE] | Takes over, asks more questions and shows the product
+Week 5 | [= SE] | Explains to the IT team how it connects to their systems
+Week 9 | [= AE] | Agrees on the terms, and the hospital signs
+Week 10 | [= CSM] | Sets up the account and trains the staff
+Month 11 | [= AM] | Renews the contract and adds a second hospital
 ```
 
-Six rows, five people. For the hospital it should feel like one. When they have to explain the trolleys to each new face, it feels like five.
+Five people were involved, and each one brought a different skill. The risk is that the hospital has to explain its problem again every time someone new joins, so the handovers between roles matter as much as the roles themselves. There's advice on that further down.
 
-## The roles, one by one
+## The roles in detail
 
-### SDR and BDR: the ones who start it
+### Sales development representative (SDR or BDR)
 
-A sales development representative finds companies that might fit, contacts them and works out whether there's a real problem. If there is, they book a meeting for an AE. They don't close deals.
+An SDR finds companies that might fit, contacts them and works out whether they have a problem worth solving. When there's a match, they book a meeting for an AE. They don't close deals. It's usually an entry-level job, which makes it a common way into sales.
 
-Some companies use SDR for people who respond to incoming leads and BDR for those who go looking for new ones. Others do it the opposite way. Others use both for the same job. If you're applying, just ask.
+Some companies use SDR for people who answer incoming leads and BDR for people who look for new ones. Others reverse the two or use them for the same job, so ask which it is before you apply.
 
-**Suits you if** you're curious, don't mind a no, and like to talk to people you don't know. It's how many people get into sales.
+**It suits you if** you're curious, comfortable with hearing no and happy to talk to people you haven't met.
 
-### Account executive: the one who sells
+### Account executive (AE)
 
-The AE takes over when there's interest. They find out what's needed, show the product, write the offer, deal with objections, and get to a yes or a no. It's the role most people picture when they hear "salesperson".
+The AE takes over once there's real interest. They find out what the customer needs, show the product, prepare the offer, handle objections and guide the deal to a decision. This is the role most people picture when they think of a salesperson.
 
-**Suits you if** you like puzzles with people in them, and can live with a target.
+**It suits you if** you like solving problems with people and can work well with a sales target.
 
-### Sales engineer: the one who knows how it works
+### Sales engineer (SE)
 
-Also called a solutions engineer or presales. They join when the customer asks "and how does it talk to our system from 2009?" They're trusted because they'll say "it doesn't".
+Also called a solutions engineer or presales consultant, the SE joins when a buyer has technical questions, such as how the product connects to an older system. Buyers rely on them for accurate answers, including when the answer is that something won't work.
 
-**Suits you if** you're technical and don't want to sit in a room by yourself.
+**It suits you if** you have technical knowledge and enjoy explaining it to customers.
 
-### Account manager: the one who stays
+### Account manager (AM)
 
-AMs look after existing customers: renewals, more users, more products. The good ones know the customer's business nearly as well as the customer.
+An AM looks after existing customers and handles renewals, extra users and additional products. To do it well, they need to understand the customer's business and notice when its needs change.
 
-**Suits you if** you'd rather have 40 long relationships than 400 short ones.
+**It suits you if** you'd rather build 40 long relationships than 400 short ones.
 
-### Customer success manager: the one who makes it work
+### Customer success manager (CSM)
 
-The CSM makes sure customers get what they came for. Training, check-ins, noticing when someone's stopped using it. The line between AM and CSM is blurry. Roughly: the AM looks after the contract, the CSM looks after the result.
+A CSM helps customers get the result they bought the product for. That includes training, regular check-ins and spotting when someone has stopped using it.
 
-**Suits you if** you're patient, and it makes your day when somebody says "oh, *that's* how it works".
+The line between an AM and a CSM varies between companies. As a general guide, the AM is responsible for the contract and the CSM is responsible for the result.
 
-### Business development manager: the one who opens doors
+**It suits you if** you're patient and like teaching people how to do something new.
 
-The BDM looks for new ways to grow: a new region, a partner who'll sell it alongside their own, a type of customer nobody's tried. Fewer calls, longer projects.
+### Business development manager (BDM)
 
-Beware, though. In some companies "business development manager" means exactly the same as AE. Read what's under the title.
+A BDM looks for new ways for the company to grow. That might be a new region, a partner who sells your product with their own, or a type of customer you haven't served before. Compared with an SDR, they have fewer conversations and work on longer projects.
 
-### Revenue operations: the one who keeps it running
+In some companies, though, "business development manager" is another name for an AE. Read the list of duties in a job ad before you rely on the title.
 
-RevOps looks after the CRM, the reports, the rules about who gets which lead. You notice them when they're on vacation.
+**It suits you if** you like planning ahead and can keep a project moving for months before it pays off.
+
+### Revenue operations (RevOps)
+
+RevOps manages the CRM, the reports and the rules that decide who gets each lead. Their work gives everyone else accurate data and saves salespeople from doing the admin themselves.
+
+**It suits you if** you enjoy data and systems and like improving how other people work.
 
 ### Sales manager
 
-Hires, coaches, helps with difficult deals, makes the forecast. It's a different job from selling. The best seller doesn't always make the best manager, and may be much happier not trying.
+A sales manager hires and coaches the team, helps with difficult deals and prepares the forecast. The job is very different from selling, so your best seller won't automatically be the right choice. Talk to them about whether they want to manage people before you offer it.
+
+**It suits you if** you get more satisfaction from a colleague's win than from your own.
 
 ## Hunters and farmers
 
-You'll hear these two words. **Hunters** win new customers (SDRs, AEs, BDMs). **Farmers** grow the ones you've got (AMs, CSMs). It's a bit old-fashioned, and describes something true: few people love doing both. If you're a hunter in a farmer's job, you'll be bored by March.
+You may hear these two older terms in interviews. **Hunters** win new customers, which covers SDRs, AEs and BDMs. **Farmers** grow existing accounts, which covers AMs and CSMs.
+
+The words are dated, but the distinction is useful when you hire. Many people strongly prefer one kind of work, so ask candidates which part of their last job they enjoyed most.
 
 ## Which sales role should you hire first?
 
-It depends on how many of you there are.
+The right order depends on what's holding your sales back. For most small companies, this sequence is a good starting point:
 
-**No salesperson yet.** The founder sells. Until you know who buys and why, a hire will be guessing at your expense.
+1. **No salesperson yet: the founder sells.** You need to know who buys and why before you can explain it to someone else. Without that, a new hire has to work it out at your expense.
+2. **First hire: a full-cycle AE.** This is someone who finds their own customers and also closes the deals. Ask in the interview how they found their last few customers, because an AE who has always been given leads may struggle here.
+3. **Second hire: whoever removes the biggest limit.** The table below shows how to tell which role that is.
+4. **From about five people: a sales manager.** Around this size, coaching and forecasting take up a real part of the week. You'll probably also need someone part time to look after the CRM.
 
-**First hire: an AE who can do everything.** Somebody who'll find customers *and* sell. Often called a full-cycle rep. Avoid the person who asks "and who brings me the leads?"
+```graphic
+kind: rows
+# Choosing your second sales hire
+Your AE's calendar is full of good meetings | [= AE] | More meetings won't help until someone has time to take them
+Your AE has free time most weeks | [= SDR] | There's room to sell, and too few conversations to fill it
+Customers leave in their first year | [= CSM] | Keeping them protects the sales you've already made
+```
 
-**Second hire: whatever hurts most.** AE's calendar full of meetings? Another AE. AE has nothing to do in the mornings? An SDR. Customers leaving? A CSM.
+Simple math helps you keep the roles balanced. Suppose one AE can handle 12 new meetings a month and one SDR books 15. One SDR is then enough for one AE, with three meetings to spare. A second SDR would bring the total to 30, which is more than two AEs could handle at that rate.
 
-**From about five people: a manager,** and somebody part time for the systems.
+## How to manage the handovers
 
-A rule of thumb that helps: work out how many meetings an AE can handle. Say it's 12 new ones a month, and an SDR books 15. Then one SDR feeds one AE, with a few to spare, and two SDRs would have the AE hiding under the desk.
+Dividing the work lets people get very good at their part. It also creates points where information can get lost. The hospital above dealt with five people, and what it told the first one needed to reach the last.
 
-## Where it goes wrong: the handovers
+Contact details usually survive a handover. Context is easier to lose, such as "their last supplier missed several deadlines, so be careful with dates". Two habits help you keep it:
 
-Splitting up the work makes everyone better at their piece. It also creates gaps between the pieces. With five people there are four handovers, and at each one something falls on the floor.
+- **Hold a five-minute call at each handover.** Invite the customer when you can, so they can hear that the new person already knows their situation.
+- **Use one shared record.** It should hold what the customer said, along with the usual fields, so nobody has to rely on a colleague's memory.
 
-What gets lost is hardly ever the phone number. It's "their last supplier let them down, so be careful with promises."
+### Where Omniscient fits
 
-Two things help. A five-minute call at each handover, with the customer on it if possible. And one record everybody uses, with what was *said* and not just the fields.
+[Omniscient](/) is an agentic CRM that keeps calls, emails and meetings from every role on the same customer record. Before a first meeting, the new owner gets [a brief](/product/meetings/) with the background, and [workflows](/product/workflows/) can assign each new lead to the right person. There are separate guides to how it works for [sales](/for/sales/) and for [customer success](/for/customer-success/).
 
-[Omniscient](/) is good at the second. Lena's first call, Sam's emails and Mia's training sessions are all on the same customer, without anyone having written a report. Before the first meeting, Mia gets [a brief](/product/meetings/) that tells her about the trolleys. And when a new lead arrives, it can [go to the right person automatically](/product/workflows/). It works for [sales](/for/sales/) and [customer success](/for/customer-success/) alike.
+![The team in Omniscient, with each member and their role](/assets/blog/product/members.webp "The team page in Omniscient, where each member has a role")
 
-![The team in Omniscient, with each member and their role](/assets/blog/product/members.webp "Five people, one customer record")
+Meeting briefs and call notes start on the Pro plan. Omniscient has no phone dialer, so a team of SDRs who call all day will be better served by a CRM with calling built in.
 
 ## Conclusion
 
-SDRs start it, AEs sell it, AMs and CSMs look after it, and everyone else helps. The letters are different in each company, so ask what somebody *does*, not what they're called.
+SDRs start conversations, AEs turn them into customers, and AMs and CSMs look after those customers from there. Titles vary a lot between companies, so look at the duties and the way success is measured before you compare two jobs.
 
-If you're running a small team, write the six steps of your last sale on a sheet of paper and put a name next to each one. If it's your name six times, you've found out why you're tired.
+If you're planning a team, write down the steps of your last sale and put a name beside each one. The steps that take the most time, or that nobody has time for, show you which role to hire next. Best of luck with the search.
 
 ```faq
 Q: What are the main roles in a sales team?
@@ -148,5 +168,5 @@ A: Usually a full-cycle account executive who can both find customers and sell t
 ```
 
 ```cta
-Hand over a customer without asking them to start again.
+Give every role the same customer history, from the first call to the renewal.
 ```

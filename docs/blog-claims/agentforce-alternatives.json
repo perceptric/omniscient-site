@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Pricing, product and help pages of Salesforce and the nine vendors",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "agentforce",
@@ -16,7 +16,7 @@
     },
     {
       "id": "math",
-      "claim": "1,000 x $2 = $2,000; 600 x $1.50 = $900; 10 x $49 = $490; 1,000 x 3 = 3,000 actions x $0.10 = $300; 600 x $0.50 = $300; $2,000 / $300 is 6.7; 1,000 - 600 = 400",
+      "claim": "1,000 x $2 = $2,000; 600 x $1.50 = $900; 10 x $49 = $490; 1,000 x 3 = 3,000 actions x $0.10 = $300; 600 x $0.50 = $300; $2,000 / $300 is 6.7; 1,000 - 600 = 400; $1.50 is 3 x $0.50; 5 x $55 = $275; 3 x $19 = $57; 1,000 x 8 = 8,000 credits of 25,000; 5 x $39 = $195; 5 x $139 = $695; $139 - $39 = $100; 3 x $499 = $1,497",
       "status": "math",
       "evidence": "Arithmetic on listed prices"
     },
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "Camper van rental: four thousand dog questions, 1,000 chats, 600 solved, 50 messages, 2 a.m., 7 p.m.",
+      "claim": "Camper van rental with 1,000 chats a month, 600 solved, 50 messages tested",
       "status": "example",
       "evidence": "Sample workload"
     },
@@ -103,6 +103,54 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zendesk-more",
+      "claim": "AI agents over messaging, email and voice; actions through APIs, MCP and integrations; handover with context; simulated testing, A/B comparison and QA; AI agents, knowledge base, messaging, live chat and phone from Suite Team; skills-based routing and IVR on Suite Professional; pay-as-you-go resolutions $2",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/service/ai/ai-agents/ and https://www.zendesk.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "freshdesk-more",
+      "claim": "Growth: ticketing, shared inbox, portal, knowledge base, reports; Pro $55: multilingual help desk, routing, custom reports; Freddy AI Copilot $29 an agent from Pro",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/freshdesk/pricing/ (read December 30, 2026, from the best-crm-for-customer-service log)"
+    },
+    {
+      "id": "hubspot-more",
+      "claim": "Customer agent over chat, email, forms, voice, WhatsApp and Messenger; learns from knowledge base, website, files, CRM; order status in Shopify; Starter, Professional or Enterprise; $0.50 a voice minute; prospecting 100 credits a lead, data agent 10 credits a response; credits expire",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent and https://www.hubspot.com/products/artificial-intelligence/credits (read December 30, 2026) and https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "monday-more",
+      "claim": "Agent builder from plain language, knowledge from boards, docs and PDFs, Leads Agent, Sales Agent, ready-made agents, Salesforce, HubSpot and GitHub, MCP and APIs, guardrails and audit logs; no usage limits on the page",
+      "status": "supported",
+      "evidence": "https://monday.com/w/agents (read December 30, 2026)"
+    },
+    {
+      "id": "copilot-more",
+      "claim": "$200 a month for 25,000 credits; templates, agent flows, multi-agent, IVR, Power Platform connectors, analytics; standalone version for websites and apps, Microsoft 365 Copilot licence for internal agents only",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/copilot/pricing/copilot-studio (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-more",
+      "claim": "Agent Studio, Zoho MCP, over 60 apps, example agents",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/agents/ (read December 30, 2026)"
+    },
+    {
+      "id": "frank-more",
+      "claim": "Account manager; $0.25 per contact above 2,000 a month; suited to deals of $5,000 to $100,000",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing and https://www.salesforge.ai/agent/frank (from the best-ai-sdr-tools log)"
+    },
+    {
+      "id": "11x-more",
+      "claim": "Calls back within 60 seconds; follow-up by phone, text, email and WhatsApp; 400 million contacts; Salesforce, HubSpot, Pipedrive and Zoho; prepaid non-refundable credits",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/inbound, https://www.11x.ai/outbound and https://www.11x.ai/legal/terms (from the 11x-review log)"
     }
   ]
 }

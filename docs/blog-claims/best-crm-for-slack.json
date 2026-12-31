@@ -130,7 +130,7 @@
     },
     {
       "id": "example",
-      "claim": "The Harborview deal, the hotel scheduling software company with 15 people, the 40 minutes, the 60-message thread, the 90 alerts, 80 salespeople, Opportunity #482, 30 leads a week and the 10% discount by the 30th are illustrations",
+      "claim": "The Harborview deal, the hotel scheduling software company, the 60-message thread, 80 salespeople, a team of 15, 30 leads a week and the 10% discount by the 30th are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -187,6 +187,18 @@
       "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
       "status": "supported",
       "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "five-people",
+      "claim": "Five people a month: Omniscient Email 5 x 39 = $195 and Pro 5 x 139 = $695; Attio Plus 40 + 4 x 35 = $180; HubSpot Starter 5 x 20 = $100; Nutshell Foundation 5 x 13 = $65; Salesforce Starter 5 x 25 = $125 and Pro Suite 5 x 100 = $500; Copper Professional 5 x 59 = $295; Capsule Starter 5 x 18 = $90 and Growth 5 x 36 = $180",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

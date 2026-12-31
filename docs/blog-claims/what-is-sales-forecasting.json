@@ -47,7 +47,7 @@
     },
     {
       "id": "dates",
-      "claim": "A board meeting on the 14th; a deal at $18,000; the next 30 days",
+      "claim": "A board meeting on the 14th; the next 30 days",
       "status": "example",
       "evidence": "Sample details"
     },
@@ -58,10 +58,10 @@
       "evidence": "https://tryomniscient.com/product/meetings/"
     },
     {
-      "id": "bakery",
-      "claim": "A bakery at 4 a.m.; three huge contracts a year; fewer than 30 deals in about an hour; a sale that takes ten weeks; 0.25 of a contract a month (3 / 12); four out of ten is 40%; ten deals fit a spreadsheet",
+      "id": "advice",
+      "claim": "Three large contracts a year; fewer than 30 deals in about an hour; a sale that takes ten weeks; 0.25 of a contract a month (3 / 12); four out of ten is 40%; a project cut from five elevators to two; ten deals fit a spreadsheet",
       "status": "example",
-      "evidence": "Sample bakery and advice"
+      "evidence": "Sample details and advice"
     },
     {
       "id": "omniscient-pro",

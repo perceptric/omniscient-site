@@ -40,9 +40,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Reads email and call notes, drafts follow-ups, suggests updates to approve, works from ChatGPT",
+      "claim": "Reads email and call notes, drafts follow-ups and suggests deal updates (from Pro), works from ChatGPT over MCP",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/"
+      "evidence": "https://tryomniscient.com/ and docs/omniscient-description.md"
     },
     {
       "id": "example",

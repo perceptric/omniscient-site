@@ -1,72 +1,114 @@
 {
- "evidence_scope": "DocuSign product page; Google, Microsoft, HubSpot and Pipedrive help pages; PandaDoc and Zoho Sign pricing",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "docusign",
-   "claim": "Personal $11 a month with 5 envelopes a month; Standard $30 and Business Pro $45 per user a month with 100 envelopes per user per year; bulk send, payments",
-   "status": "supported",
-   "evidence": "https://www.docusign.com/products/electronic-signature"
-  },
-  {
-   "id": "math",
-   "claim": "15 x 12 = 180; 2 x $30 x 12 = $720, / 180 = $4.00; 2 x $19 x 12 = $456, / 180 = $2.53; 180 x $2 = $360, $2.00 each; 1,000 x $2 = $2,000; 200 - 180 = 20; 180 / 9 = 20; 2 x 25 = 50; 2 x 10 = 20",
-   "status": "math",
-   "evidence": "Arithmetic on the prices below"
-  },
-  {
-   "id": "google",
-   "claim": "eSignature on Business Standard, Plus, Enterprise and Individual; 10 signers; reminders every 3 days up to 9; audit trail; locked PDF. $0 extra on those plans",
-   "status": "supported",
-   "evidence": "https://support.google.com/docs/answer/12315692 and https://workspace.google.com/pricing"
-  },
-  {
-   "id": "microsoft",
-   "claim": "Microsoft 365 eSignature, $2.00 per request, up to 10 recipients; pay-as-you-go through Azure; audit log; simple electronic signatures; guest access for external signers",
-   "status": "supported",
-   "evidence": "https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/esignature-overview and https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services"
-  },
-  {
-   "id": "pandadoc",
-   "claim": "Free $0 with 5 documents a month shared; Starter $19, Business $49 a seat a month billed annually; up to 5 templates on Free and Starter; CRM integrations, branding, approvals on Business",
-   "status": "supported",
-   "evidence": "https://www.pandadoc.com/pricing/"
-  },
-  {
-   "id": "zoho",
-   "claim": "Free: single user, 5 envelopes a month; Standard 25 per user a month; Professional unlimited; QES, bulk send, in-person signing on Enterprise; credits; 14-day trial, no card",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/sign/pricing.html"
-  },
-  {
-   "id": "hubspot",
-   "claim": "Sales Hub Starter and Professional: 10 e-signatures per user a month, pooled; example 2 users = 20; edits after publishing use a credit; powered by Dropbox Sign; legal validity",
-   "status": "supported",
-   "evidence": "https://knowledge.hubspot.com/quotes/use-e-signatures-with-quotes"
-  },
-  {
-   "id": "hubspot-price",
-   "claim": "Starter from $20 a seat a month, lower prices for new customers",
-   "status": "supported",
-   "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
-  },
-  {
-   "id": "pipedrive",
-   "claim": "Smart Docs on Premium and Ultimate, add-on for Lite and Growth, 14-day trial with five signature requests; Google Drive, OneDrive, SharePoint",
-   "status": "supported",
-   "evidence": "https://support.pipedrive.com/en/article/smart-docs"
-  },
-  {
-   "id": "omniscient",
-   "claim": "No e-signature",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/"
-  },
-  {
-   "id": "example",
-   "claim": "Cleaning company, two senders, 12-page bids, other three bidders, 40 templates, two years, month eleven",
-   "status": "example",
-   "evidence": "Sample workload and advice"
-  }
- ]
+  "evidence_scope": "DocuSign product page; Google, Microsoft, HubSpot and Pipedrive help pages; PandaDoc and Zoho Sign pricing",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "docusign",
+      "claim": "Personal $11 a month with 5 envelopes a month; Standard $30 and Business Pro $45 per user a month with 100 envelopes per user per year; bulk send, payments",
+      "status": "supported",
+      "evidence": "https://www.docusign.com/products/electronic-signature"
+    },
+    {
+      "id": "math",
+      "claim": "15 x 12 = 180; 2 x $30 x 12 = $720, / 180 = $4.00; 2 x $19 x 12 = $456, / 180 = $2.53; 180 x $2 = $360, $2.00 each; 1,000 x $2 = $2,000; 200 - 180 = 20; 180 / 9 = 20; 2 x 25 = 50; 2 x 10 = 20",
+      "status": "math",
+      "evidence": "Arithmetic on the prices below"
+    },
+    {
+      "id": "google",
+      "claim": "eSignature on Business Standard, Plus, Enterprise and Individual; 10 signers; reminders every 3 days up to 9; audit trail; locked PDF. $0 extra on those plans",
+      "status": "supported",
+      "evidence": "https://support.google.com/docs/answer/12315692 and https://workspace.google.com/pricing"
+    },
+    {
+      "id": "microsoft",
+      "claim": "Microsoft 365 eSignature, $2.00 per request, up to 10 recipients; pay-as-you-go through Azure; audit log; simple electronic signatures; guest access for external signers",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/esignature-overview and https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "Free $0 with 5 documents a month shared; Starter $19, Business $49 a seat a month billed annually; up to 5 templates on Free and Starter; CRM integrations, branding, approvals on Business",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing/"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free: single user, 5 envelopes a month; Standard 25 per user a month; Professional unlimited; QES, bulk send, in-person signing on Enterprise; credits; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/sign/pricing.html"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Sales Hub Starter and Professional: 10 e-signatures per user a month, pooled; example 2 users = 20; edits after publishing use a credit; powered by Dropbox Sign; legal validity",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/quotes/use-e-signatures-with-quotes"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Starter from $20 a seat a month, lower prices for new customers",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Smart Docs on Premium and Ultimate, add-on for Lite and Growth, 14-day trial with five signature requests; Google Drive, OneDrive, SharePoint",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/smart-docs"
+    },
+    {
+      "id": "omniscient",
+      "claim": "No e-signature",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example-team",
+      "claim": "Cleaning company, two senders, 15 contracts a month, 12-page bid, two-page agreement, three templates, a month before the end date",
+      "status": "example",
+      "evidence": "Sample workload and advice"
+    },
+    {
+      "id": "google-more",
+      "claim": "Google eSignature: signature, initials, name, text and date fields; PDFs, Docs and Word files; saved fields reused; first reminder after 72 hours, then every 3 days up to 9",
+      "status": "supported",
+      "evidence": "https://support.google.com/docs/answer/12315692 (read December 30, 2026)"
+    },
+    {
+      "id": "microsoft-more",
+      "claim": "Microsoft eSignature: PDFs and Word, Approvals app in Teams, Adobe Acrobat Sign and Docusign for PDFs, Purview audit log activities",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/esignature-overview (read December 30, 2026)"
+    },
+    {
+      "id": "pandadoc-more",
+      "claim": "PandaDoc: unlimited documents and audit trail from Starter; price tables, payments, reminders, analytics, CRM connections, branding, approvals and unlimited templates on Business; bulk send is an option with credits on Business, none on Starter",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-more",
+      "claim": "Zoho Sign: workflows, reminders, audit trail and apps on Free; signer checks from Standard; branding and unlimited templates on Professional; bulk send, in-person signing and QES on Enterprise; prices not shown on the page",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/sign/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-more",
+      "claim": "HubSpot: 30 e-signatures per user on Sales Hub Enterprise; countersigners; customer gets a PDF copy",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/quotes/use-e-signatures-with-quotes (read December 30, 2026)"
+    },
+    {
+      "id": "pipedrive-more",
+      "claim": "Smart Docs: fields from deals, contacts, products and projects; view tracking by email; PDFs can't be edited or saved as templates; spreadsheets and presentations only with Google Drive; trial asks for billing details",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/smart-docs (read December 30, 2026)"
+    },
+    {
+      "id": "math-more",
+      "claim": "25 x 12 = 300 envelopes a year; two seats: PandaDoc Starter $38, Business $98, HubSpot Starter $40 a month",
+      "status": "math",
+      "evidence": "25x12, 2x19, 2x49, 2x20"
+    }
+  ]
 }

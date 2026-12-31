@@ -11,15 +11,15 @@
     },
     {
       "id": "example",
-      "claim": "Aged 38; hotels with 50 to 150 rooms; a 90-room hotel; 14 housekeepers; 15-minute talks",
+      "claim": "Hotels with 50 to 150 rooms; a 90-room hotel; 14 housekeepers; a 6-room bed and breakfast; 15-minute talks",
       "status": "example",
       "evidence": "Sample persona"
     },
     {
       "id": "omniscient",
-      "claim": "Ask questions across calls and get answers with quotes",
+      "claim": "Ask questions across calls and get answers with quotes, from the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing/"
     }
   ]
 }

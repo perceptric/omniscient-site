@@ -34,7 +34,7 @@
     },
     {
       "id": "bigin",
-      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI; US prices don't load",
+      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -76,7 +76,7 @@
     },
     {
       "id": "example",
-      "claim": "Rosa, 300 contacts, 25 quotes and the 20-minute test are illustrations or advice",
+      "claim": "The 20-minute test and two weeks without opening the CRM are advice or illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -169,6 +169,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-pro-gap",
+      "claim": "Omniscient Pro costs $100 more a seat than Email: 139 - 39; three seats on Email include 3 x 750 = 2,250 verified contacts a month (in the chart)",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "clarify-pause",
+      "claim": "Clarify AI features pause when credits run out until the next cycle, and paid plans can turn on extra credits",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (https://www.clarify.ai/pricing)"
+    },
+    {
+      "id": "bigin-prices",
+      "claim": "Bigin billed yearly: Express $7 a user a month, Premier $12 (monthly billing $9 and $15); Express holds 50,000 records",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "bigin-sum",
+      "claim": "3 on Bigin Express: 3 x 7 = $21, the lowest bill for three",
+      "status": "math",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
     }
   ]
 }

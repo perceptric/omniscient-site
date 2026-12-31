@@ -11,44 +11,38 @@ summary: "The 9 best customer service CRMs, which ones have real tickets, and wh
 
 # 9 Best CRMs for Customer Service in 2027
 
-"Can I have your order number, please?"
+A customer service CRM keeps each question next to the customer who asked it. Whoever picks up the request can see what was bought, what went wrong and what a colleague already promised, so the customer doesn't have to explain it all again.
 
-If you've ever been a customer, you know this one. You've already given it to the chatbot, then to a nice person called Dan, and now to someone new who's asking you to start from the beginning.
+The tools sold under that name vary a lot. Some are full help desks with tickets and response targets, and some are sales CRMs with a shared inbox.
 
-It's usually not their fault. Dan's notes are in Dan's inbox, and Dan is at lunch.
-
-A customer service CRM fixes that by keeping the question and the customer in one place. Whoever picks it up can see what was bought, what went wrong, and what Dan promised.
-
-So let's go over the 9 best CRMs for customer service. I'll tell you which ones have proper tickets, which ones know your sales history, and what five people would pay for each.
-
-One thing before we start. We make Omniscient, and it's number nine because it isn't a help desk. It's good for a different kind of service, and I'll explain which when we get there.
+This guide covers the 9 best CRMs for customer service. For each one, you'll see whether it has proper tickets, whether it holds your sales history, its main features and drawbacks, and what a team of five would pay.
 
 ## Do you need a help desk or a CRM?
 
-People use these two words for the same thing, and then they buy the wrong one. Here's the difference:
+The two terms are often used for the same thing, so it's easy to buy the wrong one. Here's the difference:
 
-- **A help desk is about questions.** Each one becomes a ticket, which is a request with a number that stays open until someone solves it. You'll get queues, saved replies, and response times.
-- **A CRM is about people.** It knows who they are, what they bought, and what you've talked about.
-- **Some tools do both.** You'll want that if the person who's complaining today might place a big order tomorrow.
+- **A help desk is organized around questions.** Each one becomes a ticket, which is a request with a number that stays open until someone solves it. You also get queues, saved replies and response times.
+- **A CRM is organized around people.** It records who they are, what they bought and what you've talked about.
+- **Some tools do both.** That's useful if the person with a complaint today might place a large order tomorrow.
 
-Let's say your company sells adjustable desks online. You have five people on support and about 700 requests a month. Parcels are late, screws are missing, and there's a man called Walter who writes every week about the color. You need tickets, no question.
+Say your company sells adjustable desks online. You have five people on support and about 700 requests a month, mostly about late parcels and missing parts. At that volume you need tickets, because requests that wait on a supplier or a courier are easy to lose in an inbox.
 
-My rule of thumb is about 20 requests a day. If you get more than that, start with real tickets. If you get fewer, a shared inbox can be enough.
+As a rough guide, start with real tickets if you get more than about 20 requests a day. Below that, a shared inbox can be enough.
 
 ## What to look for in a customer service CRM
 
-Here's what I'd check before paying for anything:
+These are the points worth checking before you pay for anything:
 
-- **All your channels in one place:** Email, chat, phone, and social messages should end up in the same list.
-- **Customer history next to the question:** You shouldn't need a second tab to see what someone bought.
-- **Saved replies:** You'll answer the same ten questions forever. Write each answer once.
-- **Self-service:** A help page or knowledge base lets people find the answer without writing to you.
-- **AI answers:** They're good for simple questions. Check how they're billed, since you often pay for each conversation.
-- **The price per person:** Support teams grow, and so does the bill.
+- **All your channels in one place:** Email, chat, phone and social messages should end up in the same list, so nothing waits in an account that nobody checks.
+- **Customer history next to the question:** Your team can answer faster when they don't need a second tab to see what someone bought.
+- **Saved replies:** A small set of questions tends to come back every week. Writing each answer once saves time and keeps replies consistent.
+- **Self-service:** A help page or knowledge base lets people find an answer without contacting you.
+- **AI answers:** They work well for simple questions. Check how they're billed, since you often pay for each conversation.
+- **The price per person:** Work it out for the team you expect to have next year, because most of these tools charge by the seat.
 
 ## 9 best CRMs for customer service in 2027
 
-Here are the best customer service CRMs:
+Here are the best customer service CRMs, with the price for a team of five on the first plan that fits:
 
 ```tools
 Tool | Domain | Tickets | Live chat | Price for 5 people
@@ -67,13 +61,12 @@ Omniscient | tryomniscient.com | No | No | [$695/month on Pro](/pricing/)
 
 - **Best for:** Teams where support and sales share the same customers
 - **Pricing:** Free tools at $0, then Starter from $20 per seat a month. Five people pay $100 on Starter or $500 on Professional
-- **What I like:** The ticket and the customer are on the same page
 
-HubSpot does both halves of the job, and it does them on one record. When a ticket comes in, you can see the deals, the emails, and everything else you know about that company.
+HubSpot covers both halves of the job on one record. When a ticket comes in, your support team can see the deals, emails and other history for that company.
 
-Why does that matter? Let's say an architect writes in, a little annoyed, about one wobbly desk. With just the ticket, he's one more wobbly desk. With the full record, you can see that he's in the middle of ordering 40 more. You'd probably pick up the phone.
+That context changes how you respond. Suppose an architect writes in about one wobbly desk. The ticket alone looks like a routine repair. The full record shows that the same person is about to order 40 more, so it's worth a phone call.
 
-Free gives you tickets and a team email. Starter adds live chat and simple automation. The proper help desk comes with Professional, together with the knowledge base and an AI agent that can answer customers over email and chat.
+The plans differ a lot. Free gives you tickets and a team email, and Starter adds live chat and simple automation. The full help desk comes with Professional, together with the knowledge base and an AI agent that can answer customers over email and chat.
 
 Here are HubSpot's main features for customer service:
 
@@ -88,33 +81,32 @@ Here are HubSpot's main features for customer service:
 - **Customer success workspace:** with health scores that show who might need attention, on Professional
 - **Skill-based routing:** sends each ticket to the right person, on Enterprise
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Support can see what sales is doing, and the other way around
-- You can start with free tickets
-- There's room to grow into a full help desk
+- **One record for two teams:** Support can see open deals, and sales can see open complaints before calling a customer.
+- **Free tickets:** You can set up ticketing and a team email at no cost, then decide whether you need more.
+- **Room to grow:** Routing, health scores and a knowledge base are there when you need them, so you won't have to move your data.
 
-Here are some cons:
+**Cons**
 
-- It's a big jump from $20 to $100 a seat
-- The knowledge base and AI agent are on the expensive side of that jump
-- The $20 plan is often discounted for new customers, so check what you'll pay later
+- **A large step between plans:** The price goes from $20 to $100 a seat, with nothing in the middle.
+- **Self-service costs more:** The knowledge base and AI agent are only on Professional.
+- **Starter prices can change:** The $20 plan is often discounted for new customers, so check what you'll pay later.
 
-Overall, it's my first pick for most teams. Start on Free or Starter, and only move up when the simple version starts to hurt.
+HubSpot is the best choice here for teams that want support and sales on the same system. Start on Free or Starter at $100 a month for five, and move up once you need a knowledge base or a proper help desk view. If you don't need the sales side, Freshdesk gives you more help desk for less.
 
 ### 2. Freshdesk
 
-- **Best for:** Teams that just want a good help desk
+- **Best for:** Teams that want a dedicated help desk
 - **Pricing:** Growth is $19 per agent a month, billed yearly, and Pro is $55. Five people pay $95 or $275
-- **What I like:** Tickets, a customer portal, and a knowledge base are all on the first plan
 
-Freshdesk gives you the parts of a help desk that matter, for a fair price. Emails turn into tickets, your team works from a shared inbox, and customers can look things up in a portal.
+Freshdesk is a help desk first. Emails turn into tickets, your team works from a shared inbox, and customers can look things up in a portal. All of that is on the first plan.
 
-I'd pay attention to the knowledge base here, because HubSpot asks for $100 a seat before you get one. Write a good page about putting the desk together, and a lot of people will never need to contact you.
+The knowledge base stands out at this price, because HubSpot asks for $100 a seat before you get one. A clear page on a common question, such as how to assemble a desk, can prevent a good share of tickets.
 
-It also comes with 500 AI agent sessions to try. You get those once, and then it's $49 for every 100. For our desk company, I'd let it answer "where's my parcel?" and leave Walter to a human.
+You also get 500 AI agent sessions to try. They're included once, and after that you pay $49 for every 100. A sensible start is to let the AI handle order status questions and send the rest to your team.
 
-Freshdesk is about tickets. If you want a sales pipeline too, the same company makes a CRM called [Freshsales](https://www.freshworks.com/crm/pricing/), which starts at $9 a user on top.
+Freshdesk doesn't include a sales pipeline. The same company sells one separately, called [Freshsales](https://www.freshworks.com/crm/pricing/), from $9 a user.
 
 Here are Freshdesk's main features:
 
@@ -130,31 +122,30 @@ Here are Freshdesk's main features:
 - **Freddy AI Copilot:** helps your agents write and solve, for $29 per agent a month, from Pro
 - **Audit logs and a sandbox:** on Enterprise
 
-Here are some things I like about Freshdesk:
+**Pros**
 
-- A lot of help desk for $19
-- Your customers can help themselves from day one
-- You can add outside people, like a repair partner, on Pro
+- **A complete help desk for $19:** Tickets, a customer portal and a knowledge base are all on the first plan.
+- **Private discussion on a ticket:** Threads let your team work out an answer without the customer seeing the back and forth.
+- **Outside partners can help:** On Pro, you can add people such as a repair partner to your tickets.
 
-Here are some cons:
+**Cons**
 
-- Your sales history is in a different product
-- AI answers cost extra after the first 500
-- It's a big step from Growth to Pro
+- **Sales history is separate:** Deals are in Freshsales, which is a different product with its own price.
+- **AI answers are charged by use:** After the first 500 sessions, each further 100 costs $49.
+- **Response targets by customer need Pro:** Multiple SLA policies and intelligent routing start at $55 an agent.
 
-Overall, if you want tickets and don't care about the sales side, get this one.
+Choose Freshdesk if you want solid ticketing at a fair price and don't need sales in the same tool. A team of five pays $95 a month on Growth. If your support team regularly works on open deals too, HubSpot will suit you better.
 
 ### 3. Zoho Desk
 
 - **Best for:** Teams of up to three
-- **Pricing:** Free for three users. The US prices for paid plans didn't load for me, so [check its page](https://www.zoho.com/desk/pricing.html)
-- **What I like:** Free email tickets, forever
+- **Pricing:** Free for three users. For the paid plans, [see Zoho Desk's pricing page](https://www.zoho.com/desk/pricing.html)
 
-If there are three of you or fewer, start here. The free plan turns your emails into tickets, and Zoho CRM has a free plan for three users as well.
+Zoho Desk turns your emails into tickets, and it does that for free for up to three people. Zoho CRM has a free plan for three users as well, so a very small company can cover support and sales without paying.
 
-The paid plans add up to a very complete help desk. You can pull in messages from WhatsApp and Instagram, set up automations, and build a help center. The company also makes about every other business tool you can think of, so there's usually a Zoho product for the next thing you need.
+The paid plans build up to a full help desk. You can bring in messages from WhatsApp and Instagram, set up automations, and publish a help center. Zoho also makes many other business apps, which helps if you like to buy from one company.
 
-The price you pay is time. There are a lot of settings, so choose one person who enjoys that kind of thing and let them have fun.
+There are a lot of settings to go through. It's best to give the setup to one person, so your ticket rules stay consistent.
 
 Here are Zoho Desk's main features:
 
@@ -170,31 +161,31 @@ Here are Zoho Desk's main features:
 - **Round-robin assignment:** shares out tickets fairly, from Professional
 - **Audit log and custom modules:** on Enterprise
 
-Here are some things I like about Zoho Desk:
+**Pros**
 
-- Free for three people
-- Covers email, social media, chat, and phone as you move up
-- The trial is 15 days and doesn't need a card
+- **Free for three people:** The free plan isn't a trial, so a small team can stay on it.
+- **Wide channel coverage:** Email, social media, chat and phone are all available as you move up.
+- **Simple to test:** The trial of the paid plans is 15 days and doesn't need a card.
+- **Automation comes early:** Workflows and escalations start on Express, the first paid plan.
 
-Here are some cons:
+**Cons**
 
-- The free plan is for email tickets, and chat costs extra
-- There's a lot to set up
-- With five people, you'll have to pay
+- **The free plan is email only:** Live chat and the knowledge base start on Standard.
+- **Setup takes time:** The range of options means more decisions before your team can start.
+- **A team of five has to pay:** The free plan stops at three users.
 
-Overall, it's the best free start on this list. Just block out an afternoon for the settings.
+Zoho Desk is the best free option here for a team of three or fewer that answers by email. Larger teams should confirm the current price on Zoho's site, then compare it with Freshdesk, which is quicker to budget for.
 
 ### 4. Salesforce
 
-- **Best for:** Companies that expect to get a lot bigger
-- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100. Five people pay $125 or $500
-- **What I like:** Sales and service are both in the cheapest paid plan
+- **Best for:** Companies that expect to grow into a much larger support team
+- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100. Five people pay $125 or $500
 
-Salesforce has a reputation for being huge and expensive, and it can be. But Starter Suite is $25 and has service, sales, and marketing in one app.
+Salesforce is known as software for large companies, but Starter Suite costs $25 and puts service, sales and marketing in one app.
 
-Tickets are called cases here. Emails turn into cases, and your team can see each open one and what stage it's at.
+Tickets are called cases here. Emails turn into cases, and your team can see each open one and the stage it's at. Because the same app holds your accounts and deals, an agent can check a customer's history without switching tools.
 
-You'd pick this if you can already picture the big version. Think several support teams, rules for who gets which case, and a manager watching the numbers. You'll be able to add all of that without moving to another tool.
+The main reason to pick it is what comes later. If you expect several support teams, rules for who gets which case, and managers who need detailed reporting, you can add those without moving to another system.
 
 Here are Salesforce's main features:
 
@@ -209,31 +200,30 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Cases and customers are together from $25
-- You can pay for Starter monthly
-- You won't outgrow it
+- **Service and sales on the first paid plan:** Cases and customer records are together from $25.
+- **Flexible billing on Starter:** You can pay monthly, so there's no yearly commitment at the start.
+- **Plenty of room to expand:** Larger plans add automation, scoring and AI agents to the same data.
 
-Here are some cons:
+**Cons**
 
-- Real-time chat starts on Pro Suite, at $100
-- So does its automation tool, with 5 flows
-- Bigger setups need someone to look after them
+- **Live chat costs more:** Real-time chat starts on Pro Suite, at $100 a user.
+- **Automation starts there too:** Starter doesn't have Flow Builder, and Pro Suite includes 5 flows.
+- **Larger setups need an administrator:** Someone has to look after the system as you add teams and rules.
 
-Overall, it's better value for a small team than most people think. But if you're not planning to grow into it, HubSpot is easier to start with.
+Salesforce makes sense if you expect to need its larger plans within a few years. Starter is fair value for five people at $125 a month. If your team will stay small, HubSpot is easier to start with and has free ticketing.
 
 ### 5. monday service
 
-- **Best for:** Teams that already use monday
+- **Best for:** Teams that already use monday.com
 - **Pricing:** Standard is $31 per seat a month, billed yearly, and Pro is $45. Three seats are $93, so five come to $155 at the same rate
-- **What I like:** AI sorts the tickets for you
 
-This is monday's version of a help desk. Tickets come in by email or through a form, and AI puts them in the right category and decides what's urgent.
+monday service is the help desk from monday.com. Tickets come in by email or through a form, and AI sorts them by category and decides which ones are urgent.
 
-It's a good one for internal requests as well. If your team spends half its day answering "my laptop's doing the thing again", you can run that from the same place.
+It works well for internal requests too, such as IT or HR questions from coworkers, and you can run those from the same place as customer tickets.
 
-Customers get a portal to follow their requests, though Standard only allows 10 people in it. That's fine for coworkers and a few business customers. It won't work for thousands of people who bought a desk.
+Customers get a portal to follow their requests. Check its size against your customer list, because Standard allows only 10 people and Pro allows 100. That suits coworkers or a few business accounts, but an online shop with thousands of buyers would need another way to share updates.
 
 Here are monday service's main features:
 
@@ -247,31 +237,31 @@ Here are monday service's main features:
 - **Free viewers:** as many read-only users as you want
 - **Mobile apps:** for iPhone and Android
 
-Here are some things I like about monday service:
+**Pros**
 
-- No limit on tickets
-- AI triage is on the first plan
-- Works for customers and for your own team
+- **Unlimited tickets:** A busy month doesn't push you to a higher plan.
+- **AI triage on the first plan:** Standard sorts tickets on one board and Pro sorts them on three.
+- **Useful for internal support:** IT and HR requests can run beside customer tickets.
+- **Free viewers:** Managers can follow progress without a paid seat.
 
-Here are some cons:
+**Cons**
 
-- The portal is small on Standard
-- Its pricing page doesn't mention live chat
-- For sales history, you'd use monday CRM next to it
+- **Small customer portal:** It covers 10 people on Standard and 100 on Pro.
+- **No live chat listed:** The pricing page doesn't mention it, so ask before you buy if you need chat.
+- **Sales history needs another product:** You'd use monday CRM next to it.
 
-Overall, get it if your company already runs on monday. If not, Freshdesk costs less and is made for customers from the start.
+Choose monday service if your company already runs on monday.com and your support is mostly internal or for a small group of accounts. Five people pay about $155 a month on Standard. For a public online shop, Freshdesk costs less and has a customer portal on its first plan.
 
 ### 6. Brevo
 
 - **Best for:** Small online shops that mostly answer chats
 - **Pricing:** Free, then from $9 a month. Ask what five users would cost before you sign up
-- **What I like:** Chat and newsletters in the same tool
 
-Brevo is best known for email marketing. But it has live chat, a chatbot, phone calls, and one inbox for email, WhatsApp, and social messages.
+Brevo is best known for email marketing. It also has live chat, a chatbot, phone calls, and one inbox for email, WhatsApp and social messages.
 
-For a small shop, that can be enough. If half of your questions are "where's my parcel?", a chatbot can answer those and pass the rest to you.
+For a small shop, that can cover day-to-day support. A chatbot can answer routine questions such as delivery times and pass everything else to you, and the same tool sends your newsletter.
 
-It doesn't have real tickets, though. When a problem takes two weeks and three people to solve, there's no ticket number to follow. And the pricing page describes Starter as a plan for single users, and lists access for more people on Professional, at $499 a month. So please ask before you plan on five.
+It doesn't have real tickets, though. If a problem takes two weeks and three people to solve, there's no ticket number to track it by. The number of users needs checking as well. The pricing page describes Starter as a plan for single users and lists access for more people on Professional, at $499 a month.
 
 Here are Brevo's main features:
 
@@ -285,31 +275,30 @@ Here are Brevo's main features:
 - **Sales pipeline:** track your deals, on the free plan
 - **Marketing automation:** from Standard, at $18 a month
 
-Here are some things I like about Brevo:
+**Pros**
 
-- One inbox for a lot of channels
-- There's a free plan
-- You can send your newsletter from it too
+- **Many channels in one inbox:** Email, chat, WhatsApp and social messages arrive together.
+- **Marketing included:** You can answer customers and send campaigns from the same account.
+- **Free to start:** The free plan includes up to 300 emails a day and a sales pipeline.
 
-Here are some cons:
+**Cons**
 
-- No real tickets
-- The seats are hard to work out from the pricing page
-- You'll want to check which plan each chat and phone feature is on
+- **No tickets:** Longer cases are hard to track from start to finish.
+- **Unclear cost for a team:** Access for several users is listed on Professional, which is a large step from $9.
+- **Chat and phone vary by plan:** Confirm which plan includes each one before you rely on it.
 
-Overall, it's a good fit for one or two people running a shop. For the desk company with 700 requests, it isn't enough.
+Brevo suits one or two people running a shop who want chat and newsletters together. A team that handles 700 requests a month should choose a tool with tickets, such as Freshdesk.
 
 ### 7. Nutshell
 
 - **Best for:** Teams that sell and support at the same time
-- **Pricing:** Starts at $13 per user a month. Five people pay $65
-- **What I like:** Web chat is on every plan
+- **Pricing:** Starts at $13 per user a month, billed yearly. Five people pay $65
 
-Nutshell is a sales CRM first. But it has web chat, an AI chatbot, and forms, even on the cheapest plan. If your support team also sells, that's a pretty useful mix.
+Nutshell is a sales CRM that includes web chat, an AI chatbot and forms on every plan, even the cheapest. That's a useful mix if the people who answer questions also take orders.
 
-Imagine somebody opens the chat to ask about shipping, and ends up asking if you do discounts for schools. With Nutshell, that second question is already in your CRM as a possible sale.
+For example, a visitor might open the chat to ask about shipping and then ask about a discount for schools. In Nutshell, that second question is already in your CRM as a possible sale, so nobody has to copy it over.
 
-You won't get tickets or reply times. So it works when questions are short and get solved in one go.
+It doesn't have tickets or response targets. It works best when questions are short and get solved in one conversation.
 
 Here are Nutshell's main features:
 
@@ -325,31 +314,30 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Chat and a chatbot for $13
-- No limit on contacts
-- They'll help you set it up for free
+- **Chat on every plan:** You get web chat and a chatbot from $13 a user.
+- **No contact limit:** Your customer list can grow without a higher bill.
+- **Free setup help:** Onboarding, data migration and live support are included.
 
-Here are some cons:
+**Cons**
 
-- It doesn't have tickets
-- The $13 plan stops at 100 open leads
-- Phone support is only on Enterprise
+- **No tickets:** You can't track a case by number or measure response times.
+- **Limit on open leads:** The $13 plan stops at 100.
+- **Phone support is only on Enterprise:** Other plans get live support through other channels.
 
-Overall, pick it if chats often turn into orders. If they mostly turn into returns, get a help desk.
+Nutshell is a good fit if your chats often turn into orders, and $65 a month for five people is one of the lowest team prices on this list. If most of your messages are about returns and repairs, a help desk will serve you better.
 
 ### 8. Capsule
 
 - **Best for:** Small teams with a handful of requests a day
 - **Pricing:** Free for two users, then from $18 per user a month. Five people pay $90
-- **What I like:** The whole team can answer from one address
 
-Capsule has a shared mailbox, so all of you can answer from an address like support@. For a small team, that already fixes most of the "I thought you were doing it" moments.
+Capsule is a simple CRM with a shared mailbox, so your whole team can answer from an address like support@. Everyone can see what's come in, which helps prevent two people from replying to the same customer, or nobody replying at all.
 
-On Growth, you can use project boards for the longer jobs. A return could have four steps: received, checked, refunded, done. It's low-tech, and I kind of love it.
+On Growth, you can use project boards for requests that take several steps. A return, for instance, could move through received, checked, refunded and done.
 
-It does have a limit, though. Once you get past about 20 requests a day, you'll spend more time moving cards than helping people.
+This approach has a limit. Past about 20 requests a day, moving cards by hand can take more time than it saves.
 
 Here are Capsule's main features:
 
@@ -365,41 +353,38 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- A shared inbox from $18
-- Easy to learn
-- Your sales and customer history are in there too
+- **Affordable shared inbox:** The team mailbox starts at $18 a user.
+- **History in the same place:** Sales and customer records sit next to the messages.
+- **Boards for longer requests:** On Growth, you can follow returns and repairs step by step.
 
-Here are some cons:
+**Cons**
 
-- It doesn't have tickets
-- Project boards and automations need Growth, at $36
-- The shared mailbox isn't on Free
+- **No tickets:** There are no ticket numbers, queues or response targets.
+- **Boards and automations cost double:** Both need Growth, at $36 a user.
+- **No shared mailbox on Free:** The free plan is better suited to contact records than to support.
 
-Overall, it's a good choice while things are still small. When you start losing track, move to a real help desk.
+Capsule works well for a small team that answers a few emails a day and wants customer records alongside them. Budget $90 a month for five people on Starter. When requests start to slip, that's the time to move to a help desk.
 
 ### 9. Omniscient
 
-- **Best for:** Account managers who look after a smaller number of big customers
+- **Best for:** Account managers who look after a smaller number of large customers
 - **Pricing:** Pro is $139 per seat a month, billed yearly, so $695 for five people. Plans start at $39
-- **What I like:** You can ask what was promised and get the answer with a source
 
-If you get 700 messages about missing screws, please get a help desk. [Omniscient](/) doesn't have tickets or live chat, and it won't try to.
+[Omniscient](/) is an agentic CRM for B2B teams. It isn't a help desk, and it has no tickets or live chat, which is why it's last on this list. It's here for a different kind of service: looking after perhaps 100 business customers who each expect you to know their account well.
 
-There's another kind of service, though. Maybe you have 100 customers, each one matters a lot, and they expect you to know their business. Nobody there has a ticket number. They have you.
+For that work, the full history matters more than a queue. On Pro, you can ask its AI agent, Otto, a question such as "what did we agree on the last call?" It looks through your emails and calls and gives an answer with its source:
 
-For that, you want the full story. On Pro, you can ask Otto, our AI agent, something like "what did we agree on the last call?" and it'll look through the emails and calls for you:
+![Otto answering what was agreed with a customer, with the source for each point](/assets/blog/product/otto-what-they-agreed.webp "What was agreed with a customer, and what's still open")
 
-![Otto answering what was agreed with a customer, with the source for each point](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed, and what's still open")
+Before each meeting, you also get a one-page brief on who's coming, what they need and which questions are still open:
 
-And before each meeting, you get a one-page brief. It tells you who's coming, what they need, and what's still open. So you can say, "I saw that Daniel had a question this morning," and skip the awkward part.
+![A brief in Omniscient before a call, with the customer's history and open questions](/assets/blog/product/meeting-prep.webp "A brief to read before a customer call")
 
-![A brief in Omniscient before a call, with the customer's history and open questions](/assets/blog/product/meeting-prep.webp "A few minutes of reading before the call")
+If you work from Gmail, the Chrome extension shows who's in an email and opens their history next to it.
 
-If you work from Gmail, the Chrome extension shows you who's in an email and opens their history next to it.
-
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in the email, and who you already know")
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, with their records beside it")
 
 Here are Omniscient's main features:
 
@@ -421,19 +406,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Anyone can take over a customer without asking them to repeat everything
-- Briefs and call notes get written for you, on Pro
-- It can find you more customers like your best ones
+- **Easy handovers:** Emails, meetings and notes are on one timeline, so a new account manager can take over with the full history.
+- **Less preparation:** Briefs and call notes are written for you, on Pro.
+- **Answers with sources:** You can open the email or call behind each point before you repeat it to a customer.
+- **Finds new customers too:** Lead lists and outreach are on every plan.
 
-Here are some cons:
+**Cons**
 
-- No tickets, live chat, or knowledge base
-- The parts that help with service are on Pro
-- It costs more than the simple tools here
+- **No help desk tools:** There are no tickets, live chat or knowledge base.
+- **Service features need Pro:** Briefs, call notes and questions to Otto aren't on the $39 plan.
+- **Higher price for a team:** At $695 a month for five, it's the highest price in the table above.
 
-Overall, it's for long relationships with business customers. For an online shop, choose something from the top of this list.
+Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks at the top of this list.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-customer-service&start=crm
@@ -441,25 +427,25 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## How to get fewer support requests
 
-Before you buy anything, read your last 100 requests and count what they're about. It takes about an hour, and it'll tell you more than any demo.
+Before you buy a tool, read your last 100 requests and count what they're about. It takes about an hour, and it shows which problems you could prevent.
 
-Say the desk company does it and gets this:
+Say the desk company does this and gets the following result:
 
 ```graphic
 kind: rows
-# What 100 requests were really about
-Where's my parcel? | [~ 34] | Fix: a tracking link in the order email
+# What 100 support requests were about
+Where the parcel is | [~ 34] | Fix: a tracking link in the order email
 A part is missing | [~ 21] | Fix: a form with a photo and the part number
-How do I put it together? | [~ 17] | Fix: a two-minute video, linked from the box
-Can I return it? | [= 11] | Fix: the answer on the product page
-Everything else | [+ 17] | These deserve a person
+How to assemble the desk | [~ 17] | Fix: a two-minute video, linked from the box
+Asking about a return | [= 11] | Fix: the answer on the product page
+Everything else | [+ 17] | These need a personal reply
 ```
 
-So 83 out of 100 fall into four groups, and each group has a pretty simple fix. You might not need AI for this at all. You might need a tracking link.
+In this example, 83 of the 100 requests fall into four groups, and each group has a fairly simple fix. A tracking link in the order email could remove a third of them, before you pay for any AI.
 
 ## How to write a good customer service reply
 
-When something goes wrong, people want to know what happens next. So put that first and say sorry second:
+When something goes wrong, people want to know what happens next. Put that first, and then apologize:
 
 > Your two missing bolts are leaving today and should arrive on Thursday. Sorry about that, the box should've had eight.
 >
@@ -467,24 +453,26 @@ When something goes wrong, people want to know what happens next. So put that fi
 >
 > Aisha
 
-It has a day, a name, and a way to reach her. Here's how to do it yourself:
+The reply gives a day, a name and a way to reach her. You can follow the same order:
 
 ```steps
-1. Start with the fix: What will happen, and when.
-2. Say sorry once: Add the reason if you know it.
-3. Give them a plan B: What to do if it doesn't work out.
-4. Sign with your name: People are nicer to a person than to a "support team".
+1. Start with the fix: Say what will happen and when, because that's what the customer is waiting for.
+2. Apologize once: Add the reason if you know it.
+3. Say what to do if it doesn't work: This saves the customer from starting over with a new request.
+4. Sign with your name: People find it easier to reply to a person than to a "support team".
 ```
 
-Then save it as a template and change the details each time. Please read it before you send it, though. Nobody wants to be sorry about the wrong bolts.
+Then save it as a template and change the details each time. Read each reply before you send it, so an old name or date doesn't slip through.
 
 ## Which CRM is best for customer service?
 
-For most teams, I'd go with HubSpot, because support and sales see the same customer. If you only want tickets at a good price, get Freshdesk. And if there are three of you or fewer, start with Zoho Desk for free.
+If support and sales look after the same customers, HubSpot is the best place to start, because both teams see one record. If you only want tickets at a good price, choose Freshdesk. A team of three or fewer can begin with Zoho Desk for free.
 
-If you have fewer customers and each of them expects you to know the whole story, try [Omniscient](/). Then it won't matter that Dan's at lunch.
+If you have fewer customers and each one expects you to know their whole history, take a look at [Omniscient](/).
 
-Here are a few more posts you might like:
+A practical next step is to connect one support address to your top two choices and handle a week of real requests in each. You'll soon see which one your team finds easier. We hope this helps you give your customers quicker, better answers.
+
+You may also find these posts useful:
 
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 - [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/)
@@ -498,9 +486,9 @@ A: A help desk manages tickets and reply times. A CRM manages the relationship a
 Q: What is the best free customer service CRM?
 A: Zoho Desk is free for three users with email tickets. HubSpot has ticketing in its free tools too.
 Q: Can AI answer customer service requests?
-A: Yes, it's good at the simple ones that keep coming back. Freshdesk includes 500 AI sessions to try. Always give people a clear way to reach a person, and read a few of the AI's answers every week.
+A: Yes, it works well for simple questions that come up often. Freshdesk includes 500 AI sessions to try. Always give people a clear way to reach a person, and review some of the AI's answers every week.
 ```
 
 ```cta
-Know every customer's whole story before you pick up. Try Omniscient free for 14 days.
+See every customer's full history before you reply. Try Omniscient free for 14 days.
 ```

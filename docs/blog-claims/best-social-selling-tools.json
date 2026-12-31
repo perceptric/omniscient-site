@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Product and pricing pages of LinkedIn Sales Navigator, folk, Nimble, Dex, Salesflare, Kommo, HighLevel and Omniscient, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of LinkedIn Sales Navigator, folk, Nimble, Dex, Salesflare, Kommo, HighLevel and Omniscient, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "salesnav-plans",
@@ -46,15 +46,15 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly with 750 verified contacts; Multichannel $79 with 1,000 and one LinkedIn account; Pro $139 with 1,500; Enterprise custom price; LinkedIn on Email $25 a month per account; 14-day trial of Pro with 300 verified contacts, no card. Ask Otto and call notes start on Pro, $100 more than Email",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "snav2",
-      "claim": "Alerts on job changes and posts, 50+ filters",
+      "claim": "Alerts on job changes and posts, 50+ filters including changed jobs in 90 days and recent posts, lead lists, 50 InMails a month, Relationship Explorer, Message Assist, TeamLink from Advanced, CRM sync on Advanced Plus; contact details only if shared by the member or the CRM",
       "status": "supported",
-      "evidence": "https://business.linkedin.com/sell/sales-navigator"
+      "evidence": "https://business.linkedin.com/sell/sales-navigator, https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 30, 2026), https://www.linkedin.com/help/sales-navigator/answer/a1452817 and https://www.linkedin.com/help/sales-navigator/answer/a106049"
     },
     {
       "id": "lirule",
@@ -70,37 +70,37 @@
     },
     {
       "id": "dex2",
-      "claim": "LinkedIn sync, job changes, birthdays, reminders",
+      "claim": "Contact sync from LinkedIn, Gmail, calendar and WhatsApp; job changes, birthdays, reminders; 2,500 connections on Premium and 9,000 on Professional; mail merge and Zapier on Professional; 7-day trial of Premium and Professional with a card",
       "status": "supported",
-      "evidence": "https://getdex.com/"
+      "evidence": "https://getdex.com/ , https://getdex.com/pricing and docs/blog-features.md, docs/blog-tool-facts.md"
     },
     {
       "id": "sfl2",
-      "claim": "Side panel on LinkedIn, business email finder",
+      "claim": "Sidebar on LinkedIn, Gmail and Outlook, business email finder, 5 lead credits on Growth and 100 on Pro, relationship view, reminders",
       "status": "supported",
-      "evidence": "https://salesflare.com/"
+      "evidence": "https://salesflare.com/ and https://salesflare.com/pricing"
     },
     {
       "id": "kom2",
-      "claim": "Instagram comments and DMs, one inbox",
+      "claim": "Instagram comments and DMs, one inbox; AI suggestions and summaries on every plan; no-code bots and up to three AI agents from Advanced, up to 50 on Pro",
       "status": "supported",
-      "evidence": "https://www.kommo.com/"
+      "evidence": "https://www.kommo.com/ and https://www.kommo.com/pricing/ (read December 30, 2026)"
     },
     {
       "id": "hil3",
-      "claim": "Social planner, one conversation stream",
+      "claim": "Social planner, one conversation stream, missed call text-back, calendars and forms, usage billed on top",
       "status": "supported",
-      "evidence": "https://www.gohighlevel.com/pricing"
+      "evidence": "https://www.gohighlevel.com/pricing and https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide"
     },
     {
       "id": "own",
-      "claim": "Chrome extension saves on click with work email, shows who knows them, LinkedIn queue sent by hand; Instagram lead ads only",
+      "claim": "Chrome extension saves on click with work email, shows who knows them, LinkedIn queue sent by hand, or automatic steps from your own account in workflows; Instagram lead ads only",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension/"
     },
     {
       "id": "example",
-      "claim": "Leila, payroll, 200 saved people, 50 people, fifteen minutes split 3, 5, 4, 2 and 1, three gyms",
+      "claim": "Payroll software, 200 saved people, 50 people, a tenth employee, fifteen (15) minutes split 3, 5, 4, 2 and 1, three gyms",
       "status": "example",
       "evidence": "the example routine"
     },
@@ -121,6 +121,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "nimble2",
+      "claim": "Prospector in Gmail, Outlook, social sites and web; reminders; 1,000 group emails a user a month with tracking; AI Sequences; tags and segments; Microsoft 365",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ and docs/blog-features.md"
+    },
+    {
+      "id": "sums",
+      "claim": "$1,079.88 / 12 = $89.99, about $90; 3 x $29.90 = $89.70; 3 x $29 = $87; 2 x $25 = $50; 2 x $150 = $300; $139 - $39 = $100",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "Standard syncs one account per person and Premium five; a WhatsApp account counts as one, so email or WhatsApp on Standard",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing and docs/blog-tool-facts.md"
     }
   ]
 }

@@ -1,5 +1,5 @@
-[{"file":"contacts.svg","svgTitle":"Contacts before and after the clean-up","desc":"3,140 contacts at the start, 2,500 after archiving people with no activity in three years, 2,210 after removing dead email addresses, 1,855 after merging duplicates.","type":"bars","label":"Contacts in the CRM","title":"Get rid of the dead weight, then polish","rows":[
-{"label":"Thursday morning","value":3140,"display":"3,140"},
-{"label":"Archived: quiet 3 years","value":2500,"display":"2,500"},
-{"label":"Archived: email is dead","value":2210,"display":"2,210"},
-{"label":"Merged duplicates","value":1855,"display":"1,855","hero":true}],"max":3140}]
+[{"file":"contacts.svg","svgTitle":"Contacts before and after the clean-up","desc":"3,140 contacts at the start, 2,500 after archiving people with no activity in three years, 2,210 after removing dead email addresses, 1,855 after merging duplicates.","type":"bars","label":"Contacts in the CRM","title":"From 3,140 contacts to 1,855 worth keeping","rows":[
+{"label":"Before cleaning","value":3140,"display":"3,140"},
+{"label":"After archiving inactive ones","value":2500,"display":"2,500"},
+{"label":"After archiving dead emails","value":2210,"display":"2,210"},
+{"label":"After merging duplicates","value":1855,"display":"1,855","hero":true}],"max":3140}]

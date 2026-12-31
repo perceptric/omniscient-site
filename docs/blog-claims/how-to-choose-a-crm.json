@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Buying advice; tryomniscient.com home, ask-ai and meetings pages; the pool company and its scores are a worked example",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "example",
@@ -23,9 +23,15 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails, calls and meetings log themselves, suggested updates for approval, questions answered with quotes, finds customers and follows up",
+      "claim": "Emails and meetings land on the right record, suggested deal updates after a call, questions answered with quotes, finds customers and follows up",
       "status": "supported",
       "evidence": "https://tryomniscient.com/ and https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "From $39 per seat a month billed yearly with lead finding, email outreach and the pipeline board; Pro $139 per seat a month billed yearly adds call notes, deal updates and asking about customers; 14-day free trial; no dialer, no bulk marketing email, newer product",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"
     }
   ]
 }

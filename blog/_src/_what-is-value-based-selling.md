@@ -5,52 +5,56 @@ target_keyword: "value based selling"
 meta_description: "Value-based selling is about what the result is worth to the customer, in money, time or risk. Learn to do the sum together, with one full example and a sheet."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to work out what your product is worth to a customer, together with them, and use it to talk about price."
 ---
 
 # What Is Value-Based Selling? Steps and Examples
 
-"$14,000? For a door?"
+A price is hard to judge without something to compare it with. If your customer knows what a problem costs them each year, they can weigh your offer against that figure, and the conversation about price becomes much easier for both of you.
 
-It's a big door, to be fair. It's for a cold warehouse, and it opens and closes in two seconds instead of twenty. Whether $14,000 is a lot depends on one thing: how much cold air goes out through the old one.
+In this guide, you'll learn how to work out that figure with a customer in six steps. One example runs all the way through, with the full calculation, so you can use it as a model for your own.
 
-If you talk about the door, $14,000 is a lot. If you've worked out together that the old one lets $900 of electricity out every month, it's a good deal, and the customer will be the one explaining it to their boss.
-
-**Value-based selling is a way of selling where you focus on what the customer gains from your product, and put a number on it together with them.** The gain can be money saved, money earned, hours, or less risk. The price then gets compared with that, and not with the price of other doors.
+**Value-based selling is a way of selling where you focus on what the customer gains from your product, and put a number on it together with them.** The gain can be money saved, money earned, hours, or less risk. The customer then compares your price with that gain, as well as with what competitors charge.
 
 ## Cost, price and value
 
-- **Cost** is what it costs you to make and deliver.
-- **Price** is what they pay.
-- **Value** is what it's worth to them.
+These three words are easy to mix up:
 
-A sale makes sense when value is clearly higher than price, and price is higher than cost. Most haggling happens because nobody has talked about the first of those three. Then the price stands there on its own, and any price looks big when it's alone.
+- **Cost** is what you spend to make and deliver the product.
+- **Price** is what the customer pays.
+- **Value** is what the product is worth to them.
+
+A sale makes sense for both sides when value is clearly higher than price, and price is higher than cost. If value never comes up, the customer only has the price to look at, and the talk can turn into a long negotiation over a discount.
 
 ## The four kinds of value
 
 | Kind | Sounds like | How to put a number on it |
 |---|---|---|
-| Money saved | "The power bill is killing us" | Compare the bill before and after |
+| Money saved | "Our power bill keeps going up" | Compare the bill before and after |
 | Money earned | "We turn away orders" | Extra orders × profit per order |
 | Time | "It takes Ana all of Monday" | Hours × what an hour costs |
-| Less risk | "If that fails, we're closed" | What it'd cost × how likely it is |
+| Less risk | "If that fails, we have to close" | What it'd cost × how likely it is |
 
-There's a fifth that doesn't go in a table: peace of mind. A warehouse manager who sleeps through the night will tell you it's the best part. Mention it. Just don't put a dollar sign on it.
+Peace of mind counts too. A warehouse manager who no longer worries about a breakdown may care about that most of all. Mention it in the conversation, but leave it out of the calculation, because a made-up figure would weaken the real ones.
 
 ## How to do value-based selling: an example
 
-Let's stay with the warehouse. It stores frozen berries. You sell fast doors.
+Say you sell fast doors for cold storage, and a door costs $14,000 with installation. Your customer runs a warehouse for frozen berries. Their current door takes twenty seconds to open and close, and yours takes two.
 
 ### Step 1: Ask what's happening now
 
-"How often does the door open?" *About 100 times a day.* "How long does it stay open?" *Depends who's driving.* "What happens when it's humid outside?" *There's ice on the floor. Somebody slipped in August.*
+Start with how things work today, and let the customer describe the problem. Here's what you might ask, and what you might hear:
 
-Look at that last answer. You came to talk about electricity, and there's a second reason standing there.
+- **How often does the door open?** About 100 times a day.
+- **How long does it stay open?** It depends on the driver.
+- **What happens when it's humid outside?** Ice forms on the floor, and somebody slipped in August.
 
-### Step 2: Do the sum with them
+The last answer is worth noticing. You came to talk about electricity, and the customer has told you about a safety risk as well. Open questions often bring up a second reason to buy.
 
-Use *their* numbers. Hand them the pen, if you can.
+### Step 2: Do the calculation with them
+
+Use the customer's own numbers and work through them together. They'll trust the result more, and they'll be able to explain it to their colleagues.
 
 ```graphic
 kind: table
@@ -62,27 +66,45 @@ Lost pallets | 4 thawed last year, $600 each | $2,400
 Total | $10,800 + $3,750 + $2,400 | $16,950
 ```
 
-The slip in August isn't in there. You can't price it, but nobody's going to forget it.
+The accident in August isn't in the table because it's hard to price fairly. Mention it next to the total, so it's still part of the decision.
 
-### Step 3: Be modest about what you can fix
+### Step 3: Be careful about how much you can fix
 
-A new door won't bring that to zero. Say so. "I'd expect we could get rid of about 60% of it. Let's call it $10,000."
+A new door won't bring that cost to zero, so say so. You might tell the customer: "We'd expect to remove about 60% of it. Let's call it $10,000 a year."
 
-$16,950 × 0.6 = $10,170, so you've rounded down. Do that every time. If the sum only works with optimistic numbers, it doesn't work, and the finance director will find out in about a minute.
+$16,950 × 0.6 = $10,170, which you've rounded down. Rounding down is a good habit. If the purchase only makes sense with optimistic numbers, a finance director will notice, and it'll cast doubt on the rest of your figures.
 
 ### Step 4: Put the price next to it
 
-"The door is $14,000 with installation. At $10,000 a year, that's paid back in about 17 months. They usually last a lot longer than that."
+Now the price has something to be compared with. The door costs $14,000 and saves about $10,000 a year, so it's paid back in about 17 months.
 
-$14,000 ÷ $10,000 = 1.4 years, times 12 is 16.8 months. Now $14,000 has company.
+The calculation is $14,000 ÷ $10,000 = 1.4 years, and 1.4 × 12 is 16.8 months. If your product lasts much longer than the payback period, tell the customer, since every month after that is a saving.
 
-### Step 5: Write it down for the person who isn't there
+It can help to show the customer how that adds up over time:
 
-The warehouse manager is convinced. The finance director has never seen the ice. Send half a page: the table, where each number came from, what you expect, the price. Leave the adjectives at home.
+```graphic
+kind: rows
+# The $14,000 door, year by year
+After 1 year | [~ $4,000 to go] | $10,000 saved so far
+After about 17 months | [= Paid back] | The savings have covered the price
+After 2 years | [+ $6,000 ahead] | $20,000 saved so far
+After 3 years | [+ $16,000 ahead] | $30,000 saved so far
+```
 
-### Step 6: Check it afterward
+### Step 5: Write it down for the person who wasn't there
 
-After six months: "What does the meter say?" If it's better than you promised, you've got proof for the next customer, with real numbers. If it's worse, you want to hear about it first.
+The warehouse manager is convinced, but the finance director hasn't seen the ice on the floor. Send half a page that includes:
+
+- The table of yearly costs
+- Where each number came from
+- What you expect to improve, and by how much
+- The price and the payback time
+
+Keep the wording factual. The person reading it wants to check the numbers quickly, and sales language gets in the way of that.
+
+### Step 6: Check the result afterward
+
+After six months, ask what the meter says. If the saving is better than you expected, you have a real example for the next customer. If it's worse, you can look into the cause early, while there's time to put it right.
 
 ## Questions that help you find the value
 
@@ -93,34 +115,36 @@ After six months: "What does the meter say?" If it's better than you promised, y
 - If this were fixed, what would you do with the time?
 - How do you measure that at the moment?
 
-The last question tells you a lot. If they don't measure it, you'll need to agree on an estimate together. That's fine as long as it's theirs.
+The last question tells you how solid the numbers will be. If the customer doesn't measure the problem, agree on an estimate together, and make sure they're comfortable with it before you build on it.
 
-## "Can you do it for less?"
+## What to say when they ask for a discount
 
-When you've done the sum, this gets easier. You don't have to defend the price. You can ask: "Is it that the sum doesn't work for you, or that $14,000 is hard to find this year?"
+The calculation helps here too. When a customer asks for a lower price, find out what's behind the request: "Do the savings look wrong to you, or is $14,000 difficult to find in this year's budget?"
 
-If it's the first, go back over the numbers. One of them is probably wrong. If it's the second, talk about paying in parts, or doing one door of three. You can lower what's included. If you lower the price for the same door, you've said that your own sum wasn't true.
+If they doubt the savings, go through the numbers again. One of them may need correcting. If the budget is the problem, you could offer to spread the payments, or start with one door out of three.
 
-## When it doesn't work
+Try to change what's included before you change the price. Lowering the price for exactly the same door can suggest that the first figure was too high.
 
-- **When there isn't much value.** If the sum comes to $300 a year, be glad you found out before they did. Say thank you and move on.
-- **When you're one of five identical offers.** If all five doors save the same electricity, value is the reason to buy a fast door, and it isn't a reason to buy yours. You need a second reason: you're there in two hours when it jams.
-- **When you make up the numbers.** "Our customers save up to 80%" is the opposite of this. "Up to" includes zero.
-- **For small things.** Nobody needs a payback calculation for a doorstop.
+## When value-based selling doesn't work well
 
-## Get the numbers from what they've said
+- **The value is small.** If the saving comes to $300 a year, tell the customer honestly. It saves you both time, and they'll remember it when a bigger need comes up.
+- **Several competitors offer the same benefit.** If five doors save the same amount of electricity, the calculation is a reason to buy a fast door from anyone. You'll need a second reason to choose yours, such as faster repairs.
+- **The numbers aren't real.** "Our customers save up to 80%" tells a buyer very little about their own case, and "up to" can mean almost nothing. Use figures from their business.
+- **The purchase is small.** A payback calculation takes time, so keep it for decisions that need one.
 
-The figures in that table came out of a conversation in between other things. "Somebody slipped in August." "Three hours a week, maybe." If they're gone by the time you write the half page, you'll use averages, and averages don't convince anyone.
+## Keep the numbers from your conversations
 
-[Omniscient](/product/meetings/) keeps notes from your calls with the exact quotes, so you can open the deal and read "about $900 a month" next to who said it and when. You can also [ask](/product/ask-ai/) for it: "what did they say the old door costs them?"
+The figures in the table came up at different points in a conversation. Write them down as you hear them, along with who said each one. If you have to fill gaps with industry averages later, your half page will be less convincing.
 
-![Facts from calls and emails in Omniscient, each with a quote and a date](/assets/blog/product/facts-with-quotes.webp "Their numbers, in their words, for your half page")
+[Omniscient](/product/meetings/), an agentic CRM, can help with this on its Pro plan. It writes notes from your calls with the exact quotes, so you can open the deal and see "about $900 a month" next to who said it and when. You can also [ask a question](/product/ask-ai/), such as "what did they say the old door costs them?" If you only run a few of these calculations a year, a spreadsheet and careful notes will do the job.
+
+![Facts from calls and emails in Omniscient, each with a quote and a date](/assets/blog/product/facts-with-quotes.webp "Facts from calls and emails in Omniscient, with the quote behind each")
 
 ## Conclusion
 
-Value-based selling is a bit of arithmetic, done together and rounded down. When the customer has worked out what the problem costs, the price has something to stand next to.
+Value-based selling means working out with your customer what a problem costs, estimating carefully how much of it you can fix, and comparing that with your price. The numbers should be theirs, and your estimate should be cautious.
 
-Pick a customer who's had your product for a year. Ask what's changed, and try to put a number on it. You'll have your first example, and you may find that you're worth more than you've been charging.
+A good place to practice is a customer who's had your product for about a year. Ask what has changed since they started, and try to put a number on it together. You'll come away with your first worked example, and a better sense of what your product is worth.
 
 ```faq
 Q: What is value-based selling?
@@ -130,11 +154,11 @@ A: A cold warehouse loses about $16,950 a year through a slow door. The seller s
 Q: How do you calculate value for a customer?
 A: List what the problem costs now using the customer's own numbers, estimate carefully how much of it you can remove, and compare that with your price.
 Q: What is the difference between value-based selling and value-based pricing?
-A: Value-based selling is how you talk with a customer about what they gain. Value-based pricing is how a company sets its prices, based on what customers gain and not on what the product costs to make.
+A: Value-based selling is how you talk with a customer about what they gain. Value-based pricing is how a company sets its prices, starting from what customers gain instead of what the product costs to make.
 Q: What if the customer doesn't know their numbers?
 A: Estimate them together and round in the cautious direction. An estimate the customer helped make is more convincing than an average from your website.
 ```
 
 ```cta
-Find the number they mentioned on the call, with the quote.
+Find the number your customer mentioned on the call, with the quote.
 ```

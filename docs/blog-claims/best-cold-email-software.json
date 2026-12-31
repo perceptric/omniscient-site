@@ -28,13 +28,13 @@
     },
     {
       "id": "salesforge-plans",
-      "claim": "Pro $48 a month, Growth $96, billed monthly; unlimited email senders; AI agent Agent Frank sold separately",
+      "claim": "Pro $48 a month for 1 user with 5,000 emails, Growth $96 with unlimited users and 50,000 emails, billed monthly; unlimited mailboxes; 14-day trial; Agent Frank sold separately from $499 a month",
       "status": "supported",
       "evidence": "https://www.salesforge.ai/pricing"
     },
     {
       "id": "apollo-plans",
-      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79, suggested for teams that need AI features, call recording and advanced CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
     },
@@ -46,7 +46,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -82,13 +82,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $49 = $147; 3 x $29 = $87; 3 x $39 = $117",
+      "claim": "3 x $49 = $147; 3 x $29 = $87; 3 x $39 = $117; 3 x $87 = $261 (lemlist Multichannel); 3 x 750 = 2,250 contacts",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Tom, the Leeds building, shelves, days 1, 4, 11 and 25, 20 a day, 200 heads of logistics, 60-odd words, 100,000 emails, ten and 30 minutes, 20 minutes for the records",
+      "claim": "Shelving for warehouses, the Leeds building, days 1, 4, 11 and 25, 20 a day, 200 heads of logistics, 60-odd words, 100,000 emails, ten minutes, 20 minutes for the records, first 20 people",
       "status": "example",
       "evidence": "the example email"
     },
@@ -109,6 +109,48 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "woodpecker-more",
+      "claim": "Woodpecker: priced by emails sent; unlimited contacts, members and accounts; free unlimited verification; 3 warm-ups and 100 Lead Finder credits included; A/B tests up to 5 versions; condition-based campaigns; reply interest detection and out-of-office filter; LinkedIn on Multichannel; CRM integrations and API in a paid add-on; trial of 14 days or 500 emails, no card",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "mailshake-more",
+      "claim": "Mailshake monthly prices $29, $49 and $99; Starter is for 1 user; A/B testing, warm-up, verification and SHAKESpeare on every plan; unified inbox and Salesforce, Pipedrive and HubSpot from Email Outreach; Sales Engagement has 10 addresses, 5 phone numbers and 2,500 Data Finder credits",
+      "status": "supported",
+      "evidence": "https://mailshake.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "lemlist-more",
+      "claim": "lemlist: warm-up on all plans; signal, enrichment and messaging AI agents; 5 senders per user on Multichannel; dialers are add-ons; unused credits roll over",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "salesforge-more",
+      "claim": "Salesforge: email and LinkedIn in one sequence, LinkedIn reply pauses email, Primebox inbox with mobile app; HubSpot, Salesforce, Attio, folk, Pipedrive and Breakcold",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/linkedin-automation and https://www.salesforge.ai/integrations"
+    },
+    {
+      "id": "mixmax-more",
+      "claim": "Mixmax: polls, templates, snippets, tracking, AI Compose, meeting notes, Salesforce and HubSpot sync; dialer add-on $9 a member a month; page refers only to Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "instantly-more",
+      "claim": "Instantly: AI Reply Agent on the $194 Scale bundle; built-in CRM from Hypergrowth; Light Speed 500,000 emails a month; lead database of 450 million+",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "Apollo: contact database, email campaigns, shared credits and pipelines on every plan, Free sends from Gmail only; Outlook on paid plans; Salesforce and HubSpot connections; included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need call recording, AI features and advanced CRM integrations; AI notes on calls from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
     }
   ]
 }

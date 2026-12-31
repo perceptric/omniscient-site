@@ -5,129 +5,129 @@ target_keyword: "sales discovery questions"
 meta_description: "35 sales discovery questions grouped by what you need to find out, with a 30-minute call plan, a sample conversation and a template you can copy for next time."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "35 discovery questions with the reason behind each one, plus a call plan and a sheet to copy."
 ---
 
 # 35 Sales Discovery Questions: Examples and Templates (2027)
 
-The best discovery question I know is four words long: "What happened last time?"
+A good discovery call tells you whether you can help a buyer, what the problem is worth to them and how they'll make a decision. The questions you choose decide how much of that you learn.
 
-It works because it asks for a story. "Is temperature control a concern for you?" gets a yes, because of course it is. "What happened last time a freezer went down?" gets you a Sunday morning, a puddle, a manager called Luis and a skip full of prawns.
+Below are 35 questions, grouped by what you need to find out, each with a short note on why it helps. You'll also get a plan for a 30-minute call, a sample conversation, two ready-made sets of eight and a template for your notes.
 
-You can sell to a story. It's very hard to sell to a yes.
+**Good sales discovery questions find out six things: what's going on today, what it costs, why now, who decides, what they've tried, and what happens next.** You only need about eight for a half-hour call, so treat the list as a menu to choose from.
 
-**Good sales discovery questions find out six things: what's going on today, what it costs, why now, who decides, what they've tried, and what happens next.** You'll find 35 of them below. Please don't ask all 35. Eight good ones and some patience will fill a half-hour call.
+If you remember only one, make it "What happened last time?" Questions about a real event bring out details, while yes-or-no questions such as "Is temperature control a concern for you?" usually get a yes and little more.
 
-To keep this concrete, say you sell temperature sensors to food wholesalers. A small box goes in each cold room, and someone's phone rings when it gets too warm. You've booked 30 minutes with Priya, who runs operations at a seafood wholesaler with three warehouses.
+For the examples, say you sell temperature sensors to food wholesalers. A small device goes in each cold room and sends an alert when it gets too warm. You've booked 30 minutes with Priya, who runs operations at a seafood wholesaler with three warehouses.
 
-## A plan for the 30 minutes
+## How to plan a 30-minute discovery call
 
-![A 30-minute discovery call: 3 minutes to open, 12 on their situation, 8 on cost and timing, 4 on who decides and 3 on the next step](call-plan.svg "Most of the call belongs to the first two parts")
+![A 30-minute discovery call: 3 minutes to open, 12 on their situation, 8 on cost and timing, 4 on who decides and 3 on the next step](call-plan.svg "Most of the call goes to the buyer's situation, its cost and its timing")
 
-Look at how little of it is about you. If Priya asks what the sensors do, tell her in a minute, then ask what made her want to know.
+The plan leaves little time for your product, and that's intentional. If Priya asks what the sensors do, explain it in a minute and then ask what prompted the question.
 
-Before the call, read their website and any emails you've already swapped. Asking "so what does your company do?" costs you more goodwill than you'd think.
+Prepare by reading the company's website and any emails you've already exchanged. When you skip the basic questions, you have more time for the useful ones, and the buyer can see that you've done your research.
 
 ## Questions about how things work today
 
-Start with something easy to answer. You want them talking, and you want the detail that makes later questions sharper.
+Begin with questions that are easy to answer. They help the buyer relax, and the details make your later questions more precise.
 
-1. **"Can you walk me through how you check the cold rooms on a normal day?"** You'll hear steps, names and clipboards. Each one is a thing you might make easier.
-2. **"Who does that, and what happens when they're off?"** The gap is usually in the second half.
-3. **"What are you using for it at the moment?"** A spreadsheet is an answer. So is "Luis".
-4. **"What do you like about the way you do it now?"** People forget this one. Whatever they name, you'd better not break it.
-5. **"What takes longer than it should?"** Gentle way into the trouble.
-6. **"How many sites, rooms and people are we talking about?"** You need it for the price anyway, so get it while it's small talk.
+1. **"Can you walk me through how you check the cold rooms on a normal day?"** You'll hear the steps, the people and the tools involved. Each one is a possible place to help.
+2. **"Who does that, and what happens when they're off?"** This shows you whether the process depends on one person.
+3. **"What are you using for it at the moment?"** The answer might be software, a spreadsheet or a paper checklist. Whatever it is, you're being compared with it.
+4. **"What do you like about the way you do it now?"** It's easy to skip this one. It tells you what your product needs to preserve.
+5. **"What takes longer than it should?"** This is a gentle way to move toward the problem.
+6. **"How many sites, rooms and people are we talking about?"** You'll need these numbers for a quote, and they're simple to give early on.
 
 ## Questions about the problem
 
-Here's where the last-time questions live. Ask about one real event, then stay on it.
+Choose one real event and stay with it for several questions. You'll learn more from one example in detail than from a general description.
 
-7. **"What happened last time a room got too warm?"** The big one.
-8. **"How did you find out?"** If the answer is "the driver noticed on Monday", you've just heard your whole pitch in the buyer's words.
-9. **"What did you do about it that day?"**
-10. **"How often does something like that happen?"** Twice in ten years is a different sale from twice a summer.
-11. **"Who else was affected?"** Finance wrote it off. A customer didn't get their order. Those people may want to be in the next meeting.
-12. **"If nothing changes, what does next summer look like?"** Ask it kindly. You're curious, not selling a storm shelter.
+7. **"What happened last time a room got too warm?"** This is the central question of the call, so give the buyer plenty of time.
+8. **"How did you find out?"** If the answer is "a driver noticed on Monday", the buyer has just described the need for an alert.
+9. **"What did you do about it that day?"** The response shows you how much work a single incident creates.
+10. **"How often does something like that happen?"** Twice in ten years and twice a summer lead to very different business cases.
+11. **"Who else was affected?"** Finance may have recorded a loss, and a customer may have missed an order. These people could support the purchase later.
+12. **"If nothing changes, what does next summer look like?"** Ask this with real curiosity, so that it doesn't sound like a warning.
 
 ## Questions about what it costs
 
-A lot of sellers skip this part because it feels nosy. It isn't. If you can't find a number together, the price you send later will have nothing to stand next to.
+It can feel uncomfortable to ask about money, but it helps both sides. Without a cost for the problem, the buyer has nothing to compare your price with.
 
-13. **"Roughly what did that weekend cost you?"**
-14. **"What goes into that number?"** Stock, the skip, overtime, the customer who went elsewhere.
-15. **"How many hours a week go on the manual checks?"**
-16. **"What would the team do with that time?"** Sometimes the answer is "go home on time". That counts.
-17. **"Is this something you report on?"** If a loss shows up on a page the director reads, it matters more than one that doesn't.
-18. **"Where does this sit next to the other things on your list?"** The most honest qualifying question there is. Third place is fine. Eleventh isn't.
+13. **"Roughly what did that weekend cost you?"** An estimate is fine. You can refine it together.
+14. **"What goes into that number?"** It might include lost stock, waste disposal, overtime and lost customers.
+15. **"How many hours a week go on the manual checks?"** Regular tasks often add up to more than people expect.
+16. **"What would the team do with that time?"** The answer turns saved hours into a benefit they care about.
+17. **"Is this something you report on?"** A loss that appears in a management report is more likely to get attention and a budget.
+18. **"Where does this sit next to the other things on your list?"** This tells you how likely the project is to go ahead. Third place is promising. Eleventh place suggests that you should follow up later.
 
-Priya says the freezer weekend cost about $11,000 in stock. She thinks it happens once a year. The checks take a person around 5 hours a week, and she puts an hour of their time at $24. So:
+In this example, Priya says the freezer failure cost about $11,000 in stock, and that something similar happens around once a year. The manual checks take one person about 5 hours a week, and she values an hour of their time at $24.
 
-| What it costs | The sum | A year |
+| What it costs | The calculation | Per year |
 |---|---|---|
 | Spoiled stock | 1 weekend × $11,000 | $11,000 |
 | Manual checks | 5 hours × 52 weeks × $24 | $6,240 |
 | **Total** | | **$17,240** |
 
-It took two minutes and four questions. And it's her number, so she won't argue with it later.
+Four short questions gave you a yearly cost. Because every figure came from Priya, she can explain the total to her director with confidence.
 
 ## Questions about timing
 
-Without a reason to do it soon, a deal can be friendly for a year.
+Without a reason to act soon, a promising deal can stay open for months. These questions help you find that reason, or learn that there isn't one.
 
-19. **"What made you take this call now?"** There's nearly always something. A new boss, an audit, a bad week.
-20. **"Is there a date this needs to be working by?"**
-21. **"What happens if it slips past that?"** If the answer is "nothing much", you've learned the date isn't real.
-22. **"What else is going on this quarter that could push it back?"** Better to hear about the warehouse move today than in March.
+19. **"What made you take this call now?"** Something has usually changed, such as a new manager, an audit or a recent incident.
+20. **"Is there a date this needs to be working by?"** A real date gives you both something to plan around.
+21. **"What happens if it slips past that?"** If the answer is "not much", treat the date as a preference.
+22. **"What else is going on this quarter that could push it back?"** It's better to hear about a warehouse move today than halfway through the project.
 
 ## Questions about who decides
 
-Don't ask "are you the decision maker?" It's a slightly rude question, and nobody has ever said no to it.
+Avoid asking "Are you the decision maker?" It can make people feel they have to say yes. These questions get you a fuller answer.
 
-23. **"How did you buy the last thing like this?"** The past again. You'll hear names, steps and how long it took.
-24. **"Who else will want an opinion?"**
-25. **"Who tends to be the skeptic?"** My favorite of the whole list. People smile, and then they tell you exactly who.
-26. **"What will your director ask you about it?"** Now you know what your summary has to answer.
-27. **"Is there a budget for this, or would we be making the case for one?"** Both are fine. They're just different amounts of work.
-28. **"Does it need to go past IT or procurement?"** Ask early, because either can add weeks.
+23. **"How did you buy the last thing like this?"** You'll learn the steps, the people and how long it took.
+24. **"Who else will want an opinion?"** This lets the buyer name colleagues without giving up their own role.
+25. **"Who tends to be the skeptic?"** It's a friendly way to find out who may object, so you can prepare for their concerns.
+26. **"What will your director ask you about it?"** The answer tells you what your summary needs to cover.
+27. **"Is there a budget for this, or would we be making the case for one?"** Both are workable. The second takes more time and more evidence.
+28. **"Does it need to go past IT or procurement?"** Ask early, because each review can add weeks.
 
 ## Questions about what they've tried and what they want
 
-29. **"Have you looked at anything like this before?"**
-30. **"What stopped it?"** Whatever stopped it last time is still in the building.
-31. **"What else are you considering, including doing nothing?"** Doing nothing is usually your strongest competitor.
-32. **"If this went really well, what would be different in six months?"** Write the answer down word for word. It belongs at the top of your proposal.
-33. **"What would make you say no?"** People are surprisingly happy to tell you.
+29. **"Have you looked at anything like this before?"** You'll find out how much they already know.
+30. **"What stopped it?"** The same obstacle may still be there, so you can deal with it early.
+31. **"What else are you considering, including doing nothing?"** Keeping things as they are is always an option, and often the easiest one.
+32. **"If this went really well, what would be different in six months?"** Write the answer down word for word and use it at the start of your proposal.
+33. **"What would make you say no?"** It gives the buyer permission to share doubts that might otherwise come up too late.
 
 ## Questions to end with
 
-34. **"What should I have asked that I didn't?"** Often you'll get "no, that was thorough". Now and then you'll get the thing that decides the deal.
-35. **"What would be a useful next step for you?"** Let them say it, then put a day on it before you hang up.
+34. **"What haven't we covered that you'd like to?"** The buyer may raise a point that turns out to be important.
+35. **"What would be a useful next step for you?"** Let them suggest it, and then agree on a day before you end the call.
 
-## The part that isn't on any list: follow-ups
+## How to ask good follow-up questions
 
-A list gives you the first question. The second one is what makes it a conversation. Here's how a minute with Priya might go:
+Your prepared questions open a topic. The follow-ups are where you learn the most. Here's how a minute with Priya might go:
 
 > **You:** What happened last time a room got too warm?
 >
-> **Priya:** Oh, that was in August. We lost a freezer over the weekend.
+> **Priya:** That was in August. We lost a freezer over a weekend.
 >
 > **You:** How did you find out?
 >
-> **Priya:** Luis opened up on Monday and there was water coming under the door.
+> **Priya:** The warehouse manager opened up on Monday and saw water under the door.
 >
-> **You:** And then?
+> **You:** And what happened then?
 >
-> **Priya:** Well, then we had to tell two restaurants there was no order. One of them hasn't really come back.
+> **Priya:** We had to tell two restaurants that there was no order. One of them hasn't really come back.
 
-"And then?" isn't one of the 35. It got you the restaurant, though, and the restaurant is the reason she'll fight for the budget.
+The last question isn't on the list, yet it brought out the most important detail. A lost customer gives Priya a much stronger case for a budget than spoiled stock alone.
 
-Three follow-ups that nearly always work: "And then?", "Can you give me an example?" and saying nothing for three seconds. The last is the hardest.
+Three follow-ups work in almost any conversation. You can ask "And what happened then?", ask "Can you give me an example?", or stay silent for about three seconds so the buyer can continue. The pause takes some practice, and it's worth getting comfortable with.
 
-## Which eight should you pick?
+## Which eight questions to choose
 
-It depends on what you know already.
+It depends on who started the conversation:
 
 ```graphic
 kind: cols
@@ -152,11 +152,11 @@ col: You went to them | [= Outbound]
 + 35. What's a useful next step?
 ```
 
-When someone fills in your form, they've got a reason, so go and find it. When you emailed them first, they may not have thought about it in months. Give them time to remember that it bothers them.
+Someone who filled in your form has a reason for doing so, which is why the inbound set starts there. When you contacted them first, the problem may not be on their mind. The outbound set spends more time on how they work today before it asks about priorities.
 
 ## Discovery call template
 
-Copy this into your notes before the call. If a line is still empty at the end, that's your first question next time.
+Copy this into your notes before the call. Any line that's still empty afterwards becomes your first question next time.
 
 ```
 DISCOVERY CALL
@@ -176,31 +176,31 @@ Next step:                   Owner:            Day:
 Still don't know:
 ```
 
-## Mistakes that turn it into an interrogation
+## Common discovery call mistakes
 
-- **Firing them off in order.** If Priya brings up her director at minute four, go there. You can come back.
-- **Asking two at once.** "How do you check the rooms, and is it a problem?" gets an answer to the easy half.
-- **Asking what you could have looked up.** Number of sites is on the website.
-- **Pitching at the first sign of pain.** She mentions the freezer, and you say "that's exactly what we solve". She stops talking. You never hear about the restaurant.
-- **Hiding a pitch in a question.** "Would you like to save $17,000 a year?" Nobody enjoys being asked that.
+- **Following the list in strict order.** If Priya mentions her director after four minutes, ask about that. You can return to the other questions later.
+- **Asking two questions at once.** "How do you check the rooms, and is it a problem?" will usually get an answer to only one half.
+- **Asking for public information.** The number of sites is often on the company's website, so confirm it and move on.
+- **Presenting your product too early.** If you respond to the freezer story with "that's exactly what we solve", you may never hear about the lost customer.
+- **Turning a pitch into a question.** "Would you like to save $17,000 a year?" can only be answered one way, so it teaches you nothing.
 
-And if discovery shows that they don't need you, say so. It's the quickest way I know to be invited back.
+If the call shows that the buyer doesn't need your product, tell them. You'll save time on both sides, and they'll be more likely to trust you if their situation changes.
 
-## Keeping what you hear
+## How to record the answers
 
-Eight good answers aren't worth much if they end up in a notebook on page 41. Put them on the deal the same day, while you can still hear how she said it.
+Write up your notes on the same day, while you still remember the buyer's exact words. Add them to the deal in your CRM so that colleagues can find them.
 
-If your calls are on Zoom, Google Meet or Teams, software can do most of that. [Omniscient](/product/meetings/), our CRM, does it on the Pro plan. It writes the notes after the call and suggests the next step, with the buyer's own words beside it. It also fills in budget, decision maker and timing from what was said. You check it and accept.
+If your calls are on Zoom, Google Meet or Teams, software can do most of this. [Omniscient](/product/meetings/), an agentic CRM, writes the notes after a call on its Pro plan and suggests the next step, with the buyer's own words beside it. It also fills in budget, decision maker and timing from what was said.
 
-![Call notes in Omniscient with a short summary, what we learned and next steps with an owner](/assets/blog/product/call-notes.webp "What was learned, and who does what next")
+![Call notes in Omniscient with a short summary, what we learned and next steps with an owner](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary, what was learned and the next steps")
 
-It won't ask the questions for you, and it can't rescue a call where you did all the talking. For meetings in person, the sheet above and a pen still work well.
+The notes can only include what came up in the conversation, so the questions still matter. For meetings in person, use the template above and type up your notes afterwards. If you have only a few calls a month, that may be all you need.
 
 ## Conclusion
 
-Pick eight, know why you're asking each one, and be ready to drop half of them when the other person says something interesting.
+Discovery works best when you know why you're asking each question and give the buyer room to answer. Choose eight that suit the call, listen for details to follow up on, and let go of the rest if the conversation takes a useful turn.
 
-If you only change one thing this week, swap your next "do you struggle with...?" for "what happened last time?" Then wait for the puddle.
+For your next call, try replacing one yes-or-no question with "What happened last time?" and see how much more you learn. Best of luck with it.
 
 ```faq
 Q: What are sales discovery questions?
@@ -208,7 +208,7 @@ A: They're the questions you ask early in a sale to understand the buyer's situa
 Q: How many questions should you ask on a discovery call?
 A: Around eight to ten main questions for a 30-minute call, plus follow-ups. If you're getting through 20, the answers are too short, and you should stay longer on each one.
 Q: What are good open-ended discovery questions?
-A: "Can you walk me through how you do it today?", "What happened last time it went wrong?" and "What made you take this call now?" are three that work in nearly any business. They ask for a story, so people give you detail.
+A: "Can you walk me through how you do it today?", "What happened last time it went wrong?" and "What made you take this call now?" suit most businesses. They invite people to describe real events, so you get detail.
 Q: What should you not ask on a discovery call?
 A: Skip anything you could find on their website, "are you the decision maker?", and questions that are really a pitch, such as "would you like to save money?"
 Q: When should you talk about price in discovery?

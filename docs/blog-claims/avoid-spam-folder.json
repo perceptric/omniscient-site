@@ -3,15 +3,65 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "check", "claim": "In Gmail, the arrow under the sender's name shows Mailed by and Signed by; a question mark means not authenticated; look for spf=pass and dkim=pass in the headers", "status": "supported", "evidence": "https://support.google.com/mail/answer/180707?hl=en"},
-    {"id": "original", "claim": "More, Show original next to Reply opens the full header", "status": "supported", "evidence": "https://support.google.com/mail/answer/29436?hl=en"},
-    {"id": "spam-folder", "claim": "Gmail explains at the top of an email why it's in Spam; Not spam and adding a contact keep future emails out of Spam", "status": "supported", "evidence": "https://support.google.com/mail/answer/1366858?hl=en"},
-    {"id": "google-rules", "claim": "SPF or DKIM for everyone writing to personal Gmail; SPF, DKIM and DMARC above 5,000 a day; no bought lists, no fake Re:, no hidden content, clear links, slow and steady volume, no bursts", "status": "supported", "evidence": "https://support.google.com/mail/answer/81126?hl=en"},
-    {"id": "spam-rate", "claim": "Spam rate below 0.1% and never 0.3% or higher, so 1 and 3 per 1,000", "status": "supported", "evidence": "https://support.google.com/mail/answer/14229414?hl=en"},
-    {"id": "microsoft", "claim": "Microsoft asks for SPF, DKIM and DMARC from domains sending 5,000 or more a day to Outlook.com and Hotmail", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/fix-ndr-error-550-5-7-515-in-outlook-com"},
-    {"id": "postmaster", "claim": "Postmaster Tools shows spam rate and errors for mail to personal Gmail accounts, with a Google account", "status": "supported", "evidence": "https://support.google.com/mail/answer/9981691?hl=en"},
-    {"id": "omniscient", "claim": "Omniscient checks SPF, DKIM and DMARC, grades addresses, starts new mailboxes slowly and pauses when bounces rise", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/"},
-    {"id": "math", "claim": "One report in 380 is 0.26%, two are 0.53%; four days of 95 make 380; 20 calls a day or 80 on Monday", "status": "math", "evidence": "1/380 = 0.263%; 2/380 = 0.526%; 4 x 95 = 380; 4 x 20 = 80"},
-    {"id": "example", "claim": "An accounting firm with 380 clients that usually sends 20 emails a day; papers due April 1; a typo from 2022; stop at 3 in 100 bounces; a promise of 100% inbox", "status": "example", "evidence": "Sample firm; the bounce rule is called our own rule of thumb in the text"}
+    {
+      "id": "check",
+      "claim": "In Gmail, the arrow under the sender's name shows Mailed by and Signed by; a question mark means not authenticated; look for spf=pass and dkim=pass in the headers",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/180707?hl=en"
+    },
+    {
+      "id": "original",
+      "claim": "More, Show original next to Reply opens the full header",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/29436?hl=en"
+    },
+    {
+      "id": "spam-folder",
+      "claim": "Gmail explains at the top of an email why it's in Spam; Not spam and adding a contact keep future emails out of Spam",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/1366858?hl=en"
+    },
+    {
+      "id": "google-rules",
+      "claim": "SPF or DKIM for everyone writing to personal Gmail; SPF, DKIM and DMARC above 5,000 a day; no bought lists, no fake Re:, no hidden content, clear links, slow and steady volume, no bursts",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/81126?hl=en"
+    },
+    {
+      "id": "spam-rate",
+      "claim": "Spam rate below 0.1% and never 0.3% or higher, so 1 and 3 per 1,000",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/14229414?hl=en"
+    },
+    {
+      "id": "microsoft",
+      "claim": "Microsoft asks for SPF, DKIM and DMARC from domains sending 5,000 or more a day to Outlook.com and Hotmail",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/fix-ndr-error-550-5-7-515-in-outlook-com"
+    },
+    {
+      "id": "postmaster",
+      "claim": "Postmaster Tools shows spam rate and errors for mail to personal Gmail accounts, with a Google account",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/9981691?hl=en"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient checks SPF, DKIM and DMARC, grades addresses, starts new mailboxes slowly and pauses when bounces rise; no bulk marketing email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "math",
+      "claim": "One report in 380 is 0.26%, two are 0.53%; four days of 95 make 380",
+      "status": "math",
+      "evidence": "1/380 = 0.263%; 2/380 = 0.526%; 4 x 95 = 380"
+    },
+    {
+      "id": "example",
+      "claim": "An accounting firm with 380 clients that usually sends 20 emails a day; papers due April 1; stop at 3 in 100 bounces; a promise of 100% inbox",
+      "status": "example",
+      "evidence": "Sample firm; the bounce rule is called a rule of thumb in the text"
+    }
   ]
 }

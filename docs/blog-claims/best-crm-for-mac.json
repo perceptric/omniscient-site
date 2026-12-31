@@ -94,13 +94,13 @@
     },
     {
       "id": "two",
-      "claim": "2 x $24 = $48; 2 x $23 = $46; 2 x $39 = $78; 2 x $49 = $98",
+      "claim": "2 x $24 = $48; 2 x $23 = $46; 2 x $59 = $118; 2 x $39 = $78; 2 x $49 = $98",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A studio of two that photographs furniture, nine apps in the Dock, 30 old clients, first ten clients, four quotes waiting, three or four jobs a month, three hours on a lamp and ten minutes on an email",
+      "claim": "A two-person studio, a message to 30 past clients, first ten clients, three or four jobs a month",
       "status": "example",
       "evidence": "a sample studio of two"
     },

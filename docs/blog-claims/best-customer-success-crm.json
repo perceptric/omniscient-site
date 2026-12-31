@@ -10,7 +10,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -112,13 +112,13 @@
     },
     {
       "id": "math",
-      "claim": "monday CRM for 3 seats; 15 renewals a month; three HubSpot Professional seats; 33 Clarify summaries",
+      "claim": "monday CRM for 3 seats; 15 renewals a month; three HubSpot Professional seats at each rate; 33 Clarify summaries",
       "status": "math",
-      "evidence": "3 x $12 = $36; 180 customers / 12 = 15; 3 x $100 = $300; 1,000 credits / 30 = about 33"
+      "evidence": "3 x $12 = $36; 180 customers / 12 = 15; 3 x $90 = $270 and 3 x $90 = $270 and 3 x $100 = $300; 1,000 credits / 30 = about 33"
     },
     {
       "id": "example",
-      "claim": "The three people with 180 customers, the fleet tracking message, the 90, 75, 60, 45 and 30 day steps, the 30 day check, 60 fields, three open tickets, the score of 74 and 11 inputs are illustrations or suggested practice",
+      "claim": "The three people with 180 customers, the fleet tracking message, the 90, 75, 60, 45 and 30 day steps, the 30 day check and the ten largest accounts are illustrations or suggested practice",
       "status": "example",
       "evidence": "In the text"
     },
@@ -163,6 +163,24 @@
       "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
       "status": "supported",
       "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "three-people",
+      "claim": "Three people a month: Omniscient Pro 3 x 139 = $417; Attio Pro 100 + 2 x 79 = $258; Salesforce Pro Suite 3 x 100 = $300; monday CRM Standard 3 x 17 = $51; Capsule Growth 3 x 36 = $108; Copper Professional 3 x 59 = $177; one Day AI Professional agent 60 x 12 = $720 a year",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Service Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/service (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-pro-math",
+      "claim": "HubSpot Professional totals at the $90 and $100 rates",
+      "status": "math",
+      "evidence": "3 x $90 = $270; 3 x $90 = $270 and 3 x $100 = $300"
     }
   ]
 }

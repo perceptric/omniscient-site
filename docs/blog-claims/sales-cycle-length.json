@@ -35,7 +35,7 @@
     },
     {
       "id": "c6",
-      "claim": "HubSpot has a deal velocity report (average days to close) and a time spent in deal stage report",
+      "claim": "HubSpot has a deal velocity report (average days to close) and a time spent in deal stage report; the sales analytics reports need a Sales Hub subscription (read again 2026-12-30)",
       "status": "supported",
       "evidence": "https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite"
     },
@@ -56,6 +56,12 @@
       "claim": "Workflows start on a stage or field change, new record, booked meeting, email, schedule or webhook, and can send template emails, wait, branch on a reply and alert the owner in Slack",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Asking about deals starts on Omniscient's Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
     }
   ]
 }

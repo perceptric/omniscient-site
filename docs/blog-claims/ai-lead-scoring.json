@@ -1,12 +1,126 @@
-{"evidence_scope":"HubSpot knowledge base on lead scoring, Salesforce Einstein Lead Scoring datasheet and Sales pricing page, Apollo scores page, ActiveCampaign lead scoring page, Zoho CRM lead page and comparison table, Freshsales sales and pricing pages, tryomniscient.com/pricing and /product/find-leads","checked":"2026-12-27","claims":[
-{"id":"einstein","claim":"Einstein Lead Scoring analyzes historical sales data to find the factors behind conversion, the VP demo pattern, and factors are shown on each lead record","status":"supported","evidence":"https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/ocms/assets/pdf/datasheets/predictive-lead-scoring.pdf"},
-{"id":"sf-core","claim":"Lead scoring is a paid extra on Salesforce Core","status":"supported","evidence":"https://www.salesforce.com/sales/pricing/ as read in docs/blog-tool-facts.md, December 26, 2026"},
-{"id":"hubspot","claim":"HubSpot has fit, engagement and combined scores, group limits, and an AI score builder based on lifecycle stage changes, Marketing Hub Enterprise only","status":"supported","evidence":"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool and https://knowledge.hubspot.com/scoring/build-lead-scores-with-ai"},
-{"id":"apollo","claim":"Apollo has AI-generated and custom score models, filter by score in search results, visible criteria","status":"supported","evidence":"https://www.apollo.io/product/lead-scoring-software"},
-{"id":"activecampaign","claim":"ActiveCampaign scores by rules, points can expire after one to three months, separate Win Probability on deals","status":"supported","evidence":"https://www.activecampaign.com/platform/lead-scoring"},
-{"id":"zoho","claim":"Zoho CRM scores by engagement and demographic data or with Zia, and assigns leads round robin","status":"supported","evidence":"https://www.zoho.com/crm/lead-management/lead-nurturing.html"},
-{"id":"freshsales","claim":"Freddy AI intent scores; contact scoring starts above the lowest plan","status":"supported","evidence":"https://www.freshworks.com/crm/sales/ and https://www.freshworks.com/crm/pricing/"},
-{"id":"omniscient","claim":"Fit scores show who matches your best customers first; find leads from a sentence with a reason per person; no points system for clicks is offered on the pages","status":"supported","evidence":"https://tryomniscient.com/pricing/ (Lists and fit scores) and https://tryomniscient.com/product/find-leads/"},
-{"id":"example-counts","claim":"Solar installer: 300 leads a month, 135 calls, 1,800 leads and 90 customers in six months, 20,000 square feet, A 270 leads and 54 customers, B 540 and 27, C 990 and 9; scores of 80 and 50 in the FAQ; 20 leads for the prompt; 40 leads a month needs no scoring; +10 and -20 rule points; 2% A leads","status":"example","evidence":"Sample workload worded as 'say you install solar panels'"},
-{"id":"example-math","claim":"20%, 5%, 0.9%, 5%; A is four times average; A and B are 45% of leads and 90% of customers, 135 a month","status":"math","evidence":"54/270=20%, 27/540=5%, 9/990=0.9%, 90/1800=5%; 20/5=4; (270+540)/1800=45%; 81/90=90%; 810/6=135"},
-{"id":"count","claim":"7 tools","status":"math","evidence":"Seven rows in the table"}]}
+{
+  "evidence_scope": "HubSpot knowledge base on lead scoring, Salesforce Einstein Lead Scoring datasheet and Sales pricing page, Apollo scores page, ActiveCampaign lead scoring page, Zoho CRM lead page and comparison table, Freshsales sales and pricing pages, tryomniscient.com/pricing and /product/find-leads",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "einstein",
+      "claim": "Einstein Lead Scoring analyzes historical sales data to find the factors behind conversion, the VP demo pattern, and factors are shown on each lead record",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/ocms/assets/pdf/datasheets/predictive-lead-scoring.pdf"
+    },
+    {
+      "id": "sf-core",
+      "claim": "Lead scoring is a paid extra on Salesforce Core",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ as read in docs/blog-tool-facts.md, December 26, 2026"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot has fit, engagement and combined scores, group limits, and an AI score builder based on lifecycle stage changes, Marketing Hub Enterprise only",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool and https://knowledge.hubspot.com/scoring/build-lead-scores-with-ai"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo has AI-generated and custom score models, filter by score in search results, visible criteria",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/lead-scoring-software"
+    },
+    {
+      "id": "activecampaign",
+      "claim": "ActiveCampaign scores by rules, points can expire after one to three months, separate Win Probability on deals",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/platform/lead-scoring"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM scores by engagement and demographic data or with Zia, and assigns leads round robin",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/lead-management/lead-nurturing.html"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Freddy AI intent scores; contact scoring starts above the lowest plan",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/sales/ and https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Fit scores show who matches your best customers first; find leads from a sentence with a reason per person; no points system for clicks is offered on the pages",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (Lists and fit scores) and https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "example-counts",
+      "claim": "Solar installer: 300 leads a month, 135 calls, 1,800 leads and 90 customers in six months, 20,000 square feet, A 270 leads and 54 customers, B 540 and 27, C 990 and 9; scores of 80 and 50 in the FAQ; 20 leads for the prompt; 40 leads a month needs no scoring; +10 and -20 rule points; 2% A leads",
+      "status": "example",
+      "evidence": "Sample workload worded as 'say you install solar panels'"
+    },
+    {
+      "id": "example-math",
+      "claim": "20%, 5%, 0.9%, 5%; A is four times average; A and B are 45% of leads and 90% of customers, 135 a month",
+      "status": "math",
+      "evidence": "54/270=20%, 27/540=5%, 9/990=0.9%, 90/1800=5%; 20/5=4; (270+540)/1800=45%; 81/90=90%; 810/6=135"
+    },
+    {
+      "id": "count",
+      "claim": "7 tools",
+      "status": "math",
+      "evidence": "Seven rows in the table"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "HubSpot's lead scoring tool needs Marketing Hub or Sales Hub Professional or Enterprise; combined scores also give separate fit and engagement scores; decay at 1, 3, 6 or 12 months; AI scores need at least 50 contacts, 25 converted and 25 not",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool (read 2026-12-30)"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Sales Hub Professional $90 to $100 a seat a month plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales as read in docs/blog-tool-facts.md, November 2026"
+    },
+    {
+      "id": "sf-price",
+      "claim": "Salesforce Core $195 and Advanced $395 a user a month billed yearly; lead scoring included from Advanced",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ as read in docs/blog-tool-facts.md, December 26, 2026"
+    },
+    {
+      "id": "apollo-price",
+      "claim": "Apollo has a free plan and paid plans from $49 a seat a month billed yearly; every seat is on the same plan; scoring page names no plan",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (docs/blog-tool-facts.md) and https://www.apollo.io/product/scores (read 2026-12-30)"
+    },
+    {
+      "id": "ac-plans",
+      "claim": "ActiveCampaign lists lead scoring with the Pipelines add-on on Plus, Pro and Enterprise, not Starter, and win probability with the Sales Engagement add-on; a score of 75 can create and assign a deal",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing and https://www.activecampaign.com/platform/lead-scoring (read 2026-12-30)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: scoring rules 1 per layout on Standard (field-based and call-based only) and Professional, 5 on Enterprise; Zia scores from Professional; assignment rules from Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (read 2026-12-30)"
+    },
+    {
+      "id": "fresh-price",
+      "claim": "Freshsales Growth $9, Pro $39 and Enterprise $59 a user a month billed yearly; contact scoring and sequences from Pro; forecasting insights on Enterprise; 5 users on Pro is $195",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (docs/blog-tool-facts.md); 5*39=195"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Fit scores are on every Omniscient plan, from $39 a seat a month billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Zoho CRM Standard $14 a user a month billed yearly or $20 monthly; Professional $23 or $35",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md, docs/blog-checks.md)"
+    }
+  ]
+}

@@ -11,44 +11,36 @@ summary: "The 9 best customer success CRMs, how each one helps you keep customer
 
 # 9 Best Customer Success CRMs in 2027
 
-It's Friday afternoon and you get an email that starts with "After careful consideration..."
+When a customer decides not to renew, there were often signs earlier in the year. The person who bought your product left the company. Check-in emails stopped getting replies. A question that sounded routine was really a complaint.
 
-You already know how it ends. They're not renewing.
+These signs are easy to miss when they're spread across inboxes, call notes and people's memories. A customer success CRM brings them together on one page, so you can act while there's still time to help.
 
-So you go back and look at what happened. In March, the person who loved your product left the company. In April, nobody replied to your check-in. In June, somebody asked a question that was really a complaint, and they got a very polite answer. All the signs were there. They were just spread over an inbox, a few call notes, and somebody's memory.
-
-A customer success CRM puts all of that on one page. You can see who's gone quiet, who's up for renewal, and what they were promised, while there's still time to pick up the phone.
-
-In this post, I'll go over the 9 best CRMs for customer success, what each one does well, and what they cost. I'll also share a 90-day renewal routine and a health score that you can explain to anyone.
-
-By the way, Omniscient is our product, and it's on this list. If another tool is a better match for you, I'll tell you.
+This guide compares the 9 best CRMs for customer success on how they track renewals, spot quiet accounts and keep a record of what sales promised. You'll also get a 90-day renewal routine and a simple health score that works in any of them.
 
 ## Do you need a CRM or a customer success platform?
 
-There are tools made only for customer success, like Gainsight, Vitally, Planhat, ChurnZero, and Custify. They're built for things like tracking how customers use your product and scoring every account.
+Some tools are made only for customer success, such as Gainsight, Vitally, Planhat, ChurnZero and Custify. They focus on jobs like tracking how customers use your product and scoring every account.
 
-If you have thousands of customers and a database full of usage numbers, look at those first.
+If you have thousands of customers and a lot of usage data, look at those first.
 
-But a lot of teams aren't there yet. Let's say there are three of you looking after 180 customers. What you need is one place where sales and customer success can both see the full story. That way nobody asks the customer the same question twice, and nobody gets surprised in month eleven.
+Many teams don't need that yet. Say three people look after 180 customers. The bigger need is one place where sales and customer success can both see the full history, so customers aren't asked the same question twice and problems come up well before month eleven.
 
-A CRM can do that. So that's what I'll focus on here.
+A CRM can do that, and those are the tools covered here.
 
 ## What to look for in a customer success CRM
 
-There are four things I'd want it to do:
+A good one should do four things:
 
 ```graphic
 kind: cards
 # Four things that help you keep customers
 clock | Renewals you can see coming | A list of what's up in the next 90 days
-mail | A warning when it's quiet | You notice when a chatty customer stops replying
-doc | What they were promised | The things sales said before they signed
+mail | A warning when it's quiet | You notice when an active customer stops replying
+doc | What they were promised | The commitments sales made before they signed
 check | One owner for each account | Everyone knows who's looking after them
 ```
 
-You'll also want to check how you pay. A customer success team often needs people from support and sales to look things up, and paying for a full seat for each of them adds up fast.
-
-Okay, let's go through the tools.
+Check the pricing model as well. People in support and sales often need to look up an account, and a full seat for each of them gets expensive. Free viewers or unlimited seats can make a big difference.
 
 ## 9 best customer success CRMs in 2027
 
@@ -67,29 +59,28 @@ Capsule | capsulecrm.com | Not listed | Not listed | [$0 for 2 users](https://ca
 Copper | copper.com | Not listed | Not listed | [$23/seat/month](https://www.copper.com/pricing)
 ```
 
-Where it says "Not listed", I didn't find it on the pages I read. Ask the company if it matters to you.
+"Not listed" means the company's pages don't mention it. Ask them directly if it's important to you.
 
 ### 1. Omniscient
 
-- **Best for:** Teams that keep getting surprised by cancellations
+- **Best for:** Teams that want early warning when an account goes quiet
 - **Pricing:** Pro is $139 per seat a month billed yearly, and plans start at $39
-- **What I like:** It notices when a customer goes quiet
 
-[Omniscient](/for/customer-success/) reads the emails and calls you already have with your customers. So if an account that used to write every week hasn't answered in three weeks, it gets flagged. You also see which renewals are coming up in the next 90 days.
+[Omniscient](/for/customer-success/) is an agentic CRM that covers the whole customer relationship, from the first sale to the renewal. It reads the emails and calls you already have with customers. If an account that used to write every week hasn't answered in three weeks, it's flagged for you. Renewals due in the next 90 days are listed too:
 
-![A morning digest in Omniscient listing accounts that need attention today](/assets/blog/product/morning-digest.webp "Start the day with the accounts that need you")
+![A morning digest in Omniscient listing accounts that need attention today](/assets/blog/product/morning-digest.webp "A daily digest of the accounts that need attention")
 
-It checks for job changes every two weeks as well. When your biggest fan leaves for another company, that's worth knowing right away. You've got a new person to win over, and your fan might want to buy from you again.
+It also checks for job changes every two weeks. When your main contact leaves, you'll know to build a relationship with someone new. You can stay in touch with the person who left, since they may want your product at their next company.
 
-Then there's the history. Everything from the first sales email to last week's call is on one page:
+The full history is on one page, from the first sales email to last week's call:
 
-![A company record in Omniscient with its people, conversations and open deals](/assets/blog/product/company-record.webp "Everything about a customer, ready before your call")
+![A company record in Omniscient with its people, conversations and open deals](/assets/blog/product/company-record.webp "A customer's people, conversations and open deals in one place")
 
-My favorite part is that you can ask about the early days. "What did sales promise them about reports?" gets you the sentence, who said it, and when. That's a much better start than "let me check with my colleague".
+You can ask about that history as well. A question like "What did sales promise them about reports?" returns the sentence, who said it and when.
 
-If you're on LinkedIn or in Gmail, the Chrome extension shows the customer's record next to the page, and you can add a note there.
+In LinkedIn or Gmail, the Chrome extension shows the customer's record beside the page and lets you add a note:
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Add a note without leaving the page you're on")
+![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes can be added without leaving the page")
 
 Here are Omniscient's main features:
 
@@ -111,20 +102,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Flags the accounts that have gone quiet
-- Tells you when a contact changes jobs
-- Sales and customer success share the same history
-- Finds the exact words behind a promise
+- **Quiet accounts are flagged:** You don't have to remember who hasn't written lately.
+- **Job change alerts:** You find out when a key contact moves, before the renewal conversation.
+- **Shared history with sales:** Promises made during the sale stay visible, with the exact words.
 
-Here are some cons:
+**Cons**
 
-- It doesn't track how people use your product by itself. You'd send that in through the API
-- There's no ticket system for support
-- You need Pro for call notes and for asking questions
+- **No built-in usage tracking:** You'd have to send product data in through the API.
+- **No support tickets:** Teams that handle support need another tool for that.
+- **The key features need Pro:** Call notes and asking questions start at $139 a seat.
 
-Overall, it's my pick if your renewals depend on relationships and conversations. If they depend on support tickets, HubSpot is the better choice. And if it's all about usage data, look at one of the platforms I mentioned earlier.
+Omniscient fits teams whose renewals depend on relationships and conversations. Three seats on Pro cost $417 a month. If your work centers on support tickets, HubSpot is the better choice. If it depends on usage data, look at one of the dedicated platforms above.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-customer-success-crm&start=crm
@@ -133,12 +123,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. HubSpot
 
 - **Best for:** Teams that do support and customer success together
-- **Pricing:** Starter is $20 per seat a month, Professional is $100, and Enterprise is $150
-- **What I like:** It has a workspace made for customer success
+- **Pricing:** Starter is $20 per seat a month, Professional is $90 to $100 depending on how you pay, and Enterprise is $150. Professional also has a one-time $1,500 onboarding fee
 
-HubSpot has a whole workspace just for customer success managers. You see your accounts, build your own health scores, and decide what to do next.
+HubSpot's service tools include a workspace made for customer success managers. You can see your accounts, build your own health scores and decide who to contact next.
 
-Support tickets are in the same system. That's a bigger deal than it sounds. You really don't want to call someone with a cheerful "How's everything going?" while they have three angry tickets open.
+Support tickets are in the same system. That lets you check for open problems before a call, so you don't start a renewal conversation with a customer who's still waiting for help.
 
 Here are HubSpot's main features for customer success:
 
@@ -153,28 +142,28 @@ Here are HubSpot's main features for customer success:
 - **Skill-based routing:** sends each ticket to the right person, on Enterprise
 - **Customer journey analytics:** on Enterprise
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Health scores are built in
-- Tickets and accounts are together
-- You can try the free tools first
+- **Health scores are built in:** You choose what counts and don't need custom development.
+- **Tickets beside accounts:** Success managers see support problems as they happen.
+- **Free tools to try:** Contact management and ticketing are available at no cost.
 
-Here are some cons:
+**Cons**
 
-- The customer success workspace needs Professional, at $100 a seat
-- It's a lot of software if you only want to track renewals
+- **The workspace needs Professional:** Starter doesn't include it.
+- **More than some teams need:** If you only track renewals, most of the features will go unused.
+- **Advanced routing is on Enterprise:** Skill-based routing and journey analytics cost $150 a seat.
 
-Overall, if support and success are the same team at your company, start here. Three people on Professional is $300 a month.
+HubSpot is the best starting point if support and customer success are one team at your company. Three people on Professional pay $270 to $300 a month, plus the onboarding fee. If you don't handle tickets, a simpler CRM will cost less.
 
 ### 3. Attio
 
-- **Best for:** Teams with someone who likes to build things
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You can set up accounts exactly how you want
+- **Best for:** Teams with someone who likes to build systems
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra, billed yearly
 
-Attio lets you decide what an account looks like. You could add the plan, number of seats, renewal date, and last login, and then sort by whatever worries you most that week.
+Attio is a flexible CRM where you decide what an account record contains. You could add the plan, number of seats, renewal date and last login, then sort accounts by the field that matters most that week.
 
-If you have an engineer who can send your product data over, you get a really nice health board. If you don't, you'll be typing in that last login column yourself, and I give that about two weeks.
+It becomes much more useful if an engineer can send your product data into it. Without that connection, someone has to update fields like last login by hand, and that's difficult to keep up.
 
 Here are Attio's main features:
 
@@ -189,29 +178,28 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- You choose what to track
-- It fills in people and companies from your email
-- Free for three people
+- **You choose what to track:** The account record can match your own renewal process.
+- **Contacts stay current:** People and companies are added from your email and calendar.
+- **Free for three people:** A small team can test its setup before paying.
 
-Here are some cons:
+**Cons**
 
-- You have to build the customer success part yourself
-- Call notes and custom objects need Pro, at $100 a month with one seat
-- On Free, your team only sees the subject lines of each other's emails
+- **Nothing is ready-made for customer success:** You build the views, scores and reminders yourself.
+- **Key features need Pro:** Call notes and custom objects start at $100 a month with one seat.
+- **Limited email sharing on Free:** Teammates only see subject lines.
 
-Overall, it's a great choice for a software startup with product data and a bit of patience. If you want something that's ready on day one, keep looking.
+Attio is a great choice for a software startup with product data and time to set it up. Three people on Pro pay $258 a month. If you need health scores that work from the first day, HubSpot is a better option.
 
 ### 4. Salesforce
 
 - **Best for:** Companies where sales already uses it
-- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
-- **What I like:** There's nothing to hand over
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
 
-You know that meeting where sales "hands over" a new customer, and half of what they promised gets lost on the way? If both teams are in Salesforce, there's less to lose. The customer's history is already there.
+Salesforce is a large CRM that covers sales and service. If your sales team uses it, customer success can work from the same records, so the history doesn't have to be handed over when a deal closes.
 
-You can also automate all sorts of reminders. Just ask your admin to make a simple page for your team. Otherwise you'll be scrolling past 60 fields to find a phone number.
+An admin can automate renewal reminders and other alerts. Ask them to create a simple page layout for your team too, because records built for sales often show far more fields than you need.
 
 Here are Salesforce's main features:
 
@@ -225,28 +213,28 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Sales and service are in the same app on Starter
-- Slack is included
-- It works for really big teams
+- **No handover gap:** You see everything sales recorded before the customer signed.
+- **Service tools on Starter:** Sales and service share one app from $25 a user.
+- **Slack included:** Starter adds it at no extra cost.
 
-Here are some cons:
+**Cons**
 
-- Automations with Flow Builder start on Pro Suite, at $100
-- You'll need someone to set it up and look after it
+- **Automation starts at $100:** Flow Builder is on Pro Suite, with a limit of 5 flows.
+- **Needs an administrator:** Changes to pages, fields and reminders take some expertise.
+- **Health scores aren't ready-made:** Your admin would have to build one.
 
-Overall, if your company runs on Salesforce, stay there and ask for a better page. If it doesn't, I wouldn't start with it for a team of three.
+If your company already runs on Salesforce, stay with it and ask for a page designed for customer success. A team of three starting from zero would pay $300 a month on Pro Suite, and HubSpot Professional offers more for customer success at $270 to $300 plus onboarding.
 
 ### 5. monday CRM
 
 - **Best for:** Getting new customers up and running
 - **Pricing:** Basic is $12 per seat a month billed yearly, with at least three seats
-- **What I like:** Anyone can see where each customer is
 
-A lot can go wrong in a customer's first couple of months. They sign, everyone's excited, and then the setup drags on because someone is waiting for a file.
+monday CRM is built on visual boards, which makes it a good tool for onboarding. You create a board with each step and due date, then give every customer a status.
 
-monday is great for that part. You make a board for onboarding, add the steps and the dates, and give each customer a status. Everyone at your company can look at it for free as a viewer.
+That visibility helps in the first couple of months, when a setup can stall because someone is waiting for a file. Anyone at your company can follow progress as a free viewer.
 
 Here are monday CRM's main features:
 
@@ -259,29 +247,28 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Really easy to read
-- Free for people who only need to look
-- Support is there 24/7
+- **Clear onboarding status:** Everyone can see which customer is stuck and why.
+- **Unlimited free viewers:** Sales and support can check an account without a paid seat.
+- **Support at any hour:** It's available 24/7 on every plan.
 
-Here are some cons:
+**Cons**
 
-- Someone has to change the status by hand, unless you build an automation for it
-- Two-way email starts on Standard, at $17 a seat
-- You pay for at least three seats
+- **Statuses are manual by default:** Someone updates them unless you build an automation.
+- **Two-way email starts on Standard:** That's $17 a seat.
+- **A three-seat minimum:** Smaller teams pay for seats they don't use.
 
-Overall, it's a good fit if customers get stuck during setup. For spotting an unhappy customer in year two, I'd want something that reads the emails.
+monday CRM is a good fit if customers tend to get stuck during setup. Three seats on Standard cost $51 a month. For spotting an unhappy customer in the second year, choose a tool that reads your emails and calls.
 
 ### 6. Clarify
 
 - **Best for:** Small teams that want everyone in the CRM
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
-- **What I like:** You don't pay per person
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-With Clarify, everyone gets a login. Support, sales, and that one founder who still answers customers at midnight can all see the same account.
+Clarify is an AI CRM with unlimited seats, so support, sales and the founders can all see the same account. It records your check-in calls, summarizes them, and updates your records from what was said.
 
-It records your check-in calls, sums them up, and keeps your records up to date from what was said. There's nothing in there called "customer success", though. You'd track your renewals as deals, which works fine.
+It has no features made specifically for customer success. You can track renewals as deals instead, which works well for simple yearly contracts.
 
 Here are Clarify's main features:
 
@@ -295,31 +282,30 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Unlimited seats, even on Free
-- Records and sums up your calls
-- $40 covers the whole team
+- **Access for the whole company:** Seats are unlimited, even on Free.
+- **Check-in calls are captured:** Recording is on every plan and doesn't use credits.
+- **One low price:** Starter is $40 a month for the team.
 
-Here are some cons:
+**Cons**
 
-- You'd set up renewals and health scores yourself
-- Each meeting summary uses 30 credits, so Free covers about 33 a month
-- Workflow automation needs Growth, from $1,000 a month
+- **Setup is up to you:** Renewals and health scores have to be created as fields or deals.
+- **Summaries are limited on Free:** At 30 credits each, you get about 33 a month.
+- **Costly automation:** Workflows need Growth, from $1,000 a month.
 
-Overall, it's the best deal here if you have a lot of people and a small budget.
+Clarify offers the best value here if many people need access and your budget is small. If you need automatic renewal reminders built on workflows, monday CRM or HubSpot will be more affordable.
 
 ### 7. Day AI
 
 - **Best for:** Teams whose work is mostly calls and emails
 - **Pricing:** Professional is $60 a month per agent, billed yearly
-- **What I like:** Your teammates join for free
 
-Day AI collects your team's emails, meetings, and Slack messages, and turns them into a memory of each customer. Then you work with an AI agent that knows all of it.
+Day AI collects your team's emails, meetings and Slack messages, and builds a memory of each customer from them. You then work with an AI agent that can draw on that history.
 
-You pay for the agent, and your teammates are free. Their meetings and emails still get saved. So three people can start with one $60 agent.
+You pay for the agent, and teammates join for free with their conversations saved too. Three people can begin with one $60 agent.
 
-It's a different way of working, and you won't find a classic page full of charts and columns to start from.
+Expect a different way of working. It's organized around the agent more than around tables of accounts, so allow some time to adjust.
 
 Here are Day AI's main features:
 
@@ -332,28 +318,28 @@ Here are Day AI's main features:
 - **Contact identification:** finds the right people at a target account, from Executive
 - **Prospecting:** finds brand-new companies, on Super
 
-Here are some things I like about Day AI:
+**Pros**
 
-- It remembers your customer conversations
-- Free for teammates once you have a Professional agent
-- The price per agent is flat
+- **History from several sources:** Slack messages are included along with email and meetings.
+- **Free teammates:** Adding people from support or sales doesn't change the price.
+- **A flat rate per agent:** There are no usage fees.
 
-Here are some cons:
+**Cons**
 
-- You pay for the year upfront
-- Its pricing page is mostly about sales, so ask how they'd set it up for renewals
+- **Paid upfront for the year:** One Professional agent costs $720.
+- **Sales comes first:** The pricing page focuses on selling, so ask how renewals would work.
+- **No health score listed:** Confirm this if you rely on one.
 
-Overall, it's worth a look if your team already likes working with AI. If you want a clear list of renewals sorted by date, you may be happier with one of the others.
+Day AI is worth considering if your team is comfortable working with AI agents. If you want a clear list of renewals sorted by date, HubSpot or Attio will suit you better.
 
 ### 8. Capsule
 
 - **Best for:** Service businesses with a few hundred customers
 - **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** It has project boards next to your sales
 
-If you run an agency or an accounting firm, keeping customers mostly means doing the work on time. Capsule gives you project boards for that, and they're in the same place as the customer's history.
+Capsule is a simple CRM with project boards. That combination works well for agencies and accounting firms, where keeping a customer depends on delivering the work on time.
 
-It's simple, and it isn't trying to predict anything. That's kind of refreshing.
+The project sits beside the customer's history, so the account manager and the delivery team see the same information. Capsule doesn't try to predict which customers might leave.
 
 Here are Capsule's main features:
 
@@ -369,29 +355,28 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Projects and customers are together
-- The whole team can answer from one shared mailbox
-- Free for two people
+- **Projects next to customers:** You can check delivery before a review call.
+- **A shared mailbox:** Anyone on the team can answer a customer, from Starter.
+- **Free for two people:** A very small firm can begin without a budget.
 
-Here are some cons:
+**Cons**
 
-- I didn't see health scores or renewal tools on its pricing page
-- Email sync and automations need Growth, at $36
-- The free plan stops at 250 contacts
+- **No health scores or renewal tools listed:** The pricing page doesn't mention either.
+- **Email sync and automations need Growth:** That's $36 a user.
+- **Small free plan:** It stops at 250 contacts.
 
-Overall, it's a nice pick for a small service business. Software companies with yearly contracts will probably want more.
+Capsule is a nice option for a small service business. Three people on Growth pay $108 a month. Software companies with yearly contracts will probably want a tool with health scores, such as HubSpot.
 
 ### 9. Copper
 
 - **Best for:** Account managers who spend the day in Gmail
 - **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
-- **What I like:** Customer details are right there in your inbox
 
-Copper sits inside Gmail and Google Calendar. A customer writes to you, and you see who they are and what you've talked about without opening anything else.
+Copper is a CRM that works inside Gmail and Google Calendar. When a customer writes to you, their details and past conversations appear next to the message.
 
-It has project management too, on every plan. So once a deal is won, you can track the work that comes after it.
+It includes project management on every plan, so you can track the work that follows a sale.
 
 Here are Copper's main features:
 
@@ -407,65 +392,63 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You barely have to leave your inbox
-- Projects are on every plan
-- It connects to your files in Google Drive
+- **Context in your inbox:** You can see who a customer is before you reply.
+- **Projects on every plan:** Onboarding tasks can be tracked from Basic.
+- **Google Drive connection:** Customer files stay linked to the right account.
 
-Here are some cons:
+**Cons**
 
-- Workflow automation and reports need Professional, at $59
-- Basic stops at 2,500 contacts
-- It's made for Google Workspace, so it won't suit an Outlook team
+- **Automation and reports need Professional:** That's $59 a seat.
+- **Contact limit on Basic:** It stops at 2,500.
+- **Built for Google Workspace:** Teams on Outlook should choose something else.
 
-Overall, it's an easy choice if you have a small list of important accounts and you manage them over email.
+Copper is an easy choice if you manage a short list of important accounts by email. Three seats on Professional cost $177 a month. It doesn't list health scores or alerts for quiet accounts, so you'd have to keep watch on those yourself.
 
 ## A 90-day renewal routine
 
-Whichever CRM you go with, the routine matters more.
-
-Let's go back to those three people with 180 customers. If everyone's on a yearly contract, that's about 15 renewals every month. Here's how I'd handle each one:
+A steady routine matters more than the tool. With 180 customers on yearly contracts, a team of three handles about 15 renewals every month. These steps give each one enough time:
 
 ```steps
 1. Day 90, look them up: Who bought it, why did they buy it, and do they still work there?
 2. Day 75, call them: Ask one question. "What would you miss if this was gone tomorrow?"
 3. Day 60, show them: Send one page with what they got out of it this year, using their own numbers.
-4. Day 45, talk about price: Tell them now if it's going up. Nobody likes that surprise in the last week.
+4. Day 45, talk about price: If it's going up, tell them now, so they have time to plan for it.
 5. Day 30, get it signed: If it's still open, bring in someone senior from both sides.
 ```
 
-What if nobody answers on day 75? Well, that kind of is an answer.
+No reply on day 75 is useful information too. It may mean your contact has moved on or lost interest.
 
-Try someone else at the company and make it easy for them to be honest. Say you sell fleet tracking, and Ingrid has stopped replying:
+Try someone else at the company, and make it easy for them to be honest. Here's an example from a company that sells fleet tracking:
 
 > Hi Tomas, I haven't heard from Ingrid in a few weeks, so I thought I'd ask you. Is the tracking still useful for your drivers, or has something changed? Either answer helps me.
 
-Don't be surprised if Tomas writes back with "Oh, Ingrid left in March".
+If Ingrid has left, you still have weeks to build a relationship with Tomas.
 
 ## A simple customer health score
 
-A health score is just a number that tells you how likely a customer is to stay.
+A health score is a number that shows how likely a customer is to stay.
 
-Some teams build one with 11 different inputs and a formula nobody understands. Then the score says 74, and everyone looks at each other. Is 74 good?
+Scores with many inputs are hard to explain, and people stop trusting a number they don't understand. Three questions are enough to begin with. Give one point for each yes:
 
-You can start with three questions. Give one point for each yes:
-
-- Have we had a real conversation in the last 30 days?
+- Have you had a real conversation in the last 30 days?
 - Does the person who bought it still work there?
 - Are they using the part they bought it for?
 
-Three points means they're fine. Two means you call them this week. One or zero means you call them today.
+Three points means the account is in good shape. Two means you should call this week. One or zero means you should call today.
 
-You can keep this in any CRM as a simple number field. And when your CEO asks why an account is red, you'll have a one-sentence answer.
+You can store this as a number field in any CRM. If someone asks why an account is marked at risk, you can point to the question it failed.
 
 ## Which CRM is best for customer success?
 
-If you handle support and customer success together, go with HubSpot Professional. If you have product data and someone who'll enjoy building with it, try Attio. And if you have a big team and a tiny budget, Clarify is hard to beat.
+HubSpot Professional is the best choice if you handle support and customer success together. Attio is a good option if you have product data and someone to build with it, and Clarify gives a large team access on a small budget.
 
-If you keep losing customers and only find out why afterward, try [Omniscient](/). It reads the emails and calls where those signs show up, so you can call them in March and skip that Friday email.
+If your renewals depend on conversations and you'd like earlier warning when one goes quiet, consider [Omniscient](/).
 
-A few more posts you might find useful:
+You can start before you choose. Score your ten largest accounts with the three questions above, then call anyone with two points or fewer. Those calls may save a renewal this quarter, and they'll show you exactly what your next CRM needs to do.
+
+For more help with your shortlist, see:
 
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 - [Attio review](/blog/attio-review/)

@@ -5,82 +5,85 @@ target_keyword: "twenty alternatives"
 meta_description: "Eleven alternatives to Twenty CRM, compared on what Twenty users care about: custom records, who looks after it, free viewers and what the whole team pays."
 type: alternatives
 topic: crm
-updated: 2026-12-27
-summary: "Where to go when Twenty has become a side project, with the price of custom records in each tool."
+updated: 2026-12-30
+summary: "The 11 best Twenty alternatives, with features, pros and cons, and the price of custom records in each tool."
 ---
 
 # 11 Best Twenty Alternatives in 2027
 
-It usually starts with an engineer and a free weekend. By Monday the company has its own CRM on its own server, with a record type for everything, and it costs nothing.
+Twenty is an open-source CRM that you can shape to fit your business. You can host its Pro version yourself for free or use the cloud version, which starts at $9 a user a month billed yearly.
 
-Then the engineer goes on holiday in the same week the emails stop syncing.
+Teams usually look for an alternative for one of two reasons. Either the setup and upkeep take more time than they expected, or they need something Twenty doesn't focus on, such as finding customers or calling them.
 
-Twenty is a good product, and at $9 a user on its cloud it's hard to beat on price. People leave because they want less building, or because they need something it doesn't do for them, such as finding customers or making calls.
+This guide compares 11 options and helps you work out which one fits your reason for leaving. These are good places to start:
 
-**If you like Twenty's flexibility but want fewer decisions, go to Attio. If money is tight, look at Zoho CRM. If nobody updates your CRM, look at Salesflare or Clarify. If you sell by phone, Close. And if your pipeline is beautifully modeled and mostly empty, that's what Omniscient is for.**
+- **Attio** if you like Twenty's flexibility and want less to maintain
+- **Zoho CRM** if you need custom records on a small budget
+- **Salesflare** or **Clarify** if your team doesn't keep records up to date
+- **Close** if you sell by phone
+- **Omniscient** if you need more buyers in your pipeline
 
-Omniscient is our product, and it's first below because this is our blog. This comparison is built from each vendor's public pages, read in December 2026. We haven't used the other tools in our own work.
+All 11 are hosted CRMs, so none of them replaces Twenty's open-source code. If that's why you chose it, moving from your own server to Twenty's cloud may be the better step. Twenty has a guide for that move.
 
-One more thing. If you chose Twenty because it's open source, nothing below replaces that. We couldn't open enough of the other open-source vendors' pages to describe them fairly, so they're not here. Staying on Twenty and moving from your server to its cloud may be the better answer, and Twenty has a guide for it.
+Prices and features were read on each vendor's own pages in November and December 2026.
 
-## What are you really leaving?
+## How to narrow down your options
+
+Start with the problem you want to solve, because each of these tools solves a different one:
 
 ```tree
-# Pick the reason that made you search for this
-What's the trouble?
-  It's a side project now: Do you still need custom records?
+# Which Twenty alternative fits your reason for leaving?
+What's the main problem?
+  It takes too much upkeep: Do you still need custom records?
     Yes: Attio, Zoho CRM
     No: Less Annoying CRM, monday CRM
-  Nobody updates it: Salesflare, Clarify
-  It doesn't bring customers: How do you sell?
+  Records are out of date: Salesflare, Clarify
+  You need more customers: How do you sell?
     By email: Omniscient
     By phone: Close, Freshsales
-    Through people we know: folk
-  Many people only look: monday CRM, HubSpot
+    Through people you know: folk
+  Many people only need to view it: monday CRM, HubSpot
 ```
 
-## Compared at a glance
+## The 11 best Twenty alternatives compared
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Filling the pipeline, with custom records
-Attio | attio.com | A flexible CRM in the cloud | [$0 for 3 seats](https://attio.com/pricing) | Twenty's idea without the server
-Zoho CRM | zoho.com | A big CRM with a low price | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | Custom records on a budget
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Finding buyers, with custom records
+Attio | attio.com | A flexible CRM in the cloud | [$0 for 3 seats](https://attio.com/pricing) | Flexibility without hosting
+Zoho CRM | zoho.com | A large CRM with many features | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | Custom records on a budget
 folk | folk.app | A light CRM for relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Partnerships and networks
-Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Small teams who want free seats
-Salesflare | salesflare.com | A CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Teams who won't type
+Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Small teams that want free seats
+Salesflare | salesflare.com | A CRM that fills in contacts from your email | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Less manual data entry
 monday CRM | monday.com | A CRM built on boards | [$12 per seat a month, billed yearly](https://mondaycrm.ai/pricing) | Sales next to project work
-HubSpot | hubspot.com | A CRM with marketing and service tools | [$0 for 2 users](https://www.hubspot.com/pricing/sales) | One system for the whole front office
-Freshsales | freshsales.io | A CRM with chat, email and phone | [$9 per user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Twenty's price, with a phone
-Close | close.com | A CRM with calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Phone sales
-Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | Never thinking about it again
+HubSpot | hubspot.com | A CRM with marketing and service tools | [$0 for 2 users](https://www.hubspot.com/pricing/sales) | Sales, marketing and service together
+Freshsales | freshsales.io | A CRM with chat, email and phone | [$9 per user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | A similar price, with a phone
+Close | close.com | A CRM with calling and texting | [$9 a month for one user, billed yearly](https://www.close.com/pricing) | Phone sales
+Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | The simplest setup
 ```
 
-## The number that matters: custom records
+## Compare the cost of custom records first
 
-Twenty has spoiled you in one way. It gives you unlimited custom record types on its cheapest plan. Elsewhere that's often the feature on the expensive one.
+Twenty includes unlimited custom record types on its cheapest plan. In most other CRMs, that feature is on a higher plan, so it can change your bill more than anything else.
 
-Say you run a company that inspects wind turbines with drones. You have six people. Besides companies and deals, you keep a record for every wind farm and every turbine. Here's the bill for six, on the first plan in each tool that lets you do that:
+Say your company inspects wind turbines with drones, and six people use the CRM. Besides companies and deals, you keep a record for each wind farm and each turbine. This is what six people would pay on the first plan in each tool that allows custom records:
 
 ![Monthly cost for six people on the first plan with custom records: Clarify $40, Twenty $54, Omniscient $234, folk $288, Freshsales $354, Attio $495, Close $834](custom-records.svg "Billed yearly. Clarify's plan allows two custom record types.")
 
-So before you go anywhere, ask how many of your record types you truly use. If it's one, a few extra fields on the company might do, and then nearly every tool on this page gets cheaper.
-
-## The 11 alternatives
+Before you compare further, list the record types your team really uses. If it's only one, a few extra fields on the company record may be enough, and then the cheaper plans become an option too.
 
 ### 1. Omniscient
 
-Twenty gives you a place for every fact. [Omniscient](/) is our CRM, and it spends its effort on getting facts in and buyers along.
+- **Best for:** B2B teams that want custom records and help finding buyers
+- **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise has a custom price. There's a 14-day trial with no card
 
-For the turbine inspectors, you'd describe the buyer: "operations managers at wind farm owners in Texas and Iowa". It [finds them](/product/find-leads/), checks the work email, and runs the [outreach](/product/outreach/) from your mailbox. And you don't have to give up the model you built, because [custom records](/product/data-model/) are on every plan. A Turbine can still be a Turbine.
+[Omniscient](/) is an agentic CRM for the whole sale. It lets you [create your own record types](/product/data-model/) on every plan, as Twenty does, and it adds lead finding and email outreach to the same system.
+
+The inspection company could ask for "operations managers at wind farm owners in Texas and Iowa". Otto, the built-in agent, [builds the list](/product/find-leads/) with verified work emails, and [outreach](/product/outreach/) goes out from your own mailbox. Farms and turbines can stay as record types of their own:
 
 ![The fields on a company record in Omniscient](/assets/blog/product/data-model.webp "The fields of a record type in Omniscient")
 
-It has an [API and an MCP server](/developers/) on every plan too, so the engineer isn't out of a hobby.
-
-**Pick something else if** you must host your own data, or if you want to change the product's code. You can't do either with ours.
-
-You also get a Chrome extension without building one. It shows your people, deals, and notes in a side panel in the browser.
+There's an [API and an MCP server](/developers/) on every plan, so your developers can still build on top of it. The Chrome extension shows people, deals and notes in a side panel while you browse:
 
 ![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
 
@@ -104,301 +107,393 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Buyers and outreach included:** Each seat comes with 750 verified contacts a month, so you can fill a new pipeline from the CRM itself.
+- **Custom records on the first plan:** You can rebuild your Twenty model without paying for a higher plan.
+- **Open to developers:** The API and MCP server are part of every plan.
+
+**Cons**
+
+- **Closed source:** You can't host it yourself or change the code.
+- **Higher seat price:** The Email plan costs over four times as much as Twenty Pro.
+- **No phone dialer:** Teams that sell by phone should look at Close.
+
+Six people pay $234 a month on the Email plan. That's reasonable if you'd otherwise buy a contact database and an email tool as well. If you must keep your data on your own servers, stay with Twenty.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=twenty-alternatives&start=crm
 ```
 
-#### Pros
-
-- Finds buyers and emails them
-- Custom records from the first plan
-- 750 verified contacts a month with each seat
-
-#### Cons
-
-- Not open source
-- Over four times Twenty's seat price
-- No phone dialer
-
-#### Price and plans
-
-- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
-- **Multichannel:** $79 with 1,000 contacts, adds LinkedIn
-- **Pro:** $139 with 1,500 contacts, adds call notes and a forecast
-- **Enterprise:** custom price
-- 14-day trial, no card
-
 ### 2. Attio
 
-[Attio](https://attio.com/) is where I'd send most people who like Twenty and are tired of tending it. You still shape the CRM yourself, with your own lists, fields and views. There's no server to look after.
+- **Best for:** Teams that want to design their CRM without looking after a server
+- **Pricing:** Free for 3 seats. Plus is $40 a month with the first seat, then $35 each. Pro is $100, then $79 each, billed yearly
 
-Email sync is on every plan and brings your history along, so companies and people fill up from your inbox instead of from an import.
+[Attio](https://attio.com/) is the closest match to how Twenty works. You choose your own lists, fields and views, and Attio takes care of hosting and updates.
 
-**The hard part is the price.** You can try it free with 3 people. But custom record types start on Pro, and for our six inspectors that's $495 a month against Twenty's $54. If you only need extra fields, Plus costs $215.
+It creates people and companies from your email and calendar, including past messages, so the workspace fills up soon after you connect an inbox. You can also build workflows and ask its AI about your records, with monthly credits on each plan.
 
-#### Pros
+Here are Attio's main features:
 
-- Flexible and nothing to host
-- Free for 3 people
+- **Automatic records:** built from your email and calendar, on every plan
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** they run on monthly credits, on every plan
+- **Ask Attio:** questions about your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT, on every plan
+- **Custom objects:** from Pro
+- **Sequences and call intelligence:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-#### Cons
+**Pros**
 
-- Custom records need Pro
-- Sequences and call notes too
+- **Flexible and fully hosted:** You keep control of the structure without any server work.
+- **Past email included:** Conversations from before you signed up appear on the record.
+- **Useful free plan:** Three people can try it with real data.
 
-#### Price and plans
+**Cons**
 
-- **Free:** $0, 3 seats
-- **Plus:** $40 a month with the first seat, then $35 each, billed yearly
-- **Pro:** $100 with the first seat, then $79 each
+- **Custom record types need Pro:** For six people that's $495 a month, against $54 on Twenty.
+- **Sequences and call notes need Pro too:** Plus won't cover a team that does outreach.
+- **Limited sharing on Free:** Teammates see the subject lines of emails without the text.
 
-Our [Attio review](/blog/attio-review/) goes further into it.
+Attio is the first tool to try if you enjoy Twenty and want to stop maintaining it. If extra fields are enough for you, Plus is $215 a month for six. Our [Attio review](/blog/attio-review/) has more detail.
 
 ### 3. Zoho CRM
 
-[Zoho CRM](https://www.zoho.com/crm/) is the unfashionable answer, and for a small budget it may be the right one. Its first paid plan, Standard, already lets you create 10 custom modules, which is Zoho's name for record types. Professional gives you 25.
+- **Best for:** Small teams that need custom record types at a low price
+- **Pricing:** Free for 3 users and 5,000 records. Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
-You also get forecasts and email cadences on Standard, and a free plan for 3 people.
+[Zoho CRM](https://www.zoho.com/crm/) covers a lot of ground for a small budget. Its first paid plan, Standard, lets you create 10 custom modules, which is Zoho's name for record types. Professional raises that to 25.
 
-**The hard part is living in it.** Zoho has a setting for everything, limits that differ from plan to plan, and a comparison page as long as a novel. Standard allows only 10 custom fields per module, for example. A turbine has more than ten things worth writing down.
+It's a more traditional CRM than Twenty, with a setting for almost everything. That gives an administrator plenty of control, and it means you should plan some time for setup.
 
-#### Pros
+Here are Zoho CRM's main features:
 
-- Custom record types on the first paid plan
-- Free for 3 users
+- **Leads, contacts and deals:** 5,000 records on Free and 100,000 on Standard
+- **Workflow automation and web forms:** on every plan, including Free
+- **Cadences:** follow-ups by email, task, call or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Built-in calling:** from Standard
+- **Blueprint:** guides each deal through the same steps, from Professional
+- **AI agents and call transcripts:** from Professional
+- **Territory management:** from Enterprise
 
-#### Cons
+**Pros**
 
-- Many limits to read before you choose
-- Its AI features start on Professional
+- **Custom modules on the first paid plan:** Most hosted CRMs keep these for a higher tier.
+- **Forecasts and cadences on Standard:** You can plan and follow up without upgrading.
+- **No contract:** You can pay monthly or yearly.
 
-#### Price and plans
+**Cons**
 
-- **Free:** $0 for 3 users and 5,000 records
-- **Paid plans:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Few custom fields on Standard:** It allows 10 per module, which a detailed record type can use up quickly.
+- **AI starts on Professional:** Standard doesn't include the agents or transcripts.
+- **Many limits to check:** They change from plan to plan, so read the comparison page before you buy.
+
+Six people pay $84 a month on Standard. Choose Zoho CRM if price matters most and someone on your team can manage the settings. If you want a cleaner tool that needs less configuration, Attio is easier to work with.
 
 ### 4. folk
 
-If you built an "Investors" and a "Partners" object in Twenty and hardly touch the deals, you may have wanted [folk](https://www.folk.app/) all along. It organizes people into groups, syncs Gmail, Outlook and WhatsApp, and saves contacts from LinkedIn.
+- **Best for:** Partnerships, investors and other relationship work
+- **Pricing:** Standard is $24 per user a month and Premium is $48, both billed yearly. There's a 14-day trial with no card
 
-It asks for very little setup, which will feel odd at first.
+[folk](https://www.folk.app/) is a contact manager for teams. If you mostly use Twenty to keep lists of partners or investors, folk may do that with much less setup, because groups of people are its starting point.
 
-**The hard part** is that deals and custom objects need Premium. Standard also shows only the last 30 interactions with each contact.
+It syncs Gmail, Outlook and WhatsApp, and its browser extension saves people from LinkedIn. Deals and custom objects are available, though only on Premium.
 
-#### Pros
+Here are folk's main features:
 
-- WhatsApp and LinkedIn in the picture
-- Little to configure
+- **folkX extension:** save contacts from LinkedIn, Gmail and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Deals and custom objects:** from Premium
+- **Email sequences, dashboards and API:** from Premium
 
-#### Cons
+**Pros**
 
-- Custom objects at $48 a user
-- Not made for a complex data model
+- **Very little to configure:** You can connect an inbox and start grouping people.
+- **WhatsApp and LinkedIn support:** Both are covered on the first plan.
+- **Unlimited contacts:** A growing network doesn't raise the price.
 
-#### Price and plans
+**Cons**
 
-- **Standard:** $24 per user a month billed yearly
-- **Premium:** $48
-- 14-day trial, no card
+- **Custom objects cost $48 a user:** Standard doesn't include them.
+- **Limited history on Standard:** You see the last 30 interactions with each contact.
+- **Simpler data model:** It isn't designed for many linked record types.
+
+folk Premium is $288 a month for six people. It's worth it when your work depends on relationships. The turbine company, with its linked farms and equipment, would be better served by Attio or Twenty.
 
 ### 5. Clarify
 
-[Clarify](https://www.clarify.ai/) is the only one here that can beat Twenty's bill for our six people. Seats are free and unlimited on every plan, and you pay for AI work with credits. It records your calls, writes the notes and proposes the deal updates.
+- **Best for:** Teams that want free seats and automatic call notes
+- **Pricing:** Free with 1,000 credits a month. Starter is $40 a month for the workspace, billed yearly, and Growth starts at $1,000
 
-**The hard part** is the ceiling. Starter gives you 2 custom record types, so Farm and Turbine fit, and Drone doesn't. Workflow automation, which Twenty includes for $9, is on Growth from $1,000 a month.
+[Clarify](https://www.clarify.ai/) is an AI CRM with unlimited seats on every plan. You pay for the AI's work in credits, so the price doesn't change when you add people.
 
-#### Pros
+It records your calls, writes the notes and updates your deals from the conversation. For six people, Starter costs less than Twenty's cloud.
 
-- $40 a month for the whole team
-- Call recording on the free plan
+Here are Clarify's main features:
 
-#### Cons
+- **Unlimited seats:** on every plan
+- **Call recorder:** on every plan, without using credits
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet and Zoom
+- **Deal and meeting intelligence:** updates deals from what was said
+- **Enrichment:** fills in contact details without using credits
+- **AI sales agent:** on every plan, including Free
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
-- Two custom record types on Starter
-- Automation is priced for bigger companies
+**Pros**
 
-#### Price and plans
+- **One price for the whole team:** Starter is $40 a month, however many people use it.
+- **Call recording on the free plan:** You can judge the notes before you pay.
+- **Less manual updating:** Deals are kept current from your meetings.
 
-- **Free:** $0, 1,000 credits a month
-- **Starter:** $40 a month for the workspace, billed yearly
-- **Growth:** from $1,000 a month
+**Cons**
+
+- **Two custom record types on Starter:** The turbine company could add farms and turbines, and then it would reach the limit.
+- **Automation is expensive:** Twenty includes workflows for $9 a user, and here they're on Growth, from $1,000 a month.
+
+Clarify is a good value choice for a small team that takes a lot of calls. If you've built several workflows or record types in Twenty, check that they'd fit within Starter before you move.
 
 ### 6. Salesflare
 
-A flexible CRM needs to be fed. [Salesflare](https://salesflare.com/) mostly feeds itself: contacts, meetings and details from email signatures arrive without anyone typing, on the $29 plan.
+- **Best for:** Small B2B teams that struggle to keep records current
+- **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly. There's a 30-day trial with no card
 
-It's the opposite of Twenty in temperament. You don't design it, you connect your email and start.
+[Salesflare](https://salesflare.com/) takes a different approach from Twenty. There's less to design, because it already has a structure for accounts, contacts and deals. You connect your email, and it begins to fill in the records.
 
-**The hard part** is letting go. It has custom fields without limit, but it's built around accounts, contacts and deals. Your turbines would become a field on the customer.
+Contact details come from email signatures and social profiles, and meetings are added to a timeline. Most of this is included on the $29 plan.
 
-#### Pros
+Here are Salesflare's main features:
 
-- Very little upkeep
-- Sidebars in Gmail, Outlook and LinkedIn
-- 30-day trial, no card
+- **Automatic contact details:** on every plan
+- **Sidebar:** works inside Gmail, Outlook and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No caps:** on contacts, custom fields or pipelines
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** from Pro
+- **User permissions and custom reports:** from Pro
 
-#### Cons
+**Pros**
 
-- Fixed idea of what a sale looks like
-- Permissions need Pro at $49
+- **Low upkeep:** Records are created and updated from normal email use.
+- **Works where reps already are:** The sidebar covers Gmail, Outlook and LinkedIn.
+- **A long trial:** You get 30 days to see how much it fills in.
 
-#### Price and plans
+**Cons**
 
-- **Growth:** $29 per user a month billed yearly
-- **Pro:** $49
+- **A fixed structure:** Turbines would have to be a field on the customer record.
+- **Permissions need Pro:** Limiting who sees what costs $49 a user.
+
+Six people pay $174 a month on Growth. Salesflare is a strong option if missing data is your main problem. Teams that rely on custom record types should look elsewhere.
 
 ### 7. monday CRM
 
-Every seat in Twenty is paid, also for the person who only looks. [monday CRM](https://mondaycrm.ai/) lets unlimited viewers in for free, on every plan.
+- **Best for:** Teams that manage sales and delivery side by side
+- **Pricing:** Basic is $12 per seat a month, Standard is $17 and Pro is $28, billed yearly, with at least 3 seats. There's a 14-day trial with no card
 
-It's built from boards, so you can put inspections next to deals and the drone pilots can see what's coming. People who think in spreadsheets tend to understand a board without a lesson.
+[monday CRM](https://mondaycrm.ai/) is built from boards that look like a colorful spreadsheet. You can keep an inspections board next to your deals, so the people doing the work see what's been sold.
 
-**The hard part** is the small plan. Basic holds 1,000 contacts and deals together and 5 columns on a board. Two-way email starts on Standard at $17.
+Twenty charges for every user, including those who only read. monday lets you invite as many view-only users as you like for free, which can save money if field staff or managers just need to look.
 
-#### Pros
+Here are monday CRM's main features:
 
-- Free viewers
-- Sales and delivery on one platform
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
 
-#### Cons
+**Pros**
 
-- At least 3 paid seats
-- Email sequences need Pro at $28
+- **Free view-only access:** Only the people who edit need a seat.
+- **One place for sales and projects:** Finished deals can move straight to the delivery team.
+- **Support on every plan:** You can get help at any hour, including on Basic.
 
-#### Price and plans
+**Cons**
 
-- **Basic:** $12 per seat a month billed yearly
-- **Standard:** $17
-- **Pro:** $28
-- 14-day trial, no card
+- **Basic is small:** It holds 1,000 contacts and deals together, with 5 columns on a board.
+- **Seats come in packs:** Six people would pay for 10 seats, since the sizes go from 5 to 10.
+- **Email needs a higher plan:** Two-way email starts on Standard, and sequences on Pro.
+
+With 10 seats, Standard costs $170 a month. monday CRM is a sensible choice if your company already works on boards. If you want deep links between record types, Twenty handles that better.
 
 ### 8. HubSpot
 
-[HubSpot](https://www.hubspot.com/) is for the moment when marketing arrives and asks where the forms, the newsletter and the landing pages are. With Twenty you'd connect or build those. HubSpot sells them.
+- **Best for:** Companies where marketing and sales share customer data
+- **Pricing:** Free for 2 users, then Starter from $20 per seat a month. Professional is $90 to $100 plus $1,500 onboarding
 
-People who only look are free on its paid plans, too.
+[HubSpot](https://www.hubspot.com/) gives you marketing, sales and service software on one customer database. With Twenty, you'd connect or build forms, newsletters and landing pages yourself, while HubSpot already offers them.
 
-**The hard part** is that you'll pay for growth in steps, and some are steep. Professional costs $90 to $100 a seat with a $1,500 onboarding fee.
+The free plan is enough to look around. The cost rises in steps after that, and Professional is the plan where sequences and forecasting begin.
 
-#### Pros
+Here are HubSpot's main features:
 
-- Marketing, sales and service on one database
-- Free for 2 users
+- **Contact management:** the full history of emails, calls and notes
+- **Deal pipelines:** a board with tasks for each deal
+- **Forms and live chat:** website leads go straight into the CRM
+- **Email tracking and templates:** see opens and reuse good emails
+- **Breeze:** an AI assistant that researches companies and sums up records
+- **Reporting dashboard:** sales, marketing and support numbers together
+- **App marketplace:** over 2,000 connections
+- **Sequences and forecasting:** on Professional
 
-#### Cons
+**Pros**
 
-- Expensive in the middle
-- Your model has to bend to its model
+- **Marketing tools ready to use:** You don't need to build or connect them.
+- **Free view-only seats:** They're included on every paid plan.
+- **Many integrations:** Most common business apps already connect.
 
-#### Price and plans
+**Cons**
 
-- **Free:** $0 for 2 users
-- **Starter:** from $20 per seat a month
-- **Professional:** $90 to $100, plus onboarding
+- **A big jump to Professional:** Six seats cost $540 to $600 a month, plus the onboarding fee.
+- **Less freedom in the data model:** You'll adapt your process to HubSpot's structure more than you did in Twenty.
+- **Seats are fixed until renewal:** You can't reduce the number of seats before your renewal date.
+
+HubSpot is a good fit once marketing needs a system of its own. If only the sales team will use it, Attio or Freshsales costs less.
 
 ### 9. Freshsales
 
-If what you love most about Twenty is the number nine, [Freshsales](https://www.freshworks.com/crm/sales/) has it as well. Its Growth plan is $9 a user billed yearly, and it comes with chat, email and a phone built in.
+- **Best for:** Teams that want a standard sales CRM with a phone at a low price
+- **Pricing:** Growth is $9 per user a month, Pro is $39 and Enterprise is $59, billed yearly. There's a 14-day trial
 
-**The hard part** is custom record types. They're on Enterprise, at $59. So it's a swap for a team that wants a normal sales CRM at Twenty's price, and not for the turbine people.
+[Freshsales](https://www.freshworks.com/crm/sales/) starts at the same price as Twenty's cloud. For $9 you get chat, email and a phone built in, along with a deal board and basic workflows.
 
-#### Pros
+It works best if your process is a normal sales pipeline. Custom record types are available, but they're kept for Enterprise.
 
-- $9 with a phone
-- Custom fields and basic workflows included
+Here are Freshsales' main features:
 
-#### Cons
+- **Phone, chat and email:** built in, from Growth
+- **Kanban view:** your deals on a board, from Growth
+- **Custom fields, email templates and basic workflows:** from Growth
+- **Sales sequences:** from Pro
+- **Contact scoring and deal insights:** from Pro
+- **Custom modules and forecasting insights:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-- Sequences need Pro at $39
-- Custom modules need Enterprise
+**Pros**
 
-#### Price and plans
+- **A low starting price:** Six people pay $54 a month on Growth, the same as Twenty Pro.
+- **Phone and chat included:** You can call and answer website visitors without another tool.
+- **Quick to start:** The pipeline and contact stages are already set up.
 
-- **Growth:** $9 per user a month billed yearly
-- **Pro:** $39
-- **Enterprise:** $59
-- 14-day trial
+**Cons**
+
+- **Follow-ups cost more:** Sequences need Pro, at $39.
+- **Custom record types cost $59:** That brings six people to $354 a month.
+
+Freshsales is a fair swap if you don't need your own record types. The turbine company would, so it should compare Twenty and Attio first.
 
 ### 10. Close
 
-[Close](https://www.close.com/) has a clear opinion about selling: call them, write to them, call them again. The phone, texts and email are in every plan, and the list of who to contact next is the center of the product.
+- **Best for:** Teams that sell by phone
+- **Pricing:** Solo is $9 a month for one person. For teams, Essentials is $35 per user, Growth is $99 and Scale is $139, billed yearly. Calls and texts are extra
 
-That's useful if your trouble with Twenty is that it never told you what to do on a Tuesday morning.
+[Close](https://www.close.com/) puts calls, texts and email in one place, and logs each one on the lead. Reps work through a list of people to contact, so it's clear what to do next each day.
 
-**The hard part:** it isn't for modeling the world. Custom objects are on Scale, at $139 a user. Farms and turbines would go into custom fields.
+It gives you a ready-made sales process, where Twenty gives you building blocks. That's helpful if your team wants to spend its time calling.
 
-#### Pros
+Here are Close's main features:
 
-- Calling built in
-- No limit on users or leads from Essentials
+- **Built-in calling and texting:** on every plan, billed by use
+- **Unlimited users and leads:** from Essentials
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Workflows:** automated emails, texts and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Custom objects:** on Scale
 
-#### Cons
+**Pros**
 
-- Call minutes, texts and numbers cost extra
-- Custom objects only on the top plan
+- **A phone system in the CRM:** You don't need to buy or connect one.
+- **A clear daily list:** Reps can see who to contact without building views.
+- **Free data move:** Close imports from HubSpot, Salesforce, Pipedrive and others at no charge.
 
-#### Price and plans
+**Cons**
 
-- **Essentials:** $35 per user a month billed yearly
-- **Growth:** $99
-- **Scale:** $139
+- **Usage costs extra:** Minutes, texts and phone numbers are added to the seat price.
+- **Automation needs Growth:** Workflows start at $99 a user.
+- **Custom objects need the top plan:** Six people on Scale pay $834 a month.
+
+Close Essentials is $210 a month for six people before calls. Choose it if the phone is how you win deals. If you rarely call, you'd be paying for the part you don't use.
 
 ### 11. Less Annoying CRM
 
-And then there are people who set up Twenty, admired it, and went back to a spreadsheet. [Less Annoying CRM](https://www.lessannoyingcrm.com/) is for them.
+- **Best for:** Small teams that want a simple contact list and pipeline
+- **Pricing:** $15 per user a month, plus tax, with one plan. There's a 30-day trial with no card
 
-It's $15 a user. There's one plan. If you're stuck, you phone. You can add your own fields and pipelines, and that's as deep as it goes.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is at the other end of the scale from Twenty. It covers contacts, tasks, a calendar and pipelines, and you can add your own fields. There are no record types to design and no plans to compare.
 
-**The hard part** is that your engineer will hate it. That may be a feature.
+Every customer can get help by phone or email, including during the trial. That makes it a comfortable choice for a team without a technical person.
 
-#### Pros
+Here are Less Annoying CRM's main features:
 
-- Support by phone, even in the trial
-- 30-day trial, no card
+- **Contact history:** notes, meetings and emails on one page
+- **Email and calendar sync:** with Google and Outlook
+- **Tasks and reminders:** each one is linked to a contact
+- **Daily email:** a morning list of who to contact
+- **Pipelines:** follow each lead from start to close
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
 
-#### Cons
+**Pros**
 
-- No outreach tools to speak of
-- Emails are logged from the day you connect, not before
+- **Phone support for everyone:** You can call before you've paid.
+- **Predictable cost:** Six people pay $90 a month plus tax, with every feature included.
+- **Easy to learn:** There's little to set up, so people can start quickly.
 
-#### Price and plans
+**Cons**
 
-- **$15** per user a month, plus tax
+- **Few outreach tools:** It isn't made for sequences or prospecting.
+- **No past emails:** It logs messages from the day you connect.
+- **Limited customization:** Fields and pipelines are as far as it goes.
 
-## Getting your data out of Twenty
+This is a good fit if Twenty offered far more than you needed. A technical team that likes to build will probably find it too limited.
 
-This part is pleasant. Twenty's documentation explains the export in full, and there are a few traps worth knowing.
+## How to export your data from Twenty
+
+Twenty lets you export your records to CSV, and its documentation explains each step. These points will help you get a complete file:
 
 ```steps
-1. Check your permission: You need "Export CSV" on your role. If the option isn't there, ask the workspace admin.
-2. Show every column: The export only contains the columns you can see and the records your filter lets through. Clear the filters first.
-3. Export one file per record type: Companies, people, opportunities, then each of your own types.
+1. Check your permission: Your role needs "Export CSV". If you don't see the option, ask your workspace admin.
+2. Show every column: The export only includes visible columns and the records your filter allows, so clear the filters first.
+3. Export one file per record type: Do companies, people and opportunities, then each of your own types.
 4. Keep the links: Make sure each file has something to match on, such as the company's website or the person's email.
-5. Load companies first, then people, then deals: Most tools need the parent before the child. Try twenty rows before you try all of them.
-6. Leave the server running for a month: You'll think of one more thing you forgot.
+5. Import in order: Load companies first, then people, then deals, because most tools need the company to exist first. Test with twenty rows before the full import.
+6. Keep Twenty running for a month: You'll have the original to check against if something is missing.
 ```
 
-Workflows don't travel. Write each one down in a sentence, and you'll find that half of them were for a problem you no longer have.
+Workflows can't be exported, so write a one-sentence description of each before you leave. It's also a good time to drop any that nobody uses.
 
-## My advice for the turbine company
+## Which Twenty alternative should you choose?
 
-I'd keep Twenty and move it to the cloud. It's $54 a month, the model already fits, and the engineer gets a weekend back. I'd only leave if new wind farm owners weren't coming in by themselves. Then I'd compare the free trial of ours with Attio's free plan, and give both the same twenty real companies.
+For the turbine company, staying with Twenty and moving to its cloud is the best first step. It costs $54 a month for six people, the data model already fits, and there's no server to maintain.
 
-The mistake I'd avoid is leaving a flexible CRM because the team doesn't update it, and choosing another flexible CRM.
+Switching makes sense when you need something more. If you want new wind farm owners to talk to, compare Omniscient's free trial with Attio's free plan, and import the same twenty companies into each.
+
+If your team has stopped updating the CRM, choose a tool that captures email and calls by itself, such as Salesflare or Clarify. That will help more than another flexible system. Take your time with the trial, and involve the people who'll use it every day.
 
 ```faq
 Q: What is the best alternative to Twenty CRM?
-A: Attio, for most people who like how flexible Twenty is and don't want to run it. Zoho CRM is the budget choice with custom record types, and Close is the one for phone sales.
+A: Attio is the best fit for most people who like Twenty's flexibility and don't want to run it. Zoho CRM is a budget choice with custom record types, and Close is better for phone sales.
 Q: Is there anything cheaper than Twenty?
-A: Clarify can be, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. Hosting Twenty yourself costs nothing for the software.
+A: Clarify can be, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty's Pro version yourself, the software is free.
 Q: Which alternatives include custom objects?
 A: Omniscient has them on every plan, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
-Q: Can I export everything from Twenty?
+Q: Can you export everything from Twenty?
 A: You can export each record type to CSV, or use the API for very large workspaces. The export includes only visible columns and filtered records, so check your view first.
-Q: Should I self-host or use Twenty's cloud?
+Q: Is it better to self-host Twenty or use its cloud?
 A: Use the cloud unless you already look after servers or must keep the data yourself. The cloud Pro plan is $9 per user a month billed yearly.
 ```
 
 ```cta
-Good data model, empty pipeline? Try Omniscient free for 14 days.
+Keep your own record types and find new buyers in the same CRM. Try Omniscient free for 14 days.
 ```

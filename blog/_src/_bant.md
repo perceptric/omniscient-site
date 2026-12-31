@@ -5,93 +5,91 @@ target_keyword: "bant"
 meta_description: "BANT stands for budget, authority, need and timeline. What each letter really asks, the order to ask them in, a full sample call, and when to skip it."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "BANT explained on one call: what to ask, in which order, how to say no nicely, and the kinds of sales where it gets in the way."
+updated: 2026-12-30
+summary: "BANT explained on one call: what to ask, in which order, how to turn a lead down politely, and the kinds of sales where another method fits better."
 ---
 
 # BANT Lead Qualification: The Practical Guide
 
-A message comes in through your website: "Hi, how much for 30 desks?"
+Preparing a detailed quote can take hours, so it helps to know which leads are likely to buy before you start. BANT gives you four questions for that, and you can cover all of them in one short, friendly call.
 
-You sell office furniture, so this is a good morning. You could answer with a price list. You could also spend the afternoon on a floor plan with 30 desks in it, and a nice render with plants.
-
-Before you do either, there are four things you don't know. Is there money for this? Is the person writing the one who decides? What's wrong with the desks they have? And do they want them in March, or in some nicer version of the future?
-
-That's BANT. The name is a clumsy acronym from the 1950s, and people love to declare it dead. The four questions are doing fine.
+In this guide, you'll learn what each letter asks, why the order matters and what a good answer sounds like. You'll follow a complete sample call, then see how to decide on the lead, write up your notes and recognize the sales where BANT isn't the right tool.
 
 **BANT is a way to decide which leads deserve your time. It stands for budget (can they pay for it?), authority (who decides?), need (what problem are they solving?) and timeline (when does it have to happen?). You find out in a normal conversation, usually starting with need and ending with budget, and then choose one of three things: go ahead, wait, or say no.**
 
-## What the Four Letters Ask
+The framework dates from the 1950s, and it's sometimes described as outdated. The four questions still apply to many sales, provided you ask them with some care.
+
+## What the four letters ask
 
 ```graphic
 kind: table
 # BANT on one page
-Letter | What you want to know | A good answer | A weak one
-B, budget | Can they pay what this costs? | "We set aside $40,000" | "What's your cheapest?"
-A, authority | Who says yes, and who can say no? | "Me, then our landlord" | "I'm just collecting quotes"
-N, need | What happens if they do nothing? | "Eleven people start May 3" | "The old ones are ugly"
+Letter | What you want to know | A strong answer | A weak answer
+B, budget | Can they pay what this costs? | "We set aside $40,000" | "What's your cheapest option?"
+A, authority | Who can approve it, and who can stop it? | "Me, then our landlord" | "They asked me to collect quotes"
+N, need | What happens if they do nothing? | "Eleven people start May 3" | "We'd like something newer"
 T, timeline | What makes the date real? | "The lease starts April 15" | "Sometime this year"
 ```
 
-Read the good answers again. They contain a number, a person, an event or a date. The weak ones are opinions. If you remember one thing from this page, take that one.
+The strong answers have something in common. Each one includes a number, a person, an event or a date, so you can check it and plan around it. When you hear a weak answer, ask one more question before you judge the lead, because some people need a moment to get to the detail.
 
-You'll sometimes see timeline called timing. It's the same thing.
+You may also see timeline called timing. The meaning is the same.
 
-## Don't Ask Them in That Order
+## The best order for BANT questions
 
-B-A-N-T is easy to say. It's a terrible way to talk to someone.
+The acronym is easy to remember, but it puts the most sensitive question first. If you open with "What's your budget, and can you approve it?", some buyers will hold back or ask you to send something by email.
 
-Imagine walking into a furniture shop and the first thing you hear is: "What's your budget, and are you authorized to spend it?" You'd leave. On the phone people do the same, only more politely. They say "just send me something".
-
-Turn it around:
+A different order feels more natural:
 
 ![Ask in this order: need, timeline, authority, budget](order.svg)
 
-1. **Need** comes first because it's the only one of the four that people enjoy talking about.
-2. **Timeline** follows from it. If the need is real, there's usually a date attached.
-3. **Authority** comes naturally once there's a date: "So who has to be on board by then?"
-4. **Budget** comes last, when both of you know what the money is for.
+1. **Need** comes first, because people are usually glad to talk about the problem they're trying to solve.
+2. **Timeline** follows from it. A real need often has a date attached.
+3. **Authority** fits once there's a date: "Who has to be on board by then?"
+4. **Budget** comes last, when you both understand what the money is for.
 
-By then you've been talking for fifteen minutes, and asking about money is just being practical.
+By that point you may have been talking for fifteen minutes, and a question about cost is an ordinary part of planning.
 
-## What It Sounds Like
+## A sample BANT call
 
-Here's the call with the person who wrote about 30 desks. Her name is Greta, and she runs the office at an accounting firm.
+Say you sell office furniture, and a message comes in through your website: "How much would 30 desks cost?" The sender is Greta, the office manager at an accounting firm. Here's how the call could go:
 
-> **You:** Thanks for writing. 30 desks is a lot of desks. What's going on over there?
+> **You:** Thanks for getting in touch. Could you tell me a little about why you need 30 desks?
 >
-> **Greta:** We're moving. And we've hired. We've got people sharing at the moment, two to a desk on Tuesdays.
+> **Greta:** We're moving to a new office, and we've been hiring. Some people are sharing desks at the moment.
 >
-> **You:** Oh no. When's the move?
+> **You:** That sounds difficult to manage. When is the move?
 >
-> **Greta:** We get the keys on April 15. Everyone's in on May 3, that's when the eleven new ones start.
+> **Greta:** We get the keys on April 15. Everyone needs to be in on May 3, because eleven new people start that day.
 >
-> **You:** So everything has to be standing by the end of April. Who else is picking the furniture with you?
+> **You:** So everything should be installed by the end of April. Who else is choosing the furniture with you?
 >
-> **Greta:** I do the choosing. Mr. Lindqvist signs, he's the partner. And honestly the IT guy, because of the cables.
+> **Greta:** I choose it, and Mr. Lindqvist, one of the partners, signs the order. Our IT manager will want to check the cabling too.
 >
-> **You:** Good to know about the cables. Would it make sense to have the IT guy there when I measure? And for Mr. Lindqvist, what does he expect this to cost?
+> **You:** Thank you, that's helpful. Could your IT manager join us when I come to measure? And what does Mr. Lindqvist expect this to cost?
 >
-> **Greta:** He said "not more than forty". Thousand.
+> **Greta:** He said no more than forty thousand.
 >
-> **You:** For the desks, or with chairs?
+> **You:** Would that be for the desks alone, or with chairs?
 >
-> **Greta:** ...I should ask him that.
+> **Greta:** I'm not sure. I'll ask him.
 
-Six questions and it doesn't feel like a form. Look at what you have now.
+You asked six questions, and the call still felt like a conversation. This is what you now know:
 
-- **Need:** people sharing desks, eleven more on the way.
-- **Timeline:** keys April 15, everyone in May 3. Two real dates.
-- **Authority:** Greta chooses, Lindqvist signs, the IT guy can cause trouble.
-- **Budget:** $40,000, with a question mark over the chairs.
+- **Need:** people are sharing desks, and eleven more are about to join.
+- **Timeline:** they get the keys on April 15 and need to be ready by May 3. Both dates are fixed.
+- **Authority:** Greta chooses, Mr. Lindqvist signs, and the IT manager could raise objections.
+- **Budget:** up to $40,000, and it's still unclear whether that includes chairs.
 
-30 desks at about $900 come to $27,000. That leaves $13,000 for chairs, or $433 each. So it works, if you steer her away from the fancy ones. You now know which quote to write, who should see it, and by when. The render with the plants can wait.
+You can also check that the numbers work. At about $900 each, 30 desks come to $27,000. That leaves $13,000 for chairs, or roughly $433 per chair. The project fits the budget as long as you suggest chairs in that range.
 
-## Questions for Your Next Call
+This is enough to write a relevant quote, send it to the right people and set a delivery date. A detailed floor plan can wait until you've measured the space.
 
-Take one or two from each. Nobody needs all of them.
+## BANT questions for your next call
 
-| | Ask this | Rather than this |
+Choose one or two from each group. The middle column shows wording that tends to be easier for buyers to answer.
+
+| Letter | Try asking | Instead of |
 |---|---|---|
 | Need | "What made you look into this now?" | "What are your pain points?" |
 | Need | "What happens if you leave it as it is?" | "Is this a priority?" |
@@ -99,72 +97,69 @@ Take one or two from each. Nobody needs all of them.
 | Timeline | "What happens on that date?" | "Is that flexible?" |
 | Authority | "Who else will have an opinion on this?" | "Are you the decision maker?" |
 | Authority | "How did you buy the last big thing like this?" | "What's your approval process?" |
-| Budget | "What does he expect it to cost?" | "What's your budget?" |
+| Budget | "What do they expect it to cost?" | "What's your budget?" |
 | Budget | "Most offices your size spend X to Y. Is that what you had in mind?" | "Can you afford this?" |
 
-"Are you the decision maker?" deserves a special warning. Almost everybody says yes. It's a bit like asking someone if they're a good driver.
+Be careful with "Are you the decision maker?" It can put people on the spot, so they may say yes even when someone else has to approve the purchase. Asking who else will have an opinion gets you a fuller answer.
 
-And if budget makes you nervous, use the last row. Give a range and then be quiet. A person whose number is a third of yours will tell you right away, and you've both saved a week.
+If you find it hard to talk about budget, use the last row. Offer a realistic price range and give the buyer time to respond. If their figure is far below yours, you'll both know early, and nobody loses a week on a quote that can't work.
 
-## Then Decide
+## Decide what to do with the lead
 
-Qualifying is only useful if something different happens afterwards. There are three answers.
+Qualifying a lead is only useful if it changes what you do next. You have three options.
 
-**Go ahead.** You have a need and a date, you know who decides, and the money is in the right area. Book the next step while you're still on the phone.
+**Go ahead.** There's a need and a date, you know who decides, and the budget is in the right area. Agree on the next step before the call ends, while you both have your calendars open.
 
-**Wait.** The need is real but one of the others is missing. "We'll look at it after the audit." Fine. Write down when the audit ends, and call then. This is the pile most teams forget, and it's full of good customers.
+**Wait.** The need is real, but something else is missing: "We'll look at it after the audit." Write down when the audit ends and get in touch then. These leads are easy to forget, and some of them become good customers later.
 
-**Say no.** No real need, or a budget that's miles away. Do it kindly and be of use:
+**Say no.** There's no real need, or the budget is far from your prices. Let the buyer know kindly, and suggest an alternative if you can:
 
-```
-Hi Tomas,
+> Hi Tomas,
+>
+> Thank you for telling me about the project. For six desks at that budget, I'd recommend a used office furniture dealer. You'll get better quality for the money than with anything I could offer you new.
+>
+> If your needs change, I'd be glad to help.
 
-Thanks for telling me about the project. For six desks
-at that budget, I'd honestly go to a used office
-furniture dealer. You'll get better quality for the
-money than anything I could sell you new.
+A message like this takes two minutes to write, and it leaves a good impression if they need you later.
 
-If you grow out of them, I'd love to hear from you.
-```
+There's no fixed number of letters that makes a lead qualified. A sensible minimum is a clear need plus one other. When the need and the date are strong, a company will often find the budget. A budget with no need behind it rarely turns into a sale.
 
-It takes two minutes to write. People remember it, too, because almost nobody does it.
+## When BANT isn't the right method
 
-How many letters do you need for a yes? I'd insist on need and one other. A strong need with a date can find a budget. A budget without a need just sits there.
+BANT works best when buyers already know what they want and one or two people decide. It's less helpful in these situations:
 
-## Where BANT Gets in Your Way
+- **You sell something new.** If buyers don't know that your type of product exists, they won't have a budget for it. Ask what the problem costs them today, and build the case from there.
+- **You sell to large companies.** Finance, legal and security may all have a say. A method such as MEDDICC, which looks at how the decision is made, suits these longer deals better.
+- **The purchase is small.** For a product that costs $20 a month, let people sign up without a call. Questions about authority would only slow them down.
+- **The lead is still researching.** Someone who downloaded a checklist may not be ready for these questions. Send something else that's useful and wait for a sign of interest.
 
-It was made for a world where a buyer had a budget line and a salesperson had the information. That isn't always today's world.
+BANT also causes problems when it's used as a gate. If one person collects all four answers before anyone else will speak to the lead, the buyer has to repeat everything on the next call. Pass the notes along so that the second conversation can pick up where the first one stopped.
 
-- **Nobody has a budget for something new.** If people don't know your kind of product exists, "no budget" just means "no one's told me about this yet". Ask what the problem costs them now.
-- **Big companies don't have one decision maker.** They have a finance person, a lawyer, a security team, and somebody on vacation. For those, use MEDDICC-style questions about how the decision is made and expect it to take months.
-- **Small purchases don't need it.** If your product costs $20 a month, let people buy it. Asking about authority is silly.
-- **The first call may be too early.** Someone who downloaded a checklist is reading. Send another useful thing.
+## How to record what you learned
 
-It also goes wrong when it turns into a gate. Some companies make a junior person collect all four letters before anyone will talk to the lead. The buyer answers twelve questions and learns nothing. Then a second person calls and asks the same twelve.
-
-## Write It Down So Someone Else Can Use It
-
-After the call with Greta, this goes on the deal:
+Short notes are enough, as long as a colleague could use them. After the call with Greta, you'd add this to the deal:
 
 ```
-Need: sharing desks now, 11 new people May 3
+Need: people sharing desks now, 11 more start May 3
 Timeline: keys April 15, everyone in May 3
-Authority: Greta chooses, Lindqvist signs, IT checks cables
-Budget: "not more than forty" thousand. Chairs included? Ask
+Authority: Greta chooses, Lindqvist signs, IT checks cabling
+Budget: "no more than forty thousand". Chairs included? Ask
 Next: measure on site with Greta + IT, Tue March 9
 ```
 
-Five lines. Use her words where you can. "Not more than forty" tells the next person more than "Budget: 40000", because it also tells them how Lindqvist talks.
+Keep the buyer's own words where they matter. "No more than forty thousand" tells your colleague that it's an upper limit, which a budget field containing only "40000" doesn't show.
 
-Will you do this after every call? I'd like to say yes. In practice it's done on Mondays and forgotten by Thursday, so let software help. In [Omniscient](/product/ask-ai/), our CRM, you can ask Otto "What's the budget for the Greta deal, and who has to sign?" It looks through the calls and emails and shows the sentence each answer comes from. If nobody ever said a budget, it tells you that, and now you know what to ask next time.
+### Using a CRM to keep track
 
-![A company in Omniscient with a brief and three facts: next step, timeline and an open question, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the sentence it came from")
+It takes discipline to write notes after every call, and software can take over part of the work. In [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, you can ask its agent, Otto, "What's the budget for the Greta deal, and who has to sign?" It searches the calls and emails and shows the sentence behind each answer. If nobody has mentioned a budget, it says so, which tells you what to ask next.
 
-It works from calls and emails. If you do most of your selling in person, in a showroom, somebody has to type a note first. Two lines are enough.
+![A company in Omniscient with a brief and three facts: next step, timeline and an open question, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "Facts on a company record in Omniscient, each with the quote it came from")
 
-Between calls, you can jot down what you learned with the Chrome extension. It opens a person's record beside LinkedIn or Gmail.
+Otto depends on calls, emails and notes. If you sell mostly in person, for example in a showroom, someone still needs to type a short note after each meeting.
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Add a note without switching tabs")
+You can add those notes from the Chrome extension, which opens a person's record beside LinkedIn or Gmail.
+
+![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes on a contact in the Omniscient side panel")
 
 Here are Omniscient's main features:
 
@@ -178,24 +173,24 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+It's a good fit if you want your leads, outreach and deal notes in one system. It has no phone dialer, so if your team qualifies leads by phone all day, look for a CRM with built-in calling.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=bant&start=crm
 ```
 
-## Try It on Today's Leads
+## Conclusion
 
-Open the last five leads that came in. For each one, write the four letters on a piece of paper and fill in what you actually know. No guessing.
+BANT helps you spend your time on leads you can win. Start with the need, let the date and the people follow, and talk about money once you both know what it's for. Then make a clear decision to go ahead, wait or say no.
 
-You'll have a lot of white space. That's normal, and it's also your list of questions for tomorrow.
-
-Then call the one with the date.
+For practice, open your last five leads and write down what you know for each of the four letters. The gaps are your questions for the next call. Start with the lead that has a real date, and good luck with the conversation.
 
 ```faq
 Q: What does BANT stand for?
 A: Budget, authority, need and timeline. They're the four things to find out before you put serious time into a lead.
 Q: Is BANT still useful?
 A: Yes, for sales with one or two deciders and a product people already know they need. For very large deals or brand-new kinds of products, it's too simple on its own.
-Q: What order should I ask BANT questions in?
+Q: What order should you ask BANT questions in?
 A: Need, timeline, authority, budget. People talk easily about their problem, the date follows from it, and money is a comfortable subject once both of you know what it's for.
 Q: How many BANT criteria does a lead have to meet?
 A: There's no fixed rule. A sensible minimum is a real need plus one other. If need is missing, the other three don't help you.

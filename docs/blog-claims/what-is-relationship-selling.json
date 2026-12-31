@@ -29,15 +29,15 @@
     },
     {
       "id": "example",
-      "claim": "By noon and done by 11:30; 90 people with a merge field; 30 customers at the market",
+      "claim": "A message sent to 90 people with a merge field; remembering 30 customers without a system",
       "status": "example",
       "evidence": "Sample details"
     },
     {
       "id": "omniscient",
-      "claim": "Facts from calls and emails kept with dates; ask who has gone quiet; job changes shown",
+      "claim": "Emails and meetings land on the right record; job changes shown; asking who has gone quiet is on the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/prospecting/"
+      "evidence": "https://tryomniscient.com/product/omniscience/, https://tryomniscient.com/product/prospecting/ and docs/omniscient-description.md"
     }
   ]
 }

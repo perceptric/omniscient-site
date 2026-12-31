@@ -22,7 +22,7 @@
     },
     {
       "id": "apollo-plans",
-      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79, suggested for teams that need AI features, call recording and advanced CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
     },
@@ -136,7 +136,7 @@
     },
     {
       "id": "features-clay",
-      "claim": "Claygent with a reasoning trace; 150+ data providers; unlimited seats; Flex $50 a month with up to 1,000 active leads in campaigns; Launch from $185 with job change signals; CRM sync from Growth at $495",
+      "claim": "Claygent with a reasoning trace; 150+ data providers; unlimited seats; Flex $50 a month with up to 1,000 active leads in campaigns; Launch from $185 billed monthly with job change signals; CRM sync from Growth at $495 billed monthly (yearly billing saves 10%: $167 and $446)",
       "status": "supported",
       "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent (read December 30, 2026)"
     },
@@ -147,14 +147,14 @@
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 30, 2026)"
     },
     {
-      "id": "example-doors",
-      "claim": "1,000 doors, 40 a day, 12 doors, 200 bakeries, 20 calls, 50 emails, bakery software at $50 a month, six years a customer, thirty years in sales",
+      "id": "example-bakeries",
+      "claim": "Bakery delivery software: 20 bakeries, a list of 200 companies, 50 emails, ten calls, ten rows, a $50 a month product, a form at 5 AM",
       "status": "example",
       "evidence": "examples in the post"
     },
     {
       "id": "features-apollo",
-      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Outlook and other email providers: on paid plans; Deal pipelines: track deals next to your outreach; CRM connections: works with Salesforce and HubSpot; Call recording: on every plan, with more minutes from Professional; AI notes on your calls: from Professional",
+      "claim": "Apollo: contact database, email campaigns, shared credits and pipelines on every plan, Free sends from Gmail only; Outlook on paid plans; Salesforce and HubSpot connections; included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need call recording, AI features and advanced CRM integrations; AI notes on calls from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     },
@@ -163,6 +163,30 @@
       "claim": "Agent Frank is suited to deals of $5,000 to $100,000 ($5K to $100K on the page)",
       "status": "supported",
       "evidence": "https://www.salesforge.ai/agent/frank"
+    },
+    {
+      "id": "team-costs",
+      "claim": "3 x $49 = $147 (Apollo Basic); 3 x $39 = $117 (Omniscient Email); 1,000 x $0.25 = $250 (Agent Frank)",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "frank-price",
+      "claim": "Agent Frank from $499 a month billed quarterly; 3 x $499 = $1,497",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing (read December 2026; same price in the claim logs of agentforce-alternatives and mailshake-alternatives)"
+    },
+    {
+      "id": "apollo-pro-math",
+      "claim": "3 x $79 = $237 (Apollo Professional)",
+      "status": "math",
+      "evidence": "math"
+    },
+    {
+      "id": "apollo-free-ai",
+      "claim": "Apollo Free has an AI Assistant with 5 chats and AI research at 1 credit a run",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, opened in a browser (December 30, 2026), same reading as docs/blog-claims/best-free-ai-crm.json"
     }
   ]
 }

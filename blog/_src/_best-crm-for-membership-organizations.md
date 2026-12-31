@@ -11,23 +11,21 @@ summary: "The 7 best CRMs for associations, chambers and clubs, which ones colle
 
 # 7 Best CRMs for Membership Organizations in 2027
 
-It's eight o'clock at your annual dinner. The speeches have started, and you're standing by the check-in table with eleven name badges nobody picked up.
+A membership organization has two jobs that software can help with. One is administration: dues, renewals and event sign-ups. The other is relationships: noticing when a member has stopped taking part, and getting in touch before their renewal is due. Few tools are equally good at both.
 
-You know most of the names. One was on the events committee two years ago. Another used to bring half her office to everything. When did you last see them?
+This guide compares 7 options for associations, chambers and clubs, from complete membership systems to general CRMs. You'll see what each one does, its pros and cons, and what it would cost an association with 400 members and three office staff.
 
-By January, some of those eleven will get a renewal letter, and they'll write back something kind about the budget this year. But I'd bet they started leaving a while before that, around the time they stopped coming.
+These three cover the most common needs:
 
-A good membership CRM helps you with both halves of this. It takes care of the paperwork, like dues, renewals, and badges. And it helps you notice people while there's still time to call them.
+- **WildApricot** for clubs and small associations run by volunteers
+- **Glue Up** for chambers with staff, events and chapters
+- **HubSpot** for recruiting new members online
 
-In this post, I'll go over the 7 best CRMs for membership organizations, what each one is good at, and what you'd pay with 400 members.
-
-I should mention that we make one of them, Omniscient. It can't collect a single dollar in dues, which is a funny thing to admit in a post about membership. It's here because it's good at finding sponsors and new company members.
+After the reviews, there's a monthly check for spotting members who are drifting away, and a plan for moving your list safely.
 
 ## Do you need membership software or a CRM?
 
-These two get mixed up all the time, so let's sort that out first.
-
-**Membership software** runs your organization. Members can join, pay, sign up for events, and update their own details. A **CRM** (customer relationship management software) keeps track of conversations with people, like the sponsor who said to call in March.
+**Membership software** runs your organization. Members can join, pay, sign up for events and update their own details. A **CRM** (customer relationship management software) keeps track of conversations, such as a sponsor who asked you to call in March.
 
 ```graphic
 kind: cols
@@ -45,17 +43,15 @@ col: CRM | [= HubSpot, Less Annoying CRM]
 - You set up renewals yourself
 ```
 
-If you're still chasing dues with a spreadsheet, get membership software first. You'll feel the difference by the second month. If dues already run by themselves and what you need is more members or sponsors, get a CRM.
+If you still track dues in a spreadsheet, start with membership software, because it takes over the routine work of payments and reminders. If dues already run smoothly and you need more members or sponsors, a CRM is the better investment.
 
 ## What to look for in a membership CRM
 
-- **How you're charged:** Some tools charge per person in your office, and others go by the number of contacts. With lots of volunteers, that second kind can work out much better.
-- **Renewals:** Can it remind people and take the payment, or does somebody have to?
-- **Events:** Look for sign-up, payment, and check-in together.
-- **Companies and people:** In a chamber, a company is the member, but a person comes to the breakfast. You'll want to track both.
-- **Something your volunteers can use:** Next year's board will have to learn it too.
-
-For the examples, let's say you run a trade association with 400 members. There are three people in the office, and one of them is part-time and also writes the newsletter.
+- **How you're charged:** Some tools charge per staff user, and others by the number of contacts. If many volunteers need access, paying by contacts can cost much less.
+- **Renewals:** Check whether the system sends reminders and takes payment, or whether someone has to do it.
+- **Events:** Sign-up, payment and check-in work best in one place.
+- **Companies and people:** In a chamber, a company holds the membership and individuals attend the events. You'll want to track both.
+- **Ease of use:** Boards and volunteers change each year, so new people should be able to learn it quickly.
 
 ## 7 best CRMs for membership organizations in 2027
 
@@ -67,26 +63,25 @@ WildApricot | wildapricot.com | Yes, both | [$154/month](https://www.wildapricot
 Glue Up | glueup.com | Yes, both | [From $250/month](https://www.glueup.com/pricing) | Chambers with staff
 HubSpot | hubspot.com | You build it | [$60/month](https://www.hubspot.com/products/sales) | Recruiting online
 Less Annoying CRM | lessannoyingcrm.com | Not listed | [$45/month](https://www.lessannoyingcrm.com/pricing) | Small offices
-Zoho CRM | zoho.com | You build it | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Tight budgets
+Zoho CRM | zoho.com | You build it | [$0, or $42/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Tight budgets
 Omniscient | tryomniscient.com | No | [$39/month for one person](/pricing/) | Finding sponsors
 Salesforce | salesforce.com | With extra setup | [$75/month](https://www.salesforce.com/sales/pricing/) | National associations
 ```
 
 ![Monthly price for an association office: Zoho CRM $0, Omniscient for one person $39, Less Annoying CRM $45, HubSpot $60, Salesforce $75, Glue Up from $250](/assets/blog/best-crm-for-membership-organizations/office.svg)
 
-The first two cost more, but they also do much more of the work. If you go with a plain CRM, remember that you'll still need some way to take payments.
+WildApricot isn't in the chart, and it's $154 a month for 500 contacts. It and Glue Up cost more, and they also do much more of the administration. With a general CRM, you'll still need a way to take payments.
 
 ### 1. WildApricot
 
 - **Best for:** Clubs and small associations run by volunteers
 - **Pricing:** From $66 a month for 100 contacts, or $154 for 500
-- **What I like:** Everyone on the committee can help, because you pay by contacts
 
-WildApricot covers pretty much the whole paperwork side. Someone finds your website, fills in the application, pays, and shows up in your directory. A year later, the renewal reminder goes out by itself.
+WildApricot is membership software that handles the full cycle. A new member finds your website, completes the application, pays and appears in your directory. A year later, the renewal reminder is sent automatically.
 
-It can even be your website. For a sailing club where the current site was built by somebody's nephew in 2014, that alone might be worth it.
+It includes a website builder, which is helpful if your current site is out of date. Members can log in to update their details, and events have their own registration forms and waitlists.
 
-The free trial is 60 days, so you can try it on a real event. I'd pick something small, like the spring social. Then you'll find out how check-in works before 200 people are standing in front of you.
+Every plan has the same features, and only the number of contacts changes. The free trial lasts 60 days, long enough to run a small event through it and see how check-in works.
 
 Here are WildApricot's main features:
 
@@ -101,31 +96,29 @@ Here are WildApricot's main features:
 - **Free onboarding:** they'll help you set up and import your list
 - **Every feature on every plan:** only the number of contacts changes
 
-Here are some things I like about WildApricot:
+**Pros**
 
-- Joining, paying, and renewing can happen without you
-- There's no charge for each person who helps
-- You get 60 days to try it, with no card
+- **Automates the routine work:** Joining, paying and renewing can all happen without staff involvement.
+- **No charge per helper:** Any number of committee members can take part, since you pay by contacts.
+- **Long free trial:** You have 60 days and don't need a card.
+- **All features included:** A small club gets the same tools as a large one.
 
-Here are some cons:
+**Cons**
 
-- Sponsors and event guests count as contacts too, so watch your total
-- After 500 contacts, the next step is 2,000
-- It's made for members, so chasing sponsors isn't its strong side
+- **Everyone counts as a contact:** Sponsors and event guests add to your total, so allow for them when you choose a size.
+- **Large gap between sizes:** After 500 contacts, the next step is 2,000.
+- **Limited for sponsorship sales:** It's designed around members, so a CRM will do more for winning sponsors.
 
-Overall, this is where I'd start for most clubs and small associations. With 400 members, you'd need the 500-contact size. That's $154 a month, or $138.60 if you pay for a year.
+WildApricot is the best place to start for clubs and small associations run by volunteers. With 400 members, you'd need the 500-contact size, at $154 a month, or $138.60 if you pay for a year. Chambers with staff and several chapters should compare Glue Up.
 
 ### 2. Glue Up
 
 - **Best for:** Chambers and associations with staff and big events
 - **Pricing:** Essential starts from $3,000 to $6,500 a year
-- **What I like:** Members, events, and a CRM come together
 
-Glue Up is for when you've outgrown the volunteer stage. You've got a gala, a training program, and a sponsor who'd like their logo a bit bigger this year.
+Glue Up brings membership, events, invoicing, email and a CRM together for larger organizations. On one company's record, you could see that it renewed in May, sent six people to the conference and has an unpaid invoice for its booth.
 
-It has membership, events, invoices, and email, with a CRM in the same place. So you can see that a company renewed in May, sent six people to the conference, and still hasn't paid for the booth.
-
-If you have regional chapters, there's an add-on that lets each one run its own events while you see everything.
+If you have regional chapters, an add-on lets each one run its own events while the main office sees everything. Training credits, certificates and an online community are also available as extras.
 
 Here are Glue Up's main features:
 
@@ -140,31 +133,30 @@ Here are Glue Up's main features:
 - **Accounting connections:** QuickBooks, Xero, and Sage, as an add-on
 - **HubSpot integration:** syncs your contact data
 
-Here are some things I like about Glue Up:
+**Pros**
 
-- It's made for associations and chambers
-- It can grow with you as you add chapters or courses
-- They'll train your team when you start
+- **Made for associations and chambers:** Company memberships, events and invoices are designed to work together.
+- **Expands with you:** You can add chapters, courses or a community when you need them.
+- **Training included at the start:** Staff get help learning the system during onboarding.
 
-Here are some cons:
+**Cons**
 
-- You'll need a demo to get your exact price
-- Several useful parts are add-ons
-- It's too much for a chess club
+- **No exact price online:** The site shows starting ranges, and you'll need a demo for a quote.
+- **Extras add up:** Chapters, accounting connections and certificates are all add-ons.
+- **More than a small club needs:** Without staff or regular events, much of it would go unused.
 
-Overall, it's a good choice if you have a real office and a busy calendar. The lowest starting price is $3,000 a year, which works out to about $250 a month.
+Glue Up is a good investment for an organization with a permanent office and a full events calendar. The lowest starting price of $3,000 a year works out to about $250 a month. If volunteers do most of the work, WildApricot is simpler and costs less.
 
 ### 3. HubSpot
 
 - **Best for:** Associations that find new members online
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** You can see how a stranger becomes a member
 
-Say you publish a salary survey every year, and 900 people download it. Most of them aren't members. Who are they, and has anybody written to them?
+HubSpot is a general CRM with strong website tools, which makes it useful for recruitment. Say you publish a salary survey that 900 people download. A form adds each of them to your CRM, and you can see what else they've looked at, then invite the best matches to a free event.
 
-HubSpot is made for that. The download form puts each person in your CRM, and you can see what else they've looked at. Then you invite the ones who fit to a free event.
+It doesn't manage dues, so you'd build renewal tracking yourself or keep it in another system.
 
-There's a 40% discount for nonprofits, with some fine print. You have to be a registered nonprofit, new to HubSpot, and sign up for a year. It also only covers Professional and Enterprise, so it won't make Starter any cheaper.
+There's a 40% discount for registered nonprofits in North America, Australia and New Zealand. You have to be a new customer on a yearly contract, and it only applies to Professional and Enterprise.
 
 Here are HubSpot's main features:
 
@@ -179,31 +171,29 @@ Here are HubSpot's main features:
 - **Mobile app:** for iPhone and Android
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It's strong at turning website visitors into members
-- Two people can use it for free
-- You can see everything one person has done
+- **Turns visitors into prospects:** Downloads and event forms create contacts you can follow up.
+- **Free for two users:** A small office can start without a budget.
+- **Full engagement history:** You can see the emails, forms and meetings connected to each person.
 
-Here are some cons:
+**Cons**
 
-- You'd set up renewals and dues yourself, or keep them in another tool
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- Free stops at 1,000 contacts
+- **No membership tools:** Dues and renewals need a custom setup or separate software.
+- **Automatic follow-ups cost more:** They start on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Contact limit on Free:** It stops at 1,000 contacts.
+- **Discount excludes Starter:** Nonprofits pay the standard price on the lowest paid plan.
 
-Overall, get HubSpot if growing your membership is the main goal and dues are already taken care of. Three people pay $60 a month on Starter.
+Choose HubSpot if growing your membership is the main goal and dues are already taken care of. Three people pay $60 a month on Starter. If you also need to collect payments, look at the first two tools.
 
 ### 4. Less Annoying CRM
 
-- **Best for:** Offices where you know most members by name
+- **Best for:** Offices that keep in touch with members personally
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** You get a list every morning of who to call
 
-You can turn this one into a membership CRM before lunch. Add a field for the renewal month. Add another for the last event they came to. Done.
+Less Annoying CRM is a simple contact manager that you can adapt for members. Add one field for the renewal month and another for the last event they attended. You can then list everyone who renews in March and hasn't come to anything recently, and start calling.
 
-Now you can pull up everyone who renews in March and hasn't been to anything since summer, and that's your call list.
-
-There isn't much automation here. But with 400 members and a phone, you may find you like it that way. A person calling is a lot nicer than reminder email number four.
+A daily email reminds you who's due a follow-up. Its feature page doesn't list automatic emails, so it suits an office that prefers to call people itself.
 
 Here are Less Annoying CRM's main features:
 
@@ -219,31 +209,28 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- It's easy enough for a volunteer to learn in an evening
-- There's one price, with everything in it
-- You can call them for help, for free
+- **One page per member:** Notes, emails and follow-ups sit together, so a new volunteer can catch up before a call.
+- **Everything in one plan:** You don't need to compare tiers or budget for upgrades.
+- **Free phone support:** Helpful when a new committee takes over.
 
-Here are some cons:
+**Cons**
 
-- Its page doesn't mention taking payments or running events
-- You'd send the renewal letters yourself
-- With ten volunteers, paying per person starts to add up
+- **No payments or events:** Its feature page doesn't mention either, so you'd use another tool.
+- **Automatic renewal letters aren't listed:** Plan to write and send them yourself.
+- **Per-user pricing:** Ten volunteers would cost $150 a month, about the same as WildApricot's 500-contact size.
 
-Overall, it's a lovely, simple choice for a small office. Three people pay $45 a month.
+Less Annoying CRM suits a small office where staff know most members by name. Three people pay $45 a month before tax. If renewals already take up too much of your week, WildApricot will help you more.
 
 ### 5. Zoho CRM
 
-- **Best for:** Building your own on a small budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-- **What I like:** Our whole example office fits on the free plan
+- **Best for:** Building your own system on a small budget
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-If someone on your team likes building things, Zoho gives them a lot to play with. You can track members and renewals, set up follow-ups, and collect applications with a web form. Its sister apps cover things like invoices and newsletters.
+Zoho CRM is a flexible general CRM that you can shape into a basic membership system. You can track members and renewal dates, automate follow-ups and collect applications through a web form. Zoho's other apps cover needs such as invoices and newsletters.
 
-There's one risk, and I'll call him Dave. Dave volunteers to build it. Dave does a beautiful job. Then Dave moves to Portugal, and nobody knows why the renewal date is stored in a field called "Test 2."
-
-So ask your Dave to write one page about how it works.
+The main risk is relying on one person. If a volunteer builds it and later leaves, the next team may not understand how it works. Ask whoever sets it up to write a one-page guide covering the fields, automations and logins.
 
 Here are Zoho CRM's main features:
 
@@ -256,37 +243,36 @@ Here are Zoho CRM's main features:
 - **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- It's free for three people
-- You can shape it a lot
-- There's probably a Zoho app for whatever's missing
+- **Free for three people:** The example office could run on it at no cost.
+- **Highly adaptable:** You can create the fields and rules your membership types need.
+- **Related apps available:** Invoicing and email tools come from the same company.
 
-Here are some cons:
+**Cons**
 
-- Somebody has to build it and look after it
-- The free plan holds 5,000 records in total
-- The screens take some getting used to
+- **Someone has to maintain it:** Changes to dues or categories mean updating the setup.
+- **Record limit on Free:** It holds 5,000 records in total.
+- **Takes time to learn:** The screens have many options, which can be hard for occasional users.
 
-Overall, it's great value if you've got a patient builder on the team. If you don't, you'll be happier with WildApricot.
+Zoho CRM is excellent value when you have a reliable person to build and document it. Three people can use it free, or pay $42 a month on Standard. Without that person, WildApricot is a safer choice.
 
 ### 6. Omniscient
 
 - **Best for:** Finding sponsors and new company members
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It finds the companies that haven't joined yet
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking Otto about your sponsors is on Pro, at $139
 
-You have 400 members. Let's say there are 2,000 companies in your field. So who are the other 1,600? And which of them might want to pay for the coffee break at your conference?
+[Omniscient](/) is an agentic CRM for reaching companies, so it helps associations with recruitment and sponsorship. It doesn't manage members or collect dues.
 
-[Omniscient](/) makes that list for you. You describe the kind of company and the person you'd like to talk to, and Otto, our AI agent, [finds them](/product/find-leads/) and their verified work emails. It writes the first invitation and follows up until they answer.
+Say you have 400 members in a field of 2,000 companies. You describe the kind of company and person you'd like to meet, and Otto, its AI agent, [finds them](/product/find-leads/) along with verified work emails. It writes the first invitation and follows up until they answer, which helps you work through the other 1,600.
 
-You can also do it one company at a time. Open the website of a company that should be a member, and the Chrome extension shows you who works there:
+You can also approach one company at a time. Open its website, and the Chrome extension shows who works there:
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Find the right person from the company's own website")
+![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People to contact, found from the company's website")
 
-It's helpful for keeping up with the sponsors you already have, too. Every email and meeting lands on the right company, and each morning you get a short summary like this one:
+For existing sponsors, every email and meeting is saved to the right company. A daily summary shows who's waiting for a reply:
 
-![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, and who's waiting for an answer")
+![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, and the emails to answer")
 
 Here are Omniscient's main features:
 
@@ -308,19 +294,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You get a list of companies to invite, with a name and an email for each
-- Invitations and follow-ups go out from your own mailbox
-- On Pro, you can [ask Otto](/product/ask-ai/) which sponsors you haven't heard from
+- **Builds your invitation list:** You get companies with a named contact and an email for each.
+- **Sends from your own mailbox:** Invitations and follow-ups come from an address people recognize.
+- **Helps you look after sponsors:** On Pro, you can [ask Otto](/product/ask-ai/) which ones you haven't heard from lately.
 
-Here are some cons:
+**Cons**
 
-- It doesn't handle dues, event sign-ups, or badges
-- Members can't log in to it
-- It finds people at companies, so it's no use to a club for private people
+- **No membership administration:** Dues, event sign-ups and badges need separate software.
+- **No member login:** People can't update their own details or register through it.
+- **Companies only:** It isn't useful for a club whose members are private individuals.
+- **No free plan:** You get a 14-day trial of Pro, and then pay per seat.
 
-Overall, get this if you need sponsors or company members, and keep your membership software next to it. One person on Email is $39 a month. If dues are your headache, start with WildApricot instead.
+Omniscient works best beside your membership software, for associations that need sponsors or company members. One person on Email costs $39 a month. If dues and renewals are your main concern, choose WildApricot first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-membership-organizations&start=crm
@@ -330,13 +317,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** National associations with several departments
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100, billed yearly
-- **What I like:** It can hold any structure you can think of
 
-Picture a policy team, an events team, a training team, and eleven regions, all with their own spreadsheets. If that's you, Salesforce can bring them together. There's a nonprofit version as well.
+Salesforce is a large, customizable CRM that can bring policy, events, training and regional teams into one system. There's also a nonprofit version.
 
-Check if you qualify for its Power of Us program, which gives approved nonprofits 10 licenses at no cost. In the US, it asks for a 501(c)(3) or 501(c)(4) letter. Many chambers and trade associations are 501(c)(6), so look at the eligibility rules before you plan around it.
+Its Power of Us program gives approved nonprofits 10 licenses at no cost. In the US, applicants need a 501(c)(3) or 501(c)(4) letter. Many chambers and trade associations are 501(c)(6), so read the eligibility rules before you rely on it.
 
-Free licenses don't mean a free project, though. Somebody has to set it all up, and that's usually the expensive part.
+Even with free licenses, plan a budget for setup. Configuring the system and training people can cost more than the licenses.
 
 Here are Salesforce's main features:
 
@@ -349,62 +335,64 @@ Here are Salesforce's main features:
 - **Quotes and forecasting:** from Pro Suite
 - **API access:** a paid extra on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It works for very large and complicated organizations
-- Some nonprofits get their first 10 licenses for free
-- One system can cover every department
+- **Handles complex structures:** Departments, regions and member types can all be represented.
+- **Free licenses for some nonprofits:** The first 10 cost nothing if you're approved.
+- **Shared by every team:** Staff can work from the same member record across the organization.
 
-Here are some cons:
+**Cons**
 
-- Setting it up can take months
-- You need someone in charge of it
-- Dues and event sign-ups take extra setup or an add-on
+- **Long setup:** A full project can take months.
+- **Needs an owner:** Someone has to manage users, data and changes.
+- **Membership features take extra work:** Dues and event sign-ups need more configuration or an add-on.
 
-Overall, it's worth a look if you have departments. If your whole team fits around one table, it's more than you need, even at $75 a month for three on Starter.
+Salesforce is worth evaluating if you have several departments and a budget for implementation. Three people on Starter pay $75 a month, but an office that small will get results sooner from WildApricot or HubSpot.
 
 ## How to notice members who are drifting away
 
-You can do this in any of these tools, or on paper. All you need is a list and 20 minutes a month.
+Members may stop taking part well before they decide not to renew. A 20-minute check each month helps you find them early, and you can do it in any of these tools or on paper:
 
 ```graphic
 kind: rows
-# The monthly check
-> Call the red ones first
-Came to something in the last 60 days | [+ Fine] | Say hi next time
+# The monthly member check
+> Start with the ones marked in red
+Came to something in the last 60 days | [+ Active] | Say hello at the next event
 Opens your emails, comes to nothing | [~ Drifting] | Invite them to one event, by name
-Nothing for 90 days | [- Quiet] | Call them, and leave the renewal out of it
+Nothing for 90 days | [- Inactive] | Call them, and leave the renewal out of it
 Joined in the last 90 days | [~ New] | Introduce them to two people
 Their contact person left | [- Urgent] | Find the new person this week
 ```
 
-That last one is easy to miss. The company may be the member on paper, but Karen is the one who comes to the breakfasts. When Karen gets a new job, your invitations go to an empty desk. Then the renewal arrives, and nobody there knows what it's for.
+The last row is easy to miss. A company may hold the membership, while just one person attends the events and reads your emails. When they change jobs, your invitations go unanswered, and the people still at the company may not know what the membership is for.
 
-When you call someone who's gone quiet, you could try this:
+When you call someone who's become inactive, you could begin like this:
 
-> Hi Renata, it's Joel from the association. We missed you at the dinner! I wanted to ask, when you joined, what were you hoping to get out of it? And did you?
+> Hi Renata, it's Joel from the association. We missed you at the dinner. I wanted to ask, when you joined, what were you hoping to get out of it? And did you?
 
-It takes a bit of courage to ask, because the answer might be no. But then you can fix it. You could introduce them to the person they wanted to meet, or save them a seat at the next workshop.
+It can feel uncomfortable to ask, because they may say no. Their answer still gives you something to act on, such as an introduction they wanted or a place at the next workshop.
 
 ## How to move your member list to a new system
 
-I'd avoid doing this in the month before renewals go out. Pick a calmer time, then:
+Avoid the month before renewals go out, and choose a calmer time. Then take it in this order:
 
-1. **Clean the list first.** Take out duplicates, and mark which companies are active members.
-2. **Get the renewal dates right.** If you only fix one column, make it this one. Sending a "you've expired" email to someone who paid last week isn't fun for anybody.
-3. **Move 20 members as a test.** Check that names, dates, and payments look right.
-4. **Try it as a member.** Join, pay, and sign up for an event yourself.
-5. **Tell your members.** One friendly email saying what's changing saves you fifty phone calls.
+1. **Clean the list first.** Remove duplicates, and mark which companies are active members.
+2. **Check the renewal dates.** This is the most important column, because a mistake could send an expiry notice to someone who has already paid.
+3. **Move 20 members as a test.** Confirm that names, dates and payments look right.
+4. **Try it as a member.** Join, pay and sign up for an event yourself.
+5. **Tell your members.** One friendly email about what's changing will prevent a lot of phone calls.
 
 ## Which CRM is best for membership organizations?
 
-If volunteers run your club and dues take up your evenings, go with WildApricot. If you've got an office, a gala, and chapters, book a demo with Glue Up.
+WildApricot is the best choice for clubs run by volunteers, especially if dues and renewals take up most of your time. If you have an office, large events and chapters, book a demo with Glue Up.
 
-If dues already work and you want more people to join, try HubSpot. For a small office that likes the phone, Less Annoying CRM is all you need.
+When administration is already under control, HubSpot can help you recruit online, and Less Annoying CRM suits a small office that prefers to call people.
 
-And if you're looking for sponsors, or you'd like to meet the 1,600 companies that haven't joined, try [Omniscient](/). You might need to order more name badges.
+To find sponsors or reach companies that haven't joined yet, add [Omniscient](/) alongside your membership system.
 
-Here are a couple more posts you might like:
+Whichever route you take, try the monthly check with your current list this week. A few well-timed calls can keep valued members with you, even before you've chosen any software.
+
+These guides may help you compare costs:
 
 - [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
 - [The best CRMs for founders](/blog/best-crm-for-founders/)
@@ -415,10 +403,10 @@ A: It's software that keeps your members, renewals, events and conversations tog
 Q: What's the best free CRM for a membership organization?
 A: Zoho CRM is free for three people and HubSpot is free for two. You'd need to set up renewals yourself and find a way to collect dues.
 Q: How much does membership software cost?
-A: WildApricot starts at $66 a month for 100 contacts and is $154 for 500. Glue Up starts at $3,000 a year. General CRMs on this list go from free to about $25 a person on their first paid plan, and more for bigger plans.
+A: WildApricot starts at $66 a month for 100 contacts and is $154 for 500. Glue Up starts at $3,000 a year. General CRMs on this list go from free to $39 a person on their first paid plan, and more for bigger plans.
 Q: Do nonprofits get a discount on CRMs?
 A: Some do. HubSpot takes 40% off Professional and Enterprise for registered nonprofits that are new customers. Salesforce gives approved nonprofits 10 licenses at no cost. Check the eligibility rules, because not every association qualifies.
-Q: How do I keep members from leaving?
+Q: How do you keep members from leaving?
 A: Look for the ones who've stopped showing up, and call them within about 90 days. Ask what they hoped to get from their membership, and help them get it.
 ```
 

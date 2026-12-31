@@ -70,7 +70,7 @@
     },
     {
       "id": "three",
-      "claim": "3 x $15 = $45; 3 x $9 = $27; 3 x $12 = $36; 3 x $20 = $60; 3 x $49 = $147; 1 x $39",
+      "claim": "3 x $15 = $45; 3 x $9 = $27; 3 x $12 = $36; 3 x $20 = $60; 3 x $49 = $147; 1 x $39; 3 x $14 = $42 (Zoho CRM Standard), $45 - $42 = $3",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "example",
-      "claim": "Three people who tune pianos, Mrs. Lindqvist, Tomas, a music school with fourteen pianos, venues with 10 to 200 people, a quote of $140 to $180, somebody who's come since 2019, a company with 500 people",
+      "claim": "Three people who tune and repair pianos, a music school with fourteen pianos, venues with 10 to 200 people, a quote of $140 to $180, with a customer until 4",
       "status": "example",
       "evidence": "the example business"
     },
@@ -151,6 +151,18 @@
       "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Contact enrichment: fills in details about your contacts, on every paid plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
       "status": "supported",
       "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
     }
   ]
 }

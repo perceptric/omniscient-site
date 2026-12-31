@@ -44,6 +44,12 @@
       "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
       "status": "supported",
       "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Pipeline board, email sync and custom fields on every plan from $39 a seat a month billed yearly; deal updates and deal reviews on Pro at $139 billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read December 29, 2026)"
     }
   ]
 }

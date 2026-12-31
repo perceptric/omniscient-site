@@ -5,68 +5,69 @@ target_keyword: "zoho crm alternatives"
 meta_description: "Leaving Zoho CRM? Here are 11 alternatives sorted by the reason you're going: setup work, AI, field limits or calling, with real prices for a team of six."
 type: alternatives
 topic: crm
-updated: 2026-12-27
-summary: "The person who set up your Zoho has left. Here are 11 CRMs for the people still sitting there, sorted by why you want out."
+updated: 2026-12-30
+summary: "11 alternatives to Zoho CRM, compared by how easy they are to run, with main features, pros and cons, and the cost for a team of six."
 ---
 
 # 11 Best Zoho CRM Alternatives in 2027
 
-The person who set up your Zoho has handed in their notice.
+Teams rarely leave Zoho CRM because it lacks a feature. More often, the setup has become hard to manage, especially once the person who built it has moved on.
 
-They're very nice about it. They even wrote a document. It's called "Zoho how-to", it's four pages long, and page two explains why nobody must ever touch the layout called Standard_NEW_2.
+This guide will help you find a CRM your team can run without a specialist. It compares 11 Zoho CRM alternatives by setup effort, features, pros and cons, and the price for six people. It also covers two cheaper fixes to try first, since Zoho is hard to beat on price.
 
-If that's roughly why you're here, you're in good company. People seldom leave Zoho CRM because it can't do something. They leave because it can do everything and nobody's left who knows how. So I've judged these 11 Zoho CRM alternatives on one thing above all: **could the rest of you run it by yourselves?**
+The facts come from each company's own pages, read in December 2026.
 
-One of them, Omniscient, is ours. I'll tell you when it's the wrong answer. The facts come from each vendor's own pages, read in December 2026.
+## Should you leave Zoho CRM?
 
-## Try This Before You Leave
+Two changes might solve the problem without a move:
 
-Two cheaper fixes exist, and it'd be rude not to mention them.
+- **Switch to Bigin:** This is Zoho's smaller CRM for businesses coming from spreadsheets. It connects to email, phone and web forms, and there's a free edition for one person. It's a sensible first stop if you like Zoho's apps and find the CRM too large.
+- **Simplify what you have:** Turn off the workflow rules nobody can explain, one each week, and see if anything breaks. Many older setups carry rules that no longer do anything useful.
 
-**Bigin.** Zoho makes a second, smaller CRM for small businesses coming from spreadsheets. If you like Zoho's family of apps but the CRM is too much, it's the obvious first stop. There's a free edition for one person.
+Think carefully if you also use Zoho Books, Desk or Projects. Those apps share data with the CRM, so moving one piece means rebuilding the connections.
 
-**A spring clean.** Turn off the workflow rules nobody can explain, one a week, and see who complains. Often it's nobody.
-
-And if you run Zoho Books, Desk and Projects too, think hard. Your CRM isn't one app you can lift out. It's a wall in a house.
-
-Still want to go? Then find your reason:
+If you still want to move, start with your main reason:
 
 ```tree
 # Why are you leaving Zoho CRM?
-What finally did it?
-  Nobody fills it in: Omniscient, Close
-  Setting it up is a job in itself: Pipedrive, Nutshell, Less Annoying CRM
-  We ran out of custom fields: Attio
-  Marketing needs it too: HubSpot
+What's the main problem?
+  Records are always out of date: Omniscient, Close
+  Setup takes too much work: Pipedrive, Nutshell, Less Annoying CRM
+  You've run out of custom fields: Attio
+  Marketing needs the same system: HubSpot
 ```
 
-## The 11 at a Glance
+## The 11 best Zoho CRM alternatives
 
 ```tools
+Tool | Domain | What it is | Price | Best for
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams with no CRM admin
-Pipedrive | pipedrive.com | A simple pipeline with a forecast | [See pricing](https://www.pipedrive.com/en/pricing) | Reps who avoid Zoho
-Nutshell | nutshell.com | A CRM with forms, email marketing and live support | [from $13 a user a month, billed yearly](https://www.nutshell.com/pricing) | Teams who want help moving
-HubSpot | hubspot.com | CRM, marketing and service in one suite | [Free for 2, then from $20 a seat a month](https://www.hubspot.com/pricing/sales) | Swapping one suite for another
-Freshsales | freshsales.io | A CRM with phone, chat and email | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Watching the budget
-Attio | attio.com | A flexible CRM built from your email | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Unusual data
-Capsule | capsulecrm.com | A light CRM with accounting links | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Zoho Books fans going to Xero or QuickBooks
+Pipedrive | pipedrive.com | A simple pipeline with a forecast | [See pricing](https://www.pipedrive.com/en/pricing) | Reps who want something easier to use
+Nutshell | nutshell.com | A CRM with forms, email marketing and live support | [from $13 a user a month, billed yearly](https://www.nutshell.com/pricing) | Teams that want help moving
+HubSpot | hubspot.com | CRM, marketing and service in one suite | [Free for 2, then from $20 a seat a month](https://www.hubspot.com/pricing/sales) | Replacing one suite with another
+Freshsales | freshsales.io | A CRM with phone, chat and email | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Keeping costs low
+Attio | attio.com | A flexible CRM built from your email | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Unusual kinds of data
+Capsule | capsulecrm.com | A light CRM with accounting links | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Small firms using Xero or QuickBooks
 Close | close.com | A CRM with calls, texts and email inside | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Phone teams
 monday CRM | monday.com | Boards you change by dragging | [from $12 a seat a month, billed yearly, 3 seats or more](https://mondaycrm.ai/pricing) | Sales plus projects
-Salesforce | salesforce.com | The most customizable CRM of all | [from $25 a user a month](https://www.salesforce.com/sales/pricing/) | Companies hiring an admin
-Less Annoying CRM | lessannoyingcrm.com | One plan, few settings | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Teams who want peace
+Salesforce | salesforce.com | A very customizable CRM for larger companies | [from $25 a user a month](https://www.salesforce.com/sales/pricing/) | Companies with an admin
+Less Annoying CRM | lessannoyingcrm.com | One plan, few settings | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Teams that want the simplest option
 ```
 
-For the sums below, picture a dental supplies distributor. Six people sell, the seventh was the Zoho expert, and 1,900 clinics are in the system.
+The cost examples below use a dental supplies distributor with six salespeople and 1,900 clinics in its CRM. For comparison, six people on Zoho CRM pay $84 a month on Standard, $138 on Professional or $240 on Enterprise, billed yearly.
 
-### 1. Omniscient: for teams where nobody wants to be the admin
+### 1. Omniscient
 
-Here's what the dental distributor's reps do in Zoho today. They visit a clinic, promise a sample tray by Tuesday, drive to the next one, and fill in the record on Friday from memory. Or don't.
+- **Best for:** B2B teams that have nobody to look after the CRM
+- **Pricing:** Per seat a month, billed yearly: Email $39, Multichannel $79 and Pro $139. The 14-day trial doesn't need a card
 
-[Omniscient](/) takes the record from the work itself. Emails and meetings go on the right clinic. Call notes turn into suggested changes, which someone accepts. And to change something in the CRM, you ask in plain words, so there's no page two about Standard_NEW_2.
+Many Zoho records go out of date because reps fill them in days later from memory. [Omniscient](/) creates much of that record from the work itself. Emails and meetings are matched to the right customer, and on Pro, call notes turn into suggested changes to the deal.
 
-![Otto in Omniscient drafting an email to a customer from what was said on the last call](/assets/blog/product/otto-email-draft.webp "You ask for the follow-up, read it, and send it")
+Its AI agent, Otto, takes requests in plain words. After a visit, a rep can ask for a follow-up email based on the last conversation, then edit and send it.
 
-Between visits, a rep can open the Chrome extension beside a clinic's website and add a note while the promise is still fresh.
+![Otto in Omniscient drafting an email to a customer from what was said on the last call](/assets/blog/product/otto-email-draft.webp "A follow-up drafted from the last call")
+
+Between visits, a rep can open the Chrome extension beside a clinic's website and add a note while the details are fresh.
 
 ![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes on a person, beside the page")
 
@@ -90,117 +91,352 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Little to maintain:** Records are built from email and meetings, so there are fewer forms and rules to look after.
+- **New customers too:** Lead lists and outreach come with every plan, so you don't need a separate prospecting tool.
+- **Custom objects from the first plan:** You can track clinics, equipment or anything else without an upgrade.
+- **Checked updates:** Each suggested change on Pro shows the quote behind it.
+
+**Cons**
+
+- **No inventory features:** Zoho's purchase orders and price books have no equivalent here.
+- **No strict process steps:** It doesn't force deals through required stages the way Blueprint does.
+- **No dialer:** Phone teams should look at Close.
+- **Costs more than Zoho:** Six people pay $234 on Email, close to Zoho's Enterprise price, and the call and deal AI needs Pro.
+
+Choose Omniscient if you sell to businesses through email and meetings and nobody has time to run a CRM. If purchase orders or fixed approvals are part of your day, stay with Zoho or look at Salesforce. Six people pay $234 a month on Email or $834 on Pro.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-alternatives&start=crm
 ```
 
-**What you gain:** a database that stays current without a reminder email. New leads, outreach and the pipeline are in the same place, and custom record types come with the first plan.
+### 2. Pipedrive
 
-**What you give up:** Zoho's inventory side, meaning purchase orders and price books. Hard process rules like Blueprint. A dialer. If those run your day, keep reading.
+- **Best for:** Sales teams whose reps have stopped using Zoho
+- **Pricing:** Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The trial is 14 days
 
-**Cost for six:** $234 a month on Email or $834 on Pro, billed yearly. Verified contacts are included, 750 a seat each month on Email. Call notes, deal updates, the forecast and asking Otto need Pro.
+If your reps track their real pipeline in a spreadsheet, ease of use is the problem to solve. [Pipedrive](https://www.pipedrive.com/) shows deals as cards on a board, with the next activity on each one. That makes it quick to learn for most reps.
 
-### 2. Pipedrive: for reps who've quietly gone back to spreadsheets
+Moving also makes you simplify. If you have 40 workflows in Zoho, you'd need to fit the useful ones into the 50 automations a company gets on Growth.
 
-Ask your reps to show you their real pipeline. If it opens in Excel, look at [Pipedrive](https://www.pipedrive.com/) first. There's a board, each deal is a card, and the next activity is on it. A new rep gets it before lunch.
+Here are Pipedrive's main features:
 
-**What you gain:** adoption, which is worth more than any feature. Contacts aren't limited either, and the forecast view comes with Growth.
+- **Drag-and-drop deal board:** on every plan
+- **Contacts:** no limit on any plan
+- **Meeting briefs and summaries:** from Pipedrive Nova, its AI, on every plan
+- **Email sync:** one account per user from Growth
+- **Revenue forecast by stage:** from Growth
+- **Email sequences:** from Growth
+- **Projects and AI email writing:** from Premium
 
-**What you give up:** depth. Your 40 Zoho workflows need to become 50 or fewer automations for the whole company on Growth. Probably healthy.
+**Pros**
 
-**Cost for six:** see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). Our [Pipedrive review](/blog/pipedrive-review/) goes through the plans.
+- **Reps are more likely to use it:** A clear board asks for less effort than a page full of fields.
+- **Quick setup:** You can be working from a new pipeline the same day.
+- **No cap on contacts:** All 1,900 clinics fit on any plan.
 
-### 3. Nutshell: for the ones scared of the move itself
+**Cons**
 
-The four-page document is the easy part. The hard part is getting seven years of clinics out and in. [Nutshell](https://www.nutshell.com/) does the data migration and onboarding for free, and every plan comes with live support while you learn. Help by phone is on the top one.
+- **Less control over process:** There's no match for Blueprint's required steps.
+- **Lite leaves out the basics:** Email sync and automations begin on Growth.
+- **Deal limits by plan:** Lite holds 2,500 leads and deals per seat, counting old ones.
 
-**What you gain:** somebody else's hands. Plus forms, landing pages and reports you can ask for in plain English.
+Choose Pipedrive if adoption is your main concern. If you depend on detailed rules and permissions, you'll miss Zoho. The [Pipedrive review](/blog/pipedrive-review/) explains each plan.
 
-**What you give up:** the big family of apps. Texting and quotes are paid extras.
+### 3. Nutshell
 
-**Cost for six:** $252 a month on Pro, where automation starts, billed yearly.
+- **Best for:** Teams worried about moving years of data
+- **Pricing:** Per user a month, billed yearly, from $13 on Foundation to $79 on Enterprise. Automation starts on Pro, at $42
 
-### 4. HubSpot: for swapping one suite for another
+Getting your data out of Zoho in good order is often harder than learning a new CRM. [Nutshell](https://www.nutshell.com/) handles the migration and onboarding for free, and live support is included on every plan while your team settles in.
 
-You liked having everything from one company, you just didn't like assembling it. That's [HubSpot](https://www.hubspot.com/). Marketing, sales and service share one customer record, and it's a common name on résumés, so replacing your next admin is easier.
+The product covers the usual sales work, with forms and landing pages for new inquiries. You can ask for a report in plain English, which helps if your Zoho expert used to build them for everyone.
 
-**What you gain:** marketing that knows who your customers are.
+Here are Nutshell's main features:
 
-**What you give up:** the no-contract life. Seats can't be cut until the renewal date, and sequences and the forecast are on Professional, from $90 a seat with $1,500 for onboarding.
+- **Data migration and onboarding:** free on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Forms, landing pages and web chat:** on every plan
+- **Lead assignment rules and sales quotas:** from Growth
+- **Automated sales steps:** from Pro
+- **Five pipelines and a meeting scheduler:** from Pro
 
-**Cost for six:** $120 a month on Starter, or from $540 plus the onboarding fee on Professional. That's quite a gap to have in one price list. We go through it in the [HubSpot review](/blog/hubspot-crm-review/).
+**Pros**
 
-### 5. Freshsales: for keeping the bill low
+- **The move is done with you:** That lowers the risk if nobody on your team knows the old setup.
+- **Reports without a specialist:** Plain English requests replace a report builder.
+- **Predictable plans:** There are no setup fees, and you can change plans at any time.
 
-[Freshsales](https://www.freshworks.com/crm/) is the closest in spirit to Zoho: another CRM from a big software family with a help desk next door, at a friendly price. It just has fewer drawers to open.
+**Cons**
 
-**What you gain:** phone, email, chat and a visual pipeline on the $9 plan.
+- **Some tools cost extra:** Texting is $16 a user, and quotes are a separate add-on.
+- **Automation comes on the third plan:** Zoho includes some on its free edition.
+- **Phone support only at the top:** Other plans use chat and email.
 
-**What you give up:** Zoho puts forecasts on its first paid edition. Freshsales keeps forecasting insights and custom modules for its top one.
+Choose Nutshell if you want guidance through the switch. If you use several Zoho apps, note that it won't replace the accounting or help desk side. Six people pay $252 a month on Pro.
 
-**Cost for six:** $54 a month on Growth, $234 on Pro, $354 on Enterprise, billed yearly.
+### 4. HubSpot
 
-### 6. Attio: for people who hit the field limit
+- **Best for:** Companies that want another all-in-one suite with less assembly
+- **Pricing:** Free for 2 users. Per seat a month, Starter is from $20 and Professional is $90 to $100, plus $1,500 for onboarding
 
-Zoho's Standard edition gives you 10 custom fields per module. The distributor used them up on chair count, supplier, buying group and so on. [Attio](https://attio.com/) is built around the idea that your data is odd, and that's fine.
+[HubSpot](https://www.hubspot.com/) covers marketing, sales and service on one customer record. You get much of what Zoho's family offers, already connected. It's also widely used, so it's easier to hire someone who knows it.
 
-**What you gain:** a structure you can bend, with companies and people filled in from email and calendar.
+The biggest change is how you buy. Zoho lets you leave or change edition whenever you like, while HubSpot fixes the number of seats until your renewal date.
 
-**What you give up:** custom record types on the smaller plans. Extra fields are one thing, but a whole new type of record, like "installed chairs", needs Pro. Plus also stops at 10 people.
+Here are HubSpot's main features:
 
-**Cost for six:** $215 a month on Plus, $495 on Pro, billed yearly. Sequences and call recording are on Pro.
+- **Shared customer record:** emails, calls, forms and support history
+- **Forms, live chat and email tracking:** on every plan
+- **Breeze:** an AI assistant for research and call prep
+- **Reports across teams:** sales, marketing and support in one dashboard
+- **App marketplace:** over 2,000 connections
+- **Sequences and forecasting:** on Professional
 
-### 7. Capsule: for small firms that send a lot of invoices
+**Pros**
 
-If the invoicing link was the best thing about Zoho, [Capsule](https://capsulecrm.com/) connects to Xero and QuickBooks and stays out of your way otherwise. It has contacts, a pipeline, projects and tags, and that's nearly the whole tour.
+- **Works together from the start:** Marketing can see who's already a customer without extra setup.
+- **AI is available early:** Breeze is on the free plan, while most of Zoho's AI needs Professional.
+- **Free seats for viewers:** On paid plans, people who only read records don't pay.
 
-**What you gain:** a CRM the office manager can run alongside their real job.
+**Cons**
 
-**What you give up:** depth in automation. It can create tasks and move things along. It won't run a five-step email cadence.
+- **A wide price gap:** Six people pay $120 a month on Starter and from $540 on Professional.
+- **Forecasts come late:** Zoho has them on its first paid edition, at $14 a user.
+- **Less freedom to leave:** You can't reduce seats before renewal.
 
-**Cost for six:** $108 a month on Starter, $216 on Growth, billed yearly. You want Growth, because that's where email sync is.
+Choose HubSpot if marketing and sales need one system and your budget can reach Professional. For sales alone, it's an expensive swap. The [HubSpot review](/blog/hubspot-crm-review/) goes through the plans.
 
-### 8. Close: for teams who sell by phone
+### 5. Freshsales
 
-In Zoho you connect a phone provider. In [Close](https://www.close.com/) the phone is the CRM. Calls, texts and emails sit in one line on each lead, and you dial from the record.
+- **Best for:** Small teams that want to keep a low bill
+- **Pricing:** Per user a month, billed yearly: Growth $9, Pro $39 and Enterprise $59. The trial is 14 days
 
-**What you gain:** speed. Reps move from one call to the next without a second window.
+[Freshsales](https://www.freshworks.com/crm/) is similar to Zoho in spirit. It comes from a larger software company with a help desk and other business apps, and the entry price is low. There are fewer editions and settings to work through, so it's easier to understand.
 
-**What you give up:** cheap automation. Workflows and the Power Dialer need Growth at $99, and minutes, texts and numbers are billed on top.
+Compare the plans carefully before you move for the price. Zoho includes forecasts and follow-up cadences on Standard, and Freshsales keeps both for higher plans.
 
-**Cost for six:** $210 a month on Essentials, $594 on Growth, billed yearly. They'll migrate your data for free.
+Here are Freshsales' main features:
 
-### 9. monday CRM: for mixing sales with other work
+- **Phone, email and chat:** from Growth
+- **Visual pipeline and contact stages:** from Growth
+- **Email templates and simple workflows:** from Growth
+- **Automated sequences:** from Pro
+- **Contact scoring and territories:** from Pro
+- **Forecasting insights, custom modules and a sandbox:** on Enterprise
 
-[monday CRM](https://mondaycrm.ai/) replaces Zoho's settings pages with boards. Want a column? Add a column. The dental team could keep samples, deliveries and deals side by side.
+**Pros**
 
-**What you gain:** changes that take a minute, by anyone.
+- **The lowest team price here:** Six people pay $54 a month on Growth.
+- **Easier to choose:** There are three plans, and each step up is clear.
+- **Territories sooner:** They're on Pro, while Zoho keeps them for Enterprise.
 
-**What you give up:** changes that take a minute, by anyone. (Read that again in a year.) Also, contacts and deals share a cap: 1,000 on Basic, 10,000 on Standard.
+**Cons**
 
-**Cost for six:** seats come in steps of 5, 10, 15 and so on, so six people pay for ten. That's $170 a month on Standard or $280 on Pro, billed yearly.
+- **Growth is basic:** You'd lose the automated follow-ups that Zoho Standard includes.
+- **Custom modules on the top plan only:** That matters if you've built your own in Zoho.
+- **A steep second step:** Pro costs more than four times as much as Growth.
 
-### 10. Salesforce: for when Zoho wasn't enough
+Choose Freshsales if you need a phone, a pipeline and little else. If you use cadences and forecasts today, staying on Zoho is cheaper. Six people pay $234 a month on Pro or $354 on Enterprise.
 
-A few people leave Zoho in the other direction. If you've filled Enterprise with territories and approval rules and want more, that's [Salesforce](https://www.salesforce.com/).
+### 6. Attio
 
-**What you gain:** more or less no ceiling, and a big market of people who know it.
+- **Best for:** Teams whose data doesn't fit a standard CRM
+- **Pricing:** Free for 3 seats. Plus is $40 a month with one seat and $35 for each extra. Pro is $100, then $79. Billed yearly
 
-**What you give up:** the idea of not needing an admin. You'll need one, and maybe a consultant.
+Zoho Standard allows 10 custom fields for each type of record. A distributor can use those up on chair count, supplier, buying group and similar details. [Attio](https://attio.com/) is designed around a flexible structure, and it fills in people and companies from your email and calendar.
 
-**Cost for six:** $150 a month on Starter Suite, which has no quotes or forecast. $600 on Pro Suite, which has both and five automation flows.
+It's a modern, lighter product than Zoho, with AI on every plan. You can ask questions about your records, and automations run on a monthly credit allowance.
 
-### 11. Less Annoying CRM: for never thinking about this again
+Here are Attio's main features:
 
-The name tells you who it's for. [Less Annoying CRM](https://www.lessannoyingcrm.com/) has one plan and one price, and the support is a real phone number.
+- **Contacts and companies from your inbox:** on every plan
+- **Automatic company details:** on every plan
+- **Ask Attio and workflows:** on every plan, with credit limits
+- **Custom objects:** new types of record, such as "installed chairs", from Pro
+- **Email sequences:** from Pro
+- **Call recording and notes:** from Pro
 
-**What you gain:** nothing to configure for weeks, and still as many custom fields as you like.
+**Pros**
 
-**What you give up:** all automation of customer emails, and any built-in AI.
+- **Adapts to your business:** You decide what a record holds and how records connect.
+- **Less typing:** Many contacts and companies are created for you.
+- **Good for testing:** The free plan covers three people with email sync.
 
-**Cost for six:** $90 a month. No yearly deal to wonder about.
+**Cons**
 
-## What Six People Pay, Side by Side
+- **New record types need Pro:** Zoho Standard already includes custom modules.
+- **10 seats at most on Plus:** Larger teams have to move up.
+- **No process enforcement:** It guides less than Blueprint does.
+
+Choose Attio if you have someone who likes organizing data and you want a cleaner tool than Zoho. For a standard sales process, Pipedrive is simpler. Six people pay $215 a month on Plus or $495 on Pro.
+
+### 7. Capsule
+
+- **Best for:** Small firms that want contacts, deals and invoices connected
+- **Pricing:** Free for 2 users with 250 contacts. Per user a month, billed yearly: Starter $18, Growth $36, Advanced $54 and Ultimate $72
+
+If the link to Zoho Books was the most useful part of your setup, [Capsule](https://capsulecrm.com/) connects to Xero and QuickBooks instead. It has contacts, a pipeline, projects and tags, and few settings beyond those.
+
+An office manager could look after it alongside other work. That makes it a good answer to the problem of losing your Zoho expert.
+
+Here are Capsule's main features:
+
+- **Contacts:** up to 30,000 on Starter
+- **Xero and QuickBooks connections:** see invoices with the customer
+- **Email templates and a shared mailbox:** from Starter
+- **Email sync and automations:** from Growth
+- **Sales reports and forecast:** from Growth
+- **Project boards:** five on Growth
+
+**Pros**
+
+- **Easy to look after:** There's little to configure, so you don't need an admin.
+- **Accounting stays connected:** You can keep Xero or QuickBooks.
+- **Projects included:** Deliveries and installs can follow the sale.
+
+**Cons**
+
+- **No automated email series:** Automations create tasks and move deals.
+- **Growth is the plan you'll need:** Starter doesn't sync email.
+- **Limited depth:** Teams that use Zoho's portals, territories or approvals will outgrow it.
+
+Choose Capsule if you want something calm and simple. If automated follow-ups are part of your process, choose Nutshell. Six people pay $108 a month on Starter or $216 on Growth.
+
+### 8. Close
+
+- **Best for:** Teams that spend most of the day on calls
+- **Pricing:** Per user a month, billed yearly: Solo $9 for one person, Essentials $35, Growth $99 and Scale $139. Usage is extra
+
+[Close](https://www.close.com/) brings calls, texts and emails into one timeline for each lead, and reps dial from the record. Because each conversation is logged as it happens, there's less to fill in later.
+
+It's narrower than Zoho and faster for phone sales. It concentrates on conversations with leads, so there's less to configure before your team can start.
+
+Here are Close's main features:
+
+- **Calling, texting and email:** on every plan
+- **Chloe and AI agents:** on every plan, using monthly credits
+- **Unlimited users and leads:** from Essentials
+- **Automated workflows:** from Growth
+- **Power Dialer:** from Growth
+- **Predictive Dialer:** on Scale
+- **Data migration:** free from most major CRMs
+
+**Pros**
+
+- **Built for speed:** Reps go from one call to the next without changing windows.
+- **Complete call history:** Managers can see what happened with each lead.
+- **Free migration:** Close moves your standard data for you.
+
+**Cons**
+
+- **Expensive automation:** Workflows need Growth, at $99 a user.
+- **The bill varies:** Minutes, texts and phone numbers are charged separately.
+- **A narrower product:** If you use Zoho for purchase orders or customer portals, plan on another tool for those.
+
+Choose Close if phone sales are the core of your business. If reps mostly visit customers in person, look at Pipedrive. Six people pay $210 a month on Essentials or $594 on Growth, plus usage.
+
+### 9. monday CRM
+
+- **Best for:** Teams that manage sales alongside other work
+- **Pricing:** Per seat a month, billed yearly: Basic $12, Standard $17 and Pro $28, with at least 3 seats
+
+[monday CRM](https://mondaycrm.ai/) uses boards in place of Zoho's settings pages. Anyone with access can add a column or change a stage in a minute. The distributor could keep samples, deliveries and deals in one account.
+
+That freedom needs a little care, because boards become cluttered when everybody adds columns. Choose one person to approve changes.
+
+Here are monday CRM's main features:
+
+- **Pipelines you can edit yourself:** on every plan
+- **Free viewers:** no limit on read-only users
+- **Two-way email:** Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass email:** from Pro
+- **AI agents:** for finding leads, calling and meeting prep, on credits
+
+**Pros**
+
+- **Quick to change:** You don't need a specialist to adjust the setup.
+- **Sales and delivery together:** A won deal can continue as a project.
+- **Support at any hour:** It's included on every plan.
+
+**Cons**
+
+- **Seats come in packs:** Six people have to pay for ten.
+- **Contacts and deals share a limit:** 1,000 on Basic and 10,000 on Standard.
+- **AI credits are a trial amount:** The 6,000 included are given once.
+
+Choose monday CRM if your sales turn into projects. If you need strict rules, Zoho's Blueprint does that better. Ten seats cost $170 a month on Standard or $280 on Pro.
+
+### 10. Salesforce
+
+- **Best for:** Companies that have outgrown Zoho and can hire an admin
+- **Pricing:** Per user a month: Starter Suite $25, then Pro Suite $100, Core $195, Advanced $395 and Max $550, billed yearly
+
+Some teams leave Zoho because they need more. If you already use Enterprise with territories and approval rules, [Salesforce](https://www.salesforce.com/) has more room to grow, and many consultants and admins know it well.
+
+It won't reduce the work of running a CRM. Plan for an admin, and possibly a consultant for the setup.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing and commerce:** together on Starter Suite
+- **Gmail and Outlook integration:** on every plan
+- **Slack:** included with Starter Suite
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** 5 automations on Pro Suite
+- **Deal scoring and call insights:** from Core
+- **Agentforce:** AI agents, as an add-on for Core and Advanced
+
+**Pros**
+
+- **Room for complex processes:** Large teams can model almost any structure.
+- **Easy to find experts:** Many people have worked with it before.
+- **A simple start is possible:** Starter Suite can be billed monthly at $25.
+
+**Cons**
+
+- **Needs an admin:** This makes it a poor answer if you're leaving Zoho over upkeep.
+- **Key tools start at $100:** Starter has no quotes, forecast or Flow Builder.
+- **Costs rise quickly:** Six people on Core pay $1,170 a month.
+
+Choose Salesforce if you have complex needs and the staff to support it. Smaller teams will usually be better served by a simpler CRM. Six people pay $150 a month on Starter Suite or $600 on Pro Suite.
+
+### 11. Less Annoying CRM
+
+- **Best for:** Small teams that want as little to manage as possible
+- **Pricing:** $15 a user a month for everything. The 30-day trial doesn't need a card
+
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is the opposite of Zoho in size. There's one plan, a short list of settings, and a support team you can phone for free.
+
+You still get unlimited custom fields, so the distributor could track all the details that didn't fit in Zoho Standard. Tasks and a daily email help reps remember who to contact.
+
+Here are Less Annoying CRM's main features:
+
+- **Contacts, notes and files:** with 25GB of storage per user
+- **Pipelines and custom fields:** no limit on either
+- **Morning task email:** shows who to follow up with
+- **Google and Outlook sync:** for email and calendar
+- **User permissions:** set for each person
+- **Free support:** by phone and email
+
+**Pros**
+
+- **Almost no upkeep:** You can set it up in a day and rarely change it.
+- **A flat price:** Every feature is included, so there are no editions to compare.
+- **People to call:** Help is available from the trial onwards.
+
+**Cons**
+
+- **Follow-up emails aren't automated:** Zoho's cadences have no match here.
+- **AI isn't built in:** You'd connect an outside tool for that.
+- **No forecast:** Zoho Standard includes one for a dollar less.
+
+Choose Less Annoying CRM if you used only the basics in Zoho. If you relied on automation, you'll find it too limited. Six people pay $90 a month.
+
+## What six people pay on each CRM
+
+The chart compares eight of these tools for a team of six, using the plan most teams would need:
 
 ![Monthly cost for six people: Less Annoying CRM $90, Capsule Growth $216, Freshsales Pro $234, Omniscient Email $234, Nutshell Pro $252, monday CRM Pro $280 for ten seats, Attio Pro $495 and Close Growth $594](six-people.svg "Six people, billed yearly where the vendor offers it")
 
@@ -215,31 +451,39 @@ The name tells you who it's for. [Less Annoying CRM](https://www.lessannoyingcrm
 | Attio Pro | $495 | Yes | Yes |
 | Close Growth | $594, plus calls | Yes | Yes |
 
-Put your current Zoho bill at the top. Zoho is a tough one to beat on price, so what you're really buying back is somebody's Thursday.
+Zoho Professional costs $138 for the same team, so most of these are more expensive. The move pays off when it saves your team time each week, or when people start using a CRM they had been avoiding.
 
-## Getting Out of Zoho Cleanly
+## How to move away from Zoho CRM
 
-Don't let your expert leave before this is done. Buy them lunch if you have to.
+If the person who set up Zoho is leaving, do this while they're still with you.
 
-1. **Ask them for the "why".** Not how the 40 workflows work. Which five would the business miss?
-2. **Export everything while you still have an admin login.** Zoho includes 10 data exports for free. Leads, contacts, accounts, deals and notes are separate lists, so get each one.
-3. **Decide what a lead is.** Zoho keeps leads and contacts apart. Several CRMs here don't, so the same dentist may turn up twice.
-4. **Import 50 clinics first.** Pick ones you know by heart. You'll spot what's wrong in minutes.
-5. **Keep Zoho for one more month.** Since you can pay monthly, it's cheap insurance.
+```steps
+1. Ask which rules matter: You don't need to know how all 40 workflows work. Find out which five the business would miss.
+2. Export everything: Zoho includes 10 data exports for free. Leads, contacts, accounts, deals and notes are separate files, so check that you have each one.
+3. Decide how to handle leads: Zoho keeps leads and contacts apart. Many CRMs don't, so the same person may appear twice after an import.
+4. Import 50 customers first: Choose ones you know well, because you'll notice mistakes quickly.
+5. Keep Zoho for one more month: You can pay monthly, which gives you a backup while the team gets used to the new CRM.
+```
 
-Then throw away the four-page document. If the new CRM needs one, you've picked the wrong CRM.
+## Which Zoho CRM alternative should you choose?
+
+If you're leaving because Zoho takes too much work, try Pipedrive for a sales team, or Less Annoying CRM for a very small one. Nutshell is a good middle option when you'd like help with the move.
+
+Omniscient fits B2B teams that want records filled in from their emails and meetings, and that need new leads as well. HubSpot is the natural choice when marketing has to share the system, and Close when your team sells by phone.
+
+Give your shortlist one test. Ask someone who has never managed a CRM to add a field and change a stage. If they can do it without help, there's a good chance your team can run that CRM on its own.
 
 ```faq
 Q: What is the best alternative to Zoho CRM?
-A: For B2B teams with no admin we'd say Omniscient, which is ours. Pipedrive is the easiest for reps to learn, HubSpot fits if marketing matters, and Less Annoying CRM is the simplest.
+A: It depends on why you're leaving. Omniscient suits B2B teams with no admin, Pipedrive is one of the easiest for reps to learn, HubSpot fits if marketing matters, and Less Annoying CRM is the simplest.
 Q: What is a simpler version of Zoho CRM?
 A: Bigin, made by Zoho itself for small businesses. Outside Zoho, look at Less Annoying CRM, Capsule and Pipedrive.
 Q: Is there a free alternative to Zoho CRM?
 A: Yes. Attio is free for 3 people, and HubSpot and Capsule are free for 2. Zoho's own free edition covers 3 people and 5,000 records.
-Q: Can I export my data from Zoho CRM?
+Q: Can you export your data from Zoho CRM?
 A: Yes. Zoho's pricing page lists up to 10 data exports for free. Export each type of record separately and check the files before you cancel.
 ```
 
 ```cta
-A CRM that nobody has to look after. Try Omniscient free for 14 days.
+A CRM that fills in records from your emails and meetings. Try Omniscient free for 14 days.
 ```

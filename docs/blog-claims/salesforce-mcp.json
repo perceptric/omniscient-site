@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Claude help center and docs on Salesforce in Claude, Claude marketplace listing, OpenAI help article on the Salesforce plugin, Salesforce news post on general availability; HubSpot, Attio and Pipedrive MCP facts from the logs of hubspot-mcp, attio-mcp and chatgpt-crm; tryomniscient.com/product/mcp. developer.salesforce.com refused our reader, so nothing is taken from it.",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "need",
@@ -77,7 +77,7 @@
     },
     {
       "id": "example",
-      "claim": "Eight reps selling kitchen equipment, a few hundred restaurants, times of day 8:30, 10:45, 11:50, 2 o'clock, ten changed records, one call in five, nine times out of ten",
+      "claim": "Eight reps selling kitchen equipment, a few hundred restaurants, times of day 8:30, 10:45, 11:50, ten changed records, one call in five",
       "status": "example",
       "evidence": "Sample team for the rollout, and figures of speech"
     },
@@ -92,6 +92,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "salesforce-price",
+      "claim": "Core (formerly Enterprise) $195 per user a month billed annually x 8 = $1,560",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-cost",
+      "claim": "$39 x 8 = $312 on Email and $139 x 8 = $1,112 on Pro, billed yearly; no quoting, order management or store; newer product",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "hubspot-more",
+      "claim": "Free CRM for up to 2 users; sequences and forecasting on Professional, from $90 a seat a month plus $1,500 onboarding; admin approval for most users",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (HubSpot, read November 20 to 23, 2026) and https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "attio-more",
+      "claim": "Free up to 3 seats; records from email and calendar; custom objects, sequences and call intelligence from Pro; Pro $100 a month with 1 seat, then $79 a seat, billed yearly; 8 people pay $653",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "pipedrive-more",
+      "claim": "Drag-and-drop pipelines on every plan; email sync from Growth; 50 automations a company on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync and https://support.pipedrive.com/en/article/workflow-automation (docs/blog-tool-facts.md)"
     }
   ]
 }

@@ -5,17 +5,17 @@ target_keyword: "spin selling"
 meta_description: "SPIN selling is a way of asking questions in four steps: situation, problem, implication, need-payoff. Get 24 example questions and one full conversation."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "The four types of SPIN questions with examples of each, one full conversation, and how to use it without sounding like a survey."
+updated: 2026-12-30
+summary: "The four types of SPIN questions with examples of each, one full conversation, and how to use the method so it feels like a natural talk."
 ---
 
 # What Is SPIN Selling? Questions and Examples
 
-A dentist who asks "do you floss?" gets a lie. A dentist who asks "does it ever bleed?" gets the truth, and a patient who's suddenly interested in flossing.
+SPIN selling gives you an order for the questions you ask on a sales call, so your customer can work out for themselves what a problem costs and why it's worth fixing.
 
-Questions do that. A good one makes somebody see their own situation differently, and you didn't have to argue with them at all. SPIN selling is a way to ask those questions in an order that works.
+Below you'll find what each type of question is for, 24 examples you can adapt, a full sample conversation, and advice on when a different approach suits the sale better.
 
-**SPIN selling is a sales method built on four types of questions: Situation, Problem, Implication and Need-payoff.** It comes from Neil Rackham, founder of the research firm Huthwaite, who described it in his 1988 book *SPIN Selling*. It was made for larger sales, where one clever pitch isn't going to do it.
+**SPIN selling is a sales method built on four types of questions: Situation, Problem, Implication and Need-payoff.** It comes from Neil Rackham, founder of the research firm Huthwaite, who described it in his 1988 book *SPIN Selling*. It was made for larger sales, where a buyer needs time and good reasons before they commit.
 
 ## The four types of SPIN questions
 
@@ -26,11 +26,11 @@ Questions do that. A good one makes somebody see their own situation differently
 | **I**mplication | What that leads to | "What happens at the store when it's late?" |
 | **N**eed-payoff | What it'd be worth to fix it | "What would it change if you knew an hour before?" |
 
-You might notice something about the last one. The *customer* says what's good about solving it. You haven't mentioned your product yet.
+With the last type, the *customer* describes the benefit of solving the problem, before you've said anything about your product. People tend to trust a reason they've put into words themselves, so this makes the rest of the sale easier.
 
 ## SPIN selling questions: 24 examples
 
-Say you sell a system that tells stores exactly when their deliveries will arrive.
+Say you sell a system that tells stores exactly when their deliveries will arrive. These are questions you could ask a store manager.
 
 ### Situation questions
 
@@ -41,102 +41,131 @@ Say you sell a system that tells stores exactly when their deliveries will arriv
 5. How long have you done it this way?
 6. What happens to the goods after they arrive?
 
-Keep these short. They help *you* and they're a bit dull for the other person. If the answer is on their website, don't ask.
+Keep this part short. These questions give you background, but the customer already knows the answers and gains little from them. If something is on their website, look it up before the call.
 
 ### Problem questions
 
-7. What's annoying about it?
+7. What's the most frustrating part of receiving deliveries?
 8. How often is a truck late?
-9. Does anything ever get left out in the sun?
+9. Do goods ever get damaged while they wait to be brought in?
 10. What do your staff complain about?
 11. Is there a day that's worse than the others?
-12. If you could change one thing about Monday mornings, what would it be?
+12. If you could change one thing about delivery mornings, what would it be?
 
 ### Implication questions
 
 13. When the truck's late, who has to stay?
 14. What does that do to the rest of their day?
-15. What happens to the shelves at five o'clock?
+15. What happens to the shelves in the meantime?
 16. Do customers say something, or do they just leave?
 17. How many times did that happen last month?
 18. What's that worth over a year, roughly?
 
-This is the group that makes the difference, and it's also the one people leave out, because it feels a bit cheeky to ask. According to Rackham, buyers find these questions the most [stimulating and thought-provoking](https://www.zendesk.com/blog/sales/proven-sales-techniques/spin-selling.html). They're thinking it through, sometimes for the first time.
+These questions take the most care, and they're easy to skip because they can feel too direct. They're worth the effort. According to Rackham, buyers find them the most [stimulating and thought-provoking](https://www.zendesk.com/blog/sales/proven-sales-techniques/spin-selling.html), since they connect a daily annoyance with its effect on the business.
 
 ### Need-payoff questions
 
 19. If you knew the time to within ten minutes, what would you do differently?
-20. Would that help the person who does Mondays?
+20. Would that help the person who receives the deliveries?
 21. What could they do with those hours?
-22. Would it matter to your boss?
+22. Would it matter to your manager?
 23. Which store would you try it in first?
 24. How would you know it was working?
 
 ## A SPIN conversation from start to finish
 
+Here's how the four types fit together in a call with Ruth, who manages a store.
+
 > **You:** How do you know when a delivery's coming? *(Situation)*
 >
-> **Ruth:** They give us a window. "Between seven and noon."
+> **Ruth:** They give us a window, between seven and noon.
 >
-> **You:** Five hours. How does that work out? *(Problem)*
+> **You:** That's five hours. How does that work for you? *(Problem)*
 >
-> **Ruth:** It's a pain. I need two people free the whole morning.
+> **Ruth:** It's difficult. I need two people free the whole morning.
 >
-> **You:** What do they do if it comes at noon? *(Implication)*
+> **You:** What do they do if the truck comes at noon? *(Implication)*
 >
-> **Ruth:** Not much. Tidy the back room for the third time.
+> **Ruth:** Not much. They tidy the back room and wait.
 >
-> **You:** And the shop floor, meanwhile? *(Implication)*
+> **You:** What happens on the shop floor while they're waiting? *(Implication)*
 >
-> **Ruth:** I'm on the register alone. People put things down and leave. I see it from the register, and there's nothing I can do.
+> **Ruth:** I'm on the register alone. When the line gets long, people put things down and leave.
 >
-> **You:** How often is that? *(Implication)*
+> **You:** How often does that happen? *(Implication)*
 >
-> **Ruth:** Three mornings a week. Goodness. That's every other day.
+> **Ruth:** Three mornings a week.
 >
-> **You:** If you knew at eight that it was coming at 11:40, what would you do? *(Need-payoff)*
+> **You:** If you knew at eight that the truck was coming at 11:40, what would you do? *(Need-payoff)*
 >
-> **Ruth:** I'd have both of them on the floor until half past eleven.
+> **Ruth:** I'd keep both of them on the floor until half past eleven.
 
-Now Ruth has told *you* why she needs it, and she's done it better than your brochure. Two people times three mornings times up to five hours is as much as 30 hours a week of tidying the back room. When you show her the product, you show her one thing: the screen that says 11:40.
+Ruth has now explained why she needs the product in her own words. She has also given you the numbers. Two people, three mornings and up to five hours is as much as 30 hours a week spent waiting.
 
-## Where does the rest of the sale go?
+When you show her the product, start with the part that answers what she said. In this case, that's the screen with the exact arrival time. The other features can wait until she asks.
 
-SPIN covers the asking. In Rackham's description there's a bit of a sale on either side of it: you open the conversation, you ask (the SPIN part), you show how you can help with what came up, and you get a commitment to a next step.
+## What comes before and after the questions
 
-That next step matters in big sales. Ruth probably can't sign today. A good end to this conversation is "shall we try it in your store for two weeks in March?"
+SPIN covers the asking, which is one part of a sales conversation. In Rackham's description, you open the conversation, ask your questions, show how you can help with what came up, and then get a commitment to a next step.
 
-## How to use SPIN without sounding like a survey
+Here's how those four stages look in the sale to Ruth:
 
-**Prepare problems, not questions.** Before the call, write down three problems that a store like Ruth's probably has. Then you'll find the questions by yourself, and they'll sound like you.
+```graphic
+kind: rows
+# The four stages of Ruth's sale
+Open | [= Start] | Say who you are and ask if she has time for a few questions
+Ask | [= SPIN] | Learn that two people wait up to five hours, three mornings a week
+Show | [= Your product] | Open the screen with the exact arrival time first
+Agree | [+ Next step] | Try it in her store for two weeks in March
+```
 
-**Follow the answer.** Ruth said "it's a pain". The next question is about the pain, no matter what's next on your list.
+That last part matters in larger sales, because the person you're talking to often can't sign on the day. A good close for Ruth's call would be "Shall we try it in your store for two weeks in March?" It gives her something small to agree to and something concrete to take to her manager.
 
-**Go easy on situation questions.** Two or three. After that, people start wondering what's in it for them.
+## How to use SPIN so it feels natural
 
-**Don't rub it in.** Implication questions are strong. If someone says "yes, it's costing us a fortune, I know", you don't need to ask what the fortune does to their sleep.
+**Prepare problems before you prepare questions.** Write down three problems a store like Ruth's is likely to have. The questions will come more easily in the call, and they'll sound like your own words.
 
-**Skip steps.** If Ruth opens with "we're losing customers every Monday", she's done the S, the P and half of the I. Go to N.
+**Follow the answer.** When Ruth says "it's difficult", ask about that, even if your list says something else comes next. It shows you're listening, and it often leads to better information.
 
-## When SPIN isn't the right tool
+**Limit the situation questions to two or three.** More than that and the call can start to feel like a form, with little in it for the customer.
 
-When the sale is small and quick, for one. Nobody needs implication questions to buy a stapler. When the buyer has already decided, for another. And when somebody has a clear list of requirements, answer the list first.
+**Know when to stop on implications.** If someone says "yes, we know it's costing us a lot", they've already seen the problem. Pressing further can feel uncomfortable, so move on to what a solution would be worth.
 
-It also takes a listener. If you're the kind of person who's already thinking of the next question while the other one's talking, SPIN will give you four types of next question to think about.
+**Skip steps that are already answered.** If Ruth opens with "we're losing customers on delivery mornings", she has covered the situation, the problem and part of the implication. Go to need-payoff questions.
 
-## Take notes on the I
+If you're not sure where to go next in a call, let the customer's last answer guide you:
 
-Most people come out of a call with notes like "14 deliveries, wants tracking". That's S and N. The part that will sell it to Ruth's boss is what she said in the middle: *people put things down and leave.*
+```graphic
+kind: rows
+# What you hear, and what to ask next
+"They give us a window, seven to noon" | [= Problem] | "How does that work for you?"
+"It's difficult" | [= Implication] | "What do your staff do while they wait?"
+"Yes, we know it's costing us a lot" | [+ Need-payoff] | "What would you do if you knew the time?"
+"We're losing customers on delivery mornings" | [+ Need-payoff] | "What would change if that stopped?"
+"Here's our list of requirements" | [~ Answer first] | Go through their list, then ask your questions
+```
 
-If you're listening properly, you can't write that down word for word. It's a good job for software. [Omniscient](/product/meetings/) takes the notes and keeps the quote, so in the email to her boss you can use Ruth's sentence. And before the next call, the brief reminds you what came up.
+## When another approach works better
 
-![Call notes in Omniscient with what was discussed and the next steps](/assets/blog/product/call-notes.webp "You ask the questions, the notes take care of themselves")
+SPIN takes time, so it isn't worth using for small, quick purchases. It also adds little when a buyer has already decided. If someone sends you a clear list of requirements, answer the list first and ask your questions afterward.
+
+The method depends on listening, too. If you find yourself planning the next question while the customer is still talking, take fewer questions into the call and leave short pauses. This gets easier with practice.
+
+## Write down the implications
+
+Notes from a sales call often look like "14 deliveries, wants tracking". That records the situation and the need. What will persuade Ruth's manager is the part in the middle: people put things down and leave.
+
+It's hard to write that down word for word while you're listening. A recording or a note-taking tool helps, as long as everyone on the call knows about it. After the call, put the customer's own sentence in your follow-up email, because it's more convincing than your summary of it.
+
+[Omniscient](/product/meetings/), an agentic CRM for B2B teams, can do this step for you. On the Pro plan, it writes notes from your Zoom, Google Meet and Teams transcripts, keeps the quotes, and prepares a brief before the next meeting so you remember what came up. If you only have a few calls a week, a shared document may be all you need.
+
+![Call notes in Omniscient with what was discussed and the next steps](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with the discussion and next steps")
 
 ## Conclusion
 
-SPIN selling is four kinds of questions in a sensible order: how is it now, what's wrong, what does that lead to, and what would be better. The third kind does most of the work.
+SPIN selling puts four kinds of questions in a sensible order: how things work now, what goes wrong, what that leads to, and what a fix would be worth. Implication questions deserve most of your preparation, because they show the customer why the problem matters.
 
-Before your next call, prepare a single implication question. "What happens then?" will do. It's three words, and it's a surprisingly good one.
+For your next call, start by preparing just one. "What happens then?" is short, and you can use it whatever you sell. Once that feels comfortable, choose a few more from the list above and adapt them to your customers. Good luck with the call.
 
 ```faq
 Q: What does SPIN stand for in SPIN selling?
@@ -148,9 +177,9 @@ A: A question about what a problem leads to, such as "What happens at the store 
 Q: What is an example of a need-payoff question?
 A: "If you knew the exact arrival time, what would you do differently?" The customer describes the benefit in their own words.
 Q: Does SPIN selling still work?
-A: Asking good questions in a thoughtful order still helps in larger sales. For small, quick purchases, or buyers who already know what they want, it's more than you need.
+A: Asking good questions in a thoughtful order still helps in larger sales. For small, quick purchases, or buyers who already know what they want, a shorter conversation is enough.
 ```
 
 ```cta
-Keep the sentence that sells it, word for word.
+Keep your customer's own words from every sales call.
 ```

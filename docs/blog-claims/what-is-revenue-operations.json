@@ -17,7 +17,7 @@
     },
     {
       "id": "rates",
-      "claim": "2 / 200 = 1%; 12 / 60 = 20%; 4 / 40 = 10%",
+      "claim": "2 / 200 = 1%; 12 / 60 = 20%; 4 / 40 = 10%; 20% / 1% = 20 times as often",
       "status": "math",
       "evidence": "Customers divided by leads"
     },
@@ -32,6 +32,12 @@
       "claim": "Emails, calls, meetings and deals linked together; workflows set owners and send Slack alerts",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "Call notes and the forecast start on Pro; field permissions are on Enterprise; newer product with a shorter track record",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing/"
     }
   ]
 }
