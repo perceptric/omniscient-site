@@ -1,19 +1,19 @@
 ---
-title: "9 Best Conversation Intelligence Software Tools in 2027"
+title: "12 Best Conversation Intelligence Software Tools in 2027"
 slug: best-conversation-intelligence-software
 target_keyword: "conversation intelligence software"
-meta_description: "Compare 9 conversation intelligence tools that study sales calls. See coaching, deal and CRM features, prices, pros and cons, and a simple coaching routine."
+meta_description: "Compare 12 conversation intelligence tools that study sales calls. See coaching, deal and CRM features, prices, pros and cons, and a simple coaching routine."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 conversation intelligence tools compared by what they teach you from sales calls, with prices, pros and cons, and a scorecard you can use this week."
+summary: "12 conversation intelligence tools compared by what they teach you from sales calls, with prices, pros and cons, and a scorecard you can use this week."
 ---
 
-# 9 Best Conversation Intelligence Software Tools in 2027
+# 12 Best Conversation Intelligence Software Tools in 2027
 
 Your customers tell you why they buy, what worries them and who else they're talking to. Most of it is said once, on a call, to one person. If a manager wants to learn from it, somebody has to find the recording and listen for an hour.
 
-Conversation intelligence software does that listening for you. This guide compares nine tools, from full coaching platforms to a CRM that keeps deals current from what buyers say. Each review covers how it works, what it costs, and the kind of team it suits. You'll also find a small scorecard and a weekly coaching routine that a first-time manager can start with.
+Conversation intelligence software does that listening for you. This guide compares 12 tools, from full coaching platforms to a CRM that keeps deals current from what buyers say. Each review covers how it works, what it costs, and the kind of team it suits. You'll also find a small scorecard and a weekly coaching routine that a first-time manager can start with.
 
 ## What is conversation intelligence software?
 
@@ -25,8 +25,8 @@ People use it for three different reasons, and each one points to a different pr
 kind: table
 # What do you want to learn from your calls?
 Your reason | What you'd look for | Tools to start with
-Coaching | How each person sells: talk time, questions and scorecards | Gong, Avoma, Jiminny
-Deals | What this buyer said, and what should happen next | Omniscient, Salesloft
+Coaching | How each person sells: talk time, questions and scorecards | Gong, Avoma, Jiminny, Claap
+Deals | What this buyer said, and what should happen next | Omniscient, Sybill, Salesloft
 Your market | Which competitors and objections come up everywhere | Gong, Chorus
 ```
 
@@ -42,14 +42,17 @@ Gong | gong.io | Revenue AI platform built on recorded conversations | Custom pr
 Avoma | avoma.com | Meeting assistant with a coaching add-on | $48 a seat/mo with coaching, billed yearly | Growing teams that want public prices
 Omniscient | tryomniscient.com | CRM that updates deals from calls and email | $59 a seat/mo billed yearly | Small teams that want deals kept current
 Jiminny | jiminny.com | Conversation intelligence with three seat types | Custom pricing, through sales | Managers who coach every week
+Claap | claap.io | Meeting recorder with coaching and CRM updates | $60 a seat/mo with coaching, billed yearly | Teams that want free seats for viewers
 Modjo | modjo.ai | European platform with free listener seats | Custom pricing, through sales | European sales teams
 Chorus | zoominfo.com | Call analysis inside ZoomInfo | From $3,000 a year with ZoomInfo | Teams buying contact data as well
+Sybill | sybill.ai | Sales assistant that follows each deal | From $30 a seat/mo, $90 with CRM updates, billed yearly | Account executives with long deals
 Salesloft | salesloft.com | Sales platform with call analysis included | Custom pricing, through sales | Teams that also need outreach and forecasting
 Zoom Revenue Accelerator | zoom.com | Call analysis from Zoom | Custom pricing, through sales | Companies already on Zoom
+Fireflies | fireflies.ai | Meeting notetaker with talk and topic reports | $19 a seat/mo with call analysis, billed yearly | Small teams on a budget
 HubSpot | hubspot.com | CRM with call analysis on higher plans | $90 a seat/mo billed yearly, plus onboarding | HubSpot customers
 ```
 
-## The 9 best conversation intelligence tools
+## The 12 best conversation intelligence tools
 
 ### 1. Gong
 
@@ -183,7 +186,38 @@ Here are Jiminny's main features:
 
 Jiminny is a warm recommendation for a sales manager with five to fifty people to help. Teams that want to pay month by month should look at Avoma.
 
-### 5. Modjo
+### 5. Claap
+
+- **Best for:** sales teams that want coaching and CRM updates, with free access for people who only watch.
+- **Pricing:** Free for up to 10 videos a person. Pro is $32 a seat a month billed yearly, and Business, which has the coaching, is $60.
+
+Claap is a meeting recorder and conversation intelligence tool from the company behind lemlist. It captures video meetings with or without a bot, in-person meetings through a phone app, and calls from your dialer.
+
+For coaching, you choose a sales method such as MEDDIC or BANT, or write your own questions, and Claap scores each call against it. Account executives and customer success managers can each have a different scorecard. After the call, it fills in CRM fields and adds risks and next steps to the deal.
+
+Here are Claap's main features:
+
+- **Recording and transcripts** in 99+ languages
+- **AI coaching scorecards** (Business)
+- **CRM auto-complete**, including custom fields (Business)
+- **Deal insights** (Business)
+- **Connections to HubSpot, Salesforce, Attio and Pipedrive**
+- **Free Basic licenses** for people who don't record
+
+**Pros**
+
+- **Scores follow your own method:** a seller can see which question was missed and why it counts.
+- **Mixed licenses:** put sellers on Business and leave viewers on Basic.
+- **Your old calls can come along:** Claap can bring in history from Gong, Modjo, Fathom and Clari.
+
+**Cons**
+
+- **Coaching is on the higher plan:** Pro at $32 records and takes notes, without scorecards.
+- **Limits on self-serve plans:** you can have up to 50 paid and 5 free licenses before you need a custom plan.
+
+Claap is a good option for a team of five to 30 sellers that wants public prices and structured coaching. Avoma costs less with its coaching add-on, so try the same calls in both.
+
+### 6. Modjo
 
 - **Best for:** European teams, or any team with lots of people who listen and few who sell.
 - **Pricing:** Custom pricing, through sales. You pay for recording licenses, and listener licenses are free and unlimited.
@@ -213,7 +247,7 @@ Here are Modjo's main features:
 
 Modjo is a natural fit where data has to stay in Europe. A US company with a small team may prefer a tool it can start alone.
 
-### 6. Chorus
+### 7. Chorus
 
 - **Best for:** teams that need contact data and call analysis from one supplier.
 - **Pricing:** Included with ZoomInfo, whose Starter package begins at $3,000 a year and Pro at $10,000.
@@ -243,7 +277,38 @@ Here are Chorus's main features:
 
 If ZoomInfo is already on your list, ask for a look at Chorus in the same demo. If you don't need contact data, start with another tool here.
 
-### 7. Salesloft
+### 8. Sybill
+
+- **Best for:** account executives who handle several long deals at once.
+- **Pricing:** Free with limits. Pro is $30 a seat a month billed yearly, and Business is $90.
+
+Sybill is an AI sales assistant that studies your calls, emails and Slack messages to explain where each deal stands. You can ask it who might block a purchase or what a buyer said about budget, and the answer links to its source.
+
+It's built around the seller's work more than the manager's. Sybill prepares you for a meeting, writes the summary and drafts the follow-up in your style. On Business, it also fills in up to 10 CRM fields after a conversation.
+
+Here are Sybill's main features:
+
+- **Call recording and summaries** in 100+ languages
+- **Ask Sybill**, for questions about any deal
+- **Follow-up emails and meeting briefs**
+- **CRM Autofill** for 10 fields (Business), or without a limit (Enterprise)
+- **Deal workspace and summaries** (Business)
+- **API and MCP access** (Business)
+
+**Pros**
+
+- **Sees more than the call:** email and Slack are part of the deal's story.
+- **A free plan to learn on:** recordings are unlimited, with 20 AI summaries and briefs a month for the team.
+- **Less admin after calls:** the summary and the follow-up are ready to edit.
+
+**Cons**
+
+- **CRM updates are costly:** they start on Business, at three times the price of Pro.
+- **Credits on the free plan:** heavy use of questions will reach the weekly limit.
+
+Choose Sybill if your sellers lose track of details across long deals. If your main goal is to score calls and train new people, Gong, Jiminny or Claap is a closer fit.
+
+### 9. Salesloft
 
 - **Best for:** companies that want calls, outreach and forecasting from one vendor.
 - **Pricing:** Custom pricing, through sales. It's priced per user, with no platform fee.
@@ -274,7 +339,7 @@ Here are Salesloft's main features:
 
 Salesloft is a sensible shortlist entry for a company replacing two or three tools. It's a lot of software for one coaching problem.
 
-### 8. Zoom Revenue Accelerator
+### 10. Zoom Revenue Accelerator
 
 - **Best for:** companies whose calls and meetings already happen on Zoom.
 - **Pricing:** Custom pricing, through sales. The product page doesn't list a price.
@@ -304,7 +369,38 @@ Here are its main features:
 
 Ask your Zoom contact for a trial if you're a customer. Otherwise there's no strong reason to move your meetings for it.
 
-### 9. HubSpot
+### 11. Fireflies
+
+- **Best for:** small teams that want talk time and topic reports at a low price.
+- **Pricing:** Free with limited storage. Pro is $10 a seat a month billed yearly, and Business, which has conversation intelligence, is $19.
+
+Fireflies is an AI notetaker that records, transcribes and summarizes meetings, with call analysis on its Business plan. It's a general tool, so your product and hiring teams can use it too.
+
+On Business, an admin can see how much each person talks, how long their longest speech was, and how often topics such as price or a competitor come up. That's enough to start a useful conversation with a seller. You'd still do the scoring yourself with something like the scorecard below.
+
+Here are Fireflies' main features:
+
+- **Transcripts and summaries** in 100+ languages
+- **Speaker and topic analysis** (Business)
+- **Team analytics** (Business)
+- **CRM connections**, with more than 25 supported
+- **Recording with or without a bot**
+- **Unlimited storage** (Business)
+
+**Pros**
+
+- **Low cost:** five people pay $95 a month on Business, billed yearly.
+- **Works across the company:** one tool can serve sales, hiring and research.
+- **Wide CRM support:** it's a possible choice if you use one of the smaller CRMs.
+
+**Cons**
+
+- **Lighter on deals:** sales platforms do more to follow a deal from one call to the next.
+- **AI credits:** some AI features draw on a monthly allowance, which is 30 a seat on Business.
+
+Fireflies is a sensible first step if you've never looked at your calls before. When you find yourself wanting scorecards and deal warnings, move up to Avoma or Claap.
+
+### 12. HubSpot
 
 - **Best for:** teams already paying for HubSpot Professional or Enterprise.
 - **Pricing:** Sales Hub Professional is $90 a seat a month billed yearly, plus $1,500 for onboarding. Enterprise starts at $150, plus $3,500.
@@ -358,6 +454,9 @@ Please tell your team what the recordings are for, and never surprise someone wi
 - **You want coaching with a public price:** Avoma.
 - **You want buyers' words to update your deals, with a CRM included:** Omniscient.
 - **Weekly coaching is your priority:** Jiminny.
+- **You want scorecards, with free seats for viewers:** Claap.
+- **You have long deals with many details:** Sybill.
+- **You want simple call reports for less than $20 a seat:** Fireflies.
 - **Your data has to stay in Europe:** Modjo.
 - **You're buying contact data too:** Chorus.
 - **You'd like calls, outreach and forecasting together:** Salesloft.
@@ -379,9 +478,9 @@ A: It's software that records or reads customer conversations and explains them 
 Q: What's the difference between call recording and conversation intelligence?
 A: Recording keeps the call. Conversation intelligence helps you understand it, by finding key moments, comparing calls and pointing out what may need attention. Many products do both.
 Q: Which conversation intelligence tools suit a small team?
-A: Avoma has public prices and lets you add coaching for a few people. Omniscient suits a small team that mostly wants deals, notes and follow-ups looked after, and it includes the CRM. Try both with the same calls before you decide.
+A: Fireflies has the lowest price here with call analysis included. Avoma has public prices and lets you add coaching for a few people. Omniscient suits a small team that mostly wants deals, notes and follow-ups looked after, and it includes the CRM. Try your two favorites with the same calls before you decide.
 Q: Can conversation intelligence update your CRM?
-A: Often, yes. Omniscient suggests changes to the deal with the buyer's words beside them. Modjo, Salesloft and Avoma can fill in fields in the CRM you already use, though Avoma does it through an add-on.
+A: Often, yes. Omniscient suggests changes to the deal with the buyer's words beside them. Modjo, Claap, Sybill, Salesloft and Avoma can fill in fields in the CRM you already use, though Avoma does it through an add-on.
 Q: Do customers need to agree to call analysis?
 A: Tell them, and check the consent rules for your location and theirs. Some places need everyone to agree before a call is recorded. A short, friendly explanation at the start is good manners everywhere.
 ```

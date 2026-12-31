@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Designers and Creative Studios (2027)"
+title: "12 Best CRMs for Designers and Creative Studios (2027)"
 slug: best-crm-for-designers
 target_keyword: "crm for designers"
-meta_description: "9 CRMs for design, video and photo studios. Compare how each one tracks clients and enquiries, plus its main features, pros and cons, and price for three."
+meta_description: "12 CRMs for design, video and photo studios. Compare how each one tracks clients and enquiries, plus its main features, pros and cons, and price for three."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for designers, photographers and video studios, and what each one costs for three people."
+updated: 2026-12-31
+summary: "The 12 best CRMs for designers, photographers and video studios, and what each one costs for three people."
 ---
 
-# 9 Best CRMs for Designers and Creative Studios (2027)
+# 12 Best CRMs for Designers and Creative Studios (2027)
 
 Many studios move between two extremes: months with more work than they can take on, and quiet ones with nothing booked. The two are often connected. When everyone is busy with a project, nobody has time to write to past clients or follow up on enquiries, and the gap shows a few months later.
 
 A CRM helps you keep those conversations going. It holds a list of everyone you've worked with or would like to work with, along with a date to contact each of them.
 
-This guide compares the 9 best CRMs for designers, photographers and video studios, with their main features, pros and cons, and the price for a studio of three. You'll also find a simple weekly routine for keeping enquiries coming in.
+This guide compares the 12 best CRMs for designers, photographers and video studios, with their main features, pros and cons, and the price for a studio of three. You'll also find a simple weekly routine for keeping enquiries coming in.
 
 ## What should a designer look for in a CRM?
 
@@ -38,9 +38,9 @@ col: You can skip
 
 The design of the tool deserves some weight. If you find it unpleasant to look at, you're less likely to open it, and the records will go out of date.
 
-You may also be looking for a different type of software. HoneyBook, Dubsado and Studio Ninja are made for creatives and are usually compared for contracts and bookings. They aren't reviewed here, because this list focuses on winning work and keeping clients.
+You'll see two types of software in this list. Most are general CRMs, which are strongest at tracking people and enquiries. HoneyBook, Dubsado and Bonsai are client management tools for service businesses, so they also cover contracts and invoices. If your evenings go on paperwork, look at those three first. If your problem is finding work or staying in touch, a general CRM will usually help more.
 
-## 9 best CRMs for designers in 2027
+## 12 best CRMs for designers in 2027
 
 Prices in this table are per month for three people, using yearly billing where it's offered:
 
@@ -49,8 +49,11 @@ Tool | Domain | Best for | Projects too | Price for 3 people
 Capsule | capsulecrm.com | A small studio that wants clients and projects together | Yes, on Growth | [$54/month](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$177/month](/pricing/)
 Attio | attio.com | Studios that want a clean, flexible design | You build it | [$0](https://attio.com/pricing)
+HoneyBook | honeybook.com | Proposals, contracts and payments in one link | Yes | [$83/month](https://www.honeybook.com/pricing)
 folk | folk.app | Work that comes through referrals | No | [$72/month](https://www.folk.app/pricing)
+Bonsai | hellobonsai.com | Studios that bill by the hour | Yes | [$27/month](https://www.hellobonsai.com/pricing)
 monday CRM | monday.com | Video teams and photo shoots | Yes | [$36/month](https://monday.com/crm/pricing)
+Dubsado | dubsado.com | Branded forms and a set client process | Yes | [$28/month](https://www.dubsado.com/pricing)
 Copper | copper.com | Studios on Google Workspace | Yes | [$69/month](https://www.copper.com/pricing)
 Streak | streak.com | Studios that work from Gmail | Through pipelines | [$147/month](https://www.streak.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Very simple contact tracking | Through pipelines | [$45/month](https://www.lessannoyingcrm.com/pricing)
@@ -190,7 +193,45 @@ Here are Attio's main features:
 
 Attio is the best free option for a studio of three. If you later need shared emails, Plus costs $110 a month for three people. Choose Capsule if you'd like project tracking that's ready to use.
 
-### 4. folk
+### 4. HoneyBook
+
+- **Best for:** Photographers and designers who want a client to approve, sign and pay in one go
+- **Pricing:** Starter is $30 a month, Essentials is $38 and Premium is $83, all billed yearly. Three people need Premium, unless one of them can work as a collaborator
+
+HoneyBook is a client management platform for small service businesses, with a pipeline, contracts, invoices and payments. It follows a project from the first enquiry to the last payment. Someone fills in the form on your site, a project opens on your pipeline, and you reply from there.
+
+The proposal is the part most studios will notice. You can put your packages, the contract and the invoice in one file, so a couple booking a photo session can choose, sign and pay without waiting for three separate emails. You can also bring in a design from Canva if you want the file to match your own style.
+
+Photographers get one extra that suits them well. HoneyBook connects with Pic-Time, so a finished gallery can be linked to the project it belongs to.
+
+Here are HoneyBook's main features:
+
+- **Unlimited clients and projects:** on every plan
+- **Customizable pipeline:** track each project through your own stages, on every plan
+- **Proposals, contracts and invoices:** on every plan
+- **Client portal:** one page where a client finds their files, on every plan
+- **Lead forms:** up to 2 on Starter, 10 on Essentials and unlimited on Premium
+- **Automations and unlimited session types:** from Essentials
+- **QuickBooks Online:** from Essentials
+- **Team members:** up to 2 on Essentials and unlimited on Premium
+- **HoneyBook AI:** email drafts, meeting notes and follow-up suggestions
+- **Canva, Zapier, Zoom and Pic-Time connections**
+
+**Pros**
+
+- **Fewer steps before you're paid:** The client can approve the work, sign and pay from the same file.
+- **Made for project work:** The pipeline tracks jobs, so you don't have to rename sales stages to fit a studio.
+- **A long safety net:** There's a 60-day money-back guarantee on top of the free trial.
+
+**Cons**
+
+- **The third person is expensive:** Essentials stops at two team members, and Premium costs more than twice as much.
+- **Payment fees apply:** Card payments start at 2.9% plus 25 cents each, and bank transfers cost 1.5%.
+- **It waits for enquiries:** The tools begin when a lead arrives, so you'd still need your own way to reach new clients.
+
+HoneyBook is a strong option for one or two people who sell packages, such as portrait sessions, brand kits or event films. A pair pays $38 a month on Essentials. A studio of three pays $83, and Dubsado includes three people for less if you don't mind more setup.
+
+### 5. folk
 
 - **Best for:** Studios that get most of their work through referrals
 - **Pricing:** Starts at $24 per user a month, billed yearly. Three people pay $72, or $144 on Premium
@@ -228,7 +269,44 @@ Here are folk's main features:
 
 folk is a good fit if your next project usually comes from someone you already know. Start with Standard at $72 a month for three, and move to Premium when you want to track quotes. If your work comes from website visitors, HubSpot is a better match.
 
-### 5. monday CRM
+### 6. Bonsai
+
+- **Best for:** Design studios that charge by the hour or on a retainer
+- **Pricing:** Basic is $9 per user a month, Essentials is $19 and Premium is $29, billed yearly. Three people pay $27, $57 or $87
+
+Bonsai is a business management tool for agencies and freelancers that joins client records with projects, time tracking and billing. It's now part of Zoom. Where most CRMs stop when the client says yes, Bonsai carries on through the work and tells you whether the job made money.
+
+Suppose you quote 40 hours for a brand identity. You can track time against the project, see how much of the budget is left, and turn those hours into an invoice at the end. After a few projects, you'll have a much better idea of what to charge for the next one.
+
+The client side is there too. Each client has a record with notes, files and contracts, and accepted deals pass their details to the project so you don't type them twice.
+
+Here are Bonsai's main features:
+
+- **Client records and unlimited projects:** on every plan
+- **Time tracking and tasks:** on every plan
+- **Proposals, contracts and invoices:** from Essentials
+- **Client portal, forms and scheduling:** from Essentials
+- **Deals pipeline:** from Premium
+- **Workload and Gantt views:** see who's busy and how dates overlap, from Premium
+- **Profit and productivity reports:** from Premium
+- **QuickBooks, Xero, Zapier and Calendly:** from Premium
+- **Apps:** iPhone, Android, Mac and Chrome
+
+**Pros**
+
+- **Hours and invoices are connected:** You won't have to copy a timesheet into another tool at the end of the month.
+- **You learn which work pays:** Premium reports show profit by project.
+- **Priced per person from $9:** A freelancer can begin with a small bill.
+
+**Cons**
+
+- **The pipeline needs Premium:** Tracking enquiries by stage costs $29 a user.
+- **Basic can't invoice:** Proposals, contracts and payments begin on Essentials.
+- **A short trial:** You get 7 days, so have a real project ready to test it with.
+
+Bonsai suits a branding, web or UX studio where time is the main cost. Budget $87 a month for three if you want the pipeline as well. If you sell fixed packages and never look at hours, HoneyBook is a simpler match.
+
+### 7. monday CRM
 
 - **Best for:** Video teams and photographers with complex shoots
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with three seats minimum, so $36 for three
@@ -264,7 +342,44 @@ Here are monday CRM's main features:
 
 monday CRM is the best choice for video teams and larger shoots. Three people pay $36 a month on Basic or $51 on Standard. A two-person branding studio would pay for an unused seat, so Capsule or Attio is a better option there.
 
-### 6. Copper
+### 8. Dubsado
+
+- **Best for:** Studios with a set process they'd like to repeat for every client
+- **Pricing:** Starter is $35 a month or $335 a year. Premier is $55 a month or $525 a year. Three extra users are included
+
+Dubsado is a client management system for service businesses that covers lead forms, contracts, invoices and client portals. Its forms can carry your own branding, which matters when a prospective client is judging your taste from the first page they open.
+
+The feature to look at is workflows, on the Premier plan. A workflow is a list of steps that runs by itself. After an enquiry, for example, it could send your welcome guide, wait two days, offer a call and then send the questionnaire. You can ask to approve a step before it goes out.
+
+Writing those steps takes a few evenings, and it helps to have a process you're already happy with. If each project still runs differently, wait until a pattern appears.
+
+Here are Dubsado's main features:
+
+- **Unlimited projects and clients:** on both plans
+- **Invoices and payment plans:** split a fee into parts with reminders, on both plans
+- **Contracts and client portals:** on both plans
+- **Form and email templates:** on both plans
+- **Lead capture forms:** one on Starter and unlimited on Premier
+- **Automated workflows and scheduling:** on Premier
+- **Public proposals:** on Premier
+- **Zapier and bookkeeping connections:** on Premier
+- **MCP:** ask Claude or ChatGPT about your business, on both plans while it's in testing
+
+**Pros**
+
+- **The team price is low:** A studio of three pays the same as one person, about $28 a month on Starter's yearly plan.
+- **Your brand on every page:** Forms, proposals and the client portal can match your studio.
+- **Steps run on their own:** On Premier, routine emails go out while you're on a shoot.
+
+**Cons**
+
+- **Automation costs more:** Workflows, scheduling and Zapier all need Premier.
+- **One lead form on Starter:** That's tight if you offer both weddings and commercial work.
+- **A second brand is extra:** Each one adds $10 a month.
+
+Dubsado is good value for a small studio with a clear, repeatable service. Most teams will want Premier, which works out at about $44 a month on the yearly plan. If you'd like to be running this week with less to configure, choose HoneyBook.
+
+### 9. Copper
 
 - **Best for:** Studios that run on Google Workspace
 - **Pricing:** Basic is $23 per seat a month, or $69 for three. Professional is $59, or $177 for three, all billed yearly
@@ -304,7 +419,7 @@ Here are Copper's main features:
 
 Copper is a good option if your whole studio uses Google. Expect to need Professional in the end, at $177 a month for three. At that price, compare it with Capsule Growth, which includes project boards for $108.
 
-### 7. Streak
+### 10. Streak
 
 - **Best for:** Studios that manage everything from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly, or $147 for three
@@ -340,7 +455,7 @@ Here are Streak's main features:
 
 Streak is easy to adopt if you already work in Gmail, but it has one of the highest starting prices on this list. Three people pay $147 a month on Pro. If the inbox approach appeals to you but the price doesn't, look at Copper Basic for $69.
 
-### 8. Less Annoying CRM
+### 11. Less Annoying CRM
 
 - **Best for:** Studios that want simple contact tracking and reminders
 - **Pricing:** $15 per user a month, plus tax, or $45 for three
@@ -379,7 +494,7 @@ Here are Less Annoying CRM's main features:
 
 Choose Less Annoying CRM if other tools have felt too complicated to keep using. Three people pay $45 a month plus tax. If the look of the software matters to you, Attio has a more modern design and is free for the same team size.
 
-### 9. HubSpot
+### 12. HubSpot
 
 - **Best for:** Studios that get enquiries through their website
 - **Pricing:** Free for two users, then from $20 per seat a month, or $60 for three
@@ -452,6 +567,8 @@ Then add a stage called "not now". A restaurant that can't afford you before it 
 
 Capsule is the best choice for most small studios, because it covers both clients and projects. Attio is free for three people and has a clean, modern design. For video work, monday CRM can handle your crew and equipment as well.
 
+If contracts and invoices take up most of your time, choose HoneyBook when there are one or two of you, Dubsado for a team of three with a fixed process, or Bonsai if you bill by the hour.
+
 If you're happy with your work but unsure where the next project will come from, try [Omniscient](/). It finds potential clients and keeps in touch with them while you're working.
 
 Whichever you pick, begin by adding ten past clients and a date to contact each one. That short list could lead to your next project, and it takes less than an hour. Enjoy the work it brings in!
@@ -468,7 +585,7 @@ A: Once you have about 30 past clients and contacts, it helps. Before that, a si
 Q: What is the best free CRM for creative studios?
 A: Attio is free for up to three seats, so it covers a small studio. Capsule and HubSpot are free for two users.
 Q: What is the best CRM for photographers?
-A: If you want bookings, contracts and galleries together, look at a studio tool made for photographers. If you want more business clients, Capsule or Omniscient is a better fit.
+A: If you want bookings, contracts and payments together, HoneyBook is a good place to start, and it connects to Pic-Time galleries. If you want more business clients, Capsule or Omniscient is a better fit.
 Q: How do designers get steady clients?
 A: Mostly by staying in touch with people who already liked their work. Five short messages a week, sent during busy months too, usually bring better results than a big effort when work runs out.
 ```

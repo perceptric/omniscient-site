@@ -112,7 +112,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 14 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -199,6 +199,102 @@
       "claim": "Five people: Copper 5 x 59 = $295, Nutshell 5 x 13 = $65. Two people on Less Annoying CRM: 2 x 15 = $30",
       "status": "math",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "capsule-price",
+      "claim": "Capsule: free for 2 users and 250 contacts; Starter $18, Growth $36, Advanced $54, Ultimate $72 a user a month billed annually ($22, $40, $60, $75 monthly); Starter 30,000 contacts, email templates and shared mailbox; Growth 60,000 contacts, 5 pipelines and project boards, automations, email sync, reports, AI summaries and connectors; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/signup/ (capsulecrm.com/pricing/ redirects there)"
+    },
+    {
+      "id": "capsule-mc",
+      "claim": "Capsule's Mailchimp integration is on all plans and adds or updates audience members; the webhook part, on paid plans, adds new subscribers as contacts, notes updates with a task and tags people who unsubscribe; tags map to Mailchimp groups; no bulk removal; changes by a Mailchimp admin or API don't come through; checkboxes and partial addresses don't sync; role addresses are rejected by Mailchimp",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/support/integrations/mailchimp-integration/"
+    },
+    {
+      "id": "capsule-math",
+      "claim": "Three people on Starter pay $54 a month",
+      "status": "math",
+      "evidence": "3 x $18 = $54"
+    },
+    {
+      "id": "salesforce-price-mc",
+      "claim": "Salesforce Starter Suite $25 a user a month, Pro Suite $100 billed annually, Core $195; quotes and forecasts from Pro Suite; Flow Builder with 5 flows on Pro Suite; deal scoring from Core; Slack included and automatic email and calendar sync on Starter; 30-day trial with no card",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "salesforce-mc",
+      "claim": "Mailchimp for Salesforce by Beaufort 12 costs from $25 a month for up to 10,000 active audience members; duplicates across audiences count twice; email activity beside Salesforce records and in reports; scheduled imports from any object; opt-out sync; 14-day trial; Salesforce and Mailchimp subscriptions are separate",
+      "status": "supported",
+      "evidence": "https://www.beaufort12.com/mailchimp/pricing and https://www.beaufort12.com/mailchimp/features"
+    },
+    {
+      "id": "salesforce-mc-listing",
+      "claim": "Mailchimp's own directory lists the Beaufort 12 app as a paid Salesforce integration with two-way sync",
+      "status": "supported",
+      "evidence": "https://mailchimp.com/integrations/salesforce/"
+    },
+    {
+      "id": "salesforce-mc-math",
+      "claim": "Five people on Starter Suite plus the app cost $150 a month",
+      "status": "math",
+      "evidence": "5 x $25 + $25 = $150"
+    },
+    {
+      "id": "monday-price-mc",
+      "claim": "monday CRM Basic $12, Standard $17, Pro $28 a seat a month billed yearly; from 3 users; 1,000, 10,000 and 100,000 contacts and deals; 250 and 25,000 custom automations; mass emails and sequences on Pro; 14-day trial with no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-mc",
+      "claim": "monday.com's Mailchimp integration adds subscribers to monday.com, turns contacts into Mailchimp subscribers, tracks campaigns sent with stats and notifications",
+      "status": "supported",
+      "evidence": "https://monday.com/integrations/mailchimp"
+    },
+    {
+      "id": "monday-mc-math",
+      "claim": "Three seats on Standard cost $51 a month",
+      "status": "math",
+      "evidence": "3 x $17 = $51"
+    },
+    {
+      "id": "zoho-price-mc",
+      "claim": "Zoho CRM is free for 3 users; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (opened in a browser)"
+    },
+    {
+      "id": "zoho-mc",
+      "claim": "Mailchimp for Zoho CRM is a paid extension by Rays and Reach Solutions; compatible with Enterprise, Ultimate, CRM Plus and Zoho One; imports audiences, syncs leads and contacts views, matches opt-outs and email changes, links campaigns and gives a campaign summary; 100+ installs and no ratings; free trial",
+      "status": "supported",
+      "evidence": "https://marketplace.zoho.com/app/crm/mailchimp-for-zoho-crm"
+    },
+    {
+      "id": "zoho-features-mc",
+      "claim": "5,000 records on Free and 100,000 on Standard; mass email 250 a day on Standard, 500 on Professional and 1,000 on Enterprise; cadences, forecasting and calling from Standard; Blueprint and AI agents from Professional; territories from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-mc-math",
+      "claim": "Five people on Enterprise cost $200 a month; 4,200 readers at 1,000 mass emails a day take five days",
+      "status": "math",
+      "evidence": "5 x $40 = $200; 4,200 / 1,000 = 4.2, so a fifth day"
+    },
+    {
+      "id": "engagebay",
+      "claim": "EngageBay: free for 15 users with 250 contacts and 1,000 branded emails; Basic $13.79 a user a month billed yearly ($14.99 monthly) with 500 contacts and 3,000 emails; Growth $59.79 ($64.99) with 5,000 contacts, 25,000 emails and marketing automation; Pro $110.39 ($119.99) with 10,000 contacts, 50,000 emails, phone support and custom reports; email broadcasts, sequences, landing pages, CRM, helpdesk and live chat on every plan; free migration",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing (monthly and yearly clicked in a browser)"
+    },
+    {
+      "id": "engagebay-math",
+      "claim": "4,200 readers need Growth (5,000 contacts); 8,400 emails a month fit in 25,000; two people pay $119.58",
+      "status": "math",
+      "evidence": "2 x $59.79 = $119.58"
     }
   ]
 }

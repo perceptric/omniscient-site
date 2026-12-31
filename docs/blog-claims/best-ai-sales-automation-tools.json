@@ -139,6 +139,60 @@
       "claim": "Heating and cooling maintenance company, five reps, 40 inquiries; waits 6, 5, 4 and 2; reply within five minutes; 10 leads; 60 conversations; 30 Zaps; 20 or hundreds of requests a month; four products; team of five",
       "status": "example",
       "evidence": "sample numbers worded as an example"
+    },
+    {
+      "id": "attio",
+      "claim": "Free up to 3 seats; Plus $40 a month with 1 seat then $35; Pro $100 with 1 seat then $79, billed yearly; workflows, enrichment, Ask Attio and MCP on every plan; sequences and call intelligence from Pro; workspace credits 250 on Free and 1,500 on Plus",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "attio-workflows",
+      "claim": "Describe the goal and Attio assembles a workflow to approve; test block by block; web research, scoring, routing with a draft email, briefing and follow-up agents",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/automations (read December 31, 2026)"
+    },
+    {
+      "id": "reply",
+      "claim": "Email Volume from $49 a month billed yearly for 1,000 active contacts; Multichannel $89 a user; LinkedIn $69 and calls and SMS $29 an account on the email plan; 50 live data credits; unlimited emails and warm-up; Jason AI SDR from $500 a month billed yearly; 1+ billion contacts; 14-day trial without LinkedIn and calling automation; Salesforce, HubSpot, Pipedrive, Copper and Close",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "reply-jason",
+      "claim": "Jason finds and researches prospects, writes, handles replies and books, in 50+ languages, with approval modes",
+      "status": "supported",
+      "evidence": "https://reply.io/jason-ai/ (read December 31, 2026) and docs/blog-claims/best-ai-sales-agents.json"
+    },
+    {
+      "id": "lindy",
+      "claim": "From $49.99 a month per active user with 5,000 credits in a shared pool; $50 in free credits for 7 days; everyday asks 2 to 250 credits, deep work 250 to 1,000; pauses when the pool runs out; approvals built in; 3,000+ integrations and MCP; inbox, meetings, briefs, routines",
+      "status": "supported",
+      "evidence": "https://www.lindy.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "lindy-home",
+      "claim": "Works in Slack, Teams, email and text; replies to new leads and adds them to HubSpot; anything with outside impact waits for an OK at first",
+      "status": "supported",
+      "evidence": "https://www.lindy.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "artisan",
+      "claim": "Ava and Aaron, price through sales; email, LinkedIn and ads; dialer for reps; Salesforce, HubSpot and Slack; onboarding, CRM setup and CSM on every plan; Aaron chats by text and video, qualifies and books; Ava follows up when visitors don't book",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-ava",
+      "claim": "300 million+ contacts; autonomous by default with approvals at any stage, and most teams start with approvals; locks on tone, length and channels; Ava can't make calls",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/ai-sales-agent (read December 31, 2026, docs/blog-claims/artisan-alternatives.json)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Five people a month: Attio Pro $416, Reply.io Multichannel $445, Lindy about $250; 14 tools, seven of them in the chart",
+      "status": "math",
+      "evidence": "$100 + 4 x $79 = $416; 5 x $89 = $445; 5 x $49.99 = $249.95; rows counted"
     }
   ]
 }

@@ -1,258 +1,342 @@
 {
- "evidence_scope": "Vendor pricing and product pages, and the law texts linked in the post, read December 31, 2026; Omniscient facts from docs/omniscient-description.md and /pricing/",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "zoominfo-1",
-   "claim": "ZoomInfo packages start at $3K ($3,000) a year; Enterprise through sales; Starter package named on the page",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-2",
-   "claim": "ZoomInfo: unlimited users, pay once per record with updates and re-pulls free for 12 months, tasks pause when credits run out",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-3",
-   "claim": "ZoomInfo: intent, WebSights visitors, Chorus call recording, enrichment and Do Not Call lists in every package; 3 (three) custom intent topics, SCIM and priority onboarding on Enterprise",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-4",
-   "claim": "ZoomInfo lists 420M+ (420 million) contacts and 145M+ (145 million) companies",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-5",
-   "claim": "ZoomInfo tracks more than 4,500 intent topics",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/data (read Dec 31, 2026)"
-  },
-  {
-   "id": "zoominfo-6",
-   "claim": "ZoomInfo free trial needs no credit card",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/free-trial (read Dec 31, 2026)"
-  },
-  {
-   "id": "ziterm-1",
-   "claim": "The licence terms say the agreement is not cancellable and stays in effect until it expires or is terminated under its terms; access ends and data uploaded is destroyed at the end, and records obtained during the term may still be used subject to the agreement (section 3)",
-   "status": "supported",
-   "evidence": "https://www.zoominfo.com/legal/ltc (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-1",
-   "claim": "Cognism Standard and Pro include 5 (five) seats each, price through sales; 1 credit = 1 contact with email and phone, a second credit only if they change jobs",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-2",
-   "claim": "Cognism Pro: intent data from Bombora up to 12 topics of 11,000+, mobile checks on request, premium mobile filter; both plans: signals, CSV enrichment, MCP and API",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-3",
-   "claim": "Cognism says teams with at least 5 (five) salespeople often see the most value, especially prospecting into Europe; director-level and above refreshed every 30 days; phone-verified mobiles; North America and APAC covered; Salesforce, HubSpot, Pipedrive, Dynamics, Outreach, Salesloft",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-4",
-   "claim": "Cognism screens numbers against Do Not Call lists in 12 countries including the UK, Germany, France, Ireland, Spain, Portugal, Sweden, Belgium, US; ISO 27001, SOC 2; notifies people; each party an independent controller responsible for its own use",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/compliance (read Dec 31, 2026)"
-  },
-  {
-   "id": "cognism-5",
-   "claim": "Cognism does not usually give coverage figures and asks buyers to check their target market with a rep",
-   "status": "supported",
-   "evidence": "https://www.cognism.com/faq (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-1",
-   "claim": "Apollo: Free $0 with 75 credits a month; Basic $49 yearly or $65 monthly with 2,500; Professional $79 or $99 with 4,000, per seat",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-2",
-   "claim": "Apollo: an email costs 1 credit, a phone number 8; unused credits expire each cycle; one plan for all seats; free plan has no end date; Free sends only from Gmail",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-3",
-   "claim": "Apollo: 2 (two) sequences on Free, unlimited from Basic; intent topics 1 on Free and 6 on Basic and Professional; call recording 150 minutes on Free and Basic, 4,000 on Professional; dialer; Salesforce and HubSpot; annual plans paid upfront, no refunds for unused time",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "apollo-4",
-   "claim": "Apollo has 240M+ (240 million) contacts and 30M+ (30 million) companies, waterfall over 20+ data partners",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-1",
-   "claim": "Lusha: Free 40 credits a month; Starter $37.45 yearly or $49.90 monthly, 400 credits, 1 user; Pro $52.45 or $69.90, 600 credits, 2 (two) users, up to 10; Premium $299.95 or $399.90, 3,400 credits, 5 users; Scale custom",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-2",
-   "claim": "Lusha: email 1 credit, phone 5; extra user $37.45 a month yearly on Pro; monthly Pro and Premium credits roll over up to twice the monthly amount; annual credits reset at year end",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-3",
-   "claim": "Lusha: extension, CRM export, CSV export and email sequences on every plan; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call checks only on Scale",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-4",
-   "claim": "Lusha lists 515M+ (515 million) contacts, 132M+ (132 million) in the US, 32 buying signal types",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "lusha-5",
-   "claim": "Lusha gets data from community members, other companies and public information",
-   "status": "supported",
-   "evidence": "https://www.lusha.com/our-data/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-1",
-   "claim": "Omniscient: $59 a seat a month billed yearly, $71 monthly, one plan; 500 verified contacts and 1,000 AI credits per seat; extra contacts 4 cents, extra AI credits 1 cent",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-2",
-   "claim": "Omniscient: searches 808 million professionals; only a verified work email counts; a mobile number counts as 10 contacts; unused contacts stay",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-3",
-   "claim": "Omniscient: 2 (two) prospecting agents per seat, hiring signals, website visitors, Chrome extension, email and LinkedIn outreach, 14-day trial with 300 verified contacts and no card; about 100 apps, MCP and API; no dialer or third-party intent feed; imports from HubSpot, Salesforce, Attio, Pipedrive and CSV",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "omniscient-4",
-   "claim": "LinkedIn does not allow unauthorized automation",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read Dec 31, 2026)"
-  },
-  {
-   "id": "clay-1",
-   "claim": "Clay: Free $0 (100 credits, 500 actions); Launch $167 a month yearly or $185 monthly; Growth $446 or $495; Enterprise custom; unlimited users; 150+ providers; CRM sync from Growth; job change signals from Launch; Claygent",
-   "status": "supported",
-   "evidence": "https://www.clay.com/pricing (read Dec 31, 2026)"
-  },
-  {
-   "id": "salesintel-1",
-   "claim": "SalesIntel: no public price; unlimited users, unlimited export and enrichment credits, 10 Research on Demand credits per user a month; dedicated success manager; Salesforce, HubSpot, Marketo, Salesloft, Outreach, Dynamics, Zoho; Bombora intent, VisitorIntel, AdsIntel and FormsIntel add-ons; AI dialer in beta; technographics",
-   "status": "supported",
-   "evidence": "https://salesintel.io/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "salesintel-2",
-   "claim": "SalesIntel: 200M+ (200 million) contacts, 54M+ (54 million) verified mobiles, 2,000+ human researchers, 95% accuracy claimed",
-   "status": "supported",
-   "evidence": "https://salesintel.io/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "leadiq-1",
-   "claim": "LeadIQ: Free 1 user and 50 credits; Pro $15 a month billed yearly with 2,400 credits a year, up to 5 (five) users; Enterprise custom; email 1 credit, phone 10, account enrichment 3; 30-day free trial",
-   "status": "supported",
-   "evidence": "https://leadiq.com/pricing (read in a browser) (read Dec 31, 2026)"
-  },
-  {
-   "id": "leadiq-2",
-   "claim": "LeadIQ: Chrome extension, job-change tracking, AI message writer, CRM enrichment, MCP; CSV enrichment, Salesforce duplicate detection and custom field mapping on Enterprise",
-   "status": "supported",
-   "evidence": "https://leadiq.com/pricing (read in a browser) (read Dec 31, 2026)"
-  },
-  {
-   "id": "uplead-1",
-   "claim": "UpLead: Essentials $74 a month yearly or $99 monthly with 170 credits; Plus $149 or $199 with 400; Professional custom; 7-day (seven days) trial with 5 credits; Essentials and Plus are single-user",
-   "status": "supported",
-   "evidence": "https://www.uplead.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "uplead-2",
-   "claim": "UpLead: 1 credit = email and mobile; mobile numbers and email checks on every plan; CRM connections from Essentials; enrichment and advanced filters from Plus; intent, full API and team accounts on Professional",
-   "status": "supported",
-   "evidence": "https://www.uplead.com/pricing/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "uplead-3",
-   "claim": "UpLead: 200M+ (200 million) contacts, 95% accuracy guarantee, emails checked in real time at download",
-   "status": "supported",
-   "evidence": "https://www.uplead.com/our-data/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "uplead-4",
-   "claim": "UpLead: 50+ filters, credits refunded for bounces and poor data",
-   "status": "supported",
-   "evidence": "https://www.uplead.com/ (read Dec 31, 2026)"
-  },
-  {
-   "id": "math-1",
-   "claim": "ZoomInfo $250 a month is $3,000 over 12",
-   "status": "math",
-   "evidence": "3,000/12"
-  },
-  {
-   "id": "math-2",
-   "claim": "Five Apollo Basic seats $245; five Omniscient seats $295 with 2,500 contacts; three Omniscient seats $177 with 1,500; three Apollo seats $147 with 7,500 credits",
-   "status": "math",
-   "evidence": "5x49; 5x59; 5x500; 3x59; 3x500; 3x49; 3x2,500"
-  },
-  {
-   "id": "math-3",
-   "claim": "Lusha Pro with 800 credits is $69.95 a month yearly; with a third user at $37.45 it is $107.40",
-   "status": "math",
-   "evidence": "69.95 + 37.45, both on https://www.lusha.com/pricing/"
-  },
-  {
-   "id": "math-4",
-   "claim": "500 emails and 60 phones: Lusha 800 credits, Apollo 980, Omniscient 1,100",
-   "status": "math",
-   "evidence": "500+60x5; 500+60x8; 500+60x10"
-  },
-  {
-   "id": "math-5",
-   "claim": "Lusha Pro at $52.45 is under a quarter of $250; free 40 credits is 8 (eight) phone numbers",
-   "status": "math",
-   "evidence": "52.45/250 = 21%; 40/5"
-  },
-  {
-   "id": "math-6",
-   "claim": "LeadIQ 2,400 credits a year is 200 a month, or 20 phone numbers",
-   "status": "math",
-   "evidence": "2,400/12; 200/10"
-  },
-  {
-   "id": "example-7",
-   "claim": "Three reps, 500 contacts and 60 mobiles a month; start three months ahead; look up 50 customers; run both for two weeks",
-   "status": "example",
-   "evidence": "A sample team and plan"
-  },
-  {
-   "id": "example-8",
-   "claim": "Visitors screenshot shows five companies, Brightline Freight with 14 pages in 4 visits",
-   "status": "example",
-   "evidence": "assets/blog/product/website-visitors.webp, sample data"
-  }
- ]
+  "evidence_scope": "Vendor pricing and product pages, and the law texts linked in the post, read December 31, 2026; Omniscient facts from docs/omniscient-description.md and /pricing/",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "zoominfo-1",
+      "claim": "ZoomInfo packages start at $3K ($3,000) a year; Enterprise through sales; Starter package named on the page",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-2",
+      "claim": "ZoomInfo: unlimited users, pay once per record with updates and re-pulls free for 12 months, tasks pause when credits run out",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-3",
+      "claim": "ZoomInfo: intent, WebSights visitors, Chorus call recording, enrichment and Do Not Call lists in every package; 3 (three) custom intent topics, SCIM and priority onboarding on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-4",
+      "claim": "ZoomInfo lists 420M+ (420 million) contacts and 145M+ (145 million) companies",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-5",
+      "claim": "ZoomInfo tracks more than 4,500 intent topics",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/data (read Dec 31, 2026)"
+    },
+    {
+      "id": "zoominfo-6",
+      "claim": "ZoomInfo free trial needs no credit card",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/free-trial (read Dec 31, 2026)"
+    },
+    {
+      "id": "ziterm-1",
+      "claim": "The licence terms say the agreement is not cancellable and stays in effect until it expires or is terminated under its terms; access ends and data uploaded is destroyed at the end, and records obtained during the term may still be used subject to the agreement (section 3)",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/legal/ltc (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-1",
+      "claim": "Cognism Standard and Pro include 5 (five) seats each, price through sales; 1 credit = 1 contact with email and phone, a second credit only if they change jobs",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-2",
+      "claim": "Cognism Pro: intent data from Bombora up to 12 topics of 11,000+, mobile checks on request, premium mobile filter; both plans: signals, CSV enrichment, MCP and API",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-3",
+      "claim": "Cognism says teams with at least 5 (five) salespeople often see the most value, especially prospecting into Europe; director-level and above refreshed every 30 days; phone-verified mobiles; North America and APAC covered; Salesforce, HubSpot, Pipedrive, Dynamics, Outreach, Salesloft",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-4",
+      "claim": "Cognism screens numbers against Do Not Call lists in 12 countries including the UK, Germany, France, Ireland, Spain, Portugal, Sweden, Belgium, US; ISO 27001, SOC 2; notifies people; each party an independent controller responsible for its own use",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/compliance (read Dec 31, 2026)"
+    },
+    {
+      "id": "cognism-5",
+      "claim": "Cognism does not usually give coverage figures and asks buyers to check their target market with a rep",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/faq (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-1",
+      "claim": "Apollo: Free $0 with 75 credits a month; Basic $49 yearly or $65 monthly with 2,500; Professional $79 or $99 with 4,000, per seat",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-2",
+      "claim": "Apollo: an email costs 1 credit, a phone number 8; unused credits expire each cycle; one plan for all seats; free plan has no end date; Free sends only from Gmail",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-3",
+      "claim": "Apollo: 2 (two) sequences on Free, unlimited from Basic; intent topics 1 on Free and 6 on Basic and Professional; call recording 150 minutes on Free and Basic, 4,000 on Professional; dialer; Salesforce and HubSpot; annual plans paid upfront, no refunds for unused time",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "apollo-4",
+      "claim": "Apollo has 240M+ (240 million) contacts and 30M+ (30 million) companies, waterfall over 20+ data partners",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-1",
+      "claim": "Lusha: Free 40 credits a month; Starter $37.45 yearly or $49.90 monthly, 400 credits, 1 user; Pro $52.45 or $69.90, 600 credits, 2 (two) users, up to 10; Premium $299.95 or $399.90, 3,400 credits, 5 users; Scale custom",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-2",
+      "claim": "Lusha: email 1 credit, phone 5; extra user $37.45 a month yearly on Pro; monthly Pro and Premium credits roll over up to twice the monthly amount; annual credits reset at year end",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-3",
+      "claim": "Lusha: extension, CRM export, CSV export and email sequences on every plan; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call checks only on Scale",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-4",
+      "claim": "Lusha lists 515M+ (515 million) contacts, 132M+ (132 million) in the US, 32 buying signal types",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "lusha-5",
+      "claim": "Lusha gets data from community members, other companies and public information",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/our-data/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-1",
+      "claim": "Omniscient: $59 a seat a month billed yearly, $71 monthly, one plan; 500 verified contacts and 1,000 AI credits per seat; extra contacts 4 cents, extra AI credits 1 cent",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-2",
+      "claim": "Omniscient: searches 808 million professionals; only a verified work email counts; a mobile number counts as 10 contacts; unused contacts stay",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-3",
+      "claim": "Omniscient: 2 (two) prospecting agents per seat, hiring signals, website visitors, Chrome extension, email and LinkedIn outreach, 14-day trial with 300 verified contacts and no card; about 100 apps, MCP and API; no dialer or third-party intent feed; imports from HubSpot, Salesforce, Attio, Pipedrive and CSV",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "omniscient-4",
+      "claim": "LinkedIn does not allow unauthorized automation",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read Dec 31, 2026)"
+    },
+    {
+      "id": "clay-1",
+      "claim": "Clay: Free $0 (100 credits, 500 actions); Launch $167 a month yearly or $185 monthly; Growth $446 or $495; Enterprise custom; unlimited users; 150+ providers; CRM sync from Growth; job change signals from Launch; Claygent",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read Dec 31, 2026)"
+    },
+    {
+      "id": "salesintel-1",
+      "claim": "SalesIntel: no public price; unlimited users, unlimited export and enrichment credits, 10 Research on Demand credits per user a month; dedicated success manager; Salesforce, HubSpot, Marketo, Salesloft, Outreach, Dynamics, Zoho; Bombora intent, VisitorIntel, AdsIntel and FormsIntel add-ons; AI dialer in beta; technographics",
+      "status": "supported",
+      "evidence": "https://salesintel.io/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "salesintel-2",
+      "claim": "SalesIntel: 200M+ (200 million) contacts, 54M+ (54 million) verified mobiles, 2,000+ human researchers, 95% accuracy claimed",
+      "status": "supported",
+      "evidence": "https://salesintel.io/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "leadiq-1",
+      "claim": "LeadIQ: Free 1 user and 50 credits; Pro $15 a month billed yearly with 2,400 credits a year, up to 5 (five) users; Enterprise custom; email 1 credit, phone 10, account enrichment 3; 30-day free trial",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing (read in a browser) (read Dec 31, 2026)"
+    },
+    {
+      "id": "leadiq-2",
+      "claim": "LeadIQ: Chrome extension, job-change tracking, AI message writer, CRM enrichment, MCP; CSV enrichment, Salesforce duplicate detection and custom field mapping on Enterprise",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing (read in a browser) (read Dec 31, 2026)"
+    },
+    {
+      "id": "uplead-1",
+      "claim": "UpLead: Essentials $74 a month yearly or $99 monthly with 170 credits; Plus $149 or $199 with 400; Professional custom; 7-day (seven days) trial with 5 credits; Essentials and Plus are single-user",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "uplead-2",
+      "claim": "UpLead: 1 credit = email and mobile; mobile numbers and email checks on every plan; CRM connections from Essentials; enrichment and advanced filters from Plus; intent, full API and team accounts on Professional",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "uplead-3",
+      "claim": "UpLead: 200M+ (200 million) contacts, 95% accuracy guarantee, emails checked in real time at download",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/our-data/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "uplead-4",
+      "claim": "UpLead: 50+ filters, credits refunded for bounces and poor data",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/ (read Dec 31, 2026)"
+    },
+    {
+      "id": "math-1",
+      "claim": "ZoomInfo $250 a month is $3,000 over 12",
+      "status": "math",
+      "evidence": "3,000/12"
+    },
+    {
+      "id": "math-2",
+      "claim": "Five Apollo Basic seats $245; five Omniscient seats $295 with 2,500 contacts; three Omniscient seats $177 with 1,500; three Apollo seats $147 with 7,500 credits",
+      "status": "math",
+      "evidence": "5x49; 5x59; 5x500; 3x59; 3x500; 3x49; 3x2,500"
+    },
+    {
+      "id": "math-3",
+      "claim": "Lusha Pro with 800 credits is $69.95 a month yearly; with a third user at $37.45 it is $107.40",
+      "status": "math",
+      "evidence": "69.95 + 37.45, both on https://www.lusha.com/pricing/"
+    },
+    {
+      "id": "math-4",
+      "claim": "500 emails and 60 phones: Lusha 800 credits, Apollo 980, Omniscient 1,100",
+      "status": "math",
+      "evidence": "500+60x5; 500+60x8; 500+60x10"
+    },
+    {
+      "id": "math-5",
+      "claim": "Lusha Pro at $52.45 is under a quarter of $250; free 40 credits is 8 (eight) phone numbers",
+      "status": "math",
+      "evidence": "52.45/250 = 21%; 40/5"
+    },
+    {
+      "id": "math-6",
+      "claim": "LeadIQ 2,400 credits a year is 200 a month, or 20 phone numbers",
+      "status": "math",
+      "evidence": "2,400/12; 200/10"
+    },
+    {
+      "id": "example-7",
+      "claim": "Three reps, 500 contacts and 60 mobiles a month; start three months ahead; look up 50 customers; run both for two weeks",
+      "status": "example",
+      "evidence": "A sample team and plan"
+    },
+    {
+      "id": "example-8",
+      "claim": "Visitors screenshot shows five companies, Brightline Freight with 14 pages in 4 visits",
+      "status": "example",
+      "evidence": "assets/blog/product/website-visitors.webp, sample data"
+    },
+    {
+      "id": "rocketreach",
+      "claim": "700 million profiles, 60 million companies, sequences, extension",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-plans",
+      "claim": "Essentials $399 a year or $69 monthly; Pro + Phone $899 or $119; Ultimate + Phone $1,699 or $209; yearly plans have unlimited lookups with 1,200, 3,600 and 20,000 exports a year; monthly plans 100, 250 and 1,000 lookups; phones, org charts, news, technographics and CRM integrations from Pro; intent and healthcare data on Ultimate; personal and work emails",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-fair",
+      "claim": "Fair use limit of 10,000 lookups a month; bulk lookups, CSV downloads and CRM exports use exports",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/resources/unlimitedcredits-faq/ (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-math",
+      "claim": "1,200 exports a year is 100 a month",
+      "status": "math",
+      "evidence": "1,200 / 12 = 100"
+    },
+    {
+      "id": "seamless",
+      "claim": "1.2 billion+ contacts, 121 million+ companies; researched live; dialer, email, social; intent and job changes; 1,000+ integrations; free start without a card; credit refunded if a CSV record can't be verified; MCP and API on every plan",
+      "status": "supported",
+      "evidence": "https://seamless.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "seamless-terms",
+      "claim": "No figures on the pricing page; subscriptions renew automatically; yearly term of 12 months billed in advance; no refund of prepaid fees; unused credits expire at the end of the term",
+      "status": "supported",
+      "evidence": "https://seamless.ai/pricing and https://seamless.ai/policies/terms-of-use (read December 31, 2026)"
+    },
+    {
+      "id": "hunter",
+      "claim": "Free ($0) with 50 credits; Starter $49 monthly or $34 yearly, 2,000 credits; Growth $149 or $104, 10,000; found email 1 credit, verification 0.5; unlimited users; monthly credits don't roll over; Discover, Sequences, Sheets add-on, API, MCP",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-data",
+      "claim": "Reads public web pages, shows where and when each address was found, and labels guesses",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-limits",
+      "claim": "Phone numbers only when publicly available; can't be integrated with LinkedIn; HubSpot, Salesforce, Pipedrive and Zoho",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search, https://help.hunter.io/en/articles/16309100-integrations-faqs and https://hunter.io/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr",
+      "claim": "Free 15 work emails and 5 phones a month; Starter $49 yearly or $65 monthly per user with 100 phone credits a month and unlimited work emails under fair use; Business $79 or $99 with 200; Sales Navigator from Starter, Recruiter Lite on Business; HubSpot, Salesforce, Pipedrive, Zoho",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-data",
+      "claim": "200 million+ European contacts; part of Cognism since 2022",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/our-data and https://www.kaspr.io/about-us (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-fine",
+      "claim": "CNIL fined Kaspr €240,000 (240,000 euros) in December 2024 over contact details collected from LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-five",
+      "claim": "Five Kaspr Starter seats cost $245 a month; ten calls a day over about 20 working days is 200 numbers, twice the 100 credits",
+      "status": "math",
+      "evidence": "5 x $49 = $245; 10 x 20 = 200; 100 / 200 = half"
+    },
+    {
+      "id": "count-12",
+      "claim": "12 tools",
+      "status": "math",
+      "evidence": "Twelve rows in the table"
+    }
+  ]
 }

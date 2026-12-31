@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Outbound Sales in 2027"
+title: "11 Best CRMs for Outbound Sales in 2027"
 slug: best-crm-for-outbound
 target_keyword: "outbound crm"
-meta_description: "9 CRMs for outbound sales teams. Compare tools with leads, email sequences and a dialer built in, with the full monthly bill for four reps and 1,000 leads."
+meta_description: "11 CRMs for outbound sales teams. Compare tools with leads, email sequences and a dialer built in, with the full monthly bill for four reps and 1,000 leads."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best outbound CRMs, which ones find leads, send emails and make calls, and what four reps would pay."
+updated: 2026-12-31
+summary: "The 11 best outbound CRMs, which ones find leads, send emails and make calls, and what four reps would pay."
 ---
 
-# 9 Best CRMs for Outbound Sales in 2027
+# 11 Best CRMs for Outbound Sales in 2027
 
 Outbound sales means contacting people before they've heard of you. It involves three jobs: finding the right people, emailing them a few times, and calling them. Many teams use a separate tool for each one.
 
 Problems tend to appear where those tools meet. If your email tool doesn't know that a buyer replied, it can send them another automated follow-up, which makes a good conversation start badly.
 
-This guide compares 9 CRMs by how much of outbound each one can handle by itself. You'll find the main features, pros and cons, and the monthly price for four salespeople. After the reviews, there's help with lead numbers, a first email and staying out of spam.
+This guide compares 11 CRMs by how much of outbound each one can handle by itself. You'll find the main features, pros and cons, and the monthly price for four salespeople. After the reviews, there's help with lead numbers, a first email and staying out of spam.
 
 ## What to look for in an outbound CRM
 
@@ -27,23 +27,25 @@ Keep these five questions in mind as you compare:
 - **How do you call?** A dialer works through a list of numbers for you. It's worth paying for at 60 calls a day, but at six a day, your phone is enough.
 - **What's it like after the sale?** Some outbound tools are much weaker once you have customers to look after.
 
-Here's how the nine handle the three main jobs:
+Here's how the 11 handle the three main jobs:
 
 | | Finds people | Sends sequences | Makes calls |
 |---|---|---|---|
 | Omniscient | Yes | Yes | No |
 | Close | Not listed | From Growth | Yes, with a dialer from Growth |
 | Apollo | Yes | Yes | US calls from Basic, using credits |
+| Instantly | Yes, with separate credits | Yes | From Hypergrowth |
 | Attio | With its Apollo app | From Pro | Not listed |
 | HubSpot | With an AI agent, from Starter | From Professional | From Starter |
 | Pipedrive | From Premium | From Growth | From your mobile |
+| Nutshell | Yes, with credits | From Pro | From Pro |
 | Freshsales | Not listed | From Pro | From Growth |
 | monday CRM | With an AI agent | From Pro | With an AI agent |
 | folk | Only their emails | From Premium | From the mobile app |
 
 "Not listed" means the vendor's pricing and feature pages didn't mention it in December 2026.
 
-## 9 best CRMs for outbound sales in 2027
+## 11 best CRMs for outbound sales in 2027
 
 Here are the monthly prices for a team of four:
 
@@ -52,15 +54,17 @@ Tool | Domain | Best for | Leads included | Price for 4 reps
 Omniscient | tryomniscient.com | Finding and emailing in one place | 2,000 a month | [$236/month](/pricing/)
 Close | close.com | Calling | Not listed | [$396/month plus calls](https://www.close.com/pricing)
 Apollo | apollo.io | Teams that only do outbound | With credits | [$196/month](https://www.apollo.io/pricing)
+Instantly | instantly.ai | High-volume cold email | With separate credits | [$86/month for the account](https://instantly.ai/pricing)
 Attio | attio.com | Building your own system | Not listed | [$337/month](https://attio.com/pricing)
 HubSpot | hubspot.com | Outbound next to marketing | With an AI agent | [$360 to $400/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | A clear pipeline | On Premium | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+Nutshell | nutshell.com | Follow-up for small US teams | 10 a month, then credits | [$168/month](https://www.nutshell.com/pricing)
 Freshsales | freshsales.io | Calls and emails on a budget | Not listed | [$156/month](https://www.freshworks.com/crm/pricing/)
 monday CRM | monday.com | Sales that turn into projects | With an AI agent | [$140/month for 5 seats](https://mondaycrm.ai/pricing)
 folk | folk.app | Short, careful lists | Finds their emails | [$192/month](https://www.folk.app/pricing)
 ```
 
-Each price is for the cheapest paid plan with sequences, because outbound is hard to run without them. They're billed yearly, and HubSpot drops to $360 if you pay for the year upfront.
+Each price is for the cheapest paid plan with sequences, because outbound is hard to run without them. For Instantly, it's the first plan that also includes the CRM. They're billed yearly, and HubSpot drops to $360 if you pay for the year upfront.
 
 ### 1. Omniscient
 
@@ -106,7 +110,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No phone dialer:** Teams that sell by phone should choose Close.
-- **Costs more than some rivals:** Freshsales, monday CRM, folk and Apollo all cost less for four people.
+- **Costs more than some rivals:** Freshsales, monday CRM, Nutshell, folk and Apollo all cost less for four people, and so does Instantly before you add leads.
 - **Shorter track record:** It's a newer product than most on this list.
 
 Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $236 a month. If calling is your main channel, you'd need a second tool, so start with Close.
@@ -189,7 +193,41 @@ Here are Apollo's main features:
 
 Apollo is a solid choice if you want one tool dedicated to outbound. Four reps pay $196 a month on Basic. Many teams add a CRM later, once there are customers to look after, so include that in your longer-term budget.
 
-### 4. Attio
+### 4. Instantly
+
+- **Best for:** Teams that send a large number of cold emails
+- **Pricing:** [Hypergrowth is $85.58 a month](https://instantly.ai/pricing), billed yearly, or $107 monthly. Leads are sold separately
+
+Instantly is a cold email platform with a built-in CRM. It brings replies, calls, texts and tasks into one inbox, so a rep can answer an interested buyer and then phone them from the browser.
+
+You pay for the account, so all four reps can use it at the same price. Hypergrowth covers 125,000 emails a month and 25,000 uploaded contacts, which is far more than most small teams need.
+
+You can connect as many email accounts as you like and spread your sending across them. Warmup is included too. It builds up a new address slowly so that mailbox providers learn to trust it.
+
+Here are Instantly's main features:
+
+- **Campaigns:** email sequences with A/Z testing, which compares several versions
+- **CRM and shared inbox:** from Hypergrowth
+- **Calls and texts:** from the browser, in the CRM
+- **Unlimited email accounts and warmup:** on every outreach plan
+- **Lead database:** more than 450 million contacts, bought with separate credits
+- **Bounce detection:** helps protect your sending reputation
+
+**Pros**
+
+- **One price for the team:** Adding a rep doesn't raise the bill.
+- **Prepared for volume:** Warmup, testing and bounce checks come with the plan.
+- **Leads are available in the same place:** Credits start at $37.60 a month, billed yearly.
+
+**Cons**
+
+- **No CRM on the smallest plan:** Growth sends emails, but you need Hypergrowth for deals and team members.
+- **Leads cost extra:** Add the credits when you compare it with Apollo.
+- **Less suited to life after the sale:** The product is built around campaigns, so look closely at how you'd manage existing customers.
+
+Instantly is a good fit if email is your main channel and you already know which message works. The software costs about $86 a month for four reps. If you write to 50 carefully chosen companies a month, folk or Omniscient will suit you better.
+
+### 5. Attio
 
 - **Best for:** Teams that want to design their own outbound system
 - **Pricing:** [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 a seat, billed yearly
@@ -224,7 +262,7 @@ Here are Attio's main features:
 
 Attio is a very good option if someone on your team enjoys building systems and already uses Apollo or Clay. If you want to start emailing this week, Apollo or Omniscient will be quicker to set up.
 
-### 5. HubSpot
+### 6. HubSpot
 
 - **Best for:** Teams that combine outbound with inbound leads
 - **Pricing:** [Professional is $90 to $100 a seat a month](https://www.hubspot.com/pricing/sales), plus $1,500 once for onboarding
@@ -259,7 +297,7 @@ Here are HubSpot's main features:
 
 HubSpot makes sense if your website already brings people in. Four reps pay $360 to $400 a month on Professional. A team that only does outbound will get more for its money from Apollo, Omniscient or Freshsales.
 
-### 6. Pipedrive
+### 7. Pipedrive
 
 - **Best for:** Keeping track of everyone who's shown interest
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing), with a 14-day free trial
@@ -294,7 +332,42 @@ Here are Pipedrive's main features:
 
 Pipedrive is a good choice if interested prospects are slipping through the cracks. If your main need is a supply of new names, choose a tool with a lead database on its lower plans.
 
-### 7. Freshsales
+### 8. Nutshell
+
+- **Best for:** Small teams in the US that want help following up
+- **Pricing:** [Pro is $42 a user a month](https://www.nutshell.com/pricing), billed yearly. Foundation is $13
+
+Nutshell is a CRM for small sales teams, with email follow-up and lead finding built in. On Pro, a deal that moves to a new stage can start a set of personal emails. They stop when the buyer replies or the deal moves on.
+
+That's useful once someone shows interest. If a safety manager asks for a quote and then goes silent, the next two emails go out without a reminder on your calendar.
+
+To find new people, you use ProspectorIQ. You filter for the companies you want and spend a credit for each contact. Every customer gets 10 free credits a month, and 100 cost $37. The data covers the US, so check another source if you sell elsewhere.
+
+Here are Nutshell's main features:
+
+- **Personal email sequences:** start and stop with the pipeline stage, from Pro
+- **ProspectorIQ:** search for leads and add them to your pipeline, with credits
+- **VisitorIQ:** see which companies visit your website, with the same credits
+- **Click-to-call:** from Pro
+- **LinkedIn extension:** save a profile in one click
+- **Unlimited contacts:** on every plan
+- **Activity reports and sales quotas:** from Growth
+
+**Pros**
+
+- **Follow-ups tied to the deal:** The emails match the stage a buyer has reached.
+- **Help is included:** Live support, onboarding and moving your data are free on every plan.
+- **Easy to try:** The 14-day trial doesn't ask for a card.
+
+**Cons**
+
+- **Leads get expensive in large numbers:** 1,000 new people a month would need the $249 credit pack.
+- **Lead data is for the US:** Teams that sell in Europe will need another source.
+- **Texting is an add-on:** It costs $16 a user a month.
+
+Nutshell suits a small American team that wants a friendly CRM and only needs a few new leads. Four people pay $168 a month on Pro. For a long list of new names every month, Apollo or Omniscient costs less.
+
+### 9. Freshsales
 
 - **Best for:** Small teams that want phone and email at a low price
 - **Pricing:** [Pro is $39 a user a month](https://www.freshworks.com/crm/pricing/), billed yearly
@@ -330,7 +403,7 @@ Here are Freshsales' main features:
 
 Freshsales is the best low-cost pick for a team with a list ready to go. Four people pay $156 a month on Pro, compared with $236 for four Omniscient seats. What's included differs too: Freshsales has a phone, and Omniscient has the leads.
 
-### 8. monday CRM
+### 10. monday CRM
 
 - **Best for:** Teams with a lot of work after the sale
 - **Pricing:** [Pro is $28 a seat a month](https://mondaycrm.ai/pricing), billed yearly
@@ -367,7 +440,7 @@ Here are monday CRM's main features:
 
 monday CRM fits teams where delivery takes more effort than selling. The five seat pack costs $140 a month on Pro. If outreach is the harder part, a CRM made for it, such as Close or Apollo, will do more for you.
 
-### 9. folk
+### 11. folk
 
 - **Best for:** Personal outreach to a short list
 - **Pricing:** [Premium is $48 a user a month](https://www.folk.app/pricing), billed yearly
@@ -450,7 +523,7 @@ Rules for cold email differ from country to country, so check the ones that appl
 
 ## Which CRM is best for outbound?
 
-Choose Close if you sell by phone. Apollo is a good choice if you only do outbound and want the leads included. If you already have a list and a small budget, try Freshsales.
+Choose Close if you sell by phone. Apollo is a good choice if you only do outbound and want the leads included. If you already have a list and a small budget, try Freshsales. Instantly suits teams that send a lot of cold email.
 
 If you'd like to find people, email them, and keep them in the same system after they buy, try [Omniscient](/).
 
@@ -466,7 +539,7 @@ These posts cover some of the tools in more detail:
 Q: What is an outbound CRM?
 A: It's a CRM for teams that contact people first. It helps you find leads, send a series of emails, make calls, and turn the replies into deals.
 Q: Do you need a separate tool for cold email?
-A: Often you don't. Omniscient, Apollo, Close, Attio, HubSpot, Pipedrive, Freshsales, monday CRM and folk can all send sequences, but most of them need a bigger plan for it.
+A: Often you don't. Omniscient, Apollo, Close, Instantly, Attio, HubSpot, Pipedrive, Nutshell, Freshsales, monday CRM and folk can all send sequences, but most of them need a bigger plan for it.
 Q: How many leads does an outbound salesperson need each month?
 A: For planning, 200 to 300 a person is a reasonable start. If you research each one carefully, you'll need fewer.
 Q: What is a good reply rate for cold email?

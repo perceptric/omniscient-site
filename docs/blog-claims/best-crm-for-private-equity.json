@@ -169,6 +169,24 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "add-4degrees",
+      "claim": "4Degrees starts at $1,500 per user a year, Enterprise custom with SSO and API; unlimited AI, external data rooms with no guest fees, onboarding and standard migration on both plans; typical Standard rollout 1 to 2 weeks (one to two weeks); banker coverage by industry, geography, priority and transaction preferences; Document Intelligence reads CIMs into suggested updates; sourcing reports; LP pipeline; capital calls, distributions, fund accounting and portal need other software; PitchBook, Grata, Inven need own subscription; MCP for Claude, ChatGPT and Microsoft 365 Copilot",
+      "status": "supported",
+      "evidence": "https://www.4degrees.ai/pricing and https://www.4degrees.ai/use-cases/private-equity-crm (read December 31, 2026)"
+    },
+    {
+      "id": "add-dealcloud",
+      "claim": "DealCloud by Intapp: no price shown; industry data models; Outlook capture; warm paths and relationship strength; LP pipelines and capital activity; workflows; PitchBook, Preqin, FactSet; plain-English questions; role permissions and audit trails; Intapp Conflicts is separate",
+      "status": "supported",
+      "evidence": "https://www.intapp.com/dealcloud/ and https://www.intapp.com/private-capital/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "8 x $1,500 = $12,000; $16,000 - $12,000 = $4,000; 11 CRMs in the list",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

@@ -106,7 +106,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 12 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -235,6 +235,66 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "5 x $14 = $70; 5 x $23 = $115; $75 - $70 = $5"
+    },
+    {
+      "id": "wealthbox-price",
+      "claim": "Wealthbox Basic $65, Pro $85, Premier $119 a user a month (no billing period shown), Enterprise custom; household management and AI assistant on Basic; workflows, two-way email sync and broadcast email from Pro; custom dashboards and 5 workspaces on Premier; AI Notetaker add-on $49 and Vault add-on $29 a user a month; SOC 2 Type II; file storage 2 GB and 5 GB; free trial",
+      "status": "supported",
+      "evidence": "https://www.wealthbox.com/pricing/"
+    },
+    {
+      "id": "wealthbox-integrations",
+      "claim": "150+ integrations including custodial platforms, financial planning, portfolio management; shows balances and holdings from partners such as Betterment and Black Diamond",
+      "status": "supported",
+      "evidence": "https://www.wealthbox.com/integrations/"
+    },
+    {
+      "id": "wealthbox-math",
+      "claim": "Five people: Basic $325, Pro $425; the notetaker for three advisors $147; Pro plus three notetakers $572",
+      "status": "math",
+      "evidence": "5 x $65 = $325; 5 x $85 = $425; 3 x $49 = $147; $425 + $147 = $572"
+    },
+    {
+      "id": "redtail-price",
+      "claim": "Redtail Launch $39 a user a month billed yearly or $45 monthly, maximum 5 users; Growth $59 or $65 with unlimited users, workflows, automation triggers, viewing permissions, Imaging document storage (200 GB) and Speak compliant texting; 30-day free trial of Growth for new users; texting subject to broker-dealer approval",
+      "status": "supported",
+      "evidence": "https://redtailtechnology.com/pricing"
+    },
+    {
+      "id": "redtail-features",
+      "claim": "SOC 2 Type II; complimentary data importing; email auto-archive product; supervision and audit trails for SEC and FINRA firms; 100+ integrations; no card for the trial",
+      "status": "supported",
+      "evidence": "https://redtailtechnology.com/crm and https://redtailtechnology.com/"
+    },
+    {
+      "id": "redtail-ai",
+      "claim": "Redtail's AI features include Review Prep, which sums up a client's history before a review, a Workflow Builder and Smart Search",
+      "status": "supported",
+      "evidence": "https://redtailtechnology.com/blog/redtails-new-ai-features"
+    },
+    {
+      "id": "redtail-math",
+      "claim": "Five people: Launch $195, Growth $295 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39 = $195; 5 x $59 = $295"
+    },
+    {
+      "id": "maximizer-price",
+      "claim": "Maximizer Core $65, Financial Services $79, Financial Services + $89 a user a month in US dollars (no billing period shown), Enterprise custom; book of business view, kanban boards, dashboards on Financial Services; AI insights, workflows and family connections on Financial Services +; investment and insurance data marked coming soon; custodial and back-office data on Enterprise; on-premise by request; works from Outlook",
+      "status": "supported",
+      "evidence": "https://www.maximizer.com/pricing/"
+    },
+    {
+      "id": "maximizer-about",
+      "claim": "Maximizer is based in Vancouver, Canada, and has a Financial Services edition for wealth and insurance teams",
+      "status": "supported",
+      "evidence": "https://www.maximizer.com/pricing/ and the address in the site footer"
+    },
+    {
+      "id": "maximizer-math",
+      "claim": "Five people: Financial Services $395, Financial Services + $445 a month; $10 more a user",
+      "status": "math",
+      "evidence": "5 x $79 = $395; 5 x $89 = $445; $89 - $79 = $10"
     }
   ]
 }

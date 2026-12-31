@@ -175,6 +175,48 @@
       "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "add-4degrees",
+      "claim": "4Degrees starts at $1,500 per user a year; one seat allowed; unlimited AI, data rooms with no guest fees, Dealroom and Crunchbase enrichment, Granola, Fathom, Fireflies, Otter, MCP for Claude, ChatGPT and Copilot, onboarding, migration and a success manager on both plans; SSO and API on Enterprise; PitchBook needs own subscription; relationship scoring, LP tracking; designed by ex-investors; Microsoft 365 Copilot",
+      "status": "supported",
+      "evidence": "https://www.4degrees.ai/pricing and https://www.4degrees.ai/use-cases/venture-capital-crm (read December 31, 2026)"
+    },
+    {
+      "id": "add-harmonic",
+      "claim": "Harmonic: startup database with ~70M (70 million) companies, 200M+ (200 million) people; Scout AI agent on schedules; network mapping from inboxes, calendars, LinkedIn; memos, market maps, export to Excel, PDF, slides; CSV export; CRM sync and financing data are add-ons; sources not published; price by request",
+      "status": "supported",
+      "evidence": "https://harmonic.ai/ and https://harmonic.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-claude",
+      "claim": "Claude: Free $0; Pro $17 a month billed yearly or $20 monthly; Team from 2 people, standard seat $20 yearly or $25 monthly, no training on content by default; opt-out on personal plans; up to 5 projects on Free; research and scheduled tasks from Pro; limits every 5 hours and every week",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-evertrace",
+      "claim": "Evertrace: founder detection for early-stage VC; GitHub, X, grants, patents, papers, registries, hackathons, domains; stealth and job-change signals; investor interest signals; workflows, Affinity and Attio, MCP, API; Platform plan with unlimited team members, onboarding and support, by quote",
+      "status": "supported",
+      "evidence": "https://www.evertrace.ai/ and https://www.evertrace.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-crunchbase",
+      "claim": "Crunchbase: 4M+ (4 million) private companies; Pro has growth and heat scores, alerts, Kanban board, notes and tags, 2K (2,000) rows exported a month, free trial; Business has predictions, CRM integrations, enrichment, 5K (5,000) rows, through sales; the price is not repeated in the post",
+      "status": "supported",
+      "evidence": "https://about.crunchbase.com/products/crunchbase-pro and https://about.crunchbase.com/products/crunchbase-business (read December 31, 2026)"
+    },
+    {
+      "id": "add-dealroom",
+      "claim": "Dealroom: Premium €12,600 a year for 3 seats, Premium Plus €17,000 for 3 seats (the page's seat selector), billed annually, minimum 3 seats, price per seat falls with more seats; 10,000 and 30,000 export credits a seat; 3,000 email credits, CRM integration and MCP on Premium Plus; API and bespoke research add-ons; 3-day trial, no card; partners La French Tech, Techleap.nl, British Business Bank; lists newly founded companies",
+      "status": "supported",
+      "evidence": "https://dealroom.co/pricing/ and https://dealroom.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "3 x $1,500 = $4,500 for 4Degrees; 3 x $20 = $60 for Claude Team; 14 tools in the list",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

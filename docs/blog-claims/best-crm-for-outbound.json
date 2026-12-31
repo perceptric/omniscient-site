@@ -70,9 +70,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "Count of the reviews in the post"
     },
     {
       "id": "monday-packs",
@@ -163,6 +163,42 @@
       "claim": "One LinkedIn account is included with each seat, extra accounts $25 a month each; unused contacts stay with you",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "instantly",
+      "claim": "Instantly: Hypergrowth $85.58 a month billed yearly or $107 monthly with 125,000 emails, 25,000 uploaded contacts, team invites and built-in CRM with Unibox; Growth has neither the CRM nor team invites; unlimited email accounts and warm-up; A/Z testing; bounce detection; 450M+ (450 million) leads through separate credits from $37.60 a month billed yearly; CRM with email, calls, SMS and tasks in one inbox, browser calling and unlimited seats",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing and https://instantly.ai/crm (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Nutshell billed yearly: Foundation $13, Growth $25, Pro $42 a user; sales automation from Pro; personal email sequences start at a stage and stop on a reply or when the deal moves; unlimited contacts; free live support, onboarding and data migration; 14-day trial with no card; two-way SMS $16 a user a month; activity reports and quotas from Growth",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing and https://www.nutshell.com/crm/sales-automation (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-iq",
+      "claim": "Nutshell IQ: 10 free credits a month for every customer; 100 credits $37, 1,500 credits $249 a month, and the 500 pack ($119) is too small for 1,000 leads; one credit unlocks one contact; US data; ProspectorIQ, VisitorIQ and PeopleIQ",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/nutshell-iq (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-call",
+      "claim": "Nutshell's own click-to-call starts on Pro",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/ringcentral (docs/blog-claims/best-crm-for-aircall.json)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Four reps: Nutshell Pro 4 x 42 = $168; Instantly Hypergrowth is one price for the account, $85.58, about $86",
+      "status": "math",
+      "evidence": "From the plan prices above"
+    },
+    {
+      "id": "example-new",
+      "claim": "50 carefully chosen companies a month; a manager who asks for a quote",
+      "status": "example",
+      "evidence": "Made-up situations"
     }
   ]
 }

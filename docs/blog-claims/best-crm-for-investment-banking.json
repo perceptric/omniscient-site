@@ -94,9 +94,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "Count of the reviews in the post"
     },
     {
       "id": "omniscient-full",
@@ -163,6 +163,48 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "4degrees",
+      "claim": "4Degrees: Standard starts at $1,500 a user a year, Enterprise custom with single sign-on; unlimited AI with no credits, external data rooms with no guest seat fees, onboarding and standard data migration on both plans; typical rollout 1 to 2 weeks; PitchBook and Grata integrations need your own subscription; Gmail, Outlook; relationship strength; counterparties by mandate; Document Intelligence reads CIMs, decks and PDFs; role-based access",
+      "status": "supported",
+      "evidence": "https://www.4degrees.ai/pricing and https://www.4degrees.ai/use-cases/investment-banking-crm (read December 31, 2026)"
+    },
+    {
+      "id": "dealcloud",
+      "claim": "DealCloud: no public price; preconfigured for investment banking and private capital; Outlook capture; relationship maps and scores; outcome attribution to mandates and revenue; workflows and approvals; role-based permissions and audit trails; PitchBook, Preqin and FactSet; Intapp Conflicts and Employee Compliance are separate products",
+      "status": "supported",
+      "evidence": "https://www.intapp.com/dealcloud/ and https://www.intapp.com/investment-banking/ (read December 31, 2026)"
+    },
+    {
+      "id": "navatar",
+      "claim": "Navatar: investment banking CRM built on Salesforce; captures emails, meetings and calls; maps who knows who; coverage gaps; buyer interest and negotiation; connects past transactions; Claude governed by Agentforce with firm-set access; dashboards; sold by demo, no price shown",
+      "status": "supported",
+      "evidence": "https://www.navatargroup.com/mergers-and-acquisitions-crm-software/ (read December 31, 2026)"
+    },
+    {
+      "id": "tier1",
+      "claim": "SS&C Tier1: capital markets and investment banking CRM, a Salesforce partner and accelerator to Financial Services Cloud; ethical wall between capital markets and banking; Tier1 Deals with buyer lists; buyers by past transaction types; Outlook add-in, mobile, events; T1000 for 100+ users; express solution in weeks with no IT expertise; sold by demo",
+      "status": "supported",
+      "evidence": "https://www.tier1fin.com/ and https://www.tier1fin.com/solutions/investment-banking/ (read December 31, 2026)"
+    },
+    {
+      "id": "midaxo",
+      "claim": "Midaxo: M&A platform with pipeline CRM, target lists and enrichment, AI-assisted screening, due diligence and integration; for corporate development and also advisors; each engagement has its own workspace, data and access controls; role-based permissions, audit trails, playbooks; sold by demo, no price shown",
+      "status": "supported",
+      "evidence": "https://www.midaxo.com/platform/m-a-pipeline and https://www.midaxo.com/whos-it-for/companies/m-a-advisors-consulting (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "4Degrees 6 x $1,500 = $9,000; $12,000 - $9,000 = $3,000",
+      "status": "math",
+      "evidence": "From the 4Degrees and Affinity pricing pages"
+    },
+    {
+      "id": "example-new",
+      "claim": "\"Which sponsors asked about packaging this year?\" is a sample question",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

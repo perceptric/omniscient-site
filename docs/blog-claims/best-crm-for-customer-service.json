@@ -199,6 +199,48 @@
       "claim": "Feature list: Shared mailbox: your whole team can answer from an address like sales@, from Starter; Project boards: manage the work after you win it, with five on Growth; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Email templates: from Starter; Sales pipelines: one on Free and five on Growth; Accounting: connects to Xero and QuickBooks; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
       "status": "supported",
       "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zendesk",
+      "claim": "Support Team $19, Suite Team $55, Suite Professional $115 per agent a month paid yearly; email tickets, routing, automations, saved replies, customer context and prebuilt analytics on Support Team; knowledge base, messaging, live chat and telephony from Suite Team; skills-based routing and IVR from Suite Professional; Copilot $50 an agent; AI agents on every plan billed per automated resolution; 14-day trial of Suite Professional features",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "zendesk-five",
+      "claim": "Five agents pay $95, $275 or $575 a month",
+      "status": "math",
+      "evidence": "5 x $19 = $95; 5 x $55 = $275; 5 x $115 = $575"
+    },
+    {
+      "id": "helpscout",
+      "claim": "Free up to 5 users, 25 contacts a month, 1 inbox, 1 Docs site and 10 articles; Standard $25, Plus $45, Pro $75 per user a month billed yearly; 2 and 5 inboxes; live chat, SMS and social from Standard; 1 basic and 2 advanced SLA policies; 150 and 500 workflows; AI Drafts and Salesforce, Jira and HubSpot from Plus; Envoy $0.75 a resolution; phone through an integration",
+      "status": "supported",
+      "evidence": "https://www.helpscout.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "helpscout-five",
+      "claim": "Five people pay $125 a month on Standard",
+      "status": "math",
+      "evidence": "5 x $25 = $125"
+    },
+    {
+      "id": "intercom",
+      "claim": "Essential $29 a seat a month, shown at $19 for new customers paying annually; Advanced $85; Expert $132; Fin $0.99 per outcome, at most one per conversation and nothing if it can't answer; messenger, inbox, tickets and public help center on every plan; workflows and multilingual help center from Advanced; SLAs and workload management on Expert; Copilot $29 a teammate; spending limits; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.intercom.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "intercom-math",
+      "claim": "Five Essential seats cost $145 at the regular price; 300 Fin outcomes cost $297",
+      "status": "math",
+      "evidence": "5 x $29 = $145; 300 x $0.99 = $297"
+    },
+    {
+      "id": "count-examples",
+      "claim": "12 tools; two to 20 people answering customers",
+      "status": "example",
+      "evidence": "Rows counted; a team size used as guidance"
     }
   ]
 }

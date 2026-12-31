@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Financial Advisors in 2027"
+title: "12 Best CRMs for Financial Advisors in 2027"
 slug: best-crm-for-financial-advisors
 target_keyword: "crm for financial advisors"
-meta_description: "9 CRMs for financial advisors, planners and small finance firms. Compare client history, reviews, households and price, plus questions for your compliance team."
+meta_description: "12 CRMs for financial advisors, planners and small firms. Compare client history, reviews, households and price, plus questions for your compliance team."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for financial advisors, what a practice of five pays, and when you're better off with a specialist tool."
+updated: 2026-12-31
+summary: "The 12 best CRMs for financial advisors, what a practice of five pays, and when to choose a tool made for advisors."
 ---
 
-# 9 Best CRMs for Financial Advisors in 2027
+# 12 Best CRMs for Financial Advisors in 2027
 
 Clients often mention the most important things in passing. A daughter's wedding, for example, could mean a large gift, a house deposit and a new household to advise. If that detail stays in a notebook, it may not be there when you need it at the next review.
 
 A good CRM keeps your clients, conversations and next steps in one place, so you can prepare for each review with the full picture.
 
-This guide will help you decide whether you need a specialist tool or a general CRM, and which general CRM fits your practice. You'll see what each of the 9 does, its main features, its strengths and limits, and what a practice of five would pay.
+This guide will help you decide whether you need a specialist tool or a general CRM, and which one fits your practice. You'll see what each of the 12 does, its main features, its strengths and limits, and what a practice of five would pay.
 
 ## Do you need a CRM made for financial advisors?
 
@@ -39,7 +39,7 @@ col: General CRM
 
 A custodian is the company that holds your clients' investments. If you need its data inside your CRM, begin with a specialist.
 
-Redtail and Wealthbox are two well-known names. Redtail says it connects with over 100 tools, including Schwab, Orion and eMoney. Neither is reviewed here, because the nine below are general CRMs.
+Three of the tools below are made for this work: Wealthbox, Redtail and the finance edition of Maximizer. The other nine are general CRMs, and Salesforce also sells a separate finance version.
 
 A general CRM can be the better option if portfolio data is already covered by another system, or if you work in lending, insurance or business finance.
 
@@ -55,17 +55,20 @@ Check these points before you start a trial:
 
 For the prices, say your practice has three advisors, two assistants and 260 households.
 
-## 9 best CRMs for financial advisors in 2027
+## 12 best CRMs for financial advisors in 2027
 
-Here are the best general CRMs for financial advisors:
+Here are the best CRMs for financial advisors, both specialist and general:
 
 ```tools
 Tool | Domain | Households | Good at | Price for 5 people
 Salesforce | salesforce.com | With setup | Large, regulated firms | [$125/month on Starter](https://www.salesforce.com/sales/pricing/)
 Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$295/month](/pricing/)
+Wealthbox | wealthbox.com | Built in | Advisor workflows | [$325/month on Basic](https://www.wealthbox.com/pricing/)
+Redtail | redtailtechnology.com | Check in the trial | Record keeping | [$195/month on Launch](https://redtailtechnology.com/pricing)
 HubSpot | hubspot.com | You add a field | Talks, letters, sign-ups | [$100/month](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | You add a field | Clear steps on a budget | [$70/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Dynamics 365 Sales | microsoft.com | With a partner | Microsoft firms | [$325/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
+Maximizer | maximizer.com | Family links, on the plus plan | Books of business | [$395/month](https://www.maximizer.com/pricing/)
 Less Annoying CRM | lessannoyingcrm.com | As a company | Simplicity | [$75/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | As an organization | Referral practices | [$90/month](https://capsulecrm.com/pricing/)
 Copper | copper.com | As a company | Google firms | [$295/month](https://www.copper.com/pricing)
@@ -148,7 +151,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -162,15 +164,89 @@ Here are Omniscient's main features:
 
 - **No built-in households:** You have to add the field and link family members yourself.
 - **No SOC 2 report listed:** Its security page doesn't mention one, so ask if your compliance team requires it.
-- **Higher price than most:** Five people pay $295 a month. Of the prices in the table above, that's the same as Copper, and only Dynamics 365 is higher.
+- **Higher price than most:** Five people pay $295 a month. Of the prices in the table above, that's the same as Copper, and only Wealthbox, Dynamics 365 and Maximizer are higher.
 
-Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, it comes to $177 a month. If you need portfolio data next to the client, a specialist CRM is the better choice.
+Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, it comes to $177 a month. If you need portfolio data next to the client, a specialist CRM such as Wealthbox is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-financial-advisors&start=crm
 ```
 
-### 3. HubSpot
+### 3. Wealthbox
+
+- **Best for:** Advisory firms that want households and account data in the CRM
+- **Pricing:** Basic is $65 per user a month, Pro is $85 and Premier is $119. Enterprise is custom
+
+Wealthbox is a CRM made for financial advisors, with records for clients, households and the work your team does for them. It's a specialist tool, so the words on the screen are the ones you already use.
+
+You can connect it to more than 150 other products, including custodians, planning software and portfolio systems. Some of those connections show a client's balances and holdings inside Wealthbox. If the Okonkwo family calls about a house deposit, you could see the accounts and your last conversation on one screen.
+
+Repeated work is handled by workflows. An annual review becomes a list of tasks, each with an owner and a date, and the next person is told when it's their turn.
+
+Here are Wealthbox's main features:
+
+- **Contacts and households:** on every plan
+- **AI assistant and agents:** on every plan
+- **Workflows and automations:** from Pro
+- **Two-way email sync:** from Pro
+- **Broadcast email:** letters to a whole group of clients, from Pro
+- **Opportunity pipelines:** one on Basic and three on Pro
+- **Custom dashboards:** from Premier
+- **AI Notetaker:** an add-on at $49 per user a month
+- **Vault:** client files on the record, an add-on at $29 per user a month
+- **Security:** SOC 2 Type II, plus archived notes
+
+**Pros**
+
+- **Households from the first plan:** You don't have to design your own fields to see a family together.
+- **Connects to advisor software:** Your custodian or planning tool may already be on its list.
+- **Help with moving:** Its team assists with bringing your data over from another CRM.
+
+**Cons**
+
+- **Basic leaves out email sync:** Most practices will need Pro, which is $425 a month for five people.
+- **Add-ons raise the bill:** With the notetaker for three advisors, that becomes $572.
+- **Made for looking after clients:** It has no database of new people to contact.
+
+Wealthbox is a strong first choice for an independent advisor who needs account data next to the client. Ask for a list of the fields your custodian sends, because each connection shares different details. If you work in lending or insurance, a general CRM such as Pipedrive may fit your process better.
+
+### 4. Redtail
+
+- **Best for:** US advisors who want client notes, documents and text messages kept for compliance
+- **Pricing:** Launch is $39 per user a month, for up to five users. Growth is $59. Both are billed yearly
+
+Redtail is a CRM for financial advisors that stores client details, notes, activities and accounts. It works with other Redtail products that archive email, text messages and documents.
+
+Those archives are a good reason to look at it. Clients often text their advisor, and many firms have to keep those messages. Redtail Speak lets you send and receive texts that are saved and can be searched later. Your firm or broker-dealer has to approve it before you start.
+
+It also has a tool called Review Prep, which reads the notes on a client and sums up what has changed since you last met. For 260 households, that could save hours of reading.
+
+Here are Redtail's main features:
+
+- **Contact and account management:** on both plans
+- **Notes and archiving:** saved with record keeping in mind
+- **Sales pipeline and event tracking:** for prospects and seminars
+- **Workflows and automation:** on Growth
+- **Viewing permissions:** choose who sees which clients, on Growth
+- **Document storage:** 200 GB with Redtail Imaging, on Growth
+- **Texting with an archive:** Redtail Speak, on Growth
+- **Connections:** more than 100, including Schwab, Orion and eMoney
+
+**Pros**
+
+- **Low price for a specialist:** Five people pay $195 a month on Launch.
+- **Compliance is part of the design:** Audit trails and supervision tools are there for firms that need them.
+- **Free data import:** Redtail helps to bring in your existing records.
+
+**Cons**
+
+- **Launch stops at five users:** If you hire a sixth person, everyone moves to Growth.
+- **Workflows need Growth:** That's $295 a month for five people, the same as Copper Professional.
+- **Focused on US rules:** Its site talks about the SEC and FINRA, so firms elsewhere should ask how it fits.
+
+Redtail is a safe place to begin if your compliance team worries most about lost messages. Use the 30-day trial to add a couple, their children and a trust, and see how well the family fits together. For lists of new prospects, you'd need another tool.
+
+### 5. HubSpot
 
 - **Best for:** Advisors who find clients through talks and newsletters
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -208,7 +284,7 @@ Here are HubSpot's main features:
 
 HubSpot is a good fit if you attract clients by sharing what you know. Five people pay $100 a month on Starter. If nearly all your new clients come from referrals, much of what you'd pay for is marketing software you won't use.
 
-### 4. Zoho CRM
+### 6. Zoho CRM
 
 - **Best for:** Small firms that want a consistent process
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
@@ -246,7 +322,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is a practical option if following the same steps every time is your priority. You'd want Professional for Blueprint, and it costs five people $115 a month. Standard is $70. If you mainly need contacts and reminders, Less Annoying CRM is quicker to learn.
 
-### 5. Dynamics 365 Sales
+### 7. Dynamics 365 Sales
 
 - **Best for:** Firms that run on Microsoft
 - **Pricing:** Professional is $65 per user a month, paid yearly
@@ -281,7 +357,44 @@ Here are Dynamics 365's main features:
 
 This is a sensible choice for a mid-sized firm that already uses Microsoft across the business and has IT support. A small practice would take on a large project for what may be a simple client list, so Capsule or Copper would be easier.
 
-### 6. Less Annoying CRM
+### 8. Maximizer
+
+- **Best for:** Wealth and insurance advisors who want one view of their whole book
+- **Pricing:** Financial Services is $79 per user a month and Financial Services + is $89
+
+Maximizer is a CRM from Canada with an edition for wealth managers and insurance advisors. That edition adds dashboards and pipelines for a book of business, which is the full set of clients an advisor looks after.
+
+You can work from Outlook, and records, tasks and past conversations stay in the CRM. A manager can open a dashboard and see which reviews are coming up and what each advisor is working on.
+
+The two finance plans differ in ways that count here. Family connections, automatic workflows and AI insights are all on Financial Services +, so that's the one to price if you advise households.
+
+Here are Maximizer's main features:
+
+- **Contacts, tasks and history:** on every plan
+- **Outlook connection:** on every plan
+- **Mobile app:** on every plan
+- **Book of business view:** from Financial Services
+- **Dashboards for advisors and managers:** from Financial Services
+- **Kanban boards:** drag opportunities between stages, from Financial Services
+- **Family connections:** a picture of who's related to whom, on Financial Services +
+- **Workflows and AI insights:** on Financial Services +
+- **On your own servers:** available by request
+
+**Pros**
+
+- **Suits advice and insurance together:** Firms that do both can use one edition.
+- **You can host it yourself:** That helps if your rules limit where client data may be kept.
+- **Small step to the fuller plan:** Moving up costs $10 more per user.
+
+**Cons**
+
+- **Investment data isn't ready on the standard plans:** The pricing page marks it as coming soon. Custodian connections are listed under Enterprise.
+- **You book a demo first:** The page doesn't offer an instant free trial.
+- **Price for small teams:** Five people pay $445 a month on Financial Services +.
+
+Maximizer is worth a look for Canadian practices and for firms that sell insurance next to investments. If you need account balances in the CRM now, compare Wealthbox and Redtail first.
+
+### 9. Less Annoying CRM
 
 - **Best for:** Solo planners and small offices that want simple reminders
 - **Pricing:** $15 per user a month, plus tax
@@ -321,7 +434,7 @@ Here are Less Annoying CRM's main features:
 
 It's a very good first CRM for a planner moving on from a paper diary. Five people pay $75 a month plus tax, which is only $5 more than the lowest paid price in the table, Zoho CRM Standard. If you need automation or detailed access rules, consider Zoho CRM.
 
-### 7. Capsule
+### 10. Capsule
 
 - **Best for:** Small practices that grow by referrals
 - **Pricing:** Free for two users, then Starter is $18 per user a month
@@ -358,7 +471,7 @@ Here are Capsule's main features:
 
 Capsule sits between a spreadsheet and a large system such as Salesforce. Growth is the better plan for an advisory practice, at $180 a month for five, because it includes both email sync and boards. If your firm works in Gmail, compare it with Copper.
 
-### 8. Copper
+### 11. Copper
 
 - **Best for:** Practices on Google Workspace
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
@@ -396,7 +509,7 @@ Here are Copper's main features:
 
 Copper is an easy choice for an office that runs on Google Workspace. Five people on Professional pay $295 a month. Firms on Microsoft should look at Dynamics 365 or Pipedrive instead.
 
-### 9. Pipedrive
+### 12. Pipedrive
 
 - **Best for:** Mortgage, loan and insurance brokers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -472,7 +585,7 @@ Write every note as if the client could read it, because one day they may ask to
 
 ## Which CRM is best for financial advisors?
 
-If you need custodian or portfolio data in your CRM, start with a specialist such as Redtail. Brokers should look at Pipedrive first, and large firms should talk to Salesforce. If you mainly want dependable reminders, Less Annoying CRM is a very good choice.
+If you need custodian or portfolio data in your CRM, start with a specialist. Compare Wealthbox and Redtail, and add Maximizer if you're in Canada or also sell insurance. Brokers should look at Pipedrive first, and large firms should talk to Salesforce. If you mainly want dependable reminders, Less Annoying CRM is a very good choice.
 
 If clients stay with you because you know them and their family, try [Omniscient](/).
 
@@ -486,7 +599,7 @@ You may also find these posts useful:
 
 ```faq
 Q: What is the best CRM for a small financial advice firm?
-A: If you need links to custodians or planning software, look at a specialist first. For client history, reviews and referrals, Omniscient, Capsule and Less Annoying CRM are all good for small firms.
+A: If you need links to custodians or planning software, look at a specialist such as Wealthbox or Redtail first. For client history, reviews and referrals, Omniscient, Capsule and Less Annoying CRM are all good for small firms.
 Q: Can financial advisors use a general CRM?
 A: Yes. You'll add your own fields for households, reviews and risk, and you should check the record-keeping rules with your compliance team first.
 Q: Is an AI notetaker allowed in client meetings?

@@ -1,19 +1,19 @@
 ---
-title: "8 Best Artisan Alternatives in 2027"
+title: "14 Best Artisan Alternatives in 2027"
 slug: artisan-alternatives
 target_keyword: "artisan alternatives"
-meta_description: "Compare 8 Artisan alternatives for AI outbound: what replaces Ava and Aaron, what you'd pay in a year, where you keep control and how to switch in four weeks."
+meta_description: "Compare 14 Artisan alternatives for AI outbound: what replaces Ava and Aaron, what you'd pay in a year, where you keep control and how to switch in four weeks."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "8 alternatives to Artisan's AI agents, Ava and Aaron, with yearly costs for the same campaign and a four-week plan for switching."
+summary: "14 alternatives to Artisan's AI agents, Ava and Aaron, with yearly costs for the same campaign and a four-week plan for switching."
 ---
 
-# 8 Best Artisan Alternatives in 2027
+# 14 Best Artisan Alternatives in 2027
 
 Artisan gives you an AI agent that can run cold outreach from the first search to the booked meeting. For a company with a proven pitch and a huge market, that's a tempting offer. You may still want something with a public price, more say over each reply, or a CRM in the same place.
 
-This guide compares 8 Artisan alternatives. You'll see what each one replaces, what a year would cost for the same campaign, and how to move over without annoying the people you've already contacted. There's also a section on when it makes sense to stay.
+This guide compares 14 Artisan alternatives. You'll see what each one replaces, what a year would cost for the same campaign on six of them, and how to move over without annoying the people you've already contacted. There's also a section on when it makes sense to stay.
 
 ## What does Artisan do well?
 
@@ -28,7 +28,7 @@ These are the practical reasons to compare, taken from Artisan's own pages:
 - **The price comes from sales.** The [pricing page](https://www.artisan.co/pricing) asks you to talk to the team about both agents. The [page for Aaron](https://www.artisan.co/aaron) mentions a starting price of $25K+, which is a big step for a small company.
 - **It connects to two CRMs.** The built-in sync is for Salesforce and HubSpot. If you use Pipedrive, Close or another CRM, ask how you'd connect it.
 - **Ava runs by herself unless you tell her otherwise.** Her [product page](https://www.artisan.co/ai-sales-agent) calls her autonomous by default. You can switch on approvals, and most teams start that way. If you plan to approve everything for good, a tool built around your own reps may feel more natural.
-- **Ava can't make calls.** Your reps can, with Artisan's dialer. If you were hoping for a voice agent, look at 11x.
+- **Ava can't make calls.** Your reps can, with Artisan's dialer. If you were hoping for a voice agent, look at 11x or Alta.
 
 ### Which job do you need to replace?
 
@@ -42,25 +42,37 @@ Tool | Ava's job: outbound | Aaron's job: website chat | CRM included
 {tryomniscient.com} Omniscient | [+ Yes, you reply] | [~ Shows companies] | [+ Yes]
 {aisdr.com} AiSDR | [+ Yes] | [- No] | [- No]
 {11x.ai} 11x | [+ Yes] | [+ Chat and voice] | [- No]
+{altahq.com} Alta | [+ Yes] | [+ Chat and voice] | [- No]
 {salesforge.ai} Agent Frank | [+ Yes] | [- No] | [- No]
 {reply.io} Jason AI | [+ Yes] | [~ Ask first] | [- No]
+{topo.io} Topo | [+ Yes, you reply] | [- No] | [- No]
 {unifygtm.com} Unify | [+ Yes, you reply] | [- No] | [- No]
+{amplemarket.com} Amplemarket | [+ Yes, you reply] | [- No] | [- No]
+{apollo.io} Apollo | [+ Yes, you reply] | [- No] | [~ Basic]
+{regie.ai} RegieGO | [+ Yes, you reply] | [~ Shows companies] | [~ Basic]
 {instantly.ai} Instantly | [+ Yes, by email] | [~ Ask first] | [~ Basic]
 {qualified.com} Qualified | [- No] | [+ Chat, voice, video] | [- No]
+{warmly.ai} Warmly | [~ Ask first] | [+ Chat] | [- No]
 ```
 
-## The 8 best Artisan alternatives compared
+## The 14 best Artisan alternatives compared
 
 ```tools
 Tool | Domain | What it replaces | Starting price | Best for
 Omniscient | tryomniscient.com | Ava, plus your CRM | [$59/seat a month, billed yearly](/pricing/) | Outreach and deals in one place
 AiSDR | aisdr.com | Ava | [$1.50 per person contacted](https://aisdr.com/pricing/) | The closest match without a contract
 11x | 11x.ai | Ava and Aaron | [Custom](https://www.11x.ai/demo) | Phone calls from new leads
+Alta | altahq.com | Ava and Aaron | [From $1,400 a month, by quote](https://www.altahq.com/plans) | Agents that share what they learn
 Agent Frank | salesforge.ai | Ava | [$499 a month, billed quarterly](https://www.salesforge.ai/pricing) | Large markets on a fixed fee
 Jason AI | reply.io | Ava | [$500 a month, billed yearly](https://reply.io/pricing/) | Several languages
+Topo | topo.io | Ava, with your approval | [$129 a seat a month, from 3 seats](https://www.topo.io/pricing) | Teams that want coaching too
 Unify | unifygtm.com | Ava's research and writing | [$0](https://www.unifygtm.com/pricing) | Reps who want the wheel
+Amplemarket | amplemarket.com | Ava's research and outreach | [$600 a month, yearly term](https://www.amplemarket.com/pricing) | Signals, data and dialing together
+Apollo | apollo.io | Ava's search and sending | [$0, then $49 a seat a month, billed yearly](https://www.apollo.io/pricing) | Building campaigns yourself
+RegieGO | regie.ai | Ava's research and drafts | [$0, then $41 a month, billed yearly](https://www.regie.ai/pricing) | Reps who call as well as email
 Instantly | instantly.ai | Ava's email work | [$47 a month](https://instantly.ai/pricing) | High-volume email on a budget
 Qualified | qualified.com | Aaron | [Custom](https://www.qualified.com/pricing) | Busy websites on Salesforce
+Warmly | warmly.ai | Aaron | [From $20,000 a year with chat](https://www.warmly.ai/p/pricing) | Knowing who's on your site
 ```
 
 ### 1. Omniscient
@@ -142,7 +154,7 @@ AiSDR is the first tool to test if you want to keep an agent that answers replie
 - **Best for:** Companies that want an AI voice agent to call new leads
 - **Pricing:** Custom, after a demo
 
-11x is a sales platform with AI agents for outbound email and social messages, and for inbound calls and chat. It's the only alternative here that covers both of Artisan's jobs and adds the phone.
+11x is a sales platform with AI agents for outbound email and social messages, and for inbound calls and chat. Like Alta, it covers both of Artisan's jobs and adds the phone.
 
 When someone fills in a form, the voice agent can call back within a minute, ask your questions and transfer the call or book a meeting. For cold calls, your own reps use the dialer. The agent calls people who have asked for contact or agreed to it.
 
@@ -166,7 +178,37 @@ Here are 11x's main features:
 
 Choose 11x if your leads come from forms and phone calls. If you only need cold email, it's more platform than the job requires.
 
-### 4. Agent Frank
+### 4. Alta
+
+- **Best for:** Teams that used both Ava and Aaron and want one replacement
+- **Pricing:** Plans start at $1,400 a month. The exact price is a quote
+
+Alta is a sales platform with separate AI agents for outbound, for inbound and for reporting on your results. The outbound agent finds people, writes to them and follows up. The inbound agent qualifies new leads by phone or chat and books the ones that fit.
+
+The agents draw on the same memory. If a buyer ignored an email in March and fills in your form in May, the inbound agent already knows what was said. With separate tools, a rep would have to look that up.
+
+Here are Alta's main features:
+
+- **Channels:** email, LinkedIn, texts, WhatsApp and phone calls
+- **Prospect search:** your CRM plus more than 50 data sources
+- **AI calling:** in more than 20 languages, with results saved to your CRM
+- **Inbound qualification:** calls, chat and calendar booking
+- **Lost deals:** goes back to old opportunities when something changes
+- **Meeting reminders:** confirmations and rescheduling, so fewer people miss a call
+
+**Pros**
+
+- **Covers both of Artisan's jobs:** Outreach and new leads stay in one system.
+- **A starting price you can see:** You'll know before the call whether it's within reach.
+
+**Cons**
+
+- **A large yearly commitment:** The lowest price comes to $16,800 over 12 months.
+- **AI phone calls need care:** Ask how it checks that a person has agreed to be called.
+
+Alta is worth a demo if you have steady inbound leads as well as an outbound target. If you only need Ava's work done, AiSDR or Agent Frank costs much less at 500 people a month.
+
+### 5. Agent Frank
 
 - **Best for:** Companies with thousands of possible customers and a pitch that already works
 - **Pricing:** $499 a month billed quarterly. Above 2,000 contacts a month, each one is $0.25. Email infrastructure is an add-on
@@ -195,7 +237,7 @@ Here are Agent Frank's main features:
 
 Agent Frank is good value when you'll use the full 2,000 contacts. With a list of 200, a smaller tool would cost far less.
 
-### 5. Jason AI
+### 6. Jason AI
 
 - **Best for:** Outbound teams that sell in more than one language
 - **Pricing:** From $500 a month billed yearly, or $800 billed monthly, for 1,000 active contacts
@@ -224,7 +266,38 @@ Here are Jason AI's main features:
 
 Jason AI is a sensible move if Artisan suited you but your markets speak different languages. For English only, compare it with Agent Frank.
 
-### 6. Unify
+### 7. Topo
+
+- **Best for:** Small sales teams that want an AI agent and advice from people who run outbound
+- **Pricing:** $129 per seat a month on Team, with at least three seats. Enterprise is by quote
+
+Topo is an outbound sales platform with an AI agent that watches for buying signals, builds lists and fills your campaigns. A buying signal is an event that suggests good timing, such as new funding or a job post for the role you sell to.
+
+The agent keeps the list full, and your reps can approve each person and message. When a prospect replies, Topo suggests an answer for the rep to send. That gives you less hands-off time than Ava, and more say over what goes out under your name.
+
+The subscription also includes people. Topo's team helps with onboarding and strategy and answers questions in a shared Slack channel.
+
+Here are Topo's main features:
+
+- **Signals:** more than 15 sources, including hiring, funding and website visits
+- **Lead search:** describe who you want in plain words
+- **Sequences:** email and LinkedIn, with call tasks for your reps
+- **Sending setup:** domains, mailboxes and warm-up are managed for you
+- **Credits:** 1,600 a seat each month, where an email costs 1 and a phone number costs 10
+
+**Pros**
+
+- **Help is part of the price:** You can ask an experienced person why a campaign isn't working.
+- **You pay for results in the data:** Credits are used only when the agent finds or verifies something.
+
+**Cons**
+
+- **Three seats at least:** The smallest bill is $387 a month, even for one rep.
+- **Salesforce depends on the plan:** It's listed under Enterprise, so check this before a demo if you use it.
+
+Topo fits a team of three to ten reps on HubSpot or Pipedrive that wants to improve its outbound skills. A solo founder should look at Unify or RegieGO, where one person can start free.
+
+### 8. Unify
 
 - **Best for:** Reps who want AI to help while they run the outreach
 - **Pricing:** Free for up to 3 seats. Base is $20 and Pro is $60 per seat a month. Business is by quote
@@ -253,7 +326,96 @@ Here are Unify's main features:
 
 Unify is right for you if you left Artisan because you wanted more control. If you left because you were short of time, choose one of the agents above.
 
-### 7. Instantly
+### 9. Amplemarket
+
+- **Best for:** Two or more reps who want a short list of people to contact each day
+- **Pricing:** Startup is $600 a month on a yearly term, with 2 users. Growth and Elite are custom
+
+Amplemarket is a sales platform that combines contact data, buying signals, email and LinkedIn campaigns and a dialer. Its AI assistant is called Duo.
+
+Each day, Duo looks for people with a reason to hear from you. It might be a former customer in a new job, or someone who left a poor review of a competitor. Duo explains the signal and drafts a full sequence. Your rep sends it or dismisses it, and Duo learns from the dismissals.
+
+Here are Amplemarket's main features:
+
+- **Duo Copilot:** daily suggestions with a drafted sequence
+- **Contact data:** 13,500 email credits and 600 phone credits per user a year on Startup
+- **Job change alerts:** follow 500 contacts on Startup
+- **Dialer:** for calls from the same place
+- **Inbox care:** warm-up, checks and sending across several mailboxes
+- **Claude and ChatGPT:** search and act from your AI assistant
+
+**Pros**
+
+- **A reason with every name:** Reps can see why someone is on today's list.
+- **Data is included:** You don't need a separate contact database.
+
+**Cons**
+
+- **A year's commitment:** Startup comes to $7,200 before you know how well it works, so use the free trial first.
+- **Few phone numbers on Startup:** 600 a year is about 50 a month for each rep.
+
+Amplemarket suits teams whose reps have time for outreach and lack good reasons to write. If nobody has the time, you'll be happier with an agent that sends without them.
+
+### 10. Apollo
+
+- **Best for:** Small teams that want contacts and campaigns together at a low price
+- **Pricing:** Free to start. Basic is $49 per seat a month and Professional is $79, both billed yearly
+
+Apollo is a sales platform with a contact database, email campaigns, calling and a simple deal pipeline. You search with filters such as job title and company size, add people to a sequence, and work through the replies.
+
+You'd be doing much of what Ava does for you today. In return, you can see every setting, and two reps on Basic cost $1,176 for a year. That can be a good trade if Artisan felt like too much automation for the size of your market.
+
+Here are Apollo's main features:
+
+- **Contact search:** people and companies, with emails and phone numbers
+- **Sequences:** two per team on Free, unlimited from Basic
+- **Deal pipelines:** track opportunities beside your outreach
+- **Shared credits:** an email costs 1 and a phone number costs 8
+- **CRM connections:** Salesforce and HubSpot
+- **Call recording and AI notes:** Apollo points teams to Professional for these
+
+**Pros**
+
+- **Easy to start:** You can build a list and send a small campaign on the free plan.
+- **Data and sending are together:** There's no exporting between tools.
+
+**Cons**
+
+- **Credits don't carry over:** Anything unused is gone at the end of the billing cycle.
+- **One plan for everyone:** If one rep needs Professional, all of them move up.
+
+Apollo is a practical choice if you have a rep who can own the campaigns. If you were paying Artisan to avoid that work, look at AiSDR or Jason AI.
+
+### 11. RegieGO
+
+- **Best for:** One seller, or a small team, that books meetings by phone
+- **Pricing:** Free to try. Pro is $41 a month for one person and Team is $125 per seat, both billed yearly
+
+RegieGO is an AI prospecting platform from Regie.ai that finds buyers, researches them and prepares your emails and call scripts. It reads your website first, suggests who to target, and lets you adjust everything in a chat.
+
+The phone is where it helps most compared with Ava, who can't call. The parallel dialer rings up to five numbers at once and connects your rep to the first person who answers. Notes about that person appear on the screen.
+
+Here are RegieGO's main features:
+
+- **Buyer search:** suggested from your website and changed in chat
+- **Research and drafts:** in your own style, for you to approve
+- **Parallel dialer:** on Pro and Team
+- **Built-in CRM:** free on every plan, with links to HubSpot or Salesforce
+- **Credits:** 5,000 a month on Pro and 15,000 a seat on Team
+
+**Pros**
+
+- **A CRM comes with it:** You won't need another subscription to keep track of people.
+- **Low cost for one person:** $41 a month includes the dialer.
+
+**Cons**
+
+- **Everything uses credits:** Research, drafts and dialing pause when you run out, and you can't buy a small top-up.
+- **A jump for the second person:** Two seats on Team are $250 a month.
+
+RegieGO is a good match if you're a founder or a rep who's willing to pick up the phone. For email that runs without you, Agent Frank or AiSDR is closer to what you had.
+
+### 12. Instantly
 
 - **Best for:** Founders and agencies sending a lot of cold email
 - **Pricing:** Growth is $47 a month for sending. The Starter bundle, with leads and AI credits, is $94, and Scale is $194
@@ -282,7 +444,7 @@ Here are Instantly's main features:
 
 Instantly is the budget choice for people who are happy to set up campaigns themselves. If you'd like more guidance, Agent Frank includes a person to help.
 
-### 8. Qualified
+### 13. Qualified
 
 - **Best for:** Companies on Salesforce with a lot of website traffic
 - **Pricing:** Custom. Premier covers 250,000 website sessions a month
@@ -311,9 +473,39 @@ Here are Qualified's main features:
 
 Qualified makes sense if your website already brings in plenty of interested people. If it doesn't yet, spend the budget on outreach first.
 
+### 14. Warmly
+
+- **Best for:** B2B companies that want to start conversations with visitors who don't fill in forms
+- **Pricing:** Visitor identification starts at $10,000 a year. The plan with chat is $20,000, and the one with a self-running agent is $30,000
+
+Warmly is a website sales platform that identifies visitors and starts conversations with them through an AI chatbot. It's a replacement for Aaron, and it shows its prices.
+
+When someone arrives, Warmly tries to match the visit to a company and a person, and checks whether they fit your target. The chatbot can then open a conversation, or a rep can join live. Visitors who leave can get an email or see your ads later. Not every visitor can be identified, so ask for a trial on your own traffic.
+
+Here are Warmly's main features:
+
+- **Visitor identification:** companies and people, on every plan
+- **Alerts and lead routing:** in Slack and to the right rep, on every plan
+- **CRM sync:** on every plan
+- **AI chatbot and live chat:** from Inbound Chat
+- **Automatic email follow-up:** from Inbound Chat
+- **Autopilot agent:** qualifies and follows up by itself, on the top plan
+
+**Pros**
+
+- **You see more than the chat:** Quiet visitors from good companies still reach your reps.
+- **Your team can step in:** A person can take over while the visitor is still there.
+
+**Cons**
+
+- **Chat isn't on the first plan:** The $10,000 plan identifies visitors and doesn't talk to them.
+- **Privacy needs a check:** Identifying people is treated differently from country to country, so ask your legal adviser first.
+
+Choose Warmly over Qualified if you don't use Salesforce or want a public price before you call. Below a few thousand visits a month, either one is hard to justify.
+
 ## What would a year cost?
 
-Say you sell packaging to food brands. You have two reps, and you'd like to contact 500 new people every month. Here's a year on each tool that publishes a price:
+Say you sell packaging to food brands. You have two reps, and you'd like to contact 500 new people every month. Here's a year on six of the tools that publish a price:
 
 ![A year of contacting 500 people a month: Instantly Starter bundle $1,128, Omniscient two seats $1,416, Unify Pro two seats $1,440, Agent Frank $5,988, Jason AI $6,000 and AiSDR $9,000](/assets/blog/artisan-alternatives/one-year.svg "The first three need a person to answer replies. The other three can answer for you")
 
@@ -351,11 +543,17 @@ If the only problem is a message that sounds off, try fixing the inputs before y
 - **You want outreach, replies and deals in one place:** [Omniscient](/).
 - **You want an agent like Ava, with no contract:** AiSDR.
 - **You want a voice agent, or both of Artisan's jobs covered:** 11x.
+- **You want outbound and inbound agents that share a memory:** Alta.
 - **You contact up to 2,000 people a month and want a fixed fee:** Agent Frank.
 - **You sell in several languages:** Jason AI.
+- **You'd like advice from outbound experts with the software:** Topo.
 - **You'd like your reps back in control:** Unify.
+- **Your reps need a daily list with a reason for each name:** Amplemarket.
+- **You want a contact database and can build campaigns yourself:** Apollo.
+- **You sell by phone:** RegieGO.
 - **You need lots of email for little money:** Instantly.
 - **You need Aaron's job done, and you use Salesforce:** Qualified.
+- **You need Aaron's job done on another CRM:** Warmly, once you've checked that it syncs with yours.
 
 Choose two, give them the same 50 people and compare how many replies you'd be happy to answer. That tells you more than any demo.
 
@@ -372,7 +570,7 @@ A: Artisan is a sales platform with AI agents. Ava finds prospects, writes to th
 Q: What's the best Artisan alternative?
 A: Omniscient is a strong choice for B2B teams that want outreach and a CRM together, from $59 a seat a month billed yearly. If you want an agent that also answers replies, AiSDR is the closest match to Ava.
 Q: Is there a cheaper alternative to Artisan?
-A: Several have low public prices. Unify is free for up to 3 seats, Instantly starts at $47 a month and Omniscient at $59 a seat. AiSDR charges $1.50 for each person contacted, so a small test costs very little.
+A: Several have low public prices. Unify is free for up to 3 seats, Apollo and RegieGO have free plans, Instantly starts at $47 a month and Omniscient at $59 a seat. AiSDR charges $1.50 for each person contacted, so a small test costs very little.
 Q: Can an AI agent make cold calls?
 A: Artisan says Ava can't legally make calls, and 11x keeps its voice agent for people who asked for contact or agreed to it. For cold calls, both give your own reps a dialer.
 Q: What should you export before leaving Artisan?

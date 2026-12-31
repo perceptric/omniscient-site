@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Vendor product and pricing pages for the 8 tools, OCC, Federal Register and NCUA guidance, all opened December 31, 2026",
+  "evidence_scope": "Vendor product and pricing pages for the 14 tools, OCC, Federal Register and NCUA guidance, all opened December 31, 2026",
   "checked": "2026-12-31",
   "claims": [
     {
@@ -157,6 +157,120 @@
       "claim": "Sample search: wholesale companies with 50 to 300 employees in three counties; a team of five or ten bankers; a form with 15 fields",
       "status": "example",
       "evidence": "A sample request worded as 'say'"
+    },
+    {
+      "id": "veritouch",
+      "claim": "VeriTouch is VeriPark's CRM platform for banks and insurers, built on Microsoft Dynamics 365, with versions for retail, SME and corporate banks and private banking; modules for onboarding, service, cross-sell, marketing, KYC; no price on its page",
+      "status": "supported",
+      "evidence": "https://www.veripark.com/products/veritouch"
+    },
+    {
+      "id": "veritouch-sales",
+      "claim": "Prospect capture and assignment, opportunity routing with SLA tracking, product catalog with eligibility rules and required documents, OCR and DocuSign, targets and incentive payouts, Copilot and AI agents for relationship managers",
+      "status": "supported",
+      "evidence": "https://www.veripark.com/products/veritouch/sales-prospect-management"
+    },
+    {
+      "id": "veritouch-fusion",
+      "claim": "Fusion Credit Union in Manitoba (over 30,000 members, 18 branches) chose VeriTouch with VeriLoan in June 2025",
+      "status": "supported",
+      "evidence": "https://www.veripark.com/news/fusion-credit-union-and-veripark-launch-dual-transformation-across-crm-and-los"
+    },
+    {
+      "id": "totalexpert-banking",
+      "claim": "Total Expert is a customer engagement platform for banks, credit unions and mortgage lenders; lead generation and routing, onboarding, cross-sell and retention campaigns; helps identify customers likely to move deposits; page shows no price",
+      "status": "supported",
+      "evidence": "https://www.totalexpert.com/industry/banking and https://www.totalexpert.com/industry/credit-unions"
+    },
+    {
+      "id": "totalexpert-sales",
+      "claim": "Sales Center has lead routing by region, availability and relationship status, two-way SMS with opt-out management and an audit trail, a mobile app, co-marketing with partners, AI assistants and prioritized lead lists",
+      "status": "supported",
+      "evidence": "https://www.totalexpert.com/products/sales-productivity"
+    },
+    {
+      "id": "totalexpert-iq",
+      "claim": "Customer IQ monitors contact records for financial signals, stores email, SMS and AI consent, and keeps a relationship history of calls, emails and texts",
+      "status": "supported",
+      "evidence": "https://www.totalexpert.com/products/customer-iq"
+    },
+    {
+      "id": "pega-sales",
+      "claim": "Pega Sales Automation has workflow automation, onboarding hub, lead management, win probability and forecasting, AI coach agents, partner management and mobile apps; the page asks you to request a demo and shows no price",
+      "status": "supported",
+      "evidence": "https://www.pega.com/products/sales-automation"
+    },
+    {
+      "id": "pega-becu",
+      "claim": "BECU, a credit union with more than 1.2 million members, used Pega Customer Service and Pega Sales Automation to replace two systems, pass leads from generalists to specialists, log complaints and see all of a member's accounts; 80% of surveyed users say it's easy to use, three years on",
+      "status": "supported",
+      "evidence": "https://www.pega.com/customers/becu-customer-service"
+    },
+    {
+      "id": "pega-fs",
+      "claim": "Pega serves banks in onboarding, KYC, lending, servicing, collections and financial crime",
+      "status": "supported",
+      "evidence": "https://www.pega.com/industries/financial-services"
+    },
+    {
+      "id": "affinity-price-banks",
+      "claim": "Affinity Essential $2,000, Scale $2,300 and Advanced $2,700 per user a year, billed annually; contract minimum; email and calendar capture, relationship scoring and pipelines on every plan; Notetaker, inbox add-ins and mobile app from Scale; workflow automation and PitchBook link from Advanced; single sign-on on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (read in docs/blog-tool-facts.md and docs/blog-features.md)"
+    },
+    {
+      "id": "affinity-ib",
+      "claim": "Affinity has an investment banking page: finds paths to decision-makers through the firm's network, tracks mandates, buyer lists and team activity, permissions for confidential deals",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/industries/investment-banking"
+    },
+    {
+      "id": "affinity-banks-math",
+      "claim": "Ten bankers on Scale cost $23,000 a year",
+      "status": "math",
+      "evidence": "10 x $2,300 = $23,000"
+    },
+    {
+      "id": "leadsquared-price",
+      "claim": "LeadSquared Sales Pro $60 and Sales Super $100 per user a month, billed annually; lead distribution, workflow automation, email integration, 7 permission templates on Pro and unlimited on Super; SOC 2 Type 2 and ISO 27001; data centers in India, US and Singapore; many mobile extras listed as optional add-ons",
+      "status": "supported",
+      "evidence": "https://www.leadsquared.com/sales-crm-pricing/"
+    },
+    {
+      "id": "leadsquared-finance",
+      "claim": "LeadSquared's financial services CRM covers lending, insurance, broking and banking; integrates with core banking and loan systems through open APIs; audit trails, consent capture and KYC workflows; offline field app; service requests; page is addressed to Indian financial institutions",
+      "status": "supported",
+      "evidence": "https://www.leadsquared.com/finance-crm/"
+    },
+    {
+      "id": "leadsquared-25",
+      "claim": "25 people on Sales Pro cost $18,000 a year",
+      "status": "math",
+      "evidence": "25 x $60 x 12 = $18,000"
+    },
+    {
+      "id": "zoho-price-banks",
+      "claim": "Zoho CRM is free for up to 3 users; Standard $14, Professional $23, Enterprise $40 per user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (opened in a browser December 31, 2026)"
+    },
+    {
+      "id": "zoho-features-banks",
+      "claim": "5,000 records on Free and 100,000 on Standard; workflow automation on every plan; calling, forecasting and custom modules from Standard; Blueprint and AI agents from Professional; territory management from Enterprise; 10 custom fields a module on Standard and 155 on Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-finance",
+      "claim": "Zoho's financial services page describes customer records, onboarding and KYC checks through APIs, API links to core financial applications and a loan origination setup",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/industries/financial-services/"
+    },
+    {
+      "id": "zoho-banks-math",
+      "claim": "25 people on Enterprise cost $12,000 a year",
+      "status": "math",
+      "evidence": "25 x $40 x 12 = $12,000"
     }
   ]
 }

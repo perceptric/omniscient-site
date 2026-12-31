@@ -175,6 +175,36 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 5 x $59 = $295 a month; 12 x $295 = $3,540 a year; Affinity Essential 5 x $2,000 = $10,000 a year",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "count",
+      "claim": "The guide lists 11 tools; three of them (Grata, Hebbia, AlphaSense) publish no price",
+      "status": "math",
+      "evidence": "Count of the reviews and the pricing links in the post"
+    },
+    {
+      "id": "grata",
+      "claim": "Grata Intelligence, owned by Datasite: packages Growth, Scale and Alpha, each with \"Book a demo\" and no figure; 24M+ (24 million) companies and 19M+ (19 million) executive contacts; plain-language search on business attributes; Blueflame agent screens CIMs and drafts IC memos, scheduled tasks keep lists current; Growth has Chrome extension, exports, CRM integrations, exit readiness signals and MCP; Scale adds deal multiples and valuations and Excel add-in; Alpha adds seller intent signals and API",
+      "status": "supported",
+      "evidence": "https://grata.com/pricing, https://grata.com/, https://grata.com/solutions/private-equity and https://grata.com/features/deal-sourcing (read December 31, 2026)"
+    },
+    {
+      "id": "hebbia",
+      "claim": "Hebbia: AI for investors, bankers, lawyers and companies; website offers \"Request demo\" and no price; Matrix table of documents and questions; Max builds models with citations in every cell, decks, and works over email; CIM and VDR screening, expert call synthesis; sources PitchBook, S&P Capital IQ, FactSet, Preqin, SharePoint, Box, Dropbox, Intralinks; documents, prompts and outputs never used for training; access logs",
+      "status": "supported",
+      "evidence": "https://www.hebbia.com/, https://www.hebbia.com/investing/, https://www.hebbia.com/max/, https://www.hebbia.com/matrix/ and https://www.hebbia.com/security/ (read December 31, 2026)"
+    },
+    {
+      "id": "alphasense",
+      "claim": "AlphaSense: plans Market Intelligence and Enterprise Suite with no public figure, per-seat to enterprise-wide; 300,000+ expert transcripts including private companies; expert calls as an add-on, human-led or AI-led; answers cite sources; Deep Research; CIM and VDR analysis; Excel and PowerPoint add-ins on both plans; internal content on Enterprise Suite only",
+      "status": "supported",
+      "evidence": "https://www.alpha-sense.com/pricing/, https://www.alpha-sense.com/platform/expert-insights/ and https://www.alpha-sense.com/solutions/financial-services/private-equity/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-examples",
+      "claim": "60 supplier contracts in a table; bring five known businesses to a demo; a quote about school districts delaying orders",
+      "status": "example",
+      "evidence": "Made-up situations that show how to use the tools"
     }
   ]
 }

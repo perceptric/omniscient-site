@@ -1,21 +1,21 @@
 ---
-title: "8 Best Sales Tracking Software Tools in 2027"
+title: "11 Best Sales Tracking Software Tools in 2027"
 slug: best-sales-tracking-software
 target_keyword: "sales tracking software"
-meta_description: "Compare 8 sales tracking tools that show what you've sold, what's coming and who needs help. Get prices for six people and the five numbers worth watching."
+meta_description: "Compare 11 sales tracking tools that show what you've sold, what's coming and who needs help. See prices for six people and the five numbers worth watching."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best sales tracking tools compared for a team of six, with prices, pros and cons, and the five sales numbers worth watching."
+updated: 2026-12-31
+summary: "The 11 best sales tracking tools compared for a team of six, with prices, pros and cons, and the five sales numbers worth watching."
 ---
 
-# 8 Best Sales Tracking Software Tools in 2027
+# 11 Best Sales Tracking Software Tools in 2027
 
 Good sales tracking software answers three questions on any day of the month: what you've sold, what's likely to close, and which deals need help.
 
 Without it, the answer depends on who you ask. One spreadsheet says $84,000 for the month and another says $91,000, because someone counted a deal that hasn't been signed. The team then spends the afternoon working out which figure is right.
 
-This guide compares 8 tools for a team of six: five people who sell and one manager who needs the numbers. For each one, you'll see what it tracks, where its figures come from and what six people would pay. We'll also cover the five numbers to watch and a simple way to forecast next month.
+This guide compares 11 tools for a team of six: five people who sell and one manager who needs the numbers. For each one, you'll see what it tracks, where its figures come from and what six people would pay. We'll also cover the five numbers to watch and a simple way to forecast next month.
 
 ## Which sales numbers should you track?
 
@@ -34,7 +34,7 @@ Deals with no next step | Who needs help | [+ Every Monday]
 
 "Sold this month" often gets the most attention, though it's already too late to change. "Quotes sent" gives you an earlier warning. If very few went out in February, you'll know March could be slow while there's still time to act.
 
-## The 8 best sales tracking tools
+## The 11 best sales tracking tools
 
 ### 1. Omniscient
 
@@ -283,7 +283,79 @@ Choose Nutshell if individual targets are central to how you manage. Growth is t
 
 **Six people pay:** $150 a month on Growth
 
-### 7. HubSpot
+### 7. Close
+
+- **Best for:** Teams that sell by phone and email
+- **Pricing:** [Essentials is $35 per user a month](https://www.close.com/pricing), billed yearly, or $49 billed monthly. Calls and texts are charged on top
+
+Close is a sales CRM with calling, email and texting built in. Because your team makes contact from inside it, the calls and emails they send are counted without anyone filling in a report.
+
+The Activity Overview report shows those counts for any dates you choose: calls made, emails sent, deals created and the value won. You can compare two periods, look at one person, or see a leaderboard of the whole team.
+
+For other questions, you can ask Chloe, Close's AI assistant. A request such as "which quotes over $10,000 have had no activity in ten days?" gives you a finished report with the list, and she can build it again every week.
+
+Here are Close's main features:
+
+- **Activity Overview:** calls, emails, texts and deals won, by person and date
+- **Leaderboard:** compares the team on the measure you pick
+- **Chloe:** builds reports from a request, on every plan
+- **Built-in calling and texting:** on every plan, with usage billed separately
+- **Workflows:** automatic follow-ups, from Growth
+- **Unlimited users and leads:** from Essentials
+
+**Pros**
+
+- **Activity is counted for you:** Work done in Close shows up in the reports by itself.
+- **Period comparisons:** Each figure can show how much it changed from the time before.
+- **Reports in plain words:** A manager can get an answer without learning a report builder.
+
+**Cons**
+
+- **Usage charges:** US and Canada calls start at $0.014 a minute, so a busy phone team should budget for more than the seats.
+- **Everyone shares one plan:** If one rep needs the Power Dialer, all six move to Growth at $99.
+- **More than some teams need:** If you mostly sell face to face, you'd pay for calling tools that sit unused.
+
+Choose Close if calls and emails are how your team wins business and you want to see how that effort turns into deals. If your reps rarely use the phone, Nutshell covers targets and reports for less.
+
+**Six people pay:** $210 a month on Essentials, plus calls and texts
+
+### 8. Salesflare
+
+- **Best for:** Small B2B teams that forget to update the CRM
+- **Pricing:** [Growth is $29 per user a month](https://salesflare.com/pricing), billed yearly, or $39 billed monthly. The trial lasts 30 days, with no card needed
+
+Salesflare is a CRM for small and medium-sized companies that sell to other businesses. It collects much of its data from your inbox and calendar, including contact details from email signatures and a record of meetings and calls.
+
+That makes its tracking more dependable when people are busy. Your pipeline is still a board you drag deals across, but the history behind each deal fills in as your team works. If a customer hasn't had an answer, Salesflare reminds the person responsible.
+
+It also shows when someone opens your email or visits your website. A buyer who comes back to your pricing page after a quiet month is worth a call that day.
+
+Here are Salesflare's main features:
+
+- **Automatic data capture:** contacts, meetings and calls, on every plan
+- **Visual pipelines:** drag deals from stage to stage
+- **Follow-up reminders:** prompts to reply, follow up or add a note
+- **Email and website tracking:** opens, clicks and page visits
+- **Sidebars and mobile app:** for Gmail, Outlook, LinkedIn, iPhone and Android
+- **Custom dashboards and reports:** from Pro, at $49 a user
+
+**Pros**
+
+- **Less for reps to enter:** Meetings and contact details are logged without typing.
+- **Reminders on quiet deals:** Your team hears about a missed reply before the weekly meeting.
+- **Low risk to try:** You have 30 days, and onboarding is free.
+
+**Cons**
+
+- **Custom reports need Pro:** For six people, that raises the bill to $294 a month.
+- **Permissions need Pro too:** On Growth, you can't limit what each person sees.
+- **Made for B2B:** It won't suit a shop or a company selling to households.
+
+Salesflare is a strong candidate if your current numbers are wrong because nobody has time to type them in. Before you buy, check whether the standard dashboards on Growth show what you need. If you want detailed custom reports at a lower price, compare Zoho CRM.
+
+**Six people pay:** $174 a month on Growth
+
+### 9. HubSpot
 
 - **Best for:** Finding out where your customers come from
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month. The forecast is on Professional, at $90 to $100
@@ -324,7 +396,7 @@ HubSpot makes the most sense when marketing brings in many of your leads. If you
 
 **Six people pay:** $120 a month on Starter, or up to $600 on Professional
 
-### 8. monday CRM
+### 10. monday CRM
 
 - **Best for:** Businesses that deliver a project after the sale
 - **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing), billed yearly. Seats come in packs of 3, 5, 10, 15 and up
@@ -364,7 +436,44 @@ monday CRM is a strong option if you need to track delivery as well as sales. A 
 
 **Six people pay:** $120 a month on Basic, for ten seats
 
-## The 8 tools compared
+### 11. SPOTIO
+
+- **Best for:** Field teams that visit customers in person
+- **Pricing:** Quoted by SPOTIO's sales team for its B2B, B2C and Custom plans. [See the plans](https://spotio.com/plans/)
+
+SPOTIO is a field sales app that tracks visits, territories and deals from a phone. It suits companies whose reps spend the day on the road, such as distributors, roofers and telecom sellers, where a normal CRM can't show who was visited.
+
+Reps log each stop from a map, and the app checks the location, so a manager can see that the visit took place. Dashboards then show visits, leads created and deals won for each person and each territory.
+
+A rep can also say what happened out loud after a meeting. SPOTIO's AI, called DASH, drafts the update and asks for confirmation before it saves anything.
+
+Here are SPOTIO's main features:
+
+- **Location-checked visits:** proof of each stop
+- **Dashboards and leaderboards:** activity and results by rep or territory
+- **Route planning:** puts the day's visits in a sensible order
+- **Territories:** draw areas on a map and assign them
+- **Accounts, contacts and pipeline:** a mobile CRM
+- **DASH Core AI:** visit notes by voice and a summary before each meeting, on every plan
+- **CRM or ERP connection:** visits can sync to the system you already use
+
+**Pros**
+
+- **Tracks work other tools miss:** In-person visits are counted alongside deals.
+- **Works beside your CRM:** You can keep your current system and connect the two.
+- **Help included:** Onboarding, training and support come with the plans.
+
+**Cons**
+
+- **No public prices:** You need a sales call before you can compare the cost.
+- **Several paid extras:** Calling and texting, homeowner lists, contracts and next-step advice are add-ons.
+- **Location tracking needs care:** Explain to your reps what's recorded and why, or they may see it as surveillance.
+
+Ask SPOTIO for a quote if most of your sales happen at the customer's door or office. If your team sells from a desk, you'd be paying for maps and routes you won't use, so start with Pipedrive or Close.
+
+**Six people pay:** a quote from SPOTIO
+
+## The 11 tools compared
 
 ```tools
 Tool | Domain | Where numbers come from | Six people a month | Best for
@@ -375,7 +484,10 @@ Less Annoying CRM | lessannoyingcrm.com | Typing | $90 | Small, simple teams
 HubSpot | hubspot.com | Website activity and typing | $120 | Tracing lead sources
 monday CRM | monday.com | Typing | $120, ten seats | Sales plus delivery
 Nutshell | nutshell.com | Typing | $150 | Personal targets
+Salesflare | salesflare.com | Inbox, calendar and typing | $174 | Teams that skip updates
+Close | close.com | Calls, emails and typing | $210, plus usage | Phone and email teams
 Pipedrive | pipedrive.com | Moving deal cards | See Pipedrive's site | Visual dashboards
+SPOTIO | spotio.com | Visits logged on a phone | See SPOTIO's plans | Field sales
 ```
 
 Each total is for the plan named in that tool's review. Here's how five of them compare side by side:
@@ -414,7 +526,7 @@ People stop reporting honestly when numbers are used to criticize them. These ha
 
 ## Which sales tracking software should you choose?
 
-Start with Google Sheets if you're in your first year. For a small team that wants something simple, choose Less Annoying CRM. Pipedrive suits teams that like visual dashboards, and Nutshell is a good match when each person has a target. HubSpot is the one to try if you need to know which marketing brings in customers.
+Start with Google Sheets if you're in your first year. For a small team that wants something simple, choose Less Annoying CRM. Pipedrive suits teams that like visual dashboards, and Nutshell is a good match when each person has a target. Close is the better choice if your team sells by phone, Salesflare helps when updates get forgotten, and SPOTIO is for reps who visit customers. HubSpot is the one to try if you need to know which marketing brings in customers.
 
 If your forecast often turns out to be too hopeful, try [asking Otto](/product/ask-ai/) about a few real deals during Omniscient's trial and compare its answer with your own.
 

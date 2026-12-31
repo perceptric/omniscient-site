@@ -1,19 +1,19 @@
 ---
-title: "10 Best AI Sales Automation Tools in 2027"
+title: "14 Best AI Sales Automation Tools in 2027"
 slug: best-ai-sales-automation-tools
 target_keyword: "ai sales automation"
-meta_description: "Compare 10 AI sales automation tools for lead follow-up, deal updates and routing, with real prices, plan limits and a simple way to choose your first."
+meta_description: "Compare 14 AI sales automation tools for lead follow-up, deal updates and routing, with real prices, plan limits and a simple way to choose your first one."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "10 AI sales automation tools compared by the part of the sales process they run, with 5-person costs and a way to pick your first automation."
+summary: "14 AI sales automation tools compared by the part of the sales process they run, with 5-person costs and a way to pick your first automation."
 ---
 
-# 10 Best AI Sales Automation Tools in 2027
+# 14 Best AI Sales Automation Tools in 2027
 
 A good sale can slip away in very ordinary ways. Nobody called back, the proposal sat in an inbox, or the new account manager didn't know what had been promised. Those gaps are easy to miss when a small team is busy, and they're the kind of thing software can close for you.
 
-This guide compares 10 AI sales automation tools by the part of the sales process they take care of, from the first inquiry to the signed deal. You'll see what each one costs for a real team, which plan the automation starts on, and how to find the one gap that's worth fixing first.
+This guide compares 14 AI sales automation tools by the part of the sales process they take care of, from the first inquiry to the signed deal. You'll see what each one costs for a real team, which plan the automation starts on, and how to find the one gap that's worth fixing first.
 
 ## What is AI sales automation?
 
@@ -42,7 +42,7 @@ Offer a discount | [~ Person] | It changes the deal, so keep it with you
 - **What happens at the limit?** Tasks, runs and credits all run out in different ways. Some tools pause, some charge more and some ask you to upgrade.
 - **Who will look after it?** A builder with endless options is wonderful if somebody enjoys building. If nobody does, choose a tool with the common workflows ready to go.
 
-## The 10 best AI sales automation tools compared
+## The 14 best AI sales automation tools compared
 
 ```tools
 Tool | Domain | What it automates | Starting price | Best for
@@ -50,10 +50,14 @@ Omniscient | tryomniscient.com | Finding leads, outreach, follow-ups and deal up
 HubSpot Sales Hub | hubspot.com | Sequences, workflows and prospecting | [$20/seat a month](https://www.hubspot.com/pricing/sales) | Sales and marketing together
 Close | close.com | Calls, texts and email follow-up | [$99/seat a month, billed yearly](https://www.close.com/pricing) | Inside sales by phone
 Apollo | apollo.io | Lead data and outbound email | [$49/seat a month, billed yearly](https://www.apollo.io/pricing) | High-volume prospecting
+Attio | attio.com | Research, scoring, routing and record updates | [$0](https://attio.com/pricing) | Startups that want to design their own CRM
 Zapier | zapier.com | Steps between your apps | [$0](https://zapier.com/pricing) | Keeping the tools you have
+Reply.io | reply.io | Email, LinkedIn, text and call sequences | [$49/user a month, billed yearly](https://reply.io/pricing/) | Outbound on several channels
 Default | default.com | Inbound routing and booking | [$12,000 a year](https://www.default.com/pricing) | Demo requests at scale
 Clay | clay.com | Research and enrichment | [$0](https://www.clay.com/pricing) | Custom data work
+Lindy | lindy.ai | Inbox, meeting and admin tasks | [$49.99/active user a month](https://www.lindy.ai/pricing) | Handing over small daily jobs
 Salesforce | salesforce.com | Leads, opportunities and quotes | [$25/user a month](https://www.salesforce.com/sales/pricing/) | Larger, structured teams
+Artisan | artisan.co | Outbound prospecting and website chat | [Custom](https://www.artisan.co/pricing) | Giving most of outbound to an AI agent
 Outreach | outreach.ai | Sequences and deal steps | [Custom](https://www.outreach.ai/pricing) | Big sales departments
 Gong | gong.io | Call notes, CRM fields and coaching | [Custom](https://www.gong.io/pricing/) | Learning from conversations
 ```
@@ -193,7 +197,40 @@ Here are Apollo's main features:
 
 Apollo is excellent for the top of the funnel. If your problem is deals that go quiet later on, start with a CRM-based tool.
 
-### 5. Zapier
+### 5. Attio
+
+- **Best for:** Startups that want a flexible CRM with automation they can shape
+- **Pricing:** Free for up to 3 people. Plus is $40 a month with one seat, then $35 a seat. Pro is $100 with one seat, then $79 a seat, all billed yearly
+
+Attio is a customizable CRM that creates records from your email and calendar and runs workflows on top of them. You can describe the goal in a sentence, and Attio puts together a draft workflow for you to check and approve.
+
+The blocks inside a workflow can be plain rules or AI agents. When a new deal is created, for example, one agent could research the company on the web, another could score the fit, and a third could pass it to the right rep with a draft email attached. You can test the steps one at a time before the workflow runs on real records.
+
+Here are Attio's main features:
+
+- **Workflows:** on every plan, including Free, paid for with monthly credits
+- **AI agents:** research, scoring, routing, briefs and follow-ups
+- **Automatic records and enrichment:** on every plan
+- **Ask Attio:** answers questions about your CRM, on every plan
+- **Sequences:** automated email outreach, from Pro
+- **Call intelligence:** recordings and notes, from Pro
+- **MCP:** use your CRM from Claude or ChatGPT, on every plan
+
+**Pros**
+
+- **You can try real automation for free:** Three people can build workflows before paying.
+- **It fits unusual sales processes:** Partnerships, pilots and renewals can each have their own fields and steps.
+- **Records fill themselves in:** Workflows have better information to work with when nobody has to type it.
+
+**Cons**
+
+- **Outreach needs Pro:** Five people pay $416 a month billed yearly to get sequences and call notes.
+- **Credits limit how much runs:** Free has 250 workspace credits a month and Plus has 1,500, so check what your workflows use.
+- **You design the process:** A blank, flexible CRM takes some planning.
+
+Attio is a good home for a startup with one person who likes setting things up. If you need a large contact database from the first week, Apollo will get you there sooner.
+
+### 6. Zapier
 
 - **Best for:** Teams that like their current tools and want them to talk to each other
 - **Pricing:** Free with 100 tasks a month. Professional is $19.99 a month and Team is $69 a month, both billed yearly
@@ -222,7 +259,39 @@ Here are Zapier's main features:
 
 Zapier is the easiest way to close one gap without changing anything else. If you find yourself with 30 Zaps holding the sales process together, a CRM with workflows will be calmer to run.
 
-### 6. Default
+### 7. Reply.io
+
+- **Best for:** Outbound reps who contact the same person in several ways
+- **Pricing:** Email Volume starts at $49 a month for 1,000 active contacts. Multichannel is $89 a user a month. Jason, the AI agent, starts at $500 a month. All are billed yearly
+
+Reply.io is a sales engagement platform for sending sequences by email, LinkedIn, phone and text. A sequence can branch, so a prospect who opens your email might get a call task next, and one who doesn't could get a LinkedIn message.
+
+You can use it in two ways. With the standard plans, your reps build the sequences and AI helps with the writing and the replies. With Jason, the agent looks for people, researches them, writes to them and answers, in more than 50 languages. You decide whether its messages wait for approval.
+
+Here are Reply.io's main features:
+
+- **Multichannel sequences:** with conditions, on Multichannel
+- **Email warm-up and unlimited emails:** on both outreach plans
+- **LinkedIn and calling:** included in Multichannel, or $69 and $29 an account on Email Volume
+- **Contact search:** more than 1 billion B2B contacts, with 50 live data credits a month
+- **Jason AI SDR:** prospecting, messages, replies and booking
+- **CRM connections:** Salesforce, HubSpot, Pipedrive, Copper and Close
+
+**Pros**
+
+- **Channels share one schedule:** Reps don't have to remember who was called and who was emailed.
+- **You can move toward AI in stages:** Start with your own sequences and add Jason once you know what works.
+- **A 14-day trial:** It covers the core features, though LinkedIn and calling automation are left out.
+
+**Cons**
+
+- **It ends where the deal starts:** Proposals and pipeline still need a CRM.
+- **Few data credits:** 50 a month won't build a list, so plan to buy more or bring your own.
+- **LinkedIn automation carries a risk:** LinkedIn's rules, covered further down, apply here too.
+
+Reply.io suits a team that already knows its market and wants a steady outbound routine. Five Multichannel users pay $445 a month billed yearly. If most of your deals come from inbound leads, you'd use very little of it.
+
+### 8. Default
 
 - **Best for:** B2B companies that get a steady stream of demo requests
 - **Pricing:** Growth is $12,000 a year. Seats are $540 a year for routing and scheduling, or $240 for scheduling only
@@ -251,7 +320,7 @@ Here are Default's main features:
 
 If you get hundreds of demo requests a month, Default can pay for itself. With 20 a month, a booking link and a simple workflow will do the job.
 
-### 7. Clay
+### 9. Clay
 
 - **Best for:** Teams with someone who enjoys building data workflows
 - **Pricing:** Free plan. Flex is $50 a month, and Launch is $167 a month billed yearly. All plans have unlimited seats
@@ -280,7 +349,41 @@ Here are Clay's main features:
 
 Clay is a joy for the right person. If nobody on your team wants to be that person, pick a tool with research already built in.
 
-### 8. Salesforce
+### 10. Lindy
+
+- **Best for:** Founders and small teams who want to hand off everyday sales admin
+- **Pricing:** $49.99 a month for each active user, with 5,000 credits. You can start with $50 in free credits, which last 7 days
+
+Lindy is an AI assistant that connects to your apps and carries out tasks you describe in plain language. You can give it jobs by email, text, Slack or Teams, so there's no new screen for your team to learn.
+
+A typical sales job would be: "When someone new emails us, reply with two times for a call, add them to HubSpot and put my notes on the record." Lindy asks for approval before it does anything that reaches a customer. Once you're happy with a job, you can let it run without asking.
+
+Credits measure the work. A quick reply or a lookup uses between 2 and 250, and longer research uses 250 to 1,000. If the team's pool runs out, Lindy pauses and tells you.
+
+Here are Lindy's main features:
+
+- **Inbox help:** sorts email and drafts replies in your voice
+- **Meetings:** scheduling, preparation, recording and follow-up
+- **Daily briefs and scheduled routines**
+- **More than 3,000 integrations:** plus MCP for other tools
+- **Approvals:** built in for anything with an outside effect
+- **Shared credit pool:** each user's credits go into one total
+
+**Pros**
+
+- **Nothing to build:** You explain the job in words, where Zapier asks you to connect steps.
+- **It covers the small things:** Replies, notes and reminders are the tasks that slip on a busy day.
+- **You stay in charge at first:** Approval is the starting point.
+
+**Cons**
+
+- **Costs are harder to predict:** The same kind of request can use very different amounts of credits.
+- **It isn't a CRM or a sequencer:** Keep your customer records and campaigns elsewhere.
+- **A short time to test:** Seven days is just enough for one or two routines.
+
+Lindy is most helpful when one person sells, answers email and runs the business. If you need the exact same steps for every lead, a rule in Zapier or your CRM is cheaper and easier to check.
+
+### 11. Salesforce
 
 - **Best for:** Larger companies with set processes and an admin
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100 and Core is $195, billed yearly. Agentforce for Sales is available from $150 per user a month as an add-on
@@ -309,7 +412,41 @@ Here are Salesforce's main features:
 
 Salesforce makes sense when several departments need one shared system. For a team of five, it's usually more than you need.
 
-### 9. Outreach
+### 12. Artisan
+
+- **Best for:** Companies ready to let an AI agent run much of their outbound
+- **Pricing:** Custom, through sales, for one agent or both
+
+Artisan is a sales platform built around two AI agents, Ava for outbound and Aaron for website visitors. Ava searches a database of more than 300 million contacts, researches the people who fit, writes to them by email and LinkedIn, answers replies and books meetings.
+
+Aaron works from the other direction. He answers questions on your site by chat or video, checks whether the visitor is a fit and offers a meeting. If someone leaves without booking, Ava can follow up, so the two share what they know.
+
+By default, Ava sends without waiting for you. You can require approval at any stage, and Artisan says most teams begin that way. It's a wise way to start, because an agent that misunderstands your offer can repeat the mistake many times in a day.
+
+Here are Artisan's main features:
+
+- **Ava:** contact search, research, messages, replies and booking
+- **Aaron:** chat and video for website visitors
+- **Approval settings:** at each stage, with limits on tone, length and channels
+- **Dialer:** for your reps, since Ava doesn't make calls
+- **Salesforce, HubSpot and Slack connections:** on every plan
+- **Onboarding, CRM setup and a success manager:** on every plan
+
+**Pros**
+
+- **It covers a whole job:** Finding, writing and replying are handled by one agent.
+- **Inbound and outbound share context:** A website visitor doesn't get treated as a stranger.
+- **Setup help is included:** You won't have to connect the CRM alone.
+
+**Cons**
+
+- **No price to plan around:** You'll need a sales call to learn the cost.
+- **Your name is on every message:** Someone on your team still has to read samples each week.
+- **Little for open deals:** It hands over once the meeting is booked.
+
+Artisan fits a company with a proven offer, a large market and not enough reps to reach it. If you're still working out what buyers respond to, write the first few hundred emails yourself or with a tool that drafts for you.
+
+### 13. Outreach
 
 - **Best for:** Sales departments with separate teams for prospecting and closing
 - **Pricing:** Custom. You pay per seat, plus AI credits
@@ -338,7 +475,7 @@ Here are Outreach's main features:
 
 Outreach is for teams big enough to have a sales operations person. A founder doing their own selling won't need most of it.
 
-### 10. Gong
+### 14. Gong
 
 - **Best for:** Teams that sell through long calls and want the details captured
 - **Pricing:** Custom. There's a license per user and a platform fee
@@ -392,7 +529,9 @@ These are monthly prices with yearly billing, using a plan with enough room for 
 
 ![Monthly cost for five people: Zapier Team 69 dollars, Clay Launch 167, Omniscient 295, Apollo Professional 395, HubSpot Professional 450, Close Growth 495 and Salesforce Core 975](/assets/blog/best-ai-sales-automation-tools/five-people.svg "Zapier and Clay work beside a CRM, so add the cost of yours")
 
-Two things sit outside the chart. HubSpot Professional has a one-time onboarding fee of $1,500, and Default starts at $1,000 a month before seats. Outreach and Gong will send you a quote.
+The chart shows seven of the tools. On the same basis, Attio Pro costs $416 a month for five people, Reply.io Multichannel $445 and Lindy about $250.
+
+A few costs sit outside it. HubSpot Professional has a one-time onboarding fee of $1,500, and Default starts at $1,000 a month before seats. Artisan, Outreach and Gong will send you a quote.
 
 ## Which AI sales automation tool should you choose?
 
@@ -400,9 +539,13 @@ Two things sit outside the chart. HubSpot Professional has a one-time onboarding
 - **New leads come from marketing:** HubSpot.
 - **Your team lives on the phone:** Close.
 - **You need more people to contact:** Apollo.
+- **You want to shape your own CRM:** Attio.
 - **You're happy with your tools and have one gap:** Zapier.
+- **You reach the same buyers by email, phone and LinkedIn:** Reply.io.
 - **Demo requests are piling up:** Default.
 - **You have a builder on the team:** Clay.
+- **Small admin jobs fill your day:** Lindy.
+- **You want an AI agent to do most of the outbound:** Artisan.
 - **You have departments, approvals and an admin:** Salesforce or Outreach.
 - **Your best information is stuck in calls:** Gong.
 

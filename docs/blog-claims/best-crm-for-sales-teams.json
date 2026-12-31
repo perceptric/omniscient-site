@@ -163,6 +163,48 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "12 x $90 = $1,080; 12 x $100 = $1,200"
+    },
+    {
+      "id": "add-zoho",
+      "claim": "Zoho CRM Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; forecasting, cadences and calling from Standard; Blueprint (3 on Professional, 50 on Enterprise), AI agents, call transcripts, products, quotes, price books from Professional; 10 custom fields a module on Standard and 155 on Professional; mass email 500 a day for the company on Professional; territories on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html, docs/blog-tool-facts.md (read December 31, 2026)"
+    },
+    {
+      "id": "add-dynamics",
+      "claim": "Dynamics 365 Sales Professional $65, Enterprise $105, Premium $150 a user a month paid yearly; forecasting, territories, Copilot, custom apps and sales accelerator from Enterprise; 1,500 records a month for the accelerator and scoring on Enterprise; quotes, orders and invoices on every plan",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing and https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 31, 2026)"
+    },
+    {
+      "id": "add-salesflare",
+      "claim": "Salesflare Growth $29, Pro $49, Enterprise $99 a user a month billed yearly; automatic records, sidebar, email and website tracking on every plan; workflows, permissions, view-only users, custom dashboards from Pro; 100 lead credits on Pro, 250 more for $39 a month; data import on Enterprise; 30-day trial with no card; the plan page lists no forecast",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-copper",
+      "claim": "Copper Basic $23, Professional $59, Business $99 a seat a month billed yearly; email series and custom reports on Business; won and lost tracking, workflows, bulk email, reports from Professional; contacts 2,500, 15,000 and unlimited; project pipelines",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and docs/blog-prices.md (read December 31, 2026)"
+    },
+    {
+      "id": "add-sugarai",
+      "claim": "SugarAI (formerly SugarCRM): Standard+ $68 and Advanced+ $98 a user a month billed annually; mail and calendar, AI assistant, Smart Prompts, meeting preparation from Advanced+; enrichment and news on Premier+; Precision+ with Sugar Predict priced by sales; mid- to large-size companies; setup from a couple of weeks to a few months; manufacturing and distribution focus",
+      "status": "supported",
+      "evidence": "https://sugarai.com/pricing, https://sugarai.com/product/sugar-predict and https://sugarai.com/industries/manufacturing (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "12 x $23 = $276; 12 x $105 = $1,260; 12 x $49 = $588; 12 x $99 = $1,188; 12 x $59 = $708; 12 x $98 = $1,176; $99 - $59 = $40; 14 CRMs in the list",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "add-example",
+      "claim": "A supplier with 600 gyms on its books",
+      "status": "example",
+      "evidence": "the example treadmill supplier"
     }
   ]
 }

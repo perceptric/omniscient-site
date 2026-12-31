@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for Banks in 2027"
+title: "14 Best CRMs for Banks in 2027"
 slug: best-crm-for-banks
 target_keyword: "crm for banks"
-meta_description: "Compare 8 CRMs for banks and credit unions on core connections, referrals, households, loan pipelines and price, with a vendor review plan you can follow."
+meta_description: "Compare 14 CRMs for banks and credit unions on core connections, referrals, households, loan pipelines and price, with a vendor review plan you can follow."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 8 best CRMs for community banks, regional banks and credit unions, with what each one is best for and how it's priced."
+summary: "The 14 best CRMs for community banks, regional banks and credit unions, with what each one is best for and how it's priced."
 ---
 
-# 8 Best CRMs for Banks in 2027
+# 14 Best CRMs for Banks in 2027
 
 A business owner has a checking account at your branch, an equipment loan with your commercial team and a mortgage in her own name. Ideally, anyone at the bank who picks up the phone can see all three, along with the last conversation she had.
 
 That's the job of a CRM for banks. Your core banking system records accounts and transactions. The CRM adds the people around them: who referred whom, what a banker promised, and which loans are being discussed.
 
-This guide compares 8 options for community banks, regional banks and credit unions. Some connect to the core and cover the whole institution. Others suit one team, such as commercial lending or marketing. You'll see what each one does, how it's priced, and how to prepare for your vendor review.
+This guide compares 14 options for community banks, regional banks and credit unions. Some connect to the core and cover the whole institution. Others suit one team, such as commercial lending or marketing. You'll see what each one does, how it's priced, and how to prepare for your vendor review.
 
 ## What to look for in banking CRM software
 
@@ -30,7 +30,7 @@ These six points usually decide whether a CRM works for a bank:
 
 Price works differently in this market, too. Some banking CRMs charge by asset size, which can make it affordable to include every branch employee. General CRMs charge for each user, so the bill rises with every login.
 
-## 8 best CRMs for banks in 2027
+## 14 best CRMs for banks in 2027
 
 ```tools
 Tool | Domain | Best for | Pricing | Watch out for
@@ -38,9 +38,15 @@ Abrigo 360 View CRM | abrigo.com | Community banks and credit unions | [Quote, b
 Salesforce Financial Services Cloud | salesforce.com | Regional banks with a CRM team | [From $325/user/month](https://www.salesforce.com/financial-services/pricing/) | Cost for branch staff
 Omniscient | tryomniscient.com | Finding new business customers | [$59/seat/month](/pricing/) | No core connection
 CRMNEXT | businessnext.us | Credit unions that want ready workflows | [Ask in a demo](https://businessnext.us/crmnext/) | No price on its product page
+VeriTouch | veripark.com | Banks that want a finished banking CRM on Microsoft | [Ask in a demo](https://www.veripark.com/products/veritouch) | You also depend on Dynamics 365
+Total Expert | totalexpert.com | Mortgage and consumer lending teams | [Ask in a demo](https://www.totalexpert.com/industry/banking) | Built around loan officers
 Creatio Bank.AI | bank.ai | Banks that want to shape their own workflows | [See pricing](https://www.creatio.com/products/pricing) | More to design
 nCino | ncino.com | Commercial loan origination | [Ask in a demo](https://www.ncino.com/solutions/commercial-lending) | Loan work comes first
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Banks that run on Microsoft | [From $65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Banking setup is extra work
+Pega Sales Automation | pega.com | Large institutions with complicated processes | [Ask in a demo](https://www.pega.com/products/sales-automation) | A big project for a small bank
+Affinity | affinity.co | Investment banking and advisory teams | [From $2,000/user/year](https://www.affinity.co/pricing) | Made for deals, with no branch tools
+LeadSquared | leadsquared.com | High lead volumes and field sales teams | [From $60/user/month](https://www.leadsquared.com/sales-crm-pricing/) | Many of its bank examples are in India
+Zoho CRM | zoho.com | Small lending teams on a tight budget | [Free for 3 users, then from $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | You build the banking setup
 HubSpot | hubspot.com | Marketing and website inquiries | [$0 for two users](https://www.hubspot.com/products/sales) | No banking records built in
 ```
 
@@ -209,7 +215,79 @@ Here are CRMNEXT's main features:
 
 Put it on your shortlist beside 360 View if member service is as important to you as sales. In the demo, ask the vendor to take a member complaint and then a loan referral through from start to finish. You'll see how close the prebuilt steps are to yours.
 
-### 5. Creatio Bank.AI
+### 5. VeriTouch
+
+- **Best for:** Banks and credit unions that like Microsoft but want the banking parts already built
+- **Pricing:** No price on its [product page](https://www.veripark.com/products/veritouch). VeriPark quotes after a sales conversation
+
+VeriTouch is a banking CRM from VeriPark, built on top of Microsoft Dynamics 365. It comes in versions for retail, small business and corporate banks, and another for private banking.
+
+The banking layer is what you're paying for. A relationship manager can turn a prospect into an opportunity, and the system then applies the steps you've set for that product. If a business credit line needs three documents and a minimum time in business, VeriTouch can check both before the file moves on. That saves the lender from sending an incomplete request back to the branch.
+
+VeriPark also sells loan origination software called VeriLoan. Fusion Credit Union, which has 18 branches in Manitoba, chose the two together in 2025. If you're replacing both systems, ask what's shared between them.
+
+Here are VeriTouch's main features:
+
+- **Prospect management:** capture, assign and follow each lead until the product is opened
+- **Product catalog:** eligibility rules and required documents for each product
+- **Opportunity routing:** assignments with a response time attached
+- **Document tools:** read ID data from a scan and collect signatures through DocuSign
+- **AI agents for relationship managers:** meeting summaries, draft emails and a suggested next offer
+- **Targets and incentives:** track goals and work out payouts
+- **Service requests and complaints:** a module of its own
+- **Marketing, onboarding and KYC:** more modules on the same platform
+
+**Pros**
+
+- **Banking steps are there from the start:** You get product rules and document checks that a plain Dynamics 365 project would have to build.
+- **Works for branches and direct sales teams:** The same sales process can run across both.
+- **Incentives sit beside the sales record:** Staff can see how a referral or sale counts toward their goal.
+
+**Cons**
+
+- **Two vendors to understand:** The product runs on Dynamics 365, so ask whether Microsoft licenses are in the quote.
+- **No public price:** You can't compare it with a general CRM until you've had a call.
+- **Many modules:** Decide which ones you need first, because each adds setup and training.
+
+Shortlist VeriTouch if you've already chosen Microsoft and don't want to design households and product rules yourself. A small community bank with little IT support should compare it with 360 View, which is made for institutions of that size.
+
+### 6. Total Expert
+
+- **Best for:** Retail and mortgage teams that want past borrowers to come back
+- **Pricing:** Its product pages show no price. [Request a demo](https://www.totalexpert.com/industry/banking) for a quote
+
+Total Expert is a customer engagement platform for banks, credit unions and mortgage lenders. It joins marketing campaigns to a sales workspace, so the message a customer received and the call a loan officer made appear in one history.
+
+It watches your contact records for financial signals, which are events that suggest someone may need a loan or may be about to leave. A loan officer gets an alert and can call that day. Customers who aren't ready stay in a series of messages, which Total Expert calls a Journey, until they respond.
+
+Consent gets careful treatment. The platform stores who agreed to emails, texts and AI conversations, and texting comes with opt-out handling and an audit trail. Your compliance team will ask about all of this, because marketing messages are where a bank can easily contact someone who said no.
+
+Here are Total Expert's main features:
+
+- **Lead routing:** by region, availability or an existing relationship
+- **Journeys:** automated messages for onboarding, cross-selling and winning customers back
+- **Customer IQ:** alerts about financial signals, plus updated contact details
+- **Consent records:** for email, texts and AI conversations
+- **Two-way texting:** automated and personal messages in one thread
+- **Co-marketing:** shared marketing materials with the partners who refer customers to you
+- **AI Sales Assistant:** talks with leads, then hands them over or books a meeting
+- **Mobile app:** leads and tasks for people away from the office
+
+**Pros**
+
+- **Good at repeat business:** The alerts give you a specific reason to call an existing customer.
+- **Marketing and lending share a record:** Neither team has to ask what the other one sent.
+- **Permission is tracked by channel:** That makes an audit question easier to answer.
+
+**Cons**
+
+- **Its sales tools speak to loan officers:** Commercial credit and treasury teams should ask for a demo with their own kind of customer.
+- **Service cases aren't a headline feature:** If branches need to log complaints, compare it with CRMNEXT.
+- **No published price:** Ask how the quote changes with the number of contacts and staff.
+
+Total Expert makes sense when consumer lending is a large part of your income and your past borrowers rarely hear from you. If you need one record for every department, start with 360 View and ask how it handles lending campaigns.
+
+### 7. Creatio Bank.AI
 
 - **Best for:** Banks that want to design their own processes without a development team
 - **Pricing:** [See pricing](https://www.creatio.com/products/pricing)
@@ -245,7 +323,7 @@ Here are Bank.AI's main features:
 
 Creatio is a good match for a bank that has outgrown a fixed product and has a strong operations lead. If you'd prefer to start with a ready-made process, look at CRMNEXT or 360 View first.
 
-### 6. nCino
+### 8. nCino
 
 - **Best for:** Banks where the commercial loan process is the main problem
 - **Pricing:** Its product pages show no price. [Request a demo](https://www.ncino.com/solutions/commercial-lending) for a quote
@@ -281,7 +359,7 @@ Here are nCino's main features:
 
 Choose nCino if loans slow down between the handshake and the closing. If your loan process is fine and bankers forget to follow up with prospects, one of the CRMs here will address that more directly. A larger bank may well use both kinds of software.
 
-### 7. Microsoft Dynamics 365 Sales
+### 9. Microsoft Dynamics 365 Sales
 
 - **Best for:** Banks that use Microsoft 365 every day and have an IT team or partner
 - **Pricing:** [Sales Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), Enterprise is $105 and Premium is $150, paid yearly
@@ -316,7 +394,151 @@ Here are Dynamics 365 Sales' main features:
 
 Dynamics 365 suits a bank that has standardized on Microsoft and wants control over the design. If you don't have anyone to own the project, a CRM that already knows what a household is will save you a lot of work.
 
-### 8. HubSpot
+### 10. Pega Sales Automation
+
+- **Best for:** Large banks and credit unions that want sales, service and approvals to follow the same rules
+- **Pricing:** No price on its [product page](https://www.pega.com/products/sales-automation), which offers a demo
+
+Pega Sales Automation is a sales CRM from Pegasystems, a company whose main business is workflow software for large organizations. Banks also use Pega for customer onboarding, identity checks, lending and collections, so the CRM is often one part of a wider system.
+
+BECU, a credit union with more than 1.2 million members, is a useful example. It replaced two older systems with Pega's sales and service products. A generalist who takes a first question can now pass the lead to a specialist, and staff can see all of a member's accounts and services on one screen. BECU says it began with a small first version and kept adding to it. That's a sensible way to handle a platform this large.
+
+Here are Pega Sales Automation's main features:
+
+- **Lead management:** from first capture through to a sale
+- **Workflow automation:** connects steps across people and systems
+- **Opportunity insights:** win probability, likely close dates and forecasts
+- **AI coaching:** suggestions for sellers as they work a deal
+- **Onboarding hub:** one place for teams to bring in a new client
+- **Email help:** drafts and suggestions from AI
+- **Partner management:** for sales that come through other firms
+- **Mobile apps:** for bankers who visit clients
+
+**Pros**
+
+- **Follows work across departments:** A lead, an identity check and a service request can all run on one platform.
+- **Used by large institutions:** You can ask for references with a similar number of customers.
+- **Works with what you have:** Pega says it connects to existing systems, so you may not need to replace them.
+
+**Cons**
+
+- **Needs a skilled project team:** Plan for process owners, IT time and probably a partner.
+- **No starting price to plan with:** Ask for licenses and implementation as separate figures.
+- **Service is a separate product:** BECU's setup used Pega Customer Service as well, so check which products a demo is showing you.
+
+Pega is worth the effort if you have several departments, strict processes and the staff to run a long project. With a dozen branches or fewer, a banking CRM such as 360 View or CRMNEXT will usually be easier to start.
+
+### 11. Affinity
+
+- **Best for:** Bankers who win advisory work, acquisitions and other deals through people they know
+- **Pricing:** [Essential is $2,000 per user a year](https://www.affinity.co/pricing), Scale is $2,300 and Advanced is $2,700, billed yearly. Enterprise is priced by sales
+
+Affinity is a relationship CRM for deal teams, including investment bankers, private equity firms and venture investors. It builds contact and company records from your team's email and calendars, so bankers don't have to type in each conversation.
+
+Its main use is finding an introduction. Suppose your advisory team wants to meet the owner of a regional manufacturer. Affinity looks at who at the bank has been in touch with that person and scores how close each relationship is. The banker with the best connection can make the call.
+
+After that, a pipeline tracks each mandate, which is a client's agreement to let your bank handle a deal. Permissions limit who can see the confidential ones.
+
+Here are Affinity's main features:
+
+- **Automatic capture:** emails and meetings, on every plan
+- **Relationship scores:** who knows a person best, on every plan
+- **Deal pipelines:** on every plan
+- **Setup help:** standard onboarding with data import, on every plan
+- **Notetaker and AI Chat:** from Scale
+- **Gmail and Outlook add-ins, and the mobile app:** from Scale
+- **Workflow automation:** from Advanced
+- **PitchBook link:** from Advanced, if you pay for PitchBook separately
+- **Single sign-on:** on Enterprise
+
+**Pros**
+
+- **Little data entry:** The record of who spoke to whom grows as people work.
+- **Shows connections across the bank:** You may find that a colleague in another office already knows the client.
+- **Yearly prices are public:** Ten bankers on Scale cost $23,000 a year.
+
+**Cons**
+
+- **Branches and households aren't its focus:** Retail and small business teams will need a different CRM.
+- **The cheapest plan leaves out the inbox add-ins:** Most bankers will want Scale.
+- **Single sign-on needs a custom quote:** Many banks require it, so ask for the Enterprise price early.
+- **It reads mailboxes:** Your security team should review what's collected before anyone connects an account.
+
+Affinity suits a corporate finance or advisory group inside a larger bank. A commercial lender with loans to track should look at nCino or Creatio first.
+
+### 12. LeadSquared
+
+- **Best for:** Banks and lenders that receive a lot of applications and have staff out visiting customers
+- **Pricing:** [Sales Pro is $60 per user a month](https://www.leadsquared.com/sales-crm-pricing/) and Sales Super is $100, both billed yearly
+
+LeadSquared is a sales and marketing CRM for companies that handle large numbers of consumer inquiries. Financial services is one of its main industries, with setups for lending, insurance, broking and banking.
+
+The product is built around speed. An inquiry from your website, a call center or a partner enters one queue, and rules decide which officer gets it. Follow-ups and document requests can then go out automatically. For staff who visit businesses or homes, a mobile app can plan the day and keep working without a signal.
+
+LeadSquared says it connects to core banking and loan systems through its API, which is a way for two programs to exchange data. That usually means some development work, so ask who builds it and who looks after it later.
+
+Here are LeadSquared's main features:
+
+- **Lead distribution:** assigns each inquiry by your rules
+- **Lead scoring:** ranks people by quality and activity
+- **Process designer:** forms and steps you set up yourself
+- **Workflow automation:** basic on Sales Pro, advanced on Sales Super
+- **Gmail and Outlook connection:** links your inbox to the CRM
+- **Mobile CRM:** tasks, documents and offline work, with some parts sold as add-ons
+- **Compliance records:** audit trails, consent capture and KYC steps
+- **Permission templates:** 7 on Sales Pro, unlimited on Sales Super
+
+**Pros**
+
+- **Prices are published:** 25 people on Sales Pro cost $18,000 a year.
+- **Handles volume:** Routing and scoring matter when hundreds of people apply in a week.
+- **Security reports to ask for:** It lists SOC 2 Type 2 and ISO 27001, which gives your risk team a starting point.
+
+**Cons**
+
+- **Its banking pages speak mainly to India:** Ask for a customer in your country with similar rules.
+- **Add-ons can change the bill:** Several mobile features are marked as optional extras.
+- **Less suited to long business relationships:** Guarantors and company groups aren't described on its finance page.
+
+LeadSquared is a good candidate if your problem is slow replies to loan or account inquiries. For a commercial team that looks after a short list of long-standing clients, Creatio or Salesforce will match the work better.
+
+### 13. Zoho CRM
+
+- **Best for:** A small lending or business development team that needs a low monthly cost
+- **Pricing:** [Free for up to three users](https://www.zoho.com/crm/zohocrm-pricing.html). Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly
+
+Zoho CRM is a general sales CRM from Zoho, a company that also makes email, accounting and help desk software. It tracks leads, contacts and deals, and you can add your own record types for things like loan requests.
+
+Zoho has a page for financial services that shows how it can be set up for customer onboarding, identity checks and loan applications. Much of that depends on API connections to your own systems, so treat it as a picture of what's possible after some work.
+
+The feature to look at is Blueprint, from the Professional plan. It guides each deal through steps you define. A lender couldn't mark a request as "in underwriting", for example, until the financial statements have been received.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts and deals:** 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan
+- **Built-in calling:** from Standard
+- **Sales forecasts:** from Standard
+- **Custom modules:** your own record types, from Standard
+- **Blueprint:** required steps for each stage, from Professional
+- **AI agents:** from Professional
+- **Territory management:** from Enterprise
+
+**Pros**
+
+- **Low license cost:** 25 people on Enterprise cost $12,000 a year.
+- **Stages can be enforced:** Blueprint helps every lender collect the same information.
+- **Room to try it:** Three people can use the free plan before you spend anything.
+
+**Cons**
+
+- **Households and guarantors are up to you:** Someone has to design those records and links.
+- **Standard is tight on custom fields:** You get 10 for each module, against 155 on Professional.
+- **A core connection is a project:** Zoho describes linking to banking systems through APIs, which needs technical help.
+
+Zoho CRM can work for a small commercial team that has someone comfortable with settings and a modest budget. For a whole bank, the money you save on licenses may go into building what a banking CRM already includes.
+
+### 14. HubSpot
 
 - **Best for:** Bank marketing teams that handle website inquiries and events
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales). Starter is from $20 a seat each month, with lower prices for new customers, and Professional is $90 to $100
@@ -393,7 +615,12 @@ Start with the team that has the problem:
 - **Several business lines need detailed control:** Look at Salesforce Financial Services Cloud.
 - **Your processes are unusual and you want to shape the software:** Try Creatio Bank.AI.
 - **Loans get stuck between approval steps:** nCino is the closest fit.
-- **You use Microsoft everywhere and have technical help:** Price a Dynamics 365 project.
+- **Consumer lending and repeat borrowers matter most:** Compare Total Expert with your current marketing tools.
+- **You receive hundreds of inquiries a week:** LeadSquared is made for that kind of volume.
+- **You use Microsoft everywhere:** Price a Dynamics 365 project if you have technical help, and VeriTouch if you want the banking parts already built.
+- **You're a large institution with strict processes:** Add Pega to your list beside Salesforce.
+- **Your advisory team wins deals through introductions:** See Affinity.
+- **A small lending team has a tight budget:** Try Zoho CRM's free plan with sample data.
 - **Commercial or treasury bankers need new prospects:** Consider [Omniscient](/) beside your main system, once your vendor review is done.
 - **Marketing needs forms and campaigns:** HubSpot can cover that stage.
 
@@ -410,13 +637,13 @@ These guides can help with the next steps:
 Q: What is a banking CRM?
 A: It's software that keeps customer relationships in one place for a bank or credit union. A banking CRM usually connects to the core, groups accounts by household, and tracks referrals, service issues and sales opportunities.
 Q: What is the best CRM for credit unions?
-A: Abrigo 360 View CRM and CRMNEXT are good places to start, because both are made for credit unions as well as banks. Ask each vendor about your exact core and for a reference with a similar number of members.
+A: Abrigo 360 View CRM and CRMNEXT are good places to start, because both are made for credit unions as well as banks. VeriTouch and Total Expert also serve credit unions. Ask each vendor about your exact core and for a reference with a similar number of members.
 Q: What is the best commercial banking CRM?
 A: For relationship managers with complex business groups, compare Salesforce Financial Services Cloud and Creatio Bank.AI. If the loan process is the main issue, look at nCino. A team that only needs more business prospects could use Omniscient beside the bank's main CRM.
 Q: Does a CRM replace a core banking system?
 A: No. The core holds accounts, balances and transactions. The CRM uses some of that information to help staff look after the relationship.
 Q: How much does a CRM for banks cost?
-A: Published prices here run from $0 for HubSpot's two-user plan to $700 per user a month for Salesforce's top banking edition. 360 View is quoted by asset size. Allow for setup, the core connection, data cleanup and training as well.
+A: Published prices here run from $0 for the small free plans from HubSpot and Zoho to $700 per user a month for Salesforce's top banking edition. 360 View is quoted by asset size. Allow for setup, the core connection, data cleanup and training as well.
 ```
 
 ```cta

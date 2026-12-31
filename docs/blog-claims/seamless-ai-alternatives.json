@@ -145,6 +145,54 @@
       "claim": "1,500 / 3 = 500 Snov.io credits each; Lusha 600 / 5 = 120 phone numbers; Snov.io phone 10 x $0.02 = 20 cents",
       "status": "math",
       "evidence": "from the prices above"
+    },
+    {
+      "id": "leadiq",
+      "claim": "Free: 50 credits, 1 user; Pro $15 a month billed yearly or $20 monthly for 200 credits a month with 5 users, $30 monthly for 500 credits; email 1 credit, phone 10; extension, people and company search, champion job changes, AI message writer, MCP; Salesforce, HubSpot, Outreach, Salesloft, Gong",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing and https://leadiq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "hunter",
+      "claim": "Free ($0) with 50 credits; Starter $49 monthly or $34 yearly ($408 a year), 2,000 credits a month or 24,000 upfront; found 1 credit, verified 0.5, not found free; unlimited users; 3 mailboxes on Starter; monthly credits don't roll over",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-data",
+      "claim": "Public web pages, with where and when each address was found; guesses are labeled",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-limits",
+      "claim": "Phone numbers only when publicly available; can't be integrated with LinkedIn; HubSpot, Salesforce, Pipedrive and Zoho",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search, https://help.hunter.io/en/articles/16309100-integrations-faqs and https://hunter.io/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr",
+      "claim": "Free 15 work emails and 5 phones a month; Starter $49 yearly or $65 monthly per user, 100 phone credits a month, unlimited work emails under fair use; Business $79 or $99, 200 phone credits; Sales Navigator from Starter; HubSpot, Salesforce, Pipedrive, Zoho, Aircall, Ringover",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-data",
+      "claim": "200 million+ European contacts",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/our-data (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-fine",
+      "claim": "The French regulator fined Kaspr €240,000 in December 2024 over contact details collected from LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "First year for three reps: LeadIQ Pro $180, Hunter Starter $408, Kaspr Starter $1,764; 200 LeadIQ credits are 20 phones or about 67 emails each for three reps; 11 tools",
+      "status": "math",
+      "evidence": "12 x $15 = $180; 12 x $34 = $408; 3 x $49 x 12 = $1,764; 200 / 10 = 20; 200 / 3 = 66.7; rows counted"
     }
   ]
 }

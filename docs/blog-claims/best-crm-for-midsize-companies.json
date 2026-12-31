@@ -76,9 +76,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "Count of the reviews in the post"
     },
     {
       "id": "monday-packs",
@@ -199,6 +199,30 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "35 x $90 = $3,150"
+    },
+    {
+      "id": "sugarai",
+      "claim": "SugarAI, formerly SugarCRM: Sugar Sell Standard+ $68, Advanced+ $98, Premier+ $155 a user a month billed annually; Standard+ has sales cycle and business process management, analytics and mobile; Advanced+ adds forecasting, mail and calendar integration, geo mapping, AI summaries and meeting preparation; Precision+ packages with Sugar Predict priced by sales; reads ERP purchase data for reorder, cross-sell and churn signals; 180+ ERP integrations; suited to mid- to large-size organizations; implementation from a couple of weeks to a few months",
+      "status": "supported",
+      "evidence": "https://sugarai.com/pricing and https://sugarai.com/product/sugar-predict (read December 31, 2026)"
+    },
+    {
+      "id": "insightly",
+      "claim": "Insightly: Plus $29, Professional $49, Enterprise $99 a user a month billed yearly; $1,500 guided onboarding listed as required on all plans; 250,000 records on Professional; projects from Plus; routing, workflows, custom objects and Copilot from Professional; up to 100 shareable dashboards on Professional; quotes and price books on Enterprise; QuickBooks and Xero",
+      "status": "supported",
+      "evidence": "https://www.insightly.com/pricing/ and https://www.insightly.com/crm/ (read December 30, 2026)"
+    },
+    {
+      "id": "insightly-convert",
+      "claim": "Converting an opportunity copies emails, files and notes if you choose; custom field values copy only if the fields are cloned and mapped to projects",
+      "status": "supported",
+      "evidence": "https://support.insight.ly/en-US/Knowledge/article/1386/Converting_an_opportunity_into_a_project/ (read December 30, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "35 seats: SugarAI 35 x $98 = $3,430 and 35 x $68 = $2,380; Insightly 35 x $49 = $1,715 and 35 x $99 = $3,465, about double; $49 is about half of $100",
+      "status": "math",
+      "evidence": "From the plan prices above"
     }
   ]
 }

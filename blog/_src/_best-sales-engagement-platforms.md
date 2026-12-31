@@ -1,19 +1,19 @@
 ---
-title: "9 Best Sales Engagement Platforms in 2027"
+title: "14 Best Sales Engagement Platforms in 2027"
 slug: best-sales-engagement-platforms
 target_keyword: "sales engagement platform"
-meta_description: "Compare the 9 best sales engagement platforms for teams with managers: call coaching, CRM rules, reporting and pricing, plus a 30-day pilot you can run."
+meta_description: "Compare the 14 best sales engagement platforms for teams with managers: call coaching, CRM rules, reporting and pricing, plus a 30-day pilot you can run."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "Nine sales engagement platforms for larger teams, compared on coaching, control, reporting and price, with a 30-day pilot plan for managers."
+summary: "Fourteen sales engagement platforms for larger teams, compared on coaching, control, reporting and price, with a 30-day pilot plan for managers."
 ---
 
-# 9 Best Sales Engagement Platforms in 2027
+# 14 Best Sales Engagement Platforms in 2027
 
 Once a sales team passes ten or fifteen people, the hard part changes. Every rep can send an email. What's harder is knowing which messages work, helping new reps catch up, and keeping two reps from contacting the same customer in the same week. A sales engagement platform is meant to help with those problems.
 
-This guide compares nine of them for teams that have managers and someone looking after the CRM. For each one, you'll see what it does, how it charges, and where it could let you down. After the reviews there's a 30-day pilot plan, since a purchase this size deserves a proper trial with your own reps.
+This guide compares 14 of them for teams that have managers and someone looking after the CRM. For each one, you'll see what it does, how it charges, and where it could let you down. After the reviews there's a 30-day pilot plan, since a purchase this size deserves a proper trial with your own reps.
 
 ## What is a sales engagement platform?
 
@@ -31,7 +31,7 @@ A long feature list looks much the same from one vendor to the next. These are t
 - **Do the reports reach revenue?** Counts of emails and calls are easy to raise and don't say much. You want to see meetings and deals for each sequence.
 - **Who will run it?** Someone has to maintain sequences, fields and user access. Plan a few hours a week for that from the start.
 
-## How the nine compare for managers
+## How the 14 compare for managers
 
 ```graphic
 kind: table
@@ -47,9 +47,14 @@ Platform | Dialer | Call coaching | Price shown
 {salesforce.com} Salesforce | [~ Call tasks] | [+ Yes] | [+ Yes]
 {amplemarket.com} Amplemarket | [+ Yes] | [~ Not listed] | [~ First plan]
 {apollo.io} Apollo | [+ US calls] | [+ Professional] | [+ Yes]
+{klenty.com} Klenty | [~ Parallel is extra] | [~ Add-on] | [+ Yes]
+{reply.io} Reply.io | [+ Yes] | [~ Not listed] | [+ Yes]
+{outplay.ai} Outplay | [+ Yes] | [+ Yes] | [+ Yes]
+{lemlist.com} lemlist | [+ Yes] | [~ Call summaries] | [+ Yes]
+{mixmax.com} Mixmax | [~ Add-on] | [~ Not listed] | [+ Yes]
 ```
 
-## The 9 best sales engagement platforms
+## The 14 best sales engagement platforms
 
 ```tools
 Omniscient | tryomniscient.com | Agentic CRM with outreach built in | [$59 per seat a month](/pricing/) | Follow-ups, replies and deals in one place
@@ -61,6 +66,11 @@ HubSpot | hubspot.com | CRM with sequences and call analysis | [$90 to $100 per 
 Salesforce Sales Engagement | salesforce.com | Cadences inside Salesforce | [$50 per user a month, on top of the CRM](https://www.salesforce.com/sales/engagement-platform/pricing/) | Teams that work in Salesforce all day
 Amplemarket | amplemarket.com | Data, signals and outreach together | [$600 a month for 2 users](https://www.amplemarket.com/pricing) | Replacing a data provider too
 Apollo | apollo.io | Contact database with sequences and calls | [$79 per seat a month](https://www.apollo.io/pricing) | A published price at team size
+Klenty | klenty.com | Outreach priced by volume, with unlimited users | [$100 a month for 8,000 prospects](https://www.klenty.com/sales-engagement-platform/pricing/) | Phone-first teams with many reps
+Reply.io | reply.io | Email, LinkedIn, calls and texts per user | [$89 per user a month](https://reply.io/pricing/) | Reps who use several channels
+Outplay | outplay.ai | Sequences, dialer and coaching for a group | [$4,999 a year for up to 10 users](https://outplay.ai/pricing) | A fixed yearly budget
+lemlist | lemlist.com | Personalized outreach on several channels | [$87 per user a month](https://www.lemlist.com/pricing) | Outbound teams that write their own messages
+Mixmax | mixmax.com | Sequences and scheduling inside Gmail | [$29 per user a month](https://www.mixmax.com/pricing) | Account executives who live in Gmail
 ```
 
 ### 1. Omniscient
@@ -375,11 +385,188 @@ Here are Apollo's main features for teams:
 
 Apollo gives a mid-size team a lot for its price, and it's the easiest to test. A company with strict rules by region or detailed coaching needs will be happier with Outreach, Salesloft or Gong.
 
+### 10. Klenty
+
+- **Best for:** Phone-first teams with a lot of reps and a modest number of prospects
+- **Pricing:** [Business starts at $100 a month](https://www.klenty.com/sales-engagement-platform/pricing/) billed annually for 8,000 active prospects, with unlimited users. The faster dialers add $100 a month
+
+Klenty is a sales engagement platform for SDR teams, with sequences by email, LinkedIn, phone, SMS and WhatsApp. It charges for how many prospects you contact, so adding a new rep doesn't add a license.
+
+That's worth a look if you hire often. The tiers run from 8,000 active prospects to 150,000, and the top one is $1,200 a month. Check the smaller limits too, because the first tier includes 1,000 calls a month and five email addresses. A large team would need more of both.
+
+Coaching sits in the dialer add-on. It includes scorecards, battlecards that appear during a call, and a coaching summary. The parallel dialer can ring up to five people at once.
+
+Here are Klenty's main features:
+
+- **Multichannel sequences:** email, LinkedIn, calls, SMS, and WhatsApp
+- **Click-to-call dialer:** with automatic number rotation
+- **Power and parallel dialers:** in the add-on
+- **Scorecards, battlecards and AI notes:** in the same add-on
+- **Two-way CRM sync:** Salesforce, HubSpot, Pipedrive, Zoho CRM, and Dynamics 365
+- **Account view:** plan contact with several people at one company
+- **Mobile app:** tasks and calls on iOS and Android
+
+**Pros**
+
+- **No charge per rep:** Managers and new hires can have a login at the same price.
+- **Wide CRM choice:** It syncs with five systems, so you aren't limited to Salesforce and HubSpot.
+- **Coaching has a public price:** You can add it for the whole team and know the cost.
+
+**Cons**
+
+- **Small limits on the first tier:** 1,000 calls a month is about 45 a working day for the entire team.
+- **Local numbers cost more:** The large pool of US area codes is another $200 a month.
+- **You commit for a quarter or a year:** Monthly billing isn't listed on the pricing page.
+
+Klenty suits a manager who wants many people calling a focused list. Estimate your monthly calls and prospects before you choose a tier. Teams that contact a very large market may find a price per user easier to plan.
+
+### 11. Reply.io
+
+- **Best for:** Teams whose reps each work across email, LinkedIn and phone
+- **Pricing:** [Multichannel is $89 a user a month](https://reply.io/pricing/) billed yearly, or $99 monthly
+
+Reply.io is a sales outreach platform that runs sequences by email, LinkedIn, phone and SMS. Each user on the Multichannel plan gets one LinkedIn account and their own mailboxes, and replies from the channels arrive in one inbox.
+
+Managers get a team performance report and another that compares channels. The second is helpful when you're deciding how to divide a rep's day, since you can see whether calls or LinkedIn messages bring more answers from your market.
+
+Reply.io also sells an AI sales rep called Jason, which finds people, writes to them and handles replies. It's a separate product from $500 a month billed yearly, so your team can use the standard plan without it.
+
+Here are Reply.io's main features:
+
+- **Multichannel sequences:** email, LinkedIn, calls, and SMS
+- **Mailboxes:** 10 per user on yearly billing, or 5 on monthly
+- **Shared inbox:** replies from email and LinkedIn together
+- **Reports:** by team, channel, email, LinkedIn, and calls
+- **Contact lookups:** 50 live data credits a month
+- **Call transcripts:** for calls made in Reply.io
+- **CRM sync:** Salesforce, HubSpot, Pipedrive, Copper, and Close
+
+**Pros**
+
+- **All channels in the user price:** LinkedIn and calling aren't extra on Multichannel.
+- **Channel reports:** You can move reps' time toward what gets replies.
+- **Works with smaller CRMs:** Copper and Close are supported as well as the big ones.
+
+**Cons**
+
+- **The trial leaves channels out:** You can't try LinkedIn or calling until you pay.
+- **Few contact credits:** Fifty a month won't build a list, so plan for a data source.
+- **Call coaching isn't on the plan list:** Managers who score calls may need another tool.
+
+Reply.io is a fair choice for a team of five to 20 reps that has outgrown email alone. 25 users would pay $2,225 a month on yearly billing, so a team that size should ask for quotes from the larger platforms too.
+
+### 12. Outplay
+
+- **Best for:** Teams of up to 30 that want one yearly price
+- **Pricing:** [Pro is $4,999 a year](https://outplay.ai/pricing) for up to 10 users, and Premium is $7,999 a year for up to 30. There's a free plan for one person
+
+Outplay is a sales engagement platform with sequences, a dialer, AI writing and sales coaching. The price covers a group of users, so you know the yearly cost before you decide who gets a login.
+
+For a team near the top of a plan, the cost per person is low. 25 people on Premium work out to about $27 each a month. The same plan for 11 people is about $61 each, so count your seats first.
+
+Managers can set rules for sequences, see leaderboards, and find out which reps and messages bring results. The CRM connections include Salesforce, HubSpot, Pipedrive, Zoho CRM and Dynamics 365.
+
+Here are Outplay's main features:
+
+- **Multichannel sequences:** email, phone, text, and social steps
+- **AI Sales Agent:** account research and messages, from Pro
+- **Unlimited mailboxes and warm-up:** from Pro
+- **Calling:** 10 US numbers on Pro, or 20 numbers and 2,000 minutes a month on Premium
+- **A/B testing and sequence rules:** on every plan
+- **Shared inbox:** on every plan
+- **Leaderboards and reports:** compare sequences, reps, and teams
+
+**Pros**
+
+- **Easy to budget:** One yearly payment covers the group.
+- **Calling minutes included on Premium:** Light callers may not need to buy more.
+- **A quick start:** Outplay says most reps are up and running in two to three days.
+
+**Cons**
+
+- **Yearly payment only:** You pay for 12 months at once after a 7-day trial.
+- **Automated LinkedIn is an add-on:** Ask what it costs for your number of reps.
+- **A big jump at 11 people:** One extra rep moves you from $4,999 to $7,999.
+
+Outplay is a sensible option for 15 to 30 reps on a tight budget. Seven days is a short time to test a team tool, so have your CRM connection and two sequences ready before you start the trial. Companies with strict security reviews should talk to its sales team about Enterprise.
+
+### 13. lemlist
+
+- **Best for:** Outbound teams that write personal messages and use several channels
+- **Pricing:** [Multichannel is $87 a user a month](https://www.lemlist.com/pricing) billed yearly, or $109 monthly. The Email plan is $55 a month with unlimited users
+
+lemlist is an outreach platform for sequences by email, LinkedIn, phone, SMS and WhatsApp. It also has a parallel dialer, buying signals and team reports.
+
+It's most useful when your reps send first messages to people who don't know you. lemlist helps find the contact, warms up the mailbox so emails are less likely to land in spam, and spreads the sending over several addresses.
+
+For managers, the important line is between Multichannel and Enterprise. Custom roles, single sign-on and the option to work with lemlist from inside your CRM are all listed on Enterprise, which is priced through sales.
+
+Here are lemlist's main features:
+
+- **Multichannel sequences:** email, LinkedIn, calls, and SMS, with WhatsApp as an add-on
+- **Senders:** 5 per user on Multichannel
+- **Calling:** in the app, with a parallel dialer that rings up to 5 leads
+- **AI call summaries:** and automatic CRM updates
+- **Email warm-up:** on every plan
+- **CRM sync:** HubSpot, Salesforce, and Pipedrive
+- **Team performance reports:** see which campaigns bring in replies
+
+**Pros**
+
+- **Strong email setup tools:** Warm-up and inbox rotation come with the platform.
+- **Two ways to pay:** A team that only sends email can use the plan with unlimited users.
+- **A good length of trial:** You get 14 days with most Multichannel features.
+
+**Cons**
+
+- **Team controls need Enterprise:** That covers custom permissions and single sign-on.
+- **Contact data costs extra:** Credits start at $16 a month billed yearly.
+- **Aimed at new business:** Account managers and renewals teams will use little of it.
+
+lemlist is a good match for a team of outbound reps with one manager. If your IT department needs single sign-on, compare its Enterprise quote with Salesloft and Outreach. The Email plan is the cheaper way in if you don't use LinkedIn or the phone.
+
+### 14. Mixmax
+
+- **Best for:** Account executives and success managers who work in Gmail
+- **Pricing:** [From $29 a user a month](https://www.mixmax.com/pricing) billed yearly for 100 recipients, or $89 for 1,500. There's a limited free plan
+
+Mixmax is a sales engagement tool that adds sequences, email tracking and meeting scheduling to Gmail. Reps don't open another app, because the tools appear in the inbox they already use.
+
+The price depends on how many new people each person adds to sequences in a month. That suits a mixed team. An account executive with a few key accounts can stay on the small tier, while a rep who prospects all day takes the larger one.
+
+Every paid plan has the same features, and Mixmax logs sends and replies to Salesforce or HubSpot. Rules that apply to the whole team, such as sharing new leads out in turn, are an add-on.
+
+Here are Mixmax's main features:
+
+- **Sequences:** emails, calls, tasks, and LinkedIn steps, which stop when someone replies
+- **Email tracking:** opens, clicks, and replies
+- **Scheduling:** put free times straight into an email
+- **AI meeting notes:** briefs, notes, and recaps
+- **CRM sync:** on every paid plan
+- **Team rules:** round-robin and shared workflows, at $9 a member a month
+- **Dialer:** calls and texts at $9 a member a month, plus usage
+
+**Pros**
+
+- **Little to learn:** Reps keep working in Gmail.
+- **Price follows use:** People who prospect less can cost less.
+- **Security papers on every plan:** SOC 2 reports and HIPAA safeguards aren't kept for a top tier.
+
+**Cons**
+
+- **Made for Gmail:** A company on Outlook should choose something else.
+- **Team features add up:** Rules, the dialer and Salesforce dashboards are $9 each per member.
+- **Limited call coaching:** Phone managers won't find live listening on the plan list.
+
+Mixmax works best for a Google Workspace company whose reps manage relationships as well as prospecting. If your team is mostly SDRs with a phone target, choose Klenty or Nooks. Start with the reps who book the most meetings, since the scheduling tools will save them time first.
+
 ## What 25 seats cost at published prices
 
-Say you sell payroll software to hotel groups, with 22 reps and three managers. Four of the nine publish a price you can use for a team that size:
+Say you sell payroll software to hotel groups, with 22 reps and three managers. Here are four well-known options with a public price you can use for a team that size:
 
 ![Monthly cost for 25 seats: Salesforce Sales Engagement $1,250 on top of the CRM, Omniscient $1,475, Apollo Professional $1,975, HubSpot Professional $2,250](/assets/blog/best-sales-engagement-platforms/25-seats.svg "Yearly prices per month. Salesforce comes on top of the CRM plan, and HubSpot adds $1,500 once for onboarding")
+
+The newer names on this list publish prices too. For 25 people, Outplay Premium is about $667 a month, lemlist Multichannel is $2,175, and Reply.io Multichannel is $2,225. Klenty doesn't charge by seat, so its bill depends on how many people you contact.
 
 These figures help when you're waiting for quotes from the others. If a vendor's offer comes in well above them, ask which parts your team would use in the first three months, and have the rest taken out.
 
@@ -411,9 +598,12 @@ At the end, ask the reps what they'd miss if you took it away. Their answers oft
 - **You want outreach, follow-ups and the CRM in one system:** Omniscient.
 - **20 or more reps and an operations person:** Outreach or Salesloft. See both, and compare how the quotes treat AI.
 - **You already use Gong:** Gong Engage.
-- **Most meetings come from calls:** Nooks.
+- **Most meetings come from calls:** Nooks, or Klenty if you want a public price.
 - **You're on HubSpot or Salesforce and want fewer tools:** Start with what your CRM vendor offers.
 - **Your data contract is up for renewal:** Amplemarket or Apollo.
+- **Your reps write to new people on several channels:** lemlist or Reply.io.
+- **You need one yearly price for up to 30 people:** Outplay.
+- **Your team works in Gmail all day:** Mixmax.
 
 The best sales engagement software for your team is the one your managers will still open in six months. If you only have three or four reps, you probably don't need a platform yet. The guide to [the best sales tools](/blog/best-sales-tools/) covers lighter options.
 
@@ -430,7 +620,7 @@ Q: What's the difference between a sales engagement platform and a CRM?
 A: The CRM holds your customers and deals. The platform contacts them and records what happened. HubSpot, Salesforce and Omniscient offer both in one system.
 
 Q: How much does a sales engagement platform cost?
-A: Published prices here run from $50 to about $100 a user a month, before the CRM. Outreach, Salesloft, Gong and Nooks give a price after a call with sales.
+A: Most published prices here run from $29 to about $100 a user a month, and some don't include a CRM. Klenty charges by prospects and Outplay by group. Outreach, Salesloft, Gong and Nooks give a price after a call with sales.
 
 Q: Did Salesloft and Clari merge?
 A: Yes. The merger was completed in December 2025, and since September 2026 the company and its platform go by the name Salesloft. Clari Forecast kept its name.

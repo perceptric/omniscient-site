@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "LinkedIn help pages; pricing and product pages of the ten tools",
+  "evidence_scope": "LinkedIn help pages; pricing and product pages of the 12 tools",
   "checked": "2026-12-31",
   "claims": [
     {
@@ -157,6 +157,24 @@
       "claim": "An agency with 3 staff and 20 client accounts; a network that took ten years to build",
       "status": "example",
       "evidence": "Sample workload, worded as 'say', 'suppose' or 'if'"
+    },
+    {
+      "id": "meet-alfred",
+      "claim": "LinkedIn Only $59 a seat monthly or $39 yearly, 1 seat, up to 3 active campaigns, no email, InMail or lead import, Lead Finder 1,000 results; Multi-Channel $69 or $49, email, X, InMail, groups, events and post campaigns, post scheduling, Zapier, webhooks, 5,000 results; Agency $79 or $59, 3 seats minimum, HubSpot, team inbox, white label; one LinkedIn account a seat; cloud; adjustable limits and hours; says no automation tool can remove platform risk entirely; 7-day trial without a card",
+      "status": "supported",
+      "evidence": "https://meetalfred.com/pricing and https://meetalfred.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "skylead",
+      "claim": "All-in-one $100 a seat a month: LinkedIn automation, unlimited campaigns, smart sequences, unlimited email accounts, 100,000 emails a month, warm-up, email finder and verifier, post signals, AI SDR without extra usage fees, A/B testing, API, HubSpot, Pipedrive and Salesforce sync; annual pays 10 months and gets 2 free; cloud-based; 7-day trial without a card",
+      "status": "supported",
+      "evidence": "https://skylead.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "added-tools-math",
+      "claim": "Multi-Channel costs $10 more than LinkedIn Only; three Skylead seats cost $300; 12 tools, ten that send and two manual",
+      "status": "math",
+      "evidence": "$69 - $59 = $10; 3 x $100 = $300; rows counted in the table"
     }
   ]
 }

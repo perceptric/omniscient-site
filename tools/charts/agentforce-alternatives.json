@@ -1,6 +1,7 @@
-[{"file":"thousand-chats.svg","svgTitle":"What 1,000 customer chats cost","desc":"1,000 chats a month, 600 solved by the agent: Agentforce conversations $2,000, Zendesk $900, Freshdesk $490, Agentforce Flex Credits $300, HubSpot $300.","type":"bars","label":"1,000 chats a month, 600 solved by the agent","title":"Same chats, five different bills","rows":[
+[{"file":"thousand-chats.svg","svgTitle":"What 1,000 customer chats cost","desc":"1,000 chats a month, 600 solved by the agent: Agentforce conversations $2,000, Zendesk $900, Fin $594, Freshdesk $490, Agentforce Flex Credits $300, HubSpot $300.","type":"bars","label":"1,000 chats a month, 600 solved by the agent","title":"Same chats, six ways to pay","rows":[
 {"label":"Agentforce, per chat","logo":"salesforce.com","value":2000,"display":"$2,000"},
 {"label":"Zendesk","logo":"zendesk.com","value":900,"display":"$900"},
+{"label":"Fin","logo":"fin.ai","value":594,"display":"$594"},
 {"label":"Freshdesk","logo":"freshworks.com","value":490,"display":"$490"},
 {"label":"Agentforce, credits","logo":"salesforce.com","value":300,"display":"$300"},
 {"label":"HubSpot","logo":"hubspot.com","value":300,"display":"$300"}]}]

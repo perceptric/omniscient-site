@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Freelancers in 2027"
+title: "14 Best CRMs for Freelancers in 2027"
 slug: best-crm-for-freelancers
 target_keyword: "crm for freelancers"
-meta_description: "9 CRMs for freelance writers, developers, translators and marketers. See which are free for one person, what the paid ones cost a year and when you need one."
+meta_description: "14 CRMs for freelance writers, developers, designers and marketers. See which are free for one person, what the others cost a year and when you need one."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for a business of one, what each costs for a year, and how to tell if you need one yet."
+updated: 2026-12-31
+summary: "The 14 best CRMs for a business of one, what each costs for a year, and how to tell if you need one yet."
 ---
 
-# 9 Best CRMs for Freelancers in 2027
+# 14 Best CRMs for Freelancers in 2027
 
 Freelance work often comes in waves. While you're busy with one project, there's little time to look for the next, and when it ends, your calendar can be empty. By then it's hard to remember who asked you to get in touch in the fall.
 
 A CRM helps you even that out. It stores your clients, your quotes and the date you promised to write to someone again. Many CRMs are built for sales teams, though, so they can include far more than one person needs.
 
-This guide covers the 9 best CRMs for freelancers, with what each does well, where it falls short and what it costs one person for a full year. Four of them are free. It'll also help you work out whether you need a CRM yet.
+This guide covers the 14 best CRMs for freelancers, with what each does well, where it falls short and what it costs one person for a full year. Four of them are free, and four others also handle contracts and invoices. It'll also help you work out whether you need a CRM yet.
 
 ## Do you need a CRM as a freelancer?
 
@@ -46,7 +46,7 @@ You handle the sales, the accounts and the work itself, so some points matter mo
 - **Setup time:** An afternoon is reasonable. A tool that takes a week costs you paid work.
 - **Contact limits:** Check how many contacts you can store before you have to pay.
 
-## 9 best CRMs for freelancers in 2027
+## 14 best CRMs for freelancers in 2027
 
 These are the best CRMs for freelancers:
 
@@ -55,15 +55,20 @@ Tool | Domain | Tracks your quotes | Finds new clients | Price for one person
 Bigin | zoho.com | Yes | Not listed | [$0](https://www.bigin.com/pricing.html)
 Capsule | capsulecrm.com | Yes | Not listed | [$0](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Yes | Yes | [$708/year](/pricing/)
+Moxie | withmoxie.com | Yes | Not listed | [$120/year](https://www.withmoxie.com/pricing)
 HubSpot | hubspot.com | Yes | Not listed | [$0](https://www.hubspot.com/products/sales)
 Attio | attio.com | Yes | Not listed | [$0](https://attio.com/pricing)
 Dex | getdex.com | Not listed | Not listed | [$144/year](https://getdex.com/pricing)
+HoneyBook | honeybook.com | Yes | Not listed | [$360/year](https://www.honeybook.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Yes | Not listed | [$180/year](https://www.lessannoyingcrm.com/pricing)
+Bonsai | hellobonsai.com | From Premium | Not listed | [$108/year](https://www.hellobonsai.com/pricing)
+Dubsado | dubsado.com | Yes | Not listed | [$335/year](https://www.dubsado.com/pricing)
 folk | folk.app | Yes | Finds emails | [$288/year](https://www.folk.app/pricing)
+Nimble | nimble.com | Yes | Finds emails | [$358.80/year](https://www.nimble.com/pricing/)
 Streak | streak.com | Yes | Not listed | [$588/year](https://www.streak.com/pricing)
 ```
 
-Paid prices are with yearly billing where it's offered. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
+Paid prices are for the cheapest plan that fits one person, with yearly billing where it's offered. Streak has free email tools, but its pipelines need the paid plan shown. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
 
 ### 1. Bigin
 
@@ -143,7 +148,7 @@ Choose Capsule if you'd like something plainer than Bigin. The free plan is enou
 - **Best for:** Freelancers who want to choose their next clients
 - **Pricing:** $59 a month billed yearly, or $71 month to month, with every feature
 
-[Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list focus on the clients you already have.
+[Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list focus on people who already know you or who contact you first.
 
 You describe who you'd like to work with in plain words. A freelance web designer could ask for "marketing managers at furniture brands with 20 to 100 people". You get a list with names, companies and verified work emails:
 
@@ -190,7 +195,43 @@ Omniscient makes sense if you do larger projects and want to approach clients yo
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-freelancers&start=crm
 ```
 
-### 4. HubSpot
+### 4. Moxie
+
+- **Best for:** Freelancers who want projects, time and invoices in the same place
+- **Pricing:** Starter is $10 a month billed yearly, or $12 month to month
+
+Moxie is an all-in-one business app made for freelancers. It covers the whole job, from the first enquiry to the final payment, so the client list is only one part of it.
+
+A developer could move a lead along the sales pipeline, send a proposal and contract, track hours on the project and invoice for them. Each client's page then shows the notes, contracts, time tracked and what they've paid you over the years.
+
+Pro, at $20 a month billed yearly, adds automation. You could have Moxie send a meeting link when someone fills in your form, or move a lead to "Follow-up" after seven days without an answer.
+
+Here are Moxie's main features:
+
+- **Sales pipeline:** stages you name yourself, on every plan
+- **Proposals, quotes, and contracts:** on every plan
+- **Time tracking and invoices:** log hours and bill for them
+- **Basic accounting:** follow income and expenses
+- **Forms and meeting schedulers:** take enquiries and book calls
+- **Client portal:** with your own branding, from Pro
+- **Automations:** a drag-and-drop builder, from Pro
+- **Business phone line:** calls and texts on a separate number, from Pro
+
+**Pros**
+
+- **Made for one person:** The plans and tools are designed around freelancing, so there's little you'd have to ignore.
+- **Low starting price:** Starter costs $120 a year and already includes the pipeline, contracts and invoices.
+- **Lifetime earnings per client:** You can see which clients have been worth the most to you.
+
+**Cons**
+
+- **No free plan:** You get 14 days to try it, and then you pay.
+- **QuickBooks and Zapier need Pro:** That brings the cost to $240 a year.
+- **Phone line in three countries:** It covers the US, Canada and the UK.
+
+Moxie is a good choice if you're paying for separate invoicing, time tracking and contract tools, because $120 a year may replace them all. If you're happy with how you invoice now and only want to keep track of clients, Bigin or Capsule will do that for free.
+
+### 5. HubSpot
 
 - **Best for:** Freelancers who get clients from their website
 - **Pricing:** Free for up to two users, then Starter is from $20 a month
@@ -223,7 +264,7 @@ Here are HubSpot's main features on the free plan:
 
 HubSpot is an excellent free choice if your website brings in enquiries. Stay on Free for as long as it covers your needs, because Starter costs from $240 a year and the next plan is far more. If you find work through people you know, Dex will be more useful.
 
-### 5. Attio
+### 6. Attio
 
 - **Best for:** Freelancers who like to build their own system
 - **Pricing:** Free for up to 3 seats
@@ -259,7 +300,7 @@ Here are Attio's main features on the free plan:
 
 Attio is the best free option if you want your contacts recorded automatically and like shaping your own tools. If you'd prefer a simple list with reminders, choose Bigin or Capsule.
 
-### 6. Dex
+### 7. Dex
 
 - **Best for:** Freelancers whose work comes by word of mouth
 - **Pricing:** $12 a month billed yearly, or $20 for Professional
@@ -293,7 +334,43 @@ Here are Dex's main features:
 
 Dex is well worth $144 a year if most of your work comes from people who know you. If you send many quotes to new clients, choose a tool with a pipeline, such as Bigin.
 
-### 7. Less Annoying CRM
+### 8. HoneyBook
+
+- **Best for:** Photographers, planners and other creatives who book clients by proposal
+- **Pricing:** Starter is $30 a month billed yearly, or $36 month to month
+
+HoneyBook is a client management platform for service businesses, with proposals, contracts and payments built in. Its main idea is that a client can choose a package, sign and pay from a single file.
+
+That shortens the wait between "yes" and a confirmed booking. A portrait photographer can send one link and get back a signed contract and a deposit, with the date added to the calendar.
+
+Payments run through HoneyBook. Card fees start at 2.9% plus 25 cents, so a $1,000 invoice paid by card costs you about $29. Bank transfers cost 1.5%.
+
+Here are HoneyBook's main features:
+
+- **Unlimited clients and projects:** on every plan
+- **Proposals, contracts, and invoices:** sent together or one at a time
+- **Payment plans and reminders:** split a fee and let the app ask for it
+- **Client portal:** one page where a client finds their files
+- **Lead forms:** 2 on Starter and 10 on Essentials
+- **HoneyBook AI:** email drafts, meeting notes, and suggestions on when to follow up
+- **Scheduler and automations:** on Essentials, at $38 a month billed yearly
+- **ChatGPT connection:** ask about a client, invoice, or booking
+
+**Pros**
+
+- **One file to book you:** Clients don't have to sign in one place and pay in another.
+- **Follow-up suggestions:** It tells you when it could be a good time to write to a lead.
+- **No client limit:** Even Starter lets you add as many clients and projects as you like.
+
+**Cons**
+
+- **Four countries only:** It supports businesses in the US, Canada, the UK and Australia.
+- **Automations start on Essentials:** On that plan you'd pay $456 a year.
+- **Two lead forms on Starter:** That's tight if you offer several services.
+
+HoneyBook suits you if you send a lot of proposals and take deposits, and Starter costs $360 a year. If you do long projects for a few clients and invoice monthly, Moxie covers more of that work for a third of the price.
+
+### 9. Less Annoying CRM
 
 - **Best for:** Freelancers who want simple software with good support
 - **Pricing:** $15 a month plus tax
@@ -330,7 +407,79 @@ Here are Less Annoying CRM's main features:
 
 If the other tools seem complicated, this is the one to choose. It costs $180 a year before tax and includes email sync, which several free plans leave out. If you can manage without that, Bigin saves you the money.
 
-### 8. folk
+### 10. Bonsai
+
+- **Best for:** Freelancers who bill by the hour and may hire later
+- **Pricing:** Basic is $9 a month billed yearly, Essentials is $19
+
+Bonsai is a CRM and business management platform for freelancers and agencies. It joins client records with projects, time tracking and billing. When you win a job, the client's details carry over to the project, the contract and the invoice.
+
+Choose the plan with care, because each one adds a different part of the job. Basic has the client list, tasks and a timer. Essentials adds invoices, proposals, contracts and scheduling. The deals pipeline, where you'd follow open quotes, begins on Premium at $29 a month.
+
+If you later work with subcontractors, the same account can show who's busy and how profitable each project is.
+
+Here are Bonsai's main features:
+
+- **Client records:** unlimited clients and projects, from Basic
+- **Time tracking:** billable and non-billable hours, from Basic
+- **Contracts and proposals:** with ready-made templates, from Essentials
+- **Invoices and online payments:** from Essentials
+- **Client portal:** from Essentials
+- **Deals pipeline and custom fields:** from Premium
+- **QuickBooks, Xero, and Zapier:** from Premium
+- **MCP:** update a client or draft an invoice from Claude, ChatGPT, or Gemini
+
+**Pros**
+
+- **Low price for tracking time:** Basic costs $108 a year with no limit on clients or projects.
+- **Contract templates:** You have a starting point for your first agreements.
+- **Room for a small team:** Reports on workload and profit are there when you need them.
+
+**Cons**
+
+- **Pipeline is on the third plan:** You'd pay $348 a year to see your quotes as a board.
+- **Basic can't invoice:** Billing clients takes Essentials, at $228 a year.
+- **Short trial:** You have 7 days to look around.
+
+Bonsai is worth its price if your income depends on hours logged and invoices sent, and most freelancers would want Essentials. If tracking quotes comes first, Moxie includes a pipeline at $120 a year.
+
+### 11. Dubsado
+
+- **Best for:** Freelancers who take every client through the same steps
+- **Pricing:** Starter is $335 a year, Premier is $525 a year
+
+Dubsado is a client management platform for creative service businesses, from designers and copywriters to coaches. It handles enquiries, contracts, invoices and client portals, and its workflows can run many of those steps for you.
+
+A workflow is a set of actions that happen in order. When someone fills in your enquiry form, Dubsado can send your service guide, offer a time to talk and follow up if they don't reply. A brand designer who takes on 30 clients a year would only need to write those messages once.
+
+Workflows, scheduling and shareable proposals are part of Premier. On Starter, you'd send each form and invoice yourself.
+
+Here are Dubsado's main features:
+
+- **Unlimited clients and projects:** on both plans
+- **Invoices and payment plans:** on both plans
+- **Contracts and questionnaires:** with your own branding
+- **Client portals:** protected by a password
+- **Lead forms:** 1 on Starter, unlimited on Premier
+- **Automated workflows:** on Premier
+- **Scheduling:** on Premier
+- **Bookkeeping and Zapier connections:** on Premier
+
+**Pros**
+
+- **Detailed automation:** One workflow can cover the time from first enquiry to signed contract.
+- **Generous trial:** You get 21 days of Premier without giving card details.
+- **Your own look:** You can brand forms and contracts, and connect your own domain.
+
+**Cons**
+
+- **Best features cost $525 a year:** Starter leaves out workflows and scheduling.
+- **One lead form on Starter:** Every service has to share the same enquiry form.
+- **Time to set up:** You need to write your forms and emails before the workflows can save you any work.
+
+Dubsado pays off when you have a steady flow of similar projects, and in that case Premier is the plan to choose. If each project is different, you won't use the workflows much, and HoneyBook's Starter or Moxie is easier to begin with.
+
+### 12. folk
 
 - **Best for:** Freelancers who pitch to many people
 - **Pricing:** Standard is $24 a month billed yearly, Premium is $48
@@ -365,7 +514,42 @@ Here are folk's main features:
 
 folk is a good fit if you send pitches every week, and Standard costs $288 a year. If you work with a handful of regular clients, a free tool will cover what you need.
 
-### 9. Streak
+### 13. Nimble
+
+- **Best for:** Freelancers whose contacts are spread across email and social media
+- **Pricing:** $29.90 a month billed yearly, or $35.90 month to month
+
+Nimble is a contact-focused CRM that works beside Gmail, Outlook and social networks. It collects your emails, calls and notes about a person on one record, wherever the conversation began.
+
+Its browser add-on, Nimble Prospector, saves someone from LinkedIn, Facebook, X or your inbox and suggests their company details for you to confirm. A voice actor who meets producers on three different networks can have them all in one list.
+
+You can then track the work on a pipeline and set reminders. Group messages go to up to 1,000 people a month, which is enough for a short update to everyone you've worked with.
+
+Here are Nimble's main features, all on its one plan:
+
+- **Nimble Prospector:** save people from LinkedIn, Gmail, Outlook, Facebook, and X
+- **25,000 contacts:** with deals, tasks, and pipelines
+- **Email tracking:** see opens and clicks
+- **AI sequences:** follow-ups sent from your own address
+- **Group messages:** 1,000 a month for each seat
+- **Microsoft 365 and Google Workspace:** both connect
+- **MCP:** ask Claude or ChatGPT when you last spoke to someone
+
+**Pros**
+
+- **Works with either inbox:** You can use Gmail or Outlook, and change later.
+- **Follow-ups included:** Sequences come with the only plan, while folk and Attio keep them for higher ones.
+- **People to help you:** One-to-one calls and daily question sessions are free.
+
+**Cons**
+
+- **Expensive for a contact list:** It costs $358.80 a year, and several tools here are free.
+- **Newsletters cost extra:** The add-on with a designed email editor is $15 a month.
+- **No invoices or contracts listed:** You'd keep a separate tool for those.
+
+Nimble is a sensible choice if you meet clients in many places online and want follow-ups handled without a bigger plan. If nearly all your work arrives by email, Attio's free plan builds the same kind of record at no cost.
+
+### 14. Streak
 
 - **Best for:** Freelancers who do all their work in Gmail
 - **Pricing:** Pro is $49 a month billed yearly
@@ -404,7 +588,7 @@ The free email tools are worth trying if you use Gmail. Pay for Pro only if keep
 
 Monthly prices can look small, so here's what each one adds up to over a year:
 
-![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Dex $144, Less Annoying CRM $180, folk $288, Streak $588 and Omniscient $708](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
+![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Bonsai $108, Moxie $120, Dex $144, Less Annoying CRM $180, folk $288, Dubsado $335, Nimble $358.80, HoneyBook $360, Streak $588 and Omniscient $708](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
 
 To judge whether a paid tool is worth it, compare it with the value of one extra project. If a project brings in $1,200, for example, then one more would pay for a $180 CRM for over six years. If a free plan does the same job for you, choose that.
 
@@ -444,6 +628,7 @@ Then put the June date in your CRM and follow up when it arrives. Keeping that p
 - For something simpler, try **Capsule**.
 - If clients find you through your website, choose **HubSpot**.
 - If your work comes from people you know, **Dex** is a good fit.
+- If you want contracts, time tracking and invoices with it, choose **Moxie**, or **HoneyBook** if clients book you by proposal.
 - If you want one price and phone support, choose **Less Annoying CRM**.
 - If you'd like to find and contact new clients yourself, try [**Omniscient**](/).
 
@@ -455,7 +640,7 @@ A: Yes, there are a few. Bigin is free for one user, Capsule and HubSpot are fre
 Q: Can a freelancer use a spreadsheet as a CRM?
 A: Yes, if you have fewer than about 30 people to keep track of. Add a column called "write again on" and sort by it once a week. When you start forgetting to open it, it's time for a CRM.
 Q: Do freelancer CRMs include invoicing?
-A: Often not. Capsule links to Xero and QuickBooks, and Bigin has QuickBooks and payment links from its Express plan. If invoices and contracts take up most of your admin time, look for an all-in-one tool made for freelancers.
+A: Some do. Moxie, HoneyBook and Dubsado include invoices and contracts on every plan, and Bonsai adds them on Essentials. Capsule links to Xero and QuickBooks, and Bigin has QuickBooks and payment links from its Express plan.
 Q: How often should you contact past clients?
 A: Every three months is a good start for the ones you'd like to work with again. Keep it short, and share something useful or kind.
 ```

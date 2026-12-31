@@ -2,11 +2,17 @@
  {
   "file": "twelve.svg",
   "svgTitle": "Price for 12 people",
-  "desc": "monday CRM $420; Freshsales $468; Nutshell $504; Omniscient $708; Attio $969; Close $1,188; HubSpot $1,200; Salesforce $1,200.",
+  "desc": "Zoho CRM $276; monday CRM $420; Freshsales $468; Nutshell $504; Salesflare $588; Omniscient $708; Attio $969; SugarAI $1,176; Close $1,188; Copper $1,188; HubSpot $1,200; Salesforce $1,200; Dynamics 365 $1,260.",
   "type": "bars",
   "label": "Price a month for a team of 12",
-  "title": "12 people pay between $420 and $1,200 a month",
+  "title": "12 people pay between $276 and $1,260 a month",
   "rows": [
+   {
+    "label": "Zoho CRM",
+    "logo": "zoho.com",
+    "value": 276,
+    "display": "$276"
+   },
    {
     "label": "monday CRM",
     "logo": "monday.com",
@@ -26,6 +32,12 @@
     "display": "$504"
    },
    {
+    "label": "Salesflare",
+    "logo": "salesflare.com",
+    "value": 588,
+    "display": "$588"
+   },
+   {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
     "value": 708,
@@ -39,9 +51,21 @@
     "display": "$969"
    },
    {
+    "label": "SugarAI",
+    "logo": "sugarai.com",
+    "value": 1176,
+    "display": "$1,176"
+   },
+   {
     "label": "Close",
     "logo": "close.com",
     "value": 1188.0,
+    "display": "$1,188"
+   },
+   {
+    "label": "Copper",
+    "logo": "copper.com",
+    "value": 1188,
     "display": "$1,188"
    },
    {
@@ -55,8 +79,14 @@
     "logo": "salesforce.com",
     "value": 1200.0,
     "display": "$1,200"
+   },
+   {
+    "label": "Dynamics 365",
+    "logo": "microsoft.com",
+    "value": 1260,
+    "display": "$1,260"
    }
   ],
-  "foot": "Vendors' pricing pages, December 27, 2026 (Omniscient: December 31). Yearly billing, plans named in the text. monday CRM is priced for its next pack of seats."
+  "foot": "Vendors' pricing pages, December 2026. Yearly billing, plans named in the text. monday CRM is priced for its next pack of seats."
  }
 ]

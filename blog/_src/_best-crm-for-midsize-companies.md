@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Midsize Companies in 2027"
+title: "11 Best CRMs for Midsize Companies in 2027"
 slug: best-crm-for-midsize-companies
 target_keyword: "crm for midsize companies"
-meta_description: "9 CRMs for companies with 50 to 500 people. See what 35 seats really cost, what needs an administrator and how to switch without losing a quarter of sales."
+meta_description: "11 CRMs for companies with 50 to 500 people. See what 35 seats really cost, what needs an administrator and how to switch without losing a quarter of sales."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for midsize companies, what 35 seats cost on each one, and a ten-week plan for switching."
+updated: 2026-12-31
+summary: "The 11 best CRMs for midsize companies, what 35 seats cost on each one, and a ten-week plan for switching."
 ---
 
-# 9 Best CRMs for Midsize Companies in 2027
+# 11 Best CRMs for Midsize Companies in 2027
 
 Midsize companies are in an awkward spot when they shop for a CRM. Tools made for small teams often lack the permissions and reports you now need, while enterprise systems can come with a consultant and a long project plan.
 
 The cost of getting it wrong is higher too, since you'll be training dozens of people and paying for every seat.
 
-This guide compares 9 CRMs that can work for a company of 50 to 500 people. For each one, you'll find what it does well, where it falls short, how much upkeep it needs, and what it costs for 35 seats. There's also a ten-week plan for switching with as little disruption as possible.
+This guide compares 11 CRMs that can work for a company of 50 to 500 people. For each one, you'll find what it does well, where it falls short, how much upkeep it needs, and what it costs for 35 seats. There's also a ten-week plan for switching with as little disruption as possible.
 
 ## Have you outgrown your CRM?
 
@@ -47,7 +47,7 @@ These are the points to check:
 - **Shared definitions:** The CRM should help you agree on what "won" means and apply it in every region.
 - **How easy it is to use:** Good permissions and reports only help if people enter their work, so weigh this as heavily as any feature.
 
-## 9 best CRMs for midsize companies in 2027
+## 11 best CRMs for midsize companies in 2027
 
 The prices are for 35 seats a month, on the plan a company like the door maker would most likely need:
 
@@ -58,7 +58,9 @@ Salesforce | salesforce.com | Complicated products and rules | A full-time admin
 Omniscient | tryomniscient.com | Teams that never update the CRM | A few hours a month | [$2,065/month](/pricing/)
 Dynamics 365 Sales | microsoft.com | Companies that run on Microsoft | An administrator or a partner | [$2,275/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Zoho CRM | zoho.com | Lots of features on a budget | A patient administrator | [$805/month](https://www.zoho.com/crm/zohocrm-pricing.html)
+SugarAI | sugarai.com | Repeat orders and ERP data | An administrator or a partner | [$3,430/month](https://sugarai.com/pricing)
 Freshsales | freshsales.io | A phone and scoring for a fair price | Someone part-time | [$1,365/month](https://www.freshworks.com/crm/pricing/)
+Insightly | insightly.com | Turning deals into projects | Someone part-time | [$1,715/month](https://www.insightly.com/pricing/)
 monday CRM | monday.com | Work that starts after the sale | A well-organized team lead | [$1,120/month for 40 seats](https://mondaycrm.ai/pricing)
 Attio | attio.com | Young companies growing fast | Someone who enjoys building | [$2,786/month](https://attio.com/pricing)
 Nutshell | nutshell.com | An easy move with lots of help | A few hours a month | [$1,470/month](https://www.nutshell.com/pricing)
@@ -183,7 +185,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Not the lowest price:** Zoho CRM, monday CRM, Freshsales and Nutshell all cost less for 35 seats.
+- **Not the lowest price:** Zoho CRM, monday CRM, Freshsales, Nutshell and Insightly all cost less for 35 seats.
 - **No service desk:** If support tickets need to sit beside deals, HubSpot is a better fit.
 - **Shorter track record:** It's a newer product, so run it with one team before you move 35 people.
 
@@ -260,7 +262,42 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is the best value on this list if someone can own the setup. If nobody has the time for that, Nutshell or Freshsales will be easier to run.
 
-### 6. Freshsales
+### 6. SugarAI
+
+- **Best for:** Companies that sell repeat orders to long-term accounts
+- **Pricing:** [Sugar Sell Advanced+ is $98 per user a month](https://sugarai.com/pricing), billed yearly, and Standard+ is $68
+
+SugarAI is the new name of SugarCRM, a sales CRM used mainly by mid-sized and larger companies with complex accounts. Its focus is on customers you already have and what they're likely to buy next.
+
+An add-on product called Sugar Predict reads the order history in your ERP, the system that holds orders, stock and invoices. Suppose a building contractor usually orders doors every spring and hasn't this year. Sugar can point that out, along with products similar customers buy and this one doesn't.
+
+Standard+ covers the sales process, reports and mobile access. A company of this size will probably want Advanced+, because email and calendar integration and the forecasting tools are listed there.
+
+Here are SugarAI's main features:
+
+- **Sales process management:** guided steps from lead to order, from Standard+
+- **Mail and calendar integration:** from Advanced+
+- **Forecasting:** from Advanced+
+- **AI summaries and meeting preparation:** from Advanced+
+- **Geo mapping:** shows accounts on a map, from Advanced+
+- **Sugar Predict:** reorder, cross-sell and early warning signs, in the Precision+ packages
+- **ERP connections:** more than 180 systems
+
+**Pros**
+
+- **Uses your order data:** Reps can see a customer slowing down before the account is lost.
+- **Strong ERP support:** That matters to manufacturers and distributors whose real history sits outside the CRM.
+- **Business rules from the first plan:** Process management is part of Standard+.
+
+**Cons**
+
+- **Inbox connection isn't on Standard+:** The $68 plan leaves out mail and calendar integration.
+- **Order predictions are quoted separately:** You'll need a price from sales for any Precision+ package.
+- **A real project:** Setup can take from a couple of weeks to a few months.
+
+SugarAI is a strong candidate if most of your revenue comes from existing accounts and your orders live in an ERP. For 35 people, Advanced+ costs $3,430 a month and Standard+ costs $2,380. If you mainly win new customers, HubSpot or Freshsales gives you better tools for finding and contacting them.
+
+### 7. Freshsales
 
 - **Best for:** Sales teams that want calling and lead scoring at a moderate price
 - **Pricing:** [Pro is $39 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly, and Enterprise is $59
@@ -295,7 +332,43 @@ Here are Freshsales' main features:
 
 Freshsales is a sensible pick for a sales team that makes a lot of calls and has a fixed budget. At 35 seats, Pro costs $1,365 a month. Companies that need custom record types or detailed permissions should price Enterprise, at $59 a user, before they decide.
 
-### 7. monday CRM
+### 8. Insightly
+
+- **Best for:** Companies that turn each won deal into a project
+- **Pricing:** [Professional is $49 per user a month](https://www.insightly.com/pricing/), billed yearly, and Enterprise is $99
+
+Insightly is a CRM with project management built into it. When a customer signs, you can convert the deal into a project with its own tasks and milestones, and the emails, files and notes can come along.
+
+For a company that installs what it sells, that keeps the promises made during the sale in front of the people doing the work. The door maker's installers could read what the customer asked for without calling the salesperson.
+
+Professional is the plan to price for 35 people. It adds automated workflows, rules that send each lead to the right rep, custom record types and an AI assistant that updates records when you ask it to in a chat.
+
+Here are Insightly's main features:
+
+- **Deals into projects:** copy the details, tasks and files across
+- **Project management:** tasks and milestones, from Plus
+- **Lead routing and workflow automation:** from Professional
+- **Custom objects:** your own record types, from Professional
+- **AI Copilot:** updates records and drafts email replies, from Professional
+- **Dashboards:** up to 100 you can share on Professional
+- **Accounting connections:** QuickBooks and Xero
+- **Quotes and price books:** on Enterprise
+
+**Pros**
+
+- **One tool for the sale and the job:** Operations can start from the salesperson's notes.
+- **Plenty of room:** Professional holds 250,000 records.
+- **Half the price of Salesforce Pro Suite:** You pay $49 a user, compared with $100.
+
+**Cons**
+
+- **Paid onboarding:** The pricing page lists a $1,500 guided onboarding as required on every plan.
+- **Quotes need Enterprise:** At 35 people, that doubles the bill to $3,465 a month.
+- **Custom fields need mapping:** They only carry over to a project if someone has set up the matching fields first.
+
+Insightly fits a company whose projects follow a similar pattern each time and whose sales team needs a proper CRM. Professional costs $1,715 a month for 35 people. If your quotes have many options and approvals, compare its Enterprise plan with Salesforce before you decide, because the prices are close.
+
+### 9. monday CRM
 
 - **Best for:** Companies with a lot of work to do after the sale
 - **Pricing:** [Pro is $28 per seat a month](https://mondaycrm.ai/pricing), billed yearly
@@ -330,7 +403,7 @@ Here are monday CRM's main features:
 
 monday CRM fits companies whose main difficulty is handing work from sales to operations. The 40 seat pack costs $1,120 a month on Pro. If you need detailed forecasts across several regions, compare Zoho CRM and Salesforce first.
 
-### 8. Attio
+### 10. Attio
 
 - **Best for:** Fast-growing companies that want to shape their own CRM
 - **Pricing:** [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 for each extra seat, billed yearly
@@ -363,7 +436,7 @@ Here are Attio's main features:
 
 Attio is the best match for a young company that expects its process to keep changing. For 35 people, Pro costs $2,786 a month. If your security team requires single sign-on, ask for a price with the add-on included before you compare it with others.
 
-### 9. Nutshell
+### 11. Nutshell
 
 - **Best for:** Companies that want a simple move with help included
 - **Pricing:** [Pro is $42 per user a month](https://www.nutshell.com/pricing), billed yearly, and Business is $59
@@ -400,7 +473,7 @@ Nutshell is a good option if a past CRM project went badly and you want this one
 
 Here's how most of them compare:
 
-![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Omniscient $2,065, Dynamics $2,275, Attio $2,786, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training, and your own time come on top")
+![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Insightly $1,715, Omniscient $2,065, Dynamics $2,275, Attio $2,786, SugarAI $3,430, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training, and your own time come on top")
 
 Zoho CRM isn't in the chart, but it would be the lowest, at $805 on Professional. HubSpot is shown at its $100 rate, and at $90 a seat it would be $3,150.
 
@@ -442,7 +515,7 @@ It tells people what's changing, when, and who will help them, which answers mos
 
 ## Which CRM is best for midsize companies?
 
-Choose HubSpot if sales, marketing and service all need the same view of a customer. Salesforce is the better choice for complicated products and rules, provided you hire an administrator. For the most features at the lowest price, look at Zoho CRM.
+Choose HubSpot if sales, marketing and service all need the same view of a customer. Salesforce is the better choice for complicated products and rules, provided you hire an administrator. For the most features at the lowest price, look at Zoho CRM. SugarAI is worth a demo if you live on repeat orders, and Insightly suits companies that run a project after each sale.
 
 If the main problem is that nobody updates the CRM, a larger one won't solve it. Try [Omniscient](/) with one region for two weeks, and compare the time you save with the price.
 

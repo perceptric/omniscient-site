@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Customer Service in 2027"
+title: "12 Best CRMs for Customer Service in 2027"
 slug: best-crm-for-customer-service
 target_keyword: "customer service crm"
-meta_description: "9 CRMs for customer service teams, from full help desks to simple shared inboxes. Compare tickets, chat, AI replies and what a team of five pays per month."
+meta_description: "12 CRMs for customer service teams, from full help desks to simple shared inboxes. Compare tickets, chat, AI replies and what a team of five pays per month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best customer service CRMs, which ones have real tickets, and what a team of five pays."
+updated: 2026-12-31
+summary: "The 12 best customer service CRMs, which ones have real tickets, and what a team of five pays."
 ---
 
-# 9 Best CRMs for Customer Service in 2027
+# 12 Best CRMs for Customer Service in 2027
 
 A customer service CRM keeps each question next to the customer who asked it. Whoever picks up the request can see what was bought, what went wrong and what a colleague already promised, so the customer doesn't have to explain it all again.
 
 The tools sold under that name vary a lot. Some are full help desks with tickets and response targets, and some are sales CRMs with a shared inbox.
 
-This guide covers the 9 best CRMs for customer service. For each one, you'll see whether it has proper tickets, whether it holds your sales history, its main features and drawbacks, and what a team of five would pay.
+This guide covers the 12 best CRMs for customer service. For each one, you'll see whether it has proper tickets, whether it holds your sales history, its main features and drawbacks, and what a team of five would pay.
 
 ## Do you need a help desk or a CRM?
 
@@ -40,7 +40,7 @@ These are the points worth checking before you pay for anything:
 - **AI answers:** They work well for simple questions. Check how they're billed, since you often pay for each conversation.
 - **The price per person:** Work it out for the team you expect to have next year, because most of these tools charge by the seat.
 
-## 9 best CRMs for customer service in 2027
+## 12 best CRMs for customer service in 2027
 
 Here are the best customer service CRMs, with the price for a team of five on the first plan that fits:
 
@@ -49,8 +49,11 @@ Tool | Domain | Tickets | Live chat | Price for 5 people
 HubSpot | hubspot.com | Yes | Yes | [$100/month](https://www.hubspot.com/products/service)
 Freshdesk | freshworks.com | Yes | Not on its pricing page | [$95/month](https://www.freshworks.com/freshdesk/pricing/)
 Omniscient | tryomniscient.com | No | No | [$295/month](/pricing/)
+Zendesk | zendesk.com | Yes | From Suite Team | [$95/month](https://www.zendesk.com/pricing/)
 Zoho Desk | zoho.com | Yes | From Standard | [$0 for 3 users](https://www.zoho.com/desk/pricing.html)
+Help Scout | helpscout.com | Shared inbox | From Standard | [$0, or $125/month](https://www.helpscout.com/pricing/)
 Salesforce | salesforce.com | Yes | From Pro Suite | [$125/month](https://www.salesforce.com/sales/pricing/)
+Intercom | intercom.com | Yes | Yes | [$145/month](https://www.intercom.com/pricing)
 monday service | monday.com | Yes | Not listed | [$155/month](https://monday.com/service/pricing)
 Brevo | brevo.com | No | Yes | [From $9/month, ask about seats](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | No | Yes | [$65/month](https://www.nutshell.com/pricing)
@@ -193,7 +196,44 @@ Consider Omniscient if you manage long relationships with business customers and
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-customer-service&start=crm
 ```
 
-### 4. Zoho Desk
+### 4. Zendesk
+
+- **Best for:** Support teams that expect several channels and a lot of tickets
+- **Pricing:** Support Team is $19 per agent a month, Suite Team is $55 and Suite Professional is $115, billed yearly. Five people pay $95, $275 or $575
+
+Zendesk is a customer service platform that turns emails, chats, calls and social messages into tickets. It's built for support first, so the screen your team works in all day is about the queue: what's new, who has it and what's been waiting too long.
+
+The first plan covers email only. For the desk company, that might be enough in a quiet season, because most questions about parcels arrive by email. Once customers want to chat or phone, you'd move to Suite Team, which also adds the knowledge base.
+
+AI agents come with every plan, and you pay for the requests they solve without passing them to a person. Ask for the current rate per resolution before you turn them on, because the plan page doesn't show it.
+
+Here are Zendesk's main features:
+
+- **Email tickets and routing:** on every plan
+- **Automations and saved replies:** on every plan
+- **Customer details beside the ticket:** on every plan
+- **Ready-made reports:** on every plan
+- **Live chat, messaging and phone:** from Suite Team
+- **Knowledge base:** from Suite Team
+- **Skills-based routing and phone menus:** from Suite Professional
+- **Copilot:** AI help for your agents, a $50 add-on for each agent
+- **Sandbox and custom roles:** on Suite Enterprise
+
+**Pros**
+
+- **Room for a large team:** Routing, phone menus and approval steps are ready when you need them.
+- **A low-cost start for email:** Five agents pay $95 a month, the same as on Freshdesk Growth.
+- **You can test the higher plan:** The 14-day trial opens Suite Professional features.
+
+**Cons**
+
+- **A steep second step:** Chat and the knowledge base take you from $19 to $55 an agent.
+- **Add-ons raise the bill:** Copilot costs nearly as much as a Suite Team seat.
+- **It's about service:** The plans on this page don't include a sales pipeline, so deals live elsewhere.
+
+Zendesk is a good choice if support is a department of its own and you expect it to grow. Five people who need chat and a help center pay $275 a month. If email and a help center are enough, Freshdesk gives you both for $95.
+
+### 5. Zoho Desk
 
 - **Best for:** Teams of up to three
 - **Pricing:** Free for three users. For the paid plans, [see Zoho Desk's pricing page](https://www.zoho.com/desk/pricing.html)
@@ -233,7 +273,43 @@ Here are Zoho Desk's main features:
 
 Zoho Desk is the best free option here for a team of three or fewer that answers by email. Larger teams should confirm the current price on Zoho's site, then compare it with Freshdesk, which is quicker to budget for.
 
-### 5. Salesforce
+### 6. Help Scout
+
+- **Best for:** Small teams that want support to feel like normal email
+- **Pricing:** Free for up to 5 users and 25 contacts a month. Standard is $25 per user a month, Plus is $45 and Pro is $75, billed yearly. Five people pay $125 on Standard
+
+Help Scout is a customer support platform built around a shared inbox, a knowledge base and live chat. Conversations are assigned, tagged and closed much like tickets. The customer sees an ordinary email reply, which keeps the tone personal.
+
+Beside each message, there's a profile with the person's past conversations. If someone wrote about a missing part in March and writes again in June, whoever answers can see both. On Plus, you can also group conversations by company, which helps if you sell to offices.
+
+The help widget, called Beacon, is worth setting up early. It sits on your website and suggests articles based on the page someone is reading, with a chat or contact form if that doesn't help.
+
+Here are Help Scout's main features:
+
+- **Shared inboxes:** 1 on Free, 2 on Standard and 5 on Plus
+- **Knowledge base:** 1 site with 10 articles on Free, and unlimited articles from Standard
+- **Live chat, texts and social messages:** from Standard
+- **Response targets:** one basic policy on Standard and two advanced ones on Plus
+- **Workflows:** 150 basic ones on Standard and 500 advanced ones on Plus
+- **AI Drafts:** suggested replies based on past answers, from Plus
+- **Envoy:** AI that answers customers, at $0.75 for each solved request
+- **Salesforce, Jira and HubSpot connections:** from Plus
+
+**Pros**
+
+- **Easy to pick up:** Anyone who can use email can start answering on the first day.
+- **Chat and help articles together:** Standard includes both at $25 a user, where Zendesk asks for $55.
+- **A free plan for five people:** You can build a small help site and learn the inbox before paying.
+
+**Cons**
+
+- **The free plan is tiny:** It covers 25 contacts a month, about one a day.
+- **Phone calls need another tool:** Calling works through an integration.
+- **No sales pipeline listed:** You'd connect a CRM for deals, and the HubSpot and Salesforce links need Plus.
+
+Help Scout is a lovely fit for an online shop or software company with two to 20 people answering customers. A team of five pays $125 a month on Standard. If you need strict queues, many routing rules and phone support in one place, look at Zendesk.
+
+### 7. Salesforce
 
 - **Best for:** Companies that expect to grow into a much larger support team
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100. Five people pay $125 or $500
@@ -271,7 +347,43 @@ Here are Salesforce's main features:
 
 Salesforce makes sense if you expect to need its larger plans within a few years. Starter is fair value for five people at $125 a month. If your team will stay small, HubSpot is easier to start with and has free ticketing.
 
-### 6. monday service
+### 8. Intercom
+
+- **Best for:** Software companies and shops that get most questions by chat
+- **Pricing:** Essential is $29 per seat a month, with $19 shown for new customers paying yearly. Advanced is $85 and Expert is $132. Fin, the AI agent, is $0.99 for each outcome
+
+Intercom is a customer service platform that combines a chat messenger, a ticket inbox and an AI agent called Fin. Customers open the messenger on your website or in your app, Fin tries to answer, and your team takes over when it can't.
+
+Fin reads your help articles to find its answers. You're charged once at most for a conversation, and nothing if Fin can't help or the customer asks for a person. So the bill rises with the number of questions it solves.
+
+It's worth doing that sum before you begin. If the desk company got 700 requests a month and Fin solved 300, that would be $297 on top of the seats. For some teams, that's cheaper than another hire. For others, writing a clearer help page is the better first step.
+
+Here are Intercom's main features:
+
+- **Live chat messenger:** on every plan
+- **Shared inbox and tickets:** on every plan
+- **Fin AI Agent:** on every plan, charged by outcome
+- **Public help center:** on every plan
+- **Workflow builder and several team inboxes:** from Advanced
+- **Help center in several languages:** from Advanced
+- **Response targets and workload management:** on Expert
+- **Copilot:** AI help for your team, $29 a teammate each month for unlimited use
+
+**Pros**
+
+- **Quick answers at any hour:** Fin can deal with common questions while your team sleeps.
+- **You don't pay for a failed answer:** If a person has to step in, there's no charge for Fin.
+- **Limits you can set:** Spending caps and alerts help you control the AI cost.
+
+**Cons**
+
+- **Automation is a big step up:** The workflow builder needs Advanced, at $85 a seat.
+- **Response targets are on the top plan:** Freshdesk and Help Scout offer them for less.
+- **Two costs to forecast:** Seats are fixed, and AI outcomes change every month.
+
+Intercom suits a team whose customers expect an instant answer and whose help articles are in good shape. Five people pay $145 a month on Essential at the regular price, plus Fin. If nearly everything arrives by email, Help Scout or Freshdesk will be easier to budget for.
+
+### 9. monday service
 
 - **Best for:** Teams that already use monday.com
 - **Pricing:** Standard is $31 per seat a month, billed yearly, and Pro is $45. Three seats are $93, so five come to $155 at the same rate
@@ -309,7 +421,7 @@ Here are monday service's main features:
 
 Choose monday service if your company already runs on monday.com and your support is mostly internal or for a small group of accounts. Five people pay about $155 a month on Standard. For a public online shop, Freshdesk costs less and has a customer portal on its first plan.
 
-### 7. Brevo
+### 10. Brevo
 
 - **Best for:** Small online shops that mostly answer chats
 - **Pricing:** Free, then from $9 a month. Ask what five users would cost before you sign up
@@ -346,7 +458,7 @@ Here are Brevo's main features:
 
 Brevo suits one or two people running a shop who want chat and newsletters together. A team that handles 700 requests a month should choose a tool with tickets, such as Freshdesk.
 
-### 8. Nutshell
+### 11. Nutshell
 
 - **Best for:** Teams that sell and support at the same time
 - **Pricing:** Starts at $13 per user a month, billed yearly. Five people pay $65
@@ -385,7 +497,7 @@ Here are Nutshell's main features:
 
 Nutshell is a good fit if your chats often turn into orders, and $65 a month for five people is one of the lowest team prices on this list. If most of your messages are about returns and repairs, a help desk will serve you better.
 
-### 9. Capsule
+### 12. Capsule
 
 - **Best for:** Small teams with a handful of requests a day
 - **Pricing:** Free for two users, then from $18 per user a month. Five people pay $90
@@ -467,6 +579,8 @@ Then save it as a template and change the details each time. Read each reply bef
 
 If support and sales look after the same customers, HubSpot is the best place to start, because both teams see one record. If you only want tickets at a good price, choose Freshdesk. A team of three or fewer can begin with Zoho Desk for free.
 
+For a growing support department with chat and phone, compare Zendesk. If you'd like something that works like normal email, try Help Scout, and if most questions come through chat, look at Intercom.
+
 If you have fewer customers and each one expects you to know their whole history, take a look at [Omniscient](/).
 
 A practical next step is to connect one support address to your top two choices and handle a week of real requests in each. You'll soon see which one your team finds easier. We hope this helps you give your customers quicker, better answers.
@@ -483,7 +597,7 @@ A: It's a system that keeps support requests and customer history together. The 
 Q: What is the difference between a CRM and a help desk?
 A: A help desk manages tickets and reply times. A CRM manages the relationship and sales. HubSpot, Salesforce, Zoho and Freshworks offer both.
 Q: What is the best free customer service CRM?
-A: Zoho Desk is free for three users with email tickets. HubSpot has ticketing in its free tools too.
+A: Zoho Desk is free for three users with email tickets. HubSpot has ticketing in its free tools too. Help Scout is free for five users, but only for 25 contacts a month.
 Q: Can AI answer customer service requests?
 A: Yes, it works well for simple questions that come up often. Freshdesk includes 500 AI sessions to try. Always give people a clear way to reach a person, and review some of the AI's answers every week.
 ```

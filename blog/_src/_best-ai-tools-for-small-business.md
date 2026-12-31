@@ -1,21 +1,21 @@
 ---
-title: "13 Best AI Tools for Small Business in 2027"
+title: "14 Best AI Tools for Small Business in 2027"
 slug: best-ai-tools-for-small-business
 target_keyword: "ai tools for small business"
-meta_description: "Compare 13 AI tools for a small business: one to answer the phone, one to write, one to chase leads and more. With prices, free plans and an easy first week."
+meta_description: "Compare 14 AI tools for a small business: one to answer the phone, one to write, one to chase leads and more. With prices, free plans and an easy first week."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "13 AI tools for a small business, sorted by the job each one does, with prices, pros and cons, and a plan for your first week."
+updated: 2026-12-31
+summary: "14 AI tools for a small business, sorted by the job each one does, with prices, pros and cons, and a plan for your first week."
 ---
 
-# 13 Best AI Tools for Small Business in 2027
+# 14 Best AI Tools for Small Business in 2027
 
 In a small business, the same few people serve customers, answer the phone, write the emails and send the invoices. AI tools can take some of that work off you, and many of them have a free plan.
 
-This guide sorts 13 AI tools by the job they do, so you can start with the one that costs you the most time. For each tool, you'll find what it does, the main features, the pros and cons, and what you'd pay.
+This guide sorts 14 AI tools by the job they do, so you can start with the one that costs you the most time. For each tool, you'll find what it does, the main features, the pros and cons, and what you'd pay.
 
-You won't need all 13. A shop with four people may only need two or three. A bike shop is the example throughout, but the advice applies just as well to a salon, a clinic or a building company.
+You won't need all 14. A shop with four people may only need two or three. A bike shop is the example throughout, but the advice applies just as well to a salon, a clinic or a building company.
 
 ## Which job should you hand over first?
 
@@ -24,7 +24,7 @@ Think about which of these takes up the most of your week:
 ```graphic
 kind: cards
 # Match the job to a tool
-phone | The phone rings while you're busy | Quo or Kommo
+phone | Calls and chats arrive while you're busy | Quo, Kommo or Tidio
 doc | Writing takes up your evenings | ChatGPT or Claude
 mail | Past customers never hear from you | Brevo or Klaviyo
 person | People ask for a price and go silent | Omniscient or HubSpot
@@ -42,7 +42,7 @@ Start with that tool and leave the rest for later. It's easier to judge whether 
 - **Clear limits:** Check the number of minutes, contacts or tasks included, because going over them is what makes a low price climb.
 - **A job you have today:** Tools bought for a possible future need often go unused while you keep paying.
 
-## 13 best AI tools for small business in 2027
+## 14 best AI tools for small business in 2027
 
 These are the best AI tools for small businesses:
 
@@ -57,6 +57,7 @@ Notion | notion.com | Writing things down | [$0](https://www.notion.com/pricing)
 Brevo | brevo.com | Newsletters | [$0](https://www.brevo.com/pricing/) | Local shops
 Klaviyo | klaviyo.com | Newsletters | [$0](https://www.klaviyo.com/pricing) | Online shops
 HubSpot | hubspot.com | Customers and deals | [$0](https://www.hubspot.com/products/sales) | Teams of two
+Tidio | tidio.com | Answering website questions | [$0](https://www.tidio.com/pricing/) | Shops with a busy website
 Calendly | calendly.com | Booking | [$0](https://calendly.com/pricing) | Appointments
 Otter | otter.ai | Notes in person | [$0](https://otter.ai/pricing) | Talking to customers
 Granola | granola.ai | Notes on video calls | [$0](https://www.granola.ai/pricing) | Calls at your desk
@@ -382,7 +383,43 @@ Here are the main features on HubSpot's free plan:
 
 This is the best free CRM here for one or two people. Three people pay $60 a month on Starter. Look at the Professional price before you move everything in, so an upgrade doesn't surprise you later.
 
-### 10. Calendly
+### 10. Tidio
+
+- **Best for:** Shops whose website visitors ask the same questions again and again
+- **Pricing:** Free for 50 conversations a month that your team answers. Starter with AI is $390 a year, which works out to $33 a month
+
+Tidio is a customer service tool that adds live chat to your website and collects messages in a shared inbox. Its AI agent, Lyro, can answer visitors for you and pass the conversation to a person when it can't help.
+
+On the bike shop's website, that could mean telling someone at 10 pm what the return policy is, or how long a repair usually takes. Lyro works from the information you give it, so spend an hour writing clear answers before you switch it on.
+
+Every account gets 50 Lyro conversations to try. They're a one-time gift and don't come back the next month, so save them until your answers are ready.
+
+Here are Tidio's main features:
+
+- **Live chat and shared inbox:** website chat, email, Messenger, Instagram, and WhatsApp
+- **Lyro AI agent:** answers on the same channels, with 50 conversations a month on Starter with AI
+- **Handoff to a person:** the chat moves to your team in the same window
+- **Product recommendations:** on plans with Lyro
+- **Flows:** simple scripted chats, with 100 visitors reached a month included
+- **Live visitor list:** see who's on your site, on Starter
+- **Shopify actions:** from Growth
+- **Up to 10 team members:** on Starter and Growth
+
+**Pros**
+
+- **Answers outside opening hours:** Visitors get help while the shop is closed.
+- **You can start without AI:** The free plan lets you find out what people ask first.
+- **An easy trial:** You get 7 days of Growth features with no card.
+
+**Cons**
+
+- **Conversations are limited:** Lyro's chats and your team's chats share the same monthly number.
+- **The branding stays unless you pay:** Removing "Powered by Tidio" is an add-on.
+- **Little use without website traffic:** If customers find you by phone or on foot, the chat box will be empty.
+
+Choose Tidio if your website gets questions every day and most of them have a short answer. Fifty conversations is fewer than two a day, so busier shops should price Growth, which starts at $750 a year for 100. If your customers write on WhatsApp more than on your site, Kommo is the closer match.
+
+### 11. Calendly
 
 - **Best for:** Booking appointments without the back and forth
 - **Pricing:** Free, then from $10 per seat a month, billed yearly
@@ -414,7 +451,7 @@ Here are Calendly's main features:
 
 Add it if you take appointments and spend time arranging them. One seat on Standard costs $10 a month. If customers simply drop in, you don't need it.
 
-### 11. Otter
+### 12. Otter
 
 - **Best for:** Taking notes when you're talking to someone in person
 - **Pricing:** Free with 300 minutes a month, then $16.99 monthly, or less if you pay yearly
@@ -446,7 +483,7 @@ Here are Otter's main features:
 
 Otter is a good fit for businesses that take detailed orders or hold consultations. Start on Free, and pay $16.99 a month if your conversations run past half an hour. For video calls at a desk, Granola feels simpler.
 
-### 12. Granola
+### 13. Granola
 
 - **Best for:** Video calls at your desk
 - **Pricing:** Free with 30 days of history, then $14 per user a month
@@ -479,7 +516,7 @@ Here are Granola's main features:
 
 Pick Granola if you have several video calls a week and want tidy notes. One user pays $14 a month on Business. With only one or two calls a month, Free is enough.
 
-### 13. Zapier
+### 14. Zapier
 
 - **Best for:** Jobs where you copy something from one place to another
 - **Pricing:** Free with 100 tasks a month, then from $19.99 a month, billed yearly
@@ -556,6 +593,7 @@ Here's the short version, by problem:
 
 - **You miss calls:** Quo
 - **You miss messages:** Kommo
+- **Your website gets the same questions every day:** Tidio
 - **Writing takes too long:** ChatGPT, or Claude for long documents
 - **Only you know how things work:** Notion
 - **Past customers don't come back:** Brevo, or Klaviyo if you sell online
@@ -573,7 +611,7 @@ Q: What is the best AI tool for a small business?
 A: ChatGPT is the easiest one to start with, because it's free and helps with any kind of writing. After that, pick a tool for the job that takes up most of your time.
 
 Q: Which AI tools are free for small businesses?
-A: ChatGPT, Claude, Notion, Brevo, Klaviyo, HubSpot, Calendly, Otter, Granola, and Zapier all have a free plan. Notion's AI is only a trial on Free.
+A: ChatGPT, Claude, Notion, Brevo, Klaviyo, HubSpot, Tidio, Calendly, Otter, Granola, and Zapier all have a free plan. Notion's AI is only a trial on Free.
 
 Q: Can AI answer my business phone?
 A: Yes. Quo has an AI called Sona that answers when your team can't and takes down the details. Every plan includes about 10 AI calls to start with.

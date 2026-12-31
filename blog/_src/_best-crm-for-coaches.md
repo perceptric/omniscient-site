@@ -1,29 +1,29 @@
 ---
-title: "9 Best CRMs for Coaches in 2027"
+title: "14 Best CRMs for Coaches in 2027"
 slug: best-crm-for-coaches
 target_keyword: "crm for coaches"
-meta_description: "9 CRMs for business, executive and life coaches in 2027. Keep every enquiry, session note and old client in view, with the price for one coach on each tool."
+meta_description: "14 CRMs for business, executive and life coaches in 2027. Keep every enquiry, session note and old client in view, with the price for one coach on each tool."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for coaches who work alone or in a small team, and what one coach pays for each."
+updated: 2026-12-31
+summary: "The 14 best CRMs for coaches who work alone or in a small team, and what one coach pays for each."
 ---
 
-# 9 Best CRMs for Coaches in 2027
+# 14 Best CRMs for Coaches in 2027
 
 When your day is full of sessions, new enquiries can easily wait too long for a reply. Someone fills in your contact form on Tuesday, you see it the following week, and by then they may have chosen another coach.
 
 A CRM helps you avoid that. It keeps your enquiries, clients and past clients in one place, and reminds you who to write to next.
 
-This guide will help you choose one that suits the way you find clients. It covers 9 CRMs, with their main features, strengths and drawbacks. Many coaches work alone, so the prices are for one person.
+This guide will help you choose one that suits the way you find clients. It covers 14 tools, with their main features, strengths and drawbacks. Many coaches work alone, so the prices are for one person.
 
 ## Do you need a CRM or a coaching platform?
 
 It's worth settling this first, because the two solve different problems.
 
-**A coaching platform runs the work you already have.** It handles bookings, packages, payments and worksheets. Practice, Paperbell and CoachAccountable are well-known examples. They aren't covered in this guide, but if invoices and scheduling take up your evenings, start there.
+**A coaching platform runs the work you already have.** It handles bookings, packages, payments and worksheets. Simply.Coach, Satori and CoachAccountable are three examples in this guide. HoneyBook and Dubsado do a similar job for service businesses of all kinds. If invoices and scheduling take up your evenings, start with one of those five.
 
-**A CRM helps you win the work.** It keeps track of who asked about coaching, who has had a first call, and who hasn't heard from you in a year.
+**A CRM helps you win the work.** The other nine tools here belong to this group. A CRM keeps track of who asked about coaching, who has had a first call, and who hasn't heard from you in a year.
 
 Some coaches use both. As a quick test, try to name the last ten people who asked about working with you. If you can't, a CRM will probably help.
 
@@ -44,7 +44,7 @@ For that, you'll want a simple list of enquiries, reminders, and a way to see yo
 
 Session notes need particular care. What someone tells you in a session is confidential, so keep it somewhere private and secure. Use the CRM for dates, how you met, and the goals you've both agreed on.
 
-## 9 best CRMs for coaches in 2027
+## 14 best CRMs for coaches in 2027
 
 Here are the best CRMs for coaches, with the monthly price for one person:
 
@@ -53,10 +53,15 @@ Tool | Domain | Best for | Booking page | Price for one coach
 Capsule | capsulecrm.com | A free and simple start | Not listed | [$0](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Finding clients and following up | No | [$59/month](/pricing/)
 Bigin | zoho.com | Bookings and forms on a free plan | Yes | [$0](https://www.bigin.com/pricing.html)
+Simply.Coach | simply.coach | Client records and coaching tools together | Yes | [$9/month](https://simply.coach/pricing/)
 HubSpot | hubspot.com | Coaches who write or speak | Yes | [$0 or $20/month](https://www.hubspot.com/products/sales)
 folk | folk.app | Clients who come by introduction | Not listed | [$24/month](https://www.folk.app/pricing)
+HoneyBook | honeybook.com | Selling packages with a contract and invoice | Yes | [$30/month](https://www.honeybook.com/pricing)
 Dex | getdex.com | Staying in touch with people | Not listed | [$12/month](https://getdex.com/pricing)
+Satori | satoriapp.com | Turning discovery calls into proposals | Yes | [$9/month](https://satoriapp.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Coaches who want simple software | Not listed | [$15/month](https://www.lessannoyingcrm.com/pricing)
+CoachAccountable | coachaccountable.com | Keeping clients on track between sessions | Yes | [$20/month](https://www.coachaccountable.com/pricing)
+Dubsado | dubsado.com | An onboarding process that runs by itself | On Premier | [$28/month](https://www.dubsado.com/pricing)
 Streak | streak.com | Coaches who work in Gmail | Not listed | [$49/month](https://www.streak.com/pricing)
 Copper | copper.com | A small coaching firm on Google | Not listed | [$23/month](https://www.copper.com/pricing)
 ```
@@ -196,7 +201,43 @@ Here are Bigin's main features:
 
 Bigin is the most complete free option here for a coach who works alone, and it's the better choice over Capsule if you want online booking. Budget $7 a month for when you want your email connected. If your clients come mostly from introductions, folk or Dex will fit you better.
 
-### 4. HubSpot
+### 4. Simply.Coach
+
+- **Best for:** Coaches who want enquiries, sessions and invoices in one low-cost tool
+- **Pricing:** Starter is $9 a month for 3 active clients, Essentials is $29 for 7, Growth is $49 for 30 and Leap is $69 with no limit, all paid yearly
+
+Simply.Coach is a coaching platform with a client CRM, scheduling, contracts and invoicing built in. It's made for coaches, therapists and consultants, so the words on the screen are the ones you already use: engagements, goals, action plans and session notes.
+
+New people can find you through a Showcase Page, which describes what you do and lets a visitor book an appointment. Once they become a client, they get their own portal. You can agree on goals there, share files and send small reminders, called nudges, between sessions.
+
+If you coach inside companies, there's a useful extra. Stakeholder tools let you collect feedback from a client's manager or colleagues, which many corporate programs ask for.
+
+Here are Simply.Coach's main features:
+
+- **Client CRM and lead capture:** on every plan
+- **Booking pages:** with Google, Outlook and Apple calendars, on every plan
+- **Contracts with signatures and automated invoices:** on every plan
+- **Contract templates and programs:** one of each on Starter, 3 on Essentials and 10 on Growth
+- **Goals, action plans and nudges:** on every plan
+- **Group and team coaching:** on every plan
+- **Your logo and recurring sessions:** from Growth
+- **Your own domain:** on Leap
+
+**Pros**
+
+- **Coaching work and client records together:** You can see an enquiry, a contract and last week's action plan in the same place.
+- **Paperwork from the first plan:** Signatures and invoices are included at $9 a month.
+- **Suited to corporate coaching:** Feedback from managers and pre- and post-program assessments are part of the tool.
+
+**Cons**
+
+- **Plans are limited by active clients:** An eighth client moves you from $29 to $49 a month.
+- **Monthly billing costs more:** Starter is $19 and Essentials is $39 if you don't pay for the year.
+- **Assistant access is extra:** Adding a program manager or assistant costs $29 a month.
+
+Choose Simply.Coach if you'd like one tool for the whole practice and have a modest client list. A coach with 14 clients would pay $49 a month on Growth. If you mainly need reminders to follow up with enquiries, a general CRM such as Bigin costs less.
+
+### 5. HubSpot
 
 - **Best for:** Coaches who write, speak or run webinars
 - **Pricing:** Free for two users, then from $20 a month
@@ -236,7 +277,7 @@ Here are HubSpot's main features:
 
 HubSpot is a strong choice if people find you through talks, articles or webinars. Start on Free, since it already has the forms and booking links you'd need. If your clients come by word of mouth, the forms won't matter much, and folk or Dex will be more useful.
 
-### 5. folk
+### 6. folk
 
 - **Best for:** Executive coaches who get clients through introductions
 - **Pricing:** Starts at $24 a month, billed yearly
@@ -275,7 +316,43 @@ Here are folk's main features:
 
 folk is worth its $24 a month if most of your work comes from your network. Use the 14-day trial with your real contacts to see how it handles them. If you want to manage a larger number of enquiries through stages, check whether you'd need Premium first.
 
-### 6. Dex
+### 7. HoneyBook
+
+- **Best for:** Coaches who sell packages and want the paperwork handled
+- **Pricing:** Starter is $30 a month and Essentials is $38, billed yearly. Paid monthly, they're $36 and $59
+
+HoneyBook is a client management platform for small service businesses, including coaches and consultants. Its pipeline follows each person from first enquiry to paid client, and the documents you send along the way are attached to that person's project.
+
+Imagine someone says yes at the end of a first call. You can send one file with the package, the coaching agreement and the first invoice. They choose, sign and pay from the same link, and you don't have to chase three separate emails.
+
+HoneyBook also handles payment plans, which helps when a six-month program is easier for a client to pay in parts.
+
+Here are HoneyBook's main features:
+
+- **Pipeline with unlimited clients:** on every plan
+- **Proposals, contracts and invoices:** on every plan
+- **Payment plans and automatic payments:** on every plan
+- **Client portal:** on every plan
+- **Scheduler:** one session type on Starter and unlimited from Essentials
+- **Automations and text reminders:** from Essentials
+- **Meeting notes, email drafts and follow-up suggestions:** through HoneyBook AI
+- **Zoom, Calendly, Mailchimp and Zapier connections**
+
+**Pros**
+
+- **Quick to say yes to:** A new client can agree, sign and pay while the call is fresh in their mind.
+- **No limit on clients:** The price stays the same as your practice grows.
+- **Help is available every day:** Email and live chat support run seven days a week.
+
+**Cons**
+
+- **No coaching tools listed:** You won't find goals, action plans or progress tracking on its plan page.
+- **Several session types need Essentials:** Offering both a free first call and paid sessions takes you to $38 a month.
+- **Card fees add up:** They start at 2.9% plus 25 cents, or about $29 on a $1,000 package.
+
+HoneyBook suits a coach with clear packages who wants to look organized from the first message. If you want to follow a client's progress between sessions, Simply.Coach or CoachAccountable fits better.
+
+### 8. Dex
 
 - **Best for:** Staying in touch with past clients and contacts
 - **Pricing:** Premium is $12 a month, billed yearly
@@ -314,7 +391,42 @@ Here are Dex's main features:
 
 If most of your clients return or refer others, Dex may be all you need, at $144 for the year. Coaches with a steady flow of new enquiries should choose a tool with a pipeline, such as Capsule or Bigin.
 
-### 7. Less Annoying CRM
+### 9. Satori
+
+- **Best for:** Coaches who hold a lot of discovery calls
+- **Pricing:** Spark is $9 a month for your first two clients, Kindle is $57 and Blaze is $97, billed monthly
+
+Satori is a business platform for coaches that keeps each client's agreement, payments, sessions and notes on one record. It has no sales pipeline on purpose. You see the relationship instead: which program someone is on, whether they've signed and paid, and what they said they'd do before next time.
+
+Its Insights feature works with a notetaker for Zoom and Google Meet. After a discovery call, it can help you write an offer that uses the person's own goals. The offer, agreement and payment then go out as one link.
+
+The notetaker is visible in the call and you turn it on for each session. You can delete the transcripts too. Even so, ask every client before you use it, and check what your professional body says about recording.
+
+Here are Satori's main features, which come with every plan:
+
+- **Client records:** program, agreement, payments and session history
+- **Self-booking and session reminders**
+- **Proposals and enrolment:** plan, agreement and payment in one link
+- **Payment plans and recurring billing**
+- **Client portal with your branding**
+- **Intake forms and check-ins**
+- **Insights:** 12 analyzed sessions a month on Kindle and 24 on Blaze
+
+**Pros**
+
+- **Every feature on every plan:** You aren't asked to upgrade to get payments or a portal.
+- **A gentle start:** Two enrolled clients cost $9 a month, and discovery sessions don't count toward the two.
+- **Written for coaches:** Programs, check-ins and session notes are already set up.
+
+**Cons**
+
+- **A big jump at the third client:** The price goes from $9 to $57 a month.
+- **No deal stages:** If you like to see enquiries move across a board, you'll miss that here.
+- **Limits are on analysis:** Busy coaches who want every session analyzed could pass 24 a month quickly.
+
+Satori is a thoughtful choice for a new coach, or for one whose first calls often go well and then go quiet. If you don't want AI near your sessions, you'd be paying for something you won't use, so look at CoachAccountable or HoneyBook.
+
+### 10. Less Annoying CRM
 
 - **Best for:** Coaches who want simple software and a person to call
 - **Pricing:** $15 a month, plus tax
@@ -354,7 +466,78 @@ Here are Less Annoying CRM's main features:
 
 Choose Less Annoying CRM if you value clear software and good support over automation. It costs $180 a year for one person, before tax. If booking matters more to you, start with Bigin's free plan.
 
-### 8. Streak
+### 11. CoachAccountable
+
+- **Best for:** Coaches whose clients need support between sessions
+- **Pricing:** Based on active clients: $20 a month for 2, $40 for 5, $70 for 10 and $120 for 20
+
+CoachAccountable is a coaching management tool that covers clients, sessions, assignments and billing. The name describes its main idea. After a session, you set actions with due dates, and your client gets a reminder by email or text. They can mark an action as done by replying.
+
+You can also track numbers over time. An executive coach might ask a client to record how many hours a week they spend on their most important work, and both of you can watch the line move toward the target.
+
+It isn't built to manage a long list of leads. Prospective clients can book a first call with you, buy a package and fill in the intake form, and the follow-up in between is up to you.
+
+Here are CoachAccountable's main features, all on every plan:
+
+- **Actions and metrics:** tasks and progress charts, with reminders
+- **Session notes:** private or shared with the client
+- **Booking page:** syncs with Google, Outlook and Apple calendars
+- **Worksheets and courses:** sent by hand or on a schedule
+- **Agreements and invoices:** with Stripe, Square or PayPal
+- **Company accounts:** group clients by employer and invoice the company
+- **Unlimited coaches and administrators**
+
+**Pros**
+
+- **Clients can see their progress:** That makes it easier to talk about renewing.
+- **Past clients are free:** Only active clients count, and you can bring someone back with their full history.
+- **No feature limits:** The $20 plan has the same tools as the largest one.
+
+**Cons**
+
+- **The cost rises with your client list:** At 14 active clients, you'd need the 20-client level, at $120 a month.
+- **Group members count one by one:** A group of eight uses eight places.
+- **Weak on enquiries:** You'd still want a simple CRM or a list for people who haven't signed up yet.
+
+CoachAccountable is worth its price when follow-through is a big part of what you sell, for example in leadership or health coaching. If your sessions stand on their own and you rarely set homework, a cheaper tool will do.
+
+### 12. Dubsado
+
+- **Best for:** Coaches with a fixed onboarding process
+- **Pricing:** Starter is $335 a year, about $28 a month, and Premier is $525 a year, about $44 a month
+
+Dubsado is a client management system for service businesses, with forms, contracts, invoices and automated workflows. Coaches use it for everything that happens around the session: the application form, the agreement, the payment plan and the welcome questionnaire.
+
+On Premier, you can turn those steps into a workflow. When someone applies, they could get a reply straight away, then a link to book a call, and then the agreement once you've said yes. Your part is to read the application and decide.
+
+It takes time to set up well, so write your process on paper first. Five or six steps are plenty for a solo practice.
+
+Here are Dubsado's main features:
+
+- **Unlimited clients and projects:** on both plans
+- **Invoices with payment plans:** on both plans
+- **Contracts and client portals:** on both plans
+- **Lead forms:** one on Starter and unlimited on Premier
+- **Scheduling:** on Premier
+- **Automated workflows:** on Premier
+- **Meeting notetaker:** on Premier, free while it's being tested
+- **Support:** email and live chat on both plans
+
+**Pros**
+
+- **The same welcome for everyone:** A new client gets each step on time, even in a full week.
+- **A flat price:** You can go from five clients to 50 without a new plan.
+- **Room for help:** Three extra users are included, so an assistant doesn't add to the bill.
+
+**Cons**
+
+- **Booking needs Premier:** Starter has no scheduling, so you'd use a separate tool.
+- **Setup takes patience:** The forms, emails and steps are yours to write.
+- **No progress tracking listed:** Goals and homework need another tool.
+
+Dubsado fits a coach who takes on several new clients a month and repeats the same steps each time. With one or two new clients a month, sending those emails yourself is quicker than building the workflow.
+
+### 13. Streak
 
 - **Best for:** Coaches who do everything in Gmail
 - **Pricing:** Pro is $49 a month, billed yearly
@@ -390,7 +573,7 @@ Here are Streak's main features:
 
 Streak is convenient, but at $588 a year it's hard to justify for a solo coach when Capsule and Bigin are free. Choose it if you know you won't keep a separate app up to date and your work already happens in Gmail.
 
-### 9. Copper
+### 14. Copper
 
 - **Best for:** Two or three coaches who share clients
 - **Pricing:** Basic is $23 a month, Professional is $59
@@ -465,6 +648,8 @@ If you don't have a CRM yet, your calendar works well for this. You can move the
 
 If you're starting out, use Capsule or Bigin. Both are free, and Bigin has the booking page. Whichever you pick, try to answer every new enquiry on the same day, because a quick reply often matters more than the tool.
 
+If you'd like sessions, contracts and invoices in the same tool as your client list, compare Simply.Coach with CoachAccountable. For selling packages with a contract and a payment link, look at HoneyBook.
+
 If your clients come through people you know, look at folk or Dex. If you coach leaders and want more first calls, with a follow-up drafted after each one, try [Omniscient](/).
 
 To get going, add your last ten enquiries to one of the free plans this week and set a reminder for each. You'll know fairly quickly whether it suits you, and a past enquiry or two may still be ready to talk. We wish you a full and happy practice.
@@ -483,7 +668,7 @@ A: Bigin is free for one person and includes a booking page. Capsule and HubSpot
 Q: Can you keep coaching session notes in a CRM?
 A: Keep private notes separate and secure. Use the CRM for contact details, dates, agreed goals and how you met. Check the rules of your professional body as well.
 Q: What is the difference between a coaching platform and a CRM?
-A: A coaching platform runs the work, with sessions, packages, payments and worksheets. A CRM helps you win clients and stay in touch with them.
+A: A coaching platform runs the work, with sessions, packages, payments and worksheets. A CRM helps you win clients and stay in touch with them. Some platforms, such as Simply.Coach, include a basic client CRM as well.
 ```
 
 ```cta

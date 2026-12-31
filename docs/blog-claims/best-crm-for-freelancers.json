@@ -70,9 +70,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "Count of the reviews in the post"
     },
     {
       "id": "omniscient-full",
@@ -151,6 +151,48 @@
       "claim": "Contacts you don't use stay with you, and new ones are added each month on top",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "moxie",
+      "claim": "Moxie: Starter $10 a month ($120 yearly) or $12 monthly with client and project management, invoices, proposals, quotes and contracts, time tracking, sales pipeline, basic accounting, forms, meeting schedulers; Pro $20 a month ($240 yearly) with client portal, automations, phone line in US, CA and UK, QuickBooks, Zapier; 14-day trial; client pages show lifetime earnings, notes, contracts and time; automation examples: meeting link on form, Follow-up stage after 7 days",
+      "status": "supported",
+      "evidence": "https://www.withmoxie.com/pricing, https://www.withmoxie.com/product-pages/sales-pipeline and https://www.withmoxie.com/product-pages/client-management-for-freelancers (read December 31, 2026)"
+    },
+    {
+      "id": "honeybook",
+      "claim": "HoneyBook: Starter $30 a month yearly or $36 monthly, unlimited clients and projects, 2 lead forms; Essentials $38 with scheduler, automations and 10 lead forms; card fees from 2.9% plus 25 cents, bank transfers 1.5%; book, sign and pay from a single file; US, Canada, UK and Australia; AI drafts, notetaker, follow-up suggestions; works in ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing and https://www.honeybook.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "bonsai",
+      "claim": "Bonsai: Basic $9, Essentials $19, Premium $29 a user a month billed yearly; Basic has CRM, time tracking, tasks, unlimited clients and projects; Essentials adds invoices, proposals, contracts, scheduling, client portal; Premium adds deals pipeline, custom fields, QuickBooks, Xero and Zapier; 7-day trial; MCP for Claude, ChatGPT and Gemini",
+      "status": "supported",
+      "evidence": "https://www.hellobonsai.com/pricing and https://www.hellobonsai.com/crm (read December 31, 2026)"
+    },
+    {
+      "id": "dubsado",
+      "claim": "Dubsado: Starter $335 a year with 1 lead form, unlimited clients, invoices, payment plans, client portals; Premier $525 a year with unlimited forms, scheduling, workflows, public proposals, bookkeeping and Zapier; 21-day trial of Premier with no card; password-protected portals, custom domain",
+      "status": "supported",
+      "evidence": "https://www.dubsado.com/pricing and https://www.dubsado.com/llm-info (read December 31, 2026)"
+    },
+    {
+      "id": "nimble",
+      "claim": "Nimble: one plan at $29.90 a seat a month billed yearly or $35.90 monthly; 25,000 contacts; 1,000 group messages a month per seat; email marketing add-on $15 a month; Prospector saves from LinkedIn, Gmail, Outlook, Facebook and X; AI sequences; MCP; Microsoft 365 and Google Workspace; enrichment finds emails; free 1:1 calls and daily Q&A",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ and https://www.nimble.com/crm-for-solopreneurs/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Moxie 12 x 10 = $120 and 12 x 20 = $240; HoneyBook 12 x 30 = $360 and 12 x 38 = $456; $1,000 x 2.9% + $0.25 = $29.25; $120 / $360 = a third; Bonsai 12 x 9 = $108, 12 x 19 = $228, 12 x 29 = $348; Nimble 12 x 29.90 = $358.80",
+      "status": "math",
+      "evidence": "From the plan prices above"
+    },
+    {
+      "id": "example-new",
+      "claim": "A brand designer with 30 clients a year and a voice actor on three networks are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

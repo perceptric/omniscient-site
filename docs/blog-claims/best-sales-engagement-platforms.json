@@ -121,6 +121,48 @@
       "claim": "30-day pilot, two teams of four, days 1 to 25, 80% of steps on time by week three, two or three manager hours; credits gone by the 10th",
       "status": "example",
       "evidence": "Suggested plan and targets, worded as guidance"
+    },
+    {
+      "id": "add-klenty",
+      "claim": "Klenty Business from $100 a month billed annually for 8,000 prospects, 40,000 emails, 1,000 dials, 5 email IDs, unlimited users; up to 150,000 prospects at $1,200 a month; parallel and power dialer with coaching +$100 a month; Dynamic Presence +$200 a month; parallel dials up to 5; quarterly or annual billing; email, LinkedIn, calls, SMS, WhatsApp; Salesforce, HubSpot, Pipedrive, Zoho CRM, Dynamics 365; mobile app",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-reply",
+      "claim": "Reply.io Multichannel $89 a user yearly or $99 monthly; 10 or 5 mailboxes a user; 1 LinkedIn account a user; 50 live data credits; Jason AI SDR from $500 a month billed yearly; LinkedIn and calling not in the trial; team performance and channel reports; Salesforce, HubSpot, Pipedrive, Copper, Close",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-outplay",
+      "claim": "Outplay free plan for 1 user; Pro $4,999 a year up to 10 users, 10 US numbers; Premium $7,999 a year up to 30 users, 20 US numbers, 2,000 minutes a month; annual billing; 7-day trial; LinkedIn automation an add-on; A/B testing, rulesets, inbox on every plan; most reps up and running in 2 to 3 days; coaching, leaderboards; Salesforce, HubSpot, Pipedrive, Zoho CRM, Dynamics 365",
+      "status": "supported",
+      "evidence": "https://outplay.ai/pricing and https://outplay.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-lemlist",
+      "claim": "lemlist Multichannel $87 a user yearly or $109 monthly, 5 senders a user; Email $55 yearly with unlimited users; WhatsApp add-on; in-app calls, parallel dialer up to 5 leads; warm-up on every plan; custom roles, SSO and working from the CRM on Enterprise; credits from $16 a month yearly; 14-day trial of Multichannel except in-app calls; HubSpot, Salesforce, Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-mixmax",
+      "claim": "Mixmax per user a month billed yearly: $0 limited, $29 for 100 recipients, $89 for 1,500; all features on every paid plan; workspace rules, dialer (plus usage) and Salesforce insights $9 a member each; sequences with email, calls, tasks, LinkedIn; Salesforce, HubSpot; SOC 2, HIPAA safeguards on every plan; works in Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "1,000 dials / 22 working days = about 45 a day; 25 x $89 = $2,225; 25 x $87 = $2,175; $7,999 / 12 = $667 a month, / 25 = about $27 each, / 11 = about $61 each; 14 platforms in the list",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "add-sizes",
+      "claim": "Teams of five to 20 reps, 15 to 30 reps, 11 people, 25 people",
+      "status": "example",
+      "evidence": "sample team sizes for the math"
     }
   ]
 }

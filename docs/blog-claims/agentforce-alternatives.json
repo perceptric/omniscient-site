@@ -163,6 +163,24 @@
       "claim": "Five people: 5 x $59 = $295",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "add-fin",
+      "claim": "Fin, from the company behind Intercom: $0.99 per outcome, $1.99 per voice outcome, $49 a month minimum with 50 outcomes, no seat, setup or integration fees on another help desk; works with Salesforce, Freshdesk, HubSpot and Zendesk; outcome definition includes confirmed, no further help asked, or a Procedure completed including handoffs; at most one per conversation, refunded if reopened; Intercom seat from $19; analysis add-on from $100 a month; spending limits",
+      "status": "supported",
+      "evidence": "https://fin.ai/pricing and https://fin.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-lindy",
+      "claim": "Lindy: every active user is billed from $49.99 a month for 5,000 credits; $50 in free credits; everyday asks 2-250 credits, triaging a day of support 250-1,000; 105,000 credits cost $599.97; monthly credits do not roll over; pauses when credits run out; approval before outside actions; 3,000+ integrations and MCP; 40+ skills",
+      "status": "supported",
+      "evidence": "https://www.lindy.ai/pricing and https://www.lindy.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "600 x $0.99 = $594; 3 x $49.99 = $149.97, about $150; 1,000 chats x 100 credits = 100,000 credits, near the 105,000 pack at $599.97 (around $600); $1.50 is 1.5 x $0.99; 11 alternatives in the list",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

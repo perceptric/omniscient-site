@@ -2,10 +2,10 @@
  {
   "file": "one-year.svg",
   "svgTitle": "Price for one person",
-  "desc": "Bigin $0; Capsule $0; HubSpot $0; Attio $0; Dex $144; Less Annoying CRM $180; folk $288; Streak $588; Omniscient $708.",
+  "desc": "Bigin $0; Capsule $0; HubSpot $0; Attio $0; Bonsai $108; Moxie $120; Dex $144; Less Annoying CRM $180; folk $288; Dubsado $335; Nimble $358.80; HoneyBook $360; Streak $588; Omniscient $708.",
   "type": "bars",
   "label": "One freelancer, one year",
-  "title": "Four tools are free and the rest cost $144 to $708 a year",
+  "title": "Four tools are free and the rest cost $108 to $708 a year",
   "rows": [
    {
     "label": "Bigin",
@@ -32,6 +32,18 @@
     "display": "$0"
    },
    {
+    "label": "Bonsai",
+    "logo": "hellobonsai.com",
+    "value": 108,
+    "display": "$108"
+   },
+   {
+    "label": "Moxie",
+    "logo": "withmoxie.com",
+    "value": 120,
+    "display": "$120"
+   },
+   {
     "label": "Dex",
     "logo": "getdex.com",
     "value": 144.0,
@@ -50,6 +62,24 @@
     "display": "$288"
    },
    {
+    "label": "Dubsado",
+    "logo": "dubsado.com",
+    "value": 335,
+    "display": "$335"
+   },
+   {
+    "label": "Nimble",
+    "logo": "nimble.com",
+    "value": 358.8,
+    "display": "$358.80"
+   },
+   {
+    "label": "HoneyBook",
+    "logo": "honeybook.com",
+    "value": 360,
+    "display": "$360"
+   },
+   {
     "label": "Streak",
     "logo": "streak.com",
     "value": 588.0,
@@ -63,6 +93,6 @@
     "hero": true
    }
   ],
-  "foot": "Vendors' pricing pages, December 27, 2026 (Omniscient: December 31). Paid monthly or yearly at the plan named in the text."
+  "foot": "Vendors' pricing pages, December 2026. Paid monthly or yearly at the plan named in the text."
  }
 ]

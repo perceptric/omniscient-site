@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Investment Banking and M&A (2027)"
+title: "14 Best CRMs for Investment Banking and M&A (2027)"
 slug: best-crm-for-investment-banking
 target_keyword: "investment banking crm"
-meta_description: "9 CRMs for investment banks and M&A advisors. Compare coverage tracking, buyer lists and information barriers, with yearly prices for a six-person boutique."
+meta_description: "14 CRMs for investment banks and M&A advisors. Compare coverage tracking, buyer lists and information barriers, with yearly costs for a six-person boutique."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for banks and M&A boutiques, how each one handles owners, buyers and confidential deals, and what six people pay."
+updated: 2026-12-31
+summary: "The 14 best CRMs for banks and M&A boutiques, how each one handles owners, buyers and confidential deals, and what six people pay."
 ---
 
-# 9 Best CRMs for Investment Banking and M&A (2027)
+# 14 Best CRMs for Investment Banking and M&A (2027)
 
 An investment bank needs two things from a CRM that rarely come together. It has to hold years of history with owners who aren't ready to sell yet, and it has to keep a live process organized when 120 buyers are moving at different speeds, all in confidence.
 
 Most CRMs are built for sales that close in a few weeks, so the usual feature lists don't tell you much about either job.
 
-This guide reviews the 9 best CRMs for investment banking and M&A with those two jobs in mind. You'll see which ones suit long-term coverage, which can run a buyer list, how each handles access between deal teams, and what a boutique of six would pay for a year.
+This guide reviews the 14 best CRMs for investment banking and M&A with those two jobs in mind. You'll see which ones suit long-term coverage, which can run a buyer list, how each handles access between deal teams, and what a boutique of six would pay for a year where the price is public.
 
 ## What makes a CRM for investment banking different?
 
@@ -46,24 +46,27 @@ Raise these points in every demo:
 
 The prices below are for a boutique of six people that covers about 700 owners and has three live mandates.
 
-## 9 best CRMs for investment banking in 2027
+## 14 best CRMs for investment banking in 2027
 
-This table shows how the nine compare on access controls and yearly cost. The price is for the plan a boutique would most likely start on, which isn't always the one with the access controls:
+This table shows how the 14 compare on access controls and yearly cost. The price is for the plan a boutique would most likely start on, which isn't always the one with the access controls. "Custom" means the vendor only quotes through sales:
 
 ```tools
 Tool | Domain | Best for | Walls between deal teams | Price for 6 people
 Affinity | affinity.co | Relationship-heavy banks | On Enterprise | [$12,000/year](https://www.affinity.co/pricing)
 Omniscient | tryomniscient.com | Staying close to owners | Roles and field permissions | [$4,248/year](/pricing/)
+4Degrees | 4degrees.ai | A banking CRM for less | Role-based access | [$9,000/year](https://www.4degrees.ai/pricing)
+DealCloud | intapp.com | Banks with compliance teams | Role-based permissions | [Custom](https://www.intapp.com/dealcloud/)
 Salesforce | salesforce.com | Large banks | Ask your setup partner | [$7,200/year](https://www.salesforce.com/sales/pricing/)
+Navatar | navatargroup.com | Salesforce shaped for M&A | Ask in the demo | [Custom](https://www.navatargroup.com/mergers-and-acquisitions-crm-software/)
 Attio | attio.com | Buyer lists your way | By team or person, from Pro | [$2,580/year](https://attio.com/pricing)
+SS&C Tier1 | tier1fin.com | Advisory plus trading | Ethical wall built in | [Custom](https://www.tier1fin.com/solutions/investment-banking/)
 Dynamics 365 Sales | microsoft.com | Microsoft firms | Ask your setup partner | [$4,680/year](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 folk | folk.app | Very small advisors | By group, on Enterprise | [$3,456/year](https://www.folk.app/pricing)
 Copper | copper.com | Google firms | Team permissions, from Professional | [$4,248/year](https://www.copper.com/pricing)
+Midaxo | midaxo.com | Buy-side advisors | A workspace per client | [Custom](https://www.midaxo.com/whos-it-for/companies/m-a-advisors-consulting)
 Pipedrive | pipedrive.com | Business brokers | Visibility groups, from Premium | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 HubSpot | hubspot.com | Reports and events | Not listed | [$1,440/year](https://www.hubspot.com/products/sales)
 ```
-
-DealCloud, from Intapp, is another well-known option for dealmaking firms. It isn't reviewed here, but larger banks should compare it with Affinity.
 
 ### 1. Affinity
 
@@ -151,13 +154,84 @@ Here are Omniscient's main features:
 - **Not made for banking:** You'd set up the mandate and buyer records yourself.
 - **Shorter track record:** It's newer than most tools here, so test it with real owners first.
 
-Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $4,248 a year. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or Salesforce.
+Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $4,248 a year. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or DealCloud.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-investment-banking&start=crm
 ```
 
-### 3. Salesforce
+### 3. 4Degrees
+
+- **Best for:** Boutiques that want a banking CRM with a public price
+- **Pricing:** [Starts at $1,500 per user a year](https://www.4degrees.ai/pricing)
+
+4Degrees is a CRM for private-market dealmakers, with separate setups for M&A advisors, private equity and other deal teams. It logs emails and meetings by itself, shows who at your firm knows a person, and rates how strong that relationship is.
+
+On a live mandate, each buyer firm stays attached to the deal with its contacts, its status and the latest update. You can report on who's active and who has passed, which gives you most of what a client asks for on the weekly call.
+
+It also reads documents. You can upload a confidential information memorandum (the long sales document for a company), and the AI pulls out the details for your CRM fields so a junior banker can check them and save.
+
+Here are 4Degrees' main features:
+
+- **Automatic activity capture:** emails and meetings, with Gmail or Outlook
+- **Relationship strength:** who knows a buyer, and how well
+- **Counterparty tracking:** firms, contacts and status for each mandate
+- **Document reading:** turns decks and PDFs into CRM data
+- **Unlimited AI:** no credits or usage fees, on both plans
+- **Data rooms for outsiders:** share deal files with no guest seat fees
+- **PitchBook connection:** with your own subscription
+- **Onboarding and data migration:** on both plans
+
+**Pros**
+
+- **Fast rollout:** The company says a typical one takes one to two weeks.
+- **AI has no meter:** You can use it on every document without tracking credits.
+- **Data rooms are included:** A small firm may be able to drop a separate tool.
+
+**Cons**
+
+- **Single sign-on needs Enterprise:** That plan has a custom price.
+- **Your quote may be higher:** $1,500 is the starting figure, and team size and integrations can raise it.
+- **Market data costs extra:** PitchBook and Grata connect, but you pay for those subscriptions yourself.
+
+4Degrees deserves a demo alongside Affinity. At the starting price, six people pay $9,000 a year, which is $3,000 less than Affinity's first plan. Ask both to load one of your past buyer lists. If you only need shared email history and a simple list per deal, Attio does that for less.
+
+### 4. DealCloud
+
+- **Best for:** Banks with a compliance team and several product groups
+- **Pricing:** Custom, through [Intapp's sales team](https://www.intapp.com/dealcloud/)
+
+DealCloud is Intapp's deal and relationship management platform for investment banks, private capital and other professional firms. It comes with data structures already designed for banking, so mandates, bidders and coverage lists don't have to be invented from a blank sales CRM.
+
+Emails and meetings are captured from Outlook. The software then scores relationships and links each fee to the contacts that led to it, which helps a head of coverage decide where senior time should go.
+
+Its strongest argument for a bank is what sits beside it. Intapp also sells tools for checking conflicts of interest and for tracking employees' personal investments, so the deal team and compliance can work with one supplier.
+
+Here are DealCloud's main features:
+
+- **Banking data model:** ready-made records you can adapt without code
+- **Outlook capture:** emails and meetings logged automatically
+- **Relationship maps and scores:** across bankers, investors and clients
+- **Workflows and approvals:** with rules your firm sets
+- **Role-based permissions and audit trails:** control access and see who did what
+- **Data feeds:** company records filled from PitchBook, Preqin and FactSet
+- **Intapp Conflicts:** a separate product for clearing deal conflicts
+
+**Pros**
+
+- **Designed for regulated firms:** Access rules and audit trails are part of the core product.
+- **Fits different teams:** M&A, placement and advisory groups can each have their own process.
+- **Fees traced to relationships:** You can see which contacts brought in work.
+
+**Cons**
+
+- **No public price:** You'll need to speak to Intapp before you can compare costs.
+- **Conflict checks are sold separately:** Make sure the quote says which Intapp products are in it.
+- **A bigger project:** Shaping workflows and approvals takes time that a six-person boutique may not have.
+
+DealCloud belongs on the shortlist of a mid-sized or large bank, particularly if compliance has a say in the decision. Smaller firms can start with Affinity or 4Degrees and reach a similar view of their relationships with less setup.
+
+### 5. Salesforce
 
 - **Best for:** Large banks with someone to run it
 - **Pricing:** [Pro Suite is $100 per user a month](https://www.salesforce.com/sales/pricing/), billed yearly
@@ -190,7 +264,42 @@ Here are Salesforce's main features:
 
 Salesforce makes sense for a bank with several offices and its own systems person. Six people pay $7,200 a year on Pro Suite or $25,200 for Financial Services Cloud, before setup. A six-person boutique can get what it needs from a lighter tool.
 
-### 4. Attio
+### 6. Navatar
+
+- **Best for:** Banks that want Salesforce already shaped for M&A
+- **Pricing:** Custom, through [Navatar's sales team](https://www.navatargroup.com/mergers-and-acquisitions-crm-software/)
+
+Navatar is an investment banking CRM built on Salesforce. You get Salesforce's foundation with mandates, sponsors and buyers already set up, which can spare you much of the design work described above.
+
+It gathers information from emails, meetings and calls, then uses it to keep client, target and sector records current. Before a pitch, a banker can pull up every earlier contact with the client and see how similar buyers behaved in past deals.
+
+Navatar also connects to Claude, Anthropic's AI assistant, for open questions such as "which sponsors asked about packaging this year?" Your firm decides which confidential data Claude is allowed to reach.
+
+Here are Navatar's main features:
+
+- **Automatic capture:** from emails, meetings and calls
+- **Relationship mapping:** who knows whom across the firm
+- **Coverage gaps:** flags relationships that need more attention
+- **Buyer tracking:** interest and negotiation history for each mandate
+- **Pitch preparation:** past contact and related transactions in one place
+- **Claude connection:** with access rules your firm sets
+- **Dashboards:** pipeline and conversion for partners
+
+**Pros**
+
+- **Banking terms from the start:** Your team sees mandates and sponsors in place of leads and opportunities.
+- **Salesforce underneath:** A bank that already has Salesforce staff can support it.
+- **AI access is governed:** Confidential deals can be kept away from the assistant.
+
+**Cons**
+
+- **Price isn't published:** Ask if the quote includes the Salesforce licenses.
+- **Tied to Salesforce:** You take on its complexity as well as its strengths.
+- **Hard to try alone:** You book a demo, so plan to see it with your own examples.
+
+Navatar is a sensible middle route for a bank that has decided on Salesforce and doesn't want to pay a consultant to rebuild it for M&A. If you have no other reason to be on Salesforce, 4Degrees and Affinity are lighter to run.
+
+### 7. Attio
 
 - **Best for:** Boutiques that want to design their own buyer lists
 - **Pricing:** Free for three seats. Plus is [$40 a month with one seat](https://attio.com/pricing) and $35 for each extra one, billed yearly
@@ -225,7 +334,42 @@ Here are Attio's main features:
 
 Attio is the best choice for a boutique that already knows how it wants its buyer lists to work. Six people pay $2,580 a year on Plus and $5,940 on Pro. Go for Pro if you need to control access by team or person. If nobody wants to own the setup, Affinity gives you more from the start.
 
-### 5. Dynamics 365 Sales
+### 8. SS&C Tier1
+
+- **Best for:** Banks with both an advisory and a trading business
+- **Pricing:** Custom, through [Tier1's sales team](https://www.tier1fin.com/solutions/investment-banking/)
+
+SS&C Tier1 is a CRM for capital markets and investment banks, and it works on top of Salesforce Financial Services Cloud. It serves research, sales and trading desks as well as deal teams.
+
+Putting those groups in one system creates a serious risk, because the trading side must not learn about confidential deals. Tier1 answers that with an "ethical wall", a set of controls that separates banking from capital markets while both share one client database.
+
+For deal teams, Tier1 Deals follows the pipeline and builds buyer lists. It can suggest suitable buyers from the types of transaction they've done before.
+
+Here are Tier1's main features:
+
+- **Ethical wall security:** separates banking from capital markets
+- **Tier1 Deals:** pipeline stages, buyer lists and tasks
+- **Buyer targeting:** based on past transactions and preferences
+- **Outlook add-in:** emails and meetings tracked without leaving the inbox
+- **Mobile app:** the same deal data on a phone or tablet
+- **Events:** roadshows and corporate access meetings
+- **Express version:** a smaller package that's set up in weeks
+
+**Pros**
+
+- **Information barriers are a named feature:** You won't have to build them out of general permissions.
+- **One client record:** Advisory and markets teams can both see the relationship they're allowed to see.
+- **Smaller package available:** Firms without IT staff can look at the express version.
+
+**Cons**
+
+- **Aimed at bigger institutions:** Its full package is described for 100 users or more.
+- **No public price:** You'll need a demo and a quote.
+- **Too broad for pure advisory:** Research and trading features don't help a boutique that only sells companies.
+
+Choose Tier1 if walls between public and private business are the main problem you need to solve. An advisory-only boutique has little use for most of it, and Affinity's Enterprise plan or DealCloud is a closer match.
+
+### 9. Dynamics 365 Sales
 
 - **Best for:** Firms that run on Microsoft
 - **Pricing:** [Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), paid yearly
@@ -257,7 +401,7 @@ Here are Dynamics 365 Sales's main features:
 
 Dynamics is a reasonable choice if you have an IT partner you trust. Six people pay $4,680 a year on Professional or $7,560 on Enterprise, and the setup comes on top. Firms on Google Workspace should look at Copper.
 
-### 6. folk
+### 10. folk
 
 - **Best for:** Solo advisors and very small teams
 - **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly. Deals start on Premium, at $48
@@ -289,7 +433,7 @@ Here are folk's main features:
 
 folk is the best fit here for a firm of one or two people. Choose Premium, because relationships that run for years will soon pass 30 interactions. For six people, that's $3,456 a year. If confidentiality between teams is a concern, choose one of the larger tools.
 
-### 7. Copper
+### 11. Copper
 
 - **Best for:** Advisory firms on Google Workspace
 - **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), billed yearly, and Professional is $59
@@ -323,7 +467,42 @@ Here are Copper's main features:
 
 Copper is a comfortable option for a Google-based firm that mostly wants shared history. Six people pay $4,248 a year on Professional. It doesn't score relationships the way Affinity does, so a larger team may find it too simple.
 
-### 8. Pipedrive
+### 12. Midaxo
+
+- **Best for:** Advisors who stay involved through due diligence
+- **Pricing:** Custom, through [Midaxo's sales team](https://www.midaxo.com/whos-it-for/companies/m-a-advisors-consulting)
+
+Midaxo is an M&A platform that combines a pipeline CRM with due diligence and post-deal integration. It's used mostly by companies that make acquisitions, and it has a version of that workflow for advisors who help them.
+
+If you run buy-side searches, you can keep a client's target list, score each company and follow it through to closing. The notes from the first call are still there when diligence begins, so nobody has to rebuild the file.
+
+Each client engagement gets its own workspace with separate data and access rules. You can invite the client and their lawyers to see only their part.
+
+Here are Midaxo's main features:
+
+- **M&A pipeline:** stages you can adapt to how deals progress
+- **Target lists:** with company details filled in
+- **Deal screening:** scoring with help from AI
+- **Due diligence:** tasks, owners and findings in one place
+- **Separate workspaces:** one for each client engagement
+- **Role-based access and audit trail:** for clients and outside experts
+- **Playbooks:** repeat the same process on the next deal
+
+**Pros**
+
+- **Covers the whole deal:** Sourcing, diligence and integration share the same record.
+- **Clean separation by client:** Workspaces keep one engagement's data apart from another's.
+- **Easier to repeat:** A good process can become the template for every later mandate.
+
+**Cons**
+
+- **Built around acquiring:** Sell-side work, where you manage many bidders, isn't its main focus.
+- **Less help with long coverage:** Relationship scoring isn't on its pipeline page, so ask how it tracks who knows an owner.
+- **No public price:** You'll have to book a demo.
+
+Midaxo is worth a look if clients hire you to find and check acquisitions. For a bank that mainly sells companies, the buyer lists in 4Degrees or Affinity are more useful.
+
+### 13. Pipedrive
 
 - **Best for:** Business brokers who sell many small companies
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -357,7 +536,7 @@ Here are Pipedrive's main features:
 
 Pipedrive is a practical choice for a busy brokerage and may be all you need. Prices vary by plan and region, so check its page. If you advise on a few large deals a year, Affinity or Attio will match your work better.
 
-### 9. HubSpot
+### 14. HubSpot
 
 - **Best for:** Banks that publish research or run events
 - **Pricing:** Free for two users, then [Starter from $20 per seat a month](https://www.hubspot.com/products/sales)
@@ -427,11 +606,15 @@ Put the reason on the buyer's record and link it to the deal. Here's what a deal
 
 - **You want a tool made for dealmakers:** Affinity
 - **You need to stay in touch with hundreds of owners:** Omniscient
-- **You have several offices and a systems team:** Salesforce
+- **You want a banking CRM at a lower starting price:** 4Degrees
+- **Compliance is part of the decision:** DealCloud
+- **You have several offices and a systems team:** Salesforce, or Navatar if you want it set up for M&A
+- **You have trading desks as well as bankers:** SS&C Tier1
 - **You want to design your own buyer lists:** Attio
 - **Your firm works in Outlook:** Dynamics 365 Sales
 - **You work alone or with one colleague:** folk
 - **Your firm uses Gmail:** Copper
+- **Clients hire you to find acquisitions:** Midaxo
 - **You sell many small businesses:** Pipedrive
 - **Owners come to you for your research:** HubSpot
 
@@ -447,7 +630,7 @@ These posts go further into the pricing and features of three tools above:
 Q: What is an investment banking CRM?
 A: It's a system that keeps track of the owners you cover, your mandates, and the buyers and lenders on each deal. It holds many years of relationship history, and it should help you keep deals confidential.
 Q: What CRM do investment banks use?
-A: Affinity and DealCloud are made for dealmaking firms, and Salesforce has a version for financial services. Smaller boutiques can also do well with flexible tools such as Attio or Omniscient.
+A: Affinity, 4Degrees and DealCloud are made for dealmaking firms. Navatar and SS&C Tier1 are built on Salesforce, which also has its own version for financial services. Smaller boutiques can also do well with flexible tools such as Attio or Omniscient.
 Q: Do M&A advisors need information barriers in a CRM?
 A: If two of your teams could work on deals that conflict, yes. Ask each company if access can be limited deal by deal, if every view is logged, and which plan that's on.
 Q: Can a small M&A firm use a normal CRM?

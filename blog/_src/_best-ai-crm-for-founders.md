@@ -1,19 +1,19 @@
 ---
-title: "9 Best AI CRMs for Founders in 2027"
+title: "12 Best AI CRMs for Founders in 2027"
 slug: best-ai-crm-for-founders
 target_keyword: "ai crm for founders"
-meta_description: "9 AI CRMs for founders who still do the selling. Compare how much of the work each one takes off you, what it costs for one person and what it gets wrong."
+meta_description: "12 AI CRMs for founders who still do the selling. Compare how much of the work each one takes off you, what it costs for one person and what it gets wrong."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best AI CRMs for founders who sell on their own, with what each one does for you and what it costs for one person."
+updated: 2026-12-31
+summary: "The 12 best AI CRMs for founders who sell on their own, with what each one does for you and what it costs for one person."
 ---
 
-# 9 Best AI CRMs for Founders in 2027
+# 12 Best AI CRMs for Founders in 2027
 
 In the early days, the founder usually does the selling. You know the product better than anyone, so the conversations go well. The hard part is keeping up with everything around them, such as writing notes, sending follow-ups and remembering what each buyer asked for.
 
-An AI CRM can take on much of that work. This guide compares the 9 best AI CRMs for founders, with the main features, the pros and cons, and the price if you're the only user. You'll also find a simple way to test one in a week.
+An AI CRM can take on much of that work. This guide compares the 12 best AI CRMs for founders, with the main features, the pros and cons, and the price if you're the only user. You'll also find a simple way to test one in a week.
 
 If you're short on time, here's where to start:
 
@@ -45,7 +45,7 @@ These four points matter most when you compare tools:
 - **Fast setup:** You should be able to connect your email and see something useful the same day.
 - **Room for a second person:** You'll probably hire a salesperson at some point, and it's easier if your CRM can stay the same when you do.
 
-## 9 best AI CRMs for founders in 2027
+## 12 best AI CRMs for founders in 2027
 
 This table shows each tool with its price for one person. Yearly plans are shown as a monthly amount.
 
@@ -55,10 +55,13 @@ Omniscient | tryomniscient.com | Finding customers and following up | Yes | [$59
 Clarify | clarify.ai | Call notes on a free plan | Yes | [$0 or $40/month](https://www.clarify.ai/pricing)
 Day AI | day.ai | Working through an AI assistant | Yes | [$60/month](https://day.ai/pricing)
 Lightfield | lightfield.com | Saving email, calls and Slack | Yes | [Ask for a price](https://lightfield.com/pricing)
+Coffee | coffee.ai | Notes and updates by an agent | Yes | [$50/month](https://www.coffee.ai/pricing)
 Attio | attio.com | Building it your way | On Pro | [$0, or $100/month for Pro](https://attio.com/pricing)
 HubSpot | hubspot.com | Not having to move later | From Starter | [$0 or $20/month](https://www.hubspot.com/products/sales)
+Close | close.com | Selling by phone | Paid add-on | [$9/month, plus calls](https://www.close.com/pricing)
 folk | folk.app | Selling to people you know | From its mobile app | [$24 or $48/month](https://www.folk.app/pricing)
 Salesflare | salesflare.com | Contacts that fill in themselves | Not listed | [$29/month](https://salesflare.com/pricing)
+Streak | streak.com | Working inside Gmail | Not listed | [$49/month](https://www.streak.com/pricing)
 Twenty | twenty.com | Technical founders | From Organization | [$9 or $19/month](https://twenty.com/pricing)
 ```
 
@@ -100,7 +103,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -233,7 +235,43 @@ Here are Lightfield's main features:
 
 Lightfield is worth a call if you've raised money and want one system for capture and outreach. If you're paying from your own savings, start with a tool that has a public price and a trial.
 
-### 5. Attio
+### 5. Coffee
+
+- **Best for:** Founders with a full calendar who want the notes and records done for them
+- **Pricing:** Grande is $50 per person a month, billed yearly, for up to 5 people who can edit
+
+Coffee is an AI CRM with an agent that creates contacts, records meetings and keeps deals up to date. You can use it as your only CRM, or run the agent on top of HubSpot or Salesforce if you already have one.
+
+Before a call, it prepares a short briefing. Afterwards you get a summary, and a follow-up is drafted in Gmail for you to check. For the dog grooming example, that would cover all 12 calls a week.
+
+Coffee counts AI work in credits, and each meeting uses 10. Those 12 calls come to about 520 credits a month, out of the 2,000 you get. The rest can go on tracking deals or on fields that the AI fills in.
+
+Here are Coffee's main features:
+
+- **Automatic contacts and companies:** made from your Google or Microsoft account
+- **Meeting recorder:** on your desktop or in the cloud
+- **Briefings and summaries:** before and after each meeting
+- **Follow-up drafts:** ready for you to edit
+- **Enrichment:** adds missing contact and company details
+- **Ask Coffee:** questions about your customers in plain words
+- **Claude and ChatGPT:** connected on Grande
+- **Lead Finder and campaigns:** on Venti
+
+**Pros**
+
+- **The whole meeting is covered:** Briefing, recording, notes and the follow-up draft come with the first plan.
+- **Works with a CRM you already have:** You can add it to HubSpot without moving your data.
+- **Enough credits for a busy founder:** The 12 calls a week use about a quarter of them.
+
+**Cons**
+
+- **Finding customers costs far more:** Lead Finder and campaigns are on Venti, at $1,000 a month.
+- **Yearly billing for the $50 price:** That's $600 for the first year.
+- **No free plan:** You have a 14-day trial to decide.
+
+Coffee fits a founder who already has plenty of meetings and dreads the admin after them. If you're still looking for people to meet, Omniscient covers that part for $59 a month.
+
+### 6. Attio
 
 - **Best for:** Founders who want a flexible CRM with a useful free plan
 - **Pricing:** Free for up to three seats. Pro is $100 a month with one seat, billed yearly
@@ -269,7 +307,7 @@ Here are Attio's main features:
 
 Attio is one of the best free options for a founder who sells mostly by email. One person pays $100 a month on Pro, and two pay $179, so check the startup program before you upgrade. If you need call notes and have no budget, choose Clarify.
 
-### 6. HubSpot
+### 7. HubSpot
 
 - **Best for:** Founders who want a CRM they can keep as the company grows
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -309,7 +347,43 @@ Here are HubSpot's main features:
 
 HubSpot is a sensible long-term choice, especially if you get leads through your website. One founder can run on Free or pay $20 a month for Starter. If you want automatic follow-ups in your first year, several tools here include them for less.
 
-### 7. folk
+### 8. Close
+
+- **Best for:** Founders who reach their buyers by phone
+- **Pricing:** Solo is $9 a month for one user, billed yearly, or $19 monthly. Calls and texts are extra
+
+Close is a CRM with a phone system built in, so you can call, text and email people from their record. Each call is logged for you as soon as you hang up.
+
+It has an assistant named Chloe, which answers questions about your leads and can make changes for you. Close also offers AI agents that reply to new leads and book meetings.
+
+This could work well for the salon example. Owners spend the day on their feet and may not read email, so a call at a quiet hour can get you an answer sooner.
+
+Here are Close's main features:
+
+- **Calling, texting and email:** on every plan, with calls and texts charged by use
+- **Pipeline and tasks:** see each deal and what to do next
+- **Chloe and AI agents:** on every plan
+- **500 AI credits a month:** on Solo
+- **Enrichment:** more background on each lead
+- **Website forms:** new enquiries become leads
+- **MCP:** connect Claude or ChatGPT, on every plan
+- **Automatic follow-ups and Power Dialer:** from Growth
+
+**Pros**
+
+- **A low price for one person:** Solo has calling and AI for $9 a month.
+- **No separate phone tool:** Your calls and emails are kept in one history.
+- **Help with moving:** Close can bring your data over from another CRM for free.
+
+**Cons**
+
+- **Call notes are extra:** Call Assistant costs $50 a month, plus 2 cents for each recorded minute.
+- **Solo is for one user:** When you hire someone, you both move to Essentials at $35 each.
+- **Automatic follow-ups start high:** You need Growth, at $99 per user a month.
+
+Close is a great place to begin if you're comfortable on the phone and have a list to call. If your meetings are on video and you want them written up, Clarify or Coffee will cost you less than Close with its add-on.
+
+### 9. folk
 
 - **Best for:** Founders who sell through people they know
 - **Pricing:** Standard is $24 a month and Premium is $48, billed yearly
@@ -346,7 +420,7 @@ Here are folk's main features:
 
 folk is a strong fit if introductions bring in most of your business. Plan for Premium if you want to track deals, at $48 for one person or $96 for two. If you mainly need to reach people who don't know you yet, Omniscient is more suitable, because it builds lead lists for you.
 
-### 8. Salesflare
+### 10. Salesflare
 
 - **Best for:** Founders who sell mainly by email
 - **Pricing:** Growth is $29 a month, billed yearly
@@ -382,7 +456,43 @@ Here are Salesflare's main features:
 
 Salesflare suits a founder who wants a simple CRM close to the inbox. Expect to pay $29 a month, or $49 if you want multi-step follow-ups. If most of your selling happens on calls, choose one of the tools above that writes them up.
 
-### 9. Twenty
+### 11. Streak
+
+- **Best for:** Founders who live in Gmail and don't want another tab open
+- **Pricing:** Pro is $49 a month billed yearly, or $59 monthly. Pro+ is $69, billed yearly
+
+Streak is a CRM that runs inside Gmail. Your pipeline is a list next to your inbox, and each deal holds the emails that belong to it.
+
+Its AI reads that history. It can fill in the fields of a deal, answer a question with a link to the email it used, or write an agenda for your next meeting. You could ask what a salon owner said about price in March and check the original message.
+
+The amount you can ask for depends on credits. Pro has 20 a month, and summing up a deal uses one.
+
+Here are Streak's main features:
+
+- **Pipelines in Gmail:** as many as you like, on paid plans
+- **Autofill:** AI updates a deal from its emails or a web search
+- **Deal questions:** answers that show their source
+- **Email tracking and templates:** on the free plan too
+- **Mail merge:** personal emails to a list, with follow-ups
+- **Enrichment:** titles, phone numbers and social profiles where available
+- **Claude, ChatGPT and Gemini:** connected on paid plans
+- **Automations:** from Pro+
+
+**Pros**
+
+- **Little to learn:** If you know Gmail, you know most of the screen already.
+- **Not only for sales:** You can track investors or job candidates in another pipeline.
+- **Unlimited records:** Your list can grow without a higher plan.
+
+**Cons**
+
+- **Gmail only:** If you use Outlook, choose Salesflare or another tool here.
+- **Few AI credits on Pro:** 20 a month is about one for each working day.
+- **The free plan has no pipeline:** You get email tools, but tracking deals costs $49.
+
+Streak makes sense if email is where you sell and you want to stay there. At $49 for one person it costs more than Salesflare, so compare the two trials. If you need notes from calls, Clarify or folk is a better match.
+
+### 12. Twenty
 
 - **Best for:** Technical founders
 - **Pricing:** Free if you host it yourself, or from $9 a month in the cloud, billed yearly
@@ -451,7 +561,7 @@ The time you save on typing makes these easier to fit in.
 
 ## Which AI CRM is best for founders?
 
-If you have no budget, start with Clarify if you take many calls, or Attio if most of your selling is by email. Both have free plans that are good enough for real work.
+If you have no budget, start with Clarify if you take many calls, or Attio if most of your selling is by email. Both have free plans that are good enough for real work. If you sell by phone, Close is $9 a month before the cost of your calls.
 
 If you need more customers and can spend a little on getting them, look at [Omniscient](/). For $59 a month, it finds people and emails them for you, and it also covers call notes, follow-up drafts and deal updates.
 

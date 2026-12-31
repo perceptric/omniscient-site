@@ -1,21 +1,21 @@
 ---
-title: "8 Best AI Tools for Investment Teams (2027)"
+title: "14 Best AI Tools for Investment Teams (2027)"
 slug: best-ai-tools-for-investing
 target_keyword: "ai tools for investment"
-meta_description: "Compare 8 AI tools for venture and angel teams. Sort the decks, remember every founder, write better memos and spot which intro to ask for, with prices."
+meta_description: "Compare 14 AI tools for venture and angel teams. Spot new founders early, sort pitch decks, take better notes and find a warm introduction, with prices."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 AI tools for venture funds and angels: sort pitch decks, remember founders, write memos and find introductions, with what each one costs."
+updated: 2026-12-31
+summary: "14 AI tools for venture funds and angels: find startups, sort pitch decks, remember founders, write memos and find introductions, with what each one costs."
 ---
 
-# 8 Best AI Tools for Investment Teams (2027)
+# 14 Best AI Tools for Investment Teams (2027)
 
 If you invest in startups, you meet hundreds of founders a year and back only a few. The rest can still matter. A company you passed on may be raising again two years later, and your notes should tell you what you learned the first time and why you said no.
 
 AI tools can help you keep that knowledge. They sort incoming decks, take notes on founder calls, research unfamiliar markets, and show who on your team already knows someone. Your team gets more time for the companies themselves.
 
-This guide compares 8 AI tools for venture funds and angel groups. For each one, you'll see how it works, its main features, its pros and cons, and the price. At the end, there's a small starter set for a team of three and a simple way to record why you passed.
+This guide compares 14 AI tools for venture funds and angel groups. For each one, you'll see how it works, its main features, its pros and cons, and the price. At the end, there's a small starter set for a team of three and a simple way to record why you passed.
 
 These tools support your process. They can't tell you which companies will succeed, and nothing here is investment advice.
 
@@ -48,18 +48,24 @@ These questions will help you compare them:
 - **Does it fit your size?** Some tools are priced for a large fund. An angel with a day job needs something that takes a few minutes a week.
 - **Can you export your data?** You'll build up years of notes, so make sure you can take them with you.
 
-## 8 best AI tools for investment teams in 2027
+## 14 best AI tools for investment teams in 2027
 
-Here's what each of the 8 tools does and where its price starts:
+Here's what each of the 14 tools does and where its price starts:
 
 ```tools
 Tool | Domain | The job it does | Starts at | Best for
 Attio | attio.com | Tracks your deals | [$0](https://attio.com/pricing) | Funds that like to build their own system
 Affinity | affinity.co | Finds introductions | [$2,000 per user a year](https://www.affinity.co/pricing) | Established funds
 Omniscient | tryomniscient.com | Finds startups to contact | [$59 per seat a month](/pricing/) | Teams with a clear investment focus
+4Degrees | 4degrees.ai | Tracks deals and introductions | [$1,500 per user a year](https://www.4degrees.ai/pricing) | Funds with a formal pipeline
+Harmonic | harmonic.ai | Finds startups early | [Custom, through sales](https://harmonic.ai/pricing) | Teams that source every week
 Granola | granola.ai | Takes notes | [$0](https://www.granola.ai/pricing) | Founder calls
 Notion | notion.com | Stores memos | [$0](https://www.notion.com/pricing) | Remembering why you passed
+Claude | claude.ai | Reads decks and drafts memos | [$0](https://claude.com/pricing) | Long documents
 ChatGPT | chatgpt.com | Explains markets | [$0](https://chatgpt.com/pricing) | Research before a call
+Evertrace | evertrace.ai | Spots new founders | [Custom, through sales](https://www.evertrace.ai/pricing) | Pre-seed funds
+Crunchbase | crunchbase.com | Looks up funding | [See pricing](https://www.crunchbase.com/buy/select-product) | Checking rounds and investors
+Dealroom | dealroom.co | Maps markets | [€12,600 a year for 3 seats](https://dealroom.co/pricing/) | Funds that invest in Europe
 folk | folk.app | Organizes people | [$24 per user a month](https://www.folk.app/pricing) | Investors with a wide network
 Dex | getdex.com | Reminds you to keep in touch | [$12 a month](https://getdex.com/pricing) | Angels
 ```
@@ -194,7 +200,79 @@ Omniscient is a good match for a team that knows what it wants to back and isn't
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-investing&start=crm
 ```
 
-### 4. Granola
+### 4. 4Degrees
+
+- **Best for:** Funds that run a formal pipeline and rely on introductions
+- **Pricing:** Starts at $1,500 per user a year
+
+4Degrees is a CRM for private market investors, with deal tracking and relationship scoring in one product. It was designed by former investors, and it has a version of its setup for venture funds.
+
+It reads your team's email and calendar activity, then scores how well each person knows a contact. When a startup catches your eye, you can look up which colleague has the strongest path to the founder. The same records cover LPs and co-investors, so you can follow a fundraise and your deals in one place.
+
+Its AI works on the paperwork too. Document Intelligence reads files such as pitch decks, and the assistant can update CRM records for you. There's also a data room, which is a private folder where a founder can share documents during due diligence.
+
+Here are 4Degrees' main features:
+
+- **Relationship scoring:** shows the warmest path to a founder through your firm
+- **Custom pipeline:** set the stages and fields you want, from pitch to close
+- **4Degrees AI:** assistant, Document Intelligence and CRM updates with no usage fees, on both plans
+- **External data rooms:** no fees for guests, on both plans
+- **Company data:** from Dealroom and Crunchbase where available, on both plans
+- **Notetaker connections:** Granola, Fathom, Fireflies, and Otter
+- **MCP:** use it from Claude, ChatGPT, or Microsoft 365 Copilot, on both plans
+- **Single sign-on and API access:** on Enterprise
+
+**Pros**
+
+- **AI is in the base price:** Both plans include it with no credits to buy.
+- **You can start with one user:** The pricing page says a single Standard seat is fine.
+- **Setup help is included:** Onboarding, standard data migration and a customer success manager come with either plan.
+
+**Cons**
+
+- **Buying goes through a form:** You see the starting price, but you need a quote before you can begin.
+- **PitchBook costs extra:** The connection is included, and you bring your own PitchBook subscription.
+- **API access needs Enterprise:** Its price is custom.
+
+4Degrees is worth a demo if you're also looking at Affinity, because both of its plans include the AI. Three partners would pay from $4,500 a year. For a first fund with a short list of deals, Attio's free plan is enough.
+
+### 5. Harmonic
+
+- **Best for:** Teams that look for new startups every week
+- **Pricing:** Custom pricing, through sales
+
+Harmonic is a startup database with an AI agent, Scout, that searches it for you. It follows about 70 million companies and more than 200 million people, and updates their records as they hire, raise money or change direction.
+
+You can filter by details such as a founder's past employers and education, or describe a job to Scout in plain words. For example, you could ask for an alert when someone leaves a top AI lab and starts a company in stealth, which means before it's public. Scout then runs on the schedule you pick and reports back when it finds something.
+
+Harmonic also connects to your team's inboxes, calendars and LinkedIn, so it can show who has a link to a founder. Once you've found a company, Scout can prepare a memo, a market map or a list of similar companies to support your research.
+
+Here are Harmonic's main features:
+
+- **Startup and people search:** with filters for background, education, and experience
+- **Scout:** an AI agent that runs searches on a schedule and drafts outreach
+- **Network mapping:** shows who can introduce you
+- **Memos and market maps:** export them to Excel, PDF, or slides
+- **Chrome extension:** company details while you browse
+- **CSV export:** included with console access
+- **CRM sync:** an add-on on the API plan
+- **Funding and investor data:** listed as an add-on on the API and bulk data plans
+
+**Pros**
+
+- **Covers companies before they raise:** Records can begin before a startup is registered.
+- **Repeating searches:** Scout can check for new founders every Monday without a reminder.
+- **Goes past the search:** The same tool helps with the market map and the first memo.
+
+**Cons**
+
+- **No public price:** You need to book a demo to learn the cost.
+- **CRM sync is an add-on:** Ask for the full price with the connections your fund needs.
+- **Sources aren't published:** Harmonic says it doesn't list where its data comes from, so check key facts with the founder.
+
+Choose Harmonic if someone at your fund spends part of each week looking for companies outside your network. If most of your deals arrive by introduction, put that budget into a CRM first.
+
+### 6. Granola
 
 - **Best for:** Days with several founder calls
 - **Pricing:** Free, then Business is $14 per user a month
@@ -231,7 +309,7 @@ Here are Granola's main features:
 
 Granola is a low-risk choice for any investor with a full calendar. A team of three pays $42 a month on Business. If you already pay for Affinity Scale or Attio Pro, try their built-in call notes first.
 
-### 5. Notion
+### 7. Notion
 
 - **Best for:** Memos and a clear record of your decisions
 - **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
@@ -265,7 +343,43 @@ Here are Notion's main features:
 
 Notion suits teams that already write memos and want to learn from them. Three seats on Business cost $60 a month, billed yearly. Pair it with a CRM such as Attio that captures emails. If your team prefers to talk through decisions, start with a notetaker.
 
-### 6. ChatGPT
+### 8. Claude
+
+- **Best for:** Reading long documents and drafting memos
+- **Pricing:** Free, then Pro is $17 a month billed yearly, or $20 monthly
+
+Claude is Anthropic's AI assistant. You can give it a pitch deck, a call transcript or a long market report and ask questions about what's inside.
+
+For an investment team, a project is the most useful part. A project keeps files and instructions together, so you could make one per deal and add the deck, your call notes and your memo template. Then ask for a first draft that follows your headings, plus a list of claims in the deck that still need evidence.
+
+It can also connect to other apps. Several tools on this list, including Attio, 4Degrees and Harmonic, offer a connection called MCP, which lets you ask Claude about the data you keep in them.
+
+Here are Claude's main features:
+
+- **File reading and creation:** work with documents and spreadsheets, on every plan
+- **Web search:** on every plan
+- **Projects:** up to 5 on Free, more from Pro
+- **Connectors:** link your apps, on every plan
+- **Research:** longer reports, from Pro
+- **Scheduled tasks:** from Pro
+- **Shared projects:** on Team
+- **Enterprise search:** answers from across your company's apps, on Team
+
+**Pros**
+
+- **Suited to long material:** You can question a whole report instead of skimming it.
+- **Team accounts protect content by default:** Anthropic doesn't train its models on Team content unless you agree.
+- **Small minimum:** Team starts at two people.
+
+**Cons**
+
+- **Usage limits:** Each plan has a limit for every five hours and every week, and long files use it up faster.
+- **Personal plans need a setting changed:** On Free, Pro and Max, you have to opt out of model training yourself.
+- **Drafts need checking:** It can misread a chart or state a wrong figure, so compare the memo with the deck.
+
+Claude is a good choice for a fund that writes a memo on every serious deal. Three standard Team seats cost $60 a month billed yearly, and that's the safer version for founders' files. You don't need both Claude and ChatGPT, so try your last memo in each and keep the one you prefer.
+
+### 9. ChatGPT
 
 - **Best for:** Learning about an unfamiliar market
 - **Pricing:** Free, then Plus is $20 a month
@@ -299,7 +413,113 @@ Here are ChatGPT's main features:
 
 ChatGPT is worth using at the free level by every member of the team. Plus costs $20 a month for whoever does the most research. Keep founders' decks out of personal accounts. If your team already uses Claude, it can do this job too.
 
-### 7. folk
+### 10. Evertrace
+
+- **Best for:** Pre-seed funds that want to meet founders before anyone else
+- **Pricing:** Custom pricing, through sales
+
+Evertrace is a founder detection tool for early-stage investors. It looks for signs that someone is about to start a company, or has only just done so.
+
+Those signs come from public activity. Evertrace follows company registries, new web domains, GitHub projects, patents, research papers, grants and hackathon results. If a researcher wins a grant and then registers a company, she can appear in your feed before she's in a startup database.
+
+You narrow the results to your sector and region, then send the people you like to your CRM. A workflow can take over from there, for example by adding a founder to Attio, waiting two days and reminding you to follow up.
+
+Here are Evertrace's main features:
+
+- **Founder alerts:** new companies, stealth moves, and people leaving their jobs
+- **Investor interest signals:** see which founders other investors have started following
+- **Worldwide coverage:** including founders from your country who are building abroad
+- **Workflows:** automate what happens after you find someone
+- **CRM connections:** including Affinity and Attio
+- **MCP:** search from the AI assistant you already use
+- **Unlimited team members:** on the Platform plan
+
+**Pros**
+
+- **Very early signals:** Registry and domain records can appear long before a funding announcement.
+- **The whole team can use it:** The Platform plan doesn't limit the number of people.
+- **Help with setup:** Onboarding and continued support are included.
+
+**Cons**
+
+- **No public price:** The pricing page asks you to request a quote.
+- **Many signals lead nowhere:** Plenty of people buy a domain and never build a company, so someone has to review the list.
+- **Little use for later rounds:** Growth investors need revenue and funding data instead.
+
+Evertrace makes sense for a fund that writes first checks and has time to contact strangers. Ask to see real results for your country and sector in the demo. If you invest at Series A or later, Crunchbase or Dealroom will be more useful.
+
+### 11. Crunchbase
+
+- **Best for:** Checking who has raised, from whom and when
+- **Pricing:** [See pricing](https://www.crunchbase.com/buy/select-product)
+
+Crunchbase is a database of private companies, their funding rounds and their investors. It covers more than 4 million private companies and gives each one a profile with its history, leaders and backers.
+
+It's handy just before a founder call. You can see earlier rounds, find out which funds are already involved, and look up competitors who have raised recently. When you follow a company, Crunchbase tells you when something changes.
+
+The AI part is about what may happen next. Growth and heat scores point to companies that are gaining attention. The Business plan goes further, with predictions about funding rounds, acquisitions and IPOs. Treat a prediction as a reason to look closer, because it can be wrong about any single company.
+
+Here are Crunchbase's main features:
+
+- **Company and investor profiles:** funding history, leadership changes, and investors
+- **Growth and heat scores:** on Pro
+- **Alerts:** news about companies you follow, on Pro
+- **Tracking board:** move companies through your own stages, on Pro
+- **Notes and tags:** on Pro
+- **Exports:** up to 2,000 rows a month on Pro and 5,000 on Business
+- **Predictions:** funding, growth, acquisitions, and IPOs, on Business
+- **CRM connections and enrichment:** on Business
+
+**Pros**
+
+- **Quick background on a round:** Funding history and investors are on one page.
+- **Free trial of Pro:** You can try it on real deals before you pay.
+- **Useful past the first meeting:** Alerts help you keep an eye on companies you passed on.
+
+**Cons**
+
+- **Predictions need Business:** You have to talk to sales to get that plan.
+- **Export limits:** 2,000 rows a month on Pro is tight for a large market study.
+- **Weak on brand-new companies:** A startup with no funding or news may have a thin profile.
+
+Crunchbase is a sensible first data subscription for a small fund, and one Pro seat may be enough if one person does the research. Choose Evertrace or Harmonic instead if your aim is to find founders before their first round.
+
+### 12. Dealroom
+
+- **Best for:** Studying a market, especially in Europe
+- **Pricing:** €12,600 a year for 3 seats on Premium, billed yearly
+
+Dealroom is a data platform on startups, their founders and their funding. Public groups such as La French Tech, Techleap.nl and the British Business Bank work with it to follow their local startup scenes.
+
+Investors can use it to understand a sector before choosing a company in it. You might pull up every climate startup in the Nordic countries, compare how much each has raised, and see who keeps investing there. It also lists very young companies, including ones with no funding yet.
+
+Dealroom publishes its prices. You need at least three seats, and the price per seat goes down as you add more.
+
+Here are Dealroom's main features:
+
+- **Company and funding data:** full access for every seat
+- **Exports:** 10,000 credits per seat on Premium and 30,000 on Premium Plus
+- **Business emails:** 3,000 credits on Premium Plus
+- **CRM integration:** from Premium Plus
+- **MCP connection:** ask Claude about Dealroom's data, from Premium Plus
+- **API access:** an add-on for any plan
+- **Custom research:** market scans and target lists by its data team, as an add-on
+
+**Pros**
+
+- **Public prices:** You can work out the yearly cost before you speak to anyone.
+- **Good for regional research:** Its work with local agencies helps if you invest in one country or city.
+- **Trial without a card:** You get 3 days with full Premium access.
+
+**Cons**
+
+- **Three seats at least:** A solo angel would pay for two seats they don't need.
+- **Paid a year ahead:** There's no monthly plan.
+- **AI connection costs more:** MCP needs Premium Plus, at €17,000 a year for three seats.
+
+Dealroom fits a European fund that studies markets often and wants the whole team in the data. For a few lookups a month, Crunchbase is likely to be plenty. Use the short trial in a week when you have a real market to research.
+
+### 13. folk
 
 - **Best for:** Investors whose deals come through a wide network
 - **Pricing:** Standard is $24 per user a month, billed yearly
@@ -333,7 +553,7 @@ Here are folk's main features:
 
 Choose folk if introductions from friends and co-investors bring you most of your deals. Three people on Standard pay $72 a month, billed yearly. Funds with a formal process, from first call to investment committee, will be better served by Attio or Affinity.
 
-### 8. Dex
+### 14. Dex
 
 - **Best for:** Angels who invest on their own
 - **Pricing:** Starts at $12 a month, billed yearly
@@ -425,7 +645,9 @@ That comes to $62 a month. It should cover you for some time, and you can add a 
 
 ## Which AI tool is best for investors?
 
-Dex is the best choice for an angel who invests alone. If your network brings in your deals, try folk. A small fund can start with Attio for free, while a larger one with several partners should look at Affinity first.
+Dex is the best choice for an angel who invests alone. If your network brings in your deals, try folk. A small fund can start with Attio for free, while a larger one with several partners should compare Affinity and 4Degrees.
+
+For finding startups, Harmonic suits teams that search every week, and Evertrace suits pre-seed funds. Add Crunchbase or Dealroom when you need funding history and market data.
 
 If you know exactly what kind of startup you want to meet, [Otto can help you find them](/product/prospecting/). Omniscient is free to try for 14 days without a card.
 
@@ -439,7 +661,7 @@ We hope you meet some remarkable founders this year.
 
 ```faq
 Q: What AI tools do venture capital firms use?
-A: A common set is a CRM that captures emails and meetings, such as Affinity or Attio, a notetaker for founder calls, and an assistant like ChatGPT or Claude for research and first drafts of memos.
+A: A common set is a CRM that captures emails and meetings, such as Affinity, 4Degrees or Attio, a startup database such as Harmonic or Crunchbase, a notetaker for founder calls, and an assistant like ChatGPT or Claude for research and first drafts of memos.
 Q: Can AI pick good investments?
 A: It isn't reliable enough for that. It's helpful for sorting, notes and research. The decision should stay with you, and it's worth getting professional advice when you need it.
 Q: What is the best CRM for angel investors?

@@ -271,6 +271,24 @@
       "claim": "Klaviyo is an email and text (SMS) marketing platform; its site describes AI email marketing and SMS for ecommerce",
       "status": "supported",
       "evidence": "https://www.klaviyo.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-tidio",
+      "claim": "Tidio: Free plan with 50 human conversations and 100 Flows visitors a month; one-time 50 Lyro conversations; Starter with Lyro $390 a year ($33 a month) for 50 AI and human conversations; Growth with Lyro from $750 a year ($63 a month) for 100; 7-day trial of Growth features with no card; up to 10 seats; Shopify actions from Growth; live visitors list on Starter; chat, email, Messenger, Instagram, WhatsApp; removing Tidio branding is an add-on",
+      "status": "supported",
+      "evidence": "https://www.tidio.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "50 conversations over 30 days is fewer than two a day; 14 tools in the list",
+      "status": "math",
+      "evidence": "sums from the pricing page"
+    },
+    {
+      "id": "add-example",
+      "claim": "A visitor at 10 pm and an hour of writing answers",
+      "status": "example",
+      "evidence": "the example bike shop"
     }
   ]
 }

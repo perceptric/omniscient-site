@@ -127,6 +127,78 @@
       "claim": "LinkedIn doesn't permit third-party software that automates activity and may restrict accounts",
       "status": "supported",
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "reply-price",
+      "claim": "Reply.io Email Volume from $49 a month yearly or $59 monthly for 1,000 active contacts; LinkedIn $69 an account and calls and SMS $29 a month as add-ons; Multichannel $89 a user yearly or $99 monthly with LinkedIn, calls and SMS, 10 mailboxes a user on yearly billing and 5 on monthly; 50 live data credits a month; database of 1 billion contacts; WhatsApp tasks; Jason AI from $500 a month yearly; 14-day trial without LinkedIn and calling",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/"
+    },
+    {
+      "id": "reply-math",
+      "claim": "Four people on Multichannel pay $356 a month, billed yearly",
+      "status": "math",
+      "evidence": "4 x $89 = $356"
+    },
+    {
+      "id": "amplemarket-price",
+      "claim": "Amplemarket Startup $600 a month on an annual term, 2 users, 27,000 contacts, 13,500 email and 600 phone credits per user a year, 2 mailboxes a user; Growth (4 users) and Elite (10 users) custom; dialer; job change alerts; free trial on all plans",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/pricing"
+    },
+    {
+      "id": "amplemarket-duo",
+      "claim": "Duo looks for buying signals each day and drafts a multichannel sequence for each lead; the rep sends or dismisses it",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/duo"
+    },
+    {
+      "id": "amplemarket-math",
+      "claim": "$600 for 2 users is $300 a person, about six times Apollo Basic at $49; 600 phone credits a year is 50 a month",
+      "status": "math",
+      "evidence": "$600 / 2 = $300; $300 / $49 = 6.1; 600 / 12 = 50"
+    },
+    {
+      "id": "rocketreach-price",
+      "claim": "RocketReach Essentials $399 a year or $69 monthly, emails only, 1,200 exports a year; Pro + Phone $899 a year or $119 monthly, 3,600 exports; Salesforce and HubSpot integrations from Pro; Ultimate + Phone $1,699 a year with intent data; annual plans have unlimited lookups, monthly Essentials has 100",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/pricing"
+    },
+    {
+      "id": "rocketreach-data",
+      "claim": "700 million profiles, 60M companies, 135M+ verified phone numbers; browser extension; Autopilot finds and contacts leads on a schedule; multi-step campaigns",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/"
+    },
+    {
+      "id": "rocketreach-limit",
+      "claim": "Unlimited lookups have a limit of 10,000 a month; API, bulk, CSV and CRM use exports",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/resources/unlimitedcredits-faq/"
+    },
+    {
+      "id": "rocketreach-math",
+      "claim": "1,200 exports a year is 100 a month",
+      "status": "math",
+      "evidence": "1,200 / 12 = 100"
+    },
+    {
+      "id": "hunter-price",
+      "claim": "Hunter Free 50 credits a month; Starter $34 a month yearly or $49 monthly, 2,000 credits, 3 email accounts; Growth $104 or $149, 10,000 credits, 10 accounts; an email found is 1 credit and a verification 0.5; unlimited users on all plans; sequences; monthly credits don't roll over, yearly credits come upfront",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing"
+    },
+    {
+      "id": "hunter-data",
+      "claim": "Hunter's data comes from public web pages and shows its sources; 150 million email addresses",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data"
+    },
+    {
+      "id": "hunter-phone",
+      "claim": "Hunter shows phone numbers only when they are publicly available, with limited coverage",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search"
     }
   ]
 }

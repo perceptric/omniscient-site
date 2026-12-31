@@ -1,21 +1,21 @@
 ---
-title: "9 Best Salesforce Agentforce Alternatives in 2027"
+title: "11 Best Salesforce Agentforce Alternatives in 2027"
 slug: agentforce-alternatives
 target_keyword: "agentforce alternatives"
-meta_description: "Nine Agentforce alternatives for support, sales and building your own agents, with what each one counts as a job and what 1,000 customer chats would cost you."
+meta_description: "11 Agentforce alternatives for support, sales and building your own agents, with what each one counts as a job and what 1,000 customer chats would cost you."
 type: alternatives
 topic: crm
-updated: 2026-12-30
-summary: "Nine alternatives to Agentforce, sorted by the job, with the unit each vendor bills for and the cost of 1,000 chats."
+updated: 2026-12-31
+summary: "11 alternatives to Agentforce, sorted by the job, with the unit each vendor bills for and the cost of 1,000 chats."
 ---
 
-# 9 Best Salesforce Agentforce Alternatives in 2027
+# 11 Best Salesforce Agentforce Alternatives in 2027
 
 Agentforce is Salesforce's platform for AI agents that answer customers, help reps and update records. If you're comparing Agentforce alternatives, two things will narrow the list quickly: the job you want an agent to do, and what each vendor charges for.
 
 The second one makes a bigger difference than you might expect. Some vendors bill for every conversation, some only for the ones the agent resolves, and others for each action it takes. The same 1,000 chats can cost $300 or $2,000.
 
-This guide covers nine alternatives, grouped by job: answering customers, working inside your CRM, building your own agents, and selling. It's based on the vendors' product, pricing and help pages, read in December 2026.
+This guide covers 11 alternatives, grouped by job: answering customers, working inside your CRM, building your own agents, and selling. It's based on the vendors' product, pricing and help pages, read in December 2026.
 
 ## How Agentforce pricing works
 
@@ -37,17 +37,18 @@ Say you rent out camper vans and get 1,000 chats a month, most of them common qu
 |---|---|---|---|
 | Agentforce, conversations | Every conversation | 1,000 × $2 | $2,000 |
 | Zendesk | Each one resolved | 600 × $1.50 | $900 |
+| Fin | Each one resolved | 600 × $0.99 | $594 |
 | Freshdesk | Every session | 10 packs × $49 | $490 |
 | Agentforce, Flex Credits | Every action | 3,000 × $0.10 | $300 |
 | HubSpot | Each one resolved | 600 × $0.50 | $300 |
 
-![1,000 chats a month, 600 solved by the agent: Agentforce conversations $2,000, Zendesk $900, Freshdesk $490, Agentforce Flex Credits $300, HubSpot $300](/assets/blog/agentforce-alternatives/thousand-chats.svg "Agent usage only. Seats and plans come on top")
+![1,000 chats a month, 600 solved by the agent: Agentforce conversations $2,000, Zendesk $900, Fin $594, Freshdesk $490, Agentforce Flex Credits $300, HubSpot $300](/assets/blog/agentforce-alternatives/thousand-chats.svg "Agent usage only. Seats and plans come on top")
 
 Seats and plans are extra with every vendor, and Zendesk includes a few resolutions with each seat.
 
 Compare the two Agentforce rows. The same chats cost nearly seven times as much per conversation as they do with Flex Credits. If you stay with Agentforce and your chats are short, changing how you pay may save more than changing tools.
 
-## The 9 best Agentforce alternatives
+## The 11 best Agentforce alternatives
 
 ```tools
 Zendesk | zendesk.com | Support desk with AI agents | $55 per seat a month for Suite Team, billed yearly | Support teams with lots of tickets
@@ -55,10 +56,12 @@ Freshdesk | freshworks.com | Support desk with an AI agent add-on | $19 per seat
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want sales handled end to end
 Agent Frank | salesforge.ai | An AI sales rep for cold outreach | From $499 a month, billed quarterly | Outbound at volume
 11x | 11x.ai | AI agents for outbound and inbound calls | By quote | Larger sales teams
+Fin | fin.ai | AI support agent that works with your current help desk | $0.99 per outcome, $49 a month at least | Keeping your support tool
 HubSpot | hubspot.com | CRM with support, prospecting and data agents | $0.50 per resolved chat, on a paid plan | Companies already in HubSpot
 monday agents | monday.com | Agents that work on your boards | From $9 per seat a month billed yearly | Teams that run on monday
 Microsoft Copilot Studio | microsoft.com | A builder for custom agents | Pay as you go, in credits | Microsoft companies with an IT team
 Zoho Zia Agents | zoho.com | Ready-made and custom agents | Free, you pay for heavy model use | Zoho users and careful budgets
+Lindy | lindy.ai | An assistant you instruct in plain words | From $49.99 per active user a month | Small teams without a developer
 ```
 
 ## Agents for answering customers
@@ -89,7 +92,7 @@ Here are Zendesk's main features:
 
 **Cons**
 
-- **The highest fee per resolution here:** At $1.50, it's three times HubSpot's.
+- **A high fee per resolution:** At $1.50, it's three times HubSpot's and about half as much again as Fin's.
 - **Few included resolutions:** Suite Team has 5 a seat, so most teams will buy more.
 - **"Resolved" needs a definition:** Ask how Zendesk counts a customer who closes the chat and then phones you.
 
@@ -129,7 +132,7 @@ Freshdesk is the best starting point for a small company, because the free sessi
 
 ## Agents for sales teams
 
-These three are for companies that sell to other businesses. They aren't built for support questions, so if that's the job you need done, choose Zendesk or Freshdesk.
+These three are for companies that sell to other businesses. They aren't built for support questions, so if that's the job you need done, choose Zendesk, Freshdesk or Fin.
 
 ### 3. Omniscient
 
@@ -248,9 +251,47 @@ Here are 11x's main features:
 
 11x is worth a demo if you lose inbound leads because nobody reaches them in time. For a small team, the lack of a public price or trial makes it hard to test.
 
+## An agent for the support desk you already have
+
+This one is for customer questions again. It's listed separately because you can add it to another vendor's help desk.
+
+### 6. Fin
+
+- **Best for:** Companies that like their support desk and only want to add an agent
+- **Pricing:** $0.99 per outcome, with a minimum of $49 a month that includes 50. Phone outcomes cost $1.99
+
+[Fin](https://fin.ai/pricing) is an AI customer service agent from the company behind Intercom. It answers customers by chat, email, phone and social messages, and it works with help desks such as Zendesk, Freshdesk, HubSpot and Salesforce.
+
+That last one matters if you're comparing it with Agentforce. You can leave your customer records and support team in Salesforce, then let Fin take the first reply.
+
+An outcome is what you pay for. It counts when a customer confirms the answer helped, when they don't ask for more, or when Fin finishes a set process for you. You pay once per conversation at most, however many questions it covers.
+
+Here are Fin's main features:
+
+- **Several channels:** chat, email, voice, social, and Slack
+- **Procedures:** step-by-step jobs, such as checking a booking and then changing it
+- **Train, test, and analyze tools:** to improve answers over time
+- **Connections through API and MCP:** so it can look things up in your own systems
+- **Spending limits and alerts:** set a monthly maximum
+- **Optional help desk:** Intercom's own, from $19 a seat a month
+
+**Pros**
+
+- **Your support desk can stay:** There are no seat, setup or integration fees when you add it to another tool.
+- **You don't pay for a missed answer:** It's free when Fin can't help or a customer asks for a person.
+- **Refunds on reopened chats:** If the customer comes back to the same conversation, the outcome is returned.
+
+**Cons**
+
+- **Some handoffs count:** A set process that ends by passing the customer to your team is still an outcome.
+- **Quiet customers count too:** Someone who leaves without replying is treated as helped, so read a sample.
+- **Reports cost extra:** Advanced analysis starts at $100 a month.
+
+Fin is the first one to try if you want a support agent without changing your help desk. The camper van company would pay about $594 a month. If you don't have a help desk yet, Freshdesk gives you one with free sessions to start.
+
 ## Agents inside your CRM
 
-### 6. HubSpot
+### 7. HubSpot
 
 - **Best for:** Companies whose contacts are already in HubSpot
 - **Pricing:** $0.50 for each resolved chat and $1 for each lead the prospecting agent recommends, on top of a paid HubSpot plan
@@ -282,7 +323,7 @@ Here are HubSpot's main features:
 
 HubSpot is the natural choice if you already pay for it. For the camper van company, 600 resolved chats cost $300 a month plus the plan, and the [HubSpot review](/blog/hubspot-crm-review/) explains which plan you'd need. Moving to HubSpot only for the agent is harder to justify.
 
-### 7. monday agents
+### 8. monday agents
 
 - **Best for:** Teams that already run their work on monday boards
 - **Pricing:** Agents are included from the Basic plan, at $9 a seat a month, billed yearly
@@ -317,7 +358,7 @@ Choose monday agents if your team already plans its work there and wants to hand
 
 ## Platforms for building your own agents
 
-### 8. Microsoft Copilot Studio
+### 9. Microsoft Copilot Studio
 
 - **Best for:** Microsoft companies with someone technical to build and maintain agents
 - **Pricing:** Pay as you go through an Azure subscription, or $200 a month for a pack of 25,000 credits
@@ -349,7 +390,7 @@ Here are Copilot Studio's main features:
 
 Copilot Studio is a good choice if you have an IT team and a need that ready-made agents don't cover. Without someone to own the project, a support tool with an agent included will be running much sooner.
 
-### 9. Zoho Zia Agents
+### 10. Zoho Zia Agents
 
 - **Best for:** Companies that already use Zoho CRM or Zoho Desk
 - **Pricing:** The agents and the builder are free. Zoho's own language models are free up to 30 million tokens a month
@@ -379,6 +420,41 @@ Here are Zia Agents' main features:
 
 If you're on Zoho, there's little reason not to try this first. If you aren't, the free agents don't make up for the work of moving your data, and Freshdesk will be quicker to set up.
 
+### 11. Lindy
+
+- **Best for:** Small teams that want to hand over office work without building anything
+- **Pricing:** From $49.99 a month for each active user, with 5,000 credits each. You get $50 in free credits to try it
+
+[Lindy](https://www.lindy.ai/) is an AI assistant for work that you set up by describing the job in plain words. It lives in Slack, Microsoft Teams, email and text messages, and it connects to more than 3,000 apps.
+
+For the camper van company, Lindy could reply to new inquiries after hours, put pickup calls in the calendar and remind customers about unpaid invoices. It checks with you before it does anything other people will see, such as sending an email.
+
+You pay with credits, which measure how much work it does. A short task, such as drafting a reply, uses 2 to 250. Sorting a day's support messages can take up to 1,000.
+
+Here are Lindy's main features:
+
+- **Plain-language setup:** tell it what to do and when
+- **Scheduled jobs:** a daily summary or a weekly report
+- **Inbox and calendar help:** drafts replies and books meetings
+- **Meeting notes:** recorded and shared with the team
+- **40+ ready-made skills:** and you can add your own
+- **Approvals:** you say yes before a message goes out
+- **MCP support:** to connect tools that aren't on its list
+
+**Pros**
+
+- **Quick to start:** You can give it a first task on the day you sign up.
+- **Works across departments:** The same assistant can help with sales, invoices and hiring.
+- **No surprise bill:** When credits run out, Lindy pauses and lets you know.
+
+**Cons**
+
+- **Heavy support gets expensive:** If one chat took 100 credits, 1,000 chats would need 100,000 credits, which costs around $600 a month.
+- **Monthly credits expire:** What you don't use is gone when the next month starts.
+- **Less control than a builder:** An IT team that wants detailed rules will prefer Copilot Studio.
+
+Lindy is a good match for a team of up to ten people with lots of small repeated tasks. Three active users pay about $150 a month. For answering customers at volume, choose Fin or Freshdesk, because their prices follow the number of chats.
+
 ## How to prepare before you buy
 
 An agent needs clear instructions, much like a new employee. Before you book any demos, write a short job description for one task. Here's an example for the camper van company:
@@ -400,8 +476,10 @@ Then take 50 real messages from last month, give them to each agent during the t
 
 - **Customer questions at a small company:** Freshdesk, because 500 included sessions are enough for a real test.
 - **A larger support team:** Zendesk.
+- **You want to keep your current help desk:** Fin.
 - **You already use HubSpot, Zoho or monday:** Start with the agents in that tool.
 - **A custom agent, with IT support:** Microsoft Copilot Studio.
+- **Everyday office work, without IT support:** Lindy.
 - **B2B sales:** Omniscient if you want the agents and the CRM together, or 11x if inbound calls are the priority.
 - **You're on Salesforce:** Try the free start, and compare Flex Credits with per-conversation pricing before you move.
 
@@ -409,7 +487,7 @@ If you'd like to understand the sales side better, this guide explains [what mak
 
 ```faq
 Q: What is the best Agentforce alternative?
-A: Zendesk or Freshdesk for customer support, HubSpot if your CRM is already there, Microsoft Copilot Studio for building your own, and Omniscient for B2B sales.
+A: Zendesk or Freshdesk for customer support, Fin if you want to keep the help desk you have, HubSpot if your CRM is already there, Microsoft Copilot Studio for building your own, and Omniscient for B2B sales.
 Q: How much does Agentforce cost?
 A: Salesforce lists $2 per conversation, or $500 per 100,000 Flex Credits, where a standard action uses 20 credits. Add-ons for employees start at $150 a user a month. That's from its pricing page in December 2026.
 Q: Is there a free alternative to Agentforce?

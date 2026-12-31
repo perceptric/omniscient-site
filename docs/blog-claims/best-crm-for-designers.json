@@ -169,6 +169,54 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
       "status": "supported",
       "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "honeybook",
+      "claim": "Starter $30, Essentials $38, Premium $83 a month billed yearly; unlimited clients and projects, pipeline, proposals, contracts, invoices and client portal on every plan; lead forms 2, 10, unlimited; scheduler sessions, automations, QuickBooks Online and up to 2 team members from Essentials; unlimited team members on Premium; unlimited collaborators with limited access; 2.9% + 25 cents card fees and 1.5% ACH; 60-day money-back guarantee; Canva, Zapier, Zoom and Pic-Time",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "bonsai",
+      "claim": "Basic $9, Essentials $19, Premium $29 per user a month billed yearly; a Zoom company; CRM, time tracking, tasks and unlimited projects on Basic; invoices, proposals, contracts, forms, scheduling and client portal from Essentials; deals pipeline, workload and Gantt views, profit reports and integrations from Premium; 7-day trial",
+      "status": "supported",
+      "evidence": "https://www.hellobonsai.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "bonsai-crm",
+      "claim": "Client records with notes and files; closed deals pass client details to projects, contracts and invoices",
+      "status": "supported",
+      "evidence": "https://www.hellobonsai.com/crm (read December 31, 2026)"
+    },
+    {
+      "id": "bonsai-three",
+      "claim": "Three people pay $27, $57 or $87 a month",
+      "status": "math",
+      "evidence": "3 x $9 = $27; 3 x $19 = $57; 3 x $29 = $87"
+    },
+    {
+      "id": "dubsado",
+      "claim": "Starter $35 a month or $335 a year, Premier $55 or $525; 3 additional users free; extra brand $10 a month; unlimited projects and clients, invoices, payment plans, templates, portals on both; 1 lead form on Starter, unlimited on Premier; workflows, scheduling, public proposals, Zapier and bookkeeping on Premier; MCP free while in Labs",
+      "status": "supported",
+      "evidence": "https://www.dubsado.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "dubsado-home",
+      "claim": "Branded forms and portal; contracts and e-signing; you keep approval in workflows",
+      "status": "supported",
+      "evidence": "https://www.dubsado.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "dubsado-month",
+      "claim": "About $28 a month on Starter and $44 on Premier with yearly billing",
+      "status": "math",
+      "evidence": "$335 / 12 = $27.92; $525 / 12 = $43.75"
+    },
+    {
+      "id": "count-examples",
+      "claim": "12 tools; a 40-hour quote; a wait of two days",
+      "status": "example",
+      "evidence": "Twelve rows in the table; sample project worded as 'suppose' and 'for example'"
     }
   ]
 }

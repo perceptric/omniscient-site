@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Private Equity in 2027"
+title: "11 Best CRMs for Private Equity in 2027"
 slug: best-crm-for-private-equity
 target_keyword: "private equity crm"
-meta_description: "9 CRMs for private equity firms, search funds and family offices. Compare deal sourcing, banker coverage and add-on tracking, with prices for a team of eight."
+meta_description: "11 CRMs for private equity firms, search funds and family offices. Compare deal sourcing, banker coverage and add-on tracking, with prices for a team of eight."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for private equity firms and search funds, compared on sourcing, bankers and add-ons, with yearly prices for eight people."
+updated: 2026-12-31
+summary: "The 11 best CRMs for private equity firms and search funds, compared on sourcing, bankers and add-ons, with yearly prices for eight people."
 ---
 
-# 9 Best CRMs for Private Equity in 2027
+# 11 Best CRMs for Private Equity in 2027
 
 A private equity firm that looks at 412 companies in a year and buys two has passed on 410. Some of those will come back to market, often with a new banker and a new project name, and the firm will want to know why it said no the first time.
 
 That history is easy to lose when it lives in spreadsheets and in the memory of associates who move on. A good CRM keeps the reasons, the people involved, and the date when it's worth looking again.
 
-This guide compares the 9 best CRMs for private equity on how they handle sourcing, banker relationships and deal history. Each review covers the main features, the pros and cons, and the yearly cost for a team of eight. There are also options for search funds of one or two people and for family offices.
+This guide compares the 11 best CRMs for private equity on how they handle sourcing, banker relationships and deal history. Each review covers the main features, the pros and cons, and the yearly cost for a team of eight. There are also options for search funds of one or two people and for family offices.
 
 ## What does a private equity CRM keep track of?
 
@@ -47,14 +47,16 @@ Six things matter most when you compare them:
 
 The prices here are for a firm of eight that buys service businesses, such as heating and elevator maintenance companies.
 
-## 9 best CRMs for private equity in 2027
+## 11 best CRMs for private equity in 2027
 
-This table compares the nine on sourcing and yearly cost:
+This table compares all 11 on sourcing and yearly cost:
 
 ```tools
 Tool | Domain | Best for | Finds companies for you | Price for 8 people
 Affinity | affinity.co | Firms that get deals through relationships | Suggestions, from Advanced | [$16,000/year](https://www.affinity.co/pricing)
 Omniscient | tryomniscient.com | Finding owners yourself | Yes | [$5,664/year](/pricing/)
+4Degrees | 4degrees.ai | Deals through bankers, on a smaller budget | Shows who can introduce you | [From $12,000/year](https://www.4degrees.ai/pricing)
+DealCloud | intapp.com | Large firms with strict controls | Company data to enrich records | [Custom, through sales](https://www.intapp.com/dealcloud/)
 Attio | attio.com | Firms that like to build | Not listed | [$7,836/year on Pro](https://attio.com/pricing)
 Salesforce | salesforce.com | Firms with several funds | Not listed | [$9,600/year](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Microsoft firms | Not listed | [$6,240/year](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -64,7 +66,7 @@ Pipedrive | pipedrive.com | Deals from brokers | Prospector, from Premium | [See
 Copper | copper.com | Family offices on Google | Not listed | [$5,664/year](https://www.copper.com/pricing)
 ```
 
-"Not listed" means the vendor's product and pricing pages didn't mention it in December 2026. Firms with several funds should also look at DealCloud and Dynamo, two specialist tools that aren't reviewed here.
+"Not listed" means the vendor's product and pricing pages didn't mention it in December 2026. Firms with several funds should also look at Dynamo, a specialist tool that isn't reviewed here.
 
 ### 1. Affinity
 
@@ -160,7 +162,79 @@ Omniscient is a good choice if you want to generate your own deals. Eight people
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-private-equity&start=crm
 ```
 
-### 3. Attio
+### 3. 4Degrees
+
+- **Best for:** Firms that depend on banker relationships and want AI in the base price
+- **Pricing:** [Starts at $1,500 per user a year](https://www.4degrees.ai/pricing), with custom pricing for Enterprise
+
+4Degrees is a CRM for investment teams that scores relationships and tracks deals from sourcing to close. It has a setup for private equity, where banker coverage is one of the main jobs.
+
+You can sort bankers by industry, region, priority and the size of deal they handle. Before a Monday meeting, a partner can see which ones haven't heard from the firm lately and who sent the best opportunities this quarter. When a target comes up, the CRM shows which colleague knows the owner or the banker best.
+
+It can also save time on a CIM. Document Intelligence reads the file and suggests updates to the company's record, which someone on your team then approves.
+
+Here are 4Degrees' main features:
+
+- **Banker coverage:** group contacts by sector, region, and priority, with recurring reminders
+- **Relationship scoring:** the strongest link between your firm and a target
+- **Document Intelligence:** pulls details from CIMs and decks, on both plans
+- **External data rooms:** share and request deal files with no guest fees, on both plans
+- **Sourcing reports:** see which bankers and channels bring good deals
+- **Investor tracking:** a fundraising pipeline and history for each fund investor
+- **MCP:** ask about your deals from Claude, ChatGPT, or Microsoft 365 Copilot, on both plans
+- **Single sign-on and API access:** on Enterprise
+
+**Pros**
+
+- **AI without a meter:** Both plans include it, with no credits or usage fees.
+- **A short rollout:** 4Degrees says a typical Standard setup takes one to two weeks.
+- **Move-in help is included:** You get onboarding and standard data migration on either plan.
+
+**Cons**
+
+- **You still need a quote:** The site gives a starting price and asks you to fill in a form.
+- **Outside data needs its own contract:** PitchBook, Grata and Inven connect only if you already pay for them.
+- **No fund administration:** Capital calls, distributions and the investor portal stay in separate software.
+
+Compare 4Degrees with Affinity if bankers and introductions are how you buy companies. Eight people pay from $12,000 a year, which is $4,000 less than Affinity's starting price. If you'd like to contact owners who have never heard of you, Omniscient covers that part better.
+
+### 4. DealCloud
+
+- **Best for:** Larger firms with several strategies, offices or compliance rules
+- **Pricing:** [Custom pricing, through sales](https://www.intapp.com/dealcloud/)
+
+DealCloud is Intapp's deal and relationship management platform for private capital firms, investment banks and advisers. It comes with record types made for this kind of work, so companies, funds, deals and people are linked from the beginning.
+
+It covers more of the firm than a deal tracker does. The sourcing team can log opportunities from bankers, the deal team can take one through screening and approval, and investor relations can manage fundraising in the same system. Meetings and emails from Outlook are recorded automatically.
+
+Control is another reason large firms choose it. Permissions are set by role, and an audit trail shows who did what. Intapp also sells a separate product for checking conflicts of interest.
+
+Here are DealCloud's main features:
+
+- **Ready-made data structure:** for deals, funds, companies, and investors
+- **Relationship intelligence:** warm paths and a score for each relationship
+- **Outlook capture:** meetings and emails are logged for you
+- **Fundraising and investor relations:** pipelines, investor records, and capital activity
+- **Workflows and approvals:** set up around your own steps
+- **Data connections:** PitchBook, Preqin, and FactSet
+- **AI summaries:** plain-language questions about your DealCloud data
+- **Role permissions and audit trails:** for sensitive deals
+
+**Pros**
+
+- **Covers the whole firm:** Sourcing, deals and fundraising share the same records.
+- **Made for confidential work:** Access can follow each person's role.
+- **Links results to relationships:** You can see which contacts led to deals and revenue.
+
+**Cons**
+
+- **No price on the site:** You have to ask for a demo to get a figure.
+- **More than a small team needs:** Eight people with one fund may use only a part of it.
+- **Focused on Outlook:** Its product page describes email capture for Outlook, so a Gmail firm should ask what's supported.
+
+DealCloud belongs on the shortlist when you have several funds, a compliance officer and someone to manage the system. Ask for one quote that includes setup, training and data connections. A first-time fund will be up and running sooner on 4Degrees or Affinity.
+
+### 5. Attio
 
 - **Best for:** Younger firms that want to design their own system
 - **Pricing:** Free for three seats. [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 for each extra one, billed yearly
@@ -196,7 +270,7 @@ Here are Attio's main features:
 
 Attio is an excellent option for a firm that has someone willing to own the setup. Eight people pay $7,836 a year on Pro. Plus is $3,420, but it lacks the custom records that make Attio useful for private equity. If you'd prefer a system that's ready on the first day, look at Affinity.
 
-### 4. Salesforce
+### 6. Salesforce
 
 - **Best for:** Firms with several funds and a systems team
 - **Pricing:** [Pro Suite is $100 per user a month](https://www.salesforce.com/sales/pricing/), billed yearly
@@ -229,7 +303,7 @@ Here are Salesforce's main features:
 
 Salesforce suits larger firms that need detailed control. Eight people pay $9,600 a year on Pro Suite, or $33,600 for Financial Services Cloud, before the build. A single-fund firm will usually find Affinity or Attio a better use of its budget.
 
-### 5. Dynamics 365 Sales
+### 7. Dynamics 365 Sales
 
 - **Best for:** Firms that work entirely in Microsoft's apps
 - **Pricing:** [Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), paid yearly
@@ -262,7 +336,7 @@ Here are Dynamics 365 Sales's main features:
 
 Dynamics is a sensible choice for a firm that's committed to Microsoft and has technical help. Eight people pay $6,240 a year on Professional and $10,080 on Enterprise, plus the setup. Without an IT partner, choose something that needs less adaptation.
 
-### 6. folk
+### 8. folk
 
 - **Best for:** Search funds and independent sponsors
 - **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly. Deals start on Premium, at $48
@@ -294,7 +368,7 @@ Here are folk's main features:
 
 folk is the best starting point here for a search fund. Two people pay $1,152 a year on Premium. Eight people pay $4,608, and at that size it's worth comparing with Attio, which handles more complex records.
 
-### 7. HubSpot
+### 9. HubSpot
 
 - **Best for:** Firms that want owners to come to them
 - **Pricing:** Free for two users, then [Starter from $20 per seat a month](https://www.hubspot.com/products/sales)
@@ -325,7 +399,7 @@ Here are HubSpot's main features:
 
 HubSpot is a good option if someone at your firm likes to write and you're willing to publish regularly. Eight people pay $1,920 a year on Starter. If your deals come from bankers or direct outreach, one of the tools above will be more useful.
 
-### 8. Pipedrive
+### 10. Pipedrive
 
 - **Best for:** Small firms that get their deals from brokers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -358,7 +432,7 @@ Here are Pipedrive's main features:
 
 Pipedrive may be all a small firm needs if deals come to you. Its prices vary by plan and region, so check the page. Firms that track bankers, investors and portfolio companies together will need something more flexible.
 
-### 9. Copper
+### 11. Copper
 
 - **Best for:** Family offices that use Gmail
 - **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), billed yearly, and Professional is $59
@@ -437,7 +511,8 @@ You can prepare that by hand. In Omniscient, a page like this is created before 
 - **Most of your deals come from bankers:** Affinity
 - **You want to find owners yourself:** Omniscient
 - **You want to design your own system:** Attio
-- **You run several funds:** Salesforce
+- **You want relationship tracking at a lower starting price:** 4Degrees
+- **You run several funds:** DealCloud, or Salesforce if you have a systems team
 - **You're a Microsoft firm with an IT partner:** Dynamics 365 Sales
 - **You're searching for one company to buy:** folk
 - **You'd like owners to find you:** HubSpot
@@ -456,7 +531,7 @@ These posts can help if you've narrowed it down:
 Q: What is a private equity CRM?
 A: It's a system for keeping track of target companies, bankers, owners and fund investors over many years. It should remember why you made each decision, so you can come back to a company later.
 Q: What CRM do private equity firms use?
-A: Affinity and DealCloud are made for dealmaking firms, and Salesforce has a version for financial services. Smaller firms and search funds can also look at Attio, folk or Omniscient.
+A: Affinity, 4Degrees and DealCloud are made for dealmaking firms, and Salesforce has a version for financial services. Smaller firms and search funds can also look at Attio, folk or Omniscient.
 Q: Can a private equity CRM help find off-market deals?
 A: Some can. Omniscient finds owners and similar companies from a description. With many of the others, you find the companies somewhere else and add them.
 Q: Does a private equity CRM handle fund accounting?

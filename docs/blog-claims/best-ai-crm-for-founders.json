@@ -88,7 +88,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 12 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -199,6 +199,54 @@
       "claim": "HubSpot's AI notetaker is on Sales Hub and Service Hub Starter, Professional and Enterprise and needs an assigned seat (Starter from $20). It works with Google Meet, Zoom and Teams and writes transcripts and notes. From April 2027, Starter accounts are limited to 5 transcribed bot meetings per seat a month, and more use HubSpot Credits",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker (read December 30, 2026)"
+    },
+    {
+      "id": "coffee-price",
+      "claim": "Coffee Grande $50 a person a month billed annually, up to 5 creator seats, 50,000 records, 2,000 credits a seat a month; 14-day free trial; call recording, summaries, follow-up emails, enrichment, Chrome extension, Claude and ChatGPT connection, HubSpot or Salesforce sync; Lead Finder and Campaigns on Venti at $1,000 a month; a meeting, a deal tracked, an AI agent and an AI field use 10 credits each",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/pricing"
+    },
+    {
+      "id": "coffee-about",
+      "claim": "Coffee is an AI CRM agent that runs as its own CRM or on top of Salesforce or HubSpot",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/"
+    },
+    {
+      "id": "coffee-meetings",
+      "claim": "Coffee joins Zoom, Teams and Google Meet, writes notes and drafts a follow-up in Gmail; notes can follow a sales method such as BANT",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/meeting-intelligence"
+    },
+    {
+      "id": "coffee-math",
+      "claim": "52 calls a month at 10 credits use 520 of 2,000 credits; $50 a month is $600 a year",
+      "status": "math",
+      "evidence": "52 x 10 = 520; 12 x $50 = $600"
+    },
+    {
+      "id": "close-price",
+      "claim": "Close Solo $9 a month billed annually or $19 monthly for 1 user and up to 10,000 leads, with calling, email, SMS, Chloe and AI Agents, AI enrichment, website forms, MCP and 500 AI credits a month; Essentials $35 a user; Growth $99 a user with Power Dialer and automated follow-up; calls and texts are charged by use; 14-day trial without a card; free migration help",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-assistant",
+      "claim": "Close's Call Assistant transcribes and sums up phone calls for $50 a month plus $0.02 a recorded minute",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "streak-price",
+      "claim": "Streak Pro $49 a user a month billed annually or $59 monthly with 20 AI credits; Pro+ $69 with 150 AI credits, automations and integrations; free plan has email tools and 50 mail merge sends a day without pipelines; 14-day trial of Pro+; unlimited pipelines and records; contact enrichment, MCP server and LinkedIn integration; notes and call logs taken by the user",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-credit",
+      "claim": "A deal summary uses 1 AI credit, so 20 credits is about one a working day; credits don't roll over",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
     }
   ]
 }

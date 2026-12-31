@@ -211,6 +211,36 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "add-breakcold",
+      "claim": "Breakcold is live again on December 31, 2026. X1 $49, X5 $99, X20 $199 per seat a month billed monthly; yearly 20% off; every plan has the full CRM and Chief of Staff; 2 connected accounts a seat, extra $10 a month; weekly AI limit, reset for $50; unlimited contacts, pipelines, enrichment; call recording; one inbox; approves every send; MCP, Claude, ChatGPT; 14-day trial, card required. Own lemlist and Smartlead connections push positive replies to Breakcold",
+      "status": "supported",
+      "evidence": "https://www.breakcold.com/pricing and https://www.breakcold.com/crm-integrations; lemlist also lists Breakcold on https://www.lemlist.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "add-breakcold-inbox",
+      "claim": "Breakcold brings LinkedIn, WhatsApp, Telegram and email into one CRM inbox",
+      "status": "supported",
+      "evidence": "https://www.breakcold.com/ and https://www.breakcold.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-highlevel",
+      "claim": "HighLevel: Starter $97 a month or $970 a year for one business or a few clients, Unlimited $297 a month for unlimited clients with white-label desktop app; unlimited contacts and users; calls, texts, emails and some AI usage billed on top; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "add-highlevel-smartlead",
+      "claim": "Smartlead lists GoHighLevel: sync leads, trigger workflows, update pipeline stages. lemlist's integrations page doesn't list HighLevel",
+      "status": "supported",
+      "evidence": "https://www.smartlead.ai/integrations and https://www.lemlist.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "add-math",
+      "claim": "3 x $49 = $147; less 20% = $117.60, about $118; 11 CRMs in the list",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

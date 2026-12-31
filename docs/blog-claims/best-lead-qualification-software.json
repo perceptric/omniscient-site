@@ -121,6 +121,60 @@
       "claim": "60 leads at five minutes take five hours",
       "status": "math",
       "evidence": "60 x 5 = 300 minutes"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Growth $9, Pro $39 a user a month billed yearly; contact scoring, sequences and territory management from Pro; lifecycle stages, chat, email, phone and basic workflows from Growth; Freddy AI Agent $49 per 100 sessions; no onboarding fee on the page",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "freshsales-freddy",
+      "claim": "Freddy AI goes through historical data and assigns a score to every contact",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "freshsales-five",
+      "claim": "Five users on Pro cost $195 a month",
+      "status": "math",
+      "evidence": "5 x $39 = $195"
+    },
+    {
+      "id": "warmly",
+      "claim": "Visitor identification from $10,000 a year, Inbound Chat $20,000 with one AI Studio agent and Warm Calling, AI Inbound Autopilot $30,000 with unlimited agents and AI qualification; quarterly billing; ICP filter, Slack alerts, lead routing and CRM sync on every plan; signals add-on $10,000 a year",
+      "status": "supported",
+      "evidence": "https://www.warmly.ai/p/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "calendly",
+      "claim": "Teams is $16 a seat a month billed yearly and qualifies, routes and schedules leads with round robin; Salesforce owner routing on Enterprise only, from $15,000 a year; HubSpot from Standard",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "calendly-routing",
+      "claim": "Routing forms use basic logic with fixed answers; imports third-party forms and hidden fields; can use enrichment data from HubSpot or Marketo; matches known leads to owners in HubSpot and Salesforce; reports conversion from forms to meetings; creates and updates HubSpot contacts",
+      "status": "supported",
+      "evidence": "https://calendly.com/features/routing and https://calendly.com/integration/hubspot (read December 31, 2026)"
+    },
+    {
+      "id": "calendly-five",
+      "claim": "Five Teams seats cost $80 a month",
+      "status": "math",
+      "evidence": "5 x $16 = $80"
+    },
+    {
+      "id": "calendly-example",
+      "claim": "50 or more people, a team of two to ten",
+      "status": "example",
+      "evidence": "Sample form answer and team size worded as 'say'"
+    },
+    {
+      "id": "count",
+      "claim": "12 tools",
+      "status": "math",
+      "evidence": "Twelve rows in the table"
     }
   ]
 }

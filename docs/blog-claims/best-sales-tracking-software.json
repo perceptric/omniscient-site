@@ -121,6 +121,42 @@
       "claim": "Standard $14 a user a month billed yearly or $20 monthly; Professional $23 or $35; Enterprise $40 or $50",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md and docs/blog-checks.md)"
+    },
+    {
+      "id": "count",
+      "claim": "The guide lists 11 tools",
+      "status": "math",
+      "evidence": "Count of the reviews in the post"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Essentials $35 a user yearly or $49 monthly, Growth $99; everyone on one plan; calls from $0.014 a minute; Activity Overview report with calls, emails, SMS, opportunities created and won, compare date ranges, filter by user, leaderboard; Chloe builds reports on request and on a schedule; Power Dialer and workflows from Growth; unlimited users and leads from Essentials",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (December 26, 2026), https://close.com/reporting and https://help.close.com/feature-guide/reports/activity-overview-report (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Salesflare: Growth $29 a user yearly or $39 monthly, Pro $49; automatic capture from emails and signatures, meetings and calls logged; reminders, visual pipelines, email, link and website tracking; sidebars and mobile app; permissions and custom dashboards from Pro; 30-day trial, no card; free onboarding",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing and https://salesflare.com/sales-crm/tracking (read December 31, 2026)"
+    },
+    {
+      "id": "spotio",
+      "claim": "SPOTIO: B2B, B2C and Custom plans with no price shown and a demo to buy; location-verified visits, dashboards, leaderboards, routes, territories, mobile CRM; DASH Core AI on every plan and confirms before saving; add-ons DASH Pro, Engagement Bundle, Lead Machine and E-Contracts; connects to CRM or ERP; onboarding, training and support included",
+      "status": "supported",
+      "evidence": "https://spotio.com/plans/ (read December 31, 2026)"
+    },
+    {
+      "id": "six-new",
+      "claim": "Close 6 x $35 = $210; Salesflare 6 x $29 = $174 and 6 x $49 = $294",
+      "status": "math",
+      "evidence": "From the plan prices above"
+    },
+    {
+      "id": "example-new",
+      "claim": "Quotes over $10,000 with no activity in ten days is a sample question",
+      "status": "example",
+      "evidence": "Adapted from the example on https://close.com/reporting"
     }
   ]
 }

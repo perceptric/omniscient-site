@@ -1,19 +1,19 @@
 ---
-title: "9 Best Email Finder Tools in 2027"
+title: "14 Best Email Finder Tools in 2027"
 slug: best-email-finder-tools
 target_keyword: "email finder tools"
-meta_description: "Compare 9 email finder tools by how they find an address, when they charge you and what 1,000 emails cost, then test them on 50 people you already know."
+meta_description: "Compare 14 email finder tools by how they find an address, when they charge and what 1,000 emails will cost, then test them on 50 people you already know."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 email finder tools compared by how they find addresses, when they charge and what 1,000 emails a month cost, with a simple way to test any of them."
+summary: "14 email finder tools compared by how they find addresses, when they charge and what 1,000 emails a month cost, with a simple way to test any of them."
 ---
 
-# 9 Best Email Finder Tools in 2027
+# 14 Best Email Finder Tools in 2027
 
 You know who you want to talk to, and all you're missing is an email address that works. An email finder gives you that address in a few seconds, and a good one also tells you how sure it is.
 
-This guide compares nine email finder tools for people who sell to other businesses. For each one, you'll see how it finds an address, what it costs, and where it falls short. There's also a price comparison for 1,000 emails a month, and a test you can run on a free plan first. The facts come from each vendor's own website, read in December 2026.
+This guide compares 14 email finder tools for people who sell to other businesses. For each one, you'll see how it finds an address, what it costs, and where it falls short. There's also a price comparison for 1,000 emails a month, and a test you can run on a free plan first. The facts come from each vendor's own website, read in December 2026.
 
 ## How does an email finder work?
 
@@ -37,7 +37,7 @@ Before you compare prices, look at these five things on each vendor's site:
 - **Who can use it.** Some plans cover your whole team, and others charge for each person.
 - **Where the address goes next.** An email in a spreadsheet still has to be written to and followed up. Decide whether you want one tool for that or a connection to the ones you have.
 
-## 9 best email finder tools in 2027
+## 14 best email finder tools in 2027
 
 Here they are side by side. Prices are for monthly billing unless the table says otherwise:
 
@@ -47,10 +47,15 @@ Hunter | hunter.io | Public web pages and patterns | [$0, then $49](https://hunt
 Anymail Finder | anymailfinder.com | Live checks on each address | [$29](https://anymailfinder.com/pricing) | Paying for verified results only
 Omniscient | tryomniscient.com | Describe your buyer in a sentence | [$59/seat, billed yearly](/pricing/) | Finding buyers, emailing them and tracking the deal
 Apollo | apollo.io | Contact database with filters | [$0, then $49/seat, billed yearly](https://www.apollo.io/pricing) | Building lists from a database
+FullEnrich | fullenrich.com | Asks over 20 suppliers in turn | [$29](https://fullenrich.com/pricing) | People other finders miss
 Snov.io | snov.io | Database, domain and name search | [$0, then $49](https://snov.io/pricing) | Finding and emailing with unlimited seats
+Skrapp | skrapp.io | LinkedIn extension and company search | [$0, then $39](https://skrapp.io/pricing) | Lists built on LinkedIn
 Tomba | tomba.io | Public pages and patterns | [$0, then $49](https://tomba.io/pricing) | Spreadsheets and developers
+GetProspect | getprospect.com | Database, bulk upload and LinkedIn | [$0, then $49](https://getprospect.com/pricing) | Bigger teams with large lists
 Prospeo | prospeo.io | Contact database with filters | [$0, then $49/user](https://prospeo.io/pricing) | Detailed searches by one or two people
+Lusha | lusha.com | Contact database | [$0, then $49.90](https://www.lusha.com/pricing/) | An email and a phone number together
 RocketReach | rocketreach.co | Contact database | [$69, or $399 a year](https://rocketreach.co/pricing) | Work and personal emails
+Voila Norbert | voilanorbert.com | New searches from a name and website | [$49](https://www.voilanorbert.com/pricing/) | Simple lookups for a whole team
 Dropcontact | dropcontact.com | Works each address out, with no database | [€29](https://www.dropcontact.com/pricing) | Teams with strict privacy rules in Europe
 ```
 
@@ -195,7 +200,40 @@ Here are Apollo's main features:
 
 Try Apollo if your list doesn't exist yet and the phone is part of your plan.
 
-### 5. Snov.io
+### 5. FullEnrich
+
+- **Best for:** Filling gaps when one finder misses too many people
+- **Pricing:** From $29 a month for 500 credits. 1,000 credits cost $55 a month, or $49 billed yearly
+
+[FullEnrich](https://fullenrich.com/) is a contact enrichment tool that searches more than 20 data suppliers for the same person. It asks them one after another until one returns an address that passes its checks. This method is called waterfall enrichment.
+
+It helps most when your buyers are spread over several countries, because a supplier that's strong in the US may know very little about Poland. FullEnrich chooses which suppliers to ask based on where the person is.
+
+A work email costs one credit, a personal email three and a mobile number ten. If nobody has a verified result, you aren't charged.
+
+Here are FullEnrich's main features:
+
+- **Waterfall search:** over 20 suppliers through one account
+- **CSV upload:** adds emails to a list you already have
+- **People and company search:** with more than 30 filters
+- **Catch-all checks:** it tests these addresses and gives a confidence score
+- **CRM connections, API and MCP:** on Pro
+
+**Pros**
+
+- **One bill for many sources:** You don't need separate accounts with each supplier.
+- **Generous carry-over:** Unused credits last 3 months on monthly plans and 12 on yearly ones.
+- **Unlimited users:** The price depends on credits and stays the same as your team grows.
+
+**Cons**
+
+- **Slightly more per email:** At 1,000 a month, it's $6 above Hunter or Anymail Finder.
+- **Small free trial:** You get 50 credits once, with no card needed.
+- **No sending tool:** You'd export the results or pass them to another tool.
+
+FullEnrich is a sensible second step. Run your list through a finder you already have, and if a large share comes back empty, try those names here. If your first tool finds nearly everyone, you won't gain much from it.
+
+### 6. Snov.io
 
 - **Best for:** Teams that want to find people and send campaigns on one shared plan
 - **Pricing:** Free for 50 credits a month. Starter is $49 a month, or $36.75 billed yearly, with 1,500 credits
@@ -224,7 +262,40 @@ Here are Snov.io's main features:
 
 Snov.io is worth a look if you'll send campaigns yourself and have several people sharing the work.
 
-### 6. Tomba
+### 7. Skrapp
+
+- **Best for:** People who build their lists on LinkedIn
+- **Pricing:** Free for 50 credits. Professional has a list price of $39 a month for 2,000 credits
+
+[Skrapp](https://skrapp.io/) is an email finder that works mainly through a browser extension for LinkedIn and Sales Navigator. You open a profile, and a side panel shows the person's work email with its status and a confidence score.
+
+On Professional, you can also collect emails from several pages of search results at once and save a whole Sales Navigator list. A company search on the Skrapp website covers the times when you aren't on LinkedIn.
+
+Take care with the extension. LinkedIn's rules don't allow tools that copy data from its site, so keep your volume modest and read those rules before you begin.
+
+Here are Skrapp's main features:
+
+- **LinkedIn, Sales Navigator and Recruiter extension:** included on Free
+- **Company website lookup:** finds people from a company's own site
+- **Email Verifier:** one address or a whole list
+- **List exports and CRM sync:** from Professional
+- **MCP server:** use Skrapp's data from Claude or ChatGPT
+
+**Pros**
+
+- **Low cost at 1,000 emails:** The $39 list price covers 2,000 credits, which is $10 less than Hunter's Starter.
+- **Credits don't disappear:** They roll over, and you keep them even if you cancel.
+- **Two people included:** Professional covers a pair who share the same credits.
+
+**Cons**
+
+- **Catch-all results use a credit:** You pay for these addresses even though they can't be fully confirmed.
+- **No exports on Free:** You can look people up, but you can't take a list with you.
+- **API needs Enterprise:** Developers will find a cheaper route with Tomba or GetProspect.
+
+Skrapp is a good choice for one or two people who search on LinkedIn every day. If you work from a file of names and companies, Hunter or Tomba will be more comfortable.
+
+### 8. Tomba
 
 - **Best for:** People who work in spreadsheets, and developers
 - **Pricing:** Free for 25 searches a month. Basic is $49 a month, or $37 billed yearly
@@ -254,7 +325,40 @@ Here are Tomba's main features:
 
 Tomba publishes a comparison of nine finders in which it comes first. It's worth reading with the raw data beside it, but a vendor's own test can't tell you how it will do on your market.
 
-### 7. Prospeo
+### 9. GetProspect
+
+- **Best for:** Bigger teams that need a lot of emails on one plan
+- **Pricing:** Free for 50 emails a month. Starter is $49 a month, or $412 billed yearly, and Growth is $99 for 10,000 emails
+
+[GetProspect](https://getprospect.com/) is an email finder with a B2B database and a LinkedIn extension. You can search by job title, industry and company size, upload a list of names, or look people up while you browse LinkedIn.
+
+You spend a credit only for a valid address you don't already have. Addresses that can't be confirmed are free, and so are people you've saved before, which helps when two reps work on overlapping lists.
+
+Phone numbers are paid for separately from a balance called the wallet, at 12 cents for each one found. Every plan payment adds 20% of its value to that balance.
+
+Here are GetProspect's main features:
+
+- **Bulk email finder:** upload names with companies or domains
+- **Database filters:** job title, industry, location, company size and more
+- **Catch-all verification:** its own method for checking these domains
+- **CRM connections:** HubSpot, Salesforce and Pipedrive, on every plan
+- **Google Sheets, API and MCP:** on every plan
+
+**Pros**
+
+- **Unlimited teammates on every plan:** Even Free lets the whole team share an account.
+- **Connections aren't held back:** You can link your CRM without moving to a bigger plan.
+- **Strong value at volume:** Growth works out to about 1 cent an email if you use all 10,000.
+
+**Cons**
+
+- **Phone numbers are an extra cost:** Watch the wallet if your team calls a lot.
+- **Carry-over is limited:** Unused monthly credits last one more period, and yearly ones end with the year.
+- **Daily API limit:** Starter allows 2,000 lookups a day through the API, so developers with larger jobs would need Growth.
+
+GetProspect is worth testing if you've outgrown a small plan elsewhere and have several people searching. If you look up fewer than 50 people a month, its free plan may be all you need.
+
+### 10. Prospeo
 
 - **Best for:** One or two people who want precise filters
 - **Pricing:** Free for 100 credits a month. Starter is $49 a user a month, or $37 billed yearly, with 2,000 credits
@@ -285,7 +389,41 @@ Here are Prospeo's main features:
 
 Prospeo works well for a founder or a single rep who wants to be picky about the list.
 
-### 8. RocketReach
+### 11. Lusha
+
+- **Best for:** Sales reps who want a phone number along with the email
+- **Pricing:** Free for 40 credits a month. Starter is $49.90 a month for 400 credits, or $37.45 billed yearly
+
+[Lusha](https://www.lusha.com/) is a B2B contact database with a browser extension. It lists more than 515 million contacts, and you can search them by filter or open the extension on LinkedIn, a company website or your CRM.
+
+Each email comes with a confidence score and the date it was last updated. Those two details help you spot a record that may be out of date before you use it.
+
+An email costs one credit and a phone number costs five. On Starter, 400 credits could be 400 emails, or 66 people with both.
+
+Here are Lusha's main features:
+
+- **Browser extension:** for LinkedIn, Gmail, CRMs and company websites
+- **Prospecting filters and lookalikes:** find companies similar to your customers
+- **Buying signals:** news such as job changes and hiring
+- **CRM export:** on every plan, at 1 credit a contact
+- **Email sequences:** on every plan
+- **Automatic CRM updates:** from Premium
+
+**Pros**
+
+- **Phone numbers from the first plan:** You don't need an upgrade to call people.
+- **Dates on each record:** You can see how fresh an address is.
+- **A lot is included early:** The extension, signals and sequences come with every plan.
+
+**Cons**
+
+- **Expensive for emails alone:** 1,000 credits a month cost $114.90 on Pro.
+- **Exports use credits too:** Sending a contact to your CRM costs one more.
+- **No carry-over on Free and Starter:** Only monthly Pro and Premium plans keep unused credits, up to twice the monthly amount.
+
+Lusha makes sense if your reps phone people and need a small number of complete contacts. For email only, almost every other tool here gives you more addresses for the same money.
+
+### 12. RocketReach
 
 - **Best for:** Reaching people through personal emails as well as work ones
 - **Pricing:** Essentials is $69 a month, or $399 a year for one person. Phone numbers start on Pro, at $119 a month or $899 a year
@@ -317,7 +455,40 @@ Here are RocketReach's main features:
 
 Pick RocketReach if you look people up often, mostly one at a time, and can pay for the year.
 
-### 9. Dropcontact
+### 13. Voila Norbert
+
+- **Best for:** Occasional lookups by a team that shares one account
+- **Pricing:** 50 free credits when you sign up. The smallest plan is $49 a month for up to 1,000 leads, or $39 billed yearly
+
+[Voila Norbert](https://www.voilanorbert.com/) is an email finder that needs only a person's full name and their company's website. It keeps a contact database but says it runs a new search most of the time, so results don't depend on an old record.
+
+Each address has a certainty score. If the company's mail server blocks a full check, the result is marked with an orange dot, and you can decide whether to send.
+
+You don't need a subscription to clean an old list. Verification is sold separately at $0.003 an email, with a $2 minimum, so checking 1,000 addresses costs $3.
+
+Here are Voila Norbert's main features:
+
+- **Name and domain search:** one person at a time, or a CSV file
+- **Chrome extension and Google Sheets add-on:** look people up as you work
+- **Pay-as-you-go verification:** no monthly plan needed
+- **Enrichment:** adds details to a list, from $0.04 an email
+- **Email sequences:** a separate product, from $19 a user a month
+
+**Pros**
+
+- **Easy to learn:** There are two boxes to fill in, and no filters to set up.
+- **Unlimited team members:** Everyone can use the same plan.
+- **Refunds for bounces:** If an address turns out to be wrong, you can ask for the credit back.
+
+**Cons**
+
+- **No way to discover people:** You need the name first.
+- **CRM connections go through Zapier:** The pricing page says direct ones for the email finder are still to come.
+- **Fewer credits than rivals:** The same $49 buys 2,000 credits at Hunter.
+
+Voila Norbert suits someone who already has names and wants a simple tool, or who needs to verify a list once. For regular work, Hunter gives you more searches and shows where each address came from.
+
+### 14. Dropcontact
 
 - **Best for:** European teams with strict rules about where contact data comes from
 - **Pricing:** Starter is €29 a month for 500 credits, €59 for 1,500 and €79 for 4,000
@@ -351,11 +522,11 @@ Dropcontact suits a team that already has a list, for example from an event, and
 
 Credits make these tools hard to compare, so here's one amount for all of them. Say you want 1,000 new work emails every month, and you pay monthly. This is the smallest plan at each vendor that covers it:
 
-![Monthly price for 1,000 work emails: Hunter Starter, Tomba Basic, Prospeo Starter, Snov.io Starter and Anymail Finder $49 each, Apollo Basic $65, Omniscient with one seat and 500 extra contacts $91, RocketReach Ultimate $209](/assets/blog/best-email-finder-tools/thousand-emails.svg "One user, billed monthly. Omniscient's price also covers outreach and a CRM")
+![Monthly price for 1,000 work emails: Skrapp Professional $39, Hunter Starter, Tomba Basic, Prospeo Starter, Snov.io Starter, Anymail Finder, GetProspect Starter and Voila Norbert $49 each, FullEnrich $55, Apollo Basic $65, Omniscient with one seat and 500 extra contacts $91, Lusha Pro $114.90, RocketReach Ultimate $209](/assets/blog/best-email-finder-tools/thousand-emails.svg "One user, billed monthly. Omniscient's price also covers outreach and a CRM")
 
-Dropcontact isn't on the chart because it charges in euros. Its €59 plan covers 1,500.
+Dropcontact isn't on the chart because it charges in euros. Its €59 plan covers 1,500. Skrapp is shown at its list price.
 
-Five tools cost the same $49, so the price won't choose for you. What will make a difference is how many of the addresses are right for the people you sell to, and you can only learn that by trying.
+Seven tools cost the same $49, so the price won't choose for you. What will make a difference is how many of the addresses are right for the people you sell to, and you can only learn that by trying.
 
 ## How to test an email finder on your own list
 
@@ -376,10 +547,13 @@ When you start sending, go slowly. Begin with a small group, watch the bounces f
 
 ## Which email finder should you choose?
 
-- **You have names and need addresses:** Hunter, with Anymail Finder as the pick if you want to skip uncertain results.
+- **You have names and need addresses:** Hunter, with Anymail Finder as the pick if you want to skip uncertain results. Voila Norbert is a simple option for a few lookups.
 - **You don't have names yet:** Apollo or Prospeo for filters, or Omniscient if you'd like to describe your buyer in a sentence.
 - **You want to send campaigns from the same place:** Snov.io for email on a shared plan, or Omniscient if you also need a CRM that saves every conversation.
 - **You work in Google Sheets or Excel:** Tomba.
+- **You find people on LinkedIn:** Skrapp for one or two people, or GetProspect for a larger team.
+- **Your current finder misses too many:** FullEnrich.
+- **You need phone numbers as well:** Lusha or Apollo.
 - **You need personal emails or do some recruiting:** RocketReach on yearly billing.
 - **Your privacy team asks a lot of questions:** Dropcontact.
 
@@ -391,7 +565,7 @@ You may also like [how to define your ideal customer profile](/blog/ideal-custom
 Q: What is the best email finder?
 A: Hunter is a good first choice for most small teams, because it has a free plan, shows where each address came from and doesn't charge per person. Apollo is better for building a list from scratch, and Omniscient suits teams that want outreach and a CRM in the same tool.
 Q: Are there free email finder tools?
-A: Yes. Prospeo gives you 100 credits a month, Hunter and Snov.io give 50, and Tomba gives 25 searches. Apollo's free plan has 900 credits a year.
+A: Yes. Prospeo gives you 100 credits a month, Hunter, Snov.io, Skrapp and GetProspect give 50, Lusha gives 40, and Tomba gives 25 searches. Apollo's free plan has 900 credits a year.
 Q: What is an AI email finder?
 A: It's usually an email finder that lets you describe the people you want in plain words and returns a matching list. Some tools also use AI to predict an address from a company's pattern. In both cases, check that the address is verified before you send.
 Q: Is it legal to use an email finder?

@@ -1,19 +1,19 @@
 ---
-title: "9 Best Lead Qualification Software Tools in 2027"
+title: "12 Best Lead Qualification Software Tools in 2027"
 slug: best-lead-qualification-software
 target_keyword: "lead qualification software"
-meta_description: "Compare 9 lead qualification software tools: forms and routing, AI chat and voice agents, scoring and research. See what each one checks and what it costs."
+meta_description: "Compare 12 lead qualification software tools: forms and routing, AI chat and voice agents, scoring and research. See what each one checks and what it costs."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 lead qualification tools sorted by how they decide, with prices, honest pros and cons, and a simple yes, no or unsure gate you can set up."
+summary: "12 lead qualification tools sorted by how they decide, with prices, honest pros and cons, and a simple yes, no or unsure gate you can set up."
 ---
 
-# 9 Best Lead Qualification Software Tools in 2027
+# 12 Best Lead Qualification Software Tools in 2027
 
 If your sales team spends its mornings on calls with people who were never going to buy, lead qualification software can give some of that time back. It checks each lead against your rules, sends the good ones to a person quickly and gives everyone else a useful next step.
 
-The tools in this category work in very different ways, though. One reads a form, another holds a phone conversation, and a third researches the company before anyone has spoken. This guide explains the four kinds, reviews nine products and shows you how to set up your first rules.
+The tools in this category work in very different ways, though. One reads a form, another holds a phone conversation, and a third researches the company before anyone has spoken. This guide explains the four kinds, reviews twelve products and shows you how to set up your first rules.
 
 ## What does lead qualification software do?
 
@@ -26,9 +26,9 @@ kind: table
 # Four ways software qualifies a lead
 Kind | How it decides | Works best when | In this guide
 Research and fit | Looks up the person or company and compares them with your ideal customer | You contact people first, or your forms are short | Omniscient, Clay
-Forms and routing | Checks form answers, then opens the right calendar | People already ask you for demos | Chili Piper, RevenueHero, Default, Typeform
-Scoring | Adds and subtracts points on each record | You have many leads and a history of results | HubSpot
-AI chat and voice | Asks questions in a conversation | Leads arrive at night, or by phone | Qualified, Retell AI
+Forms and routing | Checks form answers, then opens the right calendar | People already ask you for demos | Chili Piper, RevenueHero, Default, Calendly, Typeform
+Scoring | Adds and subtracts points on each record | You have many leads and a history of results | HubSpot, Freshsales
+AI chat and voice | Asks questions in a conversation | Leads arrive at night, or by phone | Qualified, Warmly, Retell AI
 ```
 
 AI lead qualification can mean several of these, so ask a vendor which facts the AI uses. A chatbot knows what the visitor tells it, while a research agent knows what's public. Neither one can see a buyer's real budget unless somebody asks.
@@ -45,7 +45,7 @@ Start with where your leads come from, because that rules out part of the list. 
 - **The result lands in your CRM.** A CRM is the system that holds your customer records. The answer and the reason should both be saved there.
 - **You can afford it at your volume.** Ten demo requests a month don't need a yearly contract, and a free form may be plenty.
 
-## The 9 best lead qualification software tools
+## The 12 best lead qualification software tools
 
 Prices are per month and billed yearly unless the table says otherwise:
 
@@ -56,8 +56,11 @@ RevenueHero | revenuehero.io | Form rules and routing | [$79, plus $25 a seat](h
 Chili Piper | chilipiper.com | Form rules, routing and AI chat | [$1,250 with 15 seats](https://www.chilipiper.com/pricing) | Busy demo forms at larger teams
 Default | default.com | Enrichment, rules and routing | [$12,000 a year](https://www.default.com/pricing) | Inbound with a lot of lookups
 HubSpot | hubspot.com | Points for fit and activity | [$90/seat for scoring](https://www.hubspot.com/pricing/sales) | Scoring next to your marketing
+Freshsales | freshsales.io | AI score for each contact | [$39/user for scoring](https://www.freshworks.com/crm/pricing/) | Scoring on a smaller budget
 Clay | clay.com | AI research on each company | [$0](https://www.clay.com/pricing) | Rules a database can't answer
 Qualified | qualified.com | AI agent on your website | [Custom](https://www.qualified.com/pricing) | High-traffic B2B websites
+Warmly | warmly.ai | Visitor identification and AI chat | [$10,000 a year](https://www.warmly.ai/p/pricing) | Visitors who never fill in a form
+Calendly | calendly.com | Short routing form before booking | [$16/seat for team routing](https://calendly.com/pricing) | Teams that already book with Calendly
 Retell AI | retellai.com | AI phone conversation | [$0.07 to $0.44 a minute](https://www.retellai.com/pricing) | Leads who call
 Typeform | typeform.com | Questions, branching and points | [$0](https://www.typeform.com/pricing) | A first qualifying form
 ```
@@ -235,7 +238,42 @@ Here are HubSpot's main features for qualification:
 
 HubSpot is a sound choice if your marketing already runs there. If you'd be buying it only to score leads, the cost is hard to justify, and a form with clear rules will take you a long way. The [HubSpot CRM review](/blog/hubspot-crm-review/) covers the rest of the platform.
 
-### 6. Clay
+### 6. Freshsales
+
+- **Best for:** Small sales teams that want scored leads inside an affordable CRM
+- **Pricing:** Contact scoring starts on Pro, at $39 a user a month billed yearly. Growth, without scoring, is $9
+
+Freshsales is a sales CRM from Freshworks with email, phone and chat built in. Freddy, its AI, looks through your past data and gives every contact a score, so a rep can open the list in the morning and begin with the people who look most like earlier buyers.
+
+This is a different approach from HubSpot's, where you decide how many points each action is worth. Here the AI works the score out from your history. That saves setup time, and it also means the score depends on how much history you have and how tidy it is.
+
+Once you know who's worth a call, you can phone or email them from the same record. On Pro, a sales sequence can handle the follow-up for the contacts who don't answer the first time.
+
+Here are Freshsales' main features for qualification:
+
+- **Contact scoring:** from Pro
+- **Sales sequences:** a planned series of emails, calls and texts, from Pro
+- **Territory management:** from Pro
+- **Lifecycle stages:** mark who's new, qualified or already a customer, from Growth
+- **Chat, email and phone:** from Growth
+- **Basic workflows:** from Growth
+- **Freddy AI Agent:** a chatbot add-on at $49 for 100 sessions
+
+**Pros**
+
+- **A lower price for scoring:** Five people pay $195 a month on Pro, and no onboarding fee is listed.
+- **No points to set up:** Freddy starts from your data, so you don't have to guess what a page view is worth.
+- **Calls and emails are next to the score:** Reps can act on it without opening another tool.
+
+**Cons**
+
+- **The $9 plan leaves scoring out:** Budget for Pro if qualification is your reason for buying.
+- **It learns from the past:** A new company with few closed deals doesn't give it much to work with.
+- **Company research isn't its focus:** For facts that only appear on a prospect's website, you'd want Clay.
+
+Freshsales suits a team that needs a CRM and a score together, and already has a year or two of customer records to learn from. If you're just starting out, write three clear rules by hand first and come back to scoring later.
+
+### 7. Clay
 
 - **Best for:** Operations people who can build a research workflow
 - **Pricing:** Free plan with 100 data credits a month. Launch is $167 a month billed yearly, and Growth is $446
@@ -266,7 +304,7 @@ Here are Clay's main features for qualification:
 
 Clay is a great fit when your best rule is unusual. If your rules are title, industry and size, Omniscient or an inbound router can apply them with less setup.
 
-### 7. Qualified
+### 8. Qualified
 
 - **Best for:** Larger B2B companies with a lot of website traffic
 - **Pricing:** Custom, through sales, on three plans
@@ -297,7 +335,73 @@ Here are Qualified's main features:
 
 Shortlist Qualified if you use Salesforce and have more visitors than your team can chat with. For a small site, live chat in HubSpot's free plan is a sensible start.
 
-### 8. Retell AI
+### 9. Warmly
+
+- **Best for:** B2B companies whose visitors read the pricing page and leave
+- **Pricing:** Visitor identification starts at $10,000 a year, inbound chat at $20,000 and the inbound agent at $30,000. You can also pay by the quarter
+
+Warmly is a platform that identifies people visiting your website and uses AI agents to start conversations with them. Most qualification tools wait for a form or a message. Warmly tries to work out who the visitor is first, then compares them with your ideal customer.
+
+On the entry plan, a match can trigger a Slack alert and go to the right rep. The chat plan adds an AI chatbot, and a rep can step into the conversation while the visitor is still on the page. The top plan gives the AI more of the work: it can set a goal for the chat, qualify the visitor and write the follow-up.
+
+Here are Warmly's main features:
+
+- **Visitor identification:** people and companies, on every plan
+- **Ideal customer filter:** on every plan
+- **Slack alerts, lead routing and CRM sync:** on every plan
+- **AI chatbot:** one agent, from Inbound Chat
+- **Live chat takeover:** called Warm Calling, from Inbound Chat
+- **AI qualification and unlimited agents:** on AI Inbound Autopilot
+- **Buying signals:** hiring, funding and research activity, a $10,000 a year add-on
+
+**Pros**
+
+- **It covers silent visitors:** You can qualify some people who would never have filled in a form.
+- **A person can join in:** Your best rep can take over when the right company shows up.
+- **You can begin with one part:** Identification is sold without the chat.
+
+**Cons**
+
+- **AI qualification is on the top plan:** The lower plans filter and route, and the agent that decides starts at $30,000 a year.
+- **It depends on traffic:** With a few hundred visits a month, there may be too few matches to justify the price.
+- **Privacy rules apply:** Identifying individual visitors is treated differently from country to country, so ask a lawyer what you need to tell people.
+
+Warmly makes sense for a B2B company with steady traffic, a high deal value and reps who can answer an alert within minutes. If your visitors do fill in forms, a router such as RevenueHero costs far less.
+
+### 10. Calendly
+
+- **Best for:** Teams that already share Calendly links and want a check before the booking
+- **Pricing:** Teams is $16 a seat a month, billed yearly. Enterprise starts at $15,000 a year
+
+Calendly is a scheduling tool that lets people book a time on your calendar. Its routing forms add a small qualification step in front of the booking page. You ask a question or two with fixed answers, and each answer leads to a different place.
+
+Say you ask "How many people work at your company?" Someone who picks "50 or more" could see a rep's calendar, and someone who picks "just me" could go to a recorded demo. The logic is basic, which keeps it easy to manage.
+
+You don't have to replace a form you already like. Calendly can use the fields from a HubSpot form, including hidden ones, to pick the right person. It can also look up a known contact in HubSpot and offer the calendar of the rep who owns that account.
+
+Here are Calendly's main features for qualification:
+
+- **Routing forms:** screen people with fixed answers before they book
+- **Round robin:** shares meetings among the team, on Teams
+- **HubSpot form routing and owner matching:** on Teams
+- **Salesforce owner matching:** on Enterprise
+- **HubSpot records:** creates or updates the contact when a meeting is booked, from Standard
+- **Conversion reports:** shows how many form fills became meetings
+
+**Pros**
+
+- **A small bill:** Five seats on Teams cost $80 a month.
+- **Buyers know the page:** Many people have booked through Calendly before, so there's little to explain.
+- **Existing customers reach their own rep:** Owner matching works with HubSpot on Teams.
+
+**Cons**
+
+- **Simple rules only:** There's no score, and it won't look up a company by itself. For that, you'd add enriched data in HubSpot or Marketo.
+- **Salesforce teams pay much more:** Routing by Salesforce owner needs Enterprise.
+
+Calendly is a sensible first router for a team of two to ten that sells through demos. Once your rules involve territories, account limits or company data, RevenueHero or Default will handle them better.
+
+### 11. Retell AI
 
 - **Best for:** Companies whose leads pick up the phone
 - **Pricing:** Pay as you go, from $0.07 to $0.44 a minute for voice agents. Enterprise is custom
@@ -328,7 +432,7 @@ Here are Retell AI's main features:
 
 Retell AI is worth trying for home services, insurance and other businesses where people call first. If your buyers fill in forms and prefer email, you won't need it.
 
-### 9. Typeform
+### 12. Typeform
 
 - **Best for:** Small teams that need a better qualifying form
 - **Pricing:** Free for 10 responses a month. Basic is $28 a month and Plus is $56, billed yearly
@@ -385,8 +489,11 @@ Be kind with the "no" group. A short reply that points to a cheaper option or a 
 - **You want a calendar on your demo form:** RevenueHero, or Chili Piper for a large team with tangled territories.
 - **Your form asks only for an email:** Default, since it looks up the rest.
 - **You already run marketing in HubSpot:** its own scoring tool.
+- **You want a scored list in a lower-cost CRM:** Freshsales Pro.
 - **Your best rule needs web research:** Clay.
 - **Your website is busy day and night:** Qualified.
+- **Good companies visit and never get in touch:** Warmly.
+- **You only need a question before the booking:** Calendly.
 - **Most leads call you:** Retell AI.
 - **You're just starting:** Typeform's free plan and a shared inbox.
 
