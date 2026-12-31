@@ -1,0 +1,168 @@
+{
+ "evidence_scope": "Each vendor's pricing and product pages, read December 31, 2026, plus the shared docs",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "omni-price",
+   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents a month; extra contacts 4 cents each; a mobile number counts as 10 contacts; more LinkedIn accounts $25 a month. 14-day trial, 300 verified contacts, no card. No free plan",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "omni-feat",
+   "claim": "Omniscient: 808M (808 million, more than 800 million) professionals; lead lists from one sentence; email and LinkedIn in one workflow, LinkedIn steps can wait in To do; follow-ups stop on a reply, meeting or unsubscribe; sorted replies; Market Signals for hiring; website visits; notes from Google Meet, Zoom and Teams transcripts with no bot; upload a recording; briefs; custom fields; about 100 apps; roles and field permissions, single sign-on, SCIM and audit logs; MCP and API; can run next to a current CRM",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"
+  },
+  {
+   "id": "omni-gaps",
+   "claim": "Omniscient has no phone dialer, no call recorder, no newsletters and no coaching view",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md and docs/omniscient-description.md"
+  },
+  {
+   "id": "linkedin-rules",
+   "claim": "LinkedIn does not permit unauthorized third-party tools that scrape or automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+  },
+  {
+   "id": "avoma",
+   "claim": "Avoma: Startup $29 monthly or $19 yearly per recorder seat, up to 25 paid seats; Organization $29 yearly; add-ons per seat: Conversation Intelligence $35 monthly or $29 yearly, Revenue Intelligence $29 yearly; view-only seats free; 70+ (70) languages; Salesforce, HubSpot, Zoho, Pipedrive, Copper; dialers Aircall, Dialpad, RingCentral, Zoom Phone; AI scoring, trackers",
+   "status": "supported",
+   "evidence": "https://www.avoma.com/pricing and https://www.avoma.com/conversation-intelligence (read 2026-12-31)"
+  },
+  {
+   "id": "ambition",
+   "claim": "Ambition: Activate $40 and Orchestrate $50 per user per month, Enterprise tailored; annual contracts with a two-year term as the standard; pilot options; Enterprise Coaching Programs, AI Coaching Prep, AI Notetaker, Pipeline Health and Risk Review, AI Procedures with BANT and MEDDIC; competitions",
+   "status": "supported",
+   "evidence": "https://ambition.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "hubspot",
+   "claim": "HubSpot Sales Hub: Starter $20; Professional $90 a seat a month billed yearly or $100 monthly plus $1,500 onboarding; Enterprise from $150 plus $3,500; sequences, playbooks and conversation intelligence on Professional; 3,000 calling minutes; view-only seats free; seats can't be cut before renewal; free CRM for up to 2 users",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md and docs/blog-tool-facts.md, read December 30, 2026)"
+  },
+  {
+   "id": "hs-calls",
+   "claim": "HubSpot call review: transcripts, search, comments, coaching playlists; tracked terms need Enterprise",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/calling/review-call-recordings-and-transcripts (read 2026-12-31)"
+  },
+  {
+   "id": "gong",
+   "claim": "Gong: licenses per user plus a platform fee by number of users, by quote; captures calls, emails, meetings; scorecards, trackers, agents for coaching, deal risk and pipeline; Gong Enable adds self-practice; 300+ (300) integrations; Salesforce, HubSpot and Dynamics 365",
+   "status": "supported",
+   "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform (read 2026-12-31)"
+  },
+  {
+   "id": "weflow",
+   "claim": "Weflow: Activity Capture $19, Conversation Intelligence $39, Deal Intelligence & Forecasting $39; bundles Foundation $49 (capture, conversation intelligence, coaching scorecards), Business $59 (adds deal and pipeline intelligence), Enterprise $79, a user a month billed annually; 25 agent actions a month free, 500 for $299; unlimited view-only licenses; data in Salesforce native objects; opportunity snapshots; at least 10 users",
+   "status": "supported",
+   "evidence": "https://www.weflow.ai/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "hyperbound",
+   "claim": "Hyperbound: Free ($0) with 45 prebuilt AI roleplays (outbound, objection handling, inbound packs); Practice adds AI buyer bot customization, custom scorecards, analytics; Perform adds real call scoring, manager assignments and calls-to-practice coaching; priced per user, through sales",
+   "status": "supported",
+   "evidence": "https://www.hyperbound.ai/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "aircall",
+   "claim": "Aircall: Essentials $30 a license billed yearly or $40 monthly; Professional $50 or $70; 3 licenses minimum; US and Canada calls unlimited under terms of use; recordings, transcripts and 250+ (250) integrations from Essentials; Power Dialer, AI call summary, live monitoring and whispering on Professional",
+   "status": "supported",
+   "evidence": "https://aircall.io/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "quotapath",
+   "claim": "QuotaPath: Growth $35 a user a month plus a $525 a month platform fee that includes the first 5 users; Premium $50 plus $800; billed annually; plan builder, unlimited plans, commission forecasting, deal flagging, leaderboards and contests on Growth; plan modeling and payroll sync on Premium; 45-60 (45 to 60) day implementation on Growth; HubSpot, Salesforce, Zoho, Pipedrive, Copper, Close",
+   "status": "supported",
+   "evidence": "https://www.quotapath.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "databox",
+   "claim": "Databox: Business $399 a month billed annually or $499 monthly; up to 10 users, 30 data sources, 1,500 AI credits a month; Genie AI Analyst; 14-day trial, no card; 130+ (130) integrations; goals, dashboards, scheduled reports, governed metric definitions; Agency plan has unlimited users",
+   "status": "supported",
+   "evidence": "https://databox.com/pricing and https://databox.com/ (read 2026-12-31)"
+  },
+  {
+   "id": "spinify",
+   "claim": "Spinify: Business $25 per user a month billed annually, 5 user minimum; Enterprise custom flat rate for 200+ seats; 20+ (20) competition types; unlimited TV displays; AI agents and integrations included; Slack and Teams broadcast; recognition for wins, milestones, birthdays; no-card trial",
+   "status": "supported",
+   "evidence": "https://spinify.com/pricing/ (rendered in a browser 2026-12-31)"
+  },
+  {
+   "id": "consent",
+   "claim": "California Penal Code 632 needs the consent of all parties to a confidential communication",
+   "status": "supported",
+   "evidence": "https://california.public.law/codes/penal_code_section_632 (facts-best-conversation-intelligence-software, read December 31, 2026)"
+  },
+  {
+   "id": "omni-manager",
+   "claim": "Ask about any customer or deal with the email or call shown; outreach reports by workflow, mailbox and rep; saved Skills",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "math-1",
+   "claim": "Avoma Startup with the coaching add-on is $48; both add-ons $77; eight reps $384",
+   "status": "math",
+   "evidence": "19 + 29 = 48; 19 + 29 + 29 = 77; 8 x 48 = 384"
+  },
+  {
+   "id": "math-2",
+   "claim": "Omniscient for nine people is $531",
+   "status": "math",
+   "evidence": "9 x $59"
+  },
+  {
+   "id": "math-3",
+   "claim": "Ten people on Ambition Activate cost $400",
+   "status": "math",
+   "evidence": "10 x $40"
+  },
+  {
+   "id": "math-4",
+   "claim": "Nine seats of HubSpot Professional cost $810",
+   "status": "math",
+   "evidence": "9 x $90"
+  },
+  {
+   "id": "math-5",
+   "claim": "Weflow Business for 10 users is $590",
+   "status": "math",
+   "evidence": "10 x $59"
+  },
+  {
+   "id": "math-6",
+   "claim": "Spinify for 5 users is $125",
+   "status": "math",
+   "evidence": "5 x $25"
+  },
+  {
+   "id": "math-7",
+   "claim": "Rep A 40 meetings, 20 proposals (50%), 8 won (40%); Rep B 10 (25%), 4 (40%); Rep C 20 (50%), 3 (15%)",
+   "status": "math",
+   "evidence": "20/40, 10/40, 8/20, 4/10, 3/20"
+  },
+  {
+   "id": "math-8",
+   "claim": "The routine is about six hours: 45 minutes, 4 hours of one-on-ones, one hour, 20 minutes",
+   "status": "math",
+   "evidence": "45 + 240 + 60 + 20 = 365 minutes"
+  },
+  {
+   "id": "ex-1",
+   "claim": "Teams of 3 to 25, 2 to 10, 10 to 100, ten or more reps; 30-minute one-on-ones; 20 or 30 meetings as a sample; forty minutes",
+   "status": "example",
+   "evidence": "Sample sizes in the text"
+  },
+  {
+   "id": "ex-2",
+   "claim": "The list has 11 tools",
+   "status": "example",
+   "evidence": "Count of the reviews"
+  }
+ ]
+}

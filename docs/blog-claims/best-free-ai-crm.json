@@ -187,6 +187,78 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "bitrix24",
+      "claim": "Bitrix24 Free is for 1 to 2 users with 5 GB of storage and basic CRM; paid plans have a flat price per organization",
+      "status": "supported",
+      "evidence": "https://www.bitrix24.com/prices/ (read December 31, 2026)"
+    },
+    {
+      "id": "bitrix24-ai",
+      "claim": "Chatting with the Cowork Agent is free on all plans within the base limit; it creates tasks, deals and calendar events, searches the web, sets up CRM fields and stages, and waits for confirmation on significant actions; works in the mobile app",
+      "status": "supported",
+      "evidence": "https://helpdesk.bitrix24.com/open/26030779/ and https://helpdesk.bitrix24.com/open/26033703/ (read December 31, 2026)"
+    },
+    {
+      "id": "bitrix24-limits",
+      "claim": "Call, chat and email processing with Cowork in CRM is on commercial plans; chat history on Free is stored for 30 days",
+      "status": "supported",
+      "evidence": "https://helpdesk.bitrix24.com/open/19268296/ and https://helpdesk.bitrix24.com/open/22718414/ (read December 31, 2026)"
+    },
+    {
+      "id": "airtable",
+      "claim": "Airtable Free: 500 AI credits per editor a month, 1,000 records per base, up to 5 editors, 50 commenters, 100 automation runs, Interface Designer, Omni and Field Agents on every plan, iOS and Android apps; Team $20 a seat billed yearly",
+      "status": "supported",
+      "evidence": "https://airtable.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "airtable-crm",
+      "claim": "Free sales CRM template with accounts, contacts, interactions and opportunities",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/templates/sales-crm/expaRDyCNa7YNZQoO (read December 31, 2026)"
+    },
+    {
+      "id": "engagebay",
+      "claim": "EngageBay Free: up to 15 users, 250 contacts, 1,000 branded emails, 20 AI conversations a month, 10 AI knowledge sources, deals, tasks, landing pages, live chat and helpdesk; Basic from $13.79 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing/all-in-one (read December 31, 2026)"
+    },
+    {
+      "id": "engagebay-bot",
+      "claim": "The chatbot answers around the clock, books meetings, learns from articles, links and files, and hands over with the full history",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/ai-chatbot (read December 31, 2026)"
+    },
+    {
+      "id": "relaticle",
+      "claim": "Relaticle is free to self-host with unlimited users and records; Cloud Pro $19 a month per workspace billed yearly after a 14-day trial; MCP server and Rela on every plan",
+      "status": "supported",
+      "evidence": "https://relaticle.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "relaticle-ai",
+      "claim": "Rela proposes linked changes and saves nothing until approved; self-hosted installs use your own Claude or OpenAI key or a local model through Ollama, with no AI credits metered; not for marketing automation or invoicing",
+      "status": "supported",
+      "evidence": "https://relaticle.com/ai, https://relaticle.com/self-hosted and https://relaticle.com/llms.txt (read December 31, 2026)"
+    },
+    {
+      "id": "denchclaw",
+      "claim": "DenchClaw is an MIT licensed AI CRM that runs locally on a Mac, uses your Chrome profile, answers questions from your data, and has a pipeline board, reports, routines and skills; needs Node 22 or later and setup asks for a Dench API key",
+      "status": "supported",
+      "evidence": "https://www.dench.com/claw and https://github.com/DenchHQ/DenchClaw (read December 31, 2026)"
+    },
+    {
+      "id": "dench-price",
+      "claim": "Hosted Dench CRM is $75 a seat a month",
+      "status": "supported",
+      "evidence": "https://www.dench.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "count-12",
+      "claim": "The list has 12 free AI CRMs plus 2 that charge for the AI, 14 in all",
+      "status": "math",
+      "evidence": "Counted in the post"
     }
   ]
 }

@@ -1,21 +1,21 @@
 ---
-title: "8 Best Field Sales CRMs in 2027"
+title: "14 Best Field Sales CRMs in 2027"
 slug: best-field-sales-crm
 target_keyword: "field sales crm"
-meta_description: "8 CRMs for field sales reps. Compare mobile apps with maps, offline use, business card scanning and voice notes, plus what a team of six pays each month."
+meta_description: "14 CRMs for field sales reps. Compare mobile apps with maps, offline use, business card scanning and voice notes, plus what a team of six pays each month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best field sales CRMs, what each phone app can do, and what six reps pay a month."
+updated: 2026-12-31
+summary: "The 14 best field sales CRMs, what each phone app can do, and what six reps pay a month."
 ---
 
-# 8 Best Field Sales CRMs in 2027
+# 14 Best Field Sales CRMs in 2027
 
 Field reps do most of their work away from a desk, so the CRM has to work well on a phone. If it doesn't, visit notes end up on paper and get typed up days later, when the details are harder to remember.
 
 A good field sales CRM lets a rep find nearby customers, check the history before walking in, and record what happened before driving off.
 
-This guide compares the 8 best field sales CRMs, with a close look at what each phone app can do and what a team of six would pay. You'll also find a simple format for visit notes and a way to plan the week with less driving.
+This guide compares the 14 best field sales CRMs, with a close look at what each phone app can do and what a team of six would pay. You'll also find a simple format for visit notes and a way to plan the week with less driving.
 
 ## What to look for in a field sales CRM
 
@@ -35,7 +35,7 @@ You may not need all five. If your reps see six customers a day in one city, sig
 
 Look at which plan each feature is on too. A map or offline mode that's only on a higher plan could change which CRM is the best value for you.
 
-## 8 best field sales CRMs in 2027
+## 14 best field sales CRMs in 2027
 
 Say you have six reps who sell garden tools to 900 shops and spend four days a week on the road. Here's what each CRM would give them:
 
@@ -44,8 +44,14 @@ Tool | Domain | Map | Works offline | Price for 6 reps
 Nutshell | nutshell.com | Yes | Not listed | [$78/month](https://www.nutshell.com/pricing)
 Pipedrive | pipedrive.com | Yes, contacts near you | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Omniscient | tryomniscient.com | Not listed | Not listed | [$354/month](/pricing/)
+Badger Maps | badgermapping.com | Yes, with routes | Not listed | [$348/month](https://www.badgermapping.com/pricing/)
+SPOTIO | spotio.com | Yes, with territories | Yes, download your day | [Custom](https://spotio.com/plans/)
+SimplyDepo | simplydepo.com | Yes, with routes | Yes | [$354/month](https://simplydepo.com/pricing/)
 Zoho CRM | zoho.com | Yes, with RouteIQ | Not listed | [$138/month with RouteIQ](https://www.zoho.com/crm/zohocrm-pricing.html)
+Map My Customers | mapmycustomers.com | Yes, with routes | Yes | [$594/month](https://mapmycustomers.com/pricing/)
+Skynamo | skynamo.com | Yes, customers near you | Yes | [Custom](https://skynamo.com/pricing/)
 Capsule | capsulecrm.com | One address at a time | Yes | [$108/month](https://capsulecrm.com/pricing/)
+SalesRabbit | salesrabbit.com | Yes, street by street | Yes | [$294/month on Pro](https://www.salesrabbit.com/pricing)
 HubSpot | hubspot.com | Not listed | Not listed | [$120/month](https://www.hubspot.com/products/sales)
 Salesforce | salesforce.com | Salesforce Maps, on Max | From Pro Suite | [$150/month](https://www.salesforce.com/sales/pricing/)
 Salesflare | salesflare.com | Not listed | Not listed | [$174/month](https://salesflare.com/pricing)
@@ -179,7 +185,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No field tools listed:** There's no mention of a map, route planning, a card scanner or offline use.
-- **The highest price in the table:** Six reps pay $354 a month, while Nutshell Foundation costs them $78 and comes with the map and card scanner.
+- **A high price for visits alone:** Six reps pay $354 a month, while Nutshell Foundation costs them $78 and comes with the map and card scanner.
 - **In-person visits take an extra step:** Call notes come from Zoom, Google Meet, Teams or a recording you upload.
 
 Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs far less.
@@ -188,7 +194,115 @@ Consider Omniscient if your team is running out of new shops to visit and spends
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-field-sales-crm&start=crm
 ```
 
-### 4. Zoho CRM
+### 4. Badger Maps
+
+- **Best for:** Reps with a full day of stops and a lot of driving
+- **Pricing:** Business is $58 per user a month billed yearly, or $69 billed monthly. New users can try it free for 14 days
+
+Badger Maps is a mobile field sales app with a light CRM and a route planner. You can manage accounts, contacts and deals on the phone, or connect it to the CRM your office already uses.
+
+Your customers appear on a map, and you can color them by priority, deal stage or any field you choose. Pick the ones you want to see and Badger puts up to 120 stops in a sensible order. For a rep with 150 garden shops, that makes it easy to spot the ones that haven't had a visit lately.
+
+After a stop, reps can talk instead of typing and add photos to the note. Six reps pay $348 a month on Business.
+
+Here are Badger Maps's main features:
+
+- **Route planning:** up to 120 stops
+- **Customer map:** filter and color accounts by any field
+- **Voice to CRM:** speak a note and update the record, on Business
+- **Mileage reports:** a log for tax and expenses
+- **Business card scanner:** included in the free trial too
+- **Lead generation:** look for new businesses nearby, on Business
+- **CRM connections:** two-way sync with HubSpot, Salesforce, Zoho, Pipedrive and others, on Business
+- **Visit reports with time and location:** on Enterprise
+
+**Pros**
+
+- **Works with or without another CRM:** You can start with Badger alone and connect a bigger system later.
+- **Strong route planning:** It handles far longer days than RouteIQ's 25 or 50 stops.
+- **Help with a team trial:** Badger will connect your CRM and train the team for a free pilot.
+
+**Cons**
+
+- **It's a light CRM:** Badger says itself that quotes and forecasts belong in a fuller system.
+- **Offline use isn't mentioned:** Its features page doesn't cover it, so ask if you visit rural areas.
+- **Two bills for some teams:** If you keep your CRM, the $58 comes on top of it.
+
+Badger Maps earns its price when each rep makes many stops and plans a new route most days. If you see three customers a day, Nutshell's map is enough and costs $13 a user.
+
+### 5. SPOTIO
+
+- **Best for:** Managers who need to see what happens in each territory
+- **Pricing:** Custom, through a demo. Every plan needs at least five users
+
+SPOTIO is a field sales platform with a mobile CRM, territories and route planning. There's a plan for B2B account teams and another for door-to-door teams.
+
+A rep can log a visit with one tap or by voice. The AI assistant, DASH, shows the change it's about to make, and the rep confirms it. It also gives a short brief on the account before the rep walks in.
+
+Managers see visits with a location check, along with the pipeline for each territory. If your office already has a CRM or an ERP, which is the system that runs stock and orders, SPOTIO can connect to it.
+
+Here are SPOTIO's main features:
+
+- **Territory management:** draw areas by zip code, county or by hand
+- **Route planning:** on the B2B plan
+- **Voice and one-tap logging:** with DASH Core, on every plan
+- **Download My Day:** customer records and visits without a signal
+- **Google Places search:** find businesses on the map, on the B2B plan
+- **Location-checked visits:** a record of where and when
+- **Dashboards and leaderboards:** activity and results by rep
+- **Calls, texts and emails:** sent from the app with an add-on
+
+**Pros**
+
+- **Built for work between stops:** Most tasks take a tap or a short voice note.
+- **Clear territories:** Two reps are less likely to call on the same shop.
+- **Setup is included:** Onboarding, training and support come with every plan.
+
+**Cons**
+
+- **No public price:** You'll need a demo to work out the cost for six reps.
+- **A minimum of five users:** Smaller teams pay for seats they don't need.
+- **Some useful parts cost extra:** Email and text sending, e-contracts and advice on the next best account are add-ons.
+
+SPOTIO is a good match for a sales manager with several territories to run. Talk to your reps first about how location checks will be used. A team of three will find Nutshell or Capsule easier to start with.
+
+### 6. SimplyDepo
+
+- **Best for:** Reps who take wholesale orders in shops
+- **Pricing:** $69 per rep a month for 1 to 5 reps, $59 for 6 to 15 and $49 for 16 to 49. There's a 30-day free trial
+
+SimplyDepo is a field sales and ordering platform for consumer brands and distributors. It covers the CRM, routes, store visits and wholesale orders, so a rep can do the whole visit in one app.
+
+Think of the garden tools team. A rep opens the day's route, checks what a shop ordered last time and writes the new order with that customer's own prices. If the stockroom has no signal, the order is saved and sent later.
+
+The shop can also reorder by itself through a customer portal. Six reps pay $354 a month at the listed price.
+
+Here are SimplyDepo's main features:
+
+- **Order taking:** with customer price lists and past orders
+- **Route planning:** visits, territories and rep activity
+- **Offline mode:** orders and account updates sync once you're connected
+- **Shelf photos and checklists:** record how your products look in the store
+- **Customer portal:** shops can place their own orders
+- **Invoices and payments:** see what's been paid
+- **Connections:** QuickBooks, Shopify, HubSpot and Salesforce among others
+- **SimplyAI:** an assistant for $19 more per rep
+
+**Pros**
+
+- **Orders and visits in one app:** Nobody has to type a paper order into another system at night.
+- **No minimum team size:** A single rep can use it.
+- **Setup is free:** There's no setup fee, and onboarding is included.
+
+**Cons**
+
+- **Made for products sold in stores:** A service company won't use much of it.
+- **Check the billing term:** The page offers monthly and yearly payment, so confirm which one the listed price is for.
+- **Price depends on team size:** If you drop from six reps to five, each one costs $10 more.
+
+SimplyDepo is worth a close look if your reps leave a visit with an order in hand. Teams that sell projects or services, with a quote sent later, will be better served by Pipedrive.
+
+### 7. Zoho CRM
 
 - **Best for:** Teams that plan long routes
 - **Pricing:** Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40. RouteIQ starts at $9 more
@@ -225,7 +339,78 @@ Here are Zoho CRM's main features:
 
 Zoho CRM with RouteIQ is the one to choose if driving time and fuel are your main costs. It's less useful for reps with two or three visits a day, since a short route is easy to plan without software.
 
-### 5. Capsule
+### 8. Map My Customers
+
+- **Best for:** Larger teams that want coaching along with maps
+- **Pricing:** Starts at $99 per user a month and Enterprise at $139, both paid yearly
+
+Map My Customers is a field sales platform with customer maps, routes and visit tracking. It syncs both ways with Salesforce, HubSpot, Microsoft Dynamics and Zoho, so most teams will use it on top of a CRM.
+
+It keeps working without cell service and updates when the phone is back online. The app can log calls, emails and visits, and it opens your next stop in Google Maps, Waze or Apple Maps.
+
+A sales leader gets goals, contests and reports on how well each area is covered. Six reps pay from $594 a month, before the cost of a CRM.
+
+Here are Map My Customers's main features:
+
+- **Territory and customer maps:** with population data
+- **Route planning:** passed to your usual navigation app
+- **Offline mode and check-ins:** on every plan
+- **Lead Finder:** 125 new leads per user a month, or 200 on Enterprise
+- **Two-way CRM sync:** on every plan
+- **Card scanner and mileage tracker:** on Enterprise
+- **Field View:** replay a rep's day on the map, on Enterprise
+
+**Pros**
+
+- **Full use without a signal:** Every feature is said to work offline, even on the first plan.
+- **New leads included:** Reps can look for more shops close to the ones they visit.
+- **Practical help for managers:** Enterprise comes with a success team and reviews every quarter.
+
+**Cons**
+
+- **The highest starting price in the table:** It costs six reps $594 a month, against $348 for Badger Maps.
+- **The card scanner needs Enterprise:** Nutshell has one on its $13 plan.
+- **Some AI is still on the way:** The site has a waitlist for its AI Field Agent, so ask what's ready today.
+
+Map My Customers makes sense for a company with dozens of reps and a CRM they rarely update. Six reps who mainly need good routes will get those for less from Badger Maps or Zoho with RouteIQ.
+
+### 9. Skynamo
+
+- **Best for:** Manufacturers and wholesalers with stock and prices in an ERP
+- **Pricing:** Custom, through sales
+
+Skynamo is a sales platform for manufacturers, wholesalers, distributors and importers. Its field app gives reps product details, prices, stock levels and each customer's order history.
+
+The link to your ERP is the main reason to choose it. When a shop asks if the red watering cans are available, the rep can check and take the order there and then. Orders can be written offline too.
+
+It also shows which customers are overdue for a visit. With 900 shops to look after, that's a helpful list to start each week with.
+
+Here are Skynamo's main features:
+
+- **Order taking:** with current products, prices and stock, even offline
+- **Digital catalog:** show products in color on a phone or tablet
+- **Customer map:** see who's close to you and plan the route
+- **Overdue visits:** a list of customers nobody has seen for a while
+- **Visit forms:** for audits, surveys and checks you design
+- **Customer portal:** shops can order for themselves
+- **Reports:** visits and sales by rep
+- **ERP connections:** shares data with your back office
+
+**Pros**
+
+- **Answers on the spot:** Reps don't have to phone the office about prices or stock.
+- **Good for inherited customers:** A new rep can read past orders and conversations before the first visit.
+- **Flexible terms:** Monthly and yearly agreements are both offered.
+
+**Cons**
+
+- **No public price:** The quote depends on users, products and your ERP connection.
+- **Needs clean ERP data:** Wrong stock figures will be wrong in the app as well.
+- **Little use outside product sales:** It's designed for repeat orders.
+
+Skynamo suits an established supplier whose reps visit the same shops every few weeks. A smaller brand that uses QuickBooks can try SimplyDepo first, because the price is public and there's a free trial.
+
+### 10. Capsule
 
 - **Best for:** Small teams that want something light
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
@@ -263,7 +448,43 @@ Here are Capsule's main features:
 
 Capsule is a good match for a small team that wants the basics done well. If your reps plan many stops each day, Nutshell or Zoho will save them more time.
 
-### 6. HubSpot
+### 11. SalesRabbit
+
+- **Best for:** Door-to-door teams in solar, pest control, telecom and home security
+- **Pricing:** Team is $59 per user a month billed monthly. Pro is $49 billed yearly, or $75 billed monthly. Enterprise is a custom price
+
+SalesRabbit is a door-to-door sales app that tracks leads on a map, street by street. It's for selling to homeowners, where a rep may knock on dozens of doors in an evening.
+
+A manager divides a neighborhood into territories and sees where each rep is. Reps mark the result at each home, so the next person knows if someone asked for a call back.
+
+The company also has a separate product for roofers, Roof Rabbit, from $150 per user a month. For six reps on the Field App, Pro costs $294 a month billed yearly.
+
+Here are SalesRabbit's main features:
+
+- **Lead tracking on the map:** from Team
+- **Territory mapping:** split up streets between reps
+- **Route planning:** from Team
+- **Rep location:** see where the team is working
+- **Appointment scheduling:** book a visit at the door, from Pro
+- **Contests and rankings:** from Pro
+- **Integrations and API:** connect Salesforce or HubSpot, from Pro
+- **Mover Data:** information on people who've just moved in
+
+**Pros**
+
+- **Right for selling at the door:** A home on a map is easier to work with than a company record.
+- **Monthly billing is possible:** That helps seasonal teams.
+- **Maps and routes on the first plan:** The basics don't need an upgrade.
+
+**Cons**
+
+- **A poor fit for repeat B2B visits:** Its pages are written for teams that sell to homeowners, so regular shop visits aren't covered.
+- **Extras add up:** Add-ons and onboarding cost more than the plan price.
+- **CRM connections need Pro:** Team doesn't list them.
+
+SalesRabbit is the natural choice for a home services company that sells door to door. If your reps call on businesses, choose SPOTIO's B2B plan or Badger Maps.
+
+### 12. HubSpot
 
 - **Best for:** Field reps whose company already uses HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -299,7 +520,7 @@ Here are HubSpot's main features:
 
 HubSpot makes sense when the rest of the company already works in it. A team made up mainly of field reps will get more from Nutshell or Pipedrive.
 
-### 7. Salesforce
+### 13. Salesforce
 
 - **Best for:** Large field teams with someone to run the CRM
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100 billed yearly
@@ -334,7 +555,7 @@ Here are Salesforce's main features:
 
 Salesforce is a sensible choice for a large company with many reps and an admin. For a team of six, Pipedrive or Capsule gives you offline use with far less to manage.
 
-### 8. Salesflare
+### 14. Salesflare
 
 - **Best for:** Reps who divide their week between visits and email
 - **Pricing:** Growth is $29 per user a month billed yearly
@@ -372,13 +593,13 @@ Here are Salesflare's main features:
 
 Salesflare is a good fit if about half of your selling happens by email. Reps who are on the road most of the week will be better off with an app that has a map.
 
-## What about Badger Maps and SPOTIO?
+## Do you need a new CRM or a field sales app?
 
-Both are made only for field sales, so you'll probably come across them in your search.
+This list has both kinds. Nutshell, Pipedrive, Zoho CRM and Capsule are CRMs with a good phone app. Badger Maps, SPOTIO and Map My Customers are field sales apps that can also connect to the CRM you have.
 
-Badger Maps plans routes, tracks mileage and connects to your CRM. Its Business plan is $58 per user a month billed yearly. SPOTIO covers territories, route planning and activity tracking, and it has a page for door-to-door teams. Every SPOTIO plan needs at least five users.
+If the office is happy with its CRM and only the reps are struggling, add a field app. You won't have to move any data, and everyone else can carry on as before.
 
-They aren't ranked here because Badger Maps is meant to work alongside a CRM, and SPOTIO is a separate field sales platform that syncs with one. If you're happy with your CRM and only need better maps, adding one of these may be easier than switching.
+If you're starting from a spreadsheet, choose one CRM with a good app. Six reps on Nutshell pay $78 a month in total, while a field app on top of a CRM means two bills and a connection to look after.
 
 ## What should you write down after a visit?
 
@@ -417,7 +638,9 @@ Part of that desk day can go toward finding new customers. In Omniscient, for in
 
 ## Which CRM is best for field sales?
 
-Most teams should start with Nutshell and Pipedrive. Nutshell suits reps who'd like to speak their notes, and Pipedrive suits those who often lose signal. If route planning is your biggest need, choose Zoho CRM with RouteIQ. For a simple app that works offline, Capsule is a good choice.
+Most teams should start with Nutshell and Pipedrive. Nutshell suits reps who'd like to speak their notes, and Pipedrive suits those who often lose signal. If route planning is your biggest need, choose Zoho CRM with RouteIQ, or Badger Maps for longer days. For a simple app that works offline, Capsule is a good choice.
+
+Some teams need a specialist. Reps who take orders in shops should try SimplyDepo, or Skynamo if prices and stock are in an ERP. SPOTIO is strong for managing territories, Map My Customers suits bigger teams, and SalesRabbit is for selling door to door.
 
 If your main problem is finding new shops to add to the 900 you already visit, take a look at [Omniscient](/) as well.
 
@@ -435,7 +658,7 @@ A: It's a CRM that works well on a phone, for people who visit their customers. 
 Q: Which CRM has the best mobile app for field sales?
 A: Nutshell has a map, a card scanner and voice notes on every plan. Pipedrive has a map of nearby contacts, a card scanner and offline use. It's worth trying both for a week.
 Q: Can you use a CRM without internet?
-A: Yes. Pipedrive and Capsule both say their phone apps work offline and update when you're connected again. Salesforce has full offline use from Pro Suite. Test it in airplane mode during your trial.
+A: Yes. Pipedrive, Capsule, Map My Customers and SimplyDepo all say their phone apps work offline and update when you're connected again. Salesforce has full offline use from Pro Suite. Test it in airplane mode during your trial.
 Q: Should you track field reps with GPS?
 A: Check-ins at a customer can help with planning. Tracking people all day can damage their trust in you, and some places have rules about it. Talk to your reps and check the law first.
 ```

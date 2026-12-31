@@ -1,21 +1,21 @@
 ---
-title: "7 Best Free AI CRMs in 2027 (and 2 That Charge for the AI)"
+title: "12 Best Free AI CRMs in 2027 (and 2 That Charge for the AI)"
 slug: best-free-ai-crm
 target_keyword: "free ai crm"
-meta_description: "7 CRMs that include real AI on a free plan, with the monthly limits, and 2 free CRMs where the AI costs extra. See what you can do before you pay anything."
+meta_description: "12 CRMs that include real AI on a free plan, with the monthly limits, and 2 free CRMs where the AI costs extra. See what you can do before you pay anything."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 7 best free CRMs with AI you can use without paying, what the limits mean in a normal month, and 2 where the AI costs extra."
+updated: 2026-12-31
+summary: "The 12 best free CRMs with AI you can use without paying, what the limits mean in a normal month, and 2 where the AI costs extra."
 ---
 
-# 7 Best Free AI CRMs in 2027 (and 2 That Charge for the AI)
+# 12 Best Free AI CRMs in 2027 (and 2 That Charge for the AI)
 
 Many CRMs advertise both a free plan and AI, but the two don't always come together. Often the CRM is free and the AI starts on a paid plan, which you may only find out after you've imported your contacts.
 
-This guide looks at nine CRMs that cost nothing to start with and answers one question: what can the AI do for you before you pay?
+This guide looks at 14 CRMs that cost nothing to start with and answers one question: what can the AI do for you before you pay?
 
-Seven of them include useful AI for free. For each one, you'll see what it does, how far the free limits go in a normal month, and when you'd need to upgrade. The other two are good free CRMs that keep AI for paid plans. You'll also learn how to add AI to a free CRM with a ChatGPT or Claude account.
+Twelve of them include useful AI for free. For each one, you'll see what it does, how far the free limits go in a normal month, and when you'd need to upgrade. The other two are good free CRMs that keep AI for paid plans. You'll also learn how to add AI to a free CRM with a ChatGPT or Claude account.
 
 ## What to look for in a free AI CRM
 
@@ -24,7 +24,7 @@ AI costs a vendor money each time it's used, so nearly every free plan has a lim
 - **What the AI does:** Drafting an email saves a few minutes. Reading your calls and updating the customer's record saves much more.
 - **How it's counted:** Limits may be in credits, chats, words or minutes, so find out what one call or one question uses.
 - **Who shares the limit:** Some allowances are per person, and others cover the whole team.
-- **How many people can join:** Several free plans stop at one, two or three users. Clarify has no limit.
+- **How many people can join:** Several free plans stop at one, two or three users. EngageBay allows 15, and Clarify has no limit.
 - **What happens when you run out:** With Clarify, for example, the AI pauses until the next month and your calls are still recorded.
 
 To make the limits easier to compare, say you run a two-person company that repairs coffee machines for offices. You have 30 calls a month and ask the AI around 200 questions. Here's how that fits each free plan:
@@ -36,12 +36,17 @@ Clarify | [+ Just about] | 30 call summaries use 900 of your 1,000 credits
 Attio | [~ Depends] | You each get 200 credits a month for questions
 HubSpot | [+ Probably] | Its page doesn't mention a limit for the assistant
 Salesforce Free Suite | [+ Probably] | No limit mentioned for summaries and email drafts
+Bitrix24 | [~ Depends] | Chat is free up to a basic limit, and call notes are paid
 Apollo | [- Not really] | The assistant stops after 5 chats
+Airtable | [~ Depends] | You each get 500 credits a month, and tasks use different amounts
 Brevo | [~ For writing] | It helps with emails and chats, and summaries of deals cost extra
+EngageBay | [~ For website chat] | 20 chatbot conversations a month
 Twenty, on your own server | [~ Your bill] | The software is free, and you pay for the server and the AI model
+Relaticle, on your own server | [~ Your bill] | Use your own AI key, or a model on your own machine
+DenchClaw, on your own Mac | [~ Your bill] | The software is free, and AI use may cost extra
 ```
 
-## 7 best free AI CRMs in 2027
+## 12 best free AI CRMs in 2027
 
 Here are the best free CRMs where the AI is free too:
 
@@ -51,9 +56,14 @@ Clarify | clarify.ai | Call notes, sales agent | 1,000 credits a month | [$40/mo
 Attio | attio.com | Questions, workflows | 200 credits a user | [$40/month with 1 seat](https://attio.com/pricing)
 HubSpot | hubspot.com | Research, call prep, summaries | 2 users | [From $20/seat/month](https://www.hubspot.com/products/sales)
 Salesforce Free Suite | salesforce.com | Summaries and email drafts | 2 users | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+Bitrix24 | bitrix24.com | Assistant that sets up your CRM | 1 to 2 users | [See pricing](https://www.bitrix24.com/prices/)
 Apollo | apollo.io | Research, writing, meeting prep | 900 credits | [$49/seat/month](https://www.apollo.io/pricing)
+Airtable | airtable.com | Assistant, AI columns | 500 credits an editor | [$20/seat/month](https://airtable.com/pricing)
 Brevo | brevo.com | Email writing, chat summaries | 300 emails a day | [$9/month](https://www.brevo.com/pricing/)
+EngageBay | engagebay.com | Website chatbot | 20 conversations a month | [$13.79/user/month](https://www.engagebay.com/pricing/all-in-one)
 Twenty | twenty.com | Agents, on your own server | What you pay for | [$9/user/month](https://twenty.com/pricing)
+Relaticle | relaticle.com | Assistant, on your own server | What you pay for | [$19/month for the team](https://relaticle.com/pricing)
+DenchClaw | dench.com | Agent, on your own Mac | What you pay for | [$75/seat/month, hosted](https://www.dench.com/pricing)
 ```
 
 ### 1. Clarify
@@ -128,7 +138,7 @@ Here are the main features of Attio's free plan:
 - **Call recording is on Pro:** So are sequences, at $100 a month with one seat.
 - **Three seats at most:** A fourth person means moving to a paid plan.
 
-Attio is a good choice if you ask questions more often than you make calls, and it's the most flexible option here that doesn't need a developer. Teams that need call notes for free should start with Clarify.
+Attio is a good choice if you ask questions more often than you make calls, and it's easy to adapt without a developer. Teams that need call notes for free should start with Clarify.
 
 ### 3. HubSpot
 
@@ -203,7 +213,43 @@ Here are the main features of Salesforce Free Suite:
 
 Salesforce Free Suite is a generous start if you expect to stay with Salesforce as you grow. If you'll remain a team of two, HubSpot offers more free tools for your website and a mobile app.
 
-### 5. Apollo
+### 5. Bitrix24
+
+- **Best for:** One or two people who also want tasks, chat and a calendar
+- **Pricing:** Free for one or two users. Paid plans have a flat price for a set number of users, listed on its [pricing page](https://www.bitrix24.com/prices/)
+
+Bitrix24 is an online workspace that combines a CRM with tasks, team chat, a calendar and a website builder. Its AI assistant is called Cowork, and Bitrix24 says chatting with it is free on every plan up to a basic limit. The exact limit isn't published on its help page.
+
+Cowork can do more than answer questions. You can ask it to set up your CRM, and it creates the fields and stages for you, as far as your plan allows. The coffee machine company could ask for a deal field called "Machine model", then ask it to add a task for Friday's repair. It explains large or risky changes and waits for your approval before making them.
+
+The part that reads your calls, chats and emails and fills in the customer's record is on paid plans.
+
+Here are the main features of Bitrix24's free plan:
+
+- **Cowork chat:** answers questions, searches the web and drafts messages
+- **AI setup help:** creates CRM fields and stages from a request
+- **Basic CRM:** contacts and deals
+- **Tasks and calendar:** plan the work that follows a sale
+- **Messenger:** chat with your colleague, with 30 days of history
+- **Mobile app:** Cowork is available there too
+- **5 GB of storage:** for files and documents
+- **On paid plans:** call transcripts, chat and email summaries, and automatic record updates
+
+**Pros**
+
+- **The assistant can take action:** It creates tasks, deals and calendar events for you.
+- **A flat price later:** Paid plans cover a set number of users, so adding a third person costs the same as adding a fifth.
+- **More than a CRM:** You may not need a separate app for tasks or team chat.
+
+**Cons**
+
+- **One or two people:** The free plan is meant for very small teams.
+- **An unclear AI limit:** You won't know how far the free assistant goes until you use it.
+- **A lot of menus:** It has so many tools that finding the CRM features you need takes some time.
+
+Bitrix24 is a good option if you want an assistant that can set things up and you'd like to manage projects in the same account. If your main goal is to have calls written up for free, Clarify is the better choice.
+
+### 6. Apollo
 
 - **Best for:** People who need to find new customers
 - **Pricing:** Free with 900 credits, then $49 per seat a month, billed yearly
@@ -241,7 +287,44 @@ Here are the main features of Apollo's free plan:
 
 Apollo is the right choice for building your first list of prospects. For managing customers after the sale, Clarify or HubSpot is a better home for your data.
 
-### 6. Brevo
+### 7. Airtable
+
+- **Best for:** People who want to design their own CRM
+- **Pricing:** Free for up to five editors, then [$20 per seat a month](https://airtable.com/pricing), billed yearly
+
+Airtable is an online database that looks like a spreadsheet, and you can build a CRM in it. You don't have to start with an empty page, because it has a free sales CRM template with contacts, accounts, interactions and deals.
+
+Each editor gets 500 AI credits a month on the free plan. You can use them in two ways. Omni is an assistant that you talk to, and Field Agents are AI columns that do the same job for every row. For example, one column could read the notes from each office visit and write down the machine's fault in a few words.
+
+The number of credits a task uses depends on the task, so try a column on ten rows before you run it on the whole table.
+
+Here are the main features of Airtable's free plan:
+
+- **500 AI credits:** for each editor, every month
+- **Omni:** ask for changes or answers in plain language
+- **Field Agents:** AI columns that fill in information row by row
+- **Sales CRM template:** a ready structure for contacts and deals
+- **Five editors:** plus up to 50 people who can comment
+- **1,000 records per base:** a base is one database
+- **Interface Designer:** build simple screens for your team
+- **100 automation runs a month:** for reminders and updates
+- **Mobile apps:** for iPhone and Android
+
+**Pros**
+
+- **More editors than most:** Five people can work in it for free.
+- **AI across the whole table:** You can sort or label a long list without opening every record.
+- **It can hold anything:** Machines, repairs and spare parts can be tables beside your customers.
+
+**Cons**
+
+- **You build and maintain it:** The template is a start, but the way it works is up to you.
+- **1,000 records fill up:** Contacts, accounts, deals and interactions all count toward the same base.
+- **No built-in calling or sequences:** It's a database first, so sales tools have to come from other apps.
+
+Airtable is a great choice if your business has information that a normal CRM has no place for. If you'd prefer to connect your email and have the customer list appear, Attio will save you a lot of setup.
+
+### 8. Brevo
 
 - **Best for:** One person who sends newsletters
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
@@ -276,9 +359,43 @@ Here are the main features of Brevo's free plan:
 - **No AI summaries of deals:** Those are only in the top sales package.
 - **The daily limit slows large sends:** At 300 a day, a list of 1,000 takes four days.
 
-Brevo suits someone whose main job is sending newsletters and who also has a few deals to track. As a sales CRM on its own, it's the most basic option in this guide.
+Brevo suits someone whose main job is sending newsletters and who also has a few deals to track. As a sales CRM on its own, it's one of the more basic options in this guide.
 
-### 7. Twenty
+### 9. EngageBay
+
+- **Best for:** Small teams that want an AI chatbot on their website
+- **Pricing:** Free for up to 15 users and 250 contacts, then [from $13.79 per user a month](https://www.engagebay.com/pricing/all-in-one), billed yearly
+
+EngageBay is a CRM for small businesses with email marketing, live chat and a helpdesk included. The free AI is for your visitors more than for you. It's a chatbot that answers questions on your website, and the free plan gives you 20 AI conversations a month.
+
+You train it with up to 10 sources, such as help articles, links or files. On the coffee machine company's website, it could answer "Do you repair this model?" in the evening, book a visit, or pass the conversation to a person with the full history.
+
+Here are the main features of EngageBay's free plan:
+
+- **AI chatbot:** 20 conversations a month
+- **10 knowledge sources:** the pages and files the chatbot learns from
+- **Contacts and companies:** up to 250 contacts
+- **Deals and tasks:** follow each sale and what's due next
+- **Email marketing:** 1,000 emails, with EngageBay's branding
+- **Landing pages and forms:** collect new leads
+- **Live chat and helpdesk:** answer customers from the same account
+- **Appointment scheduling:** let people book a time
+
+**Pros**
+
+- **15 users for free:** That's the second-highest user limit among the hosted CRMs in this guide, after Clarify.
+- **Help outside office hours:** The chatbot can answer simple questions when you're closed.
+- **Marketing and support included:** You don't need another tool for a newsletter or a helpdesk.
+
+**Cons**
+
+- **Only 250 contacts:** HubSpot allows 1,000 and Clarify allows 20,000 records.
+- **20 conversations is a small number:** A busy website could use them in a few days.
+- **Little AI for your own work:** The free plan doesn't list AI call notes or summaries of customer records.
+
+EngageBay is a sensible pick if several people share the work, your customer list is short and most leads arrive through your website. If you need AI that helps you prepare for sales calls, HubSpot's free assistant is more useful.
+
+### 10. Twenty
 
 - **Best for:** Teams with a developer
 - **Pricing:** Free on your own server, or $9 per user a month in the cloud, billed yearly
@@ -314,6 +431,78 @@ Here are Twenty's main features:
 - **Some features need Organization:** Call recording hours and LinkedIn messages start there, at $19.
 
 Twenty is a great fit for a team with a developer who has time to run it. Without one, the cloud version is still inexpensive, but Clarify, Attio, HubSpot or Salesforce will be quicker to start with for free.
+
+### 11. Relaticle
+
+- **Best for:** Small teams that want to approve everything the AI does
+- **Pricing:** Free on your own server, or [from $19 a month for the workspace](https://relaticle.com/pricing) in the cloud, billed yearly
+
+Relaticle is an open source CRM for companies, people, deals, tasks and notes. Its assistant, Rela, works from a chat beside your records. When you ask for a change, it shows you a card with exactly what will be different, and nothing is saved until you approve it.
+
+You might type "Add Hillside Dental, their office manager Joan, and a task to call her on Friday." Rela prepares all three, links them together, and waits for you.
+
+The free version runs on your own server with Docker, a tool that installs an app and everything it needs together. Rela needs an AI model to work, so you add your own Claude or OpenAI key and pay for what you use. You can also run a model on your own machine, which means no AI bill at all, but it needs capable hardware.
+
+Here are Relaticle's main features:
+
+- **Rela:** creates and updates records from a chat, with your approval
+- **Your choice of model:** Claude, GPT, or a local one
+- **MCP:** connect Claude or ChatGPT to your records
+- **Unlimited users and records:** on your own server and in the cloud
+- **Opportunities:** follow each deal through its stages
+- **Custom attributes:** add your own fields
+- **Email and calendar:** connect Google or Microsoft accounts
+- **Web forms and CSV import:** bring in new leads and old lists
+
+**Pros**
+
+- **You stay in control:** You see each proposed change before it reaches your records.
+- **AI can cost nothing:** A local model uses no credits and sends no bill.
+- **A clear cloud price:** The hosted version charges for the workspace, however many people you add.
+
+**Cons**
+
+- **Setup needs technical knowledge:** You'll be responsible for the server, the updates and the backups.
+- **No free cloud plan:** The hosted version has a 14-day trial, then you pay.
+- **Focused on the basics:** It has no marketing automation or invoicing.
+
+Relaticle is a good fit if you like the idea of an AI assistant but want to check its work. If nobody on your team is comfortable running a server, choose one of the hosted free plans instead.
+
+### 12. DenchClaw
+
+- **Best for:** Technical founders with a Mac
+- **Pricing:** Free and open source. The hosted [Dench CRM is $75 per seat a month](https://www.dench.com/pricing)
+
+DenchClaw is a CRM that runs on your own Mac, with an AI agent that can use it. An agent is AI that carries out a job in several steps. You install it with one command, and it opens in your browser with tables, a pipeline board and a chat.
+
+You can ask questions such as "How many offices have we contacted this month?" and get an answer from your own data. The agent can also browse websites, research companies, write emails and create a report on a schedule.
+
+It does this with your own Chrome profile, so it can act on sites where you're signed in, including LinkedIn and Gmail. That's powerful, and it deserves some care. Read what it plans to send, and check LinkedIn's rules on automation before you use it there.
+
+Here are DenchClaw's main features:
+
+- **AI chat over your data:** ask a question and get numbers or a list
+- **Browser use:** the agent works on websites with your own logins
+- **Pipeline board:** drag deals between stages
+- **Charts and reports:** built from your live data
+- **Scheduled routines:** such as a weekly pipeline report
+- **Skills:** add new abilities, such as finding details about a contact
+- **Local storage:** your database stays on your computer
+- **Open source:** under the MIT license, so you can change the code
+
+**Pros**
+
+- **No license fee:** The software is free to use and change.
+- **It can do research for you:** Many CRM assistants only work with records you already have.
+- **Quick to try:** One command starts the installation.
+
+**Cons**
+
+- **For technical people:** You need Node.js and should be comfortable using a terminal.
+- **Broad access to your computer:** The agent can reach your files and accounts, so think carefully before you install it on a work laptop.
+- **AI use may cost extra:** Setup asks for a Dench API key, so check the rates before you give it large jobs.
+
+DenchClaw is interesting for a founder who likes to experiment and works alone. For a team that needs shared records and predictable limits, Clarify or Attio is a much safer start.
 
 ## 2 free CRMs that charge for the AI
 
@@ -387,7 +576,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -400,7 +588,7 @@ Here are Omniscient's main features:
 - **It isn't free after 14 days:** A seat is [$59 a month](/pricing/), billed yearly, and there's no cheaper plan if you only need a simple contact list.
 - **Questions use AI credits:** Each seat comes with 1,000 a month, so a team that asks Otto questions all day may need extra ones at 1 cent each.
 
-If you need something that stays free, one of the seven CRMs above is the better choice.
+If you need something that stays free, one of the 12 CRMs above is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-ai-crm&start=crm
@@ -420,7 +608,7 @@ Here are a few more posts you might like:
 
 ```faq
 Q: Is there a completely free AI CRM?
-A: Yes. Clarify, Attio, HubSpot, Salesforce Free Suite, Apollo and Brevo all include some AI on free plans, and Twenty is free if you host it yourself. Most have a monthly limit or a limit on users.
+A: Yes. Clarify, Attio, HubSpot, Salesforce Free Suite, Bitrix24, Apollo, Airtable, Brevo and EngageBay all include some AI on free plans. Twenty, Relaticle and DenchClaw are free if you run them yourself. Most have a monthly limit or a limit on users.
 Q: What is the best free AI CRM?
 A: Clarify is the best choice for most teams, with call notes and a sales agent for any number of people. Attio is better if you want to connect Claude or ChatGPT and ask questions there.
 Q: Does HubSpot's free CRM include AI?

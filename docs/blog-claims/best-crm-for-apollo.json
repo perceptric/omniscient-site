@@ -259,6 +259,60 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "4 x $90 = $360; 4 x $100 = $400"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM Free for 3 users with 5,000 records, workflow automation and web forms; Standard $14 and Professional $23 a user a month billed yearly; cadences, calling and forecasts from Standard; Blueprint, AI agents and call transcripts from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html, from docs/blog-prices.md and docs/blog-features.md (December 2026)"
+    },
+    {
+      "id": "zoho-apollo",
+      "claim": "Zapier has a Premium template that creates or updates Zoho CRM entries for new Apollo contacts",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/apollo/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-clay",
+      "claim": "Zoho CRM has no provider page in Clay's integrations directory",
+      "status": "supported",
+      "evidence": "https://www.clay.com/integrations and https://www.clay.com/sitemap.xml (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-four",
+      "claim": "Four users on Zoho Standard pay $56 a month",
+      "status": "math",
+      "evidence": "4 x $14 = $56"
+    },
+    {
+      "id": "dynamics-clay",
+      "claim": "Clay has a Clay-built integration for Dynamics 365 CRM that creates, imports, looks up and updates objects, included from Growth",
+      "status": "supported",
+      "evidence": "https://www.clay.com/integrations/data-provider/dynamics-365-crm (read December 31, 2026)"
+    },
+    {
+      "id": "dynamics-apollo",
+      "claim": "Dynamics 365 is not on Apollo's integrations page, which names HubSpot and Salesforce as CRMs",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Dynamics 365 Sales Professional $65 and Enterprise $105 a user a month paid yearly; Copilot in Outlook and Teams, who knows whom and Power Apps from Enterprise; 1,500 scored records a month on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing (same reading as docs/blog-claims/best-crm-for-professional-services.json)"
+    },
+    {
+      "id": "dynamics-four",
+      "claim": "Four users on Dynamics Professional pay $260 a month",
+      "status": "math",
+      "evidence": "4 x $65 = $260"
+    },
+    {
+      "id": "count-11",
+      "claim": "The list compares 11 CRMs",
+      "status": "math",
+      "evidence": "Counted in the post"
     }
   ]
 }

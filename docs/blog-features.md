@@ -479,6 +479,8 @@ Source: https://www.bigin.com/pricing.html
 
 ## Brevo (free plan)
 
+Marketing automation is on every plan, for up to 2,000 contacts on Free and Starter and unlimited from Standard (read December 31, 2026 on https://www.brevo.com/pricing/see-all-features/).
+
 Source: https://www.brevo.com/products/sales-platform/
 
 - **Custom sales pipeline:** track your deals at every stage, on the free plan

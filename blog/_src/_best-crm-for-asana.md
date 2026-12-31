@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Asana Users (2027)"
+title: "12 Best CRMs for Asana Users (2027)"
 slug: best-crm-for-asana
 target_keyword: "crm for asana"
-meta_description: "9 CRMs for teams that run projects in Asana. See which ones open a project when a deal is won, what gets lost on the way and what each plan costs a month."
+meta_description: "12 CRMs for teams that run projects in Asana. See which ones open a project when a deal is won, what gets lost on the way and what each plan costs a month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Asana, how each one hands a won deal over to your project team, and what you'll pay."
+updated: 2026-12-31
+summary: "The 12 best CRMs for Asana, how each one hands a won deal over to your project team, and what you'll pay."
 ---
 
-# 9 Best CRMs for Asana Users (2027)
+# 12 Best CRMs for Asana Users (2027)
 
 When a deal is won, the project team needs to know what was sold. Often part of the answer is in the quote, part is in an email thread, and an important detail came up on a call three weeks earlier. Someone then has to collect it all before work can start in Asana.
 
 The right CRM can do much of that handover for you. It opens the project in Asana when the deal is won, and passes along the details your team needs.
 
-This guide compares the 9 best CRMs for Asana users: how each one connects, what comes across, its strengths and limits, and what it costs. You'll also find a short list of what to include in the first task, since sending too much can be as unhelpful as sending too little.
+This guide compares the 12 best CRMs for Asana users: how each one connects, what comes across, its strengths and limits, and what it costs. You'll also find a short list of what to include in the first task, since sending too much can be as unhelpful as sending too little.
 
 ## Can you use Asana as a CRM?
 
@@ -41,7 +41,7 @@ These are the points to check:
 
 For the examples, say you run a company of 14 that installs meeting room equipment. Three people sell, eight install, and every job is in Asana.
 
-## 9 best CRMs for Asana in 2027
+## 12 best CRMs for Asana in 2027
 
 Here are the best CRMs for teams that use Asana:
 
@@ -51,10 +51,13 @@ Pipedrive | pipedrive.com | Own integration | Not listed | [See Pipedrive](https
 Attio | attio.com | Own integration | Yes | [$0 for 3 seats](https://attio.com/pricing)
 Omniscient | tryomniscient.com | API and webhooks | If you build it | [$59/seat/month](/pricing/)
 HubSpot | hubspot.com | Asana's own app | Not listed | [$0 for 2 users](https://www.hubspot.com/products/sales)
+Close | close.com | Zapier | With Zapier | [$35/user/month](https://www.close.com/pricing)
 Nutshell | nutshell.com | Zapier | With Zapier | [$13/user/month](https://www.nutshell.com/pricing)
 Copper | copper.com | Zapier | With Zapier | [$59/seat/month](https://www.copper.com/pricing)
+Streak | streak.com | Zapier | With Zapier | [$69/user/month](https://www.streak.com/pricing)
 Salesforce | salesforce.com | Asana's own app | Not listed | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Zoho CRM | zoho.com | Zapier | With Zapier | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
+Salesflare | salesflare.com | Zapier | With Zapier | [$29/user/month](https://salesflare.com/pricing)
 monday CRM | monday.com | Replaces Asana | Has its own boards | [$36/month for 3 seats](https://mondaycrm.ai/pricing)
 ```
 
@@ -175,7 +178,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -234,7 +236,40 @@ Here are HubSpot's main features:
 
 If you already use HubSpot, connect the app, since it needs no new software. Three sales seats on Starter cost $60 a month. If you want a full project for each won deal, Pipedrive or Attio will do more.
 
-### 5. Nutshell
+### 5. Close
+
+- **Best for:** Teams that sell by phone and use project templates
+- **Pricing:** Essentials is $35 per user a month and Growth is $99, billed yearly. Calls and texts cost extra
+
+Close is a sales CRM with calling, email and texting built in, so a rep can work through a list of quotes without opening a separate phone app. It connects to Asana through Zapier.
+
+One of Zapier's ready-made automations for the pair creates an Asana project from a template when a lead changes status in Close. That's close to an ideal handover for the meeting room company. A lead becomes "Won", and the 22-step installation project opens. The automation also runs the other way, so a finished task in Asana can add a note in Close.
+
+Here are Close's main features:
+
+- **Built-in calling and texting:** on every plan, with usage billed on top
+- **Unlimited users and leads:** from Essentials
+- **Workflows:** automated emails, texts and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **AI Agents and Chloe:** an assistant for your sales work, on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Free data move:** from HubSpot, Salesforce, Pipedrive and others
+
+**Pros**
+
+- **Projects from a template:** The Zapier automation is already designed, so you mostly choose the fields.
+- **Information can travel back:** Sales can find out in Close when the work in Asana is done.
+- **Good for follow-up calls:** Reps can chase open quotes from the same screen as the deal.
+
+**Cons**
+
+- **Zapier in the middle:** It's another subscription to watch if you run many automations.
+- **Follow-up automation is on Growth:** That's $64 more per user than Essentials.
+- **Call notes are extra:** Call Assistant costs $50 a month, plus $0.02 for each recorded minute.
+
+Choose Close if your three salespeople spend their day on the phone. They'd pay $105 a month on Essentials, before calls. If most of your sales happen in person or by email, you'd be paying for calling tools you rarely open, and Attio handles templates without Zapier.
+
+### 6. Nutshell
 
 - **Best for:** Small teams that want help with setup
 - **Pricing:** Starts at $13 per user a month, billed yearly
@@ -271,7 +306,7 @@ Here are Nutshell's main features:
 
 Nutshell is a good choice for a small team on a budget that values support. Three people pay $39 a month. Test the Asana connection during the 14-day trial, and choose Pipedrive if you'd prefer an integration without Zapier.
 
-### 6. Copper
+### 7. Copper
 
 - **Best for:** Google Workspace teams with simple projects
 - **Pricing:** Professional is $59 per seat a month, and that's where most of the connections start
@@ -309,7 +344,41 @@ Here are Copper's main features:
 
 Copper works well if you use Google Workspace and your projects have closer to 5 steps than 50. Three sales seats on Professional cost $177 a month. If your team wants to stay in Asana, the CRMs with a built-in Asana connection will suit you better.
 
-### 7. Salesforce
+### 8. Streak
+
+- **Best for:** Small teams that run sales from Gmail
+- **Pricing:** Pro+ is $69 per user a month, billed yearly. It's the first plan with Zapier, which you need for Asana
+
+Streak is a CRM built into Gmail. Each deal is called a box, and boxes sit in a pipeline that opens inside your inbox. The emails with that customer are stored in the box.
+
+Zapier has a ready-made automation that creates an Asana task when a box changes stage. You'd pick your "Won" stage and choose which details go into the task. That suits short jobs. For a full project, you'd build your own automation with Zapier's Asana steps.
+
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** on every paid plan
+- **Unlimited contacts, pipelines and records:** on every paid plan
+- **Email and link tracking:** on every plan, including the free Gmail tools
+- **Mail merge:** personal emails to a list, with 50 sends a day on Free
+- **Contact enrichment:** on every paid plan
+- **Automations, Zapier, Slack and Calendly:** from Pro+
+- **MCP:** ask Claude or ChatGPT about your deals, on every paid plan
+- **Setup help:** pipeline setup, data import and team training, on every paid plan
+
+**Pros**
+
+- **Little to learn for Gmail users:** Sales can stay in the inbox while the project team stays in Asana.
+- **The email history is attached:** A project manager with access can read what the customer wrote.
+- **Help at the start:** Streak's team will help you set up the pipeline.
+
+**Cons**
+
+- **The Asana link needs the higher plan:** Pro is $49 a user and doesn't include Zapier.
+- **Everyone shares one plan:** You can't put one person on Pro+ and the others on Pro.
+- **Viewers pay too:** A project manager who only reads the deals still needs a seat.
+
+Streak fits a small team that lives in Gmail and hands over simple jobs. Three people pay $207 a month on Pro+. Copper also works inside Gmail and costs less for the same three, so compare the two before you decide.
+
+### 9. Salesforce
 
 - **Best for:** Larger companies with a Salesforce admin
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
@@ -347,7 +416,7 @@ Here are Salesforce's main features:
 
 Salesforce makes sense if your company already runs on it. Three seats cost $75 a month on Starter or $300 on Pro Suite, before any Asana upgrade. The Asana connection alone isn't a good enough reason to switch, so a smaller team should look at Pipedrive.
 
-### 8. Zoho CRM
+### 10. Zoho CRM
 
 - **Best for:** Teams on a budget that may change their project tool
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
@@ -383,7 +452,40 @@ Here are Zoho CRM's main features:
 
 Choose Zoho CRM if cost is your main concern, or if you'd consider using Zoho for projects as well. Three people pay nothing on Free, or $42 a month on Standard. If you're committed to Asana, Attio also starts free for three people and connects directly.
 
-### 9. monday CRM
+### 11. Salesflare
+
+- **Best for:** B2B teams that don't keep their CRM up to date
+- **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly
+
+Salesflare is a CRM for small B2B teams that fills in contact and company details from email, signatures and social profiles. That matters for a handover, because the phone number and job title of the person on site are more likely to be there when the project opens.
+
+It connects to Asana through Zapier, which can watch Salesflare for events such as a new opportunity. An opportunity is what Salesflare calls a deal. Zapier doesn't show a ready-made automation for this pair, so you'd choose the trigger and the Asana step yourself.
+
+Here are Salesflare's main features:
+
+- **Automatic contact details:** on every plan
+- **Unlimited contacts and pipelines:** on every plan
+- **Email campaigns:** from Growth
+- **Follow-up emails in several steps:** from Pro
+- **Works in Gmail, Outlook and LinkedIn:** on every plan
+- **Mobile apps:** for iPhone and Android, on every plan
+- **User permissions and custom reports:** from Pro
+
+**Pros**
+
+- **Less typing before the handover:** Contact details are collected as your team sends emails.
+- **Works with Outlook as well:** Streak and Copper are tied to Google.
+- **A long trial:** You get 30 days without a card, which is enough time to test a few won deals.
+
+**Cons**
+
+- **You build the Asana link:** Plan an hour or two in Zapier, and test it with a sample deal.
+- **Permissions cost more:** On Growth, you can't limit what each person sees or edits.
+- **Help with importing is on Enterprise:** That plan is $99 a user with at least five users.
+
+Salesflare is a sensible choice if your handovers fail because nobody filled in the CRM. Three people pay $87 a month on Growth. If the details are there and the project is what's missing, Pipedrive or Attio solves that more directly.
+
+### 12. monday CRM
 
 - **Best for:** Teams that are thinking about leaving Asana
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
@@ -456,7 +558,7 @@ You could send something like this:
 
 ## Which CRM is best for Asana?
 
-For a simple handover, Pipedrive is the best choice. A won deal creates a project, and there isn't much to maintain. If you've put a lot of work into your Asana templates, choose Attio. If you're already on HubSpot or Salesforce, use Asana's own app.
+For a simple handover, Pipedrive is the best choice. A won deal creates a project, and there isn't much to maintain. If you've put a lot of work into your Asana templates, choose Attio. If you're already on HubSpot or Salesforce, use Asana's own app. Close is a good fit for a team that sells by phone, since Zapier can open a project from your template when a lead is won.
 
 If projects start on time but the team isn't sure what was promised, try [Omniscient](/) next to Asana.
 
@@ -472,7 +574,7 @@ You may also find these posts useful:
 Q: Does Asana have a CRM?
 A: Not a full one. You can build a simple sales board in Asana, and that's fine for a small team. It isn't made to store your emails, several contacts per company or years of customer history.
 Q: Which CRM integrates best with Asana?
-A: Pipedrive and Attio both have their own integration. Pipedrive creates a task or project when a deal is won, lost or moved to a stage. Attio can also start a project from your own Asana template.
+A: Pipedrive and Attio both have their own integration. Pipedrive creates a task or project when a deal is won, lost or moved to a stage. Attio can also start a project from your own Asana template. Close, Nutshell, Copper, Streak, Salesflare and Zoho CRM connect through Zapier.
 Q: Can you connect HubSpot to Asana?
 A: Yes. Asana makes a HubSpot app that creates tasks when a deal changes and shows deal details inside a task. You can also connect them with Zapier.
 Q: When should you move sales out of Asana?

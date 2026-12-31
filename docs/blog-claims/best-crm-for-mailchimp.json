@@ -295,6 +295,12 @@
       "claim": "4,200 readers need Growth (5,000 contacts); 8,400 emails a month fit in 25,000; two people pay $119.58",
       "status": "math",
       "evidence": "2 x $59.79 = $119.58"
+    },
+    {
+      "id": "brevo-automation",
+      "claim": "Brevo marketing automation is on every plan: limited to 2,000 contacts on Free and Starter, unlimited from Standard",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ read 2026-12-31"
     }
   ]
 }

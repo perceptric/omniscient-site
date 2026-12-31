@@ -1,0 +1,15 @@
+[
+ {"file":"six-steps.svg","svgTitle":"Six steps from a building to a listing, with tools","desc":"Pick your buildings: PropStream, Yardi Matrix. Find the real owner: Reonomy, Prospect by Buildout. Reach out: Terrakotta, Omniscient. Price it: Cactus, TheAnalyst PRO. Present it: Henry AI, Placer.ai. Stay in touch: ClientLook, Omniscient.","type":"steps","label":"Farming an area","title":"Six steps from a building to a listing","cols":3,"items":[
+ {"icon":"building","name":"Pick your buildings","text":"PropStream, Yardi Matrix"},
+ {"icon":"search","name":"Find the real owner","text":"Reonomy, Prospect by Buildout"},
+ {"icon":"phone","name":"Reach out","text":"Terrakotta, Omniscient"},
+ {"icon":"dollar","name":"Price it","text":"Cactus, TheAnalyst PRO"},
+ {"icon":"file","name":"Present it","text":"Henry AI, Placer.ai"},
+ {"icon":"calendar","name":"Stay in touch","text":"ClientLook, Omniscient"}]},
+ {"file":"two-hundred-owners.svg","svgTitle":"An example year with 200 owners","desc":"200 owners on the list, 90 reached, 18 meetings, 5 pricing opinions and 2 listings.","type":"bars","label":"An example first year","title":"From 200 owners to 2 listings","rows":[
+ {"label":"Owners on your list","value":200,"display":"200"},
+ {"label":"Reached by phone or email","value":90,"display":"90"},
+ {"label":"Meetings","value":18,"display":"18"},
+ {"label":"Pricing opinions","value":5,"display":"5"},
+ {"label":"Listings","value":2,"display":"2","hero":true}],"foot":"Example numbers. Replace them with your own after 90 days."}
+]

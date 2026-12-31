@@ -82,9 +82,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the article = 14 rows in the table"
     },
     {
       "id": "omniscient-full",
@@ -163,6 +163,48 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "4degrees",
+      "claim": "4Degrees starts at $1,500 per user a year with one seat allowed, Enterprise custom with SSO and API; unlimited AI, data rooms with no guest fees, onboarding, standard migration and a success manager on both plans; Dealroom and Crunchbase enrichment; Granola, Fathom, Otter; MCP for Claude, ChatGPT and Copilot; relationship scores; capture from email, calendar and web forms; designed by ex-investors; Standard rollout one to two weeks; PitchBook needs own subscription; capital calls, distributions and portal need other software",
+      "status": "supported",
+      "evidence": "https://www.4degrees.ai/pricing and https://www.4degrees.ai/use-cases/venture-capital-crm (read December 31, 2026)"
+    },
+    {
+      "id": "edda",
+      "claim": "Edda pricing by request; First-Time GP up to 3 users with 3 pipelines, 1 fund and 300 credits; Premium up to 5 users with 6 pipelines, 3 funds and 600 credits; Pro up to 20 users with unlimited pipelines, 6 funds and LP portal; pitch deck reader, Decision Writer, web forms, scoring, Gmail and Outlook plugins, Dealroom, Crunchbase and PitchBook; invested deals move to the portfolio",
+      "status": "supported",
+      "evidence": "https://edda.co/pricing and https://edda.co/dealflow/ (read December 31, 2026)"
+    },
+    {
+      "id": "zapflow",
+      "claim": "Zapflow from $10,000 a year for the Core CRM and one product for one team, with no per-user fee; set-up is a one-off part of the proposal; extra products quoted; deals from forwarded emails and web forms, criteria checks, pass reasons, on hold for a month, quarter or year with a reminder, source tracking, approvals; EU hosting, ISO/IEC 27001; Claude, ChatGPT, Copilot and Gemini",
+      "status": "supported",
+      "evidence": "https://www.zapflow.com/pricing, https://www.zapflow.com/deal-flow-management and https://www.zapflow.com/ai-and-integrations (read December 31, 2026)"
+    },
+    {
+      "id": "meridian",
+      "claim": "Meridian shows no public price and sells through a demo; Outlook and Google Workspace capture with auto-tagging; hiring, launch and fundraising signals; market maps; more than 26 million (26M+) company records at no extra cost; tear sheets from decks; Scout agent; most firms live in 4 to 6 weeks; migration with cleansing",
+      "status": "supported",
+      "evidence": "https://www.meridian-ai.com/solutions/venture-capital (read December 31, 2026)"
+    },
+    {
+      "id": "dealcloud",
+      "claim": "DealCloud by Intapp shows no public price; Outlook capture, relationship scores and maps, private capital setups, LP pipelines and capital activity, workflows, role permissions and audit trails, PitchBook, Preqin and FactSet, plain English questions",
+      "status": "supported",
+      "evidence": "https://www.intapp.com/dealcloud/ and https://www.intapp.com/private-capital/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Five people on 4Degrees pay from $7,500 a year",
+      "status": "math",
+      "evidence": "5 x $1,500 = $7,500"
+    },
+    {
+      "id": "example-new",
+      "claim": "A fund of two, eight or more people, a team of ten and battery recycling are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

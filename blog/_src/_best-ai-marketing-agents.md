@@ -186,7 +186,8 @@ Here are Brevo's main features:
 - **AI content generator:** drafts subject lines and email copy, on every plan
 - **Email editor, templates and forms:** from Starter
 - **Audience segments:** from Starter
-- **Marketing automation and send-time AI:** from Standard
+- **Marketing automation:** [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, unlimited from Standard
+- **Send-time AI:** from Standard
 - **A/B testing:** from Standard
 - **Texts:** sold as separate credits
 - **WhatsApp:** from Professional, at $499 a month
@@ -194,17 +195,17 @@ Here are Brevo's main features:
 
 **Pros**
 
-- **Low cost to run:** Starter is $9 a month, and automation comes at $18.
+- **Low cost to run:** Starter is $9 a month and includes automation for up to 2,000 contacts.
 - **You pay for sending:** A growing list doesn't raise your bill unless you email more.
 - **A useful free plan:** 300 emails a day is enough for many small lists.
 
 **Cons**
 
-- **Automation needs Standard:** Starter covers campaigns, but not automatic sequences.
+- **Automation has a limit:** Past 2,000 contacts, you'll need Standard for automatic sequences.
 - **Less shopping data than Klaviyo:** Online stores will find it harder to target by purchase.
 - **A steep last step:** The plan after Standard is $499 a month.
 
-Brevo is a low-cost choice for simple email marketing. A small list can start free or at $9 a month, or at $18 with automation. Move to Klaviyo if you open an online shop, or HubSpot if you need several agents working on content.
+Brevo is a low-cost choice for simple email marketing. A small list can start free or at $9 a month, and Standard at $18 removes the limit on automation. Move to Klaviyo if you open an online shop, or HubSpot if you need several agents working on content.
 
 ### 5. Jasper
 

@@ -151,6 +151,54 @@
       "claim": "An office furniture seller with about 60 quotes a month, quotes under $10,000, 14 desks in a sample email, ten proposals a month",
       "status": "example",
       "evidence": "Sample workload worded as 'say you sell'"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo Free with no time limit, 2 sequences and 2 workflows a team, Gmail sending only; Basic $49 with unlimited sequences, 5 workflows and 2,500 credits; Professional $79 with 50 workflows, 4,000 credits and A/B testing, billed yearly; email 1 credit, phone 8; call recording 150 minutes on Basic and 4,000 on Professional; unused credits expire; deal pipelines; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-five",
+      "claim": "Five Apollo Basic seats cost $245 a month",
+      "status": "math",
+      "evidence": "5 x $49 = $245"
+    },
+    {
+      "id": "monday",
+      "claim": "monday CRM Standard $17 a seat a month billed yearly or $25 monthly with 250 automations a month; Pro $28 yearly with 25,000 automations, sequences, mass emails and AI workflow builder; quotes and invoices 20, 50 and 250 a month; two-way email from Standard; 3 seats minimum, packs of 3, 5, 10; free viewers",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "monday-three",
+      "claim": "Three Pro seats cost $84 a month; a team of six pays for ten seats",
+      "status": "math",
+      "evidence": "3 x $28 = $84; seat packs go 3, 5, 10"
+    },
+    {
+      "id": "outreach",
+      "claim": "Outreach pricing is by quote, seats plus AI credits; Amplify Core 25,000 credits with multichannel sequences, Plus 50,000 with automated follow-ups and pipeline updates; Essentials lists conversation intelligence and no sequences; Outreach Voice, meeting scheduling and tasks on every package; Research and Personalization agents",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "n8n",
+      "claim": "n8n Starter $20 and Pro $50 a month billed yearly, unlimited users, 2,500 and 10,000 executions a month; one execution is one full workflow run; 500+ integrations; code steps, AI agents with human approval and error workflows on every plan; free self-hosted Community Edition",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "chilipiper",
+      "claim": "Chili Piper Growth starts at $1,250 a month ($15,000 a year) with 15 seats, then $45 a seat; Scale from $3,500 with Site Concierge; contract lengths from 1 year; form scheduling, routing, distribution, handoff and missed meeting follow-up on Growth",
+      "status": "supported",
+      "evidence": "https://www.chilipiper.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "example-new",
+      "claim": "Dozens of reps, four people using it, a handful of demo requests a week and a busy team using 250 automations in a couple of weeks are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

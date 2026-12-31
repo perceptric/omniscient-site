@@ -169,6 +169,60 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "hunter",
+      "claim": "Hunter Free 50 credits a month and 1 mailbox; Starter $34 a month billed yearly or $49 monthly with 2,000 credits a month and 3 mailboxes; Growth $104 or $149; credits used for Email Finder, Email Verifier and Domain Search; email 1 credit, check 0.5; unlimited users; auto-verification and CRM on paid plans; signals; Discover; extensions and Sheets add-on",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-source",
+      "claim": "Hunter shows the public web page behind each address",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data (from facts-best-b2b-data-providers.md, December 31, 2026)"
+    },
+    {
+      "id": "unify",
+      "claim": "Unify Free up to 3 seats with limited credits; Base $20 with 800 credits and Pro $60 a seat billed monthly; 1.1B+ people, 65M+ companies, 40+ sources; sequences, click-to-call and browser extension on every plan; read-only CRM on Pro and read-write on Business; automations on Business",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "unify-work",
+      "claim": "Unify learns from your website, docs and past campaigns, and cleans CSV and attendee files",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq",
+      "claim": "LeadIQ Free 50 credits and 1 user; Pro $15 a month billed yearly or $20 monthly for 200 credits, $30 for 500 credits monthly, 5 users included; email 1 credit, phone 10; Chrome extension, search, job change tracking, AI writer, MCP; one pool of credits; connects to Salesforce, HubSpot, Outreach, Salesloft and Gong",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing and https://leadiq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq-math",
+      "claim": "200 credits cover 20 phone numbers, and 500 credits cover 500 emails",
+      "status": "math",
+      "evidence": "200 / 10 = 20; 500 / 1 = 500"
+    },
+    {
+      "id": "uplead",
+      "claim": "UpLead Essentials $74 a month billed yearly or $99 monthly with 170 credits; Plus $149 or $199 with 400; one user each; 1 credit is one contact with email and mobile; 7-day trial with 5 credits; 200M+ contacts, 50+ filters, 95% accuracy guarantee, checks on export; enrichment, technology data and suppression lists from Plus",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ and https://www.uplead.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "clay-providers",
+      "claim": "Clay connects to 200+ data providers",
+      "status": "supported",
+      "evidence": "https://www.clay.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "count-12",
+      "claim": "The list compares 12 prospecting tools",
+      "status": "math",
+      "evidence": "Counted in the post"
     }
   ]
 }

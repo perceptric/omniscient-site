@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Professional Services in 2027"
+title: "12 Best CRMs for Professional Services in 2027"
 slug: best-crm-for-professional-services
 target_keyword: "professional services crm"
-meta_description: "9 CRMs for law, engineering, architecture and consulting firms. Compare tools that make partners' relationships shared, with prices for a firm of ten people."
+meta_description: "12 CRMs for law, engineering, architecture and consulting firms. Compare tools that make partners' relationships shared, with prices for a firm of ten people."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for professional services firms, what ten people pay, and how to get your partners to use one."
+updated: 2026-12-31
+summary: "The 12 best CRMs for professional services firms, what ten people pay, and how to get your partners to use one."
 ---
 
-# 9 Best CRMs for Professional Services in 2027
+# 12 Best CRMs for Professional Services in 2027
 
 Law firms, engineering offices, architecture studios and consultancies win much of their work through relationships. The difficulty is that each partner's contacts tend to stay in their own inbox and memory. When your firm bids for a new library, a colleague may know someone at the building department, and you might only find out after the bid has gone in.
 
 A CRM can turn those contacts into something the whole firm can use. Senior people rarely have time for data entry, though, so the best tools for this field do most of the recording themselves.
 
-This guide compares the 9 best CRMs for professional services, with the main features, strengths, limits and price for ten people. It also covers how to introduce a CRM to partners who are unsure about it.
+This guide compares the 12 best CRMs for professional services. One is made for law firms, one for architects and engineers, and one also runs your projects and billing. For each, you'll find the main features, strengths and limits, plus the price for ten people where it's public. It also covers how to introduce a CRM to partners who are unsure about it.
 
 ## What to look for in a CRM for professional services
 
@@ -29,7 +29,7 @@ Check what each tool leaves out as well. Time tracking and invoices often belong
 
 For the prices, say you run a structural engineering firm where ten people deal with clients, including two partners.
 
-## 9 best CRMs for professional services in 2027
+## 12 best CRMs for professional services in 2027
 
 Here are the best CRMs for professional services firms:
 
@@ -37,16 +37,19 @@ Here are the best CRMs for professional services firms:
 Tool | Domain | Best for | Records activity automatically | Price for 10 people
 Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes | [$590/month](/pricing/)
 Affinity | affinity.co | Firms that win work by introduction | Yes | [$20,000/year](https://www.affinity.co/pricing)
+InterAction+ | lexisnexis.com | Law firms | Yes | [Custom](https://www.lexisnexis.com/en-us/products/interaction/default.page)
+Unanet CRM | unanet.com | Architects, engineers and builders | Emails, calls and meetings | [Custom](https://unanet.com/crm-aec/crm-overview)
 Salesforce | salesforce.com | Large firms | With setup | [$250/month](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Outlook firms | Partly | [$650/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Attio | attio.com | Young firms | Emails and meetings | [$355/month](https://attio.com/pricing)
 Copper | copper.com | Google firms | Yes, from Gmail | [$590/month](https://www.copper.com/pricing)
+Scoro | scoro.com | Clients, projects and billing together | No email tracking | [$570/month](https://www.scoro.com/pricing/)
 HubSpot | hubspot.com | Seminars and guides | Emails | [$200/month](https://www.hubspot.com/products/sales)
 Capsule | capsulecrm.com | A simple tool at a low cost | Emails, on Growth | [$180/month](https://capsulecrm.com/pricing/)
 Pipedrive | pipedrive.com | Many small tenders | Emails, from Growth | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 ```
 
-And here are the monthly prices next to each other:
+And here are the monthly prices of eight general CRMs from the table next to each other:
 
 ![Bar chart of the monthly price for ten people: Capsule $180, HubSpot $200, Salesforce Starter $250, Attio $355, Omniscient $590, Copper $590, Dynamics $650 and Affinity $1,667](/assets/blog/best-crm-for-professional-services/ten-people.svg "Price for ten client-facing people on the plan listed in the table")
 
@@ -84,7 +87,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -100,7 +102,7 @@ Here are Omniscient's main features:
 - **No cheaper plan:** Ten people pay $590 a month, compared with $180 for Capsule Starter.
 - **Shorter track record:** It's a newer product than Salesforce or Dynamics 365, so try it with a few real clients first.
 
-Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $590 a month. If you want one system for clients, projects and billing, look for practice management software instead.
+Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $590 a month. If you want one system for clients, projects and billing, look at Scoro or at practice management software instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-professional-services&start=crm
@@ -142,7 +144,79 @@ Here are Affinity's main features:
 
 Affinity is the strongest tool here for finding out who knows whom. It suits firms with high fees and a business built on introductions. Smaller practices can get relationship suggestions from Dynamics 365 for less.
 
-### 3. Salesforce
+### 3. InterAction+
+
+- **Best for:** Law firms with several practice groups
+- **Pricing:** [Custom pricing, through sales](https://www.lexisnexis.com/en-us/products/interaction/default.page)
+
+InterAction+ is a CRM made for law firms by LexisNexis, the legal research company. It keeps the firm's contacts, meetings and business development work in one place, and it scores how strong each relationship is.
+
+Its main strength for lawyers is where it appears. The client information shows up inside Outlook, Word and Excel, so a partner can check a contact while writing an email. It also records and updates client data automatically, which cuts down on typing.
+
+Say your real estate group has worked for a hotel owner for years, and your tax group would like an introduction. Both teams can see the shared history and agree on who should call. You can also record who referred each client to the firm.
+
+Here are InterAction+'s main features:
+
+- **Relationship scores:** see how strong a connection is before you ask for an introduction
+- **Microsoft integration:** client details in Outlook, Word and Excel
+- **Referral tracking:** a record of who sends work to the firm
+- **Business development tracking:** follow opportunities across practice groups
+- **Key Client Radar:** important information about your biggest clients in one view
+- **Permission controls:** decide who can see client information
+- **Campaign tools:** group contacts and follow the results of your marketing
+- **LexisNexis content:** legal market information next to your client data
+
+**Pros**
+
+- **Designed around a law firm:** Practice groups, partners and referrals are part of the product.
+- **Fits Microsoft habits:** Lawyers can use it from Outlook and Word.
+- **Helps with conflict checks:** Past clients and relationships are on record, which gives you a place to look before you accept a case.
+
+**Cons**
+
+- **No public price:** You'll need a demo and a quote before you can compare it.
+- **Made for law only:** Engineers, architects and consultants should choose a different tool.
+- **More than a small practice may need:** A firm with a few lawyers and one practice group could use a simpler CRM.
+
+InterAction+ belongs on the shortlist of any law firm where practice groups share clients. In your demo, ask for the total cost in the first year with setup included. A smaller firm that mainly wants its emails and meetings recorded can look at Omniscient or Copper first.
+
+### 4. Unanet CRM
+
+- **Best for:** Architecture, engineering and construction firms that write a lot of proposals
+- **Pricing:** [Custom pricing, through sales](https://unanet.com/crm-aec/crm-overview)
+
+Unanet CRM is a CRM for architecture, engineering and construction firms, and it used to be called Cosential. It follows a project from the first rumor to the signed contract, and it keeps the information your marketing team needs to write the proposal.
+
+That second part is the reason to consider it. When you bid on a bridge repair, the client wants to see similar projects and the people who'd do the work. Unanet stores your past projects and staff details beside the bid, so nobody has to search old folders for them.
+
+It also helps you decide what to bid on. You can set up a go or no-go form with weighted questions, such as "Do we know the client?" and "Have we done this before?" Your team gives each bid a score before anyone spends a week on it.
+
+Here are Unanet CRM's main features:
+
+- **Outlook access:** see contacts and move bids through their stages from your inbox
+- **Activity tracking:** emails, calls and meetings are followed on each opportunity
+- **Go or no-go forms:** score a bid against questions you choose
+- **Proposal content:** project and staff information ready to use
+- **Backlog and capacity:** see the work you've won and whether you have people for the next job
+- **Champ Agents:** AI help with relationships, bids and proposals
+- **Forecasts:** compare expected sales with results
+- **Integrations:** Procore, Viewpoint, Sage and Trimble
+
+**Pros**
+
+- **Speaks your language:** Pursuits, backlog and teaming partners are already in the product.
+- **Saves time on proposals:** The details you reuse are kept with your projects.
+- **Long history in the field:** It has served these firms for more than 20 years.
+
+**Cons**
+
+- **No public price:** You have to speak to sales first.
+- **Too specialized for other firms:** Lawyers and management consultants won't use the project features.
+- **Needs good data:** Proposal content only helps if someone enters past projects and keeps staff details current.
+
+Unanet CRM is a strong choice for our example engineering firm if it answers several formal bids each month. If most of your jobs come from a phone call and a short quote, Capsule or Pipedrive will be easier and quicker to set up.
+
+### 5. Salesforce
 
 - **Best for:** Large firms with several offices
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
@@ -178,7 +252,7 @@ Here are Salesforce's main features:
 
 Salesforce is a natural choice for a large firm with its own IT team. Ten people pay $250 a month on Starter, but a firm that size may not need what makes Salesforce worthwhile. Copper or Attio would be quicker to adopt.
 
-### 4. Dynamics 365 Sales
+### 6. Dynamics 365 Sales
 
 - **Best for:** Firms that work in Outlook and Teams
 - **Pricing:** Professional is $65 per user a month, paid yearly
@@ -213,7 +287,7 @@ Here are Dynamics 365's main features:
 
 This is a strong option for a firm that already runs on Microsoft and has some budget. Ask for one quote covering setup and licenses, since the $650 a month for ten people on Professional leaves out the features you'd most likely want. Firms on Google should choose Copper.
 
-### 5. Attio
+### 7. Attio
 
 - **Best for:** Younger firms that want a modern, flexible CRM
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
@@ -249,7 +323,7 @@ Here are Attio's main features:
 
 Attio works well for a small firm that's comfortable with new software. Ten people pay $355 a month on Plus or $811 on Pro, so consider how large you'll be in a year. If you need built-in project tracking, Copper or Capsule is a better match.
 
-### 6. Copper
+### 8. Copper
 
 - **Best for:** Studios and consultancies on Google Workspace
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
@@ -287,7 +361,43 @@ Here are Copper's main features:
 
 Copper is an easy choice for a small firm on Google Workspace. Ten people on Professional pay $590 a month. If you only need contacts and simple boards, Capsule does that for less.
 
-### 7. HubSpot
+### 9. Scoro
+
+- **Best for:** Consultancies and studios that want clients, projects and invoices in one system
+- **Pricing:** [From $17 per user a month](https://www.scoro.com/pricing/) for a small set of apps, with a minimum of five users. The complete set, with the CRM, is $57
+
+Scoro is a professional services platform with a CRM, project planning and billing. This kind of software is often called PSA, for professional services automation. It runs the whole job, from the first quote to the last invoice, and the CRM is one of eight apps you can combine.
+
+It solves a problem the other tools on this page mostly leave to separate software. You send a quote, the client approves it through a link, and it becomes the project's budget. As people record their hours, you can see how much of the fee is left and whether the job still makes money.
+
+For our engineering firm, that would replace the CRM, the time sheets and the invoicing tool. It would also mean that everyone has to use Scoro every day, which is a larger change than adding a CRM.
+
+Here are Scoro's main features:
+
+- **Contact cards:** people and companies with their deals, projects and invoices
+- **Sales pipeline:** see where each deal is and how long it's been open
+- **Quotes:** branded PDFs that clients can approve online
+- **Projects and time tracking:** compare hours with the budget
+- **Resource planning:** find out who's free before you promise a date
+- **Client billing:** turn recorded hours into invoices
+- **Accounting links:** Xero, QuickBooks and Sage Intacct
+- **AI assistant:** ask questions in Scoro, Slack, Claude or ChatGPT
+
+**Pros**
+
+- **The whole job in one place:** Sales, delivery and billing share the same information.
+- **You choose the apps:** You can begin with a few and add more later.
+- **Shows which clients are profitable:** Time and costs are connected to each one.
+
+**Cons**
+
+- **A bigger project to introduce:** It changes how people plan, record time and send invoices.
+- **No email tracking:** Scoro says this isn't part of its CRM, so you'd need another way to see who has been in touch with a client.
+- **Minimum of five users:** Very small practices pay for seats they may not need.
+
+Scoro is a great option if your firm loses more time between the sale and the invoice than it does finding work. Ten people pay $570 a month for the complete set. If you already have project and billing software that works well, choose a CRM on its own.
+
+### 10. HubSpot
 
 - **Best for:** Firms that publish guides and run seminars
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -325,7 +435,7 @@ Here are HubSpot's main features:
 
 HubSpot is a good fit if your firm writes and speaks often. Ten people pay $200 a month on Starter. If most of your work comes from long-standing relationships, start with a tool that maps them, such as Affinity.
 
-### 8. Capsule
+### 11. Capsule
 
 - **Best for:** Firms that want a simple CRM at a low cost
 - **Pricing:** Free for two users, then Starter is $18 per user a month
@@ -362,7 +472,7 @@ Here are Capsule's main features:
 
 Capsule is very good value for a small firm with straightforward needs. Growth is the better plan for this kind of firm, at $360 a month for ten, because email sync keeps the records current. If finding introductions matters most, Affinity will do more.
 
-### 9. Pipedrive
+### 12. Pipedrive
 
 - **Best for:** Firms that send many small bids
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -441,6 +551,8 @@ A CRM keeps the emails, the meetings and the dates, so the history isn't lost. T
 
 ## Which CRM is best for professional services?
 
+If you run a law firm with several practice groups, ask for a demo of InterAction+. Architecture and engineering firms that write many proposals should see Unanet CRM. Scoro is the one to try if you also want projects and invoices in the same system.
+
 Large firms with their own IT team should look at Salesforce, or at Dynamics 365 if they use Microsoft. If you win high-value work through introductions, get a quote from Affinity. If keeping costs low matters most, choose Capsule.
 
 If your partners know many people and little of it is recorded, try [Omniscient](/).
@@ -459,7 +571,7 @@ A: It's a CRM for firms that sell what they know, such as law, engineering, arch
 Q: Why do CRMs fail in professional services firms?
 A: Often because the senior people don't have time to enter anything. A tool that saves emails and meetings by itself has a much better chance.
 Q: Does a professional services CRM include time tracking?
-A: Often not. Time, projects and billing are handled by practice management or PSA software. You can connect the two, or pass over the key details when you win a job.
+A: Often not. Time, projects and billing are usually handled by practice management or PSA software. Scoro is an exception, because it combines them with a CRM. You can connect the two, or pass over the key details when you win a job.
 Q: Can partners keep some contacts private?
 A: In many CRMs, yes. In Omniscient, each person chooses what the team can see from their inbox. Whichever one you choose, look at the settings before you start and show them to the partners on day one.
 ```

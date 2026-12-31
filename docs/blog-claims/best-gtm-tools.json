@@ -181,6 +181,66 @@
       "claim": "20 demo requests a month, a workflow with 30 steps, 50 people for a data test, first 20 emails and a 20 company trial",
       "status": "example",
       "evidence": "Sample sizes used as advice or examples"
+    },
+    {
+      "id": "instantly",
+      "claim": "Growth $47 a month with 1,000 uploaded contacts and 5,000 emails, Hypergrowth $107 with 25,000 contacts, 125,000 emails and the built-in CRM; unlimited email accounts and warm-up; 1,500 lead credits for $47 a month; database of over 450 million B2B leads; Growth plus the smallest credit pack $94",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "instantly-features",
+      "claim": "Email, LinkedIn and webhook sequences, AI-written sequences, Unibox with AI reply labels",
+      "status": "supported",
+      "evidence": "https://instantly.ai/outreach (read December 31, 2026)"
+    },
+    {
+      "id": "instantly-crm",
+      "claim": "CRM with email, calls, texts and tasks, unlimited seats, HubSpot through API and webhooks",
+      "status": "supported",
+      "evidence": "https://instantly.ai/crm (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo",
+      "claim": "Packages start at $3,000 a year; free trial; unlimited users; pay once per record with free updates for 12 months; tasks pause when credits run out; spend limits by user or team; intent signals, WebSights, agents and playbooks, Chorus, ad audience push to LinkedIn and Meta on every package; 3 custom intent topics on Enterprise only",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-data",
+      "claim": "420 million contacts, 145 million companies, 300+ attributes including technology and funding",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/products/sales (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-terms",
+      "claim": "The license terms do not allow cancelling partway through",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/legal/ltc (read December 31, 2026)"
+    },
+    {
+      "id": "rb2b",
+      "claim": "Free 150 resolutions a month at company level; Starter $79 with person-level and LinkedIn URLs to Slack or Teams; Pro from $149 with business emails, Hot Pages, Hot Leads, HubSpot, Salesforce, Clay, Apollo and Zapier; person-level is US only, company-level is global; 7-day Pro+ trial, no card",
+      "status": "supported",
+      "evidence": "https://www.rb2b.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "rb2b-install",
+      "claim": "One script in the site header; sends names and LinkedIn profiles; coverage figures differ between the pricing page and the FAQ, so none are given",
+      "status": "supported",
+      "evidence": "https://www.rb2b.com/faq (read December 31, 2026)"
+    },
+    {
+      "id": "rb2b-consent",
+      "claim": "A consent management tool is required when using company-level identification",
+      "status": "supported",
+      "evidence": "https://www.rb2b.com/gdpr (read December 31, 2026)"
+    },
+    {
+      "id": "outreach",
+      "claim": "By quote: seats plus AI credits; Essentials 10,000 credits, Core 25,000 with sequences, Plus 50,000, Pro 100,000; Outreach Voice and MCP on every package; research and personalization agents from Core; transcription, live coaching and deal management on Essentials, Plus and Pro",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read December 31, 2026)"
     }
   ]
 }

@@ -1,19 +1,19 @@
 ---
-title: "8 Best Data Enrichment Tools in 2027"
+title: "11 Best Data Enrichment Tools in 2027"
 slug: best-data-enrichment-tools
 target_keyword: "data enrichment tools"
-meta_description: "Compare 8 data enrichment tools that fill in missing emails, job titles and company details. See main features, real prices and how to test the match rate."
+meta_description: "Compare 11 data enrichment tools that fill in missing emails, job titles and company details. See main features, real prices and how to test the match rate."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 data enrichment tools that fill in missing emails, titles and company details, with features, prices, and a simple test for accuracy."
+updated: 2026-12-31
+summary: "11 data enrichment tools that fill in missing emails, titles and company details, with features, prices, and a simple test for accuracy."
 ---
 
-# 8 Best Data Enrichment Tools in 2027
+# 11 Best Data Enrichment Tools in 2027
 
 Data enrichment tools take an incomplete contact, such as a name and a company, and fill in the rest: job title, work email, phone number, company size and more. They're useful after a trade fair, before an email campaign, or whenever half the fields in your CRM are empty.
 
-The tools differ in where they get their data, how accurate it is and how you pay. This guide compares the 8 best data enrichment tools so you can choose one for the size of your list and the regions you sell in.
+The tools differ in where they get their data, how accurate it is and how you pay. This guide compares the 11 best data enrichment tools so you can choose one for the size of your list and the regions you sell in.
 
 Once you have a shortlist, use the 50-person test near the end. It shows what each correct record really costs, which is a better guide than an advertised match rate.
 
@@ -40,17 +40,20 @@ What you talked about | [- Never] | Only your own notes, emails and calls have t
 - **How data gets into your CRM:** Direct sync saves you from exporting and importing files, but it's often on a higher plan.
 - **Updates:** People change jobs, so ask if refreshing a record costs extra.
 
-## The 8 best data enrichment tools compared
+## The 11 best data enrichment tools compared
 
 ```tools
 Tool | Domain | Fills in | Starts at | Best for
 Omniscient | tryomniscient.com | Contacts, plus facts from your calls | $59/seat/month billed yearly | Your own conversations
 Clay | clay.com | Anything you can describe | $0 | Hard-to-find details
+FullEnrich | fullenrich.com | Emails and mobiles | $29/month | Filling gaps in a list
 Apollo | apollo.io | Contacts and companies | $0 | Enriching and emailing
 ZoomInfo | zoominfo.com | Contacts and companies | $3,000 a year | Large databases
 Cognism | cognism.com | Contacts, checked mobiles | By quote | Europe
+Dropcontact | dropcontact.com | Business emails and company details | €29/month | Strict privacy rules
 Lusha | lusha.com | Contacts | $0 | Small lists
 Attio | attio.com | Companies and people | $0 | Automatic enrichment
+People Data Labs | peopledatalabs.com | People and companies, by API | $0, without contact details | Developers
 Clarify | clarify.ai | Contacts and companies | $0 | Startups
 ```
 
@@ -141,7 +144,42 @@ Here are Clay's main features:
 
 Clay is the best choice for hard cases and unusual questions, as long as someone enjoys building in tables. Flex at $50 a month is enough for a first project, and Launch at $185 adds more credits and job change signals. If you only need emails for a hundred people, Lusha is simpler.
 
-### 3. Apollo
+### 3. FullEnrich
+
+- **Best for:** Finding emails and mobiles that one database misses
+- **Pricing:** Starts at [$29 a month](https://fullenrich.com/pricing) for 500 credits, or $55 for 1,000, billed monthly. The trial has 50 free credits
+
+FullEnrich is a waterfall enrichment tool that checks more than 20 data vendors for each contact. You upload a file or sync a list from HubSpot, and it works through the vendors most likely to know people in that country.
+
+It does one part of what Clay does, with far less to set up. You don't build a table or choose the order of the sources. You get back an email or phone number that's been checked, or you aren't charged.
+
+A work email costs 1 credit, a personal email 3 and a mobile number 10. So 1,000 credits could buy 1,000 work emails, 100 mobiles or a mix.
+
+Here are FullEnrich's main features:
+
+- **Waterfall over 20+ vendors:** chosen by where the person is
+- **Email and phone checks:** done before a result is counted
+- **File upload:** complete a CSV or Excel list in one go
+- **People and company search:** with more than 30 filters
+- **Reverse email lookup:** turn an address into a full profile for 1 credit
+- **CRM, API and MCP connections:** on every paid plan
+- **Unlimited users:** at no extra charge
+
+**Pros**
+
+- **You pay for results only:** A contact that can't be found costs nothing.
+- **Credits last longer than a month:** They roll over for 3 months on monthly billing, and 12 on yearly.
+- **Easy to try:** 50 credits are enough for the 50-contact test below, and you don't need a card.
+
+**Cons**
+
+- **Mobiles are expensive:** At 10 credits each, 100 numbers use up the $55 plan.
+- **No research on custom questions:** For "Which of these firms opened a second office?", you'd need Clay.
+- **No email sending listed:** Its plans cover finding people and their details, so you'll contact them from another tool.
+
+FullEnrich is a strong choice for a sales team that has names and needs a way to reach them. A team of any size can share the $29 plan. If you want to write to those people from the same tool, Apollo saves you a step.
+
+### 4. Apollo
 
 - **Best for:** Filling in a list and contacting it from the same tool
 - **Pricing:** Free is [$0](https://www.apollo.io/pricing). Basic is $49 per seat a month and Professional $79, both billed yearly
@@ -173,7 +211,7 @@ Here are Apollo's main features:
 
 Choose Apollo if the same people will enrich the list and write to it. Three users on Basic pay $147 a month. For a one-time clean-up, a credit-based tool such as Lusha costs less.
 
-### 4. ZoomInfo
+### 5. ZoomInfo
 
 - **Best for:** Large databases that need constant upkeep
 - **Pricing:** Packages start at [$3,000 a year](https://www.zoominfo.com/pricing), and Pro starts at $10,000. Enterprise is by quote
@@ -206,7 +244,7 @@ Here are ZoomInfo's main features:
 
 ZoomInfo pays off for companies with tens of thousands of records and several teams using them. Small teams should start with one of the tools that has a free plan.
 
-### 5. Cognism
+### 6. Cognism
 
 - **Best for:** European contacts and phone numbers
 - **Pricing:** [By quote](https://www.cognism.com/pricing). One credit reveals one contact
@@ -239,7 +277,41 @@ Here are Cognism's main features:
 
 Cognism is the one to shortlist if your reps phone buyers in Europe. Ask for a sample of 50 contacts from your own market before you sign. If you sell mostly by email, Apollo or Clay will cost less to try.
 
-### 6. Lusha
+### 7. Dropcontact
+
+- **Best for:** Companies with strict privacy rules, above all in Europe
+- **Pricing:** Starter is [€29 a month](https://www.dropcontact.com/pricing) for 500 credits and Growth is €35, both billed monthly. You get 50 free credits to try it
+
+Dropcontact is a French email finding and CRM cleaning tool that doesn't keep a database of contacts. It works out a person's business email with its own algorithms, checks it and gives you the result. The work is done on servers in the EU.
+
+That approach is easier to explain to a data protection officer, because you aren't buying a stored list of people. You're completing records you already have.
+
+Dropcontact also tidies up. It corrects first and last names that were swapped, standardizes company details and merges files that overlap. Larger companies can connect it to HubSpot, Salesforce or Pipedrive so that new records are completed and duplicates are merged as they appear.
+
+Here are Dropcontact's main features:
+
+- **Business email finder:** with its own address checks
+- **File enrichment:** upload a CSV, Excel or text file
+- **Google Sheets add-on, API and MCP:** from Starter
+- **Company data and LinkedIn details:** from Growth
+- **Job change detection:** from Growth
+- **CRM suite:** automatic enrichment and duplicate merging, on the custom Enterprise plan
+
+**Pros**
+
+- **Built around GDPR:** That's the EU law on personal data, and Dropcontact doesn't pass your contacts to outside data vendors.
+- **Cleans as well as fills:** Names, companies and duplicates are corrected in the same pass.
+- **You pay when it finds something:** Failed searches don't use credits.
+
+**Cons**
+
+- **Few phone numbers:** Mobiles come only with the CRM suite, taken from signatures in your own team's emails.
+- **Direct CRM connection is by quote:** On Starter and Growth, you work with files, Google Sheets or the API.
+- **Starter credits don't carry over:** You need Growth to keep what you haven't used.
+
+Dropcontact is a good fit for an email-led team that has to answer careful questions about where its data comes from. At €35 a month, Growth is the better value for most, because unused credits stay. If your reps depend on the phone, Cognism is a closer match.
+
+### 8. Lusha
 
 - **Best for:** Small lists you want completed quickly
 - **Pricing:** Free is [$0](https://www.lusha.com/pricing/) with 40 credits a month. Billed yearly, Starter is $37.45 a month with 400 credits, Pro is $52.45 with 600 and Premium is $299.95 with 3,400
@@ -272,7 +344,7 @@ Here are Lusha's main features:
 
 Lusha suits one or two people with lists of a few hundred contacts. At $37.45 a month, Starter covers up to 400 emails. For thousands of records or unusual details, choose Clay.
 
-### 7. Attio
+### 9. Attio
 
 - **Best for:** Teams that want enrichment to happen automatically
 - **Pricing:** [Free](https://attio.com/pricing) for three users. Billed yearly, Plus is $40 a month with one seat, then $35 a seat, and Pro is $100 with one seat, then $79 a seat
@@ -305,7 +377,41 @@ Here are Attio's main features:
 
 Attio is a good answer if you also need a CRM and don't want to run enrichment projects. Four people on Plus pay $145 a month. If you're happy with your current CRM, choose a tool that connects to it.
 
-### 8. Clarify
+### 10. People Data Labs
+
+- **Best for:** Developers who are adding data to their own product or system
+- **Pricing:** Free for up to 100 records a month without contact details. Pro starts at [$98 a month](https://www.peopledatalabs.com/pricing/person) for 350 records
+
+People Data Labs is a data company that supplies information on people and businesses through an API. An API is a connection that lets one piece of software ask another for data. In practice, your own system sends a name and company, and gets a full profile back.
+
+You could use it to complete each new sign-up in your app, or to refresh a large customer table every quarter. There's an option to enrich a CSV file too, but most of the product assumes that a developer is involved.
+
+Large buyers can license the data in bulk and have it delivered to a tool such as Snowflake, where companies keep and study their data.
+
+Here are People Data Labs's main features:
+
+- **Person and company APIs:** enrich, search and clean records
+- **Work history and skills:** detailed profiles built from resume data
+- **Company data:** size, industry and how headcount changes
+- **Job postings:** a newer dataset, still in beta
+- **CSV enrichment:** on Pro
+- **Bulk delivery:** through AWS, Google Cloud or Snowflake, on Enterprise
+
+**Pros**
+
+- **Flexible:** You decide which fields to ask for and where they go.
+- **Useful depth on careers:** Past jobs and skills help with recruiting and research as well as sales.
+- **Clear documentation:** The guides and free plan let a developer build a test before you pay.
+
+**Cons**
+
+- **Needs a developer:** A sales team can't get much from it alone.
+- **No emails or phones on Free:** They're hidden until you move to Pro.
+- **Small volumes are costly:** The first Pro level works out at 28 cents a record.
+
+People Data Labs is the right kind of tool when data has to flow into software you've built. For a list that a salesperson needs finished this week, FullEnrich or Lusha will be quicker and cheaper.
+
+### 11. Clarify
 
 - **Best for:** Startups without a budget for data
 - **Pricing:** [Free](https://www.clarify.ai/pricing) with 1,000 credits a month. Starter is $40 a month for the workspace and Growth is from $1,000 a month, both billed yearly
@@ -377,11 +483,14 @@ This is information about real people, so handle it with care. Know where the to
 ## Which data enrichment tool should you choose?
 
 - **Hard-to-find details:** Clay
+- **Emails and mobiles that other tools missed:** FullEnrich
 - **A small list you need today:** Lusha
 - **Enriching and emailing in one place:** Apollo
 - **Phone numbers in Europe:** Cognism
+- **Strict privacy rules and messy records:** Dropcontact
 - **A very large database:** ZoomInfo
 - **Enrichment inside a new CRM:** Attio or Clarify
+- **Data for software you build:** People Data Labs
 - **Facts from your own emails and calls:** [Omniscient](/product/clean-data/)
 
 Choose two that match your needs and run the 50-contact test on both this week. Several have a free plan or a trial, so it may cost you nothing but an hour. You'll finish with a clear answer for your own market, and a head start on a cleaner list.
@@ -393,10 +502,10 @@ Q: What is data enrichment?
 A: It means taking a short record, such as a name and a company, and filling in the missing details: job title, email, phone number and company size.
 
 Q: What is waterfall enrichment?
-A: The tool asks one data source, and if that one doesn't have the answer, it asks the next until something turns up. Clay, Apollo, Lusha and Clarify all do it.
+A: The tool asks one data source, and if that one doesn't have the answer, it asks the next until something turns up. Clay, FullEnrich, Apollo, Lusha and Clarify all do it.
 
 Q: Is there a free data enrichment tool?
-A: Clay, Apollo and Lusha have free plans that handle a small list. Attio fills in companies on its free plan for up to three people, and Clarify includes enrichment on its free plan.
+A: Clay, Apollo and Lusha have free plans that handle a small list, and FullEnrich and Dropcontact each give you 50 free credits. Attio fills in companies on its free plan for up to three people, and Clarify includes enrichment on its free plan.
 
 Q: How often should you enrich your CRM?
 A: Do it when a contact is added, and again before you contact them after a long break, because people change jobs often.

@@ -120,14 +120,14 @@ These four all send email. They differ mainly in the type of business they were 
 |---|---|---|---|
 | [ActiveCampaign](https://www.activecampaign.com/platform/marketing-automation) | Small businesses with longer customer journeys | Builds a flow from a description, flags broken steps with a fix | [Plans](https://www.activecampaign.com/pricing) by number of contacts |
 | [Klaviyo](https://www.klaviyo.com/solutions/ai) | Online shops | Drafts whole campaigns from a goal, picks the channel per customer | [Free](https://www.klaviyo.com/pricing) for up to 250 active profiles |
-| [Brevo](https://www.brevo.com/ai/) | Smaller budgets, email and text | Writes content, suggests groups, picks the send time | [Free plan](https://www.brevo.com/pricing), automation listed from Standard |
+| [Brevo](https://www.brevo.com/ai/) | Smaller budgets, email and text | Writes content, suggests groups, picks the send time | [Free plan](https://www.brevo.com/pricing), automation for up to 2,000 contacts |
 | [HubSpot](https://www.hubspot.com/products/marketing/marketing-automation) | Marketing and sales on one database | Workflows and lead scoring next to the CRM | [Plans](https://www.hubspot.com/pricing/marketing) by tier and contacts |
 
 **ActiveCampaign** gives you detailed control over a journey. You can start one from 45 different triggers, including page visits, purchases and deal changes, and mix email, SMS and WhatsApp steps. That depth is helpful for a long sales cycle, and more than you need if you only send one reminder.
 
 **Klaviyo** is the natural choice when your orders come through a web shop. Its free plan includes 500 emails a month, which is enough to test a small campaign. Several of the AI features are priced separately: Composer, which drafts campaigns, is $20 a month, and the Personalization add-on with AI timing and product suggestions is $100 a month.
 
-**Brevo** suits a business that wants email, text messages and AI writing without a large budget. Before you sign up, check that the plan you're considering includes automation, since it's listed from Standard.
+**Brevo** suits a business that wants email, text messages and AI writing without a large budget. Automation is on every plan, [up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter and without a limit from Standard.
 
 **HubSpot** makes sense if your sales team already uses its CRM, because workflows can draw on the same customer records. Basic automation is available free, and the more advanced features come with the paid Marketing Hub plans.
 

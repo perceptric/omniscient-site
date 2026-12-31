@@ -1,0 +1,132 @@
+{
+  "evidence_scope": "Pricing and product pages of all 12 tools, read December 26 to 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-features",
+      "claim": "808 million professionals; 500 verified contacts a month per seat, 4 cents each extra; 2 prospecting agents per seat; email and LinkedIn sequences that stop on a reply, sent from your own mailbox; website visitors; hiring signals; custom fields and objects; notes and suggested deal updates from Google Meet, Zoom and Teams transcripts; meeting briefs; Chrome extension for people at any company website; MCP and API",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (read December 30, 2026)"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, shared fact sheets)"
+    },
+    {
+      "id": "builtwith",
+      "claim": "BuiltWith: free single lookups forever; Basic $295 a month (2 technologies), Pro $495 and Team $995 (unlimited); 2 months free yearly; cancel any time; usage alerts, filters by spend, location and industry; public names, titles and emails; Salesforce, HubSpot, Dynamics 365, Zoho CRM, Close",
+      "status": "supported",
+      "evidence": "https://builtwith.com/plans and https://builtwith.com/"
+    },
+    {
+      "id": "crunchbase",
+      "claim": "Crunchbase Pro $49 a month billed annually for the first year ($79 struck through, 38% off) or $99 monthly, 1 seat; Business from $199 a month billed annually with Salesforce, HubSpot, Zapier and Outreach; private company profiles, funding, heat and growth scores, search, Chrome extension",
+      "status": "supported",
+      "evidence": "https://www.crunchbase.com/buy/select-product and https://about.crunchbase.com/pricing/"
+    },
+    {
+      "id": "storylane",
+      "claim": "Storylane yearly: Free 1 published demo with unlimited views, lead capture and basic analytics; Starter $40, Growth $500 with 5 creators and HTML demos, Premium $1,200 with 10 seats and Salesforce; monthly $50, $625, $1,500; HubSpot from Starter",
+      "status": "supported",
+      "evidence": "https://www.storylane.io/plans (both toggles read in a browser)"
+    },
+    {
+      "id": "chilipiper",
+      "claim": "Chili Piper Growth from $1,250 a month with 15 seats then $45; Scale from $3,500 with 30 seats; contract lengths from 1 year; form scheduling, CRM routing, equitable distribution and follow-up on missed meetings from Growth; Site Concierge on Scale",
+      "status": "supported",
+      "evidence": "https://www.chilipiper.com/pricing and https://www.chilipiper.com/"
+    },
+    {
+      "id": "fathom",
+      "claim": "Fathom Free with unlimited recordings and summaries; Premium $16 yearly or $20 monthly; Team $15 or $19; Business $25 or $34; 2-user minimum on Team and Business; CRM sync for up to 3 users per domain on Free, Premium and Team; bot-free capture in beta on Mac",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing"
+    },
+    {
+      "id": "instantly",
+      "claim": "Instantly monthly billing: Growth $47 (1,000 contacts, 5,000 emails), Hypergrowth $107 (25,000 contacts, 125,000 emails, CRM), Light Speed $358; unlimited mailboxes and warmup; Instantly Credits are a separate tab",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing"
+    },
+    {
+      "id": "commonroom",
+      "claim": "Common Room Essential $2,500 a month billed annually, 5 seats; website deanonymization 1,000 a month on Essential and Advanced; product signals add-on below Enterprise; job change tracking",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/pricing/ and https://www.commonroom.io/"
+    },
+    {
+      "id": "g2",
+      "claim": "G2 Buyer Intent covers G2, Capterra, Software Advice and GetApp; company-level; add-on to paid G2 plans with no public add-on price; free retroactive look at the past 30 days; Salesforce, HubSpot, Marketo",
+      "status": "supported",
+      "evidence": "https://sell.g2.com/buyer-intent, https://sell.g2.com/plans, https://documentation.g2.com/docs/buyer-intent"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free 75 credits a month; Basic $49 yearly or $65 monthly; Professional $79 or $99; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; intent topics 1, 6, 6; A/B from Professional; recording 150 or 4,000 minutes; credits expire each cycle; same plan for every seat",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (docs/blog-tool-facts.md, read December 31, 2026)"
+    },
+    {
+      "id": "clay",
+      "claim": "Clay: Free 100 credits; Flex $50; Launch $167 yearly or $185 monthly; Growth $446 or $495; phones from Flex, signals from Launch, CRM sync from Growth; unlimited users; waterfall and Claygent on every plan",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (docs/blog-tool-facts.md, read December 31, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot: free for up to 2 users; Starter from $20 a seat; Professional $90 to $100 plus $1,500 onboarding; sequences from Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "free",
+      "claim": "Apollo, Clay, Storylane, Fathom and HubSpot have free plans at $0; the linked post is titled 13 best CRMs for B2B SaaS",
+      "status": "supported",
+      "evidence": "The pricing pages above; docs/blog-queue.csv"
+    },
+    {
+      "id": "omni-3",
+      "claim": "Three seats cost $177",
+      "status": "math",
+      "evidence": "3 x $59 = $177"
+    },
+    {
+      "id": "cr-year",
+      "claim": "Common Room Essential is $30,000 a year",
+      "status": "math",
+      "evidence": "$2,500 x 12 = $30,000"
+    },
+    {
+      "id": "hs-3",
+      "claim": "Three reps on Professional pay at least $270 a month",
+      "status": "math",
+      "evidence": "3 x $90 = $270"
+    },
+    {
+      "id": "payback",
+      "claim": "With 80% gross margin and a 12-month payback: $1,920, $9,600 and $32,000 on $2,400, $12,000 and $40,000 contracts",
+      "status": "math",
+      "evidence": "0.8 x $2,400; 0.8 x $12,000; 0.8 x $40,000"
+    },
+    {
+      "id": "leads-math",
+      "claim": "Five customers at one in five demos is 25 demos; one demo in 25 companies is 625 companies",
+      "status": "math",
+      "evidence": "5 x 5 = 25; 25 x 25 = 625"
+    },
+    {
+      "id": "examples",
+      "claim": "Sample sizes: 1 to 20 people, 50 to 300 employees, a team of 20, 48 leads in the screenshot, 50 people saved, ten reps, ten customers, 100 to 200 companies, 200 people then 5,000, 300 possible customers, ten demo requests, ten minutes, $8 million raised",
+      "status": "example",
+      "evidence": "Workloads and sizes used as 'say' or 'if' examples; 48 is in the product screenshot"
+    }
+  ]
+}

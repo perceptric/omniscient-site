@@ -223,6 +223,54 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "count-12",
+      "claim": "The list compares 12 CRMs",
+      "status": "math",
+      "evidence": "the 12 numbered reviews and 12 table rows in the post"
+    },
+    {
+      "id": "close",
+      "claim": "Essentials $35 and Growth $99 a user a month billed yearly; calling and texting on every plan with usage on top; unlimited users and leads from Essentials; Workflows and Power Dialer from Growth; Chloe, AI Agents and MCP on every plan; Call Assistant $50 a month plus $0.02 a recorded minute; free data move",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (docs/blog-prices.md, read December 26, 2026)"
+    },
+    {
+      "id": "close-asana",
+      "claim": "Zapier template creates Asana projects from templates for a new lead status in Close; completed Asana tasks can trigger a note in Close",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/asana/integrations/close (read December 31, 2026)"
+    },
+    {
+      "id": "streak",
+      "claim": "Pro $49 and Pro+ $69 a user a month billed yearly; automations, Zapier, Slack and Calendly from Pro+; one plan per team, no view-only price; 50 mail merge sends a day on Free; unlimited records, enrichment, MCP and setup help on paid plans",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "streak-asana",
+      "claim": "Zapier template creates Asana tasks when boxes change stage in Streak",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/asana/integrations/streak (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29, Pro $49 and Enterprise $99 (5 users minimum) a user a month billed yearly; automatic contact details; no limits on contacts or pipelines; campaigns from Growth, multi-step from Pro; permissions and custom reports from Pro; data import by Salesflare on Enterprise; 30-day trial, no card; Gmail, Outlook, LinkedIn, iOS and Android",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "salesflare-asana",
+      "claim": "Zapier connects Asana and Salesflare, with triggers such as New Opportunity and no ready-made template shown",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/asana/integrations/salesflare and https://zapier.com/apps/salesflare/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "added-teams",
+      "claim": "Three people: Close Essentials 3 x $35 = $105; Streak Pro+ 3 x $69 = $207; Salesflare Growth 3 x $29 = $87; Close Growth is $99 - $35 = $64 more",
+      "status": "math",
+      "evidence": "the prices above"
     }
   ]
 }

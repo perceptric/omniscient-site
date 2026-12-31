@@ -181,6 +181,60 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "interaction",
+      "claim": "InterAction+ is a CRM for law firms by LexisNexis with relationship scoring, Key Client Radar and exclusive LexisNexis content; no public price, demo on request",
+      "status": "supported",
+      "evidence": "https://www.lexisnexis.com/en-us/products/interaction/default.page (read December 31, 2026)"
+    },
+    {
+      "id": "interaction-work",
+      "claim": "Client data in Outlook, Word and Excel; automation records and updates client data; referral tracking; cross-practice collaboration",
+      "status": "supported",
+      "evidence": "https://www.lexisnexis.com/en-us/products/interaction/by-role/attorneys-and-partners.page (read December 31, 2026)"
+    },
+    {
+      "id": "interaction-faq",
+      "claim": "Permission tools, campaign segments and tracking, and records that help with conflict checks",
+      "status": "supported",
+      "evidence": "https://www.lexisnexis.com/en-us/products/interaction/why-interaction-plus/faq.page (read December 31, 2026)"
+    },
+    {
+      "id": "unanet",
+      "claim": "Unanet CRM is built for architecture, engineering and construction, formerly Cosential; more than 20 years; Outlook relationship management, proposal generation, Champ Agents; Viewpoint, Procore, Sage and Trimble; no public price",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-aec/crm-overview (read December 31, 2026)"
+    },
+    {
+      "id": "unanet-pipeline",
+      "claim": "Drag-and-drop stages in Outlook; automatic tracking of email, calls and meetings; weighted go/no-go forms; backlog and resource capacity; projections against actuals",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-aec/pipeline (read December 31, 2026)"
+    },
+    {
+      "id": "scoro",
+      "claim": "Scoro has 8 core apps, combinations from $17 a user a month with a minimum of 5 users; the end-to-end set with CRM is $57; 14-day trial with no card; for consultancies, agencies, architecture and engineering",
+      "status": "supported",
+      "evidence": "https://www.scoro.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "scoro-crm",
+      "claim": "Contact cards linked to deals, projects and financial documents; quotes approved through a link and converted into a budget; deal age shown; no email tracking; accounting links; ELI assistant in Scoro, Slack, Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.scoro.com/apps/crm-and-pipeline/ and https://www.scoro.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "scoro-ten",
+      "claim": "Ten people on the complete Scoro set pay $570 a month",
+      "status": "math",
+      "evidence": "10 x $57 = $570"
+    },
+    {
+      "id": "count-12",
+      "claim": "The list compares 12 CRMs",
+      "status": "math",
+      "evidence": "Counted in the post"
     }
   ]
 }

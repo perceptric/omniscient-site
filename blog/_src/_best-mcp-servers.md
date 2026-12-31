@@ -1,21 +1,21 @@
 ---
-title: "13 Best MCP Servers for Sales and Business (2027)"
+title: "14 Best MCP Servers for Sales and Business (2027)"
 slug: best-mcp-servers
 target_keyword: "best mcp servers"
-meta_description: "Compare 13 MCP servers that let Claude or ChatGPT use your CRM, notes, chat and lead tools. What to ask each one, what can go wrong and how to set it up."
+meta_description: "Compare 14 MCP servers that let Claude or ChatGPT use your CRM, notes, chat and lead tools. What to ask each one, what can go wrong and how to set it up."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 13 best MCP servers for people who sell, explained without the jargon, with one good question to ask each and what you'll pay."
+updated: 2026-12-31
+summary: "The 14 best MCP servers for people who sell, explained without the jargon, with one good question to ask each and what you'll pay."
 ---
 
-# 13 Best MCP Servers for Sales and Business (2027)
+# 14 Best MCP Servers for Sales and Business (2027)
 
 Claude and ChatGPT can write, plan and analyze very well, but on their own they can't see your business. If you ask for help with a customer, they only know what you paste into the chat.
 
 An MCP server changes that. You connect it once, and your AI app can look things up in your CRM, meeting notes or team chat. If you allow it, the app can make changes too.
 
-There are thousands of MCP servers, and many are made for programmers. This guide covers 13 that are useful if you sell, manage customers or run a business. For each one, you'll see what it can do, a question to try, what it costs and what to be careful with. You don't need to know how to code.
+There are thousands of MCP servers, and many are made for programmers. This guide covers 14 that are useful if you sell, manage customers or run a business. For each one, you'll see what it can do, a question to try, what it costs and what to be careful with. You don't need to know how to code.
 
 If you want to connect just one or two today:
 
@@ -42,7 +42,7 @@ Check these points before you connect one:
 - **What it's allowed to do:** Some servers can only read, and others can make changes. Starting with read access is safer, and some tools let you choose.
 - **What each request costs:** Most servers come with your plan, but a few use credits or tasks.
 
-You don't need all 13. One from each of these columns is a good start:
+You don't need all 14. One from each of these columns is a good start:
 
 ```graphic
 kind: cols
@@ -57,12 +57,12 @@ col: What was said? | [= Your memory]
 + Slack
 + Notion
 col: What's next? | [= Getting it done]
-+ Clay or lemlist for new people
++ Clay, Apollo or lemlist for new people
 + monday.com for projects
 + Zapier for everything else
 ```
 
-## 13 best MCP servers for sales in 2027
+## 14 best MCP servers for sales in 2027
 
 Here's how they compare. The price is for the tool itself, since most don't charge extra for the MCP server:
 
@@ -77,6 +77,7 @@ Granola | granola.ai | Meeting notes | Yes, on Business | [$0 for 30 days of not
 Slack | slack.com | Messages, files, and channels | Yes, it can send | [Free plan](https://slack.com/pricing)
 Notion | notion.com | Your pages | Yes | [Free plan](https://www.notion.com/pricing)
 Clay | clay.com | Companies and people | Yes, and data uses credits | [$0 with 100 credits](https://www.clay.com/pricing)
+Apollo | apollo.io | People, companies, and sequences | Yes, and contact details use credits | [Free plan](https://www.apollo.io/pricing)
 lemlist | lemlist.com | Campaigns and leads | Yes | [$55/month](https://www.lemlist.com/pricing)
 folk | folk.app | People, companies, and deals | Yes | [$24/user/month](https://www.folk.app/pricing)
 Pipedrive | pipedrive.com | Deals, contacts, and activities | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -398,7 +399,42 @@ Here are the main features of Clay's MCP server:
 
 Clay is an excellent choice when finding the right people is your main problem. If you'd like lead finding inside your CRM, Omniscient includes it with every seat.
 
-### 10. lemlist
+### 10. Apollo
+
+- **Best for:** Building a prospect list and starting an email sequence in one conversation
+- **Pricing:** [Free plan available](https://www.apollo.io/pricing), then from $49 a seat a month billed yearly
+
+Apollo is a sales platform with a contact database and email sequences. Its MCP server lets your AI app search that database, look up companies, save people to a list and write a sequence for them. Clay is stronger for research, and Apollo takes you further into the sending.
+
+A search shows you names and companies first, without emails or phone numbers. You then choose who's worth unlocking, and only that second step uses credits for contact details. It's a sensible order, because you can remove the wrong people before you pay for anything.
+
+Ask it: "Find ten practice managers at dental groups in Ohio. Show me the list before you get any emails."
+
+Here are the main features of Apollo's MCP server:
+
+- **People search:** by job title, place, industry and company size
+- **Contact details:** get emails and phone numbers for the people you pick
+- **Company research:** including recent job postings
+- **Lists:** save people so you can find them again in Apollo
+- **Sequences:** write one, improve it, or add people to it
+- **Results:** ask which sequences get the most replies
+- **On every plan:** including Free
+
+**Pros**
+
+- **No added cost to connect:** You only pay for the actions that use credits, such as contact details.
+- **Works in many apps:** Claude, ChatGPT, Perplexity and Cursor are among them.
+- **Keeps to your permissions:** When you sign in with your account, your AI can only do what you can do in Apollo.
+
+**Cons**
+
+- **Some searches cost credits:** Looking for companies does, while looking for people doesn't.
+- **Free needs a work email:** You can't search for people from an account made with a personal address.
+- **It can email real people:** Ask for new sequences to stay inactive until you've read them.
+
+Set the credit and sending actions to "approval required" in your AI app, which is what Apollo recommends for credits. This server is a good choice if you already prospect in Apollo. If you need unusual details about each company, go with Clay.
+
+### 11. lemlist
 
 - **Best for:** Running cold email campaigns from a chat
 - **Pricing:** From $55 a month billed yearly, or $69 monthly
@@ -430,7 +466,7 @@ Here are the main features of lemlist's MCP server:
 
 Choose this server if you already send with lemlist. For a new campaign, test it on ten people you've chosen by hand before you add the full list. If you don't send cold email, you won't need it.
 
-### 11. folk
+### 12. folk
 
 - **Best for:** Small teams that sell through relationships
 - **Pricing:** From $24 per user a month billed yearly
@@ -461,7 +497,7 @@ Here are the main features of folk's MCP server:
 
 folk's server suits agencies, consultants and founders who sell through people they know. If you need detailed reporting or large pipelines, HubSpot or Pipedrive will be a better base.
 
-### 12. Pipedrive
+### 13. Pipedrive
 
 - **Best for:** Teams that manage their work by pipeline
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and MCP is on every plan
@@ -494,7 +530,7 @@ Here are the main features of Pipedrive's MCP server:
 
 Pipedrive's server is a solid choice for quick updates and pipeline reviews if you already use the CRM. If you mostly want answers from calls and emails, Close or Attio gives your AI more to read.
 
-### 13. monday.com
+### 14. monday.com
 
 - **Best for:** The work that starts after you win a deal
 - **Pricing:** Free plan available, then from $9 per seat a month billed yearly
@@ -542,11 +578,11 @@ At work, you may need an owner to add it first. On Claude's Team plan, for examp
 
 ## How much do MCP servers cost?
 
-Usually nothing extra. HubSpot, Attio, Close, folk, Pipedrive, lemlist and monday.com include theirs on every plan, and Omniscient includes it with every seat.
+Usually nothing extra. HubSpot, Attio, Close, Apollo, folk, Pipedrive, lemlist and monday.com include theirs on every plan, and Omniscient includes it with every seat.
 
 There are three costs to watch:
 
-- **Data credits:** Clay and lemlist use them to find emails and phone numbers.
+- **Data credits:** Clay, Apollo and lemlist use them to find emails and phone numbers.
 - **Tasks:** Zapier counts each successful action as one.
 - **Your AI app:** Heavy use can run into the limits of your Claude or ChatGPT plan.
 
@@ -585,7 +621,7 @@ Connect one server this week and use it for the questions you'd normally look up
 Q: What is an MCP server?
 A: It's a standard way for AI apps such as Claude, ChatGPT and Cursor to use another tool. The server lists what the AI can look up or change, and you sign in to allow it. MCP stands for Model Context Protocol.
 Q: Are MCP servers free?
-A: They usually come with the tool you already pay for. HubSpot, Attio, Close, folk and Omniscient don't charge extra for theirs. Tools that use credits, such as Clay, still charge for those.
+A: They usually come with the tool you already pay for. HubSpot, Attio, Close, folk and Omniscient don't charge extra for theirs. Tools that use credits, such as Clay and Apollo, still charge for those.
 Q: Do you need to know how to code to use an MCP server?
 A: No. You can connect most of them from the settings in Claude or ChatGPT. You search for the tool, sign in and approve.
 Q: Are MCP servers safe?

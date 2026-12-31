@@ -291,7 +291,7 @@ Use the free plan to write your guides, starting with the five questions you hea
 
 Brevo is an email marketing platform for sending newsletters and automated messages to your customers. It charges by the number of emails you send. You collect addresses with a sign-up form, design a newsletter, and let its AI write a first draft if you'd like a starting point.
 
-A bike shop could use it to remind people about a spring tune-up. On the Standard plan, which starts at $18 a month, that reminder can go out automatically a year after someone's last repair.
+A bike shop could use it to remind people about a spring tune-up. That reminder can go out automatically a year after someone's last repair.
 
 Here are Brevo's main features:
 
@@ -299,7 +299,7 @@ Here are Brevo's main features:
 - **AI content generator:** help with writing, on every plan
 - **Sales pipeline:** one is included on Free
 - **Templates and sign-up forms:** from Starter
-- **Automation:** emails that send themselves, from Standard
+- **Automation:** emails that send themselves, [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, unlimited from Standard
 - **A/B testing:** compare two versions of an email, from Standard
 - **Text messages:** paid for separately
 
@@ -311,11 +311,11 @@ Here are Brevo's main features:
 
 **Cons**
 
-- **Automation costs more:** Timed reminders need Standard.
+- **Automation has a limit:** Past 2,000 contacts, timed reminders need Standard.
 - **The daily limit slows bigger lists:** With 900 contacts, one newsletter takes three days on Free.
 - **Free is for one user:** You'll share a login or upgrade if two people write emails.
 
-Brevo suits a local business that sends a newsletter once or twice a month. Expect to pay from $9 a month, or from $18 with automation. If you sell online and want emails based on past orders, Klaviyo is the better option.
+Brevo suits a local business that sends a newsletter once or twice a month. Expect to pay from $9 a month, or from $18 once automation covers more than 2,000 contacts. If you sell online and want emails based on past orders, Klaviyo is the better option.
 
 ### 8. Klaviyo
 

@@ -1,19 +1,19 @@
 ---
-title: "9 Best Sales Automation Software Tools in 2027"
+title: "14 Best Sales Automation Software Tools in 2027"
 slug: best-sales-automation-software
 target_keyword: "sales automation software"
-meta_description: "Compare 9 sales automation software tools for tasks, follow-ups, data entry, lead routing and quotes. See which plan the automation starts on and what it costs."
+meta_description: "Compare 14 sales automation software tools for tasks, follow-ups, data entry, lead routing and quotes. See which plan the automation starts on and its cost."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 sales automation tools compared by the everyday work they take over, the plan it starts on and the price, plus how to write a rule that behaves."
+summary: "14 sales automation tools compared by the everyday work they take over, the plan it starts on and the price, plus how to write a rule that behaves."
 ---
 
-# 9 Best Sales Automation Software Tools in 2027
+# 14 Best Sales Automation Software Tools in 2027
 
 A lot of selling is small, repeated work. You copy an email address into a record, set a reminder, assign a lead and send the same follow-up for the tenth time this week. Sales automation software takes over jobs like these, so you can spend more time with customers.
 
-This guide compares nine tools by the everyday work they handle. For each one you'll see what it automates, which plan that starts on, and what it costs. At the end, you'll learn how to write a rule that does what you meant, including the case most people forget.
+This guide compares 14 tools by the everyday work they handle. For each one you'll see what it automates, which plan that starts on, and what it costs. At the end, you'll learn how to write a rule that does what you meant, including the case most people forget.
 
 ## What is sales automation software?
 
@@ -44,7 +44,7 @@ If you'd like the basics first, [what is a sales process?](/blog/what-is-a-sales
 - **A run history.** When something odd happens, you'll want to see which rule ran, on which record and when.
 - **Who can change it.** One person should own the rules. Two people editing the same workflow can undo each other's work without knowing.
 
-## The 9 best sales automation software tools
+## The 14 best sales automation software tools
 
 The price here is for the first plan with useful automation. It's per user a month, billed yearly, unless the table says otherwise:
 
@@ -54,10 +54,15 @@ Omniscient | tryomniscient.com | Follow-ups, lead assignment, data entry and cal
 HubSpot | hubspot.com | Tasks, routing, sequences and marketing steps | [$20/seat, limited](https://www.hubspot.com/pricing/sales) | Sales and marketing together
 Pipedrive | pipedrive.com | Tasks and emails as deals move | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that think in stages
 Close | close.com | Emails, texts and call lists | [$99](https://www.close.com/pricing) | Phone-first teams
+Apollo | apollo.io | Prospecting, sequences and lead lists | [$0, 2 sequences](https://www.apollo.io/pricing) | Finding and contacting new buyers
 Zoho CRM | zoho.com | Workflows, cadences and quotes | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Many features on a small budget
+monday CRM | monday.com | Status changes, alerts and handovers | [$17, 3 seats minimum](https://mondaycrm.ai/pricing) | Sales that turn into projects
 Salesforce | salesforce.com | Flows, approvals and quotes | [$100](https://www.salesforce.com/sales/pricing/) | Larger teams with an admin
+Outreach | outreach.ai | Outreach steps, research and meeting prep | [Custom](https://www.outreach.ai/pricing) | Large outbound teams
 Freshsales | freshsales.io | Basic workflows, then sequences | [$9](https://www.freshworks.com/crm/pricing/) | A low-cost first CRM
 Zapier | zapier.com | Moving data between apps | [$0](https://zapier.com/pricing) | Joining tools you already have
+n8n | n8n.io | Longer workflows between apps, with AI steps | [$20 for the team](https://n8n.io/pricing/) | Teams with a technical owner
+Chili Piper | chilipiper.com | Lead routing and meeting booking | [$1,250 for 15 seats](https://www.chilipiper.com/pricing) | Busy demo request forms
 PandaDoc | pandadoc.com | Quotes, approvals and signatures | [$49](https://www.pandadoc.com/pricing/) | Proposals that take too long
 ```
 
@@ -198,7 +203,38 @@ Here are Close's main features for automation:
 
 Close is worth the price when reps make dozens of calls a day. If your buyers prefer email and LinkedIn, you'd be paying for a dialer that sits idle.
 
-### 5. Zoho CRM
+### 5. Apollo
+
+- **Best for:** Teams that want prospecting and follow-ups to run from one contact database
+- **Pricing:** Free with 2 sequences. Basic is $49 and Professional is $79 a seat a month, billed yearly
+
+Apollo is a sales platform that joins a contact database with outreach and deal tracking. The automation covers the early part of a sale: finding people, writing to them and following up until they answer.
+
+You search for the buyers you want, save them to a list and add them to a sequence, which is a planned series of emails, calls and tasks. Workflows can handle the steps around it, such as adding someone to a sequence when they match your filters. Records can then be kept in step with Salesforce or HubSpot if one of those is your main CRM.
+
+Here are Apollo's main features for automation:
+
+- **Sequences:** 2 a team on Free, and unlimited from Basic
+- **Workflows:** 2 a team on Free, 5 on Basic and 50 on Professional
+- **Contact credits:** 2,500 a month on Basic and 4,000 on Professional, at 1 credit an email and 8 a phone number
+- **A/B testing:** compare two versions of an email, from Professional
+- **Call recording:** 150 minutes on Basic and 4,000 on Professional
+- **Deal pipelines:** follow a reply through to a sale
+
+**Pros**
+
+- **List building and follow-up are joined:** Reps don't have to export contacts from one tool and import them to another.
+- **You can test it for free:** The free plan has no time limit, so one rep can try a full sequence first.
+
+**Cons**
+
+- **Few workflows on Basic:** Five for the whole team can run out once you automate more than outreach.
+- **Free sends from Gmail only:** A team on Microsoft email needs a paid plan.
+- **Unused credits expire:** They don't carry over to the next billing cycle.
+
+Apollo fits a team whose slowest job is finding and contacting new buyers. Five seats on Basic cost $245 a month, billed yearly. If most of your admin comes after the first meeting, a CRM higher on this list will save you more time.
+
+### 6. Zoho CRM
 
 - **Best for:** Teams that want many kinds of automation at a low price
 - **Pricing:** Free for up to 3 users. Standard is $14, Professional $23 and Enterprise $40 a user a month, billed yearly
@@ -228,7 +264,38 @@ Here are Zoho CRM's main features for automation:
 
 Zoho CRM is excellent value if someone on your team enjoys setting up software. If nobody does, choose a tool with fewer options and spend the time on customers.
 
-### 6. Salesforce
+### 7. monday CRM
+
+- **Best for:** Teams that also run projects or handovers after the sale
+- **Pricing:** Automations start on Standard, at $17 a seat a month billed yearly or $25 monthly, with 3 seats at least
+
+monday CRM is a sales CRM made of colorful boards, from the company behind monday.com. Each board is a table of leads, deals or accounts, and an automation reads like a sentence: when the status changes to "Won", create an item on the onboarding board and tell its owner.
+
+That last step is where it's most useful. The people who deliver the work can use the same account, so a signed deal becomes a project without anyone retyping the details.
+
+Here are monday CRM's main features for automation:
+
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro, at $28 a seat billed yearly
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **AI workflow builder:** on Pro
+- **Quotes and invoices:** 20 a month on Basic, 50 on Standard and 250 on Pro
+- **Free viewers:** unlimited read-only users on every plan
+
+**Pros**
+
+- **Rules in plain sentences:** A new person can read one and understand what it does.
+- **Sales and delivery stay connected:** Won deals can start the next team's work by themselves.
+
+**Cons**
+
+- **Standard's allowance is small:** At 250 a month, a busy team would use it up in a couple of weeks.
+- **Follow-up sequences need Pro:** That's $84 a month for the smallest team of three.
+- **Seats come in packs:** They're sold in sets such as 3, 5 and 10, so a team of six pays for ten.
+
+monday CRM is a good match for agencies and service firms where a sale begins a project. Price it on Pro, since Standard's limit is easy to reach. For sales on its own, Pipedrive has a more focused set of rules.
+
+### 8. Salesforce
 
 - **Best for:** Larger teams with approvals, territories and an administrator
 - **Pricing:** Starter Suite is $25 a user a month. Flow automation starts on Pro Suite, at $100 billed yearly
@@ -258,7 +325,38 @@ Here are Salesforce's main features for automation:
 
 Salesforce makes sense for a company of fifty or more, or one with strict approval rules. A team of five will usually be happier with a tool that needs less setup.
 
-### 7. Freshsales
+### 9. Outreach
+
+- **Best for:** Large sales teams that run outreach to a shared standard
+- **Pricing:** Custom, through sales. You pay for each seat plus AI credits
+
+Outreach is an AI platform for revenue teams, covering sales outreach, call analysis and deal management. It works alongside a CRM such as Salesforce and decides what each rep should do next.
+
+A manager builds a sequence once, with emails, calls and LinkedIn tasks in a set order, and every rep follows it. Because everyone uses the same steps, the reports can show which message or which day gets the most replies. AI agents add research on an account, draft personal emails and prepare a rep for a meeting.
+
+Here are Outreach's main features for automation:
+
+- **Multichannel sequences:** from the Core package
+- **Research and personalization agents:** background on a buyer, and drafts based on it
+- **Meeting scheduling and tasks:** on every package
+- **Outreach Voice:** a built-in dialer, on every package
+- **Automated follow-ups and pipeline updates:** on Amplify Plus
+- **AI credits:** 25,000 on Core and 50,000 on Plus
+
+**Pros**
+
+- **Consistent across a big team:** New reps start with a process that's already working.
+- **Detailed reporting:** Managers can compare steps and see where buyers stop replying.
+
+**Cons**
+
+- **No public prices:** You need a sales conversation before you can compare the cost.
+- **Essentials has no sequences listed:** The lowest package is built for call analysis, so check that you're quoted for Core.
+- **Someone has to run it:** Sequences, permissions and reports need an owner.
+
+Outreach is worth a demo if you have dozens of reps and a sales operations person to look after it. A smaller team would pay for control it doesn't need, and Close or Apollo would be quicker to start with.
+
+### 10. Freshsales
 
 - **Best for:** Small teams buying their first paid CRM
 - **Pricing:** Growth is $9, Pro is $39 and Enterprise is $59 a user a month, billed yearly
@@ -288,7 +386,7 @@ Here are Freshsales's main features for automation:
 
 Freshsales is a comfortable first step from a spreadsheet. If you already know you want automatic follow-ups, compare its $39 Pro plan with tools that include them from the start.
 
-### 8. Zapier
+### 11. Zapier
 
 - **Best for:** Teams that like their current tools and want them to talk to each other
 - **Pricing:** Free for 100 tasks a month. Professional starts at $19.99 a month and Team at $69, billed yearly
@@ -318,7 +416,68 @@ Here are Zapier's main features:
 
 Zapier is right for a team that's happy with its tools but tired of copying between them. If you have ten Zaps holding your sales process together, it may be time for one product that does more of it.
 
-### 9. PandaDoc
+### 12. n8n
+
+- **Best for:** Teams with someone technical who wants detailed control
+- **Pricing:** Starter is $20 a month and Pro is $50, billed yearly, with unlimited users. The Community Edition is free to host yourself
+
+n8n is an automation platform for building workflows and AI agents on a visual canvas. Like Zapier, it links the apps you already have. It gives you more ways to shape each step, including your own code.
+
+The price works differently too. n8n counts one execution each time a workflow runs from start to finish, however many steps it has. Say a new lead is looked up, scored by AI, added to your CRM and announced in Slack. That's a single execution, where a tool that charges by the step would count several.
+
+Here are n8n's main features:
+
+- **Executions:** 2,500 a month on Starter and 10,000 on Pro
+- **Integrations:** more than 500, plus requests to any app with an API
+- **AI steps and agents:** with an option to ask a person before a tool is used
+- **Code steps:** in JavaScript or Python, on every plan
+- **Templates:** ready-made workflows to copy and change
+- **Error workflows:** send an alert when something fails
+
+**Pros**
+
+- **Long workflows cost the same as short ones:** You can add checks and steps without watching a counter.
+- **Self-hosting:** Customer data can stay on your own server.
+
+**Cons**
+
+- **Harder to learn than Zapier:** You'll come across data formats and API settings early on.
+- **Self-hosting needs care:** Updates, backups and security become your team's job.
+- **No sales features:** You still need a CRM and an email tool for it to connect.
+
+n8n is a smart choice when a developer or operations person will own your automations. If the people building them are salespeople, Zapier will get them there sooner.
+
+### 13. Chili Piper
+
+- **Best for:** B2B companies with plenty of demo requests from their website
+- **Pricing:** Growth starts at $1,250 a month with 15 seats, then $45 for each extra seat, on a contract of at least a year
+
+Chili Piper is a scheduling and lead routing platform for inbound sales. It automates the minutes after someone fills in your "Book a demo" form, when the buyer is still paying attention.
+
+The form checks whether the person fits your rules, picks the right rep and shows that rep's calendar on the same page. The meeting is booked before the visitor leaves. Without a tool like this, the request often waits for someone to read it, assign it and send a few possible times.
+
+Here are Chili Piper's main features:
+
+- **Form scheduling:** a calendar appears as soon as the form is sent
+- **CRM routing:** gives leads, contacts and accounts to the right owner
+- **Fair distribution:** takes turns between reps, with caps and adjustments for no-shows
+- **Handoff:** one rep books a meeting for another in a click
+- **Missed meeting follow-up:** a message from the buyer's own rep
+- **Site Concierge:** AI chat that answers and books around the clock, on Scale from $3,500 a month
+
+**Pros**
+
+- **Fast for the buyer:** They choose a time straight away and don't wait for an email.
+- **Handles detailed routing:** Territories, product lines and account owners can all be part of the rules.
+
+**Cons**
+
+- **Expensive for a small team:** The first plan is $15,000 a year, even if only four people use it.
+- **It covers one stage:** Follow-ups after the meeting and deal updates stay in your CRM.
+
+Chili Piper pays off when you have a steady flow of inbound leads and several reps to share them. With a handful of demo requests a week, a booking link and an assignment rule in your CRM will cover it.
+
+### 14. PandaDoc
 
 - **Best for:** Teams whose quotes and proposals go out late
 - **Pricing:** Free for 5 documents a month. Starter is $19 and Business is $49 a seat a month, billed yearly
@@ -352,7 +511,7 @@ PandaDoc earns its place if you send ten or more proposals a month. If yours is 
 
 Automation is often the reason to move up a plan. This is where each CRM on the list begins:
 
-![First plan with automation: Omniscient one plan $59, Zoho CRM Free $0, Freshsales Growth $9, HubSpot Starter $20, Close Growth $99, Salesforce Pro Suite $100](/assets/blog/best-sales-automation-software/first-plan.svg "Per user a month, billed yearly. HubSpot's Starter price can be lower for new customers")
+![First plan with automation: Omniscient one plan $59, Zoho CRM Free $0, Freshsales Growth $9, monday CRM Standard $17, HubSpot Starter $20, Close Growth $99, Salesforce Pro Suite $100](/assets/blog/best-sales-automation-software/first-plan.svg "Per user a month, billed yearly. HubSpot's Starter price can be lower for new customers")
 
 The figures aren't like for like, so read the last column. A $9 plan that updates a field and a $99 plan that emails, texts and calls are doing different amounts of work.
 
@@ -392,9 +551,13 @@ Think about the job that annoys you most:
 - **Handing marketing leads to sales:** HubSpot.
 - **Remembering the next step on each deal:** Pipedrive.
 - **Working through call lists:** Close.
+- **Finding buyers and emailing them in sequence:** Apollo.
+- **Handing won deals to the team that delivers:** monday CRM.
 - **Lots of rules on a small budget:** Zoho CRM, or Freshsales if you want it simpler.
 - **Strict approvals across many teams:** Salesforce.
-- **Copying between apps:** Zapier.
+- **One outreach process for dozens of reps:** Outreach.
+- **Copying between apps:** Zapier, or n8n if you have someone technical.
+- **Booking demos from your website:** Chili Piper.
 - **Slow quotes:** PandaDoc.
 
 Automate one job, let it run for a month and see if anyone misses doing it by hand. Then pick the next. A few well-kept rules will help your team far more than thirty that nobody understands.

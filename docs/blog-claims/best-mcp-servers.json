@@ -157,6 +157,24 @@
       "claim": "The article covers 13 servers, and four house rules",
       "status": "math",
       "evidence": "counted in the article"
+    },
+    {
+      "id": "apollo-mcp",
+      "claim": "Apollo MCP works on every plan including Free at no additional cost; people search uses no credits and returns no emails or phone numbers; company search, enrichment and research can use credits; creates lists and sequences, enrolls contacts, sends one-off emails and reports results; works in ChatGPT, Claude, Perplexity and Cursor; follows the user's permissions; Free needs a work email to search; Apollo recommends Approval required for actions that use credits",
+      "status": "supported",
+      "evidence": "https://docs.apollo.io/docs/apollo-mcp (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-price",
+      "claim": "Apollo Free $0; Basic $49 a seat a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "count-14",
+      "claim": "The list compares 14 MCP servers",
+      "status": "math",
+      "evidence": "Counted in the post"
     }
   ]
 }

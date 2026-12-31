@@ -516,7 +516,7 @@ Here are Brevo's main features:
 - **Segments:** group people by details, activity on your site, or what they clicked, from Starter
 - **Forms:** collect new readers and send them a first email right away, from Starter
 - **Opens and clicks:** basic reports from Starter, and more detailed ones from Standard
-- **Marketing automation:** from Standard, at $18 a month
+- **Marketing automation:** [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, unlimited from Standard, at $18 a month
 - **A/B testing:** try two subject lines, from Standard
 - **Landing pages:** one page included with Standard
 - **Sales tools:** phone calls, meeting booking, a shared inbox, and sales reports
@@ -530,7 +530,7 @@ Here are Brevo's main features:
 
 **Cons**
 
-- **Automation costs more:** It starts on Standard, at $18 a month.
+- **Automation has a limit:** Past 2,000 contacts, you'll need Standard, at $18 a month.
 - **Daily limit on Free:** At 300 emails a day, one newsletter to 4,200 people would take 14 days.
 - **Sales tools vary by plan:** Confirm which plan includes calls, meetings and reports before you buy.
 

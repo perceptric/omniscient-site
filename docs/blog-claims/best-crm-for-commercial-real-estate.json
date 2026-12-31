@@ -211,6 +211,48 @@
       "claim": "Four CRE specialists and five general CRMs; a lease 'in 2028' is a sample question",
       "status": "example",
       "evidence": "Buildout, AscendixRE, ClientLook, RealNex; Omniscient, HubSpot, Pipedrive, Attio, Salesforce"
+    },
+    {
+      "id": "count-11",
+      "claim": "The list compares 11 CRMs: 5 for brokers, 1 for investors, 5 general",
+      "status": "math",
+      "evidence": "the 11 numbered reviews in the post"
+    },
+    {
+      "id": "realhound",
+      "claim": "Current Realhound 365 is $695 per year, an existing Windows edition; no user count given; new Mac and Windows desktop version in preview by request, 30 days free, no card, no trial cap on contacts or properties, backup and export after the trial; its price is not announced",
+      "status": "supported",
+      "evidence": "https://realhound.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "realhound-features",
+      "claim": "Address lookup with owner, last sale, building details and rent roll; cold call lists; campaigns; Proforma; suites and expiration dates; Tenant Wizard; backup and export",
+      "status": "supported",
+      "evidence": "https://realhound.com/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "realhound-home",
+      "claim": "Commercial real estate CRM since 1996 that runs on your computer; turns call notes into buyer needs and matches listings; your own AI can look up an owner, read the last call and add a task; post listings to Realhound.com",
+      "status": "supported",
+      "evidence": "https://realhound.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "realhound-compare",
+      "claim": "$695 a year is less than ClientLook at $1,068 per user a year",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "dealpath",
+      "claim": "Pricing by request; plans typically include a minimum of five users; AI data ingestion, comps database, dashboards, due diligence and IC workflows, Word, Outlook and Excel; SSO and open API on Enterprise; implementation, training and a customer success manager on every plan; integrations include Esri and CompStak",
+      "status": "supported",
+      "evidence": "https://www.dealpath.com/plans/ (read December 31, 2026)"
+    },
+    {
+      "id": "dealpath-crm",
+      "claim": "CRM tracks brokers and capital partners with activity, past performance and submissions, linked to deals, properties, funds, loans and leases; optional Outlook add-in",
+      "status": "supported",
+      "evidence": "https://www.dealpath.com/crm/ (read December 31, 2026)"
     }
   ]
 }

@@ -64,9 +64,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the article = 14 rows in the table"
     },
     {
       "id": "omniscient-full",
@@ -151,6 +151,42 @@
       "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "mesh",
+      "claim": "Mesh Personal free up to 1,000 contacts; Pro $10 a month billed yearly or $20 monthly with unlimited contacts and CSV import; reminders, birthdays, Reconnect and life updates on every plan; Gmail, Outlook, Google Calendar, iMessage, WhatsApp, Signal and Telegram; Nexus; Claude and ChatGPT; Mac, Windows, web, Android and iOS; owned by Automattic; the free plan is listed with credit card, and new members start on a 14-day Pro trial they can downgrade",
+      "status": "supported",
+      "evidence": "https://me.sh/pricing and https://me.sh/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "monica",
+      "claim": "Monica is open source; free to self-host, $9 a month or $90 a year hosted, $250 once for lifetime; every plan has every feature with no per-contact fees; reminders once or repeating, by email on hosted; relationships, family trees, shared timeline, vaults, MCP and API, CardDAV; no LinkedIn or inbox sync, manual entry; web app usable on a phone",
+      "status": "supported",
+      "evidence": "https://www.monicahq.com/en/pricing/ and https://www.monicahq.com/en/compare/monica-vs-dex/ (read December 31, 2026)"
+    },
+    {
+      "id": "covve",
+      "claim": "Covve personal CRM app: weekly list of who to contact, own rhythm for each person, notes encrypted on the device with a key only the user holds, tags, stats and streaks, email assistant, card scanning; free download with Pro subscriptions at $4.99 to $12.99 a month; the card scanner is a separate app",
+      "status": "supported",
+      "evidence": "https://covve.com/personal-crm and https://apps.apple.com/us/app/covve-personal-crm-contacts/id958935377 (read December 31, 2026)"
+    },
+    {
+      "id": "contactsplus",
+      "claim": "ContactsPlus Free: 1 synced account, 1,000 contacts, daily sync, limited trial of reminders; Premium $10.99 a month billed yearly or $14.99 monthly with 5 accounts synced about every 15 minutes, enrichment, 500 card scans a month, deals, emailing and AI assistants; replies recorded for emails sent through it; two-way sync optional; web, iOS and Android",
+      "status": "supported",
+      "evidence": "https://www.contactsplus.com/pricing/ and https://www.contactsplus.com/crm-for-gmail/ (read December 31, 2026)"
+    },
+    {
+      "id": "notion",
+      "claim": "Notion Free $0 and Plus $10 a seat a month billed yearly; databases, date reminders by notification or email, no recurring reminders yet; Web Clipper for Chrome, Safari and mobile",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing, https://www.notion.com/help/reminders and https://www.notion.com/help/web-clipper (read December 31, 2026)"
+    },
+    {
+      "id": "example-new",
+      "claim": "Four friends at a dinner, ten people or thousands, a sister with three entries, every three months are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

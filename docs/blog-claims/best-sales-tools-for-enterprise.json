@@ -1,0 +1,204 @@
+{
+ "evidence_scope": "Each vendor's pricing and product pages, read December 31, 2026, plus the shared docs",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "omni-price",
+   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents a month; extra contacts 4 cents each; a mobile number counts as 10 contacts; more LinkedIn accounts $25 a month. 14-day trial, 300 verified contacts, no card. No free plan",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "omni-feat",
+   "claim": "Omniscient: 808M (808 million, more than 800 million) professionals; lead lists from one sentence; email and LinkedIn in one workflow, LinkedIn steps can wait in To do; follow-ups stop on a reply, meeting or unsubscribe; sorted replies; Market Signals for hiring; website visits; notes from Google Meet, Zoom and Teams transcripts with no bot; upload a recording; briefs; custom fields; about 100 apps; roles and field permissions, single sign-on, SCIM and audit logs; MCP and API; can run next to a current CRM",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"
+  },
+  {
+   "id": "omni-gaps",
+   "claim": "Omniscient has no phone dialer, no call recorder, no newsletters and no coaching view",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md and docs/omniscient-description.md"
+  },
+  {
+   "id": "linkedin-rules",
+   "claim": "LinkedIn does not permit unauthorized third-party tools that scrape or automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+  },
+  {
+   "id": "salesforce",
+   "claim": "Salesforce Sales Cloud: Starter Suite $25; Pro Suite $100 with quotes and custom objects; Core $195, Advanced $395, Max $550 a user a month billed annually; approval processes, deal scoring and conversation insights from Core; lead scoring extra on Core; Agentforce for Sales from $150 on Core and Advanced, included in Max; Premier support from Core",
+   "status": "supported",
+   "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md, read December 30, 2026)"
+  },
+  {
+   "id": "salesnav",
+   "claim": "Sales Navigator: Core $119.99 a month or $1,079.88 a year; Advanced $159.99 a month or $1,799.88 a year; Advanced Plus by quote; 50+ (50) search filters; InMail 50 a month; Relationship Map with alerts and committee gaps; TeamLink; Account IQ; job change alerts; CRM integration with Salesforce, HubSpot, Microsoft Dynamics, Oracle on Advanced Plus; team seat management on Advanced",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read 2026-12-31)"
+  },
+  {
+   "id": "dynamics",
+   "claim": "Dynamics 365 Sales: Professional $65, Enterprise $105, Premium $150 a user a month paid yearly; Copilot, agents and custom apps from Enterprise; 1,000 Copilot Credits a user a month on Premium; customization limited on Professional; quotes, orders and invoices; Microsoft Relationship Sales needs 10 seats",
+   "status": "supported",
+   "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "dyn-knows",
+   "claim": "Who knows whom suggests coworkers who can introduce you, from their emails and meetings, from Enterprise; conversation intelligence has a limited amount on Enterprise",
+   "status": "supported",
+   "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/who-knows-whom and docs/blog-features.md"
+  },
+  {
+   "id": "zoominfo",
+   "claim": "ZoomInfo: Starter from $3K ($3,000) a year, Pro from $10K ($10,000), Enterprise by sales; pay once per record, updates free for 12 months; unlimited users; credits or unmetered; hierarchies, intent, WebSights, Chorus on every package; SCIM and Data Passport Control on Enterprise; more than 420 million contacts and 145 million companies",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "zi-terms",
+   "claim": "ZoomInfo orders can't be canceled mid-term",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/legal/ltc (facts-best-b2b-data-providers, read December 31, 2026)"
+  },
+  {
+   "id": "cognism",
+   "claim": "Cognism: Standard and Pro, 5 seats included, price through sales; 1 credit per contact, used again only on a job change; intent data and on-demand mobile verification on Pro; hiring, funding and job change signals; CRM Enrichment as an add-on or alone",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "cog-dnc",
+   "claim": "Cognism screens against Do Not Call lists in 12 countries including the UK, Germany and France; each party is responsible for its own use; suggests checking your target market with a rep",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/compliance and https://www.cognism.com/faq (read 2026-12-31)"
+  },
+  {
+   "id": "demandbase",
+   "claim": "Demandbase: account-based GTM platform; platform fee plus a flat fee per user, quoted; Advertising and Data can be bought alone; active accounts, buying groups, expansion signals",
+   "status": "supported",
+   "evidence": "https://www.demandbase.com/pricing/ and https://www.demandbase.com/ (read 2026-12-31)"
+  },
+  {
+   "id": "outreach",
+   "claim": "Outreach: AI agent platform for revenue teams; seats plus AI credits; packages Essentials, Core, Plus, Pro; sequences from Core; account planning, relationship maps and Outreach Voice on every package; Personalization Agent from Core",
+   "status": "supported",
+   "evidence": "https://www.outreach.ai/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "outreach-fee",
+   "claim": "Outreach: no platform fee",
+   "status": "supported",
+   "evidence": "https://www.outreach.ai/pricing (facts-best-sales-outreach-tools, read December 31, 2026)"
+  },
+  {
+   "id": "salesloft",
+   "claim": "Salesloft: per user, no platform fee, by quote; Cadence, Rhythm, Conversation Intelligence and CRM Sync; Clari Forecast and Inspect in the leader packages; dialer add-on; merger with Clari completed December 3, 2025; integration ongoing",
+   "status": "supported",
+   "evidence": "https://www.salesloft.com/pricing and https://www.salesloft.com/clari-salesloft-merger (read 2026-12-31)"
+  },
+  {
+   "id": "gong",
+   "claim": "Gong: licenses per user plus a platform fee by number of users, custom proposal; captures calls, emails, meetings; trackers, deal warnings; Engage, Forecast, Enable; 300+ (300) integrations",
+   "status": "supported",
+   "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform (read 2026-12-31)"
+  },
+  {
+   "id": "seismic",
+   "claim": "Seismic: Core plans Essential, Advanced, Ultimate, quote only; content library, digital sales rooms and engagement analytics on Essential; structured learning, automatic document generation and role-play from Advanced; meeting recordings on Ultimate; financial services plans",
+   "status": "supported",
+   "evidence": "https://www.seismic.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "highspot",
+   "claim": "Highspot is part of Seismic",
+   "status": "supported",
+   "evidence": "https://www.highspot.com/ (read 2026-12-31)"
+  },
+  {
+   "id": "dealhub",
+   "claim": "DealHub: Growth and Scale plans, price on request; CPQ, parallel approval workflows (commercial, legal, technical), DealRoom, DealSign e-signature, contracts and clause library, subscriptions; billing and revenue recognition only on Scale; Salesforce, HubSpot, Dynamics, NetSuite, Docusign",
+   "status": "supported",
+   "evidence": "https://dealhub.io/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "responsive",
+   "claim": "Responsive: Emerging starts from $10,000; platform fee is an annual subscription plus user licenses; unlimited projects; AI on every edition; intake requests and eSignature from Growth; flexible custom AI and premium connectors on Enterprise",
+   "status": "supported",
+   "evidence": "https://www.responsive.io/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "resp-sec",
+   "claim": "Responsive drafts answers to security questionnaires from approved content, takes Word, Excel and PDF files, has TRACE Score and a Trust Center",
+   "status": "supported",
+   "evidence": "https://www.responsive.io/solutions/security-questionnaire-software (read 2026-12-31)"
+  },
+  {
+   "id": "docusign",
+   "claim": "Docusign CLM: contracts from templates and Salesforce data; clause library; drag-and-drop editor with 100+ (100) steps; AI-assisted review; renewal alerts; Salesforce, SAP Ariba, email, Slack; talk to an expert for price",
+   "status": "supported",
+   "evidence": "https://www.docusign.com/products/clm (read 2026-12-31)"
+  },
+  {
+   "id": "omni-security",
+   "claim": "Omniscient's security page describes data protection and lists no SOC 2 report",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/security/ (read 2026-12-31)"
+  },
+  {
+   "id": "shot",
+   "claim": "Screenshot shows Lumen Health, $36,000, board on the 16th, pricing by Friday, SAML question",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md; assets/blog/product/company-record.webp viewed 2026-12-31"
+  },
+  {
+   "id": "math-1",
+   "claim": "40 seats on Core cost $7,800 a month",
+   "status": "math",
+   "evidence": "40 x $195"
+  },
+  {
+   "id": "math-2",
+   "claim": "A Core seat with Agentforce is $345",
+   "status": "math",
+   "evidence": "$195 + $150"
+  },
+  {
+   "id": "math-3",
+   "claim": "40 Dynamics Enterprise seats cost $4,200",
+   "status": "math",
+   "evidence": "40 x $105"
+  },
+  {
+   "id": "math-4",
+   "claim": "Ten Omniscient seats cost $590",
+   "status": "math",
+   "evidence": "10 x $59"
+  },
+  {
+   "id": "math-5",
+   "claim": "$1.2 million target = 8 deals at $150,000; 40 opportunities; 280 contacts",
+   "status": "math",
+   "evidence": "1,200,000 / 150,000 = 8; 8 x 5 = 40; 40 x 7 = 280"
+  },
+  {
+   "id": "ex-1",
+   "claim": "A $150,000 deal over 26 weeks with stages at weeks 20, 14, 12, 10, 8, 6 and 2, signing June 30",
+   "status": "example",
+   "evidence": "Sample plan, worded as an example"
+  },
+  {
+   "id": "ex-2",
+   "claim": "Hospital groups with over 2,000 employees; 400 advisors; 220 questions; 100 sample accounts; 50 reps; teams of 3 to 30; 40 sellers",
+   "status": "example",
+   "evidence": "Sample sizes in the text"
+  },
+  {
+   "id": "ex-3",
+   "claim": "The list has 14 tools",
+   "status": "example",
+   "evidence": "Count of the reviews"
+  }
+ ]
+}

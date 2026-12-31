@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Commercial Real Estate in 2027"
+title: "11 Best CRMs for Commercial Real Estate in 2027"
 slug: best-crm-for-commercial-real-estate
 target_keyword: "commercial real estate crm"
-meta_description: "Compare 9 commercial real estate CRMs on property records, leases, comps, commissions and prospecting, with what a team of five brokers would pay each month."
+meta_description: "Compare 11 commercial real estate CRMs on property records, leases, comps, commissions and prospecting, with what a team of five brokers would pay each month."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 9 best CRMs for commercial real estate brokers, what a team of five pays on each, and when a brokerage should choose a CRE specialist."
+summary: "The 11 best CRMs for commercial real estate brokers, what a team of five pays on each, and when a brokerage should choose a CRE specialist."
 ---
 
-# 9 Best CRMs for Commercial Real Estate in 2027
+# 11 Best CRMs for Commercial Real Estate in 2027
 
 A tenant you met three years ago may be about to outgrow their space. The right CRM will tell you when their lease ends, which building they're in and what they said the last time you spoke.
 
 Doing that takes more than a list of contacts. A commercial deal connects a property, the spaces inside it, a landlord, a tenant and often several advisers, and it can take a year or more from the first call to the commission check.
 
-This guide compares the 9 best CRMs for commercial real estate (CRE). Four of them are made for brokers and five are general CRMs you can adapt. You'll see what each one does well, where it falls short and what a team of five would pay. You'll also find a plan for turning lease expiry dates into meetings.
+This guide compares the 11 best CRMs for commercial real estate (CRE). Five of them are made for brokers, one is made for property investors and five are general CRMs you can adapt. You'll see what each one does well, where it falls short and what a team of five would pay. You'll also find a plan for turning lease expiry dates into meetings.
 
 If you mostly sell homes, our guide to [CRMs for real estate agents](/blog/best-crm-for-real-estate/) will be more useful.
 
@@ -42,9 +42,9 @@ Choose a specialist if you want property records, comps and listings set up from
 
 A general CRM makes sense if your main job is finding tenants and buyers and following up with them. It can cost less and do more for outreach, but you'll have to create the property and lease fields yourself.
 
-## 9 best CRMs for commercial real estate in 2027
+## 11 best CRMs for commercial real estate in 2027
 
-The last column shows what five brokers would pay each month on yearly billing, with the plan used for the math:
+The last column shows what five brokers would pay each month on yearly billing, with the plan used for the math. Realhound lists a price per year, so it's shown that way:
 
 ```tools
 Tool | Domain | Best for | Property records | Five people pay
@@ -53,6 +53,8 @@ Buildout | buildout.com | Running the whole brokerage | Built in | [Custom](http
 AscendixRE | ascendix.com | CRE records on Salesforce | Built in | [$395/month, Foundations](https://ascendix.com/ascendixre-pricing/)
 ClientLook | lightboxre.com | A CRE CRM that's quick to start | Built in | [$445/month](https://www.lightboxre.com/product/clientlook)
 RealNex | realnex.com | Lease dates and tour books | Built in | [$645/month, KRM](https://www.realnex.com/pricing)
+Realhound | realhound.com | Calling owners from a desktop app | Built in | [$695 a year, users not stated](https://realhound.com/pricing/)
+Dealpath | dealpath.com | Investment and development firms | Built in | [Custom](https://www.dealpath.com/plans/)
 HubSpot | hubspot.com | Inquiries from your website | A listings record | [$100/month, Starter](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | A simple deal board | Fields you add | [See pricing](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Designing your own setup | You create them, on Pro | [$416/month, Pro](https://attio.com/pricing)
@@ -102,7 +104,7 @@ Here are Omniscient's main features:
 - **No brokerage tools:** It doesn't build offering memorandums, publish listings to CRE sites or pay out commission splits.
 - **No phone dialer:** If you cold call owners for hours a day, Buildout's Core plan is a better match.
 
-Omniscient suits a broker or small team whose biggest need is more tenants and buyers to talk to. Five people pay $295 a month. If property records, comps and commissions are at the center of your day, choose one of the four specialists below.
+Omniscient suits a broker or small team whose biggest need is more tenants and buyers to talk to. Five people pay $295 a month. If property records, comps and commissions are at the center of your day, choose one of the CRE specialists below.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-commercial-real-estate&start=crm
@@ -246,7 +248,75 @@ Here are RealNex's main features:
 
 RealNex is a strong option for a tenant rep team that earns its living from renewals and relocations. If you need the tour books and analysis too, compare Navigator, at $995 a month for five, with a quote from Buildout.
 
-### 6. HubSpot
+### 6. Realhound
+
+- **Best for:** Investment sales brokers who prefer software on their own computer
+- **Pricing:** [The current Realhound 365 is $695 a year](https://realhound.com/pricing/). A new Mac and Windows version is in preview, and its price isn't announced yet
+
+Realhound is a commercial real estate CRM for brokers that runs as a desktop program. It has been around since 1996, and it starts from the building: you look up an address and see the owner, the last sale, the building details and the rent roll, which is the list of tenants and what each one pays.
+
+It's designed for the way many brokers prospect. You start a call list, and the property, your last conversation and the next task stay on screen while you talk. Afterward, you can turn your notes into a buyer's requirements and match them to listings.
+
+You can also use your own AI assistant with it. The assistant can look up an owner, read the last call and add a task, and you decide what it's allowed to change.
+
+Here are Realhound's main features, as listed for the new version:
+
+- **Property and owner records:** with sale history, building details and rent rolls
+- **Call lists:** the property and past conversations next to each contact
+- **Tenant Wizard:** suggests tenants for a space before its lease runs out
+- **Lease review:** suites and expiration dates for each building
+- **Proforma:** test income and expenses for a property, and compare recent sales
+- **Public listings:** post properties for sale or lease on Realhound's own map
+- **Backup and export:** both still work after the trial ends
+
+**Pros**
+
+- **Phone prospecting is central:** The information you need for an owner call is on one screen.
+- **Your data stays easy to take with you:** You can export everything, even if you decide not to subscribe.
+- **A longer trial than most:** The new version is free for 30 days, with no card and no cap on contacts or properties.
+
+**Cons**
+
+- **Between two versions:** The older edition is for Windows, and access to the new one is by request.
+- **The future price is unknown:** Ask what you'd pay after the preview before you move your database.
+- **No commission splits listed:** Buildout and AscendixRE cover those.
+
+Realhound suits a broker who sells buildings, calls owners every week and likes a desktop program. At $695, the current edition costs less a year than ClientLook does for one user, but confirm how many people that price covers. If your team works on phones and tablets between tours, ClientLook is a safer choice.
+
+### 7. Dealpath
+
+- **Best for:** Investment firms that buy, sell or develop property
+- **Pricing:** [Custom pricing, through sales](https://www.dealpath.com/plans/). Plans usually include at least five users
+
+Dealpath is a deal management platform for commercial real estate investors, with a CRM as one part of it. It's on this list for the buying side of the market. If your firm reviews dozens of deals a month and closes a few, Dealpath keeps the pipeline, the comps and the approval steps together.
+
+The CRM part tracks the people who bring you those deals. You can see each broker's submissions, calls and past performance, and which capital partners took part in earlier purchases. With the optional Outlook add-in, emails and meetings are saved beside the deal.
+
+Here are Dealpath's main features:
+
+- **Deal pipeline:** acquisitions, sales, development and debt
+- **Contact and activity tracking:** linked to deals, properties, funds, loans and leases
+- **AI data entry:** reads incoming deal documents and fills in the details
+- **Comps database:** with reports and dashboards
+- **Approval workflows:** due diligence tasks and investment committee decisions
+- **Integrations:** Outlook, Word, Excel, CompStak and Esri
+- **Single sign-on and an open API:** on Enterprise
+
+**Pros**
+
+- **Built for investment decisions:** Due diligence and committee approval have their own steps.
+- **You learn which brokers help most:** Their submissions and results are on record.
+- **Setup is included:** Every plan comes with implementation, training and a customer success manager.
+
+**Cons**
+
+- **Made for buyers of property:** A leasing broker would miss tour books, listing websites and commission tools.
+- **No public prices:** You'll need a demo before you can compare it with the others.
+- **Too much for a small team:** It's designed for deal teams of five or more.
+
+Dealpath is a good match for an investment or development firm with several people reviewing each deal. If you work as a broker, choose one of the CRMs above it, and think of Dealpath as a tool your buyers may be using.
+
+### 8. HubSpot
 
 - **Best for:** Brokerages that get inquiries from their own website
 - **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). New customers may pay less
@@ -278,7 +348,7 @@ Here are HubSpot's main features:
 
 HubSpot is a comfortable starting point for a brokerage that wins business through its website and content. Five people pay $100 a month on Starter. If you find most of your business by calling owners and tenants, you'd get more from Buildout or RealNex.
 
-### 7. Pipedrive
+### 9. Pipedrive
 
 - **Best for:** Brokers who want a simple board of deals
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial, with no card
@@ -311,7 +381,7 @@ Here are Pipedrive's main features:
 
 Pipedrive suits a small team that already has its property data somewhere else and needs a clear view of active deals. If you want comps and leases in the same place, AscendixRE or ClientLook will save you a good deal of work there.
 
-### 8. Attio
+### 10. Attio
 
 - **Best for:** Teams that like designing their own system
 - **Pricing:** Free for up to three seats. [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 for each extra seat, billed yearly
@@ -343,7 +413,7 @@ Here are Attio's main features:
 
 Attio is a good match for a small investment sales team with one person who enjoys building systems. Five people pay $416 a month on Pro. AscendixRE's Foundations plan costs a little less and comes with the CRE records, so compare the two if setup time matters to you.
 
-### 9. Salesforce
+### 11. Salesforce
 
 - **Best for:** Large firms with several offices and an administrator
 - **Pricing:** [Starter Suite is $25 per user a month](https://www.salesforce.com/sales/pricing/). Pro Suite, which you need for custom objects, is $100, billed yearly
@@ -430,6 +500,8 @@ Start with the part of your work that takes the most effort:
 - **You run a brokerage with listings and commission splits:** Ask Buildout for a quote and compare it with AscendixRE Enterprise.
 - **You're a tenant rep who lives by lease dates:** RealNex has the alerts and tour books.
 - **You're a solo broker who wants CRE records soon:** ClientLook has one plan and helps you with data entry.
+- **You sell buildings and call owners from your desk:** Look at Realhound, and ask about the price of its new version.
+- **You invest in property:** Dealpath covers due diligence and approvals as well as contacts.
 - **You mostly need to see your active deals:** Pipedrive is simple, and HubSpot is free for two people.
 - **You want to design the system yourself:** Attio suits a small team, and Salesforce suits a large one.
 

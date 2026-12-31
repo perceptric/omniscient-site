@@ -241,6 +241,12 @@
       "claim": "12 tools; two to 20 people answering customers",
       "status": "example",
       "evidence": "Rows counted; a team size used as guidance"
+    },
+    {
+      "id": "brevo-automation",
+      "claim": "Brevo marketing automation is on every plan: limited to 2,000 contacts on Free and Starter, unlimited from Standard",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ read 2026-12-31"
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "evidence_scope": "Product and pricing pages of all 14 tools, 42 CFR 403.904 and the OIG fraud and abuse page, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-features",
+      "claim": "808 million professionals; 500 verified contacts a month per seat, 4 cents each extra; 2 prospecting agents per seat; email and LinkedIn sequences that stop on a reply, sent from your own mailbox; website visitors; hiring signals; custom fields and objects; notes and suggested deal updates from Google Meet, Zoom and Teams transcripts; meeting briefs; Chrome extension for people at any company website; MCP and API",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (read December 30, 2026)"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, shared fact sheets)"
+    },
+    {
+      "id": "acuity",
+      "claim": "AcuityMD: device sales platform; feed of HCPs and sites by territory, operating locations and schedule, referral and peer networks, AI call plans, pipeline, quotes, contracts (fewer procurement steps on contract); free Territory Snapshot by ZIP; price by demo",
+      "status": "supported",
+      "evidence": "https://www.acuitymd.com/platform/products/targeting, /pipeline, /contracts"
+    },
+    {
+      "id": "medscout",
+      "claim": "MedScout: Medicare and commercial claims, over 330 million unique patients, monthly updates; volumes, referrals, payer mix, Open Payments; Strategies AI agents; MCP trial of two weeks, no credit card, with Claude, Copilot, Gemini, ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.medscout.ai/ and https://www.medscout.ai/trial-medscout-mcp"
+    },
+    {
+      "id": "alpha",
+      "claim": "Alpha Sophia: about 7M (7 million) providers, all-payer claims; Max plan on request with 5 users; export to Excel or CRM; Claude, ChatGPT and Cursor",
+      "status": "supported",
+      "evidence": "https://www.alphasophia.com/ and https://www.alphasophia.com/pricing"
+    },
+    {
+      "id": "definitive",
+      "claim": "Definitive Healthcare: 9K+ (more than 9,000) hospital and IDN profiles, 3.5M+ (3.5 million) clinicians, 14K+ (over 14,000) surgery centers; claims; Carevoyance for medtech field targeting; custom pricing, single products, bundles and add-ons",
+      "status": "supported",
+      "evidence": "https://www.definitivehc.com/, https://www.definitivehc.com/pricing, https://www.definitivehc.com/carevoyance"
+    },
+    {
+      "id": "openpay",
+      "claim": "Open Payments: free public CMS database of payments from drug and device companies to physicians and teaching hospitals; data published by June 30 for the previous year; downloads",
+      "status": "supported",
+      "evidence": "https://www.cms.gov/priorities/key-initiatives/open-payments and https://openpaymentsdata.cms.gov/"
+    },
+    {
+      "id": "npi",
+      "claim": "NPI Registry: free search by name, taxonomy, city, state, organization; address and phone; authorized official name, title and phone for organizations; hourly query limit; downloads and API",
+      "status": "supported",
+      "evidence": "https://npiregistry.cms.hhs.gov/search and its public API (field names)"
+    },
+    {
+      "id": "badger",
+      "claim": "Badger Maps: Business $58 a user a month yearly or $69 monthly; 14-day free plan; up to 120 stops; CRM sync and lead generation from Business; mileage reports",
+      "status": "supported",
+      "evidence": "https://www.badgermapping.com/pricing/"
+    },
+    {
+      "id": "symplr",
+      "claim": "symplr Access: vendor credentialing; over half of US health systems; overnight approvals; internet-free check-in; Smart Badge; background checks and screenings in the subscription; IntelliCentrics SEC3URE facilities are moving to it, keep the SEC3URE account until all facilities have moved",
+      "status": "supported",
+      "evidence": "https://www.symplr.com/products/symplr-access and https://www.symplr.com/vendor-registration"
+    },
+    {
+      "id": "ghx",
+      "claim": "GHX Vendormate: annual membership; courses with certificates uploaded for you; AI assistant in the app for badge status and next steps; enterprise products",
+      "status": "supported",
+      "evidence": "https://www.ghx.com/vendor-credentialing-suppliers/ and https://registersupplier.ghx.com/registration/pricing-welcome"
+    },
+    {
+      "id": "move",
+      "claim": "Movemedical: case requests, usage capture, consignment, loaner and trunk stock, expirations, audit scanning, 20+ (more than 20) ERP integrations; price by demo",
+      "status": "supported",
+      "evidence": "https://movemedical.com/ and https://movemedical.com/product"
+    },
+    {
+      "id": "showpad",
+      "claim": "Showpad: Professional, Advanced and Expert by quote; offline access; Shared Spaces, 3D and AR hosting, courses; Roleplay AI from Advanced; healthcare and medical device page",
+      "status": "supported",
+      "evidence": "https://www.showpad.com/pricing and https://www.showpad.com/showpad-for-healthcare-and-medical-industries"
+    },
+    {
+      "id": "veeva",
+      "claim": "Veeva Vault CRM: life sciences CRM; Approved Email, events management, Align, agentic call report; contact sales",
+      "status": "supported",
+      "evidence": "https://www.veeva.com/products/crm-suite/"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot Sales: free for up to 2 users ($0); Starter $20 a seat list price ($7 for new customers); Professional $100 a seat ($90 paid yearly) plus $1,500 onboarding; sequences from Professional; notetaker from Starter",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "sunshine",
+      "claim": "Applicable manufacturers must report payments and other transfers of value to covered recipients (42 CFR 403.904)",
+      "status": "supported",
+      "evidence": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-A/part-403/subpart-I/section-403.904 (text read through the eCFR API)"
+    },
+    {
+      "id": "aks",
+      "claim": "The Anti-Kickback Statute forbids paying to induce or reward referrals or business payable by federal health care programs",
+      "status": "supported",
+      "evidence": "https://oig.hhs.gov/compliance/physician-education/fraud-abuse-laws/"
+    },
+    {
+      "id": "hub-five",
+      "claim": "Five Professional seats cost $500 a month",
+      "status": "math",
+      "evidence": "5 x $100"
+    },
+    {
+      "id": "score",
+      "claim": "Scoring sheet of 100 points: 50 fit, 30 access, 20 timing. Dr. Ruiz 45 + 5 + 5 = 55 with 220 cases; Dr. Bell 30 + 25 + 18 = 73 with 120 cases",
+      "status": "example",
+      "evidence": "Made-up surgeons in an 'imagine' example"
+    },
+    {
+      "id": "examples",
+      "claim": "This guide lists 14 tools. Samples: 300 knees, first 40 surgeons, top 10 sites, 90 days, 20 doctors, 100 cases, fewer than 50 employees, a case cancelled at 10:00",
+      "status": "example",
+      "evidence": "Suggested numbers and 'could' or 'say' sentences"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "evidence_scope": "Pricing and product pages of all 12 tools and 47 CFR 64.1200, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-features",
+      "claim": "808 million professionals; 500 verified contacts a month per seat, 4 cents each extra; 2 prospecting agents per seat; email and LinkedIn sequences that stop on a reply, sent from your own mailbox; website visitors; hiring signals; custom fields and objects; notes and suggested deal updates from Google Meet, Zoom and Teams transcripts; meeting briefs; Chrome extension for people at any company website; MCP and API",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (read December 30, 2026)"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, shared fact sheets)"
+    },
+    {
+      "id": "reonomy",
+      "claim": "Reonomy: 53M+ (more than 53 million) US commercial properties, from $400 a month on annual subscription; monthly plan cancel anytime (annual saves 30%); 200+ filters; 1,000 monthly exports on the annual plan; unlimited searches; seat-based; owner contacts ranked by reliability; sort by mortgage maturity date",
+      "status": "supported",
+      "evidence": "https://www.reonomy.com/, https://www.reonomy.com/pricing/, https://www.reonomy.com/solutions/web-application/"
+    },
+    {
+      "id": "prospect",
+      "claim": "Prospect by Buildout (formerly ProspectNow): Regional $199 a month for 5 counties and 200 owners a month; National $349 with 500; billed annually; 7-day trial; likely seller predictions up to 12 months ahead; transaction and mortgage history; export",
+      "status": "supported",
+      "evidence": "https://www.prospect-by-buildout.com/pricing"
+    },
+    {
+      "id": "terrakotta",
+      "claim": "Terrakotta: CRE prospecting platform with power dialer; Team (subscribe) and Enterprise plans with unlimited calls and voicemails, recording, AI summaries; phone grades A+ to F; government filings attached; Salesforce, HubSpot, RealNex, monday; no price shown on the page",
+      "status": "supported",
+      "evidence": "https://www.terrakotta.ai/ and https://www.terrakotta.ai/pricing"
+    },
+    {
+      "id": "tenantbase",
+      "claim": "TenantBase connects tenants with partner brokers; accept or reject leads; client activity; TenantBoard with anonymized deal profiles; keep your license and brokerage; no price on the broker page",
+      "status": "supported",
+      "evidence": "https://www.tenantbase.com/broker/ and https://www.tenantbase.com/"
+    },
+    {
+      "id": "propstream",
+      "claim": "PropStream: Essentials $99, Pro $199, Elite $699 a month; 160M+ (more than 160 million) properties, 165+ filters, 21 lead lists; 25,000 and 50,000 saves and exports; skip tracing 12 cents on Essentials and included on Pro and Elite; postcards from 57 cents; 7-day trial with 50 leads",
+      "status": "supported",
+      "evidence": "https://www.propstream.com/pricing and https://www.propstream.com/"
+    },
+    {
+      "id": "placer",
+      "claim": "Placer.ai: foot traffic from a panel of tens of millions of devices; void analysis, trade areas, site selection; tax, ownership and zoning details; custom pricing; no free trials",
+      "status": "supported",
+      "evidence": "https://www.placer.ai/pricing and https://www.placer.ai/solutions/cre"
+    },
+    {
+      "id": "yardi",
+      "claim": "Yardi Matrix: Starter $199 per asset class per user a month for 1 metro; Professional $699 for 5 metros; Expert $999; Nationwide $1,999; portal and Claude connector on every plan; loans and maturity, ownership behind LLCs, pipeline; multifamily, student housing, office, industrial, self storage",
+      "status": "supported",
+      "evidence": "https://www.yardimatrix.com/buy-now/, https://www.yardimatrix.com/property-types/office/, https://www.yardimatrix.com/"
+    },
+    {
+      "id": "henry",
+      "claim": "Henry AI: OMs, BOVs, underwriting models in your Excel template, aerials; about 20 minutes for a deck; edits by email or chat; custom pricing by demo",
+      "status": "supported",
+      "evidence": "https://www.henry.ai/ and https://www.henry.ai/platform"
+    },
+    {
+      "id": "cactus",
+      "claim": "Cactus: pay as you go from $35 a credit; subscription from $25 a credit, 10 credits $250 a month; Screen 1 credit, Deep Dive 3 on a subscription; commercial, multifamily and self storage available, industrial, retail and office on a beta list; Excel model, sources traceable; ChatGPT and email",
+      "status": "supported",
+      "evidence": "https://www.trycactus.com/pricing and https://www.trycactus.com/"
+    },
+    {
+      "id": "analyst",
+      "claim": "TheAnalyst PRO: $699.99 a year with no setup fee, or $89.99 a month plus $49.99 setup; unlimited reports; premium credits for some reports; DealRoom with automated NDA; OMs, flyers, websites, iOS app",
+      "status": "supported",
+      "evidence": "https://www.theanalystpro.com/theanalystpro/pricing/"
+    },
+    {
+      "id": "clientlook",
+      "claim": "ClientLook: $1,068 a user a year ($89 a month) or $129 monthly; 10-day trial; 155 million+ LightBox records; comps, deal room, remote data entry, training included, iPhone and Android apps",
+      "status": "supported",
+      "evidence": "https://www.lightboxre.com/product/clientlook (docs/blog-tool-facts.md, read December 31, 2026)"
+    },
+    {
+      "id": "tcpa",
+      "claim": "Calls to wireless numbers with an autodialer or a prerecorded voice are restricted without consent (47 CFR 64.1200(a)(1))",
+      "status": "supported",
+      "evidence": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200 (text read through the eCFR API)"
+    },
+    {
+      "id": "reo-year",
+      "claim": "Reonomy at $400 a month is $4,800 a year",
+      "status": "math",
+      "evidence": "12 x $400"
+    },
+    {
+      "id": "yardi-2",
+      "claim": "Two asset classes on Starter are $398 a month",
+      "status": "math",
+      "evidence": "2 x $199"
+    },
+    {
+      "id": "cl-45",
+      "claim": "ClientLook month to month costs 45% more",
+      "status": "math",
+      "evidence": "129 / 89 = 1.449"
+    },
+    {
+      "id": "commission",
+      "claim": "$3 million at 4% is $120,000; half is $60,000; 60% of that is $36,000",
+      "status": "example",
+      "evidence": "A sample deal, worded as 'if': 3,000,000 x 0.04 = 120,000; /2 = 60,000; x 0.6 = 36,000"
+    },
+    {
+      "id": "stack",
+      "claim": "Prospect Regional and one Omniscient seat cost $258 a month or $3,096 a year; under $300",
+      "status": "math",
+      "evidence": "$199 + $59 = $258; x 12 = $3,096"
+    },
+    {
+      "id": "funnel",
+      "claim": "200 owners, 90 reached, 18 meetings, 5 pricing opinions, 2 listings; 50 first owners; 90-day plan with days 10, 11, 20, 21, 60, 61, 75, 76; loans due within 18 months; under 50,000 square feet; 22,000-square-foot building at 1420 Commerce Drive",
+      "status": "example",
+      "evidence": "A sample year and plan, worded as 'say' and 'might look like'"
+    },
+    {
+      "id": "examples",
+      "claim": "This guide lists 12 tools. Samples: 20 to 150 employees, 80 calls a day, 40 owners a week, 180-unit complex, ten months",
+      "status": "example",
+      "evidence": "Used in 'if' and 'might' sentences"
+    }
+  ]
+}

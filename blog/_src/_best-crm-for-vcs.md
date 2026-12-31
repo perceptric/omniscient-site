@@ -1,21 +1,21 @@
 ---
-title: "9 Best Venture Capital CRMs in 2027"
+title: "14 Best Venture Capital CRMs in 2027"
 slug: best-crm-for-vcs
 target_keyword: "venture capital crm"
-meta_description: "9 CRMs for venture capital firms, angels and syndicates. Compare tools for inbound decks, founder intros and saying no well, with yearly prices for five people."
+meta_description: "14 CRMs for venture capital firms, angels and syndicates. Compare tools for inbound decks, founder intros and saying no, with yearly prices for five people."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for venture funds, angels and syndicates, from free to $13,500 a year, and how to remember why you passed."
+updated: 2026-12-31
+summary: "The 14 best CRMs for venture funds, angels and syndicates, from free to $13,500 a year, and how to remember why you passed."
 ---
 
-# 9 Best Venture Capital CRMs in 2027
+# 14 Best Venture Capital CRMs in 2027
 
 A seed fund might look at 1,400 companies in a year and invest in ten. The other 1,390 still matter, because many of those founders will raise again, and you'll want to remember what you discussed and why you passed.
 
 A venture capital CRM keeps that history. It records who introduced each founder, what you thought at the time, and what would change your mind.
 
-This guide compares the 9 best CRMs for funds, angels and syndicates. You'll see what each one does well, where it falls short, and what a team of five would pay for a year. Several are free or inexpensive if you invest alone.
+This guide compares the 14 best CRMs for funds, angels and syndicates. You'll see what each one does well, where it falls short, and what a team of five would pay for a year. Several are free or inexpensive if you invest alone.
 
 ## How is a venture capital CRM different from a sales CRM?
 
@@ -48,11 +48,11 @@ These points will help you narrow the list:
 - **Sourcing:** If you search for companies yourself, lead finding matters more than it does for a fund with steady inbound.
 - **Size and budget:** An angel and a 40-person growth fund need different tools, and their prices reflect that.
 
-You'll probably need a separate portfolio tool too. Cap tables, company metrics and investor reports are usually handled by their own software.
+You'll probably need a separate portfolio tool too. Cap tables, company metrics and investor reports are usually handled by their own software, although Edda and Zapflow sell both.
 
 The prices below are for a seed fund with five people, over a full year.
 
-## 9 best venture capital CRMs in 2027
+## 14 best venture capital CRMs in 2027
 
 Here are the best CRMs for venture capital:
 
@@ -61,9 +61,14 @@ Tool | Domain | Best for | Creates records from your inbox | Price for 5 people
 Affinity | affinity.co | Warm introductions | Yes | [$10,000/year](https://www.affinity.co/pricing)
 Attio | attio.com | Newer funds | Yes | [$2,160/year](https://attio.com/pricing)
 Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes | [$3,540/year](/pricing/)
+4Degrees | 4degrees.ai | Introductions, with an open price | Yes | [From $7,500/year](https://www.4degrees.ai/pricing)
 folk | folk.app | Angels and syndicates | Not listed | [$2,880/year](https://www.folk.app/pricing)
+Edda | edda.co | Deals and portfolio together | From decks and forms | [Custom](https://edda.co/pricing)
+Zapflow | zapflow.com | Larger European teams | From forwarded emails | [From $10,000/year](https://www.zapflow.com/pricing)
 Streak | streak.com | Solo investors on Gmail | Not listed | [$2,940/year](https://www.streak.com/pricing)
+Meridian | meridian-ai.com | Sourcing by theme | Yes | [Custom](https://www.meridian-ai.com/solutions/venture-capital)
 Copper | copper.com | Google teams | Google contacts | [$3,540/year](https://www.copper.com/pricing)
+DealCloud | intapp.com | Multi-strategy firms | Outlook activity | [Custom](https://www.intapp.com/dealcloud/)
 Salesforce | salesforce.com | Large firms | Syncs contacts | [$6,000/year](https://www.salesforce.com/sales/pricing/)
 HubSpot | hubspot.com | Accelerators | From forms | [$1,200/year](https://www.hubspot.com/products/sales)
 Twenty | twenty.com | Technical funds | Not listed | [$540/year](https://twenty.com/pricing)
@@ -196,7 +201,43 @@ Omniscient fits a fund that wants to reach founders early and keep a searchable 
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-vcs&start=crm
 ```
 
-### 4. folk
+### 4. 4Degrees
+
+- **Best for:** Funds that want relationship scores and an open price
+- **Pricing:** Starts at $1,500 per user a year, and Enterprise is a custom price
+
+4Degrees is a CRM for private market investors, designed by people who used to work as investors. Like Affinity, it reads your team's email and calendar to work out who knows whom, and how well.
+
+When a company catches your eye, 4Degrees looks for the colleague, founder or co-investor with the closest tie to it. New deals can come in from email, web forms and data partners, and the company's details are added for you. You can track the people who invest in your fund in the same place.
+
+Its AI is included without credits to count. It also works with note takers such as Granola, Fathom and Otter, so meeting notes can reach the right deal.
+
+Here are 4Degrees's main features:
+
+- **Relationship strength scores:** find the best route to a founder
+- **Automatic data capture:** from email and calendar
+- **Custom deal pipeline:** with your own stages and fields
+- **Company data:** from Dealroom and Crunchbase
+- **Data rooms:** share documents with outside guests at no extra fee
+- **Dashboards and reports:** ready for a weekly partner meeting
+- **MCP:** ask questions from Claude, ChatGPT or Copilot
+- **Single sign-on and API:** on Enterprise
+
+**Pros**
+
+- **You can start with one seat:** There's no need to buy for the whole firm at first.
+- **Setup is included:** Both plans come with onboarding, a standard data move and a success manager.
+- **A short rollout:** 4Degrees says a typical Standard setup takes one to two weeks.
+
+**Cons**
+
+- **PitchBook needs its own subscription:** The connection is there, but the data is a separate bill.
+- **The API is on Enterprise:** A fund that builds its own tools should ask for that price.
+- **No fund accounting:** Capital calls, distributions and an investor portal need other software.
+
+4Degrees is the one to compare with Affinity before you sign. Five people pay from $7,500 a year, against $10,000 for Affinity's first plan. A fund of two that hasn't outgrown a free plan will be fine with Attio for now.
+
+### 5. folk
 
 - **Best for:** Angels, scouts and syndicates
 - **Pricing:** Starts at $24 per user a month, billed yearly
@@ -231,7 +272,78 @@ Here are folk's main features:
 
 folk is an excellent choice for a solo angel, at $288 a year on Standard. A team of five pays $2,880 a year on Premium. Funds that need access rules for sensitive deals should look at Affinity or Attio, because folk keeps group permissions for Enterprise.
 
-### 5. Streak
+### 6. Edda
+
+- **Best for:** Funds that want deals and portfolio companies in one system
+- **Pricing:** Custom, on request. There's a special offer for first-time fund managers with up to 3 users
+
+Edda is an investment platform for venture capital and private equity firms. It covers the time before and after you invest: a deal pipeline and contacts on one side, and portfolio tracking on the other.
+
+When a deal moves to "Invested", the company's information passes to your portfolio. From there, you can ask founders for their numbers on a schedule and follow measures such as IRR, which is a fund's yearly rate of return.
+
+The AI tools are built around a venture team's daily work. One reads a pitch deck and pulls the details into your pipeline. Another drafts a thoughtful message to a founder you've turned down, which you can then edit.
+
+Here are Edda's main features:
+
+- **Deal pipelines:** 3 on the first-time plan, 6 on Premium and unlimited on Pro
+- **Portfolio tracking:** 1, 3 or 6 funds, depending on the plan
+- **Pitch deck reader:** turns a deck into a deal record
+- **Web forms:** founders apply on your site and appear in the pipeline
+- **Gmail and Outlook add-ins:** link an email to a company
+- **Company scoring:** the team rates a deal together
+- **Investor portal:** on Pro
+- **Data connections:** Dealroom, Crunchbase and PitchBook
+
+**Pros**
+
+- **One record from first deck to exit:** You won't need to copy a company into a second tool after you invest.
+- **A plan for new managers:** The smallest package includes portfolio tracking as well as deals.
+- **Help with saying no:** Drafted replies make it easier to answer every founder.
+
+**Cons**
+
+- **No prices on the site:** You have to ask before you can compare.
+- **Seats are capped by plan:** Premium stops at 5 users, so a sixth person means Pro.
+- **AI runs on credits:** Smaller plans have 300 or 600 a month to share.
+
+Edda suits a fund that's tired of keeping portfolio numbers in spreadsheets. Ask for a full quote for five people, since that's exactly where Premium ends. If you only need deal flow, Attio is easier to try because you can sign up today for free.
+
+### 7. Zapflow
+
+- **Best for:** European funds where many people need access
+- **Pricing:** From $10,000 a year for one team, whatever its size
+
+Zapflow is an investment management platform for venture capital and private equity firms, sold as separate products around a core CRM. You choose the parts you need, such as deal flow, fundraising, portfolio monitoring or investor reports.
+
+A forwarded email or a form on your website becomes a deal, with its source and date filled in. Zapflow checks the deal against your criteria and keeps a note of who passed and why.
+
+You can also put a company on hold for a month, a quarter or a year. It comes back with a reminder and its full history, which covers the "unless" part of a pass note very well.
+
+Here are Zapflow's main features:
+
+- **Deal capture:** from forwarded emails and web forms
+- **Screening against your criteria:** such as sector, stage and ticket size
+- **On hold list:** with a date to look again
+- **Source tracking:** which scouts, referrals and advisers bring deals
+- **Approval steps:** set up to match your investment committee
+- **AI assistants:** ask questions from Claude, ChatGPT, Copilot or Gemini
+- **EU hosting and ISO 27001:** a recognized standard for information security
+
+**Pros**
+
+- **No fee per person:** Partners, analysts and interns on one team share the same price.
+- **Pass reasons are part of the process:** You don't have to invent your own fields for them.
+- **Shows who sends good deals:** The yearly review of introductions takes less work.
+
+**Cons**
+
+- **Too much for a small fund:** Two partners would pay the same $10,000 as a team of ten.
+- **Setup is charged separately:** It's a one-off cost in your proposal.
+- **Each product adds to the price:** Portfolio monitoring and investor reports are quoted on top.
+
+Zapflow is good value once you have eight or more people looking at deals. Five people pay from $10,000 a year, the same as Affinity's first plan. Choose Affinity if introductions matter most, and Zapflow if you want clear records of each decision.
+
+### 8. Streak
 
 - **Best for:** One or two investors who work from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
@@ -267,7 +379,42 @@ Here are Streak's main features:
 
 Streak is a good match for a solo investor or a pair who already live in Gmail. Five people pay $2,940 a year on Pro. At that size, compare it with Attio Plus, which costs less and also creates records from your inbox.
 
-### 6. Copper
+### 9. Meridian
+
+- **Best for:** Funds that search for companies by theme
+- **Pricing:** Custom, through a demo
+
+Meridian is an AI-based CRM for private market firms, with company data and sourcing alerts built in. It's meant for investors who pick a theme first, such as battery recycling, and then look for every company working on it.
+
+You can map a market by sector or location and see where your coverage has gaps. Meridian then watches for signs that a company is moving, including a burst of hiring, a product launch or news of a round. An alert gives you a reason to write before the process gets crowded.
+
+Emails, meetings and decks from Outlook or Google Workspace are tagged to the right company automatically.
+
+Here are Meridian's main features:
+
+- **Market maps:** companies grouped by theme, sector or region
+- **Signals:** hiring, launches and fundraising news
+- **Company data:** more than 26 million records, included in the price
+- **Automatic tagging:** links founders, advisers and co-investors to deals
+- **Summaries from decks:** a one-page view of a company
+- **Scout:** an AI agent that works with your CRM data
+- **Dashboards:** for the investment committee and your own investors
+
+**Pros**
+
+- **Data comes with the CRM:** You may be able to drop a separate company database.
+- **Works in the background:** The team doesn't have to change how it uses email.
+- **Help with the move:** Meridian cleans and imports your old records.
+
+**Cons**
+
+- **No public price:** Budgeting has to wait for a demo.
+- **Setup takes weeks:** Most firms are live in four to six weeks, by its own estimate.
+- **More than an inbound fund needs:** Signals and maps matter less when founders come to you.
+
+Meridian is worth a demo if your partners invest from a written thesis and spend hours researching markets. If most of your deals arrive as introductions or emailed decks, 4Degrees or Edda will be more use day to day.
+
+### 10. Copper
 
 - **Best for:** Corporate venture teams on Google Workspace
 - **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
@@ -301,7 +448,42 @@ Here are Copper's main features:
 
 Copper is a tidy option for a corporate team that already uses Google. Five people pay $3,540 a year on Professional, the plan most funds would need. It has no tools for warm introductions, so a fund that relies on them should consider Affinity.
 
-### 7. Salesforce
+### 11. DealCloud
+
+- **Best for:** Multi-strategy firms with strict access rules
+- **Pricing:** Custom, through sales
+
+DealCloud is a deal and relationship management platform from Intapp, a software company that serves investment, legal and accounting firms. It's used by firms that run several strategies at once, where a venture team may sit beside growth equity or credit.
+
+Each team can have its own pipeline while the firm keeps one record of every company and person. Roles decide who can open a sensitive deal, and an audit trail shows who changed what.
+
+DealCloud captures activity from Outlook and shows which colleague has the strongest link to a founder. It also covers fundraising, so your investor relations team can follow commitments and past conversations.
+
+Here are DealCloud's main features:
+
+- **Relationship scores and maps:** see the best path to a person
+- **Pipelines by strategy:** ready-made setups for private capital
+- **Investor tracking:** fundraising pipelines and capital activity
+- **Permissions and audit trails:** control who sees each deal
+- **Workflows:** steps and approvals that match your process
+- **Market data:** connections to PitchBook, Preqin and FactSet
+- **Plain English questions:** ask about your own records
+
+**Pros**
+
+- **Made for investment firms:** It starts with the right records, so you aren't adapting a sales tool.
+- **Detailed control:** Legal and compliance teams can check who has had access.
+- **Covers the whole firm:** Deal teams and investor relations work from the same data.
+
+**Cons**
+
+- **No public price:** Expect a sales process before you know the cost.
+- **A real project to set up:** Plan time for design, data and training.
+- **Outlook is the focus:** Ask about Gmail before you go further if your fund uses Google.
+
+DealCloud is the specialist to compare with Salesforce at a large firm, because much of the investment structure is already there. For a seed fund with five people, it's more system than you'd use, and Affinity or 4Degrees will cover the same relationships.
+
+### 12. Salesforce
 
 - **Best for:** Large firms with an operations team
 - **Pricing:** Pro Suite is $100 per user a month, billed yearly
@@ -333,7 +515,7 @@ Here are Salesforce's main features:
 
 Salesforce is worth considering if you have the staff to run it. Five seats cost $6,000 a year on Pro Suite, though a firm that needs it will usually have many more. A small fund will get value sooner from Affinity or Attio.
 
-### 8. HubSpot
+### 13. HubSpot
 
 - **Best for:** Accelerators, and funds that run events
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
@@ -366,7 +548,7 @@ Here are HubSpot's main features:
 
 Choose HubSpot if applications, events or a newsletter bring you founders. Five people pay $1,200 a year on Starter. A small fund that works through referrals won't use most of it, and Attio would suit it better.
 
-### 9. Twenty
+### 14. Twenty
 
 - **Best for:** Funds with an engineer on the team
 - **Pricing:** $9 per user a month in the cloud, billed yearly, or free if you host the Pro version yourself
@@ -452,9 +634,14 @@ This only works if you've saved who introduced each company, so make that field 
 - **You have a team, a budget and a wide network:** Affinity
 - **You're starting your first fund:** Attio
 - **You want to find founders before they raise:** Omniscient
+- **You want warm introductions for less than Affinity:** 4Degrees
 - **You're an angel, or you run a syndicate:** folk
+- **You want deals and portfolio numbers together:** Edda
+- **You have a big team and want one flat price:** Zapflow
+- **You research markets by theme:** Meridian
 - **You invest alone and work in Gmail:** Streak
 - **You invest for a company that uses Google:** Copper
+- **You run several strategies with strict access rules:** DealCloud
 - **You're a large firm with an operations team:** Salesforce
 - **You run an accelerator:** HubSpot
 - **You have an engineer who'd like to build it:** Twenty
@@ -471,11 +658,11 @@ If you want to read more about these tools, try:
 Q: What is a venture capital CRM?
 A: It's a system for keeping track of founders, companies, co-investors and the people who invest in your fund. It remembers who introduced whom, what you decided and why.
 Q: What CRM do VC firms use?
-A: Affinity is made for private capital, so it's a common one to consider. Attio suits newer funds, and Salesforce makes sense for large firms with an operations team.
+A: Affinity, 4Degrees and DealCloud are made for private capital, so they're common ones to consider. Attio suits newer funds, and Salesforce makes sense for large firms with an operations team.
 Q: What is the best CRM for angel investors?
 A: folk or Streak if you invest alone, or Attio's free plan. As an angel, you mostly need a list, a place for notes and a reminder to look again.
 Q: Does a VC CRM track portfolio performance?
-A: Usually not in much depth. Most funds use a separate portfolio tool for company numbers, cap tables and investor reports.
+A: Usually not in much depth. Most funds use a separate portfolio tool for company numbers, cap tables and investor reports. Edda includes portfolio tracking on every plan, and Zapflow sells it as an extra product.
 ```
 
 ```cta

@@ -181,6 +181,36 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 3 x $59 = $177; 3 x 500 = 1,500 contacts; Apollo Basic 3 x $49 = $147",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "fullenrich",
+      "claim": "FullEnrich from $29 a month for 500 credits and $55 for 1,000, billed monthly; work email 1 credit, personal email 3, mobile 10, reverse lookup 1; charged only when found; 20+ vendors chosen by location; 30+ filters; CSV and HubSpot lists; CRM, API and MCP; unlimited users; rollover 3 months monthly and 12 yearly; 50 free credits, no card",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/pricing and https://fullenrich.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "dropcontact",
+      "claim": "Dropcontact Starter €29 and Growth €35 a month for 500 credits billed monthly; 50 free credits; pay on success; no contact database, own algorithms on EU servers; file, Google Sheets, API and MCP on Starter; carry over, LinkedIn, company data and company change detection on Growth; native CRM suite with merging and mobiles from email signatures on Enterprise, custom price; names corrected and files merged",
+      "status": "supported",
+      "evidence": "https://www.dropcontact.com/pricing and https://www.dropcontact.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "pdl",
+      "claim": "People Data Labs Free up to 100 records a month with contact data hidden; Pro from $98 a month for 350 records with contact data and CSV enrichment; person, company and job posting (beta) data by API; bulk feeds through AWS, GCP and Snowflake on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.peopledatalabs.com/pricing/person and https://www.peopledatalabs.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "1,000 credits buy 1,000 emails or 100 mobiles; $98 for 350 records is 28 cents each",
+      "status": "math",
+      "evidence": "1,000 / 10 = 100; $98 / 350 = $0.28"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews in the article = 11 rows in the table"
     }
   ]
 }

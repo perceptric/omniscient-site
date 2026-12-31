@@ -1,0 +1,186 @@
+{
+ "evidence_scope": "Each vendor's pricing and product pages, read December 31, 2026, plus the shared docs",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "omni-price",
+   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents a month; extra contacts 4 cents each; a mobile number counts as 10 contacts; more LinkedIn accounts $25 a month. 14-day trial, 300 verified contacts, no card. No free plan",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "omni-feat",
+   "claim": "Omniscient: 808M (808 million, more than 800 million) professionals; lead lists from one sentence; email and LinkedIn in one workflow, LinkedIn steps can wait in To do; follow-ups stop on a reply, meeting or unsubscribe; sorted replies; Market Signals for hiring; website visits; notes from Google Meet, Zoom and Teams transcripts with no bot; upload a recording; briefs; custom fields; about 100 apps; roles and field permissions, single sign-on, SCIM and audit logs; MCP and API; can run next to a current CRM",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"
+  },
+  {
+   "id": "omni-gaps",
+   "claim": "Omniscient has no phone dialer, no call recorder, no newsletters and no coaching view",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md and docs/omniscient-description.md"
+  },
+  {
+   "id": "linkedin-rules",
+   "claim": "LinkedIn does not permit unauthorized third-party tools that scrape or automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+  },
+  {
+   "id": "badger",
+   "claim": "Badger Maps: Personal is a 14-day free plan for new users with up to 120 stops, card scanner, mileage reports, talk-to-text notes; Business $58 yearly or $69 monthly per user adds CRM sync, lead generation, voice-to-CRM; Enterprise $95 or $109 adds location and time stamped activity reports; 36 native integrations; no setup or integration fees; 90-day money-back guarantee for teams of 2 or more",
+   "status": "supported",
+   "evidence": "https://www.badgermapping.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "spotio",
+   "claim": "SPOTIO: priced per user, 5-user minimum, annual billing; B2B and B2C plans; route planning and Google Places not on B2C; Download My Day for weak signal on B2C; DASH Core AI on every plan; Engagement Bundle and E-Contracts are add-ons; CRM and ERP sync; location-verified visits",
+   "status": "supported",
+   "evidence": "https://spotio.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "mmc",
+   "claim": "Map My Customers: Industry Leader $99, Enterprise $139, Field Intelligence $199 per user a month paid annually, 12-month commitment; Lead Finder 125 or 200 per user a month; two-way sync with Salesforce, HubSpot, Dynamics, Zoho; offline mode and check-ins on every plan; AI Field Agent and card scanner from Enterprise; SOC 2 Type II and HIPAA",
+   "status": "supported",
+   "evidence": "https://www.mapmycustomers.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "salesrabbit",
+   "claim": "SalesRabbit: Team $59 billed monthly; Pro $49 billed annually or $75 monthly; Enterprise custom; Roof Rabbit from $150; lead tracking, territory mapping, route planning, location on Team; gamification, scheduling, API and integrations on Pro; coaching on Enterprise; add-ons and onboarding cost extra; Mover Data",
+   "status": "supported",
+   "evidence": "https://www.salesrabbit.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "leadbeam",
+   "claim": "Leadbeam: Starter $59 a rep a month paid annually or $89 monthly; Pro $149 or $229; Pulse, Beamly, 100+ (100) languages, any CRM, 1-day onboarding on Starter; Compass, Atlas, territory mapping on Pro; calls itself a CRM companion",
+   "status": "supported",
+   "evidence": "https://www.leadbeam.ai/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "routeiq",
+   "claim": "Zoho RouteIQ: Standard $9 and Professional $15 per user a month billed annually; 15-day trial, no card; 25 and 50 stops per route; 1,000 record credits per user a month, coordinates valid 3 months; search along the route, mileage, time and visit tracking on Professional; not in Zoho One",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/routeiq/pricing.html (rendered in a browser 2026-12-31)"
+  },
+  {
+   "id": "geopointe",
+   "claim": "Geopointe starts at $75 a seat a month with a 3 user minimum, 10 assignment areas; Shepherd from $100 with a 10 user minimum; Salesforce-native; check in and out, Google Places, census layers, automated assignment",
+   "status": "supported",
+   "evidence": "https://www.ascentcloud.io/pricing and https://www.ascentcloud.io/geopointe (read 2026-12-31)"
+  },
+  {
+   "id": "siro",
+   "claim": "Siro: annual license with every feature, by quote; no AI usage charges; no setup, implementation or support fees; records without signal; scorecards, CRM autofill, follow-ups, roleplay, playlists",
+   "status": "supported",
+   "evidence": "https://www.siro.ai/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "rilla",
+   "claim": "Rilla: records in-person sales conversations and lets managers do virtual ridealongs; home improvement, home building, property management, dental; learns from best performers; setup 1 hour 45 minutes; no public price",
+   "status": "supported",
+   "evidence": "https://www.rilla.com/ (read 2026-12-31)"
+  },
+  {
+   "id": "repcard",
+   "claim": "RepCard: Starter $24 and Pro $49 a user a month billed yearly; Free $0 personal plan; chat, basic leaderboards, calendar on Starter; competitions, training library, canvassing, recruiting on Pro; Sossy.ai $99 a month",
+   "status": "supported",
+   "evidence": "https://www.repcard.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "repsly",
+   "claim": "Repsly: Core, Scale and Flex by quote; no free trial; 12-month (12) minimum commitment with annual upfront payment; ShelfScan and Territory Advisor add-ons; proof of concept possible",
+   "status": "supported",
+   "evidence": "https://www.repsly.com/pricing and https://www.repsly.com/solutions/field-sales (read 2026-12-31)"
+  },
+  {
+   "id": "skynamo",
+   "claim": "Skynamo: price by users, products, ERP integration and scale; month-to-month and annual options; offline-capable sales rep app with ordering, catalogue, history, routes; Radar as an addition",
+   "status": "supported",
+   "evidence": "https://www.skynamo.com/pricing and https://explore.skynamo.com/sales-rep-app (read 2026-12-31)"
+  },
+  {
+   "id": "hihello",
+   "claim": "HiHello: Personal free ($0) with 2 cards and 5 scans a month; Professional $6 a month billed yearly with 8 cards and 20 scans; Business $5 a user billed yearly, 5 users minimum, templates; offline sharing on every plan; Salesforce, HubSpot, Microsoft Dynamics",
+   "status": "supported",
+   "evidence": "https://www.hihello.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "irs",
+   "claim": "IRS standard mileage rate for business is 76 cents a mile from July 1 to December 31, 2026",
+   "status": "supported",
+   "evidence": "https://www.irs.gov/tax-professionals/standard-mileage-rates (read 2026-12-31)"
+  },
+  {
+   "id": "ftc",
+   "claim": "FTC cooling-off rule: buyers in door-to-door sales can cancel until midnight of the third business day, and the seller must give notice; some sales are exempt",
+   "status": "supported",
+   "evidence": "https://www.law.cornell.edu/cfr/text/16/429.1 and https://www.law.cornell.edu/cfr/text/16/429.0 (read 2026-12-31)"
+  },
+  {
+   "id": "consent",
+   "claim": "California Penal Code 632 needs the consent of all parties to a confidential communication",
+   "status": "supported",
+   "evidence": "https://california.public.law/codes/penal_code_section_632 (facts-best-conversation-intelligence-software, read December 31, 2026)"
+  },
+  {
+   "id": "math-1",
+   "claim": "20 miles a day, 4 days, 46 weeks is 3,680 miles, about $2,797",
+   "status": "math",
+   "evidence": "20 x 4 x 46 = 3,680; 3,680 x 0.76 = 2,796.80"
+  },
+  {
+   "id": "math-2",
+   "claim": "Five Badger Maps users cost $290",
+   "status": "math",
+   "evidence": "5 x $58"
+  },
+  {
+   "id": "math-3",
+   "claim": "Ten reps on Industry Leader cost $990",
+   "status": "math",
+   "evidence": "10 x $99"
+  },
+  {
+   "id": "math-4",
+   "claim": "Six reps on SalesRabbit Pro cost $294",
+   "status": "math",
+   "evidence": "6 x $49"
+  },
+  {
+   "id": "math-5",
+   "claim": "Five RouteIQ users cost $45",
+   "status": "math",
+   "evidence": "5 x $9"
+  },
+  {
+   "id": "math-6",
+   "claim": "Ten HiHello Business users cost $50",
+   "status": "math",
+   "evidence": "10 x $5"
+  },
+  {
+   "id": "math-7",
+   "claim": "96 drop-ins, 24 conversations, 6 meetings, 2 customers over 12 weeks, 8 a week",
+   "status": "math",
+   "evidence": "2 x 4 x 12 = 96; /4 = 24; /4 = 6; /3 = 2"
+  },
+  {
+   "id": "math-8",
+   "claim": "Two customers at $900 a month are worth $21,600 a year",
+   "status": "math",
+   "evidence": "2 x 900 x 12"
+  },
+  {
+   "id": "ex-1",
+   "claim": "60 doors in an evening, 100 accounts, 200 trade customers, 90 days without a visit, 10 or more reps, 20 seconds of speaking, a 30-second talk",
+   "status": "example",
+   "evidence": "Situations in the text"
+  },
+  {
+   "id": "ex-2",
+   "claim": "The list has 14 tools",
+   "status": "example",
+   "evidence": "Count of the reviews"
+  }
+ ]
+}

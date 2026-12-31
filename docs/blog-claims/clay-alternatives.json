@@ -109,6 +109,36 @@
       "claim": "$0.50 and $0.57 for each right email",
       "status": "math",
       "evidence": "37 / 74 = 0.50; 37 / 65 = 0.569"
+    },
+    {
+      "id": "origami",
+      "claim": "Origami Starter $99, Pro $299, Max $499 a month; 7-day trial with a card that renews; Starter has $165 of usage, about 400 people reached a month, 1 social account and 1 project; Pro sends 150 emails a day; Max has 10 projects; unlimited team members; sequences up to 10 steps with a shared inbox on every plan",
+      "status": "supported",
+      "evidence": "https://origami.chat/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "origami-data",
+      "claim": "Origami searches 50+ live sources including Google Maps, Reddit and job posts; verified email $0.066 from up to 5 providers and phone $0.33 from up to 9, at cost, free if not found; cost shown before a search runs; MCP for Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://origami.chat/ and https://origami.chat/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "origami-cents",
+      "claim": "$0.066 rounds to 7 cents and $0.33 is 33 cents",
+      "status": "math",
+      "evidence": "Rounded from the prices in origami-data"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo Free with 900 credits, two sequences sent from Gmail, AI research at one credit a run; Basic $49 and Professional $79 a seat a month billed yearly; AI lead scoring from Professional; unused credits expire; every seat is on the same plan; Salesforce and HubSpot connections",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "count-11",
+      "claim": "The list compares 11 Clay alternatives",
+      "status": "math",
+      "evidence": "Counted in the post"
     }
   ]
 }

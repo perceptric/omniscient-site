@@ -1,0 +1,138 @@
+{
+ "evidence_scope": "Each vendor's pricing and product pages, read December 31, 2026, plus the shared docs",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "omni-price",
+   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents a month; extra contacts 4 cents each; a mobile number counts as 10 contacts; more LinkedIn accounts $25 a month. 14-day trial, 300 verified contacts, no card. No free plan",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+  },
+  {
+   "id": "omni-feat",
+   "claim": "Omniscient: 808M (808 million, more than 800 million) professionals; lead lists from one sentence; email and LinkedIn in one workflow, LinkedIn steps can wait in To do; follow-ups stop on a reply, meeting or unsubscribe; sorted replies; Market Signals for hiring; website visits; notes from Google Meet, Zoom and Teams transcripts with no bot; upload a recording; briefs; custom fields; about 100 apps; roles and field permissions, single sign-on, SCIM and audit logs; MCP and API; can run next to a current CRM",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"
+  },
+  {
+   "id": "omni-gaps",
+   "claim": "Omniscient has no phone dialer, no call recorder, no newsletters and no coaching view",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md and docs/omniscient-description.md"
+  },
+  {
+   "id": "linkedin-rules",
+   "claim": "LinkedIn does not permit unauthorized third-party tools that scrape or automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+  },
+  {
+   "id": "callrail",
+   "claim": "CallRail: Lead Tracking $50 a month billed yearly or $55 monthly, plans up to $195 billed yearly, plus usage; 5 local numbers and 250 minutes; extra numbers $3, extra minutes 6 cents ($0.06); recording and transcription on every plan; form tracking and multi-touch cost per lead on Complete; call summaries on Lead Conversion; 14-day trial, no card",
+   "status": "supported",
+   "evidence": "https://www.callrail.com/pricing (rendered in a browser, both billing views, 2026-12-31)"
+  },
+  {
+   "id": "lawmatics",
+   "claim": "Lawmatics: custom quote; 3 users minimum on Essential and Premium, 5 on Enterprise; 500 contacts and 10 automations on Essential; unlimited automations, email marketing, custom reporting, advanced conflict checks on Premium; AI is an add-on; integrations include CallRail, Clio, Filevine, MyCase",
+   "status": "supported",
+   "evidence": "https://www.lawmatics.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "lsa",
+   "claim": "Google Local Services Ads: pay per lead, budget set by the advertiser, calls and messages from the ad, Google Verified badge after screening, missed calls and messages may affect ranking; legal categories include bankruptcy, criminal, family, immigration and personal injury",
+   "status": "supported",
+   "evidence": "https://business.google.com/us/ad-solutions/local-service-ads/ and https://support.google.com/localservices/answer/6224841 (read 2026-12-31)"
+  },
+  {
+   "id": "smith",
+   "claim": "Smith.ai human-first receptionists: $300 a month for 30 calls, $810 for 90, $2,100 for 300; extra calls $11.50, $10.50, $8.50; 24/7; 5 short intake questions free; booking $1.50, conflict checks $0.50, recording $0.25 a call; first CRM integration free, Clio, HubSpot, Salesforce; no charge for spam; 30-day money-back guarantee; AI-first options",
+   "status": "supported",
+   "evidence": "https://smith.ai/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "intaker",
+   "claim": "Intaker: website chat with video, Communications Hub, two-way texting, LSA Responder, AI texting agent, pipelines, mobile app; for law firms; no prices shown on the site",
+   "status": "supported",
+   "evidence": "https://www.intaker.com/ (read 2026-12-31)"
+  },
+  {
+   "id": "legalmatch",
+   "claim": "LegalMatch: membership fees by location and specialization starting at $455 a month; guest pass with 7 days of access; email alert for each case; most successful members respond within an hour; the client picks the attorney",
+   "status": "supported",
+   "evidence": "https://www.legalmatch.com/attorneys/how-it-works.html (read 2026-12-31)"
+  },
+  {
+   "id": "martindale",
+   "claim": "Martindale-Avvo: pricing on request; Authority Suite, AdVantage, ChatVantage, WebVantage; LeadDirect leads are exclusive and verified; LeadVolume is pay-per-lead in over 55 practice areas; leads by email, phone or CRM",
+   "status": "supported",
+   "evidence": "https://www.martindale-avvo.com/pricing/, https://www.martindale-avvo.com/services/leaddirect/ and https://www.martindale-avvo.com/services/leadvolume/ (read 2026-12-31)"
+  },
+  {
+   "id": "unicourt",
+   "claim": "UniCourt: Personal $59, Professional $199, Premium $399 a month; billed yearly $49.17 (about $49), $165.83 (about $166), $332.50 (about $333) a month; 10, 50, 200 searches; 1, 3, 10 tracked cases; 1, 2, 5 users; case alerts for new cases and API on Enterprise; a changed search counts as a search",
+   "status": "supported",
+   "evidence": "https://unicourt.com/pricing (read 2026-12-31)"
+  },
+  {
+   "id": "lexmachina",
+   "claim": "Lex Machina: LexisNexis litigation analytics on judges, courts, parties, counsel; all 94 federal district courts and selected state courts; Protege AI assistant; no public price; named use: prospecting for clients",
+   "status": "supported",
+   "evidence": "https://www.lexisnexis.com/en-us/products/lex-machina.page (read 2026-12-31)"
+  },
+  {
+   "id": "salesnav",
+   "claim": "Sales Navigator: Core $119.99 a month or $1,079.88 a year (about $90 a month); Advanced $159.99 a month or $1,799.88 a year (about $150 a month); 50+ (50) filters; 50 InMails a month; job change alerts; TeamLink on Advanced; CRM integration on Advanced Plus",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read 2026-12-31)"
+  },
+  {
+   "id": "nc72",
+   "claim": "North Carolina Rule 7.2: a lawyer may pay reasonable advertising costs but not give anything of value for a recommendation, with exceptions, and may call themselves a specialist only when certified",
+   "status": "supported",
+   "evidence": "https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/71-76-information-about-legal-services/72-communications-concerning-a-lawyers-services-specific-rules/ (read 2026-12-31)"
+  },
+  {
+   "id": "nosoc",
+   "claim": "Omniscient's security page lists no SOC 2 report",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/security/ (docs, checked for earlier posts)"
+  },
+  {
+   "id": "math-1",
+   "claim": "50 calls: 38 answered, 12 missed, 4 real matters, 1 lost client a month at $3,000 is $36,000 a year",
+   "status": "math",
+   "evidence": "50 - 38 = 12; 4 / 4 = 1; 3,000 x 12 = 36,000"
+  },
+  {
+   "id": "math-2",
+   "claim": "Smith.ai at $300 a month is $3,600 a year",
+   "status": "math",
+   "evidence": "300 x 12"
+  },
+  {
+   "id": "math-3",
+   "claim": "Consumer set is $805 a month",
+   "status": "math",
+   "evidence": "50 + 300 + 455"
+  },
+  {
+   "id": "math-4",
+   "claim": "Business set is $374 a month, with two Omniscient seats at $118",
+   "status": "math",
+   "evidence": "118 + 90 + 166 = 374; exact 118 + 89.99 + 165.83 = 373.82"
+  },
+  {
+   "id": "ex-1",
+   "claim": "30 calls and one client, 12 calls and three; 100 to 500 staff; 30 or more inquiries; 50 visitors; 15 minutes with phone records; check after 60 days and give it 90 days",
+   "status": "example",
+   "evidence": "Situations and advice in the text"
+  },
+  {
+   "id": "ex-2",
+   "claim": "The list has 11 tools",
+   "status": "example",
+   "evidence": "Count of the reviews"
+  }
+ ]
+}

@@ -145,6 +145,54 @@
       "claim": "Apollo: contact database, email campaigns, shared credits and pipelines on every plan, Free sends from Gmail only; Outlook on paid plans; Salesforce and HubSpot connections; included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need call recording, AI features and advanced CRM integrations; AI notes on calls from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
+    },
+    {
+      "id": "smartlead-plans",
+      "claim": "Smartlead Base $39 a month with 6,000 emails and 2,000 contacts, Pro $94 with 90,000, Unlimited Smart $174 with 150,000, monthly billing; no per-seat or per-mailbox fees; unlimited mailboxes and warm-up; verified prospects $59 on Base and Pro, included from Smart; client workspaces $29 from Pro, 3 on Prime; SmartServers $39; master inbox, AI agents, API, MCP; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.smartlead.ai/pricing and https://www.smartlead.ai/llms.txt (read December 31, 2026)"
+    },
+    {
+      "id": "saleshandy-plans",
+      "claim": "Saleshandy Starter $34, Pro $76 and Scale $149 a month billed yearly (Pro $99 monthly); 1, 10 and unlimited users; 6,000 and 100,000 emails; 1,500, 4,000 and 8,000 credits; 1 credit an email, 6 a phone; more than 852 million contacts; charged only for verified emails; unlimited mailboxes and warm-up; calls, LinkedIn, WhatsApp and tasks in sequences; Salesforce, HubSpot, Pipedrive, Zoho; 7-day trial",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "quickmail-plans",
+      "claim": "QuickMail Starter $49 with 1,000 contacts and 5,000 emails, Growth $99 with 25,000 and 100,000, Agency $299 with 500,000 and 2 workspaces then $49; unlimited senders, LinkedIn accounts and members; free Mailflow warm-up; Zapier on every plan, API from Growth; no contract, prorated; 14-day trial limited to 100 leads, card needed and not charged automatically",
+      "status": "supported",
+      "evidence": "https://quickmail.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "reply-plans",
+      "claim": "Reply.io Multichannel $89 a user billed yearly or $99 monthly with email, LinkedIn, calls and SMS, 10 mailboxes on yearly, unlimited active contacts, 50 live data credits; Email Volume from $49 billed yearly for 1,000 active contacts; LinkedIn and calling only on paid subscriptions; Jason AI SDR from $500 a month; Salesforce, HubSpot, Pipedrive, Copper, Close",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "snov-plans",
+      "claim": "Snov.io Starter $36.75 a month billed yearly or $49 monthly with 1,500 credits and 5,000 recipients, Pro from $89.25 yearly; 1 credit to find and 1 to verify; follow-ups in the same period free; unlimited seats, senders and warm-up; seven-tier verification; CRM; two-way HubSpot and Pipedrive; LinkedIn $69 a slot",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "gmass-plans",
+      "claim": "GMass Standard $29.95, Premium $39.95 and Professional $59.95 a month billed monthly for one account; unlimited emails and contacts, free address checks and Spam Solver on every plan; sequences from Premium; inbox rotation on Professional; Google Sheets; MCP server",
+      "status": "supported",
+      "evidence": "https://www.gmass.co/pricing and https://www.gmass.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "three-new",
+      "claim": "Three people: Reply.io 3 x $89 = $267; GMass 3 x $39.95 = $119.85; Smartlead $39, QuickMail $49, Saleshandy Pro $76 and Snov.io $36.75 cover the team; 1,500 credits at 2 a person = 750 people",
+      "status": "math",
+      "evidence": "3 x $89 = $267; 3 x $39.95 = $119.85; 1,500 / 2 = 750"
+    },
+    {
+      "id": "example-new",
+      "claim": "Three people or eight, one or two people, a few hundred contacts a month and ten accounts are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

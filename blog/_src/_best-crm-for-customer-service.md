@@ -442,7 +442,7 @@ Here are Brevo's main features:
 - **AI help:** sums up chats and improves your replies
 - **Email campaigns:** up to 300 emails a day on Free
 - **Sales pipeline:** track your deals, on the free plan
-- **Marketing automation:** from Standard, at $18 a month
+- **Marketing automation:** [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, unlimited from Standard, at $18 a month
 
 **Pros**
 

@@ -118,9 +118,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 8 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the article = 14 rows in the table"
     },
     {
       "id": "omniscient-full",
@@ -235,6 +235,54 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 6 x $59 = $354; 6 x 500 = 3,000 contacts; Nutshell Foundation 6 x $13 = $78",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "badger-maps",
+      "claim": "Badger Maps Business $58 a user a month billed annually or $69 monthly; 14-day free plan with 120 stops, card scanner, mileage reports; Business adds two-way CRM sync, lead generation and voice-to-CRM; Enterprise adds location and time stamped activity reports; mobile-first lightweight CRM for accounts, contacts and deals, without forecasting or quoting; free team pilot with setup and training; its features page does not mention offline",
+      "status": "supported",
+      "evidence": "https://www.badgermapping.com/pricing/, https://www.badgermapping.com/field-sales-crm/ and https://www.badgermapping.com/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "spotio-full",
+      "claim": "SPOTIO B2B and B2C plans with no price shown; mobile CRM, location-verified visits, territories by zip code, county or custom map; routes and Google Places on B2B; DASH Core AI on every plan with voice logging, visit brief and confirmation; Download My Day offline; onboarding, training and support; Engagement Bundle, E-Contracts and Next Best Action (DASH Pro) are add-ons; CRM or ERP connection; 5 user minimum",
+      "status": "supported",
+      "evidence": "https://spotio.com/plans/ and https://spotio.com/features/field-sales-mobile-crm/ (read December 31, 2026)"
+    },
+    {
+      "id": "simplydepo",
+      "claim": "SimplyDepo $69 a rep a month for 1 to 5 reps, $59 for 6 to 15, $49 for 16 to 49; 30-day free trial, no setup fee, free onboarding, no minimum; orders with customer prices, routes, offline sync, shelf photos, portal, invoice and payment tracking; QuickBooks, Shopify, HubSpot, Salesforce; SimplyAI $19 a rep; the page has a monthly and yearly switch",
+      "status": "supported",
+      "evidence": "https://simplydepo.com/pricing/ and https://simplydepo.com/crm-for-distributors/ (read December 31, 2026)"
+    },
+    {
+      "id": "mapmycustomers",
+      "claim": "Map My Customers starts at $99 a user a month and Enterprise at $139, paid annually; Lead Finder 125 or 200 per user a month; two-way sync with Salesforce, HubSpot, Dynamics and Zoho; offline mode and check-ins on every plan; card scanner, mileage tracker and Field View on Enterprise; quarterly business reviews; AI Field Agent has a waitlist; opens Google Maps, Waze or Apple Maps",
+      "status": "supported",
+      "evidence": "https://mapmycustomers.com/pricing/ and https://mapmycustomers.com/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "skynamo",
+      "claim": "Skynamo is for manufacturers, wholesalers, distributors and importers; field app with products, prices, stock, order history, offline orders, catalogue, customer locations, routes, overdue visits, forms and reports; customer portal; ERP connection; price through sales by users, products and ERP integration; month-to-month and annual options",
+      "status": "supported",
+      "evidence": "https://skynamo.com/pricing/ and https://www.skynamo.com/field-sales-app (read December 31, 2026)"
+    },
+    {
+      "id": "salesrabbit",
+      "claim": "SalesRabbit Team $59 a user billed monthly; Pro $49 billed annually or $75 monthly; Enterprise custom; Roof Rabbit from $150; map lead tracking, territories, routes and rep location on Team; scheduling, gamification, API and integrations on Pro; Mover Data; add-ons and onboarding cost extra; offline-first mobile; for solar, pest control, telecom, home security",
+      "status": "supported",
+      "evidence": "https://www.salesrabbit.com/ and https://www.salesrabbit.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Six reps: Badger Maps 6 x $58 = $348; SimplyDepo 6 x $59 = $354; Map My Customers 6 x $99 = $594; SalesRabbit Pro 6 x $49 = $294; SimplyDepo $69 - $59 = $10 more per rep below six",
+      "status": "math",
+      "evidence": "Prices in this log"
+    },
+    {
+      "id": "example-new",
+      "claim": "150 garden shops per rep (900 / 6), three customers a day, a team of three and red watering cans are illustrations",
+      "status": "example",
+      "evidence": "900 / 6 = 150"
     }
   ]
 }

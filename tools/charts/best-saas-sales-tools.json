@@ -1,0 +1,12 @@
+[
+ {"file":"saas-steps.svg","svgTitle":"Five steps of a SaaS sale","desc":"Spot a reason: BuiltWith, Crunchbase, G2, Common Room. Find the person: Omniscient, Apollo, Clay. Start talking: Omniscient, Instantly, Apollo. Show the product: Storylane, Chili Piper. Close and learn: Omniscient, HubSpot, Fathom.","type":"flow","label":"From first clue to signed deal","title":"Which tool helps at each step of a SaaS sale","prefix":"Step","items":[
+ {"icon":"signal","name":"Spot a reason","text":"BuiltWith, Crunchbase, G2, Common Room"},
+ {"icon":"search","name":"Find the person","text":"Omniscient, Apollo, Clay"},
+ {"icon":"send","name":"Start talking","text":"Omniscient, Instantly, Apollo"},
+ {"icon":"pointer","name":"Show the product","text":"Storylane, Chili Piper"},
+ {"icon":"check","name":"Close and learn","text":"Omniscient, HubSpot, Fathom"}]},
+ {"file":"payback-budget.svg","svgTitle":"What you can spend to win one SaaS customer","desc":"With a 12-month payback and 80% gross margin: $1,920 on a $2,400 contract, $9,600 on a $12,000 contract and $32,000 on a $40,000 contract.","type":"bars","label":"12-month payback at 80% gross margin","title":"The most you can spend to win one customer","rows":[
+ {"label":"$2,400 a year","value":1920,"display":"$1,920"},
+ {"label":"$12,000 a year","value":9600,"display":"$9,600","hero":true},
+ {"label":"$40,000 a year","value":32000,"display":"$32,000"}],"foot":"Includes salaries, ads and tools. Use your own margin."}
+]

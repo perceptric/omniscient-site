@@ -1,21 +1,21 @@
 ---
-title: "9 Best Personal CRMs in 2027"
+title: "14 Best Personal CRMs in 2027"
 slug: best-personal-crm
 target_keyword: "personal crm"
-meta_description: "9 personal CRMs for keeping up with friends, contacts and old colleagues. See which are free, which notice job changes, and a simple way to start using one."
+meta_description: "14 personal CRMs for keeping up with friends, contacts and old colleagues. See which are free, which notice job changes, and a simple way to start using one."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best personal CRMs, what one person pays for each, and a simple way to use one so it still feels human."
+updated: 2026-12-31
+summary: "The 14 best personal CRMs, what one person pays for each, and a simple way to use one so it still feels human."
 ---
 
-# 9 Best Personal CRMs in 2027
+# 14 Best Personal CRMs in 2027
 
 A personal CRM helps you stay in touch with the people who matter to you. It's a private address book that keeps your notes about each person, shows when you last spoke, and reminds you to get back in contact.
 
 You may want one to keep up with old friends, or because much of your work comes through people you know. Those two needs call for different tools, and prices range from free to $59 a month.
 
-This guide covers the 9 best personal CRMs and what each one costs for a single person. A few suit friends and family, while others are business tools that also work well for one person. At the end, you'll find a simple routine for using whichever one you choose.
+This guide covers the 14 best personal CRMs and what each one costs for a single person. Some are made for friends and family, while others are business tools that also work well for one person. At the end, you'll find a simple routine for using whichever one you choose.
 
 ## Is it strange to keep friends in a CRM?
 
@@ -34,7 +34,7 @@ You don't need many features. These are the ones that affect whether you'll keep
 - **Privacy:** You're storing other people's details, so check who can see them and whether you can export your data if you leave.
 - **The price for one person:** Many CRMs are priced for teams, and some have a minimum number of seats.
 
-## 9 best personal CRMs in 2027
+## 14 best personal CRMs in 2027
 
 Here are the best personal CRMs, with the price for one person:
 
@@ -43,11 +43,16 @@ Tool | Domain | Made for | Knows when you last emailed | Price for one person
 Dex | getdex.com | Personal use | Yes | [$12/month](https://getdex.com/pricing)
 Capsule | capsulecrm.com | Small companies | From Growth | [$0](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Sales and founders | Yes | [$59/month](/pricing/)
+Mesh | me.sh | Personal use | Yes | [$0](https://me.sh/pricing)
+Monica | monicahq.com | Friends and family | If you note it | [$0 if you host it](https://www.monicahq.com/en/pricing/)
+Covve | covve.com | Personal use | If you note it | [$0 to download](https://apps.apple.com/us/app/covve-personal-crm-contacts/id958935377)
 folk | folk.app | Work and friends | Yes | [$24/month](https://www.folk.app/pricing)
 Attio | attio.com | Startups | Yes | [$0](https://attio.com/pricing)
+ContactsPlus | contactsplus.com | Messy address books | Only emails sent in it | [$0](https://www.contactsplus.com/pricing/)
 Nimble | nimble.com | Contacts in many places | Yes | [$29.90/month](https://www.nimble.com/pricing/)
 Bigin | bigin.com | Very small companies | From Express | [$0](https://www.bigin.com/pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Small companies | Yes | [$15/month](https://www.lessannoyingcrm.com/pricing)
+Notion | notion.com | Building your own | If you note it | [$0](https://www.notion.com/pricing)
 Twenty | twenty.com | Teams with a developer | With email connected | [$0 if you host it](https://twenty.com/pricing)
 ```
 
@@ -56,7 +61,7 @@ Twenty | twenty.com | Teams with a developer | With email connected | [$0 if you
 - **Best for:** Most people who want a CRM for their personal network
 - **Pricing:** Premium is $12 a month billed yearly, or $20 billed monthly
 
-Dex is a personal CRM, an app for keeping track of the people you know. It's the only tool in this guide designed specifically for personal relationships. You won't find deals or a sales pipeline in it, so there's nothing to hide or ignore.
+Dex is a personal CRM, an app for keeping track of the people you know. It's one of four tools in this guide designed specifically for personal relationships, along with Mesh, Monica and Covve. You won't find deals or a sales pipeline in it, so there's nothing to hide or ignore.
 
 You connect your LinkedIn, Gmail, calendar and WhatsApp, and Dex builds your list of people from them. It then reminds you about birthdays, prompts you to keep in touch and shows where you left off with each person.
 
@@ -88,7 +93,7 @@ Here are Dex's main features:
 - **Outlook costs more:** It's listed on Professional, at $20 a month billed yearly.
 - **A LinkedIn limit on Premium:** People with more than 2,500 connections need Professional to sync them all.
 
-Dex is the best choice for most people, at $12 a month. If you'd rather not pay until you know you'll use a personal CRM, begin with Capsule or Attio.
+Dex is the best choice for most people, at $12 a month. If you'd rather not pay until you know you'll use a personal CRM, begin with the free plan from Mesh or Capsule.
 
 ### 2. Capsule
 
@@ -176,7 +181,117 @@ Consider Omniscient if your contacts are also your customers, investors or partn
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-personal-crm&start=crm
 ```
 
-### 4. folk
+### 4. Mesh
+
+- **Best for:** People whose conversations are spread over many apps
+- **Pricing:** Free for up to 1,000 contacts, then Pro is $10 a month billed yearly, or $20 billed monthly
+
+Mesh is a personal CRM that gathers the people from your email, calendar, messages and social accounts into one searchable network. It's owned by Automattic, the company behind WordPress.com.
+
+You connect the places where you already talk to people, and Mesh creates a card for each person with your history. That can include Gmail, Outlook, iMessage, WhatsApp, Signal and Telegram. If you last heard from a friend by text, the text shows up on their card.
+
+A feed then shows birthdays, job changes and news about the people you know. You can add a reminder for one person, or let the Reconnect prompts suggest who you haven't spoken to lately.
+
+Here are Mesh's main features:
+
+- **1,000 contacts on Personal:** and no limit on Pro
+- **Messaging history:** from iMessage, WhatsApp, Signal, and Telegram
+- **Email and calendar import:** from Gmail, Outlook, and Google Calendar
+- **Life updates:** job changes, moves, and mentions in the news, on every plan
+- **Reconnect, reminders, and birthdays:** on every plan
+- **Groups and search:** sort people your own way and find them later
+- **Nexus:** an AI assistant that answers questions about your network
+- **Claude and ChatGPT:** look people up and prepare for a meeting from either one
+- **CSV import:** on Pro
+
+**Pros**
+
+- **Reminders are free:** The Personal plan has birthdays, reminders and life updates, which many tools charge for.
+- **Reads more than email:** Texts and chats count as contact, so the dates are closer to real life.
+- **Apps for most devices:** You can use it on Mac, Windows, Android, iPhone and the web.
+
+**Cons**
+
+- **A cap at 1,000 contacts:** A large inbox and a LinkedIn account can fill that quickly, and then you need Pro.
+- **It asks for a card:** Mesh lists its free plan as "with credit card", and you start on a 14-day Pro trial, so move down to Personal in Settings if you don't want Pro.
+- **Spreadsheets need Pro:** You can't bring a CSV list into the free plan.
+- **It asks for wide access:** Connecting your messages and email shares a lot of personal information, so read the privacy page first.
+
+Mesh is the free plan to try first if you want reminders and contact history without typing them in. Dex is the closer match if LinkedIn is where most of your network lives.
+
+### 5. Monica
+
+- **Best for:** People who want to remember details about family and friends
+- **Pricing:** Free if you host it yourself, $9 a month or $90 a year if Monica hosts it, or $250 once
+
+Monica is an open-source personal CRM for writing down what you know about the people in your life. Open source means that anyone can read the code and run it on their own server.
+
+Each person gets a page with room for how you met, gift ideas, important dates and family ties. You can record that two people are siblings, for example, and see it from both of their pages. When you log a dinner with four friends, it appears on all four timelines.
+
+You add these details by hand. Monica doesn't read your inbox or your LinkedIn account, which keeps the record personal but means a new user begins with an empty page.
+
+Here are Monica's main features:
+
+- **Contact pages:** birthdays, addresses, pets, gift ideas, and how you met
+- **Relationships:** family trees and links between people
+- **Shared timeline:** one entry for an event shows up for everyone who was there
+- **Reminders:** once or on a repeating schedule, sent by email on the hosted plan
+- **Notes, lists, and possessions:** a place for the rest of your personal records
+- **Vaults:** separate spaces that you can share or keep to yourself
+- **Address book sync:** with apps that support CardDAV, a standard for sharing contacts
+- **MCP and API:** ask Claude or another assistant about what you've saved
+
+**Pros**
+
+- **Made for personal life:** There are no deals or sales terms anywhere in it.
+- **One plan, no contact fees:** Every version has all the features, whether you add ten people or thousands.
+- **A one-time price:** $250 covers the hosted version for good, with no renewals.
+
+**Cons**
+
+- **You type everything in:** It has no email or LinkedIn sync, so your record is only as current as your last visit.
+- **No phone app of its own:** You open it in your phone's browser.
+- **Hosting it takes work:** On the free version, you look after the updates and backups.
+
+Choose Monica if you care most about remembering people well, and you don't mind writing things down. If you'd like your contact history to fill itself in, Mesh or Dex will suit you better.
+
+### 6. Covve
+
+- **Best for:** People who want a short weekly list and strong privacy
+- **Pricing:** Free to download, with Pro subscriptions listed on the App Store at $4.99 to $12.99 a month
+
+Covve is a personal CRM app for your phone that tells you each week who to get in touch with. The same company makes a business card scanner for trade shows, which is a separate app with its own prices, so check that you're installing the right one.
+
+It starts with the contacts already on your phone. You pick how often you'd like to speak to each person, such as every few weeks or once a quarter, and Covve turns that into one weekly list. There's no stream of daily alerts to keep up with.
+
+After a call, you add a private note about what you discussed. Covve says your notes are encrypted on your device with a key that only you hold, so its own staff can't read them.
+
+Here are Covve's main features:
+
+- **Weekly list:** the people to contact this week, in one place
+- **Your own rhythm:** a different gap for each person, from weeks to quarters
+- **Encrypted notes:** where you met, what you talked about, and family milestones
+- **Email assistant:** send it a note and it does the data entry for you
+- **Tags:** for friends, family, clients, and mentors
+- **Stats and streaks:** weekly and monthly numbers on how you're keeping in touch
+- **Drafted emails:** a catch-up message to edit and send yourself
+- **Card scanning:** save a business card to your contacts
+
+**Pros**
+
+- **Easy to keep up with:** One weekly list takes a few minutes to go through.
+- **Private notes:** Encrypting them on your phone protects what you write about other people.
+- **No sales features:** The app has no deals or pipelines.
+
+**Cons**
+
+- **Prices take some checking:** The App Store lists several Pro prices, so look at the one you're offered before you subscribe.
+- **Free limits aren't spelled out:** Covve's personal CRM page doesn't say what the free version leaves out.
+- **Built around your phone:** It's a poor match if you do most of your writing at a computer.
+
+Covve suits you if a long list of overdue reminders would put you off. For the same habit with your email history included, compare it with Mesh.
+
+### 7. folk
 
 - **Best for:** People whose friends and work contacts overlap
 - **Pricing:** Standard is $24 a month billed yearly
@@ -208,9 +323,9 @@ Here are folk's main features:
 - **Limited history:** Standard shows the last 30 interactions for each person.
 - **No free plan:** You have 14 days to try it before you pay.
 
-folk is worth its price if relationships are a large part of your work. For birthdays and old friends alone, Dex costs half as much.
+folk is worth its price if relationships are a large part of your work. For birthdays and old friends alone, Dex costs half as much and Mesh can be free.
 
-### 5. Attio
+### 8. Attio
 
 - **Best for:** People who enjoy organizing and customizing
 - **Pricing:** Free for up to three seats
@@ -243,7 +358,43 @@ Here are Attio's main features:
 
 Attio is the strongest free option if you keep in touch by email and don't mind some setup. If most of your contact is by phone or in person, Capsule is simpler.
 
-### 6. Nimble
+### 9. ContactsPlus
+
+- **Best for:** People with the same contacts saved in several address books
+- **Pricing:** Free for 1,000 contacts, then Premium is $10.99 a month billed yearly, or $14.99 billed monthly
+
+ContactsPlus is a contact manager that keeps your Google, iCloud and Outlook address books in one list. It's a useful fix if your sister has three entries on your phone and only one has her new number.
+
+Premium syncs up to five accounts about every 15 minutes. It also removes duplicates, fills in missing job titles and scans business cards. Your contacts can hold birthdays, dated notes and links between relatives or colleagues.
+
+ContactsPlus is a separate app from your inbox. It records replies to emails you send through it, but it won't show your full email history with someone.
+
+Here are ContactsPlus's main features:
+
+- **Address book sync:** one account on Free, and five on Premium
+- **Duplicate removal:** finds and merges copies from different accounts
+- **Contact enrichment:** fills in missing titles and details, on Premium
+- **Follow-up reminders:** on any contact, with full use on Premium
+- **Card scanner:** 500 cards a month on Premium
+- **Relationships and dates:** link family members and save birthdays
+- **AI assistants:** ask ChatGPT or Claude about your contacts, on Premium
+- **Apps:** web, iPhone, and Android
+
+**Pros**
+
+- **Cleans up what you have:** You can fix a messy address book before adding anything new to it.
+- **Works with your phone's contacts:** Corrections can sync back to Google, iCloud or Outlook when you turn on two-way sync.
+- **Free for a small address book:** 1,000 contacts from one account cost nothing.
+
+**Cons**
+
+- **Free is limited:** You get one synced account with a daily update, and reminders are only a trial.
+- **No full email history:** You'll need to note most conversations yourself.
+- **Some features are for sales:** Deals and group emails come with Premium, and you may never open them.
+
+ContactsPlus is worth paying for when untidy contacts are your main problem. If remembering to call people is the harder part, start with Dex or Covve.
+
+### 10. Nimble
 
 - **Best for:** Consultants and freelancers with contacts in several places
 - **Pricing:** $29.90 a month billed yearly
@@ -277,7 +428,7 @@ Here are Nimble's main features:
 
 Nimble makes sense if you earn your living through your network and use both Google and Microsoft. For family and friends, $29.90 a month pays for a lot of features you wouldn't use.
 
-### 7. Bigin
+### 11. Bigin
 
 - **Best for:** One person who meets people at events
 - **Pricing:** Free for one user, then Express is $7 a month billed yearly
@@ -311,9 +462,9 @@ Here are Bigin's main features:
 - **Notes use up your space:** The more you write about people, the sooner you reach 500 records.
 - **Designed around deals:** It's built on sales pipelines, which you won't need for personal contacts.
 
-Bigin is a practical choice if you collect a lot of business cards. If you don't, Capsule gives you a simpler free address book and Attio a more automatic one.
+Bigin is a practical choice if you collect a lot of business cards. If you don't, Capsule gives you a simpler free address book, and Attio or Mesh a more automatic one.
 
-### 8. Less Annoying CRM
+### 12. Less Annoying CRM
 
 - **Best for:** People who want very little to learn
 - **Pricing:** $15 a month, plus tax
@@ -347,7 +498,41 @@ Here are Less Annoying CRM's main features:
 
 Choose Less Annoying CRM if you prefer simple software and like the idea of a daily list in your inbox. Dex costs a little less and handles birthdays for you, so compare the two during their trials.
 
-### 9. Twenty
+### 13. Notion
+
+- **Best for:** People who already keep their notes in Notion
+- **Pricing:** Free for one person, and Plus is $10 a month billed yearly
+
+Notion is a workspace for notes, documents and databases, and you can use one of those databases as a personal CRM. Each person becomes a row, and each row opens into a full page where you can write as much as you like.
+
+A simple version has columns for the name, how you met, the date you last spoke and the date you'd like to speak next. You can sort by that last column to see who's due.
+
+You build it and keep it current yourself. Notion can remind you on a date you've set, but its help center says it doesn't have recurring reminders yet, so you set the next date after each conversation.
+
+Here are Notion's main features for this job:
+
+- **Databases:** a table of people with any columns you want
+- **A page for each person:** for longer notes, photos, and links
+- **Date reminders:** by app notification or email
+- **Different views:** see the same people as a table, a board, or a calendar
+- **Web Clipper:** save a web page to your list from Chrome, Safari, or your phone
+- **Apps:** for desktop, web, and mobile
+
+**Pros**
+
+- **Free to start:** The Free plan includes databases and reminders.
+- **Shaped by you:** You choose every column, so there's nothing on the page you don't use.
+- **Keeps notes together:** Your contacts can sit beside your travel plans, projects and reading list.
+
+**Cons**
+
+- **No repeating reminders:** "Every three months" means changing a date by hand each time.
+- **Nothing is logged for you:** Calls and emails won't appear unless you write them down.
+- **You do the setup:** A dedicated app gives you birthdays and contact fields from the first day.
+
+Notion is a sensible free start if you open it every day anyway. If your list goes out of date after a month or two, move to a tool that updates itself, such as Mesh.
+
+### 14. Twenty
 
 - **Best for:** People with technical skills who want to host their own data
 - **Pricing:** Free if you host it yourself, or $9 a month billed yearly in the cloud
@@ -378,7 +563,7 @@ Here are Twenty's main features:
 - **Built for sales teams:** You'll need to adapt it to personal use.
 - **Slower to set up:** Plan on an evening or more before it's ready.
 
-Twenty is a good match if privacy comes first and you're comfortable running a server. Everyone else will save time with a hosted tool, starting with Dex.
+Twenty is a good match if privacy comes first and you want to shape the tool yourself. Monica can also run on your own server for free, and it's already set up for friends and family. Everyone else will save time with a hosted tool, starting with Dex.
 
 ## How to use a personal CRM
 
@@ -426,7 +611,7 @@ Some tools save details like these for you. In Omniscient, each one is kept with
 
 For most people, it's Dex. It's made for personal relationships and costs $12 a month billed yearly.
 
-If you want a free option, choose Capsule for writing your own notes or Attio for a list that updates from your email. Less Annoying CRM suits anyone who'd like a daily reminder by email. And if your network is a central part of your business, you can give [Omniscient](/) a try.
+If you want a free option, choose Mesh for reminders and a history that fills itself in, or Capsule for writing your own notes. Monica is the one to pick for family details, and Covve for a short weekly list. Less Annoying CRM suits anyone who'd like a daily reminder by email. And if your network is a central part of your business, you can give [Omniscient](/) a try.
 
 You can start before you've picked a tool. Think of one person you've been meaning to contact, and send them a message today. They'll probably be glad to hear from you.
 
@@ -440,11 +625,11 @@ You might also like these posts:
 Q: What is a personal CRM?
 A: It's a tool that helps you keep up with the people in your life. It stores your notes about them, shows when you last spoke and reminds you to get in touch.
 Q: What is the best free personal CRM?
-A: Capsule is free for 250 contacts, and Attio is free for up to three seats. Bigin is free for one person, with 500 records.
+A: Mesh is free for 1,000 contacts and includes reminders and birthdays. Capsule is free for 250 contacts, and Attio is free for up to three seats. Bigin is free for one person, with 500 records.
 Q: Can you use Notion or a spreadsheet as a personal CRM?
-A: Yes, and it's a good place to start. Make four columns: the name, what's going on with them, when you last spoke and when to write next. You'll have to update it yourself.
+A: Yes, and it's a good place to start. Make four columns: the name, what's going on with them, when you last spoke and when to write next. You'll have to update it yourself, and Notion doesn't have repeating reminders yet.
 Q: Is a personal CRM private?
-A: Your data is stored by the company that makes it, so read the privacy page first. If you'd rather keep it to yourself, you can host an open source tool like Twenty on your own server.
+A: Your data is stored by the company that makes it, so read the privacy page first. If you'd rather keep it to yourself, you can host an open source tool like Monica or Twenty on your own server.
 Q: How many people should you put in a personal CRM?
 A: About 60 is a manageable start, leaving out the people you talk to every week. You can add more once it's a habit.
 ```

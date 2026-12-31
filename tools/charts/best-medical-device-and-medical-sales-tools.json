@@ -1,0 +1,11 @@
+[
+ {"file":"four-people.svg","svgTitle":"Four people in a hospital device sale","desc":"Surgeon: will this be better for my cases? OR director: how much training and storage does it need? Value analysis committee: where is the evidence, and what does it replace? Supply chain: is it on contract, and at what price?","type":"cards","label":"Hospital device sales","title":"Four people, and what each one asks","cols":2,"items":[
+ {"icon":"user","name":"Surgeon","text":"Will this be better for my cases?"},
+ {"icon":"calendar","name":"OR director","text":"How much training and storage does it need?"},
+ {"icon":"users","name":"Value analysis committee","text":"Where is the evidence, and what does it replace?"},
+ {"icon":"file","name":"Supply chain","text":"Is it on contract, and at what price?"}]},
+ {"file":"surgeon-score.svg","svgTitle":"A 100-point sheet for ranking surgeons","desc":"Fit, up to 50 points: matching cases a year, uses a similar product, trained in the technique. Access, up to 30 points: site is on contract, your credentials are active, someone can introduce you. Timing, up to 20 points: new to the site, contract ends soon, asked about the product.","type":"compare","label":"Out of 100 points","title":"How to score a surgeon","cols":[
+ {"name":"Fit","sub":"Up to 50 points","hero":true,"items":["Matching cases a year","Uses a similar product","Trained in the technique"]},
+ {"name":"Access","sub":"Up to 30 points","items":["Site is on contract","Your credentials are active","Someone can introduce you"]},
+ {"name":"Timing","sub":"Up to 20 points","items":["New to the site","Contract ends soon","Asked about the product"]}],"foot":"Points are a starting idea. Change them to suit your product."}
+]
