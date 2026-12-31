@@ -104,7 +104,7 @@ Choose Instantly if email does nearly all the work and you already have a CRM. T
 - **Best for:** Teams that follow up emails with phone calls
 - **Pricing:** Starter is $29 a month for one user, Email Outreach is $49 and Sales Engagement is $99, billed monthly
 
-[Mailshake](https://mailshake.com/) runs automated email sequences and adds a phone dialer on its top plan. The two paid team plans have a flat price with unlimited users, so the cost depends on how many sending addresses you need.
+[Mailshake](https://mailshake.com/) is a sales engagement tool that sends automated email sequences. Its top plan adds a phone dialer. The two paid team plans have a flat price with unlimited users, so the cost depends on how many sending addresses you need.
 
 For two reps who email and call, Sales Engagement costs less than half of what lemlist's Multichannel plan does. It comes with ten sending addresses, five phone numbers and free dialer minutes to North American numbers.
 
@@ -137,7 +137,7 @@ Mailshake is good value for a team whose second step is a call. If the phone is 
 - **Best for:** Teams that want email and LinkedIn automated in one sequence
 - **Pricing:** Pro is $48 a month for one user and Growth is $96 with unlimited users, billed monthly
 
-[Salesforge](https://www.salesforge.ai/) is the closest match to lemlist's email and LinkedIn combination. A sequence can visit someone's profile, send an invite, and carry on by email depending on what happens.
+[Salesforge](https://www.salesforge.ai/) is an outreach platform for contacting leads by email and LinkedIn. It's the closest match to lemlist's combination of the two. A sequence can visit someone's profile, send an invite, and carry on by email depending on what happens.
 
 When a person answers on LinkedIn, the email steps pause, so they don't get a follow-up to a question they've already answered. All replies arrive in one inbox.
 
@@ -204,7 +204,7 @@ NetHunt is worth choosing if you're on Gmail and would be paying for a CRM anywa
 - **Best for:** Teams that still need to find the people to contact
 - **Pricing:** Free plan, then Basic at $49 and Professional at $79 a seat a month, billed yearly
 
-[Apollo](https://www.apollo.io/) combines a contact database with sequences and a dialer. You search for companies and people, use credits to get their email or phone number, and add them to a sequence.
+[Apollo](https://www.apollo.io/) is a sales platform that combines a database of business contacts with email sequences and a dialer. You search for companies and people, use credits to get their email or phone number, and add them to a sequence.
 
 lemlist lists more contacts, at 650M+ against Apollo's 240M. What matters is how well each one covers your market, and Apollo's free plan lets you check. Search for ten clinics you already know, and see how many come up with the right contact before you pay.
 

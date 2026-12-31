@@ -120,7 +120,7 @@ Clarify is a great choice for a lemlist team that wants a quick setup. A team of
 - **Best for:** Small B2B teams that want leads, emails, and deals in one tool
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that sends outreach itself, so it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
+[Omniscient](/) is an agentic CRM that finds leads, emails them and keeps track of the deals that follow. Because it sends outreach itself, it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
 
 They go out from your own mailboxes, each with its own daily limit. When someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office. The conversation is already on the right record, so there's nothing to sync.
 
@@ -175,7 +175,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that also get leads from their website
 - **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/products/sales)
 
-HubSpot keeps sales and marketing on one customer database. lemlist built this connection itself, and it's one of the most detailed here. You can import people from a HubSpot list, and emails that were sent, opened, clicked, replied to or bounced all appear on the contact's timeline.
+HubSpot is a CRM platform where sales, marketing and service teams share one customer database. lemlist built its HubSpot connection itself, and it's one of the most detailed here. You can import people from a HubSpot list, and emails that were sent, opened, clicked, replied to or bounced all appear on the contact's timeline.
 
 You choose which of those sync. It's sensible to leave out opens, because they fill the timeline quickly and tell you little about real interest.
 
@@ -208,7 +208,7 @@ HubSpot is a dependable choice if cold email is one of several ways people find 
 - **Best for:** Teams that only want real conversations in their pipeline
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is a visual sales CRM, and its lemlist connection gives you good control over what reaches the board. You choose when people, companies and deals are created. That way, 3,000 cold emails don't become 3,000 deals.
+Pipedrive is a sales CRM that shows deals on a visual pipeline board. Its lemlist connection gives you good control over what reaches the board. You choose when people, companies and deals are created. That way, 3,000 cold emails don't become 3,000 deals.
 
 The sync runs both ways. Emails, LinkedIn steps and calls are saved on the person, and replies come in as notes. In the other direction, you can turn a Pipedrive filter into a campaign. A filter for clinics that said no last spring is a useful one to start with.
 
@@ -275,7 +275,7 @@ Capsule is the easiest starting point if you use lemlist and have never had a CR
 - **Best for:** Larger companies that already use Salesforce
 - **Pricing:** [Starter Suite is $25 per user a month](https://www.salesforce.com/sales/pricing/), and Pro Suite is $100, billed yearly
 
-Salesforce is a highly configurable CRM, and few teams would choose it just for cold email. It's on this list because many companies already run on it, and their outbound team wants to keep using a specialist tool.
+Salesforce is a highly configurable CRM platform for sales, service and marketing teams. Few teams would choose it just for cold email. It's on this list because many companies already run on it, and their outbound team wants to keep using a specialist tool.
 
 lemlist supports that well. It can import leads from a Salesforce view or report, check for duplicates, and log emails, calls, clicks, replies and bounces on the record. You set the sync direction for each field, so a campaign doesn't have to overwrite a phone number that someone corrected by hand.
 
@@ -340,7 +340,7 @@ Close is the right choice if your deals are won on the phone and email is mainly
 - **Best for:** Smartlead teams on a tight budget
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM at a low price, and Smartlead connects to it directly. Smartlead can send campaign data, leads and replies into Zoho, create leads for you, and update contacts. For lemlist, you'd go through Zapier.
+Zoho CRM is a full sales CRM for managing leads, contacts and deals. Its price is low, and Smartlead connects to it directly. Smartlead can send campaign data, leads and replies into Zoho, create leads for you, and update contacts. For lemlist, you'd go through Zapier.
 
 Zoho also has its own follow-up tool, called Cadences, from the Standard plan. It combines emails, calls and WhatsApp messages. If you send in small batches, try it before you pay for a second tool.
 

@@ -19,23 +19,9 @@ This review will help you decide whether HubSpot fits your team and which plan y
 
 It's based on HubSpot's product and pricing pages and its knowledge base, read in November and December 2026.
 
-## Is HubSpot a good CRM?
-
-**Yes, HubSpot is a good CRM if your marketing brings in leads and your sales team follows them up. It's also one of the best free CRMs for two people.**
-
-The weak spot is the middle of the range. Starter costs from $20 a seat a month, but it doesn't include automatic follow-up emails or a forecast. Once you need either one, you're looking at Professional.
-
-If you do very little marketing, you'd be paying for a lot you won't use. In that case, compare HubSpot with a CRM built around sales, such as Omniscient.
-
-```tools
-Name | Domain | What it is | Starting price | Best for
-HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
-```
-
 ## What is HubSpot?
 
-HubSpot is a customer platform with sales, marketing, support and website tools that all use the same customer data.
+HubSpot is a CRM platform with tools for sales, marketing, customer service and websites, and they all use the same customer data.
 
 That shared data is the main reason to buy it. Say someone reads three of your newsletters and downloads a guide before asking for a price. The rep who replies can see all of that on the contact, so the first conversation starts from what the buyer already knows.
 
@@ -49,6 +35,20 @@ HubSpot makes the most sense for:
 - **Teams of two that want a free CRM,** since the free plan has no end date
 - **Growing sales teams with a manager,** who can use the sequences, forecasting and playbooks on Professional
 - **Teams with a lot of existing tools,** thanks to the size of the app marketplace
+
+## Is HubSpot a good CRM?
+
+**Yes, HubSpot is a good CRM if your marketing brings in leads and your sales team follows them up. It's also one of the best free CRMs for two people.**
+
+The weak spot is the middle of the range. Starter costs from $20 a seat a month, but it doesn't include automatic follow-up emails or a forecast. Once you need either one, you're looking at Professional.
+
+If you do very little marketing, you'd be paying for a lot you won't use. In that case, compare HubSpot with a CRM built around sales, such as Omniscient.
+
+```tools
+Name | Domain | What it is | Starting price | Best for
+HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+```
 
 ## What are HubSpot's main features?
 

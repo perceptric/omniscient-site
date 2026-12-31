@@ -115,6 +115,12 @@
       "claim": "$397 / $4,249 = about a tenth",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "what-agencies-are",
+      "claim": "CIENCE is a B2B appointment setting and lead generation agency; Martal is a B2B lead generation and sales agency; Callbox is a B2B lead generation and appointment setting agency; Cleverly is a B2B lead generation agency working by cold email, cold calling and LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.cience.com/, https://martal.ca/, https://www.callboxinc.com/ and https://www.cleverly.co/ (read December 31, 2026)"
     }
   ]
 }

@@ -121,6 +121,12 @@
       "claim": "Zapier Agents work across 10,000+ apps with company knowledge; templates for lead research, support replies and content; two-step Zaps and MCP on Free, multi-step from Professional, shared Zaps for 25 users on Team",
       "status": "supported",
       "evidence": "https://zapier.com/agents and https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "what-klaviyo-is",
+      "claim": "Klaviyo is an email and text (SMS) marketing platform for brands that sell to consumers (it calls itself a B2C CRM)",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/ (read December 31, 2026)"
     }
   ]
 }

@@ -15,6 +15,12 @@ Pipedrive has built its CRM around one clear idea: a board that shows every deal
 
 Whether it suits you depends on the plan you choose and on how your team works. This review covers Pipedrive's main features, its plans and limits, and its pros and cons, so you can decide if it's right for you and which plan to try.
 
+## What is Pipedrive?
+
+Pipedrive is a CRM for salespeople. It keeps your contacts, deals, emails and activities together, and it shows your deals as cards that move across a board. You also get reports, automations and AI, with more of each on the higher plans.
+
+![Pipedrive homepage](tool:pipedrive.com)
+
 ## Is Pipedrive a good CRM?
 
 **Yes, Pipedrive is a good CRM if you're a small or growing sales team and your deals go through the same steps every time.** A typical process might be a first call, a demo, a quote and a signature. For a team like that, the board is quick to learn and easy to keep in view.
@@ -30,12 +36,6 @@ Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and sug
 ```
 
 This review is based on Pipedrive's website and help center, read in December 2026.
-
-## What is Pipedrive?
-
-Pipedrive is a CRM for salespeople. It keeps your contacts, deals, emails and activities together, and it shows your deals as cards that move across a board. You also get reports, automations and AI, with more of each on the higher plans.
-
-![Pipedrive homepage](tool:pipedrive.com)
 
 ## Who is Pipedrive for?
 

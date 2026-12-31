@@ -284,7 +284,7 @@ Attio is a strong choice if someone on your team enjoys building and adjusting t
 - **Best for:** Teams with one or two clear jobs to hand over
 - **Pricing:** [$60 a month](https://day.ai/pricing) for the first agent, billed yearly
 
-Day AI sells agents in tiers and charges for them instead of for people. Each tier can do more than the one below, so it helps to decide which job you want done before you look at the price.
+Day AI is an AI CRM that builds its records from emails and meetings, and you run it through AI agents. The agents are sold in tiers, and you pay for them instead of for people. Each tier can do more than the one below, so it helps to decide which job you want done before you look at the price.
 
 The $60 Professional agent catches action items from meetings, manages deals and drafts follow-ups. Finding brand-new companies takes the Super agent, at $800 a month. Once the workspace has one Professional agent, teammates can join for free, and their meetings and emails are still captured.
 
@@ -318,7 +318,7 @@ Day AI is good value if the Professional agent covers what you need. It's harder
 - **Best for:** Funded teams that do a lot of outreach
 - **Pricing:** [Custom pricing](https://lightfield.com/pricing), billed yearly
 
-Lightfield brings a CRM, call recorder, outreach sequences and data enrichment into one product. It can build a list of likely buyers, contact them by email and LinkedIn, and record the first call. Later in the sale, it points out deals that are at risk.
+Lightfield is an AI CRM that includes a call recorder, outreach sequences and data enrichment. It can build a list of likely buyers, contact them by email and LinkedIn, and record the first call. Later in the sale, it points out deals that are at risk.
 
 The work starts from a list like this one, where each account has a score, so reps know who to contact first:
 
@@ -359,7 +359,7 @@ Lightfield fits a team that spends most of its time on outreach and has the budg
 - **Best for:** Companies whose website and marketing already run on HubSpot
 - **Pricing:** Free for 2 users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-HubSpot keeps marketing, sales and service on one platform, and its agents can see your marketing data as well. When someone fills in your demo form, the form is on their contact record, and the Prospecting Agent can draft the first email for a rep.
+HubSpot is a CRM platform with marketing, sales and customer service tools. Because they share one platform, its agents can see your marketing data as well. When someone fills in your demo form, the form is on their contact record, and the Prospecting Agent can draft the first email for a rep.
 
 A rep reviews the email before it goes out and can regenerate it if it misses the point:
 

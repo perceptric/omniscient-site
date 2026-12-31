@@ -78,7 +78,7 @@ Choose Belkins if you want one partner for several channels. Starting with ten m
 - **Best for:** Teams that want to see the full price before a sales call
 - **Pricing:** [From $4,249 a month](https://www.cience.com/pricing/) with one offshore rep, or $5,999 with one in the US or Europe. Setup and a bonus for held meetings are extra
 
-CIENCE rents you a sales development team and the software it works in. A campaign team plans and checks the work, and the reps contact your buyers by phone, email and LinkedIn.
+CIENCE is a B2B lead generation and appointment setting agency. You rent a sales development team and the software it works in. A campaign team plans and checks the work, and the reps contact your buyers by phone, email and LinkedIn.
 
 The price is easy to follow because it's a sum of parts. The campaign team is $2,000 a month, the graph8 platform is $499, and each rep is $1,750 offshore or $3,500 in the US or Europe.
 
@@ -113,7 +113,7 @@ CIENCE is a good first call if budget is your main question. Plan for about $5,5
 - **Best for:** Companies that want help closing deals, especially in a new market
 - **Pricing:** [Flat monthly fee, by quote](https://martal.ca/pricing/). The closing service adds a commission on the deals it wins
 
-Martal offers two levels of service. The first, Lead Generation, contacts buyers by email, LinkedIn and phone and books meetings for you. The second, Sales Outsourcing, continues from there with demos, proposals and negotiation through to a signed contract.
+Martal is a B2B sales agency that finds leads for other companies and can also sell on their behalf. It offers two levels of service. The first, Lead Generation, contacts buyers by email, LinkedIn and phone and books meetings for you. The second, Sales Outsourcing, continues from there with demos, proposals and negotiation through to a signed contract.
 
 That second level sets it apart in this list. If you're a software company entering a country where you have no salespeople, Martal can act as your sales team there while you learn the market.
 
@@ -149,7 +149,7 @@ Pick Martal if you're short on salespeople as well as leads. If your own team cl
 - **Best for:** Selling to buyers who answer the phone more than email
 - **Pricing:** [$11,950 for one rep](https://salesroads.com/pricing/), $16,750 for two or $23,500 for three, billed every four weeks
 
-SalesRoads builds its programs around phone calls, supported by personalized email. That suits buyers in places like factories, clinics and construction, who may be away from a desk most of the day.
+SalesRoads is an outsourced sales development agency, which means its reps contact your buyers and set up meetings for you. Its programs are built around phone calls, supported by personalized email. That suits buyers in places like factories, clinics and construction, who may be away from a desk most of the day.
 
 Your reps work only on your account. Around them, you get a strategist, a coach who listens to calls, a research team and a specialist who adjusts the program each week.
 
@@ -184,7 +184,7 @@ SalesRoads fits companies with large deals and buyers who pick up the phone. Its
 - **Best for:** Campaigns in several countries and languages, and follow-up after events
 - **Pricing:** [By quote](https://www.callboxinc.com/)
 
-Callbox runs B2B campaigns across North America, Asia-Pacific, Europe and Latin America. Its in-house team works in Thai, Vietnamese, Mandarin, Filipino, Bahasa, Portuguese and Spanish, among others, so your buyers can talk to someone in their own language.
+Callbox is an agency that runs lead generation and appointment setting campaigns for B2B companies. It covers North America, Asia-Pacific, Europe and Latin America. Its in-house team works in Thai, Vietnamese, Mandarin, Filipino, Bahasa, Portuguese and Spanish, among others, so your buyers can talk to someone in their own language.
 
 It's also a practical choice around events. Callbox can invite people to a webinar or trade show and contact them afterwards. If you come home with 200 business cards and no time to call them, that's a job you can hand over.
 
@@ -218,7 +218,7 @@ Choose Callbox if you're selling abroad or rely on events. If you only sell in o
 - **Best for:** Trying outreach on LinkedIn or email with a small budget
 - **Pricing:** LinkedIn lead generation is [$397 to $997 a month](https://www.cleverly.co/faq). Cold email is charged per meeting-ready lead
 
-Cleverly has the lowest published price in this guide. Its LinkedIn service finds buyers who match your description, sends a connection request and follows up with three messages. For cold email, you pay only for leads who are ready to meet.
+Cleverly is a lead generation agency that contacts B2B buyers through LinkedIn, cold email and cold calls. It has the lowest published price in this guide. Its LinkedIn service finds buyers who match your description, sends a connection request and follows up with three messages. For cold email, you pay only for leads who are ready to meet.
 
 An account manager and a copywriting team prepare the campaign from your questionnaire and a kickoff call. You approve the messages before anything is sent.
 

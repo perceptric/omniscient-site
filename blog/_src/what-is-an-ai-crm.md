@@ -236,7 +236,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies that have an admin to run it
 - **Pricing:** Free Suite, then [$25 per user a month](https://www.salesforce.com/sales/pricing/) for Starter Suite, billed monthly or yearly
 
-Salesforce is best known as a CRM for large companies, but it also has a smaller version. Starter Suite costs $75 a month for three people and combines sales, service, marketing and commerce. Its AI syncs your emails, events and contacts.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's best known for its work with large companies, but it also has a smaller version. Starter Suite costs $75 a month for three people and combines sales, service, marketing and commerce. Its AI syncs your emails, events and contacts.
 
 The more advanced AI is called Agentforce. Its agents research prospects and flag deals at risk, and they're sold as an add-on to the higher plans, so most small teams won't have access to them.
 
@@ -351,7 +351,7 @@ Attio is one of the strongest free choices for up to three people. If you don't 
 - **Best for:** Teams that are comfortable letting an agent do the work
 - **Pricing:** [$60 a month](https://day.ai/pricing) for the first agent, billed yearly
 
-Day AI charges for its AI agents, and teammates join free once you have a Professional agent. Three people can therefore share one agent for $60 a month in total.
+Day AI is an AI CRM that creates records from your conversations and gives you AI agents to work with them. It charges for the agents, and teammates join free once you have a Professional agent. Three people can therefore share one agent for $60 a month in total.
 
 The agent reads your email, meetings and Slack. After a demo, it can write the follow-up while you move on to the next call, and you can review and approve its work.
 
@@ -385,7 +385,7 @@ Day AI is a good deal for a small team that can share one agent. It's less suita
 - **Best for:** Growing teams that already pay for a call recorder and an email tool
 - **Pricing:** [Custom pricing](https://lightfield.com/pricing), billed yearly
 
-Lightfield combines several sales tools in one CRM. It records your demo, suggests what to update on the deal, and sends your follow-ups in order.
+Lightfield is an AI CRM that builds customer records from emails, calls and meetings. It combines several sales tools in one place. It records your demo, suggests what to update on the deal, and sends your follow-ups in order.
 
 It can also answer questions across everything it has captured. In this example, someone asks why accounts were lost last quarter, and it names the blocker that came up most often:
 
@@ -422,7 +422,7 @@ Lightfield is worth a call if you're already paying for a recorder and a sequenc
 - **Best for:** A small team trying its first AI CRM
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the workspace, billed yearly
 
-Clarify builds your contacts, companies and deals from your inbox. It also records video calls and helps you prepare for the next one. You can add as many people as you like without paying more, because the price is based on AI use.
+Clarify is an AI CRM that builds your contacts, companies and deals from your inbox and calendar. It also records video calls and helps you prepare for the next one. You can add as many people as you like without paying more, because the price is based on AI use.
 
 That use is measured in credits. The free plan includes 1,000 a month, and each meeting summary takes 30, so it covers about eight summaries a week. That's enough for a team with a few calls a week, while a team with several demos a day would need a paid plan.
 

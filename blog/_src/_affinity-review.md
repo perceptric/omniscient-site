@@ -19,6 +19,14 @@ By the end of this review, you'll know whether your firm would use it enough to 
 
 It's based on Affinity's pricing, product and data pages, read in December 2026.
 
+## What is Affinity?
+
+Affinity is a CRM for venture capital, private equity and other firms that find their deals through people. Its language matches that work: funds, portfolio companies, and LPs (limited partners, the investors who put money into a fund).
+
+![Affinity homepage](tool:affinity.co)
+
+The main difference from a general CRM is how it gets its data. You connect the firm's inboxes and calendars, and Affinity creates people and companies from the history that's already there. Your team doesn't import contacts or log meetings by hand, which matters when busy partners are the ones who hold the relationships.
+
 ## Is Affinity a good CRM?
 
 **Affinity is a very good CRM for investment firms, and a poor choice for most other businesses. If your work depends on warm introductions, it's worth a demo. If you sell software, services or machines, you'd be paying from $2,000 a person each year for features you're unlikely to need.**
@@ -30,14 +38,6 @@ folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed 
 Dex | getdex.com | A personal CRM with reminders | [from $12 a month, billed yearly](https://getdex.com/pricing) | One investor
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales teams
 ```
-
-## What is Affinity?
-
-Affinity is a CRM for venture capital, private equity and other firms that find their deals through people. Its language matches that work: funds, portfolio companies, and LPs (limited partners, the investors who put money into a fund).
-
-![Affinity homepage](tool:affinity.co)
-
-The main difference from a general CRM is how it gets its data. You connect the firm's inboxes and calendars, and Affinity creates people and companies from the history that's already there. Your team doesn't import contacts or log meetings by hand, which matters when busy partners are the ones who hold the relationships.
 
 ## Who is Affinity for?
 

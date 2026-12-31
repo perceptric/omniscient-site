@@ -112,7 +112,7 @@ HubSpot is the best starting point for a WordPress owner who's new to CRMs, beca
 - **Best for:** Sending quotes and invoices from WordPress
 - **Pricing:** The main plugin is free. Bundles of extensions start at $11 a month billed yearly
 
-Jetpack CRM runs entirely inside WordPress. You can write a quote, send it, and let the client open it in a private area on your own website. When they accept, you create the invoice in the same place.
+Jetpack CRM is a WordPress plugin that adds a CRM to your site, with contacts, quotes and invoices. It runs entirely inside WordPress. You can write a quote, send it, and let the client open it in a private area on your own website. When they accept, you create the invoice in the same place.
 
 The free version covers a lot. You may want paid extensions to connect Gravity Forms or take payments with Stripe. The Freelancer bundle includes four extensions for $11 a month, and Entrepreneur includes all of them, more than 30, for $17. Both cover one website, with no charge per person.
 
@@ -213,7 +213,7 @@ If you send a lot of quotes, Pipedrive is the strongest tool here for following 
 - **Best for:** Teams of three that need a free CRM
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM with a free plan for three people. It also has a free WordPress plugin that puts forms on your site and turns the answers into leads. The plugin works with Contact Form 7, so you may be able to keep the form you have.
+Zoho CRM is a full sales CRM from Zoho, which makes a wide range of business apps. There's a free plan for three people, and a free WordPress plugin that puts forms on your site and turns the answers into leads. The plugin works with Contact Form 7, so you may be able to keep the form you have.
 
 The plugin has mixed reviews, with 3.2 out of 5 stars on WordPress.org. Send a few test entries before you rely on it.
 

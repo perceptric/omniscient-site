@@ -83,7 +83,7 @@ The chart uses Omniscient's Pro plan, which includes call notes. The Email plan 
 - **Best for:** Contractors who want growth and accounting connected
 - **Pricing:** [Quote only](https://unanet.com/crm-for-government-contracting)
 
-Unanet CRM is made for government contractors, so pursuits, go or no-go reviews and past performance are part of the product. If an IT support contract is due for renewal next fall, you'd add it to your pipeline, log meetings from Outlook and send a go or no-go form for approval. Past performance write-ups and résumés are stored in the same place for the proposal.
+Unanet CRM is a customer relationship system made for government contractors. Pursuits, go or no-go reviews and past performance are part of the product. If an IT support contract is due for renewal next fall, you'd add it to your pipeline, log meetings from Outlook and send a go or no-go form for approval. Past performance write-ups and résumés are stored in the same place for the proposal.
 
 After an award, the details can carry over to Unanet's ERP, the system finance uses for timekeeping, project costs and invoices. That gives growth and finance the same figures to work from.
 
@@ -121,7 +121,7 @@ Unanet should be the first demo you book if government contracts are your main b
 - **Best for:** Hearing about programs before they're posted
 - **Pricing:** Small business options start at less than $400 a month, and you'll need a quote for your own price
 
-GovWin IQ is a market intelligence service. It isn't a CRM, but it answers an earlier question: which contracts should you pursue?
+GovWin IQ is a market intelligence service from Deltek that helps contractors find government opportunities. It isn't a CRM, but it answers an earlier question: which contracts should you pursue?
 
 Deltek has more than 150 analysts who talk to government buyers and follow budgets. You may learn about a program while the agency is still working out what it needs, which is a good time to introduce your company.
 
@@ -158,7 +158,7 @@ GovWin IQ is worth the cost once you know which agencies you want to work with. 
 - **Best for:** Larger contractors with strict security needs
 - **Pricing:** Starter is $25 per user a month, Pro Suite is $100, billed yearly. Government Cloud is quoted separately
 
-Salesforce is a highly customizable CRM that can model almost any capture process. Agencies, primes, subs, contract vehicles and task orders can each have their own records, linked the way you need.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It can model almost any capture process. Agencies, primes, subs, contract vehicles and task orders can each have their own records, linked the way you need.
 
 Its government version is the main reason to consider it. Government Cloud is a separate environment for the public sector and its contractors. Salesforce's page says Government Cloud Plus has a FedRAMP Class D authorization, formerly called FedRAMP High, and that it can help customers meet CMMC requirements for CUI. CMMC is the Defense Department's cybersecurity standard for contractors.
 
@@ -230,7 +230,7 @@ Dynamics 365 is the natural option for a Microsoft company where IT leads the de
 - **Best for:** Small companies going after their first contracts
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a general CRM with a capable free version. For a newly certified small business with one subcontract and a few agency contacts, that may be enough for the first year.
+HubSpot is a general CRM platform with sales, marketing and customer service tools. It has a capable free version. For a newly certified small business with one subcontract and a few agency contacts, that may be enough for the first year.
 
 Rename the deal stages, add a field for the agency, and create a task to contact each small business liaison every three months. That gives you a simple system for staying in touch while you build past performance.
 
@@ -321,7 +321,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Managing the proposal once the RFP is out
 - **Pricing:** Basic is $12 per seat a month, billed yearly
 
-monday CRM is built on flexible boards, which makes it especially good for proposal deadlines. You can keep one board for all your pursuits and create another for each live proposal, with a row for every section, an owner and a due date.
+monday CRM is a sales CRM built on the flexible boards of monday.com, a work platform. The boards make it especially good for proposal deadlines. You can keep one board for all your pursuits and create another for each live proposal, with a row for every section, an owner and a due date.
 
 Everyone can see that the technical section is under way, pricing is due on the 14th and a partner still needs to sign. When the bid is submitted, copy the board as a starting point for the next one.
 

@@ -98,7 +98,7 @@ Look at Frank if one new customer is worth thousands to you and nobody has time 
 - **Best for:** Larger teams that also make calls
 - **Pricing:** By quote, after a demo
 
-11x sells two AI agents. The outbound agent finds companies, researches each person, and writes emails and social messages. Your reps then make the calls, with the research on screen before they dial.
+11x is a company that makes AI sales agents, one for outbound and one for inbound. The outbound agent finds companies, researches each person, and writes emails and social messages. Your reps then make the calls, with the research on screen before they dial.
 
 The inbound agent answers new leads by voice or chat in under a minute. If someone fills in your form at 5 AM, they get a response right away.
 
@@ -167,7 +167,7 @@ Instantly is a sensible way to learn if cold email works for you. Expect to pay 
 - **Best for:** People who like to check each step
 - **Pricing:** Free plan, then Basic at $49 per seat a month and Professional at $79, both billed yearly
 
-Apollo combines a contact database with email campaigns and AI agents. The agents research companies, build a list, write the outreach and follow up, and they ask for your input at key moments.
+Apollo is a sales platform that combines a database of business contacts with email campaigns and AI agents. The agents research companies, build a list, write the outreach and follow up, and they ask for your input at key moments.
 
 Free includes a small amount of AI, with 5 assistant chats and research paid for with credits. Apollo suggests Professional for teams that rely on AI features, so it helps to check the limits on your plan first.
 
@@ -203,7 +203,7 @@ Apollo is a low-risk way to start, because you can learn the database and the ca
 - **Best for:** Contacting people when something has just changed
 - **Pricing:** $55 a month, billed yearly, for the Email plan
 
-lemlist is an outreach platform with agents that watch for buying signals, such as a company that's growing. When they find one, they suggest who to contact and a sequence to send. A message about something recent gives the reader a clear reason to answer.
+lemlist is an outreach platform for contacting prospects by email, LinkedIn and other channels. Its agents watch for buying signals, such as a company that's growing. When they find one, they suggest who to contact and a sequence to send. A message about something recent gives the reader a clear reason to answer.
 
 The aim is to send fewer emails, each at a better moment. The Email plan covers unlimited users and up to 50,000 emails a month.
 
@@ -327,7 +327,7 @@ If you run on Salesforce, ask your admin about Agentforce before you add another
 - **Best for:** Teams that want to build their own research and outreach
 - **Pricing:** Free plan, then $50 a month on Flex or from $185 a month on Launch, billed monthly
 
-Clay looks like a spreadsheet and works like a set of building blocks. You start with a list of companies, then add columns that look up facts, ask an AI agent a question or write a line of an email.
+Clay is a data platform for researching companies and people in a table that looks like a spreadsheet. You start with a list of companies, then add columns that look up facts, ask an AI agent a question or write a line of an email. Each column is a building block, and you decide how they fit together.
 
 With a table of bakeries, for example, its agent could check which ones deliver to restaurants. You could then use that answer in your opening line and send the campaign from Clay.
 

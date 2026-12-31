@@ -70,7 +70,7 @@ monday CRM | monday.com | Reads your boards, fills in records | [$120](https://m
 - **Best for:** Teams that want everything ZoomInfo offers
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is a CRM you can shape around a complex sales process, and it has the deepest ZoomInfo connection on this list. ZoomInfo's native app runs inside it, so a rep can look someone up and update the record on the same page.
+Salesforce is a CRM platform you can shape around a complex sales process. It has the deepest ZoomInfo connection on this list. ZoomInfo's native app runs inside it, so a rep can look someone up and update the record on the same page.
 
 As records come over, ZoomInfo can fill in missing details and deal with duplicates. There's also a ZoomInfo agent for Agentforce, Salesforce's AI. A rep can ask it a question in chat and get an answer based on ZoomInfo's data.
 
@@ -108,11 +108,11 @@ Choose Salesforce if ZoomInfo is central to how your team sells and you have som
 - **Best for:** Teams where sales and marketing both use the data
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot runs sales and marketing on one customer database, and it gets almost the full ZoomInfo connection. ZoomInfo can fill in HubSpot records and handle duplicates. It can also read your HubSpot data, so a search in ZoomInfo shows who you already have.
+HubSpot is a CRM platform that sales, marketing and customer service teams use together. It gets almost the full ZoomInfo connection. ZoomInfo can fill in HubSpot records and handle duplicates. It can also read your HubSpot data, so a search in ZoomInfo shows who you already have.
 
 HubSpot's prospecting agent, part of its Breeze AI, can bring in new contacts from ZoomInfo as well.
 
-The shared database is the main advantage. Say marketing runs a webinar for hospital managers. They can invite people from the same clean records your reps are calling, with no spreadsheet to export or keep in sync.
+The database that sales and marketing share is the main advantage. Say marketing runs a webinar for hospital managers. They can invite people from the same clean records your reps are calling, with no spreadsheet to export or keep in sync.
 
 ZoomInfo's page doesn't list an app inside HubSpot, so reps would use the browser extension beside it.
 
@@ -207,7 +207,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies that work in Outlook and Teams
 - **Pricing:** From $65 per user a month on Sales Professional, paid yearly
 
-Dynamics 365 Sales is Microsoft's CRM, and its ZoomInfo connection is close to what Salesforce gets. There's a native app inside, and ZoomInfo can fill in records and manage duplicates.
+Dynamics 365 Sales is Microsoft's CRM for sales teams. Its ZoomInfo connection is close to what Salesforce gets. There's a native app inside, and ZoomInfo can fill in records and manage duplicates.
 
 That makes it a natural option for a company that already runs on Microsoft. Your IT team will know how accounts and permissions work, and reps can handle much of their CRM work from Outlook.
 
@@ -243,7 +243,7 @@ Dynamics 365 is the best choice for a Microsoft company that relies on ZoomInfo.
 - **Best for:** Sales teams with nobody to run the CRM
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-Pipedrive is a visual sales CRM that a rep can learn quickly. With ZoomInfo connected, a rep finds someone, sends them to Pipedrive and starts working on the deal.
+Pipedrive is a sales CRM that shows each deal as a card on a visual pipeline. Reps can learn it quickly. With ZoomInfo connected, a rep finds someone, sends them to Pipedrive and starts working on the deal.
 
 The browser extension recognizes people and companies you already have. That reduces the risk of a rep pitching to an existing customer.
 
@@ -280,7 +280,7 @@ Pipedrive is a good choice for ten sellers who want something simple. If nobody 
 - **Best for:** Teams that want to spend on data and save on the CRM
 - **Pricing:** Free for three users, then Standard is [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-Zoho CRM is a full sales CRM at a low price, which helps if ZoomInfo takes up most of your budget. The connection works in both directions: contacts go from ZoomInfo to Zoho, and ZoomInfo can read what's in your CRM. The browser extension matches people you already have.
+Zoho CRM is a full sales CRM from the business software company Zoho. Its low price helps if ZoomInfo takes up most of your budget. The connection works in both directions: contacts go from ZoomInfo to Zoho, and ZoomInfo can read what's in your CRM. The browser extension matches people you already have.
 
 Automatic clean-up isn't on ZoomInfo's page for Zoho. Learn how Zoho handles duplicates before you send the first large batch, because fixing them afterwards takes much longer.
 
@@ -352,7 +352,7 @@ Attio is a good home for a growing team with modest ZoomInfo needs. Ten people p
 - **Best for:** Teams that need ZoomInfo contacts only occasionally
 - **Pricing:** Starts at $12 per seat a month billed yearly, with a minimum of three seats
 
-monday CRM is a flexible, board-based CRM that works well when the rest of the company already uses monday.com. Its ZoomInfo connection does two things. ZoomInfo can read your boards to build audiences, and a connector adds ZoomInfo data to records you already have.
+monday CRM is a sales CRM made of flexible boards, from the company behind monday.com. It works well when the rest of the company already uses monday.com. Its ZoomInfo connection does two things. ZoomInfo can read your boards to build audiences, and a connector adds ZoomInfo data to records you already have.
 
 ZoomInfo's page doesn't list a way for a rep to find someone and send them across. You'd import a file for that.
 

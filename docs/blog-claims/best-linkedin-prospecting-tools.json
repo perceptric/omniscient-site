@@ -199,6 +199,12 @@
       "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "what-linkedin-is",
+      "claim": "LinkedIn is a professional social network",
+      "status": "supported",
+      "evidence": "https://about.linkedin.com/ (read December 31, 2026)"
     }
   ]
 }

@@ -17,6 +17,12 @@ This review will help you decide whether Kommo CRM fits your business, and which
 
 It's based on Kommo's product, pricing, WhatsApp cost and refund pages, read in December 2026.
 
+## What is Kommo?
+
+Kommo is a CRM for businesses that sell through chat. It connects your messaging apps to one inbox and adds each person who writes to you to a sales pipeline.
+
+Say you run a driving school with two branches and get about 60 new chats a week. In Kommo, every "How much for ten lessons?" becomes a card you can follow from the first question to a paid booking, whichever app it came from.
+
 ## Is Kommo a good CRM?
 
 **Yes, Kommo is a good CRM if customers write to you on WhatsApp, Instagram or TikTok, and you want each chat to become a lead with a next step.** Its shared inbox, pipelines and no-code bots work well together, and it supports several WhatsApp numbers.
@@ -26,12 +32,6 @@ It's a weaker choice for teams that sell to other businesses by email and meetin
 ```tools
 Kommo | kommo.com | A CRM built around messaging apps, with bots and AI agents | $25 per user a month, paid for 6 months or more | Small businesses that sell in WhatsApp and Instagram chats
 ```
-
-## What is Kommo?
-
-Kommo is a CRM for businesses that sell through chat. It connects your messaging apps to one inbox and adds each person who writes to you to a sales pipeline.
-
-Say you run a driving school with two branches and get about 60 new chats a week. In Kommo, every "How much for ten lessons?" becomes a card you can follow from the first question to a paid booking, whichever app it came from.
 
 ## Who is Kommo for?
 

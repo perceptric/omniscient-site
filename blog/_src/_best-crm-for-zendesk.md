@@ -70,7 +70,7 @@ Zendesk Sell | zendesk.com | Same company | [From $19](https://www.zendesk.com/s
 - **Best for:** Seeing tickets on the customer's timeline
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM for small teams, and its own Zendesk integration works in both directions. When a customer writes to support, the ticket appears on their timeline in Nutshell, along with updates and each reply from your support team. A salesperson who opens the record to discuss a renewal sees it right away.
+Nutshell is a sales CRM for small and mid-sized teams, with email marketing tools as well. It has its own Zendesk integration, which works in both directions. When a customer writes to support, the ticket appears on their timeline in Nutshell, along with updates and each reply from your support team. A salesperson who opens the record to discuss a renewal sees it right away.
 
 Support gets something in return. When they open a ticket in Zendesk, they can see that person's details from Nutshell. If the person is new, they can add them from the same screen.
 
@@ -109,7 +109,7 @@ Nutshell is the first one to try for most small teams. Five people pay $65 a mon
 - **Best for:** Teams that run marketing and sales in one place
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a CRM for sales, marketing and support, and there are two apps for connecting it to Zendesk. The one made by Zendesk puts ticket activity on the contact's timeline, showing when each ticket was opened and solved. It also adds people who aren't in HubSpot yet.
+HubSpot is a CRM platform for sales, marketing and support teams. There are two apps for connecting it to Zendesk. The one made by Zendesk puts ticket activity on the contact's timeline, showing when each ticket was opened and solved. It also adds people who aren't in HubSpot yet.
 
 HubSpot's own app syncs people and companies in both directions, and brings tickets from Zendesk into HubSpot.
 
@@ -208,7 +208,7 @@ Choose Omniscient if you want to grow existing accounts and find new ones in the
 - **Best for:** Small teams that want a simple CRM
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Capsule is a straightforward CRM for contacts, deals and tasks, with its own Zendesk integration from the first paid plan. It also has a shared mailbox, so the team can answer from an address like sales@. That helps keep buying questions out of the support queue.
+Capsule is a small-business CRM for contacts, deals and tasks. It has its own Zendesk integration from the first paid plan. There's also a shared mailbox, so the team can answer from an address like sales@. That helps keep buying questions out of the support queue.
 
 Capsule's site gives little detail on how tickets appear in the CRM. During the 14-day trial, open a test ticket in Zendesk and check where it shows up before you decide.
 
@@ -282,7 +282,7 @@ Copper has the most flexible ticket view on this list, and it's the best choice 
 - **Best for:** Bigger teams with approvals and complex processes
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100, billed yearly
 
-Salesforce is designed for companies whose sales process has many steps. If a gym chain with 80 locations asks for a discount that three people must approve, Salesforce can be set up to handle that.
+Salesforce is a CRM platform that sales, service and marketing teams can customize to the way they work. It's designed for companies whose sales process has many steps. If a gym chain with 80 locations asks for a discount that three people must approve, Salesforce can be set up to handle that.
 
 You can connect it to Zendesk with Zapier, which passes information from one app to another. For example, a new ticket could create a task for the person who manages that customer. That works well as an alert. A deeper connection is a larger project, and it's best to involve a Salesforce specialist.
 

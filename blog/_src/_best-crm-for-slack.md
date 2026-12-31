@@ -133,7 +133,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Startups that like building their own workflows
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra, billed yearly
 
-Attio is a flexible CRM, and its Slack app covers all three uses above. You tag @attio in a channel or send it a private message, and it can answer a question or update a record.
+Attio is a customizable CRM that brings in contacts and companies from your email and calendar. Its Slack app covers all three uses above. You tag @attio in a channel or send it a private message, and it can answer a question or update a record.
 
 Workflows can also post messages with buttons. Suppose you sell scheduling software to hotels. When a deal is won, a workflow can post the news with a "Start onboarding" button. Your setup person clicks it, and the next workflow begins.
 
@@ -171,7 +171,7 @@ Attio offers the most Slack features at a low price. Five people on Plus pay $18
 - **Best for:** Teams with long Slack threads
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a shared platform for sales, marketing and support. Its most useful Slack feature is the thread summary. When a discussion about a discount runs to 60 messages, HubSpot can sum it up so the next person doesn't have to read it all.
+HubSpot is a CRM platform shared by sales, marketing and support teams. Its most useful Slack feature is the thread summary. When a discussion about a discount runs to 60 messages, HubSpot can sum it up so the next person doesn't have to read it all.
 
 You can also look up and manage records from Slack, and get alerts when something changes.
 
@@ -210,7 +210,7 @@ If your company already uses HubSpot, the Slack app is well worth turning on. Fi
 - **Best for:** Small sales teams that want to update leads from Slack
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a low-cost sales CRM with a practical Slack integration. When you paste a link to a lead, the key details appear below it, so teammates can comment without opening the CRM.
+Nutshell is a sales CRM and email marketing tool for small and mid-sized teams. It's low in cost, and its Slack integration is practical. When you paste a link to a lead, the key details appear below it, so teammates can comment without opening the CRM.
 
 You can also move a lead to its next stage or add a task from a message. All of this is included on the $13 plan.
 
@@ -247,7 +247,7 @@ Nutshell is the best value here for everyday updates. Five people pay $65 a mont
 - **Best for:** Larger sales teams with an admin
 - **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
 
-Salesforce owns Slack, and even its Starter Suite includes Slack at no extra cost. The CRM itself covers sales, service, marketing and commerce, and an admin can adapt it to complex processes.
+Salesforce is a CRM platform that covers sales, service, marketing and commerce, and an admin can adapt it to complex processes. The company also owns Slack, and even the Starter Suite includes Slack at no extra cost.
 
 What you can do from Slack depends on your plan. Ask to see the exact features on the plan you're considering.
 
@@ -285,7 +285,7 @@ Salesforce is a good choice for a big team, or one that expects to be big soon. 
 - **Best for:** Teams that want daily guidance on each deal
 - **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM with unlimited seats. In Slack, it can send a morning message with the most important action for each deal, so reps know where to begin.
+Clarify is an AI CRM that keeps records up to date from your email, calendar and recorded meetings. Seats are unlimited. In Slack, it can send a morning message with the most important action for each deal, so reps know where to begin.
 
 It can also post summaries from its AI agents. The rest of the team can follow a deal that way without joining every call.
 
@@ -357,7 +357,7 @@ Choose Pipedrive for its pipeline, and treat Slack as a useful extra. If working
 - **Best for:** Teams that use Slack to talk and Gmail to work
 - **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59. Slack needs Professional
 
-Copper is a CRM that works inside Gmail and Google Calendar, which is the main reason to choose it. The Slack integration sends news about your leads and opportunities to a channel you pick.
+Copper is a CRM for Google Workspace. It works inside Gmail and Google Calendar, which is the main reason to choose it. The Slack integration sends news about your leads and opportunities to a channel you pick.
 
 There's little to configure. It keeps colleagues informed while the sales team does its work in Google.
 

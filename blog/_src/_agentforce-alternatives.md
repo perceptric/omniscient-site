@@ -134,7 +134,7 @@ Freshdesk is the best starting point for a small company, because the free sessi
 - **Best for:** Companies whose contacts are already in HubSpot
 - **Pricing:** $0.50 for each resolved chat and $1 for each lead the prospecting agent recommends, on top of a paid HubSpot plan
 
-[HubSpot](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) is the closest to Agentforce in design: a set of agents that work from the same customer records. The customer agent answers questions, the prospecting agent researches leads and drafts a first email, and you can build your own for other jobs.
+[HubSpot](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) is a CRM platform for marketing, sales and customer service teams, with AI agents built in. It's the closest to Agentforce in design, because the agents all work from the same customer records. The customer agent answers questions, the prospecting agent researches leads and drafts a first email, and you can build your own for other jobs.
 
 The [prices are on a public page](https://www.hubspot.com/products/artificial-intelligence/credits). A resolved chat uses 50 credits, and 1,000 credits cost $10, so it's easy to estimate your bill before you begin.
 
@@ -166,7 +166,7 @@ HubSpot is the natural choice if you already pay for it. For the camper van comp
 - **Best for:** Teams that already run their work on monday boards
 - **Pricing:** Agents are included from the Basic plan, at $9 a seat a month, billed yearly
 
-[monday agents](https://monday.com/w/agents) work on the boards your team already uses. You describe the agent's role in plain words, connect the documents and tools it needs, then test it and adjust.
+[monday agents](https://monday.com/w/agents) are the AI agents in monday.com, a platform where teams plan and track work on shared boards. They work on the boards your team already uses. You describe the agent's role in plain words, connect the documents and tools it needs, then test it and adjust.
 
 They're better suited to internal work than to live customer chats. When a van comes back damaged, for example, an agent could translate the report and assign it to the workshop.
 
@@ -233,7 +233,7 @@ Copilot Studio is a good choice if you have an IT team and a need that ready-mad
 - **Best for:** Companies that already use Zoho CRM or Zoho Desk
 - **Pricing:** The agents and the builder are free. Zoho's own language models are free up to 30 million tokens a month
 
-[Zia Agents](https://www.zoho.com/agents/pricing.html) is Zoho's agent platform. You can pick an agent from its store or build one in Agent Studio, and it works with Zoho's own apps.
+[Zia Agents](https://www.zoho.com/agents/pricing.html) is Zoho's platform for creating and running AI agents. You can pick an agent from its store or build one in Agent Studio, and it works with Zoho's own apps.
 
 Tokens are the small pieces of text a language model reads and writes, and they're the main thing Zoho meters. If you'd rather use another company's model, you pay that company's rate.
 
@@ -267,7 +267,7 @@ The last three are for companies that sell to other businesses. They aren't buil
 - **Best for:** B2B teams that want agents to handle sales from the first lead to the closed deal
 - **Pricing:** Email is $39 a seat a month, with one prospecting agent and 750 verified contacts per seat. Pro is $139, with two agents. Both are billed yearly, and the trial is 14 days
 
-[Omniscient](/) is an agentic CRM. You describe a customer, such as "tour operators in Spain that run group trips", and a prospecting agent finds matching people, writes the emails and adds them to a workflow. When replies come in, they're sorted by interest.
+[Omniscient](/) is an agentic CRM for B2B teams, which means AI agents do part of the sales work inside it. You describe a customer, such as "tour operators in Spain that run group trips", and a prospecting agent finds matching people, writes the emails and adds them to a workflow. When replies come in, they're sorted by interest.
 
 On Pro, Otto, its built-in agent, also keeps deals up to date. It reads your emails and call notes, suggests changes, and shows the sentence each one came from. If a buyer says they'd like to start after Easter, you'll see a suggested close date with that quote:
 
@@ -352,7 +352,7 @@ Salesforge suggests Agent Frank for deals worth $5,000 to $100,000, and the pric
 - **Best for:** Larger sales teams with plenty of inbound leads
 - **Pricing:** No public price. You book a demo and get a quote
 
-[11x](https://www.11x.ai/) sells two agents. Alice handles outbound messages, and Julian is the voice agent for inbound leads.
+[11x](https://www.11x.ai/) is a company that makes AI sales agents. It sells two of them: Alice handles outbound messages, and Julian is the voice agent for inbound leads.
 
 Julian calls new leads back within 60 seconds of a form fill, asks your qualifying questions, and books a meeting or transfers the call to a rep. It works at any hour, which helps if many of your leads arrive in the evening.
 

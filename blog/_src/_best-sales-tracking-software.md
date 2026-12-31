@@ -41,7 +41,7 @@ Deals with no next step | Who needs help | [+ Every Monday]
 - **Best for:** One or two people making a few sales a week
 - **Pricing:** [Free with a Google account](https://workspace.google.com/products/sheets/)
 
-A spreadsheet is a sensible first sales tracker. With two people and about twenty sales a month, one row per deal is enough: the customer, the amount, the date and whether they said yes. A total at the bottom tells you how the month is going.
+Google Sheets is an online spreadsheet that a team can use as a basic sales tracker. With two people and about twenty sales a month, one row per deal is enough: the customer, the amount, the date and whether they said yes. A total at the bottom tells you how the month is going.
 
 Several people can edit the sheet at once, and Gemini can write formulas or build charts for you on eligible plans.
 
@@ -74,7 +74,7 @@ Use Google Sheets for your first year, or until a second or third person needs t
 - **Best for:** Small businesses that want simple tracking and helpful support
 - **Pricing:** [One plan at $15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax. The trial lasts 30 days, with no card needed
 
-Less Annoying CRM covers the basics of contacts, tasks and pipelines. Each lead moves through stages you can see, and you can add your own fields for details such as the amount. There's one plan with everything in it, which makes it a good first CRM for a family business or a local service company.
+Less Annoying CRM is a simple CRM for small businesses, with contacts, tasks and pipelines. Each lead moves through stages you can see, and you can add your own fields for details such as the amount. There's one plan with everything in it, which makes it a good first CRM for a family business or a local service company.
 
 It also emails each person a list every morning of who they need to follow up with, so deals are less likely to be forgotten.
 
@@ -108,7 +108,7 @@ Less Annoying CRM is a good choice if you want a clear list of deals and a daily
 - **Best for:** Teams that want a clear picture of every open deal
 - **Pricing:** Lite, Growth, Premium and Ultimate plans. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day trial with no card
 
-Pipedrive is built around a visual pipeline. Each deal is a card that you drag from stage to stage, so the whole team can see where things stand.
+Pipedrive is a sales CRM built around a visual pipeline. Each deal is a card that you drag from stage to stage, so the whole team can see where things stand.
 
 Those cards feed its dashboards. You pick the reports you want and arrange them on a page, including win rates, average sales cycle and the number of deals at each stage. That makes it easy to spot the stage where deals tend to stop.
 
@@ -142,7 +142,7 @@ Pick Pipedrive if your team thinks in stages and will keep the board current. Co
 - **Best for:** Teams that want detailed reports on a modest budget
 - **Pricing:** Free for up to 3 users and 5,000 records. [Paid plans start at $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Standard, billed yearly, or $20 billed monthly
 
-Zoho CRM is one of the more configurable options here. You can report by region, product, source or almost any field you add. It also includes forecasting on Standard, its first paid plan, where several competitors ask you to buy a higher one.
+Zoho CRM is a full sales CRM with reporting and forecasting tools. It's one of the more configurable options here, and you can report by region, product, source or almost any field you add. Forecasting comes with Standard, its first paid plan, where several competitors ask you to buy a higher one.
 
 The trade-off is setup time. There are many screens and settings, so ask one patient person to own it.
 
@@ -183,7 +183,7 @@ Zoho CRM fits a team with someone who enjoys setting up software, and Standard a
 - **Best for:** Managers who set a target for each person
 - **Pricing:** [From $13 per user a month](https://www.nutshell.com/pricing), billed yearly. Sales quotas and activity reports start on Growth, at $25
 
-Nutshell is a straightforward CRM with good support for sales targets. You give each person a quota, then see who's on track and who may need help before the month ends.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. It has good support for sales targets. You give each person a quota, then see who's on track and who may need help before the month ends.
 
 These reports start on Growth, so a manager should skip the cheapest plan. Foundation is also limited to 100 open leads, which an active team will reach quickly.
 
@@ -225,7 +225,7 @@ Choose Nutshell if individual targets are central to how you manage. Growth is t
 - **Best for:** Finding out where your customers come from
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month. The forecast is on Professional, at $90 to $100
 
-HubSpot connects marketing activity with sales. If someone fills in a form at a trade show, opens three emails and buys in May, their record shows each step. That helps you judge whether the event was worth the money.
+HubSpot is a CRM platform that connects marketing, sales and customer service. That lets you follow a customer from first contact to purchase. If someone fills in a form at a trade show, opens three emails and buys in May, their record shows each step, which helps you judge whether the event was worth the money.
 
 Simple dashboards come with the free and Starter plans. The sales forecast needs Professional, which also has a one-time onboarding fee of $1,500.
 
@@ -266,9 +266,9 @@ HubSpot makes the most sense when marketing brings in many of your leads. If you
 - **Best for:** Businesses that deliver a project after the sale
 - **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing), billed yearly. Seats come in packs of 3, 5, 10, 15 and up
 
-For companies that build, install or produce something, the work continues after a customer says yes. monday CRM can follow the same job from quote to delivery and payment.
+monday CRM is a sales CRM built on monday.com's customizable boards. It can also track the work that continues after a customer says yes, which matters for companies that build, install or produce something. The same job can be followed from quote to delivery and payment.
 
-Its boards use columns and colors, so it's easy to see totals, late jobs and anything that needs attention.
+The boards use columns and colors, so it's easy to see totals, late jobs and anything that needs attention.
 
 Here are monday CRM's main features:
 

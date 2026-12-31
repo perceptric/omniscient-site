@@ -115,6 +115,12 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "what-gmail-is",
+      "claim": "Gmail is Google's email service",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/products/gmail/ (read December 31, 2026)"
     }
   ]
 }

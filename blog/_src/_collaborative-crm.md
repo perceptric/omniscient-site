@@ -90,9 +90,9 @@ Zoho CRM | zoho.com | Portals for outside people | [Free, then $14/user/month bi
 - **Best for:** Small B2B teams whose shared records are often out of date
 - **Pricing:** From $39 per seat a month, billed yearly ($47 billed monthly), with a 14-day free trial
 
-A shared CRM only helps if people add to it, and that's difficult for teams such as operations that have other work to do. [Omniscient](/) reduces the effort by saving emails, meetings and WhatsApp Business chats on the right customer automatically. The result is one timeline per customer that anyone on the team can read before they call.
+[Omniscient](/) is an agentic CRM for B2B teams, which means it includes an AI agent, called Otto, that helps with the work. A shared CRM only helps if people add to it, and that's difficult for teams such as operations that have other work to do. Omniscient reduces the effort by saving emails, meetings and WhatsApp Business chats on the right customer automatically. The result is one timeline per customer that anyone on the team can read before they call.
 
-It's an agentic CRM, which means it includes an AI agent, Otto. On the Pro plan, you can ask Otto what a customer said and see the email or call behind the answer.
+On the Pro plan, you can ask Otto what a customer said and see the email or call behind the answer.
 
 ![A company record in Omniscient with a short brief, facts quoted from emails, the next meeting and the activity timeline](/assets/blog/product/company-record.webp "A shared company record in Omniscient, with a brief and the emails each fact came from")
 
@@ -115,7 +115,7 @@ It's an agentic CRM, which means it includes an AI agent, Otto. On the Pro plan,
 - **Best for:** Companies that want marketing, sales and service from one vendor
 - **Pricing:** Free for up to 2 users, then Starter from $20 per seat a month
 
-HubSpot sells separate products for marketing, sales and service, and they share one customer database. A form filled in on your website, a sales call and a support ticket can all appear on the same contact.
+HubSpot is a CRM platform with separate products for marketing, sales and service, which all share one customer database. A form filled in on your website, a sales call and a support ticket can all appear on the same contact.
 
 For teamwork, the most useful feature is mentions. Type @ and a colleague's name in a note, and they're notified and can comment on it. Mentions work on contacts, companies, deals, tickets and most other records.
 
@@ -137,7 +137,7 @@ For teamwork, the most useful feature is mentions. Type @ and a colleague's name
 - **Best for:** Larger companies that already work in Slack
 - **Pricing:** Starter Suite is $25 per user a month, billed monthly or yearly. There's also a Free Suite with fewer features
 
-Salesforce owns Slack, and the two connect closely. A Slack channel can be tied to one account or deal, so the team sees its details beside the conversation. People can also update a record from Slack by typing what changed and confirming it.
+Salesforce is a CRM platform that sales, service and marketing teams can customize for their own processes. The company also owns Slack, and the two products connect closely. A Slack channel can be tied to one account or deal, so the team sees its details beside the conversation. People can also update a record from Slack by typing what changed and confirming it.
 
 Starter Suite covers sales, service, marketing and commerce, and includes Slack at no extra cost.
 
@@ -160,7 +160,7 @@ Starter Suite covers sales, service, marketing and commerce, and includes Slack 
 - **Best for:** Teams that do nearly all their work in Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly ($59 billed monthly). The free plan has email tools without pipelines
 
-Streak adds pipelines to Gmail and logs the whole team's emails to each deal. Because it sits inside the inbox, people don't have another app to learn or remember to open. You can also assign tasks to colleagues and set permissions for each pipeline.
+Streak is a CRM that adds shared pipelines to Gmail. It logs the whole team's emails to each deal, and because it sits inside the inbox, people don't have another app to learn or remember to open. You can also assign tasks to colleagues and set permissions for each pipeline.
 
 **Pros**
 
@@ -181,7 +181,7 @@ Streak adds pipelines to Gmail and logs the whole team's emails to each deal. Be
 - **Best for:** Businesses whose customers, partners or vendors need to see their own information
 - **Pricing:** Free for up to 3 users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM extends sharing beyond your company. With its portals, customers, partners or vendors log in and see the records you allow. A freight customer could look up her own shipments, which means fewer calls for your service team and quicker answers for her.
+Zoho CRM is a sales CRM from Zoho, which also makes many other business apps. It can extend sharing beyond your company. With its portals, customers, partners or vendors log in and see the records you allow. A freight customer could look up her own shipments, which means fewer calls for your service team and quicker answers for her.
 
 **Pros**
 

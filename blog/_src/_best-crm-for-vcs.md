@@ -76,7 +76,7 @@ Twenty | twenty.com | Technical funds | Not listed | [$540/year](https://twenty.
 - **Best for:** Funds with a team and a budget
 - **Pricing:** Starts at $2,000 per user a year, billed annually, with a minimum contract
 
-Affinity is built for private capital, so it already understands rounds, introductions and investors. It reads your team's email and calendar, then scores how well each person knows each contact.
+Affinity is a relationship CRM for investors and other deal teams. It's built for private capital, so it already understands rounds, introductions and investors. It creates records from your team's email and calendar, then scores how well each person knows each contact.
 
 That's most useful when you want to reach a founder who isn't raising yet. Affinity can show that a colleague met her in March, so you can ask for an introduction instead of writing cold. It also records why you passed on a company and alerts you when a relationship is going cold.
 
@@ -201,7 +201,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Angels, scouts and syndicates
 - **Pricing:** Starts at $24 per user a month, billed yearly
 
-folk is a contact-first CRM that works well for people who invest their own money. You can keep one group for founders and another for people who might join a round.
+folk is a contact-focused CRM for managing relationships. It works well for people who invest their own money. You can keep one group for founders and another for people who might join a round.
 
 Say there's $50,000 left to fill in a deal. You choose 20 co-investors from your list and write one message, and folk adds each person's name and details.
 
@@ -236,7 +236,7 @@ folk is an excellent choice for a solo angel, at $288 a year on Standard. A team
 - **Best for:** One or two investors who work from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
 
-Streak adds a CRM to your Gmail inbox. Since most decks arrive by email, you can turn the message into a card on a board without opening another app.
+Streak is a CRM built into Gmail, with boards for tracking deals inside your inbox. Since most decks arrive by email, you can turn the message into a card on a board without opening another app.
 
 You might keep one board for new companies and another for your own fundraising. Everyone at the fund can see the email history for a deal, which prevents two people from replying to the same founder.
 
@@ -272,7 +272,7 @@ Streak is a good match for a solo investor or a pair who already live in Gmail. 
 - **Best for:** Corporate venture teams on Google Workspace
 - **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
 
-Copper also works inside Gmail, but it's closer to a full CRM. Each person and company has its own page, with emails, files and tasks attached.
+Copper is a CRM for Google Workspace. It works inside Gmail as Streak does, but it's closer to a full CRM. Each person and company has its own page, with emails, files and tasks attached.
 
 That structure helps a corporate venture team that has to report back to the business. When someone asks which companies you've met in an industry and who met them, you can look it up on the company page or run an activity report.
 
@@ -306,7 +306,7 @@ Copper is a tidy option for a corporate team that already uses Google. Five peop
 - **Best for:** Large firms with an operations team
 - **Pricing:** Pro Suite is $100 per user a month, billed yearly
 
-Salesforce suits firms that have outgrown smaller tools. If you have 40 people, offices in three countries and a team for investor relations, you can give each group its own process on one system.
+Salesforce is a general CRM platform for sales, service and marketing teams, and companies customize it to fit how they work. It suits firms that have outgrown smaller tools. If you have 40 people, offices in three countries and a team for investor relations, you can give each group its own process on one system.
 
 It isn't set up for venture capital, so someone has to add rounds, introductions and reasons for passing. Plan for an admin, either on staff or from an agency, and include that cost in your budget.
 
@@ -338,7 +338,7 @@ Salesforce is worth considering if you have the staff to run it. Five seats cost
 - **Best for:** Accelerators, and funds that run events
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
 
-HubSpot is strongest when a lot of people contact you at once. An accelerator might get 900 applications for 12 places. It needs a form, a way to sort the answers, and a considerate email to the 888 who weren't selected, and HubSpot handles all three.
+HubSpot is a CRM platform with marketing, sales and customer service tools, including forms and email. It's strongest when a lot of people contact you at once. An accelerator might get 900 applications for 12 places. It needs a form, a way to sort the answers, and a considerate email to the 888 who weren't selected, and HubSpot handles all three.
 
 It also suits a fund with a newsletter or regular events. If a founder signs up in January, attends in May and sends a deck in October, you'll see the whole history on one page.
 

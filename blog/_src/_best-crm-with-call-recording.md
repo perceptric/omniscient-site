@@ -161,7 +161,7 @@ Clarify is the easiest way to find out whether recording helps your team, becaus
 - **Best for:** Startups that follow a sales method
 - **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
 
-Attio is a flexible CRM whose Pro plan includes call intelligence. It records your meetings, transcribes them and links them to the right company and people. It supports more than 100 languages, which helps if you sell in several countries.
+Attio is a CRM with flexible records that you can set up around your own business. Its Pro plan includes call intelligence, which records your meetings, transcribes them and links them to the right company and people. It supports more than 100 languages, which helps if you sell in several countries.
 
 Its templates are the strongest part. If your team uses SPICED, a list of things to learn about a buyer such as their situation, pain and deadline, Attio picks those details out of the conversation and fills them in. A manager can check the deadline on a deal without asking the rep. There are templates for product demos and customer onboarding as well.
 
@@ -230,7 +230,7 @@ folk is a good fit for founders and account managers who are often out of the of
 - **Best for:** Offices that want a full phone system and a simple CRM
 - **Pricing:** Nutshell from $13 per user a month, billed yearly, and Aircall from $30 per user a month
 
-This option uses two tools together. Aircall provides phone numbers, menus, call routing, recordings and transcripts. Nutshell is the CRM that holds your customers and leads.
+Nutshell is a CRM for small and mid-sized sales teams, and Aircall is a cloud phone system that connects to it. Aircall provides the phone numbers, menus, call routing, recordings and transcripts. Nutshell holds your customers and leads.
 
 When a call ends, it appears in Nutshell within seconds with a short summary. Nutshell can also summarize calls made with its own click-to-call.
 
@@ -308,7 +308,7 @@ Twenty offers a lot of recording time for the price, and it's a good match for t
 - **Best for:** Teams that want to keep their phone provider
 - **Pricing:** Free for three users. Transcripts start on Professional, at [$23 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-Zoho CRM works with many phone providers. You connect the one you have, call with a click, and the call is logged on the customer's record. The recording itself depends on your provider, so ask them what's included.
+Zoho CRM is a full sales CRM from Zoho, a company that also makes many other business apps. It works with many phone providers. You connect the one you have, call with a click, and the call is logged on the customer's record. The recording itself depends on your provider, so ask them what's included.
 
 From Professional, Zoho's AI assistant, Zia, can transcribe your calls. Its feature list also includes call summaries and a tool that detects emotion in a call. Treat that last one as a hint, since tone of voice is easy to misread.
 
@@ -341,7 +341,7 @@ Zoho CRM makes sense if you already have phones you like and want calls saved in
 - **Best for:** Teams that already record calls and want to use what's in them
 - **Pricing:** Pro, which has the call notes, is $139 per seat a month, billed yearly
 
-[Omniscient](/) is an agentic CRM that reads call transcripts, but it doesn't record calls. It doesn't send a bot to your meetings, and it has no phone line. If you need a recorder, choose one of the seven tools above.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the seven tools above.
 
 It's useful when you already have recordings that nobody has time to review. On Pro, Omniscient reads the transcripts that Zoom, Google Meet and Teams create. It also works with notetakers such as Fireflies, Fathom, Otter and tl;dv, and you can upload a recording yourself. It then writes down what was decided, who signs and what each person promised:
 

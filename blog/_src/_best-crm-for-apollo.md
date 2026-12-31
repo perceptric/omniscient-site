@@ -244,7 +244,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies where marketing uses the same contacts
 - **Pricing:** Free for two users, then [from $20 a seat a month](https://www.hubspot.com/products/sales). Professional is $90 to $100, depending on how you pay, with a one-time $1,500 onboarding fee
 
-HubSpot keeps sales and marketing on one database, and it's one of the two CRMs that Apollo names on its integrations page. Apollo includes CRM integrations with its paid plans, so you'd need at least Basic to connect them.
+HubSpot is a CRM platform that sales, marketing and service teams use to work from the same customer records. It's one of the two CRMs that Apollo names on its integrations page. Apollo includes CRM integrations with its paid plans, so you'd need at least Basic to connect them.
 
 Clay can import your HubSpot contacts, look up missing details, create new records and update existing ones, custom fields included. By default, a blank answer from Clay won't overwrite a value you already have in HubSpot. That's a sensible setting, since lookups don't always find something.
 
@@ -349,7 +349,7 @@ Pipedrive is a good fit if you want a pipeline that's easy to read. You can let 
 - **Best for:** Small teams that don't want to maintain the connection themselves
 - **Pricing:** From [$13 a user a month](https://www.nutshell.com/pricing), billed yearly
 
-Nutshell is a sales CRM for small businesses, with free support and onboarding. If an app connects through Zapier, Nutshell's team will set up the connection, maintain it and pay for it. Apollo is one of those apps, and you'll need a paid Apollo account.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. Support and onboarding are free. If an app connects through Zapier, Nutshell's team will set up the connection, maintain it and pay for it. Apollo is one of those apps, and you'll need a paid Apollo account.
 
 The connection does one thing: it creates a Nutshell contact for each new Apollo contact. That means your rule has to be applied in Apollo. Agree with your team to save someone there only after they've written back.
 

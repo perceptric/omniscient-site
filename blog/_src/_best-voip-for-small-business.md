@@ -38,7 +38,7 @@ You want notes from every call | [+ Dialpad] | It transcribes while you talk
 - **Best for:** Small teams that share one business number
 - **Pricing:** [From $15 per user a month](https://www.quo.com/pricing), billed yearly
 
-Quo puts a business number on the phones your team already carries, next to their personal one. When a customer texts or calls, everyone with access sees it in one inbox. Colleagues can leave internal notes under the conversation, so two people don't answer the same request.
+Quo is a business phone app for calls and texts, formerly called OpenPhone. It puts a business number on the phones your team already carries, next to their personal one. When a customer texts or calls, everyone with access sees it in one inbox. Colleagues can leave internal notes under the conversation, so two people don't answer the same request.
 
 If nobody's free, an AI agent called Sona can answer and take a message. A small number of Sona calls is included, and you can buy more.
 
@@ -79,7 +79,7 @@ Quo is a good first one to try for small teams in the US and Canada, especially 
 - **Best for:** Businesses that already use Google Workspace
 - **Pricing:** [From $10 per user a month](https://workspace.google.com/products/voice/), plus a Google Workspace plan
 
-Google Voice adds a phone number to your Google account. Voicemails are transcribed and sent to Gmail, and calls follow the working hours in your Google Calendar, so your phone stays quiet when you're closed.
+Google Voice is Google's phone service for calls, texts and voicemail, and it adds a phone number to your Google account. Voicemails are transcribed and sent to Gmail, and calls follow the working hours in your Google Calendar, so your phone stays quiet when you're closed.
 
 The Starter plan gives each person their own number. If you want one call to ring several people, or a menu for callers, you'll need Standard.
 
@@ -160,7 +160,7 @@ RingCentral is a sound choice for a clinic, a law office or any business with a 
 - **Best for:** Owners who want written notes from every call
 - **Pricing:** [From $15 per user a month](https://www.dialpad.com/pricing/), billed yearly
 
-Dialpad transcribes your calls as they happen. When you hang up, there's a short summary with the actions you agreed, which is useful if you take calls between jobs and can't write anything down.
+Dialpad is a business phone system with calls, meetings and built-in AI. It transcribes your calls as they happen. When you hang up, there's a short summary with the actions you agreed, which is useful if you take calls between jobs and can't write anything down.
 
 Transcripts are part of the cheapest plan. You can use Dialpad on a mobile, a computer or a desk phone.
 
@@ -200,7 +200,7 @@ Dialpad costs the same as Quo's Starter plan, so the decision comes down to what
 - **Best for:** Small teams that answer calls for most of the day
 - **Pricing:** [From $30 per license a month](https://aircall.io/pricing/), billed yearly, with at least three licenses
 
-Aircall is designed for booking offices, support desks and sales teams. It routes each caller to the right person or group and holds others in a queue. After the call, the details are passed to your CRM.
+Aircall is a cloud phone system for sales teams, support desks and booking offices. It routes each caller to the right person or group and holds others in a queue. After the call, the details are passed to your CRM.
 
 All plans include recordings and transcripts, so a manager can check how a difficult call went.
 
@@ -240,7 +240,7 @@ Aircall earns its price if calls are the main part of your team's day. If you ge
 - **Best for:** Businesses that text customers as often as they call
 - **Pricing:** [From $29 per user a month](https://justcall.io/pricing/), billed yearly, with at least two users
 
-Some businesses rely on short updates, such as "We're ten minutes away" or "Your car is ready". JustCall handles those alongside calls, with texts, picture messages and WhatsApp in one inbox.
+JustCall is a phone and messaging platform for businesses, with calls, texts, picture messages and WhatsApp. The messages share one inbox, which helps if you rely on short updates, such as "We're ten minutes away" or "Your car is ready".
 
 On higher plans, you can send bulk texts and work through call lists with a dialer. It offers local and toll-free numbers in more than 70 countries, which helps if your customers aren't all in one place.
 
@@ -281,7 +281,7 @@ JustCall fits delivery, repair and appointment businesses that send many updates
 - **Best for:** Small sales teams that call from a CRM
 - **Pricing:** Not shown. [Ask Kixie for a quote](https://www.kixie.com/pricing/). There's a 7-day trial with no card
 
-Kixie adds calling to a CRM you already use, such as HubSpot, Salesforce or Pipedrive. Reps click a number to call, and with a PowerDialer plan the next call starts by itself.
+Kixie is a calling tool for sales teams that adds a phone to the CRM you already use, such as HubSpot, Salesforce or Pipedrive. Reps click a number to call, and with a PowerDialer plan the next call starts by itself.
 
 If a call goes to voicemail, Kixie can leave a recorded message for the rep. Over a day with eighty voicemails, that saves a lot of time and repetition.
 
@@ -315,7 +315,7 @@ Kixie is worth a quote if your reps call through long lists and you're happy wit
 - **Best for:** Getting a phone system and a CRM in one purchase
 - **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Calls and texts are billed on top
 
-If you sell by phone and don't have a CRM, Close saves you from buying two tools. Calling, texting and email are built into the customer record, and each conversation is saved there automatically.
+Close is a sales CRM with calling, texting and email built into the customer record. Each conversation is saved there automatically. If you sell by phone and don't have a CRM, it saves you from buying two tools.
 
 You pay for minutes as you use them. US and Canada calls start at $0.014 a minute outbound.
 

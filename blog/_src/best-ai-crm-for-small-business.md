@@ -228,7 +228,7 @@ Nutshell is a reassuring choice if setting up software feels difficult and you'd
 - **Best for:** Moving off a spreadsheet
 - **Pricing:** Free for one person, then [$7 per user a month](https://www.bigin.com/pricing.html) on Express, billed yearly. The AI is on Premier, at $12
 
-Bigin is a smaller, simpler version of Zoho CRM. You get contacts, a pipeline, email, WhatsApp, and a booking page, which covers what most small businesses need each day. You can also take payments with a link and connect QuickBooks, so sales and accounts stay in step.
+Bigin is a CRM for small businesses, built around simple sales pipelines. It's a smaller, simpler version of Zoho CRM. You get contacts, a pipeline, email, WhatsApp, and a booking page, which covers what most small businesses need each day. You can also take payments with a link and connect QuickBooks, so sales and accounts stay in step.
 
 The AI is on Premier, the second paid plan. It writes emails, suggests replies, and sums up a customer. It also points out who might buy more and who might be about to leave.
 
@@ -266,7 +266,7 @@ Bigin is the easiest next step if your customers are in Excel today. With the AI
 - **Best for:** Small businesses that plan to grow
 - **Pricing:** Starts at [$25 per user a month](https://www.salesforce.com/small-business/pricing/), and you can pay monthly. The next plan, Pro Suite, is $100, billed yearly
 
-Salesforce is best known for large companies, but Starter Suite is a smaller version made for teams like yours. It puts sales, customer service, and marketing in one app, with an AI assistant and lead scoring included.
+Salesforce is a customizable CRM platform for sales, service, and marketing teams. It's best known for large companies, but Starter Suite is a smaller version made for teams like yours. It puts sales, customer service, and marketing in one app, with an AI assistant and lead scoring included.
 
 Five people pay $125 a month on Starter. As you grow, you can move to a bigger plan and keep your records where they are.
 
@@ -304,7 +304,7 @@ Salesforce makes sense if you expect to have a much bigger team in a few years. 
 - **Best for:** People choosing their first CRM
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive shows your deals as cards on a board, and you drag each one along until it's won. The layout is simple, so new users can usually follow it without training.
+Pipedrive is a sales CRM that shows your deals as cards on a board. You drag each one along until it's won. The layout is simple, so new users can usually follow it without training.
 
 The AI is most helpful at the start. It matches the columns in your spreadsheet to the right fields, which is often the slowest part of moving. You can also describe a report in words and have it built for you.
 
@@ -384,7 +384,7 @@ Freshsales is good value as a phone and email CRM. Choose Growth if you mainly n
 - **Best for:** Businesses with work to deliver after the sale
 - **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with a minimum of three seats. AI agents start on Standard, at $17
 
-monday CRM is built on the same boards as monday.com's project tools. For a contractor or an agency, that means a won deal can move to a delivery board, where the person doing the work can see what was promised.
+monday CRM is a sales CRM built on the same boards as monday.com's project tools. For a contractor or an agency, that means a won deal can move to a delivery board, where the person doing the work can see what was promised.
 
 AI agents start on Standard, which is $85 a month for five people. They find leads, prepare you for meetings, and take notes.
 
@@ -419,7 +419,7 @@ monday CRM is a strong choice if you also need to manage the work. Five people p
 - **Best for:** Cutting down on data entry
 - **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing), billed yearly
 
-Salesflare fills in your CRM from the email you already have. It takes phone numbers and job details from email signatures, logs your meetings and calls, and suggests what to do next.
+Salesflare is a CRM for small B2B teams that fills in customer details from the email you already have. It takes phone numbers and job details from email signatures, logs your meetings and calls, and suggests what to do next.
 
 You can use it from a sidebar in Gmail, Outlook, or LinkedIn, so you rarely need to switch apps. All of this is on the first plan, at $145 a month for five people.
 
@@ -455,7 +455,7 @@ Salesflare is one of the best choices here for a small team that sells by email 
 - **Best for:** Giving everyone a login
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the whole business, billed yearly
 
-Clarify charges for the workspace, and you can add as many people as you like. Adding a part-time office manager costs nothing extra, because you pay for the work the AI does.
+Clarify is an AI CRM that builds customer records from your email, calendar, and recorded meetings. It charges for the workspace, and you can add as many people as you like. Adding a part-time office manager costs nothing extra, because you pay for the work the AI does.
 
 The free plan has a call recorder, an AI sales agent, and 1,000 credits a month. A meeting summary takes 30, so that covers about 33 meetings.
 
@@ -492,7 +492,7 @@ Clarify is a great fit if you have a lot of meetings and a small budget. Start o
 - **Best for:** Businesses that run on Gmail
 - **Pricing:** The CRM starts at [$49 per user a month](https://www.streak.com/pricing), billed yearly
 
-Streak puts your sales pipeline inside Gmail, next to your inbox, so there's no new app to learn. You can ask the AI about a deal, get a quick summary, or have it fill in a column for you.
+Streak is a CRM built into Gmail. It puts your sales pipeline next to your inbox, so there's no new app to learn. You can ask the AI about a deal, get a quick summary, or have it fill in a column for you.
 
 Most of those actions take one credit. Five people on Pro pay $245 a month and share 100 credits.
 

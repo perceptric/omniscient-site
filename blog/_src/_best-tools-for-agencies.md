@@ -38,7 +38,7 @@ spark | Repeated writing and admin | Claude, ChatGPT, Zapier | [= Routine work]
 - **Best for:** Agencies that need a steady flow of new business clients
 - **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
 
-Many agencies go through the same cycle. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. [Omniscient](/) is an agentic CRM that keeps the search going while the team is working.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For agencies, it helps with a common cycle. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. Omniscient keeps the search going while the team is working.
 
 You describe a good client in plain words, such as independent hotels with an outdated booking page. Its agent, Otto, finds companies that fit, looks up work emails and writes a first message to each. Follow-ups go out from your own mailbox and stop when someone replies. If a prospect says to come back after the season, that note stays on their record.
 
@@ -124,7 +124,7 @@ Apollo is good value if someone on the team enjoys outreach and has a few hours 
 - **Best for:** Booking first calls without a chain of emails
 - **Pricing:** [Free](https://calendly.com/pricing), then Standard at $10 per seat a month and Teams at $16, billed yearly
 
-Calendly gives you a booking page linked to your calendar. A prospect picks a free time, and you both get an invitation.
+Calendly is a scheduling tool that gives you a booking page linked to your calendar. A prospect picks a free time, and you both get an invitation.
 
 For agencies, the questions on the booking form are the most useful part. Ask about budget, timing and the type of project, and you'll arrive at the first call prepared.
 
@@ -258,7 +258,7 @@ monday CRM is a good choice if you want one place for sales and delivery. For ei
 - **Best for:** Quick team communication, with one channel per client
 - **Pricing:** [Free](https://slack.com/pricing), then Pro at $7.25 per user a month and Business+ at $15, billed yearly
 
-Slack organizes conversations into channels. A simple setup for agencies is one channel for each client, so the team can find every decision about that account in one place.
+Slack is a team messaging app that organizes conversations into channels. A simple setup for agencies is one channel for each client, so the team can find every decision about that account in one place.
 
 You can also invite clients into a shared channel on paid plans. It speeds up small questions, though it's wise to agree on response times first.
 
@@ -291,7 +291,7 @@ Slack fits agencies whose people work in different places or on several accounts
 - **Best for:** Client pages, briefs and internal guides
 - **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
 
-Notion combines documents and simple databases. An agency can use it for project briefs, rate cards, brand files and step-by-step guides for new staff.
+Notion is a workspace for documents, wikis and simple databases. An agency can use it for project briefs, rate cards, brand files and step-by-step guides for new staff.
 
 It's also a neat way to share information with clients. Give each one a page with the timeline, files and decisions, and they'll have a single place to check.
 
@@ -325,7 +325,7 @@ Notion is a good base for agencies that want to document how they work. Eight pe
 - **Best for:** Clear meeting notes without a recording bot in the call
 - **Pricing:** [Free with a limited history](https://www.granola.ai/pricing), then Business at $14 per user a month and Enterprise from $35
 
-Granola listens through your computer's audio and turns your rough notes into full ones. Since no bot joins the call, a first meeting with a new client feels more natural.
+Granola is an AI notepad for meetings. It listens through your computer's audio and turns your rough notes into full ones. Since no bot joins the call, a first meeting with a new client feels more natural.
 
 You should still tell people you're taking AI notes. It's courteous, and some places require consent.
 
@@ -357,7 +357,7 @@ Granola is a strong choice for account managers and founders who lead client cal
 - **Best for:** Sharing short clips of what clients said
 - **Pricing:** [Free](https://grain.com/pricing) for 20 meetings, then paid seats from $19 a month, billed yearly, with a 14-day trial
 
-Grain records meetings, writes notes and lets you cut the recording into clips. It can record with or without a bot in the call.
+Grain is a meeting recorder that writes notes and lets you cut the recording into clips. It can record with or without a bot in the call.
 
 Clips are useful in two ways. A designer can hear the client describe a change in their own words, and with permission, you can turn positive feedback into a testimonial.
 
@@ -390,7 +390,7 @@ Grain is worth paying for if feedback often gets misunderstood between the clien
 - **Best for:** Long briefs, careful writing and reviewing your drafts
 - **Pricing:** [Free](https://claude.com/pricing), then Pro at $17 a month billed yearly or $20 monthly, and Max from $100
 
-Claude is an AI assistant from Anthropic that handles long documents well. You can give it a client brief and your draft proposal, and ask what's missing or unclear.
+Claude is an AI assistant from Anthropic that can read, write and answer questions about your files. It handles long documents well, so you can give it a client brief and your draft proposal, and ask what's missing or unclear.
 
 It's also helpful with sensitive messages, such as explaining that a third round of changes isn't covered by the contract.
 
@@ -421,9 +421,9 @@ Claude suits the people who write proposals, strategy and client emails. Three p
 - **Best for:** Quick ideas and early visuals
 - **Pricing:** [Free](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq), then Plus at $20 a month
 
-ChatGPT is a general AI assistant that's helpful at the start of a project. Ask for 40 campaign angles, keep the five that have something in them, and develop those with your team.
+ChatGPT is a general AI assistant from OpenAI that writes, answers questions and creates images. It's helpful at the start of a project. Ask for 40 campaign angles, keep the five that have something in them, and develop those with your team.
 
-It also creates images, so you can show a client the direction you have in mind before a designer spends a day on it.
+With its images, you can show a client the direction you have in mind before a designer spends a day on it.
 
 Here are ChatGPT's main features:
 
@@ -452,7 +452,7 @@ Choose ChatGPT if images and brainstorming matter more to you than long document
 - **Best for:** Repeating admin, such as setting up a new client
 - **Pricing:** [Free](https://zapier.com/pricing) with 100 tasks a month, then Professional from $19.99 with 750 tasks and Team from $69 with 2,000, billed yearly
 
-Zapier connects more than 10,000 apps and moves information between them. Client setup is a good first use: when a deal is won, Zapier can create the Slack channel, add a Notion page and start a project on your board.
+Zapier is an automation tool that connects more than 10,000 apps and moves information between them. Client setup is a good first use: when a deal is won, Zapier can create the Slack channel, add a Notion page and start a project on your board.
 
 If that takes an account manager 40 minutes by hand, automating it saves time and makes every client's start consistent.
 

@@ -41,7 +41,7 @@ Monaco | monaco.com | An AI-native revenue platform for startups, with a target 
 
 ## What is Monaco?
 
-Monaco describes itself as a revenue platform for startups. Much of the setup is done before you begin. Its team builds a list of the companies you could sell to, scores them, and prepares the emails to reach them.
+Monaco is an AI sales platform for startups that combines a CRM, a database of companies and outreach. Much of the setup is done before you begin. Its team builds a list of the companies you could sell to, scores them, and prepares the emails to reach them.
 
 ![Monaco homepage](tool:monaco.com)
 

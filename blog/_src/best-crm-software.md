@@ -188,7 +188,7 @@ Close is the strongest choice here for phone sales. Ten people on Growth pay $99
 - **Best for:** Teams that get most of their leads from marketing
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100, depending on how you pay
 
-HubSpot keeps your website forms, email marketing and deals in one database. Before a rep calls a new lead, they can see which emails the person opened and which forms they filled in. That context is the main reason to choose it.
+HubSpot is a CRM platform for marketing, sales and customer service. It keeps your website forms, email marketing and deals in one database. Before a rep calls a new lead, they can see which emails the person opened and which forms they filled in. That context is the main reason to choose it.
 
 The free plan covers two users and 1,000 contacts, and it doesn't expire, so you can learn the product before you pay.
 
@@ -227,7 +227,7 @@ HubSpot is the natural choice when marketing brings in your leads. Ten people on
 - **Best for:** Websites with live chat
 - **Pricing:** Starts at $9 per user a month, billed yearly. Automated follow-up is on Pro, at $39
 
-Freshsales puts live chat, phone, email and your deals in one app from the first plan. If visitors ask questions on your website and someone has to answer quickly, that's a practical and affordable setup.
+Freshsales is a sales CRM from Freshworks that puts live chat, phone, email and your deals in one app. You get all of these from the first plan. If visitors ask questions on your website and someone has to answer quickly, that's a practical and affordable setup.
 
 Here are Freshsales' main features:
 
@@ -263,7 +263,7 @@ Freshsales is a good first CRM on a small budget. Ten people pay $90 a month on 
 - **Best for:** Large companies with an admin
 - **Pricing:** Starts at $25 per user a month. Pro Suite is $100 and Core is $195, billed yearly
 
-Salesforce can be shaped around almost any sales process, including territories, approvals, partner sales and several currencies. It's also widely used, so it's easier to hire people who already know it.
+Salesforce is a customizable CRM platform used by sales, service and marketing teams. It can be shaped around almost any sales process, including territories, approvals, partner sales and several currencies. Because so many companies use it, it's also easier to hire people who already know it.
 
 That flexibility needs an owner. An administrator usually sets up the fields, permissions and automations, and adjusts them as the company changes.
 
@@ -335,7 +335,7 @@ Dynamics makes sense if your IT team already manages Microsoft 365 and wants the
 - **Best for:** Teams that need a CRM people will keep using
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive opens on a board of your deals, and you drag each one from stage to stage. Because the main screen is so simple, it's a good option for teams that found an earlier CRM too complicated to keep up to date.
+Pipedrive is a sales CRM built around a visual pipeline. It opens on a board of your deals, and you drag each one from stage to stage. Because the main screen is so simple, it's a good option for teams that found an earlier CRM too complicated to keep up to date.
 
 Here are Pipedrive's main features:
 
@@ -405,7 +405,7 @@ Nutshell is a friendly first CRM, especially if you'd value a person to talk to 
 - **Best for:** Agencies and installers
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats. Sequences are on Pro, at $28
 
-monday CRM uses colorful boards that look like a spreadsheet and that you can rearrange yourself. When you win a deal, the project can start on the next board with the same people and files, so the delivery team doesn't need a separate handover.
+monday CRM is a sales CRM made by monday.com, with colorful boards that look like a spreadsheet and that you can rearrange yourself. When you win a deal, the project can start on the next board with the same people and files, so the delivery team doesn't need a separate handover.
 
 Here are monday CRM's main features:
 
@@ -439,7 +439,7 @@ monday CRM is a strong option when the people who sell also deliver the work. Te
 - **Best for:** Google Workspace teams
 - **Pricing:** Starts at $23 per seat a month, billed yearly. Sales tracking is on Professional, at $59
 
-Copper works inside Gmail. When you open an email, the customer's details, deals, and tasks appear next to it, and the same extension works in Google Calendar. Teams that already use Google have very little to learn.
+Copper is a CRM for Google Workspace that works inside Gmail. When you open an email, the customer's details, deals, and tasks appear next to it, and the same extension works in Google Calendar. Teams that already use Google have very little to learn.
 
 Here are Copper's main features:
 
@@ -475,7 +475,7 @@ Copper is a very comfortable choice if your whole team works in Gmail. Ten peopl
 - **Best for:** Recruiters, investors, and partnership teams
 - **Pricing:** Starts at $24 per user a month, billed yearly. Deals and sequences are on Premium, at $48
 
-folk is a contact manager for people whose work depends on their network. Its extension saves people from LinkedIn, and WhatsApp chats are kept next to your emails, so you see the whole relationship in one place.
+folk is a contact-focused CRM for managing relationships. It's made for people whose work depends on their network. An extension saves people from LinkedIn, and WhatsApp chats are kept next to your emails, so you see the whole relationship in one place.
 
 Here are folk's main features:
 
@@ -510,7 +510,7 @@ folk is a good fit if you think about people first and deals second. Ten people 
 - **Best for:** Businesses that don't fit into contacts, companies, and deals
 - **Pricing:** Free for three seats, then $40 a month for the first seat and $35 for each extra one on Plus, billed yearly
 
-Attio lets you decide which records your CRM keeps. A property business can add buildings, and a fund can add investments. While you design the structure, Attio creates people and companies from your email.
+Attio is a customizable CRM where you decide which records to keep. A property business can add buildings, and a fund can add investments. While you design the structure, Attio creates people and companies from your email.
 
 Here are Attio's main features:
 
@@ -579,7 +579,7 @@ Twenty is worth a trial if you have a developer who can look after it. Ten peopl
 - **Best for:** Getting many features for less
 - **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Standard, billed yearly. Professional is $23 and Enterprise is $40
 
-Zoho CRM includes features on its first paid plan that many rivals keep for higher ones. Forecasting, calling, and automatic follow-ups all start on Standard. It also connects to Zoho's other apps, such as accounting and support.
+Zoho CRM is a full sales CRM from Zoho, and it connects to the company's other apps, such as accounting and support. Its first paid plan includes features that many rivals keep for higher ones. Forecasting, calling, and automatic follow-ups all start on Standard.
 
 Here are Zoho CRM's main features:
 
@@ -613,7 +613,7 @@ Zoho CRM is great value if you'd rather have more features than a simpler screen
 - **Best for:** People who want one simple plan
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM has one price and one plan, with every feature included. It keeps contacts, tasks and a pipeline together, and each morning it emails you a list of who to follow up with. Phone support is free, even while you're on the trial.
+Less Annoying CRM is a simple CRM for small businesses that keeps contacts, tasks and a pipeline together. There's one price and one plan, with every feature included. Each morning, it emails you a list of who to follow up with. Phone support is free, even while you're on the trial.
 
 Here are Less Annoying CRM's main features:
 

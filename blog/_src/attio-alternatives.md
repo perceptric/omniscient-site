@@ -215,7 +215,7 @@ HubSpot is the right choice if you have someone in marketing, or plan to hire on
 - **Best for:** Teams that want a pipeline they can use on the first day
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive takes the opposite approach to Attio. The pipeline is ready when you sign in, so you add a deal and drag it from stage to stage as the sale moves along.
+Pipedrive is a sales CRM built around a visual pipeline. It takes the opposite approach to Attio. The pipeline is ready when you sign in, so you add a deal and drag it from stage to stage as the sale moves along.
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
@@ -305,7 +305,7 @@ folk is a good fit for agencies, consultants and founders whose business depends
 - **Best for:** Teams that deliver a project after each sale
 - **Pricing:** [Basic is $12 per seat a month](https://mondaycrm.ai/pricing), Standard is $17, Pro is $28, and Ultimate is custom
 
-monday CRM will feel familiar if you like adding columns in Attio. Your pipeline is a monday.com board, and you choose what it shows. When a deal closes, the launch plan can go on the next board, so the people doing the work can see what was sold.
+monday CRM is a sales CRM that runs on monday.com's customizable boards. It will feel familiar if you like adding columns in Attio. Your pipeline is a board, and you choose what it shows. When a deal closes, the launch plan can go on the next board, so the people doing the work can see what was sold.
 
 You'll still be designing your own setup. If you're leaving Attio to do less of that, one of the ready-made CRMs here is a better choice.
 
@@ -389,7 +389,7 @@ Close is the strongest option here for a team that spends its day on the phone. 
 - **Best for:** Small B2B teams that want records to fill themselves in
 - **Pricing:** [Growth is $29 per user a month](https://salesflare.com/pricing), Pro is $49, and Enterprise is $99 with at least 5 users
 
-Salesflare keeps one of Attio's best qualities, automatic records, without asking you to design the CRM. If someone emails you with a new phone number in their signature, Salesflare adds it to the contact. You can see it all in a sidebar in Gmail or Outlook.
+Salesflare is a CRM for small B2B teams that fills in contact details from email and calendars. It keeps one of Attio's best qualities, automatic records, without asking you to design the CRM. If someone emails you with a new phone number in their signature, it's added to the contact. You can see it all in a sidebar in Gmail or Outlook.
 
 It's also one of the cheaper ways to get sequences. Nine people on Pro pay $441 a month, which is $291 less than Attio Pro.
 
@@ -426,7 +426,7 @@ Salesflare is probably the easiest switch on this list for a small sales team. I
 - **Best for:** Small teams that want AI to handle the admin at a flat price
 - **Pricing:** [$60 a month for the first agent](https://day.ai/pricing). Extra Turbo agents are $24 and Executive agents are $200
 
-Day AI charges for AI agents instead of people. Each agent has a job. One called Quinn, for example, prepares you for meetings using past emails, earlier meetings and Slack. When an agent writes a follow-up, it waits for your approval.
+Day AI is an AI CRM that builds records from your emails and meetings. You work with it through AI agents, and it charges for those instead of people. Each agent has a job. One called Quinn, for example, prepares you for meetings using past emails, earlier meetings and Slack. When an agent writes a follow-up, it waits for your approval.
 
 Because the price is flat, a week with thirty meetings costs the same as a week with three.
 
@@ -460,7 +460,7 @@ Day AI is good value when one agent can support the whole team. If you want clos
 - **Best for:** Funded teams with a lot of data to move
 - **Pricing:** [Custom](https://lightfield.com/pricing), billed yearly. An extra capture seat is $200 a month
 
-Lightfield is worth a look if you've built a lot in Attio and don't want to lose it. It supports custom objects, and an agent moves your records, history and pipelines for you.
+Lightfield is an AI CRM that creates customer records from your emails, calls and meetings. It's worth a look if you've built a lot in Attio and don't want to lose it. It supports custom objects, and an agent moves your records, history and pipelines for you.
 
 After that, it records your meetings and suggests updates. You can also ask broader questions, such as what the deals you lost last quarter had in common:
 
@@ -497,7 +497,7 @@ Consider Lightfield if you have the budget, a complicated setup and time for a s
 - **Best for:** Teams where many people need to look inside the CRM
 - **Pricing:** [Free, then $40 a month for the whole workspace](https://www.clarify.ai/pricing). Growth starts at $1,000
 
-Clarify doesn't charge for seats. On Attio Plus, each extra person is $35 a month. On Clarify, you can add your support team, your cofounder and your accountant, and Starter is still $40.
+Clarify is a CRM that uses AI to build records from your email, calendar and recorded meetings. It doesn't charge for seats. On Attio Plus, each extra person is $35 a month. With Clarify, you can add your support team, your cofounder and your accountant, and Starter is still $40.
 
 You pay for AI credits instead. A meeting summary uses 30, so Starter's 5,000 credits cover about 166 summaries a month if you don't use them for anything else.
 
@@ -534,7 +534,7 @@ Clarify works well for a small team with simple data and a lot of people who nee
 - **Best for:** People who like building in Attio and want to pay less
 - **Pricing:** [Pro is $9 per user a month](https://twenty.com/pricing), Organization is $19, and Enterprise is $39. Hosting the Pro version yourself is free
 
-Twenty is an open source CRM and the closest match to Attio on this list. Attio keeps custom objects for Pro, while Twenty gives you as many as you want for $9. You can also choose which fields appear on each page:
+Twenty is an open source CRM that you can host yourself or use in the cloud. It's the closest match to Attio on this list. Attio keeps custom objects for Pro, while Twenty gives you as many as you want for $9. You can also choose which fields appear on each page:
 
 ![Twenty's layout editor, with a fields panel open over a company record, the workspace menu and a visits chart](/assets/blog/vendors/twenty-layouts.webp "You choose which fields each page shows in Twenty. Image: Twenty on GitHub")
 
@@ -577,7 +577,7 @@ Choose Twenty if you like the way Attio works and the price is the problem. If t
 - **Best for:** Agencies and service firms on Google Workspace
 - **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional is $59, and Business is $99
 
-Copper works inside Gmail and Google Calendar. When a client emails you about a quote, their details, your last conversation and the right file are in a panel next to the message:
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. When a client emails you about a quote, their details, your last conversation and the right file are in a panel next to the message:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
@@ -617,7 +617,7 @@ Copper is a comfortable choice for a service firm that runs on Google. If some o
 - **Best for:** Venture capital and private equity firms
 - **Pricing:** [Essential is $2,000 per user a year](https://www.affinity.co/pricing), Scale is $2,300, Advanced is $2,700, and Enterprise is custom
 
-Affinity is made for investors. It reads your firm's emails and meetings and shows who knows a founder best, so the right partner can ask for the meeting. It also helps you avoid two partners writing to the same founder in the same week.
+Affinity is a relationship CRM for investors and other deal teams. It reads your firm's emails and meetings and shows who knows a founder best, so the right partner can ask for the meeting. It also helps you avoid two partners writing to the same founder in the same week.
 
 If your fund built its own deal tracker in Attio, Affinity gives you one that's ready to use.
 

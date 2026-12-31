@@ -162,7 +162,7 @@ Choose Attio if your data doesn't fit a standard CRM and someone on the team enj
 - **Best for:** Startups that want a CRM their hires may already know
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines sales, marketing and support in one system. It's widely used, so your first salesperson may have worked with it before. If not, HubSpot Academy has free courses.
+HubSpot is a CRM platform that combines sales, marketing and customer support tools in one system. It's widely used, so your first salesperson may have worked with it before. If not, HubSpot Academy has free courses.
 
 Seed companies qualify for its startup program. [HubSpot for Startups](https://www.hubspot.com/startups) gives seed and Series A founders 90% off the first year, and you should apply before you buy.
 
@@ -202,7 +202,7 @@ HubSpot makes sense if you expect marketing and sales to share one system for ye
 - **Best for:** Teams that are about to hire a lot of people
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM that charges for the workspace. Four people cost $40 a month, and so do twelve, as long as your credits last.
+Clarify is an AI CRM that builds its records from your email, calendar and recorded meetings. It charges for the workspace instead of each person. Four people cost $40 a month, and so do twelve, as long as your credits last.
 
 Credits are used when the AI does something. A meeting summary costs 30, so the 5,000 credits on Starter cover about 166 summaries if you spend them on nothing else.
 
@@ -278,7 +278,7 @@ Close is the one to choose if your customers prefer the phone. Four people on Es
 - **Best for:** Founders who sell through people they know
 - **Pricing:** Standard is $24 per user a month, Premium is $48, both billed yearly
 
-folk is a contact-focused CRM. It works well for early sales that come from introductions, when you need to remember who introduced whom and when to follow up.
+folk is a contact-focused CRM for keeping track of relationships. It works well for early sales that come from introductions, when you need to remember who introduced whom and when to follow up.
 
 You can group people however you like. The browser extension saves contacts from LinkedIn, Gmail and other websites, and WhatsApp chats sync along with your email and calendar.
 
@@ -315,7 +315,7 @@ folk is a good choice while most customers come through people you know. Four pe
 - **Best for:** First-time founders who want a clear list of deals
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive shows your deals as cards on a board, and you move them along as they get closer to signing. That simplicity is its main strength, because one look at the board tells you where every deal stands.
+Pipedrive is a sales CRM built around a visual pipeline. Your deals are cards on a board, and you move them along as they get closer to signing. That simplicity is its main strength, because one look at the board tells you where every deal stands.
 
 You can also set deals to turn red when they've been in one stage for too long. That's a helpful reminder when you're hiring and selling at the same time.
 
@@ -353,7 +353,7 @@ Pipedrive is a dependable option for a straightforward sales process. Compare pr
 - **Best for:** Startups that talk to customers in Slack and want a CRM that updates itself
 - **Pricing:** [Talk to sales](https://lightfield.com/pricing), billed yearly. There's no public price
 
-Lightfield captures email and Slack messages, records your meetings, and suggests updates to your records. That's valuable if you share Slack channels with early customers, since a lot of decisions are made there.
+Lightfield is an AI CRM that builds customer records from your emails, calls and meetings. It captures Slack messages as well, and it suggests updates to your records. That's valuable if you share Slack channels with early customers, since a lot of decisions are made there.
 
 The Growth plan covers teams of up to 20 seats. It includes prospecting and sequences for email and LinkedIn, so you may not need a separate outreach tool.
 
@@ -390,7 +390,7 @@ Lightfield is worth a call if many of your customer conversations happen in Slac
 - **Best for:** Small teams with a lot of meetings
 - **Pricing:** Professional is $60 a month per agent, billed yearly
 
-Day AI builds the CRM from your meetings and emails. You pay for an AI agent, and teammates join for free with their conversations captured too.
+Day AI is a CRM run through AI agents, with records built from your meetings and emails. You pay for an agent, and teammates join for free with their conversations captured too.
 
 Four people can work with one agent for $60 a month. If you hire eight more, the price can stay the same.
 
@@ -426,7 +426,7 @@ Day AI is a good option for a small team that struggles to keep records updated.
 - **Best for:** Founders who sell over email and want less admin
 - **Pricing:** Growth is $29 per user a month, billed yearly
 
-Salesflare reduces typing by filling in contact details from your emails, signatures and social profiles. It works inside Gmail, Outlook and LinkedIn, so you rarely have to switch tabs.
+Salesflare is a CRM for small B2B teams that fills in contact details from your emails, signatures and social profiles. That means less typing. It works inside Gmail, Outlook and LinkedIn, so you rarely have to switch tabs.
 
 It also shows who on your team knows whom. If you want to reach a large builder and your cofounder has already emailed their finance director, you can ask for an introduction before sending a cold email.
 

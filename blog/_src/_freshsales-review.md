@@ -17,12 +17,6 @@ This review will help you work out which plan you'd really be on and whether it'
 
 It's based on Freshworks' pricing, sales, features and Freddy AI pages, read in December 2026.
 
-## Is Freshsales a good CRM?
-
-**Yes. Freshsales is a good choice for small sales teams that call, chat and email customers from one screen and want to keep costs low.** Growth covers the basics well at $9 a user a month, billed yearly.
-
-Many of the features that save the most time sit higher up. Follow-up sequences and contact scoring start on Pro at $39, and forecasting insights start on Enterprise at $59. Choose Freshsales based on the plan you expect to need next year, since that's the price you'll end up paying.
-
 ## What is Freshsales?
 
 Freshsales is a sales CRM from Freshworks, the company behind the Freshdesk help desk. It keeps your contacts, deals and conversations together, and it lets reps call, email and chat without switching to another tool.
@@ -30,6 +24,12 @@ Freshsales is a sales CRM from Freshworks, the company behind the Freshdesk help
 ![Freshsales homepage](tool:freshsales.io)
 
 There are two versions with similar names. Freshsales is the sales CRM covered here. Freshsales Suite adds marketing tools such as campaigns, landing pages and segments. Freshworks describes both on some of its feature pages, so confirm that a feature is in the version and plan you're buying.
+
+## Is Freshsales a good CRM?
+
+**Yes. Freshsales is a good choice for small sales teams that call, chat and email customers from one screen and want to keep costs low.** Growth covers the basics well at $9 a user a month, billed yearly.
+
+Many of the features that save the most time sit higher up. Follow-up sequences and contact scoring start on Pro at $39, and forecasting insights start on Enterprise at $59. Choose Freshsales based on the plan you expect to need next year, since that's the price you'll end up paying.
 
 ## Who is Freshsales for?
 

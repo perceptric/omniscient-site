@@ -218,7 +218,7 @@ Capsule is a sensible first CRM for a small brand moving on from paper or a spre
 - **Best for:** Brands that want sales, stock and accounting from one company
 - **Pricing:** Free for three users. [Paid plans](https://www.zoho.com/crm/zohocrm-pricing.html) are $14 per user a month for Standard, $23 for Professional and $40 for Enterprise, billed yearly
 
-Zoho CRM manages leads, contacts and deals, and it's part of a much larger group of business apps. Zoho also makes Zoho Inventory for stock, Zoho Books for accounting and Zoho Commerce for selling online.
+Zoho CRM is a sales CRM for managing leads, contacts and deals, and it's part of a much larger group of business apps. Zoho also makes Zoho Inventory for stock, Zoho Books for accounting and Zoho Commerce for selling online.
 
 That range matters if a buyer asks for 12 cases and you only have nine. One vendor covers both sides, so you don't have to link a CRM from one company to a stock tool from another.
 
@@ -287,7 +287,7 @@ Brevo is a good fit if one well-timed email brings in most of your reorders. Exp
 - **Best for:** Brands with regular launches and trade shows
 - **Pricing:** Basic is $12 per seat a month, billed yearly, with three seats minimum
 
-monday CRM is part of monday.com, a tool for organizing work on boards and lists. That background suits trade shows, which involve a long list of tasks: booking the booth, printing labels, shipping samples and following up afterwards.
+monday CRM is a sales CRM built on monday.com, a tool for organizing work on boards and lists. That background suits trade shows, which involve a long list of tasks: booking the booth, printing labels, shipping samples and following up afterwards.
 
 You can plan the event on one board and add the buyers you meet to a sales pipeline on another. The whole team sees both, so contacts from the show are less likely to be forgotten once everyone is back in the office.
 
@@ -397,7 +397,7 @@ Nutshell suits a small team that values support. With 140 shops and new ones com
 - **Best for:** Brands that sell to both shops and shoppers
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot keeps sales and marketing on one customer database. That helps if you sell cases to delis and single bottles through your own website, because the two groups need different messages. You can keep them in separate lists and avoid sending a wholesale offer for a case of 24 to someone who bought one bottle.
+HubSpot is a CRM platform that keeps sales, marketing and customer service on one database. Sharing that data helps if you sell cases to delis and single bottles through your own website, because the two groups need different messages. You can keep them in separate lists and avoid sending a wholesale offer for a case of 24 to someone who bought one bottle.
 
 The free plan includes contacts, deals, forms and an AI assistant, so two people can try it on real accounts before paying.
 

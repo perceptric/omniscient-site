@@ -145,6 +145,12 @@
       "claim": "A customer signs on Monday and hears nothing by Thursday; a message at 10 p.m.; seven steps; ten times wrong; ten minutes with a pen",
       "status": "example",
       "evidence": "example figures for the reader"
+    },
+    {
+      "id": "n8n-what",
+      "claim": "n8n is a workflow automation tool with AI features",
+      "status": "supported",
+      "evidence": "https://docs.n8n.io/ (read December 31, 2026)"
     }
   ]
 }

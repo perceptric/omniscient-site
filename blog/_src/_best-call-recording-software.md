@@ -43,7 +43,7 @@ How do you mostly talk to customers?
 - **Best for:** Large sales teams with managers who coach
 - **Pricing:** Not published. [Gong charges](https://www.gong.io/pricing) a price per user plus a platform fee based on team size
 
-Gong captures calls, emails and meetings, then looks for patterns across them. A manager can see, for example, that nobody has discussed the budget on a deal for a month. Call recording is one part of a wider system for coaching, forecasting and outreach.
+Gong is a revenue platform that records sales conversations and analyzes them. Call recording is one part of a wider system for coaching, forecasting and outreach. It captures calls, emails and meetings, then looks for patterns across them. A manager can see, for example, that nobody has discussed the budget on a deal for a month.
 
 It also has ready-made AI agents that review the pipeline, flag deals at risk and support coaching. You can build your own without code.
 
@@ -77,7 +77,7 @@ Gong makes sense for about thirty sellers or more, with a person responsible for
 - **Best for:** Searching across every video call
 - **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month and Business is $19, billed yearly
 
-Fireflies sends a notetaker to your Zoom, Google Meet or Teams calls. It records and transcribes them, then keeps everything in one searchable library. If you want to know which customers have mentioned a competitor, you can search for the name or ask AskFred, its AI assistant.
+Fireflies is an AI notetaker that joins your Zoom, Google Meet or Teams calls. It records, transcribes and summarizes them, then keeps everything in one searchable library. If you want to know which customers have mentioned a competitor, you can search for the name or ask AskFred, its AI assistant.
 
 Business adds conversation intelligence, which includes talk time and team insights for managers.
 
@@ -118,7 +118,7 @@ Fireflies is the best starting point for a small team on video. If your main goa
 - **Best for:** Sharing short clips of customer calls
 - **Pricing:** [Free to start](https://grain.com/pricing), with paid seats from $19 a month
 
-Grain makes it easy to share part of a call. Highlight a sentence in the transcript and it becomes a clip you can send to a colleague. A product team is far more likely to watch 30 seconds of a customer explaining a problem than an hour-long recording.
+Grain is an AI notetaker that records meetings and writes up what was said. It also makes it easy to share part of a call. Highlight a sentence in the transcript and it becomes a clip you can send to a colleague. A product team is far more likely to watch 30 seconds of a customer explaining a problem than an hour-long recording.
 
 It works with Zoom, Google Meet, Teams, Webex and Slack huddles. You can record video with a bot, or transcribe your computer's audio without one.
 
@@ -159,7 +159,7 @@ Grain is a strong choice for training new reps and keeping other departments clo
 - **Best for:** Replaying an exact moment and spotting themes across calls
 - **Pricing:** Free plan, then Pro at $18 per seat a month, billed yearly. [See tl;dv's pricing](https://tldv.io/app/pricing/)
 
-With tl;dv, each line of the transcript is linked to the video. Click it, and playback starts there. You can also ask about many meetings at once, such as what customers asked for this month, and open the calls behind the answer.
+tl;dv is a meeting recorder that uses AI to transcribe calls and take notes. Each line of the transcript is linked to the video, so you can click it and playback starts there. You can also ask about many meetings at once, such as what customers asked for this month, and open the calls behind the answer.
 
 It's one of the more flexible recorders. You can use a bot, record your computer without one, or capture a customer visit on your phone, even without a signal.
 
@@ -199,7 +199,7 @@ tl;dv fits teams that mix online meetings and customer visits. If most of your w
 - **Best for:** Phone teams that also need a CRM
 - **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Calls are billed on top
 
-In Close, the phone is part of the CRM. Recordings are stored on the customer's record between the emails and notes, so you find a call by opening the customer. There's no separate library to search and no integration to maintain.
+Close is a sales CRM with calling, email and texting built in. Because the phone is part of the CRM, recordings are stored on the customer's record between the emails and notes, so you find a call by opening the customer. There's no separate library to search and no integration to maintain.
 
 On Scale, managers can listen to live calls, speak privately to the rep, or join the conversation.
 
@@ -240,7 +240,7 @@ Choose Close if you're ready to replace your CRM and your phone system together.
 - **Best for:** Phone teams that want to keep their current CRM
 - **Pricing:** [From $30 per license a month](https://aircall.io/pricing/), billed yearly, with at least three licenses
 
-Aircall is a phone system that connects to more than 250 apps. Your team calls through Aircall, and in supported CRMs the recording is added to the right customer.
+Aircall is a cloud phone system for sales and support teams. It connects to more than 250 apps, and in supported CRMs the recording of each call is added to the right customer.
 
 Recordings and transcripts are on every plan. Professional adds summaries, key topics and talk-to-listen ratios, which show how much of each call the rep spent speaking.
 
@@ -280,9 +280,9 @@ Aircall suits a sales or support team with a shared line and a CRM it likes. Tea
 - **Best for:** Teams that call across areas with different consent rules
 - **Pricing:** [From $29 per user a month](https://justcall.io/pricing/), billed yearly, with at least two users
 
-JustCall helps with the legal side of recording. It applies consent rules by US state. If a call goes to a place where everyone must agree, it can ask for permission first or skip the recording.
+JustCall is a business phone and texting platform for sales and support teams. It also helps with the legal side of recording, by applying consent rules for each US state. If a call goes to a place where everyone must agree, it can ask for permission first or skip the recording.
 
-On Pro Plus, AI scores each call, so a manager can listen to the three that need attention instead of thirty. JustCall also handles texts and WhatsApp messages.
+On Pro Plus, AI scores each call, so a manager can listen to the three that need attention instead of thirty. JustCall also handles WhatsApp messages.
 
 Here are JustCall's main features:
 
@@ -320,7 +320,7 @@ JustCall is a good fit for US teams that call many states. The consent rules hel
 - **Best for:** Coaching reps while they're on the call
 - **Pricing:** [Sell starts at $39 per user a month](https://www.dialpad.com/pricing/), billed yearly
 
-Dialpad Sell can help during the call itself. Its AI follows the conversation and gives prompts, such as a reminder to slow down. With Live Coach, cards appear with suggested answers when a customer raises a certain topic.
+Dialpad is a business phone system with calls, meetings and AI transcripts, and Dialpad Sell is its version for sales teams. It can help during the call itself. Its AI follows the conversation and gives prompts, such as a reminder to slow down. With Live Coach, cards appear with suggested answers when a customer raises a certain topic.
 
 Managers can listen in, join a call or take over. Every call is recorded and transcribed, with a summary at the end.
 

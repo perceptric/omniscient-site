@@ -78,7 +78,7 @@ Zoho CRM isn't in the chart. On its Standard plan, it would sit between Twenty a
 - **Best for:** Building and testing your first app
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a CRM for sales, marketing and support, and its API works on the free plan. That's useful when you're learning. You can open a free account, add sample customers and build against it, then connect the live account once the app works. Replit's HubSpot connector handles the sign-in.
+HubSpot is a CRM platform for sales, marketing and support teams. Its API works on the free plan, which is useful when you're learning. You can open a free account, add sample customers and build against it, then connect the live account once the app works. Replit's HubSpot connector handles the sign-in.
 
 The limits are comfortable for a small team. On Free and Starter, a private app can make 100 requests every ten seconds, and the account can make 250,000 a day. Ten reps checking quotes would use a small part of that.
 
@@ -116,7 +116,7 @@ HubSpot is the best starting point for most Replit users. Ten people on Starter 
 - **Best for:** Companies whose data doesn't fit into contacts and deals
 - **Pricing:** Free for three users, then Plus is $40 a month with one seat and $35 for each extra seat, billed yearly
 
-Attio is a CRM with a flexible structure, closer to a database than most of the tools here. You can create your own records and link them, so a machine belongs to an office and an office has a contract with a renewal date. Your Replit app can read all of it through the API.
+Attio is a customizable CRM built around flexible records, much like a database. You can create your own record types and link them, so a machine belongs to an office and an office has a contract with a renewal date. Your Replit app can read all of it through the API.
 
 It has webhooks as well. When a deal moves to "won", Attio can notify your app, which could add the machine to a delivery list.
 
@@ -195,9 +195,9 @@ Twenty is very good value for a team with a developer who'll be around to look a
 - **Best for:** Apps that need a lot of detail about each customer
 - **Pricing:** Email is $39 per seat a month, billed yearly, and Pro is $139
 
-A small sales app is only as useful as the data behind it. If a quote tool needs the number of people in an office and nobody has entered it, the rep has to guess.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps customer records up to date. That last part matters here, because a small sales app is only as useful as the data behind it. If a quote tool needs the number of people in an office and nobody has entered it, the rep has to guess.
 
-[Omniscient](/) is an agentic CRM that fills in much of this itself. It looks up company details and adds emails and meetings from Gmail or Outlook to the right customer. On Pro, it also records what people said on calls and in emails, with the sentence each fact came from:
+Omniscient fills in much of this itself. It looks up company details and adds emails and meetings from Gmail or Outlook to the right customer. On Pro, it also records what people said on calls and in emails, with the sentence each fact came from:
 
 ![Facts about a company in Omniscient, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "What the customer needs next, with their own words under each one")
 
@@ -254,7 +254,7 @@ Omniscient is a good fit if your apps depend on complete customer data and your 
 - **Best for:** Teams of ten or so on a tight budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM with forecasting, workflows and calling at a low price. It measures API use in credits. Most requests cost one, and larger ones cost more: converting a lead costs five, and sending an email costs 20.
+Zoho CRM is a full sales CRM with forecasting, workflows and calling. It has a low price, and it measures API use in credits. Most requests cost one, and larger ones cost more: converting a lead costs five, and sending an email costs 20.
 
 With ten people on Standard, you'd have 52,500 credits for every 24 hours. That's plenty for a quote tool, but an app that checks for changes every few seconds could use them up. Ask Replit's Agent to save results for a few minutes to keep requests down.
 
@@ -331,7 +331,7 @@ Close is the best option here for a calling team that wants custom tools around 
 - **Best for:** Companies that already use Salesforce
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100, billed yearly
 
-Salesforce can hold almost any kind of business data, and Replit has a connector for it. The first thing to check is your plan. Starter Suite doesn't include the API, and on Pro Suite it costs an extra $25 per person. Ten people would pay $1,250 a month before you build anything. From Core, at $195 a user, the API is included.
+Salesforce is a customizable CRM platform that can hold almost any kind of business data. Replit has a connector for it, but the first thing to check is your plan. Starter Suite doesn't include the API, and on Pro Suite it costs an extra $25 per person. Ten people would pay $1,250 a month before you build anything. From Core, at $195 a user, the API is included.
 
 If your company already has the right plan, Replit can make Salesforce much easier for reps to use. You could build one page that shows a customer, their machines and a box for notes after a visit. The rep fills in one field, and your app saves it to the correct place.
 

@@ -74,7 +74,7 @@ Meta's fees come on top for every tool. The rate changes with the customer's cou
 - **Best for:** Small teams that mainly want to run WhatsApp campaigns
 - **Pricing:** Growth is [$64 a month](https://www.wati.io/pricing/) for three users, and Pro is $135 a month for five, both billed every three months. Meta's fees are extra
 
-Wati is built around WhatsApp. You send a broadcast to people who've agreed to hear from you, and their replies come back to a shared inbox, where your team can assign, tag and answer them.
+Wati is a customer messaging platform built around WhatsApp. You send a broadcast to people who've agreed to hear from you, and their replies come back to a shared inbox, where your team can assign, tag and answer them.
 
 A no-code bot can take the common questions first, such as opening hours, and pass the rest to a person. The inbox also collects Instagram, Messenger, TikTok and web chat, so you can keep other channels in the same place as you grow.
 
@@ -107,7 +107,7 @@ Choose Wati if WhatsApp is your main channel and you want campaigns running soon
 - **Best for:** Teams that answer customers on several chat apps
 - **Pricing:** Billed yearly, Starter is [$79 a month](https://respond.io/pricing) for five people, Growth is $159 and Advanced is $279. WhatsApp fees are extra
 
-respond.io brings WhatsApp, Messenger, Instagram and other channels into one team inbox. If the same person writes on Instagram today and WhatsApp next week, your team can see both conversations together.
+respond.io is a team inbox for customer messages from WhatsApp, Messenger, Instagram and other channels. If the same person writes on Instagram today and WhatsApp next week, your team can see both conversations together.
 
 It's designed for teams that share the work, with custom inboxes and AI help for writing replies. Campaigns need a closer look at the plans: broadcasts and automated workflows aren't on Starter.
 
@@ -140,7 +140,7 @@ Choose respond.io if you have several people answering several channels. A small
 - **Best for:** Businesses that sell through conversations, such as clinics and language schools
 - **Pricing:** Per user, Base is [$25 a month](https://www.kommo.com/pricing/), Advanced is $35 and Pro is $45. You pay for at least six months at a time
 
-Kommo is a CRM that starts from the chat. Each new message can become a lead on a board, and you move it through stages such as "asked for a price", "sent an offer" and "booked".
+Kommo is a sales CRM for businesses that talk to customers on messaging apps such as WhatsApp and Instagram. Each new message can become a lead on a board, and you move it through stages such as "asked for a price", "sent an offer" and "booked".
 
 That gives you something a plain inbox doesn't: you can see who's waiting for an answer and which conversations could still turn into a sale. You can also build a bot without code to greet people and ask the first questions after hours.
 
@@ -205,7 +205,7 @@ Choose Brevo if email does most of your marketing and WhatsApp plays a supportin
 - **Best for:** Online shops that want messages based on what customers buy
 - **Pricing:** [Free](https://www.klaviyo.com/pricing) for up to 250 profiles, then email from $20 a month. WhatsApp messages are charged by type and country
 
-Klaviyo is marketing software for online shops. It uses order and browsing data to decide what to send, so someone who leaves a pair of boots in their cart can get a message with the photo and a link to buy.
+Klaviyo is a marketing platform for online shops that sends email, WhatsApp and other messages. It uses order and browsing data to decide what to send, so someone who leaves a pair of boots in their cart can get a message with the photo and a link to buy.
 
 It also sends order and shipping updates, which customers tend to welcome because they're waiting for them. You can plan WhatsApp in the same flow as email, for example as a reminder when an email isn't opened.
 
@@ -238,7 +238,7 @@ Choose Klaviyo if you run an online shop and want carts, orders and messages con
 - **Best for:** Agencies that run marketing for several local businesses
 - **Pricing:** Starter is [$97 a month](https://www.gohighlevel.com/pricing), Unlimited is $297 and Agency Pro is $497, for the whole business. WhatsApp adds $10 a month for each client account, plus messages
 
-HighLevel combines marketing, booking and customer messages in one system that agencies can run for their clients. Each client gets a separate account, called a sub-account, with its own contacts and campaigns.
+HighLevel is an all-in-one marketing and CRM platform for agencies, which use it to run marketing, booking and customer messages for their clients. Each client gets a separate account, called a sub-account, with its own contacts and campaigns.
 
 WhatsApp appears in the same conversation view as texts, Messenger, Instagram and live chat. You can send bulk messages and set up automations, then charge your clients for the service.
 
@@ -271,7 +271,7 @@ Choose HighLevel if you're an agency that will use it for several clients. A sin
 - **Best for:** Companies that already use HubSpot for marketing or service
 - **Pricing:** WhatsApp needs Marketing Hub or Service Hub [Professional or Enterprise](https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox)
 
-HubSpot adds WhatsApp to the shared inbox your team uses for customer conversations. Incoming messages are matched to contacts by phone number, so a chat sits on the same record as emails and past purchases.
+HubSpot is a CRM platform for marketing, sales and support teams, and it includes a shared inbox for customer conversations. You can add WhatsApp to that inbox. Incoming messages are matched to contacts by phone number, so a chat sits on the same record as emails and past purchases.
 
 You can reply freely for 24 hours after the customer's last message. After that, you send an approved template, which HubSpot can personalize with details from the record.
 
@@ -303,7 +303,7 @@ Choose HubSpot if you already pay for a Professional plan, since you can add Wha
 - **Best for:** Businesses that want reminders and updates sent from their CRM
 - **Pricing:** Free for up to 3 users and 5,000 records. Per user a month, billed yearly, Standard is [$14](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM can send a WhatsApp message when something changes in a customer's record. For example, a rule can send "your appointment is tomorrow at ten" when the date in the CRM gets close.
+Zoho CRM is a sales CRM for managing leads, customers and deals, and it can send a WhatsApp message when something changes in a customer's record. For example, a rule can send "your appointment is tomorrow at ten" when the date in the CRM gets close.
 
 When customers write back, Zoho alerts the right person and keeps the conversation with the record. It's a practical choice for messages that follow a routine, and less so for creative campaigns.
 

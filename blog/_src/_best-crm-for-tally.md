@@ -101,7 +101,7 @@ Attio is the best starting point for most people on this list, and one person ca
 - **Best for:** People who want to build an email list as well
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines a CRM with marketing tools, so form answers, contacts and email all share one database. It connects to Tally through Zapier, which has several ready-made templates. One creates a contact, another adds the person to a list, and a third saves the answers as a HubSpot form submission.
+HubSpot is a CRM platform that includes marketing, sales and customer service tools. Form answers, contacts and email all share one database. It connects to Tally through Zapier, which has several ready-made templates. One creates a contact, another adds the person to a list, and a third saves the answers as a HubSpot form submission.
 
 The third template is a good choice if you want to report on how many inquiries you get each month.
 
@@ -228,7 +228,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** People who want a lot of features at no cost
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a complete sales CRM with a free plan that includes 5,000 records and workflow automation. It connects to Tally through a Zapier template that can either create a new entry or update an existing one.
+Zoho CRM is a full sales CRM from Zoho, a maker of many kinds of business apps. Its free plan includes 5,000 records and workflow automation. It connects to Tally through a Zapier template that can either create a new entry or update an existing one.
 
 The update option is useful for repeat customers. When someone fills in your form a second time, their record is updated, so you don't end up with two entries for the same person.
 
@@ -297,7 +297,7 @@ Nimble suits consultants and others whose work depends on knowing people well. I
 - **Best for:** People who run their business from Gmail
 - **Pricing:** Pro is $49 per user a month billed yearly
 
-Streak puts a sales pipeline inside Gmail. A pipeline is a list of your jobs, sorted by how far along they are, and here it sits right beside your messages.
+Streak is a CRM built into Gmail, where you follow each sale through a pipeline. A pipeline is a list of your jobs, sorted by how far along they are, and here it sits right beside your messages.
 
 You may not need to connect anything, because Tally can already email you each new answer. When the email arrives, you add it to your pipeline in Gmail.
 
@@ -333,7 +333,7 @@ Streak is a good fit if you use Gmail all day and find separate apps hard to kee
 - **Best for:** Work with many steps after the sale
 - **Pricing:** Basic is $12 per seat a month billed yearly, with a minimum of three seats
 
-monday CRM uses flexible boards, so you can manage the job itself as well as the sale. That's helpful for project work. A mural painter, for example, might track the sketch, the site visit, the deposit and the paint order for every booking.
+monday CRM is a sales CRM built on monday.com's customizable boards. The boards are flexible, so you can manage the job itself as well as the sale. That's helpful for project work. A mural painter, for example, might track the sketch, the site visit, the deposit and the paint order for every booking.
 
 Zapier connects it to Tally. Each form answer can become an item on your board, and you can add your own stages and dates.
 

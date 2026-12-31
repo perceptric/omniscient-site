@@ -56,7 +56,7 @@ Because the trial is on Pro, you'll be using features that Plus doesn't include.
 
 ## Attio's main features
 
-It's easier to compare the plans once you know what Attio does. Here are Attio's main features:
+Attio is a customizable CRM that creates its records from your email and calendar. It's easier to compare the plans once you know what it does. Here are Attio's main features:
 
 - **Automatic records:** contacts and companies get created from your email and calendar
 - **Email and calendar sync:** on every plan, though Free only shares subject lines with your team

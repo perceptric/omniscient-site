@@ -46,7 +46,7 @@ Email, and they're businesses | [+ Omniscient]
 - **Best for:** Gmail users with a short list of people to follow up with
 - **Pricing:** [Free for 50 people a month](https://www.mixmax.com/pricing), then $29 per user a month for 100 people or $89 for 1,500, billed yearly. There's a 14-day trial
 
-Mixmax adds sales features to Gmail. You write an email as usual and choose what happens if there's no answer, such as a follow-up in three days. The series stops when the person replies.
+Mixmax is a sales engagement tool that adds email sequences, tracking and scheduling to Gmail. You write an email as usual and choose what happens if there's no answer, such as a follow-up in three days. The series stops when the person replies.
 
 You can also put a poll or your free times inside the email. A customer who doesn't have time to write back can still click "June" or "July", and that's often enough to restart the conversation.
 
@@ -78,7 +78,7 @@ Mixmax is ideal for a small team that sends quotes from Gmail. Three people pay 
 - **Best for:** Small businesses that need new people to contact
 - **Pricing:** [Free plan](https://www.apollo.io/pricing), then Basic at $49 per seat a month and Professional at $79, billed yearly
 
-Apollo combines a large contact database with email outreach. You search by industry, location and job title, choose the people you want and add them to a series of emails.
+Apollo is a sales platform with a large database of business contacts, email outreach and calling. You search by industry, location and job title, choose the people you want and add them to a series of emails.
 
 It's a good match if your problem is having too few prospects. There's a lot on the screen, so set aside a day to learn the filters before you send anything.
 
@@ -110,7 +110,7 @@ Choose Apollo if finding people is the hard part. Three people pay $147 a month 
 - **Best for:** One person running email outreach for the whole team
 - **Pricing:** Email is [$55 a month](https://www.lemlist.com/pricing) for the whole team, and Multichannel is $87 per user, both billed yearly. Enterprise is by quote
 
-lemlist sends personalized email campaigns to people who don't know you yet. It also has a database of more than 650 million contacts, and it warms up new email addresses by sending slowly at first, which helps your messages reach the inbox.
+lemlist is an outreach platform for sending personalized campaigns by email, LinkedIn and other channels. It's made for contacting people who don't know you yet. It also has a database of more than 650 million contacts, and it warms up new email addresses by sending slowly at first, which helps your messages reach the inbox.
 
 The Email plan has one price for any number of users. If one person writes the campaigns and the others only take the calls, that's very good value.
 

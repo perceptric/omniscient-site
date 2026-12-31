@@ -83,7 +83,7 @@ folk is an excellent choice for networking, partnerships and hiring. For a sales
 - **Best for:** Staying in touch with a personal network
 - **Pricing:** [From $12 a month](https://getdex.com/pricing), billed yearly
 
-Dex is a personal CRM. It syncs your existing LinkedIn connections, so you don't have to save people one by one. It then reminds you to get in touch, and tells you about job changes and birthdays.
+Dex is a personal CRM, which is a tool for keeping track of the people you know. It syncs your existing LinkedIn connections, so you don't have to save people one by one. It then reminds you to get in touch, and tells you about job changes and birthdays.
 
 Because it syncs in the background, it's closer to what LinkedIn restricts than an extension that waits for a click. Keep that in mind before you connect your account.
 
@@ -121,7 +121,7 @@ Dex suits founders, consultants and anyone who depends on personal contacts. If 
 - **Best for:** Outlook users who find contacts across many websites
 - **Pricing:** [$29.90 per user a month](https://www.nimble.com/pricing/), billed yearly, with one plan for everyone
 
-Nimble's extension, Prospector, works on LinkedIn, company websites and pages such as a conference's speaker list. It builds a contact record and adds details about the company, including its industry, size and revenue.
+Nimble is a contact-focused CRM that works with Google Workspace and Microsoft 365. Its extension, Prospector, works on LinkedIn, company websites and pages such as a conference's speaker list. It builds a contact record and adds details about the company, including its industry, size and revenue.
 
 You can also log a note, set a reminder or send a tracked template from the same panel. It's available for Edge, Firefox and Safari as well as Chrome, and there's an Outlook add-in.
 
@@ -158,9 +158,9 @@ Nimble is a practical choice for a Microsoft 365 team that also gathers contacts
 - **Best for:** Small B2B sales teams that want little data entry
 - **Pricing:** [From $29 per user a month](https://salesflare.com/pricing), billed yearly
 
-Salesflare opens a sidebar next to a LinkedIn profile. You can save the person, look up their work email and link them to a deal without leaving the page.
+Salesflare is a CRM for small B2B teams that fills in much of its contact data automatically. Its extension opens a sidebar next to a LinkedIn profile, where you can save the person, look up their work email and link them to a deal without leaving the page.
 
-After that, the CRM keeps the record going. Emails and meetings are added by themselves, and contact details are filled in from signatures and public profiles.
+After that, the CRM keeps the record going. Emails and meetings are added automatically, and contact details are filled in from signatures and public profiles.
 
 Here are Salesflare's main features:
 
@@ -273,7 +273,7 @@ Choose Close for its calling, and treat LinkedIn capture as a helpful extra. If 
 - **Best for:** Small teams on a tight budget
 - **Pricing:** [From $13 per user a month](https://www.nutshell.com/pricing), billed yearly
 
-Nutshell is a simple sales CRM, and its LinkedIn extension follows the same idea. It saves a profile in one click and keeps the person's details up to date afterwards.
+Nutshell is a CRM where small and mid-sized sales teams manage their contacts, deals and email marketing. Its LinkedIn extension is simple to use. It saves a profile in one click and keeps the person's details up to date afterwards.
 
 There are separate extensions for Gmail and Outlook, where you can create contacts and tasks or use templates.
 

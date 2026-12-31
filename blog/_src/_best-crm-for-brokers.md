@@ -234,7 +234,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Brokers who advertise and receive many inquiries
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines a CRM with marketing tools, which is useful when listings attract a lot of interest online. If forty people respond to one listing, you need a quick way to see who's serious.
+HubSpot is a CRM platform with marketing, sales and customer service software. The marketing side is useful when listings attract a lot of interest online. If forty people respond to one listing, you need a quick way to see who's serious.
 
 Your form can ask a few qualifying questions, such as budget and timing. You can then call the strongest matches first and keep the others on a list for future listings.
 
@@ -271,7 +271,7 @@ HubSpot is a great fit if you get more inquiries than you can sort by hand. Six 
 - **Best for:** Freight and loan brokers with many small deals
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM with a low price per person. That matters if you handle a high volume of small transactions, where every extra cost per seat reduces your margin.
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. Its price per person is low. That matters if you handle a high volume of small transactions, where every extra cost per seat reduces your margin.
 
 It's also flexible at that price. Zoho calls each type of record a module, and Standard lets you create your own. You could add one for lanes or lenders and link it to your customers. Built-in calling starts on Standard as well.
 

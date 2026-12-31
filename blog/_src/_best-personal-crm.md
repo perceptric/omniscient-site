@@ -56,7 +56,7 @@ Omniscient | tryomniscient.com | Sales and founders | Yes | [$59/month](/pricing
 - **Best for:** Most people who want a CRM for their personal network
 - **Pricing:** Premium is $12 a month billed yearly, or $20 billed monthly
 
-Dex is the only tool in this guide designed specifically for personal relationships. You won't find deals or a sales pipeline in it, so there's nothing to hide or ignore.
+Dex is a personal CRM, an app for keeping track of the people you know. It's the only tool in this guide designed specifically for personal relationships. You won't find deals or a sales pipeline in it, so there's nothing to hide or ignore.
 
 You connect your LinkedIn, Gmail, calendar and WhatsApp, and Dex builds your list of people from them. It then reminds you about birthdays, prompts you to keep in touch and shows where you left off with each person.
 
@@ -95,7 +95,7 @@ Dex is the best choice for most people, at $12 a month. If you'd rather not pay 
 - **Best for:** People who want something free and simple
 - **Pricing:** Free for up to 250 contacts
 
-Capsule is a CRM for small companies, and its free plan works well as a personal address book. Each person has a page with your notes, tasks and contact details. You could note that someone loves gardening, for example, and add a task to call them in May.
+Capsule is a CRM for small companies that stores contacts, tasks and sales pipelines. The free plan also works well as a personal address book. Each person has a page with your notes, tasks and contact details. You could note that someone loves gardening, for example, and add a task to call them in May.
 
 The free plan doesn't log your emails, so you'll write things down yourself. That's fine if you mostly see people in person or talk by phone.
 
@@ -127,7 +127,7 @@ Capsule is a good first step if you're not sure a personal CRM is for you. Once 
 - **Best for:** People whose friends and work contacts overlap
 - **Pricing:** Standard is $24 a month billed yearly
 
-folk organizes people into groups, and one person can belong to several. That suits journalists, photographers, event hosts and others whose contacts don't divide neatly into work and personal.
+folk is a contact-focused CRM that organizes people into groups, and one person can belong to several. That suits journalists, photographers, event hosts and others whose contacts don't divide neatly into work and personal.
 
 Say you're visiting Lisbon in June. You can open that group, choose 12 people, and send each one a personal email with their own name in it.
 
@@ -161,7 +161,7 @@ folk is worth its price if relationships are a large part of your work. For birt
 - **Best for:** People who enjoy organizing and customizing
 - **Pricing:** Free for up to three seats
 
-Attio is made for startups, but its free plan offers a lot to one person. It reads your email and calendar and creates contacts from them. You can then sort everyone by when you last spoke and see who you haven't heard from in a while.
+Attio is a customizable CRM that pulls in data from your email and calendar. It's made for startups, but its free plan offers a lot to one person. Contacts are created from the people you email and meet. You can then sort everyone by when you last spoke and see who you haven't heard from in a while.
 
 You can also add your own fields. "How we met" is a good one to start with, because it's easy to forget over the years.
 
@@ -194,7 +194,7 @@ Attio is the strongest free option if you keep in touch by email and don't mind 
 - **Best for:** Consultants and freelancers with contacts in several places
 - **Pricing:** $29.90 a month billed yearly
 
-Nimble is useful if your contacts are spread across accounts. It syncs with both Google Workspace and Microsoft 365, so people from different jobs and address books end up in one list.
+Nimble is a CRM for managing contacts across Google Workspace and Microsoft 365. It syncs with both, so people from different jobs and address books end up in one list.
 
 Its extension, Prospector, shows you who someone is while you're in your inbox or on their social profile. For each person, you can choose how often you'd like to be reminded, such as weekly or monthly. It's best to set reminders for a small number of people at first, so they stay manageable.
 
@@ -228,7 +228,7 @@ Nimble makes sense if you earn your living through your network and use both Goo
 - **Best for:** One person who meets people at events
 - **Pricing:** Free for one user, then Express is $7 a month billed yearly
 
-Bigin is a small CRM from Zoho, and its free plan covers exactly one user. You can scan a business card to create a contact, which is handy after a conference or trade show.
+Bigin is a small-business CRM from Zoho, built around simple pipelines. Its free plan covers exactly one user. You can scan a business card to create a contact, which is handy after a conference or trade show.
 
 The plan holds 500 records, and notes, tasks and companies all count toward that. In practice, it's closer to 150 people with a few notes each.
 
@@ -264,7 +264,7 @@ Bigin is a practical choice if you collect a lot of business cards. If you don't
 - **Best for:** People who want very little to learn
 - **Pricing:** $15 a month, plus tax
 
-Less Annoying CRM keeps things simple. Each morning, it emails you a list of what you planned for the day, such as calling a relative or asking a friend about their new house. You can see who's expecting to hear from you without opening the app.
+Less Annoying CRM is a simple CRM with contacts, a calendar and tasks, made for small businesses. Each morning, it emails you a list of what you planned for the day, such as calling a relative or asking a friend about their new house. You can see who's expecting to hear from you without opening the app.
 
 It connects to a Google or Outlook inbox and calendar, so emails and meetings are saved on each person's page. If you need help, phone support is free, including during the trial.
 
@@ -298,7 +298,7 @@ Choose Less Annoying CRM if you prefer simple software and like the idea of a da
 - **Best for:** People with technical skills who want to host their own data
 - **Pricing:** Free if you host it yourself, or $9 a month billed yearly in the cloud
 
-Twenty is open source, which means you can run it on your own server and keep your contacts there. That's appealing if you'd rather not give a company a list of the people in your life.
+Twenty is an open-source CRM, which means you can run it on your own server and keep your contacts there. That's appealing if you'd rather not give a company a list of the people in your life.
 
 You can add any field you like, and there's no limit on custom objects or views. With Google or Microsoft connected, it can also sync your email and calendar.
 

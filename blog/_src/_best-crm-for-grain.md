@@ -69,7 +69,7 @@ Less Annoying CRM | lessannoyingcrm.com | The contact, with Zapier | [$15/user/m
 - **Best for:** Most Grain users, especially teams where some people only need to view records
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
 
-HubSpot keeps contacts, companies, deals and marketing in one database, and it has the most complete connection to Grain on this list. After a client meeting, Grain saves a note on the contact, the company and the deal. The note includes a summary, key points with timestamps you can click, and a link to the recording.
+HubSpot is a CRM platform that keeps contacts, companies, deals and marketing in one database. It has the most complete connection to Grain on this list. After a client meeting, Grain saves a note on the contact, the company and the deal. The note includes a summary, key points with timestamps you can click, and a link to the recording.
 
 If someone on the call isn't in HubSpot yet, Grain creates the contact. That keeps your records complete when a new decision maker joins partway through a project.
 
@@ -271,7 +271,7 @@ Attio is a strong option if someone on your team enjoys setting up systems. Six 
 - **Best for:** Agencies and studios where each sale turns into a project
 - **Pricing:** Basic is $12 per seat a month, billed yearly and sold in packs of seats
 
-monday CRM combines a sales pipeline with project boards, so the work after a sale can live next to the deal. That helps when the people who deliver a project weren't on the sales calls.
+monday CRM is a sales CRM built on monday.com's customizable boards. You can have a sales pipeline and project boards together, so the work after a sale can live next to the deal. That helps when the people who deliver a project weren't on the sales calls.
 
 A Zapier rule can add the Grain link to the client's item. The designer can then hear the brief directly from the client before work begins.
 
@@ -343,7 +343,7 @@ Close is the best fit here for teams that spend their day on the phone. Six peop
 - **Best for:** Small teams that want a simple CRM with one price
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is built for small businesses and keeps things simple. It has contacts, a calendar, tasks and pipelines, and every feature comes with the single plan, so there are no tiers to compare.
+Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. Every feature comes with the single plan, so there are no tiers to compare.
 
 Grain connects through Zapier. A new recording can become a note on the client's page, with the link inside.
 

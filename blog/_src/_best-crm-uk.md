@@ -108,7 +108,7 @@ Capsule is the best first choice for a small firm that wants to move on from a s
 - **Best for:** Companies that get inquiries from their website
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot brings your website, marketing and sales together. When someone fills in a form at any time of day, they're added to your CRM with their message. You can reply with a link to book a call and get a notification when they open your email.
+HubSpot is a CRM platform that brings marketing, sales and customer service software together. When someone fills in a form on your website at any time of day, they're added to your CRM with their message. You can reply with a link to book a call and get a notification when they open your email.
 
 On data, HubSpot has a center in Germany for European customers. It chooses your location from where you are when you sign up, and you can change it later if you're on a paid plan. Ask your customers whether EU storage is acceptable, because some public bodies may want the UK.
 
@@ -144,7 +144,7 @@ HubSpot is worth choosing if people mostly find you online. Six people pay $120 
 - **Best for:** Keeping your data in Britain
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a broad CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
+Zoho CRM is a broad sales CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
 
 That's helpful when you bid for public work. If a hospital asks where you keep its information, you can point to that page, where most other tools here would need a written answer from support. Your location depends on the country you choose at sign-up, so check that field carefully.
 
@@ -181,7 +181,7 @@ Pick Zoho CRM if customers regularly ask about data location, or if you want mor
 - **Best for:** Bigger companies, and businesses that want to pay in pounds
 - **Pricing:** Starter Suite is £20 per user a month, and Pro Suite is £80, billed yearly
 
-Salesforce is one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
+Salesforce is a customizable CRM platform used for sales, service and marketing. It's one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
 
 Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. You may also want outside help to set up the bigger plans, so allow for that in your budget.
 
@@ -271,7 +271,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that have struggled to stick with a CRM
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). We couldn't confirm the current figures for this guide
 
-Pipedrive is a sales CRM that's easy to explain: every quote is a card, and you drag it across the board until it's won. That simplicity helps when some of the team spend little time at a desk. An owner who's often on site can update a deal from a phone in a few seconds.
+Pipedrive is a sales CRM built around a visual pipeline. It's easy to explain: every quote is a card, and you drag it across the board until it's won. That simplicity helps when some of the team spend little time at a desk. An owner who's often on site can update a deal from a phone in a few seconds.
 
 If a card hasn't moved for a while, it can turn red. Checking those cards once a week is a good habit, because they show you which quotes need a call.
 
@@ -343,7 +343,7 @@ Attio is the one to choose for a young tech company with someone who enjoys sett
 - **Best for:** Businesses with a lot of work after the sale
 - **Pricing:** Basic is $12 per seat a month, billed yearly
 
-monday CRM is part of monday.com, which is known for project boards. You can keep one board for sales and another for the jobs you've won, so the details of a quote stay with the work.
+monday CRM is a sales CRM from monday.com, which is known for project boards. You can keep one board for sales and another for the jobs you've won, so the details of a quote stay with the work.
 
 That solves a common problem for installers. If the customer was promised a six-burner range and nobody tells the fitters, they arrive with the wrong one. With a shared board, they can check the order before they leave. People who only need to look, such as the customer's project manager, get a free viewer seat.
 

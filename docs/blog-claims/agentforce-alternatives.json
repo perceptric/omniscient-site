@@ -151,6 +151,12 @@
       "claim": "Calls back within 60 seconds; follow-up by phone, text, email and WhatsApp; 400 million contacts; Salesforce, HubSpot, Pipedrive and Zoho; prepaid non-refundable credits",
       "status": "supported",
       "evidence": "https://www.11x.ai/inbound, https://www.11x.ai/outbound and https://www.11x.ai/legal/terms (from the 11x-review log)"
+    },
+    {
+      "id": "what-monday-is",
+      "claim": "monday.com is a work platform where teams plan and track work, with AI agents built in",
+      "status": "supported",
+      "evidence": "https://monday.com/ and https://monday.com/w/agents (read December 31, 2026)"
     }
   ]
 }

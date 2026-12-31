@@ -66,7 +66,7 @@ Copper | copper.com | A small coaching firm on Google | Not listed | [$23/month]
 - **Best for:** Coaches who want a simple, free first CRM
 - **Pricing:** Free for two users, then from $18 a month
 
-Capsule gives you contacts and one sales pipeline at no cost. A pipeline is a board that shows where each person is, with stages such as "asked about coaching", "first call booked" and "client".
+Capsule is a CRM for small businesses that keeps track of contacts, sales and projects. You get contacts and one sales pipeline at no cost. A pipeline is a board that shows where each person is, with stages such as "asked about coaching", "first call booked" and "client".
 
 The free plan stores up to 250 contacts. At ten enquiries a month, that's about two years of new people before you'd need to pay. It also covers two users, so an assistant can answer messages while you're in sessions.
 
@@ -161,7 +161,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Solo coaches who want a free booking page
 - **Pricing:** Free for one user, then Express is $7 a month billed yearly
 
-Bigin is Zoho's CRM for very small businesses, and its free plan covers the whole path from enquiry to first call. Someone fills in the form on your website, their details go into the CRM, and you send them your booking page to pick a time.
+Bigin is Zoho's CRM for small businesses, built around simple pipelines. Its free plan covers the whole path from enquiry to first call. Someone fills in the form on your website, their details go into the CRM, and you send them your booking page to pick a time.
 
 The free plan holds 500 records. Notes and activities count toward that along with contacts, so it fills up faster than the number suggests.
 
@@ -201,7 +201,7 @@ Bigin is the most complete free option here for a coach who works alone, and it'
 - **Best for:** Coaches who write, speak or run webinars
 - **Pricing:** Free for two users, then from $20 a month
 
-HubSpot connects your content to your client list. Say you give a talk and offer a free worksheet afterwards. HubSpot provides the form for that page, saves each person who fills it in as a contact, and gives you a meeting link to send them.
+HubSpot is a CRM platform that also includes tools for marketing and customer service. For a coach, it can connect your content to your client list. Say you give a talk and offer a free worksheet afterwards. HubSpot provides the form for that page, saves each person who fills it in as a contact, and gives you a meeting link to send them.
 
 It also tells you when someone opens your email. That's a helpful sign of who may still be interested, so you know where a second message is worth sending.
 
@@ -241,7 +241,7 @@ HubSpot is a strong choice if people find you through talks, articles or webinar
 - **Best for:** Executive coaches who get clients through introductions
 - **Pricing:** Starts at $24 a month, billed yearly
 
-folk is a contact-focused CRM, and it fits coaching businesses that grow through people who already know them. A former client moves to a new company, and you want to be easy to remember when they need help again.
+folk is a contact-focused CRM for managing relationships. It fits coaching businesses that grow through people who already know them. A former client moves to a new company, and you want to be easy to remember when they need help again.
 
 You can save someone from LinkedIn or Gmail in one click, and your emails or WhatsApp chats sync to their record. You then sort people into groups, such as past clients, people who refer you, and HR contacts.
 
@@ -280,7 +280,7 @@ folk is worth its $24 a month if most of your work comes from your network. Use 
 - **Best for:** Staying in touch with past clients and contacts
 - **Pricing:** Premium is $12 a month, billed yearly
 
-Dex is a personal CRM, which makes it closer to a smart address book than a sales tool. It connects to your LinkedIn and updates a contact when they have a new job title. It also reminds you to keep in touch and tells you about birthdays.
+Dex is a personal CRM for keeping track of the people you know. That makes it closer to a smart address book than a sales tool. It connects to your LinkedIn and updates a contact when they have a new job title. It also reminds you to keep in touch and tells you about birthdays.
 
 Job changes are especially useful for coaches. Someone who has just become a director may well be thinking about support, so it's a natural time to write.
 
@@ -319,7 +319,7 @@ If most of your clients return or refer others, Dex may be all you need, at $144
 - **Best for:** Coaches who want simple software and a person to call
 - **Pricing:** $15 a month, plus tax
 
-Less Annoying CRM has one plan, and every feature is in it. That makes it easy to budget for and quick to understand.
+Less Annoying CRM is a small-business CRM with contacts, a calendar, tasks and pipelines. There's one plan, and every feature is in it, so it's easy to budget for and quick to understand.
 
 Each morning, it emails you a list of who you need to get back to. You'll see it before your first session, even on days when you don't open the CRM.
 
@@ -359,7 +359,7 @@ Choose Less Annoying CRM if you value clear software and good support over autom
 - **Best for:** Coaches who do everything in Gmail
 - **Pricing:** Pro is $49 a month, billed yearly
 
-Streak adds a pipeline to Gmail. When an enquiry arrives, you assign it to a stage such as "first call booked" without leaving your inbox, so there's no separate app to keep updated.
+Streak is a CRM built into Gmail, with pipelines that sit alongside your email. When an enquiry arrives, you assign it to a stage such as "first call booked" without leaving your inbox, so there's no separate app to keep updated.
 
 The free version includes useful email tools, such as open tracking and snippets for text you send often. It doesn't include pipelines, though, so you'd need a paid plan to manage clients in it.
 

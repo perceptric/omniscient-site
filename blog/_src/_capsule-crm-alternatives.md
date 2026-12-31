@@ -75,7 +75,7 @@ Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per s
 - **Best for:** B2B companies that want to reach buyers they don't know yet
 - **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise has a custom price. There's a 14-day trial with no card
 
-[Omniscient](/) is an agentic CRM that starts before the first conversation. Capsule keeps your existing customers organized, and Omniscient adds a way to find the next ones.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. Its work starts before the first conversation. Capsule keeps your existing customers organized, and Omniscient adds a way to find the next ones.
 
 The playground company could ask for "facilities managers at school districts in Oregon that have more than ten schools". Otto, the built-in agent, [returns a list](/product/find-leads/) with verified work emails and drafts messages that go out from your own mailbox. Replies and meetings are then saved on the right record.
 
@@ -133,7 +133,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Small sales teams that want email sync at a lower price
 - **Pricing:** Foundation is $13 per user a month, Growth is $25 and Pro is $42, billed yearly. There's a 14-day trial with no card
 
-[Nutshell](https://www.nutshell.com/) is a sales CRM that includes email and calendar sync on its first plan. That's the feature many people upgrade Capsule for, and here it costs $13 a user in place of $36.
+[Nutshell](https://www.nutshell.com/) is a CRM and email marketing tool for small and mid-sized sales teams. It includes email and calendar sync on its first plan. That's the feature many people upgrade Capsule for, and here it costs $13 a user in place of $36.
 
 Contacts and storage are unlimited, and you can capture leads through web forms and chat. Support is free on every plan, and the team will move your data over at no charge.
 
@@ -166,7 +166,7 @@ Nutshell is the best replacement if you want your emails logged and don't use Ca
 - **Best for:** Teams with one or two simple sales processes
 - **Pricing:** $15 per user a month, plus tax, with one plan. There's a 30-day trial with no card
 
-[Less Annoying CRM](https://www.lessannoyingcrm.com/) has a single plan with every feature included. You'll never need to move the whole team to a higher tier to get something you're missing.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is a simple CRM for small businesses with contacts, a calendar, tasks and pipelines. It has a single plan with every feature included. You'll never need to move the whole team to a higher tier to get something you're missing.
 
 It logs emails from Gmail, Outlook and other mailboxes. There are two things to know about that: logging starts on the day you switch it on, and it only covers people who are already in the CRM.
 
@@ -201,7 +201,7 @@ This is a good choice if you want to simplify. If you've set up several pipeline
 - **Best for:** Companies whose biggest job starts when the deal is won
 - **Pricing:** Basic is $12 per seat a month, Standard is $17 and Pro is $28, billed yearly, with at least 3 seats. There's a 14-day trial with no card
 
-[monday CRM](https://mondaycrm.ai/) is built on the same boards as monday.com's project software. For the playground company, a won deal could become a project with a site visit, a safety inspection and a delivery date, all tracked on one board.
+[monday CRM](https://mondaycrm.ai/) is a sales CRM built on the same boards as monday.com's project software. For the playground company, a won deal could become a project with a site visit, a safety inspection and a delivery date, all tracked on one board.
 
 View-only access is free on every plan. That's useful when builders or subcontractors only need to check the schedule.
 
@@ -234,7 +234,7 @@ Plan on Standard, since that's where email starts. monday CRM is the strongest a
 - **Best for:** Google Workspace teams that sell and deliver projects
 - **Pricing:** Basic is $23 per seat a month, Professional is $59 and Business is $99, billed yearly. There's a 14-day trial with no card
 
-[Copper](https://www.copper.com/) combines sales and projects as Capsule does, and it works inside Gmail and Google Calendar. If your team spends the day in Google, they can update a record from the email they're reading.
+[Copper](https://www.copper.com/) is a CRM for Google Workspace that works inside Gmail and Google Calendar. It combines sales and projects, as Capsule does. If your team spends the day in Google, they can update a record from the email they're reading.
 
 Google contacts and Drive files sync as well. The main thing to check is the size of your contact list, because Copper's limits are much lower than Capsule's.
 
@@ -305,7 +305,7 @@ Pipedrive is worth the move once you have people whose full-time job is selling.
 - **Best for:** Teams that sell by phone on a small budget
 - **Pricing:** Growth is $9 per user a month, Pro is $39 and Enterprise is $59, billed yearly. There's a 14-day trial
 
-[Freshsales](https://www.freshworks.com/crm/sales/) includes a phone, email and chat from its first plan. In Capsule, calling goes through add-ons from other companies, so this can remove one subscription.
+[Freshsales](https://www.freshworks.com/crm/sales/) is a sales CRM from Freshworks for managing contacts and deals. A phone, email and chat are included from its first plan. In Capsule, calling goes through add-ons from other companies, so this can remove one subscription.
 
 Growth also has custom fields and basic workflows. Email sequences and contact scoring start on Pro, which costs about the same as Capsule Growth. At that price, you're choosing between sales outreach and project boards.
 
@@ -340,7 +340,7 @@ Try Growth first if calls are how you reach customers. For five people on Pro, t
 - **Best for:** Companies ready to invest in marketing and sales together
 - **Pricing:** Free for 2 users, then Starter from $20 per seat a month. Professional is $90 to $100 plus $1,500 onboarding
 
-[HubSpot](https://www.hubspot.com/) keeps forms, email campaigns and deals on one contact record. A rep can see that a head teacher opened your brochure email before calling them. With Capsule, newsletters go through Transpond, which is a separate product.
+[HubSpot](https://www.hubspot.com/) is a CRM platform with marketing, sales and customer service tools. Forms, email campaigns and deals are kept on one contact record. A rep can see that a head teacher opened your brochure email before calling them. With Capsule, newsletters go through Transpond, which is a separate product.
 
 It's the most complete platform on this list, and it needs the most planning. The free and Starter plans are affordable, but automated sequences and forecasting begin on Professional.
 
@@ -373,7 +373,7 @@ HubSpot is a good investment if marketing brings in a large share of your custom
 - **Best for:** Small companies that want many features and have time for setup
 - **Pricing:** Free for 3 users and 5,000 records. Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
-[Zoho CRM](https://www.zoho.com/crm/) offers a wide set of tools on its lower plans. Standard, the first paid plan, includes forecasts, follow-up cadences and 10 types of custom record.
+[Zoho CRM](https://www.zoho.com/crm/) is a full sales CRM for managing leads, contacts and deals. It offers a wide set of tools on its lower plans. Standard, the first paid plan, includes forecasts, follow-up cadences and 10 types of custom record.
 
 Zoho also makes accounting, help desk and email software. A small company can get most of its business tools from one supplier, which makes them easier to connect.
 
@@ -408,7 +408,7 @@ Five people pay $70 a month on Standard. Pick Zoho CRM if someone on your team e
 - **Best for:** B2B teams that forget to log their emails and meetings
 - **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly. There's a 30-day trial with no card
 
-[Salesflare](https://salesflare.com/) logs activity for you. Below Growth, Capsule asks you to save each email from an add-on, which is easy to forget. Salesflare takes contacts, meetings and phone numbers from your mailbox and calendar without that step.
+[Salesflare](https://salesflare.com/) is a CRM for small B2B teams that fills in contact details from email and calendars. It also logs activity for you. Below Growth, Capsule asks you to save each email from an add-on, which is easy to forget. Salesflare takes contacts, meetings and phone numbers from your mailbox and calendar without that step.
 
 It also shows when a customer opens an email or visits your website, so you can follow up while they're interested.
 

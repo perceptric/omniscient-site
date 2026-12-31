@@ -19,6 +19,16 @@ You'll find a closer look at its dialers, AI tools and automation below, followe
 
 This review is based on Close's pricing page, call rates and help center, read in December 2026.
 
+## What is Close?
+
+Close is a sales CRM with calling, email and texting built in. Every call, text and email stays on the record of the lead it belongs to, so you don't need a separate phone app or have to copy notes between tools.
+
+![Close homepage](tool:close.com)
+
+Calling comes with every plan, including the $9 one. Reps organize their day with Smart Views, which are saved lists of leads that match a set of conditions. For example, one list could show everyone with an open quote who hasn't been called this week.
+
+Close also connects to more than 100 other tools and has mobile apps for iOS and Android.
+
 ## Is Close a good CRM?
 
 **Yes, Close is a good CRM if you sell by phone, email and text and want all three in one tool.** It's a particularly strong choice for teams that work through call lists every day.
@@ -33,16 +43,6 @@ Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
 Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
 ```
-
-## What is Close?
-
-Close keeps every call, text and email on the record of the lead it belongs to, so you don't need a separate phone app or have to copy notes between tools.
-
-![Close homepage](tool:close.com)
-
-Calling comes with every plan, including the $9 one. Reps organize their day with Smart Views, which are saved lists of leads that match a set of conditions. For example, one list could show everyone with an open quote who hasn't been called this week.
-
-Close also connects to more than 100 other tools and has mobile apps for iOS and Android.
 
 ## Who is Close for?
 

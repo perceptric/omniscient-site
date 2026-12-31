@@ -45,7 +45,7 @@ If you've set reminders before and often skipped them, choose a tool that sends 
 - **Best for:** Three or four quotes a week, at no cost
 - **Pricing:** [Free](https://support.google.com/mail/answer/7622010) with a Google account
 
-Gmail has a simple follow-up feature called Snooze. Point to an email, select the clock icon and choose a day. The message leaves your inbox and returns to the top at the time you picked, with the whole conversation attached.
+Gmail is Google's email service, and it has a simple follow-up feature called Snooze. Point to an email, select the clock icon and choose a day. The message leaves your inbox and returns to the top at the time you picked, with the whole conversation attached.
 
 After you send a quote, snooze the thread for three days. When it comes back, check whether they've answered and write if they haven't.
 
@@ -107,7 +107,7 @@ Less Annoying CRM is a good fit for a small business that wants order without mu
 - **Best for:** Gmail users who want automatic follow-ups and a list of open quotes
 - **Pricing:** [Free for email tools](https://www.streak.com/pricing). Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
 
-Streak adds a CRM to Gmail. Its mail merge can send your quote and then follow up on the days you choose, such as day 3 and day 10. By default, it stops when the person replies.
+Streak is a CRM built into Gmail, so contacts and deals are tracked beside your inbox. Its mail merge can send your quote and then follow up on the days you choose, such as day 3 and day 10. By default, it stops when the person replies.
 
 It also tracks opens. If a customer returns to your quote several times over a weekend, Monday is a good day to call.
 
@@ -139,7 +139,7 @@ Streak is worth $49 a month if you want follow-ups and a pipeline together. If y
 - **Best for:** Making it easy for customers to answer
 - **Pricing:** [Free for 50 people a month](https://www.mixmax.com/pricing), then $29 per user a month for 100 people or $89 for 1,500, billed yearly, with a 14-day trial
 
-Mixmax also works in Gmail and sends a series of follow-ups until someone replies. What makes it useful for quotes is that customers can respond inside the email.
+Mixmax is a sales email tool that adds sequences, tracking and scheduling to Gmail. A sequence is a series of follow-ups that goes out until someone replies. What makes Mixmax useful for quotes is that customers can respond inside the email.
 
 You can add a poll with choices such as "Go ahead", "Not yet" and "No thanks". Selecting one takes a second on a phone, so you're more likely to get a clear answer.
 
@@ -203,7 +203,7 @@ Salesflare is a good choice if quotes slip by because you're busy. One person pa
 - **Best for:** Free follow-up tasks, with room for a larger team later
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
-HubSpot's free CRM gives you contacts, deals and tasks. You can add a follow-up task to each quote and see when someone opens your email.
+HubSpot is a CRM platform for sales, marketing and customer service. Its free CRM gives you contacts, deals and tasks. You can add a follow-up task to each quote and see when someone opens your email.
 
 Automatic follow-ups, called sequences, are on Professional. They stop when a customer replies or books a meeting.
 

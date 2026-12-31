@@ -46,7 +46,7 @@ Notion and Zapier fill a different role. They help with the planning and admin a
 - **Best for:** B2B teams that attract leads through their website and content
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month. [Marketing Hub Professional](https://www.hubspot.com/pricing/marketing) is listed from $800 to $890 a month with 3 seats, plus $3,000 onboarding
 
-HubSpot has several agents that work from the same customer records. The Campaign Agent turns one goal into a plan across channels. The Content Agent writes the blog posts, landing pages and social posts for it, and the Nurture Agent emails each lead based on where they are in the buying process.
+HubSpot is a CRM platform for marketing, sales and service teams. It has several AI agents, and they all work from the same customer records. The Campaign Agent turns one goal into a plan across channels. The Content Agent writes the blog posts, landing pages and social posts for it, and the Nurture Agent emails each lead based on where they are in the buying process.
 
 Because they share one database, a lead who downloads your guide can get a follow-up about that guide, and your sales team can see both.
 
@@ -80,7 +80,7 @@ Choose HubSpot if your website brings in leads and you want marketing and sales 
 - **Best for:** Online shops that market by email and text
 - **Pricing:** [Free up to 250 active profiles](https://www.klaviyo.com/pricing), then Email from $20 a month and Marketing from $25, both starting at 500 profiles
 
-Klaviyo is a marketing platform built on shopping data. Its agent, Composer, reviews your campaigns and customer data, suggests what to do next and then builds it.
+Klaviyo is an email and text marketing platform for brands that sell to consumers, such as online stores. It's built on shopping data, and its agent, Composer, reviews your campaigns and customer data, suggests what to do next and then builds it.
 
 You can give it a goal in plain words, such as clearing the last of your winter coats without emailing people who returned one. Composer picks the audience, writes the email and text, and checks for broken links. Campaigns need your approval before they're sent.
 
@@ -152,7 +152,7 @@ Brevo is a low-cost choice for simple email marketing. A small list can start fr
 - **Best for:** Businesses with a long buying process and detailed follow-up
 - **Pricing:** [Depends on your contacts](https://www.activecampaign.com/pricing). For 1,000 contacts, billed yearly, Starter is $15 a month, Plus is $49 and Pro is $79. Prices change with your list size, so confirm yours on its pricing page
 
-ActiveCampaign is known for email automation: rules such as "wait nine days, then send this to people who read the last one". That's useful when customers take months to decide, as they do for a new kitchen or a training course.
+ActiveCampaign is an email marketing and automation platform, with a sales CRM available alongside it. It's known for its automations, which are rules such as "wait nine days, then send this to people who read the last one". They're useful when customers take months to decide, as they do for a new kitchen or a training course.
 
 The AI makes this easier in two ways. You can describe an automation and have it built for you, and it suggests improvements to the ones you run, such as adding a WhatsApp message to a welcome series. You can also manage it from ChatGPT or Claude.
 
@@ -220,7 +220,7 @@ Agentforce makes sense if Salesforce already runs your business and you have peo
 - **Best for:** Planning, briefs and keeping marketing knowledge in one place
 - **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
 
-A lot of marketing work happens before a campaign starts: writing briefs, chasing approvals and finding the right version of the logo. Notion is a shared workspace for that, with AI that can act on what's in it.
+Notion is a shared workspace for documents, wikis and databases, with AI that can act on what's in it. Marketing teams can use it for the work that happens before a campaign starts: writing briefs, chasing approvals and finding the right version of the logo.
 
 Notion Agent can turn meeting notes into a brief or update a content calendar. Custom Agents run by themselves on a schedule or when something happens, so you could have one post a summary of late tasks every Monday.
 
@@ -253,7 +253,7 @@ Notion is a good addition for teams that lose time to coordination. Three people
 - **Best for:** Connecting the marketing tools you already use
 - **Pricing:** [Free](https://zapier.com/pricing) with 100 tasks a month, then Professional from $19.99 a month with 750 tasks and Team from $69 with 2,000, billed yearly
 
-Zapier moves information between apps. A new form entry can create a contact, or a five-star review can become a draft social post for you to edit. It works with more than 10,000 apps, so your current tools are probably covered.
+Zapier is an automation tool that connects your apps and moves information between them. A new form entry can create a contact, or a five-star review can become a draft social post for you to edit. It works with more than 10,000 apps, so your current tools are probably covered.
 
 Zapier Agents go a step further. You describe a job, give the agent some company knowledge and connect the apps it needs. The agent can then do things like research a lead or summarize a Slack thread.
 

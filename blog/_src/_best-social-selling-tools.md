@@ -116,7 +116,7 @@ folk is a strong choice for consultants, founders and partnership teams. One per
 - **Best for:** Small companies on Microsoft 365 or Google Workspace
 - **Pricing:** [One plan at $29.90 per user a month](https://www.nimble.com/pricing/), billed yearly, with a 14-day trial
 
-Nimble brings contacts, calendars and email into one relationship CRM. Its Prospector extension shows someone's details, their company and your past contact with them while you're on a social profile, in your inbox or on a website.
+Nimble is a relationship CRM that brings your contacts, calendars and email into one place. Its Prospector extension shows someone's details, their company and your past contact with them while you're on a social profile, in your inbox or on a website.
 
 It's one of the more natural options in this list for Outlook users, since it works with Microsoft 365 as well as Google.
 
@@ -148,7 +148,7 @@ Nimble is a sensible choice for a small team that wants contact management with 
 - **Best for:** One person who wants to stay in touch with their network
 - **Pricing:** [Premium is $12 a month](https://getdex.com/pricing), Professional $20 and Team $39 a seat from two seats, billed yearly
 
-Dex is a personal CRM. It isn't built around sales. It collects your contacts from LinkedIn, Gmail, your calendar and WhatsApp, and reminds you to reach out before too much time has passed.
+Dex is a personal CRM, which is an app for keeping track of the people you know. It isn't built around sales. It collects your contacts from LinkedIn, Gmail, your calendar and WhatsApp, and reminds you to reach out before too much time has passed.
 
 You set how often you'd like to be in touch with each person. When someone changes jobs or has a birthday, Dex lets you know.
 
@@ -247,7 +247,7 @@ Kommo is the best choice here if customers find you on Instagram. Two people on 
 - **Best for:** Local businesses that want to schedule posts and answer messages in one place
 - **Pricing:** [Starter is $97 a month](https://www.gohighlevel.com/pricing) for the whole business, Unlimited $297 and Agency Pro $497. Check its pricing page for the current rates before you decide
 
-HighLevel covers marketing and sales for local businesses. You can plan social posts, reply to messages from several channels and keep a pipeline of new customers.
+HighLevel is an all-in-one marketing and CRM platform made for agencies and their clients. It covers marketing and sales for local businesses. You can plan social posts, reply to messages from several channels and keep a pipeline of new customers.
 
 The price is the same however many people use it. That makes it interesting if you run three gyms, or if you're an agency that looks after social media for several clients.
 

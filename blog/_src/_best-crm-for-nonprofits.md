@@ -98,7 +98,7 @@ Salesforce is a good choice if you have a technical person who plans to stay. Fo
 - **Best for:** Nonprofits that find supporters online
 - **Pricing:** Free for two users. Starter is from $20 per seat a month, and Professional is $90 to $100, depending on how you pay. Eligible nonprofits get [40% off Professional and Enterprise](https://www.hubspot.com/nonprofits)
 
-HubSpot brings your website forms, newsletters and contacts together. Say you run a music program that lends instruments to children. You can publish a landing page with their stories, collect sign-ups, send updates, and see which supporters are reading them.
+HubSpot is a CRM platform with marketing, sales and customer service tools. For a nonprofit, it can bring your website forms, newsletters and contacts together. Say you run a music program that lends instruments to children. You can publish a landing page with their stories, collect sign-ups, send updates, and see which supporters are reading them.
 
 Donation tools such as Donorbox and Fundraise Up connect to it, so a gift can be recorded next to the rest of a supporter's history.
 
@@ -135,7 +135,7 @@ HubSpot fits nonprofits that grow through content and email. Four people on Star
 - **Best for:** Small offices that want most of their tools from one company
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40. Nonprofits can apply for $5,000 in credits
 
-Zoho sells a wide range of business apps, and Zoho CRM connects to its forms, surveys, accounting and email tools. For a small nonprofit, that can mean one login and one bill.
+Zoho CRM is a sales CRM that nonprofits can use to keep track of supporters and sponsors. Zoho sells a wide range of other business apps too, and the CRM connects to its forms, surveys, accounting and email tools. For a small nonprofit, that can mean one login and one bill.
 
 Approved nonprofits get a one-time credit of $5,000, and Zoho takes half off each purchase until it's used up. On a $500 bill, you'd pay $250 and the other $250 would come from your credits.
 
@@ -169,7 +169,7 @@ Zoho CRM offers very good value to a small team that's willing to spend a few af
 - **Best for:** Teams where staff and volunteers change often
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
 
-Less Annoying CRM is a simple contact manager with a single plan. Each person has one page that holds every note, email and meeting, which makes it easy to hand a relationship to a new colleague.
+Less Annoying CRM is a simple CRM with contacts, a calendar, tasks and pipelines. It has a single plan. Each person has one page that holds every note, email and meeting, which makes it easy to hand a relationship to a new colleague.
 
 It emails you a list each morning of who to follow up with. That's useful for foundations and volunteers who've asked you to get back to them in a particular month.
 

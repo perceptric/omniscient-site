@@ -62,7 +62,7 @@ Twenty | twenty.com | Zapier or its API | Up to you | [$0 if you host it](https:
 - **Best for:** Teams that liked building their CRM in Notion
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio is the closest match to a Notion database on this list. You work in clean tables, add your own fields and arrange views as you like. Unlike Notion, it reads your email and calendar, so contacts are created and last contact dates stay current by themselves.
+Attio is a customizable CRM that stores your contacts, companies and deals as flexible records. It's the closest match to a Notion database on this list. You work in clean tables, add your own fields and arrange views as you like. Unlike Notion, it reads your email and calendar, so contacts are created and last contact dates stay current by themselves.
 
 It also has its own Notion app, which runs from Attio's workflows. Each workflow is a rule for what should happen after an event. Say your team of six designs training programs for hospitals. When a hospital signs, Attio can create the project page in Notion with the name filled in. It can also add a row to a database or add text to a page you already have.
 
@@ -186,7 +186,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Small teams that manage relationships more than deals
 - **Pricing:** Standard is $24 per user a month billed yearly, and Premium is $48
 
-folk is a light, friendly CRM built around contacts. You organize people into groups, such as "Hospitals", "Speakers" or "Event guests", and view each one as a table or a board. If you use tags in Notion, groups will feel natural.
+folk is a CRM built around contacts, for managing relationships with the people you know. It's light and friendly to use, and you organize people into groups, such as "Hospitals", "Speakers" or "Event guests", and view each one as a table or a board. If you use tags in Notion, groups will feel natural.
 
 It syncs your email, calendar and WhatsApp. Its Follow-up Assistant shows when a conversation has gone quiet and drafts a reply for you.
 
@@ -222,7 +222,7 @@ folk suits you if you'd like something simpler than your current setup. Six peop
 - **Best for:** Teams that also need forms, newsletters and website chat
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot covers the marketing work that Notion doesn't do. You can collect leads with a form, chat with visitors on your website, send emails and see who opened them, all tied to the same contact record.
+HubSpot is a CRM platform with software for marketing, sales and customer service. It covers the marketing work that Notion doesn't do. You can collect leads with a form, chat with visitors on your website, send emails and see who opened them, all tied to the same contact record.
 
 Zapier has ready-made templates that link HubSpot to Notion. A form submission can add a row to a Notion database, and so can a deal that moves to a new stage. Your content team can keep planning in Notion and still see what's happening in sales.
 
@@ -257,7 +257,7 @@ HubSpot is a good choice when marketing is the reason you've outgrown Notion. Si
 - **Best for:** Teams that want someone else to handle the setup
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM with an unusual amount of hands-on help. Its Notion connection runs on Zapier, but you can ask Nutshell's team to build and maintain it. They also cover the Zapier fees, and this is available on every plan.
+Nutshell is a sales CRM for small and mid-sized teams, with email marketing alongside it. It comes with an unusual amount of hands-on help. Its Notion connection runs on Zapier, but you can ask Nutshell's team to build and maintain it. They also cover the Zapier fees, and this is available on every plan.
 
 Leads, companies and contacts can sync in both directions. A new row in Notion can become a lead in Nutshell, for instance.
 
@@ -292,7 +292,7 @@ Nutshell is the easiest move on this list if nobody on your team wants to manage
 - **Best for:** Sales teams that want a ready-made process
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive takes the opposite approach to Notion. The pipeline is already designed, and your main job is to move deals across the board. After maintaining your own system, that can be a relief, because there's little to configure or explain to a new teammate.
+Pipedrive is a sales CRM that tracks your deals on a visual pipeline board. It takes the opposite approach to Notion. The pipeline is already designed, and your main job is to move deals across the board. After maintaining your own system, that can be a relief, because there's little to configure or explain to a new teammate.
 
 You can set deals to turn red when they've stayed in one stage too long, which does the work of a "days since last contact" formula.
 

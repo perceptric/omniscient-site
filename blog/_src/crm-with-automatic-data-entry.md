@@ -215,7 +215,7 @@ HubSpot is a strong choice if most of your contacts come through your website. F
 - **Best for:** Companies that need Salesforce anyway
 - **Pricing:** Starts at $25 per user a month. Core is $195, billed yearly
 
-Salesforce covers a good part of data entry on its lowest paid plan. Starter syncs your emails, events and contacts, so reps don't have to log them. It can also transcribe and summarize video calls.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. Its lowest paid plan covers a good part of data entry. Starter syncs your emails, events and contacts, so reps don't have to log them. It can also transcribe and summarize video calls.
 
 Starter includes an assistant called Agentforce Coworker as well, which updates records after you confirm. Automations that change fields on their own start on Pro Suite, and deeper call insights are on Core, which takes five reps from $125 to $975 a month.
 
@@ -251,7 +251,7 @@ Salesforce makes sense if you expect to need its deeper setup later, such as cus
 - **Best for:** Company details that fill themselves in
 - **Pricing:** Free for three seats, then $40 a month for the first seat and $35 for each extra one, billed yearly
 
-Attio adds people and activity from your inbox and calendar, and looks up company details automatically. You can see both in this table. The descriptions were looked up, while the first email and last calendar dates came from synced accounts:
+Attio is a customizable CRM that pulls in people and activity from your inbox and calendar. It also looks up company details automatically. You can see both in this table. The descriptions were looked up, while the first email and last calendar dates came from synced accounts:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Enrichment and sync side by side. Image: Attio help center")
 
@@ -339,7 +339,7 @@ Pipedrive is a good middle ground for teams that like AI help but want a person 
 - **Best for:** Contacts that arrive already filled in
 - **Pricing:** Starts at $29 per user a month, billed yearly
 
-Salesflare focuses on keeping contacts complete. When someone emails you, it takes their name, job title and phone number from the signature, then adds more from their website and social profiles.
+Salesflare is a CRM for small B2B teams, with a focus on keeping contacts complete. When someone emails you, it takes their name, job title and phone number from the signature, then adds more from their website and social profiles.
 
 Meetings and phone calls are added to the timeline as well, all on the first plan. Your part is to confirm the details it isn't sure about and add a note after a visit.
 
@@ -379,7 +379,7 @@ Salesflare is one of the best values here for a small B2B team, at $145 a month 
 - **Best for:** Teams on Google Workspace
 - **Pricing:** Starts at $23 per seat a month, billed yearly. Professional is $59
 
-Copper works beside your email in Gmail. When someone new writes to you, it has already looked up their website, LinkedIn and company, and you add them with one button:
+Copper is a CRM for Google Workspace that sits beside your email in Gmail. When someone new writes to you, it has already looked up their website, LinkedIn and company, and you add them with one button:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "A new sender in Gmail, ready to add to Copper. Image: Copper help center")
 
@@ -501,7 +501,7 @@ Day AI is a good deal for a small team that works in Slack and is happy to share
 - **Best for:** Funded teams that want a CRM and a call recorder in one
 - **Pricing:** [Custom](https://lightfield.com/pricing), through a sales call
 
-Lightfield captures email, meetings and Slack, records your calls and suggests updates. It can create accounts, contacts and deals from those conversations.
+Lightfield is an AI CRM that builds customer records from your emails, calls and meetings. It captures Slack too, and it can create accounts, contacts and deals from those conversations. It also records your calls and suggests updates.
 
 You can then ask questions across all of them, such as what your lost deals had in common:
 
@@ -540,7 +540,7 @@ Lightfield is worth a call if you were planning to buy a CRM and a recorder sepa
 - **Best for:** Free call notes and deal updates
 - **Pricing:** Free, then $40 a month for the whole workspace, billed yearly
 
-Clarify records your call, writes the summary and updates the deal, even on the free plan. It captures email and calendar activity too, and enriches new contacts.
+Clarify is an AI CRM that creates and updates records from your calls, email and calendar. It records your call, writes the summary and updates the deal, even on the free plan. New contacts are enriched as well.
 
 AI work is paid for with credits. A summary uses 30, and Free includes 1,000 a month, which covers about 33 calls. Starter covers about 166. Phone and desktop apps can also record meetings that happen in person.
 

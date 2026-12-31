@@ -61,7 +61,7 @@ Omniscient | tryomniscient.com | No | [$117](/pricing/) | Company retreats and g
 - **Best for:** Advisors who want the whole trip in one tool
 - **Pricing:** $39 a month for the first advisor and $20 for each extra one, billed yearly
 
-Travefy is itinerary and client management software made for travel advisors. If a couple can't decide between Madeira, Malta and a cruise, you can send all three options in one link. They compare them side by side, approve one and add their payment details on the same page.
+Travefy is an itinerary and client management tool made for travel advisors. If a couple can't decide between Madeira, Malta and a cruise, you can send all three options in one link. They compare them side by side, approve one and add their payment details on the same page.
 
 Its Smart Import saves a lot of typing. You forward a hotel or flight confirmation, and the AI builds that part of the itinerary from it. You then add your own advice, such as where to eat or which side of the boat has the better view.
 
@@ -100,7 +100,7 @@ Travefy is the first one to try if you plan vacations for families and couples. 
 - **Best for:** Small agencies with loyal clients
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is a simple contact manager with one plan and one price. It suits agencies that already have a good way to make itineraries and need a better memory for clients.
+Less Annoying CRM is a simple CRM where small businesses keep their contacts, calendar, tasks and pipelines. It has one plan and one price. It suits agencies that already have a good way to make itineraries and need a better memory for clients.
 
 Every client gets a page for notes, files and tasks. You can record allergies and seat preferences, attach the itinerary, and set a reminder to call the day after they get home. Each morning, the CRM emails you a list of everyone you planned to contact that day.
 
@@ -209,7 +209,7 @@ Choose Pipedrive if you plan complex trips and proposals often go quiet. Plan on
 - **Best for:** Agencies that get clients through a website
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines a CRM with marketing tools, so it's a natural match if people find you through your website or blog. You add a form to a page, such as a guide to quiet beaches in Puglia, and each reader who fills it in becomes a contact with their message attached.
+HubSpot is a CRM platform that includes website forms and other marketing tools, along with sales and customer service software. It's a natural match if people find you through your website or blog. You add a form to a page, such as a guide to quiet beaches in Puglia, and each reader who fills it in becomes a contact with their message attached.
 
 From there, you can send a link to book a call. HubSpot also tells you when someone opens your email, which helps you time a follow-up. The free plan covers two people, so an agency of three needs Starter.
 

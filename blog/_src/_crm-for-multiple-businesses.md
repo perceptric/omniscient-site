@@ -211,7 +211,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Larger teams on a small budget
 - **Pricing:** Free, then $40 a month for the whole workspace, billed yearly
 
-Clarify is an AI CRM that charges for the work its AI does, with no fee per person. Seven people cost the same as two.
+Clarify is an AI CRM that builds customer records from your email, calendar and recorded meetings. It charges for the work its AI does, with no fee per person, so seven people cost the same as two.
 
 This changes the math on splitting. Each company can have its own workspace, and three of them on the paid plan come to $120 a month. A business with few meetings may be fine on the free plan, which includes 1,000 credits a month.
 
@@ -249,7 +249,7 @@ Clarify is the best value here for bigger teams and for owners who want their co
 - **Best for:** Businesses where the work starts after the sale
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
 
-monday CRM combines sales pipelines with the project boards monday.com is known for. It suits companies that have to make or deliver something once the deal is won, such as print jobs, box orders or catered events.
+monday CRM is a sales CRM that runs on the same customizable boards as monday.com's project tools. It suits companies that have to make or deliver something once the deal is won, such as print jobs, box orders or catered events.
 
 Each company can have a sales board and a production board, with columns you choose. A job then moves from first inquiry to delivery without being typed into a second system.
 
@@ -323,7 +323,7 @@ Capsule is a sensible middle option for an owner with a handful of small compani
 - **Best for:** Businesses that each have a website bringing in leads
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
 
-HubSpot puts sales, marketing and support on one customer database. Its strength for this use is lead capture, because forms and live chat on your websites send people straight into the CRM.
+HubSpot is a CRM platform with sales, marketing and support tools on one customer database. Its strength for this use is lead capture, because forms and live chat on your websites send people straight into the CRM.
 
 If a visitor fills in the quote form on your packaging site, you'll have their record and can follow up from there. The free tools also include email tracking, templates and booking links.
 

@@ -108,7 +108,7 @@ Affinity should be first on your list if deals reach you through bankers, lawyer
 - **Best for:** Reading long documents and checking spreadsheets
 - **Pricing:** Free, then Pro is $17 a month if you pay for a year
 
-Claude is an AI assistant from Anthropic that's well suited to long documents. In a data room, you could give it the customer contracts and ask which ones can be cancelled if the company is sold, and on what page. You'd then read those pages yourself, which is far quicker than starting from the first contract.
+Claude is an AI assistant from Anthropic that answers questions, reads files and drafts documents. It's well suited to long material. In a data room, you could give it the customer contracts and ask which ones can be cancelled if the company is sold, and on what page. You'd then read those pages yourself, which is far quicker than starting from the first contract.
 
 On paid plans, it works inside Microsoft Office. If a seller sends a model with 14 tabs and no explanation, you can ask what a cell does and where its numbers come from. In Word, it edits with tracked changes, so you can review each one.
 
@@ -178,7 +178,7 @@ ZoomInfo is worth trialing if your targets have a few hundred people and a manag
 - **Best for:** Searches that no database has a filter for
 - **Pricing:** Free, then Flex is $50 a month
 
-Clay looks like a spreadsheet, and each column can research something about the companies in it. That makes it useful for testing an investment idea.
+Clay is a data platform that finds and fills in details about companies and people. It looks like a spreadsheet, and each column can research something about the companies in it. That makes it useful for testing an investment idea.
 
 Suppose you want metal companies in five states, founded before 2000, where the founder's last name is in the company name, since that often points to family ownership. No database offers that filter. In Clay, you'd build a list of companies and add the question as a column. Its AI agent, Claygent, then visits each website and fills in the answer.
 
@@ -215,7 +215,7 @@ Clay is a strong choice for a firm with a specific thesis and someone who enjoys
 - **Best for:** Calls with experts, customers and management
 - **Pricing:** Free, then Pro is $10 per seat a month, billed yearly
 
-Fireflies records and transcribes calls, then lets you search all of them at once. During due diligence, that helps you connect what different people said.
+Fireflies is an AI notetaker that records calls and transcribes them. You can then search all of your calls at once. During due diligence, that helps you connect what different people said.
 
 Say you speak to six people who know the playground industry. Later in the week, you remember that someone raised a concern about steel prices. A search for "steel" could show that three of them mentioned it, which makes it a question to raise with management.
 
@@ -287,7 +287,7 @@ ChatGPT on Free is enough for industry background. If you want one main assistan
 - **Best for:** Getting monthly numbers from the companies you own
 - **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
 
-Zapier connects apps so that an event in one starts an action in another. In private equity, it can take over the routine part of portfolio reporting.
+Zapier is an automation tool that connects apps, so that an event in one starts an action in another. In private equity, it can take over the routine part of portfolio reporting.
 
 If you own nine companies, someone probably spends time each month asking nine finance teams for their numbers and copying them into one sheet. Zapier could send each company a form on the first of the month, add the answers to that sheet, and post a message in Slack when they arrive. Your team can start with the analysis.
 

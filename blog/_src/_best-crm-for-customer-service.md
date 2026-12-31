@@ -62,7 +62,7 @@ Omniscient | tryomniscient.com | No | No | [$295/month](/pricing/)
 - **Best for:** Teams where support and sales share the same customers
 - **Pricing:** Free tools at $0, then Starter from $20 per seat a month. Five people pay $100 on Starter or $500 on Professional
 
-HubSpot covers both halves of the job on one record. When a ticket comes in, your support team can see the deals, emails and other history for that company.
+HubSpot is a customer platform that includes a CRM, a help desk, and sales and marketing tools. Support and sales work from the same records. When a ticket comes in, your support team can see the deals, emails and other history for that company.
 
 That context changes how you respond. Suppose an architect writes in about one wobbly desk. The ticket alone looks like a routine repair. The full record shows that the same person is about to order 40 more, so it's worth a phone call.
 
@@ -100,7 +100,7 @@ HubSpot is the best choice here for teams that want support and sales on the sam
 - **Best for:** Teams that want a dedicated help desk
 - **Pricing:** Growth is $19 per agent a month, billed yearly, and Pro is $55. Five people pay $95 or $275
 
-Freshdesk is a help desk first. Emails turn into tickets, your team works from a shared inbox, and customers can look things up in a portal. All of that is on the first plan.
+Freshdesk is a help desk from Freshworks for answering and tracking customer requests. Emails turn into tickets, your team works from a shared inbox, and customers can look things up in a portal. All of that is on the first plan.
 
 The knowledge base stands out at this price, because HubSpot asks for $100 a seat before you get one. A clear page on a common question, such as how to assemble a desk, can prevent a good share of tickets.
 
@@ -141,7 +141,7 @@ Choose Freshdesk if you want solid ticketing at a fair price and don't need sale
 - **Best for:** Teams of up to three
 - **Pricing:** Free for three users. For the paid plans, [see Zoho Desk's pricing page](https://www.zoho.com/desk/pricing.html)
 
-Zoho Desk turns your emails into tickets, and it does that for free for up to three people. Zoho CRM has a free plan for three users as well, so a very small company can cover support and sales without paying.
+Zoho Desk is a help desk that turns customer emails into tickets for your team to answer. It's free for up to three people. Zoho CRM has a free plan for three users as well, so a very small company can cover support and sales without paying.
 
 The paid plans build up to a full help desk. You can bring in messages from WhatsApp and Instagram, set up automations, and publish a help center. Zoho also makes many other business apps, which helps if you like to buy from one company.
 
@@ -181,7 +181,7 @@ Zoho Desk is the best free option here for a team of three or fewer that answers
 - **Best for:** Companies that expect to grow into a much larger support team
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100. Five people pay $125 or $500
 
-Salesforce is known as software for large companies, but Starter Suite costs $25 and puts service, sales and marketing in one app.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's known as software for large companies, but smaller ones can begin with Starter Suite, which costs $25 and puts all three areas in one app.
 
 Tickets are called cases here. Emails turn into cases, and your team can see each open one and the stage it's at. Because the same app holds your accounts and deals, an agent can check a customer's history without switching tools.
 
@@ -257,7 +257,7 @@ Choose monday service if your company already runs on monday.com and your suppor
 - **Best for:** Small online shops that mostly answer chats
 - **Pricing:** Free, then from $9 a month. Ask what five users would cost before you sign up
 
-Brevo is best known for email marketing. It also has live chat, a chatbot, phone calls, and one inbox for email, WhatsApp and social messages.
+Brevo is an email marketing platform with customer messaging and a basic sales CRM. For service, it has live chat, a chatbot, phone calls, and one inbox for email, WhatsApp and social messages.
 
 For a small shop, that can cover day-to-day support. A chatbot can answer routine questions such as delivery times and pass everything else to you, and the same tool sends your newsletter.
 
@@ -294,7 +294,7 @@ Brevo suits one or two people running a shop who want chat and newsletters toget
 - **Best for:** Teams that sell and support at the same time
 - **Pricing:** Starts at $13 per user a month, billed yearly. Five people pay $65
 
-Nutshell is a sales CRM that includes web chat, an AI chatbot and forms on every plan, even the cheapest. That's a useful mix if the people who answer questions also take orders.
+Nutshell is a sales CRM with email marketing and tools for talking to website visitors. Web chat, an AI chatbot and forms come with every plan, even the cheapest. That's a useful mix if the people who answer questions also take orders.
 
 For example, a visitor might open the chat to ask about shipping and then ask about a discount for schools. In Nutshell, that second question is already in your CRM as a possible sale, so nobody has to copy it over.
 

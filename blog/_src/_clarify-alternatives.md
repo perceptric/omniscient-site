@@ -160,7 +160,7 @@ Attio is a good fit if custom objects are what you've run out of on Clarify. A t
 - **Best for:** Small teams that want AI at a flat monthly price
 - **Pricing:** From [$60 an agent a month](https://day.ai/pricing), billed yearly
 
-[Day AI](https://day.ai/) sells agents by the month and says there's no usage billing. You give an agent a set of skills, and it works from the emails, meetings and conversations your team has already had.
+[Day AI](https://day.ai/) is an AI CRM that builds records from emails and meetings and is run through AI agents. It sells those agents by the month and says there's no usage billing. You give an agent a set of skills, and it works from the emails, meetings and conversations your team has already had.
 
 Teammates join free once the workspace has a Professional agent, and their meetings and emails are still captured. One paid agent and three free colleagues is a workable setup for a team of four.
 
@@ -193,7 +193,7 @@ Pick Day AI if you like Clarify's approach but want a bill that doesn't move. Fo
 - **Best for:** Teams that want to replace a CRM, a recorder and a sequencer with one tool
 - **Pricing:** [Through sales](https://lightfield.com/pricing), billed yearly
 
-[Lightfield](https://lightfield.com/) is the closest to Clarify in design. It captures email, Slack and meetings, suggests updates to your records, and lets you ask questions in chat. It's meant to take the place of your CRM, call recorder, sequencer and enrichment tool.
+[Lightfield](https://lightfield.com/) is an AI CRM that turns your team's emails, calls and meetings into customer records. It's the closest to Clarify in design. It captures email, Slack and meetings, suggests updates to your records, and lets you ask questions in chat. It's meant to take the place of your CRM, call recorder, sequencer and enrichment tool.
 
 Access comes in two kinds. People with a capture seat have their emails and meetings logged, while viewers can look at records and use the chat.
 
@@ -258,7 +258,7 @@ Close is the strongest option here for a calling team. Four people pay $140 a mo
 - **Best for:** Small B2B teams that want contact details filled in for them
 - **Pricing:** From [$29 a user a month](https://salesflare.com/pricing), billed yearly
 
-[Salesflare](https://salesflare.com/) builds its records from emails, email signatures and social profiles. You work from a sidebar in Gmail, Outlook or LinkedIn, so there's little need to open the CRM itself for everyday updates.
+[Salesflare](https://salesflare.com/) is a CRM for small B2B teams. It builds its records from emails, email signatures and social profiles. You work from a sidebar in Gmail, Outlook or LinkedIn, so there's little need to open the CRM itself for everyday updates.
 
 It has a narrower scope than Clarify. The focus is on tidy contacts, a clear pipeline and email campaigns, which can suit a team that found an AI-heavy CRM distracting.
 
@@ -292,7 +292,7 @@ Salesflare suits a small team that already has its leads and wants accurate reco
 - **Best for:** People who sell through relationships on LinkedIn and WhatsApp
 - **Pricing:** From [$24 a user a month](https://www.folk.app/pricing), billed yearly
 
-[folk](https://www.folk.app/) organizes your work around contacts. You save people with the folkX browser extension, sort them into groups, and move them through a pipeline view. It syncs email, calendars and WhatsApp, so messages with clients who prefer chat are kept on the same record.
+[folk](https://www.folk.app/) is a contact-focused CRM for managing relationships with clients, partners and other people you know. You save people with the folkX browser extension, sort them into groups, and move them through a pipeline view. It syncs email, calendars and WhatsApp, so messages with clients who prefer chat are kept on the same record.
 
 Here are folk's main features:
 
@@ -358,7 +358,7 @@ HubSpot makes sense if you'll have several departments using the CRM within a co
 - **Best for:** Teams that want a clear, manual pipeline
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-[Pipedrive](https://www.pipedrive.com/) is centered on a visual board of your deals. Reps drag each deal from stage to stage, and the CRM can turn a deal red when it has waited too long. If your team tried an AI CRM and found it preferred to manage deals by hand, this is the most direct alternative.
+[Pipedrive](https://www.pipedrive.com/) is a sales CRM built around a visual pipeline. Reps drag each deal from stage to stage, and the CRM can turn a deal red when it has waited too long. If your team tried an AI CRM and found it preferred to manage deals by hand, this is the most direct alternative.
 
 AI is available as well. Pipedrive Nova prepares briefings before meetings and summaries after them, and AI email writing starts on Premium.
 
@@ -393,7 +393,7 @@ Pipedrive is a sensible choice if you want reps in control of each deal and only
 - **Best for:** Teams with a developer who want to own their CRM
 - **Pricing:** [$9 a user a month](https://twenty.com/pricing), billed yearly, or free to self-host
 
-[Twenty](https://twenty.com/) is open source, which means you can read the code, change it and run it on your own servers. There's also a hosted version if you'd rather not manage that. You can add as many custom objects and fields as you like on either one.
+[Twenty](https://twenty.com/) is an open-source CRM, which means you can read the code, change it and run it on your own servers. There's also a hosted version if you'd rather not manage that. You can add as many custom objects and fields as you like on either one.
 
 It includes AI agents that score leads and draft follow-ups. On the hosted version, those agents and the workflows use shared credits.
 

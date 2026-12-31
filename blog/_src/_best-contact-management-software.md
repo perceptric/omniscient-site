@@ -247,7 +247,7 @@ folk is the strongest option here for managing a big network with a small team. 
 - **Best for:** Starting for free with room to grow
 - **Pricing:** Free for two users and 1,000 contacts, then Starter from $20 per seat a month
 
-HubSpot is a full CRM, and its free plan gives you far more than an address book. Each contact has a page with emails, calls and notes, and you're notified when someone opens your email. You also get a deal pipeline, website forms and a booking link.
+HubSpot is a CRM platform that combines contact records with sales, marketing and customer service tools. The free plan gives you far more than an address book. Each contact has a page with emails, calls and notes, and you're notified when someone opens your email. You also get a deal pipeline, website forms and a booking link.
 
 It connects to more than 2,000 apps, so it's likely to work with the software your office already uses.
 
@@ -286,7 +286,7 @@ HubSpot is the best free choice for two people who plan to sell. If you only wan
 - **Best for:** Offices that run on Microsoft 365
 - **Pricing:** $29.90 per user a month, billed yearly
 
-Nimble brings contacts, emails and calendars together from Microsoft 365 or Google Workspace. Its browser extension, Prospector, then shows a person's record beside whatever you have open, such as Outlook, Gmail or a company website.
+Nimble is a contact-focused CRM that brings contacts, emails and calendars together from Microsoft 365 or Google Workspace. Its browser extension, Prospector, shows a person's record beside whatever you have open, such as Outlook, Gmail or a company website.
 
 That makes it easy to see who's writing to you before you answer. You can also set reminders to contact someone every week, every month or on your own schedule.
 

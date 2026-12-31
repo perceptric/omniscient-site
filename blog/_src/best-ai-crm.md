@@ -195,7 +195,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Sales and marketing teams that want to share one CRM
 - **Pricing:** Free for 2 users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100
 
-HubSpot keeps sales, marketing and support on one customer database. It's also easy to try, because its AI assistant, Breeze, comes with the free version.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. All three share one customer database, so each team sees the same history. You can try it with the free version, which includes its AI assistant, Breeze.
 
 Breeze can research a company, sum up a record before a call or lay out your priorities for the day. It also shows the information it used to reach an answer:
 
@@ -313,7 +313,7 @@ Pick Dynamics 365 if your company already runs on Microsoft and has IT support. 
 - **Best for:** People who like to design their own CRM
 - **Pricing:** Free for 3 users, then [$40 a month](https://attio.com/pricing) with the first user and $35 for each one after, billed yearly
 
-Attio lets you decide what records you keep and how they connect, and its AI works with the structure you build. On Pro, you can create your own record types for things like contracts or partners.
+Attio is a customizable CRM that pulls in data from your email and calendar. You decide what records you keep and how they connect, and its AI works with the structure you build. On Pro, you can create your own record types for things like contracts or partners.
 
 An agent researches and scores new leads. Ask Attio answers questions such as which deals should close this month, and it can prepare you for your next meeting:
 
@@ -351,7 +351,7 @@ Attio is a very good choice if someone on your team enjoys building systems. A t
 - **Best for:** Teams that want to hand whole jobs to an agent
 - **Pricing:** [$60 a month](https://day.ai/pricing) for the first agent, billed yearly
 
-Day AI is priced and organized around agents. You write a job description for an agent, give it skills and choose who it reports to.
+Day AI is an AI CRM that builds customer records from your team's conversations and is run through AI agents. Both the setup and the pricing are organized around those agents. You write a job description for an agent, give it skills and choose who it reports to.
 
 The agent works from Customer Memory, which is built from your team's email, meetings and Slack. It can look after your open deals and draft the pricing email you promised on a call. It waits for your approval, and a log records what it did.
 
@@ -388,7 +388,7 @@ Day AI fits teams that are ready to give an agent real responsibility and want e
 - **Best for:** Teams that already pay for a CRM, a recorder, and an outreach tool
 - **Pricing:** [Talk to sales](https://lightfield.com/pricing), billed yearly
 
-Lightfield combines a CRM, call recorder, email sequences and data enrichment. After a demo, it turns the recording into suggested updates for that customer's record.
+Lightfield is an AI CRM that also includes a call recorder, email sequences and data enrichment. It builds customer records from your emails, calls and meetings. After a demo, it turns the recording into suggested updates for that customer's record.
 
 You can also build an agent by describing the job, such as "After every demo, draft a recap for me to check". That prompt becomes a step in a workflow:
 
@@ -425,7 +425,7 @@ Lightfield is worth a call if you'd cancel three or four subscriptions to use it
 - **Best for:** Small teams where everyone needs a login
 - **Pricing:** Free, then [$40 a month](https://www.clarify.ai/pricing) for the whole workspace, billed yearly
 
-Clarify charges for the workspace and lets you add as many people as you like. That's helpful if support or operations staff also talk to customers, because they can log what they hear without another paid seat.
+Clarify is an AI CRM that keeps its records up to date from your email, calendar and recorded meetings. It charges for the workspace and lets you add as many people as you like. That's helpful if support or operations staff also talk to customers, because they can log what they hear without another paid seat.
 
 The AI writes prep notes for meetings, records calls with or without a bot, and updates deals afterwards.
 
@@ -466,7 +466,7 @@ For a small team on a limited budget, Clarify is one of the most affordable ways
 - **Best for:** Companies that already use other Zoho apps
 - **Pricing:** Free for 3 users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is part of a wide family of business apps. Its AI, Zia, focuses on predictions. It flags unusual changes in your numbers and shows which customers might leave, which gives you time to contact them.
+Zoho CRM is a full sales CRM, and part of Zoho's wide family of business apps. Its AI, Zia, focuses on predictions. It flags unusual changes in your numbers and shows which customers might leave, which gives you time to contact them.
 
 For repeat work, Zia Agents can handle jobs such as following up on new leads. You can choose a ready-made one from the Agent Store or build your own in Agent Studio.
 
@@ -503,7 +503,7 @@ Zoho CRM is a sensible choice if you already use Zoho for other work. Budget for
 - **Best for:** Teams that already plan their work in monday.com
 - **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly
 
-monday CRM keeps deals on the same kind of boards as the rest of your work. When a deal is won, the people delivering it can see what was sold and when it's due.
+monday CRM is a sales CRM built on monday.com's customizable boards. It keeps deals on the same kind of boards as the rest of your work. When a deal is won, the people delivering it can see what was sold and when it's due.
 
 The AI fills in those boards from calls, emails and meetings. If you need more pipeline, the Lead Sourcing Agent finds and scores new leads.
 
@@ -541,7 +541,7 @@ This is a good fit when your company already runs on monday.com and wants sales 
 - **Best for:** Sales managers who think in pipeline stages
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is built around a visual pipeline, and its AI helps you decide what to work on next. It picks out open deals that need attention and suggests a next step. You can also ask the assistant about your data, or how something in Pipedrive works:
+Pipedrive is a sales CRM built around a visual pipeline, where each deal moves through your stages. Its AI helps you decide what to work on next. It picks out open deals that need attention and suggests a next step. You can also ask the assistant about your data, or how something in Pipedrive works:
 
 ![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "Pipedrive's AI Sales Assistant. Image: Pipedrive help center")
 
@@ -582,7 +582,7 @@ Pipedrive works well for a team that wants a clear pipeline with practical AI su
 - **Best for:** Inside sales teams with long lead lists
 - **Pricing:** Starts at [$9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly. The useful AI is on Pro, at $39
 
-Freshsales helps reps work through a long list in a sensible order. Its AI, Freddy, scores each contact on how likely they are to buy. You can call the strongest ones from the CRM, and Freddy helps you draft emails to the rest.
+Freshsales is a sales CRM from Freshworks with email, phone and pipeline management. It helps reps work through a long list in a sensible order. Its AI, Freddy, scores each contact on how likely they are to buy. You can call the strongest ones from the CRM, and Freddy helps you draft emails to the rest.
 
 It's also one of the more affordable options. The $9 Growth plan covers the basics, and contact scoring starts on Pro.
 

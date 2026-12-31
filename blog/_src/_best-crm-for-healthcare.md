@@ -149,7 +149,7 @@ Nutshell is a very good fit when referrals bring in most of your patients. Six p
 - **Best for:** Clinics that advertise for new patients
 - **Pricing:** Free for two users, then from $20 per seat a month. Enterprise starts at $150
 
-HubSpot is a CRM with strong tools for turning website visitors into appointments. Say you run ads for back pain treatment. People reach your site, fill in a form and book a first call from a link, and you can set tasks for the ones who never booked.
+HubSpot is a CRM platform with marketing, sales and customer service tools. For a clinic, its main use is turning website visitors into appointments. Say you run ads for back pain treatment. People reach your site, fill in a form and book a first call from a link, and you can set tasks for the ones who never booked.
 
 Storing health details takes a higher plan. HubSpot's Sensitive Data settings need Enterprise. An admin turns them on, chooses health data, confirms that HIPAA applies to you and accepts the BAA. You then mark the exact fields that will hold protected information.
 
@@ -186,7 +186,7 @@ HubSpot is a sensible choice if your website brings in most of your new patients
 - **Best for:** Hospitals and groups with lots of locations
 - **Pricing:** Starts at $350 per user a month, billed yearly
 
-Health Cloud is Salesforce's version for healthcare, and it goes much further than a sales CRM. It brings together a patient's timeline, care team, care plan and referrals, with data models for clinical and insurance details. It can also connect to an EHR.
+Health Cloud is Salesforce's CRM for healthcare organizations. It brings together a patient's timeline, care team, care plan and referrals, with data models for clinical and insurance details, so it goes much further than a sales CRM. It can also connect to an EHR.
 
 Salesforce describes it as HIPAA-ready. Ask exactly what agreement they'd sign and which products it covers, because many of the extras are sold separately.
 
@@ -274,7 +274,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Clinics on a small budget with someone to handle setup
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a customizable general CRM, and it lists HIPAA support on its Standard plan. You email its legal team for the BAA template, and Zoho says no patient information should be entered until it's signed.
+Zoho CRM is a customizable sales CRM for tracking contacts, leads and deals. It lists HIPAA support on its Standard plan. You email its legal team for the BAA template, and Zoho says no patient information should be entered until it's signed.
 
 The rest of the setup is your responsibility. You choose which fields hold health information so they're encrypted, decide who can see them and turn on two-step login. It's worth having one person do this and a second person check it, since the protection only works once it's switched on.
 
@@ -307,7 +307,7 @@ Zoho CRM is excellent value for a clinic with a careful administrator. Six peopl
 - **Best for:** Clinics that already use monday
 - **Pricing:** From $12 per seat a month, billed yearly, with at least three seats
 
-monday CRM is built on boards that you can adapt to almost any kind of work. That makes it useful for the business side of a clinic. If you're opening a second location, you could track the lease, the hiring and introductions to forty local doctors in one place.
+monday CRM is a sales CRM built on monday.com's customizable boards. You can adapt those boards to almost any kind of work, which makes them useful for the business side of a clinic. If you're opening a second location, you could track the lease, the hiring and introductions to forty local doctors in one place.
 
 For patient information, you'd need Enterprise. monday's BAA only applies to that plan, and only once the HIPAA feature is turned on. On other plans, keep to doctors, partners and projects.
 
@@ -340,7 +340,7 @@ monday CRM is a good choice for managing the operations around a clinic, especia
 - **Best for:** Dental and beauty clinics that text a lot
 - **Pricing:** Starter is $97 a month for the whole business. HIPAA support adds $297
 
-HighLevel combines a CRM with texting, calls, website chat and social messages. When several patients call at once and you can only answer one, it texts the others to say you'll be in touch, so they have a reason to wait.
+HighLevel is a marketing and CRM platform with texting, calls, website chat and social messages. It's made for agencies and their clients, and a clinic can use it to keep up with patient inquiries. When several patients call at once and you can only answer one, it texts the others to say you'll be in touch, so they have a reason to wait.
 
 Texts, Instagram messages and website chats arrive in one inbox, which helps a front desk that would otherwise check each app separately.
 

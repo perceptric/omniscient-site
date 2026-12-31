@@ -129,7 +129,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies that use Google for everything
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Copper is a CRM built for Google Workspace, and it's on Google's list of recommended apps for it. A Chrome extension puts your contacts and deals inside Gmail and Google Calendar, so you can see your history with someone while you write to them.
+Copper is a CRM built for Google Workspace. A Chrome extension puts your contacts and deals inside Gmail and Google Calendar, so you can see your history with someone while you write to them. It's also on Google's list of recommended apps for Workspace.
 
 It works with more of Google than any other CRM here. Documents you send from Drive are saved to the customer's record. Reports can go to Google Sheets. If Gemini writes a transcript of your meeting, you can add it to Copper with one click.
 
@@ -163,7 +163,7 @@ Choose Copper if your whole team uses Google and you want the CRM to feel like p
 - **Best for:** People who want to run sales from the inbox
 - **Pricing:** Pro is $49 per user a month, billed yearly
 
-Streak puts a complete CRM inside Gmail. Your pipelines sit beside your mail, and each conversation shows a tag with its deal and stage. You can scan your inbox and see which message is a new lead and which client is waiting for a quote.
+Streak is a CRM built into Gmail. Your pipelines sit beside your mail, and each conversation shows a tag with its deal and stage. You can scan your inbox and see which message is a new lead and which client is waiting for a quote.
 
 Emails are logged for the whole team. If a client writes while you're away, a colleague can read the full conversation without asking you to forward it.
 
@@ -235,7 +235,7 @@ HubSpot is a safe free start, especially if marketing is an important part of ho
 - **Best for:** Small B2B teams that want less data entry
 - **Pricing:** Growth is $29 per user a month, billed yearly
 
-Salesflare builds your customer records from information you already have. It reads job titles, phone numbers and other details from email signatures, and uses your emails and calendar to add the history.
+Salesflare is a CRM for small B2B teams that fills in customer records from information you already have. It reads job titles, phone numbers and other details from email signatures, and uses your emails and calendar to add the history.
 
 A sidebar in Gmail lets you check a deal while you reply. You're also told when someone opens your email or visits your website, which helps you decide who to contact first.
 
@@ -268,7 +268,7 @@ Salesflare is a strong choice for a small B2B team that struggles to keep record
 - **Best for:** Teams whose customers also send messages
 - **Pricing:** Basic is $24 per user a month, billed yearly
 
-NetHunt is the third CRM here that works inside Gmail. After you install its extension, your leads, deals and tasks are shown beside your mail. It also has a web app and mobile apps.
+NetHunt is a CRM that you use from your Gmail inbox. It's the third one here that works that way, after Copper and Streak. After you install its extension, your leads, deals and tasks are shown beside your mail. It also has a web app and mobile apps.
 
 Messaging is what sets it apart. Basic comes with one messenger account, and Basic Plus adds personal messengers and WhatsApp. If a client emails a document and then asks about it on WhatsApp, both are saved to the same customer.
 
@@ -305,7 +305,7 @@ NetHunt is good value if you want deals in Gmail and your clients like to use ch
 - **Best for:** Teams that have outgrown a client spreadsheet
 - **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio creates people and companies from your Gmail account. When you first open it, the contacts you've been emailing are already there.
+Attio is a customizable CRM that creates people and companies from your Gmail account. When you first open it, the contacts you've been emailing are already there.
 
 You can then arrange the data with your own columns and views, much like a spreadsheet. A Google Drive app syncs a client's files and folders to their record.
 

@@ -67,7 +67,7 @@ Outreach | outreach.io | Sales engagement software for larger teams | Custom | B
 - **Best for:** Teams that want plain cold email at a lower price
 - **Pricing:** Growth is $47 a month, Hypergrowth is $107 and Light Speed is $358, billed monthly
 
-[Instantly](https://instantly.ai/) is the closest replacement for Mailshake. It sends cold email sequences, collects the replies and stops when someone answers. Every outreach plan includes unlimited sending accounts and warm-up, which builds a new address's reputation gradually so its emails are more likely to reach the inbox.
+[Instantly](https://instantly.ai/) is a cold email tool that sends sequences, collects the replies and stops when someone answers. It's the closest replacement for Mailshake. Every outreach plan includes unlimited sending accounts and warm-up, which builds a new address's reputation gradually so its emails are more likely to reach the inbox.
 
 The agency would fit on Growth, with its 5,000 emails a month. The plan only holds 1,000 uploaded contacts, though. At 600 new people a month, the agency would have to remove old contacts in the second month or move up to Hypergrowth, which holds 25,000.
 
@@ -102,7 +102,7 @@ Choose Instantly if email is your main channel and you already track deals somew
 - **Best for:** Teams that want email and LinkedIn in one sequence at a flat price
 - **Pricing:** Pro is $48 a month for one user and Growth is $96 with unlimited users, billed monthly
 
-[Salesforge](https://www.salesforge.ai/) already offers what Mailshake has planned. One sequence can view a LinkedIn profile, send a connection request and follow up by email. If the person answers on LinkedIn, the emails pause.
+[Salesforge](https://www.salesforge.ai/) is a sales outreach tool that runs sequences across email and LinkedIn. That combination is something Mailshake has planned and Salesforge already offers. One sequence can view a LinkedIn profile, send a connection request and follow up by email. If the person answers on LinkedIn, the emails pause.
 
 Mailboxes are unlimited on both plans. Growth also covers unlimited users and LinkedIn profiles, so the price stays the same as you hire.
 
@@ -137,7 +137,7 @@ Salesforge is the best answer if LinkedIn is why you're leaving Mailshake. Three
 - **Best for:** Smaller lists contacted over several channels
 - **Pricing:** Email is $69 a month for the team and Multichannel is $109 per user, billed monthly. Paying yearly takes 20% off
 
-[lemlist](https://www.lemlist.com/) has two main plans that work very differently. Email covers unlimited users and 50,000 emails a month, much like Mailshake. Multichannel adds LinkedIn, texts and calling, and charges for each user.
+[lemlist](https://www.lemlist.com/) is an outreach platform for contacting people by email, LinkedIn and other channels. It has two main plans that work very differently. Email covers unlimited users and 50,000 emails a month, much like Mailshake. Multichannel adds LinkedIn, texts and calling, and charges for each user.
 
 For the agency's three reps, that's $69 or $327 a month. If you write to 600 people, the Email plan should do. If you're focusing on 60 hospitals you really want as customers, several channels can be worth the higher price.
 
@@ -171,7 +171,7 @@ lemlist is a good choice for a team that writes to a short, carefully chosen lis
 - **Best for:** Teams that don't have a list yet
 - **Pricing:** Free, then Basic is $49 and Professional is $79 per seat a month, billed yearly
 
-[Apollo](https://www.apollo.io/) starts with a contact database. You could search for heads of regulatory affairs at medical device companies in Germany, then add the results to an email sequence.
+[Apollo](https://www.apollo.io/) is a sales platform that combines a database of business contacts with email outreach and calling. You start with the database. You could search for heads of regulatory affairs at medical device companies in Germany, then add the results to an email sequence.
 
 Mailshake has a Data Finder add-on for $19 a month. Apollo makes more sense when research takes up most of your week, because searching, emailing and calling all happen in one tool.
 
@@ -264,7 +264,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Account managers and reps who work from Gmail
 - **Pricing:** Free for 50 recipients a month. Paid plans are per user and billed yearly: $29 a month for 100 recipients or $89 for 1,500
 
-[Mixmax](https://www.mixmax.com/) adds sequences, tracking and scheduling to Gmail. It suits people who email customers all day and do some prospecting in between.
+[Mixmax](https://www.mixmax.com/) is a sales engagement tool that adds sequences, tracking and scheduling to Gmail. It suits people who email customers all day and do some prospecting in between.
 
 Its price depends on how many new people each person writes to. At 200 each, the agency's reps would go over the $29 level and need the $89 one. For someone who sends 80 careful emails a month, $29 is a fair price.
 
@@ -335,7 +335,7 @@ Close is a strong option if calls bring in most of your deals. Three people pay 
 - **Best for:** Companies that already keep their contacts in HubSpot
 - **Pricing:** Sequences are on Sales Hub Professional, at $90 to $100 per seat a month depending on how you pay, plus $1,500 for onboarding. [See all plans](https://www.hubspot.com/pricing/sales)
 
-If you already use [HubSpot](https://www.hubspot.com/products/sales), check what your plan includes before you buy another tool. Its [sequences](https://knowledge.hubspot.com/sequences/create-and-edit-sequences) can combine automatic emails with call tasks and LinkedIn tasks for you to do by hand. They stop when the contact replies or books a meeting.
+[HubSpot](https://www.hubspot.com/products/sales) is a CRM platform that includes sales email tools, along with marketing and customer service. If you already use it, check what your plan includes before you buy another tool. Its [sequences](https://knowledge.hubspot.com/sequences/create-and-edit-sequences) can combine automatic emails with call tasks and LinkedIn tasks for you to do by hand. They stop when the contact replies or books a meeting.
 
 Sequences are designed for one-to-one sales emails sent through your own connected inbox. They're a good way to follow up with leads, and less suitable for sending thousands of cold emails.
 
@@ -373,7 +373,7 @@ HubSpot makes sense if your team is on it already and mostly follows up with lea
 - **Best for:** Large sales teams with managers and an admin
 - **Pricing:** By quote
 
-[Outreach](https://support.outreach.io/support/solutions/articles/159000425632-how-to-create-an-outreach-sequence) is sales software for companies where many reps need to follow the same process. Its sequences combine automatic and manual emails, calls and LinkedIn tasks.
+[Outreach](https://support.outreach.io/support/solutions/articles/159000425632-how-to-create-an-outreach-sequence) is software that sales teams use to plan, send and track their outreach. It's made for companies where many reps need to follow the same process. Its sequences combine automatic and manual emails, calls and LinkedIn tasks.
 
 Admins decide who can switch a sequence on, and managers can see what each rep is doing. It's a different scale from Mailshake, which a small team can set up on its own.
 

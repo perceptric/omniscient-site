@@ -125,7 +125,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that do support and customer success together
 - **Pricing:** Starter is $20 per seat a month, Professional is $90 to $100 depending on how you pay, and Enterprise is $150. Professional also has a one-time $1,500 onboarding fee
 
-HubSpot's service tools include a workspace made for customer success managers. You can see your accounts, build your own health scores and decide who to contact next.
+HubSpot is a CRM platform with tools for customer service, sales and marketing. The service tools include a workspace made for customer success managers. You can see your accounts, build your own health scores and decide who to contact next.
 
 Support tickets are in the same system. That lets you check for open problems before a call, so you don't start a renewal conversation with a customer who's still waiting for help.
 
@@ -232,7 +232,7 @@ If your company already runs on Salesforce, stay with it and ask for a page desi
 - **Best for:** Getting new customers up and running
 - **Pricing:** Basic is $12 per seat a month billed yearly, with at least three seats
 
-monday CRM is built on visual boards, which makes it a good tool for onboarding. You create a board with each step and due date, then give every customer a status.
+monday CRM is a CRM built on monday.com's visual boards. Boards are a good tool for onboarding. You create one with each step and due date, then give every customer a status.
 
 That visibility helps in the first couple of months, when a setup can stall because someone is waiting for a file. Anyone at your company can follow progress as a free viewer.
 
@@ -266,7 +266,7 @@ monday CRM is a good fit if customers tend to get stuck during setup. Three seat
 - **Best for:** Small teams that want everyone in the CRM
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM with unlimited seats, so support, sales and the founders can all see the same account. It records your check-in calls, summarizes them, and updates your records from what was said.
+Clarify is an AI CRM that builds customer records from your email, calendar and recorded meetings. It records your check-in calls, summarizes them, and updates your records from what was said. Seats are unlimited, so support, sales and the founders can all see the same account.
 
 It has no features made specifically for customer success. You can track renewals as deals instead, which works well for simple yearly contracts.
 
@@ -301,7 +301,7 @@ Clarify offers the best value here if many people need access and your budget is
 - **Best for:** Teams whose work is mostly calls and emails
 - **Pricing:** Professional is $60 a month per agent, billed yearly
 
-Day AI collects your team's emails, meetings and Slack messages, and builds a memory of each customer from them. You then work with an AI agent that can draw on that history.
+Day AI is an AI CRM that collects your team's emails, meetings and Slack messages, and builds a memory of each customer from them. You then work with an AI agent that can draw on that history.
 
 You pay for the agent, and teammates join for free with their conversations saved too. Three people can begin with one $60 agent.
 

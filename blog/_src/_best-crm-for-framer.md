@@ -109,7 +109,9 @@ Choose Attio if you want to keep your own Framer form and understand who signed 
 - **Best for:** Founders who want a working form and booking page the same day
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a CRM for sales and marketing, and it's the only one here with a plugin published by Framer. You open the plugin in your project and add a form, a meeting calendar or a chat box to the page. You can also turn on tracking with one click to see which pages people visit, and bring in posts from a HubSpot blog.
+HubSpot is a CRM platform for marketing, sales and customer service, with forms, live chat and meeting calendars you can put on your site. It's the only one here with a plugin published by Framer.
+
+You open the plugin in your project and add a form, a meeting calendar or a chat box to the page. You can also turn on tracking with one click to see which pages people visit, and bring in posts from a HubSpot blog.
 
 The forms come from HubSpot, so they may not match a page you've designed carefully. If that matters, keep your Framer form, send it to Zapier with a webhook, and let Zapier add people to HubSpot. You can still use the plugin for the calendar and tracking.
 
@@ -146,9 +148,9 @@ HubSpot suits founders whose page is going live soon and who don't have a form y
 - **Best for:** B2B startups whose waitlist is mostly people who won't buy
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-A launch often attracts other founders and designers before it reaches customers. In our example, only six of the 400 signups might be florists. That doesn't mean there's no demand, only that the launch hasn't reached the right people yet.
+[Omniscient](/) is an agentic CRM that can find buyers for you and manage the sale once they reply. That can help after a launch, which often attracts other founders and designers before it reaches customers. In our example, only six of the 400 signups might be florists. That doesn't mean there's no demand, only that the launch hasn't reached the right people yet.
 
-[Omniscient](/) is an agentic CRM that can find those buyers and manage the sale once they reply. You describe who the app is for, such as "owners of flower shops that do weddings and events, with 3 to 30 people". Its AI agent, Otto, returns a list with work emails, then writes the first email and the follow-ups. Replies and deals are tracked on a board:
+To reach them, you describe who the app is for, such as "owners of flower shops that do weddings and events, with 3 to 30 people". Its AI agent, Otto, returns a list with work emails, then writes the first email and the follow-ups. Replies and deals are tracked on a board:
 
 ![Deals in Omniscient sorted by stage](/assets/blog/product/pipeline-board.webp "Each deal moves across the board from first reply to paying customer")
 

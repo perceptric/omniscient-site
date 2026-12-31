@@ -41,7 +41,7 @@ How many people will you contact?
 - **Best for:** Your first 100 contacts
 - **Pricing:** [Free](https://workspace.google.com/products/sheets/) with a Google account
 
-A Google Sheet is the quickest way to begin. You choose the columns, share the file and sort it by date. There's a layout you can copy further down this page.
+Google Sheets is an online spreadsheet app that several people can edit together. It's also the quickest way to begin. You choose the columns, share the file and sort it by date. There's a layout you can copy further down this page.
 
 It also teaches you what you need. After a few weeks, you'll know which columns you use every day, and that makes it easier to choose paid software later.
 
@@ -73,7 +73,7 @@ Use Google Sheets for a single project with up to about 100 people. Consider ano
 - **Best for:** Small teams that keep notes and pitches with each contact
 - **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
 
-Notion works like a spreadsheet in which every row opens into a full page. For a podcast, that page could hold your pitch, the host's questions and the photo they asked for.
+Notion is a workspace app for documents, wikis and databases. A Notion database works like a spreadsheet in which every row opens into a full page. For a podcast, that page could hold your pitch, the host's questions and the photo they asked for.
 
 You can view the same contacts as a table, a board or a calendar. Notion's template gallery has more than 2,000 CRM templates, so you don't have to build one from nothing.
 
@@ -105,7 +105,7 @@ Notion is a good choice if each contact needs preparation. Three people pay $30 
 - **Best for:** Press and partnership outreach from Gmail
 - **Pricing:** [Free for email tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
 
-Streak turns your Gmail inbox into a tracker. Each contact is a row in a pipeline, and the emails you exchange are attached. Columns such as last reply update by themselves.
+Streak is a CRM that lives inside Gmail and can turn your inbox into a tracker. Each contact is a row in a pipeline, and the emails you exchange are attached. Columns such as last reply update by themselves.
 
 That suits outreach where every message is personal, since you write as usual and the tracker follows along.
 
@@ -203,7 +203,7 @@ Woodpecker is a good match if you're contacting a few hundred people with a simi
 - **Best for:** Outreach that's part of a larger project
 - **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
 
-monday CRM is part of a work management platform. That's helpful when outreach is only one piece of the plan. For a charity run, your list of sponsors can sit next to the tasks for permits, posters and volunteers.
+monday CRM is a sales CRM that runs on monday.com, a work management platform. That's helpful when outreach is only one piece of the plan. For a charity run, your list of sponsors can sit next to the tasks for permits, posters and volunteers.
 
 Everyone can see when a sponsor agrees, and the person who prepares the banners can begin without waiting for an update.
 
@@ -235,7 +235,7 @@ monday CRM suits a team with a deadline and several kinds of work. Three people 
 - **Best for:** A free tracker that records your emails
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
-HubSpot's free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Its free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
 
 It's designed for sales, so you'll see words like "deal" and "lead" even if you're contacting podcasts. That takes a little getting used to, but the tracking works the same way.
 

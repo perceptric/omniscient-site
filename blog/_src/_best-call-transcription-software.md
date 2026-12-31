@@ -197,7 +197,7 @@ Choose Close if you're looking for a CRM and a phone system together. A team of 
 - **Best for:** Meetings in several languages, and audio files you already have
 - **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month billed yearly, or $18 billed monthly
 
-Fireflies sends a notetaker to your Zoom, Google Meet or Teams call, then gives you a transcript and a summary. It works in more than 100 languages, although Fireflies says English is its main one and many others are still in beta.
+Fireflies is an AI notetaker for online meetings. It joins your Zoom, Google Meet or Teams call, then gives you a transcript and a summary. More than 100 languages are supported, although Fireflies says English is its main one and many others are still in beta.
 
 You can also upload audio and video files. That makes it one way to transcribe a phone call, provided your phone saved a recording.
 
@@ -236,7 +236,7 @@ Fireflies is a safe choice for a team with regular video meetings. Five people p
 - **Best for:** In-person conversations and interviews
 - **Pricing:** [Free for 300 minutes a month](https://otter.ai/pricing). Pro is $16.99 and Business $30 billed monthly, with lower yearly prices
 
-Otter started with live transcription, and it's still good at it. Open the app on your phone, press record, and the words appear as people speak. That works well for interviews, site visits and meetings around a table.
+Otter is a transcription app that turns conversations into text and summarizes them with AI. It started with live transcription, and it's still good at it. Open the app on your phone, press record, and the words appear as people speak. That works well for interviews, site visits and meetings around a table.
 
 It also joins Zoom, Google Meet and Teams calls. Otter transcribes 17 languages, which is fewer than Fireflies or tl;dv.
 
@@ -274,7 +274,7 @@ Otter is the one to pick for researchers, journalists and anyone who meets custo
 - **Best for:** People who take their own notes and don't want a bot in the call
 - **Pricing:** [Free with 30 days of history](https://www.granola.ai/pricing). Business is $14 per user a month
 
-Granola listens to the sound on your device, so it works with any meeting app and nobody extra joins the call. You type a few words as you go, and it writes full notes around them once the meeting ends.
+Granola is an AI notepad for meetings. You type a few words as you go, and it writes full notes around them once the meeting ends. Because it listens to the sound on your device, it works with any meeting app and nobody extra joins the call.
 
 The notes are the main result here. Granola deletes the audio after it has been transcribed, which is good for privacy but means you can't replay a sentence.
 
@@ -312,7 +312,7 @@ Granola is ideal if you read notes more often than transcripts. A team of 5 pays
 - **Best for:** Jumping from the transcript to the exact moment in a recording
 - **Pricing:** Free plan, then Pro at $18 per seat a month, billed yearly. [See tl;dv's pricing](https://tldv.io/app/pricing/)
 
-tl;dv records and transcribes meetings on Zoom, Google Meet and Teams. Click a line in the transcript and the video starts at that point, so checking a number takes a few seconds.
+tl;dv is a meeting recorder that saves and transcribes calls on Zoom, Google Meet and Teams. Click a line in the transcript and the video starts at that point, so checking a number takes a few seconds.
 
 You can record with a bot or without one, using the desktop app. The mobile app covers in-person conversations and keeps working without a signal.
 

@@ -138,7 +138,7 @@ Salesloft | Looks up deals, people and call transcripts | A Salesloft team that 
 - **Best for:** teams that need contacts as well as sequences
 - **Pricing:** free plan available, then about $49 a seat a month billed annually on Basic. Check [Apollo's pricing page](https://www.apollo.io/pricing) for the current price
 
-Apollo combines a contact database with email sequences. Through MCP, the AI can find warehouse managers, get their email addresses and add them to an Apollo sequence in the same conversation. That suits a team whose main problem is finding people to contact.
+Apollo is a sales platform that combines a contact database with email sequences. Through MCP, the AI can find warehouse managers, get their email addresses and add them to an Apollo sequence in the same conversation. That suits a team whose main problem is finding people to contact.
 
 **The drawback** is that looking up contacts uses your credits, and unused credits expire at the end of each billing cycle. Ask the AI how many credits a request will use before it runs.
 
@@ -147,7 +147,7 @@ Apollo combines a contact database with email sequences. Through MCP, the AI can
 - **Best for:** teams already on Salesloft that want answers from their data
 - **Pricing:** by quote, priced per user
 
-Salesloft's server is in Claude's directory. The tools listed there look up accounts, people, deals, conversations and call transcripts, so it works well for preparing meetings and reviewing deals.
+Salesloft is a sales engagement platform for running outreach, analyzing calls and managing deals. Its MCP server is in Claude's directory. The tools listed there look up accounts, people, deals, conversations and call transcripts, so it works well for preparing meetings and reviewing deals.
 
 **The drawback** is that none of the listed tools can build or fill a cadence, so you'd still do that in Salesloft. For teams that don't want AI starting any outreach, that limit can be a benefit.
 

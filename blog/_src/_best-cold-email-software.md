@@ -95,7 +95,7 @@ Instantly is the strongest option here for volume, and three people pay $47 a mo
 - **Best for:** Personalized emails
 - **Pricing:** Email is [$55 a month](https://www.lemlist.com/pricing) for the whole team, billed yearly. Multichannel is $87 per user, and Enterprise is a custom price
 
-lemlist is an outreach platform that puts personalization first. It finds leads in its own database, and AI agents help write a message for each one, using details about the person or company.
+lemlist is an outreach platform for sending sequences by email, LinkedIn and other channels. It puts personalization first. The app finds leads in its own database, and AI agents help write a message for each one, using details about the person or company.
 
 The Email plan covers unlimited users, unlimited senders and 50,000 emails a month. Multichannel adds LinkedIn, texts and calls in the same sequence.
 
@@ -128,7 +128,7 @@ Choose lemlist if you'd rather send fewer emails that feel personal. Three peopl
 - **Best for:** Small teams on a tight budget
 - **Pricing:** From [$29 a month](https://woodpecker.co/pricing/), with any number of teammates
 
-Woodpecker is a cold email tool with a simple approach: you pay for the number of emails you send, and people, mailboxes and stored contacts are unlimited.
+Woodpecker is a cold email tool for sending campaigns with automatic follow-ups. Its pricing is simple: you pay for the number of emails you send, and people, mailboxes and stored contacts are unlimited.
 
 It checks every address for free before sending. That reduces bounces, and fewer bounces protect your sending reputation. You can also set conditions in a campaign, so people get a different follow-up depending on what they did.
 
@@ -161,7 +161,7 @@ Woodpecker is the best value for a team that already has a list, at $29 a month 
 - **Best for:** Teams that combine email with phone calls
 - **Pricing:** Starter is [$29 a month](https://mailshake.com/pricing/), Email Outreach is $49 and Sales Engagement is $99, all billed monthly
 
-Mailshake is an outreach tool that's known for being easy to follow: write the emails, choose a list and start the campaign. Its AI writer, SHAKEspeare, can draft the text.
+Mailshake is a sales outreach tool for contacting a list of prospects by email and phone. It's known for being easy to follow: write the emails, choose a list and start the campaign. Its AI writer, SHAKEspeare, can draft the text.
 
 The top plan adds a phone. A power dialer calls people from your list one after another, and calls to North America are included. That's helpful if your second step is usually a call.
 
@@ -195,7 +195,7 @@ Mailshake is a sensible pick if your reps follow emails with calls to the US or 
 - **Best for:** Writing to people in several countries
 - **Pricing:** Pro is [$48 a month](https://www.salesforge.ai/pricing) for one user, and Growth is $96 with unlimited users, both billed monthly
 
-Salesforge is a cold email platform whose AI writes each message in the reader's language. If you sell in Germany, Spain and Poland, you can run one campaign instead of preparing three.
+Salesforge is a cold email platform that uses AI to write and send outreach messages. It can write each one in the reader's language. If you sell in Germany, Spain and Poland, you can run one campaign instead of preparing three.
 
 It sends by email and LinkedIn, and mailboxes are unlimited. If you'd like to hand over the work entirely, there's also Agent Frank, an AI sales agent sold separately from $499 a month.
 
@@ -261,7 +261,7 @@ Apollo is the easiest place to begin if you need both contacts and email. Three 
 - **Best for:** Around 100 well-chosen people, contacted from Gmail
 - **Pricing:** [Free](https://www.mixmax.com/pricing) for 50 people a month, then per user and billed yearly: $29 a month for 100 people or $89 for 1,500
 
-Mixmax adds sales tools to Gmail. You write emails where you always do, then set up follow-ups that go out until someone replies. You can also place a poll or a few open meeting times inside the message, so answering takes one click.
+Mixmax is a Gmail add-on for sales emails, with follow-up sequences, tracking and scheduling. You write emails where you always do, then set up follow-ups that go out until someone replies. You can also place a poll or a few open meeting times inside the message, so answering takes one click.
 
 You pay by the number of people you add to a sequence each month, and every paid plan has the same features.
 

@@ -265,6 +265,12 @@
       "claim": "Less Annoying CRM: 30-day trial with no card, one $15 price for every user, best under 50,000 contacts and companies",
       "status": "supported",
       "evidence": "https://www.lessannoyingcrm.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "dynamics-what",
+      "claim": "Dynamics 365 Sales is Microsoft's CRM for managing leads, customers (accounts and contacts) and deals",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 31, 2026)"
     }
   ]
 }

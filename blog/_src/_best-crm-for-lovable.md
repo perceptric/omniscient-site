@@ -175,7 +175,7 @@ Omniscient is worth the $39 a month once your app works and you need more compan
 - **Best for:** Getting a lot of tools for free
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot offers more than a contact list on its free plan. You also get forms, live chat, a link for booking calls, and email templates, which would otherwise take several separate tools.
+HubSpot is a CRM platform that companies use for sales, marketing and customer support. The free plan offers more than a contact list. You also get forms, live chat, a link for booking calls, and email templates, which would otherwise take several separate tools.
 
 Lovable's HubSpot connector can read and write contacts, companies and deals. You can build a signup form in Lovable, and each person appears in HubSpot right away. The free plan accepts up to 100 requests every ten seconds from your app, which is far more than a young app needs.
 

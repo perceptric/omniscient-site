@@ -78,7 +78,7 @@ Pipedrive is the best choice for a team that wants a focused sales board and wil
 - **Best for:** Starting free and adding marketing later
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
-HubSpot's CRM includes a deal board, contact records and tasks on the free plan. Marketing and sales work from the same database, so you can see which campaign a deal came from.
+HubSpot is a CRM platform made up of marketing, sales and customer service products. The free plan includes a deal board, contact records and tasks. Marketing and sales work from the same database, so you can see which campaign a deal came from.
 
 It grows in steps, and the steps matter. Starter is enough for a simple pipeline. Forecasting and automated follow-ups, which HubSpot calls sequences, start on Professional.
 
@@ -112,7 +112,7 @@ HubSpot is a good fit if you expect marketing to share the CRM. Five people pay 
 - **Best for:** Teams with project work after the sale
 - **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
 
-monday CRM is part of monday.com, a platform for managing work. That makes it useful for businesses where winning a deal starts the real job, such as an installation or a website build. Sales and delivery can work on the same platform, so the details agreed with the customer are easy to find.
+monday CRM is a sales CRM built on monday.com, a platform for managing work. That makes it useful for businesses where winning a deal starts the real job, such as an installation or a website build. Sales and delivery can work on the same platform, so the details agreed with the customer are easy to find.
 
 It also has AI agents. The Pipeline Monitor Agent looks at each rep's pipeline, flags deals that are slowing down and recommends a next step.
 
@@ -177,7 +177,7 @@ Close is the strongest option here for phone sales. Five people pay $175 a month
 - **Best for:** Small B2B teams that want less data entry and more reminders
 - **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, all billed yearly
 
-Salesflare fills in much of the CRM for you. It takes contact details from emails, signatures and social profiles, tracks when people open your emails or visit your website, and reminds you when a conversation has gone silent.
+Salesflare is a CRM for small B2B teams that fills in many of its own records. It takes contact details from emails, signatures and social profiles, tracks when people open your emails or visit your website, and reminds you when a conversation has gone silent.
 
 That's helpful for pipeline management because stuck deals are often forgotten ones. If a buyer opens your quote twice in one evening, you can see it and call the next morning.
 
@@ -210,7 +210,7 @@ Salesflare is a strong pick if your deals stall because people forget to follow 
 - **Best for:** Teams that run on Google Workspace
 - **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional $59 and Business $99, billed yearly
 
-Copper works inside Gmail and Google Calendar. You can add a lead, check a deal or create a task without leaving your inbox, and it logs emails and meetings as you go.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. You can add a lead, check a deal or create a task without leaving your inbox, and it logs emails and meetings as you go.
 
 Its pipelines include AI flags that help you find slipping deals. When you win one, you can turn it into a project with its own tasks.
 
@@ -245,7 +245,7 @@ Copper is a comfortable choice for a Google Workspace team that wants its CRM in
 - **Best for:** People who want the pipeline inside their Gmail inbox
 - **Pricing:** [Free for Gmail tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
 
-Streak adds the pipeline to Gmail itself. Each deal is a row, and the emails that belong to it are attached. You can sort the rows by stage, owner or last reply.
+Streak is a CRM built into Gmail, so your pipeline sits in the same window as your email. Each deal is a row, and the emails that belong to it are attached. You can sort the rows by stage, owner or last reply.
 
 Because a pipeline is really a flexible table, teams also use Streak for hiring, partnerships and fundraising.
 

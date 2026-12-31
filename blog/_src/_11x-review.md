@@ -19,6 +19,14 @@ Below, you'll find how each product works, the main features, what the contract 
 
 This review is based on 11x's website and published terms, read in December 2026.
 
+## What is 11x?
+
+11x is a sales platform built around two AI agents. You may see them called by name: Alice handles outbound, and Julian is the voice agent. The website now mostly calls them 11x Outbound and 11x Inbound.
+
+![11x homepage](tool:11x.ai)
+
+Both work alongside the CRM you already have. They read your customer data, contact people through several channels, and write the results back.
+
 ## Is 11x worth it?
 
 **11x is worth a demo if you get hundreds of inbound leads a month, your deals are large enough to cover a custom contract, and someone on your team can run the system.** Its strongest case is speed: an agent calls new leads back in under a minute, including at night and on weekends.
@@ -31,14 +39,6 @@ Tool | Domain | What it is | Starting price | Best for
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Small B2B teams that want outbound and a CRM in one
 Close | close.com | A CRM with built-in calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams whose reps make the calls
 ```
-
-## What is 11x?
-
-11x is a sales platform built around two AI agents. You may see them called by name: Alice handles outbound, and Julian is the voice agent. The website now mostly calls them 11x Outbound and 11x Inbound.
-
-![11x homepage](tool:11x.ai)
-
-Both work alongside the CRM you already have. They read your customer data, contact people through several channels, and write the results back.
 
 ## Who is 11x for?
 

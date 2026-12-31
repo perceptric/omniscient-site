@@ -197,7 +197,7 @@ Choose Salesforce if you have complex processes, an admin and the budget for bot
 - **Best for:** Companies where marketing needs the platform too
 - **Pricing:** Free for 2 users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-HubSpot keeps marketing, sales and support on one database, with AI tools across all three. The Customer agent answers questions outside office hours, and the Prospecting agent finds people for your sellers to contact.
+HubSpot is a CRM platform with tools for marketing, sales and customer support. It keeps all three on one database, with AI tools across them. The Customer agent answers questions outside office hours, and the Prospecting agent finds people for your sellers to contact.
 
 Those agents run on HubSpot Credits. You get 500 a month on Starter and 3,000 on Professional, and a meter in the top bar shows how many you've used:
 
@@ -281,7 +281,7 @@ Dynamics 365 is the natural choice when your whole company uses Microsoft and yo
 - **Best for:** Small and mid-sized companies that use other Zoho apps
 - **Pricing:** Free for 3 users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
-Zoho CRM belongs to a large family of business apps and covers leads, deals, calling and forecasting. Its AI starts on Professional, the second paid plan, with agents, call transcripts, record summaries and a writing assistant.
+Zoho CRM is a sales CRM that covers leads, deals, calling and forecasting. It belongs to Zoho's large family of business apps. Its AI starts on Professional, the second paid plan, with agents, call transcripts, record summaries and a writing assistant.
 
 The transcripts are especially useful if your team calls from the CRM. You can go back and check what a customer said about budget without relying on memory. Standard, one plan below, doesn't include any of this, so budget for Professional.
 
@@ -317,7 +317,7 @@ Zoho CRM makes sense if your company already uses its other apps. If it doesn't,
 - **Best for:** Teams with an unusual sales process
 - **Pricing:** Free for 3 users, then [from $40 a month](https://attio.com/pricing) with one seat, billed yearly
 
-Attio lets you decide what your CRM tracks and how the records connect. That suits companies that don't fit the usual setup of contacts, companies and deals.
+Attio is a customizable CRM that brings in data from your email and calendar. You decide what it tracks and how the records connect. That suits companies that don't fit the usual setup of contacts, companies and deals.
 
 The AI uses two kinds of credits, so it helps to understand both before you choose a plan:
 
@@ -362,7 +362,7 @@ Attio is a very good platform for a team with someone who enjoys designing the s
 - **Best for:** Companies where many people talk to customers and only a few jobs need an agent
 - **Pricing:** [$60 a month](https://day.ai/pricing) for a Professional agent, billed yearly
 
-Day AI charges for agents and lets teammates join free once you have a Professional one. A company of 20 could run on two agents for $120 a month, with one looking after large accounts and the other small ones.
+Day AI is a CRM that builds records from your emails and meetings, and that you run through AI agents. It charges for those agents and lets teammates join free once you have a Professional one. A company of 20 could run on two agents for $120 a month, with one looking after large accounts and the other small ones.
 
 After a call, the agent updates the deal and drafts your follow-up, using what it remembers from past meetings and emails.
 
@@ -398,7 +398,7 @@ Day AI has one of the most predictable AI bills on this list. It's a good choice
 - **Best for:** Growing teams that want to replace several sales tools with one
 - **Pricing:** [Talk to sales](https://lightfield.com/pricing), billed yearly
 
-Lightfield combines a CRM, a call recorder, sequences and data enrichment. The sidebar gives you an idea of the range, with sequences, automations and skills next to a scored list of target companies:
+Lightfield is an AI CRM that builds customer records from your emails, calls and meetings. It also has sequences, data enrichment and its own call recorder. The sidebar gives you an idea of the range, with sequences, automations and skills next to a scored list of target companies:
 
 ![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](/assets/blog/lightfield-crm-review/lightfield-accounts.webp "Target accounts in Lightfield, with everything else in the sidebar. Image: lightfield.com")
 
@@ -438,7 +438,7 @@ Lightfield could save you money if you'd cancel three tools to use it. If you'd 
 - **Best for:** Small teams on a limited budget
 - **Pricing:** Free, then [$40 a month](https://www.clarify.ai/pricing) for the whole workspace, billed yearly
 
-Clarify gives you unlimited seats and charges for the work the AI does. It records meetings, writes summaries and updates deals from what was said.
+Clarify is a CRM that uses AI to record your meetings, write summaries and update deals from what was said. You get unlimited seats and pay for the work the AI does.
 
 Because it publishes how many credits common tasks use, you can estimate your bill. If ten sellers hold four meetings a week each, that's 160 a month. Each summary costs 30 credits, so you'd use 4,800 of the 5,000 included in Starter for $40.
 
@@ -477,7 +477,7 @@ Clarify is hard to beat on price if you mainly need meeting notes and updated de
 - **Best for:** Teams that want everyone to see where each deal is
 - **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly
 
-monday CRM is built on visual boards. Each deal moves across a board from the first call until the customer is up and running, and people outside sales can follow along with free viewer access.
+monday CRM is a sales CRM built on monday.com's visual boards. Each deal moves across a board from the first call until the customer is up and running, and people outside sales can follow along with free viewer access.
 
 Ten sellers on Standard pay $170 a month. Check the AI credits before you rely on that figure. You get 6,000 once, while HubSpot and Attio renew theirs every month. Ask what the credits add-on costs and include it in your budget.
 

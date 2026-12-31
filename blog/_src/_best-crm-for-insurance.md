@@ -76,7 +76,7 @@ Salesforce | salesforce.com | Made for brokerages, on Advanced | Many offices | 
 - **Best for:** Health, senior, and benefits agencies
 - **Pricing:** AMS+ starts at $109 a month
 
-AgencyBloc combines an agency management system and a CRM, and it's designed for health and life insurance. Clients, policies and carriers are already set up as records, so you don't have to adapt a general sales tool to fit.
+AgencyBloc is an agency management system and CRM for health and life insurance agencies. Clients, policies and carriers are already set up as records, so you don't have to adapt a general sales tool to fit.
 
 Medicare agencies get particular attention. Electronic Scope of Appointment and consent forms are included on every plan, and connections to quoting and enrollment tools such as SunFire and Connecture save you from entering the same person twice.
 
@@ -111,7 +111,7 @@ AgencyBloc is the best fit here for a health or life agency that wants one syste
 - **Best for:** Renewal reminders that run on their own
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100, plus $1,500 for onboarding
 
-HubSpot is a general CRM with a free version, and it has a page of advice for insurance agents. It suggests getting in touch 90, 60 and 30 days before a policy ends, which gives clients time to ask questions before the price arrives.
+HubSpot is a general CRM platform with tools for marketing, sales and customer service. There's a free version, along with a page of advice for insurance agents. That page suggests getting in touch 90, 60 and 30 days before a policy ends, which gives clients time to ask questions before the price arrives.
 
 Life events work the same way. When a client tells you about a new baby or a new house, you can add them to a different series of messages.
 
@@ -147,7 +147,7 @@ HubSpot suits an office that plans to automate renewals and gets quote requests 
 - **Best for:** Small offices moving from a paper diary
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM has one plan that includes everything. Every morning, it emails you a list of the people you need to contact that day. Since a renewal is mostly a call on a certain date, that email covers a large part of the job.
+Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. One plan includes everything. Every morning, it emails you a list of the people you need to contact that day. Since a renewal is mostly a call on a certain date, that email covers a large part of the job.
 
 You can add unlimited custom fields. Start with renewal month, carrier and policy type, and you'll be able to pull up everyone who renews in May well ahead of time.
 
@@ -184,7 +184,7 @@ Choose Less Annoying CRM if your main problem is forgetting to call people back.
 - **Best for:** Agents with a lot of quotes out
 - **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive organizes your work on a visual board. Each quote is a card, and you drag it between stages such as "quoted", "considering" and "decided after the holidays". If you have forty quotes open, you can see at a glance which ones need a call, and a card can turn red when it's been still for too long.
+Pipedrive is a sales CRM that organizes your work on a visual board. Each quote is a card, and you drag it between stages such as "quoted", "considering" and "decided after the holidays". If you have forty quotes open, you can see at a glance which ones need a call, and a card can turn red when it's been still for too long.
 
 A second board works well for renewals. Add each client three months before the policy ends, then move them from "called" to "new offer" to "renewed". Pipedrive's insurance page also describes automatic follow-ups when a policy is due.
 
@@ -275,7 +275,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Offices with someone who enjoys setting up software
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM can be shaped around insurance, because you can create a custom module (a new type of record) called Policies. Each policy gets a carrier, a premium and an end date, and links to the client. A family with a house, two cars and a boat would have four policies under one name.
+Zoho CRM is a sales CRM from Zoho, a company that makes a wide range of business apps. You can shape it around insurance by creating a custom module (a new type of record) called Policies. Each policy gets a carrier, a premium and an end date, and links to the client. A family with a house, two cars and a boat would have four policies under one name.
 
 Add an automation that reminds you before each end date, and you'll cover the renewal reminders an agency system would give you, at a lower price. The work is in the setup, so decide who will build and maintain it.
 
@@ -344,7 +344,7 @@ Freshsales is a good choice for a growing office that works through a long call 
 - **Best for:** Brokerages with several offices
 - **Pricing:** Pro Suite is $100 per user a month, billed yearly, and the insurance version starts at $500
 
-Salesforce has an edition made for insurance brokerages, as part of Financial Services Cloud. Producers and account managers share one view of each client, and it handles commission processing and policy servicing too.
+Salesforce is a CRM platform that companies customize for their sales, service and marketing teams. It has an edition made for insurance brokerages, as part of Financial Services Cloud. Producers and account managers share one view of each client, and it handles commission processing and policy servicing too.
 
 It comes with the Advanced edition, at $500 per user a month. For an office of four, that's $2,000 a month before the cost of setting it up.
 

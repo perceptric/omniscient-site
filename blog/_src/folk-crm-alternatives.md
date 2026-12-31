@@ -179,7 +179,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Growing companies that also do marketing
 - **Pricing:** [Free for two users](https://www.hubspot.com/pricing/sales), then from $20 per seat a month. Professional is $90 to $100 plus $1,500 onboarding
 
-HubSpot is a much larger product than folk. It brings marketing, sales and customer service together on one contact list, so a lead from your website, their emails and their deal are all in the same record.
+HubSpot is a CRM platform that brings marketing, sales and customer service together on one contact list. A lead from your website, their emails and their deal are all in the same record. It's a much larger product than folk.
 
 It can work with LinkedIn too. If you pay for Sales Navigator, you can combine LinkedIn steps and emails in one sequence, which stops when the person replies. This is what an email step looks like:
 
@@ -264,7 +264,7 @@ Attio is an excellent option if someone on your team enjoys building systems. If
 - **Best for:** Teams that plan their work around deals
 - **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial with no card
 
-Pipedrive organizes your work by deal, where folk organizes it by person. Each deal is a card with a value, and you move it across the board as the sale progresses:
+Pipedrive is a sales CRM that tracks deals on a visual pipeline. It organizes your work by deal, where folk organizes it by person. Each deal is a card with a value, and you move it across the board as the sale progresses:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
@@ -308,7 +308,7 @@ Pipedrive is the best place to start if you're leaving folk because you can't se
 - **Best for:** Small B2B teams that want fewer manual updates
 - **Pricing:** [Starts at $29 per user a month](https://salesflare.com/pricing) billed yearly, or $39 billed monthly. Pro is $49 billed yearly
 
-Salesflare fills in contacts for you. When someone emails you, it reads their signature and adds their job title and phone number to the record. Over a busy week, that saves a lot of copying.
+Salesflare is a CRM for small B2B teams that fills in contact details for you. When someone emails you, it reads their signature and adds their job title and phone number to the record. Over a busy week, that saves a lot of copying.
 
 Its sidebar works in LinkedIn as well as Gmail and Outlook, so you'd keep that part of folk. The price is similar too: four people pay $196 a month on Salesflare Pro and $192 on folk Premium.
 
@@ -391,7 +391,7 @@ Choose Close if your buyers answer the phone and your reps call every day. If yo
 - **Best for:** Agencies and consultants on Google Workspace
 - **Pricing:** [Starts at $23 per seat a month](https://www.copper.com/pricing), billed yearly. You'll need Professional, at $59, to track deals
 
-Copper works inside Gmail and Google Calendar, so your team has less to learn. You can save a new client from their email and see their history beside the message.
+Copper is a CRM made for Google Workspace. It works inside Gmail and Google Calendar, so your team has less to learn. You can save a new client from their email and see their history beside the message.
 
 It's also useful after a sale. You can set up a workflow that starts when a deal is marked as won, so the people delivering the work know when to begin:
 
@@ -436,7 +436,7 @@ Copper is a solid choice for a Google-based agency that manages client projects.
 - **Best for:** folk users who want deals without a higher plan
 - **Pricing:** [$29.90 per seat a month](https://www.nimble.com/pricing/) billed yearly, or $35.90 billed monthly
 
-Nimble is the closest tool to folk on this list. It's built around relationships, and deals and email sequences come with its only plan.
+Nimble is a contact-focused CRM that works with Google Workspace and Microsoft 365. Of the tools on this list, it's the closest to folk. It's built around relationships, and deals and email sequences come with its only plan.
 
 Its browser extension, Prospector, saves people from a LinkedIn profile or almost any other website. From there, you can add them to a sequence or set a monthly reminder to get in touch. Four people pay about $120 a month, compared with $192 on folk Premium.
 
@@ -472,9 +472,9 @@ Nimble is the first tool to try if you like how folk works and don't want to pay
 - **Best for:** Teams that expect to add people soon
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the whole workspace, billed yearly
 
-Clarify charges by workspace, with unlimited seats on every plan. On folk Premium, a fifth person takes the bill from $192 to $240 a month. On Clarify, it stays the same.
+Clarify is an AI CRM that records your calls, writes a summary of each one and updates the deal. It charges by workspace, with unlimited seats on every plan. On folk Premium, a fifth person takes the bill from $192 to $240 a month. On Clarify, it stays the same.
 
-Meetings are its other strength. It records your calls, writes a summary and updates the deal. You pay through AI credits, so keep an eye on the balance, since the AI features pause when it reaches zero.
+You pay for the AI through credits, so keep an eye on the balance, since the AI features pause when it reaches zero.
 
 Here are Clarify's main features:
 
@@ -554,7 +554,7 @@ Twenty is the best value here if you have a technical person who can look after 
 - **Best for:** Teams that do most of their work in Gmail
 - **Pricing:** [The CRM starts at $49 per user a month](https://www.streak.com/pricing) billed yearly, or $59 billed monthly
 
-Streak adds deal pipelines to Gmail itself. When a buyer writes to you, you can see which deal the email belongs to and what stage it's at, then move it forward from the same screen.
+Streak is a CRM built into Gmail, with deal pipelines that sit alongside your email. When a buyer writes to you, you can see which deal the email belongs to and what stage it's at, then move it forward from the same screen.
 
 Teammates can read the whole conversation on a deal. If you're on vacation, a colleague can answer the client without asking you for background.
 
@@ -594,7 +594,7 @@ Streak costs about a dollar a user more than folk Premium and puts your deals wh
 - **Best for:** Small businesses that want a simple pipeline at a low price
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
 
-Less Annoying CRM has one plan with every feature. Four people pay $60 a month before tax, which is less than folk Standard, and pipelines are included.
+Less Annoying CRM is a small-business CRM that covers contacts, a calendar, tasks and pipelines. It has one plan with every feature. Four people pay $60 a month before tax, which is less than folk Standard.
 
 Each morning, it emails you a list of people to get back to. If you need help, you can call the support team for free, even during the trial.
 

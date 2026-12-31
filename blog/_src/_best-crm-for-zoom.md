@@ -157,7 +157,7 @@ Choose Attio if you want to shape the CRM around your business and keep calls in
 - **Best for:** Getting call summaries on a small budget
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify is a CRM that charges for the workspace, so every plan has unlimited seats. It records your Zoom meetings, ties them to your deals and contacts, and writes the follow-up tasks.
+Clarify is an AI CRM that builds customer records from your meetings, emails and calendar. It records your Zoom meetings, ties them to your deals and contacts, and writes the follow-up tasks. You pay for the workspace, so every plan has unlimited seats.
 
 The AI runs on credits. Recording doesn't use any, and a summary costs 30, so the free plan covers about 33 a month.
 
@@ -275,7 +275,7 @@ Close is the strongest choice here when the phone is a large part of your week. 
 - **Best for:** Teams that want marketing and support in the same place
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot keeps sales, marketing and support on one customer database. Its notetaker records Zoom, Google Meet and Teams meetings, and the transcripts sync to your records. Anyone who opens that clinic later can read what was discussed.
+HubSpot is a CRM platform where sales, marketing and support share one customer database. It has a notetaker that records Zoom, Google Meet and Teams meetings, and the transcripts sync to your records. Anyone who opens that clinic later can read what was discussed.
 
 It helps with booking too. You share a meeting link, and the customer picks a free time on your calendar.
 
@@ -353,7 +353,7 @@ Pick Nutshell if webinars bring in a good share of your customers. Three people 
 - **Best for:** People who want a simple pipeline with some AI help
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive organizes sales around a visual pipeline that you update by dragging deals between stages. It adds Zoom links to your meetings and to the invites people receive when they book with you.
+Pipedrive is a sales CRM built around a visual pipeline, which you update by dragging deals between stages. It adds Zoom links to your meetings and to the invites people receive when they book with you.
 
 Nova, its AI assistant, handles the rest. It writes a briefing before each meeting and a summary after it, then suggests what to update in the CRM.
 
@@ -394,7 +394,7 @@ Pipedrive is a good fit for a team that wants a clear list of deals and practica
 - **Best for:** Teams that want records kept up to date from conversations
 - **Pricing:** Professional is $60 a month per agent, billed yearly
 
-Day AI builds the CRM from your conversations. Its notetaker joins your Zoom calls and produces a summary with action items, and an AI agent uses that history to look after your deals.
+Day AI is an AI CRM that builds its records from your meetings and emails. Its notetaker joins your Zoom calls and produces a summary with action items, and an AI agent uses that history to look after your deals.
 
 You pay for agents instead of seats. Once the workspace has a Professional agent, teammates join for free and their meetings are captured too. The whole payroll team could be covered for $60 a month.
 

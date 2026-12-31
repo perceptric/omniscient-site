@@ -122,7 +122,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Small deals that close quickly
 - **Pricing:** [An add-on to your plan](https://www.activecampaign.com/pricing), priced by how many contacts you have
 
-ActiveCampaign sells its CRM as two add-ons. Pipelines gives you deals, accounts and lead scoring. Sales Engagement adds automated one-to-one emails and an estimate of how likely you are to win each deal.
+ActiveCampaign is an email marketing and automation platform, and its own CRM is sold as two add-ons to it. Pipelines gives you deals, accounts and lead scoring. Sales Engagement adds automated one-to-one emails and an estimate of how likely you are to win each deal.
 
 The main benefit is that automations and deals are in the same system. If a school watches your product video, an automation can move its deal to the next stage without a sync.
 
@@ -193,7 +193,7 @@ Pipedrive is the strongest option for the playground company and for most teams 
 - **Best for:** Companies on ActiveCampaign Enterprise
 - **Pricing:** From $25 per user a month
 
-Salesforce is a CRM for larger or more complex sales teams, and it has the deepest ActiveCampaign connection in this guide.
+Salesforce is a customizable CRM platform for sales, service and marketing teams, usually in larger companies or ones with complex sales. Its ActiveCampaign connection is the deepest in this guide.
 
 Leads and contacts sync in both directions, and you choose which fields match. A change to a Salesforce opportunity can start an automation. Sellers see campaign activity on the contact, and they can add someone to an automation from the same page.
 
@@ -263,7 +263,7 @@ Freshsales is great value if the sync does what you need. Get that confirmed in 
 - **Best for:** Teams that may move away from ActiveCampaign
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a CRM with its own marketing emails and automation, so it overlaps with ActiveCampaign more than any other tool here. ActiveCampaign's app directory doesn't appear to have a HubSpot connection of its own, but you can link the two with Zapier.
+HubSpot is a CRM platform with its own marketing emails and automation, alongside tools for sales and customer service. That means it overlaps with ActiveCampaign more than any other tool here. ActiveCampaign's app directory doesn't appear to have a HubSpot connection of its own, but you can link the two with Zapier.
 
 One situation makes this pair worthwhile. If you want a free CRM for two sellers now and aren't ready to rebuild your automations, you can run both for a while. Send only the people who are ready to talk to HubSpot, and leave everyone else in ActiveCampaign.
 
@@ -334,7 +334,7 @@ Choose Close if speed and phone calls decide your sales. Two sellers pay $70 a m
 - **Best for:** Teams that like to design their own setup
 - **Pricing:** Free for three users, then $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio builds your customer list from your email and calendar, and groups people by the company they work for. You connect it to ActiveCampaign through Zapier.
+Attio is a customizable CRM that builds your customer list from your email and calendar, and groups people by the company they work for. You connect it to ActiveCampaign through Zapier.
 
 That grouping is useful when several people influence a purchase. Say a teacher, a facilities manager and a member of the parents' group all sign up in one month. ActiveCampaign shows three contacts, while Attio can show one school with three interested people, which is a much stronger sign.
 
@@ -370,7 +370,7 @@ Attio is a strong CRM if someone on your team enjoys setting up tools and will l
 - **Best for:** Small service companies that want simple contact management
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Capsule keeps your contacts, your sales and the projects that follow in one simple CRM. The project boards are useful when winning a deal means you then have to deliver and install something.
+Capsule is a CRM for small businesses that covers contacts, sales and the projects that follow. The project boards are useful when winning a deal means you then have to deliver and install something.
 
 Its ActiveCampaign app sends new Capsule contacts to ActiveCampaign. It doesn't include contacts you already had, so import those from a file first.
 

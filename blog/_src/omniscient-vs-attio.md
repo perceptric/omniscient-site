@@ -30,7 +30,7 @@ Attio | attio.com | A flexible CRM you can design yourself, with AI on credits |
 
 ## What is Attio best at?
 
-Attio's main strength is flexibility. You decide what a record is and how your records connect to each other.
+Attio is a customizable CRM that builds its records from your email and calendar. Its main strength is flexibility, because you decide what a record is and how your records connect to each other.
 
 ![Attio homepage](tool:attio.com)
 

@@ -17,6 +17,16 @@ This review will help you work that out. It explains how the agents work, which 
 
 It's based on Day AI's website, including its pricing, agent and integration pages, read in December 2026.
 
+## What is Day AI?
+
+Day AI is a CRM that builds one shared memory from your team's email, calendar, meetings and Slack. You then set up AI agents that work from that memory.
+
+![Day AI homepage](tool:day.ai)
+
+Each agent reports to a person, who gives it feedback so its work improves over time. What one agent learns is available to the others. If a coworker's agent researched a company yesterday, yours can use that research today.
+
+You also decide what each agent may do. Every tool can be set to always allow, needs approval or off. A sensible starting point is to let agents write drafts freely, and keep approval on for anything a customer will see.
+
 ## Is Day AI a good CRM?
 
 **Yes, Day AI is a good CRM if you want AI agents with set jobs, and someone on your team has time to manage them.**
@@ -42,16 +52,6 @@ Name | Domain | What it is | Starting price | Best for
 Day AI | day.ai | A customer memory with AI agents that each have a name, a job and a person they report to | [$60 a month for the first agent, billed annually](https://day.ai/pricing) | GTM teams that want to hire agents for set roles
 Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
-
-## What is Day AI?
-
-Day AI is a CRM that builds one shared memory from your team's email, calendar, meetings and Slack. You then set up AI agents that work from that memory.
-
-![Day AI homepage](tool:day.ai)
-
-Each agent reports to a person, who gives it feedback so its work improves over time. What one agent learns is available to the others. If a coworker's agent researched a company yesterday, yours can use that research today.
-
-You also decide what each agent may do. Every tool can be set to always allow, needs approval or off. A sensible starting point is to let agents write drafts freely, and keep approval on for anything a customer will see.
 
 ## Day AI's main features
 

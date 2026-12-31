@@ -111,7 +111,7 @@ Pipedrive is the strongest choice here if you see customers most days. Ask what 
 - **Best for:** Teams that want an app people already like
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a full sales and marketing CRM, and its iPhone app has 4.7 stars from about 16,000 ratings. That's by far the largest number of ratings on this list, so it's a dependable sign of quality.
+HubSpot is a CRM platform that sales, marketing and customer service teams can share. Its iPhone app has 4.7 stars from about 16,000 ratings. That's by far the largest number of ratings on this list, so it's a dependable sign of quality.
 
 You get your contacts, deals and emails on your phone, and can respond to new leads as they arrive. If a designer asks for samples on your website, you could call back between visits.
 
@@ -148,7 +148,7 @@ HubSpot is a safe choice for a team that wants a proven app and may use its mark
 - **Best for:** Sitting next to a customer with an iPad
 - **Pricing:** Foundation is $13 per user a month, billed yearly
 
-Nutshell is a low-priced sales CRM that rebuilt its mobile app in September 2026 and added an iPad version at the end of October. On the larger screen, you can open a designer's record at their table, check which tiles they had last time and update the order together.
+Nutshell is a sales CRM for small and mid-sized teams, with its own email marketing tools. The company rebuilt its mobile app in September 2026 and added an iPad version at the end of October. On the larger screen, you can open a designer's record at their table, check which tiles they had last time and update the order together.
 
 When you leave, you can describe the meeting out loud and Nutshell's AI logs it. The app also scans business cards and lets you call, text and email.
 
@@ -184,7 +184,7 @@ Nutshell is the best value here for iPad users. Four people pay $52 a month on F
 - **Best for:** Events where you meet lots of new people
 - **Pricing:** Standard is $24 per user a month, billed yearly
 
-folk is a relationship-focused CRM, and its app is very good at capturing new contacts. Take a photo of a business card and the AI creates the contact for you. You can then dictate a few details, which folk turns into a tidy note. If you meet 15 designers at a showroom opening, you can save them all the same evening.
+folk is a CRM for organizing your contacts and staying in touch with them. Its app is very good at capturing new ones. Take a photo of a business card and the AI creates the contact for you. You can then dictate a few details, which folk turns into a tidy note. If you meet 15 designers at a showroom opening, you can save them all the same evening.
 
 You can also call people from the app. If you choose, folk records the call and adds a transcript and summary, on every plan.
 
@@ -222,7 +222,7 @@ folk is a good fit if your business depends on relationships and introductions. 
 - **Best for:** Teams on the road with a small budget
 - **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
 
-Zoho CRM covers a wide range of sales work at a low price, and its app has some of the most complete field features here. Caller ID shows which customer is ringing, so you can answer by name and with their last order in mind.
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. The price is low, and the mobile app has some of the most complete field features here. Caller ID shows which customer is ringing, so you can answer by name and with their last order in mind.
 
 You can check in when you arrive, find other customers nearby, work without a signal and add voice notes to calls. It's listed for iPad too, and it needs only iOS 16.
 

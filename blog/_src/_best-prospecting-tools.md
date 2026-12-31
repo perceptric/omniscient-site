@@ -93,7 +93,7 @@ Choose Sales Navigator if you sell to larger companies where finding the right p
 - **Best for:** Doing most of your prospecting in one place
 - **Pricing:** Free is [$0](https://www.apollo.io/pricing) and sends from Gmail. Basic is $49 per seat a month and Professional is $79, both billed yearly
 
-Apollo combines a database of 240 million contacts with email campaigns. You filter for the people you want, get their emails and phone numbers with credits, and add them to a sequence.
+Apollo is a sales platform that combines a contact database with email campaigns and calling. You filter its 240 million contacts for the people you want, get their emails and phone numbers with credits, and add them to a sequence.
 
 The free plan has no time limit, so it's a low-risk way to learn which filters and messages work for you.
 
@@ -224,7 +224,7 @@ Cognism is worth a quote if several people on your team call European buyers eve
 - **Best for:** Finding a specific reason to write
 - **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Flex is $50 a month, Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is by quote
 
-Clay is a research table with an AI agent. You can ask questions that no filter covers, and the agent looks up the answer for every company on your list.
+Clay is a data platform that finds company and contact details and fills them into a spreadsheet-style table. It also has an AI agent. You can ask questions that no filter covers, and the agent looks up the answer for every company on your list.
 
 Say you sell booking software to gyms. You could ask which of 200 gyms have reviews that complain about booking. If eleven do, you'd write to those eleven about a problem they really have.
 
@@ -257,7 +257,7 @@ Clay is best for people who'd rather send eleven precise emails than 500 general
 - **Best for:** Companies that already have many contacts
 - **Pricing:** Free is [$0 for two users](https://www.hubspot.com/products/sales). Starter is from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
-HubSpot is a CRM, and its prospecting agent works with the contacts you already have. It watches for signals such as website visits and funding, scores accounts, researches them and drafts an email for each.
+HubSpot is a CRM platform where marketing, sales and service teams share their customer records. Its prospecting agent works with the contacts you already have. It watches for signals such as website visits and funding, scores accounts, researches them and drafts an email for each.
 
 You can review every email or let it send by itself. It costs $1 for each lead it recommends for outreach, paid with HubSpot Credits, and it's available from Starter.
 
@@ -289,7 +289,7 @@ HubSpot makes sense if you have website visitors, newsletter readers or old lead
 - **Best for:** Small B2B teams that want finding, writing and tracking in one tool
 - **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and adds LinkedIn, and Pro is $139 with 1,500 and adds call notes and Ask Otto. Enterprise is a custom price
 
-[Omniscient](/) is an agentic CRM that starts with prospecting. You [describe your buyer in a sentence](/product/prospecting/), such as "dental practices in Texas with two or more locations", and Otto, its AI agent, returns a list of people with verified work emails:
+[Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing deals. It starts with prospecting. You [describe your buyer in a sentence](/product/prospecting/), such as "dental practices in Texas with two or more locations", and Otto, its AI agent, returns a list of people with verified work emails:
 
 ![Otto finds a list of companies in Omniscient](/assets/blog/product/otto-find-leads.webp "One sentence in, a list out")
 

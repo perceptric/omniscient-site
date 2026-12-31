@@ -229,7 +229,7 @@ Attio is a very good option if someone on your team enjoys building systems and 
 - **Best for:** Teams that combine outbound with inbound leads
 - **Pricing:** [Professional is $90 to $100 a seat a month](https://www.hubspot.com/pricing/sales), plus $1,500 once for onboarding
 
-HubSpot keeps sales and marketing on the same contact records. That helps when a prospect ignores your emails in May, then downloads a guide from your website in July. The download shows up on the same contact, and your rep knows it's a good time to call.
+HubSpot is a CRM platform with sales, marketing and service tools. Sales and marketing share the same contact records, which helps when a prospect ignores your emails in May, then downloads a guide from your website in July. The download shows up on the same contact, and your rep knows it's a good time to call.
 
 Sequences start on Professional. They stop when someone replies or books a meeting, and each one holds up to 10 email templates. You can also call from HubSpot, with 500 minutes on Starter and 3,000 on Professional.
 
@@ -299,7 +299,7 @@ Pipedrive is a good choice if interested prospects are slipping through the crac
 - **Best for:** Small teams that want phone and email at a low price
 - **Pricing:** [Pro is $39 a user a month](https://www.freshworks.com/crm/pricing/), billed yearly
 
-Freshsales is a sales CRM with phone, chat and email from its smallest plan, at $9 a user. On Pro, you also get sequences, which can combine emails, calls and texts.
+Freshsales is a sales CRM from Freshworks that includes phone, chat and email. You get all three from its smallest plan, at $9 a user. On Pro, you also get sequences, which can combine emails, calls and texts.
 
 Pro includes contact scoring too. It puts the most promising people at the top of the list, so reps spend their calling time where it's most likely to pay off.
 
@@ -335,7 +335,7 @@ Freshsales is the best low-cost pick for a team with a list ready to go. Four pe
 - **Best for:** Teams with a lot of work after the sale
 - **Pricing:** [Pro is $28 a seat a month](https://mondaycrm.ai/pricing), billed yearly
 
-monday CRM runs on the same kind of boards as monday.com's project tool. When a customer signs, you can manage the delivery next to the deal. For a training company, that means booking the trainer, preparing the materials and arranging the visit.
+monday CRM is a sales CRM made by monday.com. It runs on the same kind of boards as the company's project tool, so when a customer signs, you can manage the delivery next to the deal. For a training company, that means booking the trainer, preparing the materials and arranging the visit.
 
 For outbound, you'd need Pro, which has sequences and mass emails. It also comes with AI agents that look for new leads and make calls. The pricing page says up to 600 leads on Pro but doesn't say whether that's per month, so ask before you count on it.
 
@@ -372,7 +372,7 @@ monday CRM fits teams where delivery takes more effort than selling. The five se
 - **Best for:** Personal outreach to a short list
 - **Pricing:** [Premium is $48 a user a month](https://www.folk.app/pricing), billed yearly
 
-folk is a contact-focused CRM for careful, one-to-one outreach. If there are 40 factories you'd like to work with, and you want each message to be specific, it gives you a simple way to do that.
+folk is a contact-focused CRM for managing relationships and staying in touch with people. It suits careful, one-to-one outreach. If there are 40 factories you'd like to work with, and you want each message to be specific, it gives you a simple way to do that.
 
 You save a plant manager from LinkedIn, and folk looks for their email address. When a conversation goes quiet, it tells you and drafts a reply for you to edit.
 

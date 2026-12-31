@@ -88,7 +88,7 @@ monday.com | monday.com | Boards and projects | Yes | [Free plan](https://monday
 - **Best for:** Companies that already keep their customers in HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot's MCP server lets you search and update your CRM from an AI app. HubSpot says it was the first CRM to offer one, and it's been running for over a year. You can ask about contacts, companies and deals, and each change waits for your approval before it's saved.
+HubSpot is a CRM platform for marketing, sales and customer service teams. Its MCP server lets you search and update that CRM from an AI app. HubSpot says it was the first CRM to offer one, and it's been running for over a year. You can ask about contacts, companies and deals, and each change waits for your approval before it's saved.
 
 It follows the permissions you already have. If you can't see another team's deals in HubSpot, your AI app can't see them either.
 
@@ -121,7 +121,7 @@ This is the first server to connect if your team uses HubSpot, and it adds nothi
 - **Best for:** Apps that don't have an MCP server of their own
 - **Pricing:** Free with 100 tasks a month, then from $19.99 a month billed yearly
 
-Zapier connects more than 10,000 apps, and its MCP server makes them available to your AI app through one connection. That's helpful for booking tools, spreadsheets and older software that may never get an MCP server.
+Zapier is an automation tool that connects apps and moves information between them. It works with more than 10,000 apps, and its MCP server makes them available to your AI app through one connection. That's helpful for booking tools, spreadsheets and older software that may never get an MCP server.
 
 You choose which apps and actions your AI can use. You can also describe a repeated job in the chat and have it built as a Zap, which then keeps running without you.
 
@@ -210,7 +210,7 @@ Choose Omniscient if you want leads, emails and deals in one CRM that your AI ap
 - **Best for:** Startups that like to shape their own CRM
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio is a flexible CRM, and its MCP server covers most of what you can do in the app. Your AI can search records, write notes, create tasks, merge duplicates and read call transcripts. It can also create new fields and lists.
+Attio is a customizable CRM that fills in records from your email and calendar. Its MCP server covers most of what you can do in the app. Your AI can search records, write notes, create tasks, merge duplicates and read call transcripts. It can also create new fields and lists.
 
 Looking things up happens right away, and changes ask for your confirmation first.
 
@@ -309,7 +309,7 @@ Granola is an easy way to make your meetings searchable, and it works alongside 
 - **Best for:** Teams that make decisions in chat
 - **Pricing:** Free plan available, and Pro is $7.25 per user a month billed yearly
 
-Slack's MCP server lets your AI search messages, files and channels, and read whole threads. It's helpful when you come back from time off to hundreds of messages, or when you need to find who last mentioned a customer.
+Slack is a team messaging app where conversations are organized into channels. Its MCP server lets your AI search messages, files and channels, and read whole threads. It's helpful when you come back from time off to hundreds of messages, or when you need to find who last mentioned a customer.
 
 It can also write. You can ask it to draft, schedule or send a message.
 
@@ -341,7 +341,7 @@ Connect Slack if your team discusses customers there and the details rarely reac
 - **Best for:** Teams that keep their playbook and prices in Notion
 - **Pricing:** Free plan available, and Plus is $10 per seat a month
 
-Notion's MCP server lets your AI read and write the same pages your team uses. That makes drafts more accurate. When you ask for a proposal, you can have it read your template, price list and case studies first, so it uses your real packages and wording.
+Notion is a workspace where teams keep documents, wikis and databases. With its MCP server, your AI can read and write the same pages your team uses. That makes drafts more accurate. When you ask for a proposal, you can have it read your template, price list and case studies first, so it uses your real packages and wording.
 
 Ask it: "Write a one-page proposal for Birchwood Dental using our template and the two closest case studies."
 
@@ -403,7 +403,7 @@ Clay is an excellent choice when finding the right people is your main problem. 
 - **Best for:** Running cold email campaigns from a chat
 - **Pricing:** From $55 a month billed yearly, or $69 monthly
 
-lemlist sends cold emails and automatic follow-ups. Through its MCP server, you can check how a campaign is doing, add people to it, or build a new one without opening the dashboard. It also warns you before a request uses credits.
+lemlist is an outreach platform that sends cold emails and automatic follow-ups. Through its MCP server, you can check how a campaign is doing, add people to it, or build a new one without opening the dashboard. It also warns you before a request uses credits.
 
 There's one detail to know when you add it to Claude yourself. Don't use the name "lemlist" for the connection, because that name is reserved and it won't connect. lemlist's own guide uses "lm".
 
@@ -499,7 +499,7 @@ Pipedrive's server is a solid choice for quick updates and pipeline reviews if y
 - **Best for:** The work that starts after you win a deal
 - **Pricing:** Free plan available, then from $9 per seat a month billed yearly
 
-monday.com manages projects and tasks on boards. With its MCP server, your AI can set up a project, assign tasks and tell you what's late. That's helpful when a new customer signs and several people need to start work.
+monday.com is a work management tool where teams plan projects and tasks on boards. With its MCP server, your AI can set up a project, assign tasks and tell you what's late. That's helpful when a new customer signs and several people need to start work.
 
 Ask it: "Birchwood Dental signed. Set up an onboarding board that starts Monday, and give Priya the first call."
 

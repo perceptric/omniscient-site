@@ -117,7 +117,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams with an Exchange server or a mix of email systems
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a CRM with sales, marketing and support tools, and it supports more email setups than most tools here. It connects to Microsoft 365, to Exchange on your own server and to other mailboxes through IMAP, a standard way for apps to read email.
+HubSpot is a CRM platform with sales, marketing and customer service tools. It supports more email setups than most options here: Microsoft 365, Exchange on your own server, and other mailboxes through IMAP, a standard way for apps to read email.
 
 It also has an Outlook add-in. You can log an email to a customer's record or insert a template without leaving your inbox.
 
@@ -155,7 +155,7 @@ HubSpot is the first one to try if your email setup is older or mixed. Six peopl
 - **Best for:** Larger companies that use Microsoft throughout
 - **Pricing:** Professional is $65 per user a month and Enterprise, which adds Copilot, is $105, billed yearly
 
-Dynamics 365 Sales is Microsoft's own CRM, and it's closely connected to Outlook. On Enterprise, Copilot, Microsoft's AI assistant, can open, create and edit customer records from inside an email. It can also summarize a long thread and draft a reply, and it brings similar help to Teams.
+Dynamics 365 Sales is Microsoft's own CRM for managing leads, customers and deals. It's closely connected to Outlook. On Enterprise, Copilot, Microsoft's AI assistant, can open, create and edit customer records from inside an email. It can also summarize a long thread and draft a reply, and it brings similar help to Teams.
 
 The product is designed for organizations with IT support. It can be adapted to detailed processes, and that takes time and technical knowledge to set up.
 
@@ -302,7 +302,7 @@ Nimble is a well-rounded option for Microsoft 365 teams that care more about rel
 - **Best for:** Small businesses that want a low price and a simple tool
 - **Pricing:** $15 per user a month
 
-Less Annoying CRM keeps contacts, tasks, calendars and pipelines in one place. Connect your Outlook inbox and calendar, and emails and meetings are saved to the right contact.
+Less Annoying CRM is a small-business CRM that keeps contacts, tasks, calendars and pipelines in one place. Connect your Outlook inbox and calendar, and emails and meetings are saved to the right contact.
 
 Each morning, it sends you an email with the people you need to follow up with. Plan to use the CRM in its own window, since its site doesn't list an Outlook panel.
 

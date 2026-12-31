@@ -127,6 +127,12 @@
       "claim": "Listen, whisper and barge on Scale at $139",
       "status": "supported",
       "evidence": "https://tryomniscient.com/blog/close-crm-review/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "what-tools-are",
+      "claim": "Grain and tl;dv are AI notetakers for meetings; JustCall is a phone and SMS platform for sales and support teams",
+      "status": "supported",
+      "evidence": "https://grain.com/, https://tldv.io/ and https://justcall.io/ (read December 31, 2026)"
     }
   ]
 }

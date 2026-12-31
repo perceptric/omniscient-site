@@ -70,7 +70,7 @@ Omniscient | tryomniscient.com | No, online meetings only | Online meetings only
 - **Best for:** Small sales teams on Aircall or RingCentral
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM that connects to both Aircall and RingCentral and writes AI summaries for calls on each. No other tool on this list has summaries confirmed for both.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. It connects to both Aircall and RingCentral and writes AI summaries for calls on each. No other tool on this list has summaries confirmed for both.
 
 Its Aircall page says a call appears within seconds, along with the main topics, the length and the outcome. A colleague can then see what was discussed without asking the person who took the call. RingCentral calls are logged and summarized on every plan at no extra cost.
 
@@ -110,7 +110,7 @@ Nutshell is the best starting point if you want to keep your phone system. Six p
 - **Best for:** Teams that could replace their phone system
 - **Pricing:** Solo is $9 a month for one person and Essentials is $35 per user a month, both billed yearly. Calls are charged on top
 
-Close is a CRM with calling and texting built in on every plan, so for many sales teams there's nothing to connect. You call from the lead's page, and the call is saved there. Growth adds a Power Dialer, which works through a list and calls the next person for you.
+Close is a sales CRM with its own phone, texting and email. Calling and texting are built in on every plan, so for many sales teams there's nothing to connect. You call from the lead's page, and the call is saved there. Growth adds a Power Dialer, which works through a list and calls the next person for you.
 
 If you use Ringover and want to keep it, Close connects to that as well. It brings in calls, texts, notes and tags.
 
@@ -190,9 +190,9 @@ Copper is a good choice for a company that already uses Google and RingCentral. 
 - **Best for:** Small companies on Aircall that also manage jobs or projects
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Capsule is a light CRM with a detailed Aircall connection. You can make and answer calls from Capsule, and it saves calls, texts, recordings and voicemails to the customer's record.
+Capsule is a CRM for small businesses that covers contacts, sales pipelines and projects. Its Aircall connection is detailed. You can make and answer calls from Capsule, and it saves calls, texts, recordings and voicemails to the customer's record.
 
-It also has project boards. For the coffee machine company, a repair request could become a project with its own steps, such as collecting the machine, ordering a part and returning it.
+The project boards can help after a call, too. For the coffee machine company, a repair request could become a project with its own steps, such as collecting the machine, ordering a part and returning it.
 
 The connection needs a Zapier plan with multi-step Zaps, meaning automations that perform more than one action. Include that cost when you compare prices, even if you're on Capsule's free plan.
 
@@ -267,7 +267,7 @@ Attio is a very good CRM with a basic phone connection. Six people pay $215 a mo
 - **Best for:** Companies where sales and support speak to the same customers
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot keeps emails, calls and notes on one contact, and it includes support tickets, which are customer requests that stay open until they're resolved.
+HubSpot is a customer platform that joins a CRM with sales, marketing and support software. It keeps emails, calls and notes on one contact, and it includes support tickets, which are customer requests that stay open until they're resolved.
 
 That shared view is useful for a business that sells and repairs. If a café reports a leaking machine on Monday, the salesperson planning to offer them a second one on Tuesday will see the open problem first.
 
@@ -347,7 +347,7 @@ Pipedrive is a good fit if tracking deals matters more to you than detailed call
 - **Best for:** Larger companies with a dedicated call center
 - **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce covers sales and service on one platform and can be adapted to several teams with different processes. That makes it a natural option for companies with supervisors, call queues and an administrator.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It can be adapted to several teams with different processes, which makes it a natural option for companies with supervisors, call queues and an administrator.
 
 Zapier connects it to Aircall and RingCentral. For a larger team, ask your phone company to demonstrate its own Salesforce app and show what's saved to the record after a call.
 

@@ -157,7 +157,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Studios that care about design and want a free CRM
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra seat, billed yearly
 
-Attio has a clean, modern interface, and it's flexible enough to match how your studio works. You can add your own fields, such as a gallery link, the type of project, or whether you'd work with the client again.
+Attio is a customizable CRM for keeping track of people, companies and deals. It has a clean, modern interface, and it's flexible enough to match how your studio works. You can add your own fields, such as a gallery link, the type of project, or whether you'd work with the client again.
 
 A studio of three pays nothing on the free plan. It creates contacts from your email and calendar, so your list begins to fill without typing.
 
@@ -233,7 +233,7 @@ folk is a good fit if your next project usually comes from someone you already k
 - **Best for:** Video teams and photographers with complex shoots
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with three seats minimum, so $36 for three
 
-A shoot involves a call sheet, a crew, rented equipment and a location, all with their own deadlines. monday CRM lets you build boards for each of those and keep them beside your sales pipeline.
+monday CRM is a sales CRM made up of boards that you can set up for different kinds of work. A shoot involves a call sheet, a crew, rented equipment and a location, all with their own deadlines. You can build boards for each of those and keep them beside your sales pipeline.
 
 Freelancers can join as free viewers. They can check the schedule without changing it, and you don't pay for extra seats.
 
@@ -309,7 +309,7 @@ Copper is a good option if your whole studio uses Google. Expect to need Profess
 - **Best for:** Studios that manage everything from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly, or $147 for three
 
-Streak adds a pipeline directly to Gmail. When an enquiry arrives, you add it to a board in your inbox and move it along as the conversation develops. There's no separate app to open.
+Streak is a CRM built into Gmail as a set of pipelines. When an enquiry arrives, you add it to a board in your inbox and move it along as the conversation develops. There's no separate app to open.
 
 It also shows you who has opened your emails. That's helpful after you've sent a quote, because you can time your follow-up for when the client has seen it.
 
@@ -345,7 +345,7 @@ Streak is easy to adopt if you already work in Gmail, but it has one of the high
 - **Best for:** Studios that want simple contact tracking and reminders
 - **Pricing:** $15 per user a month, plus tax, or $45 for three
 
-Less Annoying CRM has one plan with every feature included. The interface is plain, and it concentrates on contacts, tasks and pipelines.
+Less Annoying CRM is a simple CRM for small businesses that concentrates on contacts, tasks and pipelines. The interface is plain, and there's one plan with every feature included.
 
 Its most useful feature for a studio is the daily email. Each morning, you get a list of the people you need to contact. If you promised a client a call today, you'll see the reminder even in the middle of a large project.
 

@@ -247,6 +247,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-vs-close-math",
+      "claim": "Five Omniscient seats: 5 x $59 = $295; five Close Essentials seats: 5 x $35 = $175; $295 - $175 = $120 more",
+      "status": "math",
+      "evidence": "Arithmetic on the prices in this log"
     }
   ]
 }

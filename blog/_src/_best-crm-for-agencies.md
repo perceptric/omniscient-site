@@ -188,7 +188,7 @@ A small agency on a tight budget should start with Attio's free plan. When the t
 - **Best for:** Marketing agencies that already set up HubSpot for clients
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot combines a CRM with marketing tools, so your newsletter, website forms and sales pipeline share one contact list. Someone can download a case study, join your mailing list and become a deal without being entered twice.
+HubSpot is a CRM platform that also covers marketing and customer service. For an agency, that means your newsletter, website forms and sales pipeline share one contact list. Someone can download a case study, join your mailing list and become a deal without being entered twice.
 
 There's a practical benefit if you manage HubSpot for clients. Using it in your own agency gives the team regular practice, and you can try a workflow yourselves before you recommend it.
 
@@ -226,7 +226,7 @@ HubSpot is a natural fit for marketing agencies, especially those whose clients 
 - **Best for:** Agencies where every sale turns into a project
 - **Pricing:** Standard is $17 per seat a month and Pro is $28, billed yearly
 
-monday CRM manages deals on the same kind of boards that teams use for project work. When you win a pitch, the brief, deadlines and people can go straight onto a project board, so the delivery team doesn't have to ask sales for the details.
+monday CRM is the sales version of monday.com, a tool for managing work on boards. Deals sit on the same kind of boards that teams use for projects. When you win a pitch, the brief, deadlines and people can go straight onto a project board, so the delivery team doesn't have to ask sales for the details.
 
 With clients and projects in one place, you can also see which work is about to finish. That tells you who to speak to about the next project while the current one is still going well.
 
@@ -260,7 +260,7 @@ This is the strongest option here for running sales and projects together. Three
 - **Best for:** Small studios that want sales, projects and accounting connected
 - **Pricing:** Free for two users, then Starter is $18 per user a month and Growth is $36, billed yearly
 
-Capsule covers similar ground to monday CRM in a simpler package. You get a sales pipeline, plus project boards for the work that follows a win.
+Capsule is a CRM for small businesses that covers contacts, sales pipelines and projects. It does some of the same work as monday CRM in a simpler package, with project boards for the work that follows a win.
 
 It also connects to Xero and QuickBooks. That helps the person who talks to the client know where the account stands before agreeing to more work.
 
@@ -373,7 +373,7 @@ Pick Pipedrive if pitching is a large part of your week and you want a clear pro
 - **Best for:** Agencies that want client records filled in for them
 - **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly
 
-Salesflare builds client records from the emails, meetings and signatures you already have. Contact details are added without anyone typing them, and a sidebar shows the record in Gmail, Outlook and LinkedIn.
+Salesflare is a CRM for small B2B teams that builds client records from the emails, meetings and signatures you already have. Contact details are added without anyone typing them, and a sidebar shows the record in Gmail, Outlook and LinkedIn.
 
 It also shows who on your team knows whom. Before you email a company you'd like to work with, you can check whether a colleague has a contact there and ask for an introduction.
 
@@ -410,7 +410,7 @@ Salesflare is a good match for a small agency whose CRM is always out of date. T
 - **Best for:** Very small agencies that work from Gmail
 - **Pricing:** Pro is $49 per user a month and Pro+ is $69, billed yearly
 
-Streak adds a CRM to Gmail itself. Your pipelines open next to your inbox and look much like a spreadsheet, with a row for each deal and columns for whatever you want to track.
+Streak is a CRM that runs inside Gmail. Your pipelines open next to your inbox and look much like a spreadsheet, with a row for each deal and columns for whatever you want to track.
 
 Since you can create as many pipelines as you need, an agency might use one for pitches, one for partners and another for press contacts.
 

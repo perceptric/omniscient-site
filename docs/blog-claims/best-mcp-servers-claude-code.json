@@ -115,6 +115,12 @@
       "claim": "HubSpot, Attio, Close and Pipedrive have MCP servers",
       "status": "supported",
       "evidence": "docs/blog-claims/best-mcp-servers.json (vendor pages read December 30, 2026)"
+    },
+    {
+      "id": "what-they-are",
+      "claim": "GitHub is a platform where developers store code and work on it together; Playwright is a framework for web automation and testing, from Microsoft; Chrome DevTools is a set of web developer tools built into Chrome; Sentry is a monitoring service that records app errors; Stripe is a platform for accepting payments and managing billing; Firecrawl is a web scraping service",
+      "status": "supported",
+      "evidence": "https://docs.github.com/en/get-started/start-your-journey/what-is-github, https://raw.githubusercontent.com/microsoft/playwright/main/README.md, https://developer.chrome.com/docs/devtools/overview, https://sentry.io/welcome/, https://stripe.com and https://docs.firecrawl.dev/mcp-server.md (read December 31, 2026)"
     }
   ]
 }

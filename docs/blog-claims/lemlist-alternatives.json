@@ -169,6 +169,12 @@
       "claim": "Apollo: included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
+    },
+    {
+      "id": "what-mailshake-is",
+      "claim": "Mailshake is sales engagement and automation software",
+      "status": "supported",
+      "evidence": "https://mailshake.com/ (read December 31, 2026)"
     }
   ]
 }

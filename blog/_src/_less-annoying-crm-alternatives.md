@@ -67,7 +67,7 @@ The others in the chart cost more than your current bill, so weigh the price aga
 - **Best for:** Small teams that want automation and still like having people to ask
 - **Pricing:** Per user a month, billed yearly: Foundation $13, Growth $25, Pro $42, Business $59 and Enterprise $79. The 14-day trial doesn't need a card
 
-[Nutshell](https://www.nutshell.com/) is the closest match for a team that likes Less Annoying CRM and needs more from it. It keeps the parts that make a small CRM comfortable: unlimited contacts, free live support on every plan, and help moving your data at no charge.
+[Nutshell](https://www.nutshell.com/) is a CRM and email marketing tool for small and mid-sized sales teams. It's the closest match for a team that likes Less Annoying CRM and needs more from it. It keeps the parts that make a small CRM comfortable: unlimited contacts, free live support on every plan, and help moving your data at no charge.
 
 On top of that, you get tools to bring in leads and follow up with them. Forms, landing pages and web chat come with every plan. Email marketing is an add-on that uses the same contacts, at $12 a month for up to 500 people, so the sign shop could stop paying for a separate newsletter tool.
 
@@ -100,7 +100,7 @@ Choose Nutshell if you want the smoothest step up. It's less suited to teams tha
 - **Best for:** Firms whose work begins once the deal is won
 - **Pricing:** Free for 2 users and 250 contacts. Per user a month, billed yearly: Starter $18, Growth $36, Advanced $54 and Ultimate $72
 
-[Capsule](https://capsulecrm.com/) connects the sale to the job that follows. A won quote can move to a project board, and for the sign shop the stages might be design, permit, print and install. Everyone can see where each job stands without a second tool.
+[Capsule](https://capsulecrm.com/) is a CRM for small businesses that covers contacts, sales pipelines and projects. That connects the sale to the job that follows. A won quote can move to a project board, and for the sign shop the stages might be design, permit, print and install. Everyone can see where each job stands without a second tool.
 
 It also links to Xero and QuickBooks, so invoices stay connected to customers. One point to check before you switch: automatic email logging starts on Growth. Since Less Annoying CRM already logs your email, the $18 Starter plan would be a step back.
 
@@ -220,7 +220,7 @@ Choose Pipedrive if someone on your team asks for a forecast each week. If you t
 - **Best for:** Teams that do as much marketing as selling
 - **Pricing:** Free for 2 users. Starter is from $20 a seat a month, and Professional is $90 to $100 plus $1,500 for onboarding
 
-[HubSpot](https://www.hubspot.com/) keeps forms, newsletters and deals on one set of contacts. When someone asks for a quote, you can see that they've already read three of your emails, which helps you start a better conversation.
+[HubSpot](https://www.hubspot.com/) is a CRM platform with tools for marketing, sales and customer service. Forms, newsletters and deals all use one set of contacts. When someone asks for a quote, you can see that they've already read three of your emails, which helps you start a better conversation.
 
 The free plan and Starter are reasonable for a small team. Before you commit, look at Professional too, because the sequences and forecast that many teams move for are only available there.
 
@@ -253,7 +253,7 @@ Choose HubSpot if newsletters and web forms bring in much of your business. If y
 - **Best for:** People who rely on staying in touch with a wide network
 - **Pricing:** One plan at $29.90 a seat a month billed yearly, or $35.90 monthly. The 14-day trial doesn't need a card
 
-[Nimble](https://www.nimble.com/) also keeps pricing simple, with one plan for everyone. It's organized around people more than deals. It brings contacts together from your inbox and social profiles, and reminds you to get in touch weekly, monthly or on a schedule you choose.
+[Nimble](https://www.nimble.com/) is a contact-focused CRM that works with Google Workspace and Microsoft 365. It's organized around people more than deals, and like Less Annoying CRM, it has one plan for everyone. It brings contacts together from your inbox and social profiles, and reminds you to get in touch weekly, monthly or on a schedule you choose.
 
 Unlike Less Annoying CRM, it can write and send a series of follow-up emails from your own address. A browser extension also brings your contacts into Gmail, Outlook and social sites.
 
@@ -286,7 +286,7 @@ Choose Nimble if you want one plan and your business depends on relationships. T
 - **Best for:** B2B teams that want contacts filled in from their email
 - **Pricing:** Per user a month, billed yearly: Growth $29, Pro $49 and Enterprise $99, with at least 5 users on Enterprise. The 30-day trial doesn't need a card
 
-[Salesflare](https://salesflare.com/) solves a specific problem in Less Annoying CRM, where someone has to create a contact before any email is logged. It reads the messages and signatures in your inbox and fills in people and companies for you.
+[Salesflare](https://salesflare.com/) is a B2B CRM for small teams that fills in contact details from email and calendars. In Less Annoying CRM, someone has to create a contact before any email is logged. Salesflare solves that problem. It reads the messages and signatures in your inbox and fills in people and companies for you.
 
 A sidebar works inside Gmail, Outlook and LinkedIn, and shows who on your team already knows someone. It's made for selling to companies, so the sign shop would find it more useful for hotel chains than for local walk-in customers.
 
@@ -319,7 +319,7 @@ Choose Salesflare if manual data entry is what slows you down. If your customers
 - **Best for:** Sales teams that make a lot of calls
 - **Pricing:** Per user a month, billed yearly: Solo $9 for one person, Essentials $35, Growth $99 and Scale $139. Calls and texts are extra
 
-[Close](https://www.close.com/) puts the phone inside the CRM. Reps call, text and email from one screen, and each conversation is logged to the lead. With Less Annoying CRM, you'd need a separate phone system for this.
+[Close](https://www.close.com/) is a sales CRM with a phone, email and texting built in. Reps call, text and email from one screen, and each conversation is logged to the lead. With Less Annoying CRM, you'd need a separate phone system for this.
 
 On Growth, a Power Dialer works through a list of numbers for you, and workflows send emails and texts between calls. That's worth the price for a rep who makes thirty calls in a morning.
 
@@ -352,7 +352,7 @@ Choose Close if your team is on the phone every day. If you only call a few cust
 - **Best for:** Small teams that want calling and chat at a low price
 - **Pricing:** Per user a month, billed yearly: Growth $9, Pro $39 and Enterprise $59. There's a 14-day trial
 
-[Freshsales](https://www.freshworks.com/crm/) has a low first price for a CRM with a phone, chat and email built in. Growth gives you a deal board, email templates, custom fields and simple workflows.
+[Freshsales](https://www.freshworks.com/crm/) is a sales CRM from Freshworks that combines deals with phone, chat and email. The first paid plan, Growth, has a low price for a CRM with all of those built in. It gives you a deal board, email templates, custom fields and simple workflows.
 
 For the sign shop, Growth would cost $36 a month, which is $24 less than today. Check what's missing before you move for the saving, though: email sequences start on Pro and forecasting insights on Enterprise.
 
@@ -384,7 +384,7 @@ Choose Freshsales if you want built-in calling on a small budget. If you need se
 - **Best for:** Teams with someone who enjoys setting up software
 - **Pricing:** Free for 3 users. Per user a month, billed yearly: Standard [$14](https://www.zoho.com/crm/zohocrm-pricing.html), Professional $23 and Enterprise $40
 
-[Zoho CRM](https://www.zoho.com/crm/) covers most of what the other tools here do, and it lets you adjust nearly all of it. Follow-up cadences and a sales forecast both come with Standard, the first paid plan, which is earlier than on most CRMs.
+[Zoho CRM](https://www.zoho.com/crm/) is a full sales CRM from Zoho, which makes many other business apps too. It covers most of what the other tools here do, and it lets you adjust nearly all of it. Follow-up cadences and a sales forecast both come with Standard, the first paid plan, which is earlier than on most CRMs.
 
 The trade-off is setup. Someone has to choose the fields, layouts and rules, and keep them tidy as the team grows. In a small business that's often the owner, so be realistic about the time you have.
 
@@ -417,7 +417,7 @@ Choose Zoho CRM if you want a lot of features and have time to arrange them. If 
 - **Best for:** Service businesses that want to automate everything from inquiry to invoice
 - **Pricing:** From $299 a month, or $2,988 for the year, with two users included. More users are $39 a month each, and a setup package is required
 
-[Keap](https://keap.com/) connects the steps around a sale. Someone fills in a form, gets a text, books an appointment and later receives an invoice, all from one system.
+[Keap](https://keap.com/) is a CRM and marketing automation platform for small businesses. It connects the steps around a sale. Someone fills in a form, gets a text, books an appointment and later receives an invoice, all from one system.
 
 It can save a service business hours of routine work. It's also a serious commitment, because the price is high for a small team and you have to buy help with the setup.
 

@@ -118,7 +118,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Bigger companies that run on Microsoft
 - **Pricing:** Professional is $65 per user a month, paid yearly. Enterprise is $105
 
-Dynamics 365 Sales is Microsoft's own CRM, and it has the closest connection to Teams of any tool here. Copilot, Microsoft's AI assistant, can offer tips during a call. It can also help set up a deal room, a shared space for everyone working on one deal.
+Dynamics 365 Sales is Microsoft's own CRM for managing leads, customers and deals. It has the closest connection to Teams of any tool here. Copilot, Microsoft's AI assistant, can offer tips during a call. It can also help set up a deal room, a shared space for everyone working on one deal.
 
 Read the licensing details carefully. The pricing page says those Copilot features in Teams need additional licenses. Microsoft's documentation says Enterprise and Premium include some call insights in Teams, so Enterprise is the plan to ask about. Request a quote that lists every license you'd need.
 
@@ -156,7 +156,7 @@ Dynamics 365 Sales suits companies with an IT department and a budget for setup.
 - **Best for:** Teams that want alerts, tasks and support tickets in Teams
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a shared platform for sales, marketing and support. In Teams, it can send you notifications and turn a message into a task or a ticket. If someone writes "can you send Halvorsen the new price list?", you can assign that request to a person before it's forgotten.
+HubSpot is a CRM platform that sales, marketing and support teams share. In Teams, it can send you notifications and turn a message into a task or a ticket. If someone writes "can you send Halvorsen the new price list?", you can assign that request to a person before it's forgotten.
 
 You can also add Teams links to the meetings people book with you.
 
@@ -196,7 +196,7 @@ HubSpot is the best choice here for alerts and quick tasks, and it doesn't need 
 - **Best for:** Smaller teams that want a flexible CRM with call recording
 - **Pricing:** Free for three seats. Call recording is on Pro, from $100 a month with one seat
 
-Attio lets you shape the CRM around your business. On Pro, you could add your own record types for building sites or suppliers. Contacts and companies are created from your email and calendar.
+Attio is a CRM with customizable records that you can shape around your business. On Pro, you could add your own record types for building sites or suppliers. Contacts and companies are created from your email and calendar.
 
 Its recorder joins scheduled Teams meetings, transcribes them, and links the transcript to the right person, company and deal.
 
@@ -234,7 +234,7 @@ Attio is a very good CRM for a small team without strict IT rules. Twelve people
 - **Best for:** Logging Teams calls on a small budget
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is an affordable sales CRM with forms, web chat and landing pages built in. It connects directly to Teams and logs each meeting to the right lead, person or company, so you can see when you last spoke and who took part.
+Nutshell is a sales CRM with forms, web chat and landing pages built in. It connects directly to Teams and logs each meeting to the right lead, person or company, so you can see when you last spoke and who took part.
 
 Transcripts and AI summaries are available as well, though the number you get depends on your plan. Ask about that figure if your team has a lot of calls.
 
@@ -347,7 +347,7 @@ Capsule is a good match for a small team with a few alerts in mind and work to d
 - **Best for:** Teams that want a CRM built from their conversations
 - **Pricing:** Professional is $60 a month per agent, billed yearly
 
-Day AI uses your meetings and emails to keep the CRM up to date. Its notetaker joins Teams calls, and an AI agent turns what was said into deal updates.
+Day AI is an AI CRM that builds its records from your meetings and emails and keeps them up to date. Its notetaker joins Teams calls, and an AI agent turns what was said into deal updates.
 
 Pricing is per agent. Once your workspace has a Professional agent, teammates can join for free and their meetings are captured too.
 
@@ -383,7 +383,7 @@ Day AI is worth considering if your team rarely updates a CRM by hand. It starts
 - **Best for:** Outlook teams that want to start for free
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM with unlimited seats on every plan. It syncs your Outlook email and calendar, keeps deals up to date from your conversations, and includes a call recorder even on the free plan.
+Clarify is an AI CRM that creates customer records from your emails, calendar and recorded meetings. Every plan has unlimited seats. It syncs your Outlook email and calendar, keeps deals up to date from your conversations, and includes a call recorder even on the free plan.
 
 It's last on this list because of one open question. Clarify's website describes capturing Zoom and Google Meet calls, and its integrations and pricing pages don't mention Teams. Ask the company before you plan around it.
 

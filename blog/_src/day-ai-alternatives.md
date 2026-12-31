@@ -245,7 +245,7 @@ Attio is a strong choice if someone on your team enjoys building systems. If you
 - **Best for:** Growing teams that want to replace several tools
 - **Pricing:** [Custom](https://www.lightfield.com/pricing), billed yearly. An extra capture seat is $200 a month
 
-Lightfield combines a CRM, a call recorder and an email sequencer, so it can replace two or three subscriptions. Its agents are the closest match to Day AI's: you describe a job in plain words, and the agent carries it out. You can also build the steps yourself in a workflow:
+Lightfield is an AI CRM with a call recorder and an email sequencer included, so it can replace two or three subscriptions. Its agents are the closest match to Day AI's: you describe a job in plain words, and the agent carries it out. You can also build the steps yourself in a workflow:
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](/assets/blog/lightfield-crm-review/lightfield-workflow.webp "Building a workflow. Image: Lightfield docs")
 
@@ -284,7 +284,7 @@ Lightfield is worth a call if you already pay for a CRM, a recorder and an outre
 - **Best for:** Teams where most people speak with customers
 - **Pricing:** [Free, then $40 a month for the whole workspace](https://www.clarify.ai/pricing), billed yearly. Growth starts at $1,000
 
-Clarify is an AI CRM with unlimited seats on every plan. It captures email, calendar events and calls, then uses what was said to keep your deals up to date.
+Clarify is a CRM that uses AI to build and update its records. It captures email, calendar events and calls, then uses what was said to keep your deals up to date. Every plan has unlimited seats.
 
 You pay for AI work with credits. Recording a call is free, and a summary uses 30 credits. Starter's 5,000 credits cover about 166 summaries a month if you spend them on nothing else, or about 33 for each of five people.
 
@@ -322,7 +322,7 @@ For a large team on a small budget, Clarify is a good first choice, because $40 
 - **Best for:** Funded startups that want help running their outreach
 - **Pricing:** [$10,000 upfront in credits](https://www.monaco.com/pricing), then you pay each month for what you use
 
-Monaco combines a sales platform with hands-on help. It builds your list of target accounts, and one of its account executives works with you to plan and run the outreach.
+Monaco is an AI sales platform for startups that combines a CRM, a contact database and outreach. It also comes with hands-on help. The software builds your list of target accounts, and one of Monaco's account executives works with you to plan and run the outreach.
 
 You start with companies that have already been scored. The strongest matches get an A and a "Burning" label, so it's clear where to begin:
 

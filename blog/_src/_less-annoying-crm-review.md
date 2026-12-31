@@ -17,12 +17,6 @@ This review will help you answer that. It covers what you get, how email logging
 
 It's based on Less Annoying CRM's pricing, tour, integration and comparison pages and its help center, read in December 2026.
 
-## Is Less Annoying CRM worth it?
-
-**Less Annoying CRM is a good CRM for a small business that wants contacts, follow-ups and a simple pipeline in one place, with a person to call when you're stuck. It's the wrong one if you want AI, a sales forecast, or emails that send themselves.**
-
-The low price and free phone support make it especially good for teams leaving a spreadsheet. The trade-off is that there's no higher plan to move to, so if you need more, you'll have to switch tools.
-
 ## What is Less Annoying CRM?
 
 Less Annoying CRM is a contact and sales tracker for small businesses. Two brothers started it in 2009. The company is self-funded and says more than 10,000 small businesses use it.
@@ -30,6 +24,12 @@ Less Annoying CRM is a contact and sales tracker for small businesses. Two broth
 ![Less Annoying CRM homepage](tool:lessannoyingcrm.com)
 
 Each contact has a page with notes, emails, meetings, files and tasks. You can add people to a pipeline, which is a set of stages such as "Quoted" and "Won", and see everyone as a list or on a drag-and-drop board.
+
+## Is Less Annoying CRM worth it?
+
+**Less Annoying CRM is a good CRM for a small business that wants contacts, follow-ups and a simple pipeline in one place, with a person to call when you're stuck. It's the wrong one if you want AI, a sales forecast, or emails that send themselves.**
+
+The low price and free phone support make it especially good for teams leaving a spreadsheet. The trade-off is that there's no higher plan to move to, so if you need more, you'll have to switch tools.
 
 ## Who is Less Annoying CRM for?
 

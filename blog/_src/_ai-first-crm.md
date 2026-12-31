@@ -91,7 +91,7 @@ HubSpot with Claude | hubspot.com | A classic CRM that you talk to from an AI ap
 - **Best for:** B2B teams that want one CRM for the whole sales motion
 - **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise has a custom price
 
-[Omniscient](/) is an agentic CRM that takes the first step from the moment you start looking for customers. You describe the companies you want in a sentence, and Otto, its AI agent, returns a list of people with verified work emails.
+[Omniscient](/) is an agentic CRM for B2B teams, which means it has an AI agent that finds leads, runs outreach and keeps deals up to date. You describe the companies you want in a sentence, and Otto, its AI agent, returns a list of people with verified work emails.
 
 Once conversations begin, every email, call and meeting goes into one shared memory, called [Omniscience](/product/omniscience/). On Pro, Otto uses it to prepare meetings, draft follow-ups and answer questions such as "Who asked for Portuguese this year?" It also suggests changes to your deals:
 
@@ -179,9 +179,9 @@ Lightfield is worth a call if you're paying for a CRM, a recorder and an outreac
 - **Best for:** Teams that want to design their own system
 - **Pricing:** Free for up to 3 seats. Plus is $40 a month with one seat, then $35 each. Pro is $100 with one seat, then $79 each. All billed yearly
 
-[Attio](https://attio.com/pricing) creates your first records from your email and calendar, so you don't start with an empty CRM. Its assistant, Ask Attio, answers questions about your data on every plan, including the free one.
+[Attio](https://attio.com/pricing) is a customizable CRM where you choose which records and fields to keep. It creates your first ones from your email and calendar, so you don't start with an empty CRM. Its assistant, Ask Attio, answers questions about your data on every plan, including the free one.
 
-You decide what to track. The translation agency could add fields for languages, word counts and deadlines, then build agents that fill them in. This takes some planning, and the result matches the way you work.
+The translation agency could add fields for languages, word counts and deadlines, then build agents that fill them in. This takes some planning, and the result matches the way you work.
 
 Here are Attio's main features:
 
@@ -212,7 +212,7 @@ Attio is the best starting point if you want to learn what AI-first feels like a
 - **Best for:** Small sales teams with many colleagues who only need to look things up
 - **Pricing:** Turbo is $24 a month per agent, Professional is $60 and Executive is $200, billed yearly. Super is $800, on yearly plans only
 
-[Day AI](https://day.ai/) is organized around agents. Each one has a name, a job title and a description of its work, and it asks for approval before anything goes out.
+[Day AI](https://day.ai/) is an AI CRM that you run through agents, which are AI assistants with a set job. Each one has a name, a job title and a description of its work, and it asks for approval before anything goes out.
 
 The agents use a memory built from email, calendar, meetings and Slack. You pay for each agent, and teammates join for free once you have a Professional agent or higher. Their meetings and emails are still captured, which keeps the memory complete.
 
@@ -245,7 +245,7 @@ Day AI makes sense if one or two people run sales and everyone else needs answer
 - **Best for:** Teams that want to keep the CRM they have
 - **Pricing:** Your [HubSpot plan](https://www.hubspot.com/pricing/sales) plus a paid Claude plan for each person
 
-You may not need to switch at all. Many CRMs can now be connected to an AI app, and HubSpot has a [connector for Claude](https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude) that works on every HubSpot plan.
+HubSpot is a CRM platform for marketing, sales and customer service, and Claude is an AI assistant. A [connector for Claude](https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude) links the two, and it works on every HubSpot plan. Many other CRMs can now be connected to an AI app too, so you may not need to switch at all.
 
 You type a request such as "Add a note to the Kessel deal: they also want Portuguese, by June 1", and Claude finds the deal and makes the change. It can also read past emails, calls and notes, so you can ask what a client said last month.
 

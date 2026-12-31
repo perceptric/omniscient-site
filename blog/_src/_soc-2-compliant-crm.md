@@ -163,7 +163,7 @@ Pipedrive is a very good option if you want an easy CRM that also gives your adm
 - **Best for:** Selling to banks, hospitals and other large organizations
 - **Pricing:** Basic is $12 per seat a month billed yearly, with three seats minimum
 
-monday CRM puts deals on flexible boards that you can change yourself. It also has the longest list of certifications here.
+monday CRM is a sales CRM built on flexible boards that you can change yourself. It also has the longest list of certifications here.
 
 Its [trust center](https://monday.com/trustcenter) lists SOC 1, SOC 2 Type II and SOC 3 reports, several ISO certificates and a HIPAA agreement for health data.
 
@@ -200,7 +200,7 @@ Choose monday CRM if security questionnaires are a regular part of your sales pr
 - **Best for:** Small teams that want SOC 2 without a large bill
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM for small businesses that has passed a [SOC 2 Type 2 audit](https://www.nutshell.com/security).
+Nutshell is a sales CRM for small businesses, with email marketing tools alongside the pipeline. The company has passed a [SOC 2 Type 2 audit](https://www.nutshell.com/security).
 
 The security page is clear and answers many common questions. It says data is encrypted, backups run daily, weekly and monthly, and Nutshell's staff can't see your password.
 
@@ -279,7 +279,7 @@ Clarify is a great place to start if your customers are in the US and you want A
 - **Best for:** Teams that want an AI agent to run their CRM
 - **Pricing:** Professional is $60 a month per agent, billed yearly
 
-Day AI builds customer records from your meetings and emails, and its AI agent looks after your deals. Its [SOC 2 Type II report](https://day.ai/trust) is available under an NDA, including to people who are still deciding whether to buy. You enter your email, and the security team replies.
+Day AI is an AI CRM that builds customer records from your meetings and emails, with an AI agent that looks after your deals. Its [SOC 2 Type II report](https://day.ai/trust) is available under an NDA, including to people who are still deciding whether to buy. You enter your email, and the security team replies.
 
 The same page lists the companies it shares data with and how long it keeps information. Security teams often ask for both.
 
@@ -315,7 +315,7 @@ Day AI is a solid option if you want an agent to handle CRM work and a customer 
 - **Best for:** Startups that want email, Slack and calls saved automatically
 - **Pricing:** Custom, through its sales team, and billed yearly
 
-Lightfield captures your emails, Slack messages and meetings, then suggests what to update in the CRM. Its pricing page lists [SOC 2 Type II and HIPAA](https://lightfield.com/pricing).
+Lightfield is an AI CRM that captures your emails, Slack messages and meetings, then suggests what to update on your records. Its pricing page lists [SOC 2 Type II and HIPAA](https://lightfield.com/pricing).
 
 An ISO 27001 badge appears there too, marked "coming soon". Don't include that one in a questionnaire until the certificate is available.
 
@@ -352,7 +352,7 @@ Lightfield is worth a call if you want one tool to replace a CRM, a call recorde
 - **Best for:** Companies that want many tools from one vendor
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is one part of a large set of business apps that includes email, accounting and invoicing. Its [compliance page](https://www.zoho.com/compliance.html) says SOC 2 covers all of its cloud services. If you use several Zoho apps, you may be able to answer for all of them at once.
+Zoho CRM is a sales CRM and one part of a large set of Zoho business apps that includes email, accounting and invoicing. Zoho's [compliance page](https://www.zoho.com/compliance.html) says SOC 2 covers all of its cloud services. If you use several Zoho apps, you may be able to answer for all of them at once.
 
 It also has data centers in Amsterdam and Dublin, which helps with customers in the EU.
 

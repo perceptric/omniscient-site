@@ -108,7 +108,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Consultants with a big network
 - **Pricing:** Standard is $24 a month and Premium is $48, billed yearly
 
-folk lets you sort people into groups, such as "sends me work" or "former colleagues". You can write to a whole group at once, with each email personalized, so keeping in touch with many people takes less time.
+folk is a contact-focused CRM for looking after your relationships. You can sort people into groups, such as "sends me work" or "former colleagues". You can also write to a whole group at once, with each email personalized, so keeping in touch with many people takes less time.
 
 It also brings in contacts from LinkedIn and WhatsApp, where many consultants keep up with clients.
 
@@ -144,7 +144,7 @@ folk is a very good choice if your next client is probably someone you already k
 - **Best for:** Consultants who write, speak or run a newsletter
 - **Pricing:** Free for up to two users. Starter is from $20 per seat a month
 
-HubSpot is useful when people find you through your content. You get forms, a booking link and a pipeline [for free](https://www.hubspot.com/products/sales). When someone reads an article and fills in your form, they're added to your CRM, and you can invite them to book a call.
+HubSpot is a CRM platform with marketing, sales and customer service tools. It's useful when people find you through your content. You get forms, a booking link and a pipeline [for free](https://www.hubspot.com/products/sales). When someone reads an article and fills in your form, they're added to your CRM, and you can invite them to book a call.
 
 Here are HubSpot's main features:
 
@@ -180,7 +180,7 @@ HubSpot is the best free CRM here for consultants with inbound leads. If most of
 - **Best for:** Consultants who want something simple
 - **Pricing:** $15 a month for one person, plus tax
 
-Less Annoying CRM covers contacts, a calendar, tasks and a pipeline, with [one plan](https://www.lessannoyingcrm.com/pricing) that includes everything. Each morning, it emails you a list of who to follow up with, so you get the reminder even on days when you don't open the CRM.
+Less Annoying CRM is a small-business CRM with contacts, a calendar, tasks and a pipeline. There's [one plan](https://www.lessannoyingcrm.com/pricing), and it includes everything. Each morning, it emails you a list of who to follow up with, so you get the reminder even on days when you don't open the CRM.
 
 If you have a question, you can call or email the support team at no extra cost.
 
@@ -217,7 +217,7 @@ It's a safe pick if you've been putting off getting a CRM. If you'd like proposa
 - **Best for:** Consultants whose proposals turn into projects
 - **Pricing:** Starter is $18 a month and Growth is $36, billed yearly. There's a free plan for two users
 
-Capsule combines a sales pipeline with project boards. When a client accepts a proposal, you can turn it into a project with its own steps, and the history of the sale stays with it.
+Capsule is a CRM for small businesses that combines a sales pipeline with project boards. When a client accepts a proposal, you can turn it into a project with its own steps, and the history of the sale stays with it.
 
 It also connects to Xero and QuickBooks if you use either one for your accounting.
 
@@ -254,7 +254,7 @@ Capsule is a great fit if you want to follow work from proposal to finished proj
 - **Best for:** Getting your first CRM for free
 - **Pricing:** Free for one user. [Express is $7 a month](https://www.bigin.com/pricing.html) and Premier is $12, billed yearly
 
-Bigin's free plan is made for someone who works alone. You get a pipeline, a booking page, web forms and a built-in phone, so a prospect can find a time with you and you can call them from the same tool.
+Bigin is Zoho's CRM for small businesses, built around simple pipelines. The free plan is made for someone who works alone. You get a pipeline, a booking page, web forms and a built-in phone, so a prospect can find a time with you and you can call them from the same tool.
 
 Here are Bigin's main features:
 
@@ -289,7 +289,7 @@ Bigin is a good place to begin while your client list is short. Import only the 
 - **Best for:** Staying in touch with people
 - **Pricing:** Starts at $12 a month, billed yearly
 
-Dex is a personal CRM. It brings together your contacts from LinkedIn, email, calendar and WhatsApp, then reminds you when you haven't talked to someone in a while. It keeps track of birthdays as well, which can be a natural reason to write.
+Dex is a personal CRM, which means an app for keeping track of the people you know. It brings together your contacts from LinkedIn, email, calendar and WhatsApp, then reminds you when you haven't talked to someone in a while. It keeps track of birthdays as well, which can be a natural reason to write.
 
 There are no deals or proposals. The focus is on keeping relationships active over many years.
 
@@ -325,7 +325,7 @@ Dex suits consultants whose work comes from relationships and who keep proposals
 - **Best for:** Consultants who do everything in Gmail
 - **Pricing:** $49 a month for one person, billed yearly
 
-With Streak, each proposal is a row in your Gmail inbox, and clicking it shows all the emails behind it. It can also write a meeting agenda from the history of a deal, which helps when you're going straight from one call to the next.
+Streak is a CRM built into Gmail. Each proposal is a row in your inbox, and clicking it shows all the emails behind it. Streak can also write a meeting agenda from the history of a deal, which helps when you're going straight from one call to the next.
 
 Here are Streak's main features:
 
@@ -359,7 +359,7 @@ Streak is a good choice if you work from your inbox all day and are happy to pay
 - **Best for:** Consultants who spend much of the day in meetings
 - **Pricing:** Free, then $40 a month, billed yearly
 
-Clarify works as a notetaker and a CRM. It records your calls, writes the summaries, and saves your emails and contacts to the right record. The [free plan](https://www.clarify.ai/pricing) has enough credits for about 33 summaries a month, which may be all one consultant needs.
+Clarify is an AI CRM that builds its records from your email, calendar and recorded meetings. It works as a notetaker too. It records your calls, writes the summaries, and saves your emails and contacts to the right record. The [free plan](https://www.clarify.ai/pricing) has enough credits for about 33 summaries a month, which may be all one consultant needs.
 
 Here are Clarify's main features:
 

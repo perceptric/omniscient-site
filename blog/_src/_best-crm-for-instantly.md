@@ -127,7 +127,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Finding out whether you need another tool at all
 - **Pricing:** Included with Hypergrowth, at $107 a month billed monthly
 
-Instantly has a CRM of its own, and it's listed on the Hypergrowth plan. If you're already on that plan, it's worth trying before you pay for anything else.
+Instantly CRM is the sales CRM that Instantly makes to go with its own cold email tool. It's listed on the Hypergrowth plan. If you're already on that plan, it's worth trying before you pay for anything else.
 
 Emails, calls, texts and tasks arrive in one inbox. When someone asks to hear more, you can call them from your browser without opening another tool. The price covers unlimited seats, so adding a third salesperson costs nothing.
 
@@ -339,7 +339,7 @@ folk is a good home for a small agency's contacts, particularly if you've found 
 - **Best for:** A complete sales CRM on a small budget
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM for small businesses with free live support on every plan. Its Instantly connection covers what most teams need.
+Nutshell is a sales CRM and email marketing tool for small businesses. Live support is free on every plan, and its Instantly connection covers what most teams need.
 
 A reply can create the person and a lead, be logged as an activity, and add a task so someone follows up that day. When a lead moves to another stage, that can start a new campaign.
 
@@ -373,7 +373,7 @@ Nutshell is a sensible pick for a team that wants a full CRM and a low bill. Kee
 - **Best for:** People who follow up from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
 
-Streak adds a sales pipeline inside Gmail. It calls each deal a "box", and the boxes sit next to your inbox.
+Streak is a CRM that sits inside Gmail and adds a sales pipeline to it. It calls each deal a "box", and the boxes sit next to your inbox.
 
 When someone replies in Instantly, it can create or update a box and add their message as a comment. Moving a box to a new stage can start a campaign. Your reps can do all their follow-up from Gmail, with the reply attached to the deal.
 

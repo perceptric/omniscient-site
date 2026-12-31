@@ -61,7 +61,7 @@ Twenty | twenty.com | Agents, on your own server | What you pay for | [$9/user/m
 - **Best for:** Small teams with a lot of calls
 - **Pricing:** Free for any number of people, then $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM, and most of its AI is part of the free plan. It records your calls, summarizes them, and keeps your deals up to date from what was said.
+Clarify is an AI CRM that builds customer records from your email, calendar and meetings. Most of its AI is part of the free plan. It records your calls, summarizes them, and keeps your deals up to date from what was said.
 
 The limit is easy to understand. The whole team shares 1,000 credits a month, and a call summary uses 30. If you use credits for nothing else, that covers 33 calls a month, or about eight a week. When credits run out, calls are still recorded, but AI features pause until the next month. Filling in contact details never uses credits.
 
@@ -99,7 +99,7 @@ Clarify is the best free option for a team that spends much of its week on calls
 - **Best for:** Teams of up to three who already use Claude or ChatGPT
 - **Pricing:** Free for three seats, then $40 a month with one seat, billed yearly
 
-Attio builds your customer list from your email and calendar, and then lets you ask questions about it. You could start with "Which offices haven't we heard from since October?"
+Attio is a customizable CRM that creates your customer list from your email and calendar. You can then ask questions about that list, such as "Which offices haven't we heard from since October?"
 
 Each person gets 200 credits a month for questions, and the workspace has another 250 for workflows and similar tasks.
 
@@ -135,7 +135,7 @@ Attio is a good choice if you ask questions more often than you make calls, and 
 - **Best for:** Two people who want sales, marketing and support tools together
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot's free CRM includes its AI assistant, Breeze. It can research a company, prepare you for a sales call and summarize a customer's record. Before you visit a new office, you could ask what the company does and what you discussed last time.
+HubSpot is a CRM platform with tools for sales, marketing and customer support. The free version includes its AI assistant, Breeze, which can research a company, prepare you for a sales call and summarize a customer's record. Before you visit a new office, you could ask what the company does and what you discussed last time.
 
 You can also connect Claude or ChatGPT to the free CRM, as you can with Attio.
 
@@ -173,7 +173,7 @@ HubSpot is an excellent first CRM for two people who get leads through their web
 - **Best for:** Two people who expect to grow into a larger team
 - **Pricing:** Free for two users, then $25 per user a month
 
-Salesforce offers a free plan with AI that works from the first day. One click summarizes a customer's details, and another drafts an email based on their record. Salesforce says none of it needs technical setup.
+Salesforce Free Suite is the free version of Salesforce, a CRM platform for sales, service and marketing teams. Its AI works from the first day. One click summarizes a customer's details, and another drafts an email based on their record. Salesforce says none of it needs technical setup.
 
 Sales, support and basic marketing are all included. For the coffee machine company, a broken machine could be logged as a support case and a new office as a deal, both on the same account.
 
@@ -283,7 +283,7 @@ Brevo suits someone whose main job is sending newsletters and who also has a few
 - **Best for:** Teams with a developer
 - **Pricing:** Free on your own server, or $9 per user a month in the cloud, billed yearly
 
-Twenty is open source, so you can download it and run it on your own server at no license cost. It has AI agents that score your leads and draft follow-up emails, and there's no limit on users, records or fields.
+Twenty is an open source CRM, which means its code is public. You can download it and run it on your own server at no license cost. It has AI agents that score your leads and draft follow-up emails, and there's no limit on users, records or fields.
 
 Hosting it yourself still has costs. You pay for the server and the AI model, and someone has to install updates and fix problems.
 

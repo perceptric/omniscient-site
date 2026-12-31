@@ -117,7 +117,7 @@ Choose Omniscient if you want a CRM that keeps its own records up to date. If yo
 - **Best for:** Finding work emails and phone numbers
 - **Pricing:** Free plan with no time limit. Basic is $49 and Professional is $79 per seat a month, billed yearly
 
-[Apollo's extension](https://www.apollo.io/product/chrome-extension) is made for prospecting. While you're on a company's website, in your CRM or in Gmail, it shows contact details from Apollo's database. You can then add someone to a list or to an email sequence, which is a series of planned emails.
+Apollo is a sales platform where you can look up business contacts, then email or call them. [Its extension](https://www.apollo.io/product/chrome-extension) is made for prospecting. While you're on a company's website, in your CRM or in Gmail, it shows contact details from Apollo's database. You can then add someone to a list or to an email sequence, which is a series of planned emails.
 
 **Pros**
 
@@ -155,7 +155,7 @@ Choose Streak if your team is on Gmail and wants the CRM to be part of the inbox
 - **Best for:** Teams that already use Pipedrive
 - **Pricing:** Needs a Pipedrive account. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-This is an add-on from Google's own marketplace, so it opens in Gmail's side panel and doesn't use a Chrome extension. When you open an email, [Pipedrive shows](https://support.pipedrive.com/en/article/pipedrive-gmail-add-on) that person's details, deals, activities and notes. With no email open, you see your activities for today.
+Pipedrive is a sales CRM built around a visual pipeline, and this add-on shows its records inside Gmail. It comes from Google's own marketplace, so it opens in Gmail's side panel and doesn't use a Chrome extension. When you open an email, [Pipedrive shows](https://support.pipedrive.com/en/article/pipedrive-gmail-add-on) that person's details, deals, activities and notes. With no email open, you see your activities for today.
 
 **Pros**
 

@@ -11,6 +11,25 @@ RULES = [
     ("casual filler", r"\b(omg|lol|ka-ching|yikes|ugh|spoiler alert|believe me|trust me|congratulations|a ton of|super easy|okay, |please don't)\b"),
 ]
 
+# The first sentence under a tool must say what it is: "HubSpot is a CRM platform with...", never an opinion or a feature.
+KIND = re.compile(r"^(?:(?! (?:is|are) )(?:[^.:?!]|\.(?=\w))){1,70} (is|are) (an?|the|software|part of|one of|two|[A-Z][\w.]*(['’]s|s['’])) ")
+OPINION = re.compile(r"^(?:(?! (?:is|are) )(?:[^.:?!]|\.(?=\w))){1,70} (is|are) (an? |the |one of the )?(\w+, )?(very |more |most |only |third |CRM here)?(good|great|strong|best|better|sensible|solid|natural|practical|easy|easiest|simplest|cheapest|closest|useful|safe|fair|reasonable|worthwhile|logical|obvious|clear|familiar|adaptable|only|third|CRM here|smart|low-risk|step|lot) ?(choice|option|fit|pick|place|match|way|start|starting|replacement|alternative|to|in|on|for|of|CRM|tool)?\b")
+
+def tool_intros(lines):
+    """(line number, tool, first paragraph) for every tool section, which is a ### heading with a Pricing or Best for line."""
+    heads = [i for i, l in enumerate(lines) if re.match(r"#{2,3} ", l)] + [len(lines)]
+    for a, b in zip(heads, heads[1:]):
+        if not lines[a].startswith("### ") or not any(re.match(r"- \*\*(Pricing|Best for|Price)", l) for l in lines[a:b]):
+            continue
+        fence = False
+        for i in range(a + 1, b):
+            l = lines[i]
+            if l.startswith("```"):
+                fence = not fence
+            elif not fence and l.strip() and not re.match(r"[-!|>*<`]|#|\d+\. ", l.replace("**[", "[")):
+                yield i + 1, lines[a][4:], re.sub(r"[\[\]]|\*\*", "", l)
+                break
+
 def body(text):
     """The post without its frontmatter, code samples, sample emails (quoted lines) and links."""
     text = re.sub(r"\A---\n.*?\n---\n", lambda m: "\n" * m.group().count("\n"), text, flags=re.S)
@@ -29,6 +48,9 @@ def check(path):
     # Pictures (![...]) and spreadsheet references (Deals!F:F) aren't exclamation points.
     if sum(len(re.findall(r"!(?!\[|\$?[A-Z]+\$?\d*[:,)]|\$?[A-Z]+\$?\d)", l)) for l in lines) > 1:
         out.append("  more than one exclamation point")
+    for n, tool, first in tool_intros(lines):
+        if not KIND.match(first) or OPINION.match(first):
+            out.append(f"  line {n}: {tool}: open by saying what the tool is: {first[:90]}...")
     joined = "\n".join(lines)
     if kind in ("best-of", "alternatives"):
         for part in re.split(r"^### (?=\d+\. )", joined, flags=re.M)[1:]:
@@ -38,6 +60,9 @@ def check(path):
                 if not re.search(pattern, part, re.M):
                     out.append(f"  {tool}: no {label}")
     if kind == "review":
+        first = next((l for l in lines if l.startswith("## ")), "")
+        if not first.startswith("## What is "):
+            out.append(f"  the first section should be \"What is ...?\", before the verdict: {first}")
         for label, pattern in (("main features", r"main features"), ("Pros", r"^#+ Pros$"), ("Cons", r"^#+ Cons$"), ("pricing section", r"^## .*(cost|pric)")):
             if not re.search(pattern, joined, re.M | re.I):
                 out.append(f"  no {label}")

@@ -58,7 +58,7 @@ Omniscient | tryomniscient.com | Not listed | Not listed | [$234/month](/pricing
 - **Best for:** Reps who'd rather speak their notes than type them
 - **Pricing:** Foundation is $13 per user a month billed yearly
 
-Nutshell is a sales CRM with a phone app that covers most of what a field team needs. After a visit, a rep describes what happened out loud, and the AI fills in the details on the record.
+Nutshell is a sales CRM for small and mid-sized teams, with email marketing included. Its phone app covers most of what a field team needs. After a visit, a rep describes what happened out loud, and the AI fills in the details on the record.
 
 The app has a map view for planning visits when there are several shops to see. It can also scan a business card to create a new contact.
 
@@ -98,7 +98,7 @@ Nutshell is the best first choice for most field teams, because the map, card sc
 - **Best for:** Reps who often have no signal
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive's phone app keeps working offline on both iPhone and Android. A rep in a storeroom with no reception can open the customer and make changes, and the app updates once it reconnects.
+Pipedrive is a sales CRM built around a visual pipeline of deals. Its phone app keeps working offline on both iPhone and Android. A rep in a storeroom with no reception can open the customer and make changes, and the app updates once it reconnects.
 
 Its Nearby map shows contacts, companies and deals around you. It starts with a radius of 10 kilometers, about 6 miles, and you can search a wider area. That's useful for filling a gap when a visit is canceled.
 
@@ -136,7 +136,7 @@ Pipedrive is the safest choice for a team that covers a large area with patchy s
 - **Best for:** Teams that plan long routes
 - **Pricing:** Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40. RouteIQ starts at $9 more
 
-Zoho offers a dedicated route planner, RouteIQ, that works with its CRM. It puts your leads and customers on a map and builds an optimized route around your appointments. If you have eight shops to visit and one can only see you between 11 and 12, it works out the order for you.
+Zoho CRM is a full sales CRM for leads, contacts and deals. Zoho also offers a dedicated route planner, RouteIQ, that works with it. RouteIQ puts your leads and customers on a map and builds an optimized route around your appointments. If you have eight shops to visit and one can only see you between 11 and 12, it works out the order for you.
 
 Reps can change the route during the day, and check in when they arrive at a customer.
 
@@ -173,7 +173,7 @@ Zoho CRM with RouteIQ is the one to choose if driving time and fuel are your mai
 - **Best for:** Small teams that want something light
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
 
-Capsule is a simple CRM with a capable phone app on every plan, including the free one. It works offline and updates later, which makes it a good option for reps who visit rural shops or basements.
+Capsule is a simple CRM for small businesses that covers contacts, sales and projects. It has a capable phone app on every plan, including the free one. The app works offline and updates later, which makes it a good option for reps who visit rural shops or basements.
 
 When a rep calls a customer from the app, Capsule prompts for a note afterwards. Notes can be typed or recorded as audio. You can view a single customer's address on a map, but the app doesn't plan a route between several.
 
@@ -211,7 +211,7 @@ Capsule is a good match for a small team that wants the basics done well. If you
 - **Best for:** Field reps whose company already uses HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot's app keeps field reps on the same customer record as the office. Its caller ID shows which customer is ringing before you answer, and Breeze, its AI assistant, can answer questions about your deals and contacts from your phone.
+HubSpot is a CRM platform that sales, marketing and service teams share. Its app keeps field reps on the same customer record as the office. The app's caller ID shows which customer is ringing before you answer, and Breeze, its AI assistant, can answer questions about your deals and contacts from your phone.
 
 For sit-down meetings, a rep can start recording with one tap. Breeze takes notes and saves a summary to the CRM. Ask for permission before you record, since the rules differ from place to place.
 
@@ -247,7 +247,7 @@ HubSpot makes sense when the rest of the company already works in it. A team mad
 - **Best for:** Large field teams with someone to run the CRM
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100 billed yearly
 
-Salesforce is built for size. A company with 60 reps, a warehouse and a service crew can keep all of them on one system. The phone app starts on Starter, and the full offline mode starts on Pro Suite.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's built for size. A company with 60 reps, a warehouse and a service crew can keep all of them on one system. The phone app starts on Starter, and the full offline mode starts on Pro Suite.
 
 It also makes Salesforce Maps, for planning territories and routes. That's included with Max, the $550 plan. If you're on a smaller plan, ask what it costs to add.
 
@@ -282,7 +282,7 @@ Salesforce is a sensible choice for a large company with many reps and an admin.
 - **Best for:** Reps who divide their week between visits and email
 - **Pricing:** Growth is $29 per user a month billed yearly
 
-Salesflare's strength is that it fills in records for you. It takes job titles and company details from emails and email signatures, which saves typing on a phone.
+Salesflare is a CRM for small B2B teams. Its strength is that it fills in records for you. It takes job titles and company details from emails and email signatures, which saves typing on a phone.
 
 It also logs meetings and phone calls, so before a visit you can see when someone last spoke to the customer and what it was about.
 

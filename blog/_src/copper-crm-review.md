@@ -17,6 +17,14 @@ This review will help you decide whether that suits the way you work. You'll fin
 
 It's based on Copper's website, pricing page and help center, read in December 2026.
 
+## What is Copper?
+
+Copper is a CRM that works inside Gmail and Google Calendar through a Chrome extension. It keeps contacts, emails, deals and project tasks together, and more than 30,000 companies use it.
+
+![Copper homepage](tool:copper.com)
+
+Much of the product is designed for repeat business. An activity feed shows your team's emails and tasks in one place. Copper can also email contacts you haven't heard from in a while, and ask a client for a review or referral once a project ends.
+
 ## Is Copper a good CRM?
 
 **Yes, Copper is a good CRM if your team runs on Google Workspace and most of your business comes from relationships.** Agencies, consultancies and small teams can set it up without hiring a specialist.
@@ -31,14 +39,6 @@ Name | Domain | What it is | Starting price | Best for
 Copper | copper.com | A CRM built to work inside Google Workspace, for relationship-focused service businesses | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Service businesses that live in Gmail
 Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers
 ```
-
-## What is Copper?
-
-Copper is a CRM that works inside Gmail and Google Calendar through a Chrome extension. It keeps contacts, emails, deals and project tasks together, and more than 30,000 companies use it.
-
-![Copper homepage](tool:copper.com)
-
-Much of the product is designed for repeat business. An activity feed shows your team's emails and tasks in one place. Copper can also email contacts you haven't heard from in a while, and ask a client for a review or referral once a project ends.
 
 ## Who is Copper for?
 

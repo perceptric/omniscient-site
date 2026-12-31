@@ -65,7 +65,7 @@ Salesflare | salesflare.com | Zapier | [$58](https://salesflare.com/pricing) | F
 - **Best for:** Small teams that want a free CRM with a direct Lusha connection
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
 
-HubSpot is a CRM for sales, marketing and support, with a free plan that covers two people. Sending a contact from Lusha takes one click. Lusha first checks whether you already have that person or company, so you don't spend credits on a duplicate.
+HubSpot is a CRM platform that sales, marketing and support teams can share. Its free plan covers two people. Sending a contact from Lusha takes one click, and Lusha first checks whether you already have that person or company, so you don't spend credits on a duplicate.
 
 Lusha also offers a Signals card, which sits on the contact's page in HubSpot. It lets you look up events such as a new job, a promotion, or a company that has started hiring. These give you a specific reason to get in touch, and that usually works better than a general introduction.
 
@@ -198,7 +198,7 @@ Pipedrive works well if you already have an active pipeline and want its contact
 - **Best for:** Companies with a large database that's out of date
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is a highly adaptable CRM for larger sales teams, and its Lusha connection is strongest at cleaning up existing data. If you have 20,000 contacts and aren't sure how many still work at the same company, Lusha can go through those records and fill in job titles, phone numbers and emails.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. Its Lusha connection is strongest at cleaning up existing data. If you have 20,000 contacts and aren't sure how many still work at the same company, Lusha can go through those records and fill in job titles, phone numbers and emails.
 
 New people can be added as leads, contacts or accounts, whichever matches your process.
 
@@ -235,7 +235,7 @@ Salesforce is worth choosing if you already run on it and your data needs repair
 - **Best for:** Teams that get most of their leads through a website form
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a low-cost CRM with a wide range of features, including web forms and automation on its free plan. Its Lusha connection is particularly helpful for inbound leads.
+Zoho CRM is a full sales CRM that manages leads, contacts and deals. Web forms and automation are part of its free plan, and its Lusha connection is particularly helpful for inbound leads.
 
 Say someone fills in your form at 11 at night with a first name and an email address. With Lusha connected, a Zoho workflow can look up the new lead automatically. By the next morning, you'd know the person runs a company of 80 people, and you'd have a number to call.
 
@@ -343,7 +343,7 @@ Close is the best CRM here for phone sales. Two people pay $70 a month on Essent
 - **Best for:** Teams that already manage their work in monday.com
 - **Pricing:** Starts at $12 per seat a month billed yearly, with a minimum of three seats
 
-monday CRM adds contacts, deals and pipelines to monday.com's work boards. Lusha lists it among its connections, and you can link the two with Zapier. New people arrive as items on a board, with columns for details such as the phone number, the owner and the result of the last call.
+monday CRM is a sales CRM that adds contacts, deals and pipelines to monday.com's work boards. Lusha lists it among its connections, and you can link the two with Zapier. New people arrive as items on a board, with columns for details such as the phone number, the owner and the result of the last call.
 
 The main benefit is familiarity. A team that already uses monday.com for projects doesn't need to learn a new system to track sales.
 

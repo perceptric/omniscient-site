@@ -77,7 +77,7 @@ Salesforce | salesforce.com | Whatever you build | Many offices | [$400/month](h
 - **Best for:** Firms that write proposals every week
 - **Pricing:** [Ask Unanet](https://unanet.com/crm-aec/crm-overview), since there's no price on the page
 
-Unanet CRM, also known as Unanet CRM by Cosential, is built only for architecture, engineering and construction. Pursuits, go/no-go criteria and proposals are part of the product, so you don't need to adapt a general sales tool.
+Unanet CRM, also known as Unanet CRM by Cosential, is a CRM for architecture, engineering and construction firms. It's built only for those industries. Pursuits, go/no-go criteria and proposals are part of the product, so you don't need to adapt a general sales tool.
 
 Its proposal features are the main reason to choose it. The system stores your team's qualifications and your past projects in one place. When you need a resume that mentions water treatment, you can find it and add it to a template.
 
@@ -112,7 +112,7 @@ Unanet CRM is the best choice if proposals take up a large part of your week. Be
 - **Best for:** Firms that want one system for the entire job
 - **Pricing:** [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/), since there's no price on the page
 
-Deltek Vantagepoint is an ERP with a CRM inside it. You track a client from the first conversation, and once you win, the same system plans the staff, the hours and the invoices.
+Deltek Vantagepoint is an ERP, a system for running a firm's projects and finances, with a CRM inside it. You track a client from the first conversation, and once you win, the same system plans the staff, the hours and the invoices.
 
 Deltek's AI, called Dela, helps you choose what to bid on. It scores each pursuit against your past wins and flags the go/no-go decision. That gives a partner meeting something firmer to discuss than optimism about a job.
 
@@ -246,7 +246,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Firms that get inquiries from their website
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a CRM with strong marketing tools. It suits firms that offer structural surveys, energy reports or small jobs for builders, where clients search online and contact several firms at once.
+HubSpot is a CRM platform that sales, marketing and customer service teams can all work from. Its marketing tools are strong, and they suit firms that offer structural surveys, energy reports or small jobs for builders, where clients search online and contact several firms at once.
 
 Visitors can fill in a form or book a time on your calendar, and they appear as contacts right away. You can answer from a template and see when your email has been opened, so it's easier to be the first to respond.
 
@@ -316,7 +316,7 @@ Copper is a comfortable choice for a small firm on Google Workspace. Four seller
 - **Best for:** Seeing every pursuit on one board
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-Pipedrive is a visual sales CRM. For an engineering firm, six stages are a good start: Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Each pursuit is a card you drag along as things move.
+Pipedrive is a sales CRM that shows your deals on a board, sorted by stage. For an engineering firm, six stages are a good start: Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Each pursuit is a card you drag along as things move.
 
 The board makes gaps easy to notice. If nine jobs are waiting in "Submitted" and nothing new is coming in, you'll see it at once.
 
@@ -350,7 +350,7 @@ Pipedrive is a good second attempt for a firm that has found other CRMs too comp
 - **Best for:** Firms that already plan projects in monday
 - **Pricing:** From $12 per seat a month, billed yearly, with a minimum of three seats
 
-monday CRM uses the same boards as the monday.com work platform. If your projects are already planned there, you can keep your pursuits beside them, and the project team can see what may be coming in the next few months.
+monday CRM is a sales CRM that runs on the same boards as the monday.com work platform. If your projects are already planned there, you can keep your pursuits beside them, and the project team can see what may be coming in the next few months.
 
 Every plan includes free viewers. The eight engineers who don't sell can still check what a client asked for.
 
@@ -384,7 +384,7 @@ monday CRM is an easy decision if your firm already uses monday. Five seats cost
 - **Best for:** Firms with offices in several cities
 - **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is a highly adaptable CRM for larger organizations. Its value for an engineering group is a shared view of each client. If your Denver office is pursuing a developer that Chicago has worked with for eight years, both offices can see that before the first meeting.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's highly adaptable, which suits larger organizations. Its value for an engineering group is a shared view of each client. If your Denver office is pursuing a developer that Chicago has worked with for eight years, both offices can see that before the first meeting.
 
 You can also decide who may view or change each type of record, which matters more as a firm grows.
 

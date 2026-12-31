@@ -63,11 +63,11 @@ Omniscient | tryomniscient.com | No, import a file | No | [$59/seat/month](/pric
 - **Best for:** Google Workspace teams that want to keep Mailchimp
 - **Pricing:** Professional is $59 per seat a month, billed yearly, and that's the plan with most of the connections
 
-Copper keeps contacts matched in both tools and brings campaign activity back into the CRM. When you open a person's page, you can see which of your emails they received and what they did with them.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. Its Mailchimp connection keeps contacts matched in both tools and brings campaign activity back into the CRM. When you open a person's page, you can see which of your emails they received and what they did with them.
 
 That helps you decide who to call first. Instead of working through 40 warehouse managers in alphabetical order, you could start with the one who read all three of your emails on forklift safety.
 
-Copper also works inside Gmail and Google Calendar, so your team can check a contact's history without leaving their inbox.
+Your team can also check a contact's history without leaving their inbox.
 
 Here are Copper's main features:
 
@@ -103,7 +103,7 @@ Copper is the best choice if you're happy with Mailchimp and use Google Workspac
 - **Best for:** Small B2B teams that want simple rules
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-In Nutshell, your pipeline decides who gets which emails. You can add people to a Mailchimp campaign when they ask for a quote and remove them once they buy. You set the rule once, and it runs for each new deal.
+Nutshell is a sales CRM for small and mid-sized teams, with email marketing available alongside it. When you connect Mailchimp, your pipeline decides who gets which emails. You can add people to a Mailchimp campaign when they ask for a quote and remove them once they buy. You set the rule once, and it runs for each new deal.
 
 Someone can be in two campaigns at the same time. A new customer might get your Thursday newsletter along with a few emails that help them get started.
 
@@ -142,7 +142,7 @@ Nutshell is the best value here if your main goal is to send the right campaign 
 - **Best for:** Very small teams that want one simple tool
 - **Pricing:** $15 per user a month, plus tax
 
-In Less Annoying CRM, you put people in a group, and that group becomes an audience or a tag in Mailchimp. When you email the group, the campaign is logged in each person's history.
+Less Annoying CRM is a simple CRM for small businesses that covers contacts, a calendar, tasks and pipelines. To use it with Mailchimp, you put people in a group, and that group becomes an audience or a tag in Mailchimp. When you email the group, the campaign is logged in each person's history.
 
 So if a warehouse manager calls about your email on the winter course, you can open her page and see which message she means.
 
@@ -180,7 +180,7 @@ Less Annoying CRM is a sensible first CRM if you keep customers in a spreadsheet
 - **Best for:** Sales teams that plan their day around a pipeline
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). You need Growth or higher for the Mailchimp sync
 
-Pipedrive has replaced its older Mailchimp integration, which could only send contacts one way. The new one syncs both ways and shows opens, clicks and unsubscribes on the contact.
+Pipedrive is a sales CRM built around a visual pipeline, where you follow each deal from stage to stage. It has replaced its older Mailchimp integration, which could only send contacts one way. The new one syncs both ways and shows opens, clicks and unsubscribes on the contact.
 
 You can sync everyone or a selected group, match up your fields, and choose which tool wins if the two disagree about a detail.
 
@@ -220,7 +220,7 @@ Pipedrive is a close second to Copper, and the better choice if your team doesn'
 - **Best for:** Startups that like to build their own automations
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio treats Mailchimp as a step in a workflow. The step adds someone to an audience, or updates them if they're already there, and you decide what triggers it.
+Attio is a customizable CRM with flexible records and built-in workflows, which are automations you set up yourself. Mailchimp is one of the steps you can use in a workflow. The step adds someone to an audience, or updates them if they're already there, and you decide what triggers it.
 
 For example, you could build "when a company becomes a customer, add its contacts to the customer newsletter". After that, nobody on your team has to remember to do it.
 
@@ -256,7 +256,7 @@ Attio works well if you want precise control over who joins which list and don't
 - **Best for:** Teams that want sales and marketing in one place
 - **Pricing:** Free for two users, then from $20 per seat a month. Marketing Professional starts at $890 a month
 
-HubSpot can replace Mailchimp, so there's no sync to maintain. It sends the newsletter and holds the deals. A reader fills in a form, receives your emails and becomes a deal, all on the same record.
+HubSpot is a CRM platform that includes its own email marketing, along with sales and customer service tools. It can replace Mailchimp, so there's no sync to maintain. It sends the newsletter and holds the deals. A reader fills in a form, receives your emails and becomes a deal, all on the same record.
 
 This removes a common problem with two tools, where the contact lists slowly drift apart and someone has to work out why.
 
@@ -333,9 +333,9 @@ Brevo is a good way to replace two tools with one if your sales process is simpl
 - **Best for:** Marketers who rely on automations
 - **Pricing:** Starts at $15 a month for 1,000 contacts, billed yearly
 
-ActiveCampaign suits you when one newsletter for everyone is no longer enough. It can respond to what each reader does. Someone who clicks on the forklift course gets more emails on that topic, and someone who hasn't opened anything for months gets a different message.
+ActiveCampaign is an email marketing and automation platform, with a sales CRM available alongside it. It helps when one newsletter for everyone is no longer enough, because it can respond to what each reader does. Someone who clicks on the forklift course gets more emails on that topic, and someone who hasn't opened anything for months gets a different message.
 
-It's a marketing tool first. A sales pipeline is a paid add-on, available from Plus.
+The sales pipeline is a paid add-on, available from Plus.
 
 The price rises with your list. The $15 covers 1,000 contacts, so expect to pay more with 4,200.
 

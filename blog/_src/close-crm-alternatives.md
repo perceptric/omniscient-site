@@ -114,7 +114,7 @@ What does your team need most?
 - **Best for:** Teams that win deals over email and video calls
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with every feature included
 
-In Close, you usually bring a list and work through it. [Omniscient](/) is an agentic CRM that starts one step earlier. You tell Otto, its built-in AI agent, who you want to sell to, and it finds people with their work emails. You choose who to save:
+[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. In Close, you usually bring a list and work through it. Omniscient starts one step earlier. You tell Otto, its built-in AI agent, who you want to sell to, and it finds people with their work emails. You choose who to save:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
@@ -184,7 +184,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that also do marketing
 - **Pricing:** [Free for 2 users](https://www.hubspot.com/pricing/sales), then from $20 a seat a month. Professional is $90 to $100, depending on how you pay
 
-HubSpot puts sales, marketing, and support in one platform, and you can still call from it. Calling comes with Sales Hub Starter, and you click a phone number in your contacts to start:
+HubSpot is a CRM platform with tools for sales, marketing, and customer support. You can still call from it. Calling comes with Sales Hub Starter, and you click a phone number in your contacts to start:
 
 ![A HubSpot contacts list with a phone number selected and the HubSpot calling window open with a dial pad](/assets/blog/hubspot-crm-review/hubspot-calling.webp "Calling a contact from the contacts list. Image: HubSpot Knowledge Base")
 
@@ -227,7 +227,7 @@ HubSpot makes sense if someone on your team runs marketing. For a few people who
 - **Best for:** Seeing all of your deals at a glance
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial with no credit card
 
-Close is organized around an inbox, and Pipedrive is organized around a pipeline board. Every deal sits in a stage, so you can see which ones have been there too long:
+Pipedrive is a sales CRM organized around a visual pipeline board. That's a different layout from Close, which is organized around an inbox. Every deal in Pipedrive sits in a stage, so you can see which ones have been there too long:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
@@ -269,7 +269,7 @@ Pipedrive suits teams that manage work by deal stage. Plan for Growth if you sel
 - **Best for:** Mixing calls, emails, and WhatsApp in one follow-up plan
 - **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 a user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM covers calling, email, and automation at a low price. Its follow-up plans are called cadences, and they can include emails, calls, WhatsApp messages, and reminders. If you promise to call someone on Thursday, the call appears in your list that day.
+Zoho CRM is a full sales CRM from Zoho, which also makes many other business apps. It covers calling, email, and automation at a low price. Its follow-up plans are called cadences, and they can include emails, calls, WhatsApp messages, and reminders. If you promise to call someone on Thursday, the call appears in your list that day.
 
 Both calling and cadences are on Standard, the first paid plan. In HubSpot, you'd need Professional for the follow-ups alone.
 
@@ -305,7 +305,7 @@ Zoho CRM is excellent value if you still make calls and don't mind spending time
 - **Best for:** Keeping the phone and paying less
 - **Pricing:** [Growth is $9 per user a month](https://www.freshworks.com/crm/pricing/), Pro is $39, and Enterprise is $59, billed yearly
 
-Freshsales is the closest low-cost option for teams that want to keep calling. Four people pay $36 a month on Growth, compared with $140 on Close Essentials.
+Freshsales is a sales CRM from Freshworks for managing contacts, deals, and customer conversations. It's the closest low-cost option for teams that want to keep calling. Four people pay $36 a month on Growth, compared with $140 on Close Essentials.
 
 Phone, email, and chat work together. When someone asks a question in your website chat, you can answer, call them from the same CRM, and send the details with an email template.
 
@@ -343,7 +343,7 @@ Choose Freshsales if your team calls for part of the day and wants to spend less
 - **Best for:** Teams that sell a project and then deliver it
 - **Pricing:** [Basic is $12 per seat a month](https://mondaycrm.ai/pricing), Standard is $17, Pro is $28, and Ultimate is custom. Prices are billed yearly
 
-monday CRM keeps sales and client work on connected boards. After a deal is won, the people doing the work can see what was agreed without asking the rep.
+monday CRM is a sales CRM built on monday.com's customizable boards. It keeps sales and client work on connected boards. After a deal is won, the people doing the work can see what was agreed without asking the rep.
 
 Its approach to calling is different from Close's. From Standard, an AI agent makes outreach calls for you. Try it on your own number first, so you know what your leads will hear.
 
@@ -378,7 +378,7 @@ monday CRM fits agencies and service teams that manage as much work as they sell
 - **Best for:** Small businesses that handle sales and marketing together
 - **Pricing:** [Foundation is $13 per user a month](https://www.nutshell.com/pricing), Growth is $25, Pro is $42, and Business is $59, billed yearly
 
-Nutshell combines a simple CRM with tools for bringing in leads. Web chat, forms, and landing pages are on every plan, so people can contact you from your website.
+Nutshell is a simple sales CRM with email marketing and tools for bringing in leads. Web chat, forms, and landing pages are on every plan, so people can contact you from your website.
 
 It also handles call summaries differently. Close charges $50 a month plus $0.02 a minute to transcribe and summarize phone calls. Nutshell gives each plan a monthly allowance of AI work, and summaries come out of that.
 
@@ -534,7 +534,7 @@ Copper is a pleasant CRM for a Google team with long client relationships. Expec
 - **Best for:** Founders and agencies who make a few careful calls a week
 - **Pricing:** [Standard is $24 per user a month](https://www.folk.app/pricing), Premium is $48, and Enterprise starts at $80, billed yearly
 
-folk helps you keep up with people you already know. You save someone from LinkedIn, their emails collect on their page, and an AI assistant reminds you where the conversation stopped.
+folk is a contact-focused CRM for managing relationships. It helps you keep up with people you already know. You save someone from LinkedIn, their emails collect on their page, and an AI assistant reminds you where the conversation stopped.
 
 There's no dialer, but the mobile app can record a call and write the transcript and summary. That's included on every plan, and the calls appear in one list:
 

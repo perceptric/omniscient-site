@@ -122,7 +122,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Asking about marketing and sales at the same time
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month
 
-HubSpot has ready-made connectors for Claude and ChatGPT, and they reach across the whole platform. AI can read contacts, companies, deals, and tickets, along with campaigns, marketing emails, landing pages, and reports.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Its ready-made connectors for Claude and ChatGPT reach across the whole platform. AI can read contacts, companies, deals, and tickets, along with campaigns, marketing emails, landing pages, and reports.
 
 The controls are thorough. A Super Admin picks which data the connector can use, and each person's own permissions still apply. A log shows both the person and the connector behind every change.
 
@@ -163,7 +163,7 @@ If you already use HubSpot, turning on the connector is an easy first step. For 
 - **Best for:** Teams with their own types of records
 - **Pricing:** [Free for three seats](https://attio.com/pricing), then $40 a month for the first seat and $35 for each extra one, billed yearly
 
-In Attio, you design your own records, and the MCP server understands them. AI can search and update records, write notes, manage tasks, and read your emails and meeting data. It's available to everyone on every plan.
+Attio is a customizable CRM where you design your own types of records, and its MCP server understands them. AI can search and update records, write notes, manage tasks, and read your emails and meeting data. It's available to everyone on every plan.
 
 Attio also publishes a [library of prompts](https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices), which is useful when you're not sure what to ask first. On Ultra, AI can query your data with SQL, so you get exact numbers for questions like revenue by month.
 
@@ -199,7 +199,7 @@ Attio is a very good match for people who ask detailed questions about their dat
 - **Best for:** Keeping track of what AI changed
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is a visual sales CRM, and every action an AI app takes is saved in its change log. If a record looks wrong, you can see what happened and when.
+Pipedrive is a sales CRM that organizes deals in a visual pipeline. Every action an AI app takes is saved in its change log. If a record looks wrong, you can see what happened and when.
 
 It's in both the Claude and ChatGPT directories, so connecting takes a few clicks. It also comes with Skills, which are ready-made instructions for questions such as what to focus on this week.
 
@@ -239,7 +239,7 @@ Pipedrive is a safe pick if you want AI in your CRM along with a clear record of
 - **Best for:** Deciding exactly how much AI can do
 - **Pricing:** [$9 a month for one user](https://www.close.com/pricing), then $35 per user, billed yearly
 
-Close is a CRM for phone and email sales, and it has the most detailed access choices on this list. When you connect an AI app, you pick one of three levels:
+Close is a sales CRM with calling, email, and texting built in. It has the most detailed access choices on this list. When you connect an AI app, you pick one of three levels:
 
 - **Read:** it can look at your data
 - **Write safe:** it can add new things, like notes and tasks
@@ -282,7 +282,7 @@ Close has the best access controls here, and it's an excellent CRM for calling. 
 - **Best for:** Giving the whole company access without paying per person
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the whole workspace, billed yearly
 
-Most CRMs charge a seat for each person who connects an AI app. Clarify has unlimited seats, even on the free plan, so everyone can use it.
+Clarify is an AI CRM that builds customer records from your email, calendar, and meetings. Most CRMs charge a seat for each person who connects an AI app. Clarify has unlimited seats, even on the free plan, so everyone can use it.
 
 It also records your meetings and writes the summaries. That gives your AI app recent conversations to read without extra typing.
 
@@ -320,7 +320,7 @@ Clarify is one of the cheapest ways to try MCP with a full team. The free plan i
 - **Best for:** Teams that want AI agents doing the CRM work
 - **Pricing:** [$60 a month for a Professional agent](https://day.ai/pricing), billed yearly, and teammates are free
 
-Day AI charges for agents, and people join for free. Its agents work from a shared customer memory, and the MCP server lets Claude and other apps use that same memory.
+Day AI is an AI CRM that builds its records from emails and meetings, with agents that do much of the work. You pay for the agents, and people join for free. The agents work from a shared customer memory, and the MCP server lets Claude and other apps use that same memory.
 
 You can search your meetings, contacts, and deals, and ask for email drafts. It's in Claude's directory, and it also works with Cursor and Claude Code.
 
@@ -355,7 +355,7 @@ Day AI is worth trying if you plan to give agents real responsibility. If you wa
 - **Best for:** Agencies, investors, and people who sell through their network
 - **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly
 
-folk is a CRM for relationships. One example from its own guide is to ask your AI app for everyone you know at a company, and who has the strongest connection. That's very useful if your customers come through introductions.
+folk is a contact-focused CRM for managing the relationships a team has with clients, partners, and other people it knows. One example from its own guide is to ask your AI app for everyone you know at a company, and who has the strongest connection. That's very useful if your customers come through introductions.
 
 You add folk with a server address and sign in. After that, AI can search people, read the history, add notes, and update deals.
 

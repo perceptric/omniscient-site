@@ -137,7 +137,7 @@ HubSpot | hubspot.com | Sales, marketing and service | Every plan | One system f
 - **Best for:** teams that want a simple board and a record of every change
 - **Pricing:** [see Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-Pipedrive is built around a visual pipeline. Its MCP server is on every plan, and what the AI does shows up in the change log. That makes it easy to see who or what moved a deal.
+Pipedrive is a sales CRM built around a visual pipeline. Its MCP server is on every plan, and what the AI does shows up in the change log. That makes it easy to see who or what moved a deal.
 
 **The drawback** is that plans come with limits on AI use. Check the limit on the plan you're considering before you rely on it every day.
 
@@ -146,7 +146,7 @@ Pipedrive is built around a visual pipeline. Its MCP server is on every plan, an
 - **Best for:** companies that also need marketing and support tools
 - **Pricing:** free for up to 2 users, and Sales Hub Starter from $20 a seat a month
 
-HubSpot covers sales, marketing and customer service, and its AI connector works on every plan. If your customers also fill in forms, get newsletters and open support tickets, it keeps that history together.
+HubSpot is a CRM platform with tools for sales, marketing and customer service. Its AI connector works on every plan. If your customers also fill in forms, get newsletters and open support tickets, it keeps that history together.
 
 **The drawback** for a five-person phone team is that much of it may go unused, and the free plan only covers two users. Our [HubSpot CRM review](/blog/hubspot-crm-review/) goes through the plans.
 

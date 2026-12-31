@@ -178,7 +178,7 @@ Omniscient is an agentic CRM that covers the whole sales motion, from finding le
 - **Best for:** companies where marketing and sales already work in HubSpot
 - **Pricing:** lead scoring needs Marketing Hub or Sales Hub on Professional or Enterprise. Sales Hub Professional is $90 to $100 a seat a month, depending on how you pay, plus $1,500 for onboarding
 
-HubSpot lets you build a fit score, an engagement score or one that combines the two. You choose the criteria and the points. Its AI score builder studies contacts that moved from one stage to another in a period you pick, then suggests criteria you can edit.
+HubSpot is a CRM platform with connected tools for marketing, sales and customer service. Its lead scoring tool lets you build a fit score, an engagement score or one that combines the two. You choose the criteria and the points. Its AI score builder studies contacts that moved from one stage to another in a period you pick, then suggests criteria you can edit.
 
 **Pros**
 
@@ -196,7 +196,7 @@ HubSpot lets you build a fit score, an engagement score or one that combines the
 - **Best for:** larger sales teams with years of lead data
 - **Pricing:** a paid extra on Core ($195 a user a month, billed yearly) and included from Advanced ($395 a user a month, billed yearly)
 
-Einstein Lead Scoring studies your past leads and finds what the converted ones had in common. New leads are then scored against that pattern, which saves you from writing the rules yourself.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. Its scoring feature, Einstein Lead Scoring, studies your past leads and finds what the converted ones had in common. New leads are then scored against that pattern, which saves you from writing the rules yourself.
 
 **Pros**
 
@@ -213,7 +213,7 @@ Einstein Lead Scoring studies your past leads and finds what the converted ones 
 - **Best for:** outbound teams that choose prospects from a database
 - **Pricing:** there's a free plan, and paid plans start at $49 a seat a month, billed yearly. The scoring page doesn't say which plans include scores, so confirm that before you buy
 
-Apollo scores people before they become your leads. You can use an AI model built from your past results or create your own with the criteria and weights you choose, then filter a search by score.
+Apollo is a sales platform that combines a database of business contacts with email outreach and calling. It can score people before they become your leads. You can use an AI model built from your past results or create your own with the criteria and weights you choose, then filter a search by score.
 
 **Pros**
 
@@ -230,7 +230,7 @@ Apollo scores people before they become your leads. You can use an AI model buil
 - **Best for:** teams that nurture leads through email
 - **Pricing:** the pricing page lists scoring with the Pipelines add-on for Plus, Pro and Enterprise. Prices depend on your number of contacts, so see [ActiveCampaign's pricing](https://www.activecampaign.com/pricing)
 
-ActiveCampaign uses rules. You add or take away points for email opens, clicks, site visits and other actions, and a score can start an automation when it reaches a level you set. For prediction, it has a separate win probability on deals.
+ActiveCampaign is an email marketing and automation platform with a sales CRM available alongside it. Its lead scoring uses rules. You add or take away points for email opens, clicks, site visits and other actions, and a score can start an automation when it reaches a level you set. For prediction, it has a separate win probability on deals.
 
 **Pros**
 
@@ -247,7 +247,7 @@ ActiveCampaign uses rules. You add or take away points for email opens, clicks, 
 - **Best for:** companies already using Zoho apps
 - **Pricing:** scoring rules start on Standard and Zia scores on Professional. Standard is $14 a user a month and Professional is $23, both billed yearly ($20 and $35 billed monthly). See [Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the other plans
 
-Zoho CRM can score leads by engagement and by who they are, using rules you write. You can also let Zia, its AI, do the scoring. Assignment rules can then share leads out between your salespeople.
+Zoho CRM is the sales CRM from Zoho, a company that also makes a wide range of other business apps. It can score leads by engagement and by who they are, using rules you write. You can also let Zia, its AI, do the scoring. Assignment rules can then share leads out between your salespeople.
 
 **Pros**
 
@@ -264,7 +264,7 @@ Zoho CRM can score leads by engagement and by who they are, using rules you writ
 - **Best for:** small teams that want a simple CRM with scoring included
 - **Pricing:** contact scoring starts on Pro, at $39 a user a month, billed yearly
 
-Freshsales uses its AI, Freddy, to highlight the leads that show the most intent. The score sits inside the CRM, so your team can work from it without another tool.
+Freshsales is a CRM from Freshworks for managing contacts, emails, calls and deals. It uses its AI, Freddy, to highlight the leads that show the most intent. The score sits inside the CRM, so your team can work from it without another tool.
 
 **Pros**
 

@@ -68,7 +68,7 @@ As a finished PDF | [+ Zoho Sign] | The most similar to DocuSign
 - **Best for:** Teams that already write their contracts in Google Docs
 - **Pricing:** Included in Business Standard and Plus, the Enterprise plans and Workspace Individual
 
-Google Workspace has eSignature built into Docs and Drive. Open the contract, choose Tools and then eSignature, and drag a signature field to where it's needed. After you add the customer's email address, Google makes a locked PDF and sends it. The signed copy is saved in the original folder.
+Google Workspace is Google's set of business apps, including Gmail, Docs and Drive. It has eSignature built into Docs and Drive. Open the contract, choose Tools and then eSignature, and drag a signature field to where it's needed. After you add the customer's email address, Google makes a locked PDF and sends it. The signed copy is saved in the original folder.
 
 [Google's help page](https://support.google.com/docs/answer/12315692) covers the whole process. For the cleaning company, which sends the same contract each time and needs one signature, this would do the job.
 
@@ -100,7 +100,7 @@ Google Workspace is the first place to look if you're on Business Standard or hi
 - **Best for:** Microsoft 365 companies that send a small or changing number of contracts
 - **Pricing:** [$2 per request](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide), with no seats to buy
 
-Microsoft offers [eSignature](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/esignature-overview?view=o365-worldwide) in SharePoint for PDFs and Word documents. You only pay for what you send, so a month without contracts costs nothing.
+SharePoint is Microsoft's service for storing, organizing and sharing a company's files. It offers [eSignature](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/esignature-overview?view=o365-worldwide) for PDFs and Word documents. You only pay for what you send, so a month without contracts costs nothing.
 
 Documents stay in Microsoft 365 throughout, and every step is written to the audit log. That's helpful if your IT team has rules about where files are kept.
 
@@ -133,7 +133,7 @@ SharePoint is a sensible choice for a Microsoft company with an IT person and mo
 - **Best for:** Teams that like how DocuSign works and want a similar tool
 - **Pricing:** Free for one user and 5 envelopes a month, then three paid plans. [See prices for your country](https://www.zoho.com/sign/pricing.html)
 
-[Zoho Sign](https://www.zoho.com/sign/) is a dedicated e-signature product, and the closest match to DocuSign here. It also counts envelopes, and you can set a signing order, use templates and send reminders.
+[Zoho Sign](https://www.zoho.com/sign/) is an e-signature product for sending documents and getting them signed online. It's the closest match to DocuSign here, because signing is all it's for. It also counts envelopes, and you can set a signing order, use templates and send reminders.
 
 Its limits are more generous. Standard includes 25 envelopes per user a month, so two people would have 50, more than three times what the cleaning company sends. Professional has no envelope limit.
 
@@ -168,7 +168,7 @@ Zoho Sign is the one to choose if you need a full signing tool and DocuSign's ye
 - **Best for:** Companies whose contracts start as a proposal
 - **Pricing:** Free for 5 documents a month. Starter is $19 and Business is $49 per seat a month, billed yearly
 
-[PandaDoc](https://www.pandadoc.com/) covers more of the process than DocuSign. You write the proposal in its editor, add photos and a price table, and place the signature at the end. The customer can read, choose and sign in one document.
+[PandaDoc](https://www.pandadoc.com/) is a document tool for creating, sending and signing proposals, quotes and contracts. It covers more of the process than DocuSign. You write the proposal in its editor, add photos and a price table, and place the signature at the end. The customer can read, choose and sign in one document.
 
 That's a real help if you're bidding for work. If the cleaning company sends a 12-page bid for an office tower, a clear, well-designed document gives the client a good first impression. For a standard two-page agreement, you wouldn't use most of it.
 
@@ -201,7 +201,7 @@ PandaDoc is a great choice when the document has to help win the job. Two people
 - **Best for:** Sales teams that send quotes from HubSpot
 - **Pricing:** Sales Hub Starter is from $20 a seat a month, with lower prices at times for new customers. [See the plans](https://www.hubspot.com/pricing/sales)
 
-In HubSpot, signatures are part of quotes. You build the quote from a deal, turn on e-signature and send it, and the customer signs on the same page. [According to HubSpot](https://knowledge.hubspot.com/quotes/use-e-signatures-with-quotes), Dropbox Sign handles the signing, and you don't need an account there.
+HubSpot is a CRM platform with sales, marketing and customer service tools. Its signatures are part of sales quotes. You build the quote from a deal, turn on e-signature and send it, and the customer signs on the same page. [According to HubSpot](https://knowledge.hubspot.com/quotes/use-e-signatures-with-quotes), Dropbox Sign handles the signing, and you don't need an account there.
 
 Sales Hub Starter and Professional include 10 signatures per user a month, shared across the team. Two people would have 20, which covers the 15 contracts. Publishing a quote uses one, and editing it afterward uses another, even if nobody signs. It's worth checking your prices before you publish.
 
@@ -232,7 +232,7 @@ HubSpot's signatures are a good reason to cancel DocuSign if quotes are all you 
 - **Best for:** Sales teams that already work in Pipedrive
 - **Pricing:** Smart Docs is included in Premium and Ultimate, and a paid add-on for Lite and Growth. See [Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-Pipedrive's signing feature is part of [Smart Docs](https://support.pipedrive.com/en/article/smart-docs). You keep a template in Google Drive, OneDrive or SharePoint, and Pipedrive fills in the customer's name, address and price from the deal. You then request the signature from the same screen.
+Pipedrive is a sales CRM for tracking deals through a visual pipeline. Its signing feature is part of [Smart Docs](https://support.pipedrive.com/en/article/smart-docs). You keep a template in Google Drive, OneDrive or SharePoint, and Pipedrive fills in the customer's name, address and price from the deal. You then request the signature from the same screen.
 
 This avoids a common slip with copied contracts, where a previous customer's name is left somewhere in the text.
 

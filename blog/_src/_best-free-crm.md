@@ -54,7 +54,7 @@ Twenty | twenty.com | [Self-hosted](https://twenty.com/pricing) | Your own time 
 - **Best for:** Two people with a website
 - **Pricing:** Free for two users and 1,000 contacts. Starter is from $20 per seat a month
 
-HubSpot's free plan covers more of the sales process than most. You get contacts, a deal pipeline, email logging, a reporting dashboard and Breeze, its AI assistant. If you add a HubSpot form to your website, every new inquiry becomes a contact.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Its free plan covers more of the sales process than most. You get contacts, a deal pipeline, email logging, a reporting dashboard and Breeze, its AI assistant. If you add a HubSpot form to your website, every new inquiry becomes a contact.
 
 That makes it a practical way to run sales for two people, with your leads, emails and follow-up tasks all in one account.
 
@@ -92,7 +92,7 @@ HubSpot is the best free CRM for a team of two. When you outgrow it, Starter is 
 - **Best for:** Teams of three who want some automation
 - **Pricing:** Free for three users and 5,000 records. [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40, billed yearly
 
-Zoho CRM includes workflow automation on its free plan, so it can handle simple repeating steps for you. It also includes leads, contacts, deals and web forms. Zoho says it won't push you to upgrade, so you can stay on the free plan as long as it fits.
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. The free plan includes leads, contacts, deals and web forms, along with workflow automation that can handle simple repeating steps for you. Zoho says it won't push you to upgrade, so you can stay on the free plan as long as it fits.
 
 The main gap is your inbox. It doesn't connect on the free plan, so replies from customers stay in Gmail or Outlook unless you copy them over.
 
@@ -125,7 +125,7 @@ Zoho CRM is good value for three people who want automation and don't mind keepi
 - **Best for:** Teams of three who want contacts created from their inbox
 - **Pricing:** Free for three seats and 50,000 records. Plus is $40 a month with the first seat and $35 for each extra one
 
-Attio connects to your email and calendar for free, creates contacts from the people you talk to, and fills in company details. The free plan also includes workflows and Ask Attio, an AI assistant that answers questions about your records, each with a monthly credit allowance.
+Attio is a CRM that you can customize with your own fields and lists. It connects to your email and calendar for free, creates contacts from the people you talk to, and fills in company details. The free plan also includes workflows and Ask Attio, an AI assistant that answers questions about your records, each with a monthly credit allowance.
 
 There's one limit to know about before your team relies on it. Teammates can see that you emailed a customer and what the subject line was, but they can't read the message.
 
@@ -160,7 +160,7 @@ Attio is the best free choice for a team of three that lives in its inbox. On Pl
 - **Best for:** Teams where everyone needs a login
 - **Pricing:** Free with unlimited seats and 1,000 AI credits a month. Starter is $40 a month for the whole team
 
-Clarify doesn't charge by the user, so ten people can log in on the free plan. It saves your emails and meetings, records your calls and fills in company details.
+Clarify is an AI CRM that keeps customer records up to date from your emails, calendar and recorded meetings. It saves your messages and events, records your calls and fills in company details. There's no charge per user, so ten people can log in on the free plan.
 
 The limit is on AI use. One meeting summary takes 30 credits, so you'd get about 33 a month if you spent them on nothing else. When the credits run out, the AI pauses until the next month, while your calls still get recorded.
 
@@ -233,7 +233,7 @@ Bigin is an excellent free CRM for freelancers and solo owners. Two people pay $
 - **Best for:** Two people with a short list of customers
 - **Pricing:** Free for two users and 250 contacts. Starter is $18 per user a month
 
-Capsule's free plan keeps things small. You get one sales pipeline, tasks, five custom fields, and the option to send emails from your own Gmail or Outlook account.
+Capsule is a CRM for small businesses that covers contacts, sales pipelines and projects. The free plan keeps things small. You get one sales pipeline, tasks, five custom fields, and the option to send emails from your own Gmail or Outlook account.
 
 Because there's so little to configure, you can be up and running quickly. It's a comfortable option if larger CRMs feel like more than you need.
 
@@ -298,7 +298,7 @@ Use Apollo to build a list and start conversations, and pair it with a CRM such 
 - **Best for:** Teams that want a low price when they upgrade
 - **Pricing:** Free for up to three users. Growth is $9 per user a month
 
-Freshworks lists a free plan for three users on its [comparison page](https://www.freshworks.com/crm/pricing-compare/), while the main pricing page shows only paid plans. If you'd like the free one, look for it when you sign up.
+Freshsales is a sales CRM from Freshworks with email, phone and pipeline management. Freshworks lists a free plan for three users on its [comparison page](https://www.freshworks.com/crm/pricing-compare/), while the main pricing page shows only paid plans. If you'd like the free one, look for it when you sign up.
 
 Its place on this list comes from what follows. Growth costs $9 a user and includes phone, chat and email, along with a board view of your deals.
 

@@ -132,7 +132,7 @@ Omniscient makes sense if your next problem is finding customers. All six people
 - **Best for:** Teams that want to stay in Gmail and pay less
 - **Pricing:** From [$24 per user a month](https://nethunt.com/pricing), billed yearly, or $30 billed monthly
 
-[NetHunt](https://nethunt.com/) is the closest replacement for Streak. Customer records open next to the email, you can create and move deals from a conversation, and messages are linked to the right contact on every plan.
+[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail. It's the closest replacement for Streak. Customer records open next to the email, you can create and move deals from a conversation, and messages are linked to the right contact on every plan.
 
 It also brings in chats. Facebook Messenger, Instagram and Telegram bots connect on the first plan, and WhatsApp starts on Basic Plus. If some clients prefer to message you, their chats and emails sit on the same record.
 
@@ -167,7 +167,7 @@ NetHunt is the first tool to try if price is your only complaint. Six people pay
 - **Best for:** Google Workspace teams that also want a full CRM window
 - **Pricing:** From [$23 per seat a month](https://www.copper.com/pricing), billed yearly
 
-[Copper](https://www.copper.com/) sits beside Gmail and Google Calendar, and it has its own app too. You can deal with one client from the inbox, then open the full pipeline when you need to review everything.
+[Copper](https://www.copper.com/) is a CRM for Google Workspace that sits beside Gmail and Google Calendar. It has its own app too. You can deal with one client from the inbox, then open the full pipeline when you need to review everything.
 
 It connects with the rest of Google as well. Files come from Drive, people sync from Google Contacts, and you can add a Gemini meeting transcript in one click. There are also project pipelines, so an agency can follow the work after a deal is won.
 
@@ -201,7 +201,7 @@ Copper is a good upgrade if your team likes Gmail but managers need a better ove
 - **Best for:** Teams that use both Gmail and Outlook
 - **Pricing:** From [$29 per user a month](https://salesflare.com/pricing), billed yearly
 
-[Salesflare](https://salesflare.com/) offers something close to Streak's inbox sidebar in both Gmail and Outlook, and in LinkedIn too. It reads contact details from email signatures, records meetings and keeps a timeline for each customer. All of that is on the first plan.
+[Salesflare](https://salesflare.com/) is a sales CRM for small B2B teams. It offers something close to Streak's inbox sidebar in both Gmail and Outlook, and in LinkedIn too. It reads contact details from email signatures, records meetings and keeps a timeline for each customer. All of that is on the first plan.
 
 It's the easiest answer when one or two colleagues have Microsoft accounts and everyone else prefers Google.
 
@@ -234,7 +234,7 @@ Choose Salesflare if Outlook is your reason for leaving. Six people pay $174 a m
 - **Best for:** Companies where a few people sell and many need to look
 - **Pricing:** Free for 2 users, then from [$20 a seat a month](https://www.hubspot.com/pricing/sales)
 
-[HubSpot](https://www.hubspot.com/products/crm/gmail) solves one of Streak's most common cost problems. On its paid plans, view-only seats are free and unlimited. At the agency, the four people who work with clients would need a seat, and the two founders could look in at no cost.
+[HubSpot](https://www.hubspot.com/products/crm/gmail) is a CRM platform for marketing, sales and customer service. It solves one of Streak's most common cost problems. On its paid plans, view-only seats are free and unlimited. At the agency, the four people who work with clients would need a seat, and the two founders could look in at no cost.
 
 It logs email from your inbox and gives you room to add marketing and customer service later, on the same database.
 
@@ -268,7 +268,7 @@ HubSpot is a good value if you have more viewers than sellers. The agency would 
 - **Best for:** Teams that track relationships as well as sales
 - **Pricing:** From [$24 per user a month](https://www.folk.app/pricing), billed yearly, with a 14-day trial and no card
 
-Many Streak pipelines have nothing to do with sales. They track journalists, investors, freelancers or partners. [folk](https://www.folk.app/) is designed for that kind of work, with contacts at the center and deals as an optional extra.
+[folk](https://www.folk.app/) is a contact-focused CRM for managing relationships. Many Streak pipelines have nothing to do with sales. They track journalists, investors, freelancers or partners. folk is designed for that kind of work, with contacts at the center and deals as an optional extra.
 
 It syncs Gmail, Outlook and WhatsApp. With the folkX extension, you can save someone from LinkedIn or Gmail and add a note without leaving the page.
 
@@ -302,7 +302,7 @@ folk is a good match for agencies and partnership teams whose pipelines are most
 - **Best for:** Teams that run unusual or varied processes
 - **Pricing:** Free for 3 seats, then from [$40 a month](https://attio.com/pricing) with the first seat, billed yearly
 
-If you use Streak for hiring, office leases or investor updates, [Attio](https://attio.com/) will feel familiar. You design your own lists and records, much as you design columns in Streak, but with more ways to link them.
+[Attio](https://attio.com/) is a customizable CRM built around flexible records. If you use Streak for hiring, office leases or investor updates, it will feel familiar. You design your own lists and records, much as you design columns in Streak, but with more ways to link them.
 
 Email and calendar sync is on every plan and brings in past conversations, so your contacts are there from the first day. On Free, teammates can see that an email was sent, and reading it requires Plus.
 
@@ -336,7 +336,7 @@ Attio is the best alternative if you liked customizing Streak and want to go fur
 - **Best for:** Teams that need a clearer sales process
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing), with a 14-day trial
 
-An inbox can carry one salesperson a long way. Once you hire a second or third, it helps to have shared stages that everyone follows. [Pipedrive](https://www.pipedrive.com/) is built around that idea, with a board of deals that you drag from stage to stage.
+[Pipedrive](https://www.pipedrive.com/) is a sales CRM built around a board of deals that you drag from stage to stage. An inbox can carry one salesperson a long way. Once you hire a second or third, it helps to have shared stages that everyone follows, and that's what the board gives you.
 
 You keep a connection to Gmail through its add-on, a side panel where you can add contacts, deals and activities.
 
@@ -370,7 +370,7 @@ Pipedrive is right for a team that has become a real sales department. Plan on G
 - **Best for:** Small teams that want a low price and people to help
 - **Pricing:** From [$13 per user a month](https://www.nutshell.com/pricing), billed yearly
 
-[Nutshell](https://www.nutshell.com/) includes a lot on its first plan: email and calendar sync, web chat, forms, landing pages and unlimited contacts. Live support is free, and so is moving your data from Streak.
+[Nutshell](https://www.nutshell.com/) is a CRM with email marketing for small and mid-sized sales teams. It includes a lot on its first plan: email and calendar sync, web chat, forms, landing pages and unlimited contacts. Live support is free, and so is moving your data from Streak.
 
 The limit on that plan is 100 open leads. That's workable for an agency with a stable list of clients, though a team that prospects regularly would soon need Growth.
 
@@ -404,7 +404,7 @@ Nutshell is a sensible, low-risk choice if you're cutting costs and don't need G
 - **Best for:** Very small teams with simple needs
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing) plus tax, with a 30-day trial and no card
 
-[Less Annoying CRM](https://www.lessannoyingcrm.com/) has one plan, and every feature is in it. It covers contacts, pipelines, tasks and a calendar, and support by phone and email is free, even during the trial.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is a simple CRM for small businesses that covers contacts, pipelines, tasks and a calendar. It has one plan, and every feature is in it. Support by phone and email is free, even during the trial.
 
 It logs email from Gmail and Outlook automatically, with two limits its help page explains. It only records messages from the day you connect, and only for people already in the CRM. Import your contacts before you switch it on.
 
@@ -438,7 +438,7 @@ Less Annoying CRM is a good replacement if you used one Streak pipeline and a fe
 - **Best for:** Teams that win most of their deals by phone
 - **Pricing:** From [$35 per user a month](https://www.close.com/pricing) on team plans, billed yearly
 
-In Streak, calls go through a partner app. In [Close](https://www.close.com/), the phone is part of the CRM, along with texts and email, on every plan. Reps can call a lead, send a follow-up and see the full history on one screen.
+[Close](https://www.close.com/) is a sales CRM with calling, texting and email built in. In Streak, calls go through a partner app. In Close, the phone is part of the CRM on every plan. Reps can call a lead, send a follow-up and see the full history on one screen.
 
 It syncs with Gmail and includes your past emails with each lead, so you won't lose the context you've built up.
 

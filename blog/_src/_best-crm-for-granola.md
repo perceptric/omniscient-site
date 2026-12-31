@@ -166,7 +166,7 @@ Attio is the best match for Granola if you have ten people or fewer and don't mi
 - **Best for:** Sales and marketing teams that share clients and want calls in their reports
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
 
-HubSpot puts sales, marketing and support on one customer database. A Granola note can arrive as a plain note or as a meeting. Meeting is the default and usually the better choice, because HubSpot then counts the call in your activity reports.
+HubSpot is a customer platform that combines a CRM with sales, marketing and support tools. A Granola note can arrive as a plain note or as a meeting. Meeting is the default and usually the better choice, because HubSpot then counts the call in your activity reports.
 
 You can send notes one at a time or from a folder, and attach them to the contact, the company or the deal.
 
@@ -239,7 +239,7 @@ Choose Salesforce if you already use it or have a larger team with an administra
 - **Best for:** Small teams that want Granola notes to update their deals
 - **Pricing:** Free with unlimited seats. Starter is $40 a month for the whole team, billed yearly
 
-Clarify is an AI CRM that charges for the workspace instead of each person. It built its own Granola connection, which does more than the others here. Its AI agent, Rep, reads your notes and transcripts, updates the deal, refreshes the contact and drafts a follow-up email.
+Clarify is an AI CRM that builds records from your email, calendar and recorded meetings. You pay for the workspace instead of each person. Clarify built its own Granola connection, which does more than the others here. Its AI agent, Rep, reads your notes and transcripts, updates the deal, refreshes the contact and drafts a follow-up email.
 
 If a note says the client wants to start on March 14, the deal can be updated without anyone retyping the date.
 
@@ -347,7 +347,9 @@ Pipedrive suits teams that want a clear board and a short learning curve. Check 
 - **Best for:** Teams that want a broad set of features on a small budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM offers more at a low price than most tools here, including forecasting and follow-ups on its first paid plan. It connects to Granola through Zapier, where a ready-made template turns each new Granola note into a note in Zoho CRM. Point it at your "Client calls" folder and test it with one note before you rely on it.
+Zoho CRM is a full sales CRM from Zoho, which also makes many other business apps. It offers more at a low price than most tools here, including forecasting and follow-ups on its first paid plan.
+
+It connects to Granola through Zapier, where a ready-made template turns each new Granola note into a note in Zoho CRM. Point it at your "Client calls" folder and test it with one note before you rely on it.
 
 The product covers a lot of ground, so expect to spend some time on setup. Hiding the modules you don't use makes it easier for your team to learn.
 

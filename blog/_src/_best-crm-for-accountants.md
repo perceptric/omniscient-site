@@ -72,7 +72,7 @@ Nutshell | nutshell.com | QuickBooks | Help with setup | [$78/month](https://www
 - **Best for:** Small firms that use QuickBooks or Xero
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Capsule is a light CRM with contacts, a pipeline and project boards, and it's the best match here for a typical small firm. It connects to both QuickBooks and Xero, so a client's invoices and overdue amounts appear beside your notes. Before you agree to extra work, you can check whether the last invoice was paid.
+Capsule is a light CRM with contacts, a sales pipeline and project boards. It's the best match here for a typical small firm. It connects to both QuickBooks and Xero, so a client's invoices and overdue amounts appear beside your notes. Before you agree to extra work, you can check whether the last invoice was paid.
 
 The project boards suit client onboarding. You can set up the steps you always follow, such as the engagement letter, the ID check and access to the books, and anyone in the firm can see where a new client has got to.
 
@@ -167,7 +167,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** New firms that want most of their software from one company
 - **Pricing:** Free for three users. [After that](https://www.zoho.com/crm/zohocrm-pricing.html), Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly
 
-Zoho CRM is part of a large group of business apps that also includes Zoho Books for accounting. If you're starting a firm from scratch, using one vendor for both can keep things simple.
+Zoho CRM is a sales CRM for keeping track of leads, clients and deals. It's part of a large group of business apps that also includes Zoho Books for accounting. If you're starting a firm from scratch, using one vendor for both can keep things simple.
 
 The benefit is smaller if your clients are on QuickBooks and you already have tools you like. In that case, you'd be using Zoho as a standalone CRM.
 
@@ -205,7 +205,7 @@ Zoho CRM is a good low-cost start for a new firm. Six people pay $84 a month on 
 - **Best for:** Firms that want simple software with friendly support
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM has one plan with every feature included. It covers contacts, tasks, pipelines, and email and calendar sync, without the advanced tools that make larger CRMs harder to learn.
+Less Annoying CRM is a simple CRM for small businesses. It covers contacts, tasks, pipelines, and email and calendar sync, without the advanced tools that make larger CRMs harder to learn. There's one plan, and every feature is included.
 
 Its daily email is the feature small firms are most likely to use. Each morning, it lists the people you need to get back to. If you promise a client on Tuesday that you'll check something by Friday, you add a reminder and it appears on Friday's list.
 
@@ -244,7 +244,7 @@ Choose Less Annoying CRM if your team has found other CRMs too complicated. Six 
 - **Best for:** Firms that want clients to find them online
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines a CRM with marketing tools, so it works well for firms that win clients through their website. You could publish a page explaining how to switch accountants, with a short form and a booking link. A visitor fills it in, chooses a time and becomes a contact in the CRM.
+HubSpot is a platform that combines a CRM with marketing, sales and customer service tools. It works well for firms that win clients through their website. You could publish a page explaining how to switch accountants, with a short form and a booking link. A visitor fills it in, chooses a time and becomes a contact in the CRM.
 
 It also connects to QuickBooks Online on every plan, and keeps customers, invoices and payments up to date in both systems. HubSpot's help page says only US QuickBooks accounts are supported for now.
 
@@ -282,7 +282,7 @@ HubSpot is the best option here for turning website visitors into clients. Six p
 - **Best for:** Firms that want to see every client on one board
 - **Pricing:** Basic is $12 per seat a month, billed yearly
 
-monday CRM organizes work on visual boards. You could list all 80 clients with a column for documents, then use colors to show who has sent everything and who hasn't. During tax season, that gives the whole office a quick view of progress.
+monday CRM is a customizable CRM that organizes customers and work on visual boards. It's built on monday.com, the work platform. You could list all 80 clients with a column for documents, then use colors to show who has sent everything and who hasn't. During tax season, that gives the whole office a quick view of progress.
 
 You can build this yourself without a developer, and colleagues who only need to look can use free view-only access.
 
@@ -318,7 +318,7 @@ monday CRM is a good fit for firms that like to manage work visually. Six people
 - **Best for:** Firms that use Microsoft 365 and grow through relationships
 - **Pricing:** $29.90 per user a month, billed yearly
 
-Nimble brings your email, calendar and contacts together, and works in both Outlook and Gmail. Its most relevant feature for accountants is the stay-in-touch reminder, which tells you when it's been too long since you spoke to someone.
+Nimble is a contact-focused CRM that brings your email, calendar and contacts together. It works in both Outlook and Gmail. Its most relevant feature for accountants is the stay-in-touch reminder, which tells you when it's been too long since you spoke to someone.
 
 It's easy for clients to hear from you only when something is due. A call each quarter can change that. A client might mention that she's thinking of buying her building, and you'd have the chance to advise her before the decision is made.
 
@@ -392,7 +392,7 @@ Copper is worth the cost if your whole firm works in Google and wants client rec
 - **Best for:** Firms that want help setting up a CRM
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM that includes free onboarding, live support and data migration. If your client list is in an old spreadsheet that only one person understands, its team will help you move it.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. Onboarding, live support and data migration are free. If your client list is in an old spreadsheet that only one person understands, its team will help you move it.
 
 Every plan also includes web forms and chat for your website, so someone comparing bookkeepers in the evening can leave you a message. It connects to QuickBooks too.
 

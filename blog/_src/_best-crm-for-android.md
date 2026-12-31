@@ -277,7 +277,7 @@ Freshsales offers a lot for $9 a user, and it's a good option if offline access 
 - **Best for:** Teams whose office already uses HubSpot
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot keeps sales, marketing and support on one customer database, and the Android app gives field staff access to the same records. New leads from your website form reach your phone as they come in, along with the contact, the deal and the emails so far.
+HubSpot is a CRM platform with tools for sales, marketing and customer support. All three share one customer database, and the Android app gives field staff access to the same records. New leads from your website form reach your phone as they come in, along with the contact, the deal and the emails so far.
 
 Because everyone sees the same information, a rep on site and a colleague in the office are less likely to quote different prices.
 

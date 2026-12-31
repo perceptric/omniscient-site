@@ -128,7 +128,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** People who do nearly all their work inside Gmail
 - **Pricing:** The CRM starts at $49 per user a month, billed yearly. There's a free plan with email tools only
 
-Streak builds the CRM into Gmail. Your pipelines appear in the Gmail window, and opening a deal shows its emails, files and notes together. New emails in a conversation are added to the deal automatically.
+Streak is a CRM built into Gmail, so you manage contacts and deals from your inbox. Your pipelines appear in the Gmail window, and opening a deal shows its emails, files and notes together. New emails in a conversation are added to the deal automatically.
 
 Because it lives in the inbox, it can also improve how you handle email. You can split one long thread into separate conversations, which helps when a customer raises two topics at once. It can also warn you that a coworker has already contacted someone before you write to them.
 
@@ -166,7 +166,7 @@ Choose Streak if your sales process runs through your inbox and everyone uses Gm
 - **Best for:** Teams that run on Google Workspace
 - **Pricing:** Starts at $23 per seat a month, billed yearly. Professional is $59 and Business is $99
 
-Copper also sits next to your email through a Chrome extension, and it reaches further into Google's other apps. In Gmail, hovering over a name shows your history with that person. In Google Calendar, opening an event shows who's coming and what you last said to them.
+Copper is a CRM made for companies that run on Google Workspace. Like Streak, it sits next to your email, through a Chrome extension, and it reaches further into Google's other apps. In Gmail, hovering over a name shows your history with that person. In Google Calendar, opening an event shows who's coming and what you last said to them.
 
 It pulls in files from Drive, sends reports to Sheets and works with Google Contacts. Copper is also a Recommended for Google Workspace app, which may help if your IT team reviews new software.
 
@@ -206,7 +206,7 @@ Copper is a strong choice for a team that uses Google for everything. Plan on Pr
 - **Best for:** Small teams that want a free CRM connected to Gmail and their website
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100, depending on how you pay
 
-HubSpot connects to your Gmail inbox on its free plan. It logs your emails and the replies, and it tells you when someone opens a message. You can write from Gmail or from HubSpot, and the conversation ends up on the same contact.
+HubSpot is a CRM platform with separate sets of tools for marketing, sales and customer service. It connects to your Gmail inbox on the free plan. From then on, it logs your emails and the replies, and it tells you when someone opens a message. You can write from Gmail or from HubSpot, and the conversation ends up on the same contact.
 
 Its main advantage over the other free options is the link to your website. Forms and live chat feed the same contact list as your emails, so someone who fills in a form is already in the CRM when you reply.
 
@@ -283,7 +283,7 @@ Pipedrive is a good fit if your team plans its work around deal stages. Compare 
 - **Best for:** Teams that want a CRM built from the emails they already have
 - **Pricing:** Free for three seats. Plus is $40 a month with the first seat and $35 for each extra one, billed yearly
 
-When you connect Gmail to Attio, it creates a record for every person you've emailed, along with their companies. You start with a filled-in contact list and can shape the CRM around it.
+Attio is a customizable CRM that takes in data from your email and calendar. When you connect Gmail, it creates a record for every person you've emailed, along with their companies. You start with a filled-in contact list and can shape the CRM around it.
 
 It also shows which teammate knows someone best, which is helpful when you want an introduction. A Chrome extension lets you manage records from Gmail.
 
@@ -319,7 +319,7 @@ Attio is one of the best free options for a team of up to three. Five people pay
 - **Best for:** Small B2B teams that want to spend less time on data entry
 - **Pricing:** Starts at $29 per user a month, billed yearly. Pro is $49
 
-Salesflare fills in contacts from the information already in your email. When someone new writes to you, it reads their signature and adds the phone number and job title to their record.
+Salesflare is a CRM for small B2B teams that keeps contact records filled in for you. It uses the information already in your email. When someone new writes to you, it reads their signature and adds the phone number and job title to their record.
 
 Its sidebar works in both Gmail and LinkedIn, so you can see and save people in either place. When a lead opens your email or visits your pricing page, that shows on their timeline, which helps you decide who to call first.
 
@@ -356,7 +356,7 @@ Salesflare works well for a small team whose CRM is often out of date. Five peop
 - **Best for:** Teams using a CRM for the first time
 - **Pricing:** Starts at $13 per user a month, billed yearly. Growth is $25 and Pro is $42
 
-Nutshell is a sales CRM with email and calendar sync on every plan, including the cheapest. Its browser extension lets you add contacts and tasks, log emails and use templates from Gmail.
+Nutshell is a sales CRM and email marketing tool for small and mid-sized teams. Email and calendar sync are on every plan, including the cheapest. The browser extension lets you add contacts and tasks, log emails and use templates from Gmail.
 
 It also puts effort into getting new customers started. Live support, onboarding and help moving your data are all free, which is useful if nobody on your team has set up a CRM before.
 
@@ -466,7 +466,7 @@ folk is a good match for people whose work depends on their network. Five people
 - **Best for:** Teams where everyone needs a login
 - **Pricing:** Free, then $40 a month for the whole workspace, billed yearly
 
-Clarify connects to Gmail, Google Calendar and Google Meet together. Emails and events go to the right deal, and it joins your Meet calls to write the notes. It can also send a recap in the late afternoon with the emails you haven't answered and the tasks that are due.
+Clarify is an AI CRM that builds its records from your inbox, calendar and recorded meetings. It connects to Gmail, Google Calendar and Google Meet together. Emails and events go to the right deal, and it joins your Meet calls to write the notes. It can also send a recap in the late afternoon with the emails you haven't answered and the tasks that are due.
 
 It charges for AI credits instead of seats. The free plan has unlimited seats and 1,000 credits a month, and a meeting summary uses 30.
 

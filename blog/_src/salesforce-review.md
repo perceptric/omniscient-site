@@ -17,6 +17,14 @@ This Salesforce CRM review helps with both. You'll find what Sales Cloud (Salesf
 
 The review is based on Salesforce's own product pages, pricing pages and help documents, read in December 2026.
 
+## What is Salesforce?
+
+Salesforce is a cloud CRM with a large platform underneath it. The CRM keeps your leads, accounts, contacts and deals. The platform lets you add your own record types, screens, rules and automations, so the system can follow the way your company sells.
+
+The editions fall into two groups. Free Suite, Starter Suite and Pro Suite are aimed at small and mid-sized businesses, and they combine sales, service and marketing in one app. Core, Advanced and Max are for larger sales teams, with deeper forecasting, security and AI.
+
+If you've read older reviews, some plan names will look unfamiliar. Enterprise is now called Core, Unlimited is Advanced, and Agentforce 1 is Max.
+
 ## Is Salesforce a good CRM?
 
 **Yes, Salesforce is a good CRM if your sales process is complex and you have someone to set it up and look after it. It can grow with you to thousands of users.** Many small teams will find that it offers more than they need, although Starter Suite is a capable product at $25 per user a month.
@@ -40,14 +48,6 @@ Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales platform you can shape to almost any process | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies with someone to set it up
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
 ```
-
-## What is Salesforce?
-
-Salesforce is a cloud CRM with a large platform underneath it. The CRM keeps your leads, accounts, contacts and deals. The platform lets you add your own record types, screens, rules and automations, so the system can follow the way your company sells.
-
-The editions fall into two groups. Free Suite, Starter Suite and Pro Suite are aimed at small and mid-sized businesses, and they combine sales, service and marketing in one app. Core, Advanced and Max are for larger sales teams, with deeper forecasting, security and AI.
-
-If you've read older reviews, some plan names will look unfamiliar. Enterprise is now called Core, Unlimited is Advanced, and Agentforce 1 is Max.
 
 ## Who is Salesforce for?
 

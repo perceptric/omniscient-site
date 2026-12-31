@@ -70,9 +70,9 @@ Paid prices are with yearly billing where it's offered. "Not listed" means the v
 - **Best for:** Freelancers who want the most complete free plan
 - **Pricing:** Free for one user, then Express is $7 a month billed yearly
 
-Bigin is Zoho's CRM for very small businesses, and its free plan is designed for a single user. That suits a freelancer well, because you aren't using a cut-down version of a team plan.
+Bigin is Zoho's CRM for very small businesses, built around simple sales pipelines. Its free plan is designed for a single user. That suits a freelancer well, because you aren't using a cut-down version of a team plan.
 
-You get one pipeline, a board where each quote moves through stages such as "asked", "sent" and "accepted". There's also a booking page, so a new client can choose a time to talk without a long email exchange.
+You get one pipeline on that plan, a board where each quote moves through stages such as "asked", "sent" and "accepted". There's also a booking page, so a new client can choose a time to talk without a long email exchange.
 
 The phone app can scan business cards. If you're a translator at a conference, you can add a new contact as soon as you meet them.
 
@@ -107,7 +107,7 @@ Bigin is the best starting point on this list. You can set it up in an afternoon
 - **Best for:** Freelancers who want a simple, tidy tool
 - **Pricing:** Free for two users, then Starter is $18 a month billed yearly
 
-Capsule keeps to the essentials, with contacts, one pipeline and tasks on the free plan. There's little to configure before you can use it.
+Capsule is a small-business CRM for keeping track of clients, sales and projects. It keeps to the essentials, with contacts, one pipeline and tasks on the free plan, so there's little to configure before you can use it.
 
 It also links to Xero and QuickBooks, so your client records can sit close to your invoices.
 
@@ -143,7 +143,7 @@ Choose Capsule if you'd like something plainer than Bigin. The free plan is enou
 - **Best for:** Freelancers who get clients from their website
 - **Pricing:** Free for up to two users, then Starter is from $20 a month
 
-HubSpot connects your website to your client list. Say you're a copywriter and people find you through your blog. When someone fills in your contact form, HubSpot creates a record with what they asked.
+HubSpot is a customer platform that combines a CRM with marketing, sales and support tools. For a freelancer, its main use is connecting your website to your client list. Say you're a copywriter and people find you through your blog. When someone fills in your contact form, HubSpot creates a record with what they asked.
 
 You can reply with a saved template and get a notification when they open the email, which helps you judge when to follow up.
 
@@ -176,7 +176,7 @@ HubSpot is an excellent free choice if your website brings in enquiries. Stay on
 - **Best for:** Freelancers who like to build their own system
 - **Pricing:** Free for up to 3 seats
 
-Attio works like a flexible, connected spreadsheet. You link your email and calendar, and it creates records for the people and companies you've been talking to. Your recent clients are there on the first day, without any typing.
+Attio is a CRM you can customize, and it works like a flexible, connected spreadsheet. You link your email and calendar, and it creates records for the people and companies you've been talking to. Your recent clients are there on the first day, without any typing.
 
 You can ask it questions about your contacts, or connect it to Claude or ChatGPT. Developers in particular may enjoy how much they can adjust.
 
@@ -246,7 +246,7 @@ Dex is well worth $144 a year if most of your work comes from people who know yo
 - **Best for:** Freelancers who want simple software with good support
 - **Pricing:** $15 a month plus tax
 
-Less Annoying CRM has one plan, one price and every feature included, so there's nothing to compare.
+Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. It has one plan, one price and every feature included, so there's nothing to compare.
 
 Each morning, it emails you a list of the people you need to get back to. You'll see it along with your other email, even if you don't open the CRM that day.
 
@@ -318,7 +318,7 @@ folk is a good fit if you send pitches every week, and Standard costs $288 a yea
 - **Best for:** Freelancers who do all their work in Gmail
 - **Pricing:** Pro is $49 a month billed yearly
 
-Streak adds a CRM to Gmail. Your quotes appear as a board next to your inbox, so there's no separate app to open.
+Streak is a CRM that works as part of Gmail. Your quotes appear as a board next to your inbox, so there's no separate app to open.
 
 The free version includes the email tools only. You can see when someone opens your email and send up to 50 mail merge messages a day. Pipelines start on Pro.
 

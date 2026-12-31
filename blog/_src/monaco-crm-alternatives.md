@@ -175,7 +175,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Startups that write content or have a newsletter
 - **Pricing:** [Free for two users](https://www.hubspot.com/pricing/sales), then from $20 per seat a month
 
-HubSpot is strongest when buyers come to you. It keeps your website forms, newsletters, live chat and deals on one database, so you can see how a customer found you. Monaco works the other way around and goes looking for companies.
+HubSpot is a CRM platform with marketing, sales and customer service tools. It's strongest when buyers come to you. It keeps your website forms, newsletters, live chat and deals on one database, so you can see how a customer found you. Monaco works the other way around and goes looking for companies.
 
 The free plan covers two founders. With a third person, you'd move to Starter, at $60 a month for three. It includes a notetaker, buying signals and an agent that writes a first email for you:
 
@@ -293,7 +293,7 @@ Apollo.io is one of the cheapest ways to learn whether cold email works for you.
 - **Best for:** Teams that know who to contact and want help with the admin
 - **Pricing:** [$60 a month for a Professional agent](https://day.ai/pricing), billed yearly
 
-Day AI is similar to Monaco in one way: you pay for an AI agent that does work. A Professional agent drafts campaigns, sends the follow-ups and looks after your deals. It costs $720 for the year, and the other two people on your team join free.
+Day AI is an AI CRM that builds records from your emails and meetings, with AI agents to run it. It's similar to Monaco in one way: you pay for an AI agent that does work. A Professional agent drafts campaigns, sends the follow-ups and looks after your deals. It costs $720 for the year, and the other two people on your team join free.
 
 The difference is in finding buyers. A Professional agent doesn't look for new companies. That takes a Super agent, at $9,600 a year, which is close to Monaco's first payment.
 
@@ -327,7 +327,7 @@ Day AI works well once you know your buyers and have contacts to work through. I
 - **Best for:** Startups whose pitch already works
 - **Pricing:** [Custom, through sales](https://www.lightfield.com/pricing), billed yearly
 
-Lightfield is the closest match to Monaco's software, without the sales expert. It finds and scores accounts, runs email and LinkedIn sequences, and records the meetings that follow:
+Lightfield is an AI CRM that creates customer records from emails, calls and meetings, and it includes outreach tools. It's the closest match to Monaco's software, without the sales expert. It finds and scores accounts, runs email and LinkedIn sequences, and records the meetings that follow:
 
 ![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](/assets/blog/lightfield-crm-review/lightfield-accounts.webp "Target accounts in Lightfield. Image: lightfield.com")
 
@@ -366,7 +366,7 @@ Lightfield is a strong option when you have a pitch that works and the budget fo
 - **Best for:** Testing your market before you spend anything
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then from $40 a month for the whole workspace, billed yearly
 
-Clarify has one of the most generous free plans in this list. It includes an AI sales agent, a call recorder and contact enrichment, with no limit on seats. You can email your first buyers, record the calls you get and have some of the notes written up, all before paying.
+Clarify is an AI CRM that keeps contacts and deals up to date using your inbox, calendar and recorded meetings. It has one of the most generous free plans in this list. The plan includes an AI sales agent, a call recorder and contact enrichment, with no limit on seats. You can email your first buyers, record the calls you get and have some of the notes written up, all before paying.
 
 If you need more credits, Starter is $480 for the year. That covers the whole team, because Clarify doesn't charge per seat.
 
@@ -449,7 +449,7 @@ Close is the best choice here for selling by phone. If your buyers prefer email 
 - **Best for:** Selling to people you already know
 - **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly
 
-folk starts from your existing network. Monaco maps companies you've never met, while folk helps you organize the people you know and stay in touch with them.
+folk is a contact-focused CRM for managing relationships. It starts from your existing network. Monaco maps companies you've never met, while folk helps you organize the people you know and stay in touch with them.
 
 For your first few customers, that's often the quicker route. Open LinkedIn, save former colleagues and contacts with the extension, and add a note on each one:
 

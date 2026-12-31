@@ -30,12 +30,12 @@ Do better than the folk article in four places: give exact prices with the billi
 A reader should finish the section knowing what the tool does, what it costs and whether it fits them. For every tool, in a list or in its own review:
 
 1. **Best for** and **Pricing**, with the billing period.
-2. **What it is and how it works,** in a paragraph or two about the product itself.
+2. **What it is, first.** The opening sentence under every tool says what the tool is, in the form "HubSpot is a CRM platform with tools for sales, marketing and customer service." Then explain how it works, in a paragraph or two about the product itself. The review comes after that. Never open with a feature, a strength, a price, a comparison or who it suits ("HubSpot keeps sales, marketing and support on one database", "Attio comes closest to Salesforce", "Pipedrive is a good fit for..."), because a reader who has never heard of the tool can't follow an opinion of it yet. `docs/blog-tool-definitions.md` has the facts for the common tools. Vary the wording from post to post.
 3. **Main features** ("Here are Streak's main features:"), with the plan each one starts on. Take them from `docs/blog-tool-facts.md` or the tool's own site, and leave out anything you can't find there.
 4. **Pros** and **Cons,** under the plain labels "Pros" and "Cons" (`**Pros**` and `**Cons**` in a list article, `##` or `###` headings in a full review). Each point is a bold label, a colon and one sentence: "**Free phone support:** Every plan includes live help, so you aren't paying extra to get set up." Give 3 to 6 pros and 2 to 5 cons, each specific to this tool. "**Email sync costs more:** It starts on Growth, at $36 a user" helps. "**Learning curve:** May take time to learn" doesn't.
 5. **The verdict:** who should choose it, who shouldn't, and what a team would pay.
 
-A full review also covers each main feature in its own section, the pricing in detail, the alternatives, and one line on what the review is based on (for example, the vendor's pricing page and help center, and the month they were read).
+A full review opens with a "What is X?" section, before the verdict on whether it's any good. It also covers each main feature in its own section, the pricing in detail, the alternatives, and one line on what the review is based on (for example, the vendor's pricing page and help center, and the month they were read).
 
 Review every tool honestly, Omniscient included: say what competitors do well, and give Omniscient the same treatment as the rest, with real cons and a clear note on who should pick something else.
 

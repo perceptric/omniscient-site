@@ -139,6 +139,12 @@
       "claim": "14 months; a county help desk for 400 employees; a 20-minute call; 80 programs; two minutes of notes; more than a hundred people; growth team of 50; a ten-person firm; check in every three months",
       "status": "example",
       "evidence": "sample situations and our own suggestions"
+    },
+    {
+      "id": "what-govwin-is",
+      "claim": "GovWin IQ is a Deltek intelligence service that helps government contractors find opportunities",
+      "status": "supported",
+      "evidence": "https://www.deltek.com/en/government-contracting/govwin (read December 31, 2026)"
     }
   ]
 }

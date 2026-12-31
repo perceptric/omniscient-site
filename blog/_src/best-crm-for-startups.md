@@ -174,7 +174,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Two cofounders with no budget, or a startup that just raised
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100, depending on how you pay
 
-HubSpot puts sales, marketing and support on one customer record. It suits two different kinds of startup. A pair of founders can use the free plan with no end date, and a company with Seed or Series A funding can get up to 90% off the first year.
+HubSpot is a CRM platform that brings sales, marketing and support tools together around one customer record. It suits two different kinds of startup. A pair of founders can use the free plan with no end date, and a company with Seed or Series A funding can get up to 90% off the first year.
 
 The full price matters more later on. If your board wants a forecast, you need Professional. The tool itself is thorough: each person submits a number, and you can see how far the team is from its goal.
 
@@ -260,7 +260,7 @@ Choose Attio if your business doesn't fit a standard CRM and a founder enjoys de
 - **Best for:** Your first sales hire
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-Pipedrive is a pipeline board first. Reps drag a deal to the next stage as it moves, and new people pick it up quickly. That's worth a lot in a small team, because a CRM only helps if everyone updates it.
+Pipedrive is a sales CRM built around a pipeline board. Reps drag a deal to the next stage as it moves, and new people pick it up quickly. That's worth a lot in a small team, because a CRM only helps if everyone updates it.
 
 On every plan, an assistant called Nova writes a brief before each meeting and suggests updates afterward. From Growth, a forecast view groups your deals by the month they should close, which is handy for investor updates:
 
@@ -305,7 +305,7 @@ Pipedrive is the easiest CRM here to hand to a first salesperson. Budget for Gro
 - **Best for:** A team of three that wants to start for free
 - **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html), then $14 per user a month, billed yearly
 
-Zoho CRM has one of the most useful free plans here. It covers three people, doesn't run out, and includes leads, deals, web forms and workflow automation.
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. Its free plan is one of the most useful here. It covers three people, doesn't run out, and includes leads, deals, web forms and workflow automation.
 
 When you hire a fourth person, everyone moves to a paid plan. The first one, Standard, already has a sales forecast, built-in calling and automatic follow-ups, so you may not need to upgrade again for a while.
 
@@ -346,7 +346,7 @@ Zoho CRM is excellent value for a startup that watches every dollar. Five people
 - **Best for:** Startups with long, complicated deals
 - **Pricing:** Free Suite is $0, and Starter is $25 per user a month. Pro Suite is $100
 
-Salesforce is built for larger sales teams, and a company of three will rarely need it. It starts to make sense if you sell to big companies and plan to hire an experienced sales leader, who will probably have used it before.
+Salesforce is a customizable CRM platform that companies use for sales, service and marketing. It's built for larger sales teams, and a company of three will rarely need it. It starts to make sense if you sell to big companies and plan to hire an experienced sales leader, who will probably have used it before.
 
 You can begin with Free Suite or Starter, which syncs emails and events and includes Slack. Automation, quotes and forecasting begin on Pro Suite. That's the step to plan for: eleven people go from $275 to $1,100 a month.
 
@@ -387,7 +387,7 @@ Salesforce is a reasonable choice if you know your sales will be complex within 
 - **Best for:** Startups where only a few people sell
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with a minimum of three seats
 
-monday CRM lets you design your own boards, so sales can sit next to product work, onboarding or hiring. Its pricing is unusually friendly to startups where most people don't sell, because anyone who only needs to read the boards is a free viewer.
+monday CRM is a sales CRM from monday.com, made up of boards that you can customize. You design your own, so sales can sit next to product work, onboarding or hiring. Its pricing is unusually friendly to startups where most people don't sell, because anyone who only needs to read the boards is a free viewer.
 
 Say there are eleven of you and five people sell. The other six build the product and help customers, but they still want to follow the big deals. You'd pay for five seats, and the rest could look for free.
 
@@ -471,7 +471,7 @@ Close is the clear choice for startups that win customers by talking to them. Pa
 - **Best for:** Getting your first customers from your network
 - **Pricing:** Starts at $24 per user a month, billed yearly. Premium is $48
 
-Many startups win their first ten customers through people they already know. folk is a contact-focused CRM that suits that stage. You save someone from LinkedIn in a click, add them to a group and keep track of when you last spoke.
+folk is a contact-focused CRM for managing relationships. Many startups win their first ten customers through people they already know, and folk suits that stage. You save someone from LinkedIn in a click, add them to a group and keep track of when you last spoke.
 
 Its assistants research new contacts and remind you when it's time to write. You can switch each one on from this page:
 
@@ -515,7 +515,7 @@ folk is a lovely fit for founders who sell through introductions. Five people pa
 - **Best for:** Teams that forget to log things
 - **Pricing:** Starts at $29 per user a month, billed yearly
 
-Salesflare is a small-team B2B CRM that keeps much of its own record. Emails and meetings are added to a timeline, and contact details come from email signatures. If a founder is traveling, someone else can open the account and take over. It also shows who on your team already knows the buyer.
+Salesflare is a CRM for small B2B teams that fills in much of the customer record for you. Emails and meetings are added to a timeline, and contact details come from email signatures. If a founder is traveling, someone else can open the account and take over. It also shows who on your team already knows the buyer.
 
 The pricing is easy to plan around, because each new hire costs the same. Growth is $87 a month for three people, $145 for five and $319 for eleven.
 
@@ -600,7 +600,7 @@ Copper is a comfortable choice if the whole company already works in Google. Fiv
 - **Best for:** Small teams that do everything in Gmail
 - **Pricing:** The CRM starts at $49 per user a month, billed yearly
 
-Streak turns your Gmail inbox into a CRM. Deals, stages and notes appear next to the email thread, which makes handovers simple. When an account changes owner, the new person opens the customer's email, reads a short AI summary and replies from there.
+Streak is a CRM built into Gmail. Deals, stages and notes appear next to the email thread, which makes handovers simple. When an account changes owner, the new person opens the customer's email, reads a short AI summary and replies from there.
 
 You can also run hiring and fundraising on the same kind of board, which is useful when a founder is doing all three.
 

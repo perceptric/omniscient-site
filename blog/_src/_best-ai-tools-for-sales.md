@@ -170,7 +170,7 @@ Apollo is a good place to start if you're responsible for finding your own leads
 - **Best for:** Getting one phone number quickly
 - **Pricing:** Free with 40 credits a month, then from $37.45 a month, billed yearly
 
-Lusha finds contact details for a person you've already identified. Its browser extension looks up a phone number or email while you're on their profile, and shows when the details were last updated.
+Lusha is a database of business contacts with their emails and phone numbers. It's useful when you've already identified a person and need a way to reach them. Its browser extension looks up a phone number or email while you're on their profile, and shows when the details were last updated.
 
 A phone number costs 5 credits and an email costs 1. The 40 free credits therefore cover up to 8 phone numbers a month, so keep them for the people you most want to reach.
 
@@ -262,7 +262,7 @@ Granola suits reps who like taking notes and want them to be more complete. Five
 - **Best for:** Searching everything your team has talked about
 - **Pricing:** Free plan, then from $10 per seat a month, billed yearly
 
-Fireflies joins your calls, records what's said and writes a summary. Its main advantage comes later. If a customer asks in March whether you promised free delivery, you can search for "delivery" and read the exact words from the original call.
+Fireflies is an AI notetaker that joins your calls, records what's said and writes a summary. Its main advantage comes later. If a customer asks in March whether you promised free delivery, you can search for "delivery" and read the exact words from the original call.
 
 Its assistant, AskFred, answers questions about your meetings, so you don't have to know which call to open. For Google Meet, there's an option without the bot that uses a Chrome extension.
 
@@ -292,7 +292,7 @@ Fireflies is good value for a team that talks to customers all day. Five seats o
 - **Best for:** Big teams with a manager who coaches
 - **Pricing:** Ask for a quote. It's per user, plus a platform fee
 
-Gong records and analyzes a whole team's calls and emails. It's bought for a team, and reps benefit directly through the coaching.
+Gong is software that records and analyzes a whole sales team's calls and emails. It's bought for a team, and reps benefit directly through the coaching.
 
 After a call, you and your manager can go back to a specific moment, such as the point where the price came up, and talk about how it went. You can also listen to how colleagues handle the same question. For managers, it shows which deals look risky and what's likely to close.
 
@@ -322,7 +322,7 @@ Gong is worth proposing if your company has many reps and managers who will use 
 - **Best for:** People who do everything in Gmail
 - **Pricing:** Free for 50 recipients a month, then from $29 per user a month, billed yearly
 
-Mixmax adds sales tools to Gmail. You can place your free times directly in an email, and the buyer clicks one to book. If they don't reply, a follow-up you wrote in advance goes out on schedule.
+Mixmax is a sales tool that works inside Gmail and adds scheduling, email tracking and automatic follow-ups. You can place your free times directly in an email, and the buyer clicks one to book. If they don't reply, a follow-up you wrote in advance goes out on schedule.
 
 The price depends on how many people you write to in sequences. It's $29 for 100 recipients a month and $89 for 1,500. Every paid plan has the same features, so you only move up when your volume grows.
 
@@ -386,7 +386,7 @@ lemlist is good value for a team that relies on cold email, since $55 a month co
 - **Best for:** Getting a meeting in the calendar
 - **Pricing:** Free, then from $10 per seat a month, billed yearly
 
-Calendly replaces the back-and-forth of finding a time. You share a link, the buyer picks an open slot, and both of you get an invite.
+Calendly is a scheduling tool that lets people book time on your calendar. It replaces the back-and-forth of finding a time. You share a link, the buyer picks an open slot, and both of you get an invite.
 
 On paid plans, it sends reminders before the meeting, which helps cut no-shows. Teams can also share bookings out between reps so new leads get to someone quickly.
 
@@ -450,7 +450,7 @@ Notion is a good choice if your team already writes things down and loses track 
 - **Best for:** Anything you copy from one app to another
 - **Pricing:** Free with 100 tasks a month, then from $19.99 a month, billed yearly
 
-Zapier connects apps that don't talk to each other. You set a rule once: when something happens in one app, do something in another. For example, when someone fills in your website form, it can add them to a spreadsheet and post a message to your team.
+Zapier is an automation tool that links apps that don't talk to each other. You set a rule once: when something happens in one app, do something in another. For example, when someone fills in your website form, it can add them to a spreadsheet and post a message to your team.
 
 These automations are called Zaps, and each action one takes counts as a task. The free plan handles Zaps with two steps, and longer ones need Professional.
 

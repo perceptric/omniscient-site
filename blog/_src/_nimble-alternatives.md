@@ -136,7 +136,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams whose work comes from relationships, especially if clients use WhatsApp
 - **Pricing:** Standard is $24 per user a month and Premium is $48, both billed yearly. There's a 14-day trial with no card
 
-[folk](https://www.folk.app/) is a light CRM built around contacts, which makes it the nearest match to Nimble. You sort people into groups such as donors, journalists or board members, and one person can belong to several groups.
+[folk](https://www.folk.app/) is a light CRM built around contacts and the groups they belong to. That makes it the nearest match to Nimble. You sort people into groups such as donors, journalists or board members, and one person can belong to several groups.
 
 It syncs Gmail, Outlook and WhatsApp, so conversations from all three appear on the contact. The folkX extension saves people from LinkedIn while you browse. Before you compare prices, look closely at the two plans: deals and email sequences are part of Nimble's one plan, while folk keeps them for Premium.
 
@@ -204,7 +204,7 @@ Dex is the right size for a solo consultant with a wide network. A team that tra
 - **Best for:** Small firms that manage client work after the sale
 - **Pricing:** Free for 2 users, then $18 per user a month on Starter and $36 on Growth, billed yearly. There's a 14-day trial with no card
 
-[Capsule](https://capsulecrm.com/) puts project boards next to the sales pipeline. When a client signs, the same record moves into delivery, so the notes and emails from the sale are there for the person doing the work.
+[Capsule](https://capsulecrm.com/) is a CRM for small businesses with contacts, a sales pipeline and project boards. When a client signs, the same record moves into delivery, so the notes and emails from the sale are there for the person doing the work.
 
 A feature called Tracks adds a set list of tasks to a deal or project, with due dates. It's on every plan, and it's useful if each new client goes through the same onboarding steps.
 
@@ -239,7 +239,7 @@ Capsule Growth costs $144 a month for four people. It's a good choice when deliv
 - **Best for:** Small teams that want simple software at a low price
 - **Pricing:** $15 per user a month, plus tax. There's one plan and a 30-day trial with no card
 
-[Less Annoying CRM](https://www.lessannoyingcrm.com/) covers contacts, tasks, a calendar and simple pipelines. There are no tiers, so every feature is included and the bill is easy to predict.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is a simple CRM that covers contacts, tasks, a calendar and pipelines for small businesses. There are no tiers, so every feature is included and the bill is easy to predict.
 
 Each morning it can email you a list of what's due that day. Support is by phone and email, and it's free during the trial too, which helps if nobody on your team is technical.
 
@@ -307,7 +307,7 @@ For four people, Professional costs $236 a month, so Copper is worth it mainly f
 - **Best for:** Small B2B teams that want fewer manual updates
 - **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly. There's a 30-day trial with no card
 
-[Salesflare](https://salesflare.com/) reads your email and calendar to suggest new contacts. It fills in their details from email signatures and social profiles, then keeps a timeline of each conversation.
+[Salesflare](https://salesflare.com/) is a CRM for small B2B teams that reads your email and calendar to suggest new contacts. It fills in their details from email signatures and social profiles, then keeps a timeline of each conversation.
 
 You can work from its sidebar in Gmail, Outlook or LinkedIn. It also shows when someone opens your email or visits your website, which helps you decide who to call first.
 
@@ -340,9 +340,9 @@ Salesflare is a good swap if Nimble feels like too much typing. Four people pay 
 - **Best for:** Teams with many users and a modest number of meetings
 - **Pricing:** Free with unlimited seats. Starter is $40 a month for the workspace, billed yearly, and Growth starts at $1,000
 
-[Clarify](https://www.clarify.ai/) is an AI CRM that charges for the workspace instead of each person. Everyone on your team can have a seat, and you pay for AI work through monthly credits.
+[Clarify](https://www.clarify.ai/) is an AI CRM that keeps its records up to date from your inbox, calendar and calls. The price is for the workspace instead of each person. Everyone on your team can have a seat, and you pay for AI work through monthly credits.
 
-It captures activity from your inbox, calendar and calls, then updates your deals from what was said. A meeting summary uses 30 credits, so the 1,000 credits on the free plan cover about 33 summaries a month.
+After a call, it updates your deals from what was said. A meeting summary uses 30 credits, so the 1,000 credits on the free plan cover about 33 summaries a month.
 
 Here are Clarify's main features:
 
@@ -373,7 +373,7 @@ Clarify is the cheapest paid CRM here for a team of four. It's a sensible choice
 - **Best for:** Teams that now need sales management features
 - **Pricing:** Foundation is $13 per user a month, Growth is $25 and Pro is $42, billed yearly. There's a 14-day trial with no card
 
-[Nutshell](https://www.nutshell.com/) is a sales CRM with the management tools Nimble doesn't focus on. From Growth, you get activity reports, sales quotas and rules that assign each new lead to a rep.
+[Nutshell](https://www.nutshell.com/) is a sales CRM for small and mid-sized teams, with email marketing alongside it. It has management tools that Nimble doesn't focus on. From Growth, you get activity reports, sales quotas and rules that assign each new lead to a rep.
 
 It also includes email and calendar sync, web chat and forms on every plan. Nimble charges $12 a month extra for web chat and forms, so that's one less add-on to budget for.
 
@@ -405,7 +405,7 @@ Choose Nutshell if you manage reps and want to see their activity. Growth costs 
 - **Best for:** Companies that want sales and marketing on one platform
 - **Pricing:** Free for 2 users, then Starter from $20 per seat a month. Professional is $90 to $100 plus $1,500 onboarding
 
-[HubSpot](https://www.hubspot.com/) combines a CRM with marketing and service software. It suits a business that expects to add a marketing team, because everyone works from the same customer records.
+[HubSpot](https://www.hubspot.com/) is a CRM platform with marketing, sales and customer service software. It suits a business that expects to add a marketing team, because everyone works from the same customer records.
 
 The free plan covers contacts, a deal pipeline, forms and live chat. On paid plans, colleagues who only need to look things up can have free view-only seats. The main cost to plan for is Professional, where email sequences begin.
 

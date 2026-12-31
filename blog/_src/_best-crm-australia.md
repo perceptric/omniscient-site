@@ -77,7 +77,7 @@ The chart covers the tools with a US dollar price for this team, apart from Zoho
 - **Best for:** Small businesses that get inquiries online
 - **Pricing:** Free for two users, then from US$20 per seat a month
 
-HubSpot combines a CRM with website forms, live chat and booking links. When someone asks for a quote on your website, their details go straight into the CRM.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Those include website forms, live chat and booking links. When someone asks for a quote on your website, their details go straight into the CRM.
 
 The Xero connection can also bring in contacts, invoices and payments. Before you call a customer, you can see their original inquiry, the quote and whether their last invoice is overdue, all on one page.
 
@@ -115,7 +115,7 @@ HubSpot is the best starting point if customers find you through your website. F
 - **Best for:** Keeping your data here on a small budget
 - **Pricing:** Free for three users, then Standard is US$14 per user a month, Professional is US$23 and Enterprise is US$40, all billed yearly
 
-Zoho CRM is a customizable CRM with a low starting price. Its first paid plan already includes automatic follow-ups, sales forecasts and built-in calling.
+Zoho CRM is a customizable sales CRM from Zoho, which also makes a range of other business apps. It has a low starting price, and the first paid plan already includes automatic follow-ups, sales forecasts and built-in calling.
 
 It also gives the clearest answer on data. Zoho lists its main Australian data center in Sydney and a second one in Melbourne. Your account's location depends on the country you choose at sign-up, so check that field carefully.
 
@@ -151,7 +151,7 @@ Zoho CRM is a great deal if someone on the team is happy to configure it. Four p
 - **Best for:** Xero users who like things simple
 - **Pricing:** Free for two users, then from US$18 per user a month, billed yearly
 
-Capsule is a straightforward CRM for contacts, sales and tasks, and its Xero connection is the main reason to consider it here. On a customer's page, you can see their estimates, what they've paid and what's overdue. That's useful before you call someone about extra work.
+Capsule is a small-business CRM for contacts, sales pipelines, tasks and projects. It's straightforward to use, and its Xero connection is the main reason to consider it here. On a customer's page, you can see their estimates, what they've paid and what's overdue. That's useful before you call someone about extra work.
 
 You can also add a new customer to Xero from Capsule, which saves entering the same details twice.
 
@@ -189,7 +189,7 @@ Capsule is the easiest match for a small business that runs on Xero. Four people
 - **Best for:** Companies that plan to grow a lot
 - **Pricing:** Starter Suite is A$35 per user a month, and Pro Suite is A$140, billed yearly
 
-Salesforce is a large, customizable CRM that can grow with a company. It also publishes Australian prices, which makes budgeting simpler. Starter Suite is A$35 whether you pay monthly or yearly.
+Salesforce is a large CRM platform for sales, service and marketing teams. You can customize it as your company grows. It also publishes Australian prices, which makes budgeting simpler. Starter Suite is A$35 whether you pay monthly or yearly.
 
 Starter covers leads, customers and marketing emails. Quotes and forecasts need Pro Suite, at four times the price, and you'll probably want someone to manage the system by then.
 
@@ -281,7 +281,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Businesses that quote on the road
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is a visual sales CRM with a mobile app that works offline. If you quote at sites with poor reception, you can add notes while you're there, and they'll sync once you have a signal.
+Pipedrive is a sales CRM that shows your deals on a visual pipeline. Its mobile app works offline. If you quote at sites with poor reception, you can add notes while you're there, and they'll sync once you have a signal.
 
 The pipeline is a board with a column for each step, such as site visit, quote sent, deposit paid and work booked. You drag each job along as it progresses.
 
@@ -318,7 +318,7 @@ Pipedrive is a very good fit for trades and field sales teams. Check the total f
 - **Best for:** Teams that manage a complex job after each sale
 - **Pricing:** Basic is US$12 per seat a month, billed yearly
 
-monday CRM is based on project-style boards. You can track a quote on one and the build on the next, with council approval, fencing, concrete and tiling each assigned to someone with a due date. That makes delays easier to spot.
+monday CRM is a sales CRM built on monday.com's customizable boards, which work like the ones used for projects. You can track a quote on one and the build on the next, with council approval, fencing, concrete and tiling each assigned to someone with a due date. That makes delays easier to spot.
 
 The company also has a data region in Sydney. Before you sign up, ask whether your account will be placed there.
 
@@ -351,7 +351,7 @@ Choose monday CRM if coordinating the work is your biggest challenge. Five seats
 - **Best for:** Startups in Sydney and Melbourne
 - **Pricing:** Free for three seats, then Plus is US$40 a month with one seat and US$35 for each extra one, billed yearly
 
-Attio is a modern CRM that suits software and service startups. You connect your email, and it creates your contacts and companies from your messages. From there, you can shape the fields, lists and views around the way you sell.
+Attio is a CRM with flexible records that you can arrange around your own business. It suits software and service startups. You connect your email, and it creates your contacts and companies from your messages. From there, you can shape the fields, lists and views around the way you sell.
 
 It isn't aimed at trades. Its pricing page doesn't list job sheets or scheduling tools for work on site.
 

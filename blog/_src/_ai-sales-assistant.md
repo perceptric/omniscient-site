@@ -121,7 +121,7 @@ Choose Omniscient if you want one system from the first lead to the closed deal.
 - **Best for:** companies whose customers, sales and marketing are already in HubSpot
 - **Pricing:** free for up to 2 users; Starter from $20 per seat a month, with lower prices for new customers
 
-Breeze Assistant is the chat assistant inside HubSpot. It summarizes records, prepares you for meetings, researches companies and drafts content. It can also create records and update their properties, within your user permissions.
+HubSpot is a CRM platform for marketing, sales and customer service, and Breeze Assistant is the AI chat assistant inside it. Breeze summarizes records, prepares you for meetings, researches companies and drafts content. It can also create records and update their properties, within your user permissions.
 
 You can ask it to remember your tone, your writing style and instructions you repeat often, so you don't have to add them to every prompt.
 
@@ -167,7 +167,7 @@ Close is a strong choice for a phone-based team that wants its calls and CRM tog
 - **Best for:** reps who need more prospects at the start of the pipeline
 - **Pricing:** free plan; paid plans from $49 per seat a month billed yearly
 
-Apollo combines a contact database with email campaigns, and its assistant works on that outbound side. You describe who you'd like to reach, and it builds lists, researches people and drafts email sequences.
+Apollo is a sales platform that combines a database of business contacts with email campaigns. Its AI assistant works on that outbound side. You describe who you'd like to reach, and it builds lists, researches people and drafts email sequences.
 
 Three agents can also run on a schedule. One finds new accounts and contacts, one drafts sequences and one suggests improvements to the sequences you're running.
 
@@ -190,7 +190,7 @@ Pick Apollo if your main problem is finding people to contact. If your pipeline 
 - **Best for:** teams with a sales process that doesn't fit a standard CRM
 - **Pricing:** free for up to 3 users; Plus is $40 a month with one seat, then $35 per extra seat (billed yearly)
 
-Attio is a CRM with a flexible data model, and Ask Attio answers questions about the records in it. Contacts and companies are created from your email and calendar, so the assistant has something to work with soon after you connect them.
+Attio is a CRM with records and fields you can customize, and Ask Attio is the assistant that answers questions about them. Contacts and companies are created from your email and calendar, so the assistant has something to work with soon after you connect them.
 
 Ask Attio runs on monthly credits for each user: 200 on Free, 1,000 on Plus, 3,000 on Pro and 5,000 on Ultra.
 
@@ -213,7 +213,7 @@ Attio suits teams that enjoy designing their own setup. If you'd like a sales pr
 - **Best for:** reps who like their current CRM and only want help with meeting notes
 - **Pricing:** free plan; Pro is $10 per seat a month billed yearly, or $18 billed monthly
 
-Fireflies records and transcribes meetings on Zoom, Google Meet and Teams, and then writes a summary. You can ask questions about what was said, either in one meeting or later when you need to find a detail.
+Fireflies is an AI notetaker that records and transcribes meetings on Zoom, Google Meet and Teams, and then writes a summary. You can ask questions about what was said, either in one meeting or later when you need to find a detail.
 
 **Pros**
 
@@ -233,7 +233,7 @@ Fireflies is a good first step if notes are the only task you want to hand over.
 - **Best for:** one person who wants help with drafts and research
 - **Pricing:** free plan; Pro is $17 a month billed yearly, or $20 billed monthly
 
-Claude is a general AI app, so it isn't tied to a sales process. You can paste in your notes and ask for a follow-up, or give it a company's website and ask for five questions to use on a call. The free plan can search the web and connect to other apps.
+Claude is a general AI assistant that you chat with to write, research and work through questions. It isn't tied to a sales process, so you bring the context yourself. You can paste in your notes and ask for a follow-up, or give it a company's website and ask for five questions to use on a call. The free plan can search the web and connect to other apps.
 
 **Pros**
 

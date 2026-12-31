@@ -111,7 +111,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that call as much as they write
 - **Pricing:** Growth is $99 per user a month, billed yearly
 
-Close calls its sequences workflows, and they can combine email, texts and call tasks. You might send an email on Monday, get a reminder to call on Wednesday and send a text on Friday. That works well for buyers who answer the phone more often than their inbox.
+Close is a sales CRM with calling, texting and email built in. Its sequences are called workflows, and they can combine emails, texts and call tasks. You might send an email on Monday, get a reminder to call on Wednesday and send a text on Friday. That works well for buyers who answer the phone more often than their inbox.
 
 It's careful about when to stop. If the person emails, texts or calls you back, or books a meeting, the workflow pauses. These settings are on by default.
 
@@ -145,7 +145,7 @@ Close is the best choice for a team that's on the phone every day. Three people 
 - **Best for:** Teams that already use HubSpot for marketing
 - **Pricing:** Professional is $100 per seat a month, or $90 paid yearly, plus $1,500 once for onboarding
 
-HubSpot has some of the most developed sequences here. You can mix automatic emails with reminders to call someone, or to send a LinkedIn request if you have Sales Navigator. The next step can wait until you've finished the last one.
+HubSpot is a CRM platform with software for marketing, sales and customer service. Its sequences are some of the most developed here. You can mix automatic emails with reminders to call someone, or to send a LinkedIn request if you have Sales Navigator. The next step can wait until you've finished the last one.
 
 Follow-ups stop when a person replies or books a meeting, and emails are sent from your own connected address.
 
@@ -182,7 +182,7 @@ HubSpot is a strong option if your company already works in it. Three people pay
 - **Best for:** Following up on deals you already have
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-In Pipedrive, you add deals or leads to a sequence, and each step can be an email or a task. Because follow-ups are linked to a deal, the reason for each message is always clear.
+Pipedrive is a sales CRM that shows your deals as a visual pipeline. You add deals or leads to a sequence, and each step can be an email or a task. Because follow-ups are linked to a deal, the reason for each message is always clear.
 
 You decide how each email is sent. It can go out automatically or wait as a draft until you've read it. For a large deal, you could let the first two send on their own and review the third yourself.
 
@@ -217,7 +217,7 @@ Pipedrive works well when the people you're following up with have already asked
 - **Best for:** Startups that want sequences to begin automatically
 - **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
 
-Attio can enroll people in a sequence through a workflow. When a restaurant owner fills in a form on your website, for example, she can receive your first email without anyone on your team doing anything.
+Attio is a customizable CRM that builds records from your email and calendar. It can enroll people in a sequence through a workflow. When a restaurant owner fills in a form on your website, for example, she can receive your first email without anyone on your team doing anything.
 
 Every sequence stops when the person replies, and that setting can't be turned off. You can add a booked meeting as a second reason to stop. Emails are sent on business days, so nobody hears from you on a Sunday.
 
@@ -285,7 +285,7 @@ folk is a good fit for writing thoughtful emails to a modest number of people. T
 - **Best for:** Teams on a budget that already use monday.com
 - **Pricing:** Pro is $28 per seat a month, billed yearly, with at least three seats
 
-monday CRM is useful when one team sells and another delivers. If your installers plan their jobs on monday.com, a new customer can move from a won deal to a scheduled installation without anyone copying the details.
+monday CRM is a sales CRM built on the boards of monday.com, a tool many teams use to plan projects. It's useful when one team sells and another delivers. If your installers plan their jobs on monday.com, a new customer can move from a won deal to a scheduled installation without anyone copying the details.
 
 Sequences and mass emails both come with Pro. That plan also includes 25,000 automations a month, compared with 250 on Standard.
 
@@ -317,7 +317,7 @@ monday CRM costs the least on this list for a team of three, as long as its sequ
 - **Best for:** Teams that want phone and chat in the same tool
 - **Pricing:** Pro is $39 per user a month, billed yearly
 
-Freshsales includes chat, email and phone from its cheapest plan. Sequences start on Pro, together with contact scoring.
+Freshsales is a CRM from Freshworks that sales teams use to manage contacts, deals and outreach. Chat, email and phone come with its cheapest plan. Sequences start on Pro, together with contact scoring.
 
 Those two features support each other. Scoring shows which contacts look most interested, so if you have 300 restaurants on a list and only an afternoon to work on it, you know where to begin.
 
@@ -350,9 +350,9 @@ Freshsales is a solid mid-priced option for a team that calls, chats and emails.
 - **Best for:** Small teams that want one simple price
 - **Pricing:** $29.90 per seat a month, billed yearly
 
-Nimble has a single plan, and sequences are included. You can write the follow-ups by hand or ask the AI for a first version, and they're sent from your own email address.
+Nimble is a contact-focused CRM that works with both Google Workspace and Microsoft 365. It has a single plan, and sequences are included. You can write the follow-ups by hand or ask the AI for a first version, and they're sent from your own email address.
 
-It works with both Google Workspace and Microsoft 365, and its Prospector extension brings contact details into your inbox and social profiles.
+Its Prospector extension brings contact details into your inbox and social profiles.
 
 Here are Nimble's main features:
 

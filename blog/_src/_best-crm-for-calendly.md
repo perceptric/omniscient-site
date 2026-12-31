@@ -63,7 +63,7 @@ Pipedrive | pipedrive.com | You choose | Zapier or its own scheduler | [See Pipe
 - **Best for:** Most Calendly users who want bookings to stay correct in the CRM
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot has the most complete connection on this list, and Calendly built it. A new booking adds the person and the meeting to HubSpot. If the person is already there, their record is updated, so you don't end up with two. When they reschedule or cancel, HubSpot changes as well.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Its Calendly connection is the most complete on this list, and Calendly built it. A new booking adds the person and the meeting to HubSpot. If the person is already there, their record is updated, so you don't end up with two. When they reschedule or cancel, HubSpot changes as well.
 
 It also works with HubSpot forms. After someone fills in a form on your website, they can choose a time with the right team member immediately. Calendly lists that kind of routing on its Teams plan. If you use Calendly's notetaker, the call summary is saved on the contact.
 

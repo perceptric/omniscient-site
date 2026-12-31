@@ -116,7 +116,7 @@ Capsule is the best fit for most small businesses on Squarespace, because it cap
 - **Best for:** Having someone else connect it for you
 - **Pricing:** Foundation is $13 per user a month, billed yearly
 
-Nutshell is a sales CRM with a lot of hands-on support. Its Squarespace connection works on every plan at no extra cost. It uses Zapier behind the scenes, but Nutshell's team sets it up, maintains it and pays for it.
+Nutshell is a sales CRM and email marketing tool for small and mid-sized teams. Its Squarespace connection works on every plan at no extra cost. It uses Zapier behind the scenes, but Nutshell's team sets it up, maintains it and pays for it.
 
 Each form becomes a contact and a lead, with everything the person typed. If you have two forms, such as one for homes and one for restaurants, you can send each one to its own place in the CRM.
 
@@ -154,7 +154,7 @@ Choose Nutshell if you'd like the connection to work without having to learn how
 - **Best for:** Trying a CRM without spending anything
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot's free plan covers two people, so a partnership can use it without paying. It's a full CRM with forms, live chat, booking links and a board for your jobs.
+HubSpot is a CRM platform with forms, live chat, booking links and a board for your jobs. It also has wider tools for marketing, sales and customer service. The free plan covers two people, so a partnership can use it without paying.
 
 There are two ways to connect it. You can put a HubSpot form on your page, or keep your Squarespace form and link them with Zapier. Either way, each person gets a record with their emails, calls and notes.
 
@@ -265,7 +265,7 @@ Pipedrive is a strong choice if you have many quotes open and find it hard to fo
 - **Best for:** People who don't want to learn complicated software
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is a contact manager with one plan and a short list of features. Each customer has a page with notes, tasks, emails and meetings. Every morning, it emails you the people you need to get back to, so a partner who rarely opens the CRM can still follow the plan for the day.
+Less Annoying CRM is a contact manager for small businesses. There's one plan and a short list of features. Each customer has a page with notes, tasks, emails and meetings. Every morning, it emails you the people you need to get back to, so a partner who rarely opens the CRM can still follow the plan for the day.
 
 If something isn't clear, you can call or email the support team for free, including during the 30-day trial.
 

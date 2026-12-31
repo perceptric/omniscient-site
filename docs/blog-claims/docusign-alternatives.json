@@ -109,6 +109,24 @@
       "claim": "25 x 12 = 300 envelopes a year; two seats: PandaDoc Starter $38, Business $98, HubSpot Starter $40 a month",
       "status": "math",
       "evidence": "25x12, 2x19, 2x49, 2x20"
+    },
+    {
+      "id": "what-google-workspace-is",
+      "claim": "Google Workspace is Google's set of business apps, including Gmail, Docs and Drive",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "what-sharepoint-is",
+      "claim": "SharePoint is Microsoft's service for storing, organizing and sharing a company's files",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/office/what-is-sharepoint-97b915e6-651b-43b2-827d-fb25777f446f (read December 31, 2026)"
+    },
+    {
+      "id": "what-pandadoc-is",
+      "claim": "PandaDoc is a document tool for proposals, quotes and contracts",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/ (read December 31, 2026)"
     }
   ]
 }

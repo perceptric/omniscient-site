@@ -130,7 +130,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** People who enjoyed designing their base and want to keep that freedom
 - **Pricing:** Free for up to 3 seats. Plus is $40 a month with one seat, then $35 for each extra seat, billed yearly
 
-[Attio](https://attio.com/) feels the closest to Airtable of any sales CRM here. Companies, people and deals are objects with attributes. You can link them to each other and turn any table into a board.
+[Attio](https://attio.com/) is a customizable CRM where companies, people and deals are objects with their own attributes. You can link them to each other and turn any table into a board, so it feels the closest to Airtable of any sales CRM here.
 
 The important difference is that Attio creates and updates records from your email and calendar, even on the free plan. You keep the flexible structure and lose most of the logging.
 
@@ -168,7 +168,7 @@ Attio should be the first tool you try if you like Airtable and only want the ma
 - **Best for:** Small teams whose work comes through relationships
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly. There's a 14-day trial
 
-[folk](https://www.folk.app/) is organized around people. You save a contact from LinkedIn or Gmail with its extension, add them to a group, and keep your notes and reminders there. Its lists and custom fields will feel a little like Airtable.
+[folk](https://www.folk.app/) is a CRM for managing relationships with the people you work with. You save a contact from LinkedIn or Gmail with its extension, add them to a group, and keep your notes and reminders there. Its lists and custom fields will feel a little like Airtable.
 
 For the booth builders, it would suit the freelancers, venues and agencies who send them work. Those contacts need regular attention even when no deal is open.
 
@@ -206,7 +206,7 @@ folk is a good fit for agencies, consultants and partnership teams. Three people
 - **Best for:** Teams that sell a project and then have to deliver it
 - **Pricing:** Basic is $12, Standard $17 and Pro $28 per seat a month, billed yearly, from 3 seats
 
-[monday CRM](https://mondaycrm.ai/) works with colorful boards, so it feels similar to an Airtable base with fewer formulas and more ready-made sales features.
+[monday CRM](https://mondaycrm.ai/) is a sales CRM built on monday.com's colorful boards, where each deal is a row with columns you choose. It feels similar to an Airtable base with fewer formulas and more ready-made sales features.
 
 It's especially helpful after a deal is won. The booth has to be designed, the panels ordered and the transport booked, and each of those can be a board linked to the deal.
 
@@ -242,7 +242,7 @@ monday CRM is a strong choice if the handover after a sale causes you trouble. T
 - **Best for:** Teams with a few large clients and many notes on each
 - **Pricing:** Free for individuals. Plus is $10 per seat a month and Business is $20, billed yearly
 
-[Notion](https://www.notion.com/) feels very similar to Airtable, with one useful addition. Every row in a database opens as a full page, so the call notes, the floor plan and the project brief can sit inside the client's record.
+[Notion](https://www.notion.com/) is a workspace for documents, wikis and databases, and some teams set it up as a CRM. Its databases feel very similar to Airtable, with one useful addition. Every row opens as a full page, so the call notes, the floor plan and the project brief can sit inside the client's record.
 
 It won't reduce your typing, because it doesn't record emails for you. It helps with a different problem: information that's spread across too many documents. You can start from its [CRM templates](https://www.notion.com/templates/category/crm) instead of a blank page.
 
@@ -314,7 +314,7 @@ Twenty is excellent value for a team that would have extended Airtable with code
 - **Best for:** Companies whose leads arrive through their website
 - **Pricing:** Free for up to two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales)
 
-HubSpot feels quite different from Airtable. The objects, screens and reports are decided for you, which gives you less freedom but also much less to build.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. It feels quite different from Airtable, because the objects, screens and reports are decided for you. That gives you less freedom but also much less to build.
 
 [HubSpot's free CRM](https://www.hubspot.com/products/crm) includes contacts, deals, tasks and forms that already work together. When someone fills in a form on your website, they become a contact without a Zapier step in between.
 
@@ -352,7 +352,7 @@ HubSpot is a good choice for a small company that relies on its website for inqu
 - **Best for:** People who run their sales from Gmail
 - **Pricing:** Pro is $49 per user a month and Pro+ is $69, billed yearly. The free tools cover email only
 
-[Streak](https://www.streak.com/) adds pipelines to Gmail. A pipeline looks like a spreadsheet with stages, so the layout will be familiar to Airtable users. The deal, the email thread and your notes are all on one screen.
+[Streak](https://www.streak.com/) is a CRM built into Gmail. Each pipeline looks like a spreadsheet with stages, so the layout will be familiar to Airtable users. The deal, the email thread and your notes are all on one screen.
 
 Because you never open a second app, it's easier to keep records current while you work.
 
@@ -388,7 +388,7 @@ Streak is a comfortable step for a small team that works in Gmail all day. Three
 - **Best for:** Small businesses that want something simple
 - **Pricing:** One plan at $15 per user a month, with a 30-day trial
 
-[Less Annoying CRM](https://www.lessannoyingcrm.com/) describes itself as "More than a spreadsheet, less than a CRM". It has contacts, pipelines, tasks and a calendar, and very little to configure.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is a contact and sales tracker for small businesses, with pipelines, tasks and a calendar. It describes itself as "More than a spreadsheet, less than a CRM", and there's very little to configure.
 
 It connects to Google and Outlook, so emails and meetings are saved to the right contact. Each morning, it also emails you a list of people to follow up with.
 

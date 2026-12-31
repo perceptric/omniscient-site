@@ -17,6 +17,19 @@ This review will help you decide whether folk fits the way you sell, and which p
 
 It's based on folk's website, pricing page and help center, read in December 2026.
 
+## What is folk?
+
+folk is a contact-first CRM. Where many CRMs are organized around deals, folk starts with people and your history with them. The company says more than 5,000 businesses use it.
+
+![folk homepage](tool:folk.app)
+
+folk suits:
+
+- **Agencies and consultancies** that want chats, emails and LinkedIn contacts under one name
+- **Founders who do their own sales,** since they can save people from LinkedIn and write to them from the same list
+- **Partnership managers** who need to look back over a long relationship, which takes Premium because Standard limits the history
+- **People who sell on social media,** with message templates for LinkedIn
+
 ## Is folk a good CRM?
 
 **Yes, folk is a good CRM if your deals come from people you already know, and you talk to them on LinkedIn, email, and WhatsApp.**
@@ -30,19 +43,6 @@ Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Teams whose deals start from their network
 Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
-
-## What is folk?
-
-folk is a contact-first CRM. Where many CRMs are organized around deals, folk starts with people and your history with them. The company says more than 5,000 businesses use it.
-
-![folk homepage](tool:folk.app)
-
-folk suits:
-
-- **Agencies and consultancies** that want chats, emails and LinkedIn contacts under one name
-- **Founders who do their own sales,** since they can save people from LinkedIn and write to them from the same list
-- **Partnership managers** who need to look back over a long relationship, which takes Premium because Standard limits the history
-- **People who sell on social media,** with message templates for LinkedIn
 
 ## folk's main features
 

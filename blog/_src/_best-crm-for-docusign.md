@@ -107,7 +107,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Sales teams that send a lot of contracts
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and confirm which plan includes documents
 
-Pipedrive covers the full process, from preparing the envelope to storing the signed file. You open a document on a deal, choose "Create a DocuSign envelope", and confirm who's signing. Once everyone has signed, the finished copy is saved in Pipedrive.
+Pipedrive is a sales CRM built around a visual pipeline of deals. Its DocuSign connection covers the full process, from preparing the envelope to storing the signed file. You open a document on a deal, choose "Create a DocuSign envelope", and confirm who's signing. Once everyone has signed, the finished copy is saved in Pipedrive.
 
 This works well when each contract is different. A company that leases forklifts, for example, could send every machine, price and term from its own deal, and find the signed version in the same place later.
 
@@ -145,7 +145,7 @@ Pipedrive is the best match here for DocuSign, and a natural first choice for te
 - **Best for:** Startups that use the same few templates
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-In Attio, you press "Send for signature" on a record and pick a DocuSign template. The signers and fields are filled in from the record, and you can review everything before it's sent.
+Attio is a customizable CRM that creates contacts and companies from your email and calendar. To send a contract, you press "Send for signature" on a record and pick a DocuSign template. The signers and fields are filled in from the record, and you can review everything before it's sent.
 
 Each person connects their own DocuSign account, so a contract comes from the person the customer has been talking to.
 
@@ -181,7 +181,7 @@ Attio is a great choice for a small team with a couple of standard contracts. If
 - **Best for:** Teams that work in Google Workspace
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Copper fills in your DocuSign templates with the customer's details and keeps the signed documents on their account. It works inside Gmail and Google Calendar, so your team can check a contract while reading the customer's email.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. It fills in your DocuSign templates with the customer's details and keeps the signed documents on their account, so your team can check a contract while reading the customer's email.
 
 The DocuSign integration is listed from Professional, so use that price when you compare it.
 
@@ -219,7 +219,7 @@ Copper is a comfortable fit if your contracts are in Google Drive and your day i
 - **Best for:** Small teams that want to see what's been signed
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell connects to DocuSign through Zapier, a tool that passes information between apps. When an envelope is sent or completed, the lead is updated in the CRM. The contract itself is prepared, sent and stored in DocuSign.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. It connects to DocuSign through Zapier, a tool that passes information between apps. When an envelope is sent or completed, the lead is updated in the CRM. The contract itself is prepared, sent and stored in DocuSign.
 
 That's a lighter connection than the ones above. It's helpful if your team is happy with DocuSign and mainly wants the CRM to stay current.
 
@@ -256,7 +256,7 @@ Nutshell is enough if you only need status updates and want an affordable CRM. I
 - **Best for:** Very small teams that want to start for free
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Capsule also uses Zapier. When a document is completed, it can update the opportunity, so a signed contract can move the deal to won.
+Capsule is a small business CRM for contacts, sales pipelines and projects. Like Nutshell, it uses Zapier to connect to DocuSign. When a document is completed, it can update the opportunity, so a signed contract can move the deal to won.
 
 You set up each rule yourself, so it's best to begin with that single one and add more once it works. After the sale, project boards on Growth help you manage the work you've agreed to deliver.
 
@@ -327,7 +327,7 @@ Day AI is worth a look if you already use AI for much of your work. If your cont
 - **Best for:** Teams that already have HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot's DocuSign connection works on every plan. You can create an envelope on a contact, company or deal, and your template is filled in with details from HubSpot. The record then shows the status of each envelope. On Professional, a workflow can also send one for you.
+HubSpot is a CRM platform with marketing, sales and customer service tools, and its DocuSign connection works on every plan. You can create an envelope on a contact, company or deal, and your template is filled in with details from HubSpot. The record then shows the status of each envelope. On Professional, a workflow can also send one for you.
 
 Its help page mentions two requirements. You need a paid DocuSign plan, and your template needs a place for every signer, because anyone extra is left out.
 
@@ -366,7 +366,7 @@ If your team already uses HubSpot, connect DocuSign and keep the CRM you have. I
 - **Best for:** Bigger companies with a legal team
 - **Pricing:** Starter is $25 per user a month and Pro Suite is $100, billed yearly
 
-DocuSign makes several apps for Salesforce. They bring customer details into your agreements, write the results back, and can create a document from the products on a quote.
+Salesforce is a CRM platform that can be customized for sales, service and marketing teams. DocuSign makes several apps for it. They bring customer details into your agreements, write the results back, and can create a document from the products on a quote.
 
 This gives a large company a lot of control over how contracts are built. It also takes more setup than anything else here, so you'll probably want someone whose job includes looking after it.
 

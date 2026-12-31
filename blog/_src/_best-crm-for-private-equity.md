@@ -107,7 +107,7 @@ Affinity is the first choice if bankers bring you most of your deals and the bud
 - **Best for:** Firms that want to reach owners directly
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly
 
-[Omniscient](/) is an agentic CRM for B2B teams, and in private equity its main strength is sourcing. It helps you find and contact owners before a sale process starts, when there's less competition.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. In private equity, its main strength is sourcing. It helps you find and contact owners before a sale process starts, when there's less competition.
 
 You describe the kind of company you want, such as "owners of HVAC service companies in Texas with 40 to 150 staff", and get a list of people with their job title, company and work email. If a past acquisition went well, you can also ask for similar companies, which is a practical way to find add-ons.
 
@@ -165,7 +165,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Younger firms that want to design their own system
 - **Pricing:** Free for three seats. [Pro is $100 a month with one seat](https://attio.com/pricing), then $79 for each extra one, billed yearly
 
-Attio is a flexible CRM that lets you build the four lists above and link them. You could have a table each for companies, bankers, funds and investors. Opening a banker's record would then show every company they've ever sent you.
+Attio is a customizable CRM where you decide what kinds of records to keep and how they connect. You can build the four lists above and link them. You could have a table each for companies, bankers, funds and investors. Opening a banker's record would then show every company they've ever sent you.
 
 Add a "look again in" date to each company you pass on, and the CRM will help you return to it at the right time.
 
@@ -267,7 +267,7 @@ Dynamics is a sensible choice for a firm that's committed to Microsoft and has t
 - **Best for:** Search funds and independent sponsors
 - **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly. Deals start on Premium, at $48
 
-folk is a light, contact-focused CRM. It's a natural fit for a search fund, where one or two people raise money to find a single company, buy it and run it. That work needs careful outreach far more than it needs a large system.
+folk is a light CRM for keeping track of contacts and your conversations with them. It's a natural fit for a search fund, where one or two people raise money to find a single company, buy it and run it. That work needs careful outreach far more than it needs a large system.
 
 Say you plan to contact 300 owners. You can put them in a group, send each one a personal email, and see which conversations have gone quiet. When someone asks you to call after the summer, their record shows what was said last time.
 
@@ -299,7 +299,7 @@ folk is the best starting point here for a search fund. Two people pay $1,152 a 
 - **Best for:** Firms that want owners to come to them
 - **Pricing:** Free for two users, then [Starter from $20 per seat a month](https://www.hubspot.com/products/sales)
 
-HubSpot combines a CRM with website and marketing tools, which supports a different kind of sourcing. Most owners sell a company only once, and they have questions they may not want to ask a buyer directly. What happens to the staff? How long does it take? Do they have to stay?
+HubSpot is a CRM platform with website, marketing, sales and customer service tools. The website and marketing side supports a different kind of sourcing. Most owners sell a company only once, and they have questions they may not want to ask a buyer directly. What happens to the staff? How long does it take? Do they have to stay?
 
 If you answer those questions on your website and offer a short guide to download, HubSpot saves the people who request it and tells you when they open your emails. You can then follow up with owners who are already thinking about a sale.
 
@@ -330,7 +330,7 @@ HubSpot is a good option if someone at your firm likes to write and you're willi
 - **Best for:** Small firms that get their deals from brokers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is a visual sales CRM. It works well when brokers send you a steady stream of teasers and the challenge is replying to all of them. Each company is a card on a board, and you move it from "teaser" to "call" to "offer".
+Pipedrive is a sales CRM that shows your deals as a visual pipeline. It works well when brokers send you a steady stream of teasers and the challenge is replying to all of them. Each company is a card on a board, and you move it from "teaser" to "call" to "offer".
 
 You can also switch on rotting deals. A card then turns red when nobody has worked on it for a set time, such as five days, which is a useful prompt to call the broker.
 

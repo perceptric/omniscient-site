@@ -122,7 +122,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies where several teams talk to the same customer
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot keeps sales, marketing and support on one customer database. tl;dv connects to it directly and puts your meeting notes and transcripts on the customer's timeline, which is a single page with every email, call and note in order.
+HubSpot is a CRM platform where sales, marketing and support teams share one customer database. tl;dv connects to it directly and puts your meeting notes and transcripts on the customer's timeline, which is a single page with every email, call and note in order.
 
 That shared page is most helpful when a customer changes hands. A new support person can read what was discussed during the sale before the first conversation.
 
@@ -228,7 +228,7 @@ Salesforce makes sense if you have a defined sales process and a person to run t
 - **Best for:** Teams on a tight budget that still want a direct connection
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM with a low entry price. Its tl;dv connection is also one of the more capable ones on this list. A meeting can be logged as a call, a meeting or a task, and tl;dv says it can update deals in Zoho CRM as well.
+Zoho CRM is a full sales CRM from Zoho, a maker of many other business apps. Its entry price is low, and its tl;dv connection is one of the more capable ones on this list. A meeting can be logged as a call, a meeting or a task, and tl;dv says it can update deals in Zoho CRM as well.
 
 It's sensible to begin with one or two fields, such as the go-live date. Check them for a week, and add more once you're happy with the results.
 

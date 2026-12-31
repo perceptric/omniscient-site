@@ -80,7 +80,7 @@ The examples in the reviews use one project: an appointment booking app for pet 
 - **Best for:** Reviewing pull requests and turning bugs into issues
 - **Pricing:** You use your own GitHub account and a personal access token
 
-GitHub's official MCP server lets Claude work with your repositories, issues and pull requests. You can ask, "Review PR 212 and check if it handles two bookings at the same time", and Claude reads the diff, the comments and the surrounding code.
+GitHub is a platform where developers store code and work on it together. Its official MCP server lets Claude work with your repositories, issues and pull requests. You can ask, "Review PR 212 and check if it handles two bookings at the same time", and Claude reads the diff, the comments and the surrounding code.
 
 You'll need a [fine-grained token](https://github.com/settings/personal-access-tokens). Give it access only to the repositories you're working on, then run this in your terminal:
 
@@ -119,7 +119,7 @@ Add GitHub's server if you review often or work across several repositories. If 
 - **Best for:** Projects that use fast-changing libraries
 - **Pricing:** Free with 1,000 calls a month, then Pro is $10 per seat a month
 
-AI models can suggest a function that was removed or renamed in a newer version of a library. Context7 reduces that problem by giving Claude current documentation and code examples for the version you use.
+Context7 is an MCP server that gives Claude current documentation and code examples for the libraries you use. AI models can suggest a function that was removed or renamed in a newer version of a library. Context7 reduces that problem by looking up the version you're on.
 
 Add "use context7" to a prompt when you want it, or put a line in your `CLAUDE.md` so it's used automatically.
 
@@ -157,7 +157,7 @@ Context7 is the best first server if you use libraries that change often, becaus
 - **Best for:** Checking that a feature works in a real browser
 - **Pricing:** Free to run from npm
 
-Microsoft's Playwright server lets Claude control a browser. You can say, "Open the app, book an appointment for Friday at 10, and check that the confirmation shows up." Claude goes through the steps while you watch in the browser window.
+Playwright is Microsoft's framework for automating and testing websites in a browser. Its MCP server lets Claude control a browser. You can say, "Open the app, book an appointment for Friday at 10, and check that the confirmation shows up." Claude goes through the steps while you watch in the browser window.
 
 It reads the page through the accessibility tree, the same structure a screen reader uses. That's more dependable than working from screenshots. It can also point you to buttons and fields that are missing labels.
 
@@ -192,7 +192,7 @@ Playwright is a strong choice for exploring an app and confirming a change. For 
 - **Best for:** Finding out why a page is slow
 - **Pricing:** Free to run from npm
 
-This server comes from the Chrome DevTools team. Claude can record a performance trace, read it and explain what's slowing the page down. That's especially useful if you don't read traces often. On the booking app, for example, it might point to a 4 MB photo on the home page.
+Chrome DevTools is a set of tools for web developers built into the Chrome browser. This MCP server comes from the DevTools team. With it, Claude can record a performance trace, read it and explain what's slowing the page down. That's especially useful if you don't read traces often. On the booking app, for example, it might point to a 4 MB photo on the home page.
 
 It also shows console errors and network requests, so you can use it for general debugging.
 
@@ -227,7 +227,7 @@ Choose Chrome DevTools for performance and debugging, and Playwright for walking
 - **Best for:** Fixing errors in a live app
 - **Pricing:** Free for one user, or $29 a month for a team
 
-Sentry records errors from your app, and its MCP server lets Claude read them. You could ask, "What's the most common error since yesterday's deploy?" Claude finds the issue, opens the file it came from and suggests a fix.
+Sentry is a monitoring service that records errors from your app. Its MCP server lets Claude read them. You could ask, "What's the most common error since yesterday's deploy?" Claude finds the issue, opens the file it came from and suggests a fix.
 
 ```
 claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
@@ -262,7 +262,7 @@ If your app already uses Sentry, this is one of the most valuable servers you ca
 - **Best for:** Letting Claude see your real tables
 - **Pricing:** Free to run from npm
 
-Claude can guess your database structure from your code, but the guess may miss a renamed column or an old index. DBHub lets it check. It can explore tables, columns and indexes, and run queries to confirm its work.
+DBHub is an MCP server that connects Claude to your databases. Claude can guess your database structure from your code, but the guess may miss a renamed column or an old index. With DBHub, it can check. It can explore tables, columns and indexes, and run queries to confirm its work.
 
 ```
 claude mcp add --transport stdio db -- npx -y @bytebase/dbhub@latest \
@@ -301,7 +301,7 @@ DBHub is very helpful for debugging and for writing accurate queries. Start with
 - **Best for:** Building and debugging payments
 - **Pricing:** You use your Stripe account
 
-Stripe's MCP server gives Claude access to your Stripe data and documentation. If a customer was charged twice, Claude can look up their invoices and subscription and explain what happened. While you're building, it can search Stripe's docs and suggest which products fit your integration.
+Stripe is a platform for accepting online payments and managing billing. Its MCP server gives Claude access to your Stripe data and documentation. If a customer was charged twice, Claude can look up their invoices and subscription and explain what happened. While you're building, it can search Stripe's docs and suggest which products fit your integration.
 
 ```
 claude mcp add --transport http stripe https://mcp.stripe.com/
@@ -337,7 +337,7 @@ Add Stripe's server while you're working on billing, and keep it in a sandbox wh
 - **Best for:** Turning websites into text Claude can read
 - **Pricing:** Free with 1,000 credits a month, then from $16 a month billed yearly
 
-Firecrawl reads web pages and returns clean text. It's useful when documentation is spread over many pages. If the booking app needed to import data from an older calendar tool, Firecrawl could collect its 60 pages of docs for Claude to work from.
+Firecrawl is a web scraping service that reads web pages and returns clean text. It's useful when documentation is spread over many pages. If the booking app needed to import data from an older calendar tool, Firecrawl could collect its 60 pages of docs for Claude to work from.
 
 Without a key, you can search, read single pages and parse files:
 
@@ -406,7 +406,7 @@ Choose Exa if you mainly search, and Firecrawl if you mainly read known sites. S
 - **Best for:** Teams that write their specs in Notion
 - **Pricing:** Free plan available, and Plus is $10 per seat a month
 
-Notion's server lets Claude read a specification directly, so it always works from the current text. If the spec says cancellations are free up to 24 hours before an appointment, Claude can build exactly that. It can then update the page to describe what changed.
+Notion is a workspace for documents, wikis and databases. Its MCP server lets Claude read a specification directly, so it always works from the current text. If the spec says cancellations are free up to 24 hours before an appointment, Claude can build exactly that. It can then update the page to describe what changed.
 
 ```
 claude mcp add --transport http notion https://mcp.notion.com/mcp
@@ -441,7 +441,7 @@ Notion is an easy addition if your specs are already there. Use this hosted vers
 - **Best for:** Finding out why something was built a certain way
 - **Pricing:** Free plan available, and Pro is $7.25 per user a month billed yearly
 
-The reason for an unusual line of code may be in an old Slack thread. With this server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
+Slack is a team messaging app. The reason for an unusual line of code may be in one of your old threads. With Slack's MCP server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
 
 Slack comes as a plugin for Claude Code:
 
@@ -477,7 +477,7 @@ Slack is worth adding if your team makes technical decisions in chat. When Claud
 - **Best for:** Developers at companies that sell to other businesses
 - **Pricing:** From $39 per seat a month billed yearly, with MCP on every plan
 
-Omniscient is an agentic CRM for B2B sales teams, so it's a different kind of tool from the others here. It won't help you write or test code. It can tell you who a feature is for and why they need it.
+Omniscient is an agentic CRM for B2B sales teams that finds leads, runs outreach and keeps deals up to date. It's a different kind of tool from the others here. It won't help you write or test code. It can tell you who a feature is for and why they need it.
 
 Suppose you receive a ticket that only says "improve export". Your sales team may already know which customer asked and what they need. With [Omniscient's MCP server](/product/mcp/), Claude can look up that account and read its record from your terminal. If the customer needs a CSV for an audit on the 18th, that changes what you build and when.
 

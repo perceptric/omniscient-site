@@ -164,7 +164,7 @@ Start with Brevo Sales if you sell alone and want to know whether you need a CRM
 - **Best for:** Teams that need both tools to match at all times
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot has the closest connection to Brevo in this guide. Contacts, companies, deals and email preferences can sync both ways, and campaign results are visible inside HubSpot. If you change a phone number in one, it changes in the other.
+HubSpot is a CRM platform that also has its own marketing and customer service tools. Of the CRMs in this guide, it has the closest connection to Brevo. Contacts, companies, deals and email preferences can sync both ways, and campaign results are visible inside HubSpot. If you change a phone number in one, it changes in the other.
 
 Setup needs some planning. Brevo's page says its Enterprise team handles the complete setup, so confirm which Brevo plan that requires before you commit.
 
@@ -311,7 +311,7 @@ Attio is the best free option here for a team that wants its CRM separate from B
 - **Best for:** Teams that already use other Zoho apps
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM with a long feature list for its price. If you already use Zoho for invoices or support, your customer data can stay within one family of apps.
+Zoho CRM is a full sales CRM from Zoho, a company that makes a wide range of business apps. You get a long feature list for the price. If you already use Zoho for invoices or support, your customer data can stay within one family of apps.
 
 It connects to Brevo through Zapier or a similar service called ApiX-Drive. Brevo describes the link as moving contacts and activity from Zoho into Brevo, so check that you can get what you need in the other direction.
 

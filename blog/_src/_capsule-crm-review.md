@@ -17,12 +17,6 @@ If you're thinking about Capsule for your own business, this review will help yo
 
 It's based on Capsule's website, pricing page and help center, read in December 2026.
 
-## Is Capsule a good CRM?
-
-**Yes, for small service businesses such as studios, consultants, accountants and installers.** It's easy to learn, and it carries a customer from the first enquiry to the finished project.
-
-Expect to pay for the Growth plan, at $36 per user a month billed yearly. That's where automatic email logging, automations and the AI features start. If you need help finding new customers, or your team sells by phone all day, another CRM will suit you better.
-
 ## What is Capsule?
 
 Capsule is a CRM for small businesses built around four things: contacts, sales opportunities, projects and tasks. Each customer has one record with their emails, notes, files, deals and jobs.
@@ -30,6 +24,12 @@ Capsule is a CRM for small businesses built around four things: contacts, sales 
 ![Capsule CRM homepage](tool:capsulecrm.com)
 
 It works in the browser and has apps for iPhone and Android. You can also use parts of it from inside Gmail or Outlook, so saving an email doesn't mean switching windows.
+
+## Is Capsule a good CRM?
+
+**Yes, for small service businesses such as studios, consultants, accountants and installers.** It's easy to learn, and it carries a customer from the first enquiry to the finished project.
+
+Expect to pay for the Growth plan, at $36 per user a month billed yearly. That's where automatic email logging, automations and the AI features start. If you need help finding new customers, or your team sells by phone all day, another CRM will suit you better.
 
 ## Who is Capsule for?
 

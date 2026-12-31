@@ -145,6 +145,12 @@
       "claim": "Apollo: included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
+    },
+    {
+      "id": "what-gmail-and-calendar-are",
+      "claim": "Gmail and Google Calendar are the email and calendar apps in Google Workspace",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/products/gmail/ and https://workspace.google.com/products/calendar/ (read December 31, 2026)"
     }
   ]
 }

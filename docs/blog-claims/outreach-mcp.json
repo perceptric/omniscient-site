@@ -40,6 +40,12 @@
       "evidence": "https://claude.com/marketplace/plugins/salesloft"
     },
     {
+      "id": "salesloft-what",
+      "claim": "Salesloft is a sales engagement platform for running outreach, analyzing calls and managing deals",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/platform (Cadence, Conversation Intelligence and Deals; read December 31, 2026)"
+    },
+    {
       "id": "omniscient",
       "claim": "Finds leads, sends from your own mailbox, stops on a reply, LinkedIn steps automatic from Multichannel or by hand; MCP tools search, open, list, update, add a note",
       "status": "supported",

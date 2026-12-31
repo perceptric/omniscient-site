@@ -111,7 +111,7 @@ ZoomInfo makes sense when several people prospect all day and somebody has time 
 - **Best for:** Small teams that want to find people and email them from the same tool
 - **Pricing:** Free plan, then from $49 per seat a month, billed yearly
 
-Apollo pairs a database of over 240 million contacts with the tools to write to them. You could search for operations directors at UK food companies, save the ones that fit, and start an email campaign without switching apps.
+Apollo is a sales platform that combines a contact database with email outreach and calling. The database has over 240 million contacts. You could search for operations directors at UK food companies, save the ones that fit, and start an email campaign without switching apps.
 
 AI agents handle parts of that work. One looks for new leads and sends you a list to approve. Another writes the emails, and you review the drafts before they go out.
 
@@ -220,7 +220,7 @@ Sales Navigator earns its price for teams that win deals through job changes and
 - **Best for:** Research questions that a normal database can't answer
 - **Pricing:** Free plan, then $50 a month on Flex or from $185 on Launch
 
-Clay looks like a spreadsheet where each column can go and find something out. Suppose you want to know which of 400 food companies sell frozen products and don't mention a warehouse of their own. No database has a filter for that, and reading 400 websites by hand would take days.
+Clay is a data platform that finds and fills in details about companies and contacts. It looks like a spreadsheet where each column can go and find something out. Suppose you want to know which of 400 food companies sell frozen products and don't mention a warehouse of their own. No database has a filter for that, and reading 400 websites by hand would take days.
 
 In Clay, you'd write the question as a prompt. Its AI agent, Claygent, visits each website and fills in the column. You can open any answer to see how the agent reached it, so a misunderstanding is easy to spot.
 
@@ -255,7 +255,7 @@ Clay suits a team with someone who enjoys working with data. Expect to pay $185 
 - **Best for:** Small B2B teams that want new leads and their full customer history in one CRM
 - **Pricing:** From $39 per seat a month, billed yearly. Call notes and answers are on Pro, at $139
 
-[Omniscient](/) is an agentic CRM, so it does a wider job than the data tools on this list. It covers the whole sale, from finding a buyer to closing the deal, and keeps every email and meeting on the right record.
+[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. Its job is wider than that of the data tools on this list. It covers the whole sale, from finding a buyer to closing the deal, and keeps every email and meeting on the right record.
 
 For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. That works on every plan.
 
@@ -313,7 +313,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Sales managers whose teams have more calls than anyone could listen to
 - **Pricing:** Ask for a quote. You pay per user, plus a platform fee
 
-Gong records and analyzes your team's calls and emails, then reports on what's happening across them. If you manage 40 salespeople and can join six calls a week, it shows you what came up in the rest.
+Gong is a platform that records and analyzes a sales team's calls and emails, then reports on what's happening across them. If you manage 40 salespeople and can join six calls a week, it shows you what came up in the rest.
 
 Its agents point out deals that look risky and help with pipeline reviews and coaching. Because it reads every conversation, it can also reveal patterns, such as a question about energy prices that customers have been asking since September.
 
@@ -349,7 +349,7 @@ Gong fits a large team where no single person can follow every conversation. Ask
 - **Best for:** Getting a phone number or email quickly
 - **Pricing:** Free with 40 credits a month, then from $37.45 a month, billed yearly
 
-Lusha finds contact details while you browse. Its extension opens next to someone's profile and looks up their email or phone number. Emails come with a confidence score, and you can see when the details were last updated, so you know what to double-check.
+Lusha is a database of business contacts that gives you people's emails and phone numbers. You can use it while you browse. Its extension opens next to someone's profile and looks up their details. Emails come with a confidence score, and you can see when the details were last updated, so you know what to double-check.
 
 The credit rates shape how you'll use it. An email costs 1 credit and a phone number costs 5. The free plan therefore covers up to 8 phone numbers a month, and Starter, with 400 credits, covers up to 80.
 

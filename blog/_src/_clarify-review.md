@@ -17,12 +17,6 @@ By the end of this review, you'll know what Clarify does, how to estimate your o
 
 The review is based on Clarify's pricing page, product pages and changelog, read in December 2026.
 
-## Is Clarify a good CRM?
-
-**Yes, for small B2B teams that want AI to keep records up to date and don't want to pay for every seat. The free plan is complete enough to run a small sales process.**
-
-There are two things to check before you commit. The first is your credit use, since each meeting summary costs 30 credits. The second is automation: Starter costs $40 a month, but workflows are only on Growth, which starts at $1,000 a month.
-
 ## What is Clarify?
 
 Clarify is a CRM that builds itself from your conversations. You connect your Gmail or Outlook account and your calendar, and it creates people, companies and deals from what it finds there. It also records your calls and uses them to keep each deal current.
@@ -30,6 +24,12 @@ Clarify is a CRM that builds itself from your conversations. You connect your Gm
 An assistant called Rep sits across the whole product. You can ask it about a deal, have it draft a campaign, or tell it to build a dashboard. You can also work with your Clarify data from Claude or ChatGPT.
 
 ![Clarify homepage](tool:clarify.ai)
+
+## Is Clarify a good CRM?
+
+**Yes, for small B2B teams that want AI to keep records up to date and don't want to pay for every seat. The free plan is complete enough to run a small sales process.**
+
+There are two things to check before you commit. The first is your credit use, since each meeting summary costs 30 credits. The second is automation: Starter costs $40 a month, but workflows are only on Growth, which starts at $1,000 a month.
 
 ## Who is Clarify for?
 

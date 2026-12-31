@@ -105,7 +105,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Bringing in the meetings you've already had
 - **Pricing:** Free for three seats. Call recording needs Pro, from $100 a month with one seat, billed yearly
 
-Attio imports past events as well as future ones. It creates a record for each person you've met and links them to their company, so your CRM has useful history from the first day. Private events stay hidden.
+Attio is a customizable CRM that brings in data from your email and calendar. It imports past events as well as future ones, creates a record for each person you've met and links them to their company. Your CRM then has useful history from the first day. Private events stay hidden.
 
 Pro adds a call recorder. It asks to join about 30 seconds before the meeting starts, and it leaves if nobody lets it in within 10 minutes.
 
@@ -141,7 +141,7 @@ Attio is the best [free option](https://attio.com/pricing) here if you have year
 - **Best for:** Letting people book time with you
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot gives you a booking link that reads your calendar and shows your free times. When someone books a call, they become a contact, and you can see which pages they looked at on your website.
+HubSpot is a CRM platform with marketing, sales and customer service tools, including a meeting scheduler. You share a booking link that reads your calendar and shows your free times. When someone books a call, they become a contact, and you can see which pages they looked at on your website.
 
 The calendar sync has some limits to know about. It covers only your primary calendar, starts from the day you connect, and logs only meetings with people who are already contacts.
 
@@ -180,7 +180,7 @@ HubSpot works very well if leads book calls with you through your website. You c
 - **Best for:** People who want their CRM inside Google Calendar
 - **Pricing:** Starts at $23 per seat a month, billed yearly
 
-Copper opens a panel in Google Calendar as well as Gmail. When you click an event, you see the person, their deals and your last email with them. Your Copper tasks can appear in your calendar too, so your day is planned in one view.
+Copper is a CRM made for Google Workspace. It opens a panel in Google Calendar as well as Gmail, so when you click an event, you see the person, their deals and your last email with them. Your Copper tasks can appear in your calendar too, so your day is planned in one view.
 
 Here are Copper's main features:
 
@@ -216,7 +216,7 @@ Copper comes closest to feeling like part of Google Calendar itself, and you can
 - **Best for:** A simple two-way sync at a low price
 - **Pricing:** $15 per user a month for everything
 
-With Less Annoying CRM, an event you add in the CRM shows up in Google, and an event you add in Google shows up in the CRM. Each meeting is saved on the right contact.
+Less Annoying CRM is a contact and pipeline manager for small businesses, with a calendar and tasks included. An event you add in the CRM shows up in Google, and an event you add in Google shows up in the CRM. Each meeting is saved on the right contact.
 
 You also get an email every morning with that day's meetings and follow-ups, which gives you a plan before you open the CRM.
 
@@ -252,7 +252,7 @@ This is the best simple option here. It suits small teams that want reliable rec
 - **Best for:** People who use more than one calendar
 - **Pricing:** $29.90 per user a month, billed yearly
 
-Nimble syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. That's useful because some CRMs, such as HubSpot, read only your main calendar.
+Nimble is a contact-focused CRM that works with Google Workspace and Microsoft 365. It syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. That's useful because some CRMs, such as HubSpot, read only your main calendar.
 
 It also shows a contact card with background on the person you're about to meet, so you can remind yourself who they are.
 
@@ -287,7 +287,7 @@ Choose Nimble if your meetings are spread across calendars. If you have one cale
 - **Best for:** Recording calls for free
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify connects to Gmail, Google Calendar and Meet. It records your calls, writes a summary and drafts a follow-up. A Chrome extension also lets you edit a record without leaving your calendar.
+Clarify is an AI CRM that builds customer records from your emails, calendar and meetings. Once you connect Gmail, Google Calendar and Meet, it records your calls, writes a summary and drafts a follow-up. A Chrome extension also lets you edit a record without leaving your calendar.
 
 Credits decide how far the free plan goes, because each summary uses 30. With 18 meetings a week, you'd use about 2,200 credits a month, so you'd need a paid plan.
 
@@ -324,9 +324,9 @@ Clarify is very good value for a team with a few calls a week, and you can see [
 - **Best for:** Managers who want to see how many meetings took place
 - **Pricing:** From $35 per user a month for teams, billed yearly
 
-Close finds the meetings with your contacts in Google Calendar and marks each one as upcoming, completed, declined or canceled. A manager can compare the meetings each rep held with the ones they booked, which gives a clearer picture of activity.
+Close is a sales CRM with calling, texting and email built in. It finds the meetings with your contacts in Google Calendar and marks each one as upcoming, completed, declined or canceled. A manager can compare the meetings each rep held with the ones they booked, which gives a clearer picture of activity.
 
-It's also a phone-based CRM, so calls, texts and emails appear on the same lead as the meetings.
+Calls, texts and emails appear on the same lead as the meetings, so the whole history is in one place.
 
 Here are Close's main features:
 
@@ -362,7 +362,7 @@ Close is a solid pick for sales managers whose teams both call and meet. You can
 - **Best for:** Keeping your meetings and deals together
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive syncs with Google Calendar one way or both ways, and it can add a Google Meet link to an activity for you. Meetings are linked to deals, so you can see what's planned next for each one.
+Pipedrive is a sales CRM that shows your deals on a visual pipeline. It syncs with Google Calendar one way or both ways, and it can add a Google Meet link to an activity for you. Meetings are linked to deals, so you can see what's planned next for each one.
 
 Its AI tool, Nova, writes a briefing before your meeting and a summary after it. It's included on all plans.
 

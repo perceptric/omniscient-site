@@ -118,7 +118,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that want sales and projects in the same place
 - **Pricing:** Starts at $12 per seat a month, billed yearly, from three seats
 
-monday CRM is a separate product on the same platform as your boards. It adds contacts, deals, quotes and invoices, and your team already knows how the platform works. Sales and delivery share one system, so the handover doesn't depend on Zapier.
+monday CRM is a sales CRM that runs on the same platform as your monday.com boards. It's a separate product, and it adds contacts, deals, quotes and invoices. Your team already knows how the platform works. Sales and delivery share one system, so the handover doesn't depend on Zapier.
 
 It also includes unlimited free viewers. People who build the booths can look up a deal without a paid seat, as long as they don't need to change anything.
 
@@ -154,7 +154,7 @@ monday CRM is the best option when clients mostly come to you and you want an ea
 - **Best for:** Sellers who like boards and want one built for deals
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive will feel familiar if you use monday.com. Each column is a sales stage, and each card is a deal. The difference is its focus on moving deals forward. It can turn a deal red when it has stayed in one stage too long, for example, so stalled sales are easy to see.
+Pipedrive is a sales CRM built around a visual pipeline, where each column is a sales stage and each card is a deal. It will feel familiar if you use monday.com. The difference is its focus on moving deals forward. It can turn a deal red when it has stayed in one stage too long, for example, so stalled sales are easy to see.
 
 Zapier has several ready-made Zaps for the pair. A new or updated deal can add an item to your board, and a new board item can become a deal in Pipedrive.
 
@@ -190,7 +190,7 @@ Pipedrive is the best fit for a team that sells actively and wants to keep monda
 - **Best for:** Companies that get leads from their website and newsletters
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot connects marketing and sales on one contact record. monday.com names it on its own integrations page, and Zapier adds more options. A deal that changes stage can create an item, and so can a new form submission.
+HubSpot is a CRM platform that connects marketing, sales and customer service on one contact record. monday.com names it on its own integrations page, and Zapier adds more options. A deal that changes stage can create an item, and so can a new form submission.
 
 This suits companies whose sales begin online. Say a trade show organizer fills in your website form over the weekend. They're saved in HubSpot straight away, and your seller follows up on Monday. The delivery team gets an item only once the deal is won.
 
@@ -257,7 +257,7 @@ Close is a strong choice if most of your deals are won by phone. Three people pa
 - **Best for:** Bigger companies with a separate sales department
 - **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is built for complex sales teams, with several regions, managers and approval steps. It's also named on monday.com's integrations page, so sales and delivery can each keep the tool that suits them.
+Salesforce is a customizable CRM platform for sales, service and marketing. It's built for complex sales teams, with several regions, managers and approval steps. It's also named on monday.com's integrations page, so sales and delivery can each keep the tool that suits them.
 
 Zapier works in both directions. A new Salesforce record can create an item, and a changed column on your board can update the record in Salesforce.
 
@@ -292,7 +292,7 @@ Salesforce makes sense for a company that's adding sales managers and regions. T
 - **Best for:** Teams of up to three with no budget for a CRM
 - **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM's free plan covers leads, contacts and deals for three people, with up to 5,000 records. It also includes workflow automation, so you can automate simple steps without paying.
+Zoho CRM is a sales CRM from Zoho, which also makes a wide range of other business apps. The free plan covers leads, contacts and deals for three people, with up to 5,000 records. It also includes workflow automation, so you can automate simple steps without paying.
 
 The monday.com link runs through Zapier and works in both directions. An updated record in Zoho can create an item on your board. When a column changes on the board, it can update the record in Zoho.
 
@@ -324,7 +324,7 @@ Zoho CRM is the best place to start if you want a proper CRM without paying for 
 - **Best for:** People who value monday.com's flexibility
 - **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio lets you arrange your data in lists and views of your own design, as you do with boards. Once you connect your email, it creates people and companies automatically, so you don't have to build the contact list yourself.
+Attio is a customizable CRM built around flexible records for people, companies and deals. You arrange your data in lists and views of your own design, as you do with boards. Once you connect your email, it creates people and companies automatically, so you don't have to build the contact list yourself.
 
 The ready-made Zap goes from monday.com into Attio, where a new or changed item creates or updates a record. For the handover in the other direction, you'd build your own Zap. Attio has a trigger for updated records, so you'd start there and add "create item" as the next step.
 
@@ -357,7 +357,7 @@ Attio is an excellent free option if someone on your team enjoys setting up tool
 - **Best for:** Sellers who work in Gmail all day
 - **Pricing:** Pro is $49 per user a month and Pro+ is $69, billed yearly. The Zapier link needs Pro+
 
-Streak adds a sales pipeline inside Gmail. Deals are shown next to your emails, so sellers can update them without opening another app.
+Streak is a CRM built into Gmail, with a sales pipeline inside your inbox. Deals are shown next to your emails, so sellers can update them without opening another app.
 
 With Zapier, a changed column in monday.com can update a "box" in Streak, which is its word for a deal. When a client emails to ask about their booth, your seller can see "shipped" beside the message and answer right away.
 

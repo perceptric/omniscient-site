@@ -253,6 +253,12 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "dynamics-what",
+      "claim": "Dynamics 365 Sales is Microsoft's CRM for managing leads, customers (accounts and contacts) and deals",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 31, 2026)"
     }
   ]
 }

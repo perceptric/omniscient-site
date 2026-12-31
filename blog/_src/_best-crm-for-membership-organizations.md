@@ -77,7 +77,7 @@ WildApricot isn't in the chart, and it's $154 a month for 500 contacts. It and G
 - **Best for:** Clubs and small associations run by volunteers
 - **Pricing:** From $66 a month for 100 contacts, or $154 for 500
 
-WildApricot is membership software that handles the full cycle. A new member finds your website, completes the application, pays and appears in your directory. A year later, the renewal reminder is sent automatically.
+WildApricot is a membership management system for clubs and associations, and it handles the full cycle. A new member finds your website, completes the application, pays and appears in your directory. A year later, the renewal reminder is sent automatically.
 
 It includes a website builder, which is helpful if your current site is out of date. Members can log in to update their details, and events have their own registration forms and waitlists.
 
@@ -116,7 +116,7 @@ WildApricot is the best place to start for clubs and small associations run by v
 - **Best for:** Chambers and associations with staff and big events
 - **Pricing:** Essential starts from $3,000 to $6,500 a year
 
-Glue Up brings membership, events, invoicing, email and a CRM together for larger organizations. On one company's record, you could see that it renewed in May, sent six people to the conference and has an unpaid invoice for its booth.
+Glue Up is a membership and event management platform for larger organizations, with invoicing, email and a CRM included. On one company's record, you could see that it renewed in May, sent six people to the conference and has an unpaid invoice for its booth.
 
 If you have regional chapters, an add-on lets each one run its own events while the main office sees everything. Training credits, certificates and an online community are also available as extras.
 
@@ -152,7 +152,7 @@ Glue Up is a good investment for an organization with a permanent office and a f
 - **Best for:** Associations that find new members online
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is a general CRM with strong website tools, which makes it useful for recruitment. Say you publish a salary survey that 900 people download. A form adds each of them to your CRM, and you can see what else they've looked at, then invite the best matches to a free event.
+HubSpot is a general CRM platform with tools for marketing, sales and customer service. For an association, its website tools are most useful for recruitment. Say you publish a salary survey that 900 people download. A form adds each of them to your CRM, and you can see what else they've looked at, then invite the best matches to a free event.
 
 It doesn't manage dues, so you'd build renewal tracking yourself or keep it in another system.
 
@@ -191,7 +191,7 @@ Choose HubSpot if growing your membership is the main goal and dues are already 
 - **Best for:** Offices that keep in touch with members personally
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is a simple contact manager that you can adapt for members. Add one field for the renewal month and another for the last event they attended. You can then list everyone who renews in March and hasn't come to anything recently, and start calling.
+Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. You can adapt it for members by adding one field for the renewal month and another for the last event they attended. You can then list everyone who renews in March and hasn't come to anything recently, and start calling.
 
 A daily email reminds you who's due a follow-up. Its feature page doesn't list automatic emails, so it suits an office that prefers to call people itself.
 
@@ -262,7 +262,7 @@ Zoho CRM is excellent value when you have a reliable person to build and documen
 - **Best for:** Finding sponsors and new company members
 - **Pricing:** Starts at $39 per seat a month, billed yearly. Asking Otto about your sponsors is on Pro, at $139
 
-[Omniscient](/) is an agentic CRM for reaching companies, so it helps associations with recruitment and sponsorship. It doesn't manage members or collect dues.
+[Omniscient](/) is an agentic CRM for B2B teams that finds companies, contacts them and keeps track of the conversations. An association can use it for recruitment and sponsorship. It doesn't manage members or collect dues.
 
 Say you have 400 members in a field of 2,000 companies. You describe the kind of company and person you'd like to meet, and Otto, its AI agent, [finds them](/product/find-leads/) along with verified work emails. It writes the first invitation and follows up until they answer, which helps you work through the other 1,600.
 

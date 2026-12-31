@@ -17,12 +17,6 @@ That flexibility comes with work, so the main question is whether your team has 
 
 It's based on Twenty's website, documentation and release notes, read in December 2026.
 
-## Is Twenty a good CRM?
-
-**Yes, if your business doesn't fit the usual contacts and deals, and someone on your team enjoys setting things up.** It's one of the least expensive ways to get custom records, and the free self-hosted version is a complete CRM.
-
-It's a weaker choice if you want a ready-made sales process, or if you need the CRM to find new customers for you.
-
 ## What is Twenty?
 
 Twenty is an open-source CRM. Open source means the code is public, so a developer can inspect it, change it and build on it. In daily use, it looks like a modern web app with tables, boards, calendars and record pages.
@@ -30,6 +24,12 @@ Twenty is an open-source CRM. Open source means the code is public, so a develop
 ![Twenty homepage](tool:twenty.com)
 
 You can use it in two ways. Twenty can host it for you in the cloud, or you can install it on your own server. Both versions let you create your own record types without writing code.
+
+## Is Twenty a good CRM?
+
+**Yes, if your business doesn't fit the usual contacts and deals, and someone on your team enjoys setting things up.** It's one of the least expensive ways to get custom records, and the free self-hosted version is a complete CRM.
+
+It's a weaker choice if you want a ready-made sales process, or if you need the CRM to find new customers for you.
 
 ## Who is Twenty for?
 

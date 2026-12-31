@@ -17,20 +17,6 @@ The hard part of evaluating it is the price. Both plans are sold through a sales
 
 This review will help you work out what you'd need before that call. It covers the main features, how the seats and credits work, the pros and cons, and the alternatives. It's based on Lightfield's website, pricing page and help docs, read in December 2026.
 
-## Is Lightfield a good CRM?
-
-**Yes, Lightfield is a good CRM for funded sales teams that want their records to update themselves and want one tool in place of several.**
-
-It's a harder choice for two founders with a handful of leads. Both plans are billed yearly, which is a big commitment while you're still working out how you sell.
-
-If you'd like something with public prices and a free trial, compare it with Omniscient. Both are covered below, including where each one falls short.
-
-```tools
-Name | Domain | What it is | Starting price | Best for
-Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing) | Funded sales teams that want one system
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
-```
-
 ## What is Lightfield?
 
 Lightfield is a CRM built around AI. It's designed to replace four separate tools: your CRM, your call recorder, your email sequencer and your data enrichment service.
@@ -48,6 +34,20 @@ team | Agents work from it | They run outbound and flag deals at risk
 ```
 
 Lightfield says more than 5,000 companies use it. It raised a $47 million Series A led by a16z.
+
+## Is Lightfield a good CRM?
+
+**Yes, Lightfield is a good CRM for funded sales teams that want their records to update themselves and want one tool in place of several.**
+
+It's a harder choice for two founders with a handful of leads. Both plans are billed yearly, which is a big commitment while you're still working out how you sell.
+
+If you'd like something with public prices and a free trial, compare it with Omniscient. Both are covered below, including where each one falls short.
+
+```tools
+Name | Domain | What it is | Starting price | Best for
+Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing) | Funded sales teams that want one system
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+```
 
 ## What are Lightfield's main features?
 

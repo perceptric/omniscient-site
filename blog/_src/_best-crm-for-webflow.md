@@ -324,7 +324,7 @@ Copper is a comfortable choice for a Google team that sells mainly by email. Fiv
 - **Best for:** Agencies that build websites and manage the projects too
 - **Pricing:** Basic is $12 per seat a month, billed yearly
 
-monday CRM brings sales and project work together on boards you can change yourself. That's a good fit for a Webflow agency, where a signed client turns into a project the next day.
+monday CRM is a sales CRM built on boards you can change yourself, and the same boards can hold project work. That's a good fit for a Webflow agency, where a signed client turns into a project the next day.
 
 You embed a monday form on your site, and each reply becomes a line on a board. After the client signs, the same tool can manage wireframes, design, build and launch.
 

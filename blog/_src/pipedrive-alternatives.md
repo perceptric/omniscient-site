@@ -201,7 +201,7 @@ HubSpot is a strong choice when marketing and sales are growing together. Five p
 - **Best for:** Teams that want everyone to follow the same sales process
 - **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly. Professional is $23
 
-Zoho CRM packs a lot into its lower plans. Standard already includes a sales forecast, built-in calling and Cadences, which are follow-ups by email, task, call or WhatsApp.
+Zoho CRM is a full sales CRM from Zoho, whose other products cover many parts of running a business. Its lower plans include a lot. Standard already includes a sales forecast, built-in calling and Cadences, which are follow-ups by email, task, call or WhatsApp.
 
 Its most useful feature for a growing team is Blueprint, on Professional. You set the steps a deal has to go through, such as a demo, then a budget check, then a quote, and every deal follows them in that order. New hires learn your process as they work.
 
@@ -244,7 +244,7 @@ Zoho CRM gives you a lot of features for the money, as long as someone has time 
 - **Best for:** Teams that sell the work and then deliver it
 - **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least 3 seats. Sequences need Pro, at $28
 
-monday CRM runs on the same boards as monday.com's project tools. If your projects are already there, your pipeline becomes one more board, and the work can start in the same place where the deal was won.
+monday CRM is a sales CRM that runs on the same customizable boards as monday.com's project tools. If your projects are already there, your pipeline becomes one more board, and the work can start in the same place where the deal was won.
 
 It also has AI agents, including one that looks for new leads. A simulation mode lets you see what an agent would do before you switch it on. Once it's running, a log records each step it takes.
 
@@ -366,7 +366,7 @@ Close is the best pick here for reps who spend their day on calls. Five people o
 - **Best for:** Teams that want help with the switch
 - **Pricing:** Starts at [$13 per user a month](https://www.nutshell.com/pricing), billed yearly. Growth is $25 and Pro is $42
 
-Nutshell is a CRM for small teams that comes with a lot of support from real people. Its team will import your Pipedrive deals during the trial, so you can look at your own data in the new system before you pay for anything.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. It comes with a lot of support from real people. Its team will import your Pipedrive deals during the trial, so you can look at your own data in the new system before you pay for anything.
 
 It also suits companies where the same person handles sales and marketing. Forms, landing pages and a website chatbot are on every plan, and email marketing is available as an add-on.
 
@@ -409,7 +409,7 @@ Choose Nutshell if the move itself is what's holding you back. Most teams should
 - **Best for:** Small B2B teams that forget to log things
 - **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing), billed yearly. Pro is $49
 
-Salesflare fills in your address book from the emails you already send. When a buyer writes to you with a new phone number in their signature, Salesflare adds it to their contact record.
+Salesflare is a CRM for small B2B teams that builds your contact records from email and calendars. When a buyer writes to you with a new phone number in their signature, Salesflare adds it to their contact record.
 
 You can work from a sidebar inside Gmail, Outlook or LinkedIn, which means Microsoft teams get the same experience as Google ones. It also tracks email opens and visits to your website, so you can see which buyers are active.
 
@@ -446,7 +446,7 @@ Salesflare works well for a small team that sells steadily but rarely updates th
 - **Best for:** Teams that need to track more than deals
 - **Pricing:** Free for three users, then [$40 a month for the first user and $35 for each extra one](https://attio.com/pricing), billed yearly
 
-Pipedrive is built around deals, while Attio lets you decide what a record is. If partners send you customers, you can make "partner" its own type of record and link each one to the customers they sent. Custom record types like that start on Pro.
+Attio is a customizable CRM built around flexible records. Pipedrive is organized around deals, while Attio lets you decide what a record is. If partners send you customers, you can make "partner" its own type of record and link each one to the customers they sent. Custom record types like that start on Pro.
 
 Contacts and companies are created from your email and calendar, and Ask Attio answers questions about them. Here it's preparing someone for a meeting:
 
@@ -489,7 +489,7 @@ Attio is a very good CRM if someone on your team enjoys building systems and has
 - **Best for:** Google Workspace teams that do client work
 - **Pricing:** Starts at [$23 per seat a month](https://www.copper.com/pricing), billed yearly. Professional is $59 and Business is $99
 
-Copper works inside Gmail and Google Calendar. When a lead emails you, you can save them, read your past emails and book a meeting from the same window.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. When a lead emails you, you can save them, read your past emails and book a meeting from the same window.
 
 It also covers what happens after the sale. When a deal is won, an automation can start the project that follows. This is the trigger for one:
 
@@ -534,7 +534,7 @@ Copper is a sensible choice for agencies and consultants who run everything on G
 - **Best for:** Founders and agencies who get clients through people they know
 - **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly. Premium is $48
 
-folk is closer to a shared address book than a traditional sales CRM. You save people from LinkedIn with the folkX extension, group them, and send a short email campaign. An AI assistant reminds you what you last talked about.
+folk is a contact-focused CRM for keeping up with the people your team knows. It's closer to a shared address book than a traditional sales CRM. You save people from LinkedIn with the folkX extension, group them, and send a short email campaign. An AI assistant reminds you what you last talked about.
 
 Its boards track people. In this example, each card is a contact moving toward a first call:
 
@@ -579,7 +579,7 @@ folk is a good home for relationships that turn into work over time. If you're l
 - **Best for:** People who do all their selling in Gmail
 - **Pricing:** The CRM starts at [$49 per user a month](https://www.streak.com/pricing), billed yearly. Pro+ is $69
 
-Streak puts a pipeline inside your Gmail inbox, so there's no separate app to open. When a buyer replies, you see the deal, its stage and your teammates' emails right next to the message.
+Streak is a CRM built into Gmail. Your pipeline sits inside your inbox, so there's no separate app to open. When a buyer replies, you see the deal, its stage and your teammates' emails right next to the message.
 
 Streak AI can sum up a deal or answer a question about it, and it shows where the answer came from. The free plan only has the Gmail tools, such as email tracking and mail merge, so tracking deals means paying for Pro.
 
@@ -620,7 +620,7 @@ Streak is the most natural choice if your inbox is where you sell. Five people p
 - **Best for:** Small businesses that find Pipedrive too much
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing) plus tax, and that's the only plan
 
-Less Annoying CRM covers the basics for small businesses: contacts, a calendar, tasks and simple pipelines. There's one plan, and every feature is in it.
+Less Annoying CRM is a simple CRM for small businesses. It covers the basics: contacts, a calendar, tasks and pipelines. There's one plan, and every feature is in it.
 
 Each morning it emails you a list of the people you need to contact. You call the first one, write a note, set the next reminder and carry on down the list. If you get stuck, you can phone support for free, even during the trial.
 

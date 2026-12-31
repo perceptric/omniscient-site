@@ -150,7 +150,7 @@ folk is a CRM organized around contacts. It syncs email, calendar and WhatsApp o
 - **Best for:** funds that want to design their own data model
 - **Pricing:** free for up to 3 people, then from $40 a month for the workspace and first user, billed yearly
 
-Attio lets you decide how funds, companies and people relate to each other. Its MCP server is on every plan. It can search notes by meaning, read call transcripts and create new fields.
+Attio is a customizable CRM that pulls in contacts from your email and calendar. You decide how funds, companies and people relate to each other. Its MCP server is on every plan, and it can search notes by meaning, read call transcripts and create new fields.
 
 **The drawback** is setup time, since you design the structure yourself. Custom objects start on Pro, at $100 a month for the workspace and first user, then $79 for each extra user, billed yearly. Pick Attio if someone on your team enjoys that kind of work and will own it.
 

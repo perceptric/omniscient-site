@@ -17,6 +17,16 @@ Part of the answer is that Monaco sells a service along with the software. You g
 
 This review will help you decide whether that's worth it for your company. It covers how Monaco works, what happens when the $10,000 runs out, the pros and cons, and the alternatives. It's based on Monaco's product, pricing and company pages, read in December 2026.
 
+## What is Monaco?
+
+Monaco is an AI sales platform that finds companies for you to sell to, suggests when to contact them, runs the outreach, records your meetings and tracks your deals. Monaco says it replaces five tools: the CRM, the contact database, the sequencer, the dialer and the call recorder.
+
+![Monaco homepage](tool:monaco.com)
+
+It was founded in 2023 by Sam Blond, the former chief revenue officer of Brex and Zenefits, with Brian Blond, Malay Desai and Shek Viswanathan. Its investors include Benchmark, Founders Fund, Human Capital and Greenoaks.
+
+Many of the customers it quotes are startups where a founder or a very small team does the selling. Monaco also says teams of 20 to more than 40 users run on it, including some that replaced Salesforce or HubSpot.
+
 ## Is Monaco a good CRM?
 
 **Yes, Monaco is a good CRM for companies that have raised money and want someone to set up their sales process for them.**
@@ -30,16 +40,6 @@ Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI-native revenue platform with a target market, signals, sequences, agents and a forward-deployed sales expert | [$10,000 upfront commit in credits](https://www.monaco.com/pricing) | Venture-backed startups that want sales set up for them
 Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
-
-## What is Monaco?
-
-Monaco is an AI sales platform that finds companies for you to sell to, suggests when to contact them, runs the outreach, records your meetings and tracks your deals. Monaco says it replaces five tools: the CRM, the contact database, the sequencer, the dialer and the call recorder.
-
-![Monaco homepage](tool:monaco.com)
-
-It was founded in 2023 by Sam Blond, the former chief revenue officer of Brex and Zenefits, with Brian Blond, Malay Desai and Shek Viswanathan. Its investors include Benchmark, Founders Fund, Human Capital and Greenoaks.
-
-Many of the customers it quotes are startups where a founder or a very small team does the selling. Monaco also says teams of 20 to more than 40 users run on it, including some that replaced Salesforce or HubSpot.
 
 ## What are Monaco's main features?
 

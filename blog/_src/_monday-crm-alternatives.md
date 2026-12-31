@@ -70,7 +70,7 @@ monday is the least expensive option in the chart. So price alone isn't a strong
 - **Best for:** B2B teams that want records to stay current and need new customers too
 - **Pricing:** Per seat a month, billed yearly: Email $39, Multichannel $79 and Pro $139. You can start with one seat, and the 14-day trial doesn't need a card
 
-On a monday board, a deal is only as current as the last person who edited its row. [Omniscient](/) works from the conversations instead. Emails, meetings and notes are matched to the right company, and on Pro its AI agent, Otto, suggests updates to the deal.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. On a monday board, a deal is only as current as the last person who edited its row. Omniscient works from the conversations instead. Emails, meetings and notes are matched to the right company, and on Pro its AI agent, Otto, suggests updates to the deal.
 
 You can also ask questions in plain words. If a rep needs to know what a client said about turnaround times in March, Otto answers with the quote and the date.
 
@@ -125,7 +125,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that like working from a board and want one made for sales
 - **Pricing:** Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The trial is 14 days
 
-[Pipedrive](https://www.pipedrive.com/) will look familiar to anyone who uses monday. Deals are cards, and you drag them from stage to stage. The difference is that everything around the card is about selling, such as the next activity, the expected revenue and the emails with that buyer.
+[Pipedrive](https://www.pipedrive.com/) is a sales CRM built around a visual pipeline. It will look familiar to anyone who uses monday, because deals are cards that you drag from stage to stage. The difference is that everything around the card is about selling, such as the next activity, the expected revenue and the emails with that buyer.
 
 That focus makes it one of the easiest switches on this list. The translation agency could rebuild its stages in an afternoon, and most reps wouldn't need much training.
 
@@ -158,7 +158,7 @@ Choose Pipedrive if sales is the only thing you want to move. If you also need t
 - **Best for:** Teams with someone who likes designing how data fits together
 - **Pricing:** Free for 3 seats. Plus is $40 a month with one seat and $35 for each extra. Pro is $100, then $79. Billed yearly
 
-[Attio](https://attio.com/) gives you much of monday's freedom with a structure made for customer data. People, companies and deals are separate records that link to each other, so you don't have to copy the same details into several columns.
+[Attio](https://attio.com/) is a customizable CRM built around flexible records. It gives you much of monday's freedom with a structure made for customer data. People, companies and deals are separate records that link to each other, so you don't have to copy the same details into several columns.
 
 Your email and calendar create and update many of those records for you, even on the free plan. For a board that has grown to 23 columns, that solves the cause of the problem, because the CRM can look up what the extra columns used to store.
 
@@ -191,7 +191,7 @@ Choose Attio if you enjoy shaping your tools and can agree on a structure. If no
 - **Best for:** Teams that want sales and project delivery in one simpler tool
 - **Pricing:** Free for 2 people with 250 contacts. Per user a month, billed yearly: Starter $18, Growth $36, Advanced $54 and Ultimate $72
 
-[Capsule](https://capsulecrm.com/) is the closest option here to replacing monday completely. Sales pipelines and project boards sit side by side, so when the translation agency wins a job, it can move straight on to "translate, edit, deliver".
+[Capsule](https://capsulecrm.com/) is a small business CRM that covers contacts, sales pipelines and projects. It's the closest option here to replacing monday completely. Pipelines and project boards sit side by side, so when the translation agency wins a job, it can move straight on to "translate, edit, deliver".
 
 It's far less flexible than monday. For a team that struggled with too many options, that can be a benefit, since there's less to maintain.
 
@@ -224,7 +224,7 @@ Choose Capsule if you want to leave monday for both sales and projects. If autom
 - **Best for:** Companies where marketing brings in most of the leads
 - **Pricing:** Free for 2 users. Per seat a month, Starter is from $20 and Professional is $90 to $100, plus $1,500 for onboarding
 
-With monday, marketing campaigns are a separate product. [HubSpot](https://www.hubspot.com/) keeps campaigns, sales and support on one database, so a rep can see which newsletter a buyer opened before they asked for a quote.
+[HubSpot](https://www.hubspot.com/) is a CRM platform with tools for marketing campaigns, sales and customer support. With monday, marketing campaigns are a separate product. HubSpot keeps all three on one database, so a rep can see which newsletter a buyer opened before they asked for a quote.
 
 It's a good system to grow into. The cost rises quickly, though, and automated sequences need Professional, so it's worth pricing that plan before you begin.
 
@@ -256,7 +256,7 @@ Choose HubSpot if marketing and sales need to share data every day. If sales wor
 - **Best for:** B2B teams whose board is always a few weeks behind
 - **Pricing:** Per user a month, billed yearly: Growth $29, Pro $49 and Enterprise $99, with a minimum of 5 users on Enterprise. The trial is 30 days
 
-Some boards stop being useful because nobody has time to update them. [Salesflare](https://salesflare.com/) addresses that directly. It collects contacts, companies and signatures from your inbox, and builds a timeline of emails and meetings for each customer.
+[Salesflare](https://salesflare.com/) is a CRM for small B2B teams that fills in contact details from email and calendars. That helps with boards that stop being useful because nobody has time to update them. It collects contacts, companies and signatures from your inbox, and builds a timeline of emails and meetings for each customer.
 
 It does less than monday overall, with no project tools and fewer ways to customize. In return, reps can keep their pipeline up to date from Gmail, Outlook or LinkedIn.
 
@@ -288,7 +288,7 @@ Choose Salesflare if data entry is the reason your board falls behind. Teams tha
 - **Best for:** Teams that call customers and need to keep costs low
 - **Pricing:** Per user a month, billed yearly: Growth $9, Pro $39 and Enterprise $59. The trial is 14 days
 
-[Freshsales](https://www.freshworks.com/crm/) includes a phone in the CRM from its first plan. If your reps call clients and then type the result into a status column, the call and its record would now be in the same place.
+[Freshsales](https://www.freshworks.com/crm/) is a sales CRM from Freshworks with email, phone and pipeline management. The phone is included from its first plan. If your reps call clients and then type the result into a status column, the call and its record would now be in the same place.
 
 You also get a deal board, email and chat on Growth. The pricing page doesn't mention a minimum number of seats, so a team of two can pay for two.
 
@@ -320,7 +320,7 @@ Choose Freshsales if calling matters and your process is fairly standard. If you
 - **Best for:** Teams that would like someone to help move their data
 - **Pricing:** Five plans from $13 to $79 a user a month, billed yearly. Automation starts on Pro, at $42
 
-Moving off a board you built yourself can be hard, because only your team knows what each column means. [Nutshell](https://www.nutshell.com/) moves your data and helps you set up for free, which takes away much of the work.
+[Nutshell](https://www.nutshell.com/) is a CRM and email marketing tool for small and mid-sized sales teams. Moving off a board you built yourself can be hard, because only your team knows what each column means. Nutshell moves your data and helps you set up for free, which takes away much of the work.
 
 It also brings web forms, landing pages and chat on every plan. A "Request a quote" form on the translation agency's site could send each inquiry straight into the CRM.
 
@@ -385,7 +385,7 @@ Choose Twenty if you have technical help and want to avoid limits. Without a dev
 - **Best for:** Teams that need everyone to follow the same steps
 - **Pricing:** Free for 3 users. Per user a month, billed yearly: Standard [$14](https://www.zoho.com/crm/zohocrm-pricing.html), Professional $23 and Enterprise $40
 
-monday lets each team work in its own way. [Zoho CRM](https://www.zoho.com/crm/) can do the opposite. Its Blueprint feature, from Professional, takes each deal through set steps and asks for the required details at every one.
+[Zoho CRM](https://www.zoho.com/crm/) is a full sales CRM from Zoho, a maker of business apps. While monday lets each team work in its own way, Zoho CRM can do the opposite. Its Blueprint feature, from Professional, takes each deal through set steps and asks for the required details at every one.
 
 That helps an agency that often starts work before the purchase order arrives. It also asks more of the team, so explain the reason before you switch it on.
 
@@ -417,7 +417,7 @@ Choose Zoho CRM if you want structure and have someone to manage it. If your tea
 - **Best for:** One or two people who don't want to pay for three seats
 - **Pricing:** $15 a user a month, with everything included. The 30-day trial doesn't need a card
 
-[Less Annoying CRM](https://www.lessannoyingcrm.com/) keeps things small. You get contacts, tasks, a calendar and as many pipelines as you need, and there are no plans to compare.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) is a simple CRM made for small businesses. You get contacts, tasks, a calendar and as many pipelines as you need, and there are no plans to compare.
 
 monday sells at least three seats, so two people pay for one they don't use. Here, two people pay $30 a month and can call the support team for free.
 

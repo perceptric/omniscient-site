@@ -114,7 +114,7 @@ Omniscient is a good match if your team lives in email and meetings and the CRM 
 - **Best for:** Sales teams that work closely with marketing
 - **Pricing:** Professional is $100 per seat a month, or $90 if you pay for the year, plus $1,500 once for onboarding
 
-HubSpot keeps sales and marketing on one database. Say a hotel group downloads your brochure, attends a webinar and then asks for a quote. Your rep can see all three on the contact's record before they call.
+HubSpot is a CRM platform with separate sets of tools for sales, marketing and customer service. They all use one database. Say a hotel group downloads your brochure, attends a webinar and then asks for a quote. Your rep can see all three on the contact's record before they call.
 
 Reps get templates and sequences, which are follow-up emails that send themselves and stop when someone replies. Managers get dashboards, and finance gets a forecast.
 
@@ -150,7 +150,7 @@ HubSpot makes the most sense when marketing brings in a large share of your lead
 - **Best for:** Teams that need a CRM reps will open every day
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive is built around a visual pipeline. Deals are cards on a board, and a rep drags one from "sample sent" to "quote sent" as the sale moves forward. There's little to learn, which helps when a team has given up on a more complicated CRM.
+Pipedrive is a sales CRM built around a visual pipeline. Deals are cards on a board, and a rep drags one from "sample sent" to "quote sent" as the sale moves forward. There's little to learn, which helps when a team has given up on a more complicated CRM.
 
 You can also turn on a feature called rotting. When a deal stays in one stage longer than the time you set, its card turns red. In a pipeline review, a manager can go straight to those deals.
 
@@ -187,7 +187,7 @@ Choose Pipedrive if your last CRM failed because nobody used it. Most teams of 1
 - **Best for:** Larger teams with someone to manage the system
 - **Pricing:** Pro Suite is $100 per user a month billed yearly
 
-Salesforce is the most adaptable CRM in this comparison, and an admin can fit it to almost any sales process. Quotes and forecasting start on Pro Suite, so finance can work from the same deals as the reps.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's the most adaptable CRM in this comparison, and an admin can fit it to almost any sales process. Quotes and forecasting start on Pro Suite, so finance can work from the same deals as the reps.
 
 That flexibility needs an owner. Someone has to decide which fields matter, hide the rest, and keep the setup in order as the team grows. If you have a person in sales operations, it's a natural part of their job. Without one, plan for who will take it on.
 
@@ -261,7 +261,7 @@ Close is the best choice here for a phone team, at $1,188 a month for 12 people 
 - **Best for:** Teams with an unusual sales process or data model
 - **Pricing:** Pro is $100 a month with one seat, then $79 a seat, billed yearly
 
-Attio lets you decide what the CRM keeps track of. Say you sell gym equipment to hotels. Alongside companies and deals, you may want records for each hotel, each gym inside it, and the treadmills due for replacement in 2029. You can create those records and link them together.
+Attio is a customizable CRM built around flexible records, so you decide what it keeps track of. Say you sell gym equipment to hotels. Alongside companies and deals, you may want records for each hotel, each gym inside it, and the treadmills due for replacement in 2029. You can create those records and link them together.
 
 It also builds contacts and companies from your email and calendar, so you won't start with an empty database.
 
@@ -298,7 +298,7 @@ Attio is a strong option if someone on your team enjoys designing systems and ha
 - **Best for:** Teams on a small budget
 - **Pricing:** Pro is $39 per user a month billed yearly
 
-Freshsales gives a team phone, email and chat in one CRM at a low price. A rep can answer someone on your website and then call them from the same system.
+Freshsales is the sales CRM from Freshworks, with pipeline management, phone, email and chat in one system. The price is low for what it covers. A rep can answer someone on your website and then call them without switching tools.
 
 On Pro, 12 people pay $468 a month for automatic follow-ups, contact scoring and territories. Contact scoring shows reps who to call first. Territories divide up accounts, so two reps don't contact the same customer.
 
@@ -334,7 +334,7 @@ Freshsales is excellent value if budget is your first concern. It's less suited 
 - **Best for:** Teams that hire regularly and want a CRM that's quick to learn
 - **Pricing:** Pro is $42 per user a month billed yearly
 
-Nutshell is a straightforward CRM with a lot of help included. Its team assists with setup and moves your data at no cost, which takes work off whoever is leading the project.
+Nutshell is a CRM for small and mid-sized sales teams, with email marketing available alongside it. It's straightforward to use and comes with a lot of help. Its team assists with setup and moves your data at no cost, which takes work off whoever is leading the project.
 
 Pro adds sales automation, a meeting scheduler and five pipelines. That could mean one pipeline for new customers, one for replacements and one for renewals, each with its own stages.
 
@@ -371,7 +371,7 @@ Nutshell is a sensible choice for a growing team that wants something dependable
 - **Best for:** Companies where sales and delivery work closely together
 - **Pricing:** Pro is $28 per seat a month billed yearly, with seats sold in packs
 
-monday CRM puts sales on the same kind of boards that many teams use to manage projects. When a rep sells 40 treadmills, the people who order, ship and install them can pick up the work in the same place.
+monday CRM is a sales CRM that runs on monday.com's boards, the same kind that many teams use to manage projects. When a rep sells 40 treadmills, the people who order, ship and install them can pick up the work in the same place.
 
 The boards are colorful and easy to change, so you can adjust a pipeline yourself without a developer.
 

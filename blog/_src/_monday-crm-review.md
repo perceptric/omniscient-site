@@ -17,6 +17,14 @@ This review will help you decide. It covers how the CRM works, its main features
 
 It's based on monday's pricing page and its product pages about agents, the notetaker, email and pipelines, read in December 2026.
 
+## What is monday CRM?
+
+monday CRM is the sales product from monday.com, the work platform used for projects and tasks. Leads, contacts and deals each have a board. Every row is one record, and columns hold details such as the value, owner, status and close date.
+
+![monday.com homepage](tool:monday.com)
+
+You can look at the same records as a list, a pipeline, a calendar or a map. Because it shares a platform with monday.com's project tools, the work that follows a sale can be managed in the same account.
+
 ## Is monday CRM worth it?
 
 **Yes, for teams whose sale turns into a project. monday CRM is easy to change, the plans are fairly priced, and won work stays in the same place as the deal. It's a weaker choice if you rely on email follow-ups, because those start on the third plan, or if your team size falls between two seat packs.**
@@ -33,14 +41,6 @@ AI | [~ Promising] | Several agents, but the included credits are a one-time tri
 Email follow-ups | [~ From Pro] | Sequences and mass email aren't on the first two plans
 Very small teams | [- Weak] | Three seats is the minimum
 ```
-
-## What is monday CRM?
-
-monday CRM is the sales product from monday.com, the work platform used for projects and tasks. Leads, contacts and deals each have a board. Every row is one record, and columns hold details such as the value, owner, status and close date.
-
-![monday.com homepage](tool:monday.com)
-
-You can look at the same records as a list, a pipeline, a calendar or a map. Because it shares a platform with monday.com's project tools, the work that follows a sale can be managed in the same account.
 
 ## Who is monday CRM for?
 

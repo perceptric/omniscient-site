@@ -35,7 +35,7 @@ Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, a
 
 ## Close's main features
 
-Before you compare plans, it helps to know what the price covers. Here are Close's main features:
+Close is a sales CRM with calling, email and texting built in. Before you compare plans, it helps to know what the price covers. Here are Close's main features:
 
 - **Built-in calling:** on every plan, with calls billed on top
 - **Texting:** send texts from the CRM, also billed on top
@@ -248,9 +248,11 @@ Copper is a good option if your team works in Gmail, though you'd need a separat
 
 ### Close vs Omniscient on price
 
-[Omniscient](/) and Close are built for different ways of selling. A team that makes 40 calls a day should choose Close, because Omniscient has no phone dialer. If your deals start with an email and close in a meeting, Omniscient covers more of the work.
+[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. The agent, Otto, finds leads, writes outreach emails and helps keep deals up to date.
 
-It's an agentic CRM, which means an AI agent does part of the job. The agent, Otto, finds leads, writes outreach emails and helps keep deals up to date. Here are Omniscient's main features:
+Close and Omniscient are built for different ways of selling. A team that makes 40 calls a day should choose Close, because Omniscient has no phone dialer. If your deals start with an email and close in a meeting, Omniscient covers more of the work.
+
+Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
 - **AI agents for leads:** they look for new people around the clock, with 2 per seat

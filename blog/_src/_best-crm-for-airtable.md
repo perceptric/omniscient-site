@@ -141,7 +141,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** People who enjoy designing their own system
 - **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio is the CRM here that works most like Airtable. You decide which records to track and how they're linked. It also creates people and companies from your email and calendar, which a base can't do without extra work.
+Attio is a customizable CRM built around records that you define yourself. Of the CRMs here, it works most like Airtable, because you decide which records to track and how they're linked. It also creates people and companies from your email and calendar, which a base can't do without extra work.
 
 It has its own Airtable app. Inside a workflow, an AI agent can find the right base, search its records and read the comments. If a buyer asks for 5,000 boxes by March, the agent can check your stock table before anyone confirms the order.
 
@@ -177,7 +177,7 @@ Attio is the natural choice for people who liked building their base and only ne
 - **Best for:** Replacing a kanban view with a sales pipeline
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive shows your deals as cards that you drag from stage to stage. If you already use a kanban view in Airtable, it'll be easy to pick up, and each card can also hold emails and reminders.
+Pipedrive is a sales CRM that shows your deals as cards on a visual pipeline. You drag each card from stage to stage. If you already use a kanban view in Airtable, it'll be easy to pick up, and each card can also hold emails and reminders.
 
 Zapier has ready-made templates for the pair, and they work in both directions. A new Pipedrive deal can create an Airtable record, and that record can update when the deal changes stage. A new Airtable record can also add a note in Pipedrive.
 
@@ -212,7 +212,7 @@ Pipedrive is a good choice if you want a clear pipeline and plan to keep orders 
 - **Best for:** Teams where marketing and sales both use the base
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot combines a CRM with forms, live chat and marketing tools. If your base starts with a website form that creates a row, HubSpot can replace both the form and the leads table.
+HubSpot is a platform that combines a CRM with forms, live chat and marketing tools. If your base starts with a website form that creates a row, HubSpot can replace both the form and the leads table.
 
 With Zapier, a new HubSpot contact can create an Airtable record, and a new record can create a contact. When a deal moves to a new stage, your base can update too.
 
@@ -248,7 +248,7 @@ Choose HubSpot if marketing and sales both depend on your base today. Five peopl
 - **Best for:** Larger companies that already have Airtable Enterprise
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is the only CRM on Airtable's own integrations page, and Airtable maintains the connection. You can bring a Salesforce report into your base and keep it in sync. Automations in the base can also create or update Salesforce records.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's the only CRM on Airtable's own integrations page, and Airtable maintains the connection. You can bring a Salesforce report into your base and keep it in sync. Automations in the base can also create or update Salesforce records.
 
 This native connection is for Airtable's Enterprise tier, and an admin has to turn it on. On other Airtable plans, you can link the two with Zapier.
 
@@ -320,7 +320,7 @@ Pick Close if your base and CRM have to match every day and your team sells by p
 - **Best for:** Teams that want someone else to manage the connection
 - **Pricing:** From $13 per user a month, billed yearly
 
-Nutshell is a sales CRM for small businesses, with free live support on every plan. It connects to Airtable through Zapier, but its own team sets up the link, maintains it and pays for it.
+Nutshell is a sales CRM for small businesses, and email marketing is available alongside it. Live support is free on every plan. The Airtable connection runs through Zapier, but Nutshell's own team sets up the link, maintains it and pays for it.
 
 The connection does two things. A new Airtable record can create a contact in Nutshell, and a new Nutshell lead can be added to Airtable. Its page doesn't mention later edits, so ask whether changes to existing records carry over.
 
@@ -391,7 +391,7 @@ folk is a good home for relationships such as partners, press and repeat clients
 - **Best for:** One or two sellers with a base that already works
 - **Pricing:** There's a free plan. Team is $20 per user a month, billed yearly
 
-Airtable is worth comparing on the same terms as the others. It also describes itself as a customizable CRM, with templates for tracking a pipeline and planning accounts.
+Airtable is an online database that looks like a spreadsheet, and teams use it to build their own apps and trackers. It also describes itself as a customizable CRM, so it's worth comparing on the same terms as the others. There are templates for tracking a pipeline and planning accounts.
 
 Its strength is unusual processes. If every order goes through a sample, a color check and a client visit before it's approved, you can build exactly those steps and link them to your stock.
 

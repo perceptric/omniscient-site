@@ -121,7 +121,7 @@ Pick Omniscient if you sell to other companies and need more people to contact. 
 - **Best for:** Teams that manage their day from a deal board
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-If the kanban view was your favorite part of Freshsales, [Pipedrive](https://www.pipedrive.com/) builds the whole CRM around it. Each deal is a card you drag from stage to stage, and the board can highlight deals that have been waiting too long.
+[Pipedrive](https://www.pipedrive.com/) is a sales CRM that lays out your deals on a kanban board. If that view was your favorite part of Freshsales, Pipedrive builds the whole CRM around it. Each deal is a card you drag from stage to stage, and the board can highlight deals that have been waiting too long.
 
 Sequences and the forecast both start on Growth, the second of four plans. Email sync and automations start there as well, so it's the plan most teams should compare with Freshsales Pro.
 
@@ -191,9 +191,9 @@ Zoho CRM is hard to beat if you have an organized person who can run it. Seven p
 - **Best for:** Small teams that want more choice between plans
 - **Pricing:** From [$13 a user a month](https://www.nutshell.com/pricing), billed yearly
 
-[Nutshell](https://www.nutshell.com/) has five plans, at $13, $25, $42, $59 and $79 a user. Freshsales has three, with a gap of $30 between the first two. If you've outgrown the cheapest plan but don't need everything in Pro, Nutshell gives you a step in the middle.
+[Nutshell](https://www.nutshell.com/) is a CRM and email marketing tool for small and mid-sized sales teams. On every plan, it also includes tools for bringing in leads from your website, such as forms, landing pages and an AI chatbot.
 
-It also includes tools for bringing in leads from your website, such as forms, landing pages and an AI chatbot, on every plan.
+There are five plans, at $13, $25, $42, $59 and $79 a user. Freshsales has three, with a gap of $30 between the first two. If you've outgrown the cheapest plan but don't need everything in Pro, Nutshell gives you a step in the middle.
 
 Here are Nutshell's main features:
 
@@ -225,9 +225,9 @@ Nutshell is a safe choice for a small team that values support. Seven people pay
 - **Best for:** Teams that make a high volume of calls
 - **Pricing:** From [$9 a month for one user](https://www.close.com/pricing), or $35 a user on team plans, billed yearly
 
-[Close](https://www.close.com/) is for teams that chose Freshsales for its phone and now need a more powerful one. Clicking a number works well for 10 calls a day. At 80 calls, it helps to have a dialer that moves through the list and texts that can go out from the same screen.
+[Close](https://www.close.com/) is a sales CRM with calling, email and texting built in. It's worth a look if you chose Freshsales for its phone and now need a more powerful one. Clicking a number works well for 10 calls a day. At 80 calls, it helps to have a dialer that moves through the list and texts that can go out from the same screen.
 
-Every plan includes calling, texting and email. The Power Dialer and automated workflows are on Growth.
+Calling, texting and email come with every plan. The Power Dialer and automated workflows are on Growth.
 
 Here are Close's main features:
 
@@ -259,7 +259,7 @@ Close earns its price when calling is the main job. Seven people pay $245 a mont
 - **Best for:** Companies replacing their sales, marketing and support tools together
 - **Pricing:** Free for up to 2 users, then from [$20 a seat a month](https://www.hubspot.com/pricing/sales)
 
-Freshworks sells Freshsales, Freshdesk and Freshmarketer for sales, support and marketing. [HubSpot](https://www.hubspot.com/) covers the same three areas on one database, so it's worth considering if you're reviewing all of them at once.
+[HubSpot](https://www.hubspot.com/) is a CRM platform that covers sales, support and marketing on one database. Freshworks sells separate products for those three areas: Freshsales, Freshdesk and Freshmarketer. That makes HubSpot worth considering if you're reviewing all of them at once.
 
 It's also widely known, which makes it easier to hire people and agencies with experience in it.
 
@@ -293,7 +293,7 @@ HubSpot is worth it if several teams will share the system. Seven people pay abo
 - **Best for:** Teams whose CRM records are often out of date
 - **Pricing:** From [$29 a user a month](https://salesflare.com/pricing), billed yearly
 
-[Salesflare](https://salesflare.com/) reduces the typing that a CRM usually asks for. It picks up contact details from email signatures and social profiles, and it builds a timeline from your messages. Reps can do most of their work from a sidebar in Gmail, Outlook or LinkedIn.
+[Salesflare](https://salesflare.com/) is a CRM for small B2B teams that fills in much of the customer record for you. It picks up contact details from email signatures and social profiles, and it builds a timeline from your messages. Reps can do most of their work from a sidebar in Gmail, Outlook or LinkedIn.
 
 A low price doesn't help if nobody fills in the records, so this can be better value than a cheaper CRM that sits empty.
 
@@ -327,7 +327,7 @@ Salesflare fits B2B teams that sell by email and dislike admin. Seven people pay
 - **Best for:** Companies that run a project after each sale
 - **Pricing:** From [$12 a seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least 3 seats
 
-[monday CRM](https://mondaycrm.ai/) uses the same flexible boards as monday.com's work management tools. For the solar installer, a won deal could turn into a project covering the survey, the permit, the panels and the inspection, on a board the installers can use as well.
+[monday CRM](https://mondaycrm.ai/) is a sales CRM that uses the same flexible boards as monday.com's work management tools. For the solar installer, a won deal could turn into a project covering the survey, the permit, the panels and the inspection, on a board the installers can use as well.
 
 You can change pipelines and boards without a developer, and people who only need to look can join as free viewers.
 
@@ -394,7 +394,7 @@ Capsule is a good step sideways if a forecast is the only reason you're consider
 - **Best for:** Businesses that need several linked record types
 - **Pricing:** Free for 3 seats, then from [$40 a month](https://attio.com/pricing) with 1 seat, billed yearly
 
-Contacts and deals don't describe every business. A solar company also has roofs, permits, inverters and installers. In [Attio](https://attio.com/), each of those can be its own record, linked to the others, once you're on Pro.
+[Attio](https://attio.com/) is a customizable CRM where you can create your own types of records. That's useful when contacts and deals don't describe your whole business. A solar company also has roofs, permits, inverters and installers. Once you're on Pro, each of those can be its own record, linked to the others.
 
 It creates people and companies from your email and calendar, so the basic records take care of themselves. The structure is up to you.
 
@@ -428,7 +428,7 @@ Attio is the best choice here for unusual data. Seven people pay $574 a month on
 - **Best for:** Companies that run on Google Workspace
 - **Pricing:** From [$23 a seat a month](https://www.copper.com/pricing), billed yearly
 
-[Copper](https://www.copper.com/) appears next to your messages in Gmail and your events in Google Calendar. Reps can look up a customer or add a deal without opening another tab, and contacts and Drive files stay connected.
+[Copper](https://www.copper.com/) is a CRM for Google Workspace that appears next to your messages in Gmail and your events in Google Calendar. Reps can look up a customer or add a deal without opening another tab, and contacts and Drive files stay connected.
 
 Compare it at the Professional level. Basic has pipelines but leaves out won and lost tracking, which most sales teams need.
 

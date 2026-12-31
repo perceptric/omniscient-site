@@ -36,7 +36,7 @@ To choose, look at your last few delays. If they happened between *people*, star
 - **Best for:** Work that passes through several people's hands
 - **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, billed yearly. Automations start on Standard, at $17
 
-monday CRM puts each job or deal on a board, with columns for its stage, owner and dates. When someone moves a job from "sold" to "ordered", an automation can tell the next person and set the date, so nobody has to send a message.
+monday CRM is a sales CRM built on monday.com's customizable boards. Each job or deal goes on a board, with columns for its stage, owner and dates. When someone moves a job from "sold" to "ordered", an automation can tell the next person and set the date, so nobody has to send a message.
 
 monday also sells a separate product for projects. The CRM version is the better fit when your workflow begins with a customer.
 
@@ -74,7 +74,7 @@ Choose monday CRM if your work moves through clear stages and several people. A 
 - **Best for:** Processes that need written instructions beside each step
 - **Pricing:** [Free to start](https://www.notion.com/pricing). Plus is $10 per seat a month billed yearly, or $12 billed monthly
 
-Notion combines documents and databases in one workspace. For a workflow, that means a checklist and its instructions can share a page. A new colleague who sees "arrange the insurance" can also read how it's done and who to call with questions.
+Notion is a workspace that holds your documents, wikis and databases. For a workflow, that means a checklist and its instructions can share a page. A new colleague who sees "arrange the insurance" can also read how it's done and who to call with questions.
 
 This suits hiring, content production or opening a new location, where each step takes some explaining. Notion's AI agents can take over regular jobs such as weekly updates, starting on Business.
 
@@ -112,7 +112,7 @@ Choose Notion if people often ask how a job should be done. Five people pay $50 
 - **Best for:** Connecting apps that don't work together
 - **Pricing:** [Free for 100 tasks a month](https://zapier.com/pricing). Professional starts at $19.99 a month, billed yearly
 
-Zapier watches for something to happen in one app, then does something in another. When a form is filled in, for example, it can add a row to a spreadsheet, message your team and open a project. It connects more than 10,000 apps, so it usually covers the less common ones too.
+Zapier is an automation tool that connects apps and moves information between them. It watches for something to happen in one app, then does something in another. When a form is filled in, for example, it can add a row to a spreadsheet, message your team and open a project. It connects more than 10,000 apps, so it usually covers the less common ones too.
 
 You can describe the workflow in a sentence and let Zapier's Copilot draft it. Each automation is called a Zap, and every step that runs uses up a task.
 
@@ -150,7 +150,7 @@ Choose Zapier if the delay comes from copying information between apps. One pers
 - **Best for:** Technical teams that want control over complex workflows
 - **Pricing:** [Free on your own server](https://docs.n8n.io/deploy/host-n8n/community-edition-features). Cloud plans [start at €20 a month](https://n8n.io/pricing/), billed yearly
 
-n8n also connects apps, and its main difference is that you can run it yourself. You build on a canvas by joining boxes with lines, and you can add code wherever a ready-made step isn't enough. AI steps can be part of the same flow.
+n8n is a workflow automation tool for connecting apps and AI steps. Its main difference from Zapier is that you can run it yourself. You build on a canvas by joining boxes with lines, and you can add code wherever a ready-made step isn't enough.
 
 It also charges in a way that favors long workflows. n8n Cloud counts each full run once, however many steps it has.
 
@@ -187,7 +187,7 @@ Choose n8n if someone technical will own it for the long term, and make sure the
 - **Best for:** Small internal requests and approvals
 - **Pricing:** [Pro is $7.25 per user a month](https://slack.com/pricing), billed yearly. The free plan doesn't include Workflow Builder
 
-Slack's Workflow Builder handles the requests people send all day, such as time off, a new laptop or a quick approval. Someone fills in a short form, the right person gets a message, and their answer goes back to whoever asked.
+Slack is a team messaging app. Its Workflow Builder handles the requests people send all day, such as time off, a new laptop or a quick approval. Someone fills in a short form, the right person gets a message, and their answer goes back to whoever asked.
 
 You can describe the workflow and have AI build it. Because it all happens in the app your team already has open, there's no new tool for people to learn.
 
@@ -225,7 +225,7 @@ Choose Slack if your team already works there and the workflow ends in a yes or 
 - **Best for:** Following up with leads who come from your website
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales). Workflows start on Professional, at $90 to $100 per seat a month
 
-HubSpot keeps marketing and sales on one customer database, and its workflows act on what each contact does. Say someone downloads your guide. HubSpot can wait two days, send a related story, then alert sales if they click it or try another email a week later if they don't.
+HubSpot is a CRM platform with tools for marketing, sales and customer service. They share one customer database, and HubSpot's workflows act on what each contact does. Say someone downloads your guide. A workflow can wait two days, send a related story, then alert sales if they click it or try another email a week later if they don't.
 
 You design this in a visual editor with if/then branches. Both teams see the same record, so sales knows what a lead has already received.
 

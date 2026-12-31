@@ -97,7 +97,7 @@ Here are Attio's main features:
 - **Best for:** Firms that mainly used Affinity for introductions
 - **Pricing:** Team is $39 a seat a month billed yearly, or $49 billed monthly, from 2 seats.
 
-[Dex](https://getdex.com/) began as a personal CRM, and Teams adds a shared workspace. Search for a founder, and you'll see which colleagues know them and when they last spoke.
+[Dex](https://getdex.com/) is a personal CRM for keeping track of the people you know, and Dex for Teams is the version with a shared workspace. Search for a founder, and you'll see which colleagues know them and when they last spoke.
 
 Each person connects their own email and LinkedIn, then decides what goes into the workspace. They can share full emails or only the subject lines, and notes can stay private.
 
@@ -164,7 +164,7 @@ Here are Clarify's main features:
 - **Best for:** Small funds and search firms that find people on LinkedIn
 - **Pricing:** Standard is $24 a user a month, and Premium is $48. Both billed yearly, or $30 and $60 billed monthly.
 
-[folk](https://www.folk.app/) is organized around people. You save a founder from LinkedIn in one click, add them to a group such as "Climate, early stage", and keep the emails and WhatsApp messages in the same place.
+[folk](https://www.folk.app/) is a CRM for managing contacts and relationships, with a browser extension that saves people from LinkedIn. You save a founder in one click, add them to a group such as "Climate, early stage", and keep the emails and WhatsApp messages in the same place.
 
 That works well for recruiters, scouts and angel investors who look after a wide network. It's lighter on the deal side, so a firm running due diligence on several companies at once may outgrow it.
 
@@ -230,9 +230,9 @@ Here are Salesforce's main features:
 - **Best for:** B2B companies that sell products or services and don't need fund features
 - **Pricing:** Email is $39 a seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise is custom.
 
-Some companies choose Affinity because it fills itself in, then find they're paying for LP and fund features they never open. If you're a consultancy, a software firm or a data provider, a sales CRM is likely to be a better match.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means an AI agent does part of the work. It doesn't have fund features. Some companies choose Affinity because it fills itself in, then find they're paying for LP and fund tools they never open. If you're a consultancy, a software firm or a data provider, a sales CRM is likely to be a better match.
 
-[Omniscient](/) is an agentic CRM for that kind of team. It logs email and meetings automatically, finds companies that fit your description, and writes to them from your own mailbox. On Pro, Otto, its AI agent, can review your deals and tell you which ones need attention.
+Omniscient logs email and meetings automatically, finds companies that fit your description, and writes to them from your own mailbox. On Pro, Otto, its AI agent, can review your deals and tell you which ones need attention.
 
 ![Otto in Omniscient listing the deals that need attention this week with the reasons](/assets/blog/product/otto-deals-this-week.webp "Asking Otto which deals need attention this week")
 
@@ -284,7 +284,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Firms on Gmail that receive most of their deals by email
 - **Pricing:** Pro is $49 a user a month and Pro+ is $69, both billed yearly, or $59 and $89 billed monthly.
 
-[Streak](https://www.streak.com/) adds a pipeline to your Gmail inbox. When a pitch deck arrives, you add the email to a stage such as "First look", and the whole thread becomes part of that deal's record.
+[Streak](https://www.streak.com/) is a CRM built into Gmail, with pipelines that sit beside your inbox. When a pitch deck arrives, you add the email to a stage such as "First look", and the whole thread becomes part of that deal's record.
 
 Because everyone already knows Gmail, there's little new to learn. It helps most when your inbox really is where deals start.
 
@@ -381,7 +381,7 @@ Here are Twenty's main features:
 - **Best for:** New funds with a short list of companies to track
 - **Pricing:** Free to start. Plus is $10 a seat a month and Business is $20, both billed yearly.
 
-[Notion](https://www.notion.com/) combines documents and databases. It isn't a CRM, but a new fund with two partners and 60 companies to follow can build a simple one: a database with a stage, an owner and a column for why you passed.
+[Notion](https://www.notion.com/) is a workspace app for documents, wikis and databases. It isn't a CRM, but a new fund with two partners and 60 companies to follow can build a simple one: a database with a stage, an owner and a column for why you passed.
 
 Your investment memos can sit next to each company, so the reasoning and the record stay together.
 
@@ -413,7 +413,7 @@ Here are Notion's main features:
 - **Best for:** Independent advisors with a large personal network
 - **Pricing:** One plan at $29.90 a seat a month billed yearly, or $35.90 billed monthly.
 
-[Nimble](https://www.nimble.com/) brings contacts from your inbox, calendar and social networks into one list, and reminds you to stay in touch. For a placement agent or consultant with 20 years of contacts, that can be enough.
+[Nimble](https://www.nimble.com/) is a contact-focused CRM that works with Gmail and Outlook. It brings contacts from your inbox, calendar and social networks into one list, and reminds you to stay in touch. For a placement agent or consultant with 20 years of contacts, that can be enough.
 
 There's only one plan, so you don't have to compare tiers. A few extras, such as more email marketing and contact enrichment, are sold separately.
 

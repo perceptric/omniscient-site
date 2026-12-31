@@ -65,7 +65,7 @@ Zapier is a tool that passes information from one app to another. It works well,
 - **Best for:** Sales teams that want an automatic handover
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive has its own Asana integration. You choose what triggers it, such as a deal being won, lost or moved to a certain stage, and it creates a task or a whole project in Asana.
+Pipedrive is a sales CRM that tracks deals through the stages of a visual pipeline. It has its own Asana integration. You choose what triggers it, such as a deal being won, lost or moved to a certain stage, and it creates a task or a whole project in Asana.
 
 You also choose what comes along, including the deal value, the contact's details and your pinned notes. A useful habit is to have sales pin one note with everything they promised. Your installers will then see it in Asana without opening Pipedrive.
 
@@ -106,7 +106,9 @@ Pipedrive is the best first choice here if you want won deals to open projects, 
 - **Best for:** Teams with detailed Asana templates
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio connects to Asana through its workflows. Say you have a template called "Meeting room, standard" with 22 steps. When a deal is won, Attio can create a new project from it, with the dates calculated from the day you choose.
+Attio is a CRM you can customize with your own records, fields and automated workflows. Those workflows are also how it connects to Asana.
+
+Say you have a template called "Meeting room, standard" with 22 steps. When a deal is won, Attio can create a new project from it, with the dates calculated from the day you choose.
 
 If the template has roles, such as "lead installer", you can say who fills each one. The project then opens with its steps, dates and people in place.
 
@@ -144,7 +146,7 @@ Attio is the strongest option if your Asana templates are central to how you wor
 - **Best for:** Teams where marketing uses Asana too
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-Asana makes its own HubSpot app. You set up a rule in your Asana project, and when a deal moves to a new stage in HubSpot, a task is created and assigned to someone.
+HubSpot is a CRM platform that marketing, sales and customer service teams use together. The app that links it to Asana is made by Asana. You set up a rule in your Asana project, and when a deal moves to a new stage in HubSpot, a task is created and assigned to someone.
 
 You can also attach a deal to a task. Your project manager then sees the amount and the owner inside Asana. The same works for email campaigns, so marketing can plan a launch and follow the results in one place.
 
@@ -312,7 +314,7 @@ Copper works well if you use Google Workspace and your projects have closer to 5
 - **Best for:** Larger companies with a Salesforce admin
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
 
-Asana makes an app for Salesforce too. You set up a rule in Asana, and when an opportunity is won in Salesforce, a task is created. It can also add a comment when something on the deal changes, so the project team hears about updates.
+Salesforce is a CRM platform that companies configure for their own sales, service and marketing processes. Asana makes an app for it too. You set up a rule in Asana, and when an opportunity is won in Salesforce, a task is created. It can also add a comment when something on the deal changes, so the project team hears about updates.
 
 You'll need Asana's Advanced plan or higher. Asana also suggests doing the setup with your Salesforce admin.
 
@@ -350,9 +352,9 @@ Salesforce makes sense if your company already runs on it. Three seats cost $75 
 - **Best for:** Teams on a budget that may change their project tool
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM covers leads, deals and basic automation at a low cost. It connects to Asana through Zapier, so the setup is more involved than with the tools at the top of this list.
+Zoho CRM is a sales CRM for managing leads and deals, made by a company with many other business apps. It includes basic automation at a low cost, and it connects to Asana through Zapier, so the setup is more involved than with the tools at the top of this list.
 
-The same company makes Zoho Projects, a project tool with Gantt charts and timesheets. If you're open to leaving Asana, you could get both from one vendor.
+One of those other apps is Zoho Projects, a project tool with Gantt charts and timesheets. If you're open to leaving Asana, you could get both from one vendor.
 
 Here are Zoho CRM's main features:
 
@@ -386,7 +388,7 @@ Choose Zoho CRM if cost is your main concern, or if you'd consider using Zoho fo
 - **Best for:** Teams that are thinking about leaving Asana
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
 
-monday CRM would replace Asana, so it's a different kind of option. It's worth a look if your team has already been discussing a change.
+monday CRM is a sales CRM built on monday.com, where teams can also run their projects on boards. For this list, it would replace Asana, so it's a different kind of option. It's worth a look if your team has already been discussing a change.
 
 It puts marketing, sales and delivery on one platform. A won deal and the job that follows can sit on boards next to each other, so there's no handover between two tools.
 

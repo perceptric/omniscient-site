@@ -17,12 +17,6 @@ Streak addresses that by adding a CRM to Gmail itself. This review explains how 
 
 It's based on Streak's website, including its pricing, features, AI and updates pages, read in December 2026.
 
-## Is Streak a good CRM?
-
-**Yes, if your whole team uses Gmail and most of your deals move forward by email.** The CRM costs $49 per user a month billed yearly, and you'll need the $69 plan for automations or connections to other apps.
-
-It isn't the right fit if anyone on the team uses Outlook, if several people only need to view the pipeline, or if you want a tool that finds new customers for you.
-
 ## What is Streak?
 
 Streak is a browser extension that turns Gmail into a CRM. It adds pipelines, shared records and a sidebar to the inbox your team already uses. The company has been building inside Gmail since 2011.
@@ -30,6 +24,12 @@ Streak is a browser extension that turns Gmail into a CRM. It adds pipelines, sh
 ![Streak homepage](tool:streak.com)
 
 Each deal is stored as a **box**, and boxes move through the stages of a pipeline that you name yourself. You can run other work the same way. A company might use one pipeline for sales, one for hiring and one for partners, each with its own columns.
+
+## Is Streak a good CRM?
+
+**Yes, if your whole team uses Gmail and most of your deals move forward by email.** The CRM costs $49 per user a month billed yearly, and you'll need the $69 plan for automations or connections to other apps.
+
+It isn't the right fit if anyone on the team uses Outlook, if several people only need to view the pipeline, or if you want a tool that finds new customers for you.
 
 ## Who is Streak for?
 

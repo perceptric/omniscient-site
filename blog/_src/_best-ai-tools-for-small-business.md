@@ -170,7 +170,7 @@ Begin here if AI is new to you. One person can go a long way on Free, and $20 a 
 - **Best for:** Longer documents and careful writing
 - **Pricing:** Free, then $17 a month if you pay for a year, or $20 monthly
 
-Claude is an AI assistant that's well suited to reading long material. You could upload your shop lease and ask what happens if you leave early, then use the answer to prepare questions for a lawyer.
+Claude is an AI assistant that answers questions, writes and works with files you upload. It's well suited to reading long material. You could upload your shop lease and ask what happens if you leave early, then use the answer to prepare questions for a lawyer.
 
 It works with spreadsheets too. Give it last year's sales, and it can help you see which months need extra staff.
 
@@ -235,7 +235,7 @@ Use the free plan to write your guides, starting with the five questions you hea
 - **Best for:** Local shops that want to send a newsletter
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
 
-Brevo is an email marketing tool that charges by the number of emails you send. You collect addresses with a sign-up form, design a newsletter, and let its AI write a first draft if you'd like a starting point.
+Brevo is an email marketing platform for sending newsletters and automated messages to your customers. It charges by the number of emails you send. You collect addresses with a sign-up form, design a newsletter, and let its AI write a first draft if you'd like a starting point.
 
 A bike shop could use it to remind people about a spring tune-up. On the Standard plan, which starts at $18 a month, that reminder can go out automatically a year after someone's last repair.
 
@@ -268,7 +268,7 @@ Brevo suits a local business that sends a newsletter once or twice a month. Expe
 - **Best for:** Online shops
 - **Pricing:** Free for up to 250 people, then from $20 a month
 
-Klaviyo is email marketing for online stores. It connects to shop systems such as Shopify and uses each customer's order history, so you can choose who gets a message by what they've bought.
+Klaviyo is an email and text marketing platform for online stores. It connects to shop systems such as Shopify and uses each customer's order history, so you can choose who gets a message by what they've bought.
 
 For example, you could write to everyone who bought a child's bike two years ago, since those children may need a larger one now. An AI agent called Composer helps you put the campaign together.
 
@@ -387,7 +387,7 @@ This is the best free CRM here for one or two people. Three people pay $60 a mon
 - **Best for:** Booking appointments without the back and forth
 - **Pricing:** Free, then from $10 per seat a month, billed yearly
 
-Calendly lets customers book a time from a link. You set the hours you're available, such as Tuesday and Thursday afternoons for bike fittings, and add the link to your website. The booking then appears in your calendar.
+Calendly is a scheduling tool that lets customers book a time on your calendar from a link. You set the hours you're available, such as Tuesday and Thursday afternoons for bike fittings, and add the link to your website. The booking then appears in your calendar.
 
 Free covers one type of appointment, which may be all you need. Reminders, which help people remember to come, start on Standard.
 
@@ -419,7 +419,7 @@ Add it if you take appointments and spend time arranging them. One seat on Stand
 - **Best for:** Taking notes when you're talking to someone in person
 - **Pricing:** Free with 300 minutes a month, then $16.99 monthly, or less if you pay yearly
 
-Otter turns speech into text while people talk. With the phone app, you can record a face-to-face conversation, such as a customer describing the custom bike they want, and search the transcript afterwards.
+Otter is an AI notetaker that transcribes conversations and summarizes them. The text appears while people talk. With the phone app, you can record a face-to-face conversation, such as a customer describing the custom bike they want, and search the transcript afterwards.
 
 It can also join Zoom, Google Meet and Teams calls. Ask for permission before you record anyone, in person or online.
 
@@ -484,7 +484,7 @@ Pick Granola if you have several video calls a week and want tidy notes. One use
 - **Best for:** Jobs where you copy something from one place to another
 - **Pricing:** Free with 100 tasks a month, then from $19.99 a month, billed yearly
 
-Zapier connects apps so information moves between them without you. When an order arrives on your website, for instance, it can add a row to a spreadsheet and send a message to whoever does deliveries.
+Zapier is an automation tool that connects your apps and moves information between them. When an order arrives on your website, for instance, it can add a row to a spreadsheet and send a message to whoever does deliveries.
 
 The free plan handles simple automations with two steps. For anything longer, such as that order example, you'll need Professional.
 

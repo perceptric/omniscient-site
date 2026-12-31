@@ -165,7 +165,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that get clients through their website
 - **Pricing:** [Free for 2 users](https://www.hubspot.com/pricing/sales), then from $20 a seat a month. Professional is $90 to $100, depending on how you pay
 
-HubSpot joins your CRM with website forms and email marketing. Someone might read your newsletter for six months, fill in a form, and then write to you. HubSpot shows that history on their record, so your first reply can be more helpful.
+HubSpot is a CRM platform that also has website forms, email marketing and customer service tools. Someone might read your newsletter for six months, fill in a form, and then write to you. HubSpot shows that history on their record, so your first reply can be more helpful.
 
 It has extensions for Gmail and Outlook, which makes the move from Copper easier. The price rises with the more advanced tools, though. The forecast is on Professional, which is $630 to $700 a month for seven people:
 
@@ -205,7 +205,7 @@ HubSpot is the strongest choice here if your website brings you work. If most cl
 - **Best for:** Seeing what's in your pipeline and what it's worth
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial with no credit card
 
-Pipedrive is a visual sales CRM, so it covers what Copper Basic is missing. Every deal has a value, and Growth has a forecast view that adds them up by month:
+Pipedrive is a visual sales CRM where you move deals through a pipeline. It covers what Copper Basic is missing: every deal has a value, and Growth has a forecast view that adds them up by month:
 
 ![The Pipedrive forecast view, with deals grouped by expected close month and a total value for each month](/assets/blog/pipedrive-review/pipedrive-forecast.webp "The forecast view. Image: Pipedrive help center")
 
@@ -248,7 +248,7 @@ Pipedrive is a solid choice if the pipeline is your main reason for leaving Copp
 - **Best for:** Teams that need every deal to follow the same steps
 - **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 a user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM gives you a lot of control over your sales process. Its Blueprint tool sets the steps a deal has to follow. For example, a quote can wait until someone has asked about the budget. It's on the Professional plan.
+Zoho CRM is a full sales CRM from Zoho, a company with a wide range of business apps. It gives you a lot of control over your sales process. The Blueprint tool sets the steps a deal has to follow. For example, a quote can wait until someone has asked about the budget. It's on the Professional plan.
 
 It also works with Gmail and Outlook. There are many settings to go through, so plan some time for setup.
 
@@ -284,7 +284,7 @@ Choose Zoho CRM if you like clear rules and want a low price. With Blueprint, se
 - **Best for:** Teams that like Copper's approach and want to pay less
 - **Pricing:** [Growth is $29 per user a month](https://salesflare.com/pricing), Pro is $49, and Enterprise is $99 with at least 5 users, billed yearly
 
-Salesflare is one of the closest matches to Copper. It has a sidebar in Gmail, so your working day stays much the same. Deal tracking is included on the first plan, and seven people pay $203 a month.
+Salesflare is a CRM for small B2B teams that fills in contact details from email and calendars. It's one of the closest matches to Copper. There's a sidebar in Gmail, so your working day stays much the same. Deal tracking is included on the first plan, and seven people pay $203 a month.
 
 It also works in Outlook. A relationship view shows who on your team already knows someone, which helps you avoid emailing the same person twice.
 
@@ -321,7 +321,7 @@ Salesflare is the first one to try if you want Copper's style with a working pip
 - **Best for:** Teams that call a lot
 - **Pricing:** [Solo is $9 a month for one user](https://www.close.com/pricing). Essentials is $35 a user, Growth is $99, and Scale is $139, billed yearly
 
-Close is built around the phone, with calls, texts, and emails in its own inbox. If someone asks for more information during a call, you can text it to them from the same record:
+Close is a sales CRM built around the phone, with calls, texts, and emails in its own inbox. If someone asks for more information during a call, you can text it to them from the same record:
 
 ![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
 
@@ -361,7 +361,7 @@ Close is excellent if someone on your team is on the phone all week. If your dea
 - **Best for:** Teams that use Copper for projects
 - **Pricing:** [Basic is $12 per seat a month](https://mondaycrm.ai/pricing), Standard is $17, Pro is $28, and Ultimate is custom. Prices are billed yearly
 
-monday CRM is the best replacement for Copper's project management. When a client says yes, the people doing the work can see what was agreed, even if they weren't on the call.
+monday CRM is a CRM for sales teams, made up of monday.com boards that you can customize. It's the best replacement here for Copper's project management. When a client says yes, the people doing the work can see what was agreed, even if they weren't on the call.
 
 It costs less than Copper Professional too. Seats come in packs, so seven people pay for ten, which is $170 a month on Standard. People who only need to look, such as a bookkeeper, can do so for free.
 
@@ -435,7 +435,7 @@ Nutshell is a sensible middle choice if you want marketing tools and HubSpot fee
 - **Best for:** People who want to design their own CRM
 - **Pricing:** [Free for 3 users](https://attio.com/pricing), then Plus is $40 a month for the first user and $35 for each extra one. On Pro, it's $100 and $79. Prices are billed yearly
 
-Like Copper, Attio builds its records from your inbox. You can see your first email and last meeting with each company without adding them yourself:
+Attio is a customizable CRM built around flexible records. Like Copper, it fills those records in from your inbox. You can see your first email and last meeting with each company without adding them yourself:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Email and calendar data on company records. Image: Attio help center")
 
@@ -513,7 +513,7 @@ folk is a lovely choice if your business grows by word of mouth. If your team th
 - **Best for:** People who want their whole CRM inside Gmail
 - **Pricing:** [Pro is $49 per user a month](https://www.streak.com/pricing), Pro+ is $69, and Enterprise is $129, billed yearly. The email tools are free
 
-Streak goes further into Gmail than Copper does. Your pipelines, contacts, and deals are all in your inbox, so there's no separate app to open. Seven people on Pro pay $343 a month, which is $70 less than Copper Professional.
+Streak is a CRM built into Gmail, and it goes further into the inbox than Copper does. Your pipelines, contacts, and deals are all there, so there's no separate app to open. Seven people on Pro pay $343 a month, which is $70 less than Copper Professional.
 
 Its mail merge is useful for staying in touch. You can write to every client you won last year from your own address, and the replies come back to the same inbox.
 

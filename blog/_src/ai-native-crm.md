@@ -282,7 +282,7 @@ Lightfield is a good match for a team that sells through outreach and video call
 - **Best for:** Teams where many people talk to customers but only a few jobs need an agent
 - **Pricing:** [$60 a month](https://day.ai/pricing) for the first agent, billed yearly
 
-Day AI uses your email, calendar and meetings to map who knows whom and what was said. If a buyer copies in someone from purchasing, the agent can see where that person fits before your next call.
+Day AI is a CRM that's run through AI agents and builds its records from your email, calendar and meetings. It uses them to map who knows whom and what was said. If a buyer copies in someone from purchasing, the agent can see where that person fits before your next call.
 
 You then add agents, each with a name and a job. You pay for the agents, while the rest of the team joins free once you have a Professional agent.
 
@@ -316,9 +316,9 @@ Day AI works well for a larger team with a few jobs to hand over, because the pr
 - **Best for:** Trying an AI-native CRM on a small budget
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the workspace, billed yearly
 
-Clarify charges for the work its AI does and lets you add as many people as you like. That suits an AI-native CRM, because the memory is only complete when everyone who talks to customers is connected. A team of six pays $40 a month in total for Starter.
+Clarify is an AI CRM that captures email, calendar events and video calls. It also has AI fields that fill themselves in from what was said on your calls.
 
-It captures email, calendar events and video calls, and it has AI fields that fill themselves in from what was said on your calls.
+You pay for the work its AI does, and you can add as many people as you like. That suits an AI-native CRM, because the memory is only complete when everyone who talks to customers is connected. A team of six pays $40 a month in total for Starter.
 
 Here are Clarify's main features:
 
@@ -353,7 +353,7 @@ Clarify is the easiest one here to recommend to a team that mostly wants call no
 - **Best for:** Teams that track more than companies and deals
 - **Pricing:** [Free for 3 users](https://attio.com/pricing), then from $40 a month with the first user, billed yearly
 
-Attio lets you design the structure of your CRM, and its AI works with whatever you build. To track renewals, for example, you'd create a record type for contracts, link each one to its company, and then ask which ones end this month.
+Attio is a customizable CRM that lets you design its structure, with AI that works with whatever you build. To track renewals, for example, you'd create a record type for contracts, link each one to its company, and then ask which ones end this month.
 
 People and companies are created from your email and calendar. The "First email" and "Last calendar" columns in this table were filled in automatically:
 

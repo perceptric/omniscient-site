@@ -111,7 +111,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Firms that win work through introductions
 - **Pricing:** Essential is $2,000 per user a year
 
-Affinity reads your team's email and calendar and scores each relationship. When you want to meet someone, you can see which colleague has the strongest connection and should make the call.
+Affinity is a relationship CRM for investors and other teams that work on deals. It reads your team's email and calendar and scores each relationship. When you want to meet someone, you can see which colleague has the strongest connection and should make the call.
 
 It was built for private capital firms, and the price reflects that. Ten people come to $20,000 a year. That can be reasonable if a single introduction leads to a large contract, and it's hard to justify if most of your jobs are small.
 
@@ -147,7 +147,7 @@ Affinity is the strongest tool here for finding out who knows whom. It suits fir
 - **Best for:** Large firms with several offices
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
 
-Salesforce can match almost any structure. A firm with 300 people, five practice groups and strict rules about who sees which client can model all of that in it.
+Salesforce is a CRM platform for sales, service and marketing that each company customizes for itself. It can match almost any structure. A firm with 300 people, five practice groups and strict rules about who sees which client can model all of that in it.
 
 Someone has to build that system and keep it running. In a large firm this can be a dedicated job, so include it in your budget along with the licenses.
 
@@ -183,7 +183,7 @@ Salesforce is a natural choice for a large firm with its own IT team. Ten people
 - **Best for:** Firms that work in Outlook and Teams
 - **Pricing:** Professional is $65 per user a month, paid yearly
 
-Dynamics 365 Sales is Microsoft's CRM, and its advantage is that partners can use it from tools they already have open. With Copilot, Microsoft's AI, they can create or update a client record from Outlook.
+Dynamics 365 Sales is Microsoft's CRM for sales teams. Its advantage is that partners can use it from tools they already have open. With Copilot, Microsoft's AI, they can create or update a client record from Outlook.
 
 It also has a feature called "who knows whom". It looks at emails and meetings and suggests which coworker could introduce you. Microsoft lists both of these with the Enterprise plan, at $105 per user a month, so ten people would pay $1,050.
 
@@ -218,7 +218,7 @@ This is a strong option for a firm that already runs on Microsoft and has some b
 - **Best for:** Younger firms that want a modern, flexible CRM
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
 
-Attio creates people and companies from your email and calendar, and fills in company details for you. New clients appear in the CRM without anyone adding them.
+Attio is a customizable CRM that pulls in data from your email and calendar. It creates people and companies from them, and fills in company details for you. New clients appear in the CRM without anyone adding them.
 
 You can also link records together. For example, you could see that one architect introduced you to three clients, and that two of them became projects.
 
@@ -254,7 +254,7 @@ Attio works well for a small firm that's comfortable with new software. Ten peop
 - **Best for:** Studios and consultancies on Google Workspace
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
 
-Copper works inside Gmail. When you open an email from a client, you see their details, past emails and files next to it.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. When you open an email from a client, you see their details, past emails and files next to it.
 
 It also covers the work after you win. You can start a project directly from a closed deal, so a small studio may not need a separate tool for that.
 
@@ -292,7 +292,7 @@ Copper is an easy choice for a small firm on Google Workspace. Ten people on Pro
 - **Best for:** Firms that publish guides and run seminars
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot helps firms that win clients by sharing their expertise. Say you publish a guide to new flood rules, and a developer downloads it. Eight months later, he has a site near a river and gets in touch.
+HubSpot is a CRM platform that covers marketing, sales and customer service. It helps firms that win clients by sharing their expertise. Say you publish a guide to new flood rules, and a developer downloads it. Eight months later, he has a site near a river and gets in touch.
 
 HubSpot handles the form, the emails and the seminar sign-ups in between, and keeps a record of what he read.
 
@@ -330,7 +330,7 @@ HubSpot is a good fit if your firm writes and speaks often. Ten people pay $200 
 - **Best for:** Firms that want a simple CRM at a low cost
 - **Pricing:** Free for two users, then Starter is $18 per user a month
 
-Capsule covers the basics well. You get contacts, a pipeline for tenders, and project boards for the jobs you've won. It also connects to Xero and QuickBooks, which helps keep client details and accounts in line.
+Capsule is a small-business CRM for managing contacts, sales and projects. It covers the basics well. You get contacts, a pipeline for tenders, and project boards for the jobs you've won. It also connects to Xero and QuickBooks, which helps keep client details and accounts in line.
 
 More of the work is manual, especially on Starter, where emails aren't logged for you.
 
@@ -367,7 +367,7 @@ Capsule is very good value for a small firm with straightforward needs. Growth i
 - **Best for:** Firms that send many small bids
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive shows every open bid on a board. If you send 40 quotes a month for surveys and inspections, that makes it much easier to see what's waiting for an answer.
+Pipedrive is a sales CRM built around a visual pipeline. For a firm, that means every open bid is on one board. If you send 40 quotes a month for surveys and inspections, that makes it much easier to see what's waiting for an answer.
 
 It can also turn a quote red when nobody has touched it for a while, so follow-ups are less likely to be missed.
 

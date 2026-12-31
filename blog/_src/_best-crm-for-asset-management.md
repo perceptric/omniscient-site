@@ -70,7 +70,7 @@ Pipedrive | pipedrive.com | From Growth | Simple | [See Pipedrive](https://www.p
 - **Best for:** Firms that raise money through introductions
 - **Pricing:** Starts at $2,000 per user a year, with a contract minimum
 
-Affinity is built specifically for private capital firms, so investors, funds and deals fit into it without much adjustment.
+Affinity is a relationship CRM for investors and other deal teams. It's built specifically for private capital firms, so investors, funds and deals fit into it without much adjustment.
 
 It captures your email and calendar automatically, then scores how strong each relationship is. Say you'd like to meet the CIO of a family office. Affinity can show that your head of operations has been in touch with her for years, so you can ask for an introduction.
 
@@ -168,7 +168,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Large firms with an admin
 - **Pricing:** Pro Suite is $100 per user a month and Core is $195, billed yearly
 
-Salesforce is the most adaptable CRM on this list. An admin can model a consultant who advises six pension funds, with each fund investing through two vehicles, and then build the reports and rules around it.
+Salesforce is a customizable CRM platform used by sales, service and marketing teams. It's the most adaptable option on this list. An admin can model a consultant who advises six pension funds, with each fund investing through two vehicles, and then build the reports and rules around it.
 
 That flexibility depends on having someone to build it. You'd normally use an admin or an outside consultant for the setup, then need a person to maintain it. That's reasonable for a firm with more than 50 people. For a firm of 11, it could take up a large part of someone's job.
 
@@ -206,7 +206,7 @@ Salesforce makes sense when you have several teams, several funds and a person t
 - **Best for:** Firms that run on Microsoft
 - **Pricing:** Professional is $65 per user a month and Enterprise is $105, paid yearly
 
-Dynamics 365 Sales is Microsoft's CRM. If your team spends the day in Outlook, Teams and Excel, and IT has already approved Microsoft, it's likely to be the easiest one to get through internal review.
+Dynamics 365 Sales is Microsoft's CRM for managing contacts, deals and sales activity. If your team spends the day in Outlook, Teams and Excel, and IT has already approved Microsoft, it's likely to be the easiest one to get through internal review.
 
 On Enterprise, Microsoft's AI assistant, Copilot, works inside Outlook. It can sum up a long thread, draft a reply and update the CRM record. After a call with an endowment, you can handle the notes and the follow-up in the same window.
 
@@ -282,7 +282,7 @@ Attio is a very good option if you know what you want to track and have someone 
 - **Best for:** Placement agents and very small investor relations teams
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-folk is a relationship CRM for people who keep in touch with a few hundred contacts and don't have a complicated structure. You sort people into groups, save new ones from LinkedIn or Gmail, and send emails that are personal to each reader. Before a trip to Amsterdam, for example, you could pull up everyone you know there and write to them in one session.
+folk is a contact-focused CRM for managing relationships. It works well for people who keep in touch with a few hundred contacts and don't have a complicated structure. You sort people into groups, save new ones from LinkedIn or Gmail, and send emails that are personal to each reader. Before a trip to Amsterdam, for example, you could pull up everyone you know there and write to them in one session.
 
 For fundraising, plan on Premium. It adds deals and shows the full history with each person. Standard only shows the last 30 interactions, which is too few for a conversation that lasts several years.
 
@@ -320,7 +320,7 @@ folk is a good match for two or three people who raise money through personal re
 - **Best for:** Firms that publish letters and run webinars
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot brings marketing and sales together, which is useful for managers who attract interest through what they publish. Readers sign up through a form on your website and become contacts in the CRM. You can then see who opens your emails.
+HubSpot is a CRM platform that includes marketing, sales and customer service tools. Having marketing and sales together is useful for managers who attract interest through what they publish. Readers sign up through a form on your website and become contacts in the CRM. You can then see who opens your emails.
 
 That tells you who to call. If an investment officer has opened several of your recent letters without replying, a short, friendly call may be well timed.
 
@@ -400,7 +400,7 @@ Copper is a simple, dependable choice for a small firm that uses Google for ever
 - **Best for:** First-time managers raising one fund
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive is a pipeline CRM. For a first fund, one clear board may be all you need, with stages for first meeting, second meeting, due diligence, committee and committed. Each investor is a card that you move along.
+Pipedrive is a sales CRM built around a visual pipeline, which shows each deal by its stage. For a first fund, one clear board may be all you need, with stages for first meeting, second meeting, due diligence, committee and committed. Each investor is a card that you move along.
 
 It can also mark a card in red when it stays in one stage for too long. Set that limit in months, because allocators move slowly and a two-week limit would flag nearly everyone.
 

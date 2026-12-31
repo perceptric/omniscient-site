@@ -171,7 +171,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies that get their leads from their website
 - **Pricing:** [Free for two users](https://www.hubspot.com/pricing/sales), then from $20 per seat a month
 
-HubSpot puts sales, marketing and support on the same customer record. When a lead fills in your form, the rep can see which pages and emails that person looked at before.
+HubSpot is a CRM platform for sales, marketing and customer service teams. All three work from the same customer record. When a lead fills in your form, the rep can see which pages and emails that person looked at before.
 
 It has added AI to that base. From Starter, a notetaker writes up meetings, and a prospecting agent helps with outreach. It isn't built around self-updating deals in the way Lightfield is, so expect to keep more of the pipeline current yourself.
 
@@ -253,7 +253,7 @@ Attio is a good fit if clean, well-organized records matter most to you. If call
 - **Best for:** Teams where lots of people talk to customers, but only a few sell
 - **Pricing:** [$60 a month for a Professional agent](https://day.ai/pricing), billed yearly
 
-Day AI charges for AI agents, and your teammates join free. Once the workspace has one Professional agent, everyone's emails and meetings are captured into a shared customer memory. That's close to the opposite of Lightfield, where each person needs a capture seat.
+Day AI is an AI CRM that builds its records from emails and meetings and is run through AI agents. It charges for those agents, and your teammates join free. Once the workspace has one Professional agent, everyone's emails and meetings are captured into a shared customer memory. That's close to the opposite of Lightfield, where each person needs a capture seat.
 
 It matters because customers often mention their plans to support or customer success long before they tell sales. With Day AI, those conversations are already in the shared memory when a rep asks what's new on an account.
 
@@ -289,7 +289,7 @@ If capture seats are the reason you're leaving Lightfield, start with Day AI. It
 - **Best for:** Getting many of Lightfield's features on a small budget
 - **Pricing:** [Free](https://www.clarify.ai/pricing), then from $40 a month for the whole workspace, billed yearly
 
-Clarify is one of the closest matches to Lightfield here. It records your calls, sums them up, updates your deals and fills in contact details. The $40 covers the whole workspace, so all six people are included.
+Clarify is an AI CRM that keeps customer records using your email, calendar and recorded meetings. It's one of the closest matches to Lightfield here. It records your calls, sums them up, updates your deals and fills in contact details. The $40 covers the whole workspace, so all six people are included.
 
 What you pay for is credits. A meeting summary uses 30, so the 5,000 credits on Starter cover about 166 summaries. That's around 27 each for six people, if you don't spend credits on anything else.
 
@@ -328,7 +328,7 @@ Clarify is a sensible first choice if you mainly want your meetings written up a
 - **Best for:** Funded startups that need help finding customers
 - **Pricing:** [$10,000 upfront in credits](https://www.monaco.com/pricing), then monthly billing for what you use
 
-Monaco combines a CRM with a service. It builds and scores your target list, runs outreach by email, LinkedIn and phone, and captures your emails, calls and meetings. An account executive from Monaco helps you set it up and run it.
+Monaco is an AI sales platform for startups that combines a CRM, a contact database and outreach. It also comes with a service. The platform builds and scores your target list, runs outreach by email, LinkedIn and phone, and captures your emails, calls and meetings. An account executive from Monaco helps you set it up and run it.
 
 It also starts with a demo, like Lightfield, but the first payment is public. You can ask it for priorities too, such as which five leads to contact first:
 
@@ -365,7 +365,7 @@ Monaco makes sense if you have funding and few contacts. If your team already ha
 - **Best for:** Finding people to have meetings with
 - **Pricing:** [Free](https://www.apollo.io/pricing), then from $49 per seat a month, billed yearly
 
-Apollo.io helps at an earlier stage than Lightfield. It's a contact database with email campaigns, so its strength is finding buyers and getting the first meeting.
+Apollo.io is a sales platform that combines a database of business contacts with email campaigns and calling. It helps at an earlier stage than Lightfield, and its strength is finding buyers and getting the first meeting.
 
 You search for the job titles and companies you sell to, save the right people, and add them to a sequence. After that first meeting, it does less for you. How much call recording you get depends on the plan, and AI notes start on Professional, where six seats cost $474 a month.
 

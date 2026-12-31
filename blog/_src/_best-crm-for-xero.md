@@ -150,7 +150,7 @@ Choose Capsule if your main goal is to stop offering new products to customers w
 - **Best for:** Turning a yes into an invoice
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a sales CRM with a Xero connection on every plan. Its strength is what happens after a customer says yes.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. It connects to Xero on every plan. Its strength is what happens after a customer says yes.
 
 In many small businesses, the salesperson writes down the order and the bookkeeper types it into Xero again. With Nutshell, winning the deal can create the invoice in Xero, and a new lead can create an estimate. Order details also appear on the customer's page, so you can see what they've bought before.
 
@@ -227,7 +227,7 @@ Pipedrive suits you if winning quotes is the hard part and your books are alread
 - **Best for:** Teams that do everything in Gmail
 - **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
 
-Copper is a CRM that works inside Gmail and Google Calendar, and its Xero connection is one of the most detailed here. You can see a customer's open, paid and overdue invoices, with the number, the due date and the balance. When an invoice changes in Xero, the update is added to the customer's history.
+Copper is a CRM that works inside Gmail and Google Calendar. Its Xero connection is one of the most detailed here. You can see a customer's open, paid and overdue invoices, with the number, the due date and the balance. When an invoice changes in Xero, the update is added to the customer's history.
 
 Since it all appears beside your inbox, you can check an account while you're writing to the customer.
 
@@ -266,7 +266,7 @@ Copper is a strong choice for teams that work in Gmail all day and have the budg
 - **Best for:** Three people with no budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM has a free plan that fits a team of exactly three. It includes contacts, deals, web forms and simple automations.
+Zoho CRM is a sales CRM for managing leads, contacts and deals. It has a free plan that fits a team of exactly three. The plan includes contacts, deals, web forms and simple automations.
 
 It connects to Xero through Zapier. You could set up a rule such as "when a deal is won, add this customer to Xero", which saves some typing. The pages read for this guide don't mention seeing unpaid invoices on a customer's page, so plan to check those in Xero. A simple habit that helps is to ask your bookkeeper for a list of late payers each week and add a note to those customers.
 

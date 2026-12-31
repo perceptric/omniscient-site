@@ -67,6 +67,12 @@
       "claim": "HubSpot free for up to 2 users; Starter from $20 a seat a month, with lower prices for new customers; Professional $90 to $100 plus $1,500 one-time onboarding; sequences from Professional",
       "status": "supported",
       "evidence": "docs/blog-prices.md (https://www.hubspot.com/pricing/sales, re-read December 30, 2026)"
+    },
+    {
+      "id": "what-claude-is",
+      "claim": "Claude is a general AI assistant",
+      "status": "supported",
+      "evidence": "https://claude.com/product/overview (read December 31, 2026)"
     }
   ]
 }

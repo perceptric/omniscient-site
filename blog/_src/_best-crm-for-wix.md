@@ -144,7 +144,7 @@ Freshsales is excellent value if you spend a lot of time calling customers. Thre
 - **Best for:** Three people and no budget
 - **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full-size CRM with a free plan that fits a team of three. You get contacts, deals, web forms and up to 5,000 records, which is enough for years of customers in most local businesses.
+Zoho CRM is a full sales CRM from Zoho, which makes a wide range of business apps. It has a free plan that fits a team of three. You get contacts, deals, web forms and up to 5,000 records, which is enough for years of customers in most local businesses.
 
 The free plan also includes automations. For example, you can create a follow-up task whenever a new request comes in, which many CRMs only allow on paid plans.
 
@@ -216,7 +216,7 @@ Choose monday CRM if scheduling and handovers cause most of your problems. Three
 - **Best for:** Letting people choose a time by themselves
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a larger CRM with a free plan for two people. For a local business, its most useful feature is the meeting link. You save a reply that thanks the customer and includes the link, and they pick a time that's free on your calendar. That replaces the usual string of messages about which day works.
+HubSpot is a CRM platform that covers marketing, sales and customer service. It's larger than most tools here, and it has a free plan for two people. For a local business, its most useful feature is the meeting link. You save a reply that thanks the customer and includes the link, and they pick a time that's free on your calendar. That replaces the usual string of messages about which day works.
 
 You also get a page for each customer, email templates, and an app for your phone. Your Wix form connects through Zapier. HubSpot has its own forms and live chat too, though a chat box only helps if someone's free to answer it during the day.
 
@@ -250,7 +250,7 @@ HubSpot is worth trying with two logins, since the booking link alone can save y
 - **Best for:** People who do everything in Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
 
-Streak turns Gmail into a CRM. Wix emails you when somebody fills in a form, so if those emails go to a Gmail address, your requests are already where Streak works.
+Streak is a CRM built into Gmail. Wix emails you when somebody fills in a form, so if those emails go to a Gmail address, your requests are already where Streak works.
 
 You add each email to a pipeline and give it a stage, such as priced or booked. You then see all your open requests as a list inside your inbox, with every message still attached to the job.
 

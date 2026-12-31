@@ -160,7 +160,7 @@ Attio is the best free option here for a small search firm. Three people on Plus
 - **Best for:** Executive search firms that build relationships over years
 - **Pricing:** Starts at $24 per user a month, billed yearly. Deals start at $48
 
-In executive search, the right person often isn't looking for a job. You might meet this year and place them in three. folk is designed for that kind of long-term contact.
+folk is a contact-focused CRM for keeping track of people and your conversations with them. It's designed for long-term relationships, which matter in executive search because the right person often isn't looking for a job. You might meet this year and place them in three.
 
 You save someone from their LinkedIn profile in one click, add them to a group, and keep in touch by email or WhatsApp. The conversation shows up on their record.
 
@@ -272,7 +272,7 @@ Close is the best tool on this list for cold calling. Three recruiters pay $105 
 - **Best for:** Agencies that publish salary guides and reports
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot connects your content to your client list. Say you publish a salary guide each January. The people who download it may be planning to hire, or thinking about a move, and both are useful to know.
+HubSpot is a CRM platform that also covers marketing, with website forms and email in the same system. For an agency, it can connect your content to your client list. Say you publish a salary guide each January. The people who download it may be planning to hire, or thinking about a move, and both are useful to know.
 
 HubSpot provides the form, saves each person as a contact and lets you follow up by email. Over time, you can see which companies return.
 
@@ -310,7 +310,7 @@ HubSpot is worth it if you create content that hiring managers want. Three peopl
 - **Best for:** Agencies that work in Gmail
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
 
-Copper appears next to your emails in Gmail. When a hiring manager writes, you can see who they are, what you've discussed and when you last spoke. You can also add someone from LinkedIn in one click.
+Copper is a CRM for Google Workspace that appears next to your emails in Gmail. When a hiring manager writes, you can see who they are, what you've discussed and when you last spoke. You can also add someone from LinkedIn in one click.
 
 For open roles, you'd set up a pipeline and move people through your stages, in a similar way to Pipedrive.
 
@@ -348,7 +348,7 @@ Copper is a comfortable option for an agency on Google Workspace. Choose Profess
 - **Best for:** Agencies that want client and candidate tools from one company
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM covers the client side, with leads, deals and automatic follow-ups. The same company makes Zoho Recruit, an ATS for staffing agencies. Recruit posts your jobs to over 75 job boards, tracks applicants, and matches candidates with AI on its Professional plan.
+Zoho CRM is a sales CRM that manages leads, deals and automatic follow-ups, so for an agency it covers the client side. The same company makes Zoho Recruit, an ATS for staffing agencies. Recruit posts your jobs to over 75 job boards, tracks applicants, and matches candidates with AI on its Professional plan.
 
 You could use the CRM to win clients and Recruit to fill their roles. They're priced separately, and Recruit has a 15-day free trial.
 
@@ -384,7 +384,7 @@ Zoho CRM makes sense if you need both sides and want to keep costs down. Three p
 - **Best for:** Temp and project staffing
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
 
-monday CRM keeps your work on flexible boards. In temp staffing, you need to know who's working where next week, and a board with names, sites and dates shows that more clearly than a sales pipeline.
+monday CRM is a customer management tool built on monday.com's flexible boards. In temp staffing, you need to know who's working where next week, and a board with names, sites and dates shows that more clearly than a sales pipeline.
 
 You can set up the columns yourself. Managers who only need to look can join as free viewers.
 

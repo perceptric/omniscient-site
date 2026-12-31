@@ -179,7 +179,7 @@ Copper makes sense if you have Gmail open all day. Two people pay $46 a month on
 - **Best for:** Getting clients from your website
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a CRM with marketing tools built in, and its free plan includes forms and a booking page for your site. Someone who finds your portfolio late in the evening can leave their details or choose a time for a call, and the contact is there when you start work.
+HubSpot is a platform that combines a CRM with tools for marketing, sales and support. Its free plan includes forms and a booking page for your site. Someone who finds your portfolio late in the evening can leave their details or choose a time for a call, and the contact is there when you start work.
 
 HubSpot doesn't list a Mac app. Its iPad app can be installed on a Mac with an Apple chip and macOS 14 or later. The full website offers more, so adding it to your Dock from Safari is the better option.
 
@@ -303,7 +303,7 @@ Choose Pipedrive if you have many quotes open at the same time. If you handle th
 - **Best for:** People who want their CRM inside Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
 
-Streak turns Gmail itself into a CRM. Your pipeline appears as rows inside the inbox, every email belongs to a job, and each job has a stage. You can create separate pipelines for sales, invoices or anything else you track.
+Streak is a CRM that runs inside your Gmail inbox. Your pipeline appears there as rows, every email belongs to a job, and each job has a stage. You can create separate pipelines for sales, invoices or anything else you track.
 
 It's a Chrome extension, so the setup on a Mac is similar to Copper's. There's a mobile app too, which the App Store marks as not verified for macOS.
 

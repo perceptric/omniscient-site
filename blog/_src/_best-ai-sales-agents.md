@@ -99,7 +99,7 @@ Apollo is a good first agent, because the job is narrow and the results are easy
 - **Best for:** Teams that already keep their customers in HubSpot
 - **Pricing:** $1 for each lead it recommends you contact, on top of a paid seat from $20 a month
 
-HubSpot's prospecting agent watches the companies you care about and looks for a reason to contact them. That might be a funding round, a new head of facilities, or a return visit to your pricing page.
+HubSpot's prospecting agent is an AI agent that finds and contacts sales leads from inside HubSpot, a CRM platform for marketing, sales and customer service. It watches the companies you care about and looks for a reason to contact them. That might be a funding round, a new head of facilities, or a return visit to your pricing page.
 
 When it finds one, it picks the right contact and drafts an email in the rep's own style. You can edit every draft, or switch to autonomous mode and let it send by itself.
 
@@ -197,7 +197,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies that get more inbound leads than they can call back
 - **Pricing:** Ask for a price
 
-11x sells two agents, one for inbound leads and one for outbound. The inbound agent is the main reason to consider it. When someone fills in your website form, it can call them back in under 60 seconds, at any hour.
+11x is a company that makes AI agents for sales teams. There are two, one for inbound leads and one for outbound.
+
+The inbound agent is the main reason to consider it. When someone fills in your website form, it can call them back in under 60 seconds, at any hour.
 
 On that call, it asks your qualifying questions, then books a meeting or transfers the person to a rep. It can handle the conversation by chat as well. Every call comes with a recording and a transcript.
 
@@ -344,7 +346,7 @@ Consider Outreach if you have a full sales department and a person who manages i
 - **Best for:** Managers who can't join every call
 - **Pricing:** Ask for a quote. It's a price per user, plus a platform fee
 
-Gong records and analyzes sales conversations, and its agents work from that material. They review your team's calls and emails, then point out deals that look risky and reps who would benefit from coaching.
+Gong is a revenue platform that records and analyzes sales conversations. Its agents work from that material. They review your team's calls and emails, then point out deals that look risky and reps who would benefit from coaching.
 
 The value is in the evidence. A rep might describe a hospital deal as going well, while the calls show the customer has asked about contract length four times. A manager who sees that can help before the deal stalls.
 

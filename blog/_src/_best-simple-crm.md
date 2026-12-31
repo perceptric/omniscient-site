@@ -109,7 +109,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** People who want the easiest CRM to learn
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is designed for small businesses, with one price and no add-ons to consider. Contacts, calendar, tasks and leads each have a plain screen, and a daily email lists what you need to do.
+Less Annoying CRM is a contact and sales tracker for small businesses. There's one price and no add-ons to consider. Contacts, calendar, tasks and leads each have a plain screen, and a daily email lists what you need to do.
 
 It connects to a Google or Outlook inbox, so emails are logged on the right contact. If you get stuck, you can phone the support team.
 
@@ -147,7 +147,7 @@ This is the simplest CRM in the guide, and it's a safe recommendation for a smal
 - **Best for:** People who want to see every deal on one board
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). Email sync starts on Growth
 
-Pipedrive centers on a single board. Each deal is a card, and you drag it to the right as it moves from first contact to won. Because the whole idea fits on one screen, new users tend to understand it quickly.
+Pipedrive is a sales CRM built around a visual pipeline, which is a board showing where every sale stands. Each deal is a card, and you drag it to the right as it moves from first contact to won. Because the whole idea fits on one screen, new users tend to understand it quickly.
 
 You can also have a card turn red when a deal has been in one stage too long, which makes it easy to spot the quotes that need a call.
 
@@ -185,7 +185,7 @@ Pipedrive is the best simple CRM for tracking deals. Choose Growth so your email
 - **Best for:** People who like an uncluttered layout
 - **Pricing:** Free for two users, then $18 per user a month, billed yearly
 
-Capsule gives you contacts, a pipeline, tasks and a calendar in a tidy layout. The free plan has one pipeline, so there's very little to set up on the first day. When you need more, project boards, automations and AI summaries are on Growth.
+Capsule is a small business CRM for managing contacts, sales and projects. Contacts, a pipeline, tasks and a calendar come in a tidy layout. The free plan has one pipeline, so there's very little to set up on the first day. When you need more, project boards, automations and AI summaries are on Growth.
 
 Here are Capsule's main features:
 
@@ -220,7 +220,7 @@ Capsule is a pleasant CRM for a small team with straightforward needs. Three peo
 - **Best for:** Managing people more than deals
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-folk works a little like the contacts app on your phone. You put people into groups, write notes about them and see your conversations with each one. It brings in contacts from LinkedIn, Gmail and WhatsApp, so your list builds up from places you already use.
+folk is a CRM centered on contacts, made for managing your relationships with people. It works a little like the contacts app on your phone. You put people into groups, write notes about them and see your conversations with each one. It brings in contacts from LinkedIn, Gmail and WhatsApp, so your list builds up from places you already use.
 
 Here are folk's main features:
 
@@ -254,7 +254,7 @@ Choose folk if you think about your work in terms of people. Three users pay $72
 - **Best for:** People who work alone
 - **Pricing:** Free for one user and 500 records. [Express is $7 per user a month](https://www.bigin.com/pricing.html) and Premier is $12, billed yearly
 
-Zoho CRM has a very long list of features, and Bigin is its smaller alternative for very small businesses. One person gets a pipeline, a booking page, web forms and a built-in phone for free.
+Bigin is a CRM from Zoho for very small businesses, built around simple pipelines. Zoho's main CRM has a very long list of features, and Bigin is the smaller alternative. One person gets a pipeline, a booking page, web forms and a built-in phone for free.
 
 It also has mobile apps and a business card scanner, which is convenient if you meet customers in person.
 
@@ -291,7 +291,7 @@ Bigin is the best free option for a business of one. If you hire, three people p
 - **Best for:** People who work in Gmail all day
 - **Pricing:** Pro is $49 per user a month, billed yearly
 
-Streak adds a CRM to your Gmail window. Deals appear as rows, much like a spreadsheet, and each row opens the emails behind it. If you're comfortable with Gmail, there's very little else to learn.
+Streak is a CRM that's built into Gmail and opens in the same window. Deals appear as rows, much like a spreadsheet, and each row opens the emails behind it. If you're comfortable with Gmail, there's very little else to learn.
 
 Here are Streak's main features:
 
@@ -325,7 +325,7 @@ Streak is very easy to use, and [the price](https://www.streak.com/pricing) is t
 - **Best for:** Teams on Google Workspace
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Copper adds a panel beside your Gmail with the customer's details, tasks and history. It works in Google Calendar too, and it keeps your Google contacts and Drive files connected.
+Copper is a CRM for teams that use Google Workspace. It adds a panel beside your Gmail with the customer's details, tasks and history. It works in Google Calendar too, and keeps your Google contacts and Drive files connected.
 
 Compared with Streak, it's closer to a full CRM, with its own reports and pipelines once you reach Professional.
 
@@ -363,7 +363,7 @@ Copper is a good choice for Google teams that can work within the Basic plan. Th
 - **Best for:** People who don't have time for data entry
 - **Pricing:** Growth is $29 per user a month, billed yearly
 
-Salesflare reads your email and calendar, then fills in the people, companies and history. If you get busy and don't open it for two weeks, your emails and meetings will still be on the right records when you return.
+Salesflare is a sales CRM for small B2B teams. It reads your email and calendar, then fills in the people, companies and history. If you get busy and don't open it for two weeks, your emails and meetings will still be on the right records when you return.
 
 That makes it the clearest example here of a CRM that's simple because it does the work.
 
@@ -399,7 +399,7 @@ Salesflare is a great pick if you've stopped updating a CRM in the past. Three p
 - **Best for:** Small teams on Microsoft 365 or Google
 - **Pricing:** $29.90 per user a month, billed yearly
 
-Nimble shows a contact card next to whatever you're looking at, whether that's an email, a website or a social profile. The card tells you what you know about the person and lets you add them if they're new.
+Nimble is a contact manager and CRM that works with Google Workspace and Microsoft 365. It shows a contact card next to whatever you're looking at, whether that's an email, a website or a social profile. The card tells you what you know about the person and lets you add them if they're new.
 
 With a single plan, there's no comparison chart to study. Pipelines, tasks and AI follow-up sequences are all in the price.
 
@@ -435,7 +435,7 @@ If your team uses Outlook, [Nimble](https://www.nimble.com/pricing/) is one of t
 - **Best for:** Teams that don't want to pay per person
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify saves your emails, records your meetings and writes the summaries. Everyone can have a login at no extra cost, so you don't have to decide who gets one.
+Clarify is an AI CRM that creates customer records from your email, calendar and meetings. It saves your emails, records your meetings and writes the summaries. Everyone can have a login at no extra cost, so you don't have to decide who gets one.
 
 The only number to follow is your monthly credits, which pay for the AI. A meeting summary uses 30.
 

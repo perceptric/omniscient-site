@@ -133,7 +133,7 @@ Choose Pipedrive if leads reach you without trouble but follow-up is weak. A tea
 - **Best for:** Teams with detailed rules for who gets which lead
 - **Pricing:** Free for up to 3 users and 5,000 records. Per user and billed yearly, Standard is [$14 a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a flexible CRM with strong rules for sharing out leads. You can send leads from one region to one rep and leads over $10,000 to another, then add workflows that act when something changes.
+Zoho CRM is a sales CRM that you can configure for your own process, made by the business software company Zoho. Its rules for sharing out leads are strong. You can send leads from one region to one rep and leads over $10,000 to another, then add workflows that act when something changes.
 
 That flexibility means more setup. Plan for one person to own the settings, at least for the first few weeks.
 
@@ -271,7 +271,7 @@ Nutshell is a practical pick for a local business with a modest number of leads.
 - **Best for:** Teams that want a clear view of who has what
 - **Pricing:** Per seat and billed yearly, Basic is [$12 a month](https://mondaycrm.ai/pricing), Standard is $17 and Pro is $28. Seats come in packs of 3, 5, 10, 15 and up
 
-monday CRM shows leads on colorful boards. Each lead is a row with an owner, a status and any columns you add, so a quick look tells you who's responsible and what's late.
+monday CRM is a sales CRM that runs on monday.com's colorful, customizable boards. Each lead is a row with an owner, a status and any columns you add, so a quick look tells you who's responsible and what's late.
 
 It also works well after the sale. An installation company can manage the order, the visit and the invoice on boards in the same account.
 

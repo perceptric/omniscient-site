@@ -63,7 +63,9 @@ Here's what the four people in the example would pay each month:
 - **Best for:** People who mainly use Mixmax for mail merge and booking links
 - **Pricing:** Included in Workspace Individual, Business Standard, Business Plus and the larger Enterprise plans
 
-Before you pay for another tool, check what your Google plan already does. Gmail has [mail merge](https://support.google.com/mail/answer/12921167) on those plans. You write one email, add a tag such as @firstname, attach a spreadsheet, and each person gets their own copy.
+Gmail and Google Calendar are the email and calendar apps in Google Workspace, and they cover some of what Mixmax adds. It's worth checking what your Google plan already does before you pay for another tool.
+
+Gmail has [mail merge](https://support.google.com/mail/answer/12921167) on those plans. You write one email, add a tag such as @firstname, attach a spreadsheet, and each person gets their own copy.
 
 Google Calendar has [appointment schedules](https://support.google.com/calendar/answer/10729749), a page of your free times where people can book a meeting. You share it as a link in your email.
 
@@ -92,7 +94,7 @@ This is the right place to start if you work alone or send one-off messages. Onc
 - **Best for:** People who use Mixmax mostly to book meetings
 - **Pricing:** Free for one event type. Standard is $10 a seat a month, billed yearly, and Teams is $16
 
-[Calendly](https://calendly.com/) gives you a booking page with your real availability. You choose the length, the questions and the gaps between meetings, and people pick a time without emailing back and forth.
+[Calendly](https://calendly.com/) is a scheduling tool that gives you a booking page with your real availability. You choose the length, the questions and the gaps between meetings, and people pick a time without emailing back and forth.
 
 One person with one type of meeting can stay on the free plan. Standard removes that limit, so the speakers bureau could have separate pages for a 20-minute intro, a call with the speaker and a technical check with the venue.
 
@@ -125,7 +127,7 @@ Choose Calendly if the meeting link is the reason you have Mixmax. Four people p
 - **Best for:** Teams that want tracking and a simple pipeline without leaving Gmail
 - **Pricing:** Free for the email tools. Pro is $49 a user a month, billed yearly
 
-[Streak](https://www.streak.com/) feels closest to Mixmax, because it also works inside Gmail. The free plan includes email and link tracking, saved snippets and a mail merge of 50 emails a day. If that covers what you do, you may not need a paid tool.
+[Streak](https://www.streak.com/) is a CRM built into Gmail, with email tools such as tracking and mail merge. Because it also works inside your inbox, it feels closest to Mixmax. The free plan includes email and link tracking, saved snippets and a mail merge of 50 emails a day. If that covers what you do, you may not need a paid tool.
 
 Paid plans add pipelines beside your inbox, and mail merge gets automatic follow-ups. A bureau could keep one row for each event and move it from first contact to a confirmed speaker.
 
@@ -162,7 +164,7 @@ If you use Mixmax's CRM sync, consider a CRM that handles the email as well. You
 - **Best for:** Gmail teams that want a full CRM in the inbox
 - **Pricing:** Basic is $24 and Basic Plus is $34 a user a month, billed yearly. Business is $60, billed monthly
 
-[NetHunt](https://nethunt.com/) puts customer records, pipelines and tasks inside Gmail. When you open an email from an organizer, their event, budget and past conversations appear next to it.
+[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail, where it adds customer records, pipelines and tasks. When you open an email from an organizer, their event, budget and past conversations appear next to it.
 
 Bulk email with open and click reports starts on Basic Plus. Automated sequences start on Business, and they can mix email with messages on what NetHunt calls "Professional Network".
 
@@ -318,7 +320,7 @@ Choose Apollo if finding contacts takes more of your time than writing to them. 
 - **Best for:** Growing teams that want sales and marketing on one system
 - **Pricing:** Professional is $90 to $100 a seat a month, depending on how you pay, plus $1,500 for onboarding
 
-[HubSpot](https://www.hubspot.com/products/sales) replaces more of Mixmax than anything else here. It has meeting links, templates, email tracking and [sequences](https://knowledge.hubspot.com/sequences/create-and-edit-sequences), with a full CRM underneath.
+[HubSpot](https://www.hubspot.com/products/sales) is a CRM platform for sales, marketing and customer service teams. It replaces more of Mixmax than anything else here, with meeting links, templates, email tracking and [sequences](https://knowledge.hubspot.com/sequences/create-and-edit-sequences) on top of a full CRM.
 
 Sequences are the part that raises the price, because they start on Professional. Templates and email tracking are also in the free CRM, so a small team can begin there.
 

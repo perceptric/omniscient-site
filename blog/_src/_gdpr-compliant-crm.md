@@ -76,7 +76,7 @@ Dynamics 365 Sales | microsoft.com | EU and EFTA | Not listed | [$65/user/month]
 - **Best for:** Marketing and sales teams that share one customer list
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines a CRM with marketing and support tools, and it has an EU data center in Germany. Accounts assigned to it are kept there, and backups stay in the same region.
+HubSpot is a CRM platform where companies store customer data for sales, marketing and support. It has an EU data center in Germany. Accounts assigned to it are kept there, and backups stay in the same region.
 
 Your data center is chosen when you sign up, based on your internet connection. Someone registering in Lisbon will most likely be placed in Germany, but the same person signing up on a trip to New York might not be. You can check it under Privacy & Consent in the settings.
 
@@ -155,7 +155,7 @@ Pipedrive is a good choice for a sales team of five or ten that wants to get sta
 - **Best for:** Companies that want many tools from one supplier
 - **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
 
-Zoho gives the most specific answer in this guide. Its main EU data center is in Amsterdam, and the second one is in Dublin.
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business software. On data location, Zoho gives the most specific answer in this guide. Its main EU data center is in Amsterdam, and the second one is in Dublin.
 
 The country you choose at sign-up decides which data center you get. Zoho fills in that field from your internet connection, so check it carefully before you continue.
 
@@ -191,7 +191,7 @@ Zoho CRM suits a company that would like its CRM and other business tools from o
 - **Best for:** Newsletters with a small sales pipeline
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
 
-Brevo is mainly an email marketing tool, with a basic CRM included. It states on its website that it's hosted in the EU.
+Brevo is an email marketing platform that also has SMS, chat and a basic sales CRM. It states on its website that it's hosted in the EU.
 
 Email marketing is an area where consent matters a great deal, and Brevo's GDPR guide gives practical advice. It recommends a separate opt-in for each type of message. Someone who signs up for your newsletter hasn't necessarily agreed to receive automated sales emails.
 
@@ -267,7 +267,7 @@ Twenty gives you the strongest answer for a strict customer, as long as you have
 - **Best for:** Banks, public offices and other large organizations
 - **Pricing:** Starter is $25 per user a month, before extras
 
-Salesforce runs on infrastructure called Hyperforce, which lets you choose a region. Germany is one of them, and choosing a region doesn't cost extra.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It runs on infrastructure called Hyperforce, which lets you choose a region. Germany is one of them, and choosing a region doesn't cost extra.
 
 For the strictest requirements, it also sells the EU Operating Zone. Customer data is stored and processed inside the EU, and the support staff are based there too. That closes a common gap, since HubSpot, for example, says that support staff in other regions may access an account.
 

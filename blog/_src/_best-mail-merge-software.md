@@ -64,7 +64,7 @@ Omniscient | tryomniscient.com | Gmail and Outlook | Yes | [Sales emails](/prici
 - **Best for:** One message to a few hundred people
 - **Pricing:** Part of Google Workspace, from Business Standard at $14 per user a month on a yearly plan
 
-Gmail has mail merge built in on certain paid plans. When you start a new email, there's a "Use mail merge" icon at the right end of the "To:" line. Turn it on, connect a Google Sheet, and type @ wherever you want a detail filled in.
+Gmail is Google's email service. Mail merge is built in on certain paid plans. When you start a new email, there's a "Use mail merge" icon at the right end of the "To:" line. Turn it on, connect a Google Sheet, and type @ wherever you want a detail filled in.
 
 Any column in the sheet can be used. If the garden center kept a column called "plant", it could write "How's the @plant doing?" and each customer would be asked about their own purchase.
 
@@ -99,7 +99,7 @@ Gmail is the best place to start if your Workspace plan includes it, and it woul
 - **Best for:** Letters, labels and other printed mail
 - **Pricing:** Part of Microsoft 365
 
-Microsoft's mail merge runs from Word. You write the letter or email there, choose a list from an Excel sheet or your Outlook contacts, and Word creates a version for each person.
+Word and Outlook are Microsoft's apps for writing documents and sending email, and together they can run a mail merge. You write the letter or email in Word and choose a list from an Excel sheet or your Outlook contacts. Word then creates a version for each person.
 
 Print is its strongest use. The garden center could make 200 invitations to an open day, each with a personal greeting, plus matching envelopes. For email, Word passes the messages to Outlook, and they're sent from your own address.
 
@@ -168,9 +168,9 @@ Streak is the best free option here for a small list. Pro makes sense once you a
 - **Best for:** Emails that ask people to choose or book something
 - **Pricing:** Free for 50 people a month, then from $29 per user a month, billed yearly
 
-Mixmax adds interactive tools to Gmail. Suppose the garden center is planning a workshop and wants to know which of three Saturdays suits people. With Mixmax, the poll sits in the email itself, and customers click an answer.
+Mixmax is a sales engagement tool that adds polls, scheduling and email sequences to Gmail. Suppose the garden center is planning a workshop and wants to know which of three Saturdays suits people. With Mixmax, the poll sits in the email itself, and customers click an answer.
 
-You can add your available times in the same way, so someone can book without writing back. It also sends sequences, which are series of emails that stop when a person replies.
+You can add your available times in the same way, so someone can book without writing back. The sequences are series of emails that stop when a person replies.
 
 Pricing follows the number of new people you reach each month. It's $29 for 100 people and $89 for 1,500. That's fair for a small list you contact often, and expensive for one large announcement.
 

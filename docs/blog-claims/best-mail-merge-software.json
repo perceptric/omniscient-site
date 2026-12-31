@@ -175,6 +175,12 @@
       "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "gmail-definition",
+      "claim": "Gmail is Google's email service",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/products/gmail/ (page title read December 31, 2026)"
     }
   ]
 }

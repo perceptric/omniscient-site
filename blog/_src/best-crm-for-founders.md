@@ -160,7 +160,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Founders who need a free CRM
 - **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100 plus $1,500 onboarding
 
-HubSpot's free CRM covers what most founders need while they're still learning who their customers are. It has a pipeline, email tracking and a meeting link, and the free plan has no end date.
+HubSpot is a CRM platform with marketing, sales and customer service tools. The free version covers what most founders need while they're still learning who their customers are. It has a pipeline, email tracking and a meeting link, and the free plan has no end date.
 
 Its AI assistant, Breeze, is included too. You can ask for today's priorities, and it writes a short brief from your CRM data:
 
@@ -202,7 +202,7 @@ HubSpot is the best starting point on a budget of zero. When you need sequences,
 - **Best for:** Founders who are raising money and selling at the same time
 - **Pricing:** Free for three seats. Plus is $40 a month for one seat, and Pro is $100, billed yearly
 
-Fundraising works a lot like sales, with a list of people at different stages who all need follow-up. Attio lets you keep investors in one list and customers in another, within the same workspace.
+Attio is a customizable CRM where you decide which records and lists to keep. That's useful when you're raising money, because fundraising works a lot like sales, with a list of people at different stages who all need follow-up. You can keep investors in one list and customers in another, within the same workspace.
 
 When you connect your inbox, it creates records for the people you already talk to. You can then ask questions, such as which investors you haven't emailed recently, or get ready for a meeting:
 
@@ -288,7 +288,7 @@ Pipedrive is a strong pick if you already have enough leads and want to manage t
 - **Best for:** Founders who find customers through people they know
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-folk is a relationship CRM. If you meet someone at an event, you can open their LinkedIn profile and save them with the folkX extension:
+folk is a CRM for managing relationships with the people you know and meet. If you meet someone at an event, you can open their LinkedIn profile and save them with the folkX extension:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
@@ -375,7 +375,7 @@ Close is excellent value if you call buyers every week. Keep in mind that a seco
 - **Best for:** Founders who don't have time to update a CRM
 - **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly. There's a 30-day trial with no card
 
-Salesflare builds the customer timeline for you. If you have a call on Monday and email a price on Wednesday, both appear on the record. It also reads the buyer's email signature and fills in their details.
+Salesflare is a CRM for small B2B teams that fills in customer records from your email and calendar. If you have a call on Monday and email a price on Wednesday, both appear on the customer's timeline. It also reads the buyer's email signature and fills in their details.
 
 That's the reason to choose it over cheaper tools. It costs $20 a month more than Close Solo, and in return there's very little to type.
 
@@ -411,7 +411,7 @@ Salesflare is the easiest CRM here to keep accurate if you sell by email. If you
 - **Best for:** Founders who've raised a round and plan to hire a sales team
 - **Pricing:** [Custom](https://lightfield.com/pricing), through a sales call and billed yearly
 
-Lightfield combines a CRM, a call recorder and an outreach tool. It records your demo, suggests updates to the deal, and shows you when a buyer has gone quiet.
+Lightfield is an AI CRM with a call recorder and an outreach tool built in. It records your demo, suggests updates to the deal, and shows you when a buyer has gone quiet.
 
 It can also answer broader questions about your sales. In this example, someone asks what last quarter's lost accounts had in common, and the answer includes open deals with the same problem:
 
@@ -448,7 +448,7 @@ Lightfield is worth considering once you have funding and a team to put on it. F
 - **Best for:** Founders who want to give whole tasks to an agent
 - **Pricing:** $60 per agent a month for Professional, billed yearly and paid upfront. Turbo is $24 and Executive is $200
 
-Day AI charges for agents, and your teammates join for free once you have a Professional one. A cofounder, an advisor and a part-time marketer can all use the CRM without adding to the bill.
+Day AI is an AI CRM that builds records from your emails and meetings, and you run it through AI agents. You pay for the agents, and your teammates join for free once you have a Professional one. A cofounder, an advisor and a part-time marketer can all use the CRM without adding to the bill.
 
 After a week of demos, you could ask the agent to draft all the follow-ups. You review them before they go out, and a log records what was sent in your name.
 
@@ -482,7 +482,7 @@ Day AI suits a founder who's comfortable letting an agent handle follow-ups and 
 - **Best for:** Founders who spend much of the day on video calls
 - **Pricing:** Free, then $40 a month for the whole workspace, billed yearly
 
-Clarify records your calls, writes a summary and picks out the next steps, and all of that is on the free plan. You can pay attention to the conversation and check the notes later.
+Clarify is an AI CRM that updates itself from your calls, email and calendar. It records each call, writes a summary and picks out the next steps, and all of that is on the free plan. You can pay attention to the conversation and check the notes later.
 
 The free plan has 1,000 credits a month, and each summary uses 30, so it covers about 33 calls. Seats are unlimited, which means your cofounder can join at no cost.
 
@@ -562,7 +562,7 @@ Twenty is a great fit if you write code and want a CRM you can extend. Choose th
 - **Best for:** Founders who run everything from Gmail
 - **Pricing:** Pro is $49 per user a month and Pro+ is $69, billed yearly. The free version has email tools only
 
-Streak adds pipelines to your Gmail inbox, so there's no separate app to open. You can create one pipeline for fundraising and another for customers, then file each email in the right one.
+Streak is a CRM that works inside Gmail, so there's no separate app to open. You can create one pipeline for fundraising and another for customers, then file each email in the right one.
 
 It also shows how long each person has been waiting for a reply, which helps when investor and customer messages arrive together.
 

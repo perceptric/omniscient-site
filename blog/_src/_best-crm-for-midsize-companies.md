@@ -106,7 +106,7 @@ HubSpot is the best starting point if marketing and service need the same view a
 - **Best for:** Companies with complicated products, prices, and rules
 - **Pricing:** [Pro Suite is $100 per user a month](https://www.salesforce.com/sales/pricing/), billed yearly, and Core is $195
 
-Salesforce is the most adaptable CRM here. Say your doors come in 40 sizes, several materials and several fire ratings, with prices that change by region and a sign-off for larger discounts. That's the kind of process it's built to handle.
+Salesforce is a CRM platform for sales, service and marketing teams that each company can customize to its own process. It's the most adaptable CRM here. Say your doors come in 40 sizes, several materials and several fire ratings, with prices that change by region and a sign-off for larger discounts. That's the kind of process it's built to handle.
 
 The flexibility needs an owner. Someone has to build the setup and then maintain it as your rules change, so budget for a real administrator from the start. Adding it to the workload of someone with another full-time job tends to end with an outdated system.
 
@@ -198,9 +198,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Companies that already run on Microsoft
 - **Pricing:** [Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), paid yearly, and Enterprise is $105
 
-Dynamics 365 is Microsoft's family of business apps. Sales is one of them, and others cover finance, supply chain and field service.
+Dynamics 365 Sales is Microsoft's CRM for sales teams. It's part of Dynamics 365, a family of business apps that also covers finance, supply chain and field service.
 
-If your finance team already uses one, look at this before the rest. Quotes and invoices can live in related systems, which makes it easier for a salesperson to find out whether a customer has paid.
+If your finance team already uses one of those apps, look at this before the rest. Quotes and invoices can live in related systems, which makes it easier for a salesperson to find out whether a customer has paid.
 
 On Enterprise, Copilot also works inside Outlook and Teams. It can sum up a long thread, draft a reply or create a record without the rep leaving their inbox.
 
@@ -300,7 +300,7 @@ Freshsales is a sensible pick for a sales team that makes a lot of calls and has
 - **Best for:** Companies with a lot of work to do after the sale
 - **Pricing:** [Pro is $28 per seat a month](https://mondaycrm.ai/pricing), billed yearly
 
-monday CRM is built on monday.com's project management boards, so it handles delivery as well as sales. After a door is sold, someone has to measure the opening, build it, ship it and install it. You can track the deal on one board and the installation on another.
+monday CRM is a sales CRM built on monday.com's project management boards. That means it handles delivery as well as sales. After a door is sold, someone has to measure the opening, build it, ship it and install it. You can track the deal on one board and the installation on another.
 
 People who've never used a CRM usually find boards familiar, which helps when operations staff need access too.
 
@@ -368,7 +368,7 @@ Attio is the best match for a young company that expects its process to keep cha
 - **Best for:** Companies that want a simple move with help included
 - **Pricing:** [Pro is $42 per user a month](https://www.nutshell.com/pricing), billed yearly, and Business is $59
 
-Nutshell is a straightforward sales CRM with free onboarding, data migration and live support on every plan. For a team of 35, that help has real value, because the move itself is often the hardest part of the project.
+Nutshell is a sales CRM that also handles email marketing, made for small and mid-sized teams. Onboarding, data migration and live support are free on every plan. For a team of 35, that help has real value, because the move itself is often the hardest part of the project.
 
 It covers the essentials well, including automation, lead assignment and activity reports. Business adds an audit log, plus more teams and territories.
 

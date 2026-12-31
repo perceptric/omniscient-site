@@ -165,7 +165,7 @@ Clarify is the strongest option here if you have no budget and take a lot of cal
 - **Best for:** Founders who'd rather ask an assistant than fill in fields
 - **Pricing:** Professional is $60 a month for one agent, billed yearly and paid upfront
 
-Day AI captures your meetings and emails, then lets you work by asking questions. You might ask, "Which customers are waiting for a quote this week?" and get the answer from your past conversations.
+Day AI is an AI CRM that builds its records from your meetings and emails, and AI agents do much of the work in it. You use it by asking questions. For example, you might ask, "Which customers are waiting for a quote this week?" and get the answer from your past conversations.
 
 It charges for AI agents instead of users. One Professional agent manages your pipeline and can draft and send campaign sequences. Teammates join free once that agent is in place, and their meetings and emails are captured too.
 
@@ -201,9 +201,9 @@ Day AI is a good choice for founders who already use ChatGPT or Claude every day
 - **Best for:** Funded startups that sell over email and Slack
 - **Pricing:** Sold through its sales team and billed yearly, with no public price
 
-If you share a Slack channel with each customer, it's easy for a request made there to get lost. Lightfield captures Slack messages alongside your email, so both end up in the customer's history.
+Lightfield is an AI CRM that creates customer records from your emails, calls and meetings. It captures Slack messages too. If you share a Slack channel with each customer, a request made there is easy to lose, and this way it ends up in the customer's history next to your emails.
 
-It records meetings as well, and suggests updates to each record afterwards. The Growth plan adds prospecting, enrichment, and email and LinkedIn sequences, so it can take the place of several separate tools.
+After a meeting it has recorded, it suggests updates to each record. The Growth plan adds prospecting, enrichment, and email and LinkedIn sequences, so it can take the place of several separate tools.
 
 The main drawback for a founder is the buying process. You'll need a sales call before you can compare its cost with anything else on this list.
 
@@ -238,7 +238,7 @@ Lightfield is worth a call if you've raised money and want one system for captur
 - **Best for:** Founders who want a flexible CRM with a useful free plan
 - **Pricing:** Free for up to three seats. Pro is $100 a month with one seat, billed yearly
 
-Attio creates your contacts and companies from your email and calendar, including on the free plan. From there, you can ask its AI questions about your data, build automations and arrange the fields and views the way you like.
+Attio is a customizable CRM, which means you decide what information it holds and how it's laid out. It creates your contacts and companies from your email and calendar, including on the free plan. From there, you can ask its AI questions about your data, build automations and arrange the fields and views the way you like.
 
 That flexibility is its main strength, and it does ask something of you. It's easy to spend a day refining the setup, so it helps to decide on a few fields first and add more once you've used it for a month.
 
@@ -274,7 +274,7 @@ Attio is one of the best free options for a founder who sells mostly by email. O
 - **Best for:** Founders who want a CRM they can keep as the company grows
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot keeps sales, marketing and support on one customer database. Its free plan covers contacts, deals and website forms, and the AI assistant, Breeze, can research a company before a call or sum up a contact's history.
+HubSpot is a CRM platform with tools for sales, marketing and customer support, all working from one customer database. The free plan covers contacts, deals and website forms, and the AI assistant, Breeze, can research a company before a call or sum up a contact's history.
 
 HubSpot also has an AI notetaker for meetings on Zoom, Google Meet and Teams. It's [included from Starter](https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker), so the free plan doesn't have it. Starting in April 2027, Starter will cover 5 transcribed meetings per seat each month.
 
@@ -314,7 +314,7 @@ HubSpot is a sensible long-term choice, especially if you get leads through your
 - **Best for:** Founders who sell through people they know
 - **Pricing:** Standard is $24 a month and Premium is $48, billed yearly
 
-Many founders get their first customers from former colleagues, introductions and events. folk is built around those relationships. You organize people into groups, and a message to a group can be personal to each reader.
+folk is a CRM for managing relationships, with your contacts at the center instead of your deals. That's useful early on, because many founders get their first customers from former colleagues, introductions and events. You organize people into groups, and a message to a group can be personal to each reader.
 
 For example, after a trade show you could save 25 salon owners into one group and write to all of them in a single session. The folkX extension adds people from LinkedIn as you browse, and WhatsApp messages can sync too. You can also record calls in the mobile app and get a transcript and summary.
 
@@ -351,7 +351,7 @@ folk is a strong fit if introductions bring in most of your business. Plan for P
 - **Best for:** Founders who sell mainly by email
 - **Pricing:** Growth is $29 a month, billed yearly
 
-Salesflare focuses on cutting down data entry. It picks up phone numbers and job titles from email signatures, keeps a history of your contact with each person, and reminds you when it's time to follow up.
+Salesflare is a CRM for small B2B teams that fills in contact details from your email and calendar. The aim is to cut down data entry. It picks up phone numbers and job titles from email signatures, keeps a history of your contact with each person, and reminds you when it's time to follow up.
 
 Most of this happens in a sidebar inside Gmail, Outlook or LinkedIn. You can check who someone is, or update their record, without leaving the email you're writing.
 

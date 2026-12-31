@@ -199,7 +199,7 @@ HighLevel is good value for a team that calls, texts and runs its own marketing.
 - **Best for:** Teams that want a full phone system next to a simple CRM
 - **Pricing:** Aircall Professional is $50 per user a month, and [Pipedrive's plans](https://www.pipedrive.com/en/pricing) are on top
 
-This option combines two tools. Pipedrive manages your deals on a visual board, and Aircall provides the phone system.
+Pipedrive is a sales CRM that shows your deals on a visual board, and Aircall is a cloud phone system for sales and support teams. This option combines the two.
 
 You load a list from Pipedrive into Aircall's Power Dialer, up to 1,000 numbers at once, and it calls them in order. There's a pause between calls for writing a note. Calls and notes are then saved on the matching record in Pipedrive.
 
@@ -245,7 +245,7 @@ This pair is a good choice if your team already uses Pipedrive and wants a prope
 - **Best for:** Calling people who already know your company
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
 
-HubSpot is a CRM for sales and marketing, and it's better suited to warm calls than cold ones. If a warehouse manager fills in a form on your website, you can open her record, see the form and the emails she's opened, and call her from the same page. The call is saved with your notes.
+HubSpot is a CRM platform for sales, marketing and customer service. For calling, it's better suited to warm calls than cold ones. If a warehouse manager fills in a form on your website, you can open her record, see the form and the emails she's opened, and call her from the same page. The call is saved with your notes.
 
 Calling minutes are limited. The amount depends on your plan and resets on the first of the month, so a team making 180 calls a day should check it before signing up. If you need more, you can connect a separate dialer such as JustCall or Kixie.
 
@@ -281,7 +281,7 @@ Choose HubSpot if your calls usually start with a form or an email. For lists of
 - **Best for:** Teams that already pay for a phone system
 - **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html). Professional is $23 and Enterprise is $40, all billed yearly
 
-Zoho CRM connects to many phone providers, which helps if your company has a phone contract it wants to keep. You call with one click, see the person's details while you talk, and the call is logged afterward.
+Zoho CRM is a sales CRM for tracking leads, deals and follow-ups, and it connects to many outside phone providers. That helps if your company has a phone contract it wants to keep. You call with one click, see the person's details while you talk, and the call is logged afterward.
 
 From Standard, you can also use cadences. A cadence is a planned series of follow-ups, such as a call on Monday, an email on Wednesday and another call on Friday. That's helpful for cold calling, because it reminds you to try each person more than once.
 

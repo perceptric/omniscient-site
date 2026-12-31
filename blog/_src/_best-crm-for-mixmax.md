@@ -312,7 +312,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Account managers who also run client projects
 - **Pricing:** Starts at $12 per seat a month billed yearly, with a minimum of three seats
 
-monday CRM keeps customers and project work on connected boards. That helps when much of your email is about delivery, such as a shipping date or feedback on a design.
+monday CRM is a sales CRM made of customizable boards, where customers and project work can be connected. That helps when much of your email is about delivery, such as a shipping date or feedback on a design.
 
 It connects to Mixmax through Zapier. Contacts can join a Mixmax sequence, and your activity is sent back to monday.
 

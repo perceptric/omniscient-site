@@ -19,18 +19,6 @@ Below, you'll find how Attio works, its main features, what each plan costs, the
 
 This review is based on Attio's product pages, pricing page and help center, read in December 2026.
 
-## Is Attio a good CRM?
-
-**Yes, Attio is a good CRM if you want to design your own system. Startups and investors get the most out of it, and it's free for up to 3 people.** Before you start, keep in mind that custom objects, sequences, and call recording all need the Pro plan. For a team of seven, that's $574 a month billed yearly.
-
-Here's how it sits next to Omniscient, which takes the opposite approach and comes with more of the sales work set up:
-
-```tools
-Name | Domain | What it is | Starting price | Best for
-Attio | attio.com | A flexible CRM with agents, email sequences and call recording, with AI on credits | [Paid from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own CRM
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers
-```
-
 ## What is Attio?
 
 Attio is a CRM that creates its records from your email and calendar, then lets you change almost everything about how they're organized.
@@ -52,6 +40,18 @@ col: Attio Pro | [+ Its own record]
 ```
 
 Attio is also friendly to developers. Every plan includes the API, webhooks, an App SDK for building your own apps, and an MCP server, which is the connection that lets tools like Claude and ChatGPT use your CRM.
+
+## Is Attio a good CRM?
+
+**Yes, Attio is a good CRM if you want to design your own system. Startups and investors get the most out of it, and it's free for up to 3 people.** Before you start, keep in mind that custom objects, sequences, and call recording all need the Pro plan. For a team of seven, that's $574 a month billed yearly.
+
+Here's how it sits next to Omniscient, which takes the opposite approach and comes with more of the sales work set up:
+
+```tools
+Name | Domain | What it is | Starting price | Best for
+Attio | attio.com | A flexible CRM with agents, email sequences and call recording, with AI on credits | [Paid from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own CRM
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers
+```
 
 ## Who is Attio for?
 

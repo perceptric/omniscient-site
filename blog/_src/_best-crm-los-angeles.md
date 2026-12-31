@@ -277,7 +277,7 @@ Close is the right choice for a team that spends its day on calls. Five people s
 - **Best for:** Importers and wholesalers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is a visual sales CRM, and it works well when every order follows the same route. An importer might use stages such as sample sent, price agreed, deposit paid, in transit and delivered.
+Pipedrive is a sales CRM that shows each deal as a card on a visual board. It works well when every order follows the same route. An importer might use stages such as sample sent, price agreed, deposit paid, in transit and delivered.
 
 You drag each order along the board as it progresses. If one stays in a stage too long, it can turn red, which prompts you to call before the customer does.
 
@@ -315,7 +315,7 @@ Pipedrive is a dependable option for sales with clear, repeated steps. Check the
 - **Best for:** Family businesses
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is made for small teams that want something simple. It has one plan and one page for each customer, with notes, emails and meetings together. Every morning, you get an email listing who to call back.
+Less Annoying CRM is a simple CRM for small businesses. It has one plan and one page for each customer, with notes, emails and meetings together. Every morning, you get an email listing who to call back.
 
 It suits a print shop, caterer or similar business where several people take orders and not everyone is comfortable with software. If someone gets stuck, phone support is free.
 
@@ -350,7 +350,7 @@ Less Annoying CRM is the easiest step up from a notebook or spreadsheet. Five pe
 - **Best for:** Clinics, gyms, and schools that advertise
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot connects your website to your CRM, which helps you see what your advertising brings in. Say you run a language school and spend $1,500 a month on ads. When someone fills in a form, they're added to the CRM, and you can follow them from that first inquiry to enrollment.
+HubSpot is a CRM platform that combines customer records with marketing, sales and service tools. It connects to your website, which helps you see what your advertising brings in. Say you run a language school and spend $1,500 a month on ads. When someone fills in a form, they're added to the CRM, and you can follow them from that first inquiry to enrollment.
 
 It also includes live chat, booking links and a reporting dashboard, so a small team can handle inquiries and results in one place.
 

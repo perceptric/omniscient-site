@@ -181,7 +181,7 @@ Pipedrive is a good fit for a small team that wants a clear board and meeting no
 - **Best for:** Teams that want to design their own CRM
 - **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio creates contacts and companies from your email and calendar, and lets you decide which fields and lists to track. A company selling to gyms could add a field for the number of locations, then filter by it.
+Attio is a CRM with flexible records, so you decide which fields and lists to track. It creates contacts and companies from your email and calendar. A company selling to gyms could add a field for the number of locations, then filter by it.
 
 Fireflies adds its notes to the person and the company in date order. It creates new people and turns action items into Attio tasks.
 
@@ -323,7 +323,7 @@ folk is a good match when your work depends more on people than on sales stages.
 - **Best for:** Teams that want a full CRM at a low price
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM offers a wide set of sales tools at one of the lowest prices in this guide. Forecasting and built-in calling, for example, start on Standard.
+Zoho CRM is a full sales CRM from Zoho, a company that also makes many other business apps. It offers a wide set of sales tools at one of the lowest prices in this guide. Forecasting and built-in calling, for example, start on Standard.
 
 Fireflies logs your meetings under leads, contacts and deals, with a link to the recording. You choose whether each meeting is saved as a note or as an event. Notes are usually the better option, because your meetings are already on your calendar.
 

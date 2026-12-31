@@ -17,12 +17,6 @@ This review will help you choose. It explains what each edition adds and where i
 
 It's based on Zoho's pricing page, its edition comparison page (last updated in May 2026) and its product pages, read in December 2026.
 
-## Is Zoho CRM worth it?
-
-**Zoho CRM is a good CRM if you have someone who enjoys setting it up and you want a lot of features without a contract. The free edition is generous for 3 people. Most growing teams will need Professional, at $23 per user a month billed yearly, because that's where process rules and most of the AI begin.**
-
-If nobody on your team has time to manage the settings, a simpler CRM will give you better results, even with fewer features.
-
 ## What is Zoho CRM?
 
 Zoho CRM is a sales system for tracking leads, contacts, deals and forecasts. It also covers work around the sale, with quotes, invoices, purchase orders, customer portals and approval steps. Zia is the name of its AI.
@@ -30,6 +24,12 @@ Zoho CRM is a sales system for tracking leads, contacts, deals and forecasts. It
 It belongs to a large family. Zoho has offered the CRM since 2005 and sells more than 50 business apps, including a help desk, accounting, surveys and email marketing. If you already use two or three of them, the CRM will connect to the tools and data you have.
 
 ![Zoho CRM homepage](tool:zoho.com)
+
+## Is Zoho CRM worth it?
+
+**Zoho CRM is a good CRM if you have someone who enjoys setting it up and you want a lot of features without a contract. The free edition is generous for 3 people. Most growing teams will need Professional, at $23 per user a month billed yearly, because that's where process rules and most of the AI begin.**
+
+If nobody on your team has time to manage the settings, a simpler CRM will give you better results, even with fewer features.
 
 ## Who is Zoho CRM for?
 

@@ -17,6 +17,14 @@ This review covers what Nimble does, its main features, the full price with extr
 
 It's based on Nimble's public website, read in December 2026. Its help center wasn't available to us, so a few details are marked as things to check in the trial.
 
+## What is Nimble?
+
+Nimble is a CRM built around contacts. It gathers people from your email, calendar and the web into one shared list, fills in who they are, and reminds you to stay in touch.
+
+![Nimble homepage](tool:nimble.com)
+
+It connects to both Google Workspace and Microsoft 365. Deals, email sequences and workflow boards are included as well, so a small team can also use it to manage sales.
+
 ## Is Nimble worth it?
 
 **Yes, if you're a small team whose work comes through relationships, such as consultants, agents, recruiters or fundraisers.** There's one plan at $29.90 a seat a month billed yearly, and it includes nearly every feature.
@@ -30,14 +38,6 @@ folk | folk.app | A light CRM for contacts and groups | [$24 per user a month, b
 Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person keeping in touch
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding new buyers
 ```
-
-## What is Nimble?
-
-Nimble is a CRM built around contacts. It gathers people from your email, calendar and the web into one shared list, fills in who they are, and reminds you to stay in touch.
-
-![Nimble homepage](tool:nimble.com)
-
-It connects to both Google Workspace and Microsoft 365. Deals, email sequences and workflow boards are included as well, so a small team can also use it to manage sales.
 
 ## Who is Nimble for?
 

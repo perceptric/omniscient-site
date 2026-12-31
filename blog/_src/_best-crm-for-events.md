@@ -119,7 +119,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Planners who want clients and tasks in one tool
 - **Pricing:** Basic is $12 per seat a month, billed yearly, with at least three seats
 
-monday CRM lets you build your own boards, so sales and event planning can sit side by side. You could keep one board for new business and another for each event, with columns for suppliers, dates and status. No developer is needed to change them.
+monday CRM is a sales CRM built on monday.com's customizable boards. You design the boards yourself, so sales and event planning can sit side by side. You could keep one board for new business and another for each event, with columns for suppliers, dates and status. No developer is needed to change them.
 
 That's helpful when a client signs, since the deal immediately turns into dozens of tasks. Freelancers can have free read-only access on the day, so they can check the plan without a paid seat.
 
@@ -155,7 +155,7 @@ Choose monday CRM if planning takes more of your time than selling. Five people 
 - **Best for:** Teams that promote their own events
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot combines a CRM with marketing tools, and it's strongest in the weeks before an event. You can create a landing page for a festival's trade day, add a form, and have each registration arrive in the CRM as a contact.
+HubSpot is a CRM platform with marketing, sales and service tools that share one contact list. For event teams, it's strongest in the weeks before an event. You can create a landing page for a festival's trade day, add a form, and have each registration arrive in the CRM as a contact.
 
 Interested people can also book a call from a meeting link. A food producer asking about stands could choose a time right away, while the event is still on their mind.
 
@@ -195,7 +195,7 @@ HubSpot is a great choice for conferences and festivals that sell to large audie
 - **Best for:** Events that depend on many small relationships
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-folk organizes contacts into groups. For a food festival, those could be chefs, musicians, sponsors, food writers and technicians. You choose a group, write one message, and send it with each person's name and details filled in.
+folk is a contact-focused CRM that organizes the people you know into groups. For a food festival, those could be chefs, musicians, sponsors, food writers and technicians. You choose a group, write one message, and send it with each person's name and details filled in.
 
 The folkX extension saves new people from LinkedIn, Gmail or any website. WhatsApp also syncs with the CRM, which is a real advantage if your suppliers prefer messages to email.
 
@@ -231,7 +231,7 @@ folk suits festivals and community events where relationships matter more than r
 - **Best for:** Wedding planners, party planners and small agencies
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Capsule covers the main steps of a small planning business in one place. A couple planning a wedding would start in your sales pipeline. Once they've booked, you follow the work on a project board.
+Capsule is a small-business CRM that handles contacts, sales pipelines and projects. That covers the main steps of a small planning business in one place. A couple planning a wedding would start in your sales pipeline. Once they've booked, you follow the work on a project board.
 
 It connects to QuickBooks and Xero too, so you can see whether the deposit has been paid without asking your bookkeeper.
 
@@ -270,7 +270,7 @@ Capsule is the best option here for a very small planning business. Two people c
 - **Best for:** Agencies that use Google Workspace
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Copper works inside Gmail and keeps your emails, contacts and Drive files connected. That helps with events, which produce many versions of budgets, menus and guest lists.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. It keeps your emails, contacts and Drive files connected. That helps with events, which produce many versions of budgets, menus and guest lists.
 
 When a client signs, you can start a project directly from the deal. The planning team then has the conversations from the sales stage in front of them.
 
@@ -310,7 +310,7 @@ Copper is a good fit for an agency that plans client events and works in Google.
 - **Best for:** Venues with a steady flow of inquiries
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Venue bookings tend to follow the same steps: an inquiry, a visit, a quote, a contract and a deposit. Pipedrive shows those steps as a board, with each booking on a card that you move along.
+Pipedrive is a sales CRM built around a visual pipeline, which is a board that shows each deal by stage. Venue bookings tend to follow the same steps: an inquiry, a visit, a quote, a contract and a deposit. In Pipedrive, those become the columns, and each booking is a card that you move along.
 
 You can have a card turn red when it's been in one stage for too long. If a company is still waiting for its Christmas party quote after nine days, your team will see it while there's time to respond.
 
@@ -350,7 +350,7 @@ Pipedrive is a strong option for a venue that wants to answer inquiries faster. 
 - **Best for:** Venues that get inquiries through their website
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell gives you forms, landing pages, web chat and an AI chatbot on every plan. That helps when people look at venues outside your office hours. A visitor could ask about space for 120 people and leave their details, and you'd have a new lead in the morning.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. Every plan includes forms, landing pages, web chat and an AI chatbot. That helps when people look at venues outside your office hours. A visitor could ask about space for 120 people and leave their details, and you'd have a new lead in the morning.
 
 From Growth, new leads can go to the right person automatically. Weddings might go to one colleague and company events to another.
 
@@ -387,9 +387,9 @@ Nutshell offers excellent value for a venue. Five people pay $65 a month on Foun
 - **Best for:** Teams that want event software and a CRM from one company
 - **Pricing:** Free for three users. [Paid plans](https://www.zoho.com/crm/zohocrm-pricing.html) run from $14 per user a month for Standard to $23 for Professional and $40 for Enterprise, billed yearly
 
-Zoho makes event software as well as a CRM. Its event product, Zoho Backstage, handles the agenda, tickets, badges and check-in, along with an app for attendees, and it can pass leads to your CRM. There's a survey app too, for feedback after the event.
+Zoho CRM is a sales CRM from Zoho, a company that makes a wide range of business apps. One of the others is event software. That product, Zoho Backstage, handles the agenda, tickets, badges and check-in, along with an app for attendees, and it can pass leads to your CRM. There's a survey app too, for feedback after the event.
 
-Zoho CRM itself covers leads, contacts and deals, with automation on every plan. Each Zoho product has to be learned and set up separately, so start well before your next big date.
+The CRM itself covers leads, contacts and deals, with automation on every plan. Each Zoho product has to be learned and set up separately, so start well before your next big date.
 
 Here are Zoho CRM's main features:
 

@@ -166,7 +166,7 @@ folk is a great pick if your work centers on relationships and you don't need a 
 - **Best for:** Teams that want their LinkedIn chats inside the CRM
 - **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly. LinkedIn needs Starter
 
-Clarify has one of the most complete LinkedIn connections on this list. You link your account, and your conversations appear next to your emails with the same person.
+Clarify is an AI CRM that builds its records from your email, calendar and recorded meetings. It also has one of the most complete LinkedIn connections on this list. You link your account, and your conversations appear next to your emails with the same person.
 
 Its AI can draft a message or connection request for you to approve. You can also build a follow-up plan that mixes emails with LinkedIn steps, and the plan stops when the person replies.
 
@@ -309,7 +309,7 @@ Dex is an excellent choice for consultants, investors and anyone whose next clie
 - **Best for:** Larger teams that already pay for Sales Navigator
 - **Pricing:** The LinkedIn connection needs Professional, at $90 to $100 per seat a month depending on how you pay, plus $1,500 for onboarding
 
-HubSpot is a full platform for sales, marketing and support. It connects to Sales Navigator, LinkedIn's paid tool for salespeople, through an official integration. LinkedIn details then appear on your contacts.
+HubSpot is a CRM platform for sales, marketing and support teams. It connects to Sales Navigator, LinkedIn's paid tool for salespeople, through an official integration. LinkedIn details then appear on your contacts.
 
 There are two requirements. You need the Advanced Plus plan of Sales Navigator, and a Professional or Enterprise seat in HubSpot. The connection shows LinkedIn information but doesn't import people into your CRM.
 
@@ -378,7 +378,7 @@ Choose Close if your team makes dozens of calls a day and uses LinkedIn to find 
 - **Best for:** Teams that get leads from several places, including LinkedIn
 - **Pricing:** Starts at $13 per user a month, billed yearly
 
-Nutshell is a full sales CRM at a low starting price. Its LinkedIn extension saves a profile in one click and helps keep the contact details current.
+Nutshell is a sales CRM and email marketing tool for small and mid-sized teams. Its starting price is low, and it has a LinkedIn extension that saves a profile in one click and helps keep the contact details current.
 
 Web forms and chat for your website are included on every plan. Someone who found you through a search ends up in the same list as someone you met on LinkedIn.
 
@@ -445,9 +445,9 @@ Nimble suits people who meet contacts in many places and want them in one addres
 - **Best for:** One or two people who want to start for free
 - **Pricing:** Free for two users, then from $18 per user a month
 
-Capsule is a small, easy CRM that pulls contact details from LinkedIn into your contacts. Its LinkedIn features stop there, which is enough for many people who are just getting organized.
+Capsule is a CRM for small businesses that covers contacts, sales pipelines and projects. It can pull contact details from LinkedIn into your contacts. Its LinkedIn features stop there, which is enough for many people who are just getting organized.
 
-The free plan has no time limit. If you've never used a CRM before, it's a low-pressure way to find out whether the habit works for you.
+The app is small and easy to learn, and the free plan has no time limit. If you've never used a CRM before, it's a low-pressure way to find out whether the habit works for you.
 
 Here are Capsule's main features:
 

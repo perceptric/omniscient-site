@@ -106,7 +106,7 @@ Affinity is the first one to consider if your bank has the budget. Six people pa
 - **Best for:** Boutiques that need to stay in touch with hundreds of owners
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly
 
-[Omniscient](/) is an agentic CRM for B2B teams, and it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For a bank, it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
 
 It also writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. Here's what one of its briefs looks like:
 
@@ -195,7 +195,7 @@ Salesforce makes sense for a bank with several offices and its own systems perso
 - **Best for:** Boutiques that want to design their own buyer lists
 - **Pricing:** Free for three seats. Plus is [$40 a month with one seat](https://attio.com/pricing) and $35 for each extra one, billed yearly
 
-Attio is a flexible CRM that suits the live process particularly well. You'd create a list for each mandate, with columns for the teaser, the NDA, the offer, and the reason a buyer passed.
+Attio is a customizable CRM built around flexible records and lists. It suits the live process particularly well. You'd create a list for each mandate, with columns for the teaser, the NDA, the offer, and the reason a buyer passed.
 
 You can then link each buyer to every list they've been on. After a few deals, that history becomes useful. You can see which groups ask for every teaser and never make an offer, and which ones move quickly in a particular sector.
 
@@ -362,7 +362,7 @@ Pipedrive is a practical choice for a busy brokerage and may be all you need. Pr
 - **Best for:** Banks that publish research or run events
 - **Pricing:** Free for two users, then [Starter from $20 per seat a month](https://www.hubspot.com/products/sales)
 
-HubSpot combines a CRM with marketing tools, so it helps owners find you. Say you publish a report every spring on what companies in your sector are selling for. Owners fill in a form to download it and are added to your CRM.
+HubSpot is a CRM platform with marketing, sales and customer service tools. For a bank, the marketing side helps owners find you. Say you publish a report every spring on what companies in your sector are selling for. Owners fill in a form to download it and are added to your CRM.
 
 Repeat downloads are a useful signal. An owner who requests the report three years in a row may be starting to think about a sale, and it's a good reason to call.
 

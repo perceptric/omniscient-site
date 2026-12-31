@@ -176,7 +176,7 @@ Nimble is the easiest way to lower your bill while still working next to your in
 - **Best for:** Teams that want to stay completely inside Gmail
 - **Pricing:** [$49 per user a month](https://www.streak.com/pricing), billed yearly. Pro+ is $69 and Enterprise is $129
 
-[Streak](https://www.streak.com/) is the closest match to NetHunt, because both run inside Gmail. Your pipeline is a page in the inbox, and each email shows the deal it belongs to. Mail merge can send a series of follow-ups to people who don't answer.
+[Streak](https://www.streak.com/) is a CRM built into Gmail. That makes it the closest match to NetHunt, which also runs inside the inbox. Your pipeline is a page in Gmail, and each email shows the deal it belongs to. Mail merge can send a series of follow-ups to people who don't answer.
 
 It costs more than NetHunt at the start, at $49 against $24. Once you need follow-ups, the order changes, because Streak includes them on Pro while NetHunt keeps them for Business.
 
@@ -248,7 +248,7 @@ folk is a good fit if your sales depend on personal relationships and short mess
 - **Best for:** Teams that use both Gmail and Outlook
 - **Pricing:** [$29 per user a month](https://salesflare.com/pricing), billed yearly. Pro, with automatic follow-ups, is $49
 
-NetHunt is built around Google, which becomes a problem when someone joins with an Outlook account. [Salesflare](https://salesflare.com/) treats both the same. It has a sidebar in each, and fills in contacts and meetings from either one.
+[Salesflare](https://salesflare.com/) is a CRM for small B2B teams that fills in contacts and meetings from your email and calendar. It treats Gmail and Outlook the same, with a sidebar in each. NetHunt is built around Google, which becomes a problem when someone joins with an Outlook account.
 
 You can send a single campaign email from Growth. Sequences that send a second and third email are on Pro.
 
@@ -284,7 +284,7 @@ Salesflare is a safe choice for a small B2B team with mixed inboxes. Four people
 - **Best for:** Google Workspace teams that manage projects after the sale
 - **Pricing:** [$23 per seat a month](https://www.copper.com/pricing), billed yearly. Professional is $59 and Business is $99
 
-[Copper](https://www.copper.com/) works in Gmail and Google Calendar, with a full web app beside them. It also has project pipelines on every plan, so the work that follows a won deal can be tracked in the same place.
+[Copper](https://www.copper.com/) is a CRM for Google Workspace. You can use it inside Gmail and Google Calendar, and there's a full web app beside them. It also has project pipelines on every plan, so the work that follows a won deal can be tracked in the same place.
 
 It's an expensive way to get automatic follow-ups, though. Its email series are only on Business.
 
@@ -322,7 +322,7 @@ Copper makes sense if projects are the reason you're leaving NetHunt. Four peopl
 - **Best for:** Low-cost follow-ups across email, calls and WhatsApp
 - **Pricing:** Free for 3 users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-[Zoho CRM](https://www.zoho.com/crm/) is a full-size CRM with a low starting price. Its Cadences feature mixes emails, calls, tasks and WhatsApp messages. You could send an email on Monday, a WhatsApp message on Wednesday and call on Friday, all from one plan. Cadences start on Standard, the first paid plan.
+[Zoho CRM](https://www.zoho.com/crm/) is a full sales CRM from Zoho, which also makes many other business apps. The starting price is low, and a feature called Cadences mixes emails, calls, tasks and WhatsApp messages. You could send an email on Monday, a WhatsApp message on Wednesday and call on Friday, all from one plan. Cadences start on Standard, the first paid plan.
 
 It feels quite different from NetHunt. You work in Zoho's own app, and there are many more settings to learn, so choose someone on your team to own the setup.
 
@@ -358,7 +358,7 @@ Zoho CRM is the best value if you're comfortable leaving Gmail and have someone 
 - **Best for:** Teams that want a phone in the CRM on a small budget
 - **Pricing:** [$9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly. Pro is $39 and Enterprise is $59
 
-NetHunt connects to outside phone systems from Business. [Freshsales](https://www.freshworks.com/crm/sales/) has a phone of its own on the $9 Growth plan, with email and live chat beside it.
+[Freshsales](https://www.freshworks.com/crm/sales/) is a sales CRM from Freshworks that combines email, phone and deal tracking. While NetHunt connects to outside phone systems from Business, Freshsales has a phone of its own on the $9 Growth plan, with email and live chat beside it.
 
 You could start on Growth, call your leads and add automated emails later. Sequences are on Pro, which still costs less than NetHunt Business. You'd be working in a separate app instead of Gmail.
 
@@ -394,7 +394,7 @@ Freshsales suits teams that call more than they write. Four people pay $36 a mon
 - **Best for:** Teams that call all day
 - **Pricing:** [$9 a month](https://www.close.com/pricing) for one user, or $35 per user for a team, billed yearly. Growth, with automatic follow-ups, is $99
 
-[Close](https://www.close.com/) is a CRM for outbound sales teams. Calling and texting are part of every plan. On Growth, a Power Dialer calls through your list, and automatic follow-ups can combine emails and texts.
+[Close](https://www.close.com/) is a sales CRM with calling, texting and email built in, made for outbound teams. Calls and texts are part of every plan. On Growth, a Power Dialer calls through your list, and automatic follow-ups can combine emails and texts.
 
 Here are Close's main features:
 

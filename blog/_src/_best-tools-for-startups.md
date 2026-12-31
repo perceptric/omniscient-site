@@ -69,7 +69,7 @@ Zapier | zapier.com | Yes | [$19.99 a month](https://zapier.com/pricing) | Conne
 - **Best for:** Email, calendar and files under your own company name
 - **Pricing:** Starter is $7 per user a month on a yearly plan
 
-Google Workspace gives you business email on your own domain, along with a shared calendar, documents, file storage and video calls. If your team already uses Gmail and Google Docs, it will feel familiar from the start.
+Google Workspace is a set of business apps from Google that includes email on your own domain, a shared calendar, documents, file storage and video calls. If your team already uses Gmail and Google Docs, it will feel familiar from the start.
 
 The email address is the main reason to get it first. A school is more likely to open a message from "ana@" your company's domain than one from a free Gmail address. It's also the one tool here worth paying for on day one, because moving your email later is slow work.
 
@@ -139,7 +139,7 @@ Start on Free, and move to Pro when the 90-day limit gets in your way. Four peop
 - **Best for:** Plans, decisions and notes the whole team can find
 - **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
 
-Notion combines documents with simple databases, so notes, project plans and to-do lists can sit side by side. It's a good home for answers people ask for repeatedly, such as how you handle refunds or what you promised a customer.
+Notion is a workspace that combines documents with simple databases, so notes, project plans and to-do lists can sit side by side. It's a good home for answers people ask for repeatedly, such as how you handle refunds or what you promised a customer.
 
 Five pages will cover most early needs: what you're building, what you've decided, what's next, how things work and who your customers are. Large templates look tempting, but they take effort to maintain, and a small team may not need everything in them.
 
@@ -208,7 +208,7 @@ It's worth paying when you reach the free limit twice in one week. You may only 
 - **Best for:** A first version you can show to someone
 - **Pricing:** Free, then Pro is $25 a month for the whole team
 
-Lovable builds websites and web apps from a written description. You might type "a page where students sign an instrument out with their name", see a working page, and then ask for changes in the same chat.
+Lovable is an AI tool that builds websites and web apps from a written description. You might type "a page where students sign an instrument out with their name", see a working page, and then ask for changes in the same chat.
 
 This is useful before you've written any code, because you can put something in front of customers and learn what they care about. Feedback on a rough version this week can save you months of building the wrong thing.
 
@@ -280,7 +280,7 @@ If you're talking to customers every week, apply for the free year before you pa
 - **Best for:** Booking calls without a long email thread
 - **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
 
-Calendly gives you a booking link that shows when you're free. The other person picks a time, and the meeting is added to both calendars. You can put the link in your email signature or on your website.
+Calendly is a scheduling tool that lets people book time on your calendar. You share a booking link that shows when you're free. The other person picks a time, and the meeting is added to both calendars. You can put the link in your email signature or on your website.
 
 It helps most when your customers keep unusual hours. A teacher, for example, may only be free before school or over lunch, and a link lets them choose without going back and forth.
 
@@ -371,7 +371,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Making your other tools work together
 - **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
 
-Zapier moves information between apps without code. You choose something that happens in one app and what should happen next in another. For example, a new signup on your website can send a Slack message and add a row to a spreadsheet.
+Zapier is an automation tool that moves information between apps without code. You choose something that happens in one app and what should happen next in another. For example, a new signup on your website can send a Slack message and add a row to a spreadsheet.
 
 Each of these automations is called a Zap, and each action it completes counts as a task. The free plan allows Zaps with two steps and 100 tasks a month.
 

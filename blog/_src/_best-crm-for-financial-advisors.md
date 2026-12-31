@@ -79,7 +79,7 @@ Pipedrive | pipedrive.com | As an organization | Brokers and lenders | [See Pipe
 - **Best for:** Larger firms with someone to manage the CRM
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
 
-Salesforce can be shaped to fit almost any process, including households, accounts, approvals and detailed access rules. That flexibility is why large firms choose it, and it's also why they often pay a specialist to set it up.
+Salesforce is a CRM platform for sales, service and marketing teams that each company can customize. It can be shaped to fit almost any process, including households, accounts, approvals and detailed access rules. That flexibility is why large firms choose it, and it's also why they often pay a specialist to set it up.
 
 There's a separate product called Financial Services Cloud, which gives you a view of each client and household. It starts at $325 per user a month, billed yearly. For five people that's $1,625 a month, so it's aimed at bigger firms.
 
@@ -175,7 +175,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Advisors who find clients through talks and newsletters
 - **Pricing:** Free for two users, then from $20 per seat a month
 
-HubSpot is helpful if you run seminars or send a regular letter about markets. You can publish a sign-up form, collect the names, and send people a link to book time with you.
+HubSpot is a CRM platform that combines contact records with marketing, sales and customer service tools. It's helpful if you run seminars or send a regular letter about markets. You can publish a sign-up form, collect the names, and send people a link to book time with you.
 
 It also records who has engaged with you. If someone has attended three of your talks and hasn't booked a meeting, you can see that and send a personal note.
 
@@ -213,9 +213,9 @@ HubSpot is a good fit if you attract clients by sharing what you know. Five peop
 - **Best for:** Small firms that want a consistent process
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Taking on a new client involves many steps: the first meeting, the ID check, the risk questionnaire, the agreement and the transfer. Missing one can cause delays or a compliance problem.
+Zoho CRM is a sales CRM from Zoho, a company that makes a wide range of business apps. For an advisor, it can bring order to taking on a new client, which involves many steps: the first meeting, the ID check, the risk questionnaire, the agreement and the transfer. Missing one can cause delays or a compliance problem.
 
-Zoho CRM has a tool called Blueprint, from Professional, that guides every record through the steps you set. Your newest assistant follows the same path as your most experienced one.
+A tool called Blueprint, from Professional, guides every record through the steps you set. Your newest assistant follows the same path as your most experienced one.
 
 Zoho also publishes its security audits, including SOC 2 Type 2, which is an outside check on how a company handles data. Your compliance contact will probably ask about that.
 
@@ -251,7 +251,7 @@ Zoho CRM is a practical option if following the same steps every time is your pr
 - **Best for:** Firms that run on Microsoft
 - **Pricing:** Professional is $65 per user a month, paid yearly
 
-Dynamics 365 Sales works closely with Outlook, Teams and Excel. You can create and edit client records from Outlook, and Copilot, Microsoft's AI, can draft replies there. Microsoft lists Copilot with the Enterprise plan, at $105 per user a month, and it isn't on Professional.
+Dynamics 365 Sales is Microsoft's CRM for sales teams. It works closely with Outlook, Teams and Excel. You can create and edit client records from Outlook, and Copilot, Microsoft's AI, can draft replies there. Microsoft lists Copilot with the Enterprise plan, at $105 per user a month, and it isn't on Professional.
 
 Households and approvals are something a Microsoft partner would build for you, so ask for a quote on the setup as well as the license.
 
@@ -286,7 +286,7 @@ This is a sensible choice for a mid-sized firm that already uses Microsoft acros
 - **Best for:** Solo planners and small offices that want simple reminders
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM focuses on contacts, notes and follow-ups. If a client asks you to call back in August, you add a follow-up to their record. In August, they appear in your morning email.
+Less Annoying CRM is a simple CRM for small businesses. It focuses on contacts, notes and follow-ups. If a client asks you to call back in August, you add a follow-up to their record. In August, they appear in your morning email.
 
 There's one plan with every feature included, and phone and email support is free.
 
@@ -363,7 +363,7 @@ Capsule sits between a spreadsheet and a large system such as Salesforce. Growth
 - **Best for:** Practices on Google Workspace
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
 
-Copper adds a CRM to Gmail and Google Calendar. When an assistant opens a client's email, the client's details appear beside it.
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. When an assistant opens a client's email, the client's details appear beside it.
 
 It also connects a client's Google Drive files to their record. The signed agreement and last year's review are easy to find, without searching through folders.
 
@@ -401,7 +401,7 @@ Copper is an easy choice for an office that runs on Google Workspace. Five peopl
 - **Best for:** Mortgage, loan and insurance brokers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
 
-Pipedrive shows every open case on a board, which matches how brokers work. A mortgage moves from enquiry to documents to offer to completion, and each step has a deadline.
+Pipedrive is a sales CRM built around a visual pipeline. You see every open case on a board, which matches how brokers work. A mortgage moves from enquiry to documents to offer to completion, and each step has a deadline.
 
 You drag a case along as it moves. Once you switch on rotting deals, a case that has waited too long in one stage turns red, so you can act before a deadline passes.
 

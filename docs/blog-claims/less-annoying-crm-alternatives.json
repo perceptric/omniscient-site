@@ -121,6 +121,12 @@
       "claim": "4 x $14 = $56",
       "status": "math",
       "evidence": "Zoho's pricing page"
+    },
+    {
+      "id": "what-keap-is",
+      "claim": "Keap is a CRM and automation platform for small businesses",
+      "status": "supported",
+      "evidence": "https://keap.com/ (read December 31, 2026)"
     }
   ]
 }

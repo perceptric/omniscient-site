@@ -157,7 +157,7 @@ Pipedrive is an excellent choice if organizing deals is your main need. Check th
 - **Best for:** Teams that sell over the phone
 - **Pricing:** Essentials is $35 per user a month and Growth is $99, billed yearly. Calls and texts are extra
 
-Close has a phone system built into the CRM. Reps can call, text and email from one window, and each call is saved to the right lead. With the Power Dialer, the next call in a list is ready as soon as the last one ends, which matters for a rep making 60 calls a day.
+Close is a sales CRM with calling, email and texting built in. Reps can do all three from one window, and each call is saved to the right lead. With the Power Dialer, the next call in a list is ready as soon as the last one ends, which matters for a rep making 60 calls a day.
 
 The Power Dialer and automated follow-up both start on Growth. It costs almost three times as much as Essentials, so most teams should judge Close on the Growth price.
 
@@ -196,7 +196,7 @@ Close is the best option here for phone-based teams. Five people [pay $495 a mon
 - **Best for:** Teams that get a steady flow of leads from marketing
 - **Pricing:** Starter is from $20 per seat a month, and Professional is $90 to $100 depending on how you pay
 
-HubSpot keeps website visits, form submissions and deals on the same contact. When a lead asks for a call, your rep can see which pages they read first and prepare around that.
+HubSpot is a CRM platform that sales, marketing and service teams can share. Website visits, form submissions and deals are all kept on the same contact. When a lead asks for a call, your rep can see which pages they read first and prepare around that.
 
 It's worth planning for the step between plans. Starter covers contacts and deals for five people, while sequences and forecasting are on Professional.
 
@@ -234,7 +234,7 @@ HubSpot is worth it when marketing brings in most of your leads. Five people [pa
 - **Best for:** Teams with an unusual sales process
 - **Pricing:** Plus is $40 a month with one seat and Pro is $100 with one seat, billed yearly
 
-Attio lets you design the CRM around your business. Say you sell safety training to factories. You could track each factory's sites, the certificates that are about to expire and the month they renew, all linked to the right contacts. People and company details are filled in from your email.
+Attio is a customizable CRM built around records you design yourself. Say you sell safety training to factories. You could track each factory's sites, the certificates that are about to expire and the month they renew, all linked to the right contacts. People and company details are filled in from your email.
 
 That freedom takes planning. It works best when one person on the team enjoys building systems and has time to keep the setup tidy.
 
@@ -306,7 +306,7 @@ Choose folk if most of your deals start with a warm introduction. Five people [p
 - **Best for:** Teams whose CRM is always out of date
 - **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly
 
-Salesflare takes over much of the record keeping. It reads emails, meetings and signatures, then builds a timeline for each customer. Managers get a more accurate picture without having to remind the team to log things.
+Salesflare is a CRM for small B2B teams that takes over much of the record keeping. It reads emails, meetings and signatures, then builds a timeline for each customer. Managers get a more accurate picture without having to remind the team to log things.
 
 It also shows who on your team knows whom, which is helpful when a rep needs an introduction at a new account.
 
@@ -342,7 +342,7 @@ Salesflare is a very good match for small B2B teams that dislike admin. Five peo
 - **Best for:** Teams leaving another CRM
 - **Pricing:** Growth is $25 per user a month and Pro is $42, billed yearly
 
-Moving to a new CRM is hard when the manager also has a quota to hit. Nutshell imports your data and helps you set up at no charge, and live support is available on every plan.
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. Moving to a new CRM is hard when the manager also has a quota to hit, so Nutshell imports your data and helps you set up at no charge. Live support is available on every plan.
 
 Once you're running, Growth covers sales quotas, activity reports and rules that send new leads to the right rep. Automation comes with Pro.
 
@@ -379,7 +379,7 @@ If the move itself has been holding you back, Nutshell is the one to choose. Fiv
 - **Best for:** Teams that hand each sale to someone who delivers it
 - **Pricing:** Standard is $17 per seat a month and Pro is $28, billed yearly
 
-monday CRM puts sales and delivery side by side. When you win a deal, the work can appear on a board next to it, so the people doing the job can see what was promised. If they only need to look, they can join as free viewers.
+monday CRM is a sales CRM built on monday.com's customizable boards. It lets you keep sales and delivery side by side. When you win a deal, the work can appear on a board next to it, so the people doing the job can see what was promised. If they only need to look, they can join as free viewers.
 
 You can change the boards and columns yourself, which suits teams whose process is still developing.
 
@@ -413,7 +413,7 @@ monday CRM has the lowest confirmed price here for automated follow-up. Five peo
 - **Best for:** Teams that want a phone and email for a low price
 - **Pricing:** Growth is $9 per user a month and Pro is $39, billed yearly
 
-Freshsales includes phone, chat and email on its cheapest plan, so a small team can start with one tool for every channel. Pro adds sequences and contact scoring, which helps reps decide who to call first.
+Freshsales is a sales CRM from Freshworks for managing contacts, deals and conversations. Phone, chat and email come with its cheapest plan, so a small team can start with one tool for every channel. Pro adds sequences and contact scoring, which helps reps decide who to call first.
 
 Here are Freshsales' main features:
 
@@ -447,7 +447,7 @@ Freshsales is good value for a team that calls and emails every day. Five people
 - **Best for:** Small teams inside a company that's going to grow
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100, billed yearly
 
-Salesforce can support almost any sales process, and many salespeople and admins already know it. That makes it a common choice when an investor or parent company sets the standard, or when you expect to hire quickly.
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It can support almost any sales process, and many salespeople and admins already know it. That makes it a common choice when an investor or parent company sets the standard, or when you expect to hire quickly.
 
 For five people, Pro Suite is the plan to consider. It has quotes and forecasting without the complexity of the larger editions.
 

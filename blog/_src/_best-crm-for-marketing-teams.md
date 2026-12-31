@@ -171,7 +171,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Marketers who build a lot of email automations
 - **Pricing:** Starter is $15 a month, Plus is $49, and Pro is $79, billed yearly for 1,000 contacts
 
-ActiveCampaign is an email marketing platform known for its automations. You build a flow from triggers and conditions, such as "if a school opens the email twice and looks at the pricing page, send the case study".
+ActiveCampaign is an email marketing and automation platform. Automations are what it's known for. You build a flow from triggers and conditions, such as "if a school opens the email twice and looks at the pricing page, send the case study".
 
 You don't have to begin with an empty page. There are over 950 ready-made automations, and an AI builder can create one from a description.
 
@@ -248,7 +248,7 @@ Brevo is the best value here for a small marketing team. Start on the free plan 
 - **Best for:** Small companies where marketing and sales work closely together
 - **Pricing:** Starts at $13 per user a month billed yearly, and email marketing is from $25 a month extra
 
-Nutshell is a sales CRM that covers a good part of marketing too. Forms, landing pages and web chat are included on every plan. When someone fills in a form, they go straight into the CRM, and you can email them from the same place.
+Nutshell is a sales CRM with email marketing and lead capture tools. Forms, landing pages and web chat are included on every plan. When someone fills in a form, they go straight into the CRM, and you can email them from the same place.
 
 The cost is easy to work out. For three marketers and five salespeople, eight users at $13 come to $104 a month. Email marketing for 1,000 contacts adds $25, for a total of $129.
 
@@ -285,7 +285,7 @@ Nutshell is a good middle option, with useful marketing tools at a much lower pr
 - **Best for:** Teams that send sales more leads than they can call
 - **Pricing:** Growth is $9 per user a month billed yearly, Pro is $39
 
-Freshsales is a sales CRM that helps reps decide which leads to contact first. When marketing hands over 212 names at once, contact scoring on the Pro plan moves the most promising ones to the top.
+Freshsales is a sales CRM from Freshworks that manages leads, deals and conversations with buyers. It helps reps decide which leads to contact first. When marketing hands over 212 names at once, contact scoring on the Pro plan moves the most promising ones to the top.
 
 Phone, chat and email are built in, so sales can start work without buying more tools. Campaigns are handled by Freshmarketer, a separate product from the same company.
 
@@ -321,7 +321,7 @@ Freshsales is a strong pick when good leads aren't being called in time. Five sa
 - **Best for:** Marketing teams that manage a lot of campaign tasks
 - **Pricing:** Basic is $12 per seat a month billed yearly, with at least three seats
 
-monday CRM puts deals on flexible boards, the same kind you'd use to plan a project. You can keep one board for a campaign's copy, design and approvals, and another for the deals it brings in.
+monday CRM is a sales CRM built on monday.com's customizable boards, the same kind you'd use to plan a project. You can keep one board for a campaign's copy, design and approvals, and another for the deals it brings in.
 
 Anyone can follow progress at a glance. People who only need to look can be added as free viewers.
 
@@ -355,7 +355,7 @@ monday CRM fits teams whose main difficulty is coordinating the work. Three seat
 - **Best for:** Teams with someone who enjoys setting things up
 - **Pricing:** Free for three users, and [the paid prices are on Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html)
 
-Zoho CRM is part of a large family of business apps, including a separate one for email campaigns. The CRM sits at the center, and you add other products as you need them.
+Zoho CRM is a CRM for managing leads, contacts and deals. It belongs to a large family of Zoho business apps, including a separate one for email campaigns. The CRM sits at the center, and you add other products as you need them.
 
 This approach can cover a lot for a modest price. It also means several apps to learn and connect, so plan some time for setup.
 

@@ -59,7 +59,7 @@ This chart puts the same prices side by side:
 - **Best for:** Finding your first hundred people
 - **Pricing:** [$0](https://www.linkedin.com/help/linkedin/answer/a564226)
 
-A free LinkedIn account is enough to begin prospecting. The people search understands full sentences, and you can use quotes and OR to be more exact.
+LinkedIn is a professional social network where people list their jobs, companies and work history. A free account is enough to begin prospecting. The people search understands full sentences, and you can use quotes and OR to be more exact.
 
 The most useful page for sales is "Catch up", under My Network. It shows which of your connections have changed jobs, and a new role is a natural reason to get in touch.
 

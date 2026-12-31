@@ -220,7 +220,7 @@ HighLevel is a strong choice for agencies, at $97 a month for three clients or $
 - **Best for:** Service teams that send someone out after the call
 - **Pricing:** Starts at $12 per seat a month, billed yearly, from three seats
 
-monday CRM combines customer records with work boards, so you can keep the customer on one board and the job on another. That fits businesses where a phone call turns into a visit. When someone rings about a pool problem and you agree on Thursday, the booking and the call history stay connected.
+monday CRM is a sales CRM that keeps customer records on monday.com's customizable work boards. You can keep the customer on one board and the job on another. That fits businesses where a phone call turns into a visit. When someone rings about a pool problem and you agree on Thursday, the booking and the call history stay connected.
 
 Contacts sync from monday CRM to Quo, and edits you make to them in Quo go back. Calls and texts are saved on the contact's timeline with a summary and a link to the recording.
 
@@ -257,7 +257,7 @@ monday CRM is the best fit for the pool cleaning company in this example. Three 
 - **Best for:** Teams of three that want full call records without paying for a CRM
 - **Pricing:** Free for up to three users and 5,000 records. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full-featured CRM with a useful free plan. Quo makes its own connection for it, which saves calls, texts, voicemails, recordings and summaries on the right record. That's the most complete set of activity on this list, along with Pipedrive and HighLevel.
+Zoho CRM is a full sales CRM from the business software company Zoho. It has a useful free plan. Quo makes its own connection for it, which saves calls, texts, voicemails, recordings and summaries on the right record. That's the most complete set of activity on this list, along with Pipedrive and HighLevel.
 
 Contacts only travel from Zoho to Quo, so add new customers in Zoho. Quo's page doesn't say if the connection works with Zoho's free plan, so ask Quo about that before you move your data.
 
@@ -328,7 +328,7 @@ Choose Salesforce if the rest of your company already works in it. Three people 
 - **Best for:** Small teams that want the connection set up for them
 - **Pricing:** Foundation is $13 per user a month, billed yearly
 
-Nutshell is a sales CRM for small businesses, with free support on every plan. This connection comes from Nutshell's own marketplace and runs on Zapier, a service that links apps. Nutshell sets it up, maintains it and covers the cost, so you only sign in to both accounts.
+Nutshell is a sales CRM for small businesses that also handles email marketing. Support is free on every plan. The Quo connection comes from Nutshell's own marketplace and runs on Zapier, a service that links apps. Nutshell sets it up, maintains it and covers the cost, so you only sign in to both accounts.
 
 When you finish a call, it's saved as an activity on the contact's timeline. When you add someone to Nutshell, they're created in Quo.
 

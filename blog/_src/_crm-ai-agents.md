@@ -182,7 +182,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Teams that already run marketing and sales on HubSpot
 - **Pricing:** Sales Hub Starter is [from $20 a seat a month](https://www.hubspot.com/pricing/sales), and Professional is $90 to $100 plus $1,500 for onboarding. Agents run on HubSpot Credits
 
-HubSpot has several agents, each with a set job. The [prospecting agent](https://knowledge.hubspot.com/prospecting/configure-prospecting-agent) watches companies for signals, such as new funding, finds contacts there and writes personalized emails. You guide it with "plays", where you set the audience, the message and the limits.
+HubSpot is a CRM platform used by marketing, sales and customer service teams. It has several AI agents, each with a set job. The [prospecting agent](https://knowledge.hubspot.com/prospecting/configure-prospecting-agent) watches companies for signals, such as new funding, finds contacts there and writes personalized emails. You guide it with "plays", where you set the audience, the message and the limits.
 
 You decide whether a rep reviews each email or the agent sends without review. You can also cap how many emails it sends and how many days it waits between them.
 
@@ -252,7 +252,7 @@ Choose Attio if someone on your team enjoys building processes. If you'd like ag
 - **Best for:** Small teams with one or two clear jobs and several people who need the results
 - **Pricing:** Per agent, billed yearly: Professional is [$60 a month](https://day.ai/pricing), Executive is $200 and Super is $800
 
-Day AI prices by the agent instead of by the person. Each agent has its own job description and skills, and works on a schedule you set. Teammates can join for free once the workspace has a Professional agent, and their meetings and emails are still captured.
+Day AI is an AI CRM where agents do the work, using records built from your team's emails and meetings. It prices by the agent instead of by the person. Each agent has its own job description and skills, and works on a schedule you set. Teammates can join for free once the workspace has a Professional agent, and their meetings and emails are still captured.
 
 A Professional agent looks after your pipeline, writes reports and drafts and sends campaign emails. Finding brand new companies is a separate level: that's the job of a Super agent.
 
@@ -317,7 +317,7 @@ Choose Close if your team sells by phone and wants help outside office hours. Be
 - **Best for:** Large companies with an admin and established processes
 - **Pricing:** Starter Suite is [$25 per user a month](https://www.salesforce.com/sales/pricing/). Agentforce is charged by credits, by conversation at $2 each, or as an add-on from $150 per user a month
 
-Salesforce calls its agents Agentforce. The [sales agents](https://www.salesforce.com/sales/ai-sales-agent/) rank prospects by intent, write outreach, talk to visitors on your website and book meetings. Others update deals, prepare quotes and run practice calls for reps.
+Salesforce is a customizable CRM platform for sales, service and marketing teams, and Agentforce is its platform for building and running AI agents. The [sales agents](https://www.salesforce.com/sales/ai-sales-agent/) rank prospects by intent, write outreach, talk to visitors on your website and book meetings. Others update deals, prepare quotes and run practice calls for reps.
 
 You can choose whether deal updates wait for approval or happen automatically, and each one shows where the information came from. A builder lets your admin create agents for other jobs.
 

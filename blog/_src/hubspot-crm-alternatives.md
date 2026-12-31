@@ -232,7 +232,7 @@ Pipedrive is a good replacement for HubSpot's sales tools if you don't need the 
 - **Best for:** Sequences and a forecast on a small budget
 - **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
-Zoho CRM is a full sales CRM with an unusually complete first paid plan. Standard includes sequences, which Zoho calls cadences, as well as sales forecasting. Both need Professional on HubSpot. For six people, that's $84 a month, compared with $540 or more.
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. Its first paid plan, Standard, is unusually complete. It includes sequences, which Zoho calls cadences, as well as sales forecasting. Both need Professional on HubSpot. For six people, that's $84 a month, compared with $540 or more.
 
 A cadence can use more than email. It could send a thank-you note after a demo, schedule a call two days later, and follow up on WhatsApp the week after.
 
@@ -271,7 +271,7 @@ Zoho CRM is the first one to try if price is your reason for leaving HubSpot. Ch
 - **Best for:** Teams that already run projects on monday.com
 - **Pricing:** [Starts at $12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least three seats
 
-monday CRM puts sales on the same kind of boards that teams use for projects. When a customer signs, the kickoff can sit beside the deal, so the person doing the work can see who the customer is and what they bought.
+monday CRM is a sales CRM built on monday.com's boards, the same kind that teams use for projects. When a customer signs, the kickoff can sit beside the deal, so the person doing the work can see who the customer is and what they bought.
 
 Check the seat count before you compare prices. monday sells seats in packs of 3, 5, 10 and so on, so six people pay for ten. On Pro, where sequences and mass email start, that's $280 a month, and six individual seats would have been $168. It's still about half the price of HubSpot Professional.
 
@@ -345,7 +345,7 @@ Freshsales is a good match for sales teams that work through a steady list of in
 - **Best for:** Replacing HubSpot's marketing and sales tools together
 - **Pricing:** [Free for up to 15 users](https://www.engagebay.com/pricing), then $13.79 per user a month on Basic, $59.79 on Growth and $110.39 on Pro, billed yearly
 
-EngageBay is the closest match to HubSpot's range on this list. It combines email marketing, landing pages, a sales CRM and a helpdesk. Someone can sign up on your landing page, start receiving your emails, and appear in the CRM your sales team uses.
+EngageBay is a business platform that combines email marketing, landing pages, a sales CRM and a helpdesk. It's the closest match to HubSpot's range on this list. Someone can sign up on your landing page, start receiving your emails, and appear in the CRM your sales team uses.
 
 The plans differ mainly by size. Free holds 250 contacts, Basic 500, Growth 5,000 and Pro 10,000. Marketing automation, such as workflows and A/B testing, starts on Growth.
 
@@ -380,7 +380,7 @@ EngageBay is worth trying if you rely on HubSpot's marketing tools and want a lo
 - **Best for:** Small teams that want help moving
 - **Pricing:** [Starts at $13 per user a month](https://www.nutshell.com/pricing), billed yearly. Pro, with sales automation, is $42
 
-Nutshell is a sales CRM for small teams that includes free onboarding, data migration and live support. That's useful when you're leaving HubSpot without an operations person to manage the move.
+Nutshell is a sales CRM for small and mid-sized teams. It includes free onboarding, data migration and live support. That's useful when you're leaving HubSpot without an operations person to manage the move.
 
 It can also take over your newsletter. Email marketing is an add-on at $25 a month for 1,000 contacts and 8,000 sends. Six people on Pro with that add-on pay $277 a month, about half the price of HubSpot Professional.
 
@@ -498,7 +498,7 @@ Salesflare is a good fit if your HubSpot records are often out of date and your 
 - **Best for:** Teams whose business doesn't fit a standard CRM
 - **Pricing:** [Free for three users](https://attio.com/pricing). Billed yearly, Plus is $40 a month for the first user and $35 for each extra one
 
-Attio lets you create your own types of records and decide how they connect. Say you sell to a company with six offices, and three have signed so far. You could create a Locations record, link all six to the customer, and see which three are left.
+Attio is a customizable CRM built around flexible records. You can create your own types of records and decide how they connect. Say you sell to a company with six offices, and three have signed so far. You could create a Locations record, link all six to the customer, and see which three are left.
 
 Workflows come with every plan, including Free. This one adds new records to a list, and the run history shows that it used 1 credit:
 
@@ -619,7 +619,7 @@ folk works well for a founder or small agency that sells through a network. A sa
 - **Best for:** People who only use a small part of HubSpot
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
 
-Less Annoying CRM keeps to the basics: contacts, a pipeline, a calendar and follow-up reminders. There's one plan with every feature included, so you never have to work out which tier you need.
+Less Annoying CRM is a small-business CRM that keeps to the basics: contacts, a pipeline, a calendar and follow-up reminders. There's one plan with every feature included, so you never have to work out which tier you need.
 
 It's a good answer if most of HubSpot's menu goes unused. Six people pay $90 a month before tax, and phone and email support are free.
 

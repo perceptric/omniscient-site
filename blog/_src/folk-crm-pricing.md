@@ -247,7 +247,7 @@ To learn more about the product itself, read the [folk CRM review](/blog/folk-cr
 
 ### When does Omniscient make more sense?
 
-folk works best when you already know who to talk to. Omniscient is designed for teams that also need to find those people.
+Omniscient is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. folk works best when you already know who to talk to, while Omniscient is designed for teams that also need to find those people.
 
 You describe who you sell to, and Otto, its built-in AI agent, returns a list of people with verified work emails:
 

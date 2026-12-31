@@ -41,7 +41,7 @@ What are you recording?
 - **Best for:** Anyone whose phone and country support it
 - **Pricing:** [Free](https://support.google.com/phoneapp/answer/9803950)
 
-Google's Phone app has its own call recorder. Because it's the app that handles the call, it can record both sides clearly, which other apps often can't.
+Phone by Google is the calling app that Google makes for Android, and it has its own call recorder. Because it's the app that handles the call, it can record both sides clearly, which other apps often can't.
 
 To check whether you have it, open the Phone app's settings and look for "Call recording". Google says you need a Pixel 6 or newer with Android 14, or another phone with Android 9 or newer, in a supported country. Both people are told when recording starts and stops.
 
@@ -72,7 +72,7 @@ Check this first, since it's free and records directly from the app that handles
 - **Best for:** Automatic recording when your phone has no built-in option
 - **Pricing:** [Free with ads](https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder), with paid extras in the app
 
-Cube ACR is one of the best-known recorders, with more than 50 million downloads and a 4.2 rating on Google Play. It records incoming and outgoing calls automatically. It can also record calls in WhatsApp, Viber, Google Meet and other apps on supported phones.
+Cube ACR is a call recording app that saves incoming and outgoing calls automatically. It can also record calls in WhatsApp, Viber, Google Meet and other apps on supported phones. It's one of the best-known recorders, with more than 50 million downloads and a 4.2 rating on Google Play.
 
 It works through Android's accessibility services. That's a broad permission, so read what it covers before you accept. If you hear only yourself, the developer suggests changing the recording source or switching on the loudspeaker automatically.
 
@@ -104,7 +104,7 @@ Cube ACR is the one to try when Google's recorder isn't available. Test it with 
 - **Best for:** Phones where other apps can't capture both voices
 - **Pricing:** [Free for 7 days](https://play.google.com/store/apps/details?id=com.tapeacall.com), then a subscription that renews automatically
 
-TapeACall doesn't depend on your phone's sound. It joins the call as a third line and records from there, so both people are heard equally. Your carrier has to support three-way calling for this to work.
+TapeACall is a call recorder that uses three-way calling. It joins the call as a third line and records from there, so it doesn't depend on your phone's sound and both people are heard equally. Your carrier has to support three-way calling for this to work.
 
 Once the call ends, you can turn it into text and move the file to a computer or cloud storage.
 
@@ -135,7 +135,7 @@ Consider TapeACall if you need both voices and the free apps have failed. Use th
 - **Best for:** Choosing exactly which contacts are recorded
 - **Pricing:** [Free with ads](https://play.google.com/store/apps/details?id=com.smsrobot.callrecorder), with paid extras
 
-callX lets you set rules for each person. You can always record your landlord, for example, and never record your family. There's also an option to record only unknown numbers.
+callX is an automatic call recorder with rules you can set for each person. You can always record your landlord, for example, and never record your family. There's also an option to record only unknown numbers.
 
 It has more than 10 million downloads and a rating of 4.0. The Google Play page shows its last update in October 2022, so check carefully that it works with your version of Android.
 
@@ -205,7 +205,7 @@ Quo is the best choice here for a small business. One person pays $23 a month fo
 - **Best for:** A written record of work calls
 - **Pricing:** [From $15 per user a month](https://www.dialpad.com/pricing/), billed yearly, with live transcripts
 
-Dialpad is also a business phone system, and it concentrates on text. It transcribes the conversation while you talk and gives you a summary once you hang up. You can use it on your Android phone or a computer.
+Dialpad is a business phone system with calls, meetings and AI transcripts. It concentrates on text: it transcribes the conversation while you talk and gives you a summary once you hang up. You can use it on your Android phone or a computer.
 
 Saving the audio is a separate matter. Recording is listed on Dialpad Sell, a product for sales teams that starts at $39.
 
@@ -242,7 +242,7 @@ Dialpad fits if you want to remember what was agreed and don't need to keep the 
 - **Best for:** Transcribing conversations in person
 - **Pricing:** [Free for 300 minutes a month](https://otter.ai/pricing). Pro is $16.99 a month billed monthly, or less billed yearly
 
-Otter doesn't record phone calls. It's here because many people who search for a call recorder really want to capture a meeting, an interview or a visit to a customer. Put your phone on the table, press record, and it writes down the conversation as it happens.
+Otter is an AI notetaker that turns spoken conversations into text and summaries. It doesn't record phone calls. It's here because many people who search for a call recorder really want to capture a meeting, an interview or a visit to a customer. Put your phone on the table, press record, and it writes down the conversation as it happens.
 
 There is a workaround for phone calls. Put the call on loudspeaker and let Otter listen on a second device. The sound won't be perfect, but it's a simple backup.
 
@@ -280,7 +280,7 @@ Otter is ideal for interviews and site visits. If you only want the audio, or of
 - **Best for:** Long audio recordings in the room
 - **Pricing:** [Free with ads](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder), with a paid Pro version
 
-Easy Voice Recorder saves what your phone's microphone hears, with no time limit. The developer is clear that it isn't a call recorder and can't record phone calls on most phones.
+Easy Voice Recorder is an audio recording app that saves what your phone's microphone hears, with no time limit. The developer is clear that it isn't a call recorder and can't record phone calls on most phones.
 
 It can turn a recording into text on the phone itself, without sending it to a server. That's a good feature if you record sensitive meetings. It has more than 100 million downloads and a rating of 4.7.
 
