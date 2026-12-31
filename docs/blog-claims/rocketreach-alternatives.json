@@ -1,0 +1,174 @@
+{
+  "evidence_scope": "Pricing, product and terms pages of the tools named in the post, LinkedIn help, tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "rocketreach-1",
+      "claim": "RocketReach: Essentials $399 a year ($33 a month, $33.25 exact) or $69 monthly; Pro + Phone $899 ($75 a month) or $119; Ultimate + Phone $1,699 ($142) or $209. Yearly plans have unlimited lookups with 1,200, 3,600 and 20,000 exports a year; monthly plans 100, 250 and 1,000 lookups and exports a month; phones, org charts, news, technographics and the Salesforce, Outreach, HubSpot, Salesloft and Bullhorn integrations from Pro; intent and healthcare data on Ultimate; up to 500 emails a day; Autopilot; personal and professional emails; MCP and API",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-2",
+      "claim": "RocketReach fair use limit of 10,000 lookups a month; API lookups, bulk lookups, list uploads, CSV downloads and CRM exports use exports; unlimited lookups on annual plans",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/resources/unlimitedcredits-faq/ (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-3",
+      "claim": "RocketReach lists 700M (700 million) profiles, 60M (60 million) companies, sequences, extension, MCP, 135M+ phone numbers",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-1",
+      "claim": "Omniscient: $59 a seat yearly or $71 monthly, one plan, 500 verified contacts and 1,000 AI credits a seat, extra contacts 4 cents, a mobile number counts as 10 contacts, 2 prospecting agents and 1 LinkedIn account a seat, unused contacts stay, unlimited outreach emails, 14-day trial without a card, 808 million professionals, website visitors, Market Signals, no phone dialer; missing or unverified emails do not count; saves up to 10 people a click",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ December 30, 2026"
+    },
+    {
+      "id": "apollo-1",
+      "claim": "Apollo: Free ($0) 75 credits a month, Basic $49 a seat yearly or $65 monthly with 2,500 credits, Professional $79 or $99 with 4,000; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; Free sends from Gmail only; everyone on the same plan; unused credits expire; Salesforce and HubSpot; pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026 in docs/blog-tool-facts.md, and again today for the FAQ)"
+    },
+    {
+      "id": "apollo-2",
+      "claim": "Apollo lists 240M (240 million) contacts and 30M (30 million) companies, a Chrome extension, parallel dialer and waterfall enrichment",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "contactout-1",
+      "claim": "ContactOut: Free ($0) 5 emails, 5 phones, 5 exports a day; Email $49 monthly or $468 a year, 300 exports a month on monthly billing; Email + Phone $99 or $948, 600 exports; unlimited emails under a fair use policy; one user per company; team plan and API by quote",
+      "status": "supported",
+      "evidence": "https://contactout.com/pricing (yearly prices from the page's own plan data) (read December 31, 2026)"
+    },
+    {
+      "id": "contactout-2",
+      "claim": "ContactOut: 350M (350 million) professionals, 150M (150 million) personal emails, 200M (200 million) work emails, 100M direct dials",
+      "status": "supported",
+      "evidence": "https://contactout.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "contactout-3",
+      "claim": "ContactOut for recruiters: 20+ filters, LinkedIn Standard, Recruiter Lite and Pro, Lever, Greenhouse and Bullhorn",
+      "status": "supported",
+      "evidence": "https://contactout.com/recruiters (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-1",
+      "claim": "Hunter: Free ($0) 50 credits; Starter $49 or $34 a month yearly ($408), 2,000 credits a month or 24,000 upfront; email 1 credit, verification 0.5; unlimited users; 1 mailbox on Free, 3 on Starter; monthly credits don't roll over; Sheets add-on, extension, API, MCP; no phone numbers on the plan list",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "hunter-2",
+      "claim": "Hunter: domain search contacts come with where and when they were found, guesses are labeled, data from public web pages",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data (read December 31, 2026)"
+    },
+    {
+      "id": "wiza-1",
+      "claim": "Wiza: Free ($0) 20 emails and 5 phones; Starter $49 a user monthly with 100 emails and 100 phones; Email $99 monthly or $990 yearly; Email + Phone $199 or $1,990; extra email $0.15, phone $0.35; unlimited one-by-one reveals and 2,500 exports a month a seat on yearly plans; no rollover; risky emails free",
+      "status": "supported",
+      "evidence": "https://wiza.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "wiza-2",
+      "claim": "Wiza checks role and email at request time; CRM lists re-checked every 7, 30 or 90 days; AI Research; job change alerts; work and personal emails and mobiles",
+      "status": "supported",
+      "evidence": "https://wiza.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire-1",
+      "claim": "SignalHire: Emails $69 monthly for 1,000 credits; Phones or Emails and Phones $69 for 435 credits; $57 a month yearly (12,000 email credits or 5,400 credits with phones a year); unlimited packages capped at 2,000 credits a month by fair use; unlimited users and exports; free 5 credits or 10 with the extension; renewal and cancellation FAQ; Facebook, LinkedIn, GitHub, X; CRM and ATS, API, CSV enrichment",
+      "status": "supported",
+      "evidence": "https://www.signalhire.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire-2",
+      "claim": "SignalHire: 900M+ (900 million) profiles, bulk up to 1,000 people, Chrome and Firefox, sequences pause on reply, CRM and ATS sync",
+      "status": "supported",
+      "evidence": "https://www.signalhire.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha-1",
+      "claim": "Lusha: Free ($0) 40 credits; Starter $49.90 monthly or $37.45 yearly, 400 credits, 1 user, $449.10 a year; Pro $69.90 or $52.45, 600 credits, 2 users, $629.10 a year; Premium $399.90 or $299.95, 3,400 credits, 5 users; extra user $49.90 or $37.45; email 1 credit, phone 5; CRM export 1 credit a contact, CSV 1 credit per 25; rollover up to 2x on monthly Pro and Premium, none on Free and Starter; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call list on Scale only; extension, signals, sequences, MCP and API on every plan; credits up front on yearly plans",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha-2",
+      "claim": "Lusha: 515M+ (515 million) contacts, 29M+ (29 million) companies, confidence score on emails, last-updated dates, 32 signal types",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "getprospect-1",
+      "claim": "GetProspect: Free ($0) 50 emails; Starter $49 or $412 a year, 3,000 emails; Growth $99, 10,000; phones $0.12 each when found; 20% of each payment to the wallet, 83 phone numbers on Starter; unlimited teammates; one-period rollover on monthly plans, none on yearly; duplicates free; business emails; API, MCP, Sheets on every plan",
+      "status": "supported",
+      "evidence": "https://getprospect.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "getprospect-2",
+      "claim": "GetProspect: 26 search filters; HubSpot, Salesforce, Pipedrive, Zoho; LinkedIn extension",
+      "status": "supported",
+      "evidence": "https://getprospect.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-1",
+      "claim": "LinkedIn doesn't permit unauthorized third-party tools that copy data or automate activity, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "e-300",
+      "claim": "300 new contacts a month for one user selling to dental groups",
+      "status": "example",
+      "evidence": "Sample workload, worded with 'Say you'"
+    },
+    {
+      "id": "e-test",
+      "claim": "A test with 50 people, 10 of them known; a team of five; five steps",
+      "status": "example",
+      "evidence": "Suggested sample sizes"
+    },
+    {
+      "id": "m-rr",
+      "claim": "1,200 / 12 = 100 exports a month; 3,600 / 12 = 300 a month; monthly Pro stops at 250, so 300 needs Ultimate at $209",
+      "status": "math",
+      "evidence": "from the RocketReach prices"
+    },
+    {
+      "id": "m-wiza",
+      "claim": "$49 + 200 x $0.15 = $79; 2 x $49 = $98",
+      "status": "math",
+      "evidence": "from the Wiza prices"
+    },
+    {
+      "id": "m-lusha",
+      "claim": "300 emails + 300 CRM exports = 600 credits, which is Pro at $69.90; 300 emails + 12 credits for a CSV fits 400; 400 / 5 = 80 numbers",
+      "status": "math",
+      "evidence": "from the Lusha credit table"
+    },
+    {
+      "id": "m-omni",
+      "claim": "500 / 10 = 50 mobile numbers; 3 x $59 = $177; 3 x 500 = 1,500 contacts",
+      "status": "math",
+      "evidence": "from Omniscient prices"
+    },
+    {
+      "id": "m-apollo",
+      "claim": "2,500 - 300 = 2,200 credits; 2,200 / 8 = 275 numbers",
+      "status": "math",
+      "evidence": "from Apollo credits"
+    },
+    {
+      "id": "m-gp",
+      "claim": "$49 / 3,000 = 1.6 cents, under 2 cents an email",
+      "status": "math",
+      "evidence": "from GetProspect prices"
+    }
+  ]
+}

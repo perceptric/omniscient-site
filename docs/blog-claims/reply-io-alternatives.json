@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Pricing and feature pages of Reply.io and the nine tools, read December 31, 2026, except Close prices, December 26",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "reply",
+      "claim": "Reply.io: Email Volume from $59 a month or $49 yearly for 1,000 active contacts; LinkedIn $69 an account; calls and SMS $29; Multichannel $99 a user monthly or $89 yearly with 1 LinkedIn account; 5 mailboxes monthly; 50 data credits; 14-day trial without LinkedIn and call automation; AI SDR from $500 billed yearly, $800 monthly",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/"
+    },
+    {
+      "id": "reply-agency",
+      "claim": "Reply.io agency plan $499 a month billed yearly or $857 monthly on the agency page, while the main pricing page says from $210; unlimited users and workspaces, 25,000 active contacts, 10 LinkedIn profiles monthly or 30 yearly",
+      "status": "supported",
+      "evidence": "https://reply.io/agency-pricing/ and https://reply.io/pricing/"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist: Email $69 monthly or $55 yearly, unlimited users, 50,000 emails; Multichannel $109 a user monthly or $87 yearly with LinkedIn, SMS and calls, 5 senders; 650M+ (650 million) database; enrichment $20 for 2,000 credits; 14-day trial; WhatsApp and power dialer are add-ons",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing"
+    },
+    {
+      "id": "lgm",
+      "claim": "La Growth Machine per identity: Basic €60 monthly or €50 yearly, Pro €120 or €100, Ultimate €180 or €150; 1, 5 and 10 inboxes; teammates free; 14-day trial; CRM sync on Ultimate; X on Pro",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty Business $100 a month billed yearly: 8,000 prospects, 40,000 emails, unlimited users, 5 email IDs, 1,000 dials, 2 US numbers, 2,500 AI credits; power and parallel dialer $100 a month; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/"
+    },
+    {
+      "id": "salesforge",
+      "claim": "Salesforge: Pro $48, 1 user, 5,000 emails, 1 LinkedIn sender; Growth $96, unlimited users and LinkedIn senders, 50,000 emails, 1,000 credits; Agent Frank $499; 14-day trial; one LinkedIn profile uses 400 to 500 social actions a month",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Growth $109 a user monthly or $99 yearly with workflows and Power Dialer; Essentials $49 or $35 with calling; calls and texts charged by use, US calls from $0.014 a minute; 14-day trial; no LinkedIn steps",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (docs/blog-prices.md, read December 26, 2026)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: free $0 plan with 2 sequences per team, 75 credits, Gmail only; Basic $49 yearly or $65 monthly with 2,500 credits; Professional $79 or $99 with 4,000 credits, A/B testing and call recording; 240 million contacts, 30 million companies; email 1 credit, phone 8; credits expire; one plan for all seats",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly. 808 million professionals to search. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts 4 cents, credits 1 cent, LinkedIn accounts $25 a month. Unlimited outreach emails and mailboxes, up to three versions of an email, follow-ups stop on a reply, booking or unsubscribe. 14-day trial, no card, 300 verified contacts. No phone dialer, no newsletters. New mailboxes start at 20 emails a day",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/, read December 31, 2026"
+    },
+    {
+      "id": "outreach",
+      "claim": "Outreach: quote only; sequences on Core, Plus and Pro; dialer and Research Agent on every package; 10,000 to 100,000 AI credits; out-of-office pause; A/B testing with significance",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing and https://www.outreach.ai/platform/features/sales-engagement"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft: quote only; dialer is an add-on; no platform fee",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/pricing"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't allow unauthorized third-party software that automates activity, and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "reply-features",
+      "claim": "Reply.io branches sequences, stops by company; Jason AI SDR; 5 mailboxes a user monthly, 10 on the yearly card, 5 in the table",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ and https://reply.io/agency-pricing/"
+    },
+    {
+      "id": "lgm-credits",
+      "claim": "1,250 credits a month, about 250 emails; X steps; call tasks; voice messages",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/ and https://lagrowthmachine.com/"
+    },
+    {
+      "id": "klenty-channels",
+      "claim": "Email, LinkedIn, calls, SMS and WhatsApp; one inbox; Salesforce, HubSpot, Pipedrive, Zoho, Dynamics",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/feature/multi-channel-outreach/"
+    },
+    {
+      "id": "apollo-tasks",
+      "claim": "LinkedIn steps are manual tasks",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/sales-engagement (read December 30, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "$59 + $69 + $29 = $157; $109 - $99 = $10; 3 x $99 = $297; 3 x $109 = $327; 3 x €120 = €360; 3 x €60 = €180; $100 + $100 = $200; 3 x $65 = $195; 3 x $71 = $213; 3 x 400 to 500 = 1,200 to 1,500; 200 x 8 = 1,600, plus 200 = 1,800 credits; 9 + 11 + 2 = 22 meetings",
+      "status": "math",
+      "evidence": "Arithmetic on the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "Three reps, 600 new people a month; report with 4,200 emails, 38 replies, 9 meetings, 900 calls, 21 replies, 11 meetings, 1,100 LinkedIn steps, 9 replies, 2 meetings; test with 60 people over 10 days; 80 open tasks and time for 30; 50 calls a day; 12 reps; 20 or more reps",
+      "status": "example",
+      "evidence": "Sample team"
+    }
+  ]
+}

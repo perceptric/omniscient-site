@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Vendor pricing and product pages opened December 31, 2026; Omniscient from its product pages and docs/omniscient-description.md; Default, Clay and HubSpot facts from the shared docs (read December 31, 2026)",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient-plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; no free plan; 14-day trial, no card; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account; extra contacts 4 cents, extra AI credits 1 cent; a mobile number counts as 10 contacts; unlimited outreach emails; 2 prospecting agents a seat; 808 million professionals; no phone dialer; newer than most big CRMs",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-workflows",
+      "claim": "Email, text and LinkedIn steps in one workflow that stops on a reply or a booked meeting; LinkedIn steps can be sent by hand from the To do list; replies are labeled interested, not interested, out of office; workflows start from a new lead, stage change, booked meeting, email, schedule or webhook; Slack alerts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-inbound",
+      "claim": "Website forms, webhooks and Facebook or Instagram lead ads create the contact with company details filled in and duplicates merged; the lead gets an owner by round robin or territory, a Slack alert and a first email from the owner's mailbox; interested replies get your booking link",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/solutions/inbound/ and https://tryomniscient.com/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-five",
+      "claim": "Five seats cost $295 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "omniscient-fit",
+      "claim": "Fit score out of 100 follows fixed rules with every reason shown; the screenshot shows 92 with five reasons, company size close to the 51 to 200 asked for; reads Meet, Zoom and Teams transcripts and suggests updates with the buyer's words; website visitors and hiring signals; no website chatbot or phone agent and no points for page views are listed",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and assets/blog/product/extension-fit-score.webp"
+    },
+    {
+      "id": "chili",
+      "claim": "Growth starts at $1,250 a month with 15 seats, then $45 a seat ($15,000 a year); Scale from $3,500 a month with 30 seats ($42,000 a year); booking from forms, routing, chat journeys, live chat, spam and meeting prep agents on Growth; Site Concierge, voice and company identification on Scale, 24/7; no-show and abandoned form follow-ups; distribution adjusts for no-shows, cancellations and spam; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.chilipiper.com/pricing"
+    },
+    {
+      "id": "revenuehero",
+      "claim": "Essentials $79 a month plus $25 a seat; Advanced $159 plus $35 a seat, billed yearly; no seat minimum, free admins, guided onboarding with no setup fee; Routing Log on both plans; enrichment add-on $948 a year and spam prevention $360 a year on Advanced; native chat and AI agent booking coming soon; HubSpot, Salesforce, Zoho, Freshsales, Slack, Attio",
+      "status": "supported",
+      "evidence": "https://www.revenuehero.io/pricing"
+    },
+    {
+      "id": "revenuehero-five",
+      "claim": "Five reps on Essentials pay $204 a month",
+      "status": "math",
+      "evidence": "$79 + 5 x $25 = $204"
+    },
+    {
+      "id": "default",
+      "claim": "Growth $12,000 a year with 24,000 credits and 200,000 runs; routing and scheduling seat $540 a year; qualification agent, enrichment waterfall, round robin that skips people out of office, nurture sequence for others, logs of which rule decided, MCP and API",
+      "status": "supported",
+      "evidence": "https://www.default.com/pricing and https://www.default.com/"
+    },
+    {
+      "id": "default-five",
+      "claim": "Five routing seats bring Default Growth to $14,700 a year",
+      "status": "math",
+      "evidence": "$12,000 + 5 x $540 = $14,700"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Sales Hub Professional $90 to $100 a seat a month plus $1,500 onboarding; lead scoring from Professional with up to 5 scores, 10 on Enterprise; lead form routing on Enterprise; live chat and bots on Free",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-scores",
+      "claim": "Fit, engagement and combined scores; labels A1 to C3 where the letter is fit and the number engagement; score decay; contact scores are Marketing Hub, companies and deals Sales Hub; AI scores need Marketing Hub Enterprise; Professional or Enterprise needed",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool"
+    },
+    {
+      "id": "clay",
+      "claim": "Free plan at $0 with 100 data credits; Launch $167 a month billed yearly; Growth $446 billed yearly; Claygent, waterfalls, own API keys and unlimited users on every plan; job change and news signals from Launch; webhooks, HTTP API and CRM sync from Growth; no charge for empty results",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing"
+    },
+    {
+      "id": "qualified",
+      "claim": "No public prices, three plans; Premier has 250,000 web sessions and 2,500 active email contacts a month; Piper works by text, voice and video, email follow-up, meeting booking; handoff, MCP and API from Enterprise; Salesforce reporting; HubSpot and Marketo integrations",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/pricing and https://www.qualified.com/"
+    },
+    {
+      "id": "retell",
+      "claim": "Voice agents $0.07 to $0.44 a minute, 20 free concurrent calls, lowest setup $0.105 a minute in the calculator; drag-and-drop builder, simulation, warm transfer with transcript, own number, calendar and CRM",
+      "status": "supported",
+      "evidence": "https://www.retellai.com/pricing and https://www.retellai.com/use-cases/lead-qualification"
+    },
+    {
+      "id": "retell-math",
+      "claim": "600 minutes cost about $63",
+      "status": "math",
+      "evidence": "600 x $0.105 = $63"
+    },
+    {
+      "id": "fcc",
+      "claim": "AI-generated voices are 'artificial' under the TCPA, the US law that restricts robocalls",
+      "status": "supported",
+      "evidence": "https://docs.fcc.gov/public/attachments/DOC-400393A1.txt"
+    },
+    {
+      "id": "typeform",
+      "claim": "Free plan at $0 with 10 responses a month, branching, scores, calculations and custom endings; Basic $28 (100 responses) and Plus $56 (1,000), billed yearly; Growth Flow $266 with enrichment and Salesforce; Google Calendar and Calendly inside a form",
+      "status": "supported",
+      "evidence": "https://www.typeform.com/pricing and https://www.typeform.com/"
+    },
+    {
+      "id": "example",
+      "claim": "An example month of 300 demo requests: 120 fit, 60 unsure, 80 don't fit, 40 spam; at least 20 employees; test on 50 past customers; if ten are turned away; 15 reps; three to fifteen reps; two and two hundred employees",
+      "status": "example",
+      "evidence": "Sample workload worded as 'say' and 'an example month'"
+    },
+    {
+      "id": "example-time",
+      "claim": "60 leads at five minutes take five hours",
+      "status": "math",
+      "evidence": "60 x 5 = 300 minutes"
+    }
+  ]
+}

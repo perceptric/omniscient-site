@@ -1,0 +1,150 @@
+{
+  "evidence_scope": "Dripify's pricing, product and terms pages; pricing and product pages of the nine alternatives; LinkedIn help",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "dripify",
+      "claim": "Dripify Pro $79 monthly or $59 yearly; Advanced $99 or $79; Enterprise custom; one LinkedIn account a seat, so five reps need five seats; LinkedIn and email sequences on every plan; 1 or 5 email accounts; 100 email finder credits a month, valid 30 days, not rolled over; 1,000 more for $29; A/B testing, step analytics, team management, lead tagging and advanced protection on Advanced; up to 75 requests and 100+ messages a day; cloud sending; 7-day trial of Advanced without a card, nothing charged at the end; HubSpot, API, MCP",
+      "status": "supported",
+      "evidence": "https://dripify.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "dripify-product",
+      "claim": "Leads from posts, events and groups; ICP check; drag-and-drop builder; step analytics; up to 3 message variants",
+      "status": "supported",
+      "evidence": "https://dripify.com/ and https://dripify.com/linkedin-lead-generation (read December 31, 2026)"
+    },
+    {
+      "id": "dripify-terms",
+      "claim": "Monthly purchases are non-refundable; annual refundable within 24 hours if unused",
+      "status": "supported",
+      "evidence": "https://dripify.com/terms-and-conditions/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software (crawlers, bots, browser extensions, AI agents) that copies data, changes the site's appearance or automates activity; use can bring a degraded experience, restricted functionality or account restriction, and tools may stop working without notice; approved software and official APIs are allowed; asking for credentials or session tokens is a warning sign; Section 8.2 also bars using LinkedIn information obtained through third parties such as data aggregators without consent",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "lgm",
+      "claim": "La Growth Machine per identity in dollars: Basic $69 monthly or $58 yearly, Pro $138 or $115, Ultimate $207 or $173; invoiced in euros; Basic: LinkedIn, email, voice messages, AI messages, templates, 1,250 credits; Pro: calls, shared inbox, A/B testing, custom sequences, 2,000 credits; Ultimate: HubSpot and Pipedrive sync, 5,000 credits; 25 free teammates on Basic and Pro; advisor from 3 identities on Pro, launch check within 2 days; 9% off quarterly and 20% off yearly for 3 to 5 identities; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/ (US Dollars shown) (read December 31, 2026)"
+    },
+    {
+      "id": "lgm-product",
+      "claim": "Email if the invitation isn't accepted; stops on reply; slows LinkedIn activity for 24 hours if an account is restricted",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "waalaxy",
+      "claim": "Waalaxy Classic per user: Pro $19 monthly or $16 yearly, 300 invites a month; Advanced $39 or $32, 800 invites, API, Make, Zapier, n8n, live chat; Business $69 or $55, email sequences and 500 email finder credits; 25 credits on Pro and Advanced; replies within 48h on Pro; LinkedIn Inbox is a paid add-on; 14-day trial; CRM sync with 2,000+ tools; team workspace features",
+      "status": "supported",
+      "evidence": "https://www.waalaxy.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "waalaxy-product",
+      "claim": "99+ ready-to-use sequences; LinkedIn search, Sales Navigator, Recruiter Lite; Waalaxy AI is a separate agent product",
+      "status": "supported",
+      "evidence": "https://www.waalaxy.com/waalaxy-classic and https://www.waalaxy.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents, LinkedIn accounts $25 a month. LinkedIn requests and messages go out from the connected account or wait in To do. 800M+ professionals (more than 800 million). Unlimited outreach emails. MCP, API, about 100 apps. Website visitors. 14-day trial with 300 contacts, no card. No phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/ (read December 31, 2026), docs/omniscient-description.md"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The extension saves up to 10 people at a time, inserts a prepared message and leaves Send to the person",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read from the extension's own code (version 2.11)"
+    },
+    {
+      "id": "expandi",
+      "claim": "Expandi Solo $99 monthly or $79 yearly for 1 account; Studio $89 or $69 an account for 2 to 10; cloud-based, country-based dedicated IP, warm-up, limit ranges, A/B testing, AI messages, global inbox, shared campaigns, MCP and Signals Center in beta, image/GIF/video add-on; 7-day trial becomes a paid subscription; migration within 48 hours; Expandi Email is early access",
+      "status": "supported",
+      "evidence": "https://expandi.io/pricing/ and https://expandi.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "heyreach",
+      "claim": "HeyReach Growth $79 a sender for 1 to 9, $59 from 10 ($590 for 10), yearly $64 and $48; Agency $999 for 25 senders with own proxies and whitelabel; users are free; all LinkedIn actions, unified inbox, API, webhooks, workspaces, MCP on Growth; 14-day trial without a card; dedicated proxy on Growth; early stage program under $250,000 ARR and fewer than 5 people",
+      "status": "supported",
+      "evidence": "https://www.heyreach.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "heyreach-product",
+      "claim": "Requests, messages, InMails, voice notes, profile views, sender rotation; replies tagged by sentiment; 750M+ contacts; HubSpot and Salesforce; email runs through Instantly or Smartlead",
+      "status": "supported",
+      "evidence": "https://www.heyreach.io/ and https://www.heyreach.io/multichannel-outreach (read December 31, 2026)"
+    },
+    {
+      "id": "skylead",
+      "claim": "Skylead All-in-one $100 a seat a month: LinkedIn and email, unlimited email accounts, 100,000 emails a month, warm-up, email finder, B2B database, smart sequences, AI SDR included, unlimited campaigns; two months free on yearly billing; HubSpot, Pipedrive and Salesforce sync; 7-day trial without a card; A/B testing; agency offer from $999 for 25 seats as a first-year promotion",
+      "status": "supported",
+      "evidence": "https://skylead.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesforge",
+      "claim": "Salesforge Pro $48 for 1 user; Growth $96 with unlimited users and LinkedIn senders, 50,000 emails; unlimited mailboxes",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing (docs/blog-claims/lemlist-alternatives.json, read December 30, 2026; the page returned 403 on December 31, 2026)"
+    },
+    {
+      "id": "salesforge-li",
+      "claim": "LinkedIn and email in one sequence with conditions; pauses on reply; one inbox; HubSpot, Salesforce, Attio, folk and Pipedrive; Agent Frank sold separately",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/linkedin-automation (docs/blog-claims/lemlist-alternatives.json, read December 30, 2026)"
+    },
+    {
+      "id": "meetalfred",
+      "claim": "Meet Alfred: LinkedIn Only $59 monthly or $39 yearly, 1 seat, up to 3 active campaigns; Multi-Channel $69 or $49; Agency $79 or $59 with a 3-seat minimum, team inbox, white label, native Salesforce and HubSpot sync; one LinkedIn account a seat; 7-day trial without a card; LinkedIn, email and X; social post scheduling; Lead Finder 1,000 or 5,000 results; campaigns pause when the trial ends",
+      "status": "supported",
+      "evidence": "https://meetalfred.com/pricing and https://meetalfred.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedhelper",
+      "claim": "Linked Helper local storage: Standard $15 a month or $99 a year, Pro $45 a month or $297 a year; cloud storage: Standard $29.90, Pro $59.90 a month; runs on your own computer, which must be on; Standard caps of 20 a day for likes, group messages and event invites; 30+ action types; AI credits; 14-day trial without a card; 620 or 3,100 data credits a month",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "linkedhelper-risk",
+      "claim": "Settings 'cannot eliminate the risk of LinkedIn restrictions'; desktop app; exports profiles to CSV; HubSpot, Pipedrive, Close; built-in CRM; works from Sales Navigator searches, groups, events and posts",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "dripify-csv",
+      "claim": "CSV exporting, team dashboard, roles and permissions, lead inbox, InMail and skill endorsements",
+      "status": "supported",
+      "evidence": "https://dripify.com/features and https://dripify.com/linkedin-lead-generation (read December 31, 2026)"
+    },
+    {
+      "id": "lgm-credits",
+      "claim": "An email uses 5 credits; 1,250 credits is 250 emails",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $69 = $207 (Waalaxy Business, La Growth Machine Basic, Meet Alfred Multi-Channel); 3 x $71 = $213; 3 x $79 = $237 (Dripify Pro, HeyReach, Meet Alfred Agency); 3 x $99 = $297; 3 x $89 = $267; 3 x $100 = $300; 3 x $19 = $57; $297 - $267 = $30",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "diffs",
+      "claim": "$79 - $59 = $20; $79 - $19 = $60; $79 - $69 = $10; 500 / 100 = 5 times; $99 - $79 = $20; $100 - $99 = $1; $15 is about a fifth of $79; 10 x $59 = $590; 10 x $79 = $790; 3 x 150 = 450 contacts, half of the 300 invitations on Waalaxy Pro each",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "example",
+      "claim": "Three reps selling leadership training to HR managers, 150 requests each a month; a search for HR directors at companies with 200 to 1,000 staff; about 10 requests a day; a two-week trial campaign",
+      "status": "example",
+      "evidence": "Sample workload, worded as 'say', 'suppose' or 'if'"
+    }
+  ]
+}

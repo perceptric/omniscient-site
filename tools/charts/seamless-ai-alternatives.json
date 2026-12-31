@@ -1,0 +1,14 @@
+[{"file":"first-year-cost.svg","type":"bars","label":"Three reps, billed yearly","title":"What the first year costs","desc":"First-year cost for three reps: Snov.io Starter $441, Adapt Basic $990, Lusha Pro with an extra user $1,078, Apollo Basic $1,764, Clay Launch $2,004, Omniscient $2,124, UpLead Essentials for three accounts $2,664, ZoomInfo Starter from $3,000.","rows":[
+{"label":"Snov.io Starter","logo":"snov.io","value":441,"display":"$441"},
+{"label":"Adapt Basic","logo":"adapt.io","value":990,"display":"$990"},
+{"label":"Lusha Pro, 3 users","logo":"lusha.com","value":1078,"display":"$1,078"},
+{"label":"Apollo Basic","logo":"apollo.io","value":1764,"display":"$1,764"},
+{"label":"Clay Launch","logo":"clay.com","value":2004,"display":"$2,004"},
+{"label":"Omniscient","logo":"tryomniscient.com","value":2124,"display":"$2,124","hero":true},
+{"label":"UpLead, 3 accounts","logo":"uplead.com","value":2664,"display":"$2,664"},
+{"label":"ZoomInfo Starter","logo":"zoominfo.com","value":3000,"display":"$3,000+"}]},
+{"file":"leaving-plan.svg","type":"flow","label":"Work back from your renewal date","title":"A calm way to switch","desc":"Four steps in a row: find your renewal date, turn off renewal in writing, export what you paid for, and move the team before the term ends.","hero":3,"items":[
+{"icon":"calendar","name":"Find the date","text":"Check your order form and account"},
+{"icon":"mail","name":"Turn off renewal","text":"Keep the confirmation"},
+{"icon":"download","name":"Export contacts","text":"Use the credits you have left"},
+{"icon":"users","name":"Move the team","text":"Before the term ends"}]}]

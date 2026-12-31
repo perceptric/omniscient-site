@@ -1,0 +1,150 @@
+{
+  "evidence_scope": "Outreach pricing, product and support pages, and the pricing and product pages of the nine alternatives, read December 26 to 31, 2026; tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "outreach",
+      "claim": "Outreach: by quote, seats plus AI credits, no platform fee, support included; outreach.io redirects to outreach.ai; four packages: Amplify Essentials 10,000 credits, conversation intelligence and coaching, no multi-channel sequences listed; Core 25,000 with sequences, Revenue and Personalization agents; Plus 50,000 with deal management, live coaching cards and call scoring; Pro 100,000 with forecasting, scenario planner and territory management; Outreach Voice dialer on every package; mobile app; MCP; credits deducted per AI action",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "outreach2",
+      "claim": "Outreach sales engagement: sequences across email, LinkedIn, SMS and calls, out-of-office detection pauses a sequence, A/B testing with statistical significance, CRM sync, team insights for managers",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/platform/features/sales-engagement (read 2026-12-31)"
+    },
+    {
+      "id": "oexp",
+      "claim": "Outreach exports: prospects, accounts, opportunities, calls, tasks, sequence states, users and emails; templates and snippets can't be exported; files expire after seven days; 100,000 records per CSV; 200 for a direct download",
+      "status": "supported",
+      "evidence": "https://support.outreach.io/support/solutions/articles/159000426411 and https://support.outreach.io/support/solutions/articles/159000426222-how-to-export-prospect-records-from-outreach (read 2026-12-31)"
+    },
+    {
+      "id": "oseq",
+      "claim": "Outreach sequence exports: stats, prospects and replies; the prospect export has the sequence state and dates",
+      "status": "supported",
+      "evidence": "https://support.outreach.io/support/solutions/articles/159000426456 (read 2026-12-31)"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft: price by quote, per user, no platform fee, not based on credits or usage; quote starts with a 15-minute call; packages Engage IQ (Cadence, Rhythm, Workspaces and Tasks, Deals), Forecast IQ (Forecast, Inspect) and Revenue System; every package has Conversation Intelligence, CRM Sync, Analytics and MCP Read; per-seat add-ons: Account Research Agent, Sales Strategist Agent, Dialer & Messenger; managers can join live calls; onboarding consulting quoted as an upfront cost",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "salesloft2",
+      "claim": "Salesloft modules: Cadence, Rhythm, Conversation Intelligence, Deals, Clari Forecast, Inspect, Revenue Cadences, Analytics; cadence steps by email, phone and social; Buyer Identification Agent; templates library; mobile app",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/platform-overview and https://www.salesloft.com/platform/sales-engagement-software (read 2026-12-31)"
+    },
+    {
+      "id": "merger",
+      "claim": "Clari and Salesloft completed their merger on December 3, 2025; since September 2, 2026 the company and platform are called Salesloft; Clari Forecast keeps its name; other Clari capabilities continue under Salesloft; product integration is ongoing and workflows don't change immediately; clari.com goes to salesloft.com",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/clari-salesloft-merger, https://www.salesloft.com/company/newsroom/salesloft-unveils-unified-brand-identity and https://www.salesloft.com/company/newsroom/clari-salesloft-merger (read 2026-12-31)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free at $0; Basic $49 and Professional $79 a seat yearly, $65 and $99 monthly; 240 million contacts; email 1 credit, phone 8, credits shared and don't roll over; 2 sequences a team on Free, unlimited from Basic; A/B testing from Professional; US dialer on Basic and Professional at 1 credit per 30 seconds; Advanced Dialer add-on $119 a team a month billed yearly with international, parallel and power dialing and local presence; recordings 150 minutes on Free and Basic, 4,000 on Professional, 8,000 on Organization; no price for Organization; AI insights on calls from Professional; 1 mailbox a user on Basic, unlimited Google and Microsoft mailboxes on Professional; one plan for the whole account; single sign-on on the custom plan; per-user credit caps; 50 workflows on Professional; Salesforce and HubSpot; LinkedIn tasks; deal pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read in a browser 2026-12-31); LinkedIn tasks from docs/blog-claims/lemlist-alternatives.json"
+    },
+    {
+      "id": "gong",
+      "claim": "Gong: licenses per user plus a platform fee by number of users, no figures; integrations free",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "gong2",
+      "claim": "Gong Engage: flows across email, LinkedIn and calls, prioritized to-dos, AI Composer, dialer on web and mobile with local numbers, extension for Gmail, Outlook, Google Calendar and the CRM, dashboards that connect flows to pipeline, company-approved rulesets, Gong Enrich for contact gaps; works inside Salesforce",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform/sales-engagement-software (read 2026-12-31)"
+    },
+    {
+      "id": "gong3",
+      "claim": "Gong applications: Foundation, Engage, Forecast, Enable; captures customer interactions; agents for pipeline review, coaching and deal risk; 300+ integrations; Enable has AI role-play and a coaching inbox",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform and https://www.gong.io/platform/sales-enablement-software (read 2026-12-31)"
+    },
+    {
+      "id": "outplay",
+      "claim": "Outplay: Free for 1 user; Pro $4,999 a year for up to 10 users; Premium $7,999 a year for up to 30 users with 2,000 free calling minutes a month for the account and 20 US numbers; Enterprise custom; 10 free US numbers on Pro; 7-day trial, no card; multichannel automation, AI sales agent, AI CRM, A/B testing, centralized inbox, unlimited mailboxes and warm-up; LinkedIn automation listed as an add-on; Salesforce, HubSpot, Pipedrive, Zoho CRM, Dynamics 365; 2 to 3 days to get running; Dialer product",
+      "status": "supported",
+      "evidence": "https://outplay.ai/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "omni",
+      "claim": "Omniscient: one plan, $59 a seat a month yearly or $71 monthly; 500 verified contacts a seat, extra 4 cents each, a mobile number counts as 10 contacts, unused contacts stay and are shared; 1,000 AI credits; 1 LinkedIn account and 2 prospecting agents a seat; 808 million professionals; unlimited emails and mailboxes with daily limits; replies stop follow-ups; LinkedIn automatic or by hand; sorted replies; A/B/C testing; pipeline, timeline; website visitors; hiring signals; notes from Google Meet, Zoom and Teams transcripts; about 100 apps; MCP; import from HubSpot, Salesforce, Attio, Pipedrive or a file; roles, field permissions, single sign-on, SCIM, audit logs; 14-day trial, no card, 300 verified contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31, docs/omniscient-description.md)"
+    },
+    {
+      "id": "omnilim",
+      "claim": "Omniscient has no phone dialer, call recording bot or call coaching view, and is a newer product",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot Sales Hub: Free for 2 users; Starter from $20; Professional $90 to $100 a seat plus $1,500 onboarding; Enterprise from $150 plus $3,500 onboarding; sequences on Professional; conversation intelligence and forecasting on Professional; over 2,000 apps; view-only seats free; seats can't be reduced until renewal",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md and docs/blog-tool-facts.md, read December 26 to 31, 2026)"
+    },
+    {
+      "id": "hubseq",
+      "claim": "HubSpot sequences: up to 10 email templates, call, general, InMail and connection request tasks, unenrolls on reply or meeting booked, Sales Hub or Service Hub Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences (read 2026-12-31)"
+    },
+    {
+      "id": "nooks",
+      "claim": "Nooks: by quote; dialer with parallel dialing, spam protection and number rotation; call, email, SMS and social steps in sequencing; 100+ prebuilt signals; coaching with roleplay, scoring and live battlecards; virtual salesfloor with live listen-in and whisper; leaderboards; integrates with HubSpot and Salesforce, other CRMs by CSV upload for the dialer; dialer integrates with Outreach and Salesloft; says its sequencing fully replaces both; data providers need their own subscription",
+      "status": "supported",
+      "evidence": "https://www.nooks.ai/pricing and https://www.nooks.ai/ai-sequencing (read 2026-12-31)"
+    },
+    {
+      "id": "reply",
+      "claim": "Reply.io: Multichannel $89 a user a month billed yearly or $99 monthly, with email, 1 LinkedIn account a user, calls and SMS, unlimited active contacts, 5 mailboxes a user (10 on yearly), 50 live data credits; Email Volume from $49 yearly for 1,000 active contacts; LinkedIn $69 an account and calls and SMS $29 on the email plan; 14-day trial without LinkedIn and calling; WhatsApp semi-automated; warm-up; conditional sequences; centralized inbox; A/B testing; team performance report; HubSpot, Salesforce, Pipedrive; Jason AI SDR from $500 a month billed yearly; more than 1 billion B2B contacts; up to 30% off when switching",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "ample",
+      "claim": "Amplemarket: Startup $600 a month on an annual term with 2 users and 27,000 contacts a year (13,500 email credits a user) and 600 phone credits a user a year; Growth with 4 users and 140,000 contacts, and Elite with 10 users, custom; free trial on every plan; multichannel sequences, intent signals, Duo Copilot, dialer, parallel dialer, deliverability tools, job change alerts, MCP; dedicated customer success manager from Growth; more than 200 million mobile numbers",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit tools that perform actions automatically, under its User Agreement, and accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "twelve",
+      "claim": "12 reps a month: Outplay Premium $667, Omniscient $708, Apollo $948, Reply.io $1,068, HubSpot $1,080; 6,000 contacts",
+      "status": "math",
+      "evidence": "$7,999 / 12; 12 x $59; 12 x $79; 12 x $89; 12 x $90; 12 x 500"
+    },
+    {
+      "id": "outplaymath",
+      "claim": "Outplay per person: about $42 for ten on Pro, about $61 for eleven on Premium, about $22 for thirty; Amplemarket $7,200 a year",
+      "status": "math",
+      "evidence": "$4,999/12/10 = $41.66; $7,999/12/11 = $60.60; $7,999/12/30 = $22.22; 12 x $600"
+    },
+    {
+      "id": "team",
+      "claim": "12 reps selling warehouse equipment, 50 new people a week; teams of 10 to 30, 20 to 30, 11 or 12, 25 people",
+      "status": "example",
+      "evidence": "Sample team sizes"
+    },
+    {
+      "id": "shots",
+      "claim": "The company page shows a $36,000 proposal",
+      "status": "supported",
+      "evidence": "assets/blog/product/company-record.webp, docs/omniscient-description.md"
+    }
+  ]
+}

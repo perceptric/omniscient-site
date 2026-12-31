@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "Pricing and feature pages of Instantly and the nine tools, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "instantly",
+      "claim": "Instantly: Growth $47 with 1,000 contacts and 5,000 emails; Hypergrowth $107 with 25,000 and 125,000 and the CRM; Light Speed $358 with 100,000 and 500,000; yearly $37.60, $85.58, $286.30; lead credits from $47 separately; plan cards don't list LinkedIn",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing"
+    },
+    {
+      "id": "instantly-crm",
+      "claim": "Instantly CRM: email, calls, SMS and tasks in one inbox",
+      "status": "supported",
+      "evidence": "https://instantly.ai/crm"
+    },
+    {
+      "id": "instantly-li",
+      "claim": "Instantly's outreach page mentions LinkedIn sequences",
+      "status": "supported",
+      "evidence": "https://instantly.ai/outreach"
+    },
+    {
+      "id": "instantly-ws",
+      "claim": "Each Instantly workspace needs its own subscription; team invites and client portal from Hypergrowth; no combined dashboard",
+      "status": "supported",
+      "evidence": "https://help.instantly.ai/en/articles/6718773-manage-workspaces-and-team-members, https://help.instantly.ai/en/articles/8678006-agency-white-labeling and https://help.instantly.ai/en/articles/10575905-workspace-groups"
+    },
+    {
+      "id": "smartlead",
+      "claim": "Smartlead: Base $39 with 2,000 contacts and 6,000 emails; Pro $94 with 30,000 and 90,000; Unlimited Smart $174 with 150,000 emails, unlimited contacts, 50,000 verified emails; Unlimited Prime $379 with 500,000 emails, 3 clients and 3 SmartServers; 17% off yearly; client workspaces $29 each from Pro; verified emails $59 on Base and Pro; SmartServer $39; SmartDelivery from $49; dialer credits from $9; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.smartlead.ai/pricing"
+    },
+    {
+      "id": "saleshandy",
+      "claim": "Saleshandy: Starter $41 monthly or $34 yearly (1 user, 2,000 prospects, 6,000 emails, 1,500 credits); Pro $99 or $76 (10 users, 30,000, 100,000, 4,000); Scale $189 or $149 (200,000 emails, 8,000 credits); 852M+ (852 million) contacts; 1 credit an email, 6 a phone; 7-day trial; white label on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/pricing"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist: Email $69 monthly or $55 yearly, unlimited users, 50,000 emails; Multichannel $109 a user monthly or $87 yearly with LinkedIn, SMS and calls, 5 senders; 650M+ (650 million) database; enrichment $20 for 2,000 credits; 14-day trial; WhatsApp and power dialer are add-ons",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing"
+    },
+    {
+      "id": "salesforge",
+      "claim": "Salesforge: Pro $48, 1 user, 5,000 emails, 1 LinkedIn sender; Growth $96, unlimited users and LinkedIn senders, 50,000 emails, 1,000 credits; Agent Frank $499; 14-day trial; one LinkedIn profile uses 400 to 500 social actions a month",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly. 808 million professionals to search. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts 4 cents, credits 1 cent, LinkedIn accounts $25 a month. Unlimited outreach emails and mailboxes, up to three versions of an email, follow-ups stop on a reply, booking or unsubscribe. 14-day trial, no card, 300 verified contacts. No phone dialer, no newsletters. New mailboxes start at 20 emails a day",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/, read December 31, 2026"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: free $0 plan with 2 sequences per team, 75 credits, Gmail only; Basic $49 yearly or $65 monthly with 2,500 credits; Professional $79 or $99 with 4,000 credits, A/B testing and call recording; 240 million contacts, 30 million companies; email 1 credit, phone 8; credits expire; one plan for all seats",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "snov",
+      "claim": "Snov.io: Starter $49 or $36.75 yearly (1,500 credits, 5,000 recipients); Pro S $119 or $89.25 (5,000 credits, 25,000 recipients); LinkedIn slot $69; trial plan with 50 credits; unlimited seats and senders",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing"
+    },
+    {
+      "id": "hunter",
+      "claim": "Hunter: free $0 plan with 50 credits; Starter $49 or $34 yearly, 2,000 credits, 3 accounts; Growth $149 or $104, 10,000 credits, 10 accounts; Scale $299 or $209; 500 recipients per sequence on Free; found email 1 credit, verified 0.5",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing"
+    },
+    {
+      "id": "gmass",
+      "claim": "GMass: Standard $29.95 has no sequences; Premium $39.95 a month or $349 a year adds sequences, A/B testing, triggers, API; Professional $59.95 or $599 a year adds inbox rotation; unlimited emails and contacts",
+      "status": "supported",
+      "evidence": "https://www.gmass.co/pricing"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't allow unauthorized third-party software that automates activity, and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "google",
+      "claim": "Senders of more than 5,000 messages a day to Gmail need SPF, DKIM and DMARC and a spam rate below 0.3%",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/81126"
+    },
+    {
+      "id": "lemlist-credits",
+      "claim": "$20 a month buys 2,000 lemlist credits, about 400 email addresses; unused credits roll over",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing"
+    },
+    {
+      "id": "screenshot",
+      "claim": "The Omniscient screenshot shows 48 leads found and six to save",
+      "status": "example",
+      "evidence": "assets/blog/product/otto-find-leads.webp"
+    },
+    {
+      "id": "math",
+      "claim": "3 x $109 = $327; 4 x $65 = $260; 400 x 3 = 1,200 emails; Instantly $47 + $47 = $94; Smartlead $39 + $59 = $98; lemlist $69 + $20 = $89",
+      "status": "math",
+      "evidence": "Arithmetic on the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "One person contacts 400 new people a month; test campaign of about 50; a consultant writing to 30 people a week; five people with five LinkedIn profiles",
+      "status": "example",
+      "evidence": "Sample workload"
+    }
+  ]
+}

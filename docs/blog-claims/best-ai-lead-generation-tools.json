@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Pricing and product pages of the 9 vendors, read December 31, 2026; 11x and HubSpot's agent plan details from the December 30, 2026 readings in the shared logs; Omniscient from docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 monthly; 500 verified contacts a seat, 4 cents each extra; 1,000 AI credits a seat, 1 cent each extra; finding leads, sorting email and meeting briefs take no credits; 2 prospecting agents a seat with a monthly number; 808 million professionals; campaigns written by Otto from your mailbox; replies sorted; fit score follows fixed rules with reasons; answers show their source; MCP; 14-day trial, no card, no free plan; no website chat or phone agent in its feature list, no dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-shots",
+      "claim": "A draft about pricing for 80 more seats; a fit score of 92 with title, seniority and industry reasons",
+      "status": "supported",
+      "evidence": "assets/blog/product/otto-email-draft.webp and extension-fit-score.webp; docs/omniscient-description.md"
+    },
+    {
+      "id": "clay",
+      "claim": "Free $0 with 100 data credits and 500 actions a month; Flex $50; Launch $167 billed yearly; Growth $446 billed yearly with CRM sync; Claygent, 150+ providers, waterfalls and unlimited users on every plan; phones from Flex; signals from Launch; credits and actions counted separately",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 31, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "claygent",
+      "claim": "Claygent researches the web and shows a reasoning trace",
+      "status": "supported",
+      "evidence": "https://www.clay.com/claygent (read December 31, 2026, docs/blog-claims/best-sales-tools.json)"
+    },
+    {
+      "id": "unify",
+      "claim": "Free up to 3 seats; Base $20 and Pro $60 a seat billed monthly; Business custom; 1.1 billion people and 65 million companies; chat prospecting and click-to-call on every plan; lookup and hiring or job change signals from Base; read-only sync on Pro, two-way on Business; automated plays on Business; hard cap on credits",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing (read December 31, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "unify-home",
+      "claim": "40+ data sources; list, research and sequence of email, calls and social in one chat; learns from your website, docs and past campaigns",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free $0; Basic $49 and Professional $79 a seat billed yearly; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; AI lead scoring and A/B testing on Professional; Apollo suggests Professional for teams that need AI features; credits reset each cycle",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-agents",
+      "claim": "240 million+ contacts; Lead Discovery sends a list to approve; Sequence Creation drafts from the context center; Sequence Optimization proposes one fix at a time; AI Context Center; works in Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-agent",
+      "claim": "Prospecting agent $1 per lead it recommends; monitors funding rounds, leadership changes and site visits; scores against the ideal customer; sources contacts; drafts in the rep's voice; Agent builder",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-agent-plan",
+      "claim": "From Starter, paid with HubSpot Credits; review and autonomous modes; contacts sourced through ZoomInfo, Apollo and others",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent (read December 30, 2026, docs/blog-claims/best-prospecting-tools.json)"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Starter $20 a seat a month; Breeze Assistant on the free plan; unused HubSpot Credits expire",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 31, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "commonroom",
+      "claim": "Essential $2,500 a month billed annually with 5 seats, 100,000 contacts and 1,000 website identifications a month; larger plans custom; MCP on every plan; GitHub, Slack, Discord and LinkedIn sources",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/pricing/ (read December 31, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "roomie",
+      "claim": "RoomieAI prioritizes overnight, ranks accounts and people, researches, drafts with human review, sends a daily email and answers questions; it supports sellers and doesn't replace them",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/product/roomie-ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-price",
+      "claim": "Talk to sales for Ava, Aaron or both; Salesforce and HubSpot sync and a customer success manager on every plan; Ava reaches email, LinkedIn and paid ads, and reps call from the dialer",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-ava",
+      "claim": "Ava searches 300 million+ contacts, uses signals such as hiring and funding, writes each email, handles replies and books meetings; autonomous by default, with approval before sending, budget caps, tone, length, channel and reply settings; queues leads to the dialer",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/ai-sales-agent (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-aaron",
+      "claim": "Aaron identifies visitors, answers by text or video, qualifies, books meetings and hands over to a rep; shared context between agents",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "11x",
+      "claim": "Voice agent calls back in under 60 seconds after a form, 24/7, qualifies, books or transfers, follows up by phone, text, email and WhatsApp, with a recording, transcript and assessment; outbound agent with 400 million contacts; reps make outbound calls; review or autopilot; Salesforce, HubSpot, Pipedrive and Zoho; simulated test calls",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/inbound, https://www.11x.ai/outbound, https://www.11x.ai/ and https://www.11x.ai/platform/outreach-workflows/consented-outbound-calling (read December 30, 2026, docs/blog-claims/11x-review.json)"
+    },
+    {
+      "id": "11x-terms",
+      "claim": "No public price, the demo form asks for monthly call volume; prepaid credits are non-refundable and service stops at zero; the customer is responsible for consent",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/demo and https://www.11x.ai/legal/terms (read December 30, 2026, docs/blog-claims/11x-review.json)"
+    },
+    {
+      "id": "qualified",
+      "claim": "Premier, Enterprise and Ultimate, all through sales; Premier has 250,000 web sessions and 2,500 active email contacts a month; text, voice and video, email conversations and meeting booking; agent handoff, MCP and API from Enterprise; Salesforce and 20+ systems; routing and Salesforce reporting on all plans; the page is copyright Salesforce",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "qualified-home",
+      "claim": "Piper greets visitors, captures and qualifies leads, books meetings and follows up by email",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that automates activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "5 x $79 = $395; 200 x $1 = $200; 12 x $2,500 = $30,000; 40 - 34 = 6, 34 - 30 = 4, 30 - 27 = 3, 27 - 22 = 5; 80 / 22 = 3.6 minutes",
+      "status": "math",
+      "evidence": "sums from the prices and the example"
+    },
+    {
+      "id": "example",
+      "claim": "Temperature sensors for food distributors with 50 to 500 employees; 40 leads, 34, 30, 27 and 22; 80 minutes; 1 in 5; 200 companies overnight; 100 websites; 150 distributors; 50 distributors; first 100 emails; three inquiries a day; 9 p.m.",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say' and 'if'"
+    }
+  ]
+}

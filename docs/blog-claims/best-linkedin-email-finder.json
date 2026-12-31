@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "LinkedIn's help page on prohibited software, the eight vendors' own pricing and extension pages, Hunter's help center, tryomniscient.com, docs/omniscient-description.md, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software, including browser extensions, that copies data, changes the site's look or automates activity; automatic copying of profile or contact information and tools that ask for a login or session tokens are named; accounts risk restriction; approved APIs are permitted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "hunter",
+      "claim": "Hunter replaced its LinkedIn integration with name and company search to comply with LinkedIn's terms",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/16309100-integrations-faqs"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Omniscient: $59 a seat a month billed yearly or $71 monthly, one plan; 500 verified contacts a seat; a mobile uses 10 contacts; LinkedIn requests and messages can be automatic; unlimited emails; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-ext",
+      "claim": "Extension: LinkedIn, Sales Navigator, Gmail and company sites; up to 10 people a click (ten); fit score out of 100; record with emails, meetings and deals; acts on click, never scrolls, visits profiles or presses Send, adds nothing to LinkedIn's pages; Insert for LinkedIn messages; not in the Chrome Web Store, added by hand; no dialer",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (extension section, read December 30, 2026) and https://tryomniscient.com/product/chrome-extension/"
+    },
+    {
+      "id": "omni-shot",
+      "claim": "Screenshots with sample data: a fit score of 92; ten people, nine ticked",
+      "status": "example",
+      "evidence": "assets/blog/product/extension-filled-in.webp and extension-search-list.webp"
+    },
+    {
+      "id": "skrapp",
+      "claim": "Skrapp: Free $0 with 50 credits; Professional list price $39 a month for 2,000 credits and 2 users, New Year discount until January 7; LinkedIn, Sales Navigator and Recruiter on Free; multi-page enrichment, auto-connect, exports and CRM sync from Professional; Valid and Catch-all results use a credit; credits roll over and stay after cancelling",
+      "status": "supported",
+      "evidence": "https://skrapp.io/pricing"
+    },
+    {
+      "id": "skrapp-li",
+      "claim": "Skrapp's sidebar shows the email, status, confidence score, role and seniority",
+      "status": "supported",
+      "evidence": "https://skrapp.io/linkedin"
+    },
+    {
+      "id": "wiza",
+      "claim": "Wiza: Free 20 emails and 5 phone numbers; Starter $49 a user with 100 emails and 100 phone numbers, extra $0.15 and $0.35; Email $83 billed $990 a year with unlimited one-by-one lookups; 3+ users custom, billed annually; Risky emails free; no rollover; CRM integrations from Starter",
+      "status": "supported",
+      "evidence": "https://wiza.co/pricing"
+    },
+    {
+      "id": "wiza-ext",
+      "claim": "Wiza's side panel works on LinkedIn profiles and shows CRM fields; company websites in beta",
+      "status": "supported",
+      "evidence": "https://wiza.co/product/wiza-anywhere"
+    },
+    {
+      "id": "wiza-day",
+      "claim": "100 emails a month is about five a working day",
+      "status": "math",
+      "evidence": "100 / 20 working days = 5"
+    },
+    {
+      "id": "kaspr",
+      "claim": "Kaspr: Free plan $0 with 5 phone credits; Starter $49 a user a month yearly or $65 monthly, unlimited B2B email credits under a fair use policy, 100 phone credits, 5 direct email credits; Business $79 yearly with 200 phone credits and Recruiter Lite; Sales Navigator from Starter; shared credits; enrich from LinkedIn search and CSV; HubSpot, Salesforce, Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing"
+    },
+    {
+      "id": "kaspr-ext",
+      "claim": "Kaspr's widget pops up on LinkedIn profiles with a preview; you sync Kaspr with your personal LinkedIn account; European data is promoted first",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/linkedin-chrome-extension"
+    },
+    {
+      "id": "surfe",
+      "claim": "Surfe: Free 20 emails and 5 mobiles; Essential $49 monthly or $39 yearly a user, 150 emails and 50 mobiles, CRM sync; Pro $89 monthly, 1,000 emails and 100 mobiles; free email validation; nothing found, nothing charged",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/pricing"
+    },
+    {
+      "id": "surfe-ext",
+      "claim": "Surfe searches more than 20 sources; works with Salesforce, HubSpot, Pipedrive and Copper; create deals, templates, tasks, similar profiles, list export with enrichment",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/chrome-extension"
+    },
+    {
+      "id": "surfe-team",
+      "claim": "Five Surfe Pro users on monthly billing pay $445",
+      "status": "math",
+      "evidence": "5 x $89 = $445"
+    },
+    {
+      "id": "lusha",
+      "claim": "Lusha: Free 40 credits; Starter $49.90 monthly or $37.45 yearly, 400 credits, 1 user; Pro $69.90, 2 users; email 1 credit, phone 5; LinkedIn, CRM, website and Gmail extension, bulk reveal, CRM export and signals on every plan; CRM auto-sync from Premium; rollover on monthly Pro and Premium only",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/"
+    },
+    {
+      "id": "lusha-ext",
+      "claim": "Lusha says its extension uses its own database and doesn't scrape LinkedIn; works on Sales Navigator and supported company sites",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/lusha-extension/"
+    },
+    {
+      "id": "lusha-phones",
+      "claim": "400 credits are 80 phone numbers",
+      "status": "math",
+      "evidence": "400 / 5 = 80"
+    },
+    {
+      "id": "contactout",
+      "claim": "ContactOut: Free 5 emails a day; Email $49 a month shown against a crossed-out $99, unlimited emails under a fair use policy, 300 exports, campaigns; Email + Phone $99; 1 user per company; ATS on Team",
+      "status": "supported",
+      "evidence": "https://contactout.com/pricing"
+    },
+    {
+      "id": "contactout-ext",
+      "claim": "ContactOut: 150 million personal emails and 200 million work emails; LinkedIn, company websites, bulk reveal",
+      "status": "supported",
+      "evidence": "https://contactout.com/chrome-extension"
+    },
+    {
+      "id": "contactout-month",
+      "claim": "Five a day is about 100 a working month",
+      "status": "math",
+      "evidence": "5 x 20 working days = 100"
+    },
+    {
+      "id": "getprospect",
+      "claim": "GetProspect: Free 50 emails; Starter $49 a month; unlimited teammates; phone $0.12; unverifiable results free; credits roll over for one period; CRM and API on all plans. The page gives two different monthly allowances for the $49 plan, so the post gives neither",
+      "status": "supported",
+      "evidence": "https://getprospect.com/pricing"
+    },
+    {
+      "id": "getprospect-ext",
+      "claim": "GetProspect's extension works on profiles, search, Sales Navigator, groups and company websites; bulk saving has a daily limit. The page disagrees with itself on whether it visits profiles, so the post does not say",
+      "status": "supported",
+      "evidence": "https://getprospect.com/linkedIn-email-finder-chrome-extension"
+    },
+    {
+      "id": "workload",
+      "claim": "Seven people a working day, 140 a month",
+      "status": "example",
+      "evidence": "7 x 5 = 35 a week, 35 x 4 = 140 a month"
+    },
+    {
+      "id": "chart",
+      "claim": "Skrapp $39, ContactOut $49, GetProspect $49, Surfe $49, Lusha $49.90, Wiza $55, Kaspr $65, Omniscient $71",
+      "status": "math",
+      "evidence": "smallest monthly plan covering 140: Wiza $49 + 40 x $0.15 = $55"
+    },
+    {
+      "id": "routine",
+      "claim": "About 20 minutes a day; \"after thirty profiles\"",
+      "status": "example",
+      "evidence": "A suggested pace"
+    }
+  ]
+}

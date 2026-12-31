@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Pricing and product pages of the nine vendors, read December 26 to 31, 2026; tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "outreach",
+      "claim": "Outreach: by quote, seats plus AI credits, no platform fee, support included; outreach.io redirects to outreach.ai; four packages: Amplify Essentials 10,000 credits, conversation intelligence and coaching, no multi-channel sequences listed; Core 25,000 with sequences, Revenue and Personalization agents; Plus 50,000 with deal management, live coaching cards and call scoring; Pro 100,000 with forecasting, scenario planner and territory management; Outreach Voice dialer on every package; mobile app; MCP; credits deducted per AI action",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "outreach2",
+      "claim": "Outreach sales engagement: sequences across email, LinkedIn, SMS and calls, out-of-office detection pauses a sequence, A/B testing with statistical significance, CRM sync, team insights for managers",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/platform/features/sales-engagement (read 2026-12-31)"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft: price by quote, per user, no platform fee, not based on credits or usage; quote starts with a 15-minute call; packages Engage IQ (Cadence, Rhythm, Workspaces and Tasks, Deals), Forecast IQ (Forecast, Inspect) and Revenue System; every package has Conversation Intelligence, CRM Sync, Analytics and MCP Read; per-seat add-ons: Account Research Agent, Sales Strategist Agent, Dialer & Messenger; managers can join live calls; onboarding consulting quoted as an upfront cost",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "salesloft2",
+      "claim": "Salesloft modules: Cadence, Rhythm, Conversation Intelligence, Deals, Clari Forecast, Inspect, Revenue Cadences, Analytics; cadence steps by email, phone and social; Buyer Identification Agent; templates library; mobile app",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/platform-overview and https://www.salesloft.com/platform/sales-engagement-software (read 2026-12-31)"
+    },
+    {
+      "id": "merger",
+      "claim": "Clari and Salesloft completed their merger on December 3, 2025; since September 2, 2026 the company and platform are called Salesloft; Clari Forecast keeps its name; other Clari capabilities continue under Salesloft; product integration is ongoing and workflows don't change immediately; clari.com goes to salesloft.com",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/clari-salesloft-merger, https://www.salesloft.com/company/newsroom/salesloft-unveils-unified-brand-identity and https://www.salesloft.com/company/newsroom/clari-salesloft-merger (read 2026-12-31)"
+    },
+    {
+      "id": "gong",
+      "claim": "Gong: licenses per user plus a platform fee by number of users, no figures; integrations free",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "gong2",
+      "claim": "Gong Engage: flows across email, LinkedIn and calls, prioritized to-dos, AI Composer, dialer on web and mobile with local numbers, extension for Gmail, Outlook, Google Calendar and the CRM, dashboards that connect flows to pipeline, company-approved rulesets, Gong Enrich for contact gaps; works inside Salesforce",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform/sales-engagement-software (read 2026-12-31)"
+    },
+    {
+      "id": "gong3",
+      "claim": "Gong applications: Foundation, Engage, Forecast, Enable; captures customer interactions; agents for pipeline review, coaching and deal risk; 300+ integrations; Enable has AI role-play and a coaching inbox",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform and https://www.gong.io/platform/sales-enablement-software (read 2026-12-31)"
+    },
+    {
+      "id": "nooks",
+      "claim": "Nooks: by quote; dialer with parallel dialing, spam protection and number rotation; call, email, SMS and social steps in sequencing; 100+ prebuilt signals; coaching with roleplay, scoring and live battlecards; virtual salesfloor with live listen-in and whisper; leaderboards; integrates with HubSpot and Salesforce, other CRMs by CSV upload for the dialer; dialer integrates with Outreach and Salesloft; says its sequencing fully replaces both; data providers need their own subscription",
+      "status": "supported",
+      "evidence": "https://www.nooks.ai/pricing and https://www.nooks.ai/ai-sequencing (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot Sales Hub: Free for 2 users; Starter from $20; Professional $90 to $100 a seat plus $1,500 onboarding; Enterprise from $150 plus $3,500 onboarding; sequences on Professional; conversation intelligence and forecasting on Professional; over 2,000 apps; view-only seats free; seats can't be reduced until renewal",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md and docs/blog-tool-facts.md, read December 26 to 31, 2026)"
+    },
+    {
+      "id": "hubseq",
+      "claim": "HubSpot sequences: up to 10 email templates, call, general, InMail and connection request tasks, unenrolls on reply or meeting booked, Sales Hub or Service Hub Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences (read 2026-12-31)"
+    },
+    {
+      "id": "sfse",
+      "claim": "Salesforce Sales Engagement: $50 a user a month billed annually; cadences, work queue, lead scoring, Einstein Conversation Insights, Einstein Activity Capture, Prospecting Center, Buyer Assistant; some Sales Cloud editions already include Sales Engagement products",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/engagement-platform/pricing/ and https://www.salesforce.com/sales/engagement-platform/ (read 2026-12-31)"
+    },
+    {
+      "id": "sfse2",
+      "claim": "Salesforce Sales Engagement: cadence builder with email, connection request and call tasks, email templates and tracking, call transcripts and snippets, playlists of good calls, activity dashboard",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/engagement-platform/ (read 2026-12-31)"
+    },
+    {
+      "id": "ample",
+      "claim": "Amplemarket: Startup $600 a month on an annual term with 2 users and 27,000 contacts a year (13,500 email credits a user) and 600 phone credits a user a year; Growth with 4 users and 140,000 contacts, and Elite with 10 users, custom; free trial on every plan; multichannel sequences, intent signals, Duo Copilot, dialer, parallel dialer, deliverability tools, job change alerts, MCP; dedicated customer success manager from Growth; more than 200 million mobile numbers",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free at $0; Basic $49 and Professional $79 a seat yearly, $65 and $99 monthly; 240 million contacts; email 1 credit, phone 8, credits shared and don't roll over; 2 sequences a team on Free, unlimited from Basic; A/B testing from Professional; US dialer on Basic and Professional at 1 credit per 30 seconds; Advanced Dialer add-on $119 a team a month billed yearly with international, parallel and power dialing and local presence; recordings 150 minutes on Free and Basic, 4,000 on Professional, 8,000 on Organization; no price for Organization; AI insights on calls from Professional; 1 mailbox a user on Basic, unlimited Google and Microsoft mailboxes on Professional; one plan for the whole account; single sign-on on the custom plan; per-user credit caps; 50 workflows on Professional; Salesforce and HubSpot; LinkedIn tasks; deal pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read in a browser 2026-12-31); LinkedIn tasks from docs/blog-claims/lemlist-alternatives.json"
+    },
+    {
+      "id": "omni",
+      "claim": "Omniscient: one plan, $59 a seat a month yearly or $71 monthly; 500 verified contacts a seat, extra 4 cents each, a mobile number counts as 10 contacts, unused contacts stay and are shared; 1,000 AI credits; 1 LinkedIn account and 2 prospecting agents a seat; 808 million professionals; unlimited emails and mailboxes with daily limits; replies stop follow-ups; LinkedIn automatic or by hand; sorted replies; A/B/C testing; pipeline, timeline; website visitors; hiring signals; notes from Google Meet, Zoom and Teams transcripts; about 100 apps; MCP; import from HubSpot, Salesforce, Attio, Pipedrive or a file; roles, field permissions, single sign-on, SCIM, audit logs; 14-day trial, no card, 300 verified contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31, docs/omniscient-description.md)"
+    },
+    {
+      "id": "omnilim",
+      "claim": "Omniscient has no phone dialer, call recording bot or call coaching view, and is a newer product",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "seats",
+      "claim": "25 seats a month: Salesforce $1,250, Omniscient $1,475, Apollo $1,975, HubSpot $2,250; 12,500 contacts; Amplemarket Startup $300 a user",
+      "status": "math",
+      "evidence": "25 x $50; 25 x $59; 25 x $79; 25 x $90; 25 x 500; $600 / 2"
+    },
+    {
+      "id": "team",
+      "claim": "22 reps and three managers selling payroll software; teams of ten, fifteen, 15 to 30, 20 or more; a team of 30",
+      "status": "example",
+      "evidence": "Sample team sizes"
+    },
+    {
+      "id": "pilot",
+      "claim": "30-day pilot, two teams of four, days 1 to 25, 80% of steps on time by week three, two or three manager hours; credits gone by the 10th",
+      "status": "example",
+      "evidence": "Suggested plan and targets, worded as guidance"
+    }
+  ]
+}

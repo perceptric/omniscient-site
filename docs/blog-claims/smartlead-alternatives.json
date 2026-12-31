@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Pricing, agency and help pages of Smartlead and the nine tools, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "smartlead",
+      "claim": "Smartlead: Base $39 with 2,000 contacts and 6,000 emails; Pro $94 with 30,000 and 90,000; Unlimited Smart $174 with 150,000 emails, unlimited contacts, 50,000 verified emails; Unlimited Prime $379 with 500,000 emails, 3 clients and 3 SmartServers; 17% off yearly; client workspaces $29 each from Pro; verified emails $59 on Base and Pro; SmartServer $39; SmartDelivery from $49; dialer credits from $9; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.smartlead.ai/pricing"
+    },
+    {
+      "id": "quickmail",
+      "claim": "QuickMail: Starter $49 (1,000 contacts, 5,000 emails), Growth $99 (25,000, 100,000), Agency $299 with 2 client workspaces, then $49 each, 100,000 contacts, 500,000 emails; unlimited senders, LinkedIn accounts and team; 14-day trial with card",
+      "status": "supported",
+      "evidence": "https://quickmail.com/pricing"
+    },
+    {
+      "id": "manyreach",
+      "claim": "Manyreach: Business $79 with 150,000 credits and 1 private IP; Agency $299 with 500,000 credits and 3 private IPs; 10,000 credits $99; white label $29 for 1 client, $99 for 5, $199 unlimited; extra IP $29; 250 free credits; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.manyreach.com/pricing and https://www.manyreach.com/product/whitelabel"
+    },
+    {
+      "id": "woodpecker",
+      "claim": "Woodpecker monthly: Email $39 for 5,000 emails, $79 for 50,000, $119 for 100,000, $219 for 250,000; Multichannel $68; integrations and API $20; Agency Panel $27 per active client, white label $5 more; 3 warm-ups then $5 each; trial 14 days or 500 emails",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/, read in a browser December 31, 2026"
+    },
+    {
+      "id": "emailbison",
+      "claim": "EmailBison: $599 a month, 500,000 emails, unlimited workspaces, users and leads",
+      "status": "supported",
+      "evidence": "https://emailbison.com/pricing"
+    },
+    {
+      "id": "plusvibe",
+      "claim": "PlusVibe: Personal $37 (25,000 emails, 30,000 leads), Business $77 (150,000, 100,000), Agency from $497 (500,000+); 14-day trial with 1,000 emails and 3 inboxes",
+      "status": "supported",
+      "evidence": "https://plusvibe.ai/plans and https://plusvibe.ai/agencies"
+    },
+    {
+      "id": "saleshandy",
+      "claim": "Saleshandy: Starter $41 monthly or $34 yearly (1 user, 2,000 prospects, 6,000 emails, 1,500 credits); Pro $99 or $76 (10 users, 30,000, 100,000, 4,000); Scale $189 or $149 (200,000 emails, 8,000 credits); 852M+ (852 million) contacts; 1 credit an email, 6 a phone; 7-day trial; white label on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.saleshandy.com/pricing"
+    },
+    {
+      "id": "instantly",
+      "claim": "Instantly: Growth $47 with 1,000 contacts and 5,000 emails; Hypergrowth $107 with 25,000 and 125,000 and the CRM; Light Speed $358 with 100,000 and 500,000; yearly $37.60, $85.58, $286.30; lead credits from $47 separately; plan cards don't list LinkedIn",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing"
+    },
+    {
+      "id": "instantly-crm",
+      "claim": "Instantly CRM: email, calls, SMS and tasks in one inbox",
+      "status": "supported",
+      "evidence": "https://instantly.ai/crm"
+    },
+    {
+      "id": "instantly-ws",
+      "claim": "Each Instantly workspace needs its own subscription; team invites and client portal from Hypergrowth; no combined dashboard",
+      "status": "supported",
+      "evidence": "https://help.instantly.ai/en/articles/6718773-manage-workspaces-and-team-members, https://help.instantly.ai/en/articles/8678006-agency-white-labeling and https://help.instantly.ai/en/articles/10575905-workspace-groups"
+    },
+    {
+      "id": "reply",
+      "claim": "Reply.io: Email Volume from $59 a month or $49 yearly for 1,000 active contacts; LinkedIn $69 an account; calls and SMS $29; Multichannel $99 a user monthly or $89 yearly with 1 LinkedIn account; 5 mailboxes monthly; 50 data credits; 14-day trial without LinkedIn and call automation; AI SDR from $500 billed yearly, $800 monthly",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/"
+    },
+    {
+      "id": "reply-agency",
+      "claim": "Reply.io agency plan $499 a month billed yearly or $857 monthly on the agency page, while the main pricing page says from $210; unlimited users and workspaces, 25,000 active contacts, 10 LinkedIn profiles monthly or 30 yearly",
+      "status": "supported",
+      "evidence": "https://reply.io/agency-pricing/ and https://reply.io/pricing/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly. 808 million professionals to search. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts 4 cents, credits 1 cent, LinkedIn accounts $25 a month. Unlimited outreach emails and mailboxes, up to three versions of an email, follow-ups stop on a reply, booking or unsubscribe. 14-day trial, no card, 300 verified contacts. No phone dialer, no newsletters. New mailboxes start at 20 emails a day",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/, read December 31, 2026"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't allow unauthorized third-party software that automates activity, and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "google",
+      "claim": "Senders of more than 5,000 messages a day to Gmail need SPF, DKIM and DMARC and a spam rate below 0.3%",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/81126"
+    },
+    {
+      "id": "agency-pages",
+      "claim": "Agency features: QuickMail dashboard, access and change log; Manyreach client credit balances; PlusVibe portal and app; Saleshandy unlimited clients; EmailBison isolated workspaces",
+      "status": "supported",
+      "evidence": "https://quickmail.com/agencies, https://www.manyreach.com/solution/agencies, https://plusvibe.ai/agencies, https://www.saleshandy.com/agency, https://emailbison.com"
+    },
+    {
+      "id": "reply-mailboxes",
+      "claim": "Reply.io agency plan: up to 200 mailboxes, $5,988 billed annually, free white label with annual billing",
+      "status": "supported",
+      "evidence": "https://reply.io/agency-pricing/"
+    },
+    {
+      "id": "screenshot",
+      "claim": "Omniscient record shows a $36,000 deal",
+      "status": "example",
+      "evidence": "assets/blog/product/company-record.webp"
+    },
+    {
+      "id": "math",
+      "claim": "10 x $29 = $290; $94 + $290 = $384; $79 + $199 = $278; $119 + 10 x $27 = $389; $299 + 8 x $49 = $691; 10 x $107 = $1,070; $497 - $77 = $420; 10 x $5 = $50; $384 / 10 = about $38; $691 / 10 = about $69; $69 - $38 = $31; 4,000 / 10 = 400; 2 x $71 = $142; 2,000 x 3 = 6,000 emails a client, 60,000 in all, 20,000 contacts",
+      "status": "math",
+      "evidence": "Arithmetic on the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "10 clients with 2,000 new people a month; 15 or 20 clients; a client with 20 mailboxes; March 8 in the sample note",
+      "status": "example",
+      "evidence": "Sample agency"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Pricing and product pages of the 10 vendors, read December 31, 2026 in a browser; Instantly's lead database from its December 30, 2026 reading; Omniscient from docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "hubspot-price",
+      "claim": "Free $0 for up to 2 users; Starter $20 a seat, lower for new customers; Professional $90 to $100 a seat plus $1,500 onboarding; sequences on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-crm",
+      "claim": "Free CRM with 1,000 contacts and no end date, forms, live chat, chatbots, meeting links, more than 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-forms",
+      "claim": "Drag-and-drop form builder with a free version; everyone who fills in a form is added to the CRM; chatbots qualify leads and book meetings; email marketing and ads tools",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/marketing/forms (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-pages",
+      "claim": "Free landing page builder with mobile-optimized templates",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/marketing/landing-pages (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 monthly; 500 verified contacts a seat, 4 cents each extra; 2 prospecting agents a seat; 808 million professionals; unlimited emails; Market Signals; website visitors; CRM with email and calendar sync; unused contacts stay; 14-day trial, no card, no free plan; no newsletters; LinkedIn steps automatic or by hand; no landing pages, popups or live chat in its feature list",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-shots",
+      "claim": "Screenshots show 48 leads with six named, and five visiting companies with 14 pages in 4 visits for Brightline Freight",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and assets/blog/product/otto-find-leads.webp, website-visitors.webp"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that automates activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free $0; Basic $49 a seat billed yearly or $65 monthly; Free 75 credits a month, Basic 2,500; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; warm-up, CRM integrations and US dialer from Basic; A/B testing from Professional; one plan for the whole account; credits reset each cycle; Free sends from Gmail only",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-data",
+      "claim": "240 million+ contacts and 30 million+ companies; Lead Discovery sends a list to approve",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadfeeder",
+      "claim": "Lite €0 with 100 companies a month, 7-day history, unlimited users, free forever; Discover from €79 and Activate from €369 a month billed annually; alerts and CRM sync from Discover; verified emails and phones, intent filters and display ads from Activate; channel, campaign and page reports",
+      "status": "supported",
+      "evidence": "https://www.leadfeeder.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadfeeder-what",
+      "claim": "Shows the companies behind anonymous visits after you add a script",
+      "status": "supported",
+      "evidence": "https://www.leadfeeder.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadpages",
+      "claim": "Pro $29, Business $49, Grow $99, Optimize $199 billed monthly; 25, 50 and unlimited pages; traffic unlimited on every plan; custom domain on every plan; lead enrichment from Business; A/B testing from Grow; Smart Traffic on Optimize; 1 editing seat on Business and Grow, 3 on Optimize; free trial on monthly plans; the holiday price covers the first year only",
+      "status": "supported",
+      "evidence": "https://www.leadpages.com/pricing (monthly and annual views, read December 31, 2026)"
+    },
+    {
+      "id": "typeform",
+      "claim": "Free 10 responses a month with unlimited forms and logic; Basic $28 with 100 responses, Plus $56 with 1,000, Business $91, Growth Flow $266, all billed yearly; branding removed from Plus; drop-off rates on Business; enrichment and email or SMS follow-ups on Growth Flow; HubSpot, Salesforce, Slack and Calendly connections",
+      "status": "supported",
+      "evidence": "https://www.typeform.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "tidio",
+      "claim": "Free with 50 conversations a month and 10 seats; Starter human only $24 a month billed annually; Starter with Lyro $33 for 50 conversations; Plus from $300; Flows add-on $24, 100 Flows visitors included; Lyro for sales on Plus and Premium; live visitors list from Starter; an unanswered chat doesn't count",
+      "status": "supported",
+      "evidence": "https://www.tidio.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "tidio-what",
+      "claim": "Live chat, email, Instagram, Messenger and WhatsApp in one inbox; Lyro answers from your data and hands over",
+      "status": "supported",
+      "evidence": "https://www.tidio.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "optinmonster",
+      "claim": "Basic $9 a month, $108 billed for the first year, renews at $210; Pro $37, renews at $870; views 2,500, 10,000 and 25,000; 700+ templates; page and scroll triggers on every plan; A/B testing from Plus; exit intent from Pro; 14-day refund",
+      "status": "supported",
+      "evidence": "https://optinmonster.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "optinmonster-sites",
+      "claim": "WordPress, Shopify, Squarespace and Wix; any type of website",
+      "status": "supported",
+      "evidence": "https://optinmonster.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "instantly",
+      "claim": "Growth $47 with 5,000 emails and 1,000 contacts; Hypergrowth $107 with 125,000 emails, 25,000 contacts and a built-in CRM; unlimited email accounts and warm-up; Unibox",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "instantly-leads",
+      "claim": "450 million+ leads sold as separate credits from $47 a month",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing and https://instantly.ai/ai-agents/sales-agent (read December 30, 2026, docs/blog-claims/best-ai-sdr-tools.json)"
+    },
+    {
+      "id": "zoominfo",
+      "claim": "Starter from $3,000 a year; larger packages by quote; unlimited users; pay once per record with free updates for 12 months; intent data in every package",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-data",
+      "claim": "420 million+ contacts, 145 million+ companies, 300+ attributes, website visitor tracking",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/products/sales (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "€369 - €79 = €290; $47 + $47 = $94; 3 x $59 = $177; 1,500 x 2% = 30; 180 x 5% = 9",
+      "status": "math",
+      "evidence": "sums from the prices and the example"
+    },
+    {
+      "id": "example",
+      "claim": "Say you install chargers: $18,000 project, 1,500 visitors, 2%, 30 forms, 12 fit, 6 calls; 200 people, 180 delivered, 5%, 9 replies, 5 calls; four weeks; 30 target companies; 20 people a week; 50 people to test; 200 visits; under 10 employees; $20 purchase; 200 emails and 10 good ones",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say', 'suppose' and 'if'"
+    }
+  ]
+}

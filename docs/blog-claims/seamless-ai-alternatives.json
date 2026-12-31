@@ -1,0 +1,150 @@
+{
+  "evidence_scope": "Pricing, product and terms pages of the tools named in the post, LinkedIn help, tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "seamless-1",
+      "claim": "Seamless.AI: the pricing page shows no figures and asks for a demo",
+      "status": "supported",
+      "evidence": "https://seamless.ai/pricing (opened in a browser) (read December 31, 2026)"
+    },
+    {
+      "id": "seamless-2",
+      "claim": "Seamless.AI: subscriptions renew automatically; annual term of 12 months billed in advance; no refund of prepaid fees on cancellation; an order form can set a cancellation notice period; unused credits, including bought ones, expire at the end of the term; monthly subscriptions exist",
+      "status": "supported",
+      "evidence": "https://seamless.ai/policies/terms-of-use (read December 31, 2026)"
+    },
+    {
+      "id": "seamless-3",
+      "claim": "Seamless.AI: 1.2B+ (1.2 billion) contacts, 121M+ (121 million) companies, 1.4B+ emails, 448M+ (448 million) phone numbers; researched live; free start without a card; credits per researched contact; credit refunded if a CSV record can't be verified; dialer, email, social; MCP and API on every plan; intent and job changes; 1,000+ integrations",
+      "status": "supported",
+      "evidence": "https://seamless.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-1",
+      "claim": "Apollo: Free ($0) 75 credits a month, Basic $49 a seat yearly or $65 monthly with 2,500 credits, Professional $79 or $99 with 4,000; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; Free sends from Gmail only; everyone on the same plan; unused credits expire; Salesforce and HubSpot; pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026 in docs/blog-tool-facts.md, and again today for the FAQ)"
+    },
+    {
+      "id": "apollo-2",
+      "claim": "Apollo lists 240M (240 million) contacts and 30M (30 million) companies, a Chrome extension, parallel dialer and waterfall enrichment",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-1",
+      "claim": "Omniscient: $59 a seat yearly or $71 monthly, one plan, 500 verified contacts and 1,000 AI credits a seat, extra contacts 4 cents, a mobile number counts as 10 contacts, 2 prospecting agents and 1 LinkedIn account a seat, unused contacts stay, unlimited outreach emails, 14-day trial without a card, 808 million professionals, website visitors, Market Signals, no phone dialer; missing or unverified emails do not count; saves up to 10 people a click",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ December 30, 2026"
+    },
+    {
+      "id": "uplead-1",
+      "claim": "UpLead: Essentials $99 monthly or $74 yearly, 170 credits a month (2,040 a year); Plus $199 or $149, 400 (4,800 a year); 1 credit = one contact with email and mobile; one user on both; extra credits $0.60 and $0.50; 7-day trial with 5 credits; CRM integrations from Essentials; technographics (16,000 technologies), enrichment and suppression lists from Plus; intent data, API and team seats on Professional, annual only by quote",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "uplead-2",
+      "claim": "UpLead: 200M+ (200 million) contacts, 50+ filters, 95% accuracy guarantee, refunds credits for bounces and poor data, real-time verification",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/ and https://www.uplead.com/our-data/ (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-1",
+      "claim": "ZoomInfo: Starter from $3K ($3,000) a year, Enterprise by quote; unlimited users; pay once per record with updates free for 12 months; intent, agents, WebSights and Chorus call recording in every package; Do Not Call and suppression lists; tasks pause when credits run out; free trial",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-2",
+      "claim": "ZoomInfo: 420M+ (420 million) contacts, 145M+ (145 million) companies",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing, read December 31, 2026 in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "snov-1",
+      "claim": "Snov.io: free trial 50 credits; Starter $49 monthly or $36.75 yearly, 1,500 credits, 5,000 recipients; Pro S $119 or $89.25, 5,000 credits, 25,000 recipients; unlimited seats, senders and warm-ups; LinkedIn slot $69 a month; CRM; 98% verifier accuracy not used; recipients expire after 30 days; enrichment tokens",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "snov-2",
+      "claim": "Snov.io phone finder: 10 tokens a number, $0.02 a token ($0.20), charged only when found, up to 40% match rate",
+      "status": "supported",
+      "evidence": "https://snov.io/phone-number-finder (read December 31, 2026)"
+    },
+    {
+      "id": "lusha-1",
+      "claim": "Lusha: Free ($0) 40 credits; Starter $49.90 monthly or $37.45 yearly, 400 credits, 1 user, $449.10 a year; Pro $69.90 or $52.45, 600 credits, 2 users, $629.10 a year; Premium $399.90 or $299.95, 3,400 credits, 5 users; extra user $49.90 or $37.45; email 1 credit, phone 5; CRM export 1 credit a contact, CSV 1 credit per 25; rollover up to 2x on monthly Pro and Premium, none on Free and Starter; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call list on Scale only; extension, signals, sequences, MCP and API on every plan; credits up front on yearly plans",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha-2",
+      "claim": "Lusha: 515M+ (515 million) contacts, 29M+ (29 million) companies, confidence score on emails, last-updated dates, 32 signal types",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "clay-1",
+      "claim": "Clay: Free ($0) 100 credits, 500 actions; Flex $50 monthly only; Launch $167 a month yearly or $185 monthly; Growth $446 or $495 with CRM sync; unlimited users; 150+ providers; Claygent; job change signals from Launch; phones from Flex; email campaigns on paid plans; data credits and actions counted separately; bring your own API keys; 200 rows a table on Free",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30 and 31, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "adapt-1",
+      "claim": "Adapt: Free ($0) 25 email credits; Starter $49 or $490 a year, 500 emails, CSV export, 50 contacts a day; Basic $99 or $990 a year, 1,000 emails and 100 phones, CRM export, 100 contacts a day; credits rather than user licenses; 7-day trial; job change alerts, suppression list and API on Custom",
+      "status": "supported",
+      "evidence": "https://www.adapt.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "adapt-2",
+      "claim": "Adapt: 250M+ (250 million) contacts, 12M+ (12 million) companies; 3,000 tech sectors and industries",
+      "status": "supported",
+      "evidence": "https://www.adapt.io/our-data and https://www.adapt.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-1",
+      "claim": "LinkedIn doesn't permit unauthorized third-party tools that copy data or automate activity, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "s-date",
+      "claim": "Seamless.AI terms last updated December 18, 2026",
+      "status": "supported",
+      "evidence": "https://seamless.ai/policies/terms-of-use, read December 31, 2026"
+    },
+    {
+      "id": "s-upl",
+      "claim": "UpLead monthly plans have no contract; Professional is annual",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "s-trial",
+      "claim": "The Omniscient trial lasts 14 days with 300 verified contacts and no card",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/pricing/ read December 30, 2026"
+    },
+    {
+      "id": "e-team",
+      "claim": "A cleaning company with three reps; renewal June 30, 60 days notice, last day May 1; testing 25 prospects; 5 or 50 contacts in a trial; about 1,000 emails a month",
+      "status": "example",
+      "evidence": "Sample situation; June 30 minus 60 days is May 1"
+    },
+    {
+      "id": "m-year",
+      "claim": "First year for three reps: Snov.io 36.75 x 12 = $441; Adapt $990; Lusha $629.10 + $449.10 = $1,078.20, about $1,078; Apollo 3 x 49 x 12 = $1,764; Clay 167 x 12 = $2,004; Omniscient 3 x 59 x 12 = $2,124; UpLead 3 x 74 x 12 = $2,664; ZoomInfo from $3,000",
+      "status": "math",
+      "evidence": "from the prices above"
+    },
+    {
+      "id": "m-other",
+      "claim": "1,500 / 3 = 500 Snov.io credits each; Lusha 600 / 5 = 120 phone numbers; Snov.io phone 10 x $0.02 = 20 cents",
+      "status": "math",
+      "evidence": "from the prices above"
+    }
+  ]
+}

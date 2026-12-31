@@ -1,0 +1,156 @@
+{
+  "evidence_scope": "HubSpot, Zoho, Freshsales, Zapier, PandaDoc and Pipedrive automation pages opened December 31, 2026; Close, Salesforce, Zoho and Pipedrive limits from docs/blog-tool-facts.md (read December 26 to 30, 2026); Omniscient from its product pages",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient-plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; no free plan; 14-day trial, no card; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account; extra contacts 4 cents, extra AI credits 1 cent; a mobile number counts as 10 contacts; unlimited outreach emails; 2 prospecting agents a seat; 808 million professionals; no phone dialer; newer than most big CRMs",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-workflows",
+      "claim": "Email, text and LinkedIn steps in one workflow that stops on a reply or a booked meeting; LinkedIn steps can be sent by hand from the To do list; replies are labeled interested, not interested, out of office; workflows start from a new lead, stage change, booked meeting, email, schedule or webhook; Slack alerts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-inbound",
+      "claim": "Website forms, webhooks and Facebook or Instagram lead ads create the contact with company details filled in and duplicates merged; the lead gets an owner by round robin or territory, a Slack alert and a first email from the owner's mailbox; interested replies get your booking link",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/solutions/inbound/ and https://tryomniscient.com/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-five",
+      "claim": "Five seats cost $295 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "omniscient-ai",
+      "claim": "Email and calendar sync; Otto writes notes from Meet, Zoom and Teams transcripts, drafts follow-ups and suggests deal changes with the buyer's words; screenshots show a 3 day wait and two suggested changes",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, assets/blog/product/workflow.webp and suggested-updates.webp"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Starter from $20 a seat, lower for new customers, up to 50 workflows with restricted triggers and actions; Professional $90 to $100 plus $1,500 onboarding, up to 300 workflows and sequences; Enterprise 1,000 workflows, lead form routing, deal approvals; notetaker and task queues on Starter; 2,000+ integrations",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-ai",
+      "claim": "Workflows can be created with AI from a prompt or from templates; sequences stop on a reply or a booking",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/workflows/create-workflows and https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-five",
+      "claim": "Five Professional seats cost $450 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $90 = $450"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Automations from Growth with event and date triggers, waits and if/else; Slack, Microsoft Teams, Trello and Asana actions",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/workflow-automation"
+    },
+    {
+      "id": "pipedrive-limits",
+      "claim": "50 automations a company on Growth, 150 on Premium, 250 on Ultimate; 5 sequences on Growth, 25 on Premium; email sync from Growth; AI email writing from Premium; none on Lite; templates available",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive (read December 26, 2026) and https://www.pipedrive.com/en/features/workflow-automation"
+    },
+    {
+      "id": "close",
+      "claim": "Workflows and Power Dialer from Growth at $99 a user billed yearly or $109 monthly; Predictive Dialer on Scale; Essentials $35; Call Assistant $50 a month plus $0.02 a minute; usage on top; one plan per organization; free data move",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 26, 2026)"
+    },
+    {
+      "id": "close-five",
+      "claim": "Five on Close Growth pay $495",
+      "status": "math",
+      "evidence": "5 x $99 = $495"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free $0 for up to 3 users with workflow automation; Standard $14, Professional $23, Enterprise $40 billed yearly; CPQ and AI agents from Professional; approval process on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-limits",
+      "claim": "Cadences for email, call and WhatsApp from Standard; Blueprint 3 on Professional and 50 on Enterprise; mass email 250 a day for the company on Standard; territories on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (read December 26, 2026)"
+    },
+    {
+      "id": "zoho-five",
+      "claim": "Five on Zoho Professional pay $115",
+      "status": "math",
+      "evidence": "5 x $23 = $115"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25 without Flow; Pro Suite $100 billed yearly with 5 flows, quotes and forecasts; Core $195 with approvals and deal scoring; Agentforce for Sales from $150 a user on top; video call summaries and email sync on Starter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 26 to 30, 2026; blocked to our reader today)"
+    },
+    {
+      "id": "salesforce-five",
+      "claim": "Five on Core pay $975",
+      "status": "math",
+      "evidence": "5 x $195 = $975"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Growth $9 with basic workflows, chat, email and phone; Pro $39 with sequences, contact scoring and territory management; Enterprise $59 with forecasting insights; Freddy AI Agent $49 per 100 sessions; branded documents $19 a user",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "freshsales-math",
+      "claim": "Five on Growth pay $45; Pro costs $30 more per person",
+      "status": "math",
+      "evidence": "5 x $9 = $45; $39 - $9 = $30"
+    },
+    {
+      "id": "zapier",
+      "claim": "Free $0 with 100 tasks and two-step Zaps; Professional from $19.99 with 750 tasks, multi-step Zaps and webhooks; Team from $69 with 2,000 tasks and 25 users; 10,000+ apps; almost every action uses one task; MCP",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing"
+    },
+    {
+      "id": "zapier-math",
+      "claim": "Four actions run 200 times use 800 tasks",
+      "status": "math",
+      "evidence": "4 x 200 = 800"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "Free 5 documents a month; Starter $19 with unlimited documents; Business $49 with quotes, deal rooms, approvals, content library and CRM integrations; CPQ on Enterprise; tracking and e-signatures on every plan",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing/"
+    },
+    {
+      "id": "pandadoc-five",
+      "claim": "Five Business seats cost $245",
+      "status": "math",
+      "evidence": "5 x $49 = $245"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit third-party software that automates activity and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "example",
+      "claim": "An office furniture seller with about 60 quotes a month, quotes under $10,000, 14 desks in a sample email, ten proposals a month",
+      "status": "example",
+      "evidence": "Sample workload worded as 'say you sell'"
+    }
+  ]
+}

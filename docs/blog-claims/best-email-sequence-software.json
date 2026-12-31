@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "Pricing and feature pages of the nine tools, read December 31, 2026, except HubSpot prices, December 30",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly. 808 million professionals to search. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts 4 cents, credits 1 cent, LinkedIn accounts $25 a month. Unlimited outreach emails and mailboxes, up to three versions of an email, follow-ups stop on a reply, booking or unsubscribe. 14-day trial, no card, 300 verified contacts. No phone dialer, no newsletters. New mailboxes start at 20 emails a day",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/, read December 31, 2026"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't allow unauthorized third-party software that automates activity, and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: free $0 plan with 2 sequences per team, 75 credits, Gmail only; Basic $49 yearly or $65 monthly with 2,500 credits; Professional $79 or $99 with 4,000 credits, A/B testing and call recording; 240 million contacts, 30 million companies; email 1 credit, phone 8; credits expire; one plan for all seats",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "gmass",
+      "claim": "GMass: Standard $29.95 has no sequences; Premium $39.95 a month or $349 a year adds sequences, A/B testing, triggers, API; Professional $59.95 or $599 a year adds inbox rotation; unlimited emails and contacts",
+      "status": "supported",
+      "evidence": "https://www.gmass.co/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot sequences: one-to-one from the rep's address, task steps, delays up to 90 business days, stop on reply or meeting",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Sales Hub Professional $90 to $100 a seat by how you pay, plus $1,500 onboarding; Starter from $20",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, read December 30, 2026)"
+    },
+    {
+      "id": "outreach",
+      "claim": "Outreach: quote only; sequences on Core, Plus and Pro; dialer and Research Agent on every package; 10,000 to 100,000 AI credits; out-of-office pause; A/B testing with significance",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing and https://www.outreach.ai/platform/features/sales-engagement"
+    },
+    {
+      "id": "activecampaign",
+      "claim": "ActiveCampaign, 1,000 contacts billed yearly: Starter $15 with 5 actions per automation and one user, Plus $49, Pro $79, Enterprise $145; 950+ automations; sends 10 times contacts",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing"
+    },
+    {
+      "id": "mailerlite",
+      "claim": "MailerLite: free $0 plan, 250 subscribers, 2,500 emails, 2 seats; at 1,000 subscribers Comfort $17.10 yearly or $19 monthly with 10,000 emails, 50 automations, 3 seats; Power $35.10 or $39",
+      "status": "supported",
+      "evidence": "https://www.mailerlite.com/pricing"
+    },
+    {
+      "id": "klaviyo",
+      "claim": "Klaviyo: free $0 plan, 250 profiles and 500 emails; Email $20 at 500 profiles, $30 at 1,000 with 10,000 emails; over 400 integrations; Composer asks for approval",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "id": "customerio",
+      "claim": "Customer.io Flex: $0.55 per 1,000 emails, 250 profiles included then $0.02 each, 5,000 stored profiles $30, 50 segments, unlimited seats; Premium from $1,000 a month; 12 months funded for startups under $10 million raised",
+      "status": "supported",
+      "evidence": "https://customer.io/pricing"
+    },
+    {
+      "id": "math",
+      "claim": "Two Omniscient seats are $118 a month billed yearly. Customer.io for 1,000 contacts: 750 extra profiles x $0.02 = $15, 4,000 emails x $0.55 per 1,000 = $2.20, plus $30 of stored profiles = $47.20",
+      "status": "math",
+      "evidence": "Arithmetic on the prices above"
+    },
+    {
+      "id": "example",
+      "claim": "1,000 contacts, one email a week, 4,000 a month; a payroll seller with two reps, a four-email drip and three personal emails; last 20 customers",
+      "status": "example",
+      "evidence": "Sample plan"
+    },
+    {
+      "id": "advice",
+      "claim": "Three emails for sales, four or five for a welcome drip",
+      "status": "example",
+      "evidence": "General advice"
+    }
+  ]
+}

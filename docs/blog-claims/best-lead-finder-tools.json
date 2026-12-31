@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "Pricing and product pages of the 9 vendors, read December 31, 2026 in a browser; Lusha and Cognism from their December 30, 2026 readings; Omniscient from docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 monthly; 500 verified contacts a seat, 4 cents each extra, a mobile counts as 10 contacts; an email that's missing or can't be verified doesn't count; unused contacts stay; 2 agents a seat; 808 million professionals; filters by title, seniority, industry, size, revenue and location; outreach and CRM included; 14-day trial with 300 verified contacts, no free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "Saves up to 10 people at once and marks those you have; finds people by department on a company website with emails and the email pattern; works on LinkedIn, Sales Navigator, Gmail and company sites; downloaded from settings, not in the Chrome Web Store yet; screenshots show four people in sales, and ten people with nine selected",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (extension version 2.11) and assets/blog/product/extension-find-people.webp, extension-search-list.webp"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free 75 credits a month; Basic $49 a seat billed yearly or $65 monthly with 2,500 credits; Professional 4,000 credits; email 1 credit, phone 8; advanced filters and 6 intent topics from Basic; Salesforce and HubSpot; credits reset each cycle; sequences",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-data",
+      "claim": "More than 240 million contacts",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "hunter",
+      "claim": "Free $0 with 50 credits a month and 1 email account; Starter $34 a month billed yearly with 24,000 credits a year, or $49 monthly; 1 credit per email found, 0.5 (half) per verification; no charge when nothing is found; Discover with an AI assistant, extensions and Sheets add-on on every plan; unlimited users; no phone numbers in the plan table",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing (yearly and monthly views, read December 31, 2026)"
+    },
+    {
+      "id": "hunter-data",
+      "claim": "Domain Search by company name or website, Email Finder by name, data from public sources with a record of origin",
+      "status": "supported",
+      "evidence": "https://hunter.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha",
+      "claim": "Free 40 credits; Starter $37.45 billed yearly or $49.90 monthly with 400; Pro 600; Premium $299.95 billed yearly with 3,400 credits and automatic CRM sync; email 1 credit, phone 5; extension, CRM export and lookalikes on every plan; unused credits don't roll over on Free and Starter; 515 million+ contacts; confidence score and date on each email",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (read December 30, 2026, docs/blog-claims/best-linkedin-prospecting-tools.json)"
+    },
+    {
+      "id": "uplead",
+      "claim": "Trial 5 credits over 7 days; Essentials $74 billed yearly (2,040 credits a year, 170 a month) or $99 monthly; Plus $149 (4,800 a year, 400 a month) or $199; one user on both; Professional custom; one credit is one contact with email and mobile direct dial; technographics, enrichment and suppression lists from Plus; CRM list; no contract on monthly plans",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ (yearly and monthly views, read December 31, 2026)"
+    },
+    {
+      "id": "uplead-home",
+      "claim": "50+ search filters; emails verified when you export; refunds credits for bounces",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "snov",
+      "claim": "Trial plan $0 with 50 credits and no export; Starter $36.75 a month billed yearly or $49 monthly with 1,500 credits, 5,000 recipients, unlimited seats and follow-ups, CRM, HubSpot and Pipedrive sync; enrichment tokens; credits roll over on yearly plans or with plan renewal enabled; LinkedIn automation priced separately",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing (yearly and monthly views, read December 31, 2026)"
+    },
+    {
+      "id": "snov-finder",
+      "claim": "500 million+ contacts, natural language or filter search, bulk search of up to 20,000 domains, extensions for websites and LinkedIn",
+      "status": "supported",
+      "evidence": "https://snov.io/b2b-lead-finder (read December 31, 2026)"
+    },
+    {
+      "id": "wiza",
+      "claim": "Free 20 emails and 5 phones; Email $83 a month per user, billed at $990 a year, unlimited emails revealed one by one, 35 cents ($0.35) a phone; Email + Phone $166 billed yearly; 2,500 export credits a month per seat; CRM integrations; monthly plan at $49 with 100 emails and 100 phones; Risky emails are free; AI Research listed on the Team Plan",
+      "status": "supported",
+      "evidence": "https://wiza.co/pricing (yearly and monthly views, read December 31, 2026)"
+    },
+    {
+      "id": "wiza-home",
+      "claim": "800 million+ people; role and email checked on request; a wrong number reported is searched again through other providers; AI Research answers a custom question for each lead; Chrome extension",
+      "status": "supported",
+      "evidence": "https://wiza.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Core $119.99 a month or $1,079.88 a year; 50+ filters; saved searches and alerts; job change alerts; no emails or phone numbers in the plan table; CRM integration on Advanced Plus only, by request",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans and https://business.linkedin.com/sell/sales-navigator (read December 31, 2026, docs/blog-claims/best-sales-tools.json)"
+    },
+    {
+      "id": "salesnav-limits",
+      "claim": "Up to 2,500 lead results per search; 50 InMails a month; filter for people who changed jobs in the last 90 days",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a106030, https://business.linkedin.com/sell/sales-navigator/compare-plans and https://www.linkedin.com/help/sales-navigator/answer/a1452817 (read December 27 to 31, 2026)"
+    },
+    {
+      "id": "cognism",
+      "claim": "No public prices; Standard and Pro with 5 seats each; 1 credit is 1 revealed contact, charged again only after a job change; phone-verified mobiles; on-demand verification and intent on Pro; hiring, funding and job change signals; AI account research; CSV export and enrichment; MCP and API; Europe focus",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing and https://www.cognism.com/ (read December 30, 2026, docs/blog-claims/best-prospecting-tools.json and best-sales-intelligence-tools.json)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that copies data or automates activity; accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "2,500 / 8 = 312 numbers; 40 / 5 = 8; 400 / 5 = 80; 300 x 6 = 1,800; 300 x 9 = 2,700; lowest plan that covers 300 emails: Hunter 2,000 a month, Lusha 400, Apollo 2,500, Omniscient 500, Wiza unlimited, UpLead Plus 400",
+      "status": "math",
+      "evidence": "sums from the prices"
+    },
+    {
+      "id": "example",
+      "claim": "Appointment software for vet clinics in Texas: 1,900, 1,150, 420, 340 and 300; 10 to 50 employees; 20 checked by hand; 3 wrong; 15 people a day; 20,000 results; 1,000 contacts at once; 100 target businesses; 2,000 exhibitors; 5 good clients; 30 emails; sample of 50 people",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say' and 'if'"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "PhantomBuster's pricing page and help center; pricing and product pages of the nine alternatives; LinkedIn help",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "pb-pricing",
+      "claim": "PhantomBuster monthly: Start $69, Grow $159, Scale $439; yearly $56, $128, $352 a month. Start: 5 slots, 20 hours, 500 email credits. Grow: 80 hours, 2,500 email credits. Unlimited users; 100+ automations, 15+ platforms; automations pause at the time limit with no overage; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://phantombuster.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "pb-time",
+      "claim": "LinkedIn Profile Scraper about 1 minute a profile; search export about 12 minutes per 1,000 leads; workflows use up to 3 slots; a good email match rate is around 60%; one credit per email found; Usage page",
+      "status": "supported",
+      "evidence": "https://support.phantombuster.com/hc/en-us/articles/4415010168594 (read December 31, 2026)"
+    },
+    {
+      "id": "pb-slots",
+      "claim": "Every Phantom on the dashboard takes a slot, running or not; deleting one permanently deletes its results and history",
+      "status": "supported",
+      "evidence": "https://support.phantombuster.com/hc/en-us/articles/27589674085650 (read December 31, 2026)"
+    },
+    {
+      "id": "pb-risk",
+      "claim": "Session cookies; no automation tool can eliminate risk entirely",
+      "status": "supported",
+      "evidence": "https://support.phantombuster.com/hc/en-us/articles/34537476105746 (read December 31, 2026)"
+    },
+    {
+      "id": "pb-refund",
+      "claim": "Monthly refund within 14 days if no resources were used",
+      "status": "supported",
+      "evidence": "https://support.phantombuster.com/hc/en-us/articles/14947032957842 (read December 31, 2026)"
+    },
+    {
+      "id": "pb-definition",
+      "claim": "Phantoms perform one task each; workflows chain them; LinkedIn, Instagram, Google",
+      "status": "supported",
+      "evidence": "https://phantombuster.com/pricing and https://support.phantombuster.com/hc/en-us/articles/23364356780562 (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software (crawlers, bots, browser extensions, AI agents) that copies data, changes the site's appearance or automates activity; use can bring a degraded experience, restricted functionality or account restriction, and tools may stop working without notice; approved software and official APIs are allowed; asking for credentials or session tokens is a warning sign; Section 8.2 also bars using LinkedIn information obtained through third parties such as data aggregators without consent",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $119.99 a month or $1,079.88 a year; Advanced $159.99 a month; Advanced Plus by request, with CRM integration; 50+ filters, alerts; shared activity from Advanced",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (docs/blog-tool-facts.md, read December 31, 2026) and https://business.linkedin.com/sell/sales-navigator (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents, LinkedIn accounts $25 a month. LinkedIn requests and messages go out from the connected account or wait in To do. 800M+ professionals (more than 800 million). Unlimited outreach emails. MCP, API, about 100 apps. Website visitors. 14-day trial with 300 contacts, no card. No phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/ (read December 31, 2026), docs/omniscient-description.md"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The extension saves up to 10 people at a time, inserts a prepared message and leaves Send to the person",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read from the extension's own code (version 2.11)"
+    },
+    {
+      "id": "linkedhelper",
+      "claim": "Linked Helper local storage: Standard $15 a month or $99 a year, Pro $45 a month or $297 a year; cloud storage: Standard $29.90, Pro $59.90 a month; runs on your own computer, which must be on; Standard caps of 20 a day for likes, group messages and event invites; 30+ action types; AI credits; 14-day trial without a card; 620 or 3,100 data credits a month",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "linkedhelper-risk",
+      "claim": "Settings 'cannot eliminate the risk of LinkedIn restrictions'; desktop app; exports profiles to CSV; HubSpot, Pipedrive, Close; built-in CRM; works from Sales Navigator searches, groups, events and posts",
+      "status": "supported",
+      "evidence": "https://www.linkedhelper.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "browseai",
+      "claim": "Browse AI Free $0 with 50 credits and 2 websites; Personal $19 a month yearly or from $48 monthly, 10 websites; Professional $69 or from $87; 1 credit is a page or 50 rows, whichever is more; failed tasks free; premium sites 2 to 10 credits; hourly on Free, every 5 minutes on paid; 200+ prebuilt robots; unlimited robots; Sheets, Airtable, Zapier, Make, API, MCP on all plans",
+      "status": "supported",
+      "evidence": "https://www.browse.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apify",
+      "claim": "Apify Free $0 with $5 usage; Starter $19, Scale $199, Business $999 with the same amount of usage; more than 160,000 Actors; Instagram Scraper $2.70 to $1.50 per 1,000 posts; spending limit stops runs; unused usage expires; MCP, API, proxies",
+      "status": "supported",
+      "evidence": "https://apify.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "bardeen",
+      "claim": "Bardeen Basic $10 for 100 credits, Premium $50 for 1,000; 100 free credits; 1 credit a row, 3 for enrichment; free exports to CSV, Sheets, Airtable, Notion; unused credits expire; scrapers, enrichment on both plans",
+      "status": "supported",
+      "evidence": "https://www.bardeen.ai/pricing and https://www.bardeen.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "evaboot",
+      "claim": "Evaboot $9 a month for 100 credits, $49 for 1,000; one credit a lead with or without email; needs your own Sales Navigator; up to 2,500 leads a search; unlimited seats; rollover while subscribed; no phone numbers; filter check, scheduled searches, HubSpot, Pipedrive, Attio, Apollo, lemlist, Instantly, API, MCP",
+      "status": "supported",
+      "evidence": "https://evaboot.com/pricing and https://evaboot.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "clay",
+      "claim": "Clay Free $0 with 100 data credits; Launch $185 monthly or $167 yearly; Growth from $495; 200+ providers; Claygent; job change and news signals on Launch; email campaigns on paid plans; CRM auto-sync on Growth; unlimited seats; data credits and actions counted separately",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "captaindata",
+      "claim": "Captain Data base €59.99 per 1,000 credits; 20,000 credits €600 a month; 1 credit for enrichment, 2 for find; 100 free credits; no rollover; every endpoint on every plan; MCP; SOC 2 Type II and GDPR; described as an API for product teams",
+      "status": "supported",
+      "evidence": "https://www.captaindata.com/pricing and https://www.captaindata.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "n8n",
+      "claim": "n8n Starter $24 monthly or $20 yearly, Pro $60 or $50; 500+ integrations; run history; self-hosting; unlimited users and workflows; 2,500 and 10,000 executions",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/ and https://n8n.io/ (read December 31, 2026; run limits from docs/blog-tool-facts.md, same date)"
+    },
+    {
+      "id": "math-list",
+      "claim": "1,000 profiles x 1 minute = 16.7 hours, plus 12 minutes for the search = close to 17 of 20 hours; 60% of 1,000 = 600 emails; Evaboot $49 + Sales Navigator $119.99 = $168.99; Omniscient $71 + 100 extra contacts x $0.04 = $75",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "math-bardeen",
+      "claim": "1,000 rows x (1 + 3) credits = 4,000 credits, 4 times Premium's 1,000; 100 rows = 100 credits",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "screens",
+      "claim": "Omniscient product screenshot: 48 leads found, heads of operations at Midwest logistics companies",
+      "status": "example",
+      "evidence": "Sample workload, worded as 'say', 'suppose' or 'if'"
+    },
+    {
+      "id": "example",
+      "claim": "Booking software for conference venues, 1,000 venue managers a month; 100 venues from a directory; tests on 20 venues or rows and on 50 rows; a workflow with 20 steps",
+      "status": "example",
+      "evidence": "Sample workload, worded as 'say', 'suppose' or 'if'"
+    }
+  ]
+}

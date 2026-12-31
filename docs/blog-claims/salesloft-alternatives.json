@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Salesloft pricing, platform and merger pages, and the pricing and product pages of the nine alternatives, read December 26 to 31, 2026; tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "merger",
+      "claim": "Clari and Salesloft completed their merger on December 3, 2025; since September 2, 2026 the company and platform are called Salesloft; Clari Forecast keeps its name; other Clari capabilities continue under Salesloft; product integration is ongoing and workflows don't change immediately; clari.com goes to salesloft.com",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/clari-salesloft-merger, https://www.salesloft.com/company/newsroom/salesloft-unveils-unified-brand-identity and https://www.salesloft.com/company/newsroom/clari-salesloft-merger (read 2026-12-31)"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft: price by quote, per user, no platform fee, not based on credits or usage; quote starts with a 15-minute call; packages Engage IQ (Cadence, Rhythm, Workspaces and Tasks, Deals), Forecast IQ (Forecast, Inspect) and Revenue System; every package has Conversation Intelligence, CRM Sync, Analytics and MCP Read; per-seat add-ons: Account Research Agent, Sales Strategist Agent, Dialer & Messenger; managers can join live calls; onboarding consulting quoted as an upfront cost",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "salesloft2",
+      "claim": "Salesloft modules: Cadence, Rhythm, Conversation Intelligence, Deals, Clari Forecast, Inspect, Revenue Cadences, Analytics; cadence steps by email, phone and social; Buyer Identification Agent; templates library; mobile app",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/platform-overview and https://www.salesloft.com/platform/sales-engagement-software (read 2026-12-31)"
+    },
+    {
+      "id": "outreach",
+      "claim": "Outreach: by quote, seats plus AI credits, no platform fee, support included; outreach.io redirects to outreach.ai; four packages: Amplify Essentials 10,000 credits, conversation intelligence and coaching, no multi-channel sequences listed; Core 25,000 with sequences, Revenue and Personalization agents; Plus 50,000 with deal management, live coaching cards and call scoring; Pro 100,000 with forecasting, scenario planner and territory management; Outreach Voice dialer on every package; mobile app; MCP; credits deducted per AI action",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "outreach2",
+      "claim": "Outreach sales engagement: sequences across email, LinkedIn, SMS and calls, out-of-office detection pauses a sequence, A/B testing with statistical significance, CRM sync, team insights for managers",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/platform/features/sales-engagement (read 2026-12-31)"
+    },
+    {
+      "id": "gong",
+      "claim": "Gong: licenses per user plus a platform fee by number of users, no figures; integrations free",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "gong2",
+      "claim": "Gong Engage: flows across email, LinkedIn and calls, prioritized to-dos, AI Composer, dialer on web and mobile with local numbers, extension for Gmail, Outlook, Google Calendar and the CRM, dashboards that connect flows to pipeline, company-approved rulesets, Gong Enrich for contact gaps; works inside Salesforce",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform/sales-engagement-software (read 2026-12-31)"
+    },
+    {
+      "id": "gong3",
+      "claim": "Gong applications: Foundation, Engage, Forecast, Enable; captures customer interactions; agents for pipeline review, coaching and deal risk; 300+ integrations; Enable has AI role-play and a coaching inbox",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform and https://www.gong.io/platform/sales-enablement-software (read 2026-12-31)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free at $0; Basic $49 and Professional $79 a seat yearly, $65 and $99 monthly; 240 million contacts; email 1 credit, phone 8, credits shared and don't roll over; 2 sequences a team on Free, unlimited from Basic; A/B testing from Professional; US dialer on Basic and Professional at 1 credit per 30 seconds; Advanced Dialer add-on $119 a team a month billed yearly with international, parallel and power dialing and local presence; recordings 150 minutes on Free and Basic, 4,000 on Professional, 8,000 on Organization; no price for Organization; AI insights on calls from Professional; 1 mailbox a user on Basic, unlimited Google and Microsoft mailboxes on Professional; one plan for the whole account; single sign-on on the custom plan; per-user credit caps; 50 workflows on Professional; Salesforce and HubSpot; LinkedIn tasks; deal pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read in a browser 2026-12-31); LinkedIn tasks from docs/blog-claims/lemlist-alternatives.json"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot Sales Hub: Free for 2 users; Starter from $20; Professional $90 to $100 a seat plus $1,500 onboarding; Enterprise from $150 plus $3,500 onboarding; sequences on Professional; conversation intelligence and forecasting on Professional; over 2,000 apps; view-only seats free; seats can't be reduced until renewal",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md and docs/blog-tool-facts.md, read December 26 to 31, 2026)"
+    },
+    {
+      "id": "hubseq",
+      "claim": "HubSpot sequences: up to 10 email templates, call, general, InMail and connection request tasks, unenrolls on reply or meeting booked, Sales Hub or Service Hub Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences (read 2026-12-31)"
+    },
+    {
+      "id": "sfse",
+      "claim": "Salesforce Sales Engagement: $50 a user a month billed annually; cadences, work queue, lead scoring, Einstein Conversation Insights, Einstein Activity Capture, Prospecting Center, Buyer Assistant; some Sales Cloud editions already include Sales Engagement products",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/engagement-platform/pricing/ and https://www.salesforce.com/sales/engagement-platform/ (read 2026-12-31)"
+    },
+    {
+      "id": "sfse2",
+      "claim": "Salesforce Sales Engagement: cadence builder with email, connection request and call tasks, email templates and tracking, call transcripts and snippets, playlists of good calls, activity dashboard",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/engagement-platform/ (read 2026-12-31)"
+    },
+    {
+      "id": "omni",
+      "claim": "Omniscient: one plan, $59 a seat a month yearly or $71 monthly; 500 verified contacts a seat, extra 4 cents each, a mobile number counts as 10 contacts, unused contacts stay and are shared; 1,000 AI credits; 1 LinkedIn account and 2 prospecting agents a seat; 808 million professionals; unlimited emails and mailboxes with daily limits; replies stop follow-ups; LinkedIn automatic or by hand; sorted replies; A/B/C testing; pipeline, timeline; website visitors; hiring signals; notes from Google Meet, Zoom and Teams transcripts; about 100 apps; MCP; import from HubSpot, Salesforce, Attio, Pipedrive or a file; roles, field permissions, single sign-on, SCIM, audit logs; 14-day trial, no card, 300 verified contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31, docs/omniscient-description.md)"
+    },
+    {
+      "id": "omnilim",
+      "claim": "Omniscient has no phone dialer, call recording bot or call coaching view, and is a newer product",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty: Multi-Channel from $100 a month billed annually, 8,000 prospects, 40,000 emails, unlimited users, 5 email IDs, 1,000 dials, 2 US numbers, up to 150,000 prospects at $1,200; email, LinkedIn, calls, SMS and WhatsApp; power and parallel dialer with call coaching $100 a month more; Dynamic Presence $200 a month; Email Only from $50; 14-day trial, no card; one-click dialer; CRM two-way field mapping; mobile app",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read in a browser 2026-12-31)"
+    },
+    {
+      "id": "klenty2",
+      "claim": "Klenty: built for phone-first SDR teams; cadences across channels; AI account research; shared inbox for phone, email, SMS and WhatsApp; call scoring and coaching dashboards; Salesforce, HubSpot, Pipedrive, Zoho CRM and MS Dynamics",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/ and https://www.klenty.com/feature/multi-channel-outreach/ (read 2026-12-31)"
+    },
+    {
+      "id": "mixmax",
+      "claim": "Mixmax: works in Gmail; $29 a user a month for 100 recipients, $89 for 1,500, $129 for 3,000, billed yearly; free for 50 recipients; recipients can't be pooled and don't roll over; all features on every paid plan; dialer add-on $9; Salesforce and HubSpot sync; polls, scheduling, AI meeting notes; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026, docs/blog-claims/mixmax-alternatives.json)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist: Email $55 a month yearly or $69 monthly, unlimited users, 50,000 emails; Multichannel $87 a user yearly or $109 monthly with LinkedIn, SMS and calls; power and parallel dialers are add-ons; 650 million leads; contact details use credits, which roll over; AI agents; warm-up; HubSpot, Salesforce and Pipedrive on every plan; 14-day trial; shared inbox",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30 and 31, 2026, see docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit tools that perform actions automatically, under its User Agreement, and accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "nine",
+      "claim": "Nine people a month: lemlist Email $55, Klenty with dialer $200, Salesforce $450, Omniscient $531, Apollo $711, HubSpot $810, lemlist Multichannel $783; 4,500 contacts",
+      "status": "math",
+      "evidence": "flat; $100 + $100; 9 x $50; 9 x $59; 9 x $79; 9 x $90; 9 x $87; 9 x 500"
+    },
+    {
+      "id": "mixnine",
+      "claim": "Mixmax for nine people: $261 to $1,161 a month",
+      "status": "math",
+      "evidence": "9 x $29; 9 x $129"
+    },
+    {
+      "id": "mixday",
+      "claim": "100 Mixmax recipients a month is about five a working day",
+      "status": "math",
+      "evidence": "100 / 21 working days = 4.8"
+    },
+    {
+      "id": "team",
+      "claim": "Eight reps and one manager selling to dental clinics; an account manager with 60 customers; teams of two to fifteen",
+      "status": "example",
+      "evidence": "Sample team sizes"
+    },
+    {
+      "id": "plan",
+      "claim": "90-day plan with steps at 90, 75, 60, 45 and 30 days, three reps in the trial; notice periods of 30, 60 or 90 days",
+      "status": "example",
+      "evidence": "Suggested plan, worded as guidance; readers are told to check their own contract"
+    },
+    {
+      "id": "shot",
+      "claim": "The draft shown is about 80 more seats",
+      "status": "supported",
+      "evidence": "assets/blog/product/otto-email-draft.webp, docs/omniscient-description.md"
+    }
+  ]
+}

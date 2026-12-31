@@ -1,0 +1,108 @@
+{
+ "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "omni-price",
+   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "omni-notes",
+   "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "omni-outreach",
+   "claim": "Omniscient runs email, text and LinkedIn steps in one workflow, emails go from your own mailboxes, follow-ups stop on a reply, meeting or unsubscribe, replies are sorted, LinkedIn steps go out automatically or wait in your To do; it finds leads with verified work emails; AI agents find leads",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "omni-ask",
+   "claim": "Ask Otto answers questions about any customer or deal and shows the email or call the answer came from; call notes and briefs use no AI credits; CRM with pipeline board, imports from HubSpot, Salesforce, Attio, Pipedrive or a file; Claude and ChatGPT access through MCP",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+  },
+  {
+   "id": "omni-limits",
+   "claim": "Omniscient has no recorder, no phone dialer and no call scoring",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md, read December 31, 2026"
+  },
+  {
+   "id": "omni-shots",
+   "claim": "Product screenshots: Lumen Health growing from 120 to 200 seats, 80 more seats, board on the 16th, $36,000 and $48,000; Brightline Freight, $96,000, Chicago 40 drivers, close date Dec 18 and Dec 22, security answers by Friday; a workflow that waits 3 days",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md; screenshots in assets/blog/product viewed December 31, 2026, read December 31, 2026"
+  },
+  {
+   "id": "gong",
+   "claim": "Gong is a revenue AI platform that records and analyzes calls, emails and meetings; no public prices: licenses per user plus a platform fee that depends on the number of users, integrations free, custom proposal; Foundation core with Engage, Forecast, Enable and Data Cloud apps; 5,000+ customers; 300+ integrations; trackers, scorecards, deal warnings, AI agents",
+   "status": "supported",
+   "evidence": "https://www.gong.io/pricing , https://www.gong.io/platform and https://help.gong.io/docs/plans-and-seats, read December 31, 2026"
+  },
+  {
+   "id": "avoma",
+   "claim": "Avoma: Startup $29 monthly or $19 yearly per recorder seat (up to 25 seats), Organization $39 or $29 (up to 100), Enterprise $39 yearly (min 10 seats). Add-ons per seat: Conversation Intelligence $35 or $29, Revenue Intelligence $35 or $29, Lead Router $25 or $19. View-only seats free. 14-day trial, no card. 70+ languages. Salesforce, HubSpot, Zoho, Pipedrive, Copper; Zoom, Teams, Meet, Webex, GoToMeeting; dialers Aircall, Dialpad, RingCentral, Zoom Phone; bot or botless",
+   "status": "supported",
+   "evidence": "https://www.avoma.com/pricing , https://www.avoma.com/conversation-intelligence and https://www.avoma.com/revenue-intelligence, read December 31, 2026"
+  },
+  {
+   "id": "jiminny",
+   "claim": "Jiminny: conversation intelligence platform, quote only; plans Capture, Scale and Grow; Recording, Analyst and Listener seats; minimum 12-month contract billed yearly; no platform fee, one-time setup fee; 14-day trial, no card; Salesforce, HubSpot, Pipedrive; Ask Jiminny; deal risk alerts; coaching; SOC 2 Type II",
+   "status": "supported",
+   "evidence": "https://jiminny.com/pricing and https://jiminny.com/product/conversation-intelligence, read December 31, 2026"
+  },
+  {
+   "id": "modjo",
+   "claim": "Modjo: priced by recording licenses, listener licenses unlimited and free, all features included, 30-day onboarding with an account manager; data hosted in France; 100+ languages; best from 3 reps; HubSpot, Salesforce, Dynamics 365, Pipedrive, Sellsy; AI call scoring and CRM filling; 600+ revenue teams; SOC 2 Type II",
+   "status": "supported",
+   "evidence": "https://www.modjo.ai/en , https://www.modjo.ai/en/pricing and https://www.modjo.ai/en/integrations, read December 31, 2026"
+  },
+  {
+   "id": "chorus",
+   "claim": "Chorus by ZoomInfo: conversation intelligence for calls, meetings and emails, with coaching and win-loss; included in every ZoomInfo package; Starter starts at $3K ($3,000) a year and Pro at $10K ($10,000) a year; workflow credits are metered; unlimited users on the unmetered option",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing , https://www.zoominfo.com/products/chorus and https://www.zoominfo.com/solutions/conversation-intelligence, read December 31, 2026"
+  },
+  {
+   "id": "salesloft",
+   "claim": "Salesloft merged with Clari on December 3, 2025 and one brand, Salesloft, since September 2, 2026; Clari Forecast keeps its name; quote per user, no platform fee; packages Engage IQ, Forecast IQ, Revenue System; every package has Conversation Intelligence, CRM Sync, Analytics; dialer is an add-on",
+   "status": "supported",
+   "evidence": "https://www.salesloft.com/pricing , https://www.salesloft.com/platform/conversation-intelligence-software and docs/blog-tool-facts.md, read December 31, 2026"
+  },
+  {
+   "id": "zra",
+   "claim": "Zoom Revenue Accelerator records Zoom, Teams, Google Meet and in-person meetings; AI scorecards, playbooks, role-play, deal risk signals; Salesforce, HubSpot, Outreach, Gainsight, Slack; price not on the page",
+   "status": "supported",
+   "evidence": "https://www.zoom.com/en/products/conversation-intelligence/, read December 31, 2026"
+  },
+  {
+   "id": "hubspot",
+   "claim": "HubSpot conversation intelligence is in Sales Hub and Service Hub Professional and Enterprise; Sales Hub Professional $90 a seat a month billed yearly, $100 monthly, plus $1,500 onboarding; Enterprise from $150 plus $3,500 onboarding; tracked terms need Enterprise; playlists, comments, transcript search",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/pricing/sales and https://knowledge.hubspot.com/calling/review-call-recordings-and-transcripts, read December 31, 2026"
+  },
+  {
+   "id": "consent",
+   "claim": "US federal law lets a person on a call record it, or record with one party's consent, unless it's for a crime; California Penal Code 632 needs the consent of all parties to a confidential communication",
+   "status": "supported",
+   "evidence": "https://www.law.cornell.edu/uscode/text/18/2511 and https://california.public.law/codes/penal_code_section_632, read December 31, 2026"
+  },
+  {
+   "id": "avoma-sum",
+   "claim": "Avoma Startup with Conversation Intelligence is $48 a seat a month; with both add-ons $77, billed yearly",
+   "status": "math",
+   "evidence": "19 + 29 = 48; 48 + 29 = 77"
+  },
+  {
+   "id": "coach",
+   "claim": "A coaching week for five people with twenty-minute talks; Priya misses one question in four of five calls",
+   "status": "example",
+   "evidence": "Worded as 'say'; suggested routine"
+  }
+ ]
+}

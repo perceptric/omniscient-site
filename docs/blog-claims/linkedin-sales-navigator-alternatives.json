@@ -1,0 +1,120 @@
+{
+ "evidence_scope": "Pricing and feature pages of LinkedIn Sales Navigator and the nine tools, LinkedIn help pages; Omniscient's own pages",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "salesnav",
+   "claim": "Read December 31, 2026. Core $119.99 a month or $1,079.88 a year; 50+ filters; 50 InMail a month; job change and content alerts; CRM contact creation on Advanced Plus, custom price; TeamLink on Advanced",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans"
+  },
+  {
+   "id": "salesnav-contact",
+   "claim": "Contact info shows if the member shared it or the connected CRM has it",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a106049"
+  },
+  {
+   "id": "salesnav-filters",
+   "claim": "Filters: function, seniority, title, geography, headcount, industry, changed jobs in 90 days, posted on LinkedIn in 30 days, TeamLink, headcount growth",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a1452817"
+  },
+  {
+   "id": "rules",
+   "claim": "LinkedIn does not permit unauthorized third-party software or extensions that copy data or automate activity; may restrict accounts; user agreement limits use of information obtained through third parties",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+  },
+  {
+   "id": "omni",
+   "claim": "Omniscient $59 yearly, $71 monthly, one plan, 500 verified contacts a seat, extra 4 cents, mobile counts as 10, 2 agents a seat, 14-day trial, 808 million professionals; email, text and LinkedIn steps; stops on reply; sorted replies",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ https://tryomniscient.com/product/outreach/ https://tryomniscient.com/product/find-leads/ docs/omniscient-description.md"
+  },
+  {
+   "id": "omni-shot",
+   "claim": "Screenshot shows 48 leads found",
+   "status": "example",
+   "evidence": "assets/blog/product/otto-find-leads.webp"
+  },
+  {
+   "id": "apollo",
+   "claim": "Apollo Free 75 credits; Basic $65 or $49; Professional $99 or $79; Basic 2,500 credits; email 1, phone 8; 240M+ contacts, 30M+ companies; 2 sequences on Free; intent topics 1 and 6; credits expire; Free sends from Gmail only",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing"
+  },
+  {
+   "id": "zoominfo",
+   "claim": "From $3,000 a year, unlimited users, pay once per record for 12 months, 420M+ contacts, 145M+ companies, intent, WebSights, Chorus, Do Not Call lists, champion job changes",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing"
+  },
+  {
+   "id": "zoominfo-terms",
+   "claim": "No cancelling during the term",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/legal/ltc"
+  },
+  {
+   "id": "cognism",
+   "claim": "Standard and Pro 5 seats each, custom price; 1 credit email and phone; Bombora 12 topics and premium mobile filter on Pro; hiring, funding and job change signals; senior contacts refreshed every 30 days; CRM and Outreach, Salesloft integrations",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/pricing docs/blog-claims/cognism-alternatives.json"
+  },
+  {
+   "id": "cognism-dnc",
+   "claim": "Do Not Call checks in 12 countries including Germany, France and the UK",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/compliance docs/blog-claims/cognism-alternatives.json"
+  },
+  {
+   "id": "lusha",
+   "claim": "Free 40 credits; Starter $49.90 or $37.45; Pro $69.90 or $52.45, 600 credits, 2 users; Premium $399.90 or $299.95; phone 5 credits; CRM export 1 credit; 515M+ contacts; 32 signal types; website visitors from Pro",
+   "status": "supported",
+   "evidence": "https://www.lusha.com/pricing/"
+  },
+  {
+   "id": "leadiq",
+   "claim": "Free 50 credits; Pro $20 or $15, 200 credits a month, 5 users; email 1, phone 10; job change tracking, extension, CRM enrichment, MCP; Salesforce duplicates on Enterprise; database search limited on Free and Pro",
+   "status": "supported",
+   "evidence": "https://leadiq.com/pricing"
+  },
+  {
+   "id": "uplead",
+   "claim": "Essentials $99 or $74, 170 credits; Plus $199 or $149, 400 credits; one user; 200M+ contacts; 95% accuracy; 50+ filters; 7-day trial with 5 credits; bounce credits returned",
+   "status": "supported",
+   "evidence": "https://www.uplead.com/pricing/"
+  },
+  {
+   "id": "clay",
+   "claim": "Free 100 credits; Launch $185 or $167; Growth $495 or $446 with CRM sync; unlimited users; job change and custom signals; no charge when a lookup finds nothing",
+   "status": "supported",
+   "evidence": "https://www.clay.com/pricing"
+  },
+  {
+   "id": "rocketreach",
+   "claim": "Essentials $399 a year or $69 monthly; Pro + Phone $899 or $119; 700M people, 60M companies; yearly exports 1,200; monthly 100 lookups; phones, CRM, org charts and news from Pro; intent on Ultimate",
+   "status": "supported",
+   "evidence": "https://rocketreach.co/pricing"
+  },
+  {
+   "id": "math",
+   "claim": "2 x $119.99 = $239.98; 2 x $65 = $130; 2 x $71 = $142; 2 x $59 = $118; 2 x $199 = $398; 2 x 500 = 1,000 contacts; 3 x $1,079.88 = $3,239.64, above $3,000; 600 / 5 = 120 numbers; 200 / 10 = 20 numbers; 1,200 / 12 = 100; 1,200 / 500 = 2.4 months; 24 / 30 = 80%, 15 / 30 = 50%",
+   "status": "math",
+   "evidence": "sums from the prices above"
+  },
+  {
+   "id": "example",
+   "claim": "Freezer maintenance example: two reps, 250 contacts each, 500 in total; 100 to 1,000 employees; check 30 known people, 50 people in a first send; one tool finds 24, another 15",
+   "status": "example",
+   "evidence": "worked example and advice"
+  },
+  {
+   "id": "free",
+   "claim": "Apollo, Lusha, LeadIQ and Clay each have a $0 plan",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing https://www.lusha.com/pricing/ https://leadiq.com/pricing https://www.clay.com/pricing"
+  }
+ ]
+}

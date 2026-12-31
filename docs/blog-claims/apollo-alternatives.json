@@ -1,0 +1,132 @@
+{
+  "evidence_scope": "Apollo, Clay and Unify pricing pages opened December 31, 2026; the other vendors read the same day for the shared facts files (facts-best-b2b-data-providers.md, facts-best-email-sequence-software.md, docs/blog-claims/zoominfo-alternatives.json); Omniscient from its product pages",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient-plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; no free plan; 14-day trial, no card; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account; extra contacts 4 cents, extra AI credits 1 cent; a mobile number counts as 10 contacts; unlimited outreach emails; 2 prospecting agents a seat; 808 million professionals; no phone dialer; newer than most big CRMs",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-workflows",
+      "claim": "Email, text and LinkedIn steps in one workflow that stops on a reply or a booked meeting; LinkedIn steps can be sent by hand from the To do list; replies are labeled interested, not interested, out of office; workflows start from a new lead, stage change, booked meeting, email, schedule or webhook; Slack alerts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-find",
+      "claim": "Otto finds leads from a sentence and shows why each fits; the screenshot shows six of 48 heads of operations; fit score out of 100; A/B/C testing; missing or unverified emails don't count; unused contacts stay; hiring signals, website visitors",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and assets/blog/product/otto-find-leads.webp"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free plan $0 with 75 credits a month; Basic $49 yearly or $65 monthly with 2,500 credits a seat; Professional $79 yearly with A/B testing; email 1 credit, phone 8; one plan for all seats; credits pooled and reset each cycle; US dialer on Basic and Professional, advanced dialer $119 a team a month billed yearly; 1 mailbox a user on Basic; 240 million contacts, 30 million companies; pipeline tools",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "apollo-terms",
+      "claim": "Bought credits also expire and add-ons renew until removed; yearly billing upfront with no refund for dropped seats; LinkedIn steps are tasks",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (FAQ) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "example",
+      "claim": "Four people add 1,200 contacts with an email each and 80 phone numbers a month; test 50 known people; a team of thirty; ten people",
+      "status": "example",
+      "evidence": "Sample team worded as 'take a team of four' and 'suppose'"
+    },
+    {
+      "id": "example-credits",
+      "claim": "Four on Apollo Basic have 10,000 credits and use 1,840, less than a fifth",
+      "status": "math",
+      "evidence": "4 x 2,500 = 10,000; 1,200 + 80 x 8 = 1,840; 18.4%"
+    },
+    {
+      "id": "example-omniscient",
+      "claim": "Four Omniscient seats include 2,000 contacts, which cover 1,200 emails and 80 mobiles exactly",
+      "status": "math",
+      "evidence": "4 x 500 = 2,000; 1,200 + 80 x 10 = 2,000"
+    },
+    {
+      "id": "costs",
+      "claim": "Four people a month: Omniscient $236; Apollo Basic $196; Unify Base $80 with 3,200 credits; UpLead Essentials $296 with 680 contacts; lemlist Multichannel $348; Snov.io Starter $36.75; Omniscient is $40 more than Apollo Basic",
+      "status": "math",
+      "evidence": "4 x 59; 4 x 49; 4 x 20 and 4 x 800; 4 x 74 and 4 x 170; 4 x 87; flat; 236 - 196"
+    },
+    {
+      "id": "unify",
+      "claim": "Free up to 3 seats, Base $20, Pro $60 a seat, billed monthly; Business custom; 800 and 2,400 credits; 1.1 billion people, 65 million companies; sequences and click-to-call on every plan; read-only CRM sync on Pro, read-write on Business; 1 mailbox a seat; hiring and job change signals from Base",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing"
+    },
+    {
+      "id": "snov",
+      "claim": "Starter $49 monthly or $36.75 yearly, 1,500 credits, 5,000 recipients; Pro from $119 or $89.25; LinkedIn automation $69 an account; unlimited seats; two-way HubSpot and Pipedrive",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing"
+    },
+    {
+      "id": "lemlist",
+      "claim": "Email $55 a month yearly with 50,000 emails and unlimited users; Multichannel $87 a user yearly; 650M+ contacts; credits roll over",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing"
+    },
+    {
+      "id": "zoominfo",
+      "claim": "Packages from $3,000 a year; 420 million contacts, 145 million companies; more than 4,500 intent topics; unlimited users; updates free for 12 months; tasks pause when credits run out; visitors, call recording and Do Not Call lists in every package",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing and https://www.zoominfo.com/data"
+    },
+    {
+      "id": "zoominfo-term",
+      "claim": "The agreement can't be cancelled during its term",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/legal/ltc"
+    },
+    {
+      "id": "cognism",
+      "claim": "Price by quote; Standard and Pro with 5 seats; Do Not Call checks in 12 countries; phone-verified mobiles; up to 12 intent topics on Pro; 1 credit a contact; suggests checking your market with a rep; works best from five or more salespeople",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing, https://www.cognism.com/compliance and https://www.cognism.com/faq"
+    },
+    {
+      "id": "lusha",
+      "claim": "Free $0 with 40 credits; Starter $37.45 and Pro $52.45 billed yearly; Pro 600 credits, 2 users; email 1 credit, phone 5; 515M+ contacts, 132M+ in the US; sequences and extension on every plan; visitors from Pro; auto-sync from Premium; Do Not Call checks on Scale; rollover up to twice on monthly Pro and Premium",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/"
+    },
+    {
+      "id": "uplead",
+      "claim": "Essentials $74 yearly or $99 monthly with 170 credits; Plus $149 or $199 with 400; one user; 200M+ contacts; 95% accuracy guarantee; refunds for bounces",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ and https://www.uplead.com/"
+    },
+    {
+      "id": "uplead-math",
+      "claim": "The same pair of email and phone uses 9 credits on Apollo",
+      "status": "math",
+      "evidence": "1 + 8 = 9"
+    },
+    {
+      "id": "clay",
+      "claim": "Free $0 with 100 data credits; Flex $50 monthly with sequences; Launch $167 and Growth $446 billed yearly; 200+ sources; Claygent and waterfalls on every plan; signals from Launch; CRM sync and webhooks from Growth; unlimited users",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing"
+    },
+    {
+      "id": "instantly",
+      "claim": "Growth $37.60 yearly or $47 monthly; 1,000 uploaded contacts and 5,000 emails; Hypergrowth 125,000 emails with CRM and team invites; lead credits separate from $47; 450M+ contacts; unlimited accounts and warm-up",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit third-party software that automates activity and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    }
+  ]
+}

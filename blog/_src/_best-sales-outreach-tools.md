@@ -1,0 +1,434 @@
+---
+title: "9 Best Sales Outreach Tools in 2027"
+slug: best-sales-outreach-tools
+target_keyword: "sales outreach tools"
+meta_description: "Compare 9 sales outreach tools for small and mid-size teams by the channels they cover, with features, pros, cons and the monthly bill for four sales reps."
+type: best-of
+topic: crm
+updated: 2026-12-31
+summary: "Nine sales outreach tools compared by channel: email, LinkedIn and phone. See what each one does, what four reps would pay and how to size your outreach before you buy."
+---
+
+# 9 Best Sales Outreach Tools in 2027
+
+Some buyers answer email. Others ignore their inbox and reply on LinkedIn within the hour, or pick up the phone on the second call. If your team wants to reach all of them, you need sales outreach tools that keep the emails, messages and calls for each person in one order.
+
+This guide compares nine of them for teams of about two to twenty people. You'll see which channels each tool covers, who it suits, and what four reps would pay a month. Near the end there's a simple way to work out how many new people your team can handle each week, because that number decides which plan you need.
+
+## What should a sales outreach tool do?
+
+**A sales outreach tool contacts possible customers for you, or reminds you to, and keeps following up until they answer.** The planned set of steps is called a sequence. One might be an email on Monday, a LinkedIn request on Wednesday and a call the week after.
+
+The tools here differ most in these five areas:
+
+- **Channels:** All nine send email. Fewer of them also cover LinkedIn and phone, and some sell those channels separately.
+- **What happens after a reply:** The sequence should stop for that person on every channel. Being called about an email you answered yesterday feels careless, so test this during the trial.
+- **Where contacts come from:** Some tools include a database of people and work emails. With the others, you bring your own list.
+- **How the price grows:** You might pay per person, per sending account or by the number of people you contact. A tool that's cheap for one rep can cost a lot for six.
+- **Protection for your email address:** Google asks people who send to Gmail to [keep their spam rate below 0.10%](https://support.google.com/mail/answer/81126). Daily limits and warm-up (raising a new address's sending slowly) help you stay there.
+
+### A note on LinkedIn automation
+
+Several of these tools can send connection requests and messages for you. LinkedIn's help page on [prohibited software](https://www.linkedin.com/help/linkedin/answer/a1341387) says tools that perform actions automatically aren't permitted under its User Agreement. If your profile matters to your work, choose a tool that lets you send LinkedIn steps by hand. You'll lose a few minutes a day and avoid the risk of a restricted account.
+
+### What an AI outreach agent adds
+
+An AI outreach agent does part of the work before a rep gets involved. It can find people who match your description, write the first message for each one and sort the replies. Most teams get good results by letting it draft while a person approves, at least for the first few weeks.
+
+## Which channels each tool covers
+
+```graphic
+kind: table
+# Email, LinkedIn and phone, tool by tool
+> "Task" means the tool reminds you and you do the step yourself
+Tool | Email | LinkedIn | Phone
+{tryomniscient.com} Omniscient | [+ Yes] | [+ Automated or by hand] | [- No dialer]
+{reply.io} Reply.io | [+ Yes] | [+ Automated] | [+ Dialer]
+{lemlist.com} lemlist | [+ Yes] | [+ Automated] | [+ Dialer]
+{apollo.io} Apollo | [+ Yes] | [~ Task] | [+ Dialer]
+{klenty.com} Klenty | [+ Yes] | [+ Yes] | [+ Dialer]
+{lagrowthmachine.com} La Growth Machine | [+ Yes] | [+ Automated] | [~ Task]
+{close.com} Close | [+ Yes] | [- No] | [+ Dialer]
+{salesforge.ai} Salesforge | [+ Yes] | [+ Automated] | [- Not listed]
+{instantly.ai} Instantly | [+ Yes] | [~ Ask which plan] | [~ In its CRM]
+```
+
+## The 9 best sales outreach tools
+
+```tools
+Omniscient | tryomniscient.com | Lead lists, outreach and a CRM | [$59 per seat a month](/pricing/) | Email and LinkedIn with the deals attached
+Reply.io | reply.io | Email, LinkedIn, calls and texts in one sequence | [$89 per user a month](https://reply.io/pricing/) | Using all three channels
+lemlist | lemlist.com | Personalized outreach on several channels | [$55 a month per team](https://www.lemlist.com/pricing) | Creative, personal campaigns
+Apollo | apollo.io | Contact database with outreach | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Teams that still need a list
+Klenty | klenty.com | Sales engagement for calling teams | [$100 a month, unlimited users](https://www.klenty.com/sales-engagement-platform/pricing/) | Many reps, moderate volume
+La Growth Machine | lagrowthmachine.com | LinkedIn, email and X sequences | [€50 per identity a month](https://lagrowthmachine.com/pricing/) | LinkedIn first
+Close | close.com | CRM with calling and texting | [$99 per user a month for workflows](https://www.close.com/pricing) | Phone first
+Salesforge | salesforge.ai | Email and LinkedIn sequences | [$48 a month, billed monthly](https://www.salesforge.ai/pricing) | One flat price for the team
+Instantly | instantly.ai | Cold email with unlimited accounts | [$47 a month, billed monthly](https://instantly.ai/pricing) | Large email campaigns
+```
+
+Prices are for yearly billing unless the table says otherwise.
+
+### 1. Omniscient
+
+- **Best for:** B2B teams that want to find people, write to them and track the deals in one place
+- **Pricing:** [$59 a seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, and it includes a LinkedIn account for each seat
+
+[Omniscient](/) is an agentic CRM, which means a customer database with an AI agent that does part of the sales work. The agent is called Otto. You tell it who you sell to, and it builds a list of people with verified work emails, drafts the campaign and sorts the answers.
+
+![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies with 48 leads](/assets/blog/product/otto-find-leads.webp "Describe who you sell to, and save the people who fit")
+
+Emails go out from your own mailboxes, and LinkedIn steps sit in the same workflow. You decide how each LinkedIn step is sent. Omniscient can do it for you from your account, or it can put the message in a short list for you to send yourself. The follow-ups end when someone replies, books a meeting or unsubscribes.
+
+![The Omniscient side panel next to LinkedIn, with three people waiting for a message and a Start button](/assets/blog/product/extension-to-send.webp "LinkedIn steps you've chosen to send by hand")
+
+It's first here because it covers the whole job, from finding people to following up and closing the deal. Emails, texts and LinkedIn steps run in one workflow, and the conversation, the person and the deal share one record, so nothing has to be copied into a CRM. Calls are made from your own phone app.
+
+Here are Omniscient's main features, all on the one plan:
+
+- **Lead lists:** search 808 million professionals by describing your buyer
+- **Prospecting agents:** two per seat, which keep adding people who match
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Email campaigns:** unlimited emails and mailboxes, with a safe daily limit for each mailbox
+- **LinkedIn steps:** connection requests and messages, automatic or by hand
+- **Sorted replies:** interested, not interested and out of office
+- **A/B/C testing:** up to three versions of an email
+- **Pipeline board and timeline:** each deal with its emails, meetings and notes
+- **Website visitors and hiring signals:** companies that may have a reason to talk now
+
+**Pros**
+
+- **The list, the outreach and the CRM share a price:** A small team can skip two other subscriptions.
+- **Your LinkedIn steps can stay manual:** You choose the safer option without losing the reminders.
+- **Contacts you don't use stay with you:** They're also shared by the whole team.
+
+**Cons**
+
+- **No dialer:** A team that sells mainly by phone should pick Close, Klenty or Reply.io.
+- **Mobile numbers use more of your allowance:** Each one counts as 10 contacts, so 500 contacts would be 50 mobile numbers.
+- **No small plan for email alone:** Instantly or lemlist's Email plan costs less if that's all you need.
+- **A newer product:** It hasn't been around as long as most tools on this list.
+
+Omniscient fits a team that would otherwise buy a contact database, an outreach tool and a CRM. Four reps pay $236 a month and share 2,000 verified contacts. If you already have a CRM that everyone likes, a tool that only does outreach will be easier to add.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-outreach-tools&start=crm
+```
+
+### 2. Reply.io
+
+- **Best for:** Teams that want email, LinkedIn and phone at one price per person
+- **Pricing:** [Multichannel is $89 a user a month](https://reply.io/pricing/) billed yearly, or $99 monthly. Email-only plans start at $49 a month, billed yearly, for 1,000 active contacts
+
+Reply.io is a sales outreach platform that runs sequences by email, LinkedIn, phone and text message. You set the order of the steps, add your contacts, and choose what should happen when someone opens, accepts or answers.
+
+Its Multichannel plan covers what most teams mean by outreach. Each user gets a LinkedIn account, calling, texts and at least five mailboxes, without adding up extras. WhatsApp steps are partly automated, so you still press send.
+
+Reply.io also sells an AI outreach agent called Jason, from $500 a month billed yearly. It finds contacts, writes to them and handles replies, on its own or with your approval.
+
+Here are Reply.io's main features:
+
+- **Conditional sequences:** the next step depends on what the person did
+- **LinkedIn automation:** connection requests, messages and InMail, with one account per user on Multichannel
+- **Calls and texts:** a built-in dialer with transcripts, included on Multichannel
+- **Email warm-up:** included with every mailbox
+- **Live contact data:** 50 credits a month on both plans, with more sold in packs
+- **Centralized inbox:** answers from your outreach in one place
+- **A/B testing:** compare two versions of an email
+- **CRM connections:** HubSpot, Salesforce and Pipedrive
+
+**Pros**
+
+- **Three channels in one price:** LinkedIn and calling would add $98 a month to the email plan if you bought them separately.
+- **No contact limit on Multichannel:** You can keep adding people without moving up a tier.
+
+**Cons**
+
+- **The trial leaves out two channels:** LinkedIn and calling only start with a paid subscription, so you can't test them during the 14 days.
+- **Little contact data included:** 50 credits a month won't cover a team that needs new names every week.
+- **The cost rises with each rep:** Ten users would pay $890 a month.
+
+Reply.io is a strong first choice for a team of two to six that has a contact list and wants every channel. Four reps pay $356 a month. If nobody on your team makes calls, you'd be paying for a part you don't use, and Omniscient or Salesforge would cost less.
+
+### 3. lemlist
+
+- **Best for:** Campaigns where each message should look personal
+- **Pricing:** [Email is $55 a month](https://www.lemlist.com/pricing) for the whole team and Multichannel is $87 a user, billed yearly. Monthly billing is $69 and $109
+
+lemlist is an outreach platform for contacting people by email, LinkedIn, phone and text. It puts a lot of weight on messages that look written for one person, and its AI agents help with the research and the writing.
+
+The two plans suit different teams. Email covers any number of users, so one person can run campaigns for everybody. Multichannel charges for each rep and adds LinkedIn, texts and calls. Both can search a database of more than 650 million leads, and the contact details cost credits.
+
+Here are lemlist's main features:
+
+- **Email sequences:** up to 50,000 emails a month on the Email plan
+- **Warm-up and deliverability tools:** on every plan
+- **LinkedIn, texts and calls:** on Multichannel
+- **Power and parallel dialers:** paid add-ons
+- **Shared inbox:** replies from your campaigns together
+- **CRM connections:** HubSpot, Salesforce and Pipedrive on every plan
+
+**Pros**
+
+- **A low price for email:** The $55 stays the same when a fifth person joins.
+- **Help with personal messages:** AI agents look up details about each lead, so a message has something specific in it.
+- **Unused credits carry over:** A quiet month doesn't waste them.
+
+**Cons**
+
+- **A big step between plans:** Four reps go from $55 to $348 a month when they add LinkedIn and calls.
+- **Contact details cost more:** Finding emails and phone numbers uses paid credits.
+- **Heavy callers need an add-on:** The faster dialers aren't in the Multichannel price.
+
+Choose lemlist if you have time to write good messages and want tools that make them feel personal. For a team that mostly calls, Klenty or Close is a better match. You can also start on the Email plan and move one or two reps up later if LinkedIn proves its value.
+
+### 4. Apollo
+
+- **Best for:** Teams that need names and numbers before they can start
+- **Pricing:** [Free, then Basic at $49 and Professional at $79](https://www.apollo.io/pricing) a seat a month, billed yearly. Monthly billing is $65 and $99
+
+Apollo is a sales platform built on a database of 240 million business contacts, with email sequences and a phone dialer on top. You filter by job title, industry and company size, and add the results straight to a sequence.
+
+Email addresses cost one credit and phone numbers cost eight, and the credits are shared by the team. That matters if you plan to call everyone, because a list with phone numbers uses nine times as many credits as a list with emails.
+
+Here are Apollo's main features:
+
+- **Contact and company search:** on every plan, with advanced filters from Basic
+- **Email sequences:** two for the team on Free, and unlimited from Basic
+- **US dialer:** on Basic and Professional, paid with credits
+- **International, power and parallel dialing:** an add-on at $119 a month for the team, billed yearly
+- **LinkedIn tasks:** a reminder to do the step yourself
+- **A/B testing:** from Professional
+- **Call recording:** 150 minutes on Free and Basic, and 4,000 on Professional
+
+**Pros**
+
+- **You can start today:** Searching, emailing and calling don't need separate accounts.
+- **A free plan with no time limit:** Check how well it covers your market before paying.
+
+**Cons**
+
+- **One mailbox per user on Basic:** Larger email volume means Professional.
+- **Credits run out each cycle:** What you haven't used at the end is gone.
+- **Everyone is on the same plan:** You can't move only your heaviest user to Professional.
+
+Apollo is the easiest place to begin if you have a clear idea of your buyer and no list. Four reps pay $196 a month on Basic. If you sell in a narrow field, search for twenty companies you know first, so you can see how complete the data is.
+
+### 5. Klenty
+
+- **Best for:** Teams with several reps who call, and a steady number of contacts
+- **Pricing:** [Multi-Channel starts at $100 a month](https://www.klenty.com/sales-engagement-platform/pricing/) billed yearly for 8,000 prospects and unlimited users. Email Only starts at $50
+
+Klenty is a sales engagement platform designed around teams that make calls. Its sequences, which it calls cadences, can mix email, LinkedIn, phone, texts and WhatsApp, and each rep opens a daily list of who to contact and how.
+
+The pricing is unusual, and it can work in your favor. You pay for the number of people you contact, so a sixth rep doesn't raise the bill. The first tier includes 40,000 emails, five sending addresses and a one-click dialer with 1,000 dials. Ask whether those dials are counted by the day or the month before you plan around them.
+
+Here are Klenty's main features:
+
+- **Multi-channel cadences:** email, calls, LinkedIn, texts and WhatsApp
+- **One-click calling:** on Multi-Channel
+- **Power and parallel dialer with call coaching:** an add-on at $100 a month
+- **Account research by AI:** a suggested message based on what the company does
+- **CRM sync:** Salesforce, HubSpot, Pipedrive, Zoho CRM and Microsoft Dynamics
+- **Shared inbox:** phone, email, text and WhatsApp conversations
+
+**Pros**
+
+- **Unlimited users:** Growing teams keep the same price as long as their contact numbers stay level.
+- **Good support for calling:** Voicemail detection and number rotation are aimed at people who dial all day.
+
+**Cons**
+
+- **Only five email addresses on the first tier:** A bigger email team has to pay for more.
+- **No contact database in the plan list:** Expect to bring your own names.
+- **The faster dialer doubles the first price:** With the add-on, it's $200 a month.
+
+Klenty gives a team of six to ten callers a lot for the money. It's harder to justify for two people who mostly write emails, who'd be better served by lemlist or Salesforge. The 14-day trial covers all channels and doesn't need a card.
+
+### 6. La Growth Machine
+
+- **Best for:** Teams whose buyers are active on LinkedIn
+- **Pricing:** [Basic is €50, Pro €100 and Ultimate €150](https://lagrowthmachine.com/pricing/) per identity a month, billed yearly in euros. An identity is one person whose LinkedIn and email accounts send the messages
+
+La Growth Machine is a multichannel outreach tool that runs LinkedIn, email, calls and X in one sequence. A typical flow visits a profile, sends a request, and moves to email if the person doesn't accept.
+
+Only the senders are paid for. A manager who reads replies or a colleague who prepares lists joins free, up to 25 people on Pro. Calls work as tasks: when the time comes, you get the script and phone from your own calling app.
+
+Here are La Growth Machine's main features:
+
+- **LinkedIn steps:** invitations, messages and voice messages, on every plan
+- **Email sequences:** one sending inbox on Basic and five on Pro
+- **Call tasks and shared inbox for all channels:** from Pro
+- **Email and phone finder:** nine data providers, with credits on every plan
+- **Intent signals:** job changes, website visits and social activity, from Pro
+- **HubSpot and Pipedrive sync:** on Ultimate
+- **Use from Claude or ChatGPT:** on every plan
+
+**Pros**
+
+- **You pay for senders only:** Teammates who help with lists or replies are free.
+- **Clear branching:** The sequence reacts when a request is accepted or ignored.
+
+**Cons**
+
+- **CRM sync is on the top plan:** On Pro, you'd use its API or a tool like Zapier.
+- **Calls happen elsewhere:** You'll need a phone app as well.
+- **The LinkedIn risk is higher here:** So much of the product is automated activity on that one site.
+
+La Growth Machine suits consultants, agencies and software teams whose buyers post and reply on LinkedIn. Four senders on Pro have a list price of €400 a month, and the page promises a lower rate from three identities. For a team that needs a CRM connection without the top plan, Reply.io is easier.
+
+### 7. Close
+
+- **Best for:** Reps who spend most of the day on the phone
+- **Pricing:** [Growth, the first plan with automated sequences, is $99 a user a month](https://www.close.com/pricing) billed yearly or $109 monthly. Essentials is $35 billed yearly. Calls and texts cost extra
+
+Close is a sales CRM with phone calls, texts and email in the same window. You open a list of leads, press call, and see every earlier conversation while it rings.
+
+On Growth, workflows send the emails and texts between calls. The Power Dialer then takes you through the list one person at a time, so nobody has to look up numbers.
+
+Here are Close's main features:
+
+- **Calling and texting:** on every plan, billed by use
+- **Workflows:** automated emails, texts and next steps, from Growth
+- **Power Dialer:** from Growth
+- **Predictive Dialer:** calls several numbers and connects you to whoever answers, on Scale
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Pipeline and lead history:** calls, texts and emails on each lead
+
+**Pros**
+
+- **Calls and records in one screen:** You don't type up a call in another system afterwards.
+- **A full CRM is part of the price:** You can track deals from the first ring to the signature.
+
+**Cons**
+
+- **No LinkedIn steps:** You'd handle those separately.
+- **The automated plan is expensive for four people:** Growth comes to $396 a month before call charges.
+- **Usage varies:** Busy calling weeks raise the bill.
+
+Pick Close if your deals are won by talking. A team that emails first and calls only the interested people can get by with Apollo's dialer for less. The [full Close review](/blog/close-crm-review/) covers the plans in detail.
+
+### 8. Salesforge
+
+- **Best for:** Email and LinkedIn sequences with unlimited users
+- **Pricing:** [Pro is $48 a month for one user, and Growth is $96 for unlimited users](https://www.salesforge.ai/pricing), both billed monthly
+
+Salesforge is an outreach platform that combines email and LinkedIn steps in one sequence. If somebody answers on LinkedIn, their emails pause, and replies from both places arrive in the same inbox.
+
+Growth is the plan for a team. It allows 50,000 emails a month from as many mailboxes as you connect. Its AI outreach agent, Agent Frank, is sold on its own from $499 a month and billed every quarter.
+
+Here are Salesforge's main features:
+
+- **Email and LinkedIn sequences:** with conditions for each step
+- **Unlimited mailboxes:** on both plans
+- **LinkedIn senders:** one on Pro and unlimited on Growth
+- **AI writing in many languages:** useful if you sell abroad
+- **Shared inbox with a mobile app:** answer when you're away from your desk
+- **CRM connections:** HubSpot, Salesforce, Pipedrive, Attio and folk
+
+**Pros**
+
+- **The bill stays at $96:** Four people or fourteen pay the same.
+- **Reply handling across channels:** People who've answered aren't chased somewhere else.
+
+**Cons**
+
+- **Phone isn't on the plan list:** Calls need another tool.
+- **LinkedIn steps are automated:** Read the note above about LinkedIn's rules first.
+- **Deals live elsewhere:** You'll want a CRM beside it.
+
+Salesforge is excellent value for a team that has a CRM and a list, and that doesn't call. If phone is even a small part of your plan, start with Klenty, which costs about the same.
+
+### 9. Instantly
+
+- **Best for:** Teams that reach most people by email
+- **Pricing:** [Growth is $47 a month and Hypergrowth $107](https://instantly.ai/pricing), billed monthly, for the whole team
+
+Instantly is a cold email platform that lets you send from as many accounts as you like. Spreading a campaign over several addresses keeps each one's daily number low, which is better for your sender reputation.
+
+Email is clearly the main channel. Its website mentions LinkedIn steps, and its built-in CRM can make calls and send texts, but the plan cards don't explain where LinkedIn begins. Ask before you count on it.
+
+Here are Instantly's main features:
+
+- **Unlimited email accounts and warm-up:** on every outreach plan
+- **Monthly emails:** 5,000 on Growth and 125,000 on Hypergrowth
+- **Built-in CRM:** from Hypergrowth
+- **Lead database:** more than 450 million contacts, with separate credits from $47 a month
+- **AI Sales Agent:** writes a campaign from your website address
+- **AI Reply Agent:** on the $194 Scale bundle
+
+**Pros**
+
+- **The lowest starting price here for a team:** There's no charge per user.
+- **Made for volume:** You can add sending accounts as you grow.
+
+**Cons**
+
+- **Weak fit for mixed channels:** Phone and LinkedIn play a small part.
+- **1,000 uploaded contacts on Growth:** Many teams will need Hypergrowth within a few months.
+- **Contacts are a separate purchase:** Budget for two subscriptions if you need a list.
+
+Instantly is a sensible pick when email is what works for you and you want to do more of it. If your answers come from LinkedIn or the phone, use one of the tools above instead.
+
+## What four reps would pay
+
+Say you sell safety training to freight companies, and four reps each run their own outreach. These totals use the plan recommended in each review.
+
+![Monthly cost for four reps: Salesforge Growth $96, Klenty Multi-Channel $100, Instantly Hypergrowth $107, Apollo Basic $196, Omniscient $236, lemlist Multichannel $348, Reply.io Multichannel $356, Close Growth $396](/assets/blog/best-sales-outreach-tools/four-reps.svg "Yearly billing, except Salesforge and Instantly, which are billed monthly. Call charges and extra contacts come on top")
+
+La Growth Machine isn't in the chart because it bills in euros. The cheapest tools leave something for you to add. Salesforge, Klenty and Instantly's sending plan don't come with contacts, while Apollo and Omniscient do. Add the price of a CRM too, if you don't have one.
+
+## How many people can your team contact?
+
+It's tempting to load a thousand names on the first day. The follow-ups pile up two weeks later, though, and the calls are what people skip first. Working out your weekly number beforehand keeps the plan realistic.
+
+Here's a sequence with three emails, two LinkedIn steps and two calls over three weeks:
+
+![A three-week sequence with seven steps: an email on day 1, a LinkedIn request on day 3, an email on day 6, a call on day 9, a LinkedIn message on day 12, a call on day 16 and a last email on day 20](/assets/blog/best-sales-outreach-tools/three-weeks.svg)
+
+Now multiply. If each rep adds 40 new people a week, a normal week from the third one on looks like this:
+
+| Step | Per rep, per week | For four reps |
+|---|---|---|
+| Emails | 40 x 3 = 120 | 480 |
+| LinkedIn steps | 40 x 2 = 80 | 320 |
+| Calls | 40 x 2 = 80 | 320 |
+
+The emails run without you. If a call takes about three minutes with notes, 80 calls are four hours of a rep's week. LinkedIn steps by hand add around 80 minutes at a minute each. The team still reaches 160 new people a week, and there's time left for meetings.
+
+Then compare the numbers with the plans. Four weeks of this means 640 new contacts and 1,920 emails. Every plan in the chart allows that many emails, so there's no reason to buy a bigger one. If you want a mobile number for all 640 people, check the credits first, because phone numbers cost several times more than emails almost everywhere.
+
+If four hours of calls sounds like too much, lower the 40 to 25. It's fine to start small, because a group that gets every step will teach you more than a larger one that gets half of them. The guide to [building a sales cadence](/blog/how-to-build-a-sales-cadence/) has more examples of the order and timing.
+
+## Which sales outreach tool should you choose?
+
+- **You use email, LinkedIn and phone every day:** Reply.io. If you have six or more reps, compare it with Klenty.
+- **You want outreach and the CRM together:** Omniscient for email and LinkedIn, or Close for phone.
+- **You don't have a list yet:** Apollo or Omniscient.
+- **Email does most of the work:** Instantly for volume, or lemlist's Email plan for personal campaigns.
+- **LinkedIn does most of the work:** La Growth Machine, or Salesforge for a flat price.
+
+Try two at most. Run the same 40 people's worth of steps in each trial, then ask your reps which one they'd be happy to open every morning. A tool that people like using is the one that gets the follow-ups done.
+
+**Read next:** [how to write a cold email](/blog/how-to-write-a-cold-email/), [how to describe your ideal customer](/blog/ideal-customer-profile/) and [what a sales pipeline is](/blog/what-is-a-sales-pipeline/), for when the replies come in.
+
+```faq
+Q: What is a sales outreach tool?
+A: It's software that contacts possible customers through steps you plan, such as emails, LinkedIn messages and calls. It follows up on time and stops when a person answers.
+
+Q: What is the best sales outreach tool for a small team?
+A: Omniscient gives you the contact list, the outreach and the CRM in one plan. Reply.io is a good choice if you also need a phone dialer, and Salesforge or Instantly keeps the cost low if you already have both.
+
+Q: Are there free outreach tools?
+A: Apollo has a free plan with two sequences and a limited number of credits. Most of the others offer a 14-day trial, which is long enough to run one small campaign.
+
+Q: What's the difference between outreach software and a CRM?
+A: Outreach software starts the conversations, and a CRM keeps track of them and of your deals. Omniscient and Close do both, so there's only one place to look.
+
+Q: Can AI outreach tools send messages without me?
+A: Some can, including Reply.io's Jason and Salesforge's Agent Frank. It's wise to approve the messages yourself at first, since a wrong claim about your product goes out under your name.
+```
+
+```cta
+Find your next buyers and reach them by email and LinkedIn from one place. Try Omniscient free for 14 days.
+```

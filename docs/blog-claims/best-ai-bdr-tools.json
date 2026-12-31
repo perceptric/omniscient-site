@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "Pricing and product pages of the 9 vendors, read December 31, 2026; Omniscient from docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly; 500 verified contacts a month with each seat, extra ones 4 cents each, a mobile number counts as 10 contacts; 1,000 AI credits a seat, extra ones 1 cent each; a deep answer takes 20 credits, a quick question 1, an AI workflow step 10; 2 prospecting agents and 1 LinkedIn account a seat; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office; follow-ups stop on a reply; Market Signals show hiring; website visitors; meeting notes from Google Meet, Zoom and Teams transcripts with no bot; MCP; about 100 apps; 14-day trial with no card and no free plan; no phone dialer; email, text and LinkedIn steps in one workflow; follow-ups stop on a reply, booking or unsubscribe; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md; https://tryomniscient.com/product/outreach/, /product/workflows/, /product/prospecting/ and /product/find-leads/ (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-shots",
+      "claim": "The People list shows name, email, title and company; the visitors list shows five companies, the first with 14 pages viewed",
+      "status": "supported",
+      "evidence": "assets/blog/product/people-list.webp and website-visitors.webp; docs/omniscient-description.md (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-price",
+      "claim": "Talk to sales for Ava, Aaron or both; Salesforce and HubSpot sync and a customer success manager on every plan; email, LinkedIn and paid ads; dialer for reps; Ava is sold as Outbound BDR and Aaron as Inbound SDR",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-ava",
+      "claim": "300 million+ (300M+) contacts; signals such as hiring and funding; unique message per person; sends, reads replies, answers questions, books meetings; autonomous by default; approvals at any stage; most teams start with approvals on; budget caps; tone and length; Ava can't make calls and prepares a list with talking points; cold, signal, CRM reactivation and cross-sell plays",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/ai-sales-agent (read December 31, 2026)"
+    },
+    {
+      "id": "aisdr",
+      "claim": "$1.50 per person prospected, charged daily, stop anytime; research, lists and writing cost nothing extra; team plans for 1,000+ people a month by quote with quarterly contracts; Salesforce and website visitor tracking on team plans; 2-way HubSpot sync on pay as you go; warmed-up mailbox $33; lookalike domains, warm-up and bounce checks; LinkedIn messages, InMail and voice notes; co-pilot mode for replies",
+      "status": "supported",
+      "evidence": "https://aisdr.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "aisdr-home",
+      "claim": "Ami builds a campaign from your website: audience, signals, message and sequence; CSV, Sales Navigator, HubSpot or Salesforce lists; reads recent posts, company news and industry events",
+      "status": "supported",
+      "evidence": "https://aisdr.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "unify",
+      "claim": "Free up to 3 seats; Base $20 and Pro $60 a seat, billed monthly; Business by quote; 1.1 billion people and 65 million companies; 40+ data sources; click-to-call on every plan; lookup from Base; read-only CRM sync on Pro, read-write on Business; automated plays and mailbox warm-up on Business; work pauses when credits run out; hiring, funding, news and warm intro signals",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing and https://www.unifygtm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "regie",
+      "claim": "Free $0 with 1,000 one-time credits a person, up to 10 people, no card; Pro $41 yearly or $49 monthly with 5,000 credits a month; Team $125 or $150 a seat, two seats minimum, 15,000 credits a seat; parallel dialer and local numbers on paid plans; own Gmail or Outlook; built-in CRM free, HubSpot and Salesforce on any plan; credits reset and can't be bought on their own; overage billing",
+      "status": "supported",
+      "evidence": "https://www.regie.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "regie-home",
+      "claim": "Reads your website to suggest who to target; bring target accounts or a list; waterfall enrichment, no charge when nothing is found; emails and call scripts; parallel dialing up to five lines; nothing sends unless you say so; person reviews drafts",
+      "status": "supported",
+      "evidence": "https://www.regie.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "jason",
+      "claim": "From $500 a month billed annually or $800 monthly for 1,000 active contacts; unlimited users and mailboxes; autopilot and copilot",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "jason-features",
+      "claim": "50+ languages; 1+ billion contacts; upload account lists; ICP from your product; sources shown with links; approval or automatic mode for messages and replies; Google Calendar booking; call tasks with a script; knowledge base and offers; email and LinkedIn",
+      "status": "supported",
+      "evidence": "https://reply.io/jason-ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "topo",
+      "claim": "Team $129 per seat a month from 3 seats with 1,600 credits a seat, HubSpot and Pipedrive; Enterprise custom from 10 seats with Salesforce; 15+ signal sources; phone number 10 credits; credits spent on success; onboarding, Slack channel and outbound workshops",
+      "status": "supported",
+      "evidence": "https://www.topo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "topo-home",
+      "claim": "Signals include hiring, funding, site visits and competitor interactions; enrichment from 15 providers; plain-text lead search; approval of every lead and message; auto-refilled lists; managed domains and warm-up; email, LinkedIn and call tasks",
+      "status": "supported",
+      "evidence": "https://www.topo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "amplemarket",
+      "claim": "Startup $600 a month on an annual term with 2 users; Growth and Elite custom; 13,500 email credits and 600 phone credits per user a year on Startup; Duo Inbox included on Elite; parallel dialer",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "amplemarket-duo",
+      "claim": "Duo Copilot works every 24 hours, suggests people with a drafted multichannel sequence, the rep sends or dismisses, and it learns; signals include a past customer who changed jobs, a competitor review and CRM signals; mailbox rotation, warm-up and spam checks",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/duo (read December 31, 2026)"
+    },
+    {
+      "id": "nooks",
+      "claim": "A platform for reps and AI agents with a dialer, sequencing, signals, coaching, conversation intelligence and Node, an assistant that works deals in the background; price by quote; HubSpot and Salesforce",
+      "status": "supported",
+      "evidence": "https://www.nooks.ai/ and https://www.nooks.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that automates activity on its website, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387, noted in the shared LinkedIn facts file (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "Chart: 20, 49, 71, 270, 387, 500 and 600 dollars. Unify Base $20, RegieGO Pro $49, Omniscient $71, AiSDR $270, Topo $387, Jason AI $500, Amplemarket $600. 50 x $1.50 = $75; 1,000 x $1.50 = $1,500; 180 x $1.50 = $270; 3 x $129 = $387; 12 x $500 = $6,000; 12 x $600 = $7,200; 600 / 12 = 50; 2 x $59 = $118; 60 x 3 = 180; 60 - 45 = 15; 45 - 9 = 36; $270 - $71 = $199; six hours less two is four hours",
+      "status": "math",
+      "evidence": "sums from the prices and the example"
+    },
+    {
+      "id": "example",
+      "claim": "Warehouse inspection software moving from Illinois to Ohio and Michigan; 60 accounts, 180 people, 100 to 800 employees; 45, 9, 4 and 3; six and two hours; first 10 drafts, 20 or 30 companies; teams of one to five",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say', 'if' and 'example'"
+    }
+  ]
+}

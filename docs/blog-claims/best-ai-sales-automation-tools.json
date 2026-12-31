@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Pricing and product pages of the 10 vendors, read December 31, 2026; Omniscient from its site and docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly; 500 verified contacts a month with each seat, extra ones 4 cents each, a mobile number counts as 10 contacts; 1,000 AI credits a seat, extra ones 1 cent each; a deep answer takes 20 credits, a quick question 1, an AI workflow step 10; 2 prospecting agents and 1 LinkedIn account a seat; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office; follow-ups stop on a reply; Market Signals show hiring; website visitors; meeting notes from Google Meet, Zoom and Teams transcripts with no bot; MCP; about 100 apps; 14-day trial with no card and no free plan; no phone dialer; email, text and LinkedIn steps in one workflow; follow-ups stop on a reply, booking or unsubscribe; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md; https://tryomniscient.com/product/outreach/, /product/workflows/, /product/prospecting/ and /product/find-leads/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that automates activity on its website, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387, noted in the shared LinkedIn facts file (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free for up to 2 users; Starter $20 a seat; Professional $90 billed annually or $100 monthly with a one-time $1,500 onboarding; up to 50 workflows with restricted triggers and actions on Starter, up to 300 fully customizable on Professional; sequences and Deal Progression (beta) on Professional; prospecting agent and notetaker from Starter; HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-agent",
+      "claim": "$1 per lead the prospecting agent recommends for outreach; watches buying signals, finds contacts, drafts outreach",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent (read December 31, 2026)"
+    },
+    {
+      "id": "close",
+      "claim": "Growth $99 billed annually or $109 monthly with 1,500 AI credits; Power Dialer on Growth, Predictive Dialer on Scale; AI Notetaker; usage fees for calls and SMS; 14-day trial without a card and 30-day money-back guarantee for new customers",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "close-help",
+      "claim": "Workflows only on Growth and Scale, goals can stop a run; voice agents call leads and start from a workflow; general agents are in beta",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/workflows and https://help.close.com/feature-guide/agents (read December 31, 2026)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free, Basic $49, Professional $79 a seat billed annually; credits 30,000 and 48,000; 2 sequences on Free, unlimited from Basic; 2, 5 and 50 workflows per team; US dialer from Basic with credits; AI research 1 credit a run; credits don't roll over; all seats on the same plan",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-home",
+      "claim": "240M+ (240 million) contacts; agents for lead discovery, sequence creation and sequence optimization, with lists and drafts to approve",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "zapier",
+      "claim": "Free 100 tasks and two-step Zaps; Professional $19.99 billed annually, 750 tasks, multi-step; Team $69 billed annually, 2,000 tasks, 25 users; almost every action uses one task; MCP; AI steps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "free-plans",
+      "claim": "Zapier and Clay start at $0",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing and https://www.clay.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zapier-agents",
+      "claim": "Agent templates for lead enrichment, meeting preparation and lead qualification",
+      "status": "supported",
+      "evidence": "https://zapier.com/agents (read December 31, 2026)"
+    },
+    {
+      "id": "zapier-move",
+      "claim": "Zapier is moving Agents to AI by Zapier",
+      "status": "supported",
+      "evidence": "https://help.zapier.com/hc/en-us/articles/24393442652557 (read December 31, 2026)"
+    },
+    {
+      "id": "default",
+      "claim": "Growth $12,000 a year with 24,000 enrichment credits and 200,000 workflow runs; seats $540 or $240 a year",
+      "status": "supported",
+      "evidence": "https://www.default.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "default-home",
+      "claim": "Form, enrichment, qualification conditions, round robin that skips people out of office, scheduler, logs of which rule decided, website visitor identification",
+      "status": "supported",
+      "evidence": "https://www.default.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "clay",
+      "claim": "Free; Flex $50 a month; Launch $167 and Growth $446 a month billed annually; unlimited seats; 200+ providers; Claygent on every plan; up to 1,000 active leads in sequences on Flex; signals from Launch; CRM sync and webhooks from Growth; actions and data credits counted separately",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25, Pro Suite $100 and Core $195 per user a month; AI can be added from Core; Agentforce for Sales from $150 per user a month; Flow Builder with 5 flows per org on Pro Suite and more from Core; lead routing in Starter; Flex Credits from Core; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-agents",
+      "claim": "Agents for website visitors, inbound leads, opportunity updates in suggestive or autonomous mode with source context, quoting and coaching",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/ai-sales-agent/ (read December 31, 2026)"
+    },
+    {
+      "id": "outreach",
+      "claim": "Custom price: seats plus AI credits, 50,000 on Plus; Research, Personalization, Deal and Meeting Prep agents and live coaching on Plus; sequences from Core",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "gong",
+      "claim": "License per user plus a platform fee based on users, by quote",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "gong-agents",
+      "claim": "AI Data Extractor, Briefer, Composer, Tasker, Trainer; custom agents in natural language that run on events",
+      "status": "supported",
+      "evidence": "https://www.gong.io/ai-agents/ (read December 31, 2026)"
+    },
+    {
+      "id": "shots",
+      "claim": "The proposal workflow waits three days and branches on a reply; the digest shows 2 meetings, 3 emails to answer and 2 deals needing attention",
+      "status": "supported",
+      "evidence": "assets/blog/product/workflow.webp and morning-digest.webp; docs/omniscient-description.md (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "5 x $59 = $295; 5 x $79 = $395; 5 x $90 = $450; 5 x $99 = $495; 5 x $195 = $975; chart 69, 167, 295, 395, 450, 495 and 975 dollars; $12,000 / 12 = $1,000; 4 steps x 100 runs = 400 tasks; 6 + 5 + 4 + 2 = 17",
+      "status": "math",
+      "evidence": "sums from the prices and the example"
+    },
+    {
+      "id": "example",
+      "claim": "Heating and cooling maintenance company, five reps, 40 inquiries; waits 6, 5, 4 and 2; reply within five minutes; 10 leads; 60 conversations; 30 Zaps; 20 or hundreds of requests a month; four products; team of five",
+      "status": "example",
+      "evidence": "sample numbers worded as an example"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "The vendors' own product, pricing and help pages, opened December 31, 2026. 6sense's marketing site didn't open, so its facts come from its public help center and no price is given.",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "bombora",
+      "claim": "Company Surge measures research against more than 25,300 topics from a cooperative of thousands of B2B websites; 90% of the data is shared only with Bombora; early, middle and late stages; personas with role and seniority; audiences; Visitor Insights; a data company; no price on the site",
+      "status": "supported",
+      "evidence": "https://bombora.com/intent/ https://bombora.com/co-op/ https://bombora.com/what-is-intent-data/ (read 2026-12-31)"
+    },
+    {
+      "id": "g2",
+      "claim": "Signals from G2, Capterra, Software Advice and GetApp by type; Buying Stage and Activity Level updated daily; Intent Studio; Churn Risks; company level; one subscription per product; integrations; signals depend on the plan",
+      "status": "supported",
+      "evidence": "https://documentation.g2.com/docs/buyer-intent https://www.g2.com/solutions/buyer-intent-data (read 2026-12-31)"
+    },
+    {
+      "id": "g2-price",
+      "claim": "Buyer Intent is an add-on to a paid plan with no price shown; Starter is $299 billed monthly, from $250 a month billed yearly; unlimited users",
+      "status": "supported",
+      "evidence": "https://sell.g2.com/plans (read 2026-12-31)"
+    },
+    {
+      "id": "zoominfo",
+      "claim": "Starter from $3K a year ($3,000), signals included, unlimited users, Chorus; pay once per record with 12 months of updates; Enterprise adds 3 custom intent topics",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "zoominfo-intent",
+      "claim": "Person-Level Intent and Guided Intent",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/features/intent-data (read 2026-12-31)"
+    },
+    {
+      "id": "cognism",
+      "claim": "Standard and Pro through sales, 5 seats included; intent data on Pro; hiring, funding and job change signals; mobile verification on demand on Pro; one credit per contact, used again only on a job change; MCP and API",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "cognism-intent",
+      "claim": "Bombora Company Surge, up to 12 topics from more than 11,000, localized by location",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/signal-data (read 2026-12-31)"
+    },
+    {
+      "id": "6sense",
+      "claim": "Intent score of 0 to 100 per account, updated daily, given to accounts only; keywords you choose; web activity, CRM, Bombora, G2 and TrustRadius; mostly English-language sites; buying stages, WebTag, segments",
+      "status": "supported",
+      "evidence": "https://support.6sense.com/docs/intent-model https://support.6sense.com/docs/manage-keywords https://support.6sense.com/docs/predictive-modeling-overview (read 2026-12-31)"
+    },
+    {
+      "id": "demandbase",
+      "claim": "Platform fee plus a flat fee per user, quoted; Data and Advertising can be bought as a starting point; buying groups, site identification, account lists, ads, API and warehouse delivery",
+      "status": "supported",
+      "evidence": "https://www.demandbase.com/pricing/ https://www.demandbase.com/products/data/ (read 2026-12-31)"
+    },
+    {
+      "id": "techtarget",
+      "claim": "More than 220 technology sites; named opted-in readers with role and seniority; Pain Points; Pitch Assist; Salesforce, Outreach, Salesloft; MCP; no price",
+      "status": "supported",
+      "evidence": "https://www.informatechtarget.com/products/buyer-intelligence/ https://www.informatechtarget.com/products/portal/ (read 2026-12-31)"
+    },
+    {
+      "id": "intentsify",
+      "claim": "Topic scores from 1 to 100 against a baseline; buying group score high, medium or low; managed ads; content syndication; topics suggested from your site; takes in other intent feeds; US-only contact data and device targeting; MCP; no price",
+      "status": "supported",
+      "evidence": "https://intentsify.io/faqs/ https://intentsify.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-intent",
+      "claim": "Buying intent is powered by LeadSift, a Foundry company, with more than 1,600 topics refreshed weekly, on every plan: 1 topic on Free, 6 on Basic and Professional, 12 on the top plan; email alerts",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/buying-intent https://www.apollo.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-price",
+      "claim": "Free $0, Basic $49, Professional $79 a seat a month billed yearly; 2 sequences on Free, unlimited from Basic",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; 500 verified contacts a month and 1,000 AI credits per seat, extra contacts 4 cents, unused contacts stay; 14-day trial with no card; website visitors at company level and who to contact there; Market Signals shows companies hiring for matching roles; email and LinkedIn outreach that stops on a reply; no ads and no third-party intent feed",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-30 and 2026-12-31)"
+    },
+    {
+      "id": "omniscient-five",
+      "claim": "Five seats cost $295 a month with yearly billing",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "omniscient-visitors-shot",
+      "claim": "The Visitors page shows five companies, Brightline Freight first with 14 pages over 4 visits",
+      "status": "supported",
+      "evidence": "assets/blog/product/website-visitors.webp, docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "test",
+      "claim": "A sample test: 20 past customers, 20 similar companies, 40 in all, a 90 day window; 13 of 20 is 65% and 5 of 20 is 25%; about 60% in both groups would show no difference",
+      "status": "math",
+      "evidence": "13/20 = 65%, 5/20 = 25%, 20 + 20 = 40; the window is a suggestion"
+    },
+    {
+      "id": "payback",
+      "claim": "$24,000 a year of data divided by $8,000 a customer is three customers; a company with 15 customers has little history",
+      "status": "math",
+      "evidence": "24,000 / 8,000 = 3; the figures are for the example"
+    },
+    {
+      "id": "count",
+      "claim": "10 providers compared",
+      "status": "math",
+      "evidence": "Count of the numbered reviews"
+    }
+  ]
+}

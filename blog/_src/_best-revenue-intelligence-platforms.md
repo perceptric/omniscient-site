@@ -1,0 +1,376 @@
+---
+title: "9 Best Revenue Intelligence Platforms in 2027"
+slug: best-revenue-intelligence-platforms
+target_keyword: "revenue intelligence platform"
+meta_description: "Compare 9 revenue intelligence platforms by the signals they read, the CRM they need and what they cost, then test one on deals you've already closed."
+type: best-of
+topic: crm
+updated: 2026-12-31
+summary: "9 revenue intelligence platforms compared by what they read, which CRM they need and what they cost, plus a pilot that uses your own closed deals."
+---
+
+# 9 Best Revenue Intelligence Platforms in 2027
+
+A deal can look healthy in the CRM and be in trouble everywhere else. The stage says "Proposal", yet the buyer hasn't answered for two weeks, and the last call ended with "we need to talk to finance". The facts are all there. They're spread over inboxes, calendars and recordings.
+
+A revenue intelligence platform collects those facts and shows you what's really happening in your pipeline. This guide covers nine of them, for teams from three sellers to several hundred. For each one you'll learn what it reads, how it works, what it costs and who should choose it. At the end there's a pilot you can run with deals that have already closed, so you can see how early a tool would have warned you.
+
+## What is a revenue intelligence platform?
+
+**A revenue intelligence platform is software that gathers what happens in emails, meetings, calls and your CRM, then tells you which deals need attention and why.** Many of them also produce a sales forecast, which is an estimate of what will close this month or quarter.
+
+It's close to two other kinds of software. Conversation intelligence studies calls. A CRM stores what people enter. Revenue intelligence joins those pieces, so a claim like "this deal is on track" can be compared with what the buyer did.
+
+The products differ a lot. These four questions will save you some demos:
+
+- **What does it read?** Email and calendar are the minimum. Calls, chat and product usage make the picture clearer.
+- **Which CRM does it need?** Several work only with Salesforce, or work best there. Check this first, since it can rule out half a list.
+- **Can you see the reason?** A red flag is useful when it says "no reply from the buyer in 18 days". A bare score is hard to act on.
+- **Who will use it?** Sellers want fewer fields to fill. Managers want to prepare for deal talks. Finance wants a number. Choose for the person with the biggest need.
+
+```tools
+Gong | gong.io | Revenue AI platform built on recorded conversations | Custom pricing, through sales | Teams that sell through many calls
+Salesloft with Clari | salesloft.com | Forecasting and sales execution platform | Custom pricing, through sales | Companies with a formal forecast process
+Omniscient | tryomniscient.com | CRM that keeps deals current from calls and email | $59 a seat/mo billed yearly | Small teams without revenue operations staff
+Weflow | weflow.ai | Revenue AI for Salesforce teams | $49 a user/mo billed yearly, 10 users or more | Salesforce teams that want clear prices
+Aviso | aviso.com | AI forecasting and pipeline platform | Custom pricing, through sales | Large teams with complex forecasts
+Backstory | backstory.ai | Matches all sales activity to accounts and deals | Custom pricing, through sales | Companies that want answers in their own AI tools
+Revenue Grid | revenuegrid.com | Activity capture and relationship insight | Custom pricing, through sales | Salesforce teams in relationship-led industries
+Terret | terret.ai | Forecasting with reasons behind the number | Custom pricing, through sales | Revenue leaders who present to a board
+Salesforce | salesforce.com | Revenue dashboards inside Sales Cloud | $220 a user/mo billed yearly, added to Sales Cloud | Companies committed to Salesforce
+```
+
+## The 9 best revenue intelligence platforms
+
+### 1. Gong
+
+- **Best for:** teams whose deals move forward through calls and video meetings.
+- **Pricing:** Custom pricing, through sales. There's a license for each user and a platform fee based on how many users you have.
+
+Gong is a revenue AI platform that builds its view of a deal from recorded conversations, emails and meetings. If a buyer raises a worry about security on two calls, that can show up as a warning on the deal.
+
+Forecasting is a separate application. Managers submit their number in Gong, compare it with what AI expects, and open the deals behind the gap. Account boards do a similar job for renewals and existing customers.
+
+Here are Gong's main features:
+
+- **Automatic capture** of calls, emails and meetings
+- **Deal and account boards** with warnings
+- **Gong Forecast** for submitting and checking a number
+- **Coaching tools** tied to live deals
+- **Data Cloud**, for sending Gong's data to your own reports
+
+**Pros**
+
+- **It hears the buyer:** warnings come from conversations as well as CRM fields.
+- **Coaching and pipeline meet:** a manager can go from a weak deal to the exact call.
+- **Broad connections:** over 300, including the usual CRMs and phone systems.
+
+**Cons**
+
+- **Forecasting is another application:** ask for it in your quote if you need it.
+- **Less to read in email-led sales:** you'd use a smaller share of what you pay for.
+
+Put Gong first when calls are where you win or lose. If your deals are decided over months of email, look closely at Backstory as well.
+
+### 2. Salesloft with Clari
+
+- **Best for:** companies where several layers of managers submit a forecast.
+- **Pricing:** Custom pricing, through sales. It's per user, with no platform fee.
+
+Salesloft is a sales platform that merged with Clari in December 2025. Since September 2026 the two have shared one name, and the forecasting product is still called Clari Forecast.
+
+Each week, sellers and managers submit what they expect to close. The numbers roll up, which means each manager's total feeds into the level above, and the platform compares them with AI's view. Inspect shows which deals changed since last week. Salesloft's side adds outreach, a daily to-do list and call analysis.
+
+Here are the main features:
+
+- **Clari Forecast** with roll-ups (Forecast IQ)
+- **Inspect**, for seeing what changed in the pipeline (Forecast IQ)
+- **Outreach sequences and a prioritized day** (Engage IQ)
+- **Conversation intelligence, CRM sync and analytics** (every package)
+- **Everything together** (Revenue System)
+
+**Pros**
+
+- **Built around the weekly forecast:** the submit-and-review habit is well supported.
+- **From insight to action:** the outreach tools are part of the same company now.
+- **Packages for each need:** you can buy forecasting without the rest.
+
+**Cons**
+
+- **Heavy for a small team:** roll-ups help when there are layers to roll up.
+- **A recent merger:** ask for a demo of the parts you'd use together.
+
+This is a dependable shortlist entry for a company with regional managers and a finance team waiting for a number. A team of six will find it more than they need.
+
+### 3. Omniscient
+
+- **Best for:** founders and small teams who want deals to stay accurate without a revenue operations person.
+- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, for every feature. The 14-day trial needs no card.
+
+[Omniscient](/) is an agentic CRM that reads your team's emails, meetings and calls, and keeps every deal up to date from them. The other platforms here sit on top of a CRM. Omniscient is the CRM, so there's no second system to feed.
+
+When a buyer writes that the start date has moved, a new close date is suggested on the deal, with the buyer's sentence next to it. You accept or skip. On Monday you can ask Otto, its AI assistant, "which deals need my attention this week?" and get a short list with a reason for each one.
+
+![Otto in Omniscient listing three deals that need attention this week, what each one is waiting on, and a suggested new amount to confirm](/assets/blog/product/otto-deals-this-week.webp "The answer to a Monday question, with a change ready to confirm")
+
+It can act on what it finds too. A workflow can wait a few days after a proposal, tell the owner if the buyer replied, and send a follow-up from their own mailbox if not. Finding new buyers, email, text and LinkedIn steps are included, so the pipeline gets filled as well as watched.
+
+Here are Omniscient's main features, all in the one plan:
+
+- **Suggested changes** to stage, amount, close date and next step, with quotes
+- **Email, calendar and meeting history** saved on each customer
+- **Answers in plain language**, with the source
+- **Workflows** that follow up and stop on a reply
+- **Lead lists** with verified work emails
+- **Imports** from HubSpot, Salesforce, Attio, Pipedrive or a file
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "You approve each change to the deal")
+
+**Pros**
+
+- **You can start this week:** no separate CRM or data project is required first.
+- **Reasons come with the changes:** you see what the buyer said before you agree.
+- **A public price:** five people cost $295 a month on the yearly plan.
+
+**Cons**
+
+- **It's a CRM to move to:** it isn't meant as a layer over Salesforce.
+- **Calls need a transcript:** use the ones from Meet, Zoom or Teams, or connect a recorder.
+
+Choose Omniscient if deals go stale because nobody has time to update them. A company with hundreds of sellers and a settled Salesforce setup should pick one of the platforms made to sit on top of it.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-revenue-intelligence-platforms&start=crm
+```
+
+### 4. Weflow
+
+- **Best for:** Salesforce teams of 10 or more who want to know the price before they talk to anyone.
+- **Pricing:** Foundation is $49 a user a month, Business $59 and Enterprise $79, all billed yearly with at least 10 users.
+
+Weflow is a revenue AI platform made for Salesforce. It captures emails, meetings and calls, and writes them into Salesforce's own records, so your data stays where your reports already look.
+
+On top of that it adds deal views, warnings and forecast roll-ups. You can also buy one part, such as Deal Intelligence & Forecasting for $39 a user, and leave the rest. AI agents can fill in fields or run checks. A small number of agent actions is included each month, and more are sold in packs.
+
+Here are Weflow's main features:
+
+- **Activity capture into Salesforce**
+- **Call recording and analysis** (Conversation Intelligence or Business)
+- **Deal warnings and pipeline views** (Deal Intelligence & Forecasting)
+- **Forecast roll-ups**
+- **An agent builder** for your own checks
+
+**Pros**
+
+- **Prices are on the site:** rare in this group, and very welcome.
+- **Your data stays in Salesforce:** leaving later is easier.
+- **Free for people who only look:** view-only seats don't cost extra.
+
+**Cons**
+
+- **Salesforce only:** it's no help if you use HubSpot or Pipedrive.
+- **10 users at least:** the entry cost is $490 a month for Foundation.
+
+Weflow is a strong candidate for a mid-sized Salesforce team. Compare it with Salesforce's own add-on before you sign for either.
+
+### 5. Aviso
+
+- **Best for:** large sales organizations with several products, regions or ways of selling.
+- **Pricing:** Custom pricing, through sales. Aviso offers to help with the cost of leaving your current contract.
+
+Aviso is an AI platform for forecasting, pipeline checks and guided selling. Over 450 revenue teams use it.
+
+Forecasting is at the center. Aviso stores how your pipeline changes over time, and its AI learns from that record when it judges this quarter. Around it are conversation and relationship intelligence, ready-made workflows for each role, and a studio where you can build agents without code.
+
+Here are Aviso's main features:
+
+- **AI forecasting** with pipeline checks
+- **Conversation intelligence**
+- **Relationship intelligence**, showing who knows whom
+- **Over 30 ready workflows** for roles from new sellers to sales leaders
+- **A no-code agent studio**
+
+**Pros**
+
+- **Serious forecasting:** suited to businesses where one method doesn't fit every team.
+- **Help with switching:** moving your data and setting up are part of the offer.
+- **Wide coverage:** it may replace more than one product.
+
+**Cons**
+
+- **Best with some history:** ask what it can tell you if your CRM only has a few months of deals.
+- **A big rollout:** plan for a project with a named owner.
+
+Aviso belongs on the list of a company with a dedicated revenue operations team. Without one, choose something you can run yourself.
+
+### 6. Backstory
+
+- **Best for:** companies that want reliable activity data and answers inside the AI apps they already use.
+- **Pricing:** Custom pricing, through sales. There's a platform fee for the people you connect, plus prepaid usage. Viewers don't need a seat.
+
+Backstory is a revenue intelligence platform that was called People.ai until its new name. It reads your CRM, email, calendars, meetings and calls, then works out which account and deal each piece belongs to.
+
+That matching sounds small, and it's the hard part. Once it's right, you can ask which decision-makers a team hasn't met, or why a deal slowed down. The answers come with sources and can appear in Slack, Teams, Claude, ChatGPT or Copilot.
+
+Here are Backstory's main features:
+
+- **Activity matching** across all your sales systems
+- **Answers with sources** about accounts and deals
+- **Contact and relationship coverage**
+- **Use inside chat and AI apps**
+
+**Pros**
+
+- **Clean data underneath:** other reports improve when activity is filed correctly.
+- **Everyone can read it:** you aren't counting seats for viewers.
+- **No surprise bill for growth:** it says it doesn't charge back for extra use.
+
+**Cons**
+
+- **Usage-based cost:** ask for an estimate at your number of people and questions.
+- **You need a CRM worth improving:** it works with what you have.
+
+Backstory is lovely for a company with good AI tools and messy activity data. If you want one screen for a weekly forecast meeting, compare Salesloft or Terret.
+
+### 7. Revenue Grid
+
+- **Best for:** Salesforce teams in finance, recruiting and other fields built on long relationships.
+- **Pricing:** Custom pricing, through sales. Revenue IQ and Relationship IQ come with the top package.
+
+Revenue Grid is a platform that captures emails and meetings, syncs them with your CRM and builds insight on top. It calls the whole thing RelationshipOS.
+
+The first layer does the filing. Later layers add scheduling and sequences inside the inbox, an AI assistant called Kora, meeting insight, and signals about revenue and relationships. You can stop at the layer you need.
+
+Here are Revenue Grid's main features:
+
+- **Email and calendar capture with CRM sync** (Context Foundation)
+- **A CRM panel in the inbox, sequences and scheduling** (Motion)
+- **Kora AI and Meeting IQ** (Kora AI package)
+- **Revenue IQ and Relationship IQ** (RelationshipOS)
+
+**Pros**
+
+- **Works in your inbox:** sellers see customer details without opening the CRM.
+- **Security papers are ready:** SOC 2 Type II and ISO 27001 help in regulated industries.
+- **Quick to begin:** it says setup can take as little as 30 minutes.
+
+**Cons**
+
+- **The deal insight is at the top:** the lower packages are mostly capture and inbox tools.
+- **Many product names:** ask for a list of what your package includes.
+
+Revenue Grid suits a firm where knowing the client matters more than sending more email. A fast-moving software team may prefer Gong or Weflow.
+
+### 8. Terret
+
+- **Best for:** revenue leaders who have to explain a number to a board.
+- **Pricing:** Custom pricing, through sales. There's a free 48-hour proof of concept.
+
+Terret is a revenue platform with three parts: Nexus for answers and actions, Forecast for the number, and Conversation Intelligence for calls. The boostup.ai address now leads there too.
+
+Its forecast comes with a written explanation. You see which deals sped up, which slipped, and what the slipped ones have in common, such as purchasing getting involved late. Then it suggests an action, for instance a message to a person nobody has contacted.
+
+Here are Terret's main features:
+
+- **Forecast roll-ups with a written explanation**
+- **Reasons for deals that sped up or slowed down**
+- **Meeting scores** against a sales method
+- **Nexus**, for questions and suggested actions
+- **Slack, Salesforce, Claude and ChatGPT access**
+
+**Pros**
+
+- **The "why" is written for you:** helpful the evening before a board meeting.
+- **A fast look at your own data:** the proof of concept takes two days.
+- **Calls feed the forecast:** both come from the same platform.
+
+**Cons**
+
+- **No public price:** agree on a budget range early in the talk.
+- **Made for leaders first:** ask how much time it saves an individual seller.
+
+Terret is worth the free trial if explaining the forecast is your weekly headache. Smaller teams rarely need that much explanation.
+
+### 9. Salesforce Revenue Intelligence
+
+- **Best for:** companies that want everything to stay inside Salesforce.
+- **Pricing:** $220 a user a month billed yearly, on top of a Sales Cloud edition. Some editions include it already.
+
+Salesforce Revenue Intelligence is a set of dashboards and AI insights for Sales Cloud. It shows how the pipeline has changed, which deals are at risk and how close each person is to their target.
+
+A tool called the commit calculator lets you try out different outcomes. There's a version with Tableau, Salesforce's reporting product, for $250 a user. Since it reads Salesforce records, its answers are as good as what your team has entered.
+
+Here are its main features:
+
+- **Revenue dashboards** ready to use
+- **Commit calculator** for testing outcomes
+- **Forecast insights** from AI
+- **A command center** for sellers and managers
+- **Tableau exploration** (higher-priced version)
+
+**Pros**
+
+- **No new vendor:** your security review and permissions are already done.
+- **Maybe already yours:** check whether your edition includes it.
+- **Reports can be tailored:** your Salesforce admin can adjust them.
+
+**Cons**
+
+- **A high price per person:** it's an addition to what you pay for Sales Cloud.
+- **Depends on entered data:** thin records lead to thin insight.
+
+It's a comfortable choice with a well-kept Salesforce and an admin on staff. If your records are patchy, fix capture first with a tool like Weflow.
+
+## How to run a pilot with deals you've already closed
+
+A live pilot takes months, because you have to wait for deals to finish. Closed deals give you the answer in a week or two. You already know how each one ended, so you can check what the tool would have told you, and when.
+
+![A pilot with closed deals: choose ten deals, connect one team, read each deal as it was a month before the end, compare the warnings, and decide](/assets/blog/best-revenue-intelligence-platforms/closed-deal-pilot.svg "Ten finished deals can teach you more than a long demo")
+
+1. **Choose ten finished deals.** Take five you won and five you lost, and include one that surprised everyone.
+2. **Connect one team's email, calendar and CRM.** Ask the vendor how far back it can read. If the answer is "only from today", use the next month's deals and be patient.
+3. **Go back to a month before each deal ended.** Look at what was known then. Did the tool see the silence, the missing decision-maker or the changed date?
+4. **Compare it with your own notes.** Count the lost deals it would have flagged in time to act, and the won deals it worried about for no reason.
+5. **Ask the sellers.** If they find the reasons fair, they'll use it. If they feel watched, talk about that before you buy.
+
+Say a tool flags four of your five lost deals a month early, and wrongly warns about one you won. That's useful, because four honest conversations could have happened sooner. If it warns about eight out of ten, people will learn to ignore it.
+
+If the pilot includes call recordings, check that customers knew about them. [Some places](https://california.public.law/codes/penal_code_section_632) need consent from everyone on a confidential call, and telling people is kind wherever you are.
+
+## Which revenue intelligence platform should you choose?
+
+- **Your deals are won on calls:** Gong.
+- **Managers submit a forecast each week:** Salesloft with Clari.
+- **You're a small team and your deals go out of date:** Omniscient.
+- **You use Salesforce and want a clear price:** Weflow.
+- **You forecast across many regions and products:** Aviso.
+- **You want answers in the AI apps you use:** Backstory.
+- **Relationships and regulation shape your work:** Revenue Grid.
+- **You explain the number to a board:** Terret.
+- **You want to stay within Salesforce:** Salesforce Revenue Intelligence.
+
+If you aren't sure you're ready, look at ten open deals today. When more than half have a missing next step or an old close date, start with keeping records current. Predictions get better once the facts underneath are right.
+
+You may also like:
+
+- [What is a sales pipeline?](/blog/what-is-a-sales-pipeline/)
+- [Best AI CRM software](/blog/best-ai-crm/)
+- [Best GTM tools](/blog/best-gtm-tools/)
+- [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
+
+```faq
+Q: What is revenue intelligence software?
+A: It's software that collects what happens in emails, meetings, calls and your CRM, and uses it to show which deals are healthy and which need help. Many products add a forecast for the month or quarter. The goal is to base decisions on what buyers did.
+Q: What's the difference between revenue intelligence and conversation intelligence?
+A: Conversation intelligence studies calls and helps with coaching. Revenue intelligence looks at the whole deal, including email, meetings and CRM changes. Gong, Salesloft and Terret offer both.
+Q: Do small businesses need revenue intelligence tools?
+A: Small teams need the same clear view, and a CRM that keeps itself current can provide it. Omniscient updates deals from email and calls and tells you which ones need attention. Larger platforms make more sense once several managers combine their forecasts.
+Q: Which revenue intelligence tools work without Salesforce?
+A: Omniscient is a CRM itself, so nothing else is needed. Gong connects to HubSpot and Dynamics 365 as well as Salesforce, and Terret works with HubSpot too. Weflow and Salesforce Revenue Intelligence do need Salesforce.
+Q: How much do revenue intelligence platforms cost?
+A: Published prices here run from $49 a user a month for Weflow, with 10 users or more, to $220 a user for Salesforce's add-on. Omniscient is $59 a seat with the CRM included. The rest give you a quote based on your team and the parts you choose.
+```
+
+```cta
+See which deals need you this week, with the reason beside each one. Try Omniscient free for 14 days.
+```

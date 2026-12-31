@@ -1,0 +1,174 @@
+{
+  "evidence_scope": "The nine vendors' own pricing and product pages, tryomniscient.com pricing and find-leads pages, docs/omniscient-description.md, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "hunter",
+      "claim": "Hunter: Free at $0 with 50 credits (fifty) and 1 mailbox; Starter $49 monthly or $34 a month billed yearly, 2,000 credits, 3 mailboxes; found 1 credit, verified 0.5; not found is free; unlimited users; monthly credits don't roll over, yearly credits upfront; Discover, Sequences, Sheets add-on, API, extensions",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing"
+    },
+    {
+      "id": "hunter-data",
+      "claim": "Hunter reads public web pages, lists where and when it found each address and marks guessed addresses",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data"
+    },
+    {
+      "id": "hunter-phone",
+      "claim": "Hunter returns phone numbers when publicly available, with limited coverage",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search"
+    },
+    {
+      "id": "hunter-linkedin",
+      "claim": "Hunter can't be integrated with LinkedIn; you type the name and company in Hunter",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/16309100-integrations-faqs"
+    },
+    {
+      "id": "hunter-ext",
+      "claim": "Hunter's extension shows emails for the website you visit, in Chrome, Firefox and Edge",
+      "status": "supported",
+      "evidence": "https://hunter.io/chrome"
+    },
+    {
+      "id": "anymail",
+      "claim": "Anymail Finder: $29 for 400 credits, $49 for 1,000, $149 for 5,000 a month (prices read by picking each volume); yearly saves 33%; 1 credit per verified email, up to 20 emails for 1 credit in a company search, 2 for a decision maker, 0.2 for a verification; risky results not returned or charged; catch-all verified; bounced verified emails credited back; rollover while subscribed; no per-seat price; 7-day trial with 100 credits and a card, no free plan listed",
+      "status": "supported",
+      "evidence": "https://anymailfinder.com/pricing"
+    },
+    {
+      "id": "anymail-what",
+      "claim": "Anymail Finder searches by name, domain, company, role or LinkedIn URL and checks against the recipient's mail server",
+      "status": "supported",
+      "evidence": "https://anymailfinder.com/"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Omniscient: $59 a seat a month billed yearly or $71 monthly, every feature; 500 verified contacts a seat, extra $0.04 (4 cents); a mobile uses 10 contacts; unlimited emails and mailboxes; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-desc",
+      "claim": "Omniscient: 808 million professionals; trial has 300 verified contacts; missing or unverified emails don't count; unused contacts stay; A/B/C testing up to three versions; about 100 apps; extension shows people, emails and the pattern at a company; no dialer; newer product",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (read December 30, 2026)"
+    },
+    {
+      "id": "omni-leads",
+      "claim": "You pick who to save; each work email gets a grade from A to F",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "omni-shot",
+      "claim": "Screenshots with sample data: 48 leads found, a button to save six, four people in sales",
+      "status": "example",
+      "evidence": "assets/blog/product/otto-find-leads.webp and extension-find-people.webp"
+    },
+    {
+      "id": "omni-1000",
+      "claim": "1,000 contacts on one seat billed monthly cost $91",
+      "status": "math",
+      "evidence": "$71 + 500 x $0.04 = $91"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free with 900 credits a year; Basic $49 a seat billed yearly with 30,000 credits a year; Professional $79; 240 million contacts and 30 million companies; email 1 credit, phone 8; sequences 2 per team on Free, unlimited from Basic; credits reset; one plan per account; no time limit on Free; dialer uses credits",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "apollo-monthly",
+      "claim": "Apollo monthly prices: Basic $65, Professional $99; Free 75 credits a month, Basic 2,500",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md (https://www.apollo.io/pricing, read December 31, 2026)"
+    },
+    {
+      "id": "apollo-ext",
+      "claim": "Apollo's Chrome extension is free on all plans and works on company websites, in a CRM and in Gmail",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/chrome-extension"
+    },
+    {
+      "id": "snov",
+      "claim": "Snov.io: Free 50 credits, first 20 prospects in database search; Starter $49 monthly or $36.75 yearly, 1,500 credits, 5,000 recipients, free follow-ups; Pro S $119 monthly; a found prospect or a verification costs 1 credit; unlimited seats; LinkedIn automation $69 a slot a month; warm-up, campaigns, CRM, HubSpot and Pipedrive two-way",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing"
+    },
+    {
+      "id": "tomba",
+      "claim": "Tomba: Free 25 searches; Basic $49 monthly or $37 yearly, 2,500 searches and a separate 2,500 verifications; no carry-over; credit packs last 365 days; Tomba's own benchmark of 9 tools puts Tomba first, with raw data",
+      "status": "supported",
+      "evidence": "https://tomba.io/pricing"
+    },
+    {
+      "id": "tomba-what",
+      "claim": "Tomba has Sheets, Excel and Airtable add-ons, a mobile app, extensions, API, Author Finder and LinkedIn Finder",
+      "status": "supported",
+      "evidence": "https://tomba.io/"
+    },
+    {
+      "id": "prospeo",
+      "claim": "Prospeo: Free 100 credits; Starter $49 a user monthly or $37 yearly, 2,000 credits; Growth $99 with HubSpot, Salesforce and job change tracking; email 1 credit, mobile 10; 28 filters on Free, 41 on Pro; AI Search; credits expire at renewal",
+      "status": "supported",
+      "evidence": "https://prospeo.io/pricing"
+    },
+    {
+      "id": "prospeo-data",
+      "claim": "Prospeo's homepage gives 143 million verified email addresses",
+      "status": "supported",
+      "evidence": "https://prospeo.io/"
+    },
+    {
+      "id": "prospeo-team",
+      "claim": "Three Prospeo Starter users pay $147 a month",
+      "status": "math",
+      "evidence": "3 x $49 = $147"
+    },
+    {
+      "id": "rocket",
+      "claim": "RocketReach: Essentials $69 monthly with 100 lookups or $399 a year with unlimited emails and 1,200 exports; Pro + Phone $119 or $899 a year; Ultimate $209 monthly with 1,000 lookups; work and personal emails; Autopilot, Salesforce and HubSpot from Pro",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/pricing"
+    },
+    {
+      "id": "rocket-month",
+      "claim": "1,200 exports a year is about 100 a month",
+      "status": "math",
+      "evidence": "1,200 / 12 = 100"
+    },
+    {
+      "id": "rocket-data",
+      "claim": "RocketReach: 700 million profiles and 60 million companies, AI search, sequences, extension",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/"
+    },
+    {
+      "id": "drop",
+      "claim": "Dropcontact: Starter €29 for 500 credits, €59 for 1,500, €79 for 4,000 a month (read by picking each volume); Growth €35 for 500; no contact database; own validation on EU servers; not-found emails re-credited; carry-over, LinkedIn and company data from Growth; native CRM suite on Enterprise; CSV and XLS upload, Sheets add-on, API",
+      "status": "supported",
+      "evidence": "https://www.dropcontact.com/pricing"
+    },
+    {
+      "id": "chart",
+      "claim": "Hunter, Tomba, Prospeo, Snov.io and Anymail Finder $49, Apollo $65, Omniscient $91, RocketReach $209",
+      "status": "math",
+      "evidence": "the smallest monthly plan of each vendor that covers 1,000 emails, from the pricing pages above"
+    },
+    {
+      "id": "test",
+      "claim": "50 people, 40 returned, 36 correct",
+      "status": "example",
+      "evidence": "A sample test: 40 / 50 = 80%, 36 / 40 = 90%, 36 / 50 = 72% (72 percent)"
+    },
+    {
+      "id": "free",
+      "claim": "Free plans of Hunter, Prospeo and Snov.io each cover at least 50 lookups",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing, https://prospeo.io/pricing, https://snov.io/pricing"
+    }
+  ]
+}

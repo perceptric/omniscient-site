@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Pricing and product pages of the nine vendors, read December 26 to 31, 2026; LinkedIn and Google help pages; tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "reply",
+      "claim": "Reply.io: Multichannel $89 a user a month billed yearly or $99 monthly, with email, 1 LinkedIn account a user, calls and SMS, unlimited active contacts, 5 mailboxes a user (10 on yearly), 50 live data credits; Email Volume from $49 yearly for 1,000 active contacts; LinkedIn $69 an account and calls and SMS $29 on the email plan; 14-day trial without LinkedIn and calling; WhatsApp semi-automated; warm-up; conditional sequences; centralized inbox; A/B testing; team performance report; HubSpot, Salesforce, Pipedrive; Jason AI SDR from $500 a month billed yearly; more than 1 billion B2B contacts; up to 30% off when switching",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist: Email $55 a month yearly or $69 monthly, unlimited users, 50,000 emails; Multichannel $87 a user yearly or $109 monthly with LinkedIn, SMS and calls; power and parallel dialers are add-ons; 650 million leads; contact details use credits, which roll over; AI agents; warm-up; HubSpot, Salesforce and Pipedrive on every plan; 14-day trial; shared inbox",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30 and 31, 2026, see docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omni",
+      "claim": "Omniscient: one plan, $59 a seat a month yearly or $71 monthly; 500 verified contacts a seat, extra 4 cents each, a mobile number counts as 10 contacts, unused contacts stay and are shared; 1,000 AI credits; 1 LinkedIn account and 2 prospecting agents a seat; 808 million professionals; unlimited emails and mailboxes with daily limits; replies stop follow-ups; LinkedIn automatic or by hand; sorted replies; A/B/C testing; pipeline, timeline; website visitors; hiring signals; notes from Google Meet, Zoom and Teams transcripts; about 100 apps; MCP; import from HubSpot, Salesforce, Attio, Pipedrive or a file; roles, field permissions, single sign-on, SCIM, audit logs; 14-day trial, no card, 300 verified contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31, docs/omniscient-description.md)"
+    },
+    {
+      "id": "omnilim",
+      "claim": "Omniscient has no phone dialer, call recording bot or call coaching view, and is a newer product",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free at $0; Basic $49 and Professional $79 a seat yearly, $65 and $99 monthly; 240 million contacts; email 1 credit, phone 8, credits shared and don't roll over; 2 sequences a team on Free, unlimited from Basic; A/B testing from Professional; US dialer on Basic and Professional at 1 credit per 30 seconds; Advanced Dialer add-on $119 a team a month billed yearly with international, parallel and power dialing and local presence; recordings 150 minutes on Free and Basic, 4,000 on Professional, 8,000 on Organization; no price for Organization; AI insights on calls from Professional; 1 mailbox a user on Basic, unlimited Google and Microsoft mailboxes on Professional; one plan for the whole account; single sign-on on the custom plan; per-user credit caps; 50 workflows on Professional; Salesforce and HubSpot; LinkedIn tasks; deal pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read in a browser 2026-12-31); LinkedIn tasks from docs/blog-claims/lemlist-alternatives.json"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty: Multi-Channel from $100 a month billed annually, 8,000 prospects, 40,000 emails, unlimited users, 5 email IDs, 1,000 dials, 2 US numbers, up to 150,000 prospects at $1,200; email, LinkedIn, calls, SMS and WhatsApp; power and parallel dialer with call coaching $100 a month more; Dynamic Presence $200 a month; Email Only from $50; 14-day trial, no card; one-click dialer; CRM two-way field mapping; mobile app",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read in a browser 2026-12-31)"
+    },
+    {
+      "id": "klenty2",
+      "claim": "Klenty: built for phone-first SDR teams; cadences across channels; AI account research; shared inbox for phone, email, SMS and WhatsApp; call scoring and coaching dashboards; Salesforce, HubSpot, Pipedrive, Zoho CRM and MS Dynamics",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/ and https://www.klenty.com/feature/multi-channel-outreach/ (read 2026-12-31)"
+    },
+    {
+      "id": "lgm",
+      "claim": "La Growth Machine: Basic €50, Pro €100, Ultimate €150 per identity a month billed yearly, billed in euros; lower price from 3 identities; 25 free team members on Pro; 1 and 5 inboxes; calls, shared inbox and intent signals from Pro; HubSpot and Pipedrive sync on Ultimate; 1,250 credits (about 250 emails) on Basic; 9 data providers; MCP on every plan; API and Zapier on Pro; call tasks made from your own phone or calling tool",
+      "status": "supported",
+      "evidence": "https://lagrowthmachine.com/pricing/ and https://lagrowthmachine.com/ (read 2026-12-31)"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Essentials $35, Growth $99, Scale $139 a user yearly, Growth $109 monthly; Workflows and Power Dialer from Growth, Predictive Dialer on Scale; Call Assistant $50 a month plus $0.02 a minute; calls and texts extra; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 26, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "salesforge",
+      "claim": "Salesforge: Pro $48 a month for 1 user, Growth $96 with unlimited users, billed monthly; 50,000 emails on Growth; unlimited mailboxes; 1 LinkedIn sender on Pro, unlimited on Growth; reply on LinkedIn pauses email; AI writing in many languages; inbox with mobile app; HubSpot, Salesforce, Pipedrive, Attio, folk; Agent Frank from $499 a month billed quarterly",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing and https://www.salesforge.ai/linkedin-automation (read December 30, 2026, docs/blog-claims/best-cold-email-software.json)"
+    },
+    {
+      "id": "instantly",
+      "claim": "Instantly: Growth $47 a month with 5,000 emails and 1,000 uploaded contacts, Hypergrowth $107 with 125,000 emails and a built-in CRM, monthly billing; unlimited accounts and warm-up; 450 million+ leads with credits from $47; AI Reply Agent on the $194 Scale bundle; AI Sales Agent; email, LinkedIn and webhook sequences; calls and texts in its CRM",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing, https://instantly.ai/outreach and https://instantly.ai/crm (read 2026-12-31)"
+    },
+    {
+      "id": "google",
+      "claim": "Google asks senders to keep spam rates below 0.10% and avoid ever reaching 0.30%",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/81126 (read 2026-12-31)"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit tools that perform actions automatically, under its User Agreement, and accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "four",
+      "claim": "Four reps a month: Salesforge $96, Klenty $100, Instantly $107, Apollo $196, Omniscient $236, lemlist $348, Reply.io $356, Close $396; La Growth Machine Pro €400; 2,000 contacts",
+      "status": "math",
+      "evidence": "flat; flat; flat; 4 x $49; 4 x $59; 4 x $87; 4 x $89; 4 x $99; 4 x €100; 4 x 500"
+    },
+    {
+      "id": "sums",
+      "claim": "Reply.io add-ons $98; ten Reply.io users $890; Klenty with dialer $200; 50 mobile numbers from 500 contacts; a list with phones uses nine times the credits",
+      "status": "math",
+      "evidence": "$69 + $29; 10 x $89; $100 + $100; 500 / 10; 1 + 8 = 9 against 1"
+    },
+    {
+      "id": "week",
+      "claim": "40 new people a week, seven steps over three weeks: 120 emails, 80 LinkedIn steps, 80 calls a rep; 480, 320, 320 for four; four hours of calls; 80 minutes of LinkedIn; 160 people a week; 640 contacts and 1,920 emails in four weeks; lower to 25; days 1, 3, 6, 9, 12, 16 and 20",
+      "status": "example",
+      "evidence": "Sample workload: 40 x 3, 40 x 2, 80 x 3 min = 240 min, 80 x 1 min, 4 x 40, 160 x 4, 640 x 3"
+    },
+    {
+      "id": "shot",
+      "claim": "The product picture shows 48 leads found",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and assets/blog/product/otto-find-leads.webp"
+    },
+    {
+      "id": "team",
+      "claim": "Teams of two to twenty; six to ten callers; ten users; fourteen people; twenty companies",
+      "status": "example",
+      "evidence": "Sample team sizes"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "evidence_scope": "Pricing, product and terms pages of the tools named in the post, LinkedIn help, tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "lusha-1",
+      "claim": "Lusha: Free ($0) 40 credits; Starter $49.90 monthly or $37.45 yearly, 400 credits, 1 user, $449.10 a year; Pro $69.90 or $52.45, 600 credits, 2 users, $629.10 a year; Premium $399.90 or $299.95, 3,400 credits, 5 users; extra user $49.90 or $37.45; email 1 credit, phone 5; CRM export 1 credit a contact, CSV 1 credit per 25; rollover up to 2x on monthly Pro and Premium, none on Free and Starter; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call list on Scale only; extension, signals, sequences, MCP and API on every plan; credits up front on yearly plans",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha-2",
+      "claim": "Lusha: 515M+ (515 million) contacts, 29M+ (29 million) companies, confidence score on emails, last-updated dates, 32 signal types",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-1",
+      "claim": "Kaspr: Free ($0) 15 B2B emails and 5 phones a month; Starter $65 a user monthly or $49 yearly, unlimited B2B emails under fair use, 100 phone credits a month (1,200 a year), 5 direct emails; Business $99 or $79, 200 phones (2,400 a year), 200 direct emails; Sales Navigator from Starter, Recruiter Lite from Business; shared credits; rollover on paid; Aircall and Ringover; add-on 250 phone credits; 500 rows a CSV on Starter",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-2",
+      "claim": "Kaspr: 200M+ (200 million) profiles, 500M+ (500 million) phone numbers and emails, 150+ sources, chrome extension, no onboarding",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "cognism-1",
+      "claim": "Cognism: no prices on the page, Standard and Pro with 5 seats each; 1 credit = 1 revealed contact, used again only after a job change; premium mobile filter, on-demand mobile verification and intent on Pro; hiring, funding and job change signals; CSV enrichment, MCP and API; CRM enrichment add-on or standalone; phone-verified mobiles; focus on Europe",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "fullenrich-1",
+      "claim": "FullEnrich: free trial 50 credits; Pro from $29 a month for 500 credits, $55 for 1,000 ($49 a month yearly); work email 1 credit, mobile 10, personal email 3; unlimited users; rollover 3 months on monthly, 12 on yearly; 20+ sources; landlines free; 30+ filters; owner-name checks in US and Canada; HubSpot and Salesforce; pay only when found",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "fullenrich-2",
+      "claim": "FullEnrich picks vendors by location; numbers checked with the carrier; 20+ vendors",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-1",
+      "claim": "Apollo: Free ($0) 75 credits a month, Basic $49 a seat yearly or $65 monthly with 2,500 credits, Professional $79 or $99 with 4,000; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; Free sends from Gmail only; everyone on the same plan; unused credits expire; Salesforce and HubSpot; pipelines",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026 in docs/blog-tool-facts.md, and again today for the FAQ)"
+    },
+    {
+      "id": "apollo-2",
+      "claim": "Apollo lists 240M (240 million) contacts and 30M (30 million) companies, a Chrome extension, parallel dialer and waterfall enrichment",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq-1",
+      "claim": "LeadIQ: Free ($0) 50 credits, 1 user; Pro $20 a month or $15 yearly at 200 credits a month, 5 users included; email 1 credit, phone 10, account enrichment 3; job change tracking, AI messages, signals, CRM enrichment, extension; file upload, Salesforce duplicate detection and team analytics on Enterprise; database search limited on Free and Pro; free for 30 days trial",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing (opened in a browser with both billing options) (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire-1",
+      "claim": "SignalHire: Emails $69 monthly for 1,000 credits; Phones or Emails and Phones $69 for 435 credits; $57 a month yearly (12,000 email credits or 5,400 credits with phones a year); unlimited packages capped at 2,000 credits a month by fair use; unlimited users and exports; free 5 credits or 10 with the extension; renewal and cancellation FAQ; Facebook, LinkedIn, GitHub, X; CRM and ATS, API, CSV enrichment",
+      "status": "supported",
+      "evidence": "https://www.signalhire.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire-2",
+      "claim": "SignalHire: 900M+ (900 million) profiles, bulk up to 1,000 people, Chrome and Firefox, sequences pause on reply, CRM and ATS sync",
+      "status": "supported",
+      "evidence": "https://www.signalhire.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-1",
+      "claim": "RocketReach: Essentials $399 a year ($33 a month, $33.25 exact) or $69 monthly; Pro + Phone $899 ($75 a month) or $119; Ultimate + Phone $1,699 ($142) or $209. Yearly plans have unlimited lookups with 1,200, 3,600 and 20,000 exports a year; monthly plans 100, 250 and 1,000 lookups and exports a month; phones, org charts, news, technographics and the Salesforce, Outreach, HubSpot, Salesloft and Bullhorn integrations from Pro; intent and healthcare data on Ultimate; up to 500 emails a day; Autopilot; personal and professional emails; MCP and API",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-2",
+      "claim": "RocketReach fair use limit of 10,000 lookups a month; API lookups, bulk lookups, list uploads, CSV downloads and CRM exports use exports; unlimited lookups on annual plans",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/resources/unlimitedcredits-faq/ (read December 31, 2026)"
+    },
+    {
+      "id": "rocketreach-3",
+      "claim": "RocketReach lists 700M (700 million) profiles, 60M (60 million) companies, sequences, extension, MCP, 135M+ phone numbers",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-1",
+      "claim": "Omniscient: $59 a seat yearly or $71 monthly, one plan, 500 verified contacts and 1,000 AI credits a seat, extra contacts 4 cents, a mobile number counts as 10 contacts, 2 prospecting agents and 1 LinkedIn account a seat, unused contacts stay, unlimited outreach emails, 14-day trial without a card, 808 million professionals, website visitors, Market Signals, no phone dialer; missing or unverified emails do not count; saves up to 10 people a click",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ December 30, 2026"
+    },
+    {
+      "id": "linkedin-1",
+      "claim": "LinkedIn doesn't permit unauthorized third-party tools that copy data or automate activity, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026)"
+    },
+    {
+      "id": "e-inbox",
+      "claim": "200 unread emails",
+      "status": "example",
+      "evidence": "A figure of speech for a busy inbox"
+    },
+    {
+      "id": "e-2reps",
+      "claim": "Two reps selling payroll software who need 100 numbers a month; 200 as they grow",
+      "status": "example",
+      "evidence": "Sample workload"
+    },
+    {
+      "id": "e-test",
+      "claim": "30 calls, 12 of 30 right = 40%; $0.60 / 40% = $1.50; 50 calls a day; a $0.20 number against a $0.60 one",
+      "status": "example",
+      "evidence": "Suggested sample size and arithmetic"
+    },
+    {
+      "id": "s-leadiq",
+      "claim": "LeadIQ covers 750M+ (750 million) profiles; mobile match rate and accuracy are its own claims and not used",
+      "status": "supported",
+      "evidence": "https://leadiq.com/, read December 31, 2026"
+    },
+    {
+      "id": "s-full",
+      "claim": "FullEnrich searches 800M (800 million) people; numbers checked with the carrier; owner-name match",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/, read December 31, 2026"
+    },
+    {
+      "id": "m-lusha",
+      "claim": "40/5 = 8, 400/5 = 80, 600/5 = 120, 3,400/5 = 680 phone numbers; $399.90 - $69.90 = $330",
+      "status": "math",
+      "evidence": "from the Lusha prices"
+    },
+    {
+      "id": "m-per",
+      "claim": "Cost per number: SignalHire $69/435 = $0.16 (16 cents); Apollo $65/312 = $0.21 (21 cents), 2,500/8 = 312; RocketReach $119/250 = $0.48; FullEnrich $55/100 = $0.55; Lusha $49.90/80 = $0.62; Kaspr $65/100 = $0.65; LeadIQ $20/20 = $1.00; Omniscient $71/50 = $1.42",
+      "status": "math",
+      "evidence": "from the prices above"
+    },
+    {
+      "id": "m-two",
+      "claim": "Two users: Kaspr 2 x $65 = $130 with 200 phone credits; Apollo 2 x $65 = $130 with 5,000 credits; Omniscient 2 x $71 = $142 with 1,000 contacts",
+      "status": "math",
+      "evidence": "from the prices above"
+    },
+    {
+      "id": "m-kaspr",
+      "claim": "3 x $49 = $147",
+      "status": "math",
+      "evidence": "from the Kaspr prices"
+    },
+    {
+      "id": "m-other",
+      "claim": "$29 plan: 500/10 = 50 mobiles; trial 50/10 = 5; LeadIQ 200/10 = 20; Omniscient 500/10 = 50 and 10 x 4 cents = 40 cents; Apollo Free 75/8 = 9",
+      "status": "math",
+      "evidence": "from the credit tables"
+    },
+    {
+      "id": "s-shot",
+      "claim": "The screenshot shows a fit score of 92",
+      "status": "example",
+      "evidence": "assets/blog/product/extension-fit-score.webp"
+    }
+  ]
+}

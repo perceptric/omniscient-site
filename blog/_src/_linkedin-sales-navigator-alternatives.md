@@ -1,0 +1,427 @@
+---
+title: "9 Best LinkedIn Sales Navigator Alternatives in 2027"
+slug: linkedin-sales-navigator-alternatives
+target_keyword: "linkedin sales navigator alternatives"
+meta_description: "Nine LinkedIn Sales Navigator alternatives that give you work emails and phone numbers, with prices for two reps and a simple way to rebuild your searches."
+type: alternatives
+topic: crm
+updated: 2026-12-31
+summary: "Nine LinkedIn Sales Navigator alternatives that include contact details, what two reps would pay, and how to rebuild your saved searches in a new tool."
+---
+
+# 9 Best LinkedIn Sales Navigator Alternatives in 2027
+
+Sales Navigator is good at showing you the right people. Many teams then hit the same wall: they have a list of names and no way to email or call them. If you're about to pay for a second tool to fix that, it's worth asking whether the second tool could do both jobs.
+
+This guide covers nine LinkedIn Sales Navigator alternatives that give you contact details as well as names. You'll see what each one does well, where it falls short and what it costs. After the reviews, there's a guide to rebuilding your saved searches somewhere new.
+
+## What Sales Navigator does well
+
+LinkedIn Sales Navigator is LinkedIn's paid search and alert tool for salespeople. You get more than 50 filters, and alerts when a saved person changes jobs or posts something new. Every plan also has 50 InMail messages a month, which let you write to people you aren't connected to.
+
+Its real advantage is where the information comes from. Members update their own profiles, so a new job title often shows up there first. Sales Navigator can also show who in your network knows a buyer. The tools below can't copy that, because the network belongs to LinkedIn.
+
+## Why look for a Sales Navigator alternative?
+
+These are the usual reasons, checked against [LinkedIn's plan page](https://business.linkedin.com/sell/sales-navigator/compare-plans) on December 31, 2026:
+
+- **You pay for each person:** Core is $119.99 a month, or $1,079.88 a year. Two people on monthly billing pay $239.98.
+- **Contact details are limited:** You see an email or phone number if the member [added it to their profile](https://www.linkedin.com/help/sales-navigator/answer/a106049), or if it comes from your connected CRM.
+- **CRM connections are on the top plan:** Creating contacts in Salesforce, HubSpot or another CRM needs Advanced Plus, which is priced through sales.
+- **Email happens somewhere else:** You can send InMail, but there are no email sequences on the plan list.
+
+### When to keep it
+
+Stay with Sales Navigator if introductions through colleagues win you deals, or if your buyers answer InMail. It also makes sense when you follow a small group of large companies and need to know the moment something changes there.
+
+## What to look for in a replacement
+
+Think about what you did in Sales Navigator last week. Most people use it for one or two of these things, and each one points to a different kind of tool.
+
+- **Finding people by role and company:** Check that you can filter by the details that define your buyer, such as company size or location.
+- **Knowing when to get in touch:** Look for signals, meaning events that give you a reason to write. A new job, a hiring round or a visit to your website are good examples.
+- **Reaching the person:** Check how many emails and phone numbers the price includes. Many tools charge several credits for one mobile number.
+- **Keeping track afterwards:** See whether contacts go straight into a CRM, or whether you'll be exporting files.
+
+If you're not yet sure who your buyer is, start with [an ideal customer profile](/blog/ideal-customer-profile/). It will make every search on this page more useful.
+
+## What two reps would pay
+
+Say you sell maintenance contracts for industrial freezers. Your buyers are maintenance managers and plant directors at food factories. Two reps each want 250 new contacts with work emails every month, so 500 in total.
+
+![Monthly price for two reps who need 500 contacts with emails, billed monthly: Lusha Pro $69.90, Apollo Basic $130, Omniscient $142, Sales Navigator Core $239.98 without an email list, UpLead Plus $398](two-reps.svg "Billed monthly. Sales Navigator is shown for comparison and doesn't include a work email for each person")
+
+Lusha is the least expensive way to get 500 emails, since both reps share one plan. With Omniscient, the $142 covers 1,000 verified contacts, the emails and LinkedIn steps you send them, and the CRM where replies are saved. If you now pay for Sales Navigator, an outreach tool and a CRM, compare the total of all three.
+
+## The 9 best LinkedIn Sales Navigator alternatives
+
+```tools
+Omniscient | tryomniscient.com | An agentic CRM that finds buyers and contacts them | [$59 per seat a month, billed yearly](/pricing/) | Finding, contacting and tracking buyers in one place
+Apollo | apollo.io | Contact database with sequences and a dialer | [$0](https://www.apollo.io/pricing), or $49 per seat a month billed yearly | Starting for free
+ZoomInfo | zoominfo.com | Business data with buying signals | From [$3,000 a year](https://www.zoominfo.com/pricing) | Larger teams that need many seats
+Cognism | cognism.com | Contact database with phone-checked mobiles | [Custom](https://www.cognism.com/pricing) | Calling buyers in Europe
+Lusha | lusha.com | Contact database with a browser extension | [$0](https://www.lusha.com/pricing/), or $37.45 a month billed yearly | Quick lookups on a small budget
+LeadIQ | leadiq.com | Contact capture with job-change tracking | [$0](https://leadiq.com/pricing), or $15 a month billed yearly | Following people who change jobs
+UpLead | uplead.com | Contact database that checks emails at download | [$74 a month, billed yearly](https://www.uplead.com/pricing/) | Clean lists by industry and role
+Clay | clay.com | Data from many providers in one table | [$0](https://www.clay.com/pricing), or $167 a month billed yearly | Teams that want custom signals
+RocketReach | rocketreach.co | Lookup tool for emails and phone numbers | [$399 a year](https://rocketreach.co/pricing) | People you can already name
+```
+
+### 1. Omniscient
+
+- **Best for:** B2B teams that want to go from a search to a conversation in one tool
+- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan with every feature
+
+[Omniscient](/) is an agentic CRM that finds your next customers, contacts them by email, text and LinkedIn, and keeps every conversation with the deal. "Agentic" means there's an AI agent inside, called Otto, that does part of the work for you.
+
+You search by describing the buyer. For the freezer example, you'd type "maintenance managers at food manufacturers in Ohio and Indiana with 100 to 1,000 employees". Otto searches 808 million professionals and returns people who fit, with work emails. You can save that search as an agent, and it keeps adding new matches, which does a similar job to a saved search in Sales Navigator.
+
+![A request in Omniscient for heads of operations at Midwest logistics companies, answered with 48 leads and their titles](/assets/blog/product/otto-find-leads.webp "Describe the buyer in a sentence, then save the people who fit")
+
+From there, you add people to [a workflow](/product/outreach/). It sends your emails from your own mailbox, adds LinkedIn steps, and stops for anyone who replies. Answers are sorted into interested, not interested and out of office, so you know who to write back to first.
+
+Omniscient also helps with timing. It tracks job changes after you save someone, shows companies that are hiring for roles related to what you sell, and lists companies that visit your website.
+
+![The Omniscient side panel beside a LinkedIn profile, showing that the person's title changed from Sales Director to VP Sales, with a button to update it](/assets/blog/product/extension-changed.webp "The panel tells you when a title has changed since you saved the person")
+
+Here are Omniscient's main features, all on the one plan:
+
+- **Lead lists:** search in plain words, or with filters such as title, seniority, industry and location
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Lead-finding agents:** two per seat, working around the clock
+- **Lookalike companies:** name your best customers and get similar ones
+- **Workflows:** email, text and LinkedIn steps, with follow-ups that stop on a reply
+- **Sorted replies:** all in one inbox
+- **Job changes, hiring and website visitors:** reasons to get in touch
+- **CRM:** pipeline board, custom fields, and Gmail or Outlook sync
+- **Chrome extension:** save people while you're on their LinkedIn profile
+
+**Pros**
+
+- **Emails are part of the price:** Each seat has 500 verified contacts, and an address that can't be verified isn't counted.
+- **One tool for the whole process:** You search, write, follow up and track the deal without exporting a list.
+- **Costs less than Core on monthly billing:** A seat is $71, compared with $119.99.
+
+**Cons**
+
+- **No InMail:** To message strangers inside LinkedIn, you'd still need Sales Navigator.
+- **Mobile numbers use more contacts:** Each one counts as 10.
+- **No phone dialer:** Reps who call all day will want Apollo or a separate phone tool.
+
+Choose Omniscient if you use Sales Navigator to build lists that you then contact somewhere else. Two reps pay $142 a month, or $118 billed yearly. If warm introductions are your main way in, keep a Sales Navigator seat for that.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=linkedin-sales-navigator-alternatives&start=crm
+```
+
+### 2. Apollo
+
+- **Best for:** Teams that want to start without paying
+- **Pricing:** Free plan, then Basic at $65 and Professional at $99 a seat a month, or $49 and $79 billed yearly
+
+[Apollo](https://www.apollo.io/) is a sales platform that combines a contact database with email sequences and a dialer. You narrow the database down to the people you want, save them, and start writing.
+
+Getting an email costs 1 credit and a phone number costs 8. The free plan gives you 75 credits a month, which is enough to check a sample of your market. Basic has 2,500, so each freezer rep could collect 250 emails and still have plenty left for phone numbers.
+
+Here are Apollo's main features:
+
+- **Contact database:** 240M+ contacts and 30M+ companies
+- **Email sequences:** two on Free, and unlimited from Basic
+- **Buying intent topics:** one on Free and six on Basic, showing companies that research a subject
+- **Dialer:** make calls from the browser
+- **Chrome extension:** look people up as you browse
+- **CRM sync:** with Salesforce and HubSpot
+
+**Pros**
+
+- **A free plan that doesn't end:** You can compare its data with buyers you already know before you spend anything.
+- **Generous email credits:** 2,500 on Basic goes a long way if you mostly need emails.
+- **Calling is built in:** You don't need a second tool to follow up by phone.
+
+**Cons**
+
+- **Unused credits expire:** They don't move to the next month.
+- **Everyone is on the same plan:** If one rep needs Professional, all seats move up.
+- **Free sends from Gmail only:** Outlook users need a paid plan to send sequences.
+
+Apollo is the easiest one to test today. For two reps, Basic costs $130 a month. Teams that already have Salesforce or HubSpot will get the most from it, because the contacts can sync there.
+
+### 3. ZoomInfo
+
+- **Best for:** Larger sales teams that would otherwise buy many Sales Navigator seats
+- **Pricing:** Packages start at $3,000 a year. Enterprise is priced through sales
+
+[ZoomInfo](https://www.zoominfo.com/) is a business data platform with contacts, company details and buying signals. It charges for the data you use and doesn't limit the number of users, which changes the sum for bigger teams.
+
+At the starting price, ZoomInfo costs less than three yearly Core seats. What you'd really pay depends on how many records you need, so ask for a quote based on your own volume.
+
+Here are ZoomInfo's main features:
+
+- **Contacts and companies:** 420M+ contacts and 145M+ companies
+- **Buyer intent:** companies that are researching topics related to yours
+- **Champion job changes:** see when someone who knows your product moves to a new company
+- **WebSights:** identifies companies that visit your website
+- **Do Not Call lists:** included in every package
+- **Chorus:** records sales calls and analyzes them
+
+**Pros**
+
+- **Unlimited users:** Adding a rep doesn't add a seat fee.
+- **Many kinds of signals:** Intent, website visits and job changes come together.
+- **Updates are free for a year:** You pay once for a record and can pull it again for 12 months.
+
+**Cons**
+
+- **A fixed commitment:** [The contract terms](https://www.zoominfo.com/legal/ltc) don't let you cancel partway through.
+- **More than two people need:** A small team may use a fraction of it.
+
+ZoomInfo fits a team of ten or more with a clear outbound plan. One or two people can start with Apollo or Lusha, which bill by the month.
+
+### 4. Cognism
+
+- **Best for:** Teams that phone buyers in Europe
+- **Pricing:** Custom, through sales. Standard and Pro each include 5 seats
+
+[Cognism](https://www.cognism.com/) is a B2B contact database known for phone-verified mobile numbers. If your Sales Navigator routine ends with "now find a number", this is the tool to compare.
+
+It also takes care of a step that's easy to miss. Cognism checks numbers against Do Not Call lists in 12 countries, including Germany, France and the UK. You're still responsible for how you use them, but it saves your reps a separate check.
+
+Here are Cognism's main features:
+
+- **Phone-verified mobiles:** with a premium mobile filter on Pro
+- **One credit per contact:** email and phone together
+- **Signals:** hiring, funding and job changes
+- **Intent data from Bombora:** up to 12 topics, on Pro
+- **CRM connections:** Salesforce, HubSpot, Pipedrive and Dynamics
+- **Enrichment:** upload a file and fill in missing details
+
+**Pros**
+
+- **Strong focus on Europe:** Most of the countries on its Do Not Call list are European.
+- **Simple credits:** You don't pay extra for the phone number.
+- **Senior contacts are refreshed often:** Records for directors and above are updated every 30 days.
+
+**Cons**
+
+- **No public price:** You have to talk to sales to learn what it costs.
+- **Built for five or more:** Both plans come with 5 seats.
+- **Outreach is separate:** You'd connect it to a tool such as Outreach or Salesloft.
+
+Choose Cognism if calls bring in your meetings and Europe is your market. Before you sign, ask them to check 50 of your target buyers. A team that only sends email can pay much less elsewhere.
+
+### 5. Lusha
+
+- **Best for:** One or two people who look up contacts a few times a day
+- **Pricing:** Free with 40 credits a month. Starter is $49.90 a month and Pro $69.90, or $37.45 and $52.45 billed yearly
+
+[Lusha](https://www.lusha.com/) is a B2B contact database with a browser extension. You can search it like a directory, or open the extension on a company website and get people's details there.
+
+The extension works on LinkedIn too, and Lusha says it shows data from its own database. LinkedIn's rules still limit which extensions you can use on its site, so the search page in Lusha is the safer place to work.
+
+Here are Lusha's main features:
+
+- **Contact database:** 515M+ contacts
+- **Browser extension:** on every plan
+- **Buying signals:** 32 types
+- **Email sequences:** on every plan
+- **Website visitors:** from Pro
+- **Automatic CRM sync:** from Premium, with single exports on the lower plans
+
+**Pros**
+
+- **The lowest total for two reps:** Pro includes two users and 600 credits for $69.90 a month.
+- **Easy to fit into your day:** You look someone up and get one answer, with nothing to set up first.
+- **A free plan for occasional use:** 40 credits cover a few lookups each week.
+
+**Cons**
+
+- **Phone numbers use credits quickly:** Each one costs 5, so 600 credits is 120 numbers.
+- **Exports cost credits too:** Sending a contact to your CRM uses another one.
+- **A big step to Premium:** It's $399.90 a month, or $299.95 billed yearly.
+
+Lusha is good value when you need a modest number of emails. If you'd rather give it a description and get a finished list to contact, Omniscient or Apollo will save you more time.
+
+### 6. LeadIQ
+
+- **Best for:** Teams that win deals through people they already know
+- **Pricing:** Free with 50 credits. Pro is $20 a month for 200 credits, or $15 billed yearly, with 5 users included
+
+[LeadIQ](https://leadiq.com/) is a prospecting tool that captures contact details and sends them to your CRM. The part that matters most here is job-change tracking, because it replaces one of the most useful alerts in Sales Navigator.
+
+Say a plant director who bought from you moves to another food company. LeadIQ can tell you, so a rep writes in the first few weeks while the director is still choosing suppliers.
+
+Here are LeadIQ's main features:
+
+- **Job-change tracking:** know when a contact moves
+- **Chrome extension:** save a person and send them to your CRM
+- **AI-written messages:** a first draft for each contact
+- **CRM enrichment:** keeps Salesforce and HubSpot records current
+- **Duplicate detection in Salesforce:** on Enterprise
+
+**Pros**
+
+- **A low price for a small team:** Five people can share the $20 plan.
+- **Easy to share:** The whole team draws on one pool of credits.
+- **Works from AI apps:** You can ask Claude or ChatGPT for contacts through MCP.
+
+**Cons**
+
+- **Phone numbers are costly:** Each one uses 10 credits, so 200 credits is 20 numbers.
+- **Search is limited on lower plans:** Free and Pro have limits on searching the database.
+- **A small starting allowance:** 200 emails a month is less than one freezer rep needs.
+
+LeadIQ works best next to a CRM full of past customers and contacts. If you're starting from an empty list, choose a tool with a larger search first.
+
+### 7. UpLead
+
+- **Best for:** One person who needs clean email lists for a certain industry
+- **Pricing:** Essentials is $99 a month and Plus $199, or $74 and $149 billed yearly
+
+[UpLead](https://www.uplead.com/) is a B2B contact database that checks each email at the moment you download it. You build a list with more than 50 filters, then download the people you want.
+
+The credits are easy to understand. One credit gives you the email and the mobile number together. If an email bounces later, UpLead returns the credit.
+
+Here are UpLead's main features:
+
+- **Contact database:** 200M+ contacts
+- **Email check at download:** on every plan
+- **Mobile numbers:** on every plan, in the same credit
+- **CRM connections:** from Essentials
+- **Advanced filters and enrichment:** from Plus
+- **Intent data and team accounts:** on Professional
+
+**Pros**
+
+- **A published guarantee:** UpLead promises 95% accuracy.
+- **Phone numbers at no extra cost:** Apollo, Lusha and LeadIQ all charge more credits for them.
+- **Monthly plans:** You can stop after one project.
+
+**Cons**
+
+- **One user on each lower plan:** Two reps need two subscriptions, or Professional.
+- **Smaller allowances:** Essentials has 170 credits a month and Plus has 400.
+- **A short trial:** Five credits won't tell you much about your market.
+
+UpLead is a good choice for a single careful user who also needs phone numbers. For the two freezer reps, 250 contacts each means two Plus plans at $398 a month, which is hard to justify next to the others.
+
+### 8. Clay
+
+- **Best for:** Teams with someone who enjoys building their own process
+- **Pricing:** Free with 100 credits, then Launch at $185 a month or $167 billed yearly. Growth, with CRM sync, is $495 or $446
+
+[Clay](https://www.clay.com/) is a data platform that finds and fills in company and contact details from many providers. It looks like a spreadsheet. Each row is a company or person, and each column fetches something new about them.
+
+Its strength is watching for things no filter covers. You could ask its research agent whether a food factory has announced a new production line, then use that as the first sentence of your email.
+
+Here are Clay's main features:
+
+- **Many data sources:** if one provider has no email, Clay tries the next
+- **Claygent:** an AI agent that researches each row on the web
+- **Job-change and custom signals:** from Launch
+- **Email sequences:** on paid plans
+- **CRM sync:** from Growth
+- **Unlimited users:** on every plan
+
+**Pros**
+
+- **Very flexible:** You decide which facts matter and collect them for every company.
+- **No charge for empty results:** You don't pay for a lookup that finds nothing.
+- **The whole team can join:** You pay for data, and seats are free.
+
+**Cons**
+
+- **It takes time to learn:** Plan a few days before your first table does what you want.
+- **CRM sync is on the $495 plan:** Lower plans need another way to move the data.
+- **Two kinds of usage:** Data credits and actions are counted separately, so costs are harder to predict.
+
+Clay is worth the effort when a special signal decides who buys from you. If you need a list of job titles by Friday, one of the simpler tools will get you there sooner.
+
+### 9. RocketReach
+
+- **Best for:** Finding details for people you can already name
+- **Pricing:** Essentials is $399 a year, or $69 a month. Pro + Phone is $899 a year, or $119 a month
+
+[RocketReach](https://rocketreach.co/) is a contact database for looking up emails and phone numbers. It's a good partner for free LinkedIn. You find the person there yourself, then search for their name and company in RocketReach.
+
+On the yearly plans, lookups are unlimited under a fair use policy. Exports, which you need to move contacts to a file or CRM, are limited to 1,200 a year on Essentials.
+
+Here are RocketReach's main features:
+
+- **Profiles:** 700M people and 60M companies
+- **Work and personal emails:** on every plan
+- **Phone numbers:** from Pro + Phone
+- **CRM connections:** Salesforce and HubSpot, from Pro + Phone
+- **Org charts and company news:** from Pro + Phone
+- **Buying intent:** on Ultimate
+
+**Pros**
+
+- **A low yearly price:** Essentials costs well under half of a year of Sales Navigator Core.
+- **Unlimited lookups:** On a yearly plan, you can check people freely and export only the ones you need.
+- **Personal emails too:** Recruiters may find these helpful.
+
+**Cons**
+
+- **Essentials has no phone numbers:** On yearly billing, they start at $899.
+- **Monthly plans are small:** Essentials allows 100 lookups a month if you don't pay yearly.
+- **Exports are capped:** 1,200 a year is about 100 a month.
+
+RocketReach is a sensible pick if you research a few good people each week. The two reps in the example would use up a year of Essentials exports in under three months, so they'd need a different tool.
+
+## How to rebuild a Sales Navigator search in a new tool
+
+It's tempting to look for a way to copy your saved leads out. It's kinder to your account to skip that step. LinkedIn [doesn't permit](https://www.linkedin.com/help/linkedin/answer/a1341387) unauthorized tools or extensions that copy data from its site or automate activity on it, and it can restrict accounts that use them. The same rule covers Omniscient's browser extension and any LinkedIn step it sends for you. You can leave both off and still use its own database, email and CRM.
+
+LinkedIn's user agreement also limits the use of LinkedIn information that arrives through third parties, so it's fair to ask any data provider where its records come from.
+
+What you can move is the thinking behind your search, and that's the valuable part. Open your best saved search and write down its filters while you still have access. Then match each one:
+
+![Where Sales Navigator filters go in a new tool. Function, seniority and job title become a job title search. Geography, headcount and industry become company filters. Changed jobs in 90 days becomes a job-change signal. Headcount growth becomes a hiring signal. Posted recently and TeamLink stay in LinkedIn](move-filters.svg "Most filters have a match, and the last group stays with LinkedIn")
+
+```steps
+1. Write the search as one sentence: "Maintenance managers and plant directors at food manufacturers with 100 to 1,000 staff in Ohio and Indiana."
+2. Run it in two tools: Use free plans or trials, and keep the wording the same in both.
+3. Check 30 people you already know: Pick real buyers from your CRM and see how many each tool finds.
+4. Look at the job titles: If half the list is wrong, change the title before you change the tool.
+5. Email a small group first: 50 people are enough to see whether addresses bounce.
+```
+
+Step 3 gives you the clearest answer. Suppose one tool finds 24 of the 30 and another finds 15. That's 80% against 50%, and it tells you more about your market than any database size on a pricing page.
+
+Keep Sales Navigator running for one more month while you do this. Afterwards, you could keep a single seat for introductions and InMail while the rest of the team works from the new tool.
+
+## Which Sales Navigator alternative should you choose?
+
+```tree
+# Start with what you need after the search
+What happens once you've found someone?
+  Email them and track the deal: Omniscient, Apollo
+  Call them: Where are your buyers?
+    Mostly Europe: Cognism
+    Mostly the US: Apollo, ZoomInfo
+  Look up a few details: Do you know their name?
+    Yes: RocketReach, Lusha
+    No: UpLead, Lusha
+  Wait for the right moment: LeadIQ, Clay
+```
+
+For the two freezer reps, Omniscient is the closest fit. They'd describe the buyer once, email the people who match, and spend their time on the plants that answer, with the CRM included in the $142. If they already have a CRM they like, Apollo Basic at $130 is the one to compare.
+
+Whichever you choose, begin with your 30 known buyers. If you'd like to go further, read [what sales prospecting is](/blog/what-is-sales-prospecting/) for the basics, [the best sales tools](/blog/best-sales-tools/) for the rest of your setup, or [what an agentic CRM is](/blog/agentic-crm/).
+
+```faq
+Q: What is the best alternative to LinkedIn Sales Navigator?
+A: Omniscient is the best choice if you want to find buyers, contact them and track deals in one tool. Apollo is a good place to start for free, Cognism suits teams that call in Europe, and ZoomInfo fits larger teams.
+Q: Is there a free alternative to Sales Navigator?
+A: Yes. Apollo, Lusha, LeadIQ and Clay have free plans with a small number of credits. Free LinkedIn search also works for looking up a few people at a time.
+Q: Does Sales Navigator give you email addresses?
+A: Only when a member has added one to their profile, or when your connected CRM supplies it. The tools in this guide give you work emails as part of the product.
+Q: Is it allowed to export leads from Sales Navigator?
+A: LinkedIn doesn't permit unauthorized software that copies data from its site, and that includes browser extensions. Sending leads to a connected CRM is part of its own Advanced Plus plan.
+Q: Can you use Sales Navigator together with one of these tools?
+A: Yes, and it often works well. You can follow key accounts and ask for introductions in Sales Navigator, then use the other tool for contact details, email and deals.
+```
+
+```cta
+Describe your buyer, get people with verified work emails, and follow up from the same place. Try Omniscient free for 14 days.
+```

@@ -1,0 +1,108 @@
+{
+  "evidence_scope": "HubSpot, Dock, GetAccept, DealHub, Dealpath and Midaxo pages opened December 31, 2026; Salesforce and Attio from docs/blog-tool-facts.md (read December 26 to 30, 2026); Omniscient from its product pages",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient-plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; no free plan; 14-day trial, no card; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account; extra contacts 4 cents, extra AI credits 1 cent; a mobile number counts as 10 contacts; unlimited outreach emails; 2 prospecting agents a seat; 808 million professionals; no phone dialer; newer than most big CRMs",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-workflows",
+      "claim": "Email, text and LinkedIn steps in one workflow that stops on a reply or a booked meeting; LinkedIn steps can be sent by hand from the To do list; replies are labeled interested, not interested, out of office; workflows start from a new lead, stage change, booked meeting, email, schedule or webhook; Slack alerts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-five",
+      "claim": "Five seats cost $295 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "omniscient-deals",
+      "claim": "Deal pages with people, emails, meetings, notes, tasks and files; board, table and calendar views; briefs with buyer quotes; suggested amount, close date and next step for approval; meeting briefs; call notes from Meet, Zoom and Teams transcripts; no deal room, quote builder or e-signature",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, facts-with-quotes.webp and otto-what-they-agreed.webp"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free $0 for up to 2 users; Starter from $20; Professional $90 to $100 plus $1,500 onboarding with 5 playbooks, deal plans and deal progression in beta, conversation intelligence; Enterprise from $150 with $3,500 onboarding, 5,000 playbooks, approvals and deal splits; 2,000+ integrations",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "dock",
+      "claim": "Free $0 with 10 workspaces and 1 order form; Standard $350 a month with 5 users, unlimited workspaces and order forms, 100 content items, Salesforce and HubSpot; Premium $1,000 a month billed yearly with 10 users; alerts when buyers engage; mutual action plans; MCP",
+      "status": "supported",
+      "evidence": "https://www.dock.us/pricing and https://www.dock.us/"
+    },
+    {
+      "id": "getaccept",
+      "claim": "eSign $25 a user, at most 5 users; Professional $49 a user, minimum 5 users, with deal rooms, mutual action plans, meeting summarizer, HubSpot and Pipedrive; Salesforce and Dynamics as add-ons; Enterprise contact us",
+      "status": "supported",
+      "evidence": "https://www.getaccept.com/pricing"
+    },
+    {
+      "id": "getaccept-math",
+      "claim": "Professional starts at $245 a month",
+      "status": "math",
+      "evidence": "5 x $49 = $245"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25; Pro Suite $100 with quotes and custom objects; Core $195 with approvals, deal scoring and call insights; AI agents from $150 on top; video call summaries on Starter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 26 to 30, 2026)"
+    },
+    {
+      "id": "salesforce-five",
+      "claim": "Five on Core pay $975",
+      "status": "math",
+      "evidence": "5 x $195 = $975"
+    },
+    {
+      "id": "attio",
+      "claim": "Free $0 up to 3 seats; Plus $40 with one seat then $35 a seat billed yearly; custom objects, call recording and sequences from Pro; workflows, Ask Attio and MCP on every plan; five Pro seats $416",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read December 26, 2026)"
+    },
+    {
+      "id": "attio-five",
+      "claim": "Five Plus seats cost $180; five Pro seats $416",
+      "status": "math",
+      "evidence": "$40 + 4 x $35 = $180; $100 + 4 x $79 = $416"
+    },
+    {
+      "id": "dealhub",
+      "claim": "Growth and Scale, price by request; CPQ, parallel approvals, deal room, contracts, e-signature, subscriptions; billing on Scale; Salesforce, HubSpot and Microsoft Dynamics",
+      "status": "supported",
+      "evidence": "https://dealhub.io/pricing/ and https://dealhub.io/"
+    },
+    {
+      "id": "dealpath",
+      "claim": "Commercial real estate investment teams; Professional and Enterprise, no public price; AI data extraction, listings from JLL and CBRE, comps, dashboards, due diligence workflows, Word, Excel and Outlook; SSO, open API and sandbox on Enterprise; implementation team and success manager on every plan",
+      "status": "supported",
+      "evidence": "https://www.dealpath.com/plans/ and https://www.dealpath.com/platform/"
+    },
+    {
+      "id": "midaxo",
+      "claim": "M&A platform for strategy, pipeline, due diligence, integration and results; no public price",
+      "status": "supported",
+      "evidence": "https://www.midaxo.com/"
+    },
+    {
+      "id": "example",
+      "claim": "Scheduling software for dental clinics at $48,000 a year; sign by February 26, 2027 (a Friday) for a March 1 start; January 8, January 15, January 29, February 5, February 19",
+      "status": "example",
+      "evidence": "Sample deal worded as 'say you sell'; all six dates are Fridays"
+    },
+    {
+      "id": "example-math",
+      "claim": "Seven weeks from January 8 to February 26, two of them for legal",
+      "status": "math",
+      "evidence": "49 days = 7 weeks; February 5 to February 19 = 14 days"
+    }
+  ]
+}

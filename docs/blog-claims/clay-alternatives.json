@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Every vendor's pricing page opened December 31, 2026; Omniscient from its product pages",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient-plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; no free plan; 14-day trial, no card; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account; extra contacts 4 cents, extra AI credits 1 cent; a mobile number counts as 10 contacts; unlimited outreach emails; 2 prospecting agents a seat; 808 million professionals; no phone dialer; newer than most big CRMs",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-workflows",
+      "claim": "Email, text and LinkedIn steps in one workflow that stops on a reply or a booked meeting; LinkedIn steps can be sent by hand from the To do list; replies are labeled interested, not interested, out of office; workflows start from a new lead, stage change, booked meeting, email, schedule or webhook; Slack alerts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ (repo pages read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-find",
+      "claim": "Describe a buyer or name similar companies; 808 million professionals; fit score with reasons; missing emails and company details filled; job changes tracked; A/B/C testing; missing or unverified emails don't count; extra AI credits 1 cent; no custom web research columns listed; MCP, API and webhooks",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/clean-data/"
+    },
+    {
+      "id": "clay",
+      "claim": "Free with 100 data credits and 500 actions a month; Growth $495 monthly or $446 yearly with CRM sync, webhooks and HTTP API; actions reset each cycle; plans cover 90% of customer usage; top-ups at a 30% premium; 200+ data providers; Claygent and waterfalls on every plan; unlimited users; own API keys",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing"
+    },
+    {
+      "id": "databar",
+      "claim": "Free $0 with 150 credits, 500 actions and 1 editor; Build $99 monthly with 5,000 credits, 100,000 actions, 3 editors, CRM integrations, webhooks and own keys; Scale $495 with 50,000 credits, 10 editors and workspace cache; 100+ providers; AI researcher with citations; misses cost nothing; HubSpot, Pipedrive, Attio, Salesforce",
+      "status": "supported",
+      "evidence": "https://databar.ai/pricing and https://databar.ai/"
+    },
+    {
+      "id": "freckle",
+      "claim": "Free $0 with 250 credits and 500 rows; Build from $99 a month; Scale from $699 with ad audiences; 40+ providers; no action credits; unlimited users and tables; built for coding agents; HTTP API, own keys and CRM on Build",
+      "status": "supported",
+      "evidence": "https://www.freckle.io/pricing and https://www.freckle.io/"
+    },
+    {
+      "id": "bitscale",
+      "claim": "Free $0 with 200 credits; Growth $149 monthly with 5,000 credits, 30 action columns a grid, two-way HubSpot, webhooks and HTTP API; Booster $799 with 50,000 credits and Salesforce; unlimited actions on paid plans; rollover up to three times plan credits; 100+ sources; only changed fields pushed back, with source attribution",
+      "status": "supported",
+      "evidence": "https://bitscale.ai/pricing and https://bitscale.ai/"
+    },
+    {
+      "id": "cargo",
+      "claim": "Free $0 with 100 credits valid 30 days; pay as you go $0.08 a credit from $10, credits last 12 months; Growth $1,000 a month with 15,000 credits; whole product on every tier; 150+ integrations; workflows as code with review, logs and retries",
+      "status": "supported",
+      "evidence": "https://www.getcargo.ai/pricing and https://www.getcargo.ai/"
+    },
+    {
+      "id": "unify",
+      "claim": "Free $0 up to 3 seats; Base $20 and Pro $60 a seat billed monthly; 800 and 2,400 credits; 40+ data sources; read-only CRM sync on Pro, read-write on Business; automations, website intent and product signals on Business; sequences and click-to-call on every plan",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing"
+    },
+    {
+      "id": "unify-three",
+      "claim": "Three people on Base pay $60",
+      "status": "math",
+      "evidence": "3 x $20 = $60"
+    },
+    {
+      "id": "fullenrich",
+      "claim": "From $29 a month for 500 credits; 1,000 credits $55 or $49 yearly; email 1 credit, mobile 10; 20+ vendors; unlimited users; mobiles checked with the carrier network",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/pricing and https://fullenrich.com/"
+    },
+    {
+      "id": "fullenrich-math",
+      "claim": "500 credits are 500 emails or 50 mobiles",
+      "status": "math",
+      "evidence": "500 / 1; 500 / 10"
+    },
+    {
+      "id": "bettercontact",
+      "claim": "Starter $15 a month with 200 credits (200 emails or 20 mobiles); Pro $49 with 1,000 credits and Clay and Zapier; Enterprise from $799; 20+ providers; 50 free credits; pays only for numbers most likely to connect; lead finder over 7+ databases",
+      "status": "supported",
+      "evidence": "https://bettercontact.rocks/pricing/"
+    },
+    {
+      "id": "n8n",
+      "claim": "Starter $24 monthly or $20 yearly with 2,500 runs; Pro $60 or $50 with 10,000; 500+ integrations; unlimited users; self-hosting; charged per workflow run whatever the number of steps",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/"
+    },
+    {
+      "id": "omniscient-seven",
+      "claim": "Seven seats billed monthly cost $497",
+      "status": "math",
+      "evidence": "7 x $71 = $497"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit third-party software that automates activity and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "example",
+      "claim": "A training seller tests 100 contacts: tool A finds 80 and 74 are right, tool B finds 91 and 65 are right, $37 a run; 20 Claygent answers checked; hotels with more than 50 rooms; a five-person team",
+      "status": "example",
+      "evidence": "Sample test worded as 'say you sell'"
+    },
+    {
+      "id": "example-math",
+      "claim": "$0.50 and $0.57 for each right email",
+      "status": "math",
+      "evidence": "37 / 74 = 0.50; 37 / 65 = 0.569"
+    }
+  ]
+}

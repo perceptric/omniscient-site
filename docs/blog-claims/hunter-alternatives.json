@@ -1,0 +1,192 @@
+{
+  "evidence_scope": "Hunter's pricing, data and help pages, the eight vendors' own pricing and product pages, LinkedIn's help page, tryomniscient.com, docs/omniscient-description.md, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "hunter",
+      "claim": "Hunter: Free $0 with 50 credits a month; Starter $49 monthly or $34 a month yearly, 2,000 credits; Growth $149, 10,000; Scale $299, 25,000; found 1 credit, verified half a credit; unlimited members; monthly credits reset, yearly credits upfront; Inbox Protection is an add-on; access until the end of the period after cancelling",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing"
+    },
+    {
+      "id": "hunter-data",
+      "claim": "Hunter crawls public web pages and shows where and when each address was found",
+      "status": "supported",
+      "evidence": "https://hunter.io/our-data"
+    },
+    {
+      "id": "hunter-linkedin",
+      "claim": "Hunter can't be integrated with LinkedIn because of LinkedIn's terms",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/16309100-integrations-faqs"
+    },
+    {
+      "id": "hunter-phone",
+      "claim": "Phone numbers only when publicly available, limited coverage; confidence scores",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search"
+    },
+    {
+      "id": "hunter-crm",
+      "claim": "Hunter sends leads to HubSpot, Salesforce, Pipedrive and Zoho",
+      "status": "supported",
+      "evidence": "https://hunter.io/integrations"
+    },
+    {
+      "id": "hunter-export",
+      "claim": "Leads export as CSV with verification status and date, tags and custom attributes",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/11533941-export-your-saved-leads-and-companies"
+    },
+    {
+      "id": "hunter-unsub",
+      "claim": "Hunter keeps unsubscribed contacts in their own list",
+      "status": "supported",
+      "evidence": "https://help.hunter.io/en/articles/8486539-manage-unsubscriptions-in-sequences"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit unauthorized extensions that copy data or automate activity and may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "anymail",
+      "claim": "Anymail Finder: $29 for 400, $49 for 1,000, $89 for 2,000 credits a month; a third (33%) off yearly; verified email 1 credit, verification 0.2; decision maker, reverse lookup; nothing charged for risky or not found; bounce credit back; rollover; no per-seat price; repeats free for 30 days; 7-day trial",
+      "status": "supported",
+      "evidence": "https://anymailfinder.com/pricing"
+    },
+    {
+      "id": "anymail-bulk",
+      "claim": "Bulk upload up to 100,000 rows; extension needs an account",
+      "status": "supported",
+      "evidence": "https://anymailfinder.com/chrome-extension"
+    },
+    {
+      "id": "snov",
+      "claim": "Snov.io: Free 50 credits; Starter $49 monthly, 1,500 credits; Pro S $119, 5,000; find or verify 1 credit; unlimited seats; unlimited warm-ups, A/B testing, unibox, CRM, tasks, MCP; HubSpot and Pipedrive two-way; LinkedIn automation $69 a slot a month",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing"
+    },
+    {
+      "id": "snov-li",
+      "claim": "Snov.io's LinkedIn extension works on profiles and search pages",
+      "status": "supported",
+      "evidence": "https://snov.io/linkedin-email-finder"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free 900 credits a year; Basic $49 a seat yearly or $65 monthly, 2,500 credits a month; email 1 credit, phone 8; 240 million contacts; unlimited sequences from Basic; dialer, deals; credits reset; no time limit on Free",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and docs/blog-tool-facts.md (monthly price read December 31, 2026)"
+    },
+    {
+      "id": "apollo-phones",
+      "claim": "roughly 300 phone numbers on Basic",
+      "status": "math",
+      "evidence": "2,500 / 8 = 312"
+    },
+    {
+      "id": "apollo-example",
+      "claim": "HR managers at hotels with 50 to 200 staff",
+      "status": "example",
+      "evidence": "A sample search"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Omniscient: $59 a seat a month yearly or $71 monthly, one plan; 500 verified contacts a seat shared, extra 4 cents; mobile uses 10 contacts; unlimited emails; trial 14 days, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-desc",
+      "claim": "808 million professionals; 300 contacts in the trial; A to F grade per email; unused contacts stay; sorted replies; meeting notes from Zoom, Meet and Teams transcripts; website visitors; extension on company sites and LinkedIn; no dialer",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (read December 30, 2026) and https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "omni-shot",
+      "claim": "Screenshots with sample data",
+      "status": "example",
+      "evidence": "assets/blog/product/extension-record.webp and workflow.webp"
+    },
+    {
+      "id": "tomba",
+      "claim": "Tomba: Free 25 searches; Basic $49, 2,500 searches and 2,500 verifications, separate; domain search 1 credit per 10 addresses; phone 5 credits; packs last a year without a subscription; no carry-over",
+      "status": "supported",
+      "evidence": "https://tomba.io/pricing"
+    },
+    {
+      "id": "tomba-what",
+      "claim": "Paste a LinkedIn URL in the web app; public sources shown; Sheets, Excel and Airtable add-ons",
+      "status": "supported",
+      "evidence": "https://tomba.io/linkedin-finder and https://tomba.io/"
+    },
+    {
+      "id": "getprospect",
+      "claim": "GetProspect: Free 50 emails; Starter $49, Growth $99; phone $0.12 from a wallet that gets part of each payment back; unlimited teammates; rollover for one period; catch-all verification; CRM, Sheets, API and MCP on every plan. The page gives two monthly allowances for Starter, so neither is in the post",
+      "status": "supported",
+      "evidence": "https://getprospect.com/pricing"
+    },
+    {
+      "id": "getprospect-ext",
+      "claim": "GetProspect's extension works on profiles and Sales Navigator and saves in bulk",
+      "status": "supported",
+      "evidence": "https://getprospect.com/linkedIn-email-finder-chrome-extension"
+    },
+    {
+      "id": "skrapp",
+      "claim": "Skrapp: Free 50 credits; Professional list price $39 for 2,000 credits and 2 users, $99 for 5,000 and 5 users; New Year discount until January 7; rollover, kept after cancelling; catch-all results charged; API listed with Enterprise; exports and CRM sync from Professional",
+      "status": "supported",
+      "evidence": "https://skrapp.io/pricing"
+    },
+    {
+      "id": "skrapp-less",
+      "claim": "Skrapp costs $10 less than Hunter Starter for the same 2,000 credits",
+      "status": "math",
+      "evidence": "$49 - $39 = $10"
+    },
+    {
+      "id": "skrapp-data",
+      "claim": "Skrapp has a 200 million contact database",
+      "status": "supported",
+      "evidence": "https://skrapp.io/"
+    },
+    {
+      "id": "uplead",
+      "claim": "UpLead: Essentials $99 monthly for 170 credits or $74 yearly for 2,040 a year; Plus $199 with technographics; a credit is one contact with email and mobile; 95% accuracy; single user until Professional, which is a quote; 7-day trial with 5 credits; CRM list",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing"
+    },
+    {
+      "id": "uplead-ext",
+      "claim": "UpLead's extension works on LinkedIn and company websites",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/chrome-extension/"
+    },
+    {
+      "id": "uplead-each",
+      "claim": "about 58 cents a contact",
+      "status": "math",
+      "evidence": "$99 / 170 = $0.58"
+    },
+    {
+      "id": "team",
+      "claim": "Three people find 1,500 emails and check 1,000 a month",
+      "status": "example",
+      "evidence": "A sample workload"
+    },
+    {
+      "id": "team-math",
+      "claim": "500 credits for checking on Hunter and the prices in the chart",
+      "status": "math",
+      "evidence": "Hunter 1,500 + 1,000 x 0.5 = 2,000 credits, $49; Tomba Basic covers 2,500 and 2,500, $49; Anymail 1,500 + 200 = 1,700, 2,000 plan $89; Skrapp 2,500, 5,000 plan $99; Snov.io 2,500, Pro S $119; Apollo 3 x $65 = $195; Omniscient 3 x $71 = $213 with 3 x 500 = 1,500 contacts"
+    },
+    {
+      "id": "switch",
+      "claim": "Two weeks, a test with 50 leads",
+      "status": "example",
+      "evidence": "A suggested plan"
+    }
+  ]
+}

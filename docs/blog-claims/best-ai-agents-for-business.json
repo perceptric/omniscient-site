@@ -1,0 +1,138 @@
+{
+  "evidence_scope": "Pricing and product pages of the 10 vendors, read December 31, 2026; Omniscient from its site and docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly; 500 verified contacts a month with each seat, extra ones 4 cents each, a mobile number counts as 10 contacts; 1,000 AI credits a seat, extra ones 1 cent each; a deep answer takes 20 credits, a quick question 1, an AI workflow step 10; 2 prospecting agents and 1 LinkedIn account a seat; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office; follow-ups stop on a reply; Market Signals show hiring; website visitors; meeting notes from Google Meet, Zoom and Teams transcripts with no bot; MCP; about 100 apps; 14-day trial with no card and no free plan; no phone dialer; email, text and LinkedIn steps in one workflow; follow-ups stop on a reply, booking or unsubscribe; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md; https://tryomniscient.com/product/outreach/, /product/workflows/, /product/prospecting/ and /product/find-leads/ (read December 31, 2026)"
+    },
+    {
+      "id": "agents-definition",
+      "claim": "Workflows are orchestrated through predefined paths; agents direct their own processes and tool use",
+      "status": "supported",
+      "evidence": "https://www.anthropic.com/engineering/building-effective-agents (read December 31, 2026)"
+    },
+    {
+      "id": "chatgpt",
+      "claim": "Business standard seat $20 billed annually or $25 monthly; premium $100 or $125; teams of 1 to 200; Google Workspace, Slack, Microsoft 365; SAML SSO, usage analytics, spend controls; no training on business data by default; Dots; Codex; ChatGPT Space; Enterprise custom",
+      "status": "supported",
+      "evidence": "https://openai.com/business/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "chatgpt-features",
+      "claim": "Agentic actions across apps and files, deep research, scheduled tasks, projects",
+      "status": "supported",
+      "evidence": "https://chatgpt.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "claude",
+      "claim": "Team standard seat $20 billed annually or $25 monthly, premium $100 or $125, 2 to 150 people, mix and match seats; Enterprise $20 a seat plus usage at API rates, 20 seat minimum; Claude Code, Docs, Sheets, Slides; SSO, enterprise search, spend limits; usage limits apply",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "claude-cowork",
+      "claim": "Works in folders and tools you choose, shows each step, can be redirected, keeps going with the laptop closed, scheduled tasks, built-in browser; Monday marketing readout example",
+      "status": "supported",
+      "evidence": "https://claude.com/product/cowork (read December 31, 2026)"
+    },
+    {
+      "id": "fin",
+      "claim": "$0.99 per outcome with any helpdesk; Intercom helpdesk from $19 per seat a month; voice $1.99 per outcome; at most one charge per conversation; nothing when Fin can't answer or the customer asks for a human; spending limits and alerts",
+      "status": "supported",
+      "evidence": "https://fin.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "fin-features",
+      "claim": "Voice, chat, email, social, Slack; Salesforce, Zendesk, HubSpot, Freshdesk; updates accounts and processes refunds; Procedures; Train, Test, Deploy; configured without engineering; hands off with context",
+      "status": "supported",
+      "evidence": "https://fin.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "devin",
+      "claim": "Free; Pro $20, Max $200, Teams $80 a month with shared on-demand credits for up to 100 members; cloud agents from Pro",
+      "status": "supported",
+      "evidence": "https://devin.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "devin-features",
+      "claim": "Writes, runs and tests code; three-hour rule of thumb; Slack and Teams; pull requests, bug fixes, tests, upgrades; scheduled sessions; Devin Review and Security; records its tests",
+      "status": "supported",
+      "evidence": "https://docs.devin.ai/get-started/devin-intro and https://devin.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "copilot-studio",
+      "claim": "Capacity packs of 25,000 Copilot Credits at $200 a month or pay as you go; Azure subscription required to use agents; credits vary by action",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio (read December 31, 2026)"
+    },
+    {
+      "id": "copilot-studio-features",
+      "claim": "1,500+ connectors, multi-agent systems, chat or voice agents, evaluations, publish to channels, audit logs, budgets by user group, approval gates",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio (read December 31, 2026)"
+    },
+    {
+      "id": "notion",
+      "claim": "Business $20 per seat a month billed yearly includes Notion Agent, Custom Agents and monthly credits; more credits can be bought",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "notion-features",
+      "claim": "Q&A, task routing and status update agents; own permissions; Slack, Mail, Calendar, MCP; runs logged, changes reversible",
+      "status": "supported",
+      "evidence": "https://www.notion.com/product/agents (read December 31, 2026)"
+    },
+    {
+      "id": "lindy",
+      "claim": "From $49.99 a month per active user with 5,000 credits; $50 in free credits for 7 days; 2 to 5 inboxes; 3,000+ integrations; big builds 1,000 to 2,500 credits; credits don't roll over; pauses when the pool runs out; approvals built in",
+      "status": "supported",
+      "evidence": "https://www.lindy.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "lindy-home",
+      "claim": "Daily brief, replies to new leads, overdue invoices, client reports every Friday",
+      "status": "supported",
+      "evidence": "https://www.lindy.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "n8n",
+      "claim": "Starter 20 euros (€20) and Pro 50 euros (€50) a month billed annually; 2,500 and 10,000 executions with unlimited steps; Community Edition self-hosted; AI agent nodes; human approval for tool calls",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "n8n-agents",
+      "claim": "600+ integrations, 9,000+ templates, open any step or run, self-host",
+      "status": "supported",
+      "evidence": "https://n8n.io/ai-agents/ (read December 31, 2026)"
+    },
+    {
+      "id": "glean",
+      "claim": "275+ connectors, permission-aware search, agent builder, library, orchestration, usage controls; the site offers a demo and shows no price",
+      "status": "supported",
+      "evidence": "https://www.glean.com/ and https://www.glean.com/ai-agents (read December 31, 2026)"
+    },
+    {
+      "id": "shots",
+      "claim": "Otto suggests a deal change to confirm; the skills page lists find leads, research an account and draft an email",
+      "status": "supported",
+      "evidence": "assets/blog/product/otto-deals-this-week.webp and skills.webp; docs/omniscient-description.md (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "2,000 x $0.99 = $1,980; 10 + 6 + 3 + 3 = 22 hours; (10 - 3) x 4 weeks = 28 hours",
+      "status": "math",
+      "evidence": "sums from the prices and the example"
+    },
+    {
+      "id": "example",
+      "claim": "Furniture rental company of 20 people; 10, 6, 3 and 3 hours; 20 test companies; research from 10 hours to three or nine; the same 20 questions; 15 people; hundreds of people; a workflow with 20 steps; range of $20 to $60 a person from the seat prices above",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say', 'if' and 'example'"
+    }
+  ]
+}

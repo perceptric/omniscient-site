@@ -1,0 +1,68 @@
+[
+ {
+  "file": "drip-cost.svg",
+  "svgTitle": "What a drip to 1,000 contacts costs a month",
+  "desc": "Monthly cost for 1,000 contacts and about 4,000 emails: ActiveCampaign Starter $15, MailerLite Comfort $17.10, Klaviyo Email $30, Customer.io Flex $47.20.",
+  "type": "bars",
+  "label": "1,000 contacts, one email a week",
+  "title": "What a 1,000-person drip costs a month",
+  "rows": [
+   {
+    "label": "ActiveCampaign Starter",
+    "value": 15,
+    "display": "$15"
+   },
+   {
+    "label": "MailerLite Comfort",
+    "value": 17.1,
+    "display": "$17.10"
+   },
+   {
+    "label": "Klaviyo Email",
+    "value": 30,
+    "display": "$30"
+   },
+   {
+    "label": "Customer.io Flex",
+    "value": 47.2,
+    "display": "$47.20"
+   }
+  ],
+  "foot": "ActiveCampaign and MailerLite are billed yearly."
+ },
+ {
+  "file": "hand-off.svg",
+  "svgTitle": "From a marketing drip to a sales sequence",
+  "desc": "Five steps from left to right. Download: an owner gets the guide. Drip: four helpful emails. Signal: they ask about price. Stop: the drip ends. Sequence: a rep sends three personal emails.",
+  "type": "flow",
+  "label": "One sequence at a time",
+  "title": "From a drip to a personal follow-up",
+  "items": [
+   {
+    "icon": "download",
+    "name": "Download",
+    "text": "An owner gets the guide"
+   },
+   {
+    "icon": "mail",
+    "name": "Drip",
+    "text": "Four helpful emails"
+   },
+   {
+    "icon": "signal",
+    "name": "Signal",
+    "text": "They ask about the price"
+   },
+   {
+    "icon": "x",
+    "name": "Stop",
+    "text": "The drip ends for them"
+   },
+   {
+    "icon": "user",
+    "name": "Sequence",
+    "text": "A rep sends three personal emails"
+   }
+  ]
+ }
+]

@@ -1,0 +1,324 @@
+{
+ "evidence_scope": "Vendor pricing and product pages, and the law texts linked in the post, read December 31, 2026; Omniscient facts from docs/omniscient-description.md and /pricing/",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "zoominfo-1",
+   "claim": "ZoomInfo packages start at $3K ($3,000) a year; Enterprise through sales; Starter package named on the page",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "zoominfo-2",
+   "claim": "ZoomInfo: unlimited users, pay once per record with updates and re-pulls free for 12 months, tasks pause when credits run out",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "zoominfo-3",
+   "claim": "ZoomInfo: intent, WebSights visitors, Chorus call recording, enrichment and Do Not Call lists in every package; 3 (three) custom intent topics, SCIM and priority onboarding on Enterprise",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "zoominfo-4",
+   "claim": "ZoomInfo lists 420M+ (420 million) contacts and 145M+ (145 million) companies",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "zoominfo-5",
+   "claim": "ZoomInfo tracks more than 4,500 intent topics",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/data (read Dec 31, 2026)"
+  },
+  {
+   "id": "zoominfo-6",
+   "claim": "ZoomInfo free trial needs no credit card",
+   "status": "supported",
+   "evidence": "https://www.zoominfo.com/free-trial (read Dec 31, 2026)"
+  },
+  {
+   "id": "cognism-1",
+   "claim": "Cognism Standard and Pro include 5 (five) seats each, price through sales; 1 credit = 1 contact with email and phone, a second credit only if they change jobs",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "cognism-2",
+   "claim": "Cognism Pro: intent data from Bombora up to 12 topics of 11,000+, mobile checks on request, premium mobile filter; both plans: signals, CSV enrichment, MCP and API",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "cognism-3",
+   "claim": "Cognism says teams with at least 5 (five) salespeople often see the most value, especially prospecting into Europe; director-level and above refreshed every 30 days; phone-verified mobiles; North America and APAC covered; Salesforce, HubSpot, Pipedrive, Dynamics, Outreach, Salesloft",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "cognism-4",
+   "claim": "Cognism screens numbers against Do Not Call lists in 12 countries including the UK, Germany, France, Ireland, Spain, Portugal, Sweden, Belgium, US; ISO 27001, SOC 2; notifies people; each party an independent controller responsible for its own use",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/compliance (read Dec 31, 2026)"
+  },
+  {
+   "id": "cognism-5",
+   "claim": "Cognism does not usually give coverage figures and asks buyers to check their target market with a rep",
+   "status": "supported",
+   "evidence": "https://www.cognism.com/faq (read Dec 31, 2026)"
+  },
+  {
+   "id": "apollo-1",
+   "claim": "Apollo: Free $0 with 75 credits a month; Basic $49 yearly or $65 monthly with 2,500; Professional $79 or $99 with 4,000, per seat",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "apollo-2",
+   "claim": "Apollo: an email costs 1 credit, a phone number 8; unused credits expire each cycle; one plan for all seats; free plan has no end date; Free sends only from Gmail",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "apollo-3",
+   "claim": "Apollo: 2 (two) sequences on Free, unlimited from Basic; intent topics 1 on Free and 6 on Basic and Professional; call recording 150 minutes on Free and Basic, 4,000 on Professional; dialer; Salesforce and HubSpot; annual plans paid upfront, no refunds for unused time",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "apollo-4",
+   "claim": "Apollo has 240M+ (240 million) contacts and 30M+ (30 million) companies, waterfall over 20+ data partners",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "omniscient-1",
+   "claim": "Omniscient: $59 a seat a month billed yearly, $71 monthly, one plan; 500 verified contacts and 1,000 AI credits per seat; extra contacts 4 cents, extra AI credits 1 cent",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "omniscient-2",
+   "claim": "Omniscient: searches 808 million professionals; only a verified work email counts; a mobile number counts as 10 contacts; unused contacts stay",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "omniscient-3",
+   "claim": "Omniscient: 2 (two) prospecting agents per seat, hiring signals, website visitors, Chrome extension, email and LinkedIn outreach, 14-day trial with 300 verified contacts and no card; about 100 apps, MCP and API; no dialer or third-party intent feed; imports from HubSpot, Salesforce, Attio, Pipedrive and CSV",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and /pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "omniscient-4",
+   "claim": "LinkedIn does not allow unauthorized automation",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read Dec 31, 2026)"
+  },
+  {
+   "id": "lusha-1",
+   "claim": "Lusha: Free 40 credits a month; Starter $37.45 yearly or $49.90 monthly, 400 credits, 1 user; Pro $52.45 or $69.90, 600 credits, 2 (two) users, up to 10; Premium $299.95 or $399.90, 3,400 credits, 5 users; Scale custom",
+   "status": "supported",
+   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "lusha-2",
+   "claim": "Lusha: email 1 credit, phone 5; extra user $37.45 a month yearly on Pro; monthly Pro and Premium credits roll over up to twice the monthly amount; annual credits reset at year end",
+   "status": "supported",
+   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "lusha-3",
+   "claim": "Lusha: extension, CRM export, CSV export and email sequences on every plan; waterfall from Starter; website visitors from Pro; CRM auto-sync from Premium; Do Not Call checks only on Scale",
+   "status": "supported",
+   "evidence": "https://www.lusha.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "lusha-4",
+   "claim": "Lusha lists 515M+ (515 million) contacts, 132M+ (132 million) in the US, 32 buying signal types",
+   "status": "supported",
+   "evidence": "https://www.lusha.com/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "lusha-5",
+   "claim": "Lusha gets data from community members, other companies and public information",
+   "status": "supported",
+   "evidence": "https://www.lusha.com/our-data/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "uplead-1",
+   "claim": "UpLead: Essentials $74 a month yearly or $99 monthly with 170 credits; Plus $149 or $199 with 400; Professional custom; 7-day (seven days) trial with 5 credits; Essentials and Plus are single-user",
+   "status": "supported",
+   "evidence": "https://www.uplead.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "uplead-2",
+   "claim": "UpLead: 1 credit = email and mobile; mobile numbers and email checks on every plan; CRM connections from Essentials; enrichment and advanced filters from Plus; intent, full API and team accounts on Professional",
+   "status": "supported",
+   "evidence": "https://www.uplead.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "uplead-3",
+   "claim": "UpLead: 200M+ (200 million) contacts, 95% accuracy guarantee, emails checked in real time at download",
+   "status": "supported",
+   "evidence": "https://www.uplead.com/our-data/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "uplead-4",
+   "claim": "UpLead: 50+ filters, credits refunded for bounces and poor data",
+   "status": "supported",
+   "evidence": "https://www.uplead.com/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "rocketreach-1",
+   "claim": "RocketReach yearly: Essentials $399, Pro + Phone $899, Ultimate + Phone $1,699; monthly $69, $119, $209; $399/12 is about $33 a month",
+   "status": "supported",
+   "evidence": "https://rocketreach.co/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "rocketreach-2",
+   "claim": "RocketReach: unlimited lookups yearly; exports 1,200, 3,600 and 20,000 a year; Essentials monthly has 100 lookups; phones, Autopilot and CRM connections from Pro + Phone; intent on Ultimate; MCP and API on every plan; personal and work emails",
+   "status": "supported",
+   "evidence": "https://rocketreach.co/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "rocketreach-3",
+   "claim": "RocketReach: 700M (700 million) profiles; emails and phones checked at each lookup",
+   "status": "supported",
+   "evidence": "https://rocketreach.co/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "hunter-1",
+   "claim": "Hunter: Free $0 with 50 credits a month; yearly Starter $34 (2,000 credits), Growth $104, Scale $209; unlimited users; email 1 credit, verification 0.5 (half a credit)",
+   "status": "supported",
+   "evidence": "https://hunter.io/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "hunter-2",
+   "claim": "Hunter: sequences from 1 account on Free and 3 (three) on Starter; monthly credits do not roll over, yearly credits upfront; no phone numbers in the plan list",
+   "status": "supported",
+   "evidence": "https://hunter.io/pricing (read Dec 31, 2026)"
+  },
+  {
+   "id": "hunter-3",
+   "claim": "Hunter: 150M (150 million) addresses indexed, sources shown, data with no public source removed after 6 (six) months",
+   "status": "supported",
+   "evidence": "https://hunter.io/our-data (read Dec 31, 2026)"
+  },
+  {
+   "id": "pdl-1",
+   "claim": "People Data Labs: Free up to 100 records a month with contact details hidden; Pro from $98 a month for 350 credits, contact data included, CSV enrichment; Enterprise custom with bulk data",
+   "status": "supported",
+   "evidence": "https://www.peopledatalabs.com/pricing/person (read Dec 31, 2026)"
+  },
+  {
+   "id": "pdl-2",
+   "claim": "People Data Labs: job posting data in beta",
+   "status": "supported",
+   "evidence": "https://www.peopledatalabs.com/pricing/person (read Dec 31, 2026)"
+  },
+  {
+   "id": "coresignal-1",
+   "claim": "Coresignal: Mini $49 a month (2,500 credits), Starter $199 (12,000), Pro $499 (35,000); 7-day (seven days) trial with 2,000 credits, no card; full employee record 20 credits, email 10; rollover only from Premium",
+   "status": "supported",
+   "evidence": "https://coresignal.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "coresignal-2",
+   "claim": "Coresignal: webhooks, MCP, contact enrichment API; bulk datasets through sales",
+   "status": "supported",
+   "evidence": "https://coresignal.com/pricing/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "coresignal-3",
+   "claim": "Coresignal: 72M+ (72 million) company records, 923M+ (923 million) employee records, data since 2016",
+   "status": "supported",
+   "evidence": "https://coresignal.com/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "privacy-1",
+   "claim": "GDPR Article 14: tell people who you are, why and the source within 1 month at most, and at the latest at the first communication",
+   "status": "supported",
+   "evidence": "https://gdpr-info.eu/art-14-gdpr/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "privacy-2",
+   "claim": "GDPR Article 21: people can object to direct marketing at any time",
+   "status": "supported",
+   "evidence": "https://gdpr-info.eu/art-21-gdpr/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "privacy-3",
+   "claim": "CNIL: business email outreach can rely on legitimate interest if related to the job, with information and a way to refuse",
+   "status": "supported",
+   "evidence": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique (read Dec 31, 2026)"
+  },
+  {
+   "id": "privacy-4",
+   "claim": "German UWG section 7: prior express consent for advertising by email with a narrow existing-customer exception; at least presumed consent for calls to businesses",
+   "status": "supported",
+   "evidence": "https://www.gesetze-im-internet.de/englisch_uwg/englisch_uwg.html (read Dec 31, 2026)"
+  },
+  {
+   "id": "usprivacy-1",
+   "claim": "CAN-SPAM: opt-outs honoured within 10 business days",
+   "status": "supported",
+   "evidence": "https://www.law.cornell.edu/uscode/text/15/7704 (read Dec 31, 2026)"
+  },
+  {
+   "id": "usprivacy-2",
+   "claim": "California data brokers register and process DROP deletion requests since August 2026",
+   "status": "supported",
+   "evidence": "https://cppa.ca.gov/data_brokers/ (read Dec 31, 2026)"
+  },
+  {
+   "id": "math-1",
+   "claim": "Three Apollo Basic seats cost $147 a month",
+   "status": "math",
+   "evidence": "3 x $49"
+  },
+  {
+   "id": "math-2",
+   "claim": "Three Omniscient seats cost $177 with 1,500 contacts; 500 contacts is 50 mobile numbers",
+   "status": "math",
+   "evidence": "3 x $59; 3 x 500; 500/10"
+  },
+  {
+   "id": "math-3",
+   "claim": "People Data Labs is 28 cents a record at the smallest size",
+   "status": "math",
+   "evidence": "$98/350 = $0.28"
+  },
+  {
+   "id": "math-4",
+   "claim": "Coresignal Mini covers 125 full records",
+   "status": "math",
+   "evidence": "2,500/20"
+  },
+  {
+   "id": "example-5",
+   "claim": "Two providers tested on 120 people, 40 per country: A 34, 18, 14 right (85%, 45%, 35%); B 29, 27, 25 (72.5%, 67.5%, 62.5%)",
+   "status": "example",
+   "evidence": "Invented results to show the method; each count / 40"
+  },
+  {
+   "id": "math-6",
+   "claim": "Mostly Europe (10%, 50%, 40%): A 45%, B 66%. Mostly US (80%, 10%, 10%): A 76%, B 71%",
+   "status": "math",
+   "evidence": ".1x85+.5x45+.4x35=45; .1x72.5+.5x67.5+.4x62.5=66; .8x85+.1x45+.1x35=76; .8x72.5+.1x67.5+.1x62.5=71"
+  },
+  {
+   "id": "math-7",
+   "claim": "600 right emails need 1,333 lookups with A and 909 with B; at 10 cents, $133 and $91",
+   "status": "math",
+   "evidence": "600/.45; 600/.66; x $0.10"
+  },
+  {
+   "id": "example-8",
+   "claim": "Omniscient screenshot shows 48 leads",
+   "status": "example",
+   "evidence": "assets/blog/product/otto-find-leads.webp, sample data"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+[
+ {
+  "file": "market-test.svg",
+  "svgTitle": "One test, two different winners",
+  "desc": "Share of right emails for two providers. Mostly Europe: Provider A 45%, Provider B 66%. Mostly United States: Provider A 76%, Provider B 71%.",
+  "type": "bars",
+  "label": "Share of your list with a right email, Provider A and Provider B",
+  "title": "One test, two different winners",
+  "max": 100,
+  "rows": [
+   {
+    "label": "Mostly Europe: A",
+    "value": 45,
+    "display": "45%",
+    "group": "Mostly Europe"
+   },
+   {
+    "label": "Mostly Europe: B",
+    "value": 66,
+    "display": "66%",
+    "hero": true,
+    "group": "Mostly Europe"
+   },
+   {
+    "label": "Mostly US: A",
+    "value": 76,
+    "display": "76%",
+    "hero": true,
+    "group": "Mostly United States"
+   },
+   {
+    "label": "Mostly US: B",
+    "value": 71,
+    "display": "71%",
+    "group": "Mostly United States"
+   }
+  ],
+  "foot": "Europe: 10% US, 50% Germany, 40% Spain. US: 80% US, 10% Germany, 10% Spain."
+ },
+ {
+  "file": "which-provider.svg",
+  "svgTitle": "Which provider fits which job",
+  "desc": "Call buyers in Europe: Cognism. Data and outreach together: Apollo or Omniscient. Quick lookups: Lusha or RocketReach. Email only: Hunter or UpLead. Build with data: People Data Labs or Coresignal. Data for several teams: ZoomInfo.",
+  "type": "cards",
+  "label": "B2B data providers",
+  "title": "Which provider fits which job",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "building",
+    "name": "Data for several teams",
+    "text": "ZoomInfo, with updates free for a year"
+   },
+   {
+    "icon": "phone",
+    "name": "Call buyers in Europe",
+    "text": "Cognism, with phone-checked mobiles"
+   },
+   {
+    "icon": "send",
+    "name": "Data and outreach together",
+    "text": "Apollo, or Omniscient with a CRM"
+   },
+   {
+    "icon": "search",
+    "name": "Quick lookups",
+    "text": "Lusha, or RocketReach for named people"
+   },
+   {
+    "icon": "mail",
+    "name": "Email only",
+    "text": "Hunter for volume, UpLead for short lists"
+   },
+   {
+    "icon": "database",
+    "name": "Build with data",
+    "text": "People Data Labs, or Coresignal for history"
+   }
+  ]
+ }
+]

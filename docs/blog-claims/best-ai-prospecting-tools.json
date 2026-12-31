@@ -1,0 +1,138 @@
+{
+  "evidence_scope": "Pricing and product pages of the 9 vendors, read December 31, 2026; Omniscient from its site and docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly; 500 verified contacts a month with each seat, extra ones 4 cents each, a mobile number counts as 10 contacts; 1,000 AI credits a seat, extra ones 1 cent each; a deep answer takes 20 credits, a quick question 1, an AI workflow step 10; 2 prospecting agents and 1 LinkedIn account a seat; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office; follow-ups stop on a reply; Market Signals show hiring; website visitors; meeting notes from Google Meet, Zoom and Teams transcripts with no bot; MCP; about 100 apps; 14-day trial with no card and no free plan; no phone dialer; email, text and LinkedIn steps in one workflow; follow-ups stop on a reply, booking or unsubscribe; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md; https://tryomniscient.com/product/outreach/, /product/workflows/, /product/prospecting/ and /product/find-leads/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that automates activity on its website, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387, noted in the shared LinkedIn facts file (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-search",
+      "claim": "808M professionals in 249 countries; search plan and sample leads first; people in the CRM marked; lookalike companies; emails graded A to F; no charge when an email can't be verified; you pick who to save",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-trial",
+      "claim": "14-day trial with 300 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/ and docs/omniscient-description.md (read December 31, 2026)"
+    },
+    {
+      "id": "ocean",
+      "claim": "Starter with a free trial, Growth and Enterprise without public prices; lookalikes; two-way CRM, segmentation from won and lost deals, ranked recommendations and buying committees on Growth; email and phone",
+      "status": "supported",
+      "evidence": "https://ocean.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "ocean-home",
+      "claim": "Learns from deals won, segments with win rates, scores you control, job titles on won deals, Assistant",
+      "status": "supported",
+      "evidence": "https://ocean.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "clay",
+      "claim": "Free with 100 data credits a month and 2,000 search results per 30 days; Flex $50 a month, 50,000 results, email sequences; Launch $167 a month billed annually with job change signals; 200+ providers; no phone numbers on Free; unlimited seats",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Core $119.99 a month or $1,079.88 a year; Advanced $159.99 or $1,799.88; Advanced Plus by request; 50 InMails a month; Account IQ, Lead IQ, Message Assist, Relationship Explorer; TeamLink on Advanced; lead creation in the CRM on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026)"
+    },
+    {
+      "id": "salesnav-home",
+      "claim": "50+ filters across 1+ billion members; alerts",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator (read December 31, 2026)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free with 900 credits and 2 sequences; Basic $49 with 30,000 credits, Professional $79, billed annually; email 1 credit, phone 8, AI research 1; 1 intent topic on Free, 6 on Basic and Professional; credits don't roll over",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-home",
+      "claim": "240M+ (240 million) contacts and 30M+ (30 million) companies; Lead Discovery agent sends a list to approve on weekdays; site visit and hiring signals",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "origami",
+      "claim": "Starter $99, Pro $299, Max $499 a month; 7-day trial with a card; about 400 people a month on Starter; email sending from Pro; unlimited team members; provider waterfall, free if not found; cost shown before a search runs",
+      "status": "supported",
+      "evidence": "https://origami.chat/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "origami-home",
+      "claim": "50+ live sources such as conference attendees, Google Maps, Reddit and job posts; Claude and ChatGPT connector; approval option",
+      "status": "supported",
+      "evidence": "https://origami.chat/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq",
+      "claim": "Free with 50 credits; Pro from $15 a month billed annually for 200 credits a month (2,400 a year), 5 users; Enterprise by quote; email 1 credit, phone 10; job change tracking, message writer, signals; limited database search below Enterprise",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq-home",
+      "claim": "Chrome extension, MCP for Claude and ChatGPT, Salesforce and HubSpot enrichment",
+      "status": "supported",
+      "evidence": "https://leadiq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "unify",
+      "claim": "Free up to 3 seats; Base $20 with 800 credits, Pro $60 with 2,400; 65 million companies, 1.1 billion people; dialer on every plan; read-only CRM on Pro, read-write and plays on Business",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo",
+      "claim": "Starter packages from $3K ($3,000) a year; Enterprise by quote; pay once per record with 12 months of updates; signals, agents and Chorus in Starter; free trial; API and MCP",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-copilot",
+      "claim": "Prioritizes accounts, surfaces decision makers, talking points, drafts, org charts",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/copilot (read December 31, 2026)"
+    },
+    {
+      "id": "free-plans",
+      "claim": "Clay, Apollo, LeadIQ and Unify start at $0",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing, https://www.apollo.io/pricing, https://leadiq.com/pricing, https://www.unifygtm.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "shots",
+      "claim": "The extension shows four people in sales, one already saved, and four people who commented on a post",
+      "status": "supported",
+      "evidence": "assets/blog/product/extension-find-people.webp and extension-post-comments.webp; docs/omniscient-description.md (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "200 credits / 10 = 20 numbers",
+      "status": "math",
+      "evidence": "sum from the LeadIQ prices"
+    },
+    {
+      "id": "example",
+      "claim": "Water treatment for food producers in Wisconsin with 50 to 300 employees; 25 results a round with 9, 15, 20 and 22 good matches; 20 minutes; frozen meals maker with 140 employees and a score of 87; 10 rows before 1,000; 50 or five customers; 20 relationships and 2,000 names; three customers",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say', 'if' and 'example'"
+    }
+  ]
+}

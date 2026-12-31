@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "The vendors' own pricing, product and help pages, opened December 31, 2026. 6sense's marketing site didn't open, so its facts come from its public help center and no plan price is given.",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "hubspot-abm",
+      "claim": "ABM tools need Marketing Hub or Sales Hub Professional or Enterprise: target accounts page, recommendations, tiers, buying roles, LinkedIn audience sync, ABM dashboard",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/branding/get-started-with-account-based-marketing-in-hubspot (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Marketing Hub Professional $890 a month or $800 with annual billing, 3 core seats, 2,000 marketing contacts, $3,000 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/marketing (read 2026-12-31)"
+    },
+    {
+      "id": "zenabm",
+      "claim": "Free $0; Starter $59, Growth $159, Pro $399 a month billed yearly; Starter has 1 active campaign, 1 audience, stages, scoring and HubSpot sync; Salesforce and Attio from Growth; unlimited seats; official LinkedIn API; company-level; revenue attribution",
+      "status": "supported",
+      "evidence": "https://zenabm.com/pricing https://zenabm.com/ (read 2026-12-31)"
+    },
+    {
+      "id": "demandbase",
+      "claim": "Platform fee plus a flat fee per user, quoted; Advertising can be a starting point; buying groups; display, video, connected TV, social and web ads; web personalization; journey measurement",
+      "status": "supported",
+      "evidence": "https://www.demandbase.com/pricing/ https://www.demandbase.com/products/account-based-marketing/ https://www.demandbase.com/products/advertising/ (read 2026-12-31)"
+    },
+    {
+      "id": "6sense",
+      "claim": "Buying stage predictions from CRM history and activity; segments that refresh and sync to LinkedIn, Google, Meta and The Trade Desk",
+      "status": "supported",
+      "evidence": "https://support.6sense.com/docs/predictive-modeling-overview https://support.6sense.com/docs/segments-overview-new (read 2026-12-31)"
+    },
+    {
+      "id": "6sense-ads",
+      "claim": "Minimum campaign budget $100, at least 7 days, fees typically 15% to 18%",
+      "status": "supported",
+      "evidence": "https://support.6sense.com/docs/advertising-pricing-and-payment (read 2026-12-31)"
+    },
+    {
+      "id": "nrich",
+      "claim": "GTM Scale $2,960 a month ($35,520 a year) with 25 intent topics; GTM Command $4,770 a month with 50 topics and workflows; billed yearly; unlimited users; pay per click, 20 seconds of video or half an article, $1 to $3 on average; 12-month ad spend commitment, unspent money rolls over; HubSpot and Salesforce apps; visitor identification",
+      "status": "supported",
+      "evidence": "https://nrich.io/pricing https://nrich.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "adroll",
+      "claim": "RollWorks became AdRoll ABM in August 2025; quoted; Account-Based Advertising and Account-Based Marketing packages; web, apps, social and streaming; Command Center; CRM integration; strategic and creative support included; dynamic CPM",
+      "status": "supported",
+      "evidence": "https://www.adroll.com/account-based-marketing-platform https://www.adroll.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; 500 verified contacts a month and 1,000 AI credits per seat, extra contacts 4 cents, unused contacts stay; 14-day trial with no card; website visitors at company level and who to contact there; Market Signals shows companies hiring for matching roles; email and LinkedIn outreach that stops on a reply; no ads and no third-party intent feed",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-30 and 2026-12-31)"
+    },
+    {
+      "id": "omniscient-shots",
+      "claim": "Otto shows 48 leads with a button to save six; the Lumen Health page shows a deal, a brief and next steps with quotes from emails",
+      "status": "supported",
+      "evidence": "assets/blog/product/otto-find-leads.webp and company-record.webp, docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-three",
+      "claim": "Three seats cost $177 a month and $2,124 a year",
+      "status": "math",
+      "evidence": "3 x $59 = $177; $177 x 12 = $2,124"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't allow unauthorized automation",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "vector",
+      "claim": "Growth $36,000 a year with up to 25,000 monthly visitors, $25,000 of ad spend and 1 bid agent; annual contract; unlimited seats; all features on every plan; 30+ signals; LinkedIn and Meta audiences; bids adjusted every 15 minutes",
+      "status": "supported",
+      "evidence": "https://www.vector.co/pricing https://www.vector.co/ (read 2026-12-31)"
+    },
+    {
+      "id": "userled",
+      "claim": "LinkedIn Ads and Microsites plans, Sales Plugin as an add-on, all quoted; up to 5 creatives per account; unlimited seats and accounts; integrations",
+      "status": "supported",
+      "evidence": "https://www.userled.io/pricing https://www.userled.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "propensity",
+      "claim": "Essential $2,000, Strategic $3,000, Unlimited $4,000 a month; Bombora intent; contact-level display, email and visitor matching from Essential; LinkedIn and Facebook ads and unlimited intent from Strategic; playbooks; the FAQ on the page mentions pricing by campaign",
+      "status": "supported",
+      "evidence": "https://www.propensity.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "linkedin-300",
+      "claim": "A LinkedIn ad audience needs at least 300 members",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a424655 (read 2026-12-31)"
+    },
+    {
+      "id": "first-year",
+      "claim": "First-year software cost: ZenABM $708, HubSpot $12,600, Propensity $24,000, N.Rich $35,520, Vector $36,000; the top of the range is over $30,000",
+      "status": "math",
+      "evidence": "59 x 12 = 708; 800 x 12 + 3,000 = 12,600; 2,000 x 12 = 24,000; 2,960 x 12 = 35,520"
+    },
+    {
+      "id": "count",
+      "claim": "10 tools compared",
+      "status": "math",
+      "evidence": "Count of the numbered reviews"
+    },
+    {
+      "id": "program",
+      "claim": "A first program: 30 accounts, 12 weeks (outreach in weeks 5 to 10, review in 11 and 12), four people each is 120 people, 5 accounts with personal treatment and 25 others; sample result 11, 6 and 3 of 30",
+      "status": "example",
+      "evidence": "30 x 4 = 120; 5 + 25 = 30; the results show how to count"
+    },
+    {
+      "id": "illustrations",
+      "claim": "A target company viewed ads 40 times; 2,000 companies that look like a fit; top 50 accounts; 50 logistics companies; budget under $1,000 a month",
+      "status": "example",
+      "evidence": "Round numbers used to explain a situation"
+    }
+  ]
+}

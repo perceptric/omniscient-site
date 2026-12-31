@@ -1,0 +1,132 @@
+{
+  "evidence_scope": "Artisan and the 8 vendors: their own pricing and product pages, read December 31, 2026; 11x pages read December 27 to 31, 2026; Omniscient from its site and docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly; 500 verified contacts a month with each seat, extra ones 4 cents each, a mobile number counts as 10 contacts; 1,000 AI credits a seat, extra ones 1 cent each; a deep answer takes 20 credits, a quick question 1, an AI workflow step 10; 2 prospecting agents and 1 LinkedIn account a seat; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office; follow-ups stop on a reply; Market Signals show hiring; website visitors; meeting notes from Google Meet, Zoom and Teams transcripts with no bot; MCP; about 100 apps; 14-day trial with no card and no free plan; no phone dialer; email, text and LinkedIn steps in one workflow; follow-ups stop on a reply, booking or unsubscribe; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md; https://tryomniscient.com/product/outreach/, /product/workflows/, /product/prospecting/ and /product/find-leads/ (read December 31, 2026)"
+    },
+    {
+      "id": "linkedin-rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software that automates activity on its website, and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387, noted in the shared LinkedIn facts file (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-import",
+      "claim": "Import from HubSpot, Salesforce, Attio, Pipedrive or a CSV file",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/agentic-crm/ (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-price",
+      "claim": "Talk to sales for Ava, Aaron or both; Salesforce and HubSpot sync, CRM setup, onboarding and a customer success manager on every plan; dialer for reps",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-ava",
+      "claim": "300M+ (300 million) contacts; writes, replies, books; autonomous by default with approvals at any stage; most teams start with approvals; Ava can't legally make calls; CRM reactivation; locks on tone, CTA, length, channels and budget",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/ai-sales-agent (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-aaron",
+      "claim": "Aaron answers website visitors by chat and video, qualifies and books; the comparison on the page shows a starting price of $25K+; visitors can move into Ava's campaigns",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/aaron (read December 31, 2026)"
+    },
+    {
+      "id": "aisdr",
+      "claim": "$1.50 per person contacted with no contract; team plans from 1,000 people a month by quote; HubSpot sync on pay as you go, Salesforce on team plans; managed campaign $149; replies in minutes or co-pilot drafts; LinkedIn requests, messages, InMail and voice notes",
+      "status": "supported",
+      "evidence": "https://aisdr.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "11x-inbound",
+      "claim": "Voice agent calls back in under 60 seconds after a form fill, qualifies, books or transfers; practice calls; chat",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/inbound and https://www.11x.ai/ (first read December 30, 2026) (read December 31, 2026)"
+    },
+    {
+      "id": "11x-outbound",
+      "claim": "400M (400 million) contacts, deep research, email and social, Smart Replies, power dialer for reps; AI voice for inbound and consented calls",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/outbound and https://www.11x.ai/platform/outreach-workflows/consented-outbound-calling (first read December 27 to 30, 2026) (read December 31, 2026)"
+    },
+    {
+      "id": "11x-crm-terms",
+      "claim": "Salesforce, HubSpot, Pipedrive and Zoho connectors; prepaid credits aren't refundable; no public price",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/platform/integrations/crm-integration, https://www.11x.ai/legal/terms and https://www.11x.ai/demo (first read December 27 to 30, 2026) (read December 31, 2026)"
+    },
+    {
+      "id": "frank",
+      "claim": "$499 a month billed quarterly; $0.25 a contact above 2,000 a month; 500M+ (500 million) contacts; 20+ languages; dedicated account manager and Slack channel; email infrastructure is an add-on",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "frank-fit",
+      "claim": "Good fit for deals of $5K to $100K ($5,000 to $100,000) and 3,000 businesses or more; not for companies without product-market fit; demo required; about two weeks of warm-up at no extra cost; auto-pilot and co-pilot; unlimited mailboxes and LinkedIn senders",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/agent/frank (read December 31, 2026)"
+    },
+    {
+      "id": "jason",
+      "claim": "From $500 a month billed annually or $800 monthly for 1,000 active contacts; unlimited users; regular sequence plans also sold",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "jason-features",
+      "claim": "50+ languages; 1+ billion contacts; source links; approval modes for messages and replies; Google Calendar",
+      "status": "supported",
+      "evidence": "https://reply.io/jason-ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "unify",
+      "claim": "Free up to 3 seats; Base $20 with 800 credits, Pro $60 with 2,400, billed monthly; Business by quote with plays; click-to-call on every plan",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "instantly",
+      "claim": "Growth $47 a month with 5,000 emails, unlimited accounts and warm-up; Starter bundle $94 with 1,500 credits and 450M+ (450 million) leads; Scale $194 with 100,000 emails and the AI Reply Agent; lookalikes",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "qualified",
+      "claim": "Premier, Enterprise and Ultimate by quote; Premier 250K (250,000) monthly sessions and 2.5K (2,500) active email contacts; text, voice and video; meeting booking; Salesforce and 20+ systems",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "qualified-piper",
+      "claim": "Piper talks to website visitors, follows up by email, books meetings and presents offers",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "unify-free",
+      "claim": "Unify starts at $0",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "12 x $94 = $1,128; 2 x $59 x 12 = $1,416; 2 x $60 x 12 = $1,440; 12 x $499 = $5,988; 12 x $500 = $6,000; 500 x $1.50 x 12 = $9,000; 100 x $1.50 = $150; 20 replies x 10 minutes = 200 minutes, a little over three hours",
+      "status": "math",
+      "evidence": "sums from the prices and the example"
+    },
+    {
+      "id": "example",
+      "claim": "Packaging company with two reps contacting 500 people a month; 20 replies of 10 minutes; test with 50 people; a 30-day pause; a list of 200; 5,000 visits a month; four weeks",
+      "status": "example",
+      "evidence": "sample numbers worded with 'say' and 'if'"
+    }
+  ]
+}

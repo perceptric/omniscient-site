@@ -1,0 +1,408 @@
+---
+title: "9 Best Gong Alternatives in 2027"
+slug: gong-alternatives
+target_keyword: "gong alternatives"
+meta_description: "Compare 9 Gong alternatives for call recording, coaching, deal updates and outreach. See what ten people would pay and how to leave without losing your calls."
+type: alternatives
+topic: crm
+updated: 2026-12-31
+summary: "9 Gong alternatives sorted by what you use Gong for, with prices, pros and cons, a cost comparison for ten people and a plan for leaving safely."
+---
+
+# 9 Best Gong Alternatives in 2027
+
+Gong helped many sales teams hear their customers properly for the first time. It records calls, studies them, and gives managers a place to coach. If you're looking around now, it may be because a renewal is close, your team has changed size, or you only use a few of its features.
+
+This guide compares 9 Gong alternatives by the job you'd want them to do. You'll find public prices where they exist, a cost comparison for ten people, and a calm plan for leaving with your recordings and history in hand. There's also a section on when staying with Gong is the better decision.
+
+Here are three quick answers:
+
+- **Avoma** if you want notes and coaching with a price you can see
+- **Omniscient** if a small team wants deal updates, follow-up, outreach and a CRM in one plan
+- **Claap** if you'd like to bring your old Gong calls with you
+
+## What does Gong do well?
+
+Gong is a revenue AI platform. Its Foundation product captures calls, emails and meetings, then uses AI to find topics, risks and coaching moments. [Extra applications](https://help.gong.io/docs/plans-and-seats) add outreach (Engage), forecasting (Forecast), training (Enable) and data exports (Data Cloud).
+
+It's especially good when you have a lot of conversations to learn from. A manager with ten sellers can compare how each one opens a call. A product team can search for every mention of a missing feature. Over 5,000 companies use it, and it connects to more than 300 other tools.
+
+## Why look for a Gong alternative?
+
+These are the most common practical reasons:
+
+- **You want to see the price first.** Gong's [pricing page](https://www.gong.io/pricing) explains the model, which is a license for each user plus a platform fee. The amounts come in a proposal.
+- **You use one part of it.** If the team mostly wants notes in the CRM, a lighter tool may do that for less.
+- **Your team is small.** The platform fee is spread over fewer people, and coaching features need a manager with time to coach.
+- **You want fewer tools.** Some teams would rather have notes, outreach and the CRM together.
+
+### When it's better to stay with Gong
+
+Stay if managers review calls every week, if your trackers and scorecards are carefully set up, or if leaders depend on Gong for the forecast. That work took time, and moving it takes time as well. You could ask for a smaller package at renewal instead.
+
+## How to compare Gong alternatives
+
+Before any demo, ask three people on your team what they opened Gong for in the past month. Their answers usually fall into one of these groups:
+
+```graphic
+kind: table
+# What did you open Gong for last month?
+If you mostly... | You need | Start with
+Coached from recordings | Scorecards, playlists and comments | Avoma, Jiminny, Claap
+Checked what a buyer promised | Notes and updates on the deal | Omniscient, Sybill
+Sent sequences with Engage | Outreach that stops on a reply | Omniscient, Outreach
+Prepared the forecast | Roll-ups and deal warnings | Weflow, Outreach
+```
+
+```tools
+Avoma | avoma.com | Meeting assistant with coaching and deal add-ons | $19 a seat/mo billed yearly, coaching +$29 | Teams that want a similar job at a public price
+Omniscient | tryomniscient.com | CRM with call notes, deal updates and outreach | $59 a seat/mo billed yearly | Small teams that want one product
+Claap | claap.io | Call recorder with coaching and CRM filling | Free, then $32 a seat/mo billed yearly | Teams bringing old calls along
+Jiminny | jiminny.com | Conversation intelligence with coaching first | Custom pricing, through sales | Managers who coach
+Sybill | sybill.ai | AI assistant for sellers | Free, then $30 a seat/mo billed yearly | Sellers who dislike admin
+Grain | grain.com | Recorder with clips and simple coaching | Free, then $15/mo billed yearly | Small teams that share customer stories
+Modjo | modjo.ai | European conversation platform | Custom pricing, through sales | Teams that need data kept in Europe
+Weflow | weflow.ai | Revenue AI inside Salesforce | $49 a user/mo billed yearly, 10 users or more | Salesforce teams
+Outreach | outreach.ai | Outreach platform with call analysis and forecasting | Custom pricing, through sales | Larger outbound teams
+```
+
+## The 9 best Gong alternatives
+
+### 1. Avoma
+
+- **Best for:** teams that like what Gong does and want to buy only the parts they need.
+- **Pricing:** Startup is $19 a recorder seat a month billed yearly, Organization $29 and Enterprise $39. Conversation Intelligence and Revenue Intelligence are $29 a seat each.
+
+Avoma is an AI meeting assistant with optional coaching and deal tracking. It comes closest to Gong's everyday use: calls are recorded, notes go to the CRM, and managers can score what they hear.
+
+The difference is how you buy it. Everyone starts with a basic recorder seat, and you add Conversation Intelligence only for the people being coached. Colleagues who watch and read are free. During the 14-day trial you get the Organization plan with every add-on, which is enough time to compare it with Gong on real calls.
+
+Here are Avoma's main features:
+
+- **Recording, transcripts and notes** (Startup)
+- **Call scoring, trackers and coaching** (Conversation Intelligence add-on)
+- **Deal health, risk alerts and a roll-up forecast** (Revenue Intelligence add-on)
+- **Scheduling pages** (Startup)
+- **Phone system connections** such as Aircall and Dialpad
+
+**Pros**
+
+- **Pay for coaching where you use it:** sellers who don't need it stay on the cheaper seat.
+- **Familiar to a Gong user:** trackers, scores and deal warnings are all there.
+- **Several CRMs:** Salesforce, HubSpot, Zoho, Pipedrive and Copper.
+
+**Cons**
+
+- **The full set adds up:** Startup with both add-ons is $77 a seat a month.
+- **No outreach product to match Engage:** keep a separate tool for sequences.
+
+Start here if your managers would miss Gong's coaching. If nobody has scored a call this quarter, look at the next option.
+
+### 2. Omniscient
+
+- **Best for:** founders and small sales teams who used Gong for notes, deal updates and follow-up.
+- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with everything included. You can try it for 14 days without a card.
+
+[Omniscient](/) is an agentic CRM with call notes, deal updates and outreach in one plan. Think of the work that follows a sales call: writing it up, changing the deal, sending the recap, chasing the next step. Omniscient prepares all of it.
+
+It reads the transcript from Google Meet, Zoom or Teams, saves a summary with the buyer's own words, and suggests a new stage, amount or next step. You approve with a click. If the deal goes quiet after a proposal, a workflow can send the follow-up from the seller's own mailbox and stop as soon as the buyer answers.
+
+![An Omniscient workflow that starts when a deal moves to Proposal, waits 3 days, then tells the owner if the buyer replied or sends an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up that knows when to stop")
+
+For teams that also paid for outreach, it covers that side as well. It finds leads with verified work emails, runs email, text and LinkedIn steps in one workflow, and sorts the replies so interested people come first. LinkedIn steps can go out for you or wait in your to-do list to send by hand. [LinkedIn's rules](https://www.linkedin.com/help/linkedin/answer/a1341387) don't allow automation tools, so sending by hand is the safer choice for your account.
+
+Here are Omniscient's main features:
+
+- **Notes, action items and quotes** from every transcribed call
+- **Suggested deal updates** from calls and emails
+- **Ask Otto**, for questions such as "what did they say about price?"
+- **Outreach** by email, text and LinkedIn
+- **Lead lists** with 500 verified contacts a seat each month
+- **A full CRM** with a pipeline board, email sync and imports
+
+![Pipeline board in Omniscient with deals in the Lead, Discovery, Demo and Proposal stages, each showing its company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Every deal, with its amount, close date and owner")
+
+**Pros**
+
+- **One price for several jobs:** the CRM, notes, leads and outreach are all in the seat.
+- **Fewer fields to fill in:** sellers approve changes in place of typing them.
+- **No platform fee:** the cost is the number of seats times the price.
+
+**Cons**
+
+- **No recorder or call scoring:** use your meeting app's transcript, and choose Avoma or Jiminny for scorecards.
+- **It's a new CRM:** plan an import from HubSpot, Salesforce, Attio, Pipedrive or a file.
+
+Omniscient is the one to try when the real wish is "please keep our deals up to date and help us find the next ones". Teams with a coaching program should pick a recorder with scorecards.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=gong-alternatives&start=crm
+```
+
+### 3. Claap
+
+- **Best for:** teams of up to 50 sellers who want their Gong history in the new tool.
+- **Pricing:** Free for short use. Pro is $32 a seat a month billed yearly, Business $60, and Enterprise is custom.
+
+Claap is a sales conversation platform from the company behind lemlist. It records calls with or without a bot, writes notes, scores them and fills in CRM fields.
+
+Moving in is made easier because Claap can bring over your past calls from Gong, Modjo, Fathom and Clari. Setup is meant to take about 15 minutes. It understands common sales methods too, such as MEDDIC, which is a checklist for judging whether a deal is real.
+
+Here are Claap's main features:
+
+- **1,000 minutes of recording a month** (Pro)
+- **Unlimited recording time** (Business)
+- **CRM filling, coaching and deal insight** (Business)
+- **HubSpot, Salesforce, Attio and Pipedrive connections** (Business)
+- **Free Basic seats** for people who don't record
+
+**Pros**
+
+- **Your old calls can come along:** new sellers can still learn from them.
+- **Clear prices:** you can plan a budget without a meeting.
+- **Languages:** it works in 99 or more.
+
+**Cons**
+
+- **The good parts are in Business:** Pro won't fill your CRM or coach.
+- **Seat limits:** Business stops at 50 paid seats and 5 free ones.
+
+Claap is a strong option when history matters. Ask them to import a small sample first and check that names and dates look right.
+
+### 4. Jiminny
+
+- **Best for:** sales managers who want a coaching tool with people to help them set it up.
+- **Pricing:** Custom pricing, through sales. Contracts run for at least 12 months, and there's a one-time setup fee.
+
+Jiminny is a conversation intelligence platform for calls, meetings and email. It gives managers a clear way to listen, comment and share good examples.
+
+Its quote has a shape that may feel simpler than Gong's. There's no platform fee and no usage credits. You choose Recording, Analyst and Listener seats, depending on how each person will use it.
+
+Here are Jiminny's main features:
+
+- **Recording and transcripts** for phone and video
+- **Coaching comments and shared examples**
+- **Ask Jiminny** for quick answers
+- **Deal risk alerts**
+- **Salesforce, HubSpot and Pipedrive sync**
+
+**Pros**
+
+- **Seats that match the person:** a listener doesn't cost the same as a seller.
+- **A trial without a card:** 14 days with your own calls.
+- **AI is included:** nobody has to count credits.
+
+**Cons**
+
+- **Another yearly contract:** line the dates up with Gong's end date.
+- **You still need a quote:** ask for the setup fee at the same time.
+
+Pick Jiminny if you believe in coaching and found Gong bigger than you needed.
+
+### 5. Sybill
+
+- **Best for:** individual sellers and small teams who want admin done for them.
+- **Pricing:** Free to begin. Pro is $30 a seat a month billed yearly, Business $90, and Enterprise is custom.
+
+Sybill is an AI assistant for salespeople. It records calls without appearing in the participant list, writes the summary, drafts the follow-up email and prepares you for the next meeting.
+
+Since the recorder isn't visible, it's up to you to tell people. Please do. Business is the plan that fills in CRM fields, up to ten of them, and Enterprise removes that limit.
+
+Here are Sybill's main features:
+
+- **Unlimited recordings, with 20 AI summaries and briefs a month for the team** (Free)
+- **Unlimited summaries sent to your CRM** (Pro)
+- **CRM Autofill for 10 fields and a workspace for each deal** (Business)
+- **Unlimited autofill and single sign-on** (Enterprise)
+
+**Pros**
+
+- **Made for the seller:** it saves time for the person on the call.
+- **An easy start:** one curious colleague can try it alone.
+- **Over 100 languages:** helpful for international teams.
+
+**Cons**
+
+- **A large step to Business:** the price triples for CRM fields.
+- **Less for managers:** compare it with Jiminny if coaching is your goal.
+
+Sybill is a pleasant swap for a team whose sellers never warmed to Gong. Check the Business price early if CRM fields matter.
+
+### 6. Grain
+
+- **Best for:** small teams that share customer moments with product and marketing.
+- **Pricing:** Free. Pro is $15 a month billed yearly for one person. Business is $29 a seat with two seats or more.
+
+Grain is an AI notetaker and conversation intelligence platform known for short clips. You highlight a sentence in the transcript and get a video clip you can drop into Slack.
+
+Business brings the sales features: talk time, trackers, AI coaching and CRM fields that fill themselves in. Grain also has an offer for people under contract with Gong. You can use it free until that contract ends, and it'll move your recordings at no cost.
+
+Here are Grain's main features:
+
+- **Unlimited meetings up to 45 minutes, with a 30-day history** (Free)
+- **Longer meetings and full history** (Pro)
+- **HubSpot, Salesforce and Slack** (Business)
+- **Coaching, trackers and talk time** (Business)
+- **Free Lite seats** for viewers (Business)
+
+**Pros**
+
+- **No paying twice:** the Gong offer covers the overlap.
+- **Clips people watch:** a 30-second story travels well through a company.
+- **A 30-day refund:** you can change your mind.
+
+**Cons**
+
+- **Lighter analysis:** it won't match Gong's depth on large sets of calls.
+- **Pro is for one person:** teams begin on Business.
+
+Grain is a lovely fit for a team of five to twenty that talks about customers a lot. Get the contract offer confirmed in writing.
+
+### 7. Modjo
+
+- **Best for:** European companies and teams with many listeners.
+- **Pricing:** Custom pricing, through sales, based on recording licenses. Listeners are free and unlimited.
+
+Modjo is an AI conversation platform for revenue teams, with data stored in France. It covers much of what people use Gong for: recordings, scoring, deals and CRM filling.
+
+All features come with every subscription. An account manager leads a 30-day onboarding, which takes some pressure off the person organizing the change.
+
+Here are Modjo's main features:
+
+- **Recording and transcripts in over 100 languages**
+- **AI scoring with your own criteria**
+- **CRM fields filled from calls**
+- **Deal follow-up**
+- **Connections to HubSpot, Salesforce, Dynamics 365, Pipedrive and Sellsy**
+
+**Pros**
+
+- **European hosting:** an easier talk with your data protection officer.
+- **No feature tiers:** what you see in the demo is what you get.
+- **Personal onboarding:** managers are trained as well as sellers.
+
+**Cons**
+
+- **Quote only:** the same wait you had with Gong.
+- **Meant for three or more sellers:** one person alone won't get much from it.
+
+Modjo is worth a call if your customers are in Europe. Ask whether your Gong recordings can be moved.
+
+### 8. Weflow
+
+- **Best for:** Salesforce teams who used Gong for pipeline checks as well as calls.
+- **Pricing:** Foundation is $49 a user a month, Business $59 and Enterprise $79, billed yearly with 10 users or more.
+
+Weflow is a revenue AI platform that lives alongside Salesforce. It records calls, saves emails and meetings to Salesforce, warns about deals and rolls up the forecast.
+
+Everything it captures is stored in your Salesforce records. That's comforting if you're leaving a tool now and wondering how you'd leave the next one.
+
+Here are Weflow's main features:
+
+- **Call recording and AI notes**
+- **Email and meeting capture**
+- **Deal warnings and pipeline views**
+- **Forecast roll-ups**
+- **AI agents** with a small monthly allowance
+
+**Pros**
+
+- **You keep the data:** it's in your own Salesforce.
+- **Calls and forecast together:** close to a Gong setup with the Forecast application.
+- **Prices in the open:** including the single modules.
+
+**Cons**
+
+- **Salesforce is required:** there's no version for other CRMs.
+- **Ten users at least:** a small team would pay for empty seats.
+
+Weflow is a sound choice for a Salesforce company with ten or more people. Everyone else can skip it.
+
+### 9. Outreach
+
+- **Best for:** larger outbound teams that used both Gong and Engage.
+- **Pricing:** Custom pricing, through sales. You pay for seats and AI credits, with no platform fee.
+
+Outreach is an AI agent platform for revenue teams, built around sales sequences. Conversation intelligence is in its packages, so calls can be recorded and studied beside the emails.
+
+During a call, content cards can appear with an answer to a hard question. Managers can build playlists. The Pro package adds forecasting with roll-ups and a scenario planner, which shows how the quarter changes if certain deals close.
+
+Here are Outreach's main features:
+
+- **Sequences across email, phone and social tasks** (Core and up)
+- **Recording, transcripts and live content cards**
+- **AI agents** that use credits
+- **Forecasting and a scenario planner** (Pro)
+
+**Pros**
+
+- **Outreach is the main event:** a deeper tool for sequences than an add-on.
+- **Support is included:** you don't pay extra for help.
+- **Forecasting available:** one vendor can cover most of the process.
+
+**Cons**
+
+- **Credits to follow:** ask what a typical seller uses in a month.
+- **A big system:** plan for an admin and proper training.
+
+Outreach suits a sales development team with a manager who runs sequences all day. For five sellers, it's likely to be too much.
+
+## What would ten people pay?
+
+This compares the tools with public prices, for ten people on yearly billing. Each figure is for a plan with CRM sync, since most teams leaving Gong need it:
+
+![Monthly cost for ten people on yearly billing: Grain Business $290, Avoma with coaching $480, Weflow Business $590, Omniscient $590 including the CRM, Claap Business $600 and Sybill Business $900](/assets/blog/gong-alternatives/ten-people.svg "Omniscient's price includes the CRM itself. The others connect to one you already pay for")
+
+Avoma's figure is Startup with Conversation Intelligence for everyone. It would be less if only some people need coaching. Jiminny, Modjo and Outreach give a quote.
+
+## How to leave Gong without losing your calls
+
+The hard part of leaving is the history. Begin about three months before your contract ends, and give someone the job of looking after it.
+
+![A plan for leaving Gong: check the renewal date three months before, save calls and data two months before, run both tools for a few weeks, then move everyone and close the account](/assets/blog/gong-alternatives/leaving-plan.svg "Start early and the last week will be calm")
+
+1. **Three months before: read the contract.** Find the renewal date and the notice period. Put both in a shared calendar.
+2. **Ten weeks before: list what you use.** Write down your trackers, scorecards and playlists. Many can be rebuilt in an afternoon if you have the wording.
+3. **Two months before: save your history.** Gong can email you [a spreadsheet of call data](https://help.gong.io/docs/download-call-data), with one row per call, if your role allows exports. That file has the details of each call. Ask Gong how to get the recordings and transcripts, and ask your new vendor whether it can import them for you.
+4. **Six weeks before: run both with one team.** Record in one tool per call so customers don't meet two bots. Compare the notes each week.
+5. **Two weeks before: move everyone.** Turn off Gong's automatic recording, switch on the new tool, and hold a short question session.
+
+If you only want a few hundred calls, choose the ones that teach something: your best discovery calls, two honest losses and a hard price talk. A small library that people use beats ten thousand recordings that nobody opens.
+
+One reminder while you set things up. Consent rules differ between places, and [Gong's own guide](https://help.gong.io/docs/about-recording-consent) says that when you and the customer are in different regions, the stricter rule usually applies. Set up the announcement in your new tool before the first call.
+
+## Which Gong alternative should you choose?
+
+- **You'd miss coaching the most:** Avoma, or Jiminny if you'd like more help.
+- **You want deals, follow-ups and outreach looked after in one CRM:** Omniscient.
+- **You need your old calls in the new tool:** Claap, or Grain for a small team.
+- **Your sellers want less admin:** Sybill.
+- **Your data has to stay in Europe:** Modjo.
+- **You run on Salesforce:** Weflow.
+- **You run a large outbound team:** Outreach.
+
+Choose two, try them with the same five calls, and let a seller and a manager vote separately. They need different things, and it helps to hear both.
+
+Related guides:
+
+- [Best sales tools](/blog/best-sales-tools/)
+- [Best CRMs for small sales teams](/blog/best-crm-for-small-sales-teams/)
+- [How to build a sales cadence](/blog/how-to-build-a-sales-cadence/)
+- [What is an agentic CRM?](/blog/agentic-crm/)
+
+```faq
+Q: What is the best alternative to Gong?
+A: Avoma is the closest match for recording and coaching at a public price. Omniscient is the better choice for a small team that wants notes, deal updates, outreach and a CRM together. Large outbound teams should look at Outreach.
+Q: Is there a free alternative to Gong?
+A: Grain, Claap and Sybill all have free plans for trying them with a few calls. Coaching and CRM fields are on paid plans in each case. Omniscient has a 14-day free trial.
+Q: How much does Gong cost?
+A: Gong doesn't publish amounts. It charges for each user, plus a platform fee that depends on how many users you have, and you get the figures in a proposal.
+Q: Can you move your recordings out of Gong?
+A: You can export call details as a spreadsheet if you have the right permission. Claap and Grain both say they can bring over your Gong recordings, so ask for a small test first.
+Q: What's a good Gong alternative for a small business?
+A: Omniscient covers the CRM, call notes and outreach for $59 a seat a month billed yearly. If you already have a CRM and only want recordings and simple coaching, Grain Business is $29 a seat.
+```
+
+```cta
+Keep every deal up to date after the call, and find your next ones too. Try Omniscient free for 14 days.
+```
