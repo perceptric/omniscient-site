@@ -160,7 +160,7 @@
     },
     {
       "id": "honeybook",
-      "claim": "HoneyBook: Starter $30 a month yearly or $36 monthly, unlimited clients and projects, 2 lead forms; Essentials $38 with scheduler, automations and 10 lead forms; card fees from 2.9% plus 25 cents, bank transfers 1.5%; book, sign and pay from a single file; US, Canada, UK and Australia; AI drafts, notetaker, follow-up suggestions; works in ChatGPT",
+      "claim": "HoneyBook: Starter $30 a month yearly or $36 monthly, unlimited clients and projects, 2 lead forms; Essentials $49 with scheduler, automations and 10 lead forms; card fees from 2.9% plus 25 cents, bank transfers 1.5%; book, sign and pay from a single file; US, Canada, UK and Australia; AI drafts, notetaker, follow-up suggestions; works in ChatGPT",
       "status": "supported",
       "evidence": "https://www.honeybook.com/pricing and https://www.honeybook.com/ (read December 31, 2026)"
     },
@@ -184,7 +184,7 @@
     },
     {
       "id": "math-new",
-      "claim": "Moxie 12 x 10 = $120 and 12 x 20 = $240; HoneyBook 12 x 30 = $360 and 12 x 38 = $456; $1,000 x 2.9% + $0.25 = $29.25; $120 / $360 = a third; Bonsai 12 x 9 = $108, 12 x 19 = $228, 12 x 29 = $348; Nimble 12 x 29.90 = $358.80",
+      "claim": "Moxie 12 x 10 = $120 and 12 x 20 = $240; HoneyBook 12 x 30 = $360 and 12 x 49 = $588; $1,000 x 2.9% + $0.25 = $29.25; $120 / $360 = a third; Bonsai 12 x 9 = $108, 12 x 19 = $228, 12 x 29 = $348; Nimble 12 x 29.90 = $358.80",
       "status": "math",
       "evidence": "From the plan prices above"
     },

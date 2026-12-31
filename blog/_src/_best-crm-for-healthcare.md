@@ -1,19 +1,19 @@
 ---
-title: "8 Best CRMs for Healthcare in 2027"
+title: "12 Best CRMs for Healthcare in 2027"
 slug: best-crm-for-healthcare
 target_keyword: "healthcare crm"
-meta_description: "Compare 8 healthcare CRMs for clinics and for companies that sell to them. See who signs a HIPAA agreement, on which plan, and what six people would pay."
+meta_description: "Compare 12 healthcare CRMs for clinics and for companies that sell to them. See who signs a HIPAA agreement, on which plan, and what six people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best healthcare CRMs, which ones sign a HIPAA agreement and on what plan, and what a clinic of six pays."
+updated: 2026-12-31
+summary: "The 12 best healthcare CRMs, which ones sign a HIPAA agreement and on what plan, and what a clinic of six pays."
 ---
 
-# 8 Best CRMs for Healthcare in 2027
+# 12 Best CRMs for Healthcare in 2027
 
 Choosing a CRM for healthcare starts with a question most other businesses don't face: will it hold patient information? Your answer decides which tools you can use, which plan you need and how much you'll pay.
 
-This guide compares the 8 best healthcare CRMs. Some help clinics bring in patients and keep track of referring doctors, and others suit hospital groups or companies that sell to clinics. For each one, you'll find what the vendor's own pages say about HIPAA, the main features, the pros and cons, and the monthly price for six people.
+This guide compares the 12 best healthcare CRMs. Some help clinics bring in patients and keep track of referring doctors, and others suit hospital groups or companies that sell to clinics. For each one, you'll find what the vendor's own pages say about HIPAA, the main features, the pros and cons, and the monthly price for six people.
 
 If you'd like a short list:
 
@@ -37,6 +37,10 @@ HubSpot | [~ Enterprise] | You turn on Sensitive Data, tick the HIPAA boxes, and
 monday CRM | [~ Enterprise] | The BAA only applies with the HIPAA feature switched on
 HighLevel | [~ Paid add-on] | $297 a month on any plan, then you sign and turn it on for your account
 Salesforce Health Cloud | [~ Ask] | Its page calls it HIPAA-ready, so ask about the agreement
+Dynamics 365 Sales | [+ Standard terms] | Microsoft includes it by default for customers covered by HIPAA
+LeadSquared | [~ Ask] | Its healthcare pages mention a BAA, but don't say which plan includes it
+Weave | [~ Ask] | Its terms refer to a BAA, so ask how to sign one
+Marketware | [= Not listed] | Its product page doesn't mention a BAA
 Nutshell | [= Not listed] | Its healthcare page doesn't mention a BAA
 ```
 
@@ -54,7 +58,7 @@ A signed BAA is only one of your duties under HIPAA. Ask whoever handles complia
 
 The prices below are for a clinic with six people.
 
-## 8 best healthcare CRMs in 2027
+## 12 best healthcare CRMs in 2027
 
 Here are the best CRMs for healthcare, with each one's position on patient information:
 
@@ -65,9 +69,13 @@ Nutshell | nutshell.com | Not listed | Referrals | [$150/month](https://www.nuts
 Omniscient | tryomniscient.com | Not for patient information | Selling to clinics | [$354/month](/pricing/)
 HubSpot | hubspot.com | On Enterprise | Finding new patients | [$120/month](https://www.hubspot.com/products/sales)
 Salesforce Health Cloud | salesforce.com | Ask Salesforce | Hospitals | [$2,100/month](https://www.salesforce.com/healthcare/cloud/pricing/)
+LeadSquared | leadsquared.com | Ask to see it | Intake teams | [$360/month](https://www.leadsquared.com/sales-crm-pricing/)
+Marketware | marketware.com | Ask Marketware | Visiting referring doctors | [By request](https://www.marketware.com/physician-relationship-management)
 Zoho CRM | zoho.com | On request | Handy teams | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | On Enterprise | Projects | [$120/month](https://mondaycrm.ai/pricing)
 HighLevel | gohighlevel.com | $297 a month extra | Texting | [$97/month](https://www.gohighlevel.com/pricing)
+Weave | getweave.com | Named in its terms | Front desk calls | [From $199/month](https://www.getweave.com/plans/)
+Microsoft Dynamics 365 Sales | dynamics.microsoft.com | In the standard terms | Microsoft teams | [$390/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 ```
 
 ### 1. Less Annoying CRM
@@ -270,7 +278,78 @@ Here are Salesforce Health Cloud's main features:
 
 Health Cloud makes sense for hospitals, insurers and large groups with an IT team. Six people would pay $2,100 a month on Core, so a single clinic is better served by Less Annoying CRM or Nutshell.
 
-### 6. Zoho CRM
+### 6. LeadSquared
+
+- **Best for:** Clinic groups with a call center or intake team
+- **Pricing:** Sales Pro is [$60 per user a month](https://www.leadsquared.com/sales-crm-pricing/) and Sales Super is $100, billed yearly
+
+LeadSquared is a sales and marketing CRM with a version for healthcare providers. It's made for organizations that get a steady flow of inquiries and need to pass each one to the right person quickly.
+
+An inquiry can be assigned by rules you set, such as the location or the treatment someone asked about. Staff then see a list of who to call next, and the system can send texts and emails between calls. That structure helps most when ten people share the phones and nobody can remember every conversation.
+
+LeadSquared says it connects to EHR systems including athenahealth, AdvancedMD, Open Dental, Kareo and DrChrono, so a returning patient doesn't have to be entered twice. Its healthcare pages also say the CRM is HIPAA compliant and that it follows a BAA. Ask to see that agreement before any patient details go in.
+
+Here are LeadSquared's main features:
+
+- **Lead distribution:** sends each inquiry to a person or team by your rules
+- **Lead scoring:** shows which inquiries look most serious
+- **EHR integration:** with several well-known systems
+- **Online intake forms:** patients can fill in details and send documents
+- **Automated messages:** emails and texts, including requests for feedback
+- **Mobile app:** for staff who visit doctors or run community events
+- **Role-based access:** limits who can see what
+
+**Pros**
+
+- **Made for volume:** Routing and scoring help a busy team answer the most urgent inquiries first.
+- **A healthcare version exists:** Intake, EHR links and compliance each have their own page on its site.
+- **Encryption is described in detail:** Its security page explains how data is protected in storage and in transit.
+
+**Cons**
+
+- **You have to talk to sales:** The plans show prices, but there's no button to sign up and start.
+- **Yearly billing:** The listed prices are for a full year.
+- **Ask what's included:** The healthcare pages don't say which plan covers the EHR connection or the BAA.
+
+LeadSquared is worth a call if you run several locations and lose inquiries between the phone and the booking. Six people pay $360 a month on Sales Pro. For one location with a small front desk, HighLevel or Weave will be easier to run.
+
+### 7. Marketware
+
+- **Best for:** Hospitals with staff who visit referring doctors
+- **Pricing:** [By request](https://www.marketware.com/physician-relationship-management), after a demo
+
+Marketware is a physician relationship management platform, which is a CRM for the doctors and practices that send you patients. Hospitals often have liaisons, people whose job is to visit those practices, and the software is built around their work.
+
+Each doctor has a profile with education, employment, visits and any problems they've raised. If a practice says that appointments are slow to arrange, the liaison logs it as an issue, and you can track how long it takes to get an answer.
+
+It can also bring in insurance claims data. That shows how many patients a practice shares with your specialists and how many go to another hospital, which is known as referral leakage. You can then choose visits based on evidence instead of habit.
+
+Here are Marketware's main features:
+
+- **Provider and practice profiles:** with fields made for healthcare
+- **Outreach initiatives:** set goals and target doctors for a campaign, and follow the results
+- **Visit and activity tracking:** by practice, provider, or liaison
+- **Issue management:** records complaints and response times
+- **Claims dashboards:** patient mix, payer mix, and shared patients for each provider
+- **Reports:** export to PDF or CSV for leadership
+- **Mobile-friendly pages:** for updating notes between visits
+- **Recruitment and onboarding tools:** separate products for hiring doctors
+
+**Pros**
+
+- **Referral work comes first:** You don't have to reshape a sales pipeline to track doctors.
+- **Shows where patients go:** Claims data can reveal practices that send most of their referrals elsewhere.
+- **Problems get followed up:** Logging issues helps you keep the doctors you already have.
+
+**Cons**
+
+- **No public price:** You'll need a demo and a quote before you can compare it.
+- **More than a small clinic needs:** With twenty referring doctors, a list in Nutshell will do the job.
+- **HIPAA terms aren't on the page:** Ask about the BAA, especially if you'd connect claims or internal patient data.
+
+Marketware suits hospitals and large specialty groups that employ physician liaisons. Its page is about relationships with doctors, so plan on another tool for patient inquiries. If you're choosing one system for both, look at Salesforce Health Cloud.
+
+### 8. Zoho CRM
 
 - **Best for:** Clinics on a small budget with someone to handle setup
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -303,7 +382,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is excellent value for a clinic with a careful administrator. Six people on Standard pay $84 a month before tax. If nobody has time for the settings, Less Annoying CRM costs about the same and asks less of you.
 
-### 7. monday CRM
+### 9. monday CRM
 
 - **Best for:** Clinics that already use monday
 - **Pricing:** From $12 per seat a month, billed yearly, with at least three seats
@@ -336,7 +415,7 @@ Here are monday CRM's main features:
 
 monday CRM is a good choice for managing the operations around a clinic, especially if your team knows monday already. Ten seats on Basic cost $120 a month. If your priority is patient intake, HubSpot or HighLevel will do more.
 
-### 8. HighLevel
+### 10. HighLevel
 
 - **Best for:** Dental and beauty clinics that text a lot
 - **Pricing:** Starter is $97 a month for the whole business. HIPAA support adds $297
@@ -374,13 +453,84 @@ Here are HighLevel's main features:
 
 HighLevel is a good fit for a clinic that books most appointments by phone and text. You'd pay $97 a month, or $394 with HIPAA support, plus usage. A clinic with few calls won't need this much.
 
+### 11. Weave
+
+- **Best for:** Front desks that want phones, texts and reminders linked to their patient list
+- **Pricing:** From [$199 a month](https://www.getweave.com/plans/). Bundles for scheduling or marketing start at $149 more
+
+Weave is a patient communication platform for dental, eye care and other small practices. It isn't a full CRM with pipelines. It covers the part many clinics want one for, which is staying in touch with the patients they have and answering the new ones.
+
+Weave connects to your practice management system or EHR. When the phone rings, a panel shows who's calling, so the person at the desk can greet them by name and see what they need to discuss. If nobody picks up, the caller gets a text.
+
+You add bundles as you need them. The Coordinate bundle has online scheduling, digital forms and appointment reminders. The Attract bundle has reviews, bulk texts and email marketing.
+
+Here are Weave's main features:
+
+- **Call Pop:** the caller's details appear as the phone rings, in the base plan
+- **Two-way texting and missed call texts:** in the base plan
+- **Text to Pay:** patients can pay from a message, in the base plan
+- **Two desk phones:** offered with the base plan
+- **Mobile app and team chat:** in the base plan
+- **Scheduling, forms, and reminders:** in the Coordinate bundle
+- **Reviews, bulk texts, and email marketing:** in the Attract bundle
+- **AI Receptionist:** answers calls and texts, as an extra
+
+**Pros**
+
+- **Works from your patient records:** Staff don't have to keep a second contact list.
+- **Fewer empty appointments:** Reminders and messages to overdue patients can help fill the week.
+- **No long contract required:** Yearly terms are optional and come with a discount.
+
+**Cons**
+
+- **No referral or sales pipeline:** You'll need another place to follow referring doctors.
+- **The bill grows with bundles:** The base plan and both bundles come to $497 a month.
+- **Ask for the BAA:** Weave's terms refer to one, but its pricing page doesn't explain how you get it.
+
+Weave is a good match for a practice that already has patient records in order and struggles to keep up with calls. You'd pay $199 a month to start, or $348 with the Coordinate bundle. If you mainly want to win new patients from ads, HighLevel or HubSpot gives you more to work with.
+
+### 12. Microsoft Dynamics 365 Sales
+
+- **Best for:** Larger organizations that run on Microsoft 365
+- **Pricing:** Sales Professional is [$65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), Sales Enterprise is $105 and Sales Premium is $150, paid yearly
+
+Dynamics 365 Sales is Microsoft's CRM for managing accounts, contacts and deals. In healthcare, it's most useful for the business side: contracts with employers, partnerships with other providers, or sales to clinics if you're a supplier.
+
+HIPAA is where it stands out from most general CRMs. Microsoft says its BAA is available by default to customers covered by the law, through its standard data protection terms, and Dynamics 365 is on the list of covered services. You still have to set it up safely, and Microsoft says that having the agreement doesn't make you compliant by itself.
+
+It works with Outlook and Teams, so staff can update a record from the email they're reading. Allow time for setup, and plan on an administrator or a Microsoft partner to look after it.
+
+Here are the main features of Dynamics 365 Sales:
+
+- **Accounts, contacts, and deals:** on every plan
+- **Microsoft 365 connection:** on every plan
+- **Reports and dashboards:** on every plan
+- **Outlook and mobile apps:** update records away from your desk
+- **Copilot:** AI summaries, email help, and meeting preparation, from Enterprise
+- **Custom apps:** built with Power Apps, from Enterprise
+- **AI data enrichment and recommended actions:** on Premium
+
+**Pros**
+
+- **The BAA comes with the standard terms:** You don't have to buy the top plan to get it.
+- **Familiar to Microsoft users:** Much of the work can happen in Outlook and Teams.
+- **Published prices:** You can plan a budget before you speak to anyone.
+
+**Cons**
+
+- **Nothing medical is included:** Care teams, referrals and patient timelines would have to be built.
+- **Customization is limited on Professional:** Custom apps and Copilot start at $105.
+- **Heavy for a small clinic:** The setup takes more time than a front desk usually has.
+
+Dynamics 365 Sales fits a healthcare company with an IT team and Microsoft 365 already in place. Six people pay $390 a month on Professional or $630 on Enterprise. A small clinic that wants a BAA will be up and running much sooner with Less Annoying CRM.
+
 ## How much does a healthcare CRM cost?
 
 Here's what a team of six would pay each month:
 
-![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $354, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
+![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Weave $199, Omniscient $354, LeadSquared $360, Dynamics 365 Sales $390, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
 
-If you need a BAA, read the chart with care. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support, while the $90 for Less Annoying CRM does. Zoho CRM isn't in the chart. Its Standard plan lists HIPAA support and comes to $84.
+If you need a BAA, read the chart with care. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support, while the $90 for Less Annoying CRM does. Weave is shown at its starting price for a practice. Zoho CRM isn't in the chart. Its Standard plan lists HIPAA support and comes to $84. Marketware is left out because it only gives prices by request.
 
 ## How to get more referrals from doctors
 
@@ -404,6 +554,8 @@ If you're not sure how to introduce yourself, you could say something like this:
 
 For a small clinic that wants a BAA from the first day, choose Less Annoying CRM. Nutshell is the better option if tracking referrals matters most and patient details stay in your EHR. Hospital groups should talk to Salesforce about Health Cloud and allow plenty of time for setup.
 
+Four of the others solve a narrower problem. Weave helps a front desk with calls and reminders, LeadSquared helps a larger intake team, and Marketware is for liaisons who visit referring doctors. Dynamics 365 Sales is the one to consider if your organization already runs on Microsoft.
+
 If you sell to clinics, try [Omniscient](/) and describe the kind of clinic you'd like to work with.
 
 Whatever you choose, settle the compliance questions first and then start with your referral list. It's quick to build, and it helps you look after the people who already trust you.
@@ -417,7 +569,7 @@ You may also find these helpful:
 Q: What is a healthcare CRM?
 A: It's a CRM for clinics, hospitals and the companies that work with them. It keeps track of new patients, referring doctors and follow-ups. It doesn't replace your medical records system.
 Q: Which CRMs offer a HIPAA agreement?
-A: Less Annoying CRM signs a BAA on every account. Zoho sends a template on request. HubSpot and monday CRM offer it on Enterprise, and HighLevel sells it as an add-on for $297 a month. Check the details with your own compliance adviser.
+A: Less Annoying CRM signs a BAA on every account, and Microsoft includes one in its standard terms for Dynamics 365. Zoho sends a template on request. HubSpot and monday CRM offer it on Enterprise, and HighLevel sells it as an add-on for $297 a month. Check the details with your own compliance adviser.
 Q: Can a clinic use a normal CRM?
 A: Yes, if you only keep referring doctors, partners and general questions in it. Leave out anything about a patient's health until you've signed an agreement with the vendor.
 Q: What is the difference between a CRM and an EHR?

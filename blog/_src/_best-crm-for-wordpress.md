@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for WordPress Users (2027)"
+title: "11 Best CRMs for WordPress Users (2027)"
 slug: best-crm-for-wordpress
 target_keyword: "crm for wordpress"
-meta_description: "Compare 9 CRMs for WordPress users. See which live inside your site, which connect to your forms, what three people pay, and how to test it in ten minutes."
+meta_description: "Compare 11 CRMs for WordPress users. See which live inside your site, which connect to your forms, what three people pay, and how to test it in ten minutes."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for WordPress, which ones are plugins, which ones connect to your forms, and what a team of three pays."
+updated: 2026-12-31
+summary: "The 11 best CRMs for WordPress, which ones are plugins, which ones connect to your forms, and what a team of three pays."
 ---
 
-# 9 Best CRMs for WordPress Users (2027)
+# 11 Best CRMs for WordPress Users (2027)
 
 If your WordPress site brings in inquiries, a CRM helps you answer all of them. A form plugin collects messages, but it won't show you who still needs a reply, who already has a quote or who asked you to get back in touch in March.
 
 WordPress owners also have a choice most people don't. You can run the whole CRM inside your site as a plugin, or use an online CRM and connect your forms to it.
 
-This guide covers the 9 best CRMs for WordPress, with both kinds included. For each one, you'll see how it connects, the main features, the pros and cons, and the cost for a team of three. The examples use a small company that builds garden saunas and sells them by quote.
+This guide covers the 11 best CRMs for WordPress, with both kinds included. For each one, you'll see how it connects, the main features, the pros and cons, and the cost for a team of three. The examples use a small company that builds garden saunas and sells them by quote.
 
 ## Should your CRM be inside WordPress or outside?
 
@@ -25,7 +25,7 @@ It's best to settle this first, because it narrows the list quickly:
 kind: cols
 # Two places for a CRM
 > Both work well, for different kinds of business
-col: Inside WordPress | [= Jetpack CRM, FluentCRM]
+col: Inside WordPress | [= Jetpack CRM, FluentCRM, Groundhogg]
 + No monthly fee per person
 + Your data stays on your own server
 + Knows your WooCommerce orders
@@ -47,7 +47,7 @@ If customers buy on your site, look at the plugins first, because they can see e
 - **Support for your form plugin:** Check that yours is on the CRM's list, whether it's Contact Form 7, Gravity Forms or WPForms, before you compare anything else.
 - **The full cost:** A free plugin can need paid extensions, and a paid CRM can include a free plugin, so add up both sides.
 
-## 9 best CRMs for WordPress in 2027
+## 11 best CRMs for WordPress in 2027
 
 Here's the list, with monthly prices for three people:
 
@@ -57,16 +57,18 @@ HubSpot | hubspot.com | Its own plugin | [$60](https://www.hubspot.com/products/
 Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm.com/pricing/) | Quotes and invoices
 Omniscient | tryomniscient.com | Webhook | [$177](/pricing/) | Finding business customers
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
+Groundhogg | groundhogg.io | It is a plugin | [$0 to start](https://groundhogg.io/pricing/) | Automated journeys on your own server
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
 Zoho CRM | zoho.com | Its own plugin | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
+Brevo | brevo.com | Its own plugin | [$0 for one person](https://www.brevo.com/pricing/) | Email, texts and a small pipeline
 Nutshell | nutshell.com | Zapier, included | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Attio | attio.com | Zapier | [$0](https://attio.com/pricing) | Making it your own
 Salesforce | salesforce.com | Plugins by other makers | [$300 on Pro Suite](https://www.salesforce.com/sales/pricing/) | Larger companies
 ```
 
-Five of these have a page in the WordPress plugin directory, either their own or from another maker. This chart shows how many sites use each one:
+Seven of these have a page in the WordPress plugin directory, either their own or from another maker. This chart shows how many sites use each one:
 
-![Active installs of five WordPress plugins: HubSpot 200,000+, FluentCRM 80,000+, Jetpack CRM 30,000+, Zoho 3,000+, CRM Perks for Salesforce 1,000+](/assets/blog/best-crm-for-wordpress/installs.svg)
+![Active installs of seven WordPress plugins: HubSpot 200,000+, Brevo 100,000+, FluentCRM 80,000+, Jetpack CRM 20,000+, Zoho 3,000+, Groundhogg 1,000+, CRM Perks for Salesforce 1,000+](/assets/blog/best-crm-for-wordpress/installs.svg)
 
 A large number doesn't mean a plugin is right for you. It does make it more likely that someone has already asked, and answered, the question you'll have.
 
@@ -232,7 +234,40 @@ Here are FluentCRM's main features:
 
 FluentCRM is a very good choice if you have a mailing list and want to keep in touch with it. For a team that sells by quote, it works better alongside another CRM than as the only one.
 
-### 5. Pipedrive
+### 5. Groundhogg
+
+- **Best for:** Automated customer journeys that stay on your own server
+- **Pricing:** Free plugin. [Paid plans](https://groundhogg.io/pricing/) start at $20 a month, billed yearly at $240 for one site
+
+Groundhogg is a CRM and marketing automation plugin that you install in WordPress. Its main tool is the flow editor, where you draw what should happen after a visitor does something. Someone asks for a brochure, gets it by email, and receives a second message three days later if they haven't booked a visit.
+
+FluentCRM does similar work, so compare how much of each you'd use. Groundhogg goes further with branches, timers and split tests inside a flow, and you can run a simulation before it goes live. Replies to your emails can also be saved to the person's record, which needs a paid license.
+
+Here are Groundhogg's main features:
+
+- **Flows:** start from a form, a payment, or a new user, with branches and timers
+- **Contacts and custom fields:** unlimited, on the free plugin too
+- **Newsletters:** send to a group and see them on a calendar
+- **Contact timeline:** emails, page visits, and flows for each person
+- **Mobile app:** look up contacts, call them, and work through tasks
+- **AI connections:** let Claude or ChatGPT build flows and find contacts
+- **Sales pipeline:** a paid add-on
+
+**Pros**
+
+- **No limits on growth:** The price stays the same for more contacts, users and emails.
+- **Safe to experiment:** The simulator shows what a flow would do before a customer gets it.
+- **Help with installation:** The company installs the plugin and your add-ons for you on paid plans.
+
+**Cons**
+
+- **Links to other form plugins need Plus:** That's $40 a month, billed yearly at $480.
+- **Deals aren't in the free plugin:** You need the pipeline add-on to follow quotes from stage to stage.
+- **A smaller community:** Its WordPress page shows more than 1,000 active installs, compared with 80,000 for FluentCRM, so you'll find fewer guides written by other users.
+
+Choose Groundhogg if automation is the reason you want a CRM and you like keeping the data on your site. A team of three pays the same $20 a month as one person. If you only send a monthly newsletter, FluentCRM is easier to begin with.
+
+### 6. Pipedrive
 
 - **Best for:** Following each quote until you get an answer
 - **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -266,7 +301,7 @@ Here are Pipedrive's main features:
 
 If you send a lot of quotes, Pipedrive is the strongest tool here for following them up. The pricing page couldn't be read for this guide, so check the current price for three people before you decide.
 
-### 6. Zoho CRM
+### 7. Zoho CRM
 
 - **Best for:** Teams of three that need a free CRM
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -297,7 +332,40 @@ Here are Zoho CRM's main features:
 
 Zoho CRM gives a small team the most for $0. It suits you if someone is willing to turn off the modules you don't need. If you'd prefer a more polished free option, compare it with Attio.
 
-### 7. Nutshell
+### 8. Brevo
+
+- **Best for:** One person who sends a lot of email and tracks a few deals
+- **Pricing:** Free for one person. [Starter is $9 a month](https://www.brevo.com/pricing/) and Standard is $18, both billed monthly
+
+Brevo is an email marketing platform that also has text messages, live chat and a small sales CRM. Its WordPress plugin has more than 100,000 active installs. You can design a sign-up form in WordPress, or pass on entries from Contact Form 7, Gravity Forms, WPForms and other form plugins.
+
+It also solves the delivery problem that comes with self-hosted plugins. Brevo can send your site's own messages, such as order confirmations and password resets, through its mail servers, so fewer of them end up in spam.
+
+Here are Brevo's main features:
+
+- **Sales pipeline:** one on the free sales package, with up to 50 open deals
+- **Email campaigns:** 300 emails a day on Free, and from 5,000 a month on Starter
+- **Forms and popups:** place them on any page through the plugin
+- **WooCommerce sync:** customers, abandoned carts, and purchases
+- **Booking pages and live chat:** on the free sales package
+- **Marketing automation:** [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, unlimited from Standard
+- **AI connections:** manage contacts and campaigns from Claude or ChatGPT, from Starter
+
+**Pros**
+
+- **An official plugin that supports many forms:** You can probably keep the one you have.
+- **Better email delivery:** Your site and your campaigns can use the same mail service.
+- **Priced by emails sent:** A long contact list doesn't raise the bill by itself.
+
+**Cons**
+
+- **Extra people cost more:** The free sales package has one seat, and Sales Essentials is listed at $27.92 a month, also with one seat included.
+- **50 open deals on Free:** A company with many quotes waiting would reach that in one season.
+- **The CRM is secondary:** Tools for quotes, tasks and calls are lighter than in Pipedrive.
+
+Brevo is a comfortable choice for a sole owner whose customers come back through email. For a team of three that follows up on quotes, work out the seats first, because Zoho CRM is free for the same number of people.
+
+### 9. Nutshell
 
 - **Best for:** Small teams that want help with the setup
 - **Pricing:** Foundation is $13 per user a month, billed yearly
@@ -329,7 +397,7 @@ Here are Nutshell's main features:
 
 Nutshell is an excellent choice if nobody on your team wants to handle integrations. The help alone is worth a lot at this price. If you expect more than 100 open leads, budget for Growth, at $25 a user.
 
-### 8. Attio
+### 10. Attio
 
 - **Best for:** People who like to design their own system
 - **Pricing:** Free for three users, then Plus is $40 a month with one seat, billed yearly
@@ -362,7 +430,7 @@ Here are Attio's main features:
 
 Attio is a good free choice if you enjoy setting things up and want a modern design. If you'd like stages and fields that are ready on day one, Zoho CRM or Pipedrive will be quicker.
 
-### 9. Salesforce
+### 11. Salesforce
 
 - **Best for:** Larger companies with several teams
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
@@ -426,7 +494,7 @@ A few simple habits will turn more of those entries into customers:
 
 HubSpot is the best first choice. Its plugin is easy to install, and two people can try it for free. If you need $0 for three people, choose Zoho CRM or Attio.
 
-To keep everything inside WordPress, pick Jetpack CRM for quotes and invoices or FluentCRM for newsletters. If you'd like help with the setup, Nutshell is the one to call.
+To keep everything inside WordPress, pick Jetpack CRM for quotes and invoices, FluentCRM for newsletters, or Groundhogg if you want detailed automations. Brevo is a good middle way for one person who mostly sends email. If you'd like help with the setup, Nutshell is the one to call.
 
 If you sell to businesses and want to reach more of them, [Omniscient can help you find companies to write to](/). The 14-day trial includes 300 verified contacts.
 
@@ -439,13 +507,13 @@ Here's some further reading:
 
 ```faq
 Q: Does WordPress have a CRM built in?
-A: No. It keeps track of users, but not of leads or deals. Plugins like Jetpack CRM and FluentCRM add a CRM to your dashboard.
+A: No. It keeps track of users, but not of leads or deals. Plugins like Jetpack CRM, FluentCRM and Groundhogg add a CRM to your dashboard.
 Q: What is the best free CRM for WordPress?
-A: Jetpack CRM is a good one if you want it inside your site. Outside, Zoho CRM and Attio are free for three people and HubSpot is free for two.
+A: Jetpack CRM is a good one if you want it inside your site. Outside, Zoho CRM and Attio are free for three people and HubSpot is free for two. Brevo's free plan covers one person.
 Q: Will a CRM plugin slow down your site?
 A: It can, like any plugin. Test your loading time before and after you install it, and remove any old form or chat plugins you no longer need.
 Q: Can you send Contact Form 7 or Gravity Forms entries to a CRM?
-A: Yes. Zoho's plugin works with Contact Form 7, and Jetpack CRM has paid extensions for both. For many other CRMs, you can connect Gravity Forms with Zapier.
+A: Yes. Zoho's plugin works with Contact Form 7, Brevo's works with both, and Jetpack CRM has paid extensions for both. For many other CRMs, you can connect Gravity Forms with Zapier.
 ```
 
 ```cta

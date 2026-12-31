@@ -2,11 +2,16 @@
  {
   "file": "drip-cost.svg",
   "svgTitle": "What a drip to 1,000 contacts costs a month",
-  "desc": "Monthly cost for 1,000 contacts and about 4,000 emails: ActiveCampaign Starter $15, MailerLite Comfort $17.10, Klaviyo Email $30, Customer.io Flex $47.20.",
+  "desc": "Monthly cost for 1,000 contacts and about 4,000 emails: Brevo Starter $9, ActiveCampaign Starter $15, MailerLite Comfort $17.10, Klaviyo Email $30, Customer.io Flex $47.20.",
   "type": "bars",
   "label": "1,000 contacts, one email a week",
   "title": "What a 1,000-person drip costs a month",
   "rows": [
+   {
+    "label": "Brevo Starter",
+    "value": 9,
+    "display": "$9"
+   },
    {
     "label": "ActiveCampaign Starter",
     "value": 15,

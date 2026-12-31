@@ -1,19 +1,19 @@
 ---
-title: "8 Best Hunter Alternatives in 2027"
+title: "14 Best Hunter Alternatives in 2027"
 slug: hunter-alternatives
 target_keyword: "hunter.io alternatives"
-meta_description: "Compare 8 Hunter.io alternatives for finding work emails, phone numbers and new leads. See when Hunter is still the better deal and how to switch safely."
+meta_description: "Compare 14 Hunter.io alternatives for finding work emails, phone numbers and new leads. See when Hunter is still the better deal and how to switch safely."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "8 Hunter.io alternatives matched to the reason you're looking, with the price for a team of three and a safe way to switch."
+summary: "14 Hunter.io alternatives matched to the reason you're looking, with the price for a team of three and a safe way to switch."
 ---
 
-# 8 Best Hunter Alternatives in 2027
+# 14 Best Hunter Alternatives in 2027
 
 Hunter is where many people first learn that you can look up a work email in seconds. If you're searching for something else now, it's probably because your needs have grown. You may want phone numbers, a way to search from LinkedIn, or one place for everything that happens after the first email.
 
-This guide matches eight Hunter alternatives to those reasons. You'll see what each one adds, what you'd give up, and what a team of three would pay. It also explains when staying with Hunter is the better choice, because for some teams it is. All of it is based on the vendors' own pricing and help pages, read in December 2026.
+This guide matches 14 Hunter alternatives to those reasons. You'll see what each one adds, what you'd give up, and what a team of three would pay. It also explains when staying with Hunter is the better choice, because for some teams it is. All of it is based on the vendors' own pricing and help pages, read in December 2026.
 
 ## What Hunter does well
 
@@ -46,6 +46,7 @@ If you mostly look up emails by name and company, and you share the account with
 ```graphic
 kind: rows
 # Start with what's missing
+Hunter can't find many of your people | {fullenrich.com} FullEnrich | Checks 20+ sources in turn
 Too many uncertain emails | {anymailfinder.com} Anymail Finder | Charges only for verified results
 No phone numbers | {apollo.io} Apollo or {uplead.com} UpLead | Both include mobile numbers
 You want to work from LinkedIn | {skrapp.io} Skrapp or {getprospect.com} GetProspect | Read LinkedIn's rules first
@@ -54,7 +55,7 @@ You need warm-up and campaigns too | {snov.io} Snov.io | Unlimited seats, like H
 You check as many emails as you find | {tomba.io} Tomba | Verifications are counted separately
 ```
 
-## 8 best Hunter alternatives in 2027
+## 14 best Hunter alternatives in 2027
 
 Prices are for monthly billing unless the table says otherwise:
 
@@ -65,8 +66,14 @@ Anymail Finder | anymailfinder.com | Credit back when a verified email bounces |
 Snov.io | snov.io | Warm-up and a simple CRM | [$0, then $49](https://snov.io/pricing) | Running campaigns as a team
 Apollo | apollo.io | Phone numbers and a dialer | [$0, then $49/seat, billed yearly](https://www.apollo.io/pricing) | Email and calls together
 Tomba | tomba.io | Excel, Airtable and a separate check allowance | [$0, then $49](https://tomba.io/pricing) | The closest like-for-like swap
+Voila Norbert | voilanorbert.com | Rollover and pay-as-you-go list checks | [$49](https://www.voilanorbert.com/pricing/) | Quick lookups by name
 GetProspect | getprospect.com | A LinkedIn extension and cheap phone numbers | [$0, then $49](https://getprospect.com/pricing) | Bigger teams that prospect lightly
-Skrapp | skrapp.io | LinkedIn and Sales Navigator pages | [$0, then $39](https://skrapp.io/pricing) | The lowest paid price
+Prospeo | prospeo.io | Filters for finding new people | [$0, then $49/user](https://prospeo.io/pricing) | One person building lists
+Dropcontact | dropcontact.com | Finds emails without a contact database | [€29](https://www.dropcontact.com/pricing) | European teams
+FullEnrich | fullenrich.com | Checks 20+ sources for each person | [$29](https://fullenrich.com/pricing) | People Hunter can't find
+Skrapp | skrapp.io | LinkedIn and Sales Navigator pages | [$0, then $39](https://skrapp.io/pricing) | LinkedIn lookups on a small budget
+Lusha | lusha.com | Phone numbers with a last-updated date | [$0, then $49.90](https://www.lusha.com/pricing/) | Regular calling
+Wiza | wiza.co | Unlimited single lookups on a yearly plan | [$0, then $49](https://wiza.co/pricing) | One person working from LinkedIn
 UpLead | uplead.com | An email and mobile number in one credit | [$99, or $74 billed yearly](https://www.uplead.com/pricing) | One person building careful lists
 ```
 
@@ -242,7 +249,41 @@ Here are Tomba's main features:
 
 Tomba is the simplest move for a team that likes Hunter and has outgrown the credits. If your problem is what happens after the lookup, it won't change much.
 
-### 6. GetProspect
+### 6. Voila Norbert
+
+- **Best for:** People who look up named contacts and want very little to learn
+- **Pricing:** Valet is $49 a month for up to 1,000 leads, and Butler is $99 for up to 5,000. You get 50 free credits to try it
+
+[Voila Norbert](https://www.voilanorbert.com/) is an email finder that needs a person's name and their company's website. That's how many people use Hunter too, so there isn't much to get used to.
+
+It has a database, and says that most of the time it runs a new search to keep results fresh. Every address comes with a certainty score. When a mail server won't allow a full check, you'll see an orange dot beside it.
+
+List cleaning is a separate service that you pay for as you go. At $0.003 an email, checking 1,000 old addresses costs $3. On Hunter, the same job takes 500 of your monthly credits.
+
+Here are Voila Norbert's main features:
+
+- **Email finder:** by name and company website, one at a time or from a file
+- **Certainty score:** shows how sure it is about each address
+- **Email verification:** pay as you go, with a $2 minimum
+- **Chrome extension and Google Sheets add-on:** look people up where you already work
+- **API:** included in the finder plans
+- **Email sequences:** a separate subscription, from $19 a user
+
+**Pros**
+
+- **Any number of teammates:** Every finder plan includes them, as Hunter's do.
+- **You pay for results:** A search that finds nothing is free, and support refunds credits for addresses that bounce.
+- **Credits roll over:** This fixes the reset date that people dislike at Hunter.
+
+**Cons**
+
+- **Half the lookups at the same price:** $49 covers 1,000 leads here and 2,000 emails at Hunter.
+- **You need a name first:** It isn't designed for searching by job title or industry.
+- **CRM links go through Zapier:** You may need a Zapier plan to send contacts across.
+
+Voila Norbert suits a small team with a list of names and an irregular schedule. It costs $49 a month in total, however many of you use it. If you use all your Hunter credits every month, you'd get less for the same money.
+
+### 7. GetProspect
 
 - **Best for:** Teams of several people who each look up a few contacts
 - **Pricing:** Free for 50 emails a month. Starter is $49 a month and Growth is $99
@@ -273,14 +314,113 @@ Here are GetProspect's main features:
 
 GetProspect is a good home for a team that wants Hunter's shared pricing and a few phone numbers. If you don't use LinkedIn, there's less reason to change.
 
-### 7. Skrapp
+### 8. Prospeo
+
+- **Best for:** Salespeople who want to search by filters and only sometimes need a mobile number
+- **Pricing:** Free for 100 credits a month. Starter is $49 a user a month for 2,000 credits, and Growth is $99 for 5,000
+
+[Prospeo](https://prospeo.io/) is a B2B contact database with an email finder and a Chrome extension. With Hunter, you often start from a company you've already chosen. Prospeo lets you describe the buyer first, by job title, company size, technology or recent job posts, and builds the list from that.
+
+A verified work email costs one credit. A mobile number costs ten, so 2,000 credits could get you 1,500 emails and 50 mobiles.
+
+Here are Prospeo's main features:
+
+- **People and company search:** 28 filters on the free plan and 32 on Starter
+- **Email and mobile finder:** both use the same credits
+- **File enrichment:** upload a list and fill in the missing details, from Starter
+- **Chrome extension:** saves contacts while you browse
+- **HubSpot and Salesforce connections:** from Growth
+- **Job change tracking:** from Growth
+- **MCP server:** lets AI assistants use your account
+
+**Pros**
+
+- **Twice Hunter's free credits:** 100 a month is enough for a fair trial.
+- **The same credits for the same price:** One person gets 2,000 for $49 on either tool.
+- **Mobiles are included in the plan:** You don't have to top up another balance.
+
+**Cons**
+
+- **Each user pays:** Three people on Starter cost $147 a month, and Hunter charges $49 for the whole team.
+- **Credits don't roll over:** They reset at each renewal.
+- **CRM sync costs more:** HubSpot and Salesforce need the $99 plan.
+
+Prospeo is a good match for one salesperson who has outgrown looking up names one at a time. That person pays $49 a month. With three or more people sharing a few hundred lookups, stay with Hunter or look at GetProspect.
+
+### 9. Dropcontact
+
+- **Best for:** European teams that care about how contact data is collected
+- **Pricing:** Starter is €29 a month for 500 credits, €59 for 1,500 and €79 for 4,000. You get 50 free credits
+
+[Dropcontact](https://www.dropcontact.com/) is an email finder and data cleaning tool from France. It doesn't keep a database of people. You give it a name and a company, and its own software works out the address and checks it on the spot.
+
+That's useful if your company has to answer questions about GDPR, the European privacy law. Dropcontact says it doesn't store or resell personal data. You're still responsible for how you use an address, so ask a legal adviser if you're unsure.
+
+It's also a tidy way to repair a list. Upload a file, and it can fix the order of names, correct spelling and add company details along with the emails.
+
+Here are Dropcontact's main features:
+
+- **Email finder:** one at a time, from a file, or in Google Sheets
+- **Built-in checking:** includes addresses at companies that accept every email
+- **Name and format clean-up:** done during the same upload
+- **LinkedIn page and company details:** on the Growth plan
+- **Job change detection:** also on Growth
+- **HubSpot and Pipedrive clean-up:** sold separately, with a custom price
+
+**Pros**
+
+- **A clear privacy story:** You can explain where an address came from without pointing to a large database.
+- **Nothing found, nothing charged:** The credit goes back to you.
+- **A lower starting price than Hunter:** €29 is enough for 500 emails.
+
+**Cons**
+
+- **You can't search for new people:** You bring the names, and it finds the addresses.
+- **Mobile numbers aren't in the finder plans:** They're part of the separate CRM product.
+- **Credits carry over on Growth only:** That plan starts at €35 a month.
+
+Dropcontact is worth a look if privacy questions are the reason you're leaving Hunter, or if your list needs cleaning. For 1,500 emails you'd pay €59 a month. If you still need to find out who works at a company, Hunter's domain search does more for you.
+
+### 10. FullEnrich
+
+- **Best for:** Lists where Hunter comes back empty too often
+- **Pricing:** From $29 a month for 500 credits. 1,000 credits are $55, or $49 a month billed yearly
+
+[FullEnrich](https://fullenrich.com/) is an enrichment tool that looks for each contact with more than 20 data companies. If the first one has no answer, it asks the next. This is called **waterfall enrichment**, and it helps because every provider is missing different people.
+
+You can upload a spreadsheet of names and companies that Hunter couldn't complete, and get back a second attempt. Work emails cost one credit and mobiles cost ten. If nothing is found, you don't pay.
+
+Here are FullEnrich's main features:
+
+- **Emails and mobiles:** from 20+ sources, chosen by where the person is
+- **Three checks on each email:** all of them have to agree
+- **Mobile checks:** dead lines are removed, and landlines are free
+- **People and company search:** with 30+ filters
+- **Bulk upload:** from CSV or Excel
+- **HubSpot sync, API and MCP:** connect it to the tools you have
+
+**Pros**
+
+- **Useful alongside Hunter:** You can send it only the names that Hunter missed.
+- **Unlimited users:** The whole team shares one plan.
+- **Credits last longer:** They carry over for three months, or 12 on a yearly plan.
+
+**Cons**
+
+- **More expensive for each email:** 1,000 cost $55, and Hunter includes 2,000 for $49.
+- **Mobiles use credits quickly:** The $29 plan covers 50 numbers if you buy nothing else.
+- **It doesn't send emails:** You'd keep a separate tool for sequences.
+
+FullEnrich makes the most sense as a second source, or as your main one if your buyers are hard to find. A team can start at $29 a month. If Hunter already finds most of the people on your list, the extra searching won't add much.
+
+### 11. Skrapp
 
 - **Best for:** One or two people who prospect from LinkedIn on a small budget
 - **Pricing:** Free for 50 credits. Professional lists at $39 a month for 2,000 credits and 2 users, and $99 for 5,000 credits and 5 users
 
 [Skrapp](https://skrapp.io/) is an email finder that works from LinkedIn, Sales Navigator and company websites. It covers the place where Hunter's extension doesn't go. You open a profile, and a sidebar shows the work email and how sure Skrapp is about it.
 
-It lists the same 2,000 monthly credits as Hunter's Starter for $10 less. There's a New Year discount on top until January 7, so check whether the price you see is the one you'll pay later.
+It lists the same 2,000 monthly credits as Hunter's Starter for $10 less. Skrapp runs sales from time to time, so check whether the price you see is the one you'll pay later.
 
 Here are Skrapp's main features:
 
@@ -304,7 +444,73 @@ Here are Skrapp's main features:
 
 Skrapp works if LinkedIn is your main source and you're careful with it. LinkedIn may restrict accounts that use unauthorized extensions, which is the reason Hunter stays away.
 
-### 8. UpLead
+### 12. Lusha
+
+- **Best for:** Teams that call prospects and want to see how fresh a number is
+- **Pricing:** Free for 40 credits a month. Starter is $49.90 a month for 400 credits, and Pro starts at $69.90 for 600 credits and 2 users
+
+[Lusha](https://www.lusha.com/) is a B2B contact database with a browser extension that shows emails and phone numbers. It lists 515 million contacts. Each email has a confidence score, and every email and number shows the date it was last updated.
+
+That date is useful before you call. A number refreshed last month deserves a try before one that hasn't been checked in two years.
+
+An email costs one credit and a phone number costs five. On Starter, that's up to 80 phone numbers, or 400 emails, or a mix of both.
+
+Here are Lusha's main features:
+
+- **Contact and company search:** with emails, phone numbers and company details
+- **Browser extension:** shows contacts on LinkedIn and company websites
+- **Buying signals:** job changes, funding and hiring
+- **Email sequences:** on every plan
+- **CRM export:** HubSpot, Salesforce and others
+- **MCP connection:** use the data from Claude or ChatGPT
+
+**Pros**
+
+- **Phone numbers are a main feature:** Hunter only has the ones that are public.
+- **You can judge each result:** The score and date come with it.
+- **A free plan with everything in one balance:** You can try emails and calls before paying.
+
+**Cons**
+
+- **Far fewer emails for the money:** 400 for $49.90, against 2,000 for $49 at Hunter.
+- **Exporting to a CRM costs credits as well:** It's one for each contact.
+- **Extra people add up:** Pro includes two, and a third is $49.90 a month.
+
+Choose Lusha if calling is a regular part of your week. One person pays $49.90 a month on Starter. For an email-only team, it's an expensive way to replace Hunter.
+
+### 13. Wiza
+
+- **Best for:** One person who builds lists from LinkedIn and wants emails with no monthly count
+- **Pricing:** Free for 20 emails and 5 phone numbers a month. Starter is $49 a month. Email with unlimited single lookups is $83 a month, billed as $990 a year
+
+[Wiza](https://wiza.co/) is a prospecting tool that finds work emails and mobile numbers, and it checks them when you ask. Its browser panel, Wiza Anywhere, shows a person's details while you're on their LinkedIn profile. You can also build lists inside Wiza from its own search.
+
+The yearly plan is the interesting one here. It lets you reveal as many emails as you want one by one, and gives you 2,500 exports a month. If Hunter's credits run out before the month does, that takes away the counting.
+
+Here are Wiza's main features:
+
+- **Contact search and lists:** filter by role, company and location
+- **Browser panel:** emails and phone numbers beside a profile
+- **Email checking:** done at the moment you request it
+- **Wrong number reports:** it looks for a replacement if a number is bad
+- **CRM enrichment:** fills in and refreshes your records
+- **Connections:** Salesforce, HubSpot, Outreach and others
+
+**Pros**
+
+- **Uncertain emails are free:** You only use a credit when the address is valid.
+- **Phone numbers are available on every plan:** Extra ones cost $0.35 each on monthly billing.
+- **No monthly limit on single lookups:** This applies to the yearly Email plan.
+
+**Cons**
+
+- **Starter is small:** $49 a month covers 100 emails and 100 phone numbers.
+- **The best plan is billed yearly:** You'd pay $990 at the start.
+- **Priced for each user:** Three or more people need a custom quote.
+
+Wiza is a reasonable choice for one busy salesperson who'll use it daily and can commit to a year at $990. Read LinkedIn's rules before you use its browser panel there. If you only need a few hundred emails a month, Hunter or Skrapp costs much less.
+
+### 14. UpLead
 
 - **Best for:** One person who wants an email and a mobile number for each lead
 - **Pricing:** Essentials is $99 a month for 170 credits, or $74 a month billed yearly for 2,040 credits a year
@@ -343,7 +549,7 @@ Here's the smallest plan elsewhere that covers the same work:
 
 ![Monthly price for a team of three: Hunter Starter $49, Tomba Basic $49, Anymail Finder $89, Skrapp Professional $99, Snov.io Pro $119, Apollo Basic $195, Omniscient $213](/assets/blog/hunter-alternatives/team-of-three.svg "1,500 emails found and 1,000 checked, billed monthly")
 
-For Apollo and Omniscient, the figure is for three seats and covers finding the 1,500 emails. Ask each of them how they'd handle checking a list from somewhere else. GetProspect and UpLead aren't shown, because GetProspect's allowance needs confirming and UpLead needs a quote for three people.
+For Apollo and Omniscient, the figure is for three seats and covers finding the 1,500 emails. Ask each of them how they'd handle checking a list from somewhere else. The chart keeps to seven tools. Wiza and UpLead need a quote for three people, Dropcontact charges in euros, and GetProspect's allowance needs confirming. The others count users, phone numbers or checks in ways that are harder to line up, so price them for your own list.
 
 The chart gives an honest answer: if this is all the team does, Hunter is hard to beat. The higher prices only make sense when they replace something else. Omniscient's $213 includes a CRM and unlimited campaigns, and Apollo's $195 includes a dialer. Add up everything you pay for today, and compare that total.
 
@@ -365,11 +571,15 @@ It's normal for this to feel slow in the first week. Running both tools for one 
 ## Which Hunter alternative should you choose?
 
 - **You want fewer bounces:** Anymail Finder.
+- **Hunter misses too many people:** FullEnrich, which you can also use beside Hunter.
+- **You look up names now and then:** Voila Norbert, because its credits roll over.
+- **You want to search by filters on your own:** Prospeo.
+- **You're in Europe and get asked about privacy:** Dropcontact.
 - **You want warm-up and campaigns included:** Snov.io.
-- **You need phone numbers:** Apollo for a team that calls often, UpLead for a short list of valuable leads, or GetProspect for a few numbers a month.
+- **You need phone numbers:** Apollo or Lusha for a team that calls often, UpLead for a short list of valuable leads, or GetProspect for a few numbers a month.
 - **You want leads, emails and deals in one place:** Omniscient.
 - **You like Hunter and verify a lot:** Tomba.
-- **You work from LinkedIn:** Skrapp for one or two people, or GetProspect for more.
+- **You work from LinkedIn:** Skrapp for one or two people, GetProspect for more, or Wiza for one person who looks people up all day.
 - **You look up emails by name and share the account:** Stay with Hunter.
 
 Before you decide, look at last month's work and ask what slowed you down. If it was finding addresses, pick a finder. If it was remembering who said what, a CRM will help you more. Either way, a free plan or trial and 50 real leads will show you the answer.
@@ -380,11 +590,11 @@ If you're comparing the sales tools around it too, [the best sales tools](/blog/
 Q: What is the best Hunter.io alternative?
 A: It depends on what you're missing. Omniscient adds outreach and a CRM to the contacts, Tomba is the most similar, Anymail Finder is best for avoiding bounces, and Apollo adds phone numbers.
 Q: Is there a free alternative to Hunter?
-A: Yes. Snov.io, GetProspect and Skrapp each have a free plan with 50 credits or emails, the same number as Hunter. Apollo's gives you 900 credits over a year, and Tomba's has 25 searches a month.
+A: Yes. Snov.io, GetProspect and Skrapp each have a free plan with 50 credits or emails, the same number as Hunter. Prospeo's has 100. Apollo's gives you 900 credits over a year, and Tomba's has 25 searches a month.
 Q: Which Hunter alternative works with LinkedIn?
-A: Skrapp, GetProspect, Snov.io, UpLead and Omniscient all have an extension that works with LinkedIn profiles. LinkedIn doesn't permit unauthorized extensions that copy data or automate activity, so read its help page and go slowly if you use one.
+A: Skrapp, GetProspect, Snov.io, Lusha, Wiza, UpLead and Omniscient all have an extension that works with LinkedIn profiles. LinkedIn doesn't permit unauthorized extensions that copy data or automate activity, so read its help page and go slowly if you use one.
 Q: Does Hunter have phone numbers?
-A: Only some. Hunter shows a phone number when one is publicly available and says that coverage is limited. Apollo, UpLead and GetProspect are better choices if you call people.
+A: Only some. Hunter shows a phone number when one is publicly available and says that coverage is limited. Apollo, Lusha, UpLead and GetProspect are better choices if you call people.
 Q: What happens to my Hunter leads after cancelling?
 A: Export them first. Hunter lets you download your saved leads as a CSV file, with emails, verification status and tags. It's safest to do that before your plan ends.
 ```

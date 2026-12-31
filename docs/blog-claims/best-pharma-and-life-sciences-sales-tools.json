@@ -1,0 +1,168 @@
+{
+ "evidence_scope": "Vendor sites, NIH RePORTER API, eCFR, tryomniscient.com/pricing",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of 808 million (more than 800 million) professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom objects and fields, lists, fit scores, workflows, one timeline, Chrome extension, meeting briefs, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, event booking, document sharing portal or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "free",
+   "claim": "BioPharmGuy browsing, NIH RePORTER and a Scientist.com supplier profile each cost $0",
+   "status": "supported",
+   "evidence": "https://biopharmguy.com/, https://reporter.nih.gov/ and https://www.scientist.com/suppliers (read December 31, 2026)"
+  },
+  {
+   "id": "count",
+   "claim": "The list has 12 tools: 1 to 6 for selling to life science companies, 7 to 12 for field teams",
+   "status": "math",
+   "evidence": "12 numbered reviews"
+  },
+  {
+   "id": "zymewire",
+   "claim": "Zymewire: signals on funding, clinical progress and licensing; planned studies from pitch decks, earnings calls and conference talks, ahead of public registries; 150+ data points; verified emails and phones for clinical operations, CMC and manufacturing; CRM view; Zoudini Salesforce sync; free trial by request, no public price",
+   "status": "supported",
+   "evidence": "https://welcome.zymewire.com/ and https://welcome.zymewire.com/solutions (read December 31, 2026)"
+  },
+  {
+   "id": "bpg",
+   "claim": "BioPharmGuy: 15,353 companies (more than 15,000), free directory; $249 minimum order; basic info $0.49, direct emails $0.83, lead drug clinical stage $0.41 a company; up to two contacts a company, roughly half CEO or president, no emails for companies with 5,000+ staff; update packages; premium listings; verification dates published",
+   "status": "supported",
+   "evidence": "https://biopharmguy.com/database.php, https://biopharmguy.com/database-faq.php and https://biopharmguy.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "bpg-300",
+   "claim": "300 companies at $1.73 cost $519",
+   "status": "math",
+   "evidence": "$0.49 + $0.83 + $0.41 = $1.73; 300 x $1.73 = $519"
+  },
+  {
+   "id": "nih",
+   "claim": "NIH RePORTER: free public search of NIH-funded projects by text, investigator, organization, state, year and activity code; award amounts; API and bulk downloads",
+   "status": "supported",
+   "evidence": "https://reporter.nih.gov/ (read December 31, 2026)"
+  },
+  {
+   "id": "nih-counts",
+   "claim": "Fiscal year 2026 projects with activity codes R43 and R44: California 247, Massachusetts 124 at 99 organizations, North Carolina 65, New York 65, Pennsylvania 53, Texas 53, Maryland 42, Washington 40",
+   "status": "supported",
+   "evidence": "https://api.reporter.nih.gov/v2/projects/search (official API, queried December 31, 2026; read December 31, 2026)"
+  },
+  {
+   "id": "scientist",
+   "claim": "Scientist.com: 130+ (more than 130) biopharma companies; free for suppliers to create a profile, list and receive requests, success-based model; one pre-negotiated agreement; qualifications completed once; SciPay 3%, 2.5% or 2%; CRM connection",
+   "status": "supported",
+   "evidence": "https://www.scientist.com/suppliers (read December 31, 2026)"
+  },
+  {
+   "id": "inpart",
+   "claim": "Inpart: partnering platform, campaigns, 23,000 registered members, 6,500+ companies and 2,000+ universities and institutes, AI search with sources; demo by request, no price shown",
+   "status": "supported",
+   "evidence": "https://www.inpart.io/ and https://www.inpart.io/network (read December 31, 2026)"
+  },
+  {
+   "id": "veeva",
+   "claim": "Veeva Vault CRM suite: Vault CRM with agentic capabilities, Approved Email, Engage, Campaign Manager, Events Management, Align, Territory Designer, Network MDM; 14 of top 20 biopharma select Vault CRM; contact sales",
+   "status": "supported",
+   "evidence": "https://www.veeva.com/products/crm-suite/ (read December 31, 2026)"
+  },
+  {
+   "id": "sflsc",
+   "claim": "Salesforce Life Sciences Cloud: Core $350, Advanced $525 a user a month billed annually; Life Sciences Cloud for Customer Engagement $150 a user a month; Agentforce for Life Sciences available for purchase on Core and Advanced; clinical, medical, commercial and patient services; mobile app for field reps",
+   "status": "supported",
+   "evidence": "https://www.salesforce.com/life-sciences/cloud/pricing/ and https://www.salesforce.com/life-sciences/cloud/ (read December 31, 2026)"
+  },
+  {
+   "id": "sf-math",
+   "claim": "Core with Customer Engagement is $500 a rep; 20 reps cost $10,000 a month",
+   "status": "math",
+   "evidence": "$350 + $150 = $500; 20 x $500 = $10,000"
+  },
+  {
+   "id": "h1",
+   "claim": "H1 Prescriber Universe: HCP profiles with demographics, affiliations, payments, claims, publications, congresses, prescribing trends and referrals; web and mobile app; data streams; request a demo",
+   "status": "supported",
+   "evidence": "https://h1.com/commercial/prescriber-universe/ and https://h1.com/solutions/ (read December 31, 2026)"
+  },
+  {
+   "id": "odaia",
+   "claim": "ODAIA: Field Intelligence, Marketing Intelligence, Opportunity Analysis, Advisor in early access, CRM integrations including Veeva Vault CRM; discovery call, no public price",
+   "status": "supported",
+   "evidence": "https://www.odaia.ai/ and https://www.odaia.ai/resource-hub (read December 31, 2026)"
+  },
+  {
+   "id": "pitcher",
+   "claim": "Pitcher for pharma: approved content, automatic retirement, offline CRM integration, sample management, consent capture, WhatsApp and SMS logged in CRM, next best action, analytics, AI roleplay; five-minute HCP windows; request demo",
+   "status": "supported",
+   "evidence": "https://pitcher.com/industries/pharma/ and https://pitcher.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "quantified",
+   "claim": "Quantified: AI Roleplay in Base and Standard packages, unlimited practice, Compliance AI flags off-label language, self-authoring, Field AI, support included, price by request",
+   "status": "supported",
+   "evidence": "https://www.quantified.ai/pricing and https://www.quantified.ai/ (read December 31, 2026)"
+  },
+  {
+   "id": "samples",
+   "claim": "A written, signed request before a representative delivers a drug sample, and a signed receipt",
+   "status": "supported",
+   "evidence": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-203/subpart-D/section-203.31 (text read through the eCFR API)"
+  },
+  {
+   "id": "balance",
+   "claim": "A prescription drug ad is misleading if it lacks fair balance between side effects and effectiveness",
+   "status": "supported",
+   "evidence": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-202/section-202.1 (text read through the eCFR API)"
+  },
+  {
+   "id": "sunshine",
+   "claim": "Applicable manufacturers report payments and transfers of value to covered recipients",
+   "status": "supported",
+   "evidence": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-A/part-403/subpart-I/section-403.904 (read December 31, 2026, in facts-best-medical-device-and-medical-sales-tools.md)"
+  },
+  {
+   "id": "team",
+   "claim": "5 Omniscient seats cost $295 a month billed yearly",
+   "status": "math",
+   "evidence": "5 x $59 = $295"
+  },
+  {
+   "id": "grant-plan",
+   "claim": "40 of 99 organizations fit, 2 people each is 80, 10 calls, 3 projects at $30,000 is $90,000",
+   "status": "example",
+   "evidence": "Worded as 'perhaps' and 'if'; 40 x 2 = 80; 3 x $30,000 = $90,000"
+  },
+  {
+   "id": "samples-sizes",
+   "claim": "A 14-person biotech, 10 to 100 staff, 40 companies, six reps, a few hundred doctors, a sample email about three programs in four weeks",
+   "status": "example",
+   "evidence": "Sample sizes used to describe fit"
+  }
+ ]
+}

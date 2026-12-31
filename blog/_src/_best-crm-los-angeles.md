@@ -1,19 +1,19 @@
 ---
-title: "8 Best CRMs for Los Angeles Businesses in 2027"
+title: "12 Best CRMs for Los Angeles Businesses in 2027"
 slug: best-crm-los-angeles
 target_keyword: "crm los angeles"
-meta_description: "Compare 8 CRMs for Los Angeles businesses, from post houses in Burbank to brands on Fairfax. See which fits your trade and what a team of five would pay."
+meta_description: "Compare 12 CRMs for Los Angeles businesses, from post houses in Burbank to brands on Fairfax. See which fits your trade and what a team of five would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for Los Angeles businesses, matched to the kind of work you do, with what a team of five pays."
+updated: 2026-12-31
+summary: "The 12 best CRMs for Los Angeles businesses, matched to the kind of work you do, with what a team of five pays."
 ---
 
-# 8 Best CRMs for Los Angeles Businesses in 2027
+# 12 Best CRMs for Los Angeles Businesses in 2027
 
 A trailer editor in Burbank and a solar company in Van Nuys both need a CRM, and they need very different ones. The best choice for your Los Angeles business depends on how customers reach you, how your work comes in and how many people will use it.
 
-This guide matches 8 CRMs to the kinds of businesses you'll find across LA. Each review covers the main features, the pros and cons, and the monthly price for a team of five. At the end, there's a simple way to plan sales visits by area so you spend less time in traffic.
+This guide matches 12 CRMs to the kinds of businesses you'll find across LA. Each review covers the main features, the pros and cons, and the monthly price for a team of five. At the end, there's a simple way to plan sales visits by area so you spend less time in traffic.
 
 For a quick answer:
 
@@ -44,12 +44,16 @@ Brands and shops, Fairfax | [= Kommo] | Customers send you messages
 Agencies and studios, Culver City | [= Omniscient] | You need a steady flow of new clients
 Startups, Santa Monica | [= Attio] | The way you sell is still changing
 Solar and remodeling, the Valley | [= Close] | You win jobs on the phone
+Real estate, Silver Lake to Long Beach | [= Follow Up Boss] | New buyers need an agent quickly
+Photographers and planners | [= HoneyBook] | Clients sign and pay a deposit
+Landscaping and cleaning crews | [= Jobber] | Your day is made up of visits
+Events and design, Downtown | [= monday CRM] | You plan the work after you win it
 Import and wholesale, Vernon | [= Pipedrive] | Every order goes through the same stages
 Family businesses, anywhere | [= Less Annoying CRM] | It's simple enough for everyone to use
 Clinics, gyms and schools | [= HubSpot] | You pay for ads and want to know what they bring in
 ```
 
-## 8 best CRMs for Los Angeles businesses in 2027
+## 12 best CRMs for Los Angeles businesses in 2027
 
 Here are the best CRMs for LA businesses, with the monthly price for a team of five:
 
@@ -60,12 +64,16 @@ Kommo | kommo.com | Brands, shops | [$125](https://www.kommo.com/pricing/) | Sel
 Omniscient | tryomniscient.com | Agencies, studios | [$295](/pricing/) | Finding new clients
 Attio | attio.com | Startups | [$180](https://attio.com/pricing) | Sales that keep changing
 Close | close.com | Solar, remodeling | [$175 plus calls](https://www.close.com/pricing) | Calling
+Follow Up Boss | followupboss.com | Real estate | [$290 plus tax](https://www.followupboss.com/pricing) | Sharing out home buyers
 Pipedrive | pipedrive.com | Import, wholesale | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Orders in stages
+HoneyBook | honeybook.com | Photographers, planners | [$109](https://www.honeybook.com/pricing) | Contracts and deposits
+Jobber | getjobber.com | Landscaping, cleaning | [About $145](https://www.getjobber.com/pricing/) | Visits and crews
+monday CRM | monday.com | Events, design | [$60](https://monday.com/crm/pricing) | Projects after the sale
 Less Annoying CRM | lessannoyingcrm.com | Family businesses | [$75](https://www.lessannoyingcrm.com/pricing) | Keeping it simple
 HubSpot | hubspot.com | Clinics, gyms | [$100](https://www.hubspot.com/products/sales) | Ads and forms
 ```
 
-![Monthly price for a team of five in Los Angeles: Less Annoying CRM $75, HubSpot $100, Copper $115, Kommo $125, Close $175, Attio $180, Omniscient $295](/assets/blog/best-crm-los-angeles/team-of-five.svg)
+![Monthly price for a team of five in Los Angeles: monday CRM $60, Less Annoying CRM $75, HubSpot $100, HoneyBook $109, Copper $115, Kommo $125, Jobber $145, Close $175, Attio $180, Follow Up Boss $290, Omniscient $295](/assets/blog/best-crm-los-angeles/team-of-five.svg)
 
 These are the lowest plans that hold five people, billed yearly wherever that's an option. Several tools keep important features for a higher plan, and each review says where that applies.
 
@@ -196,7 +204,7 @@ Here are Omniscient's main features:
 - **The highest price in the chart:** There's one plan at $59 a seat, which is a lot if you only need shared client records.
 - **Business contacts only:** It finds people at companies, so it won't reach shoppers or homeowners.
 
-Omniscient is a good investment for an agency or studio with uneven months. Five people pay $295 a month, the same as Copper Professional. If your customers are consumers, one of the other seven will serve you better.
+Omniscient is a good investment for an agency or studio with uneven months. Five people pay $295 a month, the same as Copper Professional. If your customers are consumers, one of the other tools here will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-los-angeles&start=crm
@@ -272,7 +280,44 @@ Here are Close's main features:
 
 Close is the right choice for a team that spends its day on calls. Five people start at $175 a month on Essentials, plus call charges, or $495 on Growth. If most of your customers prefer to message you, compare Kommo.
 
-### 6. Pipedrive
+### 6. Follow Up Boss
+
+- **Best for:** Real estate agents and teams
+- **Pricing:** Grow is $58 per user a month, billed yearly, plus tax. Calling is another $33 per user
+
+Follow Up Boss is a CRM made for real estate agents. It collects inquiries from more than 200 sources, including listing sites and your own website, and puts each buyer or seller in one contact list.
+
+For an LA team, sharing out those leads is the most useful part. Say one agent covers Silver Lake and another covers Long Beach. You can take turns, or let the first person who's free claim a new inquiry. Larger plans can also assign leads by price or ZIP code.
+
+Buying a home can take a year or more, so the follow-up plans matter as well. You decide when a contact should get an email or a call reminder, and the CRM keeps the schedule.
+
+Here are Follow Up Boss's main features:
+
+- **Lead collection:** from over 200 sources, on every plan
+- **Lead sharing:** take turns or let the first agent claim a lead
+- **Action Plans:** scheduled follow-ups for each type of client
+- **Smart Lists:** show each agent who to contact today
+- **Email and calendar sync:** on every plan
+- **Deal tracking:** follow a sale from offer to closing
+- **Reports:** see how each agent and lead source performs
+- **Calling and texting:** an add-on for Grow, included with Pro
+- **Mobile app:** for work between showings
+
+**Pros**
+
+- **Made for one trade:** You won't have to rename "deals" and "companies" to fit home sales.
+- **New leads reach an agent quickly:** The sharing rules decide who gets each one.
+- **Support every day:** Phone and email help is available seven days a week on all plans.
+
+**Cons**
+
+- **Calling adds up:** With it, each Grow user costs $91 a month before tax.
+- **A big step to Pro:** It's $416 a month, billed yearly, and includes 10 users.
+- **Only for property sales:** Other LA businesses won't have a use for most of it.
+
+Follow Up Boss is the first tool to try if you sell or rent homes. Five agents pay $290 a month on Grow, or $455 with calling. A solo agent with a small list of past clients could begin with Less Annoying CRM for $15.
+
+### 7. Pipedrive
 
 - **Best for:** Importers and wholesalers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -310,7 +355,113 @@ Here are Pipedrive's main features:
 
 Pipedrive is a dependable option for sales with clear, repeated steps. Check the price of five seats on Growth, since that's where email sync starts. Shops that sell one item at a time through chat should look at Kommo.
 
-### 7. Less Annoying CRM
+### 8. HoneyBook
+
+- **Best for:** Photographers, event planners, and other creative freelancers
+- **Pricing:** Starter is $30, Essentials is $49 and Premium is $109 a month, all billed yearly
+
+HoneyBook is a client management platform for small service businesses. It covers the path from an inquiry to the final payment. A couple fills in your form, you send a proposal with a contract and an invoice, and they can sign and pay in the same place.
+
+That suits a wedding photographer or party planner who handles the whole business alone. You can see which bookings are waiting for a signature and which still owe a deposit. The client gets a page with their files and dates, so there are fewer emails asking for another copy.
+
+Here are HoneyBook's main features:
+
+- **Unlimited clients and projects:** on every plan
+- **Proposals, contracts, and invoices:** on every plan
+- **Project pipeline:** track each booking from inquiry to delivery
+- **Client portal:** one page for a client's files and details
+- **Lead forms:** 2 on Starter, 10 on Essentials and unlimited on Premium
+- **Scheduler and automations:** from Essentials
+- **QuickBooks Online connection:** from Essentials
+- **AI drafts and meeting notes:** on every plan
+- **Mobile app:** check a booking while you're at an event
+
+**Pros**
+
+- **Booking and payment together:** A client can agree, sign and pay a deposit without switching tools.
+- **Priced for the business:** You pay per plan, which is good value if one or two people run it.
+- **Made for service work:** Its templates are written for photographers, planners and similar trades.
+
+**Cons**
+
+- **Card fees apply:** They start at 2.9% plus 25 cents for each payment, and bank transfers cost 1.5%.
+- **Bigger teams need Premium:** Essentials stops at two team members.
+- **Limited for selling to companies:** A long sale with several contacts at one client fits better in Attio or Copper.
+
+HoneyBook is a strong choice for a one or two-person creative business. A studio of five would need Premium at $109 a month. If you work with production companies on repeat jobs and don't take deposits, Copper is a better match.
+
+### 9. Jobber
+
+- **Best for:** Landscapers, cleaners, plumbers, and other home service crews
+- **Pricing:** Core is $29 a month for one user, billed yearly. Extra users are $29 a month each
+
+Jobber is software for running a home service business, with a client list, quotes, scheduling and invoices. It's less focused on winning new customers than the other tools here. Its strength is what happens after someone calls.
+
+A customer in Encino asks for a garden cleanup. You send a quote, they approve it online, and the visit goes on the calendar for a crew. After the work, you send the invoice from your phone.
+
+From Connect, Jobber can also plan the order of the day's visits. In a city where two short jobs can be an hour apart, a better route leaves time for another customer.
+
+Here are Jobber's main features:
+
+- **Client manager:** contact details, past jobs and invoices together
+- **Quotes and invoices:** on every plan
+- **Online booking:** customers choose a time themselves
+- **Scheduling:** assign visits to the right person
+- **Route planning:** from Connect
+- **Automatic reminders and quote follow-ups:** from Connect
+- **Two-way texting:** from Grow
+- **Job costing:** see what you made on each job, from Grow
+- **Mobile app:** for iPhone and Android, and in Spanish for some team roles
+
+**Pros**
+
+- **Runs the whole job:** The quote, visit and payment are linked to the same customer.
+- **Helps with travel:** Routes and location tools are useful for crews that cross the city.
+- **Clients can help themselves:** They approve quotes and pay invoices online.
+
+**Cons**
+
+- **The sales pipeline is an add-on:** You pay extra to see open quotes on a board.
+- **Core is basic:** Reminders and routes start on Connect, at $99 a month for one user.
+- **Crew size affects the plan:** Prices change with the number of users, so choose your team size on the pricing page.
+
+Jobber is the right tool if your day is made up of visits. Five people on Core pay about $145 a month with the extra users. If you sell large solar or roofing projects over the phone, Close gives your salespeople more help.
+
+### 10. monday CRM
+
+- **Best for:** Event, design, and marketing teams that manage projects after the sale
+- **Pricing:** Basic is $12 and Standard is $17 per seat a month, billed yearly, with a minimum of three seats
+
+monday CRM is a sales CRM built on monday.com's boards, which look like colorful spreadsheets that a team shares. Each row is a client or a job, and you choose the columns, such as event date, venue, budget and who's in charge.
+
+It's useful when selling and delivering are done by the same people. Say you produce brand events downtown. You can track the pitch on one board, then plan the venue, permits and suppliers on another. Everyone sees what's due without asking in a group chat.
+
+Here are monday CRM's main features:
+
+- **Pipelines you can change:** as many as you like, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard and 100,000 on Pro
+- **Free viewers:** people who only need to look don't need a seat
+- **Two-way email sync:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Quotes and invoices:** 20 a month on Basic and 50 on Standard
+- **Email sequences:** from Pro
+- **24/7 support:** on every plan
+
+**Pros**
+
+- **Sales and projects side by side:** The team that wins the work can plan it in the same system.
+- **Low starting price:** Five people pay $60 a month on Basic.
+- **Easy to read:** Colors and dates show which jobs need attention.
+
+**Cons**
+
+- **Basic is thin:** It has no email sync or automations, so most teams will want Standard.
+- **Follow-up emails cost more:** Sequences start on Pro, at $28 a seat.
+- **You design the boards:** Someone should agree on the columns before everyone adds their own.
+
+monday CRM is a good option for a team that struggles with handing work over after a sale. Five people pay $85 a month on Standard. If your work is mostly email with past clients, Copper needs less setup.
+
+### 11. Less Annoying CRM
 
 - **Best for:** Family businesses
 - **Pricing:** $15 per user a month, plus tax
@@ -343,9 +494,9 @@ Here are Less Annoying CRM's main features:
 - **No social messaging listed:** Its feature page doesn't mention Instagram or WhatsApp.
 - **Automatic follow-up emails aren't listed:** Its feature page describes reminders, so plan for a person to send each message.
 
-Less Annoying CRM is the easiest step up from a notebook or spreadsheet. Five people pay $75 a month before tax, the lowest price in the chart above. A business that depends on ads or automated emails will outgrow it, and should start with HubSpot.
+Less Annoying CRM is the easiest step up from a notebook or spreadsheet. Five people pay $75 a month before tax, one of the lowest prices in the chart above. A business that depends on ads or automated emails will outgrow it, and should start with HubSpot.
 
-### 8. HubSpot
+### 12. HubSpot
 
 - **Best for:** Clinics, gyms, and schools that advertise
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -418,6 +569,8 @@ A CRM only helps if people keep it up to date. These four steps make that more l
 Follow your customers. If they email you and your team uses Google, choose Copper. Kommo is best when they send messages, and Close is best when they pick up the phone.
 
 Family businesses will be comfortable with Less Annoying CRM, and startups should try Attio. Pipedrive handles orders with many steps. If you pay for ads, start with HubSpot's free plan.
+
+Some trades have a tool of their own. Real estate teams should try Follow Up Boss, photographers and planners should try HoneyBook, and crews that visit homes should try Jobber. For teams that plan events or design projects, monday CRM keeps the sale and the work together.
 
 For an agency or studio that needs more clients, [Omniscient](/) can build your first list during its free trial.
 

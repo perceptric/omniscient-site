@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Android in 2027"
+title: "14 Best CRMs for Android in 2027"
 slug: best-crm-for-android
 target_keyword: "crm for android"
-meta_description: "Compare 9 CRMs for Android phones. See which work offline, scan business cards and show who's calling, with fresh update dates and what five people pay."
+meta_description: "Compare 14 CRMs for Android phones. See which work offline, scan business cards and show who's calling, when each was updated and what five people pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Android phones, which ones work without a signal, and what a team of five pays."
+updated: 2026-12-31
+summary: "The 14 best CRMs for Android phones, which ones work without a signal, and what a team of five pays."
 ---
 
-# 9 Best CRMs for Android in 2027
+# 14 Best CRMs for Android in 2027
 
 If you use an Android phone for work and spend your day with customers, a good CRM app lets you check a promise, save a note or look up an address without waiting until you're back at a desk.
 
 Many CRMs have an Android app, but the apps differ a lot. Some only show your contacts, while others keep working without a signal, read business cards or tell you which customer is calling.
 
-This guide compares the 9 best CRMs for Android, using each app's Google Play page and the vendor's published prices from December 2026. You'll see what each app can do on the road, its main features, the pros and cons, and the cost for a team of five.
+This guide compares the 14 best CRMs for Android, using each app's Google Play page and the vendor's published prices from December 2026. You'll see what each app can do on the road, its main features, the pros and cons, and the cost for a team of five.
 
 ## What can these Android apps do?
 
@@ -34,9 +34,14 @@ App | No signal | Scan a card | Who's calling | Voice notes
 {freshsales.io} Freshsales | [+ Yes] | [= Not listed] | [= Not listed] | [= Not listed]
 {hubspot.com} HubSpot | [= Not listed] | [= Not listed] | [= Not listed] | [= Not listed]
 {salesflare.com} Salesflare | [= Not listed] | [+ Yes] | [= Not listed] | [= Not listed]
+{spotio.com} SPOTIO | [+ Yes] | [= Not listed] | [= Not listed] | [+ Yes]
+OnePageCRM | [= Not listed] | [= Not listed] | [= Not listed] | [+ Yes]
+{copper.com} Copper | [= Not listed] | [+ Yes] | [= Not listed] | [+ Yes]
+{kommo.com} Kommo | [= Not listed] | [+ Yes] | [= Not listed] | [= Not listed]
+{lessannoyingcrm.com} Less Annoying CRM | [= Not listed] | [= Not listed] | [~ Planned] | [= Not listed]
 ```
 
-"Not listed" only means the page doesn't mention the feature. HubSpot's page is three sentences long, for example, and Bigin lists a card scanner on its pricing page instead. If one of these matters to you, check it during the free trial.
+"Not listed" only means the page doesn't mention the feature. HubSpot's page is three sentences long, for example, and Bigin and OnePageCRM list a card scanner on their pricing pages instead. If one of these matters to you, check it during the free trial.
 
 ## What to look for in a CRM for Android
 
@@ -46,7 +51,7 @@ App | No signal | Scan a card | Who's calling | Voice notes
 - **Support for older phones:** Test the app on the oldest phone your team uses, because that's where problems tend to appear first.
 - **A good desktop version:** You'll still do the setup and reporting on a computer, so look at both.
 
-## 9 best CRMs for Android in 2027
+## 14 best CRMs for Android in 2027
 
 These are the best CRMs for Android, with the month each app was last updated:
 
@@ -56,16 +61,21 @@ Zoho CRM | zoho.com | December | [$70 on Standard](https://www.zoho.com/crm/zoho
 Pipedrive | pipedrive.com | December | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade fairs
 Omniscient | tryomniscient.com | No app | [$295](/pricing/) | Finding people to visit
 Bigin by Zoho CRM | zoho.com | December | [$35 on Express](https://www.bigin.com/pricing.html) | Widgets and watches
+SPOTIO | spotio.com | December | [Custom](https://spotio.com/plans/) | Door-to-door and territory sales
+OnePageCRM | onepagecrm.com | December | [$50](https://www.onepagecrm.com/crm-pricing/) | A clear list of follow-ups
 Nutshell | nutshell.com | November | [$65](https://www.nutshell.com/pricing) | Talking instead of typing
+Copper | copper.com | November | [$115](https://www.copper.com/pricing) | Teams on Google Workspace
 Capsule | capsulecrm.com | October | [$90](https://capsulecrm.com/pricing/) | Places with no signal
+Kommo | kommo.com | December | [$125](https://www.kommo.com/pricing/) | WhatsApp and Instagram chats
 Freshsales | freshsales.io | July | [$45](https://www.freshworks.com/crm/pricing/) | Offline work for less
 HubSpot | hubspot.com | December | [$100](https://www.hubspot.com/products/sales) | Offices that already use it
+Less Annoying CRM | lessannoyingcrm.com | December | [$75](https://www.lessannoyingcrm.com/pricing) | One plan and friendly support
 Salesflare | salesflare.com | October | [$145](https://salesflare.com/pricing) | Selling to companies
 ```
 
-![Monthly price for five people: Freshsales $45, Nutshell $65, Capsule $90, HubSpot $100, Salesflare $145, Omniscient $295](/assets/blog/best-crm-for-android/five-people.svg)
+![Monthly price for five people: Freshsales $45, OnePageCRM $50, Nutshell $65, Less Annoying CRM $75, Capsule $90, HubSpot $100, Copper $115, Kommo $125, Salesflare $145, Omniscient $295](/assets/blog/best-crm-for-android/five-people.svg)
 
-Zoho CRM and Bigin aren't in the chart. Five people pay $70 a month on Zoho CRM Standard, or $35 on Bigin Express.
+Three tools aren't in the chart besides Pipedrive. Five people pay $70 a month on Zoho CRM Standard or $35 on Bigin Express, and SPOTIO gives you a price after a demo.
 
 ### 1. Zoho CRM
 
@@ -228,7 +238,74 @@ Here are Bigin's main features:
 
 Bigin is a very good match for a small team that finds full CRMs too complex. If you later need more pipelines, automation or forecasting, Zoho CRM is the larger product from the same company.
 
-### 5. Nutshell
+### 5. SPOTIO
+
+- **Best for:** Reps who cover a territory or go door to door
+- **Pricing:** Custom pricing through sales. The [plans page](https://spotio.com/plans/) lists B2B, B2C and Custom plans without figures
+
+SPOTIO is a field sales app with a CRM, territory maps and route planning. You see your accounts and leads as pins, tap a business to pull in its contact details, and put your stops in a sensible order. Directions then open in Google Maps or Waze.
+
+The Android app can also prepare for poor coverage. "Download My Day" saves the day's stops to your phone, so you can carry on in a valley or a basement. After a visit, you say what happened and DASH, its AI assistant, fills in the record. You confirm the change before it's saved.
+
+Here are SPOTIO's main features:
+
+- **Territories:** draw areas on the map and assign them to reps
+- **Route planning:** several stops in an efficient order
+- **Visit tracking:** each visit is logged with its location
+- **DASH AI:** briefs before a visit, voice notes, and draft emails, on every plan
+- **Business search on the map:** contact details from Google Places
+- **CRM and ERP connections:** information goes both ways
+- **Calling, texting, and e-contracts:** paid add-ons
+
+**Pros**
+
+- **Made for work outdoors:** The map is the main screen, so planning a day feels natural.
+- **Offline days:** You can download what you need before you leave.
+- **Clear information for managers:** They can see which areas have been visited and which haven't.
+
+**Cons**
+
+- **A low rating on Google Play:** The app has 2.4 stars, so ask for a trial on your own phones.
+- **No public prices:** You need a demo before you can plan a budget.
+- **Location tracking needs a conversation:** Tell your team what's recorded and why before you switch it on.
+
+SPOTIO is worth a demo if you manage a team of reps with their own areas. For five people who visit a few customers a day, Zoho CRM has check-ins and offline access at a price you can see now.
+
+### 6. OnePageCRM
+
+- **Best for:** People who need to know who to contact next
+- **Pricing:** Professional is [$9.95 per user a month](https://www.onepagecrm.com/crm-pricing/) billed yearly, or $15 billed monthly
+
+OnePageCRM is a sales CRM that works like a to-do list. Every contact has a next action with a date, such as "call about the fence quote on Tuesday". When you open the app between two visits, the people who need you today are at the top.
+
+It has more tools for the road than you might expect at this price. A route planner puts up to 10 stops in order, and a scanner reads up to 100 business cards a month on the first plan. You can dictate call results and notes too.
+
+Here are OnePageCRM's main features:
+
+- **Action Stream:** your contacts sorted by who needs a reply first
+- **Speed dialer:** call the next person from the app
+- **Route planner:** 10 stops on Professional, 15 on Business, and 20 on Max
+- **WhatsApp button:** open a chat from a contact
+- **Unlimited contacts and deals:** on every plan
+- **Automations:** 15 on Professional and 30 on Business
+- **AI connections:** ask about your customers from Claude or ChatGPT
+
+**Pros**
+
+- **You always know the next step:** The list is ready when you have five free minutes.
+- **Routes and card scanning on the first plan:** You don't need to upgrade for them.
+- **A good app rating:** It has 4.3 stars on Google Play.
+- **A long trial:** You get 21 days, with no credit card.
+
+**Cons**
+
+- **Offline use isn't listed:** Its Google Play page doesn't say what works without a signal.
+- **Email sequences need Max:** That's $29.95 a user, billed yearly.
+- **Short routes:** Ten stops may be too few for a delivery-style day.
+
+OnePageCRM suits small teams that lose sales because nobody called back. Five people pay about $50 a month, which makes it one of the better bargains here. If you need check-ins or maps of a whole territory, look at Zoho CRM or SPOTIO.
+
+### 7. Nutshell
 
 - **Best for:** Teams that prefer speaking to typing
 - **Pricing:** Foundation is $13 per user a month, billed yearly
@@ -260,7 +337,39 @@ Here are Nutshell's main features:
 
 Nutshell suits teams whose visit notes are short or often missing. At $65 a month for five people, it's affordable to try. If you work without a signal, choose an app that lists offline use.
 
-### 6. Capsule
+### 8. Copper
+
+- **Best for:** Companies that work in Gmail and Google Calendar
+- **Pricing:** Basic is [$23 per seat a month](https://www.copper.com/pricing), billed yearly
+
+Copper is a CRM built for Google Workspace. In the office it sits beside your Gmail inbox. On the phone, its Android app brings the same contacts, email conversations and deals with you, so it makes a natural pair with the Google apps already on your device.
+
+It's good at quick capture. You can scan a business card at an event, speak a note instead of typing it, and log calls and text messages. Copper describes the app as a companion to the web version, so plan to do your setup on a computer.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** update the CRM from your inbox, on every plan
+- **Google Contacts and Drive sync:** on every plan
+- **Task automation:** creates to-dos for you, on every plan
+- **Pipelines for sales and projects:** move work along from your phone
+- **Workflow automation and reports:** from Professional
+- **Bulk email with open tracking:** from Professional
+
+**Pros**
+
+- **Card scanning and voice notes:** Both are in the Android app.
+- **Little to copy across:** Contacts and emails come in from your Google account.
+- **Useful after the sale:** You can follow a project in the same app that held the deal.
+
+**Cons**
+
+- **A small contact limit on Basic:** It stops at 2,500 contacts.
+- **Deal tracking costs more:** Marking deals won or lost starts on Professional, at $59 a seat.
+- **A weaker fit for Microsoft users:** Most of its value comes from the Google connection.
+
+Choose Copper if your company already lives in Google Workspace and you want the phone to match. Five people pay $115 a month on Basic. If you count deals carefully, compare the Professional price with Nutshell first.
+
+### 9. Capsule
 
 - **Best for:** Working in places without a signal
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
@@ -292,7 +401,39 @@ Here are Capsule's main features:
 
 Capsule is the right pick if reliable offline work matters more to you than extra features. Five people pay $90 a month on Starter. Teams that need caller ID or check-ins should compare it with Zoho CRM.
 
-### 7. Freshsales
+### 10. Kommo
+
+- **Best for:** Businesses whose customers send messages
+- **Pricing:** Base is [$25 per user a month](https://www.kommo.com/pricing/), billed for six months
+
+Kommo is a CRM built around chat apps such as WhatsApp, Instagram, Facebook Messenger and Telegram. Every conversation arrives in one inbox and is linked to a lead in your pipeline. On an Android phone, that lets you answer a customer from the van while the business number and the history stay with the company.
+
+The app also scans business cards, imports your address book and shows a live dashboard of sales and tasks. A chatbot can answer simple questions while you're driving, then leave the conversation for you.
+
+Here are Kommo's main features:
+
+- **Team inbox:** messages, emails, and calls together
+- **Pipelines:** each chat becomes a lead you can move
+- **AI help with replies:** suggestions and summaries, from Base
+- **Chatbots without code:** from Advanced
+- **AI agents:** up to three on Advanced and 50 on Pro
+- **Lead forms:** from ads on Facebook, Instagram, TikTok, and LinkedIn
+
+**Pros**
+
+- **Customers can write where they like:** You answer all of them from one app.
+- **Private numbers stay private:** Staff can use the company's WhatsApp number.
+- **Card scanning on the phone:** New contacts go directly into the pipeline.
+
+**Cons**
+
+- **You pay six months at a time:** For five people on Base, that's $750 up front.
+- **Bots start on the second plan:** Advanced is $35 a user.
+- **Little for planning visits:** Its Google Play page doesn't mention maps or offline work.
+
+Kommo is a great match for shops, clinics and installers who arrange jobs by message. If your customers prefer the phone or email, you'd pay for channels you don't use, and Bigin would cost less.
+
+### 11. Freshsales
 
 - **Best for:** Offline work on a small budget
 - **Pricing:** Growth is $9 per user a month, billed yearly
@@ -327,7 +468,7 @@ Here are Freshsales' main features:
 
 Freshsales offers a lot for $9 a user, and it's a good option if offline access and price are your main concerns. Use the 14-day trial on your oldest phone to make sure it runs well.
 
-### 8. HubSpot
+### 12. HubSpot
 
 - **Best for:** Teams whose office already uses HubSpot
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
@@ -360,7 +501,39 @@ Here are HubSpot's main features:
 
 HubSpot is the natural choice if your company already uses it. If you're starting fresh and spend your days outside, Zoho CRM gives you more tools for the road at a lower price.
 
-### 9. Salesflare
+### 13. Less Annoying CRM
+
+- **Best for:** Small businesses that want one plan and helpful support
+- **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing) plus tax, with every feature
+
+Less Annoying CRM is a contact manager for small businesses. It keeps contacts, tasks, a calendar and pipelines in a few plain screens. For years it ran in the phone's browser, and it now has an Android app of its own.
+
+From the app you can call, text or email a contact, read your meeting notes and see what's due today. The company says this is the first version, with notifications, caller ID and fingerprint login still to come.
+
+Here are Less Annoying CRM's main features:
+
+- **Contact history:** notes, meetings, and emails on one page
+- **Daily email:** a list each morning of who needs a follow-up
+- **Calendar sync:** with Google and Outlook
+- **Unlimited pipelines and custom fields:** included in the price
+- **Web forms:** see each submission with the contact
+- **File storage:** 25GB for each user
+
+**Pros**
+
+- **Easy to budget:** Five people pay $75 a month before tax, and nothing is kept for a higher plan.
+- **Help from real people:** Phone and email support is free, even during the trial.
+- **A long trial:** You get 30 days without a credit card.
+
+**Cons**
+
+- **No push notifications yet:** Use the morning email or your phone's calendar for reminders.
+- **A new app:** It has few downloads and no star rating on Google Play so far.
+- **No card scanner or offline mode listed:** You'll type new contacts in yourself.
+
+Less Annoying CRM is a good choice if you mostly work at a desk and look things up on your phone. Someone who's outside all day will get more help from Zoho CRM or OnePageCRM.
+
+### 14. Salesflare
 
 - **Best for:** Small teams that sell to other companies
 - **Pricing:** Growth is $29 per user a month, billed yearly
@@ -426,6 +599,8 @@ For a team that's out all day, Zoho CRM is the strongest choice. It works offlin
 
 Pipedrive is better if you collect a lot of business cards, and Nutshell suits people who'd rather speak their notes. Capsule is a reliable option for places without a signal. If widgets or a watch app would help you, choose Bigin.
 
+Some teams need something more specific. SPOTIO is made for reps who work a territory street by street, Copper fits companies that run on Google Workspace, and Kommo is the one to try if customers write to you on WhatsApp.
+
 If you also need more businesses to visit, [Omniscient can help you find them](/).
 
 Pick the two apps that fit your working day best, and try both for a day on the road. You'll soon know which one feels easier to use.
@@ -439,7 +614,7 @@ For more detail, you might like:
 Q: What is the best free CRM for Android?
 A: Zoho CRM is free for three people and HubSpot is free for two. If you work alone, Bigin has a free plan for one person.
 Q: Which Android CRM works offline?
-A: Zoho CRM, Capsule, and Freshsales all say so on their Google Play pages. Try it in airplane mode before you rely on it.
+A: Zoho CRM, Capsule, Freshsales, and SPOTIO all say so on their Google Play pages. Try it in airplane mode before you rely on it.
 Q: Is there a CRM that shows who's calling on Android?
 A: Yes, Pipedrive, Zoho CRM, and Bigin list caller ID. You'll need to give the app permission to see your calls.
 Q: Can you use Omniscient on an Android phone?

@@ -145,6 +145,96 @@
       "claim": "$59 is 4.5 times Nutshell's $13, and more than twice folk's $24",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "hublead",
+      "claim": "Hublead: HubSpot, Salesforce, Attio and Pipedrive. Starter free with no user limit, viewing only; Professional $32 a seat yearly, Business $64, Scale $112. 50, 500, 2,000 email credits a seat a month; phone 8 credits. Messages by one click, on open, live. Notes, tasks, sequences from Business; deals, leads and job changes on Scale. Does not send LinkedIn messages by itself",
+      "status": "supported",
+      "evidence": "https://www.hublead.io/pricing, read December 31, 2026"
+    },
+    {
+      "id": "hublead-phones",
+      "claim": "50 credits cover 6 phone numbers",
+      "status": "math",
+      "evidence": "50 / 8 = 6.25; https://www.hublead.io/pricing"
+    },
+    {
+      "id": "surfe",
+      "claim": "Surfe: Free 20 emails and 5 mobiles, 1 contact a day synced; Essential $39 a user yearly, 150 and 50; Pro $79, 1,000 and 100; Enterprise custom. 20+ providers, nothing found nothing charged, shared balance, signals from Essential, sync to HubSpot, Salesforce, Pipedrive and Copper",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "surfe-panel",
+      "claim": "Panel opens beside a LinkedIn or Sales Navigator profile, checks HubSpot for the person first, creates deals and tasks; no Sales Navigator plan needed; suggests similar profiles",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/integrations/hubspot/linkedin and https://www.surfe.com/chrome-extension, read December 31, 2026"
+    },
+    {
+      "id": "linkmatch",
+      "claim": "LinkMatch: Standard €15.99 a user billed yearly (€21.99 monthly), Professional €28.99 (€35.99); 300 and 1,100 email enrichments; 1,100 bulk exports, Sales Navigator and Recruiter on Professional; 8 CRMs, 4 recruiting systems and CSV; 14-day trial, no card. Pro feature lists differ by CRM",
+      "status": "supported",
+      "evidence": "https://linkmatch.com/ (prices read in a browser with the Annually tab selected, read December 31, 2026)"
+    },
+    {
+      "id": "kaspr",
+      "claim": "Kaspr: Free 15 B2B emails and 5 phones; Starter $49 a user yearly, 100 phones a month; Business $79, 200 phones; unlimited B2B emails with fair use; HubSpot, Salesforce, Pipedrive and Zoho on every plan; Sales Navigator from Starter, Recruiter Lite from Business; credits roll over on paid plans; bulk enrichment from LinkedIn searches, groups and events; says its data is strongest in Europe",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing and https://www.kaspr.io/linkedin-chrome-extension, read December 31, 2026"
+    },
+    {
+      "id": "kaspr-cognism",
+      "claim": "Kaspr has been part of Cognism since 2022",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/about-us, read December 31, 2026"
+    },
+    {
+      "id": "kaspr-fine",
+      "claim": "CNIL fined Kaspr €240,000 in December 2024, partly for collecting details of people who had limited their visibility",
+      "status": "supported",
+      "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en, read December 31, 2026"
+    },
+    {
+      "id": "kaspr-surfe",
+      "claim": "Kaspr Starter has 100 phone credits a month, twice Surfe Essential's 50",
+      "status": "math",
+      "evidence": "100 / 50 = 2; the two pricing pages"
+    },
+    {
+      "id": "leadiq",
+      "claim": "LeadIQ: Free 50 credits, 1 user; Pro from $15 a month yearly for 200 credits, up to 5 users; email 1 credit, phone 10; job change tracking and AI message writer; Salesforce Duplicate Detection on Enterprise",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "leadiq-extension",
+      "claim": "The extension shows contact details on a LinkedIn profile, CRM status and record owner, company size, industry, news and funding, and sends to Salesforce, HubSpot, Outreach, Salesloft and Gong",
+      "status": "supported",
+      "evidence": "https://leadiq.com/chrome-extension, https://leadiq.com/blog/how-to-find-someones-email-or-phone-number-on-linkedin and its Chrome Web Store page, read December 31, 2026"
+    },
+    {
+      "id": "leadiq-math",
+      "claim": "200 credits cover 20 phone numbers",
+      "status": "math",
+      "evidence": "200 / 10 = 20; https://leadiq.com/pricing"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free 75 credits a month, Basic $49 a seat yearly, Professional $79, Custom through sales; email 1 credit, phone 8; credits expire each cycle; every seat on the same plan; 240 million contacts; extension on every plan, including Free",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and https://www.apollo.io/product/chrome-extension, read December 31, 2026"
+    },
+    {
+      "id": "apollo-extension",
+      "claim": "Works on Gmail, Google Calendar, Salesforce, HubSpot, company websites and LinkedIn; on LinkedIn it lists automated prospecting and bulk saving of search results",
+      "status": "supported",
+      "evidence": "https://chromewebstore.google.com/detail/apolloio-free-b2b-phone-n/alhgpfoeiimagjlnfekdhkjlkiomcapa, read December 31, 2026"
+    },
+    {
+      "id": "list-split",
+      "claim": "Eight tools are CRMs (Omniscient, folk, Dex, Nimble, Salesflare, Copper, Close, Nutshell); six are add-ons",
+      "status": "supported",
+      "evidence": "https://www.hublead.io/, https://www.surfe.com/, https://linkmatch.com/, https://www.kaspr.io/, https://leadiq.com/ and https://www.apollo.io/, read December 31, 2026, plus the CRM pages cited above"
     }
   ]
 }

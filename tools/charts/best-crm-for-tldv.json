@@ -1,7 +1,68 @@
-[{"file":"seven-people.svg","svgTitle":"What seven people pay for a CRM next to tl;dv","desc":"Monthly price for seven people: monday CRM Basic $120 for ten seats, HubSpot Starter $140, Close Essentials $245, Attio Plus $250, Omniscient $413, Salesforce Pro Suite $700. From the vendors' pricing pages, December 2026.","type":"bars","label":"Seven people, a month","title":"The CRM on its own","rows":[
-{"label":"monday CRM","logo":"monday.com","value":120,"display":"$120"},
-{"label":"HubSpot","logo":"hubspot.com","value":140,"display":"$140"},
-{"label":"Close","logo":"close.com","value":245,"display":"$245"},
-{"label":"Attio","logo":"attio.com","value":250,"display":"$250"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":413,"display":"$413","hero":true},
-{"label":"Salesforce","logo":"salesforce.com","value":700,"display":"$700"}],"foot":"tl;dv is extra. Close is before calls."}]
+[
+ {
+  "file": "seven-people.svg",
+  "svgTitle": "What seven people pay for a CRM next to tl;dv",
+  "desc": "Monthly price for seven people: monday CRM Basic $120 for ten seats, HubSpot Starter $140, Salesflare Growth $203, Close Essentials $245, Attio Plus $250, Copper Professional $413, Omniscient $413, Streak Pro+ $483, Salesforce Pro Suite $700. From the vendors' pricing pages, December 2026.",
+  "type": "bars",
+  "label": "Seven people, a month",
+  "title": "The CRM on its own",
+  "rows": [
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 120,
+    "display": "$120"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 140,
+    "display": "$140"
+   },
+   {
+    "label": "Salesflare",
+    "logo": "salesflare.com",
+    "value": 203,
+    "display": "$203"
+   },
+   {
+    "label": "Close",
+    "logo": "close.com",
+    "value": 245,
+    "display": "$245"
+   },
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 250,
+    "display": "$250"
+   },
+   {
+    "label": "Copper",
+    "logo": "copper.com",
+    "value": 413,
+    "display": "$413"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 413,
+    "display": "$413",
+    "hero": true
+   },
+   {
+    "label": "Streak",
+    "logo": "streak.com",
+    "value": 483,
+    "display": "$483"
+   },
+   {
+    "label": "Salesforce",
+    "logo": "salesforce.com",
+    "value": 700,
+    "display": "$700"
+   }
+  ],
+  "foot": "tl;dv is extra. Close is before calls."
+ }
+]

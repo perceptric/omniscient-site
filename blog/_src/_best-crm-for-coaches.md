@@ -319,7 +319,7 @@ folk is worth its $24 a month if most of your work comes from your network. Use 
 ### 7. HoneyBook
 
 - **Best for:** Coaches who sell packages and want the paperwork handled
-- **Pricing:** Starter is $30 a month and Essentials is $38, billed yearly. Paid monthly, they're $36 and $59
+- **Pricing:** Starter is $30 a month and Essentials is $49, billed yearly. Paid monthly, they're $36 and $59
 
 HoneyBook is a client management platform for small service businesses, including coaches and consultants. Its pipeline follows each person from first enquiry to paid client, and the documents you send along the way are attached to that person's project.
 
@@ -347,7 +347,7 @@ Here are HoneyBook's main features:
 **Cons**
 
 - **No coaching tools listed:** You won't find goals, action plans or progress tracking on its plan page.
-- **Several session types need Essentials:** Offering both a free first call and paid sessions takes you to $38 a month.
+- **Several session types need Essentials:** Offering both a free first call and paid sessions takes you to $49 a month.
 - **Card fees add up:** They start at 2.9% plus 25 cents, or about $29 on a $1,000 package.
 
 HoneyBook suits a coach with clear packages who wants to look organized from the first message. If you want to follow a client's progress between sessions, Simply.Coach or CoachAccountable fits better.

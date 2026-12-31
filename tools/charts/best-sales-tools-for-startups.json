@@ -1,0 +1,15 @@
+[
+ {"file":"by-stage.svg","svgTitle":"Which sales tools to add at each startup stage","desc":"Founder selling alone: a CRM, a booking link and call notes. First sales hire: a playbook, recorded demos and practice. A team of three or more: shared buyer pages and automations.","type":"cards","label":"Sales tools for startups","title":"What to add, and when","cols":3,
+  "items":[
+   {"icon":"user","name":"A founder sells","text":"Omniscient, Attio or HubSpot, plus Cal.com and Fathom."},
+   {"icon":"users","name":"The first rep joins","text":"Notion for the playbook, Loom for examples, Hyperbound for practice.","hero":true},
+   {"icon":"building","name":"Three or more sell","text":"Storylane and Dock for buyers, and n8n for the routine work."}
+  ]},
+ {"file":"first-four-weeks.svg","svgTitle":"A new sales hire's first four weeks","desc":"Week 1: listen to ten real calls. Week 2: practice the demo out loud. Week 3: run calls with a founder there. Week 4: run calls alone and review two together.","type":"flow","label":"Sales enablement for startups","title":"A new rep's first four weeks",
+  "items":[
+   {"icon":"mic","name":"Week 1: listen","text":"Ten real calls, good and bad"},
+   {"icon":"chat","name":"Week 2: practice","text":"The demo, out loud"},
+   {"icon":"users","name":"Week 3: share","text":"Calls with a founder there"},
+   {"icon":"rocket","name":"Week 4: lead","text":"Calls alone, two reviewed"}
+  ],"hero":3}
+]

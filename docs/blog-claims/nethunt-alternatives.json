@@ -52,9 +52,9 @@
     },
     {
       "id": "count",
-      "claim": "9 tools",
+      "claim": "14 tools",
       "status": "math",
-      "evidence": "Numbered headings 1 to 9"
+      "evidence": "Numbered headings 1 to 14"
     },
     {
       "id": "omniscient-full",
@@ -121,6 +121,66 @@
       "claim": "4 x $59 = $236; 4 x 500 = 2,000 verified contacts; five tools in the chart cost less: Nimble, Freshsales, folk, Salesflare, Streak",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "bigin",
+      "claim": "Free $0 for 1 user and 500 records; Express $7 yearly or $9 monthly, Premier $12, 50,000 and 100,000 records; 1, 3 and 5 pipelines; 3, 30 and 50 automations; phone and MCP on every plan; Gmail, Outlook, WhatsApp Business and mass email with insights from Express; 10 and 25 custom fields per module; sequences, duplicate cleanup and enrichment from Premier; onboarding and import help on paid plans; 15-day trial",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "bigin-seq",
+      "claim": "Sequences on Premier: up to 20 active; email, task and call steps; next step depends on opens and bounces; can stop on a reply. Gmail add-on also works in the Gmail mobile app",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/features/sequences.html and https://www.bigin.com/integrations/gmail.html (read December 31, 2026)"
+    },
+    {
+      "id": "kommo",
+      "claim": "Base $25, Advanced $35, Pro $45 a user a month, paid 6 months at a time, no monthly payment, not refundable; 2,500 and 5,000 leads a user; 1, 3 and unlimited WhatsApp numbers; bots, broadcasts and automation from Advanced; 3 and 50 AI agents; booking on Pro; 14-day trial; WhatsApp templates charged separately",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/buy/tariff/, https://www.kommo.com/refund-policy/ and https://www.kommo.com/whatsapp-pricing-calculator/ (read December 31, 2026), and docs/blog-claims/kommo-review.json"
+    },
+    {
+      "id": "kommo-gmail",
+      "claim": "2-way Gmail sync, send emails in lead cards, automated emails on the Advanced plan; Salesbot sends scheduled or triggered messages, sets tasks, moves leads; channels",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/integrations/gmail/, https://www.kommo.com/salesbot/ and https://www.kommo.com/unified-inbox/ (read December 31, 2026)"
+    },
+    {
+      "id": "engagebay",
+      "claim": "Free $0 for up to 15 users, 250 contacts, 1,000 branded emails, 2 sequences, 1 landing page; Basic $13.79 billed yearly, 500 contacts, 3,000 branded emails, 100 sequences, 10 landing pages, SMS and lead scoring; Growth $59.79, 5,000 contacts, 500 sequences, workflows, proposals, call records; Pro $110.39, 10,000 contacts; CRM, helpdesk and live chat on Free; free migration; Gmail and Outlook integration",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "engagebay-more",
+      "claim": "WhatsApp integration with chat in the CRM and messages triggered by deal moves; MCP server for contacts, companies, deals, tasks and appointments",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/integrations/whatsapp-integration and https://www.engagebay.com/ai-tools/mcp (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free $0 for 2 users; Starter from $20 a seat; Professional $90 paid yearly or $100 paid monthly on a yearly commitment, plus $1,500 one-time onboarding, with sequences, forecasting and conversation intelligence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-more",
+      "claim": "Gmail extension logs and tracks emails; over 2,000 apps; free view-only seats on paid plans; seats can only be reduced at renewal; sequences stop on a reply or booking",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm/gmail, https://knowledge.hubspot.com/account-management/manage-seats and docs/blog-tool-facts.md (read December 31, 2026)"
+    },
+    {
+      "id": "attio",
+      "claim": "Free $0 for 3 seats, 50,000 records, 3 objects; Plus $40 with 1 seat then $35, 10 seats, 5 objects, full email sharing; Pro $100 then $79 billed yearly with custom objects, sequences and call intelligence; records from email and calendar, enrichment, workflows, Ask Attio and MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "four-new",
+      "claim": "Four people: Bigin Premier $48, EngageBay Basic $55.16 and Growth $239.16, Kommo Advanced $140 a month or $840 for six months ($210 a user), Attio Pro $337 ($97 more than $240), HubSpot Professional $360; EngageBay Growth is $46 more than Basic",
+      "status": "math",
+      "evidence": "4x12, 4x13.79, 4x59.79, 4x35, 4x35x6, 100+3x79, 4x90, 59.79-13.79"
     }
   ]
 }

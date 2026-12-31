@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for Tally Users (2027)"
+title: "12 Best CRMs for Tally Users (2027)"
 slug: best-crm-for-tally
 target_keyword: "crm for tally"
-meta_description: "Compare 8 CRMs for Tally form users. See which takes a form answer without Zapier, which free plans work, what one person pays, and what to ask in the form."
+meta_description: "Compare 12 CRMs for Tally form users. See which takes a form answer without Zapier, which free plans work, what one person pays, and what to ask in the form."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for Tally forms, how each one connects, and what you'd pay if you work on your own."
+updated: 2026-12-31
+summary: "The 12 best CRMs for Tally forms, how each one connects, and what you'd pay if you work on your own."
 ---
 
-# 8 Best CRMs for Tally Users (2027)
+# 12 Best CRMs for Tally Users (2027)
 
 A Tally form makes it easy for people to contact you. Keeping track of them afterwards is harder, especially once several people are waiting for a quote, a call or an answer at the same time.
 
 A CRM solves that part. It's software that keeps a record of the people you do business with and what you need to do next for each one. When it's connected to Tally, every form answer can become a contact with a next step.
 
-Below, you'll find the 8 best CRMs for Tally, how to connect each one, what it does well and where it falls short. The prices are for one person working alone, and several of these tools are free for one.
+Below, you'll find the 12 best CRMs for Tally, how to connect each one, what it does well and where it falls short. The prices are for one person working alone, and several of these tools are free for one.
 
 ## What to look for in a CRM for Tally
 
@@ -43,7 +43,7 @@ person | A person in your CRM | With their answers next to their name
 clock | A reminder to reply | Today, while the request is still fresh
 ```
 
-## 8 best CRMs for Tally in 2027
+## 12 best CRMs for Tally in 2027
 
 Here are the best CRMs for Tally users. The last column shows what one person would pay:
 
@@ -54,7 +54,11 @@ HubSpot | hubspot.com | Zapier, with templates | [$0 for 2 users](https://www.hu
 Omniscient | tryomniscient.com | Webhook and API | [$59/seat/month](/pricing/) | $59
 Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
+Bigin | bigin.com | Zapier, with a template | [$0 for one user](https://www.bigin.com/pricing.html) | $0
+Capsule | capsulecrm.com | Zapier, you build it | [$0 for 2 users](https://capsulecrm.com/pricing/) | $0
+Less Annoying CRM | lessannoyingcrm.com | Zapier, you build it | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | $15
 Nimble | nimble.com | Zapier, you build it | [$29.90/seat/month](https://www.nimble.com/pricing/) | $29.90
+Brevo | brevo.com | Zapier, with templates | [$0, with 300 emails a day](https://www.brevo.com/pricing/) | $0
 Streak | streak.com | Through your Gmail | [$49/user/month](https://www.streak.com/pricing) | $49
 monday CRM | monday.com | Zapier | [$12/seat/month](https://mondaycrm.ai/pricing) | $36 for 3 seats
 ```
@@ -181,7 +185,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Tally takes technical help:** Connecting it means using a webhook and the API.
-- **The highest price here for one person:** It's $59 a month with no cheaper plan, and three other tools here cost nothing.
+- **The highest price here for one person:** It's $59 a month with no cheaper plan, and six other tools here have a free plan.
 - **Built for business customers:** It won't help much if you sell to families or individuals.
 
 Choose Omniscient when you're ready to go out and find work as well as answer inquiries. One seat costs $59 a month. If your form already brings in enough customers, Attio is the better choice.
@@ -257,7 +261,105 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is a good free option if you're comfortable with settings and want room to grow. If you'd like a cleaner screen from day one, choose Attio.
 
-### 6. Nimble
+### 6. Bigin
+
+- **Best for:** People who've outgrown a spreadsheet and want something small
+- **Pricing:** Free for one user. Express is $7 per user a month and Premier is $12, billed yearly
+
+Bigin is a small-business CRM from Zoho, with far fewer screens than Zoho CRM. You get one pipeline on the free plan and can name the stages yourself, such as "New request", "Quote sent" and "Booked".
+
+Zapier has a ready-made template that adds a pipeline record to Bigin for each new Tally answer. A pipeline record is a card for one piece of work, so a request for a birthday cake lands on your board, ready for a price. Bigin allows its Zapier connection on the free plan too.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express and five on Premier
+- **Built-in phone:** make and record calls, on every plan
+- **Booking page:** let people choose a time, on every plan
+- **Web forms:** a simple alternative to Tally, on every plan
+- **Automations:** 3 on Free, 30 on Express and 50 on Premier
+- **Email and WhatsApp:** connected from Express
+
+**Pros**
+
+- **Free for one, with calling and booking:** You can run a small service business from it at no cost.
+- **Requests arrive as work to do:** The template fills your board as well as your contact list.
+- **A cheap upgrade:** Express costs $7 a month when you need more space.
+
+**Cons**
+
+- **500 records on Free:** Contacts, companies, tasks and notes all count, so a busy form can fill it within months.
+- **Email isn't on the free plan:** Connecting Gmail or Outlook needs Express.
+- **Your own fields start with Express:** On Free, a question like "What's your budget?" has no field of its own, so put the answer in a note or description.
+
+Bigin is an excellent first CRM for a one-person business that takes orders or bookings. If you want each question sorted into its own field with no extra service, Attio does that better.
+
+### 7. Capsule
+
+- **Best for:** Freelancers with a small list of steady clients
+- **Pricing:** [Free](https://capsulecrm.com/pricing/) for two users and 250 contacts, then Starter is $18 per user a month, billed yearly
+
+Capsule is a simple CRM for small businesses that keeps contacts, tasks and sales in a tidy layout. It's easy to understand on the first day, which helps if you only open your CRM a few times a week.
+
+It works with Zapier on all plans, including the free one. There was no Tally template, so you choose the steps yourself: a new Tally answer first, and then Capsule's "Create Contact" action. Capsule also has actions for a new task, a note or an opportunity, which is its name for a possible sale.
+
+Here are Capsule's main features:
+
+- **Contacts:** 250 on Free and 30,000 on Starter
+- **Sales pipeline:** one on Free and five on Growth
+- **Custom fields:** five on Free, enough for a budget and a date
+- **Email from Gmail or Outlook:** write to people from your own account, on every plan
+- **Email templates and a shared mailbox:** from Starter
+- **Project boards and automations:** from Growth, at $36
+
+**Pros**
+
+- **Two people can share it for free:** A business partner can see the same requests.
+- **Clear and uncluttered:** You won't have to hide features made for big sales teams.
+- **Works with bookkeeping tools:** Xero and QuickBooks connect on paid plans.
+
+**Cons**
+
+- **250 contacts fill up:** Five new requests a week would use the free plan in about a year.
+- **Emails aren't saved for you until Growth:** On Free and Starter, automatic email logging isn't included.
+- **You set up the Tally link:** Allow time for a test answer or two.
+
+Capsule suits a freelancer who has a few dozen clients and wants to remember the details. If your form gets several answers a day, HubSpot's free plan holds four times as many contacts.
+
+### 8. Less Annoying CRM
+
+- **Best for:** People who want one simple price and a person to call for help
+- **Pricing:** $15 per user a month plus tax, with everything included
+
+Less Annoying CRM is a contact manager made for small businesses, and it has a single plan. Each person gets a page with their notes, emails, meetings and next task. Every morning, you receive an email that lists who you need to get back to.
+
+That daily email is a good answer to the problem this guide started with. If Monday's form brings three requests and you set a follow-up for each one, they'll be in your inbox on the right day.
+
+Zapier links it to Tally. You'd choose a new Tally answer as the trigger and "Create Contact" as the action. To add a task at the same time, you'd need a third step, and Zapier's free plan stops at two.
+
+Here are Less Annoying CRM's main features:
+
+- **Contact pages:** notes, emails, meetings and tasks together
+- **Daily agenda email:** your follow-ups for the day
+- **Email logging:** from Gmail or Outlook
+- **Calendar sync:** with Google and Outlook
+- **Unlimited pipelines and custom fields:** store as many form answers as you like
+- **Mobile app:** for iPhone and Android
+
+**Pros**
+
+- **Nothing is locked:** You never have to compare plans or upgrade for a feature.
+- **Free help by phone and email:** It's available during the trial as well.
+- **A month to decide:** The trial lasts 30 days and doesn't need a card.
+
+**Cons**
+
+- **No free plan:** You'll pay $15 a month after the trial, even with only a few contacts.
+- **No Tally template:** You match the questions to the fields yourself.
+- **Newsletters need a second tool:** Less Annoying CRM connects to Mailchimp for sending emails in bulk.
+
+Less Annoying CRM is a sensible choice if software usually frustrates you and you'd like someone to answer the phone. If you'd rather pay nothing, start with Attio or Capsule.
+
+### 9. Nimble
 
 - **Best for:** People who want background on each person who writes to them
 - **Pricing:** $29.90 per seat a month, billed yearly
@@ -292,7 +394,41 @@ Here are Nimble's main features:
 
 Nimble suits consultants and others whose work depends on knowing people well. If you mainly need to capture form answers, the free tools in this guide already do that.
 
-### 7. Streak
+### 10. Brevo
+
+- **Best for:** Businesses that send a newsletter to the people who fill in their form
+- **Pricing:** [Free](https://www.brevo.com/pricing/) with 300 emails a day for one user. Starter is $9 a month and Standard is $18
+
+Brevo is an email marketing platform with a built-in CRM. You can keep contacts, track deals and send campaigns from the same account. If your Tally form is a waiting list or a newsletter sign-up, this may be closer to what you need than a sales tool.
+
+Zapier has templates that add a new Tally answer to Brevo or update the person if they're already there. After that, you can send a welcome message or put a serious request on your sales board.
+
+Add a checkbox to your form that asks if people want your newsletter. Someone who only requested a quote hasn't agreed to regular emails, and in many countries you need that permission.
+
+Here are Brevo's main features:
+
+- **Email campaigns:** with a drag-and-drop editor, on every plan
+- **Sales board:** one pipeline and 50 open deals for free
+- **Booking pages and live chat:** included with the free sales tools
+- **Forms:** for new subscribers
+- **Marketing automation:** a series of emails that sends itself, for up to 2,000 contacts on Free and Starter
+- **Text messages:** paid for separately
+
+**Pros**
+
+- **Newsletter and requests share a list:** You won't have to copy people into a second tool.
+- **Repeat answers update the contact:** The template can add someone or refresh their details.
+- **A free plan that sends real campaigns:** 300 emails a day is enough for a short list.
+
+**Cons**
+
+- **The daily limit slows larger lists:** With 900 subscribers, one newsletter would take three days on Free.
+- **50 open deals at most:** A busy service business will reach that on the free sales tools.
+- **Marketing comes first:** The menus are mostly about campaigns, so managing jobs feels secondary.
+
+Choose Brevo if you want to keep in touch with many people at once. If you answer each request personally and don't send newsletters, Bigin or Capsule is a better match.
+
+### 11. Streak
 
 - **Best for:** People who run their business from Gmail
 - **Pricing:** Pro is $49 per user a month billed yearly
@@ -328,7 +464,7 @@ Here are Streak's main features:
 
 Streak is a good fit if you use Gmail all day and find separate apps hard to keep up with. If you're happy to open one more tab, Attio's free plan saves you $49 a month.
 
-### 8. monday CRM
+### 12. monday CRM
 
 - **Best for:** Work with many steps after the sale
 - **Pricing:** Basic is $12 per seat a month billed yearly, with a minimum of three seats
@@ -366,7 +502,7 @@ monday CRM works well for small teams that manage multi-step projects. If you're
 
 Here's the monthly price for one person, billed yearly:
 
-![Monthly price for one person: Attio, HubSpot and Zoho CRM $0, Nimble $29.90, monday CRM $36, Streak $49, Omniscient $59](/assets/blog/best-crm-for-tally/one-person.svg)
+![Monthly price for one person: Attio, HubSpot, Zoho CRM, Bigin, Capsule and Brevo $0, Less Annoying CRM $15, Nimble $29.90, monday CRM $36, Streak $49, Omniscient $59](/assets/blog/best-crm-for-tally/one-person.svg)
 
 Omniscient costs the most for one person. The price includes 500 verified contacts a month, email outreach and website visitors, so it makes sense only if you plan to look for new customers.
 
@@ -413,6 +549,8 @@ Please take the time to do step four. If a field is missing or a step fails, you
 ## Which CRM is best for Tally?
 
 Attio is the best place to start. It connects directly, stores each answer in its own field and is free for one person. HubSpot is a good free alternative if you'd like to build an email list, and Pipedrive is the one to try if most of your answers are requests for a quote.
+
+For a very small business, Bigin and Capsule are free and easy to learn. Less Annoying CRM is worth $15 a month if you want help by phone, and Brevo suits a form that collects newsletter subscribers.
 
 If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). The trial includes 300 verified contacts, which is enough to see whether there are good matches in your area.
 

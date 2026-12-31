@@ -52,9 +52,9 @@
     },
     {
       "id": "jp",
-      "claim": "Active installations 30,000+; quotes, invoices, client portal, WooCommerce sync, Gravity Forms and Contact Form 7, free core with optional extensions",
+      "claim": "Active installations 20,000+; quotes, invoices, client portal, WooCommerce sync, Gravity Forms and Contact Form 7, free core with optional extensions",
       "status": "supported",
-      "evidence": "https://wordpress.org/plugins/zero-bs-crm/"
+      "evidence": "https://wordpress.org/plugins/zero-bs-crm/ (read December 31, 2026)"
     },
     {
       "id": "fc",
@@ -193,6 +193,54 @@
       "claim": "Omniscient for three people: 3 x 59 = $177 a month",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "groundhogg",
+      "claim": "Free plugin; Basic $20 a month billed at $240 a year for 1 site, Plus $40 billed at $480 with form plugin integrations; unlimited contacts, users, flows and emails; installation service on paid plans; pipeline is an add-on",
+      "status": "supported",
+      "evidence": "https://groundhogg.io/pricing/ and https://groundhogg.io/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "groundhogg-plugin",
+      "claim": "Active installations 1,000+; flow editor with branches, split tests, timers and a simulator; replies saved to the contact with a license; mobile app; MCP; broadcast calendar",
+      "status": "supported",
+      "evidence": "https://wordpress.org/plugins/groundhogg/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo",
+      "claim": "Free, 300 emails a day; Starter $9 a month from 5,000 emails; Standard $18; Sales Free with 1 seat, Sales Essentials $27.92 a month with 1 seat; MCP from Starter; Starter is best for single users",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-sales",
+      "claim": "Sales Free has 1 pipeline, 50 open deals, booking pages and live chat",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ (read December 30, 2026)"
+    },
+    {
+      "id": "brevo-plugin",
+      "claim": "Active installations 100,000+; signup forms and popups; Contact Form 7, Gravity Forms, WPForms and others; WooCommerce sync and abandoned carts; SMTP for transactional emails",
+      "status": "supported",
+      "evidence": "https://wordpress.org/plugins/mailin/ (read December 31, 2026)"
+    },
+    {
+      "id": "example-flow",
+      "claim": "A second message three days after a brochure request",
+      "status": "example",
+      "evidence": "A sample automation"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 11"
+    },
+    {
+      "id": "brevo-automation",
+      "claim": "Brevo marketing automation is on every plan: limited to 2,000 contacts on Free and Starter, unlimited from Standard",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ read 2026-12-31"
     }
   ]
 }

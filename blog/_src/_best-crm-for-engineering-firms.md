@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Engineering Firms in 2027"
+title: "11 Best CRMs for Engineering Firms in 2027"
 slug: best-crm-for-engineering-firms
 target_keyword: "engineering crm"
-meta_description: "Compare 9 CRMs for engineering firms. See which handle pursuits, proposals and project handover, what twelve people pay, and how to decide what to bid on."
+meta_description: "Compare 11 CRMs for engineering firms. See which handle pursuits, proposals and project handover, what twelve people pay, and how to decide what to bid on."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for engineering firms, which ones help with proposals and handover, and what a firm of twelve pays."
+updated: 2026-12-31
+summary: "The 11 best CRMs for engineering firms, which ones help with proposals and handover, and what a firm of twelve pays."
 ---
 
-# 9 Best CRMs for Engineering Firms in 2027
+# 11 Best CRMs for Engineering Firms in 2027
 
 Engineering work is often won long before the tender is published. The firm that gets the job has often known the client for months, and it has been selective about where it spends its proposal hours.
 
 A good CRM supports both. It shows who your firm already knows, reminds you to stay in touch before a job becomes public, and keeps a record of what you bid on and why you won or lost.
 
-This guide compares the 9 best CRMs for engineering firms. Two are built for the industry, and seven are general CRMs that engineers can adapt. For each one, you'll find what it does best, how it handles proposals and the move from bid to project, its pros and cons, and the price. The costs assume a firm of twelve where four people bring in the work.
+This guide compares the 11 best CRMs for engineering firms. Four are built for the industry, and seven are general CRMs that engineers can adapt. For each one, you'll find what it does best, how it handles proposals and the move from bid to project, its pros and cons, and the price. The costs assume a firm of twelve where four people bring in the work.
 
 ## Do you need a CRM made for engineers?
 
@@ -29,7 +29,7 @@ It depends mostly on the size of your firm and how many proposals you write. Thr
 kind: cols
 # Made for engineers, or made for anyone?
 > The size of your firm decides most of it
-col: Made for engineers | [= Deltek, Unanet]
+col: Made for engineers | [= Deltek, Unanet, BQE, TrebleHook]
 + Pursuits and proposals in one place
 + Built around go/no-go decisions
 + Connects to projects and accounting
@@ -43,7 +43,7 @@ col: Made for anyone | [= The other seven]
 - Proposals are kept somewhere else
 ```
 
-As a rule of thumb, firms with fewer than 30 people can start with a general CRM. With more than 100, speak to Unanet and Deltek first. In between, look at your proposals. Two a month can be managed in a shared folder, while two a week call for a proper system.
+As a rule of thumb, firms with fewer than 30 people can start with a general CRM. With more than 100, speak to Unanet and Deltek first, and add TrebleHook if you use Salesforce. In between, look at your proposals. Two a month can be managed in a shared folder, while two a week call for a proper system.
 
 ## What to look for in a CRM for engineering
 
@@ -55,7 +55,7 @@ In many firms, the people who win the work also deliver it, so they have little 
 - **A good handover:** Everything the client told you during the bid should reach the person who runs the project.
 - **Sensible seat costs:** Check whether all twelve people need to pay or only the four who talk to clients.
 
-## 9 best CRMs for engineering firms in 2027
+## 11 best CRMs for engineering firms in 2027
 
 Here are the best CRMs for engineers, with the price for four people who sell:
 
@@ -64,6 +64,8 @@ Tool | Domain | After you win | Best for | Price for 4 people
 Unanet CRM | unanet.com | Links to Unanet's ERP and others | Lots of proposals | [Ask Unanet](https://unanet.com/crm-aec/crm-overview)
 Deltek Vantagepoint | deltek.com | Same system | Running the whole firm | [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/)
 Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$236/month](/pricing/)
+BQE CORE | bqe.com | Same system | The cost of chasing work | [Ask BQE](https://www.bqe.com/pricing)
+TrebleHook | treblehook.com | Links to your ERP | Pursuits on Salesforce | [Ask TrebleHook](https://treblehook.com/plans/)
 Insightly | insightly.com | The deal becomes a project | The handover | [$116/month](https://www.insightly.com/pricing/)
 HubSpot | hubspot.com | Your project tool | Work from your website | [$80/month](https://www.hubspot.com/products/sales)
 Copper | copper.com | Copy the deal into a project | Small firms on Google | [$92/month](https://www.copper.com/pricing)
@@ -201,7 +203,77 @@ Choose Omniscient if you often hear about jobs too late. Four sellers pay $236 a
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-engineering-firms&start=crm
 ```
 
-### 4. Insightly
+### 4. BQE CORE
+
+- **Best for:** Firms that want to know what each bid costs them
+- **Pricing:** [Custom pricing through sales](https://www.bqe.com/pricing). You pay per user for a base package, and the CRM is an extra module
+
+BQE CORE is a firm management system for architects and engineers that covers time tracking, billing and projects. Its CRM is a module called Pursuit, the new name for what used to be CORE CRM.
+
+Its most useful idea for engineers is the way it counts bid hours. Your team logs time and expenses against a pursuit, just as they would on a paid job. If you win, those costs move into the project. If you lose, they go to overhead. At the end of the year, you can see which kinds of bids used up the most time and what they brought in.
+
+You can also keep the proposal template you already have in Microsoft Word. An add-in places the client, job and quote details in it for you.
+
+Here are BQE CORE's main features:
+
+- **Pipeline:** list and card views, with stages you name yourself
+- **Pursuit costs:** time and expenses for each bid
+- **Word proposals:** filled in from your records and saved with the opportunity
+- **Win and loss tracking:** by market, service line and office
+- **Forecast:** future revenue, based on the chance of winning at each stage
+- **Project handover:** a won opportunity turns into a live project
+- **Time, billing and project management:** in the base package
+- **Accounting, HR and payroll:** as separate modules
+
+**Pros**
+
+- **You learn the true cost of bidding:** That helps you turn down jobs that rarely work out.
+- **No retyping after a win:** The proposal and budget carry over to the project.
+- **Familiar proposals:** Your team keeps working in Word.
+
+**Cons**
+
+- **No public prices:** You need a quote for the base package and each module.
+- **It isn't sold as a simple CRM:** You'd be moving time tracking and billing as well.
+- **Lighter sales tools:** BQE says firms that need more advanced ones can connect another system.
+
+BQE CORE is a good fit for a small or midsize firm that's ready to replace its time and billing software too. If you're keeping those systems, Insightly gives you a pipeline and a project handover without the bigger move.
+
+### 5. TrebleHook
+
+- **Best for:** Firms that want Salesforce with the engineering parts already set up
+- **Pricing:** [Custom pricing through sales](https://treblehook.com/plans/), per user. TrebleHook CRM includes the Salesforce platform licenses
+
+TrebleHook is a CRM for architecture, engineering and construction firms, built on the Salesforce platform. It arrives with pursuits, go/no-go decisions, proposals and win rates in place, so you don't pay someone to build them from an empty Salesforce account.
+
+When a request for proposal comes in, its AI can read it, score how well the job fits your firm and suggest whether to bid, with its reasons. Treat that as a starting point for your meeting, since it can't know everything a partner knows about a client.
+
+There are two versions. TrebleHook CRM is aimed at firms of up to about 150 people and doesn't need a Salesforce contract. The other one is added to Salesforce Sales Cloud, for larger firms that already use it.
+
+Here are TrebleHook's main features:
+
+- **Pursuit tracking:** from the first lead to the award
+- **Fit scores:** a chance of winning, with the reasoning shown
+- **Proposals and resumes:** built from templates and stored project details
+- **Dashboards:** win rate, forecast and pipeline
+- **Integrations:** Outlook, Microsoft 365, Procore, Egnyte and OpenAsset
+- **Mobile access:** client details and notes on site
+
+**Pros**
+
+- **Ready for engineering work:** The stages and reports match how firms bid.
+- **One contract:** The smaller version covers the Salesforce licenses, setup and support.
+- **A clear start date:** TrebleHook says its basic setup takes 30 days or less.
+
+**Cons**
+
+- **No public price:** You'll have to ask for a quote, and moving old data can be an extra service.
+- **Editions differ:** Not every feature is in each one, so ask for yours to be listed in writing.
+- **More than a few bids a year require:** A firm that writes four proposals won't use much of it.
+
+TrebleHook suits a growing firm with someone in charge of business development. Put it next to Unanet CRM in your demos, and ask both to build the same proposal. For four sellers who mainly need reminders and a board, Pipedrive or Insightly is enough.
+
+### 6. Insightly
 
 - **Best for:** Smooth handovers from sales to the project team
 - **Pricing:** Plus is $29 per user a month, billed yearly, and onboarding is $1,500
@@ -241,7 +313,7 @@ Here are Insightly's main features:
 
 Insightly is the best overall fit for a firm of twelve. Four people pay $116 a month on Plus, plus the one-time onboarding. If you write proposals every week, compare that with a quote from Unanet.
 
-### 5. HubSpot
+### 7. HubSpot
 
 - **Best for:** Firms that get inquiries from their website
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -276,7 +348,7 @@ Here are HubSpot's main features:
 
 HubSpot is a great fit for smaller jobs that come in online. Four seats on Starter cost $80 a month, and that plan is enough until you have more requests than you can answer by hand. For long pursuits, Pipedrive or Insightly is more natural.
 
-### 6. Copper
+### 8. Copper
 
 - **Best for:** Small firms that use Google Workspace
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
@@ -311,7 +383,7 @@ Here are Copper's main features:
 
 Copper is a comfortable choice for a small firm on Google Workspace. Four sellers pay $92 a month on Basic, though Professional, at $236, is the realistic plan if you want to know your win rate. Firms on Microsoft should look at Insightly or Pipedrive.
 
-### 7. Pipedrive
+### 9. Pipedrive
 
 - **Best for:** Seeing every pursuit on one board
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
@@ -345,7 +417,7 @@ Here are Pipedrive's main features:
 
 Pipedrive is a good second attempt for a firm that has found other CRMs too complicated. You'd need four seats, so check the current price first. If the handover to the project team matters more, choose Insightly.
 
-### 8. monday CRM
+### 10. monday CRM
 
 - **Best for:** Firms that already plan projects in monday
 - **Pricing:** From $12 per seat a month, billed yearly, with a minimum of three seats
@@ -379,7 +451,7 @@ Here are monday CRM's main features:
 
 monday CRM is an easy decision if your firm already uses monday. Five seats cost $60 a month on Basic or $85 on Standard, which is the better plan because it syncs your email. If you're new to monday, Insightly gives you a stronger handover.
 
-### 9. Salesforce
+### 11. Salesforce
 
 - **Best for:** Firms with offices in several cities
 - **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
@@ -452,7 +524,7 @@ The third step has the most effect, because it gives people a clear reason to ke
 
 ## Which CRM is best for engineering firms?
 
-If you write a lot of proposals, talk to Unanet. If you want clients, projects and invoices in one system, talk to Deltek. For a firm of around twelve, Insightly is the best place to start because of its handover, and Copper is a good alternative if everyone works in Gmail.
+If you write a lot of proposals, talk to Unanet. If you want clients, projects and invoices in one system, talk to Deltek, and get a quote from BQE too if you're a smaller firm. TrebleHook is worth a demo if you like the idea of Salesforce but want the engineering stages ready. For a firm of around twelve, Insightly is the best place to start because of its handover, and Copper is a good alternative if everyone works in Gmail.
 
 If you'd like to meet clients before jobs are public, try [Omniscient](/). You can build a first list of target clients during the free trial.
 
@@ -465,9 +537,9 @@ For further reading:
 
 ```faq
 Q: What CRM do engineering firms use?
-A: Many large ones use systems made for the industry, such as Deltek Vantagepoint or Unanet CRM. Smaller firms often do well with a general CRM like Insightly, Copper, Pipedrive or HubSpot.
+A: Many large ones use systems made for the industry, such as Deltek Vantagepoint, Unanet CRM or TrebleHook. Smaller firms often do well with a general CRM like Insightly, Copper, Pipedrive or HubSpot.
 Q: What is the difference between a CRM and an ERP for engineers?
-A: The CRM helps you win work, so it holds people, pursuits and proposals. The ERP helps you do the work, so it holds staffing, time, costs and invoices. Deltek Vantagepoint has both in one system.
+A: The CRM helps you win work, so it holds people, pursuits and proposals. The ERP helps you do the work, so it holds staffing, time, costs and invoices. Deltek Vantagepoint and BQE CORE have both in one system.
 Q: Do all your engineers need a seat in the CRM?
 A: No. The ones who talk to clients about new work need one. HubSpot's paid plans and monday CRM both have free view-only access, so everyone else can still look things up.
 Q: What stages should an engineering pipeline have?

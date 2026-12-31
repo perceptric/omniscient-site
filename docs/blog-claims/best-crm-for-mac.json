@@ -169,6 +169,54 @@
       "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
       "status": "supported",
       "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "daylite",
+      "claim": "Growth $30 per user a month billed annually, $40 monthly, up to 20 users; Leap $15 billed annually, 1 user, 500 contacts; Smart Lists, booking pages, forms",
+      "status": "supported",
+      "evidence": "https://www.daylite.app/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "daylite-app",
+      "claim": "Made for Mac, iPhone and iPad; built with AppKit and SwiftUI; edits offline and syncs; built-in email; two-way Google Calendar sync; pipelines; AI in early access; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.daylite.app/ and https://www.daylite.app/download (read December 31, 2026)"
+    },
+    {
+      "id": "bigin",
+      "claim": "Free for one user; Express $7 per user a month billed yearly; pipelines 1, 3 and 5; records 500, 50,000 and 100,000; automations 3, 30 and 50; app for iOS, iPadOS, Android and macOS; card scanner and phone on every plan",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "bigin-app",
+      "claim": "Mac app requires macOS 26.0 or later; 4.7 from 1K ratings; widgets; Apple Intelligence call summaries, writing help and daily roundup; Apple Watch",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/bigin-by-zoho-crm/id1454212098 (read December 31, 2026)"
+    },
+    {
+      "id": "contactsjournal",
+      "claim": "Free up to 20 each of Logs, ToDos and others; Unlimited $49.99 for Mac, $69.99 for Mac and iOS, one-time; CJ Premium $7.99 a month or $59.99 a year; Teams shares through iCloud",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/contacts-journal-crm/id916377538 (read December 31, 2026)"
+    },
+    {
+      "id": "contactsjournal-app",
+      "claim": "No account, syncs through your own iCloud, works offline; logs calls and emails you start from the app; map; custom fields; email templates",
+      "status": "supported",
+      "evidence": "https://contactsjournal.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Two people: Daylite Growth $60, Bigin Express $14, Contacts Journal Unlimited about $100 once",
+      "status": "math",
+      "evidence": "2 x 30; 2 x 7; 2 x 49.99"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 11"
     }
   ]
 }

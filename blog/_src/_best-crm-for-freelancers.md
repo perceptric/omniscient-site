@@ -353,7 +353,7 @@ Here are HoneyBook's main features:
 - **Client portal:** one page where a client finds their files
 - **Lead forms:** 2 on Starter and 10 on Essentials
 - **HoneyBook AI:** email drafts, meeting notes, and suggestions on when to follow up
-- **Scheduler and automations:** on Essentials, at $38 a month billed yearly
+- **Scheduler and automations:** on Essentials, at $49 a month billed yearly
 - **ChatGPT connection:** ask about a client, invoice, or booking
 
 **Pros**
@@ -365,7 +365,7 @@ Here are HoneyBook's main features:
 **Cons**
 
 - **Four countries only:** It supports businesses in the US, Canada, the UK and Australia.
-- **Automations start on Essentials:** On that plan you'd pay $456 a year.
+- **Automations start on Essentials:** On that plan you'd pay $588 a year.
 - **Two lead forms on Starter:** That's tight if you offer several services.
 
 HoneyBook suits you if you send a lot of proposals and take deposits, and Starter costs $360 a year. If you do long projects for a few clients and invoice monthly, Moxie covers more of that work for a third of the price.

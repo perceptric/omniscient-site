@@ -211,6 +211,48 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "6 x $14 = $84"
+    },
+    {
+      "id": "leadsquared",
+      "claim": "LeadSquared: Sales Pro $60 a user a month and Sales Super $100, billed annually; lead distribution and scoring; healthcare version with EHR integration (Advanced MD, Open Dental, athena, Kareo, DrChrono), e-forms, feedback emails and texts, role-based access, mobile app; says it is HIPAA compliant and follows a BAA; data encrypted at rest and in transit; Let's Talk buttons on the plans",
+      "status": "supported",
+      "evidence": "https://www.leadsquared.com/sales-crm-pricing/, https://www.leadsquared.com/healthcare/ehr-integration-with-crm/ and https://www.leadsquared.com/healthcare/healthcare-security-and-compliance/ (read December 31, 2026)"
+    },
+    {
+      "id": "marketware",
+      "claim": "Marketware: physician relationship management; profiles, initiatives, activities, issue tracking with response times, claims dashboards with patient mix, payer mix and shared patients, referral leakage, PDF and CSV reports, mobile friendly; separate recruitment and onboarding products; demo by request, no price and no BAA on the page",
+      "status": "supported",
+      "evidence": "https://www.marketware.com/physician-relationship-management and https://www.marketware.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "weave",
+      "claim": "Weave: starts at $199 a month with Call Pop, two-way texting, missed call text, Text to Pay, mobile app, team chat, integration and 2 phones; Coordinate and Attract bundles $149 a month each; AI Receptionist extra; no long-term contract required, discounts on yearly contracts; integrates with most EHRs; terms incorporate a BAA agreed in writing",
+      "status": "supported",
+      "evidence": "https://www.getweave.com/plans/, https://www.getweave.com/ and https://www.getweave.com/legal/terms/ (read December 31, 2026)"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Dynamics 365 Sales: Professional $65, Enterprise $105, Premium $150 a user a month paid yearly; Microsoft 365 and dashboards on every plan; Copilot from Enterprise; enrichment and recommended actions on Premium; mobile app and App for Outlook; customization limited on Professional",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing and https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 31, 2026)"
+    },
+    {
+      "id": "dynamics-baa",
+      "claim": "Microsoft's HIPAA BAA is available by default through its Data Protection Addendum to customers who are covered entities or business associates; Dynamics 365 is an in-scope service; a BAA alone does not ensure compliance",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/compliance/regulatory/offering-hipaa-hitech (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "LeadSquared 6 x $60 = $360; Dynamics 365 6 x $65 = $390 and 6 x $105 = $630; Weave $199 + $149 = $348 and $199 + 2 x $149 = $497",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "the tools table in the post"
     }
   ]
 }

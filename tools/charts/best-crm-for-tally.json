@@ -1,1 +1,80 @@
-[{"file":"one-person.svg","svgTitle":"What one person pays for a CRM next to Tally","desc":"Monthly price for one person: Attio Free $0, HubSpot Free $0, Zoho CRM Free $0, Nimble $29.90, monday CRM Basic $36 for three seats, Streak Pro $49, Omniscient $59. From the vendors' pricing pages, December 2026.","type":"bars","label":"One person, a month","title":"What you'd pay on your own","rows":[{"label":"Attio","logo":"attio.com","value":0,"display":"$0"},{"label":"HubSpot","logo":"hubspot.com","value":0,"display":"$0"},{"label":"Zoho CRM","logo":"zoho.com","value":0,"display":"$0"},{"label":"Nimble","logo":"nimble.com","value":29.9,"display":"$29.90"},{"label":"monday CRM","logo":"monday.com","value":36,"display":"$36"},{"label":"Streak","logo":"streak.com","value":49,"display":"$49"},{"label":"Omniscient","logo":"tryomniscient.com","value":59,"display":"$59","hero":true}],"foot":"monday CRM starts at three seats."}]
+[
+ {
+  "file": "one-person.svg",
+  "svgTitle": "What one person pays for a CRM next to Tally",
+  "desc": "Monthly price for one person: Attio Free $0, HubSpot Free $0, Zoho CRM Free $0, Bigin Free $0, Capsule Free $0, Brevo Free $0, Less Annoying CRM $15, Nimble $29.90, monday CRM Basic $36 for three seats, Streak Pro $49, Omniscient $59. From the vendors' pricing pages, December 2026.",
+  "type": "bars",
+  "label": "One person, a month",
+  "title": "What you'd pay on your own",
+  "rows": [
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Zoho CRM",
+    "logo": "zoho.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Bigin",
+    "logo": "bigin.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Capsule",
+    "logo": "capsulecrm.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Brevo",
+    "logo": "brevo.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Less Annoying CRM",
+    "logo": "lessannoyingcrm.com",
+    "value": 15,
+    "display": "$15"
+   },
+   {
+    "label": "Nimble",
+    "logo": "nimble.com",
+    "value": 29.9,
+    "display": "$29.90"
+   },
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 36,
+    "display": "$36"
+   },
+   {
+    "label": "Streak",
+    "logo": "streak.com",
+    "value": 49,
+    "display": "$49"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 59,
+    "display": "$59",
+    "hero": true
+   }
+  ],
+  "foot": "monday CRM starts at three seats."
+ }
+]

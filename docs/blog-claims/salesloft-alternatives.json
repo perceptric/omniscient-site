@@ -157,6 +157,36 @@
       "claim": "The draft shown is about 80 more seats",
       "status": "supported",
       "evidence": "assets/blog/product/otto-email-draft.webp, docs/omniscient-description.md"
+    },
+    {
+      "id": "close",
+      "claim": "Close billed yearly: Essentials $35 a user a month, Growth $99, Scale $139; calls and texts billed on top; Power Dialer and Workflows from Growth; Predictive Dialer and live call coaching on Scale; team reporting from Essentials; Chloe and AI Agents on every plan; free migration help",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "reply",
+      "claim": "Reply.io Multichannel $89 a user a month billed yearly or $99 monthly; 10 mailboxes a user yearly; unlimited active contacts; Email Volume from $49 for 1,000 active contacts, with LinkedIn and calls extra; 50 live data credits; team and channel reports; Jason AI from $500 a month; LinkedIn and calls not in the trial; Salesforce, HubSpot, Pipedrive, Copper, Close",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ and https://reply.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "yesware",
+      "claim": "Yesware billed yearly: Free, Pro $15 a seat a month, Premium $35, Enterprise $65; 20 campaign recipients a month on Pro, unlimited from Premium; shared templates and team reporting from Premium; Salesforce sidebar and sync on Enterprise; LinkedIn touches listed for Gmail; Google and Office 365 calendars (now Microsoft 365); 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.yesware.com/pricing/ and https://www.yesware.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "nine-new",
+      "claim": "Nine people: Close Growth 9 x $99 = $891, Reply.io 9 x $89 = $801, Yesware Premium 9 x $35 = $315",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-examples",
+      "claim": "12 alternatives reviewed; a team that makes 50 calls a day; a team of three to thirty",
+      "status": "example",
+      "evidence": "illustrations and the count of the list"
     }
   ]
 }

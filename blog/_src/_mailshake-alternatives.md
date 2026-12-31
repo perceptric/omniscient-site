@@ -1,15 +1,15 @@
 ---
-title: "9 Best Mailshake Alternatives in 2027"
+title: "12 Best Mailshake Alternatives in 2027"
 slug: mailshake-alternatives
 target_keyword: "mailshake alternatives"
-meta_description: "Nine Mailshake alternatives sorted by how they charge: by mailbox, by seat or by person you email. See what three reps would pay and which one fits you."
+meta_description: "12 Mailshake alternatives sorted by how they charge: by mailbox, by seat or by person you email. See what three reps would pay and which one fits you."
 type: alternatives
 topic: crm
-updated: 2026-12-30
-summary: "Nine tools to replace Mailshake, sorted by how they charge, with the monthly bill for a team of three."
+updated: 2026-12-31
+summary: "12 tools to replace Mailshake, sorted by how they charge, with the monthly bill for a team of three."
 ---
 
-# 9 Best Mailshake Alternatives in 2027
+# 12 Best Mailshake Alternatives in 2027
 
 Mailshake is a cold email tool that's simple to run and fairly priced for a team. You upload a list, write a few emails, and it stops when someone replies. Its Email Outreach plan costs $49 a month with unlimited users, because it charges for sending addresses.
 
@@ -19,7 +19,7 @@ There are three common reasons to look for something else:
 - **Replies and deals:** You can mark leads as won or lost in its Lead Catcher, but it isn't a full CRM.
 - **A trial:** Its [pricing page](https://mailshake.com/pricing/) says payment is collected up front, with no free trial.
 
-This guide compares nine alternatives on features, limits and what a team of three would pay. By the end, you'll know which one solves your problem, or whether you're better off staying. The details come from the vendors' own pages, read in December 2026.
+This guide compares 12 alternatives on features, limits and what a team of three would pay. By the end, you'll know which one solves your problem, or whether you're better off staying. The details come from the vendors' own pages, read in December 2026.
 
 ## Start with how each tool charges
 
@@ -28,7 +28,7 @@ Outreach tools have similar feature lists, but their bills can be very different
 ```graphic
 kind: cards
 # Three ways to pay for outreach
-mail | By sending volume | The whole team can share a plan. You pay for emails or mailboxes: Instantly, lemlist, Salesforge
+mail | By sending volume | The whole team can share a plan. You pay for emails, mailboxes or list size: Instantly, Woodpecker, Salesforge, QuickMail, lemlist, Klenty
 person | By seat | Each rep adds the full price: Apollo, Close, HubSpot, Omniscient
 team | By people you email | The bill grows with your list: Mixmax
 ```
@@ -44,18 +44,21 @@ To compare them, take a translation agency that sells to medical device makers. 
 
 On Mailshake, that's Email Outreach at $49 plus one extra mailbox at $12, or **$61 a month** billed monthly. You can measure the others against that number:
 
-![Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Apollo Basic $147, Omniscient $213, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo, which shows its yearly price. A plus means setup fees or call minutes are extra")
+![Monthly bill for three reps and 600 new prospects: Woodpecker Email $39, Instantly Growth $47, QuickMail Starter $49, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Klenty $100, Apollo Basic $147, Omniscient $213, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo and Klenty, which show their yearly prices. A plus means setup fees or call minutes are extra")
 
 Mixmax and Outreach aren't in the chart. Mixmax's price depends on how many people each rep writes to, and Outreach only gives prices by quote.
 
-## The 9 best Mailshake alternatives at a glance
+## The 12 best Mailshake alternatives at a glance
 
 ```tools
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM in one place
 Instantly | instantly.ai | Cold email at volume, with unlimited sending accounts | $47 a month for the workspace | Agencies and high volume senders
+Woodpecker | woodpecker.co | Cold email with free verification and unlimited contacts | $39 a month for the team | A careful sender at a low price
 Salesforge | salesforge.ai | Email and LinkedIn sequences with unlimited mailboxes | $48 a month for one user | LinkedIn and email without seat fees
+QuickMail | quickmail.com | Email and LinkedIn with unlimited accounts and users | $49 a month for the workspace | LinkedIn for every rep on a short list
 lemlist | lemlist.com | Email, LinkedIn, SMS and calls in one sequence | $69 a month with unlimited users, email only | Teams that write to fewer people on more channels
 Apollo | apollo.io | A contact database with sequences on top | $0, or $49 per seat a month billed yearly | Teams that start with no list
+Klenty | klenty.com | Calls, email, LinkedIn and texts in one sequence | $100 a month with unlimited users, billed yearly | Teams that call and email
 Mixmax | mixmax.com | Sequences, tracking and scheduling inside Gmail | $29 per user a month, billed yearly | Reps who work from Gmail
 Close | close.com | A sales CRM with calling, texting and email built in | $109 per user a month for workflows | Phone-heavy teams
 HubSpot | hubspot.com | A CRM with marketing and sales tools | $90 to $100 per seat a month for sequences | Companies already on HubSpot
@@ -144,7 +147,7 @@ Here are Instantly's main features:
 
 **Pros**
 
-- **The lowest bill in this comparison:** The agency would pay $14 a month less than on Mailshake.
+- **A lower bill than Mailshake:** The agency would pay $14 a month less.
 - **No fee for extra mailboxes:** Mailshake charges $12 for each additional one.
 - **Plenty of room to grow:** You can send far more later without changing tools.
 
@@ -156,7 +159,42 @@ Here are Instantly's main features:
 
 Choose Instantly if email is your main channel and you already track deals somewhere else. Three people pay $47 a month, or $107 if they need the larger contact limit. The saving over Mailshake is small on Growth, so it's worth moving mainly for the unlimited mailboxes.
 
-### 3. Salesforge
+### 3. Woodpecker
+
+- **Best for:** Small teams that want careful sending and a low monthly bill
+- **Pricing:** Email is $39 a month for 5,000 emails. Multichannel is $68 with one LinkedIn account, both billed monthly
+
+[Woodpecker](https://woodpecker.co/) is a cold email and LinkedIn outreach tool from a company in Poland. Like Mailshake, it doesn't charge for each person on your team. It goes one step further, because extra email accounts are free as well.
+
+The agency's 2,400 emails fit inside the smallest plan. There's no limit on stored contacts, so nobody has to delete old ones to make space. That's a practical advantage over Instantly's Growth plan.
+
+Campaigns can branch, so the next email can depend on a condition you set. Woodpecker also checks addresses before it sends and spreads a campaign over your mailboxes.
+
+Here are Woodpecker's main features:
+
+- **Unlimited email accounts and team members:** on every email plan
+- **Email verification:** included, with no limit
+- **Warm-up:** three mailboxes are included, which is what the agency needs
+- **Condition-based campaigns:** the next step depends on rules you choose
+- **Manual tasks:** calls, texts and LinkedIn steps for a rep to do
+- **LinkedIn automation:** on Multichannel
+- **CRM connections and API:** a paid add-on
+
+**Pros**
+
+- **The lowest bill in this comparison:** The agency would pay $39 a month, or $22 less than on Mailshake.
+- **Unlimited contact storage:** Your list can grow without a new plan.
+- **A trial without a card:** You get 14 days or 500 cold emails, whichever comes first.
+
+**Cons**
+
+- **CRM connections cost extra:** HubSpot and Pipedrive are in the add-on, at $20 a month.
+- **One LinkedIn account on Multichannel:** Ask what it costs to add one for each rep.
+- **No built-in dialer:** Calls are tasks, or go through its Aircall connection.
+
+Woodpecker is the one to try if you like how Mailshake works and want to pay less. Three people pay $39 a month, or $59 with the CRM add-on. If you expect to send far more than 5,000 emails, compare its larger plans with Instantly's Hypergrowth.
+
+### 4. Salesforge
 
 - **Best for:** Teams that want email and LinkedIn in one sequence at a flat price
 - **Pricing:** Pro is $48 a month for one user and Growth is $96 with unlimited users, billed monthly
@@ -191,7 +229,42 @@ Here are Salesforge's main features:
 
 Salesforge is the best answer if LinkedIn is why you're leaving Mailshake. Three people pay $96 a month, or $35 more than on Mailshake. If you only send email, the extra cost isn't needed and Instantly is enough.
 
-### 4. lemlist
+### 5. QuickMail
+
+- **Best for:** Outreach where every rep has a LinkedIn account and several mailboxes
+- **Pricing:** Starter is $49 a month and Growth is $99, with unlimited users on both
+
+[QuickMail](https://quickmail.com/) is a cold email and LinkedIn outreach tool that charges for volume. Users, mailboxes and LinkedIn accounts are unlimited on every plan. It describes itself as a tool for agencies, and it has a plan for a single business as well.
+
+Starter costs the same as Mailshake's Email Outreach plan. It includes 5,000 emails a month and 1,000 uploaded contacts. The agency adds 600 people a month, so it would fill that in the second month and probably need Growth, which holds 25,000.
+
+A useful detail for medical device companies is the company-wide stop. When one person at a business replies, QuickMail stops writing to everyone else there.
+
+Here are QuickMail's main features:
+
+- **Email and LinkedIn steps:** in the same campaign
+- **Inbox rotation and warm-up:** on every plan
+- **Company-wide stop:** one reply pauses outreach to that whole company
+- **Out-of-office detection:** delays the next email until the person is likely to be back
+- **Inbox placement tests:** show whether you're landing in the inbox or in spam
+- **HubSpot and Pipedrive sync:** from Growth
+- **Email verification:** $10 for 1,000 checks
+
+**Pros**
+
+- **LinkedIn for the whole team at $49:** There's no fee for each account.
+- **Good manners built in:** Colleagues at one company won't keep hearing from you after someone answers.
+- **You won't be charged by surprise:** The 14-day trial doesn't turn into a paid plan by itself.
+
+**Cons**
+
+- **A small contact limit on Starter:** 1,000 people is under two months of the agency's prospects.
+- **The trial needs a card:** It's also limited to 100 leads.
+- **LinkedIn risk:** Automated steps can get an account restricted, as with Salesforge.
+
+QuickMail is a strong option if you'd like to add LinkedIn and your list is short, or if you can pay for Growth. Three people pay $49 or $99 a month. For email alone, Woodpecker has no contact limit and costs less.
+
+### 6. lemlist
 
 - **Best for:** Smaller lists contacted over several channels
 - **Pricing:** Email is $69 a month for the team and Multichannel is $109 per user, billed monthly. Paying yearly takes 20% off
@@ -225,7 +298,7 @@ Here are lemlist's main features:
 
 lemlist is a good choice for a team that writes to a short, carefully chosen list. On the Email plan, it costs $8 more a month than Mailshake for this team, so move for the lead database and personalization. If you want LinkedIn for several reps, Salesforge is much cheaper.
 
-### 5. Apollo
+### 7. Apollo
 
 - **Best for:** Teams that don't have a list yet
 - **Pricing:** Free, then Basic is $49 and Professional is $79 per seat a month, billed yearly
@@ -259,7 +332,41 @@ Here are Apollo's main features:
 
 Apollo is the strongest choice here for building lists. Three people pay $147 a month on Basic. If you already have good lists, you'd be paying for a database you don't use, so stay with Mailshake or choose Instantly.
 
-### 6. Mixmax
+### 8. Klenty
+
+- **Best for:** Teams that use Mailshake's dialer and want more from their calls
+- **Pricing:** Multi-channel plans start at [$100 a month, billed yearly](https://www.klenty.com/sales-engagement-platform/pricing/), with unlimited users
+
+[Klenty](https://www.klenty.com/) is a sales engagement platform for teams that call, email and message their prospects. Its price is based on how many prospects you're working on. The first level covers 8,000 prospects, 40,000 emails and 1,000 calls a month.
+
+That's similar to Mailshake's Sales Engagement plan, at $99. Klenty is stronger on the phone. An add-on lets a rep dial up to five numbers at once and connects them to whoever picks up. It also comes with call scores and notes for coaching.
+
+With three reps, 1,000 calls is about 16 each per workday. A team that spends its mornings on the phone would need to ask about a higher limit.
+
+Here are Klenty's main features:
+
+- **Five channels:** email, LinkedIn, calls, texts and WhatsApp
+- **Click-to-call dialer:** included
+- **Power and parallel dialer:** $100 a month more, with call coaching
+- **Two US phone numbers:** included at the first level
+- **CRM connections:** Salesforce, HubSpot, Pipedrive, Zoho CRM and Microsoft Dynamics
+- **Mobile app:** for tasks and calls
+
+**Pros**
+
+- **One price for the team:** A fourth or fifth rep doesn't add to the bill.
+- **Calls and emails in one sequence:** Reps see the next step for each prospect in one place.
+- **An open trial:** You have 14 days with every channel, and it doesn't need a card.
+
+**Cons**
+
+- **No monthly billing:** You pay for a year or a quarter at a time.
+- **The faster dialer doubles the price:** With it, the plan comes to $200 a month.
+- **Five mailboxes at the first level:** Woodpecker, QuickMail and Instantly don't limit them.
+
+Klenty is a good replacement if phone calls matter as much as email and your CRM is already chosen. Three people pay $100 a month, or $200 with the faster dialer. If you rarely call, one of the email tools above will cost about half.
+
+### 9. Mixmax
 
 - **Best for:** Account managers and reps who work from Gmail
 - **Pricing:** Free for 50 recipients a month. Paid plans are per user and billed yearly: $29 a month for 100 recipients or $89 for 1,500
@@ -292,7 +399,7 @@ Here are Mixmax's main features:
 
 Mixmax is a good fit for people who nurture existing customers and write to a few new ones. Three people pay $87 a month if each stays under 100 recipients. For cold outreach at the agency's volume, Mailshake is the better value.
 
-### 7. Close
+### 10. Close
 
 - **Best for:** Teams that follow up by phone
 - **Pricing:** Workflows are on Growth, at $109 per user a month or $99 billed yearly
@@ -330,7 +437,7 @@ Here are Close's main features:
 
 Close is a strong option if calls bring in most of your deals. Three people pay $327 a month, plus usage, after a 14-day trial. If you only need a dialer beside your cold email, Mailshake's own $99 plan covers a whole team.
 
-### 8. HubSpot
+### 11. HubSpot
 
 - **Best for:** Companies that already keep their contacts in HubSpot
 - **Pricing:** Sequences are on Sales Hub Professional, at $90 to $100 per seat a month depending on how you pay, plus $1,500 for onboarding. [See all plans](https://www.hubspot.com/pricing/sales)
@@ -368,7 +475,7 @@ Here are HubSpot's main features:
 
 HubSpot makes sense if your team is on it already and mostly follows up with leads who know you. Three Professional seats cost $270 to $300 a month before onboarding. Buying it only to replace Mailshake would be hard to justify.
 
-### 9. Outreach
+### 12. Outreach
 
 - **Best for:** Large sales teams with managers and an admin
 - **Pricing:** By quote
@@ -424,8 +531,9 @@ It helps to begin with where your replies should go.
 
 If they go into a CRM your team already likes, you only need a sending tool:
 
-- **Email only:** Instantly, at $47 a month
-- **Email and LinkedIn:** Salesforge, at $96 a month
+- **Email only:** Woodpecker, at $39 a month, or Instantly, at $47
+- **Email and LinkedIn:** Salesforge, at $96 a month, or QuickMail, from $49 if your list is short
+- **Email and calls:** Klenty, at $100 a month
 - **Several channels for a short list:** lemlist
 - **Sending from Gmail:** Mixmax
 
@@ -437,11 +545,11 @@ If you do switch, start with your unsubscribe list and one small campaign. Two w
 
 ```faq
 Q: What is the best Mailshake alternative?
-A: Omniscient is best if you want leads, outreach and the CRM in one place. Instantly is best for plain cold email at a low price, and Salesforge has a flat price for email plus LinkedIn.
+A: Omniscient is best if you want leads, outreach and the CRM in one place. Woodpecker and Instantly are best for plain cold email at a low price, and Salesforge has a flat price for email plus LinkedIn.
 Q: Does Mailshake have LinkedIn automation?
 A: Not yet. Its page says LinkedIn Automation is coming soon, as an add-on for $19 a month per LinkedIn account. That was the case in December 2026.
 Q: Does Mailshake have a free trial?
-A: No. Its pricing FAQ says payment is collected up front. Salesforge, lemlist, Apollo, Mixmax, Close and Omniscient all let you try before you pay.
+A: No. Its pricing FAQ says payment is collected up front. Salesforge, Woodpecker, QuickMail, lemlist, Apollo, Klenty, Mixmax, Close and Omniscient all let you try before you pay.
 Q: Is there a free Mailshake alternative?
 A: Apollo has a free plan with sequences, and Mixmax has one for up to 50 recipients a month. Both have limits you'll probably reach once outreach becomes a routine.
 Q: How many mailboxes do you need for cold email?

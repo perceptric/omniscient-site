@@ -112,9 +112,39 @@
     },
     {
       "id": "count",
-      "claim": "10 providers compared",
+      "claim": "12 providers compared",
       "status": "math",
       "evidence": "Count of the numbered reviews"
+    },
+    {
+      "id": "hg",
+      "claim": "HG Insights Buyer Intent: product-matched intent from web research plus install history, active research intent from TrustRadius; web signals derived from acquired bidstream data; more than 15 years of install history; IT spend, contacts, hierarchies; delivered by Fabric (API or feed), Copilots, MCP and Agents; made for B2B technology vendors",
+      "status": "supported",
+      "evidence": "https://hginsights.com/product/buyer-intent/ (read 2026-12-31)"
+    },
+    {
+      "id": "hg-terms",
+      "claim": "Standard contract two years, one-year term at a higher price; no pilot or free trial; plans priced through sales",
+      "status": "supported",
+      "evidence": "https://hginsights.com/product/pricing-guide/ (read 2026-12-31)"
+    },
+    {
+      "id": "hg-trustradius",
+      "claim": "TrustRadius is part of HG Insights",
+      "status": "supported",
+      "evidence": "https://hginsights.com/ and https://hginsights.com/product/buyer-intent/ (read 2026-12-31)"
+    },
+    {
+      "id": "leadfeeder",
+      "claim": "Leadfeeder: Lite €0 with the last 100 companies a month and 7 days of history; Discover from €79 a month billed yearly for up to 50 companies, €309 for 501 to 1,000; Activate from €369 with contacts and intent filters; Scale from €599; 14-day trial, no card; unlimited users and domains; CRM sync and alerts from Discover; intent topics and hiring signals in advanced filters",
+      "status": "supported",
+      "evidence": "https://www.leadfeeder.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "leadfeeder-what",
+      "claim": "Shows the companies behind website visits, the pages they open, ICP fit and an Intent Score; added with one script; HubSpot, Salesforce, Pipedrive, Dynamics and Zoho",
+      "status": "supported",
+      "evidence": "https://www.leadfeeder.com/ (read 2026-12-31)"
     }
   ]
 }

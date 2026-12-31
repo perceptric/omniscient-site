@@ -184,9 +184,63 @@
     },
     {
       "id": "omniscient-sums",
-      "claim": "Omniscient: 7 x $59 = $413 a month for seven people, second-highest in the chart after Salesforce at $700; 4 x $59 = $236 for four",
+      "claim": "Omniscient: 7 x $59 = $413 a month for seven people, level with Copper Professional and below Streak Pro+ at $483 and Salesforce at $700; 4 x $59 = $236 for four",
       "status": "math",
       "evidence": "7 x 59 = 413; 4 x 59 = 236. https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 11 CRMs",
+      "status": "math",
+      "evidence": "count of the numbered reviews"
+    },
+    {
+      "id": "tldv-triggers",
+      "claim": "tl;dv triggers in Zapier: Note Added, Recording Added, Transcript Added",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/tldv/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-zap",
+      "claim": "Salesflare actions in Zapier: Create Internal Note (needs an account), Create Meeting with notes, Create Task",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/salesflare/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Salesflare: Growth $29 a user billed yearly, Pro $49; automatic data capture with meetings and calls logged; sidebars for Gmail, Outlook and LinkedIn; email and web tracking; campaigns; multi-step workflows, permissions, view-only users and custom dashboards from Pro; free onboarding and training session on request; 30-day trial",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026) and docs/blog-prices.md"
+    },
+    {
+      "id": "copper-zap",
+      "claim": "Copper action in Zapier: Create Activity logs an activity on a person, company, opportunity or lead, which is four kinds of record",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/copper/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Copper: Basic $23 a seat billed yearly, Professional $59; 2,500 and 15,000 contacts; project pipelines, task automation, Gmail and Calendar extension on every plan; workflow automation, bulk email, reports, team permissions from Professional; won and lost tracking from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 31, 2026) and https://support.copper.com/en/articles/9533612-working-with-new-pipelines (docs/blog-prices.md)"
+    },
+    {
+      "id": "streak-zap",
+      "claim": "Streak action in Zapier: Create Meeting / Call Log on a box, with start time and notes",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/streak/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Streak: Pro $49 a user billed yearly, Pro+ $69; Zapier, Slack and Calendly from Pro+; same plan for the whole team; no view-only price; unlimited contacts, pipelines and records; enrichment and MCP on paid plans; 150 AI credits a user on Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (read December 31, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "seven-new",
+      "claim": "7 x $29 = $203; 7 x $23 = $161; 7 x $59 = $413; 7 x $69 = $483",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

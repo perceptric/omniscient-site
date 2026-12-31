@@ -175,6 +175,36 @@
       "claim": "Four sellers on Omniscient: 4 x 59 = $236; four on Copper Professional: 4 x 59 = $236; Insightly Plus 4 x 29 = $116, and 236 / 116 is about 2",
       "status": "math",
       "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "bqe",
+      "claim": "Per-user custom quote; Foundations base with time, billing and project management; Pursuit, Accounting, HR, Payroll and Insights are additional modules",
+      "status": "supported",
+      "evidence": "https://www.bqe.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "bqe-pursuit",
+      "claim": "Pursuit is the renamed CORE CRM; list and card views, own stages, weighted forecast; time and expenses on pursuits carry into the project or overhead; Word add-in templates; won opportunity becomes a project; connects to third-party systems for more advanced sales tools",
+      "status": "supported",
+      "evidence": "https://www.bqe.com/features/pursuit (read December 31, 2026)"
+    },
+    {
+      "id": "treblehook",
+      "claim": "Per-user custom pricing in several editions; TrebleHook CRM for firms up to about 150 employees with Salesforce platform licenses included; TrebleHook for Sales Cloud for larger ones; AI RFP intake, fit scoring and go/no-go recommendations; Essential Implementation in 30 days or less; Outlook, Microsoft 365, Procore, Egnyte, OpenAsset",
+      "status": "supported",
+      "evidence": "https://treblehook.com/plans/ (read December 31, 2026)"
+    },
+    {
+      "id": "treblehook-engineers",
+      "claim": "Resume and proposal content for engineering pursuits; mobile access; Hunley joined TrebleHook, products and contracts continue",
+      "status": "supported",
+      "evidence": "https://treblehook.com/industries/engineers/ and https://treblehook.com/hunley/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 11"
     }
   ]
 }

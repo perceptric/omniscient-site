@@ -1,0 +1,162 @@
+{
+ "evidence_scope": "Vendor sites, USAC open data and guidance, tryomniscient.com/pricing",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of 808 million (more than 800 million) professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom objects and fields, lists, fit scores, workflows, one timeline, Chrome extension, meeting briefs, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, event booking, document sharing portal or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "count",
+   "claim": "The list has 11 tools",
+   "status": "math",
+   "evidence": "11 numbered reviews"
+  },
+  {
+   "id": "fl",
+   "claim": "FiberLocator: Starter is a free plan with address search, anonymous network routes and broadband data; Standard $4,600 first user a year with metro and long haul, connected buildings, carrier contacts and fiber distance report; Pro $15,000 with map downloads; snapshots are one-time map views made with an analyst",
+   "status": "supported",
+   "evidence": "https://www.fiberlocator.com/get-fiberlocator/ and https://www.fiberlocator.com/snapshots/ (read December 31, 2026)"
+  },
+  {
+   "id": "fl-math",
+   "claim": "Standard is about $383 a month",
+   "status": "math",
+   "evidence": "$4,600 / 12 = $383.33"
+  },
+  {
+   "id": "erate",
+   "claim": "E-Rate: applicants post FCC Form 470 for at least 28 days; price of eligible services gets the greatest weight; gifts restricted; free ($0) open data with contacts, services, attachments and an API",
+   "status": "supported",
+   "evidence": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/ and https://opendata.usac.org/ (read December 31, 2026)"
+  },
+  {
+   "id": "erate-lcp",
+   "claim": "Providers can't charge applicants above the lowest corresponding price",
+   "status": "supported",
+   "evidence": "https://www.usac.org/e-rate/service-providers/step-2-responding-to-bids/lowest-corresponding-price/ (read December 31, 2026)"
+  },
+  {
+   "id": "erate-spin",
+   "claim": "Service providers obtain a 498 ID, also called a SPIN",
+   "status": "supported",
+   "evidence": "https://www.usac.org/e-rate/service-providers/ (read December 31, 2026)"
+  },
+  {
+   "id": "erate-counts",
+   "claim": "Funding year 2026 Category 1 Form 470 applications: 10,109 (more than 10,000); by certified month from July 2025: 75, 212, 418, 1,289, 1,268, 1,771, 2,286, 2,099, 644; Texas 683",
+   "status": "supported",
+   "evidence": "https://opendata.usac.org/resource/jt8s-3q52.json (official open data API, distinct application numbers, queried December 31, 2026; read December 31, 2026)"
+  },
+  {
+   "id": "erate-share",
+   "claim": "About 86% arrived between October and February, with more than 2,000 in January and in February",
+   "status": "math",
+   "evidence": "(1,289 + 1,268 + 1,771 + 2,286 + 2,099) / 10,109 = 8,713 / 10,109 = 86.2%"
+  },
+  {
+   "id": "bid-example",
+   "claim": "60 requests in reach, 20 bids, 4 wins at $900 a month for three years is $129,600",
+   "status": "example",
+   "evidence": "Worded as 'say' and 'if'; 4 x $900 x 36 = $129,600"
+  },
+  {
+   "id": "building-example",
+   "claim": "30 tenants, 12 with 20 to 200 staff, two people at each, 400 Main, two weeks to install",
+   "status": "example",
+   "evidence": "Worded as 'perhaps' and 'if', and a sample email"
+  },
+  {
+   "id": "geotel",
+   "claim": "GeoTel TeleTracker: more than 15 telecom datasets including fiber routes, lit buildings, data centers and cell towers; over 25 years; browser based, saved views, image exports; request a demo, no price",
+   "status": "supported",
+   "evidence": "https://www.geo-tel.com/ and https://www.geo-tel.com/products/teletracker/ (read December 31, 2026)"
+  },
+  {
+   "id": "telarus",
+   "claim": "Telarus: technology services distributor; no cost to join ($0), commissions; 400+ suppliers; CableFinder, GeoQuote across 80+ additional providers, Service Map, Supplier Matrix Pro, sales engineering",
+   "status": "supported",
+   "evidence": "https://www.telarus.com/tools/sales-applications/ and https://www.telarus.com/become-advisor/ (read December 31, 2026)"
+  },
+  {
+   "id": "hg",
+   "claim": "HG Insights: technology installs, IT spend, intent, contacts, Sales Copilot, Data Studio, Market Analyzer; Starter, Growth and Enterprise plans, individual modules, no dollar price",
+   "status": "supported",
+   "evidence": "https://hginsights.com/product/pricing-guide/ and https://hginsights.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "vetro",
+   "claim": "VETRO: FiberMap, AddressBook, Z-Manager for demand and pre-registrations, VETRO Mobile with offline mode; service availability for sales and marketing; demo by request",
+   "status": "supported",
+   "evidence": "https://vetro.com/ and https://vetro.com/broadband-marketing-and-sales/ (read December 31, 2026)"
+  },
+  {
+   "id": "salesrabbit",
+   "claim": "SalesRabbit: Team $59 billed monthly; Pro $49 billed annually or $75 monthly; Enterprise custom; telecom and fiber page; mover leads and digital contracts are add-ons",
+   "status": "supported",
+   "evidence": "https://www.salesrabbit.com/pricing and https://www.salesrabbit.com/industries/telecom-fiber (read December 31, 2026)"
+  },
+  {
+   "id": "sr-math",
+   "claim": "Eight reps on Team pay $472 a month",
+   "status": "math",
+   "evidence": "8 x $59 = $472"
+  },
+  {
+   "id": "justcall",
+   "claim": "JustCall: Team $29, Pro $49, Pro Plus $89 a user a month billed annually, minimum 2; unlimited calling and AI transcription under a fair usage policy; 500 SMS segments on Team, 1,000 on Pro; power dialer and bulk SMS from Pro; real-time assist and call scoring on Pro Plus; 100+ integrations",
+   "status": "supported",
+   "evidence": "https://justcall.io/pricing/ (read December 31, 2026)"
+  },
+  {
+   "id": "sfcomm",
+   "claim": "Salesforce Communications Cloud: Growth starting at $300, Advanced $450, Sales Max and Service Max $800 a user a month billed annually; data model, consoles and TMF APIs on Growth; asset-based ordering and contracts on Advanced; Agentforce add-on or in Max; free 30-day trial",
+   "status": "supported",
+   "evidence": "https://www.salesforce.com/communications/pricing/ (read December 31, 2026)"
+  },
+  {
+   "id": "sf-math",
+   "claim": "10 reps on Advanced cost $4,500 a month",
+   "status": "math",
+   "evidence": "10 x $450 = $4,500"
+  },
+  {
+   "id": "revio",
+   "claim": "Rev.io: usage, subscription and hybrid billing, telecom tax engines, CRM with opportunities that convert to service orders, portal, CommerceHub, onboarding with data migration; not ideal for simple flat-rate billing by its own list; demo by request",
+   "status": "supported",
+   "evidence": "https://www.rev.io/products/telecom-billing and https://www.rev.io/products/psa/customer-relationship-management (read December 31, 2026)"
+  },
+  {
+   "id": "sizes",
+   "claim": "50 to 500 staff in Tulsa, 500 staff, 200 sites, three internet plans, three to six months before a contract ends",
+   "status": "example",
+   "evidence": "Sample sizes and general guidance"
+  }
+ ]
+}

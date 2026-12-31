@@ -127,6 +127,60 @@
       "claim": "PandaDoc is a document tool for proposals, quotes and contracts",
       "status": "supported",
       "evidence": "https://www.pandadoc.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "dropbox-sign",
+      "claim": "Essentials $15 a month for 1 user billed yearly ($180), Standard $25 a user a month billed yearly for 2 or more users ($600 starting), Premium by quote; more than 5 users contact sales; unlimited signature requests; templates 5, 15, unlimited; 22 languages; in-person signing, signer attachments, template links on all; signer attachments, in-person signing, bulk send, branding and team features from Standard; 30-day trial; signers need no account; Dropbox, Google Drive, OneDrive. Regular prices used, the first-year offer is left out",
+      "status": "supported",
+      "evidence": "https://sign.dropbox.com/products/dropbox-sign/pricing and https://sign.dropbox.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "signwell",
+      "claim": "Free: 1 sender, 3 documents a month, 1 template. Light $10 a month billed yearly ($12 monthly), 1 sender, $10 per extra sender, 5 templates per sender, unlimited documents, bulk send. Business $30 billed yearly ($36 monthly) with 3 senders, unlimited templates, logo, in-person signing, attachments, one-time passcodes. DocuSign import, signing order, reminders, audit trail, Zapier and API on every plan",
+      "status": "supported",
+      "evidence": "https://www.signwell.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "boldsign",
+      "claim": "Essential $0, 1 user, 25 envelopes a month (5 with a personal email until business details are verified), 2 templates; Growth $5 a user billed yearly or $15 monthly, 50 envelopes per user a month, 10 templates; Business $15 or $25, unlimited envelopes and templates, HubSpot; bulk send $0.25 an envelope, SMS $0.20, WhatsApp $0.10, ID verification $2; phone support on all; by Syncfusion",
+      "status": "supported",
+      "evidence": "https://boldsign.com/electronic-signature-pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "xodo-sign",
+      "claim": "Formerly eversign. Basic $10 and Professional $16 a seat a month billed yearly; unlimited documents; 3 templates per user on Basic; Professional adds PDF editing, AI summaries, branding, in-person signing, 10 bulk and 10 SMS credits per user; iOS and Android app; several businesses per account; 7-day trial",
+      "status": "supported",
+      "evidence": "https://eversign.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "signeasy",
+      "claim": "Regular prices: Personal $10 a month for 1 seat with 5 envelopes, Business $20 a seat with unlimited envelopes and 5 templates, Business Pro $30 a seat with unlimited shared templates, approvals, in-person signing, HubSpot and SharePoint; bulk send add-on; offline signing; AI summaries from Business; 100-day money-back guarantee on yearly plans; 14-day trial. The current yearly offer is left out",
+      "status": "supported",
+      "evidence": "https://signeasy.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "jotform-sign",
+      "claim": "Starter free with 10 signed documents a month; Bronze $34 a month billed yearly ($39 monthly) with 100, Silver 250; Starter to Gold are 1 user individual plans; all features on Starter; over 1,000 sign templates; links and embedding; approval flows; storage integrations; ChatGPT and Claude apps. PDF Editor makes PDFs from form submissions; support says a Sign document can't be prefilled from another form",
+      "status": "supported",
+      "evidence": "https://www.jotform.com/pricing/ and https://www.jotform.com/products/sign/, https://www.jotform.com/answers/28530951-prefill-a-sign-document-from-an-existing-form (read December 31, 2026)"
+    },
+    {
+      "id": "docuseal",
+      "claim": "Basic $0 with 10 request emails a month; Pro $20 a user a month or $200 a year: unlimited requests, logo, reminders, payments (4% fee on hosted Basic, 0% on Pro), bulk send; open-source version free to self-host; Pro on-premises; API documents $0.20 each; ID card verification $2; import from DocuSign; field autodetection",
+      "status": "supported",
+      "evidence": "https://www.docuseal.com/pricing and https://www.docuseal.com/on-premises (read December 31, 2026)"
+    },
+    {
+      "id": "documenso",
+      "claim": "Free 5 documents a month and up to 10 recipients; Individual $25 a month billed yearly ($300); Teams $40 a month billed yearly ($480) with 5 users, extra users $8; unlimited documents under a fair-use policy; email support; Community Edition free, intended for testing and evaluation; Business Edition for serious production use; templates, direct links, Zapier, API",
+      "status": "supported",
+      "evidence": "https://documenso.com/pricing and https://documenso.com/self-hosted (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "At 180 contracts: SignWell Light 2 x $10 x 12 = $240, $1.33 each; BoldSign Growth 2 x $5 x 12 = $120, $0.67 each, $10 a month, 2 x 50 = 100 envelopes; Dropbox Sign 2 x $25 x 12 = $600; Xodo 2 x $10 x 12 = $240 and 2 x $16 x 12 = $384; Signeasy 2 x $20 = $40; Jotform $34 x 12 = $408; DocuSeal 2 x $200 = $400; Documenso $40 / 5 = $8",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

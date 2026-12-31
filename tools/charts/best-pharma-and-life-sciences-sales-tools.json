@@ -1,0 +1,26 @@
+[
+ {"file":"two-kinds.svg","svgTitle":"Selling to life science companies and selling to doctors","desc":"Selling to a biotech or drug company: the buyer is a scientist, clinical operations or procurement, the signal is funding or a new program, the proof is data and past projects, and you need company data and outreach. Selling a medicine: the buyer is a prescriber, hospital or payer, the signal is a change in prescribing, the proof is approved material, and you need a life sciences CRM and approved content.","type":"compare","label":"Before you compare tools","title":"Two kinds of life sciences sales",
+  "cols":[
+   {"name":"You sell to the company","sub":"CROs, CDMOs, lab tools, software","items":[
+    {"name":"Who decides","text":"Scientists, clinical operations, procurement"},
+    {"name":"When to call","text":"New funding, a grant or a new program"},
+    {"name":"What they ask for","text":"Data, capacity and past projects"},
+    {"name":"Tools to start with","text":"Company data and outreach"}]},
+   {"name":"You sell the medicine","sub":"Pharma and biotech field teams","items":[
+    {"name":"Who decides","text":"Prescribers, hospitals and payers"},
+    {"name":"When to call","text":"A change in patients or prescribing"},
+    {"name":"What they ask for","text":"Approved information and samples"},
+    {"name":"Tools to start with","text":"Life sciences CRM and content"}]}
+  ]},
+ {"file":"grant-map.svg","svgTitle":"NIH small business projects by state, fiscal year 2026","desc":"California 247, Massachusetts 124, North Carolina 65, New York 65, Pennsylvania 53, Texas 53, Maryland 42, Washington 40.","type":"bars","label":"NIH small business (SBIR) projects, fiscal year 2026","title":"Where the funded startups are",
+  "rows":[
+   {"label":"California","value":247,"display":"247"},
+   {"label":"Massachusetts","value":124,"display":"124","hero":true},
+   {"label":"North Carolina","value":65,"display":"65"},
+   {"label":"New York","value":65,"display":"65"},
+   {"label":"Pennsylvania","value":53,"display":"53"},
+   {"label":"Texas","value":53,"display":"53"},
+   {"label":"Maryland","value":42,"display":"42"},
+   {"label":"Washington","value":40,"display":"40"}
+  ],"foot":"NIH RePORTER, activity codes R43 and R44"}
+]

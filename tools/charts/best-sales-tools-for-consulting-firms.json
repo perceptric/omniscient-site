@@ -1,0 +1,16 @@
+[
+ {"file":"client-sources.svg","svgTitle":"Four ways consulting clients arrive","desc":"People who know you: folk, Omniscient. People who read you: beehiiv, ScoreApp. Companies with a reason: Crunchbase, Sales Navigator, Omniscient. Formal requests: Catalant, HigherGov, Loopio.","type":"cards","label":"Lead generation for consultants","title":"Four ways new clients find you","cols":2,
+  "items":[
+   {"icon":"users","name":"People who know you","text":"Past clients and colleagues. folk and Omniscient help you keep in touch."},
+   {"icon":"eye","name":"People who read you","text":"Your newsletter or self-check. beehiiv and ScoreApp cover this."},
+   {"icon":"signal","name":"Companies with a reason","text":"New money, a new leader or a job ad. Try Crunchbase, Sales Navigator or Omniscient."},
+   {"icon":"file","name":"Formal requests","text":"Projects and RFPs. See Catalant and HigherGov, then Loopio for the reply."}
+  ]},
+ {"file":"two-day-proposal.svg","svgTitle":"From first call to proposal in two days","desc":"Same day: take notes, then write the problem in the client's words. Next morning: draft three options and check them yourself. Next afternoon: add one chart and send. Three days later: follow up.","type":"flow","label":"AI helps with the drafts","title":"From first call to proposal in two days",
+  "items":[
+   {"icon":"mic","name":"Same day","text":"Notes, and the problem in their words"},
+   {"icon":"pencil","name":"Next morning","text":"Three options, checked by you"},
+   {"icon":"chart","name":"Next afternoon","text":"One chart, then send it"},
+   {"icon":"refresh","name":"Three days later","text":"A helpful follow-up"}
+  ],"hero":2}
+]

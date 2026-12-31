@@ -181,6 +181,54 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 4 x $59 = $236",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "the tools table in the post"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin: Free for 1 user with 500 records; Express $7 and Premier $12 a user a month billed yearly; 50,000 and 100,000 records; 1, 3 and 5 pipelines; 3, 30 and 50 automations; card scanner on every plan; email and WhatsApp from Express; apps for iOS, iPadOS, Android and macOS",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "bigin-app",
+      "claim": "Bigin app: needs iOS 26, iPhone and iPad, 4.7 stars from 1,019 ratings (about 1,000); card scanner, caller ID, home screen, lock screen and Control Centre widgets, Apple Pencil; no offline use mentioned",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/bigin-by-zoho-crm/id1454212098 (read December 31, 2026)"
+    },
+    {
+      "id": "capsule",
+      "claim": "Capsule: Free for 2 users and 250 contacts; Starter $18 and Growth $36 a user a month billed yearly; 30,000 and 60,000 contacts; email sync and automations from Growth; shared mailbox from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/signup/ (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-app",
+      "claim": "Capsule app: iOS 15, iPhone only, 4.5 stars from 45 ratings; access, add or update data offline; contact location on a map; tasks and calendar; no voice notes or card scanner mentioned",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/capsule-crm/id660292932 (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Salesforce: Starter Suite $25 and Pro Suite $100 a user a month; mobile app from Starter; Slack, sales, service and marketing in Starter; quotes and forecasting from Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-app",
+      "claim": "Salesforce app: iOS 18, iPhone and iPad, 4.8 stars from 359,071 ratings (about 359,000); Mobile Home cards, custom push notifications, security policies; no voice notes, card scanning or map mentioned",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/salesforce/id404249815 (read December 31, 2026)"
+    },
+    {
+      "id": "four-people-added",
+      "claim": "Four people a month: Bigin Express $28, Capsule Starter $72, Salesforce Starter $100; Salesforce Pro is 4 times Starter",
+      "status": "math",
+      "evidence": "4 x $7 = $28; 4 x $18 = $72; 4 x $25 = $100; $100 / $25 = 4"
     }
   ]
 }

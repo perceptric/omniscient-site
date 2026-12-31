@@ -285,7 +285,7 @@ Here are HoneyBook's main features:
 
 - **Only in four countries:** It supports businesses in the US, Canada, the UK and Australia.
 - **Payment fees:** Card payments start at 2.9% plus 25 cents, so a $5,000 invoice costs about $145.
-- **Booking tools cost more:** The full scheduler and automations are on Essentials, at $38 a month.
+- **Booking tools cost more:** The full scheduler and automations are on Essentials, at $49 a month.
 
 HoneyBook works well for coaches and consultants with fixed packages and quick decisions. If you sell large projects through months of conversations, Capsule or Salesflare will help you more. You can see [all the plans here](https://www.honeybook.com/pricing).
 

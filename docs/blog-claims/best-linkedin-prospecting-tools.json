@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "LinkedIn's help pages and the product and pricing pages of the 8 tools, read December 27, 2026",
+  "evidence_scope": "LinkedIn's help pages and the product and pricing pages of the 12 tools, read between December 27 and 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -205,6 +205,48 @@
       "claim": "LinkedIn is a professional social network",
       "status": "supported",
       "evidence": "https://about.linkedin.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "surfe",
+      "claim": "Surfe: Free with 20 emails, 5 mobiles and 400 searches a month; Essential $39 a user billed yearly or $49 monthly with 150 emails, 50 mobiles, 4,000 searches, signals, API, MCP and CRM sync; Pro $79 or $89 with 1,000 emails, 100 mobiles and dynamic lists; waterfall enrichment over 20+ providers on every plan; nothing charged when nothing is found; HubSpot, Salesforce, Pipedrive and Copper; sequencers HubSpot, Outreach, Salesloft, lemlist, Gong; tasks, notes and deals from the profile; similar profiles",
+      "status": "supported",
+      "evidence": "https://www.surfe.com/pricing and https://www.surfe.com/chrome-extension (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr",
+      "claim": "Kaspr: Free 15 B2B emails and 5 phones a month; Starter $49 a user billed yearly or $65 monthly, 100 phones a month; Business $79 or $99; unlimited B2B emails under fair use on paid plans; Sales Navigator from Starter, Recruiter Lite from Business; European data; needs syncing with your LinkedIn account; exports LinkedIn searches in bulk; CSV of LinkedIn URLs; Aircall and Ringover",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing, https://www.kaspr.io/linkedin-chrome-extension and https://www.kaspr.io/about-us (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-fine",
+      "claim": "The French data regulator fined Kaspr 240,000 euros in December 2024 over how it collected contact details",
+      "status": "supported",
+      "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq",
+      "claim": "LeadIQ: Free 50 credits and 1 user; Pro from $15 a month billed yearly or $20 monthly with 200 credits a month and up to 5 users; email 1 credit, phone 10; extension on every plan shows email, phone, CRM status and owner, company size, industry, news and funding; job change tracking, AI message writer, MCP; Salesforce, HubSpot, Outreach, Salesloft, Gong",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing, https://leadiq.com/chrome-extension and https://leadiq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "wiza",
+      "claim": "Wiza: Free 20 emails and 5 phones; Starter $49 a user a month with 100 emails and 100 phone numbers; Email $83 a month billed $990 a year with unlimited one-by-one emails; Email + Phone $166; no rollover; Risky emails are free; Team plan for 3+ users with custom pricing billed yearly; side panel on LinkedIn; role and email checked on request; bad number reporting; scheduled CRM refresh; AI Research; API and MCP",
+      "status": "supported",
+      "evidence": "https://wiza.co/pricing, https://wiza.co/product/wiza-anywhere and https://wiza.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "Surfe Essential 3 x $39 = $117; Kaspr Starter 3 x $49 = $147; LeadIQ 200 / 10 = 20 phone numbers and 200 / 5 = 40 emails each; Wiza Starter 2 x $49 = $98",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "kaspr-trial-example",
+      "claim": "Try the free plan on 10 people",
+      "status": "example",
+      "evidence": "A sample size that fits inside the free plan's 15 emails"
     }
   ]
 }

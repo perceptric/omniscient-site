@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Own sites of all 11 tools, tryomniscient.com/pricing, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot: Free for up to 2 users, Starter $20 a seat, Professional from $90 plus $1,500 onboarding; meeting links; sequences on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026) and https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "attio",
+      "claim": "Attio: Free up to 3 seats, 50,000 records; Plus $40 with 1 seat then $35; Pro $100 then $79, yearly; custom objects, sequences, call intelligence and product events on Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-three",
+      "claim": "Three people on Attio Pro pay $258",
+      "status": "math",
+      "evidence": "$100 + 2 x $79 = $258"
+    },
+    {
+      "id": "hubspot-three",
+      "claim": "Three HubSpot Professional seats plus onboarding are $4,740 in the first year",
+      "status": "math",
+      "evidence": "3 x $90 x 12 + $1,500 = $4,740"
+    },
+    {
+      "id": "notion",
+      "claim": "Notion: Free $0, Plus $10, Business $20 a seat yearly; agent and notetaker on Business",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing"
+    },
+    {
+      "id": "fathom",
+      "claim": "Fathom: Free unlimited recordings, clips and playlists; Premium $16; Team $15 with 2 users minimum; Business $25 with scorecards; CRM sync for up to 3 users per domain below Business",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing"
+    },
+    {
+      "id": "loom",
+      "claim": "Loom: Free 25 videos of 5 minutes; Business $18, Business + AI $24 on monthly billing; transcripts in 50+ (50) languages",
+      "status": "supported",
+      "evidence": "https://www.loom.com/pricing"
+    },
+    {
+      "id": "storylane",
+      "claim": "Storylane: Free 1 published demo, unlimited views; Starter $40 with unlimited demos and HubSpot; Growth $500 with HTML demos and A/B tests, yearly",
+      "status": "supported",
+      "evidence": "https://www.storylane.io/plans"
+    },
+    {
+      "id": "dock",
+      "claim": "Dock: Free 10 workspaces, 1 playbook; Standard $350 with 5 users, 5 playbooks; Premium with courses",
+      "status": "supported",
+      "evidence": "https://www.dock.us/pricing"
+    },
+    {
+      "id": "hyperbound",
+      "claim": "Hyperbound: Free 45 prebuilt AI roleplays and example scorecards; Practice and Perform through sales",
+      "status": "supported",
+      "evidence": "https://www.hyperbound.ai/pricing"
+    },
+    {
+      "id": "cal",
+      "claim": "Cal.com: Free with unlimited links and calendars, email and SMS notifications, HubSpot and Salesforce sync, Calendly import; Teams $12 yearly",
+      "status": "supported",
+      "evidence": "https://cal.com/pricing"
+    },
+    {
+      "id": "n8n",
+      "claim": "n8n: Starter 20 euros for 2,500 runs, Pro 50 euros, yearly; unlimited users; all integrations; self-hosted community edition",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/"
+    },
+    {
+      "id": "stack",
+      "claim": "$177 + $30 + $45 + $40 = $292, around $300; Notion 3 x $10, Fathom 3 x $15",
+      "status": "math",
+      "evidence": "177 + 30 + 45 + 40 = 292"
+    },
+    {
+      "id": "samples",
+      "claim": "The sample playbook and plan: 3 to 15 locations, 6 locations, a 20-minute setup, ten calls, a 20-step workflow, a 30-minute meeting, a $50-a-month customer; the setup screen says about two minutes",
+      "status": "example",
+      "evidence": "Examples, and the setup screenshot"
+    }
+  ]
+}

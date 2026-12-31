@@ -85,6 +85,72 @@
       "claim": "Three emails for sales, four or five for a welcome drip",
       "status": "example",
       "evidence": "General advice"
+    },
+    {
+      "id": "lemlist",
+      "claim": "Email $69 monthly or $55 yearly, unlimited users, 50,000 emails; Multichannel $109 or $87 a user with LinkedIn and SMS; WhatsApp and dialers are add-ons; more than 650 million leads (650M+); warm-up; lemAgent; HubSpot, Salesforce, Pipedrive, Attio",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "lemlist-math",
+      "claim": "Three Multichannel users billed yearly: $261",
+      "status": "math",
+      "evidence": "3 x 87"
+    },
+    {
+      "id": "mixmax",
+      "claim": "Per user a month billed yearly: $0 for 50 recipients with limited features, $29 for 100, $89 for 1,500; all features on paid plans; branding, workspace rules, Salesforce insights and dialer $9 a member each; sequences with emails, calls, tasks and LinkedIn; meeting notes; CRM sync",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "mixmax-math",
+      "claim": "10 new people a day x 10 working days = 100 in two weeks",
+      "status": "math",
+      "evidence": "10 x 10"
+    },
+    {
+      "id": "brevo",
+      "claim": "Free 300 emails a day; Starter $9 from 5,000 emails; Standard $18 with A/B testing; Professional $499; 1 pipeline and 50 open deals on the free sales package",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ (read December 31, 2026) and https://www.brevo.com/pricing/see-all-features/"
+    },
+    {
+      "id": "brevo-math",
+      "claim": "900 emails at 300 a day take three days",
+      "status": "math",
+      "evidence": "900 / 300"
+    },
+    {
+      "id": "mailchimp",
+      "claim": "Essentials from $13 and Standard from $20 for 0-500 contacts; up to 4 flow steps on Essentials, up to 200 flows on Standard; sends 10x and 12x contacts; 3 and 5 seats; 300+ integrations; SMS add-on; free under 250 contacts; overages apply; 24/7 email and chat support",
+      "status": "supported",
+      "evidence": "https://mailchimp.com/pricing/marketing/ (in a browser, read December 31, 2026)"
+    },
+    {
+      "id": "loops",
+      "claim": "Free up to 1,000 subscribed contacts and 4,000 emails per rolling 30 days with a Loops footer; Growth $49 up to 5,000 contacts with unlimited sends; unlimited seats; workflows, transactional email, goals and experiments on every plan; unsubscribed contacts not counted",
+      "status": "supported",
+      "evidence": "https://loops.so/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "14 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 14"
+    },
+    {
+      "id": "brevo-automation",
+      "claim": "Brevo marketing automation is on every plan: limited to 2,000 contacts on Free and Starter, unlimited from Standard",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-drip-math",
+      "claim": "1,000 people once a week is 4,000 to 5,000 emails a month, within Starter's 5,000; at 300 a day a mailing to 1,000 takes four days",
+      "status": "math",
+      "evidence": "1,000 x 4 or 5; 1,000 / 300 = 3.3, so 4 days"
     }
   ]
 }

@@ -70,7 +70,7 @@
     },
     {
       "id": "example",
-      "claim": "A search for brands with 20 to 200 people; sample LA businesses of five people",
+      "claim": "A search for brands with 20 to 200 people; 12 CRMs reviewed; sample LA businesses of five people",
       "status": "example",
       "evidence": "sample LA businesses of five people"
     },
@@ -157,6 +157,36 @@
       "claim": "Five people: 5 x $59 = $295, the same as Copper Professional, 5 x $59 = $295",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "fub",
+      "claim": "Follow Up Boss Grow $58 a user a month billed yearly ($69 monthly) plus tax, calling $33 a user billed yearly; Pro $416 a month billed yearly with 10 users and calling; 200+ lead sources; round robin and first to claim; advanced distribution by price or ZIP code; Action Plans, Smart Lists, email and calendar sync, deal tracking, reports, mobile app; phone and email support 7 days a week",
+      "status": "supported",
+      "evidence": "https://www.followupboss.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "honeybook",
+      "claim": "Billed yearly: Starter $30 a month, Essentials $49, Premium $109; unlimited clients and projects; proposals, contracts, invoices, client portal, pipeline; lead forms 2, 10, unlimited; scheduler, automations and QuickBooks Online from Essentials; up to 2 team members on Essentials, unlimited on Premium; HoneyBook AI on every plan; card fees from 2.9% plus 25 cents, bank transfers 1.5%; mobile app",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing and https://www.honeybook.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "jobber",
+      "claim": "Regular yearly prices for one user: Core $29 a month, Connect $99, Grow $149; each extra user $29 a month; the first-year offer is left out. Client manager, quotes, invoices, online booking and scheduling on Core; routing, reminders and quote follow-ups from Connect; two-way texting and job costing from Grow; pipeline is an add-on; iOS and Android apps, Spanish for select team members; prices depend on team size",
+      "status": "supported",
+      "evidence": "https://www.getjobber.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "monday",
+      "claim": "Billed yearly: Basic $12 a seat a month, Standard $17, Pro $28; team sizes start at 3 seats; 1,000, 10,000 and 100,000 active contacts and deals; 20 and 50 quotes and invoices a month; automations 250 on Standard and 25,000 on Pro; two-way email from Standard; sequences from Pro; unlimited pipelines, free viewers and 24/7 support",
+      "status": "supported",
+      "evidence": "https://monday.com/crm/pricing (read December 31, 2026) and docs/blog-features.md (mondaycrm.ai/pricing)"
+    },
+    {
+      "id": "five-new",
+      "claim": "Follow Up Boss 5 x $58 = $290, 5 x ($58 + $33) = $455, $58 + $33 = $91; HoneyBook Premium $109 flat; Jobber Core $29 + 4 x $29 = $145; monday 5 x $12 = $60, 5 x $17 = $85",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

@@ -299,7 +299,7 @@ folk suits festivals and community events where relationships matter more than r
 ### 7. HoneyBook
 
 - **Best for:** Independent planners and small event businesses that send contracts and invoices
-- **Pricing:** Starter is $30 a month billed yearly, or $36 monthly. Essentials is $38 or $59, and Premium is $83 or $129
+- **Pricing:** Starter is $30 a month billed yearly, or $36 monthly. Essentials is $49 or $59, and Premium is $109 or $129
 
 HoneyBook is a client management tool for small service businesses, including planners, florists, DJs and venues. It follows a client through an inquiry form, a proposal, a contract and the payments. The client can choose a package, sign and pay the deposit from one file.
 
@@ -317,7 +317,7 @@ Here are HoneyBook's main features:
 **Pros**
 
 - **Deposits arrive sooner:** Signing and paying happen in the same step.
-- **A flat price for the business:** Five people pay $83 a month on Premium with yearly billing.
+- **A flat price for the business:** Five people pay $109 a month on Premium with yearly billing.
 - **Looks good with little effort:** There are ready-made templates for proposals and guides.
 
 **Cons**

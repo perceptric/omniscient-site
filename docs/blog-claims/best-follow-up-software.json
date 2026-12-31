@@ -121,6 +121,36 @@
       "claim": "Gmail is Google's email service",
       "status": "supported",
       "evidence": "https://workspace.google.com/products/gmail/ (read December 31, 2026)"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "the tools table in the post"
+    },
+    {
+      "id": "boomerang",
+      "claim": "Boomerang: Basic free with 10 message credits a month, Personal $4.98, Pro $14.98, Premium $49.98 a month billed annually; Personal supports Gmail accounts, Pro supports Google Workspace; 30-day trial of Pro with no card; reminders if nobody replies or regardless; send later; read receipts, click tracking, Respondable, Inbox Pause, meeting times in email; iPhone and Android; versions for Gmail and Outlook",
+      "status": "supported",
+      "evidence": "https://www.boomeranggmail.com/subscriptions.html, https://www.boomeranggmail.com/ and https://www.boomerangoutlook.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "followupthen",
+      "claim": "FollowUpThen: Free with 50 active reminders a month; Base $4 a month with unlimited followups, recurring ones, attachments and calendar feed; reminders by email address in To, CC or BCC; no inbox connection; response detection, SMS and Zapier are Skill add-ons",
+      "status": "supported",
+      "evidence": "https://www.followupthen.com/ and https://www.followupthen.com/how (read December 31, 2026)"
+    },
+    {
+      "id": "jobber",
+      "claim": "Jobber, one user, regular price billed yearly: Core $29, Connect $99, Grow $149 a month, excluding tax; automated quote and invoice follow-ups by email or text and QuickBooks Online from Connect; client hub, quotes, invoices, scheduling and online booking on every plan; images, reviews and optional add-ons on quotes from Grow; Pipeline an add-on; approvals and deposits in the client hub",
+      "status": "supported",
+      "evidence": "https://www.getjobber.com/pricing/ and https://www.getjobber.com/features/quotes/ (read December 31, 2026)"
+    },
+    {
+      "id": "followupthen-math",
+      "claim": "About ten quotes a week is around 43 reminders a month, inside the 50 on FollowUpThen's free plan",
+      "status": "math",
+      "evidence": "10 x 52 / 12 = 43"
     }
   ]
 }

@@ -69,12 +69,6 @@
       "evidence": "https://reply.io/pricing/"
     },
     {
-      "id": "reply-agency",
-      "claim": "Reply.io agency plan $499 a month billed yearly or $857 monthly on the agency page, while the main pricing page says from $210; unlimited users and workspaces, 25,000 active contacts, 10 LinkedIn profiles monthly or 30 yearly",
-      "status": "supported",
-      "evidence": "https://reply.io/agency-pricing/ and https://reply.io/pricing/"
-    },
-    {
       "id": "omniscient",
       "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly. 808 million professionals to search. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts 4 cents, credits 1 cent, LinkedIn accounts $25 a month. Unlimited outreach emails and mailboxes, up to three versions of an email, follow-ups stop on a reply, booking or unsubscribe. 14-day trial, no card, 300 verified contacts. No phone dialer, no newsletters. New mailboxes start at 20 emails a day",
       "status": "supported",
@@ -99,12 +93,6 @@
       "evidence": "https://quickmail.com/agencies, https://www.manyreach.com/solution/agencies, https://plusvibe.ai/agencies, https://www.saleshandy.com/agency, https://emailbison.com"
     },
     {
-      "id": "reply-mailboxes",
-      "claim": "Reply.io agency plan: up to 200 mailboxes, $5,988 billed annually, free white label with annual billing",
-      "status": "supported",
-      "evidence": "https://reply.io/agency-pricing/"
-    },
-    {
       "id": "screenshot",
       "claim": "Omniscient record shows a $36,000 deal",
       "status": "example",
@@ -121,6 +109,54 @@
       "claim": "10 clients with 2,000 new people a month; 15 or 20 clients; a client with 20 mailboxes; March 8 in the sample note",
       "status": "example",
       "evidence": "Sample agency"
+    },
+    {
+      "id": "smartreach",
+      "claim": "Basic $29, Plus $99, Pro $249 with 3 client dashboards, Scale $599 with 10; extra client $29; 50,000, 100,000 and 500,000 people contacted a month; no monthly email cap; unlimited users and mailboxes from Plus; warm-up for 75 mailboxes on Pro; 10 calling seats on Pro then $19; LinkedIn automation $29 an account; 2,000 credits on Pro, 5 credits an email; one report and block list, read-only client access; 14-day trial with 200 prospects, no card; no refunds",
+      "status": "supported",
+      "evidence": "https://smartreach.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "snov",
+      "claim": "Starter $49 monthly or $36.75 yearly, 1,500 credits, 5,000 recipients; Pro S $119 or $89.25, 5,000 credits, 25,000 recipients; follow-ups in the same period free; 1 credit to find and 1 to check; unlimited seats, senders and warm-up; 7-tier verification; LinkedIn $69 a slot; HubSpot and Pipedrive two-way; no client workspace or white label on the pricing page",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing and https://snov.io/lead-generation-for-agencies (read December 31, 2026)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "Email $69 monthly or $55 yearly, unlimited users, 50,000 emails; Multichannel $109 or $87 a user, 5 senders each, SMS and LinkedIn, WhatsApp and dialer add-ons; 650M+ (650 million) leads; warm-up on every plan; CRM integrations on every plan",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "lemlist-teams",
+      "claim": "One team per client for separate data, billing, unsubscribe lists; each team requires its own subscription; free users can access but not send",
+      "status": "supported",
+      "evidence": "https://help.lemlist.com/en/articles/7890626-choose-single-vs-multiple-teams and https://help.lemlist.com/en/articles/8548092-manage-agency-roles-and-permissions (read December 31, 2026)"
+    },
+    {
+      "id": "reply-agency",
+      "claim": "Reply.io agency plan $857 billed monthly, less with yearly billing (the yearly figure on the page is marked as a New Year offer, so it is left out); 7 LinkedIn profiles monthly, 10 yearly; white label free with yearly billing or $150 a month; unlimited users and workspaces, 25,000 active contacts, up to 200 mailboxes; another 25,000 active contacts $210 a month",
+      "status": "supported",
+      "evidence": "https://reply.io/agency-pricing/ and https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "reply-mailboxes",
+      "claim": "Reply.io agency plan: up to 200 mailboxes, free white label with annual billing",
+      "status": "supported",
+      "evidence": "https://reply.io/agency-pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "SmartReach $249 + 7 x $29 = $452; 10 x $29 = $290; lemlist 10 x $69 = $690 and 2 x $109 = $218; Snov.io 5,000 / 2 = 2,500; SmartReach 2,000 credits / 5 = 400 emails",
+      "status": "math",
+      "evidence": "Arithmetic on the prices above"
+    },
+    {
+      "id": "count",
+      "claim": "12 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 12"
     }
   ]
 }

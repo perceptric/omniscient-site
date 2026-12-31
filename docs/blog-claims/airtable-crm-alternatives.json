@@ -139,6 +139,54 @@
       "claim": "Attio: 200 Ask Attio credits per user a month on Free. monday CRM: 1,000 contacts and deals on Basic, 10,000 on Standard, 100,000 on Pro; 250 automations a month on Standard, 25,000 on Pro; 6,000 one-time AI credits; sequences on Pro. Streak: 50 mail merge sends a day free; 20 AI credits a user on Pro, 150 on Pro+. Twenty, folk, HubSpot and Less Annoying CRM features and plans as listed",
       "status": "supported",
       "evidence": "docs/blog-features.md and docs/blog-tool-facts.md, with each vendor's page (https://attio.com/pricing, https://www.folk.app/pricing, https://mondaycrm.ai/pricing, https://twenty.com/pricing, https://www.hubspot.com/products/crm, https://www.streak.com/pricing, https://www.lessannoyingcrm.com/)"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29 and Pro $49 per user a month billed yearly; 30-day trial; automatic contact details, sidebar for Gmail, Outlook and LinkedIn, campaigns; multi-step workflows and dashboards from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "smartsuite",
+      "claim": "Team $15 per user a month billed annually, min 3 users, 5,000 records per solution; Professional $32, min 5 users, 100,000 records, Gmail and Outlook integrations; more than 40 field types; 200+ templates; AI Solution Builder; grid, card, kanban, calendar, timeline and map views",
+      "status": "supported",
+      "evidence": "https://www.smartsuite.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "clickup",
+      "claim": "Free Forever with unlimited members, 1 form; Core $9 and Business $17 per user a month billed yearly; custom fields trial on Free; automations 1K and 10K a month; Email in ClickUp from Core; advanced dashboards on Business",
+      "status": "supported",
+      "evidence": "https://clickup.com/pricing and https://clickup.com/teams/crm (read December 31, 2026)"
+    },
+    {
+      "id": "clickup-automations",
+      "claim": "Automations 1,000 a month on Core and 10,000 on Business",
+      "status": "supported",
+      "evidence": "https://clickup.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "baserow",
+      "claim": "Free 3,000 rows; Premium $10 per user a month billed yearly, 50,000 rows, kanban, calendar and timeline views; Advanced $18 with permissions and audit logs; self-hosting; MCP; GDPR, HIPAA, SOC 2 Type II",
+      "status": "supported",
+      "evidence": "https://baserow.io/pricing and https://baserow.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "bigin",
+      "claim": "Free for one user; Express $7 per user a month billed yearly; pipelines 1, 3 and 5; records 500, 50,000 and 100,000; automations 3, 30 and 50; card scanner and phone on every plan; apps for iOS, Android and macOS",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Three people: Bigin $21, ClickUp Core $27, Baserow Premium $30, SmartSuite Team $45, Salesflare $87; five on SmartSuite Professional $160; Salesflare Pro is $20 more than Growth; Less Annoying CRM is $8 more than Bigin",
+      "status": "math",
+      "evidence": "3x7, 3x9, 3x10, 3x15, 3x29, 5x32, 49-29, 15-7"
+    },
+    {
+      "id": "count",
+      "claim": "14 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 14"
     }
   ]
 }

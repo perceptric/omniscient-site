@@ -1,19 +1,19 @@
 ---
-title: "8 Best CRMs for iPhone and iPad in 2027"
+title: "11 Best CRMs for iPhone and iPad in 2027"
 slug: best-crm-for-iphone
 target_keyword: "crm for iphone"
-meta_description: "Compare 8 CRMs with good iPhone and iPad apps. See which work offline, scan cards or take voice notes, which need a new iOS, and what a team of four pays."
+meta_description: "Compare 11 CRMs with good iPhone and iPad apps. See which work offline, scan cards or take voice notes, which need a new iOS, and what a team of four pays."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for iPhone and iPad, which iOS version each one needs, and what a team of four pays."
+updated: 2026-12-31
+summary: "The 11 best CRMs for iPhone and iPad, which iOS version each one needs, and what a team of four pays."
 ---
 
-# 8 Best CRMs for iPhone and iPad in 2027
+# 11 Best CRMs for iPhone and iPad in 2027
 
-If you visit customers, your iPhone is where most of your notes begin. A good CRM app lets you save them in seconds, reminds you to follow up and shows them to the rest of your team. The apps vary a lot, though. Some work offline or read business cards, some are missing an iPad version, and one needs iOS 26.
+If you visit customers, your iPhone is where most of your notes begin. A good CRM app lets you save them in seconds, reminds you to follow up and shows them to the rest of your team. The apps vary a lot, though. Some work offline or read business cards, some are missing an iPad version, and two need iOS 26.
 
-This comparison of the 8 best CRMs for iPhone and iPad is based on their App Store pages and pricing pages. You'll see what each app can do, which iOS version it needs, its pros and cons, and the price for a team of four. The examples follow a company that sells tiles to interior designers, since its team is out on visits most days.
+This comparison of the 11 best CRMs for iPhone and iPad is based on their App Store pages and pricing pages. You'll see what each app can do, which iOS version it needs, its pros and cons, and the price for a team of four. The examples follow a company that sells tiles to interior designers, since its team is out on visits most days.
 
 Three picks to start with:
 
@@ -30,12 +30,12 @@ The most useful apps take advantage of the microphone, the camera and the fact t
 ```graphic
 kind: rows
 # What the App Store pages say
-> The 7 apps on this list, December 2026
+> The 10 apps on this list, December 2026
 Take notes by voice | [+ 5 apps] | Pipedrive, Nutshell, folk, Zoho CRM, Copper
-Scan a business card | [+ 3 apps] | Nutshell, folk, Copper
-Work offline | [+ 3 apps] | Pipedrive, Zoho CRM, and parts of Copper
-Made for iPad too | [+ 5 apps] | Pipedrive, HubSpot, Nutshell, Zoho CRM, Copper
-iPhone only | [~ 2 apps] | folk, Attio
+Scan a business card | [+ 4 apps] | Nutshell, folk, Bigin, Copper
+Work offline | [+ 4 apps] | Pipedrive, Zoho CRM, Capsule, and parts of Copper
+Made for iPad too | [+ 7 apps] | Pipedrive, HubSpot, Nutshell, Zoho CRM, Bigin, Copper, Salesforce
+iPhone only | [~ 3 apps] | folk, Capsule, Attio
 ```
 
 The other apps may do some of these too, so treat the table as what's advertised.
@@ -48,7 +48,7 @@ The other apps may do some of these too, so treat the table as what's advertised
 - **Offline use:** Basements, elevators and concrete buildings can all cut your signal.
 - **Ratings in context:** 4.7 stars from thousands of people tells you more than 5 stars from two.
 
-## 8 best CRMs for iPhone and iPad in 2027
+## 11 best CRMs for iPhone and iPad in 2027
 
 This table compares the iPad support, iOS version and price of each one:
 
@@ -60,11 +60,14 @@ Omniscient | tryomniscient.com | In the browser | A browser | [$236](/pricing/) 
 Nutshell | nutshell.com | Yes | iOS 16.4 | [$52](https://www.nutshell.com/pricing) | Selling with an iPad
 folk | folk.app | iPhone only | iOS 16.4 | [$96](https://www.folk.app/pricing) | Events and new faces
 Zoho CRM | zoho.com | Yes | iOS 16 | [$56 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Field teams on a budget
+Bigin | bigin.com | Yes | iOS 26 | [$28](https://www.bigin.com/pricing.html) | New iPhones, low cost
 Copper | copper.com | Yes | iOS 15 | [$92](https://www.copper.com/pricing) | Gmail teams
+Capsule | capsulecrm.com | iPhone only | iOS 15 | [$72](https://capsulecrm.com/signup/) | Editing offline
+Salesforce | salesforce.com | Yes | iOS 18 | [$100](https://www.salesforce.com/sales/pricing/) | Teams that plan to grow
 Attio | attio.com | iPhone only | iOS 26 | [$145](https://attio.com/pricing) | Asking questions out loud
 ```
 
-![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $236](/assets/blog/best-crm-for-iphone/four-people.svg)
+![Monthly price for four people: Bigin $28, Nutshell $52, Capsule $72, HubSpot $80, Copper $92, folk $96, Salesforce $100, Attio $145, Omniscient $236](/assets/blog/best-crm-for-iphone/four-people.svg)
 
 The chart leaves out Pipedrive and Zoho CRM. Four people pay $56 a month for Zoho CRM's Standard plan.
 
@@ -111,7 +114,7 @@ Pipedrive is the strongest choice here if you see customers most days. Ask what 
 - **Best for:** Teams that want an app people already like
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
 
-HubSpot is a CRM platform that sales, marketing and customer service teams can share. Its iPhone app has 4.7 stars from about 16,000 ratings. That's by far the largest number of ratings on this list, so it's a dependable sign of quality.
+HubSpot is a CRM platform that sales, marketing and customer service teams can share. Its iPhone app has 4.7 stars from about 16,000 ratings. Only Salesforce has more ratings on this list, so it's a dependable sign of quality.
 
 You get your contacts, deals and emails on your phone, and can respond to new leads as they arrive. If a designer asks for samples on your website, you could call back between visits.
 
@@ -148,7 +151,7 @@ HubSpot is a safe choice for a team that wants a proven app and may use its mark
 - **Best for:** Finding new customers to visit
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the other seven will suit you better.
+[Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the other ten will suit you better.
 
 It helps earlier in the process, when you need more meetings. You tell Otto, its AI agent, that you're looking for "interior design studios in Chicago that work on hotels". It returns a list of people with their work emails, writes to them and follows up if they don't answer.
 
@@ -224,7 +227,7 @@ Here are Nutshell's main features:
 
 - **New iPad app:** It gives you a proper view of a customer's record during a meeting.
 - **Voice logging:** You can record what happened before you drive off.
-- **Lowest price in the chart:** Four people can use the first plan for $52 a month.
+- **A low price for four people:** They can use the first plan for $52 a month.
 
 **Cons**
 
@@ -232,7 +235,7 @@ Here are Nutshell's main features:
 - **Lead limit on Foundation:** It holds 100 open leads.
 - **Short track record:** The rebuilt app is only a few months old, so test your most common tasks before you commit.
 
-Nutshell is the best value here for iPad users. Four people pay $52 a month on Foundation, or $100 on Growth if you need more open leads. Teams that often work without a signal should choose Pipedrive or Zoho CRM, which both list offline use.
+Nutshell is good value for iPad users, and it runs on older versions of iOS than Bigin does. Four people pay $52 a month on Foundation, or $100 on Growth if you need more open leads. Teams that often work without a signal should choose Pipedrive or Zoho CRM, which both list offline use.
 
 ### 5. folk
 
@@ -305,7 +308,43 @@ Here are Zoho CRM's main features:
 
 Zoho CRM offers much of what Pipedrive's app does and supports older phones. Four people pay $56 a month on Standard. Choose it if budget matters and someone can spend time on the settings. If you collect a lot of business cards, look at folk or Copper.
 
-### 7. Copper
+### 7. Bigin
+
+- **Best for:** Small teams with new iPhones and very little to spend
+- **Pricing:** Free for one user, then [Express is $7 per user a month](https://www.bigin.com/pricing.html) billed yearly
+
+Bigin is a small-business CRM made by the company behind Zoho CRM. It has fewer parts than its bigger sibling, and its app makes more use of Apple's own features than any other here.
+
+You can put Bigin on your Home Screen, Lock Screen and Control Center, and use those shortcuts without opening the app first. On an iPad, you can write in it with an Apple Pencil, so you could note a tile size beside a customer's record while they talk.
+
+The card scanner is included on every plan, even the free one. The app has 4.7 stars from about 1,000 ratings. It needs iOS 26, though, so check your team's phones before anything else.
+
+Here are Bigin's main features:
+
+- **Business card scanner:** fills in a new contact from a photo, on every plan
+- **Widgets and Control Center buttons:** common tasks without opening the app
+- **Apple Pencil support:** write in the app on an iPad
+- **Caller ID:** shows which customer is calling
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Email and WhatsApp:** from Express
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
+
+**Pros**
+
+- **The lowest price in the chart:** Four people pay $28 a month.
+- **iPhone and iPad:** The same app works on both, and there's one for Mac too.
+- **Quick access:** Widgets save a few taps every time you add something.
+
+**Cons**
+
+- **Needs iOS 26:** An older phone in the team could rule it out.
+- **The free plan is for one person:** It also stops at 500 records.
+- **Offline use isn't listed:** The App Store page doesn't mention it, so try it in airplane mode.
+
+Bigin is a great fit for a small team with recent iPhones that wants the basics done well. Four people pay $28 a month on Express. If your phones are older or you lose signal often, spend a little more on Zoho CRM.
+
+### 8. Copper
 
 - **Best for:** Teams that work in Gmail
 - **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
@@ -342,7 +381,78 @@ Here are Copper's main features:
 
 Copper is an easy choice for a Gmail team that wants a polished app. Four people pay $92 a month on Basic or $236 on Professional, which is the plan to budget for if you track deals. Teams on Microsoft 365 should choose another tool.
 
-### 8. Attio
+### 9. Capsule
+
+- **Best for:** Adding and changing records with no signal
+- **Pricing:** Free for two users, then [Starter is $18 per user a month](https://capsulecrm.com/signup/) billed yearly
+
+Capsule is a CRM for small businesses that covers contacts, sales and simple projects. Its iPhone app has one feature that matters a great deal on the road: you can open, add and edit your data while you're offline.
+
+For a tile company, that could mean standing in a half-finished basement and noting that the bathroom needs eight more square meters. You save it there and carry on with the visit.
+
+You can also see a customer's address on a map, call them from their record, and check what your coworkers have been doing. The app runs from iOS 15 and has 4.5 stars, although that comes from only 45 ratings.
+
+Here are Capsule's main features:
+
+- **Offline access:** view, add, and update your records
+- **Contact map:** see where a customer is
+- **Tasks and calendar:** assign work to someone from your phone
+- **Sales pipeline:** one on Free and five on Growth
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Shared mailbox:** from Starter
+- **Email sync with Gmail and Outlook:** from Growth
+- **Workflow automations:** from Growth
+
+**Pros**
+
+- **Full offline editing:** Copper only mentions viewing, so this is a real advantage in buildings with thick walls.
+- **Works on older iPhones:** iOS 15 is enough.
+- **Easy to learn:** The app sticks to contacts, tasks, sales and projects.
+
+**Cons**
+
+- **No iPad app:** It's listed for iPhone, so you'd use the website on a tablet.
+- **No voice notes or card scanner listed:** You'd type in new people yourself.
+- **Automatic email sync costs more:** It starts on Growth, at $36 a user.
+
+Capsule is a sensible pick if your visits take you to places with a poor signal and your needs are modest. Four people pay $72 a month on Starter. Choose Pipedrive or Zoho CRM if you also want an iPad app and voice notes.
+
+### 10. Salesforce
+
+- **Best for:** Teams that expect to grow into a larger system
+- **Pricing:** [Starter Suite is $25 per user a month](https://www.salesforce.com/sales/pricing/). There's a free plan, but the mobile app starts with Starter
+
+Salesforce is a business platform with a CRM at its center, with plans for small teams and for very large companies. Its iPhone and iPad app has 4.8 stars from about 359,000 ratings, the most of any app in this guide.
+
+The app opens on a home page made of cards. You choose what they show, such as today's meetings, your tasks and a report on open deals. You can also get a push notification when something changes, like a designer moving an order forward.
+
+Starter includes sales, customer service and marketing tools, along with Slack. A small tile company may not need all of that today. It becomes useful when you add a support team or a second office.
+
+Here are Salesforce's main features:
+
+- **Mobile home page:** cards for reports, tasks, lists, and events
+- **Custom notifications:** hear about the changes you care about
+- **Email, event, and contact sync:** with Gmail and Outlook, on Starter
+- **Sales, service, and marketing tools:** in one app, on Starter
+- **Slack:** included with Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Security controls:** a company can set its own rules for the app
+
+**Pros**
+
+- **A popular app:** Hundreds of thousands of people have rated it, and the average is high.
+- **iPhone and iPad:** It's made for both, from iOS 18.
+- **Lots of space to grow:** You can move to a higher plan without changing systems.
+
+**Cons**
+
+- **Built for general use:** The App Store page doesn't mention voice notes, card scanning or a visit map.
+- **A big jump in price:** Pro Suite is $100 a user, four times the cost of Starter.
+- **More to learn:** Someone will need to spend time setting it up for the team.
+
+Salesforce suits a company that plans to hire and wants to stay with one system for years. Four people pay $100 a month on Starter. If you mainly want a fast app for visits, Pipedrive or Zoho CRM will feel more suited to the job.
+
+### 11. Attio
 
 - **Best for:** Asking questions about a customer by voice
 - **Pricing:** Free for three users, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
@@ -372,7 +482,7 @@ Here are Attio's main features:
 
 **Cons**
 
-- **Strictest iOS requirement here:** Everyone needs iOS 26.
+- **Strict iOS requirement:** Everyone needs iOS 26, as with Bigin.
 - **No iPad app:** It's listed for iPhone only.
 - **Modest rating so far:** It has 3.5 stars from 30 ratings.
 
@@ -404,9 +514,9 @@ The last point is a good rule for any CRM, since everyone on your team can read 
 
 ## Which CRM is best for iPhone?
 
-Pipedrive is the best choice if you visit customers all day. HubSpot suits teams that want a popular app and a free start for two. For selling with an iPad on the table, Nutshell is good value at $52 a month for four people.
+Pipedrive is the best choice if you visit customers all day. HubSpot suits teams that want a popular app and a free start for two. For selling with an iPad on the table, Nutshell is good value at $52 a month for four people. Bigin costs even less, at $28, if everyone has iOS 26.
 
-If you meet many people at events, go for folk. Copper is a natural fit for Gmail teams with a few older iPhones. And if you need more customers to visit, [try Omniscient](/) in your browser.
+If you meet many people at events, go for folk. Copper is a natural fit for Gmail teams with a few older iPhones, and Capsule is worth a look if you often need to add notes without a signal. Salesforce suits a company that plans to grow a lot. And if you need more customers to visit, [try Omniscient](/) in your browser.
 
 Before you decide, install your top two on the oldest phone in the team and log one real visit in each. You'll know quickly which one people will enjoy using.
 
@@ -417,11 +527,11 @@ For a closer look at two of these, read:
 
 ```faq
 Q: What is the best free CRM app for iPhone?
-A: HubSpot is free for two people and has 4.7 stars in the App Store. Zoho CRM and Attio are both free for three.
+A: HubSpot is free for two people and has 4.7 stars in the App Store. Zoho CRM and Attio are both free for three. Capsule is free for two, and Bigin for one.
 Q: Which CRMs have an iPad app?
-A: Pipedrive, HubSpot, Nutshell, Zoho CRM, and Copper are all listed for iPad in the App Store. Attio and folk are listed for iPhone only.
+A: Pipedrive, HubSpot, Nutshell, Zoho CRM, Bigin, Copper, and Salesforce are all listed for iPad in the App Store. Attio, Capsule, and folk are listed for iPhone only.
 Q: Is there a CRM that works offline on iPhone?
-A: Yes. Pipedrive and Zoho CRM both say they do, and Copper lets you view key parts offline. Try it in airplane mode before you rely on it.
+A: Yes. Pipedrive, Zoho CRM, and Capsule all say they do, and Copper lets you view key parts offline. Try it in airplane mode before you rely on it.
 Q: Can you use Apple Contacts as a CRM?
 A: It's fine for a handful of customers. You can add notes to a person, but you can't see your deals or share a history with your team.
 ```

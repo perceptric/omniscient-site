@@ -1,0 +1,156 @@
+{
+  "evidence_scope": "Own sites of all 11 tools, tryomniscient.com/pricing, European Commission NIS2 page, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 a year or $159.99 monthly; more than 50 filters; 50 InMails a month; job change alerts; CRM connection on Advanced Plus; no email addresses or phone numbers",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (shared fact sheets, read December 31, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot: Free for up to 2 users, Starter $20 a seat, Professional from $90 plus $1,500 onboarding; meeting links; sequences on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026) and https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "nis2",
+      "claim": "NIS2 covers 18 critical sectors; as a rule medium-sized and large entities must manage cyber risk and report significant incidents; top management is accountable; member states adopt it nationally",
+      "status": "supported",
+      "evidence": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive"
+    },
+    {
+      "id": "theirstack",
+      "claim": "TheirStack: free 350 credits a month; $19 for 1,500, $45 for 5,000; 1 credit a job, 3 a company, so 1,500 credits are up to 500 companies; 33k (33,000) technologies; 298M+ (298 million) job posts; unlimited team; paid credits roll over up to 12 months; HubSpot, Salesforce, Attio, Pipedrive, Clay, Zapier",
+      "status": "supported",
+      "evidence": "https://theirstack.com/en/pricing and https://theirstack.com/en ($45 plan from the shared fact sheet read the same day)"
+    },
+    {
+      "id": "informa",
+      "claim": "Informa TechTarget owns Dark Reading, Cybersecurity Dive and TechTarget Cybersecurity; 220+ (220) sites; opted-in member signals; Portal with AI Assistant and Pitch Assist; CRM, marketing automation and MCP delivery; no public price",
+      "status": "supported",
+      "evidence": "https://www.informatechtarget.com/products/buyer-intelligence/, https://www.informatechtarget.com/our-brands/ and https://www.informatechtarget.com/"
+    },
+    {
+      "id": "cognism",
+      "claim": "Cognism: Standard and Pro, 5 seats included, by quote; 1 credit per contact and no charge for viewing revealed contacts; technology, hiring, funding and job change signals; intent and on-demand mobile verification on Pro; Do Not Call screening in 12 countries",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing and https://www.cognism.com/compliance (compliance from the shared fact sheet)"
+    },
+    {
+      "id": "highergov",
+      "claim": "HigherGov: Starter $500 a year for 1 user, Standard $2,500 for up to 10, Enterprise custom; exports of 1,000 and 20,000 records; people database from Standard; federal, state and local on every plan",
+      "status": "supported",
+      "evidence": "https://www.highergov.com/pricing/"
+    },
+    {
+      "id": "highergov-month",
+      "claim": "$500 a year is about $42 a month",
+      "status": "math",
+      "evidence": "$500 / 12 = $41.67"
+    },
+    {
+      "id": "sam",
+      "claim": "SAM.gov contract opportunities can be searched without an account",
+      "status": "supported",
+      "evidence": "https://sam.gov/opportunities (shared fact sheet, December 31, 2026)"
+    },
+    {
+      "id": "crossbeam",
+      "claim": "Crossbeam: Free for up to 3 full seats with account mapping of 50 records at a time and MCP; Connector $4,800 a year with 1 seat, extra seats $1,800 a year, 5,000 exports, multi-partner mapping, Copilot in CRM and Chrome",
+      "status": "supported",
+      "evidence": "https://www.crossbeam.com/pricing"
+    },
+    {
+      "id": "cloudshare",
+      "claim": "CloudShare: flat rate by quote with unlimited users and all features; virtual labs in the browser for demos, POCs and training; cybersecurity solution with promiscuous mode and nested virtualization; clone and reset; over-the-shoulder view; suspend and delete automatically",
+      "status": "supported",
+      "evidence": "https://www.cloudshare.com/pricing/, https://www.cloudshare.com/ and https://www.cloudshare.com/solutions/cybersecurity/"
+    },
+    {
+      "id": "conveyor",
+      "claim": "Conveyor: usage-based custom pricing, no per-user fees, pilot with your own content; questionnaires, trust center, RFPs, knowledge upkeep, browser extension for portals; Salesforce, HubSpot, Slack, Docusign, ChatGPT, Claude",
+      "status": "supported",
+      "evidence": "https://www.conveyor.com/pricing, https://www.conveyor.com/ and https://www.conveyor.com/integrations"
+    },
+    {
+      "id": "vanta",
+      "claim": "Vanta: four plans by quote; one framework on Essentials, 35+ (35) frameworks including SOC 2 and ISO 27001; Trust Center on every plan or standalone; 25 questionnaires a year on Plus, 144 on Professional, add-on on Essentials; Advanced Trust Center has HubSpot and Salesforce access automation",
+      "status": "supported",
+      "evidence": "https://www.vanta.com/pricing, https://www.vanta.com/ and https://www.vanta.com/products/trust-center"
+    },
+    {
+      "id": "om-three",
+      "claim": "Three Omniscient seats cost $177 a month",
+      "status": "math",
+      "evidence": "3 x $59 = $177"
+    },
+    {
+      "id": "hs-five",
+      "claim": "Five HubSpot Professional seats are $450 a month",
+      "status": "math",
+      "evidence": "5 x $90 = $450"
+    },
+    {
+      "id": "starter-stack",
+      "claim": "Three Omniscient seats, TheirStack $19 and Crossbeam Free are $196 a month",
+      "status": "math",
+      "evidence": "$177 + $19 = $196"
+    },
+    {
+      "id": "funnel",
+      "claim": "$480,000 at $60,000 a contract is 8 customers; 1 in 3 gives 24 POCs, 1 in 2 gives 48 meetings, 1 in 50 gives 2,400 people a year or 200 a month; winning half needs 16 POCs, 32 meetings and 1,600 people",
+      "status": "math",
+      "evidence": "480/60=8; 8x3=24; 24x2=48; 48x50=2,400; /12=200; 8x2=16; 16x2x50=1,600. All rates are examples to replace"
+    },
+    {
+      "id": "poc",
+      "claim": "Sample 30-day POC: 3 tests, days 1 to 3, 4 to 14, 15 to 21, 22 to 30, 5 minutes, 15-minute calls, March 12",
+      "status": "example",
+      "evidence": "A planning example"
+    },
+    {
+      "id": "sizes",
+      "claim": "Sample searches and rules of thumb: 200 to 2,000 employees, 100 careful emails, ten days, ten minutes",
+      "status": "example",
+      "evidence": "Example sizes only"
+    }
+  ]
+}

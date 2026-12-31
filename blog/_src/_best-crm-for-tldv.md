@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for tl;dv Users (2027)"
+title: "11 Best CRMs for tl;dv Users (2027)"
 slug: best-crm-for-tldv
 target_keyword: "crm for tldv"
-meta_description: "Compare 8 CRMs for tl;dv users. See which log your meetings without Zapier, which turn the notes into next steps, and what a team of seven people would pay."
+meta_description: "Compare 11 CRMs for tl;dv users. See which log your meetings without Zapier, which turn the notes into next steps, and what a team of seven people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for tl;dv users, with what each one saves after a meeting and what a team of seven pays."
+updated: 2026-12-31
+summary: "The 11 best CRMs for tl;dv users, with what each one saves after a meeting and what a team of seven pays."
 ---
 
-# 8 Best CRMs for tl;dv Users (2027)
+# 11 Best CRMs for tl;dv Users (2027)
 
 tl;dv records your meetings and writes the summary. If you'd like those notes to end up on the right customer record, where your colleagues can find them, the CRM you connect it to makes a big difference.
 
 A CRM is the software where your team keeps its customers and deals. Some CRMs save a tl;dv summary as a note. Others can turn it into a task or use it to update the deal, and a few need another tool in between.
 
-This guide compares the 8 best CRMs to use with tl;dv. For each one, you'll see what gets saved after a meeting, how the connection works, the main features, the pros and cons, and the price. The costs are for a team of seven that includes both sales and customer success, because both groups usually need the notes.
+This guide compares the 11 best CRMs to use with tl;dv. For each one, you'll see what gets saved after a meeting, how the connection works, the main features, the pros and cons, and the price. The costs are for a team of seven that includes both sales and customer success, because both groups usually need the notes.
 
 ## What to look for in a CRM for tl;dv
 
@@ -43,7 +43,7 @@ We need the lowest cost | [~ Zoho CRM] | Direct connection, low price
 
 You'll need a paid plan, because the free one doesn't include CRM connections. They start on Pro, at $18 per seat a month billed yearly, where each person connects their own account. On Business, at $29, you can set up one connection for the whole team. Zapier starts on Pro as well.
 
-## 8 best CRMs for tl;dv in 2027
+## 11 best CRMs for tl;dv in 2027
 
 Here are the best CRMs for tl;dv users. The last column shows the monthly cost for seven people:
 
@@ -56,7 +56,10 @@ Salesforce | salesforce.com | Direct, with clips | [$25/user/month](https://www.
 Zoho CRM | zoho.com | Direct, and can update deals | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $98
 monday CRM | monday.com | Direct, as tasks and summaries | [$12/seat/month](https://mondaycrm.ai/pricing) | $120 for 10 seats
 Attio | attio.com | Zapier, notes and tasks | [$0 for 3 seats](https://attio.com/pricing) | $250
+Salesflare | salesflare.com | Zapier, notes and meetings | [$29/user/month](https://salesflare.com/pricing) | $203
 Close | close.com | Zapier, notes | [$9/month for one](https://www.close.com/pricing) | $245 plus calls
+Copper | copper.com | Zapier, as an activity | [$23/seat/month](https://www.copper.com/pricing) | $413 on Professional
+Streak | streak.com | Zapier, as a meeting | [$49/user/month](https://www.streak.com/pricing) | $483 on Pro+
 ```
 
 ### 1. Omniscient
@@ -106,7 +109,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **A higher bill than most:** Seven people pay $413 a month. Only Salesforce on Pro Suite costs more among the totals listed in this guide.
+- **A higher bill than most:** Seven people pay $413 a month. Among the totals in this guide, only Streak on Pro+ and Salesforce on Pro Suite are higher.
 - **No free seats:** Everyone who wants to look something up needs a paid one.
 - **No free plan:** After the 14-day trial, you'll need a subscription.
 - **No video clips:** Those stay in tl;dv, so you'll keep using it for sharing moments from a call.
@@ -324,7 +327,39 @@ Here are Attio's main features:
 
 Attio is a very good tool if someone on your team enjoys building systems. Seven people on Plus pay $250 a month. If you'd like tl;dv working today with no extra service, choose a CRM with a direct connection.
 
-### 8. Close
+### 8. Salesflare
+
+- **Best for:** Small teams that meet the same customers again and again
+- **Pricing:** Growth is $29 per user a month, billed yearly, with a 30-day trial
+
+Salesflare is a sales CRM for small B2B companies that fills in much of its own data. It collects contact details from emails and signatures, and it logs your meetings and phone calls. The customer's page already knows a call took place, and tl;dv can add what was said.
+
+You'd connect the two through Zapier. There's no ready-made template, so you choose both steps yourself. Start with tl;dv's "Transcript Added" or "Note Added" trigger, and then pick Salesflare's "Create Internal Note" or "Create Meeting" action. An internal note has to be attached to an account, which is Salesflare's word for a company, so add a search step that finds the right one first.
+
+Here are Salesflare's main features:
+
+- **Automatic contact details:** from emails, signatures and social profiles
+- **Meetings and calls logged:** on every plan
+- **Sidebar:** in Gmail, Outlook and LinkedIn
+- **Email and website tracking:** see opens, clicks and visits to your site
+- **Email campaigns:** on every plan, with multi-step follow-ups from Pro
+- **User permissions and custom dashboards:** from Pro
+
+**Pros**
+
+- **Less typing around each call:** The people, the company and the meeting are filled in for you.
+- **Help with getting started:** Onboarding is free, and you can ask for a training session for the team.
+- **A long trial:** 30 days gives you time to test the tl;dv link with real customers.
+
+**Cons**
+
+- **You build the tl;dv link:** Matching each call to the right company takes some care in Zapier.
+- **View-only users need Pro:** It costs $49 a user, which matters if some colleagues only read notes.
+- **Limited space for support work:** It's designed for selling, with few tools for customer success.
+
+Salesflare is worth a trial if your team is tired of updating records by hand. Seven people pay $203 a month on Growth. If your customer success staff need task lists and shared boards, monday CRM will help them more.
+
+### 9. Close
 
 - **Best for:** Teams that sell by phone and use video calls for demos
 - **Pricing:** Essentials is $35 per user a month billed yearly. Calls and texts are extra
@@ -361,17 +396,81 @@ Here are Close's main features:
 
 Close is the right pick if your team spends its day on the phone. If most of your meetings are video calls, one of the direct connections above will be simpler.
 
+### 10. Copper
+
+- **Best for:** Agencies and consultancies that work in Google Workspace
+- **Pricing:** Basic is $23 per seat a month, billed yearly. Tracking sales needs Professional, at $59
+
+Copper is a CRM for teams on Google Workspace, and it opens inside Gmail and Google Calendar. It also has project pipelines, so a client can move from a signed deal to the work itself in one place.
+
+tl;dv has no direct connection to it. In Zapier, you can start with a new tl;dv recording or note and use Copper's "Create Activity" action. The activity can go on a person, a company, a lead or a deal, so think about which one your team opens most. For ongoing clients, the company is usually the best choice, because it stays the same after the deal is won.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** on every plan
+- **Google Contacts and Drive sync:** on every plan
+- **Project pipelines:** follow client work after the sale, on every plan
+- **Task automation:** creates a task after something happens in Copper, on every plan
+- **Workflow automation and bulk email:** from Professional
+- **Reports and team permissions:** also from Professional
+
+**Pros**
+
+- **Sales and delivery share a client page:** The team doing the work can read the notes from the sales calls.
+- **Familiar for Google users:** People can check a client's history while they answer an email.
+- **You choose where notes go:** Four kinds of record can receive the activity.
+
+**Cons**
+
+- **Deals aren't tracked on Basic:** Won and lost results and deal totals begin on Professional.
+- **Contact limits:** There's room for 2,500 on Basic and 15,000 on Professional.
+- **tl;dv takes setup:** You'll need Zapier, and you'll have to test that each call lands on the right record.
+
+Copper is a natural match for a service business that uses Gmail all day. Seven people pay $161 a month on Basic or $413 on Professional. A team on Outlook should look at HubSpot or Pipedrive first.
+
+### 11. Streak
+
+- **Best for:** Teams that keep their deals next to their Gmail messages
+- **Pricing:** Pro is $49 per user a month, billed yearly. Zapier, which tl;dv needs, starts on Pro+ at $69
+
+Streak is a CRM built into Gmail, with pipelines that open in the same window as your inbox. Each customer or deal is called a box, and it collects the emails, files and notes about them.
+
+The link to tl;dv goes through Zapier. Streak has an action called "Create Meeting / Call Log", which adds a meeting with notes to a box. You can start it when tl;dv finishes a recording or creates a note, and use a search step to find the right box. Afterwards, the notes sit beside the emails you sent before and after the call.
+
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** on every paid plan
+- **Unlimited contacts, pipelines and records:** on every paid plan
+- **Contact enrichment:** fills in missing details, on every paid plan
+- **AI credits:** for jobs such as deal summaries, with 150 per user a month on Pro+
+- **MCP:** ask Claude, ChatGPT or Gemini about your deals, on every paid plan
+- **Automations and integrations:** Zapier, Slack and Calendly, from Pro+
+
+**Pros**
+
+- **Emails and call notes together:** You can read the whole conversation without leaving Gmail.
+- **A proper meeting entry:** The Zapier action records the time and the notes as a meeting.
+- **Pipelines for more than sales:** You can add one for onboarding, since there's no limit.
+
+**Cons**
+
+- **An expensive way to add notes:** Pro doesn't include Zapier, so the whole team needs Pro+.
+- **Everyone counts as a paid user:** There's no cheaper seat for people who only read.
+- **Gmail only:** Outlook users can't join in.
+
+Streak is best for a small team that already uses it, or for one that prefers to do everything in Gmail. Seven people pay $483 a month on Pro+. For most teams of this size, HubSpot costs far less and saves tl;dv notes without Zapier.
+
 ## What will seven people pay?
 
 This chart shows the cost of the CRM on its own, billed yearly where there's a choice:
 
-![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Omniscient $413, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
+![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Salesflare $203, Close $245, Attio $250, Copper $413, Omniscient $413, Streak $483, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
 
 Zoho CRM on Standard isn't in the chart, but it costs less than all of these, at 7 × $14, or $98. Pipedrive is left out because its prices couldn't be read.
 
 tl;dv is a separate cost. If all seven people have Pro, that's 7 × $18, or $126 a month.
 
-Omniscient has the second-highest total in the chart, after Salesforce. If only the four people who sell and manage accounts need a seat, it's $236 a month. Each of those seats includes 500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
+Omniscient is one of the more expensive choices in the chart, level with Copper on Professional. Only Streak and Salesforce cost more. If only the four people who sell and manage accounts need a seat, it's $236 a month. Each of those seats includes 500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
 
 ## How to hand over a customer without another meeting
 
@@ -398,7 +497,7 @@ It's quick to write when the notes are easy to find, and it shows the customer t
 
 ## Which CRM is best for tl;dv?
 
-For a team of seven that mixes sales and customer success, HubSpot is a good place to start. The notes go straight to the timeline, and every team can read them. If budget is your main concern, Zoho CRM costs less and tl;dv can update your deals there. monday CRM is a better match for customer success, and Pipedrive suits a team that only sells.
+For a team of seven that mixes sales and customer success, HubSpot is a good place to start. The notes go straight to the timeline, and every team can read them. If budget is your main concern, Zoho CRM costs less and tl;dv can update your deals there. monday CRM is a better match for customer success, and Pipedrive suits a team that only sells. If your company runs on Google Workspace and you deliver projects for clients, try Copper.
 
 If you want the call to update the deal and you'd like help finding new customers as well, connect tl;dv to [Omniscient](/) and try it on this week's calls.
 
@@ -412,7 +511,7 @@ You might also find these useful:
 
 ```faq
 Q: Which CRMs does tl;dv integrate with?
-A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page, and Omniscient works with it too. Attio, Close and many others connect through Zapier.
+A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page, and Omniscient works with it too. Attio, Close, Salesflare, Copper, Streak and many others connect through Zapier.
 Q: Can tl;dv update my deals?
 A: tl;dv says it can update deals in Zoho CRM, and it lists CRM field mapping from its Pro plan. Omniscient reads the notes and suggests changes to the deal. For other CRMs, check what tl;dv can change before you count on it.
 Q: Do you need a paid tl;dv plan to connect a CRM?

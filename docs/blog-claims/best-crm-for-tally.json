@@ -175,6 +175,66 @@
       "claim": "One person pays $59 a month, the highest one-person price in the chart, above Streak at $49",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; https://www.streak.com/pricing"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 12 CRMs, and six besides Omniscient cost one person $0",
+      "status": "math",
+      "evidence": "count of the numbered reviews: Attio, HubSpot, Zoho CRM, Bigin, Capsule, Brevo"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Bigin: Free for 1 user with 1 pipeline, 500 records, 3 automations, phone, booking page, web forms and Zapier; Express $7 a user billed yearly with 3 pipelines, 30 automations, custom fields and email and WhatsApp; Premier $12 with 5 and 50",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "tally-bigin",
+      "claim": "Zapier template: pipeline records in Bigin for new Tally submissions",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/tally/integrations/bigin (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Capsule: Free for 2 users with 250 contacts, 5 custom fields and 1 pipeline; Starter $18 a user billed yearly with 30,000 contacts, templates, shared mailbox and Xero; Growth $36 with 5 pipelines, project boards, automations and email sync",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-zapier",
+      "claim": "Capsule works with Zapier on all plans; actions include Create Contact, Create Task, Add Note and Create Opportunity",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/support/integrations/zapier-integration/ and https://zapier.com/apps/capsulecrm/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "lacrm-plans",
+      "claim": "Less Annoying CRM: one plan at $15 a user a month plus tax; unlimited pipelines and custom fields; email logging; mobile app; free phone and email support, also in the trial; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "lacrm-more",
+      "claim": "Less Annoying CRM: a morning email with what is due; Google and Outlook email and calendar sync; Mailchimp for bulk email and Zapier among its integrations, with a Create Contact action",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ and https://zapier.com/apps/less-annoying-crm/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Brevo: Free plan with 300 emails a day for a single user; Starter $9 a month, Standard $18; marketing automation for up to 2,000 contacts on Free and Starter and unlimited from Standard; free sales tools with 1 pipeline, 50 open deals, booking pages and live chat; SMS credit sold separately",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ (read December 31, 2026) and https://www.brevo.com/pricing/see-all-features/ (read December 31, 2026)"
+    },
+    {
+      "id": "tally-brevo",
+      "claim": "Zapier templates: add or update Brevo contacts from new Tally submissions",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/tally/integrations/brevo (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "5 requests x 50 weeks = 250 contacts, about a year; HubSpot 1,000 / 250 = four times; 900 subscribers / 300 a day = three days",
+      "status": "math",
+      "evidence": "sums from the plan limits"
     }
   ]
 }

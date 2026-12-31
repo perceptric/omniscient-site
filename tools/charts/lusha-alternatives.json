@@ -1,14 +1,102 @@
-[{"file":"cost-per-number.svg","type":"bars","label":"Entry plan with phones, billed monthly","title":"What one mobile number costs","desc":"Cost of one mobile number if the whole plan goes on phones: SignalHire $0.16, Apollo Basic $0.21, RocketReach Pro + Phone $0.48, FullEnrich $0.55, Lusha Starter $0.62, Kaspr Starter $0.65, LeadIQ Pro $1.00, Omniscient $1.42.","rows":[
-{"label":"SignalHire","logo":"signalhire.com","value":0.16,"display":"$0.16"},
-{"label":"Apollo Basic","logo":"apollo.io","value":0.21,"display":"$0.21"},
-{"label":"RocketReach Pro","logo":"rocketreach.co","value":0.48,"display":"$0.48"},
-{"label":"FullEnrich, 1,000 credits","logo":"fullenrich.com","value":0.55,"display":"$0.55"},
-{"label":"Lusha Starter","logo":"lusha.com","value":0.62,"display":"$0.62"},
-{"label":"Kaspr Starter","logo":"kaspr.io","value":0.65,"display":"$0.65"},
-{"label":"LeadIQ Pro","logo":"leadiq.com","value":1,"display":"$1.00"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":1.42,"display":"$1.42","hero":true}]},
-{"file":"call-results.svg","type":"cards","label":"One mark after every call","title":"Four results to write down","desc":"Four results to record in a phone number test: right person, wrong person, main office line and no clear answer.","cols":2,"items":[
-{"icon":"check","name":"Right person","text":"They answer, or their voicemail says their name"},
-{"icon":"user","name":"Wrong person","text":"Someone else has the number now"},
-{"icon":"phone","name":"Main office line","text":"You reach a front desk or a phone menu"},
-{"icon":"clock","name":"No clear answer","text":"It rings out or doesn't connect, so try once more"}]}]
+[
+ {
+  "file": "cost-per-number.svg",
+  "type": "bars",
+  "label": "Entry plan with phones, billed monthly",
+  "title": "What one mobile number costs",
+  "desc": "Cost of one mobile number if the whole plan goes on phones: SignalHire $0.16, Apollo Basic $0.21, RocketReach Pro + Phone $0.48, BetterContact Pro $0.49, FullEnrich $0.55, UpLead Essentials $0.58, Lusha Starter $0.62, Kaspr Starter $0.65, LeadIQ Pro $1.00, Omniscient $1.42.",
+  "rows": [
+   {
+    "label": "SignalHire",
+    "logo": "signalhire.com",
+    "value": 0.16,
+    "display": "$0.16"
+   },
+   {
+    "label": "Apollo Basic",
+    "logo": "apollo.io",
+    "value": 0.21,
+    "display": "$0.21"
+   },
+   {
+    "label": "RocketReach Pro",
+    "logo": "rocketreach.co",
+    "value": 0.48,
+    "display": "$0.48"
+   },
+   {
+    "label": "BetterContact Pro",
+    "logo": "bettercontact.rocks",
+    "value": 0.49,
+    "display": "$0.49"
+   },
+   {
+    "label": "FullEnrich, 1,000 credits",
+    "logo": "fullenrich.com",
+    "value": 0.55,
+    "display": "$0.55"
+   },
+   {
+    "label": "UpLead Essentials",
+    "logo": "uplead.com",
+    "value": 0.58,
+    "display": "$0.58"
+   },
+   {
+    "label": "Lusha Starter",
+    "logo": "lusha.com",
+    "value": 0.62,
+    "display": "$0.62"
+   },
+   {
+    "label": "Kaspr Starter",
+    "logo": "kaspr.io",
+    "value": 0.65,
+    "display": "$0.65"
+   },
+   {
+    "label": "LeadIQ Pro",
+    "logo": "leadiq.com",
+    "value": 1,
+    "display": "$1.00"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 1.42,
+    "display": "$1.42",
+    "hero": true
+   }
+  ]
+ },
+ {
+  "file": "call-results.svg",
+  "type": "cards",
+  "label": "One mark after every call",
+  "title": "Four results to write down",
+  "desc": "Four results to record in a phone number test: right person, wrong person, main office line and no clear answer.",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "check",
+    "name": "Right person",
+    "text": "They answer, or their voicemail says their name"
+   },
+   {
+    "icon": "user",
+    "name": "Wrong person",
+    "text": "Someone else has the number now"
+   },
+   {
+    "icon": "phone",
+    "name": "Main office line",
+    "text": "You reach a front desk or a phone menu"
+   },
+   {
+    "icon": "clock",
+    "name": "No clear answer",
+    "text": "It rings out or doesn't connect, so try once more"
+   }
+  ]
+ }
+]

@@ -145,6 +145,60 @@
       "claim": "GovWin IQ is a Deltek intelligence service that helps government contractors find opportunities",
       "status": "supported",
       "evidence": "https://www.deltek.com/en/government-contracting/govwin (read December 31, 2026)"
+    },
+    {
+      "id": "govdash",
+      "claim": "GovDash: Discover, Capture (the CRM), Pricer, Proposal and Contract modules; Starter from 1 full seat on an annual plan, Growth 8 or more full seats with guided onboarding, unlimited Flex seats on team credits, prices through sales; PWin scoring, gate reviews, teaming, audit log; Table, Kanban and Gantt; SAM.gov, PIEE, eBuy, SLED; Salesforce sync, GovWin, SharePoint, Outlook; validated for CUI under DFARS 7012 and CMMC Level 2",
+      "status": "supported",
+      "evidence": "https://www.govdash.com/govcon-crm, https://www.govdash.com/pricing and https://www.govdash.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "technomile",
+      "claim": "TechnoMile: Growth CRM and WinIt CRM; demo for a price; WinIt has 3K+ (more than 3,000) federal agency and office accounts and 60K+ (more than 60,000) federal contacts, scorecard, Pwin calculator, SharePoint, GovWin IQ; Growth has configurable Pwin, B&P cost tracking and optional Capture Copilot; runs on Salesforce Government Cloud Plus, Salesforce Commercial Cloud or Microsoft Azure Government, with responsibility matrices",
+      "status": "supported",
+      "evidence": "https://technomile.com/products/growth-suite/winit-crm, https://technomile.com/products/growth-suite/growth-crm and https://technomile.com/security-trust (read December 31, 2026)"
+    },
+    {
+      "id": "highergov",
+      "claim": "HigherGov: Starter $500 a year for 1 user, Standard $2,500 a year for up to 10 users; federal, state and local, forecasts, unlimited searches, alerts and pipelines on every plan; vendor people, labor pricing, eBuy and task order import, success manager from Standard; free trial; pipelines, pursuits, tasks, recompetes; a product of Procurement Sciences, which also sells Awarded AI",
+      "status": "supported",
+      "evidence": "https://www.highergov.com/pricing/, https://www.highergov.com/government-crm/ and https://www.procurementsciences.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "govtribe",
+      "claim": "GovTribe: $1,900 a year for one seat, $1,400 a seat for 4 to 5; Pro $2,100 for one seat with eBuy; 5,000 or 10,000 AI credits a seat a year; unlimited pursuits; Unanet, Zapier and Slack; full training at 5 or more seats; 7-day trial, no card; pWin reports, automatic tracking of due date changes, likely bidders",
+      "status": "supported",
+      "evidence": "https://govtribe.com/plans and https://govtribe.com/features/capture-management (read December 31, 2026)"
+    },
+    {
+      "id": "c2p",
+      "claim": "Capture2Proposal: market intelligence, capture, proposal management and CRM; price based on team size, through sales; strategy conflict alerts; PWin; gate review templates in Word and PowerPoint; teaming records; free limited external licenses; Microsoft Teams with GCC and GCC High; 3PAO attested as FedRAMP Moderate and NIST 800-171 compliant; secure CUI storage",
+      "status": "supported",
+      "evidence": "https://capture2proposal.com/capture-2-pricing/, https://capture2proposal.com/capture-persona/ and https://capture2proposal.com/security-persona/ (read December 31, 2026)"
+    },
+    {
+      "id": "cleatus",
+      "claim": "CLEATUS billed yearly: DATA $39 a user a month, DATA + AI $78 with 50 AI credits, pursuit management and AI matches; DATA + AI + Automations (Capture & CRM, proposal writer, document hub, Salesforce and HubSpot) and GovCloud custom; GovCloud is FedRAMP Moderate Equivalent, assessed by A-LIGN",
+      "status": "supported",
+      "evidence": "https://www.cleat.ai/pricing and https://www.cleat.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "sweetspot",
+      "claim": "Sweetspot: opportunity discovery, pipeline and proposals; pricing page books a demo; dashboard, list, board and calendar views, required fields per stage, overdue and stale alerts, two-way Salesforce sync, GovWin and eBuy; most teams live within a few days; FedRAMP Moderate Authorized with an agency ATO, may store and process CUI, CMMC Level 2, SOC 2 Type II",
+      "status": "supported",
+      "evidence": "https://www.sweetspot.so/features/pipeline-management/, https://www.sweetspot.so/features/enterprise-security/ and https://www.sweetspot.so/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "five-new",
+      "claim": "HigherGov Standard $2,500 / 12 = about $208 a month; GovTribe 5 x $1,400 = $7,000 a year, / 12 = about $583 a month; CLEATUS DATA + AI 5 x $78 = $390 a month",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-gov-examples",
+      "claim": "14 CRMs compared; a cleaning company in three counties",
+      "status": "example",
+      "evidence": "illustrations and a count of the list"
     }
   ]
 }

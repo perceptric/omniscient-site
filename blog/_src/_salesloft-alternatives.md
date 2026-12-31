@@ -1,19 +1,19 @@
 ---
-title: "9 Best Salesloft Alternatives in 2027"
+title: "12 Best Salesloft Alternatives in 2027"
 slug: salesloft-alternatives
 target_keyword: "salesloft alternatives"
-meta_description: "Compare 9 Salesloft alternatives after the Clari merger, matched to the parts you use, with prices for a team of nine and a 90-day plan before you renew."
+meta_description: "Compare 12 Salesloft alternatives after the Clari merger, matched to the parts you use, with prices for a team of nine and a 90-day plan before you renew."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "What changed when Salesloft and Clari merged, and nine alternatives matched to the modules you use, with costs for a team of nine and a 90-day renewal plan."
+summary: "What changed when Salesloft and Clari merged, and 12 alternatives matched to the modules you use, with costs for a team of nine and a 90-day renewal plan."
 ---
 
-# 9 Best Salesloft Alternatives in 2027
+# 12 Best Salesloft Alternatives in 2027
 
 A lot has changed at Salesloft in the past year. It merged with Clari, reorganized its packages and gave everything one name. If you're a customer, your next renewal is a natural time to check whether the new version still fits your team.
 
-This guide explains what happened, then compares nine Salesloft alternatives by the module they'd replace. You'll also find the monthly cost for a team of nine and a 90-day plan, so you can decide without the renewal date pushing you.
+This guide explains what happened, then compares 12 Salesloft alternatives by the module they'd replace. You'll also find the monthly cost for a team of nine and a 90-day plan, so you can decide without the renewal date pushing you.
 
 ## What happened with Salesloft and Clari?
 
@@ -50,7 +50,7 @@ Ask your team what they opened this week, and find it in this list. Most teams d
 
 ![What each Salesloft module does and where to look instead: Cadence maps to Apollo, Klenty or lemlist, Rhythm to Outreach or HubSpot, Conversation Intelligence to Gong, Clari Forecast to Outreach or Gong, Deals to HubSpot or Omniscient, and Dialer and Messenger to Klenty or Apollo](/assets/blog/salesloft-alternatives/modules.svg)
 
-## The 9 best Salesloft alternatives
+## The 12 best Salesloft alternatives
 
 ```tools
 Omniscient | tryomniscient.com | Agentic CRM with email and LinkedIn outreach | [$59 per seat a month](/pricing/) | Small teams that write more than they call
@@ -60,7 +60,10 @@ Apollo | apollo.io | Contact data, sequences and calls | [$0, then $49 per seat 
 HubSpot | hubspot.com | CRM with sequences and forecasting | [$90 to $100 per seat a month](https://www.hubspot.com/pricing/sales) | A CRM and cadences together
 Salesforce Sales Engagement | salesforce.com | Cadences inside Salesforce | [$50 per user a month, on top of the CRM](https://www.salesforce.com/sales/engagement-platform/pricing/) | Salesforce teams
 Klenty | klenty.com | Cadences for calling teams | [$100 a month, unlimited users](https://www.klenty.com/sales-engagement-platform/pricing/) | Phone cadences on a budget
+Close | close.com | CRM with built-in calling | [$99 per user a month, plus calls](https://www.close.com/pricing) | Phone teams ready for a new CRM
+Reply.io | reply.io | Outreach across five channels | [$89 per user a month](https://reply.io/pricing/) | Prospecting beside your current CRM
 Mixmax | mixmax.com | Sequences and scheduling in Gmail | [$29 per user a month](https://www.mixmax.com/pricing) | Account managers in Gmail
+Yesware | yesware.com | Tracking and campaigns in the inbox | [$35 per seat a month](https://www.yesware.com/pricing/) | Outlook teams with light follow-up
 lemlist | lemlist.com | Personalized cold outreach | [$55 a month per team](https://www.lemlist.com/pricing) | New business by email
 ```
 
@@ -304,7 +307,75 @@ Here are Klenty's main features:
 
 Klenty is the best value here for a calling team with fewer than 8,000 prospects. If your reps each need their own mailbox, get the price with nine addresses before you compare.
 
-### 8. Mixmax
+### 8. Close
+
+- **Best for:** Phone-heavy teams that would like to replace the CRM too
+- **Pricing:** [Growth is $99 a user a month](https://www.close.com/pricing) billed yearly, plus calls and texts
+
+Close is a CRM with calling, email and texting built in. In Salesloft, the dialer is an add-on and the customer record lives in another system. In Close, a rep opens a lead, calls from that page, and the call is saved there.
+
+Look at Growth when you compare. Essentials costs $35 and includes calling by hand, but the Power Dialer and automated follow-ups begin on Growth. The Power Dialer works through a list and places the next call for you. Workflows play the role of a cadence, with emails, texts and next steps.
+
+Here are Close's main features:
+
+- **Calling and texting:** on every plan, with use billed separately
+- **Power Dialer:** one call after another, from Growth
+- **Workflows:** automated follow-up, from Growth
+- **Live call coaching:** listen in or join a call, on Scale
+- **Predictive Dialer:** calls several people at once, on Scale
+- **Team reports:** activity and results, from Essentials
+- **Pipeline:** open deals and their next steps
+- **AI assistant and agents:** on every plan
+
+**Pros**
+
+- **Calls and records stay together:** There's no sync between a dialer and a CRM to look after.
+- **Easy to budget:** The seat prices are public, though you'll need to estimate call charges.
+- **Help with the move:** Close offers free migration from other CRMs.
+
+**Cons**
+
+- **You'd leave your current CRM:** It doesn't make sense as an add-on to Salesforce.
+- **Coaching is on the top plan:** Joining live calls takes Scale, at $139 a user.
+- **No planned day like Rhythm:** Reps work from lists and tasks that you set up.
+
+Close is a strong option for a team of three to thirty that sells by phone and has outgrown a basic CRM. Nine people pay $891 a month on Growth before calls. If your company is committed to Salesforce, choose Klenty or Sales Engagement.
+
+### 9. Reply.io
+
+- **Best for:** Outbound teams that want email, LinkedIn, calls, and texts in one seat price
+- **Pricing:** [Multichannel is $89 a user a month](https://reply.io/pricing/), billed yearly, or $99 monthly
+
+Reply.io is a sales outreach platform that runs sequences across email, LinkedIn, calls, texts and WhatsApp. It's close to Cadence in what a rep does each day: people enter a sequence, and the next step depends on whether they replied.
+
+The Multichannel plan has no limit on active contacts, and each user can connect 10 mailboxes with yearly billing. There's also a cheaper Email Volume plan from $49 a month for 1,000 active contacts. LinkedIn and calling cost extra there, so do the math before you pick it for a mixed cadence.
+
+Here are Reply.io's main features:
+
+- **Conditional sequences:** the path changes with each person's response
+- **One inbox:** answers from every channel in one view
+- **Contact search:** 50 live data credits a month
+- **Email warm-up:** with every mailbox
+- **Meeting scheduler:** prospects book from your message
+- **Team and channel reports:** on Multichannel
+- **CRM connections:** Salesforce, HubSpot, Pipedrive, Copper and Close
+- **Jason AI:** an AI sales agent, sold separately from $500 a month
+
+**Pros**
+
+- **Calls and texts are in the seat price:** Salesloft sells its dialer as an extra.
+- **Works beside your CRM:** You can change the cadence tool and leave the rest alone.
+- **Room for many prospects:** Multichannel doesn't charge by contact.
+
+**Cons**
+
+- **The trial is partial:** LinkedIn and calling need a paid plan, so you can't try the whole cadence for free.
+- **Limited help with open deals:** Pipeline work and forecasts stay in your CRM.
+- **LinkedIn automation has a risk:** The network can restrict accounts that use it, so ask your reps before you turn it on.
+
+Reply.io makes sense when prospecting is most of the job and your CRM is staying. Nine users pay $801 a month. If managers rely on Salesloft's call insights, look at Gong or HubSpot first.
+
+### 10. Mixmax
 
 - **Best for:** Account managers and founders who work in Gmail
 - **Pricing:** [$29 a user a month](https://www.mixmax.com/pricing) for 100 recipients, $89 for 1,500 and $129 for 3,000, billed yearly
@@ -336,7 +407,40 @@ Here are Mixmax's main features:
 
 Mixmax is a sensible choice for the part of your team that never needed Salesloft. Those who prospect all day should have Apollo or Klenty.
 
-### 9. lemlist
+### 11. Yesware
+
+- **Best for:** Outlook and Gmail teams that need light follow-up
+- **Pricing:** [Pro is $15, Premium $35 and Enterprise $65 a seat a month](https://www.yesware.com/pricing/), billed yearly, with a free plan
+
+Yesware is an email add-on that brings tracking, templates and follow-up campaigns to Outlook and Gmail. Reps write and send from the inbox they already have open. That's a big difference from Salesloft, where the day starts in a separate app.
+
+Watch the limits as you choose a plan. Pro lets you add only 20 people a month to campaigns, so it's mainly for tracking. Premium removes that limit and adds shared templates and team reports. If you use Salesforce, its sync is on Enterprise.
+
+Here are Yesware's main features:
+
+- **Open and link tracking:** see when someone reads your message
+- **Attachment tracking:** know if a proposal was viewed
+- **Campaigns:** emails, calls and other steps in order
+- **Shared templates:** from Premium
+- **Meeting scheduler:** with Google and Microsoft 365 calendars
+- **Team reports:** compare templates and campaigns, from Premium
+- **Salesforce sidebar and two-way sync:** on Enterprise
+
+**Pros**
+
+- **Works in Outlook:** Mixmax is only for Gmail.
+- **Fast to start:** You install an add-on, and there's a 14-day trial without a card.
+- **A low team price:** Nine seats of Premium come to $315 a month.
+
+**Cons**
+
+- **Outlook gets fewer features:** LinkedIn steps, for example, are listed for Gmail only.
+- **No call coaching or forecasts:** It covers the email side of Salesloft.
+- **Tracking isn't exact:** Some mail apps load images on their own, so treat an open as a hint.
+
+Yesware is a good fit for account managers and consultants who send a modest number of careful emails. A team that makes 50 calls a day will need a proper calling tool, such as Klenty or Close.
+
+### 12. lemlist
 
 - **Best for:** Teams that win new customers with personal cold emails
 - **Pricing:** [Email is $55 a month for the team, and Multichannel is $87 a user](https://www.lemlist.com/pricing), billed yearly
@@ -378,10 +482,13 @@ kind: rows
 > The plan closest to what a Salesloft team uses
 {lemlist.com} lemlist Email | $55 | Email only, and the price covers the whole team
 {klenty.com} Klenty with the dialer add-on | $200 | Up to 8,000 prospects and five email addresses
+{yesware.com} Yesware Premium | $315 | Email follow-up in Outlook or Gmail
 {salesforce.com} Salesforce Sales Engagement | $450 | On top of your Salesforce plan
 {tryomniscient.com} Omniscient | $531 | Includes the CRM and 4,500 contacts, no dialer
 {apollo.io} Apollo Professional | $711 | Includes contact data and call recording
+{reply.io} Reply.io Multichannel | $801 | Email, LinkedIn, calls and texts
 {hubspot.com} HubSpot Professional | $810 | Includes the CRM, plus $1,500 once
+{close.com} Close Growth | $891 | Includes the CRM, with calls and texts billed on top
 ```
 
 Mixmax isn't here because its price depends on how many people each rep contacts. For nine people, it runs from $261 a month at the lowest limit to $1,161 at the highest listed one.
@@ -411,9 +518,10 @@ If you decide to stay, the work still pays off. You'll know which modules you ne
 - **You use nearly everything:** Outreach, or stay and negotiate.
 - **You need forecasting or call coaching most:** Gong or Outreach.
 - **You mainly use Cadence:** Apollo, or Klenty if your team calls a lot.
+- **You want to keep your CRM and use several channels:** Reply.io.
 - **You're on Salesforce:** Sales Engagement first, then Apollo.
-- **You'd like a new CRM as well:** HubSpot for sales and marketing together, or Omniscient for a small team that writes more than it calls.
-- **You follow up with existing customers from Gmail:** Mixmax.
+- **You'd like a new CRM as well:** HubSpot for sales and marketing together, or Omniscient for a small team that writes more than it calls. Close is the one for a team that mostly calls.
+- **You follow up with existing customers from your inbox:** Mixmax in Gmail, or Yesware in Outlook.
 - **You send cold email and little else:** lemlist.
 
 For the team selling to dental clinics, the phone matters, because clinic managers are rarely at a desk. Klenty or Apollo would be a sound first trial.

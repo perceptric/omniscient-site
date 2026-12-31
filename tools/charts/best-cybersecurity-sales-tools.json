@@ -1,0 +1,16 @@
+[
+ {"file":"buying-group.svg","svgTitle":"Who takes part in a security purchase","desc":"Security engineer: does it work here? CISO: which risk does it reduce? Finance: what does it cost over three years? Vendor risk or legal: can we trust this supplier? Tools for each: CloudShare; Omniscient, Sales Navigator, Cognism; Omniscient; Vanta, Conveyor.","type":"cards","label":"One deal, four people","title":"What each person needs from you","cols":2,
+  "items":[
+   {"icon":"cpu","name":"Security engineer","text":"Does it work with what we run? A lab from CloudShare helps."},
+   {"icon":"shield","name":"CISO","text":"Which risk does it reduce, and how soon? This is your first email."},
+   {"icon":"dollar","name":"Finance","text":"What does it cost, and what does it replace? Keep it to one page."},
+   {"icon":"file","name":"Vendor risk and legal","text":"Can we trust you with our data? Vanta or Conveyor helps here."}
+  ]},
+ {"file":"poc-plan.svg","svgTitle":"A 30-day proof of concept","desc":"Days 1 to 3, agree on three tests in writing. Days 4 to 14, set up and run. Days 15 to 21, read the results together while the security review runs. Days 22 to 30, decide.","type":"flow","label":"Proof of concept","title":"Thirty days, with a decision at the end",
+  "items":[
+   {"icon":"list","name":"Days 1 to 3","text":"Agree on 3 tests in writing"},
+   {"icon":"cpu","name":"Days 4 to 14","text":"Set up and run the tests"},
+   {"icon":"users","name":"Days 15 to 21","text":"Read the results together"},
+   {"icon":"check","name":"Days 22 to 30","text":"Hold the decision meeting"}
+  ],"hero":3}
+]

@@ -1,0 +1,20 @@
+[
+ {"file":"bank-sizes.svg","svgTitle":"US banks and credit unions by total assets","desc":"Banks: 3,140 with up to $1 billion in assets, 885 with $1 billion to $10 billion, 161 with more than $10 billion. Credit unions: 3,715 under $1 billion, 445 with $1 billion to $10 billion, 26 with $10 billion or more.","type":"bars","label":"US institutions by total assets, September 2026","title":"The middle of the market is a list you can finish",
+  "rows":[
+   {"group":"Banks","label":"Banks, up to $1 billion","value":3140,"display":"3,140"},
+   {"group":"Banks","label":"Banks, $1 to $10 billion","value":885,"display":"885","hero":true},
+   {"group":"Banks","label":"Banks, over $10 billion","value":161,"display":"161"},
+   {"group":"Credit unions","label":"Credit unions, up to $1 billion","value":3715,"display":"3,715"},
+   {"group":"Credit unions","label":"Credit unions, $1 to $10 billion","value":445,"display":"445","hero":true},
+   {"group":"Credit unions","label":"Credit unions, over $10 billion","value":26,"display":"26"}
+  ],"foot":"FDIC and NCUA public data"},
+ {"file":"review-packet.svg","svgTitle":"Six things to prepare before a bank's vendor review","desc":"Legal and licensing, finances, experience, security, recovery plans and subcontractors.","type":"cards","label":"Before the vendor review","title":"Six folders to have ready","cols":3,
+  "items":[
+   {"icon":"shield","name":"Legal","text":"Ownership, licenses and compliance policies"},
+   {"icon":"dollar","name":"Finances","text":"Statements, funding and how long it lasts"},
+   {"icon":"users","name":"Experience","text":"Similar customers, key people and references"},
+   {"icon":"lock","name":"Security","text":"SOC report, penetration test and access rules"},
+   {"icon":"refresh","name":"Recovery","text":"Continuity plan and how you report incidents"},
+   {"icon":"link","name":"Subcontractors","text":"Who else touches the data, and where"}
+  ]}
+]

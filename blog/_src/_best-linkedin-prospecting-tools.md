@@ -1,19 +1,19 @@
 ---
-title: "8 Best LinkedIn Prospecting Tools in 2027"
+title: "12 Best LinkedIn Prospecting Tools in 2027"
 slug: best-linkedin-prospecting-tools
 target_keyword: "linkedin prospecting tools"
-meta_description: "Compare 8 LinkedIn prospecting tools for finding people, getting their email and remembering who they are. See prices, LinkedIn's rules and a weekly plan."
+meta_description: "Compare 12 LinkedIn prospecting tools for finding people, getting their email and remembering who they are. See prices, LinkedIn's rules and a weekly plan."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 LinkedIn prospecting tools for finding buyers, getting their contact details and keeping track of them, with prices and LinkedIn's rules."
+updated: 2026-12-31
+summary: "12 LinkedIn prospecting tools for finding buyers, getting their contact details and keeping track of them, with prices and LinkedIn's rules."
 ---
 
-# 8 Best LinkedIn Prospecting Tools in 2027
+# 12 Best LinkedIn Prospecting Tools in 2027
 
 LinkedIn is one of the best places to find B2B buyers. You can see who someone is, where they work and when they changed jobs. It's less helpful with the steps that follow, which are getting an email address or phone number, saving the person somewhere, and remembering why you chose them.
 
-LinkedIn prospecting tools cover those steps. This guide compares 8 of them, from the free version of LinkedIn to full CRMs. For each one, you'll see what it adds, its main features, its pros and cons, and what one person would pay.
+LinkedIn prospecting tools cover those steps. This guide compares 12 of them, from the free version of LinkedIn to contact finders and full CRMs. For each one, you'll see what it adds, its main features, its pros and cons, and what one person would pay.
 
 It also explains which kinds of automation LinkedIn doesn't allow, since that affects which tools are safe to use, and ends with a weekly plan that takes 40 minutes.
 
@@ -34,7 +34,7 @@ Giving a tool your LinkedIn password | [- Don't] | LinkedIn asks members not to 
 
 This is why some well-known automation tools aren't on this list. A few of the tools below do offer automated LinkedIn steps as an option, and their reviews say so.
 
-## The 8 best LinkedIn prospecting tools
+## The 12 best LinkedIn prospecting tools
 
 Here's what each tool adds to LinkedIn and what one person pays a month:
 
@@ -44,15 +44,19 @@ LinkedIn, the free one | linkedin.com | Search and job change news | $0 | Starti
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and alerts | $119.99 | Prospecting every week
 Omniscient | tryomniscient.com | Work emails and a CRM | $59 | Leads and deals together
 folk | folk.app | Contact groups | $24 | Organizing a network
+Surfe | surfe.com | Your CRM beside each profile | $39 | Teams with a CRM
 Lusha | lusha.com | Phone numbers | $37.45 | Calling
+Kaspr | kaspr.io | European phone numbers | $49 | Selling in Europe
 Apollo | apollo.io | Larger contact lists | $49 | Outreach in volume
+LeadIQ | leadiq.com | Shared contact lookups | $15 for up to 5 | Small teams
+Wiza | wiza.co | Emails checked live | $49 | Accurate addresses
 Nimble | nimble.com | Background on people | $29.90 | Research before you write
 Clarify | clarify.ai | LinkedIn chats beside email | $40 for the team | Startups
 ```
 
-This chart puts the same prices side by side:
+This chart puts the paid tools side by side:
 
-![Monthly price for one person: folk $24, Nimble $29.90, Lusha $37.45, Clarify $40, Apollo $49, Omniscient $59, Sales Navigator $119.99](/assets/blog/best-linkedin-prospecting-tools/one-person.svg)
+![Monthly price for one person: LeadIQ $15, folk $24, Nimble $29.90, Lusha $37.45, Surfe $39, Clarify $40, Kaspr $49, Apollo $49, Wiza $49, Omniscient $59, Sales Navigator $119.99](/assets/blog/best-linkedin-prospecting-tools/one-person.svg)
 
 ### 1. LinkedIn, the free one
 
@@ -212,7 +216,43 @@ Here are folk's main features:
 
 folk is a good fit for founders and consultants who meet people steadily and want to stay in touch. Three users on Standard pay $72 a month, billed yearly. If you need lists of hundreds of new contacts, look at Apollo.
 
-### 5. Lusha
+### 5. Surfe
+
+- **Best for:** Teams that already have a CRM and want LinkedIn connected to it
+- **Pricing:** [Free](https://www.surfe.com/pricing) with 20 emails and 5 mobile numbers a month. Essential is $39 per user a month and Pro is $79, billed yearly, or $49 and $89 billed monthly
+
+Surfe is a contact finder with a Chrome extension that shows your CRM beside the profile you're reading. It works with HubSpot, Salesforce, Pipedrive and Copper. You can see at a glance whether someone is already in your CRM, and add them if they aren't.
+
+When you ask for an email or mobile number, Surfe checks more than 20 data providers in turn until one of them has an answer. This is called waterfall enrichment. It helps because no single database covers everyone, and you aren't charged when nothing is found.
+
+After saving someone, you can write a note, set a task or open a deal from the same panel. Those steps are easy to forget when the CRM is in another tab.
+
+Here are Surfe's main features:
+
+- **CRM panel:** see and update the person's CRM record while you browse
+- **Waterfall enrichment:** emails and mobiles from 20+ providers, on every plan
+- **People and company search:** 400 searches a month on Free, and 4,000 on Essential
+- **CRM sync, API, and MCP:** from Essential
+- **Buying signals:** news such as a funding round, from Essential
+- **Similar profiles:** suggests people like the one you're viewing
+- **Sequencer connections:** send people to HubSpot, Outreach, Salesloft, lemlist, or Gong
+- **Lists that update themselves:** from Pro
+
+**Pros**
+
+- **Fewer duplicate records:** You know who's in the CRM before you add anyone.
+- **Several sources per lookup:** A contact missing from one database may turn up in another.
+- **Deals and notes from the profile:** You can log your reasons while they're fresh.
+
+**Cons**
+
+- **CRM sync isn't free:** The free plan finds contacts, but syncing them starts on Essential.
+- **Four CRMs for syncing:** Check that yours is one of them before you pay.
+- **Modest phone allowance:** Essential includes 50 mobile numbers a month, and Pro includes 100.
+
+Surfe makes sense when your team is happy with its CRM and tired of copying details into it. Three people on Essential pay $117 a month, billed yearly. If you don't have a CRM yet, folk or Omniscient gives you the extension and the records together.
+
+### 6. Lusha
 
 - **Best for:** Getting a phone number or email for someone you've found
 - **Pricing:** [Free](https://www.lusha.com/pricing/) with 40 credits a month. Starter is $37.45 a month with 400 credits, Pro is $52.45 with 600 and Premium is $299.95 with 3,400, billed yearly
@@ -247,7 +287,42 @@ Here are Lusha's main features:
 
 Lusha is the right choice if you find people yourself and prefer to call. One person pays $37.45 a month on Starter. Teams that mostly email will get more contacts for their money from Apollo.
 
-### 6. Apollo
+### 7. Kaspr
+
+- **Best for:** Calling and emailing buyers in Europe
+- **Pricing:** [Free](https://www.kaspr.io/pricing) with 15 work emails and 5 phone numbers a month. Starter is $49 per user a month and Business is $79, billed yearly, or $65 and $99 billed monthly
+
+Kaspr is a contact data tool built around a LinkedIn extension, and it's part of Cognism. A small panel appears on a person's profile with a preview of what Kaspr has. You click to reveal the details, which uses a credit.
+
+Its data is strongest on European companies. If you sell in France, Germany or Spain and other databases leave gaps, try the free plan on 10 people you want to reach there.
+
+Paid plans include unlimited work emails under a fair use limit, so phone numbers are what you'll need to budget for. Starter includes 100 a month for each user.
+
+Here are Kaspr's main features:
+
+- **LinkedIn extension:** reveals emails and phone numbers on profiles, on every plan
+- **Sales Navigator support:** from Starter
+- **Recruiter Lite support:** from Business
+- **Lead dashboard:** save people to lists and leave notes, on every plan
+- **File enrichment:** upload a list of LinkedIn links and get contact details back
+- **CRM exports:** to tools such as HubSpot and Salesforce
+- **Calling connections:** Aircall and Ringover
+
+**Pros**
+
+- **European coverage:** It's the focus of the product, which is rare among contact databases.
+- **Work emails without counting:** Paid plans don't charge a credit for each one, within fair use.
+- **Small free plan with phone numbers:** You can check five numbers before you pay.
+
+**Cons**
+
+- **It connects to your LinkedIn account:** You have to sync the two before you can reveal anything.
+- **Bulk exports carry a risk:** Kaspr can export whole LinkedIn searches, which is the kind of copying LinkedIn's rules restrict. Looking up one person at a time is the more careful way to use it.
+- **A privacy fine in its past:** France's data regulator [fined Kaspr 240,000 euros](https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en) in December 2024 over how it collected contact details. Ask your legal contact if that matters to your company.
+
+Kaspr is worth a trial if you call European buyers most days. Three users on Starter pay $147 a month, billed yearly. For contacts mostly in other regions, compare it with Lusha on the same few names first.
+
+### 8. Apollo
 
 - **Best for:** Building bigger lists than LinkedIn makes practical
 - **Pricing:** [Free](https://www.apollo.io/pricing), sending from Gmail only. Basic is $49 a seat a month and Professional is $79, billed yearly
@@ -283,7 +358,76 @@ Here are Apollo's main features:
 
 Apollo is the best option here for a team that needs a high number of contacts. Five seats on Basic cost $245 a month, billed yearly. If you sell to a small group of named accounts, Sales Navigator with a lookup tool will be more precise.
 
-### 7. Nimble
+### 9. LeadIQ
+
+- **Best for:** Small teams that want to share one pool of lookups
+- **Pricing:** [Free](https://leadiq.com/pricing) with 50 credits for one user. Pro starts at $15 a month, billed yearly, or $20 billed monthly, with 200 credits a month and up to 5 users
+
+LeadIQ is a prospecting tool that captures people from your browser and sends them to your CRM or outreach software. On a LinkedIn profile, its extension shows the person's email and phone number, whether they're in your CRM, and which colleague owns the record.
+
+It also adds some background on the company, such as its size, industry, funding and recent news. That gives you something specific to mention in your first message, and an AI writer can prepare a draft for you to edit.
+
+You pay for the credits your team uses, and the seats come with the plan. An email costs 1 credit and a phone number costs 10. On the starting plan, that's 200 emails or 20 phone numbers a month for the whole team.
+
+Here are LeadIQ's main features:
+
+- **Chrome extension:** capture contacts from LinkedIn and other sites, on every plan
+- **People and company search:** find prospects without a profile open
+- **Job change tracking:** hear when a past customer or champion moves to a new company
+- **AI message writer:** drafts a first message from what it knows about the person
+- **CRM and outreach connections:** Salesforce, HubSpot, Outreach, Salesloft, and Gong
+- **MCP:** search for contacts from Claude or ChatGPT
+
+**Pros**
+
+- **Low starting price for a team:** Up to five people can work from the $15 plan.
+- **Ownership is visible:** You can see that a colleague is already speaking to someone.
+- **Job changes are tracked for you:** A former customer in a new role is often a warm lead.
+
+**Cons**
+
+- **Phone numbers use credits fast:** At 10 credits each, regular callers will need a larger plan.
+- **Shared credits run out together:** Five people splitting 200 credits get 40 emails each.
+- **It relies on your other tools:** You'll still need a CRM and something to send emails with.
+
+LeadIQ is a sensible first paid tool for a team of two to five that mostly emails and already has a CRM. The whole team pays from $15 a month, billed yearly. Choose Kaspr or Lusha if phone numbers matter most to you.
+
+### 10. Wiza
+
+- **Best for:** People who want every email checked at the moment they look it up
+- **Pricing:** [Free](https://wiza.co/pricing) with 20 emails and 5 phone numbers a month. Starter is $49 per user, billed monthly. The Email plan works out at $83 a month, and Email + Phone at $166, billed yearly
+
+Wiza is a contact data tool that finds work emails and mobile numbers, with a side panel for LinkedIn profiles. It checks the person's current role and verifies the address when you request it, so you're less likely to write to someone who has left.
+
+An address that Wiza can't verify is marked "Risky", and those are free. You can decide whether to use one or look for another way to reach the person. If a phone number turns out to be wrong, you can report it and Wiza will look for a replacement.
+
+With a supported CRM connected, the panel also shows whether the person has a record there, and you can open it or send the new details across.
+
+Here are Wiza's main features:
+
+- **LinkedIn side panel:** choose email, phone, or both for the person you're viewing
+- **Email verification:** included with each lookup
+- **Database search:** filter and build lists inside Wiza
+- **CRM view and sync:** see linked records and update them, with supported CRMs
+- **Scheduled refresh:** re-checks a connected CRM list, and tells you when people change jobs
+- **AI Research:** answers your own question about each company or person on a list
+- **API and MCP:** use its data in other tools
+
+**Pros**
+
+- **You don't pay for doubtful emails:** Risky addresses don't use a credit.
+- **Unlimited single lookups on yearly plans:** The Email plan covers as many one-by-one email reveals as you need.
+- **Even monthly allowance:** Starter has 100 emails and 100 phone numbers, which suits people who do both.
+
+**Cons**
+
+- **The best value needs a full year:** The Email plan is billed at $990 up front.
+- **Credits reset each month:** Unused ones on Starter don't carry over.
+- **Teams of three or more need a quote:** The Team plan has custom pricing, billed yearly.
+
+Wiza is a good option for one or two people who look up contacts most days and want clean addresses. Two people on Starter pay $98 a month. If you only need a few emails a week, the free plans from Wiza, Surfe and Lusha may be enough.
+
+### 11. Nimble
 
 - **Best for:** Learning about someone before you write to them
 - **Pricing:** One plan at [$29.90 per user a month](https://www.nimble.com/pricing/), billed yearly, with a 14-day trial
@@ -319,7 +463,7 @@ Here are Nimble's main features:
 
 Nimble is a good match for people who research each contact and send fewer, better messages. Three users pay $89.70 a month, billed yearly, before any enrichment credits. If finding emails is your main need, Lusha or Apollo includes it in the plan.
 
-### 8. Clarify
+### 12. Clarify
 
 - **Best for:** Startups that sell through LinkedIn messages and email
 - **Pricing:** [Free](https://www.clarify.ai/pricing) with 1,000 credits a month. Starter is $40 a month for the whole workspace, billed yearly, and Growth is from $1,000
@@ -380,7 +524,9 @@ On a free account, you only have three notes a month, so use them for messages l
 
 ## Which LinkedIn prospecting tool should you choose?
 
-Free LinkedIn is enough while you're learning who responds. Move to Sales Navigator when you prospect every week and need better filters. For contact details, choose Lusha if you call and Apollo if you email in volume.
+Free LinkedIn is enough while you're learning who responds. Move to Sales Navigator when you prospect every week and need better filters. For contact details, choose Lusha if you call, Kaspr if you call in Europe and Apollo if you email in volume. Wiza is the one to try when accurate addresses matter most, and LeadIQ costs the least for a small team.
+
+If you already have a CRM you like, add Surfe, which connects it to LinkedIn.
 
 To keep track of the people you find, folk suits a personal network, and Clarify works well for startups that talk to buyers on LinkedIn. If you'd like lead finding, outreach and deals in one CRM, try [Omniscient's Chrome extension](/product/chrome-extension/) with the 14-day trial.
 
@@ -397,7 +543,7 @@ Q: Is LinkedIn prospecting free?
 A: It can be. The free search and the "Catch up" page are enough for your first hundred people. There's a monthly search limit and three invitations a month with a note.
 
 Q: How do you get someone's email from LinkedIn?
-A: Look at the contact info on their profile first. If it's not there, tools such as Lusha, Apollo and Omniscient can look up a work email.
+A: Look at the contact info on their profile first. If it's not there, tools such as Lusha, Surfe, Wiza, Apollo and Omniscient can look up a work email.
 ```
 
 ```cta

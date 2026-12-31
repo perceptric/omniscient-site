@@ -1,21 +1,21 @@
 ---
-title: "8 Best Sales Follow-Up Software Tools in 2027"
+title: "11 Best Sales Follow-Up Software Tools in 2027"
 slug: best-follow-up-software
 target_keyword: "follow up software"
-meta_description: "Compare 8 follow-up tools that remind you, or write to people for you, when a quote goes quiet. See prices for one person and five short emails to borrow."
+meta_description: "Compare 11 follow-up tools that remind you, or write to people for you, when a quote goes quiet. See prices for one person and five short emails to borrow."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "Compare 8 follow-up tools, from a free Gmail feature to a full CRM, with prices, pros and cons, a schedule for quotes and five short emails you can use."
+updated: 2026-12-31
+summary: "Compare 11 follow-up tools, from a free Gmail feature to a full CRM, with prices, pros and cons, a schedule for quotes and five short emails you can use."
 ---
 
-# 8 Best Sales Follow-Up Software Tools in 2027
+# 11 Best Sales Follow-Up Software Tools in 2027
 
 When a customer says they'll think about your quote, they often mean it. Then other things come up, your email moves down their inbox, and the decision waits. A short, friendly follow-up is often all it takes to start the conversation again.
 
 Doing that for every quote is hard when you're busy. Follow-up software helps by reminding you who to contact, or by sending the next email for you and stopping when the person replies.
 
-This guide compares eight options for someone who sends about ten quotes a week. You'll see the features, prices, pros and cons of each, along with a follow-up schedule and five short emails you can adapt.
+This guide compares 11 options for someone who sends about ten quotes a week. You'll see the features, prices, pros and cons of each, along with a follow-up schedule and five short emails you can adapt.
 
 ## Reminders or automatic emails?
 
@@ -38,7 +38,7 @@ col: It sends for you | [= You write once]
 
 If you've set reminders before and often skipped them, choose a tool that sends for you.
 
-## The 8 best follow-up tools
+## The 11 best follow-up tools
 
 ### 1. Omniscient
 
@@ -93,7 +93,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-follow-up-software&start=crm
 ```
 
-Choose Omniscient if your deals involve several emails and meetings before a decision. One person pays $59 a month. To send follow-ups automatically, that's less than HubSpot Professional or Close Growth, and more than Mixmax, Streak Pro or Salesflare Pro. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
+Choose Omniscient if your deals involve several emails and meetings before a decision. One person pays $59 a month. To send follow-ups automatically, that's less than HubSpot Professional, Jobber Connect or Close Growth, and more than Mixmax, Streak Pro or Salesflare Pro. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
 
 ### 2. Gmail
 
@@ -125,7 +125,42 @@ Here are Gmail's main features for follow-ups:
 
 Start with Gmail if you send only a few quotes a week. If you find yourself snoozing the same email again and again, a tool that sends for you will be more help.
 
-### 3. Less Annoying CRM
+### 3. Boomerang
+
+- **Best for:** Reminders that only appear when nobody has replied
+- **Pricing:** [Free for 10 message credits a month](https://www.boomeranggmail.com/subscriptions.html). Billed yearly, Personal is $4.98 a month, Pro is $14.98 and Premium is $49.98
+
+Boomerang is an email add-on for scheduling messages, setting reminders and booking meetings. There's a version for Gmail and another for Outlook.
+
+When you send a quote, you can ask Boomerang to bring the conversation back in three days if the customer hasn't answered. If they reply before then, you won't be reminded. Gmail's own Snooze returns the message either way, so this saves you from checking quotes that are already moving.
+
+You can also write tonight and have the email go out in the morning. A tool called Respondable looks at your draft and suggests changes that could make it easier to answer.
+
+Here are Boomerang's main features:
+
+- **Response reminders:** come back only if there's no reply, or in every case if you prefer
+- **Send later:** choose a date, or type something like "next Monday"
+- **Read receipts and click tracking:** see whether a quote was opened
+- **Respondable:** feedback on the tone and length of your draft
+- **Meeting times in the email:** customers choose a slot from your calendar
+- **Inbox Pause:** holds new messages while you work
+- **Mobile apps:** for iPhone and Android
+
+**Pros**
+
+- **Fewer pointless reminders:** You only look again at the quotes that went silent.
+- **Gmail and Outlook are both covered:** Several tools on this list work with Gmail alone.
+- **A month to try it:** New accounts get 30 days of Pro without a card.
+
+**Cons**
+
+- **The free plan is small:** Ten credits a month won't cover ten quotes a week.
+- **Company Gmail addresses need Pro:** Personal only supports ordinary Gmail accounts.
+- **You still write the follow-up:** It reminds you, and the next email is up to you.
+
+Boomerang is a good step up from Snooze if you want to keep writing your own messages. One person with a business Gmail address pays $14.98 a month, billed yearly. If you'd like the emails to go out without you, choose Mixmax.
+
+### 4. Less Annoying CRM
 
 - **Best for:** People who want one clear list of follow-ups every morning
 - **Pricing:** [One plan at $15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax, with a 30-day trial and no card
@@ -157,7 +192,42 @@ Here are Less Annoying CRM's main features:
 
 Less Annoying CRM is a good fit for a small business that wants order without much setup. One person pays $15 a month. If you'd like follow-ups sent for you, look at Mixmax or Streak.
 
-### 4. Streak
+### 5. FollowUpThen
+
+- **Best for:** Reminders from any email app, with nothing to install
+- **Pricing:** [Free for 50 active reminders a month](https://www.followupthen.com/), then $4 a month for unlimited ones
+
+FollowUpThen is a reminder service that you use by sending an email. You add an address such as 3days@followupthen.com or friday@followupthen.com to your message, and it writes back to you at that time.
+
+Where you put the address decides who gets the reminder. In the BCC field, only you will see it, which is what you'd want for a quote. In the CC field, the reminder goes to everyone, and that can work well with a coworker who owes you some information.
+
+Because it's just an email address, it works in Outlook, Gmail, Apple Mail and on any phone. You don't have to connect your inbox.
+
+Here are FollowUpThen's main features:
+
+- **Reminders by email address:** use a number of days, a weekday, or a date
+- **Private or group reminders:** set by the BCC, CC, or To field
+- **Recurring reminders:** on the paid plan
+- **Calendar feed:** see your reminders on your calendar, on the paid plan
+- **Response detection:** an add-on that cancels a reminder when you get a reply
+- **Text reminders:** another add-on
+- **Zapier:** connects to other apps, as an add-on
+
+**Pros**
+
+- **Works everywhere you have email:** Changing your phone or email app doesn't affect it.
+- **Very low price:** The paid plan is $4 a month, the lowest paid price in this guide.
+- **Keeps your inbox private:** The service only sees the messages you send to it.
+
+**Cons**
+
+- **Replies aren't noticed by default:** You need the response detection add-on for that.
+- **No list of customers or quotes:** It knows about reminders and nothing else.
+- **It's easy to choose the wrong field:** A CC instead of a BCC shows the customer your reminder.
+
+FollowUpThen is a sensible pick if you use an email app that other tools don't support. One person can stay on the free plan with about ten quotes a week, or pay $4 a month. If you want to see all your open quotes in one place, Less Annoying CRM is more useful.
+
+### 6. Streak
 
 - **Best for:** Gmail users who want automatic follow-ups and a list of open quotes
 - **Pricing:** [Free for email tools](https://www.streak.com/pricing). Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
@@ -189,7 +259,7 @@ Here are Streak's main features:
 
 Streak is worth $49 a month if you want follow-ups and a pipeline together. If you just need the emails, Mixmax starts at $29.
 
-### 5. Mixmax
+### 7. Mixmax
 
 - **Best for:** Making it easy for customers to answer
 - **Pricing:** [Free for 50 people a month](https://www.mixmax.com/pricing), then $29 per user a month for 100 people or $89 for 1,500, billed yearly, with a 14-day trial
@@ -221,7 +291,7 @@ Here are Mixmax's main features:
 
 Mixmax is the most affordable way here to automate follow-ups from Gmail. At ten quotes a week, you may fit in the free plan, and the first paid plan is $29 a month.
 
-### 6. Salesflare
+### 8. Salesflare
 
 - **Best for:** People who forget to set reminders
 - **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, billed yearly
@@ -253,7 +323,43 @@ Here are Salesflare's main features:
 
 Salesflare is a good choice if quotes slip by because you're busy. One person pays $29 a month for reminders, or $49 to have follow-ups sent automatically.
 
-### 7. HubSpot
+### 9. Jobber
+
+- **Best for:** Home service businesses that send quotes for jobs
+- **Pricing:** For one user, [Core is $29 a month, Connect is $99 and Grow is $149](https://www.getjobber.com/pricing/) at the regular yearly rate, plus tax. Quote follow-ups start on Connect
+
+Jobber is a field service platform for trades such as landscaping, plumbing, cleaning and fencing. It handles the quote, the schedule, the job and the invoice in one system.
+
+Its follow-ups are attached to the quote itself. If a customer hasn't responded, Jobber sends them an email or a text. They can open the quote, approve it, ask for a change or pay a deposit online, and you're told as soon as they do.
+
+That's a shorter path than an email conversation. A homeowner who has been meaning to say yes can do it from the reminder.
+
+Here are Jobber's main features:
+
+- **Quotes and invoices:** with templates and online approval, on every plan
+- **Client hub:** a page where customers approve quotes, check appointments, and pay, on every plan
+- **Scheduling and online booking:** on every plan
+- **Automatic quote follow-ups:** by email or text, from Connect
+- **Automatic invoice reminders:** from Connect
+- **QuickBooks Online sync:** from Connect
+- **Quote add-ons and images:** from Grow
+- **Sales pipeline:** a paid add-on
+
+**Pros**
+
+- **Follow-ups know the quote's status:** Customers who have approved it aren't chased.
+- **Approval is easy:** The customer can say yes and pay a deposit on the same page.
+- **It covers the rest of the job:** An approved quote can move straight to your schedule.
+
+**Cons**
+
+- **Follow-ups aren't on Core:** You'd pay $99 a month to have them.
+- **More than an email tool:** It only makes sense if you'll also use it for jobs and invoices.
+- **Not designed for office-based sales:** Software companies and consultants won't use most of it.
+
+Jobber is the best match here for a company like the fence installer in the examples below. One person pays $99 a month on Connect. If you already have scheduling and invoicing software you like, Mixmax can follow up on your quotes for less.
+
+### 10. HubSpot
 
 - **Best for:** Free follow-up tasks, with room for a larger team later
 - **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
@@ -285,7 +391,7 @@ Here are HubSpot's main features for follow-ups:
 
 HubSpot's free plan is a good step up from Gmail Snooze if you also want a record of each deal. For automatic follow-ups alone, Mixmax and Streak cost less.
 
-### 8. Close
+### 11. Close
 
 - **Best for:** Following up by phone
 - **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
@@ -317,16 +423,19 @@ Here are Close's main features:
 
 Close is the best choice if a call is how you usually win the job. One person can start on Solo at $9, and two or more pay $35 each on Essentials.
 
-## All 8 compared
+## All 11 compared
 
 ```tools
 Tool | Domain | Reminds or sends? | Starts at | Best for
 Omniscient | tryomniscient.com | Sends, with drafts from your calls | $59 | B2B sales
 Gmail | gmail.com | Reminds | $0 | A few quotes a week
+Boomerang | boomeranggmail.com | Reminds, if there's no reply | $0 | Gmail and Outlook reminders
 Less Annoying CRM | lessannoyingcrm.com | Reminds | $15 | One list each morning
+FollowUpThen | followupthen.com | Reminds | $0 | Any email app
 Streak | streak.com | Sends, from Pro at $49 | $0 | Follow-ups and a pipeline in Gmail
 Mixmax | mixmax.com | Sends | $0 | One-click answers
 Salesflare | salesflare.com | Reminds, and sends on Pro | $29 | Automatic reminders
+Jobber | getjobber.com | Sends, from Connect at $99 | $29 | Home service quotes
 HubSpot | hubspot.com | Reminds, and sends on Professional | $0 | Growing companies
 Close | close.com | Lines up calls | $9 for one person | Phone follow-ups
 ```
@@ -366,7 +475,7 @@ If someone gives you a later date, respect it. Set a reminder for that day and w
 
 ## Which follow-up tool should you choose?
 
-Try Gmail Snooze this week, because it's free and may be all you need. If you want a clear daily list, choose Less Annoying CRM. Mixmax is the simplest way to send follow-ups automatically, and Streak adds a pipeline. Salesflare notices silent conversations for you, and Close is the best fit for phone calls.
+Try Gmail Snooze this week, because it's free and may be all you need. If you're on Outlook, or only want a reminder when there's no reply, look at Boomerang. FollowUpThen works with any other email app. If you want a clear daily list, choose Less Annoying CRM. Mixmax is the simplest way to send follow-ups automatically, and Streak adds a pipeline. Salesflare notices silent conversations for you, and Close is the best fit for phone calls. For home service work, Jobber puts the quote, the follow-up and the job in one system.
 
 If you sell to businesses and want each follow-up to reflect the conversation, see how [outreach works in Omniscient](/product/outreach/).
 

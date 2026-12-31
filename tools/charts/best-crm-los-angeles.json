@@ -1,1 +1,80 @@
-[{"file":"team-of-five.svg","svgTitle":"What a team of five in Los Angeles pays for a CRM","desc":"Monthly price for five people: Less Annoying CRM $75, HubSpot Starter $100, Copper Basic $115, Kommo Base $125, Close Essentials $175 before calls, Attio Plus $180, Omniscient $295. From the vendors' pricing pages, December 2026.","type":"bars","label":"Five people, a month","title":"The lowest plan that holds five people","rows":[{"label":"Less Annoying","logo":"lessannoyingcrm.com","value":75,"display":"$75"},{"label":"HubSpot","logo":"hubspot.com","value":100,"display":"$100"},{"label":"Copper","logo":"copper.com","value":115,"display":"$115"},{"label":"Kommo","logo":"kommo.com","value":125,"display":"$125"},{"label":"Close","logo":"close.com","value":175,"display":"$175"},{"label":"Attio","logo":"attio.com","value":180,"display":"$180"},{"label":"Omniscient","logo":"tryomniscient.com","value":295,"display":"$295","hero":true}],"foot":"Close is before calls. Prices are billed yearly where possible."}]
+[
+ {
+  "file": "team-of-five.svg",
+  "svgTitle": "What a team of five in Los Angeles pays for a CRM",
+  "desc": "Monthly price for five people: monday CRM Basic $60, Less Annoying CRM $75, HubSpot Starter $100, HoneyBook Premium $109, Copper Basic $115, Kommo Base $125, Jobber Core $145, Close Essentials $175 before calls, Attio Plus $180, Follow Up Boss Grow $290 before tax, Omniscient $295. From the vendors' pricing pages, December 2026.",
+  "type": "bars",
+  "label": "Five people, a month",
+  "title": "The lowest plan that holds five people",
+  "rows": [
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 60,
+    "display": "$60"
+   },
+   {
+    "label": "Less Annoying",
+    "logo": "lessannoyingcrm.com",
+    "value": 75,
+    "display": "$75"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 100,
+    "display": "$100"
+   },
+   {
+    "label": "HoneyBook",
+    "logo": "honeybook.com",
+    "value": 109,
+    "display": "$109"
+   },
+   {
+    "label": "Copper",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115"
+   },
+   {
+    "label": "Kommo",
+    "logo": "kommo.com",
+    "value": 125,
+    "display": "$125"
+   },
+   {
+    "label": "Jobber",
+    "logo": "getjobber.com",
+    "value": 145,
+    "display": "$145"
+   },
+   {
+    "label": "Close",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175"
+   },
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 180,
+    "display": "$180"
+   },
+   {
+    "label": "Follow Up Boss",
+    "logo": "followupboss.com",
+    "value": 290,
+    "display": "$290"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "hero": true
+   }
+  ],
+  "foot": "Close is before calls, and Follow Up Boss is before tax. Prices are billed yearly where possible."
+ }
+]

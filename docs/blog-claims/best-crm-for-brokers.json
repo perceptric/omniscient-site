@@ -199,6 +199,48 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 6 x $59 = $354; Attio Pro $495 - $354 = $141",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "dealrelations",
+      "claim": "DealRelations: $99 per user per month, discounts for teams of 4 users or more; a CRM for business brokers and M&A advisors; buyer wish registration, NDA management, e-signature, virtual data rooms, BizBuySell contact and interest creation, seller and buyer access, offer and LOI management, newsletters and mass emails, WordPress; data room opens after the NDA is signed; set up on a 2-hour call",
+      "status": "supported",
+      "evidence": "https://www.dealrelations.com/pages/pricing, https://www.dealrelations.com/pages/features and https://www.dealrelations.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "ascendixre",
+      "claim": "AscendixRE: Foundations $79 and Enterprise $99 a user a month billed annually with the Salesforce license included; AI Suite from $39 a month by organization on top of Enterprise; map and ZIP search, commissions, stacking plans, Composer and up to 20 custom objects on Enterprise; properties, listings, leases, deals, mobile, Outlook and Gmail on every plan; tenant and investor preferences",
+      "status": "supported",
+      "evidence": "https://ascendix.com/ascendixre-pricing/ and https://ascendix.com/ascendixre-commercial-real-estate-crm/ (read December 31, 2026)"
+    },
+    {
+      "id": "clientlook",
+      "claim": "ClientLook: $1,068 a user a year ($89 a month) or $129 monthly; 10-day trial; 155 million+ LightBox records nationwide with ownership, sale and financing updates; comps, deal rooms, reports, iPhone and Android apps, data entry team, unlimited support, customization and training",
+      "status": "supported",
+      "evidence": "https://www.lightboxre.com/product/clientlook (read December 31, 2026)"
+    },
+    {
+      "id": "salesdash",
+      "claim": "Salesdash: Pro $59 a user a month billed yearly or $83 monthly; Enterprise custom with TMS integration and shot clock; lanes, quotes, equipment, carrier lanes; alerts for shippers with no contact in 14+ days; bulk email add-on $99 a month per company; 14-day trial through a demo; imports in 24 to 48 hours; MCP on every plan",
+      "status": "supported",
+      "evidence": "https://salesdashcrm.com/pricing and https://salesdashcrm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "bntouch",
+      "claim": "BNTouch: $95 a user a month for 2 to 10 users, $165 for a single user, custom above; 5,000 records a user then $5 per 1,000; 100 text segments or voice minutes a month then $0.03 (3 cents); 400+ campaigns; refinance alerts included, credit and equity alerts in a paid module; LOS sync with Encompass, Calyx, BytePro, MeridianLink, LendingPad; application in English and Spanish; month to month; no free trial, demo offered",
+      "status": "supported",
+      "evidence": "https://bntouch.com/pricing/ and https://bntouch.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "followupboss",
+      "claim": "Follow Up Boss: Grow $58 a user a month billed yearly or $69 monthly; calling $33 a user yearly or $39 monthly; Pro $416 a month yearly or $499 monthly with 10 users and unlimited calling; plus tax; 250+ integrations; lead distribution, Smart Lists, Action Plans, email and calendar sync, reports; 7-day phone and email support; unlimited contacts",
+      "status": "supported",
+      "evidence": "https://www.followupboss.com/pricing and https://www.followupboss.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "added-math",
+      "claim": "Six people: DealRelations 6 x $99 = $594 before discount; AscendixRE 6 x $79 = $474 and 6 x $99 = $594; ClientLook 6 x $89 = $534; Salesdash 6 x $59 = $354; BNTouch 6 x $95 = $570; Follow Up Boss 6 x $58 = $348; Grow with calling $58 + $33 = $91 a user, 6 x $91 = $546, more than Pro at $416; BNTouch $165 - $95 = $70",
+      "status": "math",
+      "evidence": "the prices above"
     }
   ]
 }

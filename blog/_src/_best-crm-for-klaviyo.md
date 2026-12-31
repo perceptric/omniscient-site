@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for Klaviyo Users (2027)"
+title: "12 Best CRMs for Klaviyo Users (2027)"
 slug: best-crm-for-klaviyo
 target_keyword: "crm for klaviyo"
-meta_description: "Compare 8 CRMs for Klaviyo users. See when Klaviyo alone is enough, which CRMs suit your wholesale buyers, what three people pay, and how to keep lists apart."
+meta_description: "Compare the 12 best CRMs for Klaviyo users. See when Klaviyo alone is enough, which CRMs suit wholesale buyers, what three people pay, and what crosses over."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs to use with Klaviyo, what crosses over between the two, and what a team of three pays."
+updated: 2026-12-31
+summary: "The 12 best CRMs to use with Klaviyo, what crosses over between the two, and what a team of three pays."
 ---
 
-# 8 Best CRMs for Klaviyo Users (2027)
+# 12 Best CRMs for Klaviyo Users (2027)
 
 Klaviyo is very good at selling to shoppers. It sends the welcome email, follows up on an abandoned cart and keeps each customer's orders in one profile.
 
 Wholesale works differently. Say you make soap, and the owner of six small hotels wants 900 bars every three months. Before she orders, she needs samples, a price for that volume and an answer about a smaller size. That conversation can take weeks, and someone on your team has to keep track of it. This is the job of a CRM (customer relationship management) system.
 
-This guide covers the 8 best options for Klaviyo users, starting with when Klaviyo alone is enough. For each one, you'll see what passes between the two tools, the main features, the pros and cons, and the price for a team of three.
+This guide covers the 12 best options for Klaviyo users, starting with when Klaviyo alone is enough. For each one, you'll see what passes between the two tools, the main features, the pros and cons, and the price for a team of three.
 
 ## Do you need a CRM if you have Klaviyo?
 
@@ -49,7 +49,7 @@ Used this way, each tool does the part it was designed for.
 - **What connects them:** Most of these use Zapier, a service that passes information from one app to another. It's easy to use, though it may add a bill.
 - **How each tool charges:** Klaviyo's price depends on the size of your list. Most CRMs charge per person on your team, so estimate both.
 
-## 8 best CRMs for Klaviyo users in 2027
+## 12 best CRMs for Klaviyo users in 2027
 
 Here are the options, with the price for three people:
 
@@ -61,11 +61,15 @@ Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Finding 
 Pipedrive | pipedrive.com | Trade sign-ups become deals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade shows
 Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutshell.com/pricing) | A trade newsletter
 Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
+monday CRM | monday.com | List members become items, and changes go back | [$36](https://mondaycrm.ai/pricing) | Orders and samples
 Capsule | capsulecrm.com | New profiles become contacts | [$54](https://capsulecrm.com/pricing/) | A simple setup
 Zoho CRM | zoho.com | Leads, both ways | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
+Close | close.com | Chosen contacts go to Klaviyo | [$105, plus calls](https://www.close.com/pricing) | Selling by phone
+Streak | streak.com | Your own Zapier steps, either way | [$207 on Pro+](https://www.streak.com/pricing) | Wholesale in Gmail
+Salesforce | salesforce.com | Contacts and leads, both ways | [$375 with API access](https://www.salesforce.com/sales/pricing/) | Large, complex accounts
 ```
 
-![Monthly CRM price for three people: Attio $0, Zoho CRM $0, Nutshell $39, Capsule $54, HubSpot $60, Omniscient $177](/assets/blog/best-crm-for-klaviyo/three-people.svg)
+![Monthly CRM price for three people: Attio $0, Zoho CRM $0, monday CRM $36, Nutshell $39, Capsule $54, HubSpot $60, Close $105, Omniscient $177, Streak $207, Salesforce $375](/assets/blog/best-crm-for-klaviyo/three-people.svg)
 
 These prices are in addition to your Klaviyo bill, and most of them assume yearly billing.
 
@@ -195,7 +199,7 @@ Here are Omniscient's main features:
 - **No Klaviyo connection:** Moving contacts between the two is manual or needs a developer.
 - **No newsletters or cart emails:** You'll still need Klaviyo for marketing.
 - **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
-- **The highest price in the chart:** Three people pay $177 a month, and there's no cheaper plan for a simple contact list.
+- **A high price for a simple list:** Three people pay $177 a month, more than on seven of the CRMs here, and there's no cheaper plan.
 
 Choose Omniscient if your main need is more wholesale customers. Three people pay $177 a month. If you already have enough stockists and only need to organize them, Nutshell at $39 or Attio's free plan makes more sense.
 
@@ -307,7 +311,39 @@ Here are Attio's main features:
 
 Attio is the best free CRM here for a team of three. Allow an afternoon to plan your lists. If you'd prefer something that's ready with little setup, Capsule and Nutshell are simpler.
 
-### 7. Capsule
+### 7. monday CRM
+
+- **Best for:** Brands that manage orders and samples as well as sales
+- **Pricing:** Basic is $12 per seat a month, billed yearly, with a minimum of three seats
+
+monday CRM is a sales CRM made of boards, which are tables where each row is a deal, a shop or a task. You decide what the columns are. A soap brand could have one board for new stockists and another for sample boxes, with columns for the scent, the shipping date and the person responsible.
+
+Zapier's templates for Klaviyo work in both directions. One creates a monday item when someone joins a list or segment, so your trade form can fill the board. Another updates a Klaviyo profile when a column changes. You could use that to mark a shop as an active stockist, and then send the trade newsletter only to those profiles.
+
+Here are monday CRM's main features:
+
+- **Custom boards and pipelines:** unlimited pipelines, on every plan
+- **Contacts and deals:** 1,000 in total on Basic, 10,000 on Standard and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass email:** from Pro
+- **Free viewers:** unlimited people with read-only access, on every plan
+
+**Pros**
+
+- **Klaviyo can follow your board:** A changed column can update the matching profile, which keeps segments accurate.
+- **Room for the work after the sale:** Samples, packing and delivery can sit beside your deals.
+- **Your warehouse can look for free:** People who only need to read a board don't need a paid seat.
+
+**Cons**
+
+- **Seats come in packs:** You can buy 3, 5 or 10, so a fourth person means paying for five.
+- **Five columns on Basic:** That goes quickly once you track the shop, stage, value and next step.
+- **Email costs more:** Messages in Gmail or Outlook sync from Standard, at $17 a seat.
+
+monday CRM suits a small team that likes working in tables and wants wholesale orders in the same place. Three people pay $36 a month on Basic, or $51 on Standard. If you'd rather have a finished sales process on the first day, Pipedrive or Capsule needs less planning.
+
+### 8. Capsule
 
 - **Best for:** Small teams that want a CRM that's easy to learn
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
@@ -341,7 +377,7 @@ Here are Capsule's main features:
 
 Capsule is a good fit if ease of use is your priority. Three people pay $54 a month on Starter. If you'd like emails saved automatically at a lower price, Nutshell includes email sync on every plan.
 
-### 8. Zoho CRM
+### 9. Zoho CRM
 
 - **Best for:** Teams of three with a very small budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -374,6 +410,102 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is a good choice for three people who want workflow automation and web forms at no cost, especially if you may want other Zoho apps later. If a clean, simple workspace matters more, Attio is also free for three.
 
+### 10. Close
+
+- **Best for:** Brands that win wholesale orders by phone
+- **Pricing:** Solo is $9 a month for one person. Essentials is $35 per user a month, billed yearly, and calls cost extra
+
+Close is a sales CRM with calling, texting and email built in. You can phone a shop from its record, and the call is saved with the emails you've exchanged. That's helpful in wholesale, because a shop owner who misses your emails may well pick up the phone between customers.
+
+Its Klaviyo template sends people out of Close. When a contact enters a Smart View, which is a saved filter such as "ordered in the last 90 days", Zapier creates or updates their Klaviyo profile. Your newsletter list then follows your sales results.
+
+Here are Close's main features:
+
+- **Built-in calling and texting:** on every plan, with usage billed on top
+- **Smart Views:** saved lists that update as contacts change
+- **Unlimited users and leads:** from Essentials
+- **Workflows:** automatic emails, texts and reminders, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Free data move:** from HubSpot, Pipedrive and other CRMs
+
+**Pros**
+
+- **Calls and emails share a record:** Anyone can see what a stockist asked for last time.
+- **A filter decides who joins your list:** Only the contacts you choose reach Klaviyo, so your bill there stays under control.
+- **A low price for one person:** A founder who handles wholesale alone can use Solo.
+
+**Cons**
+
+- **Trade sign-ups need more setup:** The ready-made template goes from Close to Klaviyo. For the other direction, you'd build your own step in Zapier.
+- **Automatic follow-ups are expensive:** Workflows start on Growth, at $99 a user.
+- **Phone costs vary:** Minutes, texts and numbers are billed by use, so your monthly total will change.
+
+Choose Close if you spend part of each week calling shops. Three people pay $105 a month on Essentials, plus calls. If nearly all your wholesale business happens by email, Nutshell gives you more for less.
+
+### 11. Streak
+
+- **Best for:** People who run wholesale from a Gmail inbox
+- **Pricing:** Pro is $49 per user a month, billed yearly. You need Pro+, at $69, to connect Klaviyo
+
+Streak is a CRM that lives inside Gmail. Your pipeline opens next to your inbox, and each deal holds the email threads that belong to it. If a hotel replies about sample sizes, you read the message and move the deal without opening another tab.
+
+Klaviyo connects through Zapier, which Streak includes from Pro+. A person who joins your trade list can become a new deal, and a deal that reaches "first order" can start a step in Klaviyo. There are no ready-made templates for this pair, so you'd choose the trigger and the action yourself.
+
+Here are Streak's main features:
+
+- **Pipelines in Gmail:** on every paid plan
+- **Unlimited contacts and records:** also on every paid plan
+- **Email and link tracking:** included on the free plan
+- **Mail merge:** personal emails to a list, with 50 a day on Free
+- **Automations and integrations:** Zapier, Slack and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import and training with any paid plan
+
+**Pros**
+
+- **Nothing new to open:** If you already answer stockists in Gmail, the CRM is there too.
+- **Emails belong to the deal:** You don't copy messages from one place to another.
+- **Help with the first setup:** Streak's team assists with your pipeline and import on paid plans.
+
+**Cons**
+
+- **The Klaviyo link raises the price:** Pro doesn't include Zapier, and everyone on the team has to be on the same plan.
+- **Free has no pipelines:** It gives you email tools only.
+- **Made for Gmail:** It isn't an option for a team on Outlook.
+
+Streak is a comfortable choice if one or two people handle wholesale by email. Three people pay $207 a month on Pro+, which is more than most tools here. If you like the idea and want to spend less, connect Gmail to Nutshell or Attio.
+
+### 12. Salesforce
+
+- **Best for:** Larger brands that already use Salesforce, or expect a big wholesale team
+- **Pricing:** Starter Suite is $25 per user a month and Pro Suite is $100, billed yearly
+
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It can hold complicated wholesale arrangements, such as a hotel group with one head office, 20 locations and different prices for each.
+
+Zapier has templates for Klaviyo in both directions. New Salesforce contacts can join a Klaviyo list, a Klaviyo event can create a Salesforce lead, and a change in Salesforce can unsubscribe someone in Klaviyo. Before you buy, check the API. That's the doorway outside services use to connect, and Salesforce's price table leaves it out of Starter Suite. On Pro Suite, it's an extra $25 a user.
+
+Here are Salesforce's main features:
+
+- **Sales, service and marketing records:** in one app from Starter Suite
+- **Gmail and Outlook connection:** on every plan
+- **Quotes and forecasts:** from Pro Suite
+- **Automations:** five flows on Pro Suite
+- **Custom objects:** your own record types, such as a shop location, from Pro Suite
+- **Slack:** included from Starter Suite
+
+**Pros**
+
+- **Fits complex accounts:** Head offices, branches and separate price agreements can all be recorded.
+- **Unsubscribes can cross over:** One template passes an opt-out to Klaviyo.
+- **Hard to outgrow:** There are several higher plans for a bigger sales team.
+
+**Cons**
+
+- **The connection costs extra:** With API access, Pro Suite comes to $125 a user.
+- **More to set up:** Many brands pay a specialist or give the job to one person.
+- **Basic automation starts high:** Flows aren't part of Starter Suite.
+
+Salesforce makes sense when wholesale is already a large part of your revenue and someone can look after the system. Three people would pay $375 a month for Pro Suite with API access. A brand with 40 stockists will get what it needs from HubSpot or Nutshell for much less.
+
 ## How to keep shoppers out of your CRM
 
 This step saves the most work later, and it takes about an hour.
@@ -404,10 +536,14 @@ Say you have 500 active profiles in Klaviyo and three people who need the CRM. K
 | CRM | CRM for three | Together with Klaviyo |
 |---|---|---|
 | Attio or Zoho CRM | $0 | $20 |
+| monday CRM | $36 | $56 |
 | Nutshell | $39 | $59 |
 | Capsule | $54 | $74 |
 | HubSpot | $60 | $80 |
+| Close, plus calls | $105 | $125 |
 | Omniscient | $177 | $197 |
+| Streak, on Pro+ | $207 | $227 |
+| Salesforce, with API access | $375 | $395 |
 
 Your Klaviyo price rises with your list, so check the slider on its pricing page. You may also need a paid Zapier plan if a lot of people sign up each month.
 
@@ -418,6 +554,8 @@ Keeping trade buyers off your shopper list helps here too, because Klaviyo's pri
 If you only sell to shoppers, Klaviyo by itself is enough.
 
 If you also sell to businesses, Attio is a good place to start because it's free for three people. Nutshell is the better choice if you want every new stockist on your trade newsletter, and HubSpot suits brands that plan to grow wholesale a lot.
+
+The way you work can also decide it. Pick monday CRM to follow samples and orders in tables, Close to sell by phone, or Streak to stay in Gmail. Salesforce is for bigger brands with complicated accounts.
 
 If you need more wholesale buyers, [Omniscient](/) can help you find them. Its trial includes 300 verified contacts.
 

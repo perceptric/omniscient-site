@@ -1,0 +1,14 @@
+[
+ {"file":"group-types.svg","svgTitle":"Four kinds of group business and who books them","desc":"Company meetings are booked by office managers and assistants, mostly for weekdays. Association events are booked by meeting planners, often a year or more ahead. Sports and school trips are booked by coaches and organizers, mostly for weekends. Weddings and family events are booked by couples and planners, mostly for weekends.","type":"cards","cols":2,"label":"Hotel group sales","title":"Who books, and when they come",
+  "items":[
+   {"icon":"briefcase","name":"Company meetings","text":"Assistants and HR, mostly weekdays"},
+   {"icon":"users","name":"Association events","text":"Meeting planners, often a year ahead"},
+   {"icon":"flag","name":"Sports and school trips","text":"Coaches and organizers, mostly weekends"},
+   {"icon":"calendar","name":"Weddings and family events","text":"Couples and planners, mostly weekends"}]},
+ {"file":"group-value.svg","svgTitle":"What one small company meeting can bring in","desc":"Guest rooms: 30 rooms for 3 nights at $159 is $14,310. Meals and breaks: 40 people for 2 days at $85 is $6,800. Meeting room: 2 days at $600 is $1,200. The total is $22,310.","type":"bars","label":"40 people, 30 rooms, three quiet nights","title":"One meeting adds up to $22,310",
+  "rows":[
+   {"label":"Guest rooms","value":14310,"display":"$14,310","hero":true},
+   {"label":"Meals and breaks","value":6800,"display":"$6,800"},
+   {"label":"Meeting room","value":1200,"display":"$1,200"}
+  ],"foot":"Rooms at $159, meals at $85 a person a day, meeting room at $600 a day"}
+]

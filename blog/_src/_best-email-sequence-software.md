@@ -1,19 +1,19 @@
 ---
-title: "9 Best Email Sequence Software Tools in 2027"
+title: "14 Best Email Sequence Software Tools in 2027"
 slug: best-email-sequence-software
 target_keyword: "email sequence software"
-meta_description: "Nine email sequence software tools, sorted into sales sequences and marketing drips. Compare features, limits and prices, then plan how the two work together."
+meta_description: "14 email sequence software tools, sorted into sales sequences and marketing drips. Compare features, limits and prices, then plan how the two work together."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "Nine tools for sending emails in order, split into sales sequences and marketing drips, with prices and a plan for running both."
+summary: "Fourteen tools for sending emails in order, split into sales sequences and marketing drips, with prices and a plan for running both."
 ---
 
-# 9 Best Email Sequence Software Tools in 2027
+# 14 Best Email Sequence Software Tools in 2027
 
 Email sequence software sends a series of emails for you, in order, with a pause between each one. That sounds like one kind of product, but it covers two quite different jobs. A salesperson uses it to follow up with someone they'd like to meet. A marketer uses it to welcome everyone who signed up this week.
 
-If you buy the wrong kind, the features you need won't be there. This guide sorts the 9 best tools into those two groups, so you can go straight to yours. For each one, you'll see how it works, what it costs, and where it falls short.
+If you buy the wrong kind, the features you need won't be there. This guide sorts the 14 best tools into those two groups, so you can go straight to yours. For each one, you'll see how it works, what it costs, and where it falls short.
 
 If you turn out to need both kinds, there's a simple plan near the end for running them together without emailing the same person twice.
 
@@ -46,21 +46,26 @@ These points apply to both kinds, and each is easy to check in a trial:
 - **The plan that includes sequences.** On some tools the cheapest plan sends single emails only, so read the feature table before the price.
 - **What happens after the last email.** Someone has to see the replies. Find out where they land and who gets told.
 
-## 9 best email sequence tools in 2027
+## 14 best email sequence tools in 2027
 
-The first five are for sales, and the last four are for marketing:
+The first seven are for sales, and the last seven are for marketing:
 
 ```tools
 Tool | Domain | Kind | Starting price for sequences | Best for
 Omniscient | tryomniscient.com | Sales | [$59/seat, billed yearly](/pricing/) | Finding leads and following up in one CRM
 Apollo | apollo.io | Sales | [$0, with 2 sequences](https://www.apollo.io/pricing) | Teams that need contact data
+lemlist | lemlist.com | Sales | [$55/month, billed yearly](https://www.lemlist.com/pricing) | Personal outreach on several channels
 GMass | gmass.co | Sales | [$39.95/month](https://www.gmass.co/pricing) | Sending from Gmail
+Mixmax | mixmax.com | Sales | [$0, for 50 people a month](https://www.mixmax.com/pricing) | Sales teams in Gmail
 HubSpot | hubspot.com | Sales | [$90 to $100/seat](https://www.hubspot.com/pricing/sales) | Teams already on HubSpot
 Outreach | outreach.io | Sales | [Custom](https://www.outreach.ai/pricing) | Large sales teams
 ActiveCampaign | activecampaign.com | Marketing | [$15/month, billed yearly](https://www.activecampaign.com/pricing) | Detailed automations
 MailerLite | mailerlite.com | Marketing | [$0](https://www.mailerlite.com/pricing) | Small lists and simple drips
+Brevo | brevo.com | Marketing | [$0](https://www.brevo.com/pricing/see-all-features/) | Large lists you email now and then
 Klaviyo | klaviyo.com | Marketing | [$0](https://www.klaviyo.com/pricing) | Online stores
+Mailchimp | mailchimp.com | Marketing | [$13/month](https://mailchimp.com/pricing/marketing/) | Newsletters with a short welcome series
 Customer.io | customer.io | Marketing | [Pay as you go](https://customer.io/pricing) | Software companies
+Loops | loops.so | Marketing | [$0](https://loops.so/pricing) | Young software companies
 ```
 
 ## Best tools for sales sequences
@@ -137,7 +142,39 @@ Here are Apollo's main features:
 
 Apollo suits a small sales team that's building a list from nothing. If you already have good contacts, you'd be paying for data you don't need, and GMass will send your emails for less.
 
-### 3. GMass
+### 3. lemlist
+
+- **Best for:** Small sales teams that write personal messages on more than one channel
+- **Pricing:** Email is [$55 a month](https://www.lemlist.com/pricing) billed yearly or $69 monthly, with unlimited users. Multichannel is $87 or $109 a user
+
+lemlist is an outreach platform for sales sequences by email, LinkedIn, text message, WhatsApp and phone. You choose a few well-matched people and build steps for each channel, so someone who misses your email may still see a LinkedIn message.
+
+Its AI agent, lemAgent, takes requests in plain words. You can ask it to find leads or draft a campaign, then check the result before it goes out. If you need new contacts, there's a database of more than 650 million to search.
+
+Here are lemlist's main features:
+
+- **Sequences:** email on the first plan, with LinkedIn and texts on Multichannel
+- **Contact database:** with an email and phone number finder
+- **Warm-up:** helps a new mailbox build a good reputation
+- **AI agents:** for finding reasons to write and drafting messages
+- **CRM integrations:** HubSpot, Salesforce, Pipedrive and Attio
+- **WhatsApp and power dialer:** paid add-ons to Multichannel
+
+**Pros**
+
+- **One price for an email team:** Unlimited people can share the Email plan.
+- **Several ways to follow up:** A sequence can change channel when email gets no answer.
+- **Plenty of volume:** The Email plan includes 50,000 emails a month.
+
+**Cons**
+
+- **LinkedIn costs much more:** Three people on Multichannel pay $261 a month, billed yearly.
+- **Automated LinkedIn steps carry some risk:** LinkedIn's rules don't allow them, so keep the numbers low or send by hand.
+- **Deals live elsewhere:** You'll want a CRM connected to follow a sale to the end.
+
+lemlist fits a team that sends fewer, more careful messages. If you only need email, compare its Email plan with GMass, which is cheaper for one person.
+
+### 4. GMass
 
 - **Best for:** One person or a small team that wants to stay in Gmail
 - **Pricing:** Sequences start on Premium, at $39.95 a month for one person, or $349 a year. Standard, at $29.95, doesn't include them
@@ -170,7 +207,41 @@ Here are GMass's main features:
 
 GMass is a good first tool for a founder or consultant with a list of a few hundred people. Once several reps are writing to the same companies, a shared CRM will help you avoid overlaps.
 
-### 4. HubSpot
+### 5. Mixmax
+
+- **Best for:** Sales teams that work in Gmail all day
+- **Pricing:** Free for 50 people a month in sequences, with limited features. Paid plans, billed yearly, are [$29 a user a month](https://www.mixmax.com/pricing) for 100 people and $89 for 1,500
+
+Mixmax is a sales engagement tool that works inside Gmail. It adds sequences, booking links, email tracking and reminders to the inbox your reps already have open.
+
+Its sequences can include calls, tasks and LinkedIn steps as well as email, and they stop when someone replies. You can also put free meeting times in the body of an email, so a buyer books with one click.
+
+Pricing depends on how many people each user adds to sequences in a month. Every paid plan has the same features.
+
+Here are Mixmax's main features:
+
+- **Sequences:** emails, calls, tasks and LinkedIn steps
+- **Tracking:** opens, clicks and replies on every email
+- **Scheduling:** booking pages, reminders and booking for a colleague
+- **AI meeting notes:** a brief before each call and a recap after it
+- **CRM sync:** sends and replies logged to Salesforce or HubSpot
+- **AI connections:** run your outreach from Claude or ChatGPT
+
+**Pros**
+
+- **Booking is part of the email:** Interested buyers don't have to leave the message to find a time.
+- **No features held back:** A small paid plan has the same tools as a large one.
+- **A quick start:** Reps keep using Gmail, so there's less to teach.
+
+**Cons**
+
+- **100 people is a small limit:** A rep who contacts 10 new people a day would pass it in two weeks.
+- **Some team tools cost extra:** Shared rules, the dialer and custom branding are $9 a person each.
+- **Gmail is required:** An Outlook team should look at Apollo or Outreach.
+
+Mixmax is a good choice for account managers and reps who book a lot of meetings. For large mailings from one mailbox, GMass gives you more for less.
+
+### 6. HubSpot
 
 - **Best for:** Companies whose sales team already works in HubSpot
 - **Pricing:** Sequences need Sales Hub Professional, at $90 to $100 a seat a month depending on how you pay, plus $1,500 once for onboarding
@@ -203,7 +274,7 @@ Here are HubSpot's main features for sequences:
 
 If you already pay for Professional, use its sequences before you shop for anything else. Buying HubSpot only for sequences is hard to justify for a small team. The [HubSpot CRM review](/blog/hubspot-crm-review/) covers the rest of the product.
 
-### 5. Outreach
+### 7. Outreach
 
 - **Best for:** Larger sales teams that want every rep to follow the same steps
 - **Pricing:** Custom pricing, through sales
@@ -237,7 +308,7 @@ Outreach makes sense when you have a sales manager, an existing CRM and enough r
 
 ## Best tools for marketing drip emails
 
-### 6. ActiveCampaign
+### 8. ActiveCampaign
 
 - **Best for:** Marketers who want detailed automations
 - **Pricing:** For 1,000 contacts, billed yearly: Starter is $15 a month, Plus is $49, Pro is $79 and Enterprise is $145
@@ -269,7 +340,7 @@ Here are ActiveCampaign's main features:
 
 Pick ActiveCampaign if your drips need several paths. Most teams should compare Plus with the others, since five actions is a tight limit. If you want one welcome series and a newsletter, MailerLite is easier to run.
 
-### 7. MailerLite
+### 9. MailerLite
 
 - **Best for:** Small businesses, creators and first-time senders
 - **Pricing:** Free for up to 250 subscribers. For 1,000, Comfort is $17.10 a month billed yearly or $19 monthly, and Power is $35.10 or $39
@@ -301,7 +372,39 @@ Here are MailerLite's main features:
 
 MailerLite is the one to try first if you've never set up a drip. It's cheap to outgrow, too, because a list and a few emails are easy to move.
 
-### 8. Klaviyo
+### 10. Brevo
+
+- **Best for:** Businesses with many contacts and a modest number of emails
+- **Pricing:** Free with 300 emails a day. Starter is $9 a month and [Standard is $18](https://www.brevo.com/pricing/). Automation covers up to 2,000 contacts until Standard, which has no limit
+
+Brevo is an email marketing platform that also covers text messages, WhatsApp, chat and a small sales CRM. Most tools in this half of the list charge by the size of your list. Brevo's plans start from the number of emails you send, which helps if you have thousands of past customers and write to them once a month.
+
+Drips are built in its automation tool, which is on every plan. A form entry, a purchase or a page visit can start one, and you choose the waits and conditions after that.
+
+Here are Brevo's main features:
+
+- **Marketing automation:** [for up to 2,000 contacts](https://www.brevo.com/pricing/see-all-features/) on Free and Starter, and unlimited from Standard
+- **A/B testing and AI send times:** from Standard
+- **Forms and segments:** from Starter
+- **Order and account emails:** receipts and password resets from the same tool
+- **Text messages:** with credits sold separately
+- **Sales pipeline:** one, with 50 open deals, on the free sales package
+
+**Pros**
+
+- **A long list doesn't cost more by itself:** You pay for sending.
+- **Low starting prices:** Starter covers 5,000 emails a month for $9.
+- **More than email:** Texts and chat can be added without another supplier.
+
+**Cons**
+
+- **Automation has a contact limit:** With more than 2,000 people in your drips, you need Standard.
+- **A big gap after Standard:** Professional costs $499 a month.
+- **The daily limit on Free:** 300 emails a day means a list of 900 takes three days.
+
+Brevo suits a hotel, a clinic or a club with a long list and a monthly message. If you write to a small list several times a week, MailerLite's pricing will probably work out better.
+
+### 11. Klaviyo
 
 - **Best for:** Online stores
 - **Pricing:** Free for up to 250 active profiles. Email is $20 a month for 500 profiles and $30 for 1,000
@@ -333,7 +436,39 @@ Here are Klaviyo's main features:
 
 Klaviyo is the clear choice for an online shop. If you sell services or software to businesses, look at Customer.io or ActiveCampaign.
 
-### 9. Customer.io
+### 12. Mailchimp
+
+- **Best for:** Small companies that want newsletters and a short welcome series
+- **Pricing:** Essentials starts at [$13 a month](https://mailchimp.com/pricing/marketing/) and Standard at $20, both for up to 500 contacts
+
+Mailchimp is an email marketing platform for newsletters, automations and sign-up forms. It has been around for a long time, so nearly every website builder, shop and CRM connects to it, and most freelancers know their way around it.
+
+Its automated drips are called marketing automation flows. On Essentials, a flow can have up to 4 steps. That covers a welcome email and a couple of follow-ups. Standard allows up to 200 flows and adds content that changes for each reader.
+
+Here are Mailchimp's main features:
+
+- **Automation flows:** from Essentials
+- **Templates and popup forms:** on every paid plan
+- **Monthly emails:** 10 times your contact limit on Essentials and 12 times on Standard
+- **Seats:** 3 on Essentials and 5 on Standard
+- **Text messages:** a paid add-on
+- **Integrations:** more than 300
+
+**Pros**
+
+- **It connects to almost everything:** You can probably feed it from the tools you already use.
+- **Easy to find help:** There are many guides and freelancers for it.
+- **Chat and email support:** Available at any hour on both plans.
+
+**Cons**
+
+- **Short automations on Essentials:** Four steps go quickly once you add waits and checks.
+- **Extra charges are possible:** On paid plans you pay more if you pass your contact or email limit.
+- **A small free plan:** It's for fewer than 250 contacts.
+
+Mailchimp is a safe pick if your newsletter comes first and the drip is short. For longer journeys, ActiveCampaign's Plus plan has no limit on the number of steps.
+
+### 13. Customer.io
 
 - **Best for:** Software companies that want emails to follow what users do in the product
 - **Pricing:** Flex is pay as you go: $0.55 per 1,000 emails, with 250 profiles included and $0.02 for each one after that. Stored profiles have their own packs, from $30 a month. Premium starts at $1,000 a month, billed yearly
@@ -365,11 +500,45 @@ Here are Customer.io's main features:
 
 Customer.io is worth the setup if you run a software product with trials. If your drips only start from a form, you can do the same with less effort in MailerLite.
 
+### 14. Loops
+
+- **Best for:** Young software companies that want onboarding emails and updates in one tool
+- **Pricing:** Free for up to 1,000 subscribed contacts and 4,000 emails in 30 days. Growth is [$49 a month](https://loops.so/pricing) for up to 5,000 contacts, with unlimited emails
+
+Loops is an email platform made for software companies. It handles three kinds of message: marketing campaigns, automated workflows, and the emails your product must send, such as password resets.
+
+A workflow starts when someone signs up, joins a list or does something in your product. You can add waits and branches. When a person no longer matches your rule, for example because they've finished the setup, they leave the workflow.
+
+Here are Loops's main features:
+
+- **Workflows:** with timers, branches and exit rules
+- **Transactional email:** included on every plan
+- **Goals and experiments:** compare versions of an email
+- **Themes and components:** keep every email in the same style
+- **API and webhooks:** for sending events from your product
+- **AI connections:** build a workflow from ChatGPT or Claude
+
+**Pros**
+
+- **Every feature is on the free plan:** You can set up full onboarding before you pay.
+- **No charge for seats:** Developers, writers and founders can all have a login.
+- **Unsubscribed people don't count:** You only pay for contacts who can still get your marketing.
+
+**Cons**
+
+- **Mostly email:** For push, texts or in-app messages, choose Customer.io.
+- **Loops branding on Free:** Your emails carry a small footer until you upgrade.
+- **Some coding is needed:** A developer has to connect your product's events.
+
+Loops is a very good first choice for a new app, since the free plan leaves room to grow. A shop or local business will find MailerLite or Klaviyo a closer match.
+
 ## What a 1,000-person drip costs
 
 Marketing tools are easier to compare with a real list size. Say you have 1,000 contacts and send each of them one email a week, which is about 4,000 emails a month:
 
-![Monthly cost for 1,000 contacts: ActiveCampaign Starter $15, MailerLite Comfort $17.10, Klaviyo Email $30, Customer.io Flex $47.20](/assets/blog/best-email-sequence-software/drip-cost.svg "ActiveCampaign and MailerLite are yearly prices, shown per month")
+![Monthly cost for 1,000 contacts: Brevo Starter $9, ActiveCampaign Starter $15, MailerLite Comfort $17.10, Klaviyo Email $30, Customer.io Flex $47.20](/assets/blog/best-email-sequence-software/drip-cost.svg "ActiveCampaign and MailerLite are yearly prices, shown per month")
+
+Three tools need a note. Brevo's Starter plan covers 5,000 emails a month, so a weekly email to 1,000 people fits. Its free plan could work too, but at 300 emails a day, each mailing would take four days. Loops is free for 1,000 contacts and 4,000 emails in any 30 days, so this plan would sit right at the limit. The next step is $49 a month. Mailchimp's page shows starting prices for up to 500 contacts, so choose your own list size there.
 
 The Customer.io figure adds up as $15 for 750 extra active profiles, $2.20 for the emails, and $30 for storing more than 250 profiles. Sales tools don't belong in this chart, because most of them charge for the people sending.
 
@@ -399,13 +568,17 @@ It's fine to begin by moving people across by hand on Mondays, and automate it w
 
 - **You write to business buyers and want a CRM with it:** Omniscient.
 - **You need email addresses first:** Apollo, starting on the free plan.
+- **You want to add LinkedIn and calls:** lemlist.
 - **You're one person working in Gmail:** GMass Premium.
+- **Your whole sales team works in Gmail:** Mixmax.
 - **Your team already has HubSpot Professional:** its built-in sequences.
 - **You manage a large sales team:** Outreach.
 - **You're setting up your first welcome series:** MailerLite.
+- **You have many contacts and send few emails:** Brevo.
+- **You already send newsletters with Mailchimp:** its automation flows.
 - **Your drips need many paths:** ActiveCampaign.
 - **You run an online store:** Klaviyo.
-- **You have a software product with trials:** Customer.io.
+- **You have a software product with trials:** Loops to begin with, or Customer.io for more channels.
 
 If you're still unsure, look at the last 20 people who became customers. If most of them came from a rep reaching out, start with a sales tool. If most signed up by themselves, start with a drip.
 
@@ -421,7 +594,7 @@ A: It's software that sends a set of emails to a person in order, with waiting t
 Q: What's the difference between an email sequence and a drip campaign?
 A: People often use the two terms for the same thing. In this guide, a sales sequence comes from a rep and goes to chosen people, while a drip goes to everyone who signs up or takes a certain action.
 Q: Is there free email sequence software?
-A: Yes. Apollo's free plan includes two sales sequences. MailerLite and Klaviyo have free marketing plans with automation, each for up to 250 people.
+A: Yes. Apollo's free plan includes two sales sequences, and Mixmax's covers 50 people a month. MailerLite and Klaviyo have free marketing plans with automation, each for up to 250 people. Loops is free for up to 1,000, and Brevo's free plan automates emails for up to 2,000, with a limit of 300 a day.
 Q: Is MailerLite good for cold emails?
 A: It's best to use something else. Marketing tools are designed for people who agreed to hear from you. For people you haven't spoken to, use a sales tool that sends from your own mailbox, and follow the email rules in their country.
 Q: How many emails should a sequence have?

@@ -193,6 +193,84 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "bitrix-plans",
+      "claim": "Free for 1 to 2 users; Basic $49 a month for five users billed yearly or $69 billed monthly, one price per organization",
+      "status": "supported",
+      "evidence": "https://www.bitrix24.com/prices/ (read December 31, 2026, logged in facts-best-free-ai-crm.md)"
+    },
+    {
+      "id": "bitrix-social",
+      "claim": "Contact Center covers WhatsApp, live chat, Instagram, Facebook, Viber and Telegram; Instagram DMs and comments open as chats saved in the CRM and new contacts are created; replies to Instagram comments go out as DMs, replies to Facebook comments appear under the post; Facebook Lead Ads forms go into the CRM with fields matched; one Open Channel per Instagram account and the number depends on the plan",
+      "status": "supported",
+      "evidence": "https://helpdesk.bitrix24.com/open/25935795/, https://helpdesk.bitrix24.com/open/25790159/, https://helpdesk.bitrix24.com/open/25789055/, https://helpdesk.bitrix24.com/open/20838876/ and https://helpdesk.bitrix24.com/open/25385203 (read December 31, 2026)"
+    },
+    {
+      "id": "bitrix-features",
+      "claim": "CRM with leads, deals, invoices; tasks and projects; website forms and pages; mobile CRM; documents and HR tools",
+      "status": "supported",
+      "evidence": "https://www.bitrix24.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "sleekflow-plans",
+      "claim": "Billed yearly: Essential $49 a month with 3 seats and 500 monthly active contacts, Pro $109 with 10 users and 500, Premium $279 with 10 users and 1,000. Essential is rolling out by country. Extra 100 active contacts $20 on Pro. Basic AI agent replies unlimited, advanced ones use credits; AI agents, Flow Builder and Facebook Lead Ads from Pro; TikTok Instant Forms, HubSpot and Zoho from Premium; lifecycle management; Stripe payment link; AI writing, smart reply and summary in the inbox; stored contacts do not count; all channels on every plan",
+      "status": "supported",
+      "evidence": "https://sleekflow.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "sleekflow-instagram",
+      "claim": "Automatic replies to Instagram post comments, in public or by DM; one DM per comment and no further messages until the person replies",
+      "status": "supported",
+      "evidence": "https://help.sleekflow.io/instagram-channel-overview (read December 31, 2026)"
+    },
+    {
+      "id": "agorapulse-plans",
+      "claim": "Per user a month: Standard $79 billed yearly or $99 monthly, Professional $119 or $149, Advanced $149 or $199. 10 social profiles on each; unlimited scheduling; inbox with comments, DMs and reviews; contact history and notes; ad comments and assignments from Professional; saved replies and labels from Advanced; iOS and Android app; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.agorapulse.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "agorapulse-crm",
+      "claim": "Create leads and contacts in HubSpot and Salesforce from the inbox, available on Custom plans per the release notes; Zapier connection; ad comments from Facebook, Instagram, LinkedIn and TikTok",
+      "status": "supported",
+      "evidence": "https://www.agorapulse.com/integrations/, https://support.agorapulse.com/en/articles/11426269-agorapulse-release-notes-2024 and https://www.agorapulse.com/features/social-media-inbox/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Standard from $18 a month (up to 3 users), Professional $499; Sales Essentials seat $31 a month, billed monthly; Free 300 emails a day, 1 pipeline and 50 open deals; Instagram DMs, Facebook Messenger and sales workflows from Sales Essentials; WhatsApp 1:1 from Sales Advanced; automation and landing pages from Standard; conversations mobile app",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/, https://www.brevo.com/pricing.md and https://www.brevo.com/pricing/see-all-features/ (read December 31, 2026)"
+    },
+    {
+      "id": "engagebay-plans",
+      "claim": "Free up to 15 users and 250 contacts; Basic $13.79 a user a month billed yearly with 500 contacts, Social Suite and lead scoring; Growth $59.79 with marketing automation; Facebook Ads marked coming soon; free migration service",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing/all-in-one (read December 31, 2026)"
+    },
+    {
+      "id": "engagebay-social",
+      "claim": "Social Suite shows feeds from Facebook, Twitter, Instagram and LinkedIn, schedules posts, tracks keywords, handles direct messages and adds leads to the CRM with assignment",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/marketing/social-suite (read December 31, 2026)"
+    },
+    {
+      "id": "nimble-plan",
+      "claim": "Works with Google Workspace and Microsoft 365. $29.90 a seat a month billed yearly or $35.90 monthly; 25,000 contacts; Prospector for browsers, Gmail and Outlook; social profile matching; stay-in-touch reminders; sequences; 1,000 group messages a user a month; web forms and web chat $12 a month per company; 25 lookup credits a user a month, 100 more for $10",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ and https://www.nimble.com/crm-features/ (read December 31, 2026)"
+    },
+    {
+      "id": "three-new",
+      "claim": "Three people: Bitrix24 $49 flat; SleekFlow $49 flat; Agorapulse 3 x $79 = $237; Brevo $18 + 3 x $31 = $111; EngageBay 3 x $13.79 = $41.37, about $41; Nimble 3 x $29.90 = $89.70, about $90",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example-email",
+      "claim": "40 people ask in a month, six order, 34 are left to email; quoted reply about size",
+      "status": "example",
+      "evidence": "a sample season for the sign workshop"
     }
   ]
 }

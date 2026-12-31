@@ -1,0 +1,22 @@
+[
+ {"file":"bid-months.svg","svgTitle":"When schools and libraries ask for connectivity bids","desc":"New E-Rate requests for internet and connections, funding year 2026, by month: July 75, August 212, September 418, October 1,289, November 1,268, December 1,771, January 2,286, February 2,099, March 644.","type":"bars","label":"New school and library requests for internet and connections","title":"The busy season runs from October to February",
+  "rows":[
+   {"label":"July 2025","value":75,"display":"75"},
+   {"label":"August","value":212,"display":"212"},
+   {"label":"September","value":418,"display":"418"},
+   {"label":"October","value":1289,"display":"1,289"},
+   {"label":"November","value":1268,"display":"1,268"},
+   {"label":"December","value":1771,"display":"1,771"},
+   {"label":"January 2026","value":2286,"display":"2,286","hero":true},
+   {"label":"February","value":2099,"display":"2,099"},
+   {"label":"March","value":644,"display":"644"}
+  ],"foot":"USAC open data, Form 470, Category 1, funding year 2026"},
+ {"file":"building-plan.svg","svgTitle":"From one connected building to a week of calls","desc":"Pick one building your network already serves, list the businesses inside, keep the ones with 20 to 200 staff, find two people at each, then write about their address.","type":"steps","label":"Selling where you already have service","title":"One building, one week","cols":2,
+  "items":[
+   {"icon":"building","name":"Pick one building","text":"Your network already reaches it"},
+   {"icon":"list","name":"List who's inside","text":"30 businesses on the directory"},
+   {"icon":"filter","name":"Keep the good fits","text":"12 with 20 to 200 staff"},
+   {"icon":"users","name":"Find two people at each","text":"IT and office operations"},
+   {"icon":"mail","name":"Write about their address","text":"Speed, price and install time"}
+  ]}
+]

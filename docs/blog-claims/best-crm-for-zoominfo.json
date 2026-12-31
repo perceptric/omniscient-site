@@ -187,6 +187,108 @@
       "claim": "Zoho CRM Standard is $14 a user a month billed yearly, so ten people pay 10 x $14 = $140",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and docs/blog-prices.md"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 14 CRMs",
+      "status": "math",
+      "evidence": "count of the numbered reviews"
+    },
+    {
+      "id": "zi-sugar",
+      "claim": "SugarAI (formerly SugarCRM): import, export by seller or automation, extension matches prospects and customers; no clean-up line",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/sugarcrm (read December 31, 2026)"
+    },
+    {
+      "id": "sugar-plans",
+      "claim": "SugarAI: Standard+ $68, Advanced+ $98, Premier+ $155 a user billed yearly; forecasting, mail and calendar, AI summaries, Smart Prompts and meeting preparation from Advanced+; enrichment and news on Premier+; Precision+ by quote; 180+ (180) ERP systems",
+      "status": "supported",
+      "evidence": "https://sugarai.com/pricing and https://sugarai.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "zi-fresh",
+      "claim": "Freshworks: native integration into Freshsales, listed under the API add-on; the extension does not match Freshworks yet",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/freshworks (read December 31, 2026)"
+    },
+    {
+      "id": "fresh-app",
+      "claim": "The ZoomInfo app in Freshsales: tabs for overview, org chart, intent and news; add contacts; auto-enrichment for chosen views; one-way field sync; needs a ZoomInfo API key; admin can turn adding on or off and set a number",
+      "status": "supported",
+      "evidence": "https://crmsupport.freshworks.com/support/solutions/articles/50000008907-how-to-integrate-and-use-zoominfo-with-freshsales- and https://www.freshworks.com/apps/zoominfo_salesos/ (read December 31, 2026)"
+    },
+    {
+      "id": "fresh-plans",
+      "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user billed yearly; sequences, scoring and territories from Pro; forecasting insights on Enterprise; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "zi-close",
+      "claim": "Close: export by seller or Agent Teams, data connector for Audiences; the extension does not match Close yet; no clean-up line",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/close-crm (read December 31, 2026)"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Close: Essentials $35 a user billed yearly, Growth $99, Scale $139; calls and texts billed on top; unlimited leads and users from Essentials; Power Dialer and Workflows from Growth; Predictive Dialer on Scale; AI Notetaker on every plan",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zi-coevera",
+      "claim": "Coevera (formerly Pipeliner CRM): export by seller or Agent Teams, data connector for Audiences; the extension does not match Coevera yet; no clean-up line",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/coevera (read December 31, 2026)"
+    },
+    {
+      "id": "coevera-plans",
+      "claim": "Coevera: Business $85, Enterprise $115, Unlimited $150 a user billed yearly, minimum 15 users; duplicate checker, web forms and email sequencing paid on Business and Enterprise, included on Unlimited; calling paid on all; automations paid on Business and 25 processes on Enterprise; org charts, forecasts, unlimited accounts and contacts on every plan",
+      "status": "supported",
+      "evidence": "https://www.coevera.com/crm/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "coevera-setup",
+      "claim": "Coevera says teams go live in four weeks and that it is built for 15+ sellers",
+      "status": "supported",
+      "evidence": "https://www.coevera.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "zi-bullhorn",
+      "claim": "Bullhorn: candidates, leads and contacts exported from ZoomInfo Talent, to tearsheets and companies; the Chrome extension works on LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/integrations/bullhorn (read December 31, 2026)"
+    },
+    {
+      "id": "bullhorn-plans",
+      "claim": "Bullhorn: Starter $99 and Core $165 a user a month, Pro and Max by quote; client management from Starter; custom fields and 300+ (300) partners from Core; sales pipeline, AI search and enrichment from Pro; free implementation on Starter, Core and Pro",
+      "status": "supported",
+      "evidence": "https://www.bullhorn.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "zi-bigin",
+      "claim": "Bigin and ZoomInfo connect on Zapier: Bigin triggers for new contacts and an update action, ZoomInfo actions to enrich a contact or company, which use credits; Bigin has no page among the integrations on ZoomInfo's site",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/bigin/integrations/zoominfo, https://zapier.com/apps/zoominfo/integrations and https://www.zoominfo.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Bigin: Free for 1 user, Express $7 a user billed yearly with 3 pipelines, 50,000 records, 30 automations and 10 custom fields a module; Premier $12 with 5, 100,000 and 50, plus duplicate clean-up and sequences",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "ten-new",
+      "claim": "10 x $68 = $680; 10 x $98 = $980; 10 x $9 = $90; 10 x $39 = $390; 10 x $35 = $350; 10 x $99 = $990; 15 x $85 = $1,275; 10 x $7 = $70",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example-new",
+      "claim": "Trying the app with 20 real accounts; a team heading towards 20 sellers",
+      "status": "example",
+      "evidence": "sample sizes"
     }
   ]
 }

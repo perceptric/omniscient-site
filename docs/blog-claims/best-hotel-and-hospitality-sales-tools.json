@@ -1,0 +1,156 @@
+{
+ "evidence_scope": "Vendor sites, eCFR, tryomniscient.com/pricing",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of 808 million (more than 800 million) professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom objects and fields, lists, fit scores, workflows, one timeline, Chrome extension, meeting briefs, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, event booking, document sharing portal or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "count",
+   "claim": "The list has 14 tools: 1 to 7 find business, 8 to 13 win and run it, 14 is for companies that sell to hotels",
+   "status": "math",
+   "evidence": "14 numbered reviews"
+  },
+  {
+   "id": "cvent",
+   "claim": "Cvent: more than 155,000 (155K) planners; venue profiles, advertising, automated RFP responses, lead prioritizing, comp set data, instant booking, corporate travel RFPs; free for planners; hotel price by demo",
+   "status": "supported",
+   "evidence": "https://www.cvent.com/en/supplier-venue and https://www.cvent.com/en/event-marketing-management/cvent-supplier-network (read December 31, 2026)"
+  },
+  {
+   "id": "knowland",
+   "claim": "Knowland: acquired by Cendyn in October 2024; 21M+ (more than 21 million) events; opportunities, analysis, competitive calendar, account loyalty alerts, contact data; Try for Free button; request a demo",
+   "status": "supported",
+   "evidence": "https://www.knowland.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "hopskip",
+   "claim": "HopSkip for hotels: Essential free with unlimited RFP replies and seats and $0 commission; Intelligence $4,500 a year; Premium from $7,000 with a comp set of up to 15 hotels; 12-month commitment paid up front",
+   "status": "supported",
+   "evidence": "https://myhopskip.com/hotel-pricing (read December 31, 2026)"
+  },
+  {
+   "id": "groupsync",
+   "claim": "GroupSync by Groups360: get started for free; marketplace without ads or paid placement; instant booking with hotel control of inventory, rates and dates; Commerce, Marketing, Housing; direct integration into hotel systems",
+   "status": "supported",
+   "evidence": "https://groups360.com/hotel-solutions/ and https://groups360.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "engine",
+   "claim": "Engine: free ($0) for hotels to join; 40,000+ businesses; Partner Hub campaigns, Insights+, guest messages; group blocks of 9 (nine) rooms or more; business rates not on consumer sites",
+   "status": "supported",
+   "evidence": "https://engine.com/partner-hub and https://engine.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "engine-math",
+   "claim": "Eight rooms, three nights a week for six weeks is 144 room nights",
+   "status": "math",
+   "evidence": "8 x 3 x 6 = 144"
+  },
+  {
+   "id": "meetingpackage",
+   "claim": "MeetingPackage: booking engine, eProposal, AI email and phone agents, channel manager, lead passing to sister hotels; onboarding session included; pricing by request",
+   "status": "supported",
+   "evidence": "https://www.meetingpackage.com/pricing and https://www.meetingpackage.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "eventtemple",
+   "claim": "Event Temple: from $249 a month based on annual payment, minimum 1 year term, trial available, import and setup may cost extra, live in 1 day to 4 weeks; AI Sales Coordinator, PMS integration, proposals, BEOs, booking engine",
+   "status": "supported",
+   "evidence": "https://www.eventtemple.com/pricing and https://www.eventtemple.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "tripleseat",
+   "claim": "Tripleseat: starts at $375 per venue per month with unlimited users; Tripleseat Hotels adds PMS integration, room blocks and multi-day events; add-ons priced individually; onboarding specialist; 20,000+ (more than 20,000) venues; 2D and 3D floor plans",
+   "status": "supported",
+   "evidence": "https://tripleseat.com/packages/ and https://tripleseat.com/industries/hotels/ (read December 31, 2026)"
+  },
+  {
+   "id": "thynk",
+   "claim": "Thynk: hospitality CRM, sales and catering, group bookings, B2B sales, inquiries across properties, Thynk Direct booking engine, powered by Salesforce; trusted by 2,500+ (more than 2,500) hotel and venue leaders; book a call",
+   "status": "supported",
+   "evidence": "https://thynk.cloud/ (read December 31, 2026)"
+  },
+  {
+   "id": "proposales",
+   "claim": "Proposales: Premium and Enterprise by request; Inbox Widget €49 a month; interactive proposals, e-signature, upsell, reminders, insights, PMS links including OPERA Cloud and Mews, Outlook add-in, 50+ (more than 50) integrations; API and multi-property on Enterprise",
+   "status": "supported",
+   "evidence": "https://proposales.com/pricing and https://proposales.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "canary",
+   "claim": "Canary: Agentic Sales Coordinator answers and qualifies group and event inquiries, including RFPs from event platforms, 24/7; digital contracts; deposits; unlimited users, data and support; custom pricing; FAQ explains how it differs from a CRM",
+   "status": "supported",
+   "evidence": "https://www.canarytechnologies.com/products/agentic-hotel-sales and https://www.canarytechnologies.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "perfectvenue",
+   "claim": "Perfect Venue: Professional $199 a location a month billed yearly or $239 monthly; Premium $299 or $339; Enterprise by contact; unlimited users; free trial; 30 day money back guarantee; added processing fees of 0.5% and 0.3% on lower plans",
+   "status": "supported",
+   "evidence": "https://www.perfectvenue.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "le",
+   "claim": "Lodging Econometrics: new construction, renovations, brand conversions, decision-maker contacts, weekly updates, watch list, mobile app, maps, CRM integration, trend reports for purchase",
+   "status": "supported",
+   "evidence": "https://lodgingeconometrics.com/lodging-industry-vendors/ and https://lodgingeconometrics.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "fees",
+   "claim": "The federal rule on unfair or deceptive fees covers short-term lodging and requires the total price, including mandatory fees, to be shown clearly; government charges may be excluded but disclosed before payment",
+   "status": "supported",
+   "evidence": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-464 (text read through the eCFR API)"
+  },
+  {
+   "id": "seats",
+   "claim": "2 Omniscient seats cost $118 a month billed yearly",
+   "status": "math",
+   "evidence": "2 x $59 = $118"
+  },
+  {
+   "id": "group-math",
+   "claim": "One meeting is worth $22,310, two are $44,620",
+   "status": "math",
+   "evidence": "30 rooms x 3 nights x $159 = $14,310; 40 people x 2 days x $85 = $6,800; 2 x $600 = $1,200; total $22,310; x 2 = $44,620"
+  },
+  {
+   "id": "plan",
+   "claim": "120-room hotel, 60 companies, 120 people, 30 a week, 12 replies, 4 quotes, 2 bookings, February 9 to 12, room for 40",
+   "status": "example",
+   "evidence": "Worded as 'an example' and 'if'; 60 x 2 = 120"
+  },
+  {
+   "id": "sizes",
+   "claim": "50 to 1,000 staff, a 90-person meeting, a 20-room inn, a 15-room block, 12 people, five cities, about ten hotels",
+   "status": "example",
+   "evidence": "Sample sizes used to describe fit"
+  }
+ ]
+}

@@ -1,25 +1,25 @@
 ---
-title: "9 Best Deal Management Software Tools in 2027"
+title: "11 Best Deal Management Software Tools in 2027"
 slug: best-deal-management-software
 target_keyword: "deal management software"
-meta_description: "Compare 9 deal management software tools for sales teams, plus picks for real estate and M&A. See how each handles buyers, next steps, quotes and approvals."
+meta_description: "Compare 11 deal management software tools for sales teams, plus picks for real estate and M&A. See how each handles buyers, next steps, quotes and approvals."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 deal management tools: seven for sales teams, one for real estate investors and one for M&A, with prices and a plan you can share with your buyer."
+summary: "11 deal management tools: nine for sales teams, one for real estate investors and one for M&A, with prices and a plan you can share with your buyer."
 ---
 
-# 9 Best Deal Management Software Tools in 2027
+# 11 Best Deal Management Software Tools in 2027
 
 Bigger deals rarely fall apart over one large problem. More often, the finance lead joins late, nobody answers a security question for two weeks, or the discount waits for a manager who's away. Deal management software helps you see those things early and keep everyone moving toward a signature.
 
-This guide reviews nine tools. Seven are for sales teams, and the other two are for real estate investment and company acquisitions, because the same search brings up all three. You'll also find a way to plan a deal backward from its signing date, which you can use with any of them.
+This guide reviews 11 tools. Nine are for sales teams, and the other two are for real estate investment and company acquisitions, because the same search brings up all three. You'll also find a way to plan a deal backward from its signing date, which you can use with any of them.
 
 ## What is deal management software?
 
 **Deal management software keeps everything about one deal together: the people, the next steps, the documents, the price and the approvals.** The words mean different things in different industries, so check which kind you need first:
 
-![Three kinds of deal management software: sales deals, commercial real estate investments, and mergers and acquisitions](/assets/blog/best-deal-management-software/three-kinds.svg "The first seven tools here are for sales. Dealpath and Midaxo cover the other two")
+![Three kinds of deal management software: sales deals, commercial real estate investments, and mergers and acquisitions](/assets/blog/best-deal-management-software/three-kinds.svg "The first nine tools here are for sales. Dealpath and Midaxo cover the other two")
 
 If you sell to other businesses, you may be wondering how this differs from a pipeline. [A sales pipeline](/blog/what-is-a-sales-pipeline/) shows all your deals by stage. Deal management is the work inside each card, such as finding out who has to approve the purchase and what they need from you.
 
@@ -37,15 +37,17 @@ Open one of your current deals and try to answer these five questions in a minut
 
 When you compare tools, bring that same deal to the trial. A vendor's sample deal will always look tidy.
 
-## The 9 best deal management software tools
+## The 11 best deal management software tools
 
 ```tools
 Tool | Domain | Kind | Starting price | Best for
 Omniscient | tryomniscient.com | Agentic CRM | [$59/seat, billed yearly](/pricing/) | B2B teams whose deals live in email and calls
 HubSpot | hubspot.com | CRM | [$0](https://www.hubspot.com/pricing/sales) | Deals that begin with marketing
 Dock | dock.us | Deal room | [$0](https://www.dock.us/pricing) | Sharing one page with the buyer
+Pipedrive | pipedrive.com | CRM | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Spotting deals that have stopped moving
 GetAccept | getaccept.com | Deal room and signing | [$25/user](https://www.getaccept.com/pricing) | Proposals, plans and signatures together
 Salesforce | salesforce.com | CRM | [$25/user](https://www.salesforce.com/sales/pricing/) | Many teams and strict approvals
+monday CRM | monday.com | CRM | [$12/seat, billed yearly](https://monday.com/crm/pricing) | Sales that turn into projects
 Attio | attio.com | CRM | [$0](https://attio.com/pricing) | Deals that don't fit a standard form
 DealHub | dealhub.io | Quoting and contracts | [Custom](https://dealhub.io/pricing/) | Complicated prices and discounts
 Dealpath | dealpath.com | Real estate investment | [Custom](https://www.dealpath.com/plans/) | Commercial property investors
@@ -160,7 +162,40 @@ Here are Dock's main features:
 
 Dock is a good match for deals with several decision makers and a few weeks between meetings. For quick, one-call sales, a short email with the proposal does the job.
 
-### 4. GetAccept
+### 4. Pipedrive
+
+- **Best for:** Small sales teams that manage their day from a deal board
+- **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial, without a card
+
+Pipedrive is a sales CRM built around a visual pipeline. Each deal is a card, and you drag it to the next column as it moves ahead. You open the card to see its contacts, notes, emails and planned activities.
+
+It has a helpful way to deal with silence. You can choose how many days a deal may sit in a stage, and the card turns red after that. In a weekly meeting, you'd start with the red cards and agree on the next step for each one.
+
+Here are Pipedrive's main features for deals:
+
+- **Pipelines:** drag-and-drop stages, on every plan
+- **Rotting deals:** the red warning for cards that haven't moved, once you turn it on
+- **Meeting help from AI:** a briefing before and a summary after, on every plan
+- **Email sync:** from Growth, with one account for each user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Forecast view:** expected revenue for each stage, from Growth
+- **Scheduler:** buyers can book a time with you
+
+**Pros**
+
+- **Quick to learn:** A new rep can understand the board on the first morning.
+- **Stuck deals are easy to see:** You don't need to build a report to find them.
+- **No limit on contacts:** You can add everyone involved in a purchase.
+
+**Cons**
+
+- **Email sync isn't on the lowest plan:** Without it, a deal's history depends on what people type.
+- **Automations are limited for the whole company:** Count the ones you'd need before you pick a plan.
+- **Less control over approvals:** With legal and finance sign-off on each deal, Salesforce or DealHub is a better place to start.
+
+Pipedrive suits a team of two to twenty with clear stages and one main contact per deal. If you need a plan that the buyer can open too, pair it with GetAccept, which connects to it.
+
+### 5. GetAccept
 
 - **Best for:** Teams that want the deal room, proposal and signature in one product
 - **Pricing:** eSign is $25 a user a month. Professional, which has deal rooms, is $49 with a minimum of 5 users. Enterprise is custom
@@ -190,7 +225,7 @@ Here are GetAccept's main features:
 
 GetAccept makes sense if you send a proposal for every deal and want to know what happens after you press send. If you already have a signing tool you like, Dock may overlap less.
 
-### 5. Salesforce
+### 6. Salesforce
 
 - **Best for:** Companies with several sales teams and formal approvals
 - **Pricing:** Starter Suite is $25 a user a month. Pro Suite is $100, and Core is $195, billed yearly
@@ -220,7 +255,40 @@ Here are Salesforce's main features for deals:
 
 Choose Salesforce when many people touch each deal and you have an administrator to look after it. A small team would pay for a lot of structure it doesn't need. You can read more in this [Salesforce review](/blog/salesforce-review/).
 
-### 6. Attio
+### 7. monday CRM
+
+- **Best for:** Teams that also deliver the work after a deal closes
+- **Pricing:** [Basic is $12, Standard is $17 and Pro is $28 a seat a month](https://monday.com/crm/pricing), billed yearly, with a minimum of three seats
+
+monday CRM is a sales CRM made of shared boards with columns you choose. A deal is a row, and you can add its value, owner, close date, contract status or anything else your team tracks.
+
+The handover is where it helps most. When a deal is marked as won, an automation (from Standard) can add a project to another board for the people who do the work. They get the dates and notes from the sale, so the customer doesn't have to explain everything a second time.
+
+Here are monday CRM's main features for deals:
+
+- **Unlimited pipelines:** with your own stages, on every plan
+- **Active contacts and deals:** 1,000 on Basic, 10,000 on Standard and 100,000 on Pro
+- **Quotes and invoices:** 20 a month on Basic, 50 on Standard and 250 on Pro
+- **Two-way email:** Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Free viewers:** managers can follow a deal without a paid seat
+- **24/7 support:** on every plan
+
+**Pros**
+
+- **Sales and delivery can share a system:** You can see a deal and its project without switching tools.
+- **Simple quotes are included:** Small teams may not need a separate tool for them.
+- **Affordable to start:** Five seats of Standard cost $85 a month.
+
+**Cons**
+
+- **Basic leaves out important parts:** It has no email sync or automations.
+- **Contacts and deals share one limit:** A large contact list uses it up faster.
+- **No joint plan for the buyer:** Dock or GetAccept does that better.
+
+monday CRM is a sensible pick for agencies, installers and other teams where a sale turns into a project. If your deals end at the signature, Pipedrive has less to set up.
+
+### 8. Attio
 
 - **Best for:** Teams whose deals involve more than a contact and an amount
 - **Pricing:** Free for up to 3 seats. Plus is $40 a month with one seat, then $35 for each extra seat, billed yearly
@@ -250,7 +318,7 @@ Here are Attio's main features for deals:
 
 Attio is a great fit for people who enjoy shaping a system. If you'd rather have a deal page that's ready to use, HubSpot or Omniscient will feel quicker.
 
-### 7. DealHub
+### 9. DealHub
 
 - **Best for:** Companies with complicated products, prices and discount rules
 - **Pricing:** Custom, through sales. There are two plans, Growth and Scale
@@ -280,7 +348,7 @@ Here are DealHub's main features:
 
 DealHub is for the moment when quotes take days and need several people. It connects to your CRM, so plan on using both.
 
-### 8. Dealpath (for real estate investors)
+### 10. Dealpath (for real estate investors)
 
 - **Best for:** Firms that buy, develop or finance commercial property
 - **Pricing:** Custom, through sales, on Professional and Enterprise plans
@@ -309,7 +377,7 @@ Here are Dealpath's main features:
 
 Look at Dealpath if you review many properties a year in spreadsheets. Brokers who sell or lease space need something different, and [this guide to commercial real estate CRMs](/blog/best-crm-for-commercial-real-estate/) covers those.
 
-### 9. Midaxo (for mergers and acquisitions)
+### 11. Midaxo (for mergers and acquisitions)
 
 - **Best for:** Corporate teams and private equity firms that buy companies
 - **Pricing:** Custom, through sales. The site doesn't list any figures
@@ -364,6 +432,8 @@ You can keep this plan in a deal room, in your CRM's tasks or in a shared docume
 - **Your deals live in emails and calls:** [Omniscient](/) keeps the record current for you.
 - **Your leads come from marketing:** HubSpot.
 - **Your contact has to convince colleagues:** Dock, or GetAccept if you want signatures too.
+- **Your deals go silent without anyone noticing:** Pipedrive.
+- **A won deal becomes a project:** monday CRM.
 - **Several departments approve each deal:** Salesforce.
 - **Your deals have an unusual shape:** Attio.
 - **Quotes are the slow part:** DealHub.

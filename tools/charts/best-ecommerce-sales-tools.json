@@ -1,0 +1,14 @@
+[
+ {"file":"two-kinds-of-leads.svg","svgTitle":"Two kinds of ecommerce leads and the tools for each","desc":"If you sell to online stores: Store Leads, BuiltWith, SmartScout, Apollo and Omniscient. If you run an online store: Shopify, Klaviyo, Privy, Postscript, Octane AI, Tidio and SparkLayer.","type":"compare","label":"Ecommerce lead generation","title":"Which kind of lead do you need?",
+  "cols":[
+   {"name":"You sell to online stores","sub":"Apps, agencies, shipping, wholesale","items":[{"name":"Find the stores","text":"Store Leads, BuiltWith, SmartScout"},{"name":"Find the people","text":"Omniscient, Apollo"},{"name":"Start the conversation","text":"Omniscient, Apollo"}],"hero":true},
+   {"name":"You run an online store","sub":"Shoppers and wholesale buyers","items":[{"name":"Take orders","text":"Shopify, SparkLayer for wholesale"},{"name":"Collect and write to shoppers","text":"Privy, Klaviyo, Postscript"},{"name":"Help them choose","text":"Octane AI, Tidio"}]}
+  ]},
+ {"file":"store-list.svg","svgTitle":"From 9,000 stores to 60 good ones","desc":"Clothing stores on Shopify in the US: 9,000. The right size: 1,200. No returns app installed: 300. Checked by hand and a good fit: 60.","type":"bars","label":"A list for a returns app","title":"From 9,000 stores to 60 good ones",
+  "rows":[
+   {"label":"Clothing, US, on Shopify","value":9000,"display":"9,000"},
+   {"label":"The right size","value":1200,"display":"1,200"},
+   {"label":"No returns app yet","value":300,"display":"300"},
+   {"label":"Checked by hand","value":60,"display":"60","hero":true}
+  ]}
+]

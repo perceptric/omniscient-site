@@ -1,0 +1,168 @@
+{
+ "evidence_scope": "Vendor sites, FDIC and NCUA public data, Federal Reserve SR 23-4, tryomniscient.com/pricing",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of 808 million (more than 800 million) professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom objects and fields, lists, fit scores, workflows, one timeline, Chrome extension, meeting briefs, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, event booking, document sharing portal or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "salesnav",
+   "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; CRM connection on Advanced Plus, by quote; job change alerts; no email addresses",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026, in docs/blog-tool-facts.md)"
+  },
+  {
+   "id": "fdic-counts",
+   "claim": "Active FDIC-insured banks by total assets: 3,140 up to $1 billion, 885 with $1 billion to $10 billion, 161 over $10 billion; Ohio 29, Pennsylvania 39, Indiana 15, Michigan 18, Kentucky 16, West Virginia 4 in the middle band",
+   "status": "supported",
+   "evidence": "https://api.fdic.gov/banks/institutions (filters ACTIVE:1 and ASSET, index of December 25, 2026, figures as of September 30, 2026; read December 31, 2026)"
+  },
+  {
+   "id": "fdic",
+   "claim": "BankFind Suite: public search by name, certificate number, website or location; institution list updated weekly, financials quarterly; Summary of Deposits, structure changes, bulk data and API; website addresses",
+   "status": "supported",
+   "evidence": "https://banks.data.fdic.gov/bankfind-suite/ and https://api.fdic.gov/banks/docs (read December 31, 2026)"
+  },
+  {
+   "id": "ncua-counts",
+   "claim": "4,186 active federally insured credit unions in September 2026: 3,715 under $1 billion, 445 with $1 billion to $10 billion, 26 over $10 billion; Ohio 8, Pennsylvania 15, Indiana 13, Michigan 27, Kentucky 5, West Virginia 0 in the middle band (68)",
+   "status": "supported",
+   "evidence": "https://ncua.gov/files/publications/analysis/federally-insured-credit-union-list-september-2026.zip (counted from the spreadsheet)"
+  },
+  {
+   "id": "ncua",
+   "claim": "NCUA list of active credit unions each quarter with address, members, assets, loans and 4-quarter growth; Research a Credit Union; Custom Query; merger and charter files",
+   "status": "supported",
+   "evidence": "https://ncua.gov/analysis/credit-union-corporate-call-report-data and https://mapping.ncua.gov/ResearchCreditUnion (read December 31, 2026)"
+  },
+  {
+   "id": "mid",
+   "claim": "About 1,330 institutions with $1 billion to $10 billion",
+   "status": "math",
+   "evidence": "885 + 445 = 1,330"
+  },
+  {
+   "id": "region",
+   "claim": "121 banks plus 68 credit unions is 189 accounts; 3 contacts each is 567; 15 a week takes 13 weeks",
+   "status": "math",
+   "evidence": "29+39+15+18+16+4=121; 8+15+13+27+5+0=68; 121+68=189; 189x3=567; 189/15=12.6"
+  },
+  {
+   "id": "funnel",
+   "claim": "19 talks, 6 reviews, 3 customers at $40,000 is $120,000",
+   "status": "example",
+   "evidence": "Worded as 'suppose'; 3 x $40,000 = $120,000"
+  },
+  {
+   "id": "fin",
+   "claim": "FI Navigator: every US bank and credit union, 2,000+ (more than 2,000) vendors tracked; FIN Query, FIN VendorFit for core processing, FIN Intent with Bombora, FIN AI Sales Strategist, market reports; no integration or data input required; request a demo strategy session, no public price",
+   "status": "supported",
+   "evidence": "https://www.fi-navigator.com/vendors-consultants/ and https://www.fi-navigator.com/vendors-consultants-solutions/ (read December 31, 2026)"
+  },
+  {
+   "id": "callahan",
+   "claim": "Callahan Peer Suite supplier levels Profiles, Express, Premium: prospect lists, executives, vendor relationships and reports from Profiles, dashboards from Express, unlimited metric and vendor filters on Premium; advertising and buyer's guide; pricing by conversation",
+   "status": "supported",
+   "evidence": "https://callahan.com/supplier-programs/, https://callahan.com/performance-measurement-for-suppliers/, https://callahan.com/platinum-supplier/ (read December 31, 2026)"
+  },
+  {
+   "id": "brd",
+   "claim": "BankRegData: over 525 metrics, 12 quarter, 40 quarter and 12 year trends, 3 default peer groups and custom sets, threshold alerts, exports for prospect lists, 2-week (two-week) no obligation free trial; no price on public pages",
+   "status": "supported",
+   "evidence": "https://www.bankregdata.com/main.asp and https://www.bankregdata.com/about.asp (read December 31, 2026)"
+  },
+  {
+   "id": "bw",
+   "claim": "BuiltWith: free single lookups; Basic $295 with 2 technologies, Pro $495, Team $995 a month, 2 months free yearly; 130,266 technologies (more than 130,000); usage alerts; filters; CRM connections; Pro is $200 more than Basic",
+   "status": "supported",
+   "evidence": "https://builtwith.com/plans (read December 31, 2026)"
+  },
+  {
+   "id": "cbi",
+   "claim": "CB Insights: seat-based terminal and consumption-based data, request pricing, free trial button; 13M+ (more than 13 million) company profiles; 1,700+ markets; Mosaic Score; business relationships; fintech research; ChatCBI; MCP",
+   "status": "supported",
+   "evidence": "https://www.cbinsights.com/ and https://www.cbinsights.com/what-we-offer/pricing/ (read December 31, 2026)"
+  },
+  {
+   "id": "vanta",
+   "claim": "Vanta: personalized pricing; Essentials with one framework and Trust Center; Plus with 25 questionnaires a year; Professional with 144 and advanced Trust Center; Enterprise; Salesforce and HubSpot for document access",
+   "status": "supported",
+   "evidence": "https://www.vanta.com/pricing and https://www.vanta.com/products/trust-center (read December 31, 2026)"
+  },
+  {
+   "id": "conveyor",
+   "claim": "Conveyor: priced on usage, no per-user fees, custom; questionnaire automation, portal browser extension, trust center with NDA and watermarks, RFP drafts, pilot with your own documents, Salesforce, HubSpot, Slack, Jira",
+   "status": "supported",
+   "evidence": "https://www.conveyor.com/pricing and https://www.conveyor.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "navattic",
+   "claim": "Navattic yearly: Starter $0 with 1 demo; Base $500 with 5 seats; Growth $1,200 with 10 seats, sandbox demos, alerts; Enterprise offline demos; startup plan for bootstrapped and seed teams of 30 or fewer",
+   "status": "supported",
+   "evidence": "https://www.navattic.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "crossbeam",
+   "claim": "Crossbeam: Free up to 3 full seats, single-partner mapping up to 50 records at a time; Connector $4,800 a year with 1 seat, more $1,800 a user a year; Supernode and Enterprise custom; MCP uses credits",
+   "status": "supported",
+   "evidence": "https://www.crossbeam.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "crossbeam-3",
+   "claim": "Three full Connector seats cost $8,400 a year",
+   "status": "math",
+   "evidence": "$4,800 + 2 x $1,800 = $8,400"
+  },
+  {
+   "id": "close",
+   "claim": "Close yearly: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139; calls and texts extra; Power Dialer and Workflows from Growth; Predictive Dialer on Scale; Call Assistant $50 a month plus $0.02 a minute",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing (read December 26 and December 31, 2026; docs/blog-tool-facts.md)"
+  },
+  {
+   "id": "guidance",
+   "claim": "The Fed, FDIC and OCC issued joint third-party risk guidance in June 2023; due diligence covers legal compliance, financial condition, business experience, risk management and SOC reports, information security, resilience, incident reporting and subcontractors, in line with the risk of the activity",
+   "status": "supported",
+   "evidence": "https://www.federalreserve.gov/supervisionreg/srletters/SR2304.htm and https://www.federalreserve.gov/supervisionreg/srletters/SR2304a1.pdf (read December 31, 2026)"
+  },
+  {
+   "id": "ncua-letter",
+   "claim": "NCUA Supervisory Letter 07-01 covers evaluating third-party relationships",
+   "status": "supported",
+   "evidence": "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships-0 (read December 31, 2026, in facts-best-crm-for-banks.md)"
+  },
+  {
+   "id": "calls",
+   "claim": "50 conversations a day, 200 fintechs, 50 target banks, a call-heavy merchant team",
+   "status": "example",
+   "evidence": "Sample workloads used to describe fit"
+  }
+ ]
+}

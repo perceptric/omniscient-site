@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Own sites of all 12 tools, Baymard, tryomniscient.com/pricing, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "storeleads",
+      "claim": "Store Leads: Premium $75 for 1 user, Pro $250, Elite $450, Enterprise $950 a month; more than 15 (15,107,271) million active stores; 60 filters; weekly updates; exports and API from Pro; two platforms on Premium and Pro; non-personal emails only; free signup",
+      "status": "supported",
+      "evidence": "https://storeleads.app/"
+    },
+    {
+      "id": "builtwith",
+      "claim": "BuiltWith: free single lookups; Basic $295 with two technologies, Pro $495, Team $995; more than 130,000 technologies; alerts; public contacts",
+      "status": "supported",
+      "evidence": "https://builtwith.com/plans (facts file, read December 2026)"
+    },
+    {
+      "id": "smartscout",
+      "claim": "SmartScout: Basic $29, Essentials $99, Business $239, 1 user each; brand data from Essentials; seller data and brand reports from Business; seller exports on Enterprise; TikTok Shop",
+      "status": "supported",
+      "evidence": "https://www.smartscout.com/pricing"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free; Basic $49 and Professional $79 a seat a month billed yearly; sequences on every account; credits expire each cycle; all seats on one plan; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "shopify",
+      "claim": "Shopify: Basic $29 yearly or $39 monthly, Grow $79, Advanced $299; up to 3 B2B catalogs; card rates from 2.9% + 30 cents on Basic; Sidekick",
+      "status": "supported",
+      "evidence": "https://www.shopify.com/pricing"
+    },
+    {
+      "id": "klaviyo",
+      "claim": "Klaviyo: Free up to 250 active profiles and 500 emails a month; Email $20 at 500 profiles, $30 at 1,000",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "id": "baymard",
+      "claim": "Average cart abandonment 70.22% (about 70%) from 50 studies",
+      "status": "supported",
+      "evidence": "https://baymard.com/lists/cart-abandonment-rate"
+    },
+    {
+      "id": "privy",
+      "claim": "Privy: pop-ups from $24 by page views; email from $30; 15-day trial without a card; A/B testing; Shopify, BigCommerce, Wix, Klaviyo",
+      "status": "supported",
+      "evidence": "https://www.privy.com/pricing"
+    },
+    {
+      "id": "postscript",
+      "claim": "Postscript: Starter $49 monthly minimum, Growth $100, Professional $500, message and carrier fees on top; no profile fees; pay after you send; listed rates for US and Canada",
+      "status": "supported",
+      "evidence": "https://postscript.io/pricing"
+    },
+    {
+      "id": "octane",
+      "claim": "Octane AI: Basic $50 with 400 credits and 2 quizzes, Plus $200 with 2,200 credits, unlimited quizzes and A/B testing; 1 credit = 1 quiz start; Klaviyo and Shopify sync",
+      "status": "supported",
+      "evidence": "https://www.octaneai.com/pricing"
+    },
+    {
+      "id": "tidio",
+      "claim": "Tidio: Free 50 conversations, 10 seats; yearly billing: Starter $24, Starter with Lyro $33 for 50 AI and human conversations; Shopify actions from Growth",
+      "status": "supported",
+      "evidence": "https://www.tidio.com/pricing/"
+    },
+    {
+      "id": "sparklayer",
+      "claim": "SparkLayer: Basic free on Shopify, 3 price lists, 5 orders; Starter $49, 50 orders, 1 rep; Growth $149, 100 orders, invoices, recurring orders; Pro $299, quotes, Xero, QuickBooks",
+      "status": "supported",
+      "evidence": "https://www.sparklayer.io/pricing/"
+    },
+    {
+      "id": "stack-b2b",
+      "claim": "Store Leads Pro and one Omniscient seat are $309 a month",
+      "status": "math",
+      "evidence": "$250 + $59 = $309"
+    },
+    {
+      "id": "stack-store",
+      "claim": "Shopify Basic, Klaviyo Free and Tidio Free are $29 a month",
+      "status": "math",
+      "evidence": "$29 + $0 + $0"
+    },
+    {
+      "id": "pace",
+      "claim": "60 stores at five a day is 12 working days",
+      "status": "math",
+      "evidence": "60 / 5 = 12"
+    },
+    {
+      "id": "visitors",
+      "claim": "10,000 visitors x 3% = 300; 5% of 300 = 15; 15 x $70 = $1,050",
+      "status": "math",
+      "evidence": "10,000 x 0.03 = 300; 300 x 0.05 = 15; 15 x 70 = 1,050"
+    },
+    {
+      "id": "search",
+      "claim": "The sample search, and 48 leads in the Omniscient screenshot: 9,000, 1,200, 300, 60; 6 replies, 2 customers; 20 to 200 people; 15 or more products",
+      "status": "example",
+      "evidence": "Examples only"
+    }
+  ]
+}

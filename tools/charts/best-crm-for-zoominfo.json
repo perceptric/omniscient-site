@@ -1,7 +1,86 @@
-[{"file":"ten-people.svg","svgTitle":"What ten people pay for a CRM next to ZoomInfo","desc":"Monthly price for ten people: monday CRM Basic $120, HubSpot Starter $200, Attio Plus $355, Omniscient $590, Dynamics 365 Sales Professional $650, Salesforce Pro Suite $1,000. From the vendors' prices, December 2026.","type":"bars","label":"Ten people, a month","title":"The CRM, before the data","rows":[
-{"label":"monday CRM","logo":"monday.com","value":120,"display":"$120"},
-{"label":"HubSpot","logo":"hubspot.com","value":200,"display":"$200"},
-{"label":"Attio","logo":"attio.com","value":355,"display":"$355"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":590,"display":"$590","hero":true},
-{"label":"Dynamics 365","logo":"microsoft.com","value":650,"display":"$650"},
-{"label":"Salesforce","logo":"salesforce.com","value":1000,"display":"$1,000"}],"foot":"ZoomInfo starts at $3,000 a year on top. Omniscient has no ZoomInfo connection."}]
+[
+ {
+  "file": "ten-people.svg",
+  "svgTitle": "What ten people pay for a CRM next to ZoomInfo",
+  "desc": "Monthly price for ten people: Bigin Express $70, Freshsales Growth $90, monday CRM Basic $120, HubSpot Starter $200, Close Essentials $350 plus calls, Attio Plus $355, Omniscient $590, Dynamics 365 Sales Professional $650, SugarAI Standard+ $680, Bullhorn Starter $990, Salesforce Pro Suite $1,000, Coevera Business $1,275 for 15 seats. From the vendors' prices, December 2026.",
+  "type": "bars",
+  "label": "Ten people, a month",
+  "title": "The CRM, before the data",
+  "rows": [
+   {
+    "label": "Bigin",
+    "logo": "bigin.com",
+    "value": 70,
+    "display": "$70"
+   },
+   {
+    "label": "Freshsales",
+    "logo": "freshsales.io",
+    "value": 90,
+    "display": "$90"
+   },
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 120,
+    "display": "$120"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 200,
+    "display": "$200"
+   },
+   {
+    "label": "Close",
+    "logo": "close.com",
+    "value": 350,
+    "display": "$350"
+   },
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 355,
+    "display": "$355"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 590,
+    "display": "$590",
+    "hero": true
+   },
+   {
+    "label": "Dynamics 365",
+    "logo": "microsoft.com",
+    "value": 650,
+    "display": "$650"
+   },
+   {
+    "label": "SugarAI",
+    "logo": "sugarai.com",
+    "value": 680,
+    "display": "$680"
+   },
+   {
+    "label": "Bullhorn",
+    "logo": "bullhorn.com",
+    "value": 990,
+    "display": "$990"
+   },
+   {
+    "label": "Salesforce",
+    "logo": "salesforce.com",
+    "value": 1000,
+    "display": "$1,000"
+   },
+   {
+    "label": "Coevera, 15 seats",
+    "logo": "coevera.com",
+    "value": 1275,
+    "display": "$1,275"
+   }
+  ],
+  "foot": "ZoomInfo starts at $3,000 a year on top. Omniscient has no ZoomInfo connection."
+ }
+]

@@ -1,0 +1,150 @@
+{
+  "evidence_scope": "Own sites of all 14 tools, tryomniscient.com/pricing, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email from your own mailbox, follow-ups that stop on a reply, custom fields, workflows, Chrome extension, fit scores, notes from Google Meet, Zoom and Teams transcripts, meeting briefs, about 100 apps, MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, call recording bot, third-party intent feed, quoting, e-signature, newsletters or ads",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, docs/blog-prices.md and the batch brief"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 a year or $159.99 monthly; more than 50 filters; 50 InMails a month; job change alerts; CRM connection on Advanced Plus; no email addresses or phone numbers",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (shared fact sheets, read December 31, 2026)"
+    },
+    {
+      "id": "zero",
+      "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
+      "status": "math",
+      "evidence": "The pricing pages logged for each tool, and a count of the list"
+    },
+    {
+      "id": "folk",
+      "claim": "folk: Standard $24 yearly ($288 a year) or $30 monthly, Premium $48 or $60; unlimited contacts; last 30 interactions on Standard; sequences and deals on Premium; email, calendar and WhatsApp sync; extension on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "crunchbase",
+      "claim": "Crunchbase: Pro $99 billed monthly, less with yearly billing; Business from $199 a month billed yearly; 2,000 rows a month and AI search on Pro; CRM connections on Business; more than 4 million private companies; heat and growth scores",
+      "status": "supported",
+      "evidence": "https://www.crunchbase.com/buy/select-product and https://about.crunchbase.com/products/crunchbase-pro"
+    },
+    {
+      "id": "catalant",
+      "claim": "Catalant staffs projects for large companies and private equity firms from independent consultants; 40K+ (40,000) active consultants; 15+ (15) average years of experience; no fees shown on the consultant page",
+      "status": "supported",
+      "evidence": "https://catalant.com/ and https://catalant.com/for-independent-consultants/"
+    },
+    {
+      "id": "highergov",
+      "claim": "HigherGov: Starter $500 a year for 1 user, Standard $2,500 for up to 10; federal, state and local opportunities, unlimited searches and alerts; labor pricing tool from Standard",
+      "status": "supported",
+      "evidence": "https://www.highergov.com/pricing/"
+    },
+    {
+      "id": "beehiiv",
+      "claim": "beehiiv: Free up to 2,500 subscribers with unlimited sends; at 1,000 subscribers Lite is $49 and Pro $95 a month billed yearly; automations, A/B tests and polls from Lite; branding removed on Pro",
+      "status": "supported",
+      "evidence": "https://www.beehiiv.com/pricing"
+    },
+    {
+      "id": "scoreapp",
+      "claim": "ScoreApp: Free 10 responses a month; Starter $39 monthly or $351 a year with 100 responses; Business $99 or $891; jump logic from Starter; dynamic PDF from Business; AI quiz builder on every plan",
+      "status": "supported",
+      "evidence": "https://www.scoreapp.com/pricing/"
+    },
+    {
+      "id": "calendly",
+      "claim": "Calendly: Free with one event type and one calendar; Standard $10 yearly or $12 monthly with reminders; Teams $16 yearly",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "granola",
+      "claim": "Granola: Basic $0 with 30 days of history; Business $14 with CRM connections and follow-up emails; no bot; audio deleted after transcription; trains on anonymized data with opt-out",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "claude",
+      "claim": "Claude: Free; Pro $17 a month with annual billing ($200 up front) or $20 monthly; Projects up to 5 on Free; Research, Chrome and Microsoft 365 from Pro; training opt-out on individual plans",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "thinkcell",
+      "claim": "thinkcell: Essentials $9.90, Suite $30.90, AI Suite $50.30 a user a month billed annually; 40+ (40) chart types; Excel links from Suite; AI slide creation and translation on AI Suite; 30-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.thinkcell.com/en/order/new and https://www.thinkcell.com/en"
+    },
+    {
+      "id": "thinkcell-ai",
+      "claim": "AI Suite costs $19.40 more than Suite, nearly $20",
+      "status": "math",
+      "evidence": "$50.30 - $30.90 = $19.40"
+    },
+    {
+      "id": "qwilr",
+      "claim": "Qwilr: Starter $35, Growth $55 (minimum 5 users), Scale $75, billed annually; e-sign, payments, analytics on every plan; HubSpot, Zoho, Pipedrive on Starter; Salesforce and approvals on Scale; pages turn off after cancelling",
+      "status": "supported",
+      "evidence": "https://qwilr.com/pricing/"
+    },
+    {
+      "id": "qwilr-five",
+      "claim": "Five Growth seats are $275 a month",
+      "status": "math",
+      "evidence": "5 x $55 = $275"
+    },
+    {
+      "id": "loopio",
+      "claim": "Loopio: custom pricing; Foundations includes 10 seats; unlimited projects and library entries, generative AI; multi-step reviews from Enhanced; SharePoint, Google Drive, Slack, Salesforce, HubSpot",
+      "status": "supported",
+      "evidence": "https://loopio.com/pricing/ and https://loopio.com/"
+    },
+    {
+      "id": "options",
+      "claim": "Three sample options: $18,000 for 9 days, $48,000 for 24, $60,000 for 30, each $2,000 a day",
+      "status": "math",
+      "evidence": "18,000/9 = 48,000/24 = 60,000/30 = 2,000"
+    },
+    {
+      "id": "stack",
+      "claim": "$59 + $17 + $14 + $35 + $0 = $125 a month, $1,500 a year, less than one $2,000 day",
+      "status": "math",
+      "evidence": "125 x 12 = 1,500"
+    },
+    {
+      "id": "sizes",
+      "claim": "Sample sizes and rules of thumb: 200 to 1,000 people, 30-minute call, ten messages a week, 50 contacts, a call at 10, two proposals a month",
+      "status": "example",
+      "evidence": "Examples only"
+    }
+  ]
+}

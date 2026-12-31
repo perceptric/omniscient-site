@@ -169,6 +169,60 @@
       "claim": "The screenshot shows a fit score of 92",
       "status": "example",
       "evidence": "assets/blog/product/extension-fit-score.webp"
+    },
+    {
+      "id": "count",
+      "claim": "The guide compares 12 alternatives (twelve)",
+      "status": "math",
+      "evidence": "count of the numbered reviews"
+    },
+    {
+      "id": "bettercontact-1",
+      "claim": "BetterContact: Starter $15 a month for 200 credits, Pro $49 for 1,000; email 1 credit, mobile 10; 20+ providers; lead finder with 7+ databases; charged only for valid data; connect scoring and phone verification from Pro, with only the top group charged; credits held up to twice the plan; 50 free credits, no card; HubSpot, Sheets, Make, and Clay and Zapier on Pro",
+      "status": "supported",
+      "evidence": "https://bettercontact.rocks/pricing/ and https://bettercontact.rocks/ (read December 31, 2026)"
+    },
+    {
+      "id": "swordfish-1",
+      "claim": "Swordfish AI: Professional $99 a month or $49 billed yearly, 1 user, unlimited mobiles and emails under fair use; Team $599 a month or $299 billed yearly for up to 5 people, with file uploads, API and CRM connections; the FAQ on the same page gives other Team figures; about 80% accuracy on direct dials (its own figure); 7-day trial, 10 credits, card needed, turns into a paid plan",
+      "status": "supported",
+      "evidence": "https://swordfish.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "uplead-1",
+      "claim": "UpLead: Essentials $99 a month for 170 credits or $74 billed yearly for 2,040 a year; Plus $199; one credit = one contact with email and mobile; 1 user each; CRM export from Essentials; technographics and enrichment from Plus; trial of 5 credits in 7 days",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "uplead-2",
+      "claim": "UpLead: 200M+ (200 million) leads, 50+ filters, 95% accuracy guarantee with email checks at export, refunds for bounces",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-1",
+      "claim": "ZoomInfo: Starter from $3K ($3,000) a year, Pro from $10K ($10,000); unlimited users; pay once per record with 12 months of updates; Do Not Call lists, Chorus and website visitors in every package; limited credits on Starter",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoominfo-2",
+      "claim": "ZoomInfo searches 40+ sources when an email or mobile is missing",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "m-new",
+      "claim": "UpLead $99 / 170 = $0.58; BetterContact $49 / (1,000/10 = 100) = $0.49; trial 50/10 = 5 mobiles",
+      "status": "math",
+      "evidence": "from the prices above"
+    },
+    {
+      "id": "e-list",
+      "claim": "A list of 200 people",
+      "status": "example",
+      "evidence": "sample list size"
     }
   ]
 }

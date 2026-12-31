@@ -1,19 +1,19 @@
 ---
-title: "10 Best Intent Data Providers in 2027"
+title: "12 Best Intent Data Providers in 2027"
 slug: best-intent-data-providers
 target_keyword: "intent data providers"
-meta_description: "Compare the 10 best intent data providers for B2B teams in 2027: where each one gets its data, what it costs, its pros and cons, and how to test it first."
+meta_description: "Compare the 12 best intent data providers for B2B teams in 2027: where each one gets its data, what it costs, its pros and cons, and how to test it first."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 10 best intent data providers for B2B teams, sorted by where their signals come from, with prices, pros and cons, and a simple test to run before you sign."
+summary: "The 12 best intent data providers for B2B teams, sorted by where their signals come from, with prices, pros and cons, and a simple test to run before you sign."
 ---
 
-# 10 Best Intent Data Providers in 2027
+# 12 Best Intent Data Providers in 2027
 
 You have a long list of companies that could buy from you, and only enough time to contact a few of them this week. Intent data helps you decide who goes first, because it shows which companies are reading about the problem you solve.
 
-The hard part is comparing providers, since most of them describe their data in nearly the same words. This guide looks at 10 intent data providers by the thing that separates them most, which is where their signals come from. You'll see what each one does, what it costs, who it suits, and a test you can run on your own past deals before you sign anything.
+The hard part is comparing providers, since most of them describe their data in nearly the same words. This guide looks at 12 intent data providers by the thing that separates them most, which is where their signals come from. You'll see what each one does, what it costs, who it suits, and a test you can run on your own past deals before you sign anything.
 
 ## Where does each provider's buyer intent data come from?
 
@@ -32,7 +32,7 @@ It's also common for one tool to sell another company's data. Cognism's intent d
 - **How many topics do you get?** A topic is a subject the provider watches for you, such as "payroll software". Some plans include six and others twelve, so write your list before the demo.
 - **Where will your team see it?** A signal helps when it shows up in the CRM or list your team already opens. Ask which connections come with the plan you're being quoted.
 
-## 10 best intent data providers in 2027
+## 12 best intent data providers in 2027
 
 Many companies in this market quote each customer separately. Where a price is public, it's here:
 
@@ -46,7 +46,9 @@ Cognism | cognism.com | Bombora | [Custom, through sales](https://www.cognism.co
 6sense | 6sense.com | Keywords, your site and partners | [See pricing](https://6sense.com/pricing/) | Larger teams that want scores and buying stages
 Demandbase | demandbase.com | Its own signals and your site | [Custom, through sales](https://www.demandbase.com/pricing/) | Account-based marketing with sales
 Informa TechTarget | informatechtarget.com | Its own readers | [Quoted by sales](https://www.informatechtarget.com/products/buyer-intelligence/) | Selling technology to IT buyers
+HG Insights | hginsights.com | TrustRadius reviews and the wider web | [Quoted by sales](https://hginsights.com/product/pricing-guide/) | Selling against a product your prospect already uses
 Intentsify | intentsify.io | Several sources, scored together | [Quoted by sales](https://intentsify.io/) | Teams that want campaigns run for them
+Leadfeeder | leadfeeder.com | Your own website | [€0, then from €79 a month](https://www.leadfeeder.com/pricing/) | Companies with steady website traffic
 Apollo | apollo.io | The public web | [$0](https://www.apollo.io/pricing) | A first try on a small budget
 ```
 
@@ -121,7 +123,7 @@ G2 is a very good choice if buyers in your category read reviews before they tal
 - **Best for:** Small B2B teams that want to act on their own signals
 - **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
 
-[Omniscient](/) is an agentic CRM that finds potential customers, reaches out to them by email and LinkedIn, and keeps each conversation and deal together. It's at number 10 for a simple reason: it has no third-party intent feed, so it can't tell you what a company reads on other websites.
+[Omniscient](/) is an agentic CRM that finds potential customers, reaches out to them by email and LinkedIn, and keeps each conversation and deal together. There's one limit to know about first. It has no third-party intent feed, so it can't tell you what a company reads on other websites.
 
 It does show you two signals of a different kind. The first is your own website: you can see which companies visited, how many pages they looked at, and who to contact there. The second is Market Signals, which lists companies hiring for roles that match what you sell. A business hiring its first payroll manager may well be thinking about payroll software.
 
@@ -145,7 +147,7 @@ Here are Omniscient's main features, all on its one plan:
 
 **Cons**
 
-- **No third-party intent topics:** You can't follow a subject across the web, so you'd need one of the other nine for that.
+- **No third-party intent topics:** You can't follow a subject across the web, so you'd need a provider such as Bombora or Apollo for that.
 - **It depends on your traffic:** If few people visit your website, there's less to see.
 - **No ads:** You can't turn a list of interested accounts into an advertising audience here.
 
@@ -310,7 +312,39 @@ Here are Informa TechTarget's main features:
 
 This is one of the strongest sources if IT teams buy your product. Outside technology, choose a provider with a wider network.
 
-### 9. Intentsify
+### 9. HG Insights
+
+- **Best for:** Software and hardware companies that want to know what a prospect already uses
+- **Pricing:** Quoted by sales. The standard contract is two years, and a one-year term costs more
+
+HG Insights is a data company that tracks which technology businesses have installed and how much they spend on it. It also owns TrustRadius, a review site for business software, and it uses both to build its intent data.
+
+You get two kinds of signal. One comes from TrustRadius, where buyers look up products and vendors directly. The other comes from research across the web, matched to the products each company runs today. That second part answers a useful question: a company reading about payroll software means one thing if it uses your competitor, and another if it's already your customer.
+
+Here are HG Insights' main features:
+
+- **Active research intent:** category and vendor research on TrustRadius
+- **Product-matched intent:** web research linked to installed technology
+- **Install history:** more than 15 years of records on what companies have deployed
+- **IT spend and company structure:** including parent companies and their subsidiaries
+- **HG Copilots:** builds account lists for you, such as companies using a competitor
+- **API, data feed and MCP:** for using the signals in your own systems
+
+**Pros**
+
+- **The signal has context:** Your rep knows which product the company would be replacing.
+- **Two sources in one contract:** Review site activity and wider research sit side by side.
+- **Good for current customers too:** You can spot one that's looking at products you also sell.
+
+**Cons**
+
+- **Part of the data comes from ad auctions:** HG says its web signals are derived from bidstream data, which is information passed along when ad space on a page is sold. Ask your privacy lead to look at how it was collected.
+- **A long commitment:** There's no free trial or pilot, and the usual term is two years.
+- **Built for technology sellers:** Installed software tells you little if you sell cleaning or freight.
+
+HG Insights is a good match for a software company that wins customers by replacing a known rival. If you'd rather start with a short contract, G2's Starter plan can be billed monthly, with Buyer Intent priced as an extra.
+
+### 10. Intentsify
 
 - **Best for:** Marketing teams that want the campaigns run for them
 - **Pricing:** Quoted by sales
@@ -341,7 +375,39 @@ Here are Intentsify's main features:
 
 Intentsify fits a company with a marketing budget and too few people to use it. A sales-led team without marketing campaigns will find less here.
 
-### 10. Apollo
+### 11. Leadfeeder
+
+- **Best for:** Finding the interest that's already on your own website
+- **Pricing:** A free plan, then from €79 a month billed yearly for up to 50 identified companies
+
+Leadfeeder is a website visitor tool that shows which companies come to your site and which pages they read. You add a small script, and it matches visits to company names. It doesn't tell you which person was reading.
+
+Each company gets a score for how well it fits your ideal customer and another for how interested it seems. Alerts can go to your team when a company you care about returns. From the Activate plan, you can also filter a wider company database by intent topics and hiring signals, so it isn't limited to people who already know you.
+
+Here are Leadfeeder's main features:
+
+- **Company identification:** in real time, with the pages each company opened
+- **Fit and intent scores:** to sort a long list of visitors
+- **Channel and campaign reports:** which ads and pages bring the right companies
+- **CRM sync and alerts:** from Discover, with HubSpot, Salesforce and Pipedrive among the connections
+- **Emails and phone numbers:** paid for with credits, from Activate
+- **Unlimited users and websites:** on every plan
+
+**Pros**
+
+- **The interest is in you:** A company on your pricing page is a clearer lead than one reading a general article elsewhere.
+- **Clear public prices:** You can work out the cost from the number of companies you expect.
+- **Easy to try:** The free plan shows your last 100 companies each month, and paid plans have a 14-day trial with no card.
+
+**Cons**
+
+- **It needs traffic:** A site with few business visitors won't give you much to work with.
+- **The bill grows with your visitors:** Discover costs €79 for up to 50 companies and €309 for 501 to 1,000.
+- **Contacts and topics cost more:** Both start on Activate, from €369 a month billed yearly.
+
+Leadfeeder is a sensible first purchase if you already spend money on bringing people to your site. To reach companies that have never heard of you, begin with Bombora, G2 or Apollo.
+
+### 12. Apollo
 
 - **Best for:** Trying intent data for the first time without a contract
 - **Pricing:** Free, then Basic at $49 and Professional at $79 a seat a month, billed yearly
@@ -404,12 +470,13 @@ Begin with where your buyers do their research:
 
 - **They compare software on review sites:** G2 Buyer Intent.
 - **They work in IT:** Informa TechTarget, because you'll see named readers.
+- **They'd be replacing a product they already use:** HG Insights, which matches research to installed technology.
 - **They're spread across many industries:** Bombora, with more than 25,300 topics.
 - **Your team needs phone numbers too:** Cognism if you call in Europe, and ZoomInfo if you want one large database.
 - **You're building an account-based program:** Ask for demos of 6sense and Demandbase.
 - **You want help running the campaigns:** Intentsify.
 - **You'd like to learn for free first:** Apollo, with its one free topic.
-- **You already get visitors and don't follow up:** Omniscient shows you who they are and helps you contact them.
+- **You already get visitors and don't follow up:** Omniscient shows you which companies they are and helps you contact people there. Leadfeeder is the better pick if you want detailed website reports and will keep your current CRM.
 
 If you're still unsure, ask three recent customers where they did their research. Their answers will make every call with a provider more useful.
 
@@ -426,7 +493,7 @@ A: It's software that collects or receives intent data and helps you use it, for
 Q: Which B2B intent data providers show people as well as companies?
 A: Informa TechTarget identifies registered readers on its own sites. ZoomInfo offers Person-Level Intent, and Bombora and Intentsify add job roles to their company signals. Ask each one if the person was seen reading, or worked out from other clues.
 Q: Is there any free buyer intent data?
-A: Yes. Apollo's free plan includes one intent topic. Your own website visits, email replies and trial sign-ups are also intent data, and you may have them already.
+A: Yes. Apollo's free plan includes one intent topic, and Leadfeeder's shows the last 100 companies a month on your website. Your own website visits, email replies and trial sign-ups are also intent data, and you may have them already.
 Q: Is intent data accurate?
 A: It's an estimate. Matching a visit to a company can go wrong, and a reader may be a student or a journalist. It works best for putting a list of good-fit companies in order, and it's more reliable when two different signals agree.
 ```

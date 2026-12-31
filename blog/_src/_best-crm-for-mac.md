@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for Mac in 2027"
+title: "11 Best CRMs for Mac in 2027"
 slug: best-crm-for-mac
 target_keyword: "crm for mac"
-meta_description: "Compare 8 CRMs for Mac users. See which have a real desktop app, which run your iPad app on Apple chips, how to put any CRM in the Dock, and what two pay."
+meta_description: "Compare 11 CRMs for Mac users. See which have a real desktop app, which run your iPad app on Apple chips, how to put any CRM in the Dock, and what two pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for Mac, which ones have a real Mac app, how to put the others in your Dock, and what two people pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Mac, which ones have a real Mac app, how to put the others in your Dock, and what two people pay."
 ---
 
-# 8 Best CRMs for Mac in 2027
+# 11 Best CRMs for Mac in 2027
 
 Almost every CRM will open on a Mac, but few are made for one. If you'd like your customer records in their own window, with an icon in the Dock, your choice gets much shorter.
 
-Attio and folk have a desktop app for macOS. Some others let you install their iPad app on a Mac with an Apple chip, and the rest run in a browser. You can turn most of those into a Dock app yourself in about a minute, and the steps are included below.
+Attio, folk, Daylite, Bigin and Contacts Journal have a Mac app of their own. Some others let you install their iPad app on a Mac with an Apple chip, and the rest run in a browser. You can turn most of those into a Dock app yourself in about a minute, and the steps are included below.
 
-This guide covers the 8 best CRMs for Mac. For each one, you'll see how it runs on your computer, what it does well, where it falls short and what it costs. The prices are for two people, such as a small studio or a partnership.
+This guide covers the 11 best CRMs for Mac. For each one, you'll see how it runs on your computer, what it does well, where it falls short and what it costs. The prices are for two people, such as a small studio or a partnership.
 
 ## Three ways to run a CRM on a Mac
 
@@ -30,6 +30,9 @@ CRM | Its own Mac app | Phone or iPad app on Apple chips | In the Dock from Safa
 {folk.app} folk | [+ Yes] | [= Not listed] | [+ Yes]
 {hubspot.com} HubSpot | [= Not listed] | [+ Yes] | [+ Yes]
 {pipedrive.com} Pipedrive | [= Not listed] | [+ Yes] | [+ Yes]
+Daylite | [+ Yes] | [= Not needed] | [= Not needed]
+{bigin.com} Bigin | [+ Yes] | [= Not needed] | [+ Yes]
+Contacts Journal | [+ Yes] | [= Not needed] | [= Not needed]
 {copper.com} Copper | [= Not listed] | [~ Not verified] | [~ Works best in Gmail]
 {streak.com} Streak | [= Not listed] | [~ Not verified] | [~ Works best in Gmail]
 {capsulecrm.com} Capsule | [= Not listed] | [~ Not verified] | [+ Yes]
@@ -48,7 +51,7 @@ The middle column applies to Macs with an Apple chip, meaning an M1 or newer. On
 - **A good iPhone app:** You'll probably want to look up a client while you're out.
 - **A design you like:** You'll open it every day, and people tend to keep a tool up to date when it's pleasant to use.
 
-## 8 best CRMs for Mac in 2027
+## 11 best CRMs for Mac in 2027
 
 Here's how each one runs, with the monthly price for two people:
 
@@ -57,14 +60,19 @@ Tool | Domain | On your Mac | Two people a month | Best for
 Attio | attio.com | Its own app | [$0](https://attio.com/pricing) | People who love good design
 folk | folk.app | Its own app | [$48](https://www.folk.app/pricing) | Staying in touch
 Omniscient | tryomniscient.com | Browser | [$118](/pricing/) | Finding new clients
+Daylite | daylite.app | Its own app | [$60](https://www.daylite.app/pricing) | Clients and projects, even offline
+Bigin | bigin.com | Its own app | [$14](https://www.bigin.com/pricing.html) | A low-cost sales board
 Copper | copper.com | Inside Gmail, in Chrome | [$46](https://www.copper.com/pricing) | Google studios
 HubSpot | hubspot.com | Browser or iPad app | [$0](https://www.hubspot.com/products/sales) | Clients from your website
 Pipedrive | pipedrive.com | Browser or iPad app | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Dragging cards around
 Streak | streak.com | Inside Gmail, in Chrome | [$98](https://www.streak.com/pricing) | Never leaving Gmail
+Contacts Journal CRM | contactsjournal.com | Its own app | [$100 once](https://apps.apple.com/us/app/contacts-journal-crm/id916377538) | Private notes without an account
 Capsule | capsulecrm.com | Browser or phone app | [$0](https://capsulecrm.com/pricing/) | Keeping it small
 ```
 
-![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Copper $46, folk $48, Streak $98, Omniscient $118](/assets/blog/best-crm-for-mac/two-people.svg)
+![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Bigin $14, Copper $46, folk $48, Daylite $60, Streak $98, Omniscient $118](/assets/blog/best-crm-for-mac/two-people.svg)
+
+Contacts Journal isn't in the chart, because its main plan is a one-time purchase of $49.99 for each person.
 
 ### 1. Attio
 
@@ -195,7 +203,76 @@ Omniscient is worth trying if you need more clients than you have now and they'r
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mac&start=crm
 ```
 
-### 4. Copper
+### 4. Daylite
+
+- **Best for:** Small companies that work on Macs and want sales, email and projects together
+- **Pricing:** Growth is [$30 per user a month](https://www.daylite.app/pricing) billed yearly, or $40 monthly. Leap, for one person, is $15 billed yearly
+
+Daylite is a CRM and project manager made for Mac, iPhone and iPad. It has its own email inbox and calendar, so you can read a client's message, set a reminder and open their project in one window. Its design uses the same building blocks as Apple Mail and Calendar, which makes the menus and shortcuts feel familiar.
+
+It keeps working without the internet. You could update your deals on a train, and Daylite syncs them once you're online again.
+
+When you win a job, it becomes a project with tasks and deadlines. A wedding photographer, for example, can follow each couple from the first email to the finished album.
+
+Here are Daylite's main features:
+
+- **Built-in email:** add a lead or a reminder from a message
+- **Calendar:** syncs both ways with Google Calendar and shows your Apple calendars
+- **Smart Lists:** lists of people or deals that update themselves
+- **Pipelines:** boards for sales and for projects
+- **Online booking:** clients pick a free time from your page
+- **Forms:** collect the same details from every new client
+- **AI connection:** in early access, for creating tasks and finding leads that have gone quiet
+
+**Pros**
+
+- **Made for the Mac:** It has its own window, and it opens quickly.
+- **Full offline editing:** You can change anything without a connection.
+- **Sales and delivery in one place:** The client's history stays with the project.
+
+**Cons**
+
+- **Apple devices only:** A colleague on Windows or Android can't use it with you.
+- **The single plan is limited:** Leap stops at one user and 500 contacts.
+- **No free plan:** There's a 14-day trial, and two people then pay $60 a month.
+
+Daylite is an excellent fit for a studio or law office where everyone uses a Mac. If someone on your team has a PC, choose Attio, which also runs in a browser.
+
+### 5. Bigin
+
+- **Best for:** A simple sales board in a Mac app at a low price
+- **Pricing:** Free for one user, then Express is [$7 per user a month](https://www.bigin.com/pricing.html) billed yearly
+
+Bigin is Zoho's CRM for small businesses. The App Store lists one app for Mac, iPhone, iPad and Apple Watch. Your jobs appear as cards on a board, and you can call, email or message a client from their record.
+
+It makes good use of Apple's own features. Apple Intelligence can sum up a call, help you write and list what's planned for the day. There are widgets too, so your next task can stay in view.
+
+Check your macOS version first. The app needs macOS 26 or later. On an older Mac, you can still use Bigin in a browser.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
+- **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
+- **Built-in phone:** on every plan
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Business card scanner:** on every plan
+
+**Pros**
+
+- **A Mac app for $14:** That's what two people pay each month on Express.
+- **Very well rated:** It has 4.7 stars from about 1,000 App Store ratings.
+- **The same app everywhere:** Your phone and Mac look alike, so there's less to learn.
+
+**Cons**
+
+- **Needs a recent macOS:** Older Macs are limited to the browser version.
+- **Free covers one person:** A partnership needs Express.
+- **Email connects on paid plans only:** The free version doesn't link to your inbox.
+
+Bigin suits you if you want a clear board and a small bill. If you like to design your own columns and views, Attio gives you more freedom and is free for two.
+
+### 6. Copper
 
 - **Best for:** Small businesses that run on Google Workspace
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
@@ -229,7 +306,7 @@ Here are Copper's main features:
 
 Copper makes sense if you have Gmail open all day. Two people pay $46 a month on Basic or $118 on Professional. If you prefer the Mail app and a separate CRM window, choose Attio or folk.
 
-### 5. HubSpot
+### 7. HubSpot
 
 - **Best for:** Getting clients from your website
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
@@ -263,7 +340,7 @@ Here are HubSpot's main features:
 
 HubSpot is a very good free option if your website brings in work. If most of your clients come through referrals, folk or Attio will be simpler to use.
 
-### 6. Pipedrive
+### 8. Pipedrive
 
 - **Best for:** Seeing every job on one board
 - **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -298,7 +375,7 @@ Here are Pipedrive's main features:
 
 Choose Pipedrive if you have many quotes open at the same time. If you handle three or four jobs a month, a free CRM such as Attio or Capsule is enough.
 
-### 7. Streak
+### 9. Streak
 
 - **Best for:** People who want their CRM inside Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
@@ -334,7 +411,40 @@ Here are Streak's main features:
 
 Streak suits people who do nearly all their work in Gmail and want pipelines there too. Compare it with Copper, which costs about half as much for two on Basic, and with Attio's free plan before you commit.
 
-### 8. Capsule
+### 10. Contacts Journal CRM
+
+- **Best for:** One person who wants client notes kept private
+- **Pricing:** Free with up to 20 notes and 20 to-dos. Unlimited is a [one-time purchase of $49.99](https://apps.apple.com/us/app/contacts-journal-crm/id916377538) for Mac, or $69.99 with iPhone and iPad
+
+Contacts Journal CRM is a contact app for Mac, iPhone, iPad and Apple Watch. You bring in people from Apple's Contacts app, then add a note after each call or meeting. Before you see a client again, you can read back through everything you discussed.
+
+You don't create an account. Your data stays on your devices and syncs through your own iCloud, so the company can't see it. That can be reassuring if you're a therapist, lawyer or adviser with confidential notes.
+
+Here are Contacts Journal's main features:
+
+- **Logs:** dated notes with photos and files attached
+- **To-dos:** reminders for each person, with repeats
+- **Custom fields:** track a stage, a value, or a renewal date
+- **Map:** see which clients are near you
+- **Email templates:** send a prepared message with the person's name filled in
+- **Smart Groups and task templates:** on Premium, at $7.99 a month or $59.99 a year
+- **Team sharing:** through iCloud, on the Teams plan
+
+**Pros**
+
+- **Pay once for the main plan:** There's no monthly bill unless you want Premium or Teams.
+- **Private by design:** Your notes stay in your own iCloud.
+- **Works offline:** Your whole history is on your Mac.
+
+**Cons**
+
+- **No automatic email history:** It logs the messages you start from the app, but it doesn't read your inbox.
+- **Sharing needs a subscription:** Two people with the one-time plan keep separate notes.
+- **Basic sales tracking:** You can add a stage to a contact, but there's no deal board on its feature list.
+
+Contacts Journal is lovely for a consultant or an agent who works alone and wants something more organized than Apple's Contacts. A partnership that shares clients will find Capsule or Attio easier.
+
+### 11. Capsule
 
 - **Best for:** Small businesses with a short list of clients
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
@@ -404,6 +514,8 @@ Moving is easier than it sounds, because you don't have to type everyone in agai
 
 Attio is the best overall choice. It has a real Mac app, a careful design, and a free plan that covers two people.
 
+Daylite is the one to try if you want everything in a Mac app, including email and projects, and you sometimes work offline. Bigin gives you a Mac app for much less, as long as your Mac runs a recent version of macOS.
+
 If your work comes from people you know, folk is worth the $48 a month. For a business that runs on Gmail, look at Copper first, since it costs about half as much as Streak for two on their first paid plans. If you only need the basics, add Capsule to your Dock.
 
 If your main goal is to find more business clients, [Omniscient can help with that](/).
@@ -417,7 +529,7 @@ You may also like:
 
 ```faq
 Q: Is there a CRM made for Mac?
-A: Attio and folk both have a desktop app you can download for macOS. Most other CRMs run in your browser, and you can add them to your Dock from Safari.
+A: Yes. Daylite is made for Mac, iPhone, and iPad only, and so is Contacts Journal. Attio, folk, and Bigin have Mac apps too. Most other CRMs run in your browser, and you can add them to your Dock from Safari.
 Q: Does Apple have its own CRM?
 A: No. You can manage a handful of clients with Contacts, Notes, and Reminders, but they won't show you your deals or your email history.
 Q: Does HubSpot work on a Mac?

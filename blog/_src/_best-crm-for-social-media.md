@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for Social Media Leads in 2027"
+title: "14 Best CRMs for Social Media Leads in 2027"
 slug: best-crm-for-social-media
 target_keyword: "crm for social media"
-meta_description: "Compare 8 CRMs for social media leads. See which ones catch DMs, comments and ad forms, what a team of three pays, and what to write back when someone asks."
+meta_description: "Compare 14 CRMs for social media leads. See which ones catch DMs, comments and ad forms, what a team of three pays, and what to write back when someone asks."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs for leads from social media, which ones catch DMs, comments, and ad forms, and what a team of three pays."
+updated: 2026-12-31
+summary: "The 14 best CRMs for leads from social media, which ones catch DMs, comments, and ad forms, and what a team of three pays."
 ---
 
-# 8 Best CRMs for Social Media Leads in 2027
+# 14 Best CRMs for Social Media Leads in 2027
 
 If customers find you on Instagram, TikTok or Facebook, many of your leads start as a comment or a message. They're easy to lose, because new ones keep pushing them down the screen. A CRM for social media turns each one into a contact with a name, a conversation and a next step.
 
 Say you run a three-person workshop that sells custom signs. One popular video could bring 14 comments asking the price and nine direct messages (DMs) in a day. You'd want to answer all of them and keep track of who's ready to order.
 
-Below, you'll find the 8 best CRMs for the job, with what each one can and can't catch, its pros and cons, and the cost for a team of three. There are also sample replies for when someone asks your price.
+Below, you'll find the 14 best CRMs for the job, with what each one can and can't catch, its pros and cons, and the cost for a team of three. There are also sample replies for when someone asks your price.
 
 These are the best places to start:
 
@@ -31,9 +31,9 @@ People can reach you in three ways, and many CRMs handle only one or two of them
 kind: cards
 # Three ways social media leads arrive
 > Start with the one you get the most of
-mail | DMs | People expect a quick answer, while they're still looking at your post. | [= Kommo, HighLevel, respond.io]
-person | Comments | The question is public and easy to miss among the others. | [= Kommo, HighLevel]
-doc | Ad forms | You have a name and an email, so there's a little more time to reply. | [= Kommo, Zoho CRM, HubSpot, HighLevel, Omniscient]
+mail | DMs | People expect a quick answer, while they're still looking at your post. | [= Kommo, HighLevel, Bitrix24, respond.io, SleekFlow]
+person | Comments | The question is public and easy to miss among the others. | [= Kommo, HighLevel, Bitrix24, Agorapulse]
+doc | Ad forms | You have a name and an email, so there's a little more time to reply. | [= Kommo, Zoho CRM, HubSpot, HighLevel, Bitrix24, Omniscient]
 ```
 
 If you only run ads with a form, you can skip the chat tools. If most people write to you on Instagram, make sure the CRM can read Instagram messages before you look at anything else.
@@ -46,7 +46,7 @@ If you only run ads with a form, you can skip the chat tools. If most people wri
 - **What happens after the chat:** You'll need a stage, a price and a follow-up date to turn a conversation into an order.
 - **How you're charged:** The price may be per person, one flat fee, or based on how many people you chat with. With the last kind, a popular post can raise your bill.
 
-## 8 best CRMs for social media leads in 2027
+## 14 best CRMs for social media leads in 2027
 
 The table shows what each tool catches, and what three people would pay:
 
@@ -56,15 +56,21 @@ Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/
 HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
 Omniscient | tryomniscient.com | No | Facebook, Instagram | [$177](/pricing/) | Finding business buyers
 HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
+Bitrix24 | bitrix24.com | Both | Facebook | [$49](https://www.bitrix24.com/prices/) | Messages, orders and tasks together
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
+SleekFlow | sleekflow.io | DMs, with automatic comment replies | Facebook, from Pro | [$49](https://sleekflow.io/pricing) | AI answers in chat
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
+Agorapulse | agorapulse.com | Both | Not listed | [$237](https://www.agorapulse.com/pricing/) | Busy comment sections
+Brevo | brevo.com | DMs, with its sales add-on | Not listed | [$111](https://www.brevo.com/pricing/) | Building an email list
 folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
+EngageBay | engagebay.com | Messages and feeds | Not listed | [$41](https://www.engagebay.com/pricing) | Low-cost marketing and sales
+Nimble | nimble.com | Not listed | Not listed | [$90](https://www.nimble.com/pricing/) | Relationships on LinkedIn
 Pipedrive | pipedrive.com | Not listed | Facebook, Instagram | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
-![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $177](/assets/blog/best-crm-for-social-media/three-people.svg)
+![Monthly price for a workshop of three: EngageBay $41, Bitrix24 $49, SleekFlow $49, HubSpot $60, folk $72, Kommo $75, respond.io $79, Nimble $90, HighLevel $97, Brevo $111, Omniscient $177, Agorapulse $237](/assets/blog/best-crm-for-social-media/three-people.svg)
 
-Zoho CRM isn't in the chart. It's free for three people, or $42 a month on Standard.
+Zoho CRM isn't in the chart because it's free for three people, or $42 a month on Standard. Pipedrive is also left out, so check its pricing page for the current figure.
 
 Zapier, which folk uses for ad forms, is a separate tool that passes information between apps. It may be an extra bill.
 
@@ -191,7 +197,7 @@ Here are Omniscient's main features:
 
 - **No social inbox:** You can't read or answer Instagram DMs and comments.
 - **No publishing:** You'll need another tool to plan and schedule posts.
-- **The highest price in the chart above:** Three seats cost $177 a month, and there's no cheaper plan for a small shop.
+- **One of the higher prices in the chart above:** Three seats cost $177 a month, and there's no cheaper plan for a small shop.
 - **Business sales only:** It won't help you sell one-off orders to individual consumers.
 
 Omniscient is a good choice if you want orders from bars, hotels and shops. Three people pay $177 a month. If your customers are individuals who message you, choose Kommo. Some teams could use both, with Kommo for messages and one $59 seat here for larger accounts.
@@ -239,7 +245,43 @@ Here are HighLevel's main features:
 
 HighLevel is worth $97 a month for a local business with a busy phone and a growing team. If all your leads come from Instagram, Kommo covers DMs and comments for less.
 
-### 5. Zoho CRM
+### 5. Bitrix24
+
+- **Best for:** A small team that wants social messages, a CRM and tasks in one account
+- **Pricing:** Free for one or two users. Basic is $49 a month for five users, billed yearly, or $69 billed monthly
+
+Bitrix24 is an online workspace that combines a CRM with team chat, tasks and a website builder. Its Contact Center connects your social accounts to the CRM, so a new Instagram message opens a chat in Bitrix24. If the person isn't in your records yet, it creates a contact for them and saves the conversation there.
+
+Comments work a little differently on each network. When someone comments on your Instagram post, your reply reaches them as a DM. When someone comments on your Facebook page, your reply appears in public under the post. Both start as a chat in Bitrix24, so your team can answer from one screen.
+
+You can also connect lead forms from Facebook ads. You create the form on Facebook, choose it in Bitrix24, and each new entry goes into the CRM.
+
+Here are Bitrix24's main features:
+
+- **Contact Center:** Instagram, Facebook, WhatsApp, Telegram, Viber and live chat
+- **Instagram comments and DMs:** both open as chats and are saved in the CRM
+- **Facebook comments:** connected as a separate channel from your page's messages
+- **Facebook lead ads:** form entries go into the CRM, with the fields matched for you
+- **Leads, deals, and invoices:** follow an order from the first message to payment
+- **Tasks and projects:** give a coworker the next step
+- **Website forms and pages:** build a simple order form for the link in your bio
+- **Mobile app:** answer chats and update deals from your phone
+
+**Pros**
+
+- **Comments and DMs covered:** You can answer both on Instagram and Facebook without opening either app.
+- **One price for five people:** A team of three pays $49 a month, with room for two more.
+- **Production work fits too:** Tasks and projects can follow an order after the customer says yes.
+
+**Cons**
+
+- **No TikTok in its channel guide:** The help center covers Instagram, Facebook, WhatsApp, Viber and Telegram.
+- **Channels depend on your plan:** Each Instagram account needs its own Open Channel, which is Bitrix24's name for a connected inbox, and plans limit how many you can create.
+- **A lot to learn:** The CRM shares its menus with documents, HR and website tools you may not need.
+
+Bitrix24 is a good choice if you'd like one system for messages, orders and the work that follows. Three people pay $49 a month on Basic. If you only want to answer DMs and close sales, Kommo is easier to learn, and it covers TikTok.
+
+### 6. Zoho CRM
 
 - **Best for:** Running ads on a small budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -274,7 +316,44 @@ Here are Zoho CRM's main features:
 
 Zoho CRM offers excellent value if your leads fill in forms. Three people can use it free or pay $42 a month on Standard. Its pages don't say whether LeadChain works with the free CRM plan, so ask before you spend on ads. If your leads arrive by DM, choose Kommo or respond.io.
 
-### 6. respond.io
+### 7. SleekFlow
+
+- **Best for:** Shops that want AI to answer common questions in chat
+- **Pricing:** Essential is $49 a month with three users, and Pro is $109 with 10 users, both billed yearly
+
+SleekFlow is a customer messaging platform with a shared inbox, automations and AI agents. It brings Instagram, Facebook Messenger, WhatsApp, live chat, email and calls together, and keeps a profile for each person who writes to you.
+
+On Pro, an AI agent can answer everyday questions from the information you give it, such as your sizes, opening hours or delivery areas. Those basic answers are unlimited. More advanced jobs, such as making a booking, use credits.
+
+You can set up an automatic DM for people who comment on your Instagram posts. Instagram's rules allow one DM for each comment, and you can't send another until the person replies. A question that's easy to answer, such as "What size do you need?", will help you keep the conversation going.
+
+Here are SleekFlow's main features:
+
+- **Shared inbox:** chats, email and calls together, on every plan
+- **AI writing help:** suggested replies and chat summaries, on every plan
+- **Lifecycle board:** move customers through stages such as "new" and "quoted"
+- **Comment replies:** answer Instagram comments automatically, in public or by DM
+- **AI agents:** from Pro
+- **Flow Builder:** automated steps for sorting and following up, from Pro
+- **Facebook Lead Ads:** from Pro
+- **TikTok forms, HubSpot, and Zoho:** from Premium
+- **Payment links:** take a Stripe payment inside a chat
+
+**Pros**
+
+- **Three users included:** The team in our example can start at $49 a month in total.
+- **Everyday AI answers don't use credits:** You can let the agent handle common questions without watching a balance.
+- **Stored contacts are free:** You pay for people you chat with that month, so an old customer list doesn't raise the bill.
+
+**Cons**
+
+- **Essential isn't available everywhere:** SleekFlow is adding the plan country by country, so ask whether you can buy it.
+- **Ad forms cost more:** Facebook forms start on Pro and TikTok forms start on Premium, at $279 a month.
+- **Extra chats add up:** Pro starts with 500 active contacts a month, and each extra 100 cost $20.
+
+SleekFlow suits a shop that answers the same questions all day and wants help with them. Three people pay $49 a month on Essential or $109 on Pro. If you expect a popular post to bring in thousands of chats, work out the contact charges first and compare them with respond.io, which starts at 1,000.
+
+### 8. respond.io
 
 - **Best for:** Several people answering the same messages
 - **Pricing:** Starter is $79 a month for five users, billed yearly
@@ -310,7 +389,79 @@ Here are respond.io's main features:
 
 respond.io is a good fit for a team with a high volume of chats. Three people pay the same $79 a month as five. If one person answers everything, you can wait until the messages need sharing.
 
-### 7. folk
+### 9. Agorapulse
+
+- **Best for:** Pages with lots of comments, including comments on ads
+- **Pricing:** Standard is $79 per user a month, billed yearly, or $99 billed monthly
+
+Agorapulse is a social media management tool for publishing posts, answering messages and reporting on results. It isn't a full CRM, so you'd use it to catch and answer people, then pass the serious buyers to a sales tool.
+
+Its inbox collects comments, DMs, mentions and reviews from your connected accounts. You work through them like email and mark each one as done. From Professional, you can assign an item to a coworker and answer comments on your paid ads, which are easy to miss because they don't show up on your page like normal posts.
+
+Each person who writes to you has a contact history with your notes. You can create leads and contacts in HubSpot or Salesforce from the inbox, although Agorapulse's release notes limit that connection to the Custom plan. Zapier is the other way to link it with a CRM.
+
+Here are Agorapulse's main features:
+
+- **Social inbox:** comments, DMs and reviews together, on every plan
+- **Publishing calendar:** schedule unlimited posts, on every plan
+- **10 social profiles:** included on Standard, Professional and Advanced
+- **Contact history and notes:** see what someone said to you before
+- **Ad comments:** Facebook, Instagram, TikTok and LinkedIn, from Professional
+- **Assigning messages:** give an item to a teammate, from Professional
+- **Saved replies and labels:** answer common questions faster, from Advanced
+- **Mobile app:** for iPhone and Android
+
+**Pros**
+
+- **Made for busy comment sections:** You can see which comments have been reviewed, so fewer questions are missed.
+- **Post scheduling included:** The same tool plans your content and handles the answers.
+- **Long trial:** You get 30 days without entering a card.
+
+**Cons**
+
+- **No sales pipeline:** You'll need a CRM for quotes, stages and orders.
+- **Priced per person:** Three people pay $237 a month on Standard, more than any other tool in the chart above.
+- **Team features cost more:** Assigning messages and answering ad comments start on Professional, at $119 a user.
+
+Agorapulse makes sense if comments are your main problem and one person looks after them. That person can use Standard for $79 a month while the rest of the team works in a CRM. If you need the sales side as well, choose Kommo or HighLevel.
+
+### 10. Brevo
+
+- **Best for:** Turning followers into email subscribers and repeat customers
+- **Pricing:** Free plan available. Standard starts at $18 a month, and Sales Essentials, which adds social DMs, is $31 per user a month, both billed monthly
+
+Brevo is an email marketing platform with a sales CRM and a shared inbox. Its approach helps with a common problem on social media, which is that you don't own your list of followers. You put a Brevo form behind the link in your bio, collect email addresses, and then write to people whenever you like.
+
+The CRM has a pipeline for tracking orders. Free includes one pipeline and up to 50 open deals, which could be enough to try it out. With Sales Essentials, Instagram DMs and Facebook Messenger chats join the inbox, and you can have as many deals as you need.
+
+Say 40 people ask about signs in one month and only six order. With an email list, you can write to the other 34 a few weeks later.
+
+Here are Brevo's main features:
+
+- **Email campaigns:** up to 300 emails a day on Free
+- **Forms:** collect addresses and send a welcome email automatically
+- **Sales pipeline:** one on Free, unlimited on Sales Essentials
+- **Instagram DMs and Messenger:** in the shared inbox, from Sales Essentials
+- **Sales workflows:** update deals and create follow-ups automatically, from Sales Essentials
+- **Marketing automation and landing pages:** from Standard
+- **WhatsApp chats:** from Sales Advanced
+- **Mobile app:** answer conversations on the go
+
+**Pros**
+
+- **Strong at staying in touch:** Email, forms and automatic follow-ups are the core of the product.
+- **Useful free plan:** You can build a list and track a few orders before paying.
+- **Marketing and sales share contacts:** You can see a customer's orders and emails in one place.
+
+**Cons**
+
+- **Two bills to add up:** Sales Essentials is charged on top of your marketing plan.
+- **Post comments aren't listed:** The inbox features cover Instagram DMs and Messenger chats.
+- **Seats are limited:** Standard allows up to three users, and Professional is a large jump to $499 a month.
+
+Brevo is a good choice if you want to sell to the same people more than once. A team of three pays $111 a month for Standard with three Sales Essentials seats, before extra emails or marketing seats. If you need to answer comments quickly, start with Kommo.
+
+### 11. folk
 
 - **Best for:** Working with creators
 - **Pricing:** Standard is $24 per user a month, billed yearly
@@ -346,7 +497,79 @@ Here are folk's main features:
 
 Choose folk if creators, press or partners are a big part of how you grow. Three people pay $72 a month on Standard or $144 on Premium. For buyers who ask about price in the comments, pair it with a chat tool or choose Kommo.
 
-### 8. Pipedrive
+### 12. EngageBay
+
+- **Best for:** A small business that wants marketing and sales tools at a low price
+- **Pricing:** Free for up to 15 users and 250 contacts. Basic is $13.79 per user a month, billed yearly
+
+EngageBay is an all-in-one marketing, sales and support platform for small businesses. It includes a CRM, email campaigns, landing pages and live chat, along with a set of social media tools called Social Suite.
+
+Social Suite shows feeds from Facebook, Instagram, LinkedIn and X in one place. You can schedule posts, reply to personal messages, and follow keywords so you see when people mention your business or product. When someone looks like a buyer, you can add them to the CRM and assign them to a coworker.
+
+For the sign workshop, the landing page is just as useful. You could send people from your bio to a page with example prices and a short form, and the answers go straight into your contacts.
+
+Here are EngageBay's main features:
+
+- **CRM with deals and tasks:** on every plan, including Free
+- **Social Suite:** feeds, scheduled posts and keyword tracking, from Basic
+- **Landing pages and forms:** collect leads from the link in your bio
+- **Email campaigns and sequences:** follow up with several people at once
+- **Live chat and helpdesk:** on every plan
+- **Lead scoring:** see which contacts are most active, from Basic
+- **Marketing automation:** from Growth
+- **Free migration:** the team moves your data over at no cost
+
+**Pros**
+
+- **Low price for three people:** Basic comes to about $41 a month in total.
+- **Several tools in one bill:** You may not need a separate email tool, chat widget or post scheduler.
+- **Free plan for a whole team:** Up to 15 people can try it together.
+
+**Cons**
+
+- **Small contact limits:** Free stops at 250 contacts and Basic at 500, which one popular post could fill.
+- **A big step to Growth:** The next plan is $59.79 a user, and that's where marketing automation starts.
+- **Facebook Ads tools are still marked "coming soon":** Plan on moving ad form leads across another way.
+
+EngageBay is worth trying if you want basic social tools, email and a CRM for very little money. Three people pay about $41 a month on Basic. If you expect hundreds of new contacts every month, Zoho CRM gives you far more room for a similar price.
+
+### 13. Nimble
+
+- **Best for:** Getting to know the people behind the profiles
+- **Pricing:** $29.90 per user a month, billed yearly, or $35.90 billed monthly
+
+Nimble is a contact-focused CRM that works with Google Workspace and Microsoft 365. It's meant for people who win work through relationships, such as a designer who meets clients on LinkedIn and wants to stay in touch with them.
+
+Its browser extension, Prospector, does most of the social work. You open someone's profile, hover over their name, and Nimble builds a contact with the details it can find. It also matches the contact to their other social profiles, so you can see who you're talking to before you write.
+
+After that, you can set a reminder to get in touch every month or every quarter. This is helpful for architects, event planners and other people who may send you several orders over time.
+
+Here are Nimble's main features:
+
+- **Prospector extension:** save people from LinkedIn, other social sites, Gmail and Outlook
+- **Social profile matching:** connects a contact to their other profiles
+- **Stay-in-touch reminders:** weekly, monthly, or on your own schedule
+- **25,000 contacts:** plus deals, tasks and pipelines
+- **Email sequences:** follow-ups sent from your own address
+- **Group messages:** up to 1,000 personal emails per user a month
+- **Web forms and web chat:** an add-on at $12 a month for the company
+- **Mobile apps:** look someone up before a meeting
+
+**Pros**
+
+- **Less typing:** Contact details are filled in from the profile you're looking at.
+- **One plan to understand:** Sequences, pipelines and the extension are all included.
+- **Good for long relationships:** Reminders help you keep up with people who aren't ready to buy yet.
+
+**Cons**
+
+- **You add people yourself:** The feature list doesn't include an inbox for Instagram DMs or comments.
+- **Forms cost extra:** You'll pay another $12 a month to collect leads on your website.
+- **Lookup credits are limited:** Each user gets 25 a month for finding emails and phone numbers, and 100 more cost $10.
+
+Nimble fits a small team that builds business through LinkedIn and personal contact. Three people pay about $90 a month. If you save creators from Instagram and want a lower price, compare it with folk. If customers message you first, you'll need a chat tool such as Kommo.
+
+### 14. Pipedrive
 
 - **Best for:** Larger orders that take weeks
 - **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -419,7 +642,9 @@ Those three counts tell you what to improve. If many people asked and few got an
 
 ## Which CRM is best for social media?
 
-Kommo is the best choice for DMs and comments. If your leads come from ad forms, start with Zoho CRM, which is free for three people. Teams that share an inbox should look at respond.io, and a local business with a busy phone will get more from HighLevel.
+Kommo is the best choice for DMs and comments. If your leads come from ad forms, start with Zoho CRM, which is free for three people. Teams that share an inbox should look at respond.io or SleekFlow, and a local business with a busy phone will get more from HighLevel.
+
+Bitrix24 is a good middle ground if you want comments, DMs and order tracking for one team price. Choose Agorapulse if comments are the main job, Brevo or EngageBay if you'd like to build an email list, and folk or Nimble if you reach out to people yourself.
 
 If you'd also like to reach businesses that haven't found you yet, [ask Otto to find them](/product/ask-ai/).
 

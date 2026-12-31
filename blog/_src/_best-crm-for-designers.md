@@ -49,7 +49,7 @@ Tool | Domain | Best for | Projects too | Price for 3 people
 Capsule | capsulecrm.com | A small studio that wants clients and projects together | Yes, on Growth | [$54/month](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$177/month](/pricing/)
 Attio | attio.com | Studios that want a clean, flexible design | You build it | [$0](https://attio.com/pricing)
-HoneyBook | honeybook.com | Proposals, contracts and payments in one link | Yes | [$83/month](https://www.honeybook.com/pricing)
+HoneyBook | honeybook.com | Proposals, contracts and payments in one link | Yes | [$109/month](https://www.honeybook.com/pricing)
 folk | folk.app | Work that comes through referrals | No | [$72/month](https://www.folk.app/pricing)
 Bonsai | hellobonsai.com | Studios that bill by the hour | Yes | [$27/month](https://www.hellobonsai.com/pricing)
 monday CRM | monday.com | Video teams and photo shoots | Yes | [$36/month](https://monday.com/crm/pricing)
@@ -196,7 +196,7 @@ Attio is the best free option for a studio of three. If you later need shared em
 ### 4. HoneyBook
 
 - **Best for:** Photographers and designers who want a client to approve, sign and pay in one go
-- **Pricing:** Starter is $30 a month, Essentials is $38 and Premium is $83, all billed yearly. Three people need Premium, unless one of them can work as a collaborator
+- **Pricing:** Starter is $30 a month, Essentials is $49 and Premium is $109, all billed yearly. Three people need Premium, unless one of them can work as a collaborator
 
 HoneyBook is a client management platform for small service businesses, with a pipeline, contracts, invoices and payments. It follows a project from the first enquiry to the last payment. Someone fills in the form on your site, a project opens on your pipeline, and you reply from there.
 
@@ -229,7 +229,7 @@ Here are HoneyBook's main features:
 - **Payment fees apply:** Card payments start at 2.9% plus 25 cents each, and bank transfers cost 1.5%.
 - **It waits for enquiries:** The tools begin when a lead arrives, so you'd still need your own way to reach new clients.
 
-HoneyBook is a strong option for one or two people who sell packages, such as portrait sessions, brand kits or event films. A pair pays $38 a month on Essentials. A studio of three pays $83, and Dubsado includes three people for less if you don't mind more setup.
+HoneyBook is a strong option for one or two people who sell packages, such as portrait sessions, brand kits or event films. A pair pays $49 a month on Essentials. A studio of three pays $109, and Dubsado includes three people for less if you don't mind more setup.
 
 ### 5. folk
 

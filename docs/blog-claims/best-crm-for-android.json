@@ -199,6 +199,78 @@
       "claim": "Five people: 5 x $59 = $295, about twice Salesflare's $145",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "spotio",
+      "claim": "Plans B2B, B2C and Custom with no figures; DASH Core AI on every plan; Engagement Bundle and E-Contracts are add-ons; Google Places; CRM and ERP connections; location-verified visits",
+      "status": "supported",
+      "evidence": "https://spotio.com/plans/ and https://spotio.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "spotio-app",
+      "claim": "Rating 2.4, updated Dec 28, 2026; routes with Google Maps or Waze; Download My Day offline; voice-to-CRM",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.spotio.app (read December 31, 2026)"
+    },
+    {
+      "id": "onepage",
+      "claim": "Professional $9.95 per user a month billed yearly or $15 monthly; Max $29.95 with email sequences; route planner 10, 15 and 20 stops; card scanner 100 a month; automations 15 and 30; unlimited contacts and deals; MCP; 21-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.onepagecrm.com/crm-pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "onepage-app",
+      "claim": "Rating 4.3, updated Dec 21, 2026; voice-to-text for call results and notes; speed dial; WhatsApp",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.onepagecrm (read December 31, 2026)"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 a seat a month billed yearly with 2,500 contacts, Professional $59 with won and lost tracking, workflows, reports and bulk email",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "copper-app",
+      "claim": "Updated Nov 5, 2026; companion to the web app; scans business cards; speak to log notes; logs calls and texts; pipelines for opportunities and projects",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.prosperworks.android (read December 31, 2026)"
+    },
+    {
+      "id": "kommo",
+      "claim": "Base $25 a user a month, Advanced $35, billed for six months; bots and up to 3 AI agents from Advanced, up to 50 on Pro; AI reply suggestions and summaries on Base; lead forms from Meta, TikTok and LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "kommo-app",
+      "claim": "Updated Dec 21, 2026; messengers, emails and calls in one app; scans business cards, imports the address book; live dashboard",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.kommo.mobile (read December 31, 2026)"
+    },
+    {
+      "id": "lacrm",
+      "claim": "$15 per user a month plus tax, one plan; 25GB per user; unlimited pipelines and custom fields; 30-day trial, no card; free phone and email support",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "lacrm-app",
+      "claim": "First version of the Android app, updated Dec 8, 2026; push notifications, caller ID and biometric login coming; no rating shown; 1K+ downloads",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.lessannoyingcrm.lacrm (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Five people: OnePageCRM $49.75, about $50; Copper $115; Kommo $125 a month and $750 for six months; Less Annoying CRM $75",
+      "status": "math",
+      "evidence": "5 x 9.95; 5 x 23; 5 x 25 and 125 x 6; 5 x 15"
+    },
+    {
+      "id": "count",
+      "claim": "14 tools",
+      "status": "math",
+      "evidence": "Numbered headings 1 to 14"
     }
   ]
 }

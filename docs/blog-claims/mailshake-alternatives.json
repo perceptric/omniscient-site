@@ -199,6 +199,42 @@
       "claim": "$96 - $61 = $35; $69 - $61 = $8; Mixmax 3 x $29 = $87 and 3 x $89 = $267; $327 / $69 is more than four times; HubSpot 3 x $90 = $270 to 3 x $100 = $300",
       "status": "math",
       "evidence": "Sums of the prices above"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "the tools table in the post"
+    },
+    {
+      "id": "woodpecker",
+      "claim": "Woodpecker, billed monthly: Email $39 for 5,000 emails, Multichannel $68 with 1 LinkedIn account; unlimited contacts, email verification, team members and email accounts; 3 warm-ups included; integrations and API are an add-on at $20 a month; trial of 14 days or 500 cold emails, no card; Aircall integration",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/ and https://woodpecker.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "woodpecker-math",
+      "claim": "Woodpecker costs the agency $22 less than Mailshake, and $59 with the CRM add-on",
+      "status": "math",
+      "evidence": "$61 - $39 = $22; $39 + $20 = $59"
+    },
+    {
+      "id": "quickmail",
+      "claim": "QuickMail: Starter $49 with 1,000 uploaded contacts and 5,000 emails a month; Growth $99 with 25,000 contacts and 100,000 emails; unlimited senders, LinkedIn accounts and team members; HubSpot, Pipedrive and API from Growth; verification $10 per 1,000; 14-day trial with a card, 100 leads, no automatic charge; company-wide stop",
+      "status": "supported",
+      "evidence": "https://quickmail.com/pricing and https://quickmail.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "klenty",
+      "claim": "Klenty multi-channel: from $100 a month billed annually, 8,000 prospects, 40,000 emails, 1,000 dials, 5 email IDs, 2 US numbers, unlimited users; annual or quarterly billing; power and parallel dialer with coaching $100 a month more; up to 5 prospects at once; email, LinkedIn, calls, SMS, WhatsApp; 14-day trial, no card; mobile app",
+      "status": "supported",
+      "evidence": "https://www.klenty.com/sales-engagement-platform/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "klenty-math",
+      "claim": "1,000 calls a month for three reps is about 16 each per workday; Klenty with the faster dialer is $200",
+      "status": "math",
+      "evidence": "1,000 / 3 / 20 = 16.7 (rounded down to 16); $100 + $100 = $200"
     }
   ]
 }

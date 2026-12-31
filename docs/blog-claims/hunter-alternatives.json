@@ -187,6 +187,60 @@
       "claim": "Two weeks, a test with 50 leads",
       "status": "example",
       "evidence": "A suggested plan"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The list has 14 tools",
+      "status": "math",
+      "evidence": "the tools table in the post"
+    },
+    {
+      "id": "voila-norbert",
+      "claim": "Voila Norbert: Valet $49 a month for up to 1,000 leads, Butler $99 for up to 5,000; unlimited team members, API and credit rollover; 50 free credits; verification $0.003 an email with a $2 minimum; sequences from $19 a user; Zapier for CRMs; failed searches free and bounced credits refunded; Chrome extension and Google Sheets add-on; certainty score and orange dot",
+      "status": "supported",
+      "evidence": "https://www.voilanorbert.com/pricing/ and https://www.voilanorbert.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "voila-norbert-math",
+      "claim": "Checking 1,000 emails costs $3 at Voila Norbert and 500 credits at Hunter",
+      "status": "math",
+      "evidence": "1,000 x $0.003 = $3; 1,000 x 0.5 = 500"
+    },
+    {
+      "id": "prospeo",
+      "claim": "Prospeo: Free 100 credits a month and 28 filters; Starter $49 a user a month, 2,000 credits, 32 filters, CSV enrichment; Growth $99, 5,000 credits, HubSpot, Salesforce and job change tracking; email 1 credit, mobile 10; no rollover; Chrome extension; MCP server",
+      "status": "supported",
+      "evidence": "https://prospeo.io/pricing and https://prospeo.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "prospeo-math",
+      "claim": "Three Prospeo Starter users cost $147 a month; 1,500 emails and 50 mobiles use 2,000 credits",
+      "status": "math",
+      "evidence": "3 x $49 = $147; 1,500 + 50 x 10 = 2,000"
+    },
+    {
+      "id": "dropcontact",
+      "claim": "Dropcontact: Starter €29 for 500 credits, €59 for 1,500, €79 for 4,000 a month; Growth from €35 with carry-over, LinkedIn and company enrichment and job change detection; 50 free credits; no contact database; not found is credited back; CSV, Excel and Google Sheets; mobiles only in the CRM suite at a custom price",
+      "status": "supported",
+      "evidence": "https://www.dropcontact.com/pricing and https://www.dropcontact.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "fullenrich",
+      "claim": "FullEnrich: from $29 a month for 500 credits; 1,000 for $55 or $49 a month billed yearly; 20+ sources; work email 1 credit, mobile 10; pay only when found; landlines free; three email checks must agree; 30+ filters; unlimited users; rollover 3 months monthly, 12 yearly; 500 credits are 50 mobiles",
+      "status": "supported",
+      "evidence": "https://fullenrich.com/pricing and https://fullenrich.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha",
+      "claim": "Lusha: Free 40 credits a month; Starter $49.90 for 400 credits; Pro from $69.90 for 600 credits with 2 users, extra user $49.90 monthly; email 1 credit, phone 5; CRM export 1 credit a contact; 515 million (515M+) contacts; confidence score and last-updated date; sequences on every plan; MCP; 400 / 5 = 80 phone numbers",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "wiza",
+      "claim": "Wiza: Free 20 emails and 5 phones a month; Starter $49 a user a month with 100 emails and 100 phones; Email $83 a month billed $990 a year with unlimited one-by-one emails and 2,500 exports a month; overage $0.35 a phone on monthly; Risky emails free; custom plan for 3+ users; works on LinkedIn profiles through Wiza Anywhere",
+      "status": "supported",
+      "evidence": "https://wiza.co/pricing, https://wiza.co/ and https://wiza.co/product/wiza-anywhere (read December 31, 2026)"
     }
   ]
 }

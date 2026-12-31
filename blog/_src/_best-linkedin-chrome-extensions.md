@@ -1,21 +1,21 @@
 ---
-title: "8 Best LinkedIn Chrome Extensions in 2027"
+title: "14 Best LinkedIn Chrome Extensions in 2027"
 slug: best-linkedin-chrome-extensions
 target_keyword: "linkedin chrome extension"
-meta_description: "Compare 8 LinkedIn Chrome extensions that save people to your CRM. See what LinkedIn allows, what each one keeps, and which kinds can cost your account."
+meta_description: "Compare 14 LinkedIn Chrome extensions that save people to your CRM. See prices, what each one keeps, what LinkedIn allows, and which kinds carry more risk."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best LinkedIn Chrome extensions for saving people to a CRM, with prices, pros and cons, and what LinkedIn's rules say."
+updated: 2026-12-31
+summary: "The 14 best LinkedIn Chrome extensions for saving people to a CRM, with prices, pros and cons, and what LinkedIn's rules say."
 ---
 
-# 8 Best LinkedIn Chrome Extensions in 2027
+# 14 Best LinkedIn Chrome Extensions in 2027
 
 Copying a LinkedIn profile into a CRM by hand takes about two minutes. You type the name, the job title and the company, then add where you found them. With thirty people to save, that's an hour of work, and details are easily missed.
 
 A LinkedIn extension reduces that to a click. It adds a button or a side panel to the page, saves the person to your CRM, and may show whether your team already knows them.
 
-This guide compares 8 extensions, each of which works with a CRM. You'll see what each one saves, what the CRM costs and who it suits. Before the reviews, there's a short section on LinkedIn's rules, because choosing the wrong type of tool can put your account at risk.
+This guide compares 14 extensions. Eight belong to a CRM of their own, and six are add-ons that send people to the CRM you already have. You'll see what each one saves, what it costs and who it suits. Before the reviews, there's a short section on LinkedIn's rules, because choosing the wrong type of tool can put your account at risk.
 
 ## Does LinkedIn allow Chrome extensions?
 
@@ -36,9 +36,9 @@ Saves one person when you click | [~ Your decision] | Go slowly, and read the ru
 Shows what your CRM knows | [~ Your decision] | It adds a panel to the page
 ```
 
-This list leaves out tools whose main purpose is sending automated messages. One CRM below, Omniscient, can send LinkedIn messages through a workflow that's separate from its extension, and its review explains how that works. Your account may hold years of connections, so weigh that against the time any automation would save.
+This list leaves out tools whose main purpose is sending automated messages. A few of the add-ons can also copy whole lists of people, and their reviews say so. One CRM below, Omniscient, can send LinkedIn messages through a workflow that's separate from its extension, and its review explains how that works. Your account may hold years of connections, so weigh that against the time any automation would save.
 
-## The 8 best LinkedIn extensions
+## The 14 best LinkedIn extensions
 
 ### 1. Omniscient
 
@@ -140,7 +140,85 @@ Here are folk's main features:
 
 folk is an excellent choice for networking, partnerships and hiring. For a sales team that tracks deals, the price to compare is $48, and Salesflare includes deals from $29.
 
-### 3. Dex
+### 3. Hublead
+
+- **Best for:** Teams that already run on HubSpot, Salesforce, Attio or Pipedrive
+- **Pricing:** [From $32 per seat a month](https://www.hublead.io/pricing), billed yearly. A free version shows CRM records on profiles
+
+Hublead is a Chrome extension that connects LinkedIn to four CRMs: HubSpot, Salesforce, Attio and Pipedrive. You open a profile, press a button, and it creates the contact and the company in your CRM. If the person is already there, you link the profile to the existing record.
+
+Its other job is keeping a history of your LinkedIn conversations. On Professional, you send a conversation to the CRM with a click. Business logs it when you open the thread, and Scale logs it live. Your manager or a colleague can then read what was said without asking for a screenshot.
+
+Here are Hublead's main features:
+
+- **Contact and company creation:** from a LinkedIn profile, on every paid plan
+- **Message logging:** by click on Professional, on opening from Business, and live on Scale
+- **Email credits:** 50 a month for each seat on Professional, 500 on Business and 2,000 on Scale
+- **Notes, tasks and sequences:** created from the profile, from Business
+- **Deals and leads:** created and updated from LinkedIn, on Scale
+- **Job change alerts:** also on Scale
+
+**Pros**
+
+- **LinkedIn messages reach the CRM:** Every paid plan saves conversations to the contact, which a plain capture button doesn't do.
+- **You send your own messages:** Hublead says it won't send LinkedIn messages by itself, so you stay in control of that part.
+- **Free to look:** The Starter version shows whether someone is in your CRM, with no limit on users.
+
+**Cons**
+
+- **Deals need the top plan:** Creating a deal from a profile is only on Scale, at $112 a seat.
+- **Phone numbers use credits fast:** One costs 8 credits, so Professional's 50 cover six.
+- **Only four CRMs:** Zoho, Copper and Close users need a different tool.
+
+**Pricing (per seat, billed yearly):**
+
+- Starter: free, for viewing CRM records only
+- Professional: $32/month
+- Business: $64/month
+- Scale: $112/month
+
+Hublead is a sensible add-on when your team is happy with its CRM and does much of its selling in LinkedIn messages. If you don't have a CRM yet, folk or Salesflare gives you both parts for less.
+
+### 4. Surfe
+
+- **Best for:** Finding an email and mobile number, then sending both to your CRM
+- **Pricing:** [From $39 per user a month](https://www.surfe.com/pricing/), billed yearly. There's a free plan
+
+Surfe is a contact finder with a web app and a Chrome extension that works alongside your CRM. Its panel opens beside a LinkedIn or Sales Navigator profile and tells you straight away whether the person is in HubSpot, Salesforce, Pipedrive or Copper.
+
+If you need contact details, Surfe asks more than 20 data providers in turn until one has an answer. This is called waterfall enrichment, and it helps because no single database covers everyone. You can then add the person, open a deal and set a follow-up task from the same panel.
+
+Here are Surfe's main features:
+
+- **Email and mobile search:** 150 emails and 50 mobile numbers a month on Essential
+- **One-click CRM sync:** full use from Essential, and one contact a day on Free
+- **Deals, tasks and notes:** added to the CRM from the profile
+- **Similar people:** suggests others at the same company
+- **Buying signals:** job changes, hiring and funding news, from Essential
+- **Shared credits:** one balance for the whole team
+
+**Pros**
+
+- **You pay for results:** A search that finds nothing isn't charged.
+- **Duplicates are checked first:** Surfe looks in your CRM before it adds a person.
+- **Sales Navigator is optional:** The panel works on ordinary LinkedIn profiles too.
+
+**Cons**
+
+- **The free plan is for testing:** One synced contact a day won't support regular prospecting.
+- **Mobile numbers run out first:** Even Pro includes 100 a month, against 1,000 emails.
+- **It isn't a CRM:** You pay for Surfe on top of the system that holds your deals.
+
+**Pricing (per user, billed yearly):**
+
+- Free: 20 emails and 5 mobile numbers a month
+- Essential: $39/month
+- Pro: $79/month
+- Enterprise: custom pricing
+
+Surfe is a strong choice for reps who find people on LinkedIn and contact them by email or phone. Teams that only want to save profiles would be paying for data they don't use, so LinkMatch is the cheaper route.
+
+### 5. Dex
 
 - **Best for:** Staying in touch with a personal network
 - **Pricing:** [From $12 a month](https://getdex.com/pricing), billed yearly
@@ -178,7 +256,7 @@ Here are Dex's main features:
 
 Dex suits founders, consultants and anyone who depends on personal contacts. If you need to track sales, any other CRM on this list will fit better.
 
-### 4. Nimble (Prospector)
+### 6. Nimble (Prospector)
 
 - **Best for:** Outlook users who find contacts across many websites
 - **Pricing:** [$29.90 per user a month](https://www.nimble.com/pricing/), billed yearly, with one plan for everyone
@@ -215,7 +293,7 @@ Here are Nimble's main features:
 
 Nimble is a practical choice for a Microsoft 365 team that also gathers contacts from events and websites. Google Workspace teams may prefer Copper, which is built more closely around Gmail.
 
-### 5. Salesflare
+### 7. Salesflare
 
 - **Best for:** Small B2B sales teams that want little data entry
 - **Pricing:** [From $29 per user a month](https://salesflare.com/pricing), billed yearly
@@ -253,7 +331,44 @@ Here are Salesflare's main features:
 
 Salesflare is one of the best matches here for a small team that sells to businesses. If you save many new people every week, include extra lead credits in your budget.
 
-### 6. Copper
+### 8. LinkMatch
+
+- **Best for:** Low-cost capture into CRMs that other add-ons leave out
+- **Pricing:** [From €15.99 per user a month](https://linkmatch.com/), billed yearly. The site shows its prices in euros
+
+LinkMatch is a Chrome extension that copies LinkedIn profiles into the CRM or recruiting system you already use. Its list is long: HubSpot, Salesforce, Pipedrive, Zoho CRM, Bigin, Copper, Close and Insightly, plus four recruiting systems and a plain spreadsheet export.
+
+It marks each profile you visit as known or new. New people are added in one click, and you choose which CRM field each detail goes into. You can also open an existing record and edit it without leaving LinkedIn.
+
+Here are LinkMatch's main features:
+
+- **Known or new check:** on every profile you open
+- **One-click saving:** with your own field settings
+- **Record editing:** including notes and custom fields
+- **Email lookups:** 300 on Standard and 1,100 on Professional
+- **Message templates:** reusable, with details filled in for each person
+- **Sales Navigator and Recruiter:** on Professional
+
+**Pros**
+
+- **Broad CRM support:** Zoho, Bigin and Insightly users have few other options here.
+- **Useful for recruiters too:** It connects to Greenhouse, Zoho Recruit, CATS and PCRecruiter.
+- **A full trial:** You get 14 days without entering a card.
+
+**Cons**
+
+- **Features differ by CRM:** Check your own system's plan list before you buy, because deal creation and message sync aren't the same for all of them.
+- **Sales Navigator costs more:** It needs Professional, at €28.99.
+- **Bulk saving carries risk:** Professional can export many profiles at once, which is the kind of copying LinkedIn's rules describe.
+
+**Pricing (per user, billed yearly):**
+
+- Standard: €15.99/month
+- Professional: €28.99/month
+
+LinkMatch is good value for a small team whose CRM has no LinkedIn button of its own. If you rely on phone numbers, choose Surfe or Kaspr, since LinkMatch's lookups are for emails.
+
+### 9. Copper
 
 - **Best for:** Google Workspace teams
 - **Pricing:** [From $23 per seat a month](https://www.copper.com/pricing), billed yearly. Deal tracking starts on Professional, at $59
@@ -291,7 +406,122 @@ Here are Copper's main features:
 
 Copper makes sense if your company already runs on Google Workspace. Budget for Professional if you plan to track deals, or compare Salesflare, which includes them at $29.
 
-### 7. Close
+### 10. Kaspr
+
+- **Best for:** Calling prospects in Europe
+- **Pricing:** [From $49 per user a month](https://www.kaspr.io/pricing), billed yearly. There's a free plan
+
+Kaspr is a contact data tool that shows phone numbers and email addresses while you're on LinkedIn. It has been part of Cognism, a larger data company, since 2022. A small widget appears on each profile, and you spend a credit to see the person's details.
+
+From there, you can send the lead to HubSpot, Salesforce, Pipedrive or Zoho, or keep it in Kaspr's own dashboard with notes and tags. The company describes European data as its main strength.
+
+Here are Kaspr's main features:
+
+- **LinkedIn widget:** phone numbers, emails and company details on a profile
+- **Phone credits:** 5 a month on Free, 100 on Starter and 200 on Business
+- **Work emails:** unlimited on paid plans, under a fair use limit
+- **CRM connections:** HubSpot, Salesforce, Pipedrive and Zoho, on every plan
+- **Sales Navigator:** from Starter
+- **Lead lists:** with notes, tags and tasks
+
+**Pros**
+
+- **Phone numbers at a modest price:** Starter includes 100 a month, twice as many as Surfe's Essential plan.
+- **Connections aren't held back:** Even the free plan sends leads to a CRM.
+- **Credits roll over:** Unused ones carry into the next month on paid plans.
+
+**Cons**
+
+- **A past fine over LinkedIn data:** In December 2024, France's data regulator [fined Kaspr €240,000](https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en), partly for collecting details from people who had limited who could see them.
+- **Bulk tools are risky:** Kaspr can pull contacts from a whole LinkedIn search, group or event. Use it one profile at a time if you want to be careful.
+- **Recruiter Lite needs Business:** That's $79 a user.
+
+**Pricing (per user, billed yearly):**
+
+- Free: 5 phone numbers and 15 work emails a month
+- Starter: $49/month
+- Business: $79/month
+
+Kaspr fits a team that calls European buyers and already has a CRM. If you work under strict privacy rules, ask your legal contact to review it first.
+
+### 11. LeadIQ
+
+- **Best for:** Teams of up to five that share a small number of lookups
+- **Pricing:** [From $15 a month](https://leadiq.com/pricing), billed yearly, for up to 5 users. There's a free plan for one person
+
+LeadIQ is a prospecting tool that finds a person's contact details and sends them to your CRM. On a LinkedIn profile, its extension shows an email and phone number, whether the person is already in your CRM, and who on your team owns the record.
+
+It also shows facts about the company, such as its size, industry, recent news and funding. An AI writer can draft a first message from that information, which you should read and edit before it goes out.
+
+Here are LeadIQ's main features:
+
+- **Contact capture:** to Salesforce or HubSpot, and to Outreach, Salesloft and Gong
+- **CRM status:** shows an existing record and its owner
+- **Company details:** size, industry, news and funding beside the profile
+- **Job change tracking:** tells you when a past customer moves
+- **AI message writer:** drafts emails for you to edit
+- **Shared credits:** one pool for everyone on the account
+
+**Pros**
+
+- **A low bill for a small team:** One Pro subscription covers up to five people.
+- **Ownership is visible:** You can see that a colleague has the account before you write.
+- **Easy to start:** The free plan includes the extension and 50 credits.
+
+**Cons**
+
+- **Credits go quickly on phones:** A number costs 10 credits, so 200 credits cover 20 numbers.
+- **Fewer CRMs:** Salesforce and HubSpot are the main ones, so Copper or Pipedrive users should choose Surfe.
+- **Duplicate detection costs more:** The Salesforce version of it is on the Enterprise plan.
+
+**Pricing (billed yearly):**
+
+- Free: 50 credits for one user
+- Pro: from $15/month for 200 credits a month, with up to 5 users
+- Enterprise: custom pricing
+
+LeadIQ makes sense when several people each need a few emails a month. A team that prospects all day will want a bigger credit package, so compare the full cost with Surfe's plan per person.
+
+### 12. Apollo
+
+- **Best for:** Reps who want a contact database and an email tool behind the button
+- **Pricing:** [From $49 per seat a month](https://www.apollo.io/pricing), billed yearly. The extension also works on the free plan
+
+Apollo is a sales platform that joins a database of 240 million contacts with email campaigns and calling. Its extension brings that database to the pages you visit. You find someone's email or phone number, then add the person to a list or to a sequence, which is a set of planned follow-ups.
+
+It also runs inside Gmail, Google Calendar, Salesforce and HubSpot. If you keep your deals in one of those two CRMs, you can push a contact across after you find them.
+
+Here are Apollo's main features:
+
+- **Extension on every plan:** including the free one
+- **Contact search:** emails for 1 credit and phone numbers for 8
+- **Sequences:** add a person to planned emails from the page you're on
+- **Gmail tools:** open tracking, templates and meeting links
+- **Salesforce and HubSpot connections:** with Apollo's profile beside the CRM record
+- **Deal pipeline:** for teams that don't have a separate CRM
+
+**Pros**
+
+- **Research and outreach together:** You don't need a second product to email the people you save.
+- **A free plan with no end date:** You get 75 credits a month to try it properly.
+- **Works beyond LinkedIn:** The same panel appears on company websites and in your inbox.
+
+**Cons**
+
+- **Some LinkedIn features go too far:** Its store page mentions automated prospecting and saving search results in bulk. Both are what LinkedIn restricts, so leave them alone.
+- **Credits expire:** Anything unused is lost at the end of each billing cycle.
+- **One plan for all:** If one rep needs Professional, every seat has to move to it.
+
+**Pricing (per seat, billed yearly):**
+
+- Free: 75 credits a month
+- Basic: $49/month
+- Professional: $79/month
+- Custom: priced by sales
+
+Choose Apollo if you'd like one place to find people and email them. If you only want a tidy record of the people you meet on LinkedIn, it's more tool than you need, and folk is easier to live with.
+
+### 13. Close
 
 - **Best for:** Sales teams that call the people they find
 - **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Calls are billed on top
@@ -330,7 +560,7 @@ Here are Close's main features:
 
 Choose Close for its calling, and treat LinkedIn capture as a helpful extra. If LinkedIn is your main source of leads, folk or Salesflare handles it more directly.
 
-### 8. Nutshell
+### 14. Nutshell
 
 - **Best for:** Small teams on a tight budget
 - **Pricing:** [From $13 per user a month](https://www.nutshell.com/pricing), billed yearly
@@ -350,7 +580,7 @@ Here are Nutshell's main features:
 
 **Pros**
 
-- **The lowest team price here:** $13 a user includes the CRM and the extension.
+- **The lowest team price among the CRMs:** $13 a user includes the CRM and the extension.
 - **Details stay current:** You're less likely to write to someone about a job they've left.
 - **Helpful support:** Live support and data migration are free.
 
@@ -370,21 +600,27 @@ Here are Nutshell's main features:
 
 Nutshell is a good value first CRM. If you save lots of new people, you'll reach the 100-lead limit soon, so plan for Growth.
 
-## The 8 extensions compared
+## The 14 extensions compared
 
 ```tools
 Tool | Domain | How it works | Starts at | Best for
 Omniscient | tryomniscient.com | When you click | $59 | Teams that share contacts
 folk (folkX) | folk.app | When you click | $24 | Groups of contacts
+Hublead | hublead.io | When you click | $32 | Logging LinkedIn messages
+Surfe | surfe.com | When you click | $39, or free | Emails and mobile numbers
 Dex | getdex.com | In the background | $12 | Personal networks
 Nimble (Prospector) | nimble.com | When you click | $29.90 | Outlook users
 Salesflare | salesflare.com | When you click | $29 | Small sales teams
+LinkMatch | linkmatch.com | When you click | €15.99 | Zoho, Close and other CRMs
 Copper | copper.com | When you click | $23 | Google Workspace
+Kaspr | kaspr.io | When you click | $49, or free | Calling in Europe
+LeadIQ | leadiq.com | When you click | $15 for up to 5 users, or free | Small teams sharing credits
+Apollo | apollo.io | When you click | $49, or free | Finding and emailing people
 Close | close.com | When you click, via a partner | $9 for one, $35 for teams | Teams that call
 Nutshell | nutshell.com | When you click | $13 | Small budgets
 ```
 
-What you're paying for is mainly the CRM behind the extension. Close is shown at its team price, because its $9 plan covers one person only:
+With the eight CRMs, you're paying mainly for the system behind the extension. This chart compares only those eight, because an add-on's price comes on top of the CRM you already pay for. Close is shown at its team price, because its $9 plan covers one person only:
 
 ![Starting price per person: Dex $12, Nutshell $13, Copper $23, folk $24, Salesflare $29, Nimble $29.90, Close $35, Omniscient $59](/assets/blog/best-linkedin-chrome-extensions/start.svg)
 
@@ -423,6 +659,8 @@ If LinkedIn warns you about automation, stop what you're doing, remove your exte
 
 Choose folk to organize a wide network, and Dex to keep up with people you already know. Salesflare is a strong pick for small sales teams. Copper suits Google Workspace, Nimble suits Outlook, and Nutshell keeps costs low.
 
+If you're keeping your current CRM, choose an add-on instead. Hublead is the one to try for logging LinkedIn messages, and LinkMatch supports the most CRMs. For contact details, Surfe searches many sources at once, Kaspr focuses on Europe, LeadIQ shares one bill among five people, and Apollo adds email campaigns.
+
 If several colleagues often write to the same person, look at [Omniscient's extension](/product/chrome-extension/), which shows past contact before you send anything.
 
 Try one tool for a week and save five people a day. By Friday, you'll have 25 good contacts with notes, which is a solid start for the conversations that follow.
@@ -434,7 +672,7 @@ Q: Are LinkedIn Chrome extensions allowed?
 A: LinkedIn doesn't permit unauthorized software that copies data, changes the site or automates activity, and it names browser extensions. Avoid anything automatic, and read LinkedIn's help page before you use one.
 
 Q: What is the best LinkedIn extension for a CRM?
-A: Often the one that comes with your CRM. folkX is good for organizing groups of people, Salesflare for small sales teams, and Omniscient for teams that share contacts.
+A: Often the one that comes with your CRM. folkX is good for organizing groups of people, Salesflare for small sales teams, and Omniscient for teams that share contacts. If your CRM doesn't have one, Hublead, Surfe and LinkMatch connect LinkedIn to several popular systems.
 
 Q: Can LinkedIn see which extensions you use?
 A: It can notice unusual activity, and it says it takes action against tools that break its rules. Keep to a normal pace, and don't let a tool click for you.

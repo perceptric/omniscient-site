@@ -1,7 +1,74 @@
-[{"file":"three-people.svg","svgTitle":"What three people pay for a CRM next to Klaviyo","desc":"Monthly price for three people: Attio Free $0, Zoho CRM Free $0, Nutshell Foundation $39, Capsule Starter $54, HubSpot Starter $60, Omniscient $177. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"The CRM, without Klaviyo","rows":[
-{"label":"Attio","logo":"attio.com","value":0,"display":"$0"},
-{"label":"Zoho CRM","logo":"zoho.com","value":0,"display":"$0"},
-{"label":"Nutshell","logo":"nutshell.com","value":39,"display":"$39"},
-{"label":"Capsule","logo":"capsulecrm.com","value":54,"display":"$54"},
-{"label":"HubSpot","logo":"hubspot.com","value":60,"display":"$60"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":177,"display":"$177","hero":true}],"foot":"Klaviyo is extra and priced by list size."}]
+[
+ {
+  "file": "three-people.svg",
+  "svgTitle": "What three people pay for a CRM next to Klaviyo",
+  "desc": "Monthly price for three people: Attio Free $0, Zoho CRM Free $0, monday CRM Basic $36, Nutshell Foundation $39, Capsule Starter $54, HubSpot Starter $60, Close Essentials $105 plus calls, Omniscient $177, Streak Pro+ $207, Salesforce Pro Suite with API access $375. From the vendors' pricing pages, December 2026.",
+  "type": "bars",
+  "label": "Three people, a month",
+  "title": "The CRM, without Klaviyo",
+  "rows": [
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Zoho CRM",
+    "logo": "zoho.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 36,
+    "display": "$36"
+   },
+   {
+    "label": "Nutshell",
+    "logo": "nutshell.com",
+    "value": 39,
+    "display": "$39"
+   },
+   {
+    "label": "Capsule",
+    "logo": "capsulecrm.com",
+    "value": 54,
+    "display": "$54"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 60,
+    "display": "$60"
+   },
+   {
+    "label": "Close",
+    "logo": "close.com",
+    "value": 105,
+    "display": "$105"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 177,
+    "display": "$177",
+    "hero": true
+   },
+   {
+    "label": "Streak",
+    "logo": "streak.com",
+    "value": 207,
+    "display": "$207"
+   },
+   {
+    "label": "Salesforce",
+    "logo": "salesforce.com",
+    "value": 375,
+    "display": "$375"
+   }
+  ],
+  "foot": "Klaviyo is extra and priced by list size."
+ }
+]

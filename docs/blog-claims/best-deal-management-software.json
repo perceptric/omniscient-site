@@ -103,6 +103,24 @@
       "claim": "Seven weeks from January 8 to February 26, two of them for legal",
       "status": "math",
       "evidence": "49 days = 7 weeks; February 5 to February 19 = 14 days"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive: 14-day free trial, no card; visual pipelines and unlimited contacts on every plan; rotting deals; Nova AI briefings and summaries on every plan; email sync (one account a user) and forecast view from Growth; automations 50 per company on Growth and 150 on Premium; scheduler. GetAccept lists a Pipedrive connection. No price quoted, because the pricing page cannot be read",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/ (read December 31, 2026); https://support.pipedrive.com/en/article/new-pipedrive-plans (docs/blog-features.md)"
+    },
+    {
+      "id": "monday",
+      "claim": "monday CRM billed yearly: Basic $12 a seat a month, Standard $17, Pro $28, minimum three seats; 1,000, 10,000 and 100,000 active contacts and deals; quotes and invoices 20, 50 and 250 a month; automations 250 on Standard and 25,000 on Pro; two-way email from Standard; unlimited pipelines, free viewers, 24/7 support",
+      "status": "supported",
+      "evidence": "https://monday.com/crm/pricing (read December 31, 2026) and docs/blog-features.md (mondaycrm.ai/pricing)"
+    },
+    {
+      "id": "monday-five",
+      "claim": "Five Standard seats: 5 x $17 = $85 a month; 11 tools reviewed, nine for sales",
+      "status": "math",
+      "evidence": "sums from the pricing page and a count of the list"
     }
   ]
 }
