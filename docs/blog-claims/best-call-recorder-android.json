@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Google Play pages of Cube ACR, TapeACall, callX, Easy Voice Recorder and Otter, Google's Phone help page, and the pricing pages of Quo, Dialpad, Otter and Omniscient, read December 27 to 30, 2026",
+  "evidence_scope": "Google Play pages of Cube ACR, TapeACall, callX, Easy Voice Recorder and Otter, Google's Phone help page, and the pricing pages of Quo, Dialpad, Otter and Omniscient, read December 27 to 30, 2026; ACR Phone, Call Recorder and ASR on Google Play, Google Voice help, RingCentral and Zoom Phone pricing, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -79,6 +79,48 @@
       "claim": "3 x $23 = $69",
       "status": "math",
       "evidence": "Quo Business for three users"
+    },
+    {
+      "id": "acr-phone",
+      "claim": "ACR Phone by NLL Apps, free with ads and in-app purchases, must be default phone app, recording on supported devices, cloud uploads, call notes, block list, dual SIM, SIP; Android 10+ needs ACR Phone Helper from acr.app, which is not on Google Play; Shizuku and developer options; two-way recording including headphones; reactivation after reboot",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.nll.cb and https://acr.app/, read December 31, 2026"
+    },
+    {
+      "id": "google-voice",
+      "claim": "Personal account free in the US; incoming calls recorded by pressing 4; announcement at start and end; recordings in Calls tab; work plans Starter $10, Standard $20, Premier $30 with automatic recording",
+      "status": "supported",
+      "evidence": "https://support.google.com/voice/answer/115083 and https://workspace.google.com/products/voice/, read December 31, 2026"
+    },
+    {
+      "id": "clevermobile",
+      "claim": "Call Recorder by CleverMobile: no recording on Android 10 and newer, records on Android 9 and older; imports recordings from the phone app; notes, lock, passcode; sharing and no ads in Premium, monthly or yearly; 3.3 rating",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=polis.app.callrecorder, read December 31, 2026"
+    },
+    {
+      "id": "ringcentral",
+      "claim": "Core $20 billed yearly or $30 monthly, on-demand recording, 25 texts; Advanced $25 with automatic recording and CRM integrations; 14-day trial; unlimited US and Canada calls; desk phone rental",
+      "status": "supported",
+      "evidence": "https://www.ringcentral.com/pricing/business-phone, read December 31, 2026"
+    },
+    {
+      "id": "zoom-phone",
+      "claim": "US & CA Unlimited $16 per user a month billed annually; call recording; post-call summaries and task extraction; SMS and MMS; domestic number; 40-minute meetings; metered international calls; integrations",
+      "status": "supported",
+      "evidence": "https://zoom.us/pricing/zoom-phone, read December 31, 2026"
+    },
+    {
+      "id": "asr",
+      "claim": "ASR Voice Recorder by NLL Apps: free with ads, Pro cloud uploads, MP3, WAV, OGG, FLAC, M4A, AMR, profiles, skip silence, labels, notes, 4.6 rating",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.nll.asr, read December 31, 2026"
+    },
+    {
+      "id": "new-sums",
+      "claim": "$25 RingCentral Advanced less $23 Quo Business = $2; $23 less $16 Zoom Phone = $7; 8 earlier reviews + 6 new = 14",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

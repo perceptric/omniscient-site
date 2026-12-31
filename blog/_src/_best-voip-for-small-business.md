@@ -1,21 +1,21 @@
 ---
-title: "8 Best VoIP Phone Systems for Small Business (2027)"
+title: "11 Best VoIP Phone Systems for Small Business (2027)"
 slug: best-voip-for-small-business
 target_keyword: "voip small business"
-meta_description: "Compare 8 VoIP phone systems for small businesses with real prices for four people. Pick a number, share it with the team and stop giving out your mobile."
+meta_description: "Compare 11 VoIP phone systems for small businesses with real prices for four people. Pick a number, share it with the team and stop giving out your mobile."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best VoIP phone systems for a small business, with prices for a team of four, main features, and pros and cons."
+updated: 2026-12-31
+summary: "The 11 best VoIP phone systems for a small business, with prices for a team of four, main features, and pros and cons."
 ---
 
-# 8 Best VoIP Phone Systems for Small Business (2027)
+# 11 Best VoIP Phone Systems for Small Business (2027)
 
 Many small businesses start out by printing an owner's mobile number on the first invoice. It works until customers call in the evening, or until a second person needs to answer and has no way to see what was said.
 
 A VoIP system fixes both problems. VoIP means phone calls over the internet. Your business gets its own number, it rings on the phones and computers you choose, and it can send callers to a message when you're closed.
 
-This guide compares 8 systems for a business with four people. For each, you'll find the main features, what four people pay, and who it suits. After the reviews, we'll cover how to move your current number safely and what callers should hear when nobody can answer.
+This guide compares 11 systems for a business with four people. For each, you'll find the main features, what four people pay, and who it suits. After the reviews, we'll cover how to move your current number safely and what callers should hear when nobody can answer.
 
 ## Which type of phone system do you need?
 
@@ -27,11 +27,12 @@ kind: rows
 Customers call and text one number that the team shares | [+ Quo] | Calls and texts in one shared inbox
 Your business runs on Google Workspace | [+ Google Voice] | From $10, in the same account
 You need desk phones and fax | [+ RingCentral] | A full office phone system
+The whole team should share one flat price | [+ Grasshopper] | Unlimited users on Solo Plus
 Your team calls or texts customers all day | [+ JustCall] | Kixie and Close are worth a look too
 You want notes from every call | [+ Dialpad] | It transcribes while you talk
 ```
 
-## The 8 best VoIP systems for a small business
+## The 11 best VoIP systems for a small business
 
 ### 1. Quo
 
@@ -94,7 +95,7 @@ Here are Google Voice's main features:
 
 **Pros**
 
-- **The lowest published price here:** $10 a person is hard to beat if you already pay for Workspace.
+- **A low price per person:** $10 is hard to beat if you already pay for Workspace.
 - **Nothing new to manage:** Users and billing sit in your existing Google admin.
 - **Respects your hours:** Calls stop at closing time without anyone changing a setting.
 
@@ -195,7 +196,93 @@ Dialpad costs the same as Quo's Starter plan, so the decision comes down to what
 
 **Four people pay:** $60 a month on Connect Standard
 
-### 5. Aircall
+### 5. Grasshopper
+
+- **Best for:** A small business that wants one shared number at one flat price
+- **Pricing:** [From $14 a month](https://grasshopper.com/pricing) for one person. Solo Plus is $25 a month for unlimited users, both billed yearly
+
+Grasshopper is a virtual phone system that adds a business number to the phones you already have. Calls, texts and voicemails for each customer appear in one thread, and your whole team can see them.
+
+The price doesn't grow with your team. Solo Plus includes one number and three extensions, which are short codes such as "press 2 for bookings". You could add a Saturday helper without paying for another seat.
+
+Local, toll-free and vanity numbers are all available. You can also set an automatic text for callers you miss, so they know you'll get back to them.
+
+Here are Grasshopper's main features:
+
+- **Shared inbox:** calls, texts and voicemails together
+- **Unlimited users:** from Solo Plus
+- **Extensions:** one on True Solo, three on Solo Plus and unlimited on Small Business
+- **Call forwarding:** send calls to any number you choose
+- **Instant Response:** an automatic text after a missed call
+- **Phone and computer apps:** iPhone, Android and desktop
+
+**Pros**
+
+- **The lowest cost for four people in this guide:** The whole team shares a $25 plan.
+- **Easy to set up:** You download the app and choose a number.
+- **Support at any hour:** Agents are available 24/7 on every plan.
+
+**Cons**
+
+- **One number on Solo Plus:** Extra numbers are $9 a month each, or you can move to Small Business and get four.
+- **Texting needs registration:** There's a $19.50 fee, plus $1.50 a month.
+- **Few tools for busy teams:** Look elsewhere if you need a dialer or detailed coaching.
+
+**Pricing (billed yearly):**
+
+- True Solo: $14/month for one user
+- Solo Plus: $25/month for unlimited users
+- Small Business: $55/month, with four numbers
+- 7-day trial
+
+Grasshopper is a great fit for trades, salons and family businesses that need a professional number and simple call handling. If you want recordings, summaries and CRM connections, compare Quo's Business plan.
+
+**Four people pay:** $25 a month on Solo Plus
+
+### 6. Zoom Phone
+
+- **Best for:** Teams that already hold their meetings on Zoom
+- **Pricing:** [$16 per user a month](https://zoom.us/pricing/zoom-phone), billed yearly, with unlimited US and Canada calls
+
+Zoom Phone is a cloud phone service that sits in the same app as Zoom meetings and chat. If a phone call needs a shared screen, your team already knows where to find it.
+
+The plan includes a number in your country, texts, picture messages and online fax for up to 50 pages a month. That's enough for an office that still gets the odd signed form.
+
+There's a cheaper choice for people who rarely call. The metered plan is $10.50 a user, and you pay for outgoing minutes as you use them.
+
+Here are Zoom Phone's main features:
+
+- **Unlimited domestic calls:** in the US and Canada
+- **Call recording:** included in the plan
+- **Summaries after calls:** with tasks picked out by AI
+- **Texts and picture messages:** within the US and Canada
+- **Online fax:** 50 pages a month
+- **Integrations:** Salesforce, Slack, Microsoft and Google
+
+**Pros**
+
+- **Recording is included:** You can go back to a call without paying for a higher plan.
+- **One app for calls and meetings:** There's less for new staff to learn.
+- **Fax on the first plan:** RingCentral includes it from Advanced.
+
+**Cons**
+
+- **Short meetings on this plan:** They're limited to 40 minutes, and longer ones start at $20.50 a user.
+- **Yearly payment upfront:** The monthly figure is a yearly bill divided by twelve.
+- **Less centered on shared texts:** Quo is easier if customers mostly message one number.
+
+**Pricing (per user, billed yearly):**
+
+- US and Canada Metered: $10.50/month plus minutes
+- US and Canada Unlimited: $16/month
+- Pro Plus: $20.50/month
+- Business Plus: $24.50/month
+
+Zoom Phone makes sense if your business already runs on Zoom. If you use Google Workspace for everything, Google Voice will feel more natural and costs less.
+
+**Four people pay:** $64 a month on US and Canada Unlimited
+
+### 7. Aircall
 
 - **Best for:** Small teams that answer calls for most of the day
 - **Pricing:** [From $30 per license a month](https://aircall.io/pricing/), billed yearly, with at least three licenses
@@ -235,7 +322,7 @@ Aircall earns its price if calls are the main part of your team's day. If you ge
 
 **Four people pay:** $120 a month on Essentials
 
-### 6. JustCall
+### 8. JustCall
 
 - **Best for:** Businesses that text customers as often as they call
 - **Pricing:** [From $29 per user a month](https://justcall.io/pricing/), billed yearly, with at least two users
@@ -276,7 +363,49 @@ JustCall fits delivery, repair and appointment businesses that send many updates
 
 **Four people pay:** $116 a month on Team
 
-### 7. Kixie
+### 9. Nextiva
+
+- **Best for:** Businesses that get customers through calls, texts, email and chat
+- **Pricing:** [Go is $10 and Business is $25](https://www.nextiva.com/nextiva-pricing) per user a month, billed yearly
+
+Nextiva is a business phone and customer messaging platform. It brings calls, texts, email and video into one place, and the Business plan adds website chat, WhatsApp and a simple list of customers.
+
+Go is described as a plan for people who work alone. It has a phone menu, but it doesn't have team lines, where one number rings several people. For a shared phone, choose Business.
+
+Every plan also comes with XBert, an AI receptionist that can greet callers and take messages. The first 10 conversations are free, and you pay for each one after that.
+
+Here are Nextiva's main features:
+
+- **Phone menus:** on every plan
+- **Team lines:** ring a group of people, from Business
+- **Call recording:** on demand with Go and automatic with Business
+- **Website chat and WhatsApp:** from Business
+- **AI transcripts and summaries:** 10 conversations a month on Go and 200 on Business
+- **100+ integrations:** from Business
+
+**Pros**
+
+- **Many ways to reach you:** The team can answer each one from the same inbox.
+- **Automatic recording on Business:** Every call is saved, and you can listen again for a year.
+- **Plans can be mixed:** The owner could use Business while a driver has Go.
+
+**Cons**
+
+- **Go is too limited for a team:** Sharing calls moves you from $10 to $25 a user.
+- **Text limits:** Go includes 50 a month per user and Business includes 500.
+- **AI calls can add up:** XBert is $1.50 a conversation once you've used the free ones.
+
+**Pricing (per user, billed yearly):**
+
+- Go: $10/month
+- Business: $25/month
+- CX: $75/month
+
+Nextiva is worth comparing if customers contact you in several ways and you'd like one inbox for all of them. If it's only calls and texts, Quo costs less.
+
+**Four people pay:** $100 a month on Business
+
+### 10. Kixie
 
 - **Best for:** Small sales teams that call from a CRM
 - **Pricing:** Not shown. [Ask Kixie for a quote](https://www.kixie.com/pricing/). There's a 7-day trial with no card
@@ -310,7 +439,7 @@ Kixie is worth a quote if your reps call through long lists and you're happy wit
 
 **Four people pay:** ask Kixie for a price
 
-### 8. Close
+### 11. Close
 
 - **Best for:** Getting a phone system and a CRM in one purchase
 - **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Calls and texts are billed on top
@@ -351,21 +480,24 @@ Close is good value when it replaces both a phone and a CRM. If customers mostly
 
 **Four people pay:** $140 a month on Essentials, plus minutes
 
-## The 8 systems compared
+## The 11 systems compared
 
 ```tools
 Tool | Domain | Main use | Four people a month | Best for
+Grasshopper | grasshopper.com | One shared number | $25 in total | A flat price
 Google Voice | workspace.google.com | Basic business number | $40 | Google Workspace users
 Quo | quo.com | Sharing a number | $60 | Shared calls and texts
 Dialpad | dialpad.com | Notes from calls | $60 | Written call records
+Zoom Phone | zoom.com | Calls and meetings | $64 | Teams on Zoom
 RingCentral | ringcentral.com | The whole office | $80 | Front desks
+Nextiva | nextiva.com | Calls, texts and chat | $100 on Business | Many ways to get in touch
 JustCall | justcall.io | Calls and texts | $116 | Texting customers
 Aircall | aircall.io | Routing calls | $120 | Busy phone lines
 Close | close.com | Selling | $140 plus minutes | Phone and CRM in one
 Kixie | kixie.com | Selling | Ask Kixie | Calling lists
 ```
 
-This chart shows the same totals, on each tool's first plan for a team:
+This chart shows the totals for seven of the systems that charge per person, on each tool's first plan for a team:
 
 ![Four people a month: Google Voice $40, Quo $60, Dialpad $60, RingCentral $80, JustCall $116, Aircall $120, Close $140](/assets/blog/best-voip-for-small-business/four-people.svg)
 
@@ -427,7 +559,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 ```try
@@ -436,9 +567,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Which VoIP system should you choose?
 
-Quo is a good starting point for many small businesses, because it makes one number easy to share. Google Voice costs less if you already pay for Workspace. RingCentral is the better fit for an office with a reception, and Dialpad is the one for automatic call notes.
+Quo is a good starting point for many small businesses, because it makes one number easy to share. Google Voice costs less if you already pay for Workspace. RingCentral is the better fit for an office with a reception, and Dialpad is the one for automatic call notes. Grasshopper has the lowest total for a team that shares one number.
 
-If calls are how you win or serve customers, compare Aircall for routing, JustCall for texts, Kixie for calling lists and Close for a phone and CRM together.
+If calls are how you win or serve customers, compare Aircall for routing, JustCall for texts, Kixie for calling lists and Close for a phone and CRM together. Zoom Phone is an easy step if you meet on Zoom, and Nextiva brings website chat and WhatsApp into the same inbox.
 
 Start a trial with a new number this week and run it beside your current phone. Once you're happy with it, move your main number over and update your invoices. Your customers will still reach you, and your evenings will be your own again.
 
@@ -449,7 +580,7 @@ Q: What is VoIP?
 A: It's phone calls over the internet. You get a normal phone number that works in an app on your mobile or computer, and on desk phones with some systems.
 
 Q: What is the best VoIP for a small business?
-A: Quo suits small teams that share a number. Google Voice has the lowest published price here if you already use Google Workspace, and RingCentral is better for an office with desk phones.
+A: Quo suits small teams that share a number. Google Voice costs less per person if you already use Google Workspace, Grasshopper has one flat price for the whole team, and RingCentral is better for an office with desk phones.
 
 Q: Can you keep your existing number?
 A: Usually, yes. Your new provider moves it for you. Don't cancel the old service until calls arrive at the new one.

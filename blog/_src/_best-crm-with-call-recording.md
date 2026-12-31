@@ -1,19 +1,19 @@
 ---
-title: "8 Best CRMs With Call Recording in 2027"
+title: "12 Best CRMs With Call Recording in 2027"
 slug: best-crm-with-call-recording
 target_keyword: "crm with call recording"
-meta_description: "Compare 8 CRMs with call recording for phone calls and video meetings. See what's built in, what costs extra, what five people pay and how to ask first."
+meta_description: "Compare 12 CRMs with call recording for phone calls and video meetings. See what's built in, what costs extra, what five people pay and how to ask first."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs with call recording, which ones record phone calls or meetings, and what a team of five pays."
+updated: 2026-12-31
+summary: "The 12 best CRMs with call recording, which ones record phone calls or meetings, and what a team of five pays."
 ---
 
-# 8 Best CRMs With Call Recording in 2027
+# 12 Best CRMs With Call Recording in 2027
 
 Call recordings settle questions that notes can't. If a customer says a colleague promised free setup, you can find the exact sentence and decide what to do. They're also useful for coaching, handovers and checking what a buyer asked for.
 
-Recordings are much easier to use when they're saved on the customer's record. This guide compares 8 CRMs that can do that. For each one, you'll see whether it records phone calls, meetings or both, what costs extra, the pros and cons, and what a team of five would pay.
+Recordings are much easier to use when they're saved on the customer's record. This guide compares 12 CRMs, and all but one can record or save calls there. The other works from recordings you already have. For each one, you'll see whether it records phone calls, meetings or both, what costs extra, the pros and cons, and what a team of five would pay.
 
 If you'd like a starting point:
 
@@ -31,6 +31,8 @@ kind: cols
 > You might only need one of these
 col: Phone calls | [= You dial a number]
 + Close, inside the CRM
++ HubSpot, from Starter
++ Freshsales and Bigin, from their own phones
 + Nutshell with Aircall
 + folk, from its mobile app
 + Clarify, with its built-in dialer
@@ -54,7 +56,7 @@ Once you know which type you need, compare these points:
 
 The prices here are for a team of five who sell by phone and video.
 
-## 8 best CRMs with call recording in 2027
+## 12 best CRMs with call recording in 2027
 
 This table compares what each CRM records and what five people would pay, using yearly billing where there's a choice:
 
@@ -64,17 +66,21 @@ Close | close.com | Phone calls | $225 plus minutes | Phone teams
 Clarify | clarify.ai | Meetings and phone calls | $0 | Starting for free
 Omniscient | tryomniscient.com | Nothing, it reads your transcripts | [$295](/pricing/) | Using what was said
 Attio | attio.com | Meetings | $416 | Startups with a sales method
+HubSpot | hubspot.com | Phone calls and meetings | From $100, or $450 with transcripts | Sharing calls across teams
 folk | folk.app | Calls from its mobile app | $120 | Calls on the go
 Nutshell with Aircall | nutshell.com | Phone calls | $215 | An office phone system
+Freshsales | freshsales.io | Phone calls | $45 plus calls | Small budgets
 Twenty | twenty.com | Meetings | $95 | Open source software
+Bigin | bigin.com | Phone calls | $35 | Very small businesses
+HighLevel | gohighlevel.com | Phone calls | $81 plus minutes | Agencies and local businesses
 Zoho CRM | zoho.com | Through your phone provider | [$115](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
 ```
 
-Here are the prices side by side:
+Here are seven of those prices side by side:
 
 ![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Omniscient $295, Attio $416](/assets/blog/best-crm-with-call-recording/five-people.svg)
 
-Zoho CRM isn't in the chart, because recording depends on a phone provider you'd pay separately.
+The other five are only in the table. Freshsales, Bigin and HighLevel charge for calls by use, HubSpot has one price for recordings and another for transcripts, and Zoho CRM depends on a phone provider you'd pay separately.
 
 ### 1. Close
 
@@ -161,7 +167,7 @@ Clarify is the easiest way to find out whether recording helps your team, becaus
 - **Best for:** Teams that already record calls and want to use what's in them
 - **Pricing:** $59 per seat a month, billed yearly, with call notes and every other feature
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the other seven tools.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the other eleven tools.
 
 It's useful when you already have recordings that nobody has time to review. Omniscient reads the transcripts that Zoom, Google Meet and Teams create. It also works with notetakers such as Fireflies, Fathom, Otter and tl;dv, and you can upload a recording yourself. It then writes down what was decided, who signs and what each person promised:
 
@@ -192,7 +198,6 @@ Here are Omniscient's main features:
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -205,7 +210,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No recorder:** You'll need Zoom, Google Meet, Teams or a notetaker to create the transcript.
-- **Costs more than most of the recorders here:** Five people pay $295 a month. Only Attio's total is higher, and Attio does the recording too.
+- **Costs more than most of the recorders here:** Five people pay $295 a month. Only Attio and HubSpot's Professional plan cost more, and both do the recording too.
 - **No phone line or dialer:** Phone calls have to come from another tool.
 
 ```try
@@ -248,7 +253,43 @@ Here are Attio's main features:
 
 Attio is a very good CRM for a startup that wants everyone to follow the same sales method. If you only need the recordings, Clarify and Twenty cost far less.
 
-### 5. folk
+### 5. HubSpot
+
+- **Best for:** Teams that want sales, marketing and support to share the same recordings
+- **Pricing:** Starter is from $20 per seat a month. Transcripts need Professional, at $90 to $100 per seat depending on how you pay, plus a one-time $1,500 setup fee
+
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Its calling tool lets you phone someone from their record in the browser or the mobile app, and an admin can turn on recording for the whole account.
+
+You also decide which calls are recorded. You can choose incoming calls, outgoing calls or both, and leave out certain phone numbers, colleagues or regions. That's useful if some of your customers live somewhere with stricter consent rules. For incoming calls, HubSpot can play a message that says the call is recorded before your rep picks up.
+
+Listening back is possible for anyone who records calls from HubSpot. Written transcripts and call analysis are more limited. Only recordings made by someone with a Professional or Enterprise seat in Sales Hub or Service Hub are transcribed automatically. HubSpot can also collect recordings from Zoom and Microsoft Teams, which it saves as meetings.
+
+Here are HubSpot's main features:
+
+- **Call recording:** with your own rules for direction, number, person and region, from Starter
+- **Recording message:** played to incoming callers before they reach you
+- **Transcripts and call analysis:** from Professional
+- **Contact history:** calls, emails and notes together on one page
+- **Deal pipelines:** see your sales on a board and assign tasks
+- **Forms and live chat:** website leads go straight into the CRM
+- **Sequences:** automated follow-ups that stop when someone replies, from Professional
+- **App marketplace:** connections to more than 2,000 apps
+
+**Pros**
+
+- **Careful control over recording:** The rules by region and by person make it easier to follow different consent laws.
+- **Consent message included:** You don't have to rely on each rep remembering to mention the recording on incoming calls.
+- **Other teams can hear the call:** Support and marketing work from the same customer record as sales.
+
+**Cons**
+
+- **Transcripts are expensive:** Five Professional seats cost at least $450 a month, before the $1,500 setup fee.
+- **Calling minutes are shared:** The whole account draws on one monthly allowance, and only Professional and Enterprise can buy more.
+- **Each caller needs the right seat:** A colleague on a lower seat can record, but their calls won't be transcribed.
+
+HubSpot suits a company that already uses it, or one that wants several departments in the same system. Five Starter seats are from $100 a month if listening back is enough. If transcripts are the main thing you want, Close costs much less for the same five people.
+
+### 6. folk
 
 - **Best for:** People who make calls away from their desk
 - **Pricing:** Standard is $24 per user a month, billed yearly
@@ -283,7 +324,7 @@ Here are folk's main features:
 
 folk is a good fit for founders and account managers who are often out of the office. Five people pay $120 a month on Standard. A team that dials from a list all day will be better off with Close.
 
-### 6. Nutshell with Aircall
+### 7. Nutshell with Aircall
 
 - **Best for:** Offices that want a full phone system and a simple CRM
 - **Pricing:** Nutshell from $13 per user a month, billed yearly, and Aircall from $30 per user a month
@@ -327,7 +368,42 @@ And here's what Aircall adds:
 
 This pair suits offices where customers call you as often as you call them. Expect recordings and transcripts for every call at this price, and AI summaries for only a few. If you only make outgoing calls and don't need phone menus, Close is simpler and puts everything on one bill.
 
-### 7. Twenty
+### 8. Freshsales
+
+- **Best for:** Small teams that want calling and email in a low-cost CRM
+- **Pricing:** Growth is $9 per user a month and Pro is $39, both billed yearly, with call charges on top
+
+Freshsales is a sales CRM from Freshworks, with phone, email and chat available from the first paid plan. You call a contact with one click, and the call log and recording are kept with the rest of their history.
+
+The phone side runs on Freshcaller, another Freshworks product. It records every incoming and outgoing call by default, and an admin can change that for each phone number. One of the choices is manual recording, where the rep starts it only after the customer has agreed.
+
+Recording has a small charge of its own. Freshworks' phone help page lists $0.003 a minute, so 1,000 recorded minutes would add $3. The calls themselves are billed separately.
+
+Here are Freshsales' main features:
+
+- **Phone, chat and email:** built in, from Growth
+- **Recording settings for each number:** all calls, one direction, manual or off
+- **Kanban view:** deals shown as cards on a board, from Growth
+- **Email templates and basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** shows who to call first, from Pro
+- **Field-level permissions:** hide sensitive details from some users, on Enterprise
+
+**Pros**
+
+- **Low starting price:** Five people pay $45 a month on Growth before calls.
+- **A manual option:** Reps can wait for a clear yes before they start recording.
+- **Recording is inexpensive:** The listed charge is less than a cent a minute.
+
+**Cons**
+
+- **Transcripts aren't on the plan list:** Freshsales' pricing page doesn't mention them, so ask which plan has them if you need a written version.
+- **Follow-up sequences cost more:** They start on Pro, which takes five people from $45 to $195 a month.
+- **Separate phone settings:** You'll set up numbers and recording in Freshcaller, which is one more place to learn.
+
+Freshsales is a sensible choice when you need a proper CRM with recorded calls and have a small budget. Someone who reviews calls by reading and searching them will be happier with Close, where searchable transcripts are a listed add-on.
+
+### 9. Twenty
 
 - **Best for:** Teams that prefer open source software
 - **Pricing:** Organization is $19 per user a month, billed yearly
@@ -361,7 +437,77 @@ Here are Twenty's main features:
 
 Twenty offers a lot of recording time for the price, and it's a good match for technical teams. If you want transcripts tied to a sales method, Attio does more. If you need phone calls recorded, look at Close.
 
-### 8. Zoho CRM
+### 10. Bigin
+
+- **Best for:** Very small businesses that take and make a few calls a day
+- **Pricing:** Free for one user. Express is $7 per user a month and Premier is $12, both billed yearly
+
+Bigin is Zoho's CRM for small businesses, built around simple pipelines. It has a built-in phone on every plan, including the free one, and that phone can record your calls.
+
+It covers the basics of an office phone as well. You can set an automated greeting for callers and route each call to the right person. If you already pay for a phone service, Bigin's marketplace lists more than 100 that you can connect instead.
+
+The free plan is limited to one user and 500 records. A record is any row you add, such as a contact, a deal or a note, so an active business will need Express before long.
+
+Here are Bigin's main features:
+
+- **Built-in phone:** make, receive and record calls, on every plan
+- **Greetings and call routing:** on every plan
+- **Pipelines:** one on Free, three on Express and five on Premier
+- **Booking page:** clients choose their own time, on every plan
+- **Automations:** 3 on Free, 30 on Express and 50 on Premier
+- **Email and WhatsApp:** connect Gmail, Outlook or WhatsApp Business, from Express
+- **Mobile apps:** for iPhone, iPad and Android
+
+**Pros**
+
+- **Phone recording on a free plan:** One person can record sales calls inside a CRM without paying for a seat.
+- **Quick to learn:** There are fewer screens and settings than in Zoho CRM.
+- **Room to grow for little money:** Five people pay $35 a month on Express.
+
+**Cons**
+
+- **Free is for one person:** A second user means moving to a paid plan.
+- **No transcripts listed:** The plan page describes recording, but it doesn't mention a written version of your calls.
+- **Call rates aren't on the plan page:** Ask what a minute costs in your country before you budget.
+
+Bigin fits a shop, a trade business or a solo consultant who wants to hear a call again now and then. A sales team that reviews dozens of calls a week will want transcripts and coaching tools, and Close or HubSpot covers those better.
+
+### 11. HighLevel
+
+- **Best for:** Agencies and local businesses that record calls for several clients or locations
+- **Pricing:** Starter is $97 a month or $970 a year with unlimited users, plus usage charges for calls
+
+HighLevel is a marketing and CRM platform made mainly for agencies, with its own phone system. It rents you phone numbers, handles calls in both directions and keeps recordings in the contact's conversation history, beside their texts and emails.
+
+Transcription is a separate setting. Once you turn it on, every recorded call from then on is written out, and you open the transcript below the recording. Older calls aren't transcribed.
+
+Each part is charged by the minute. Recording is $0.0025, storage is $0.0005 a month for every minute you keep, and transcription is $0.024. If your team records 1,000 minutes in a month, recording and transcripts add $26.50, and outgoing US calls add about $17.
+
+Here are HighLevel's main features:
+
+- **Phone system:** US local numbers are $1.15 a month each
+- **Recording and transcripts:** billed by the minute, and switched on in the settings
+- **CRM and pipelines:** with no limit on contacts or users
+- **One conversation view:** calls, texts and emails with each person
+- **Workflow automation:** follow up by text or email after a missed call
+- **Website and form builder:** collect leads on pages you make yourself
+- **Booking calendars:** let people choose a time
+
+**Pros**
+
+- **No charge per seat:** The price stays the same whether five or fifteen people make calls.
+- **Clear usage rates:** Every phone charge is published, so you can work out a month in advance.
+- **Marketing included:** Pages, forms, texts and email campaigns come with the same plan.
+
+**Cons**
+
+- **Several small charges:** Numbers, minutes, recording, storage and transcripts all appear on the bill.
+- **No transcripts for past calls:** Turn the setting on early, because it only works from that day on.
+- **A lot to set up:** Much of the product is for marketing, which a team that only wants recorded calls won't use.
+
+HighLevel makes sense for an agency, or for a local business that also needs a website, texting and bookings. For a B2B sales team that wants a focused place to call and review conversations, Close will take less time to set up.
+
+### 12. Zoho CRM
 
 - **Best for:** Teams that want to keep their phone provider
 - **Pricing:** Free for three users. Transcripts start on Professional, at [$23 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
@@ -439,6 +585,8 @@ Close is the best choice if you sell by phone, as long as you check how long eac
 
 For video meetings, start with Clarify, because it's free. Attio is worth paying for if you want a sales template filled in automatically, folk is best for mobile calls, and Twenty includes 10 hours of recording per person at a low price. Nutshell with Aircall and Zoho CRM both suit teams that need or already have a full phone system.
 
+On a small budget, Freshsales records phone calls from $9 a user, and Bigin does it for free if you work alone. HubSpot is worth its higher price when several departments need to hear the same calls, and HighLevel suits agencies that would rather pay by the minute than by the seat.
+
 If you have plenty of recordings but nobody has time to review them, [Omniscient can read them](/product/meetings/) and point you to what matters.
 
 These pages go into more detail:
@@ -451,9 +599,9 @@ To choose with confidence, record five real calls in a trial, with permission, a
 
 ```faq
 Q: Which CRM has built-in call recording?
-A: Close and Clarify record both phone calls and video meetings. Attio and Twenty record meetings, and folk records calls you make from its mobile app.
+A: Close and Clarify record both phone calls and video meetings. HubSpot, Freshsales, Bigin and HighLevel record calls made with their own phone tools. Attio and Twenty record meetings, and folk records calls you make from its mobile app.
 Q: Is there a free CRM with call recording?
-A: Yes. Clarify has a meeting recorder on its Free plan, and you can invite your whole team. Summaries use credits, and you get 1,000 credits a month.
+A: Yes. Clarify has a meeting recorder on its Free plan, and you can invite your whole team. Summaries use credits, and you get 1,000 credits a month. For phone calls, Bigin's Free plan has a built-in phone that records, for one user.
 Q: Is it legal to record sales calls?
 A: It depends on where you and the other person are. Some places need one person's consent and others need everyone's. Ask at the start of each call, and check the rules for the places you call.
 Q: How long do CRMs keep call recordings?

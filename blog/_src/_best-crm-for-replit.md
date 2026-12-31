@@ -1,26 +1,26 @@
 ---
-title: "7 Best CRMs for Replit Users in 2027"
+title: "14 Best CRMs for Replit Users in 2027"
 slug: best-crm-for-replit
 target_keyword: "crm for replit"
-meta_description: "Building sales tools in Replit? Compare 7 CRMs to build on, by API access, record types and price, plus three small apps your team would use every day."
+meta_description: "Building sales tools in Replit? Compare 14 CRMs to build on, by API access, record types and price, plus three small apps your sales team would use every day."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 7 best CRMs to build on with Replit, compared by API access, custom records, and price for a team of ten."
+updated: 2026-12-31
+summary: "The 14 best CRMs to build on with Replit, compared by API access, custom records, and price for a team of ten."
 ---
 
-# 7 Best CRMs for Replit Users in 2027
+# 14 Best CRMs for Replit Users in 2027
 
 If you can build an app in Replit, it's natural to wonder whether you could build your own CRM too. You probably could make a contact list, a deal board and a login in a few days. The harder part comes afterward, because someone has to keep the email sync, permissions and backups working for as long as the team depends on them.
 
 There's a more practical approach for most companies. Let a CRM look after your customer records, and use Replit to build the small tools that are specific to your business, such as a quote calculator or a bonus page.
 
-This guide will help you choose a CRM that's easy to build on. It compares 7 options by API access, custom records, limits and price, then suggests three small apps to start with.
+This guide will help you choose a CRM that's easy to build on. It compares 14 options by API access, custom records, limits and price, then suggests three small apps to start with.
 
 The quick answer:
 
 - **HubSpot** is the easiest to begin with, because its API works on the free plan
-- **Twenty** has the lowest price for a team that wants custom records
+- **Twenty** is a low-cost choice for a team that wants custom records
 - **Attio** suits companies whose data has an unusual structure
 
 The examples follow one company that rents coffee machines to offices and has ten salespeople.
@@ -52,9 +52,9 @@ Your apps will talk to the CRM through its API, which is a way for one app to re
 - **Custom records:** The example company needs "coffee machine" as its own record, linked to an office. Some CRMs include this on every plan, and others keep it for the most expensive one.
 - **Webhooks:** These are messages the CRM sends when something changes. They save your app from checking for updates all day.
 
-Replit has ready-made connectors for HubSpot and Salesforce, so you sign in once and your app can use them. Check your Replit plan first, because most connectors need a paid one. For other CRMs, you'd use an API key and store it in Replit's Secrets tool.
+Replit has ready-made connectors for HubSpot, Salesforce, Airtable and monday.com, so you sign in once and your app can use them. Check your Replit plan first, because most connectors need a paid one. For other CRMs, you'd use an API key and store it in Replit's Secrets tool.
 
-## 7 best CRMs for Replit in 2027
+## 14 best CRMs for Replit in 2027
 
 Here's what ten people would pay on a plan with API access. Prices are for yearly billing where there's a choice:
 
@@ -64,14 +64,21 @@ HubSpot | hubspot.com | Free | [$200](https://www.hubspot.com/products/sales) | 
 Attio | attio.com | Free | [$355](https://attio.com/pricing) | Data with its own shape
 Omniscient | tryomniscient.com | Its one plan | [$590](/pricing/) | Apps that need full records
 Twenty | twenty.com | Every plan | [$90](https://twenty.com/pricing) | Low-cost custom records
+Airtable | airtable.com | Free, with a monthly cap | [$200](https://airtable.com/pricing) | Designing your own database
 Zoho CRM | zoho.com | Free, with daily credits | [$140](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
+monday CRM | monday.com | Every plan | [$120](https://mondaycrm.ai/pricing) | Teams that like boards
 Close | close.com | Every plan | [$350](https://www.close.com/pricing) | Teams that call a lot
+folk | folk.app | Premium | [$480](https://www.folk.app/pricing) | Relationship-based sales
+Relaticle | relaticle.com | Every plan | [$19 flat](https://relaticle.com/pricing) | One price for the whole team
+Frappe CRM | frappe.io | Every version | [From $25 a site](https://frappe.io/crm) | Python developers
+Bigin | bigin.com | Free, with daily credits | [$70](https://www.bigin.com/pricing.html) | Very small companies
+Streak | streak.com | Every paid plan | [$490](https://www.streak.com/pricing) | Teams that live in Gmail
 Salesforce | salesforce.com | Pro Suite, for $25 extra | [$1,250](https://www.salesforce.com/sales/pricing/) | Companies that have it already
 ```
 
 ![Monthly price for ten people with API access: Twenty $90, HubSpot $200, Close $350, Attio $355, Omniscient $590, Salesforce $1,250](/assets/blog/best-crm-for-replit/ten-reps.svg)
 
-Zoho CRM isn't in the chart. On its Standard plan, it would sit between Twenty and HubSpot.
+The chart shows six of the fourteen, and the table has the rest. Relaticle and Frappe CRM charge for the workspace or the site, so their price doesn't depend on how many people you add.
 
 ### 1. HubSpot
 
@@ -185,7 +192,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -235,7 +241,7 @@ Here are Twenty's main features:
 
 **Pros**
 
-- **Lowest price here:** Ten people pay $90 a month in the cloud, billed yearly.
+- **Low price per person:** Ten people pay $90 a month in the cloud, billed yearly.
 - **Unlimited custom records:** They're on every plan at no extra cost.
 - **API on every plan:** New record types can be used by your app as soon as you create them.
 - **You can move it:** The self-hosted version gives you another option if your needs change.
@@ -248,7 +254,41 @@ Here are Twenty's main features:
 
 Twenty is very good value for a team with a developer who'll be around to look after it. If the person building your apps might move on, a CRM that needs less technical care, such as HubSpot, is safer.
 
-### 5. Zoho CRM
+### 5. Airtable
+
+- **Best for:** Designing your own database and putting a Replit app on top
+- **Pricing:** Free for up to five editors. Team is $20 per seat a month, billed yearly
+
+Airtable is an online database that looks and works much like a spreadsheet. It isn't a CRM by default, but it has a free sales CRM template with accounts, contacts, meetings and deals, and you can add any table you need.
+
+For the coffee machine company, that means a Machines table linked to an Offices table, created in a few minutes without code. Replit has an Airtable connector that can read and write records, so your app can reach those tables once you sign in.
+
+The number of requests needs some planning. The Free plan allows 1,000 API calls a month for the whole workspace, which is enough for a demo. Team allows 100,000. If ten reps open an app twenty times each working day, that's about 4,400 visits a month, so each visit could use around 22 calls before you reach the limit. There's also a cap of five requests per second for each database.
+
+Here are Airtable's main features:
+
+- **Tables and links:** build the record types you want and connect them
+- **Sales CRM template:** a starting point with accounts, contacts and deals
+- **Interface Designer:** simple screens for reps, made without code
+- **Automations:** 100 runs a month on Free
+- **Field agents:** AI that fills in a column for you, on every plan
+- **Mobile apps:** for iPhone and Android
+
+**Pros**
+
+- **You choose the structure:** Offices, machines, contracts and repairs can each have their own table.
+- **Replit connector:** You don't have to handle an API key yourself.
+- **You may need fewer apps:** Interfaces can cover simple screens, which leaves Replit for the harder jobs.
+
+**Cons**
+
+- **You build the sales features:** Email history, follow-up reminders and deal reports aren't set up for you.
+- **Monthly request cap:** Past 100,000 calls on Team, Airtable slows your app to two requests a second until the next month.
+- **Small free plan:** It holds 1,000 records in each database, so most live customer lists won't fit.
+
+Airtable suits a team that enjoys shaping its own system and doesn't mind maintaining it. Ten editors pay $200 a month on Team. If your reps need every email saved against a customer from the first day, choose HubSpot, which costs the same for ten.
+
+### 6. Zoho CRM
 
 - **Best for:** Teams of ten or so on a tight budget
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -286,7 +326,42 @@ Here are Zoho CRM's main features:
 
 Zoho CRM includes a lot of sales features at a low price. It's a good choice when cost is the main reason you were thinking of building your own. If you need many custom fields, look at Twenty.
 
-### 6. Close
+### 7. monday CRM
+
+- **Best for:** Teams that want visual boards and a ready-made Replit connector
+- **Pricing:** Basic is $12 per seat a month and Pro is $28, both billed yearly
+
+monday CRM is a sales CRM made of boards that you arrange yourself. Leads, deals and contacts are rows, and you decide which columns each board has. In the example, machines could be a board of their own.
+
+Replit includes monday.com among its connectors, with access to boards, items and updates. The API uses GraphQL, a style where your app asks for exactly the fields it wants. Replit's Agent can write those requests for you, so you don't need to learn it first.
+
+The daily limit is the thing to check. Basic and Standard accounts get 1,000 API calls a day in total, which is 100 for each of ten reps. An app that loads one customer at a time will be fine, while one that refreshes a busy dashboard every minute won't. Pro raises the limit to 10,000 a day.
+
+Here are monday CRM's main features:
+
+- **Custom boards:** add boards and columns without a developer
+- **Unlimited pipelines:** on every plan
+- **Free viewers:** read-only access for as many people as you like
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Two-way email sync:** with Gmail and Outlook, from Standard
+- **Email sequences:** from Pro
+- **Vibe app builder:** makes small apps inside monday with AI
+
+**Pros**
+
+- **API on every plan:** You can start on the lowest price and move up when your app is busier.
+- **Easy for reps to read:** Boards show who owns what, so you may not need a custom dashboard.
+- **Extra calls can be bought:** An add-on raises the daily limit if you'd like to stay on your plan.
+
+**Cons**
+
+- **Low daily limit on the first two plans:** 1,000 calls covers light use by ten people.
+- **Few columns on Basic:** Five per board isn't many once you add a serial number and a cleaning date.
+- **Contacts and deals are capped:** Basic holds 1,000 active ones and Standard holds 10,000.
+
+monday CRM is a good choice when the team thinks in boards and your apps make modest use of the API. Ten people pay $120 a month on Basic, and $280 on Pro. If your app needs to check for changes often, Close has no daily limit.
+
+### 8. Close
 
 - **Best for:** Teams that spend the day on the phone
 - **Pricing:** Essentials is $35 per user a month, billed yearly. Solo is $9, for one person
@@ -325,7 +400,181 @@ Here are Close's main features:
 
 Close is the best option here for a calling team that wants custom tools around its phone work. Ten people on Essentials pay $350 a month before usage. If your reps mostly send email, you'd be paying for calling features you don't need.
 
-### 7. Salesforce
+### 9. folk
+
+- **Best for:** Small teams whose sales depend on personal relationships
+- **Pricing:** Premium, which includes the API, is $48 per user a month, billed yearly
+
+folk is a contact-focused CRM that brings people in from LinkedIn, Gmail and other sites through a browser extension. Contacts are organized in groups, and each group can have its own fields.
+
+Its developer documentation is clear and covers people, companies, deals and custom objects. A custom object is a record type you define, so machines and rental contracts can each have one. folk also sends webhooks when something changes.
+
+Limits are counted for each user. One person's apps can make 600 requests a minute, with no more than 20 in any two seconds. If your app loads a long list, ask Replit's Agent to space the requests out.
+
+Here are folk's main features:
+
+- **API and webhooks:** from Premium
+- **Custom objects and deals:** from Premium
+- **folkX extension:** saves contacts from LinkedIn, Gmail and other websites
+- **Email, calendar and WhatsApp sync:** on every plan
+- **Email sequences:** from Premium
+- **Call recording:** in the mobile app, with a transcript, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+
+**Pros**
+
+- **Generous request limits:** 600 a minute for each user is plenty for an internal tool.
+- **Your own record types:** They come on the same plan as the API.
+- **Good examples to follow:** The documentation shows how groups, fields and objects fit together, which gives Replit's Agent something to work from.
+
+**Cons**
+
+- **No API on Standard:** The $24 plan can't connect to your apps.
+- **Expensive for ten people:** Premium comes to $480 a month.
+- **No free plan to practice on:** You have a 14-day trial for testing.
+
+folk works well for agencies, partnership teams and founders who live in their contacts and want a small app or two around them. If custom records are the only reason you're considering it, Twenty has them for much less.
+
+### 10. Relaticle
+
+- **Best for:** Teams that want one flat price, or their own copy of the code
+- **Pricing:** Cloud Pro is $19 a month for the whole workspace, billed yearly. Hosting it yourself is free
+
+Relaticle is an open source CRM that you can use in the cloud or run on your own server. Its price is per workspace, so ten people pay the same as two.
+
+The API covers companies, people, deals, tasks and notes. You can add your own fields to any of them, including links to other records. A machine could be stored as fields on the office, such as a model, a serial number and a cleaning date. If an office has several machines, you'd need to think about where the extra ones go.
+
+On Cloud Pro, a workspace can make 600 requests a minute, and each key can make 300 reads and 60 writes. The higher plan triples those numbers. There's also an MCP server, so Claude or ChatGPT can work with your records while you're building.
+
+Here are Relaticle's main features:
+
+- **Unlimited users and records:** on every plan
+- **REST API and MCP server:** on every plan
+- **Custom fields:** text, dates, choices and links to other records
+- **Email and calendar sync:** with Google and Microsoft accounts
+- **Rela:** an AI assistant that suggests changes and waits for your approval
+- **Self-hosting:** with Docker, a common way to package and run software
+
+**Pros**
+
+- **The price doesn't grow with the team:** Adding an eleventh rep costs nothing.
+- **Good limits for the money:** An internal app for ten people is unlikely to reach 600 requests a minute.
+- **You can leave with everything:** The code is open and your records export to CSV.
+
+**Cons**
+
+- **No separate record type for machines:** The API works with five kinds of records, so unusual data has to fit inside them.
+- **AI use is metered in the cloud:** Cloud Pro has 2,000 credits a month for the assistant.
+- **Fewer sales tools:** Relaticle says it isn't meant for marketing automation or invoicing.
+
+Relaticle is worth trying if you have simple data and several people who need access. Start with the 14-day trial before you think about hosting it. If each customer has many linked records, Twenty or Attio will be more comfortable.
+
+### 11. Frappe CRM
+
+- **Best for:** Teams with a Python developer who want full control
+- **Pricing:** From $25 a month for each site on Frappe Cloud, billed by usage, or free to host yourself
+
+Frappe CRM is an open source CRM built on Frappe Framework, a toolkit for making business apps. There's no charge per person, whether you use the company's hosting or your own.
+
+The framework is what makes it interesting for a builder. In Frappe, each record type is called a DocType. When you create one, such as Coffee Machine, API addresses for reading, adding, changing and deleting those records are made automatically. You can also set up webhooks that notify your Replit app when a record changes.
+
+That flexibility needs some skill. Fields, stages and page layouts can be changed on screen, but deeper changes call for a developer who knows Frappe.
+
+Here are Frappe CRM's main features:
+
+- **Leads and deals:** in list, board and grouped views
+- **Automatic API:** for every record type you create
+- **Webhooks:** sent on the events you choose
+- **WhatsApp, email and calls:** saved on the lead or deal once you connect them
+- **Facebook lead forms:** new leads come straight in
+- **Assignment rules:** share new leads among the team
+- **ERPNext connection:** create a quotation from a deal
+
+**Pros**
+
+- **Unlimited users:** You pay for hosting, so ten reps don't cost more than three in seats.
+- **New record types are ready for your app:** There's no extra step between creating one and using it from Replit.
+- **No lock-in:** The code is public, and you can move to another host.
+
+**Cons**
+
+- **The bill can change:** Hosting is charged by use and varies by region and provider.
+- **Best with a developer:** Without one, you'd use only a part of what it can do.
+- **No phone app:** Reps use it in the mobile browser.
+
+Frappe CRM makes sense for a technical company, especially one that already uses ERPNext for stock or accounts. If nobody on the team writes code, HubSpot or monday CRM will cause fewer problems.
+
+### 12. Bigin
+
+- **Best for:** Very small companies building one or two simple tools
+- **Pricing:** Free for one user. Express is $7 per user a month, billed yearly
+
+Bigin is a small-business CRM from Zoho that's organized around pipelines. It leaves out most of the settings found in Zoho CRM, so it's quicker to learn.
+
+It has a proper API even so, on the free plan as well. Free includes 5,000 credits every 24 hours, and most requests use one. Ten people on Express get 52,500 credits, which is the same allowance as Zoho CRM's Standard plan at half the price per user. Bigin can also notify your app when a record changes, so the app doesn't have to keep asking.
+
+Data has to fit Bigin's own structure of contacts, companies, products, activities and pipelines. In the example, each machine model could be a product, and each rental a deal in a Rentals pipeline.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express and five on Premier
+- **API and notifications:** with daily credits
+- **Built-in phone:** on every plan
+- **Web forms and a booking page:** on every plan
+- **Automations:** 3 on Free, 30 on Express and 50 on Premier
+- **QuickBooks and payment links:** from Express
+- **Mobile apps:** for iPhone, iPad and Android
+
+**Pros**
+
+- **A large request allowance for the price:** Ten people pay $70 a month on Express.
+- **Free to build against:** One person can test an app without a trial running out.
+- **Less for reps to learn:** A simple CRM and one focused app are easy to explain to a new colleague.
+
+**Cons**
+
+- **Few custom fields:** Express allows 10 for each type of record, and Premier allows 25.
+- **Some requests cost more:** Sending an email through the API uses 20 credits.
+- **You could outgrow it:** Forecasting and guided sales steps are in Zoho CRM.
+
+Bigin is a sensible base for a small team with a short sales process. Choose it over Zoho CRM if you won't miss the extra features, and choose Twenty if machines need a record type of their own.
+
+### 13. Streak
+
+- **Best for:** Teams that work in Gmail all day
+- **Pricing:** Pro is $49 per user a month, billed yearly. Pro+ is $69
+
+Streak is a CRM that runs inside Gmail. A deal is called a box, and boxes move through the stages of a pipeline beside your inbox. Your Replit app would add what Gmail can't show, such as a page of rentals that end soon.
+
+API access is on every paid plan. Your app can read and update pipelines, boxes, contacts and organizations, and it can fetch the timeline of a deal. Webhooks start on Pro+, so on Pro your app has to check for changes on a schedule.
+
+Pipelines are flexible, and there's no limit on how many you create. The coffee machine company could keep one for new sales and another where each box is an installed machine.
+
+Here are Streak's main features:
+
+- **Pipelines in Gmail:** unlimited, on every paid plan
+- **REST API:** on every paid plan, with webhooks from Pro+
+- **MCP server:** ask Claude, ChatGPT or Gemini about your deals
+- **Mail merge and email tracking:** send and follow personal emails to a list
+- **Google Workspace links:** Calendar, Drive, Sheets and Chat
+- **Contact enrichment:** on every paid plan
+- **Automations and Zapier:** from Pro+
+
+**Pros**
+
+- **Reps stay in their inbox:** They only leave Gmail for the app you built.
+- **One pipeline per process:** Rentals, repairs and renewals can each have their own stages.
+- **Help with setup:** Data import and pipeline setup are included.
+
+**Cons**
+
+- **High price for ten people:** Pro is $490 a month, and Pro+ is $690.
+- **Webhooks cost extra:** They add $20 a user, because they need Pro+.
+- **Gmail only:** It isn't an option if your company uses Outlook.
+
+Streak is a good fit for a Gmail team that has struggled to get people to open a separate CRM. If your reps don't mind another tab, HubSpot offers a free API and costs less than half as much.
+
+### 14. Salesforce
 
 - **Best for:** Companies that already use Salesforce
 - **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100, billed yearly
@@ -387,7 +636,9 @@ An app that can change your customer list can also damage it by mistake. These s
 
 HubSpot is the best place to start for most teams. The API is on the free plan, Replit has a connector, and ten people pay $200 a month on Starter.
 
-If you need custom records, choose Twenty for the lowest price or Attio if you want a structure that's closer to a database and can pay more. Zoho CRM suits a tight budget, and Close is best for a calling team. If you already use Salesforce, try building a simple app on top before you consider moving.
+If you need custom records, choose Twenty for a low price or Attio if you want a structure that's closer to a database and can pay more. Zoho CRM suits a tight budget, and Close is best for a calling team. If you already use Salesforce, try building a simple app on top before you consider moving.
+
+Airtable is the one to pick if you'd like to design the whole database, and monday CRM suits teams that prefer boards. Relaticle and Frappe CRM are open source with no charge per person. Bigin is enough for a very small team, Streak keeps a Gmail team in its inbox, and folk is best for sales built on relationships.
 
 If your apps need complete customer data from the first day, [you can try Omniscient free for 14 days](/) and connect it through the API.
 
@@ -402,9 +653,9 @@ Start with a single read-only app and ask your reps what they'd like next. Their
 Q: Can you build a CRM in Replit?
 A: Yes, you can build a simple one. The hard parts are saving every email, managing who sees what, and keeping it running. A more practical route is to connect an app to a CRM and build only the parts that are special to your company.
 Q: Which CRM is best to build on with Replit?
-A: HubSpot is the easiest to start with, because its API is on the free plan and Replit has a connector for it. Twenty is a good choice if you want custom records at a low price.
+A: HubSpot is the easiest to start with, because its API is on the free plan and Replit has a connector for it. Twenty is a good choice if you want custom records at a low price, and Airtable works well if you want to design the tables yourself.
 Q: Does Replit connect to CRMs?
-A: Yes. Replit has connectors for HubSpot and Salesforce. For other CRMs, your app can use the API with a key that you keep in Replit's Secrets.
+A: Yes. Replit has connectors for HubSpot, Salesforce, Airtable and monday.com. For other CRMs, your app can use the API with a key that you keep in Replit's Secrets.
 Q: Does Salesforce include API access?
 A: It's included from the Core plan. Starter Suite doesn't have it, and on Pro Suite it's an extra $25 per user a month.
 ```

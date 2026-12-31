@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Pricing and product pages of Quo, Google Voice, RingCentral, Dialpad, Aircall, JustCall, Kixie, Close and Omniscient, read December 27 to 30, 2026",
+  "evidence_scope": "Pricing and product pages of Quo, Google Voice, RingCentral, Dialpad, Aircall, JustCall, Kixie, Close and Omniscient, read December 27 to 30, 2026; Grasshopper, Zoom Phone and Nextiva pricing pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -115,6 +115,30 @@
       "claim": "One plan at $59 a seat a month billed yearly, call notes included; 14-day trial",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "grasshopper",
+      "claim": "True Solo $168 a year ($14 a month) for 1 user; Solo Plus $300 a year ($25 a month) unlimited users, 1 number, 3 extensions; Small Business $660 a year ($55 a month), 4 numbers, unlimited extensions; extra numbers $9 a month; $19.50 texting registration and $1.50 a month; 24/7 support; 7-day trial; shared inbox; Instant Response",
+      "status": "supported",
+      "evidence": "https://grasshopper.com/pricing and https://grasshopper.com/features, read December 31, 2026"
+    },
+    {
+      "id": "zoom-phone",
+      "claim": "Metered $10.50, US & CA Unlimited $16, Pro Plus $20.50, Business Plus $24.50 per user a month, billed annually as one upfront charge; call recording, summaries, SMS and MMS in US and Canada, 50 fax pages, 40-minute meetings, integrations",
+      "status": "supported",
+      "evidence": "https://zoom.us/pricing/zoom-phone, read December 31, 2026"
+    },
+    {
+      "id": "nextiva",
+      "claim": "Go $10, Business $25, CX $75 per user a month billed annually; Go described as for solo pros, no team lines; menus on every plan; recording on demand on Go, every call on Business, kept 1 year; texts 50 and 500; AI transcription 10 and 200 conversations; XBert 10 free then $1.50; website chat and WhatsApp from Business; plans can be mixed; 100+ integrations",
+      "status": "supported",
+      "evidence": "https://www.nextiva.com/nextiva-pricing, read December 31, 2026"
+    },
+    {
+      "id": "new-totals",
+      "claim": "Grasshopper $25 flat; Zoom 4 x $16 = $64; Nextiva Business 4 x $25 = $100; $168/12 = $14, $300/12 = $25, $660/12 = $55; 8 + 3 = 11 systems",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

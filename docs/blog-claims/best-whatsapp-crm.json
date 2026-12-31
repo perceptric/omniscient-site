@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "WhatsApp and pricing pages of Kommo, respond.io, Zoho CRM, HubSpot, NetHunt, Pipedrive, folk and Omniscient, read December 27, 2026",
+  "evidence_scope": "WhatsApp and pricing pages of Kommo, respond.io, Zoho CRM, HubSpot, NetHunt, Pipedrive, folk and Omniscient, read December 27, 2026; SleekFlow, Bigin and Rasayel pricing and WhatsApp pages, read December 30 and 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -205,6 +205,48 @@
       "claim": "Four people: 4 x $59 = $236",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "sleekflow-plans",
+      "claim": "Essential $49 a month (US$588 billed yearly) with 3 seats and 500 active contacts, extra seats $15; Pro $109 billed yearly with 10 seats; Premium $279; $20 per 100 extra contacts; broadcasts, Flow Builder, AI agents, Shopify and Zapier from Pro; HubSpot and Zoho from Premium; unlimited channels, first WhatsApp number free of hosting; Essential rolling out by country",
+      "status": "supported",
+      "evidence": "https://sleekflow.io/pricing, read December 31, 2026"
+    },
+    {
+      "id": "sleekflow-crm",
+      "claim": "Social CRM with customer profiles and segments, one inbox for chat apps, email and calls",
+      "status": "supported",
+      "evidence": "https://sleekflow.io/social-crm, read December 31, 2026"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Express $7 a user billed yearly, three pipelines, 10 custom fields a module; five pipelines on Premier; built-in phone on every plan",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html, prices read December 30, 2026"
+    },
+    {
+      "id": "bigin-whatsapp",
+      "claim": "WhatsApp in Express, Premier and Bigin 360; new contacts created and assigned round robin; pipeline records from chat; templates sent automatically; quick replies; view or view and reply permissions; max 200 templates and 10 merge fields; a number works in Bigin or on the phone",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/features/whatsapp-integration.html, https://help.zoho.com/portal/en/kb/bigin/integration/articles/integrating-with-whatsapp and https://help.zoho.com/portal/en/kb/bigin/faqs/trouble-shooting-faqs/articles/whatsapp-integration-in-bigin-messages, read December 31, 2026"
+    },
+    {
+      "id": "rasayel-plans",
+      "claim": "Start $30 a user, minimum 5; Grow $40 a user, minimum 10; Pipedrive and Zapier on Start, HubSpot and Salesforce on Grow; chatbot, API and webhooks on Start; broadcasts to 250 and 5,000 users a day; WhatsApp fees paid to Meta directly; scheduled broadcasts and groups marked Soon",
+      "status": "supported",
+      "evidence": "https://www.rasayel.io/pricing and https://www.rasayel.io/, read December 31, 2026"
+    },
+    {
+      "id": "four-new",
+      "claim": "SleekFlow $49 + $15 = $64; Bigin 4 x $7 = $28; Rasayel 5 x $30 = $150",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-size",
+      "claim": "The guide reviews 11 tools",
+      "status": "math",
+      "evidence": "8 earlier reviews + 3 new ones = 11"
     }
   ]
 }

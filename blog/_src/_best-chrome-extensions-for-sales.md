@@ -1,21 +1,21 @@
 ---
-title: "8 Best Chrome Extensions for Sales in 2027"
+title: "12 Best Chrome Extensions for Sales in 2027"
 slug: best-chrome-extensions-for-sales
 target_keyword: "chrome extensions for sales"
-meta_description: "Compare 8 Chrome extensions for sales that save real minutes each day. See what each one does in your browser, what it reads and which four to keep on."
+meta_description: "Compare 12 Chrome extensions for sales that save real minutes each day. See what each one does in your browser, what it reads and which four to keep on."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best Chrome extensions for sales: what each one does in your browser, what it costs, and how to control what it can see."
+updated: 2026-12-31
+summary: "The 12 best Chrome extensions for sales: what each one does in your browser, what it costs, and how to control what it can see."
 ---
 
-# 8 Best Chrome Extensions for Sales in 2027
+# 12 Best Chrome Extensions for Sales in 2027
 
 A useful sales extension saves you a small amount of time in a place you already work. It can show who sent an email, find a contact on a company website, or remind you that a quote hasn't been answered. Repeated across the day, those seconds add up.
 
 Each extension also gets some access to your browser, and running too many slows it down. So it's worth choosing carefully and removing the ones you don't use.
 
-This guide compares 8 options by what they do, what they cost and where they work. You'll also find advice on which types to combine and how to limit what an extension can read.
+This guide compares 12 options by what they do, what they cost and where they work. You'll also find advice on which types to combine and how to limit what an extension can read.
 
 ## Where can an extension save you time?
 
@@ -35,7 +35,7 @@ Time | The task | An extension can
 
 Pick the one or two moments that cost you the most time, and start with a tool for those.
 
-## The 8 best Chrome extensions for sales
+## The 12 best Chrome extensions for sales
 
 ### 1. Omniscient
 
@@ -71,7 +71,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 ```try
@@ -88,7 +87,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Only useful with the CRM:** The extension has no purpose if your team doesn't use Omniscient.
 - **No open notifications in the panel:** If you want an alert for each open, HubSpot Sales does that for free.
-- **The highest starting price here:** After the 14-day trial, a seat is $59 a month, while the other seven are free to start or cost $17.
+- **The highest starting price here:** After the 14-day trial, a seat is $59 a month, while the other eleven are free to start or cost $17.
 
 **Pricing (per seat, billed yearly):**
 
@@ -293,7 +292,41 @@ Here are Lusha's main features:
 
 Lusha is a good addition for a team that calls prospects and already has a CRM. If you want to find people and email them from the same tool, use Apollo.
 
-### 7. Fireflies
+### 7. Hunter
+
+- **Best for:** Finding work emails and seeing where each one was published
+- **Pricing:** [Free with 50 credits a month](https://hunter.io/pricing). Starter is $34 a month billed yearly, or $49 billed monthly
+
+Hunter is an email finder with its own cold email tool. When you're on a company's website, the extension lists the work addresses connected to it and links to the public pages where they appeared.
+
+Those sources are helpful when you're unsure about a contact. If an address came from a press release six years ago, you can look for a newer one before you write.
+
+A found address costs 1 credit and checking one costs half a credit. Starter gives you 2,000 credits a month, and you can add your whole team without paying per person.
+
+Here are Hunter's main features:
+
+- **Website search:** see a company's email addresses while you browse
+- **Public sources:** open the page where an address was found
+- **Email Finder:** enter a name and company to look for one person
+- **Email checks:** confirm an address before you use it
+- **Email sequences:** send a first message and follow-ups
+- **Other browsers:** versions for Firefox and Edge
+
+**Pros**
+
+- **You can judge the data yourself:** Few contact tools show the source as clearly.
+- **Unlimited users:** A team of four shares one subscription.
+- **Low starting price:** Starter costs less each month than one Apollo seat.
+
+**Cons**
+
+- **Few phone numbers:** It only shows those that are publicly available.
+- **Doesn't work on LinkedIn:** Hunter says it can't connect to it.
+- **Monthly credits expire:** On monthly billing, unused ones don't carry over.
+
+Hunter is a good choice for small teams that research companies through their websites and contact them by email. If you call more than you write, Lusha will be more useful.
+
+### 8. Fireflies
 
 - **Best for:** Automatic notes from Google Meet calls
 - **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month, billed yearly
@@ -332,7 +365,71 @@ Here are Fireflies' main features:
 
 Fireflies fits teams that hold most of their meetings in Google Meet. If your CRM already writes call notes, you probably don't need it.
 
-### 8. Claude in Chrome
+### 9. Loom
+
+- **Best for:** Sending a short video in place of a long email
+- **Pricing:** [Free for 25 videos](https://www.loom.com/pricing) of up to 5 minutes. Business is $18 per user a month, billed monthly
+
+Loom is a video messaging tool that records your screen, your camera or both. You click the extension, talk through what's on the page and get a link to paste into an email.
+
+It works well for quotes and proposals. A customer can watch you explain two prices in ninety seconds, then forward the same video to a colleague who wasn't on the call. Loom also tells you when someone watches or comments.
+
+Here are Loom's main features:
+
+- **Screen and camera recording:** started from your browser
+- **Instant links:** no large file to attach
+- **View notifications:** know when a video has been watched
+- **Transcripts:** in more than 50 languages
+- **Comments and reactions:** at an exact moment in the video
+- **AI titles and summaries:** on Business + AI, at $24 a user
+
+**Pros**
+
+- **Explains things quickly:** Showing a page can be easier than describing it.
+- **Easy for the customer:** They open a link in their browser to watch.
+- **The free plan is enough to try it:** You can send 25 videos before you decide.
+
+**Cons**
+
+- **Short videos on Free:** Each recording stops at 5 minutes.
+- **Loom's branding stays on Free:** You'll need Business to remove it.
+- **Recording takes practice:** Your first few videos may need a second attempt.
+
+Loom suits reps who explain products, designs or detailed quotes. If your messages are mostly quick answers, saved text from Text Blaze will be faster.
+
+### 10. Text Blaze
+
+- **Best for:** Typing the same answers many times a day
+- **Pricing:** [Free to start](https://blaze.today/plans/). Pro is $2.99 a month and Business is $6.99 per user, billed yearly
+
+Text Blaze is a text shortcut tool for Chrome. You save a message once, give it a short code such as /price, and type the code wherever you need the full text.
+
+It works in most places you write online, including Gmail, LinkedIn and Salesforce. Templates can also have blanks to fill in. You might save a reply to delivery questions with spaces for the customer's name, the product and the date, so each message still fits the person.
+
+Here are Text Blaze's main features:
+
+- **Shortcuts:** insert saved text on almost any website
+- **Fill-in fields:** names, dates and menus inside a template
+- **Formulas:** work out a total or a date as you type
+- **If/then rules:** change the wording to suit the customer, from Pro
+- **Shared folders:** a colleague's update reaches everyone
+- **Desktop apps:** for Windows and Mac
+
+**Pros**
+
+- **The lowest paid price in this guide:** Pro is $2.99 a month.
+- **Works in every tab:** Your templates aren't limited to one inbox.
+- **Consistent answers:** A price change needs to be made only once.
+
+**Cons**
+
+- **No tracking or sending:** You won't see opens, and it can't follow up for you.
+- **Free has limits:** The number of snippets and how much you can share are both restricted.
+- **Easy to overuse:** Customers notice standard replies, so add a personal line.
+
+Text Blaze is worth installing if you answer similar questions all day, in email or in a help desk. If all your templates are for Gmail and you'd like tracking too, HubSpot Sales covers both for free.
+
+### 11. Claude in Chrome
 
 - **Best for:** One-off browser tasks that no other tool covers
 - **Pricing:** Needs a [paid Claude plan](https://claude.com/pricing), from $17 a month billed yearly or $20 billed monthly
@@ -369,7 +466,39 @@ Here are Claude in Chrome's main features:
 
 Claude in Chrome is a good extra for someone who researches companies or fills in forms often. It doesn't store customer history, so use it next to a CRM.
 
-## The 8 extensions compared
+### 12. Wappalyzer
+
+- **Best for:** Selling a product that works with certain software
+- **Pricing:** [Free](https://www.wappalyzer.com/pricing). Plus, which adds company and contact details, is $15 a month billed yearly
+
+Wappalyzer is a website analysis tool that shows which software a site was built with. Open a page, click the icon, and it lists what it finds, such as Shopify for the store and Klaviyo for email.
+
+This helps you decide who to contact. If you sell an app for Shopify stores, one click tells you whether a company could use it. It also gives you a natural first line, because you can mention a tool they already have.
+
+Here are Wappalyzer's main features:
+
+- **Technology list:** grouped by type, for the page you have open
+- **CSV export:** save the results to compare sites
+- **Contact details:** emails, phone numbers and social profiles, on Plus
+- **Lead lists:** find companies by the software they use, with exports on Pro
+- **CRM connection:** one on Pro and unlimited on Business
+- **Other browsers:** Firefox, Edge and Safari
+
+**Pros**
+
+- **Saves time on poor matches:** You can skip a company in seconds if its tools don't fit.
+- **Free for everyday lookups:** You don't need a paid plan to check a site.
+- **Better first messages:** You start with something true about their business.
+
+**Cons**
+
+- **It can miss things:** Software that isn't visible on a website won't be listed.
+- **Full lists are expensive:** Pro is $200 a month, billed yearly.
+- **Little use for some sellers:** If a customer's software doesn't affect your sale, you won't need it.
+
+Wappalyzer is ideal for agencies and software companies that sell to online businesses. If you need people to contact as soon as you find a match, use it with Apollo or Hunter.
+
+## The 12 extensions compared
 
 ```tools
 Tool | Domain | Helps you with | Starts at | Best for
@@ -379,8 +508,12 @@ Mixmax | mixmax.com | Booking meetings | $0 | Gmail senders
 Streak | streak.com | Deals in the inbox | $0 | Working in Gmail
 Apollo | apollo.io | Finding emails | $0 | New companies
 Lusha | lusha.com | Finding phone numbers | $0 | Calling
+Hunter | hunter.io | Emails with sources | $0 | Website research
 Fireflies | fireflies.ai | Meeting notes | $0 | Google Meet
+Loom | loom.com | Video messages | $0 | Explaining a quote
+Text Blaze | blaze.today | Saved replies | $0 | Repeated answers
 Claude in Chrome | claude.ai | Repetitive tab work | $17 | One-off tasks
+Wappalyzer | wappalyzer.com | Website software | $0 | Selling to online businesses
 ```
 
 ## How many sales extensions do you need?
@@ -391,7 +524,7 @@ Four is plenty for many people, with no more than one of each type. Two email tr
 kind: cards
 # One of each type
 mail | Email | HubSpot Sales, Mixmax or Streak | [= Pick one]
-search | Finding people | Apollo or Lusha | [= Pick one]
+search | Finding people | Apollo, Lusha or Hunter | [= Pick one]
 doc | Meeting notes | Fireflies | [= If you need it]
 person | Customer history | Your CRM's own extension | [= Recommended]
 ```
@@ -414,7 +547,9 @@ LinkedIn needs extra care. Its rules cover browser extensions that copy data or 
 
 ## Which Chrome extension should you choose?
 
-HubSpot Sales is the best place to start, because it's free and works in Gmail and Outlook. Add Mixmax instead if you send many quotes and meeting requests. For finding people, choose Apollo if you email them and Lusha if you call. Claude in Chrome is helpful for occasional research.
+HubSpot Sales is the best place to start, because it's free and works in Gmail and Outlook. Add Mixmax instead if you send many quotes and meeting requests. For finding people, choose Apollo if you email them and Lusha if you call. Hunter is a lower-cost option for a team that shares one account. Claude in Chrome is helpful for occasional research.
+
+The others solve one problem each. Loom helps you explain a quote, Text Blaze saves typing, and Wappalyzer tells you what software a company uses.
 
 If colleagues often contact the same customer without knowing it, look at [Omniscient's extension](/product/chrome-extension/) and the CRM behind it.
 

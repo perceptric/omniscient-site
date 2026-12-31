@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Websites and pricing pages of Belkins, CIENCE, Martal, SalesRoads, Callbox and Cleverly, read December 28 and 30, 2026",
+  "evidence_scope": "Websites and pricing pages of Belkins, CIENCE, Martal, SalesRoads, Callbox and Cleverly, read December 28 and 30, 2026; Abstrakt, SalesHive, memoryBlue, EBQ, RevBoss and Intelemark websites and pricing pages, read December 31, 2026",
   "checked": "2026-12-30",
   "claims": [
     {
@@ -121,6 +121,54 @@
       "claim": "CIENCE is a B2B appointment setting and lead generation agency; Martal is a B2B lead generation and sales agency; Callbox is a B2B lead generation and appointment setting agency; Cleverly is a B2B lead generation agency working by cold email, cold calling and LinkedIn",
       "status": "supported",
       "evidence": "https://www.cience.com/, https://martal.ca/, https://www.callboxinc.com/ and https://www.cleverly.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "abstrakt",
+      "claim": "Outbound from $5,000 a month, with inbound SDR and Brand Boost from $6,500; Starter at least 650 calls and 125 letters a month for one or two people; phone, email, LinkedIn and direct mail; one client per trade per territory; annual appointment guarantee, works free until reached; meetings scored; results portal",
+      "status": "supported",
+      "evidence": "https://www.abstraktmg.com/appointment-setting-cost/, https://www.abstraktmg.com/our-process/ and https://www.abstraktmg.com/, read December 31, 2026"
+    },
+    {
+      "id": "saleshive",
+      "claim": "Custom quoted; Starter 100+ daily touches phone only, Growth 250+ with email, Crush 500+ with two assigned SDRs; US or Philippines; $0 until launch approval; month-to-month or annual; 30-minute call; no guaranteed meetings; assigned reps shared; CRM sync",
+      "status": "supported",
+      "evidence": "https://saleshive.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "memoryblue",
+      "claim": "Custom pricing; full-time reps on one account; six-week Academy; 8 to 12 outbound meetings per SDR a month when ramped; two-week non-billable onboarding; audition-to-hire; delivery manager and managing director; best for tech and services, weaker for simple low-price sales",
+      "status": "supported",
+      "evidence": "https://memoryblue.com/services/sales/sdr-services/ and https://memoryblue.com/, read December 31, 2026"
+    },
+    {
+      "id": "ebq",
+      "claim": "Half-time employee $5,000 a month, full-time $10,000, price reflects annual commitment; consultant, weekly meeting, project manager and tools included; US salaried employees; appointment setting, CRM, marketing, data and sales services",
+      "status": "supported",
+      "evidence": "https://ebq.com/ebq-pricing/, https://ebq.com/ and https://ebq.com/b2b-appointment-generation/, read December 31, 2026"
+    },
+    {
+      "id": "ebq-year",
+      "claim": "$5,000 x 12 = $60,000; $5,000 is less than half of $11,950. The 400-customer market is an invented example",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "revboss",
+      "claim": "Monthly programs from $3,000, month to month; content, newsletters, offers, warm outreach and reply handling, weekly report; LinkedIn account connects to apps; no calling service listed",
+      "status": "supported",
+      "evidence": "https://revboss.com/pricing and https://revboss.com/, read December 31, 2026"
+    },
+    {
+      "id": "intelemark",
+      "claim": "Paid for time and never per meeting; test campaign with at least two callers; live in two weeks; call notes, recordings and daily reports; account and data manager; North American agents; no long-term commitment",
+      "status": "supported",
+      "evidence": "https://www.intelemark.com/ and https://www.intelemark.com/faq/, read December 31, 2026"
+    },
+    {
+      "id": "list-size",
+      "claim": "6 earlier reviews + 6 new = 12 agencies; six show a price (CIENCE, Abstrakt, SalesRoads, EBQ, RevBoss, Cleverly) and six give a quote",
+      "status": "math",
+      "evidence": "6 + 6 = 12"
     }
   ]
 }

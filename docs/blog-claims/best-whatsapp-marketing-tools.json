@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Product and pricing pages of Wati, respond.io, Kommo, Brevo, Klaviyo, HighLevel, HubSpot and Zoho CRM, read December 27, 2026",
+  "evidence_scope": "Product and pricing pages of Wati, respond.io, Kommo, Brevo, Klaviyo, HighLevel, HubSpot and Zoho CRM, read December 27, 2026; Interakt, Zoko and SleekFlow pricing pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -139,6 +139,30 @@
       "claim": "Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; 3 x $14 = $42",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "interakt",
+      "claim": "Starter $69, Growth $149, Advanced $189 a quarter plus taxes; Starter has bulk campaigns, inbox, greetings, one channel, owner roles only; Growth adds chatbots, catalogs, payments, both channels; Advanced branching bots and auto assignment; AI agents add-on $74.99; unlimited contacts and agents; no markup on Enterprise only",
+      "status": "supported",
+      "evidence": "https://www.interakt.shop/pricing-us/ (viewed in a browser with Quarterly selected), read December 31, 2026"
+    },
+    {
+      "id": "zoko",
+      "claim": "Starter $49.99, Plus $79.99, Elite $139.99 a month; same features on every plan; $0.015 markup per conversation on Starter, 5,000 free on Plus; no agent fees on Starter; 11 free flows, premium $5.99 a flow; AI agents from $24.99 a month, sales agent plus 3% of order value; Meta paid directly; 7-day trial; Shopify only",
+      "status": "supported",
+      "evidence": "https://www.zoko.io/pricing and https://www.zoko.io/, read December 31, 2026"
+    },
+    {
+      "id": "sleekflow",
+      "claim": "Essential $49 without broadcasts; Pro $109 billed yearly with 10 accounts, 500 active contacts, broadcasts, Flow Builder with 100 flows, AI agents, Shopify and Google Sheets; $20 per 100 extra contacts; Premium $279 with HubSpot and Zoho; unlimited channels",
+      "status": "supported",
+      "evidence": "https://sleekflow.io/pricing, read December 31, 2026"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Interakt $69 / 3 = $23 a month; SleekFlow $109 / 10 = about $11 a person; 8 + 3 = 11 tools",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

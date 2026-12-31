@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Zendesk's Sell pages, the Zendesk pages of Nutshell, Capsule and Copper, Zapier pairs for Zendesk and the pricing pages of the CRMs, read December 27, 2026",
+  "evidence_scope": "Zendesk's Sell pages, the Zendesk pages of Nutshell, Capsule and Copper, Zapier pairs for Zendesk and the pricing pages of the CRMs, read December 27, 2026; Zoho CRM, Vitally, Planhat, monday CRM, Attio, Close and SugarAI pricing and Zendesk integration pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -58,9 +58,9 @@
     },
     {
       "id": "zap-z",
-      "claim": "Zapier pairs for HubSpot and Salesforce with Zendesk",
+      "claim": "Zapier pair for HubSpot with Zendesk",
       "status": "supported",
-      "evidence": "https://zapier.com/apps/zendesk/integrations/hubspot and https://zapier.com/apps/zendesk/integrations/salesforce"
+      "evidence": "https://zapier.com/apps/zendesk/integrations/hubspot"
     },
     {
       "id": "own-z",
@@ -175,6 +175,96 @@
       "claim": "5 x $59 = $295, the same as Copper Professional; Nutshell $65 / $295 = 22%, less than a quarter",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM free for 3 users, Standard $14 a user billed yearly; cadences, forecasting and calling from Standard, Blueprint from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (docs/blog-prices.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zoho-zendesk",
+      "claim": "Free extension by Zoho; tickets, comments and status on leads, contacts and accounts; new tickets created from a record; admin install; users need a Zendesk account; US, IN, AU, CA, SA and JP data centers; uninstalling deletes the ticket modules",
+      "status": "supported",
+      "evidence": "https://help.zoho.com/portal/en/kb/crm/extensions/customer-service/articles/zendesk-crm-integration and https://marketplace.zoho.com/app/crm/zendesk, read December 31, 2026"
+    },
+    {
+      "id": "vitally-zendesk",
+      "claim": "Hourly sync of organizations, users and tickets; threaded replies and internal notes, assignee, rating; first import covers 30 days; statuses shown as open or closed; phone-only tickets matched by phone, then name; health and other fields can be sent to Zendesk organizations",
+      "status": "supported",
+      "evidence": "https://docs.vitally.io/en/articles/9847077-zendesk, read December 31, 2026"
+    },
+    {
+      "id": "vitally-plans",
+      "claim": "Three plans, all Request Pricing; unlimited observer seats, automations and full integration library in all plans; health scores, playbooks, surveys, dashboards, Quin",
+      "status": "supported",
+      "evidence": "https://www.vitally.io/pricing and https://www.vitally.io/, read December 31, 2026"
+    },
+    {
+      "id": "planhat-zendesk",
+      "claim": "Near real-time ticket sync; first fetch of 6 months without solved or closed tickets; matched by email or company domain; tickets in dashboards and automations; separate Zendesk app shows health and revenue",
+      "status": "supported",
+      "evidence": "https://help.planhat.com/en/articles/9587129-setting-up-the-zendesk-integration, read December 31, 2026"
+    },
+    {
+      "id": "planhat-product",
+      "claim": "Calls itself a new generation of CRM; sales, customer success and professional services; Pi agent; replaces the CRM or syncs two ways with Salesforce or HubSpot; EU or US hosting; no public price, request a demo",
+      "status": "supported",
+      "evidence": "https://www.planhat.com/ and https://www.planhat.com/features, read December 31, 2026"
+    },
+    {
+      "id": "monday-zendesk",
+      "claim": "Zendesk tickets become monday items, and tickets can be created from monday.com; for sales, product and engineering",
+      "status": "supported",
+      "evidence": "https://monday.com/integrations/zendesk, read December 31, 2026"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Standard $17 a seat billed yearly, 3 seats minimum, packs of 3, 5 and 10; 250 automations on Standard, 25,000 on Pro; two-way email from Standard; sequences on Pro; unlimited free viewers and pipelines",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free for 3 users; Plus $40 with 1 seat then $35 a seat billed yearly; 200 Ask Attio credits on Free; sequences, call recording and custom objects from Pro; shared email from Plus",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "zapier-links",
+      "claim": "Zapier lists Attio with Zendesk and Close with Zendesk, with triggers and actions for each, and a template that creates Zendesk tickets from published activities in Close",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/attio/integrations/zendesk and https://zapier.com/apps/close/integrations/zendesk, read December 31, 2026"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Essentials $35 a user billed yearly, calls and texts on top; Power Dialer and workflows from Growth; AI Notetaker, MCP on every plan; free data move",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "sugar-plans",
+      "claim": "Formerly SugarCRM; Sugar Sell Standard+ $68, Advanced+ $98, Premier+ $155 a user billed yearly; mail and calendar integration from Advanced+; rollout from a couple of weeks to a few months; mid- to large-size organizations",
+      "status": "supported",
+      "evidence": "https://sugarai.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "sugar-zendesk",
+      "claim": "Module by MyCRM, from €990 a year, needs a separate Make plan; tickets with status, priority, type and public replies linked to contact and account, with a change log",
+      "status": "supported",
+      "evidence": "https://marketplace.sugarai.com/addons/zendesk-integration-for-sugar, read December 31, 2026"
+    },
+    {
+      "id": "five-new",
+      "claim": "5 x $14 = $70; 5 x $17 = $85; $40 + 4 x $35 = $180; 5 x $35 = $175; 5 x $68 = $340",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "salesforce-z",
+      "claim": "Zendesk for Salesforce integration: tickets on account, contact, lead and opportunity pages; syncs accounts to organizations and contacts to users; needs a Salesforce edition with API access; set up by a Zendesk admin and a Salesforce admin; sandbox testing recommended",
+      "status": "supported",
+      "evidence": "https://support.zendesk.com/hc/en-us/articles/4408821555482-Setting-up-the-Zendesk-for-Salesforce-integration (blocks our reader, seen in search results December 31, 2026)"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Pricing, extension and help pages of HubSpot, Mixmax, Streak, Apollo, Lusha, Fireflies, Claude and Omniscient, plus LinkedIn's help page on extensions, read December 27 to 30, 2026",
+  "evidence_scope": "Pricing, extension and help pages of HubSpot, Mixmax, Streak, Apollo, Lusha, Fireflies, Claude and Omniscient, plus LinkedIn's help page on extensions, read December 27 to 30, 2026; Hunter, Loom, Text Blaze and Wappalyzer pricing and extension pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -139,6 +139,36 @@
       "claim": "40 credits / 5 = 8 phone numbers; 400 / 5 = 80; Fireflies 5 x $10 = $50",
       "status": "math",
       "evidence": "arithmetic on the credit costs and prices above"
+    },
+    {
+      "id": "hunter",
+      "claim": "Free 50 credits; Starter $34 yearly or $49 monthly with 2,000 credits a month; found email 1 credit, verification 0.5; unlimited users; monthly credits do not roll over; phone numbers only when public; cannot be integrated with LinkedIn; extension lists emails and public sources; Firefox and Edge versions",
+      "status": "supported",
+      "evidence": "https://hunter.io/pricing, https://hunter.io/chrome, https://help.hunter.io/en/articles/16309100-integrations-faqs and https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search, read December 31, 2026"
+    },
+    {
+      "id": "loom",
+      "claim": "Starter free with 25 videos of 5 minutes; Business $18 and Business + AI $24 a user a month billed monthly; transcripts in 50+ languages; branding removed on Business; view notifications; screen and camera recording",
+      "status": "supported",
+      "evidence": "https://www.loom.com/pricing and https://chromewebstore.google.com/detail/loom-screen-recorder/liecbddmkiiihnedobmlmillhodjkdmb, read December 31, 2026"
+    },
+    {
+      "id": "text-blaze",
+      "claim": "Free with limited snippets and sharing; Pro $2.99 a month billed yearly; Business $6.99 a user billed yearly; dynamic rules, forms, formulas, shared folders, Windows and Mac apps; works on Gmail, LinkedIn and Salesforce",
+      "status": "supported",
+      "evidence": "https://blaze.today/plans/ and https://blaze.today/, read December 31, 2026"
+    },
+    {
+      "id": "wappalyzer",
+      "claim": "Free lookups; Plus $15 a month billed yearly with company details, emails, phone numbers and social profiles; Pro $200 a month billed yearly with exports and 1 CRM connection; Business unlimited CRM connections; Chrome, Firefox, Edge, Safari; CSV export",
+      "status": "supported",
+      "evidence": "https://www.wappalyzer.com/pricing, https://www.wappalyzer.com/extension and the Chrome Web Store page, read December 31, 2026"
+    },
+    {
+      "id": "list-size",
+      "claim": "8 earlier reviews + 4 new = 12; 12 less Omniscient = 11",
+      "status": "math",
+      "evidence": "8 + 4 = 12"
     }
   ]
 }

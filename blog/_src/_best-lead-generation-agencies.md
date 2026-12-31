@@ -1,19 +1,19 @@
 ---
-title: "6 Best Lead Generation Agencies in 2027"
+title: "12 Best Lead Generation Agencies in 2027"
 slug: best-lead-generation-agencies
 target_keyword: "lead generation agency"
-meta_description: "Compare 6 lead generation agencies by price, contract and how they book meetings. See what one meeting really costs and the questions to ask before you sign."
+meta_description: "Compare 12 lead generation agencies by price, contract and how they book meetings. See what one meeting really costs and the questions to ask before you sign."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "Compare 6 lead generation agencies by channel, contract and published price, work out what a new customer would cost, and see what to ask before you sign."
+updated: 2026-12-31
+summary: "Compare 12 lead generation agencies by channel, contract and published price, work out what a new customer would cost, and see what to ask before you sign."
 ---
 
-# 6 Best Lead Generation Agencies in 2027
+# 12 Best Lead Generation Agencies in 2027
 
-A lead generation agency finds companies that could buy from you, contacts them and books meetings for your sales team. Choosing one is hard because the websites look alike, three of the six here don't publish prices, and each agency has its own idea of what counts as a lead.
+A lead generation agency finds companies that could buy from you, contacts them and books meetings for your sales team. Choosing one is hard because the websites look alike, six of the twelve here don't publish prices, and each agency has its own idea of what counts as a lead.
 
-This guide will help you decide whether an agency makes sense for you, and which of these six to call first. For each one, you'll see how it works, what's included, the contract terms and the pros and cons. After that, you can work out what a customer would cost you and take a list of questions into your first call.
+This guide will help you decide whether an agency makes sense for you, and which of these twelve to call first. For each one, you'll see how it works, what's included, the contract terms and the pros and cons. After that, you can work out what a customer would cost you and take a list of questions into your first call.
 
 The reviews are based on each agency's website and pricing page, read in December 2026. Any results mentioned are the agency's own numbers.
 
@@ -38,7 +38,7 @@ col: Better to wait | [- Not yet]
 
 The second point matters most. If you haven't yet closed about ten customers who didn't know you before, try to do that first. What you learn from those sales becomes the brief you give the agency.
 
-## The 6 best lead generation agencies
+## The 12 best lead generation agencies
 
 ### 1. Belkins
 
@@ -115,7 +115,7 @@ CIENCE is a good first call if budget is your main question. Plan for about $5,5
 
 Martal is a B2B sales agency that finds leads for other companies and can also sell on their behalf. It offers two levels of service. The first, Lead Generation, contacts buyers by email, LinkedIn and phone and books meetings for you. The second, Sales Outsourcing, continues from there with demos, proposals and negotiation through to a signed contract.
 
-That second level sets it apart in this list. If you're a software company entering a country where you have no salespeople, Martal can act as your sales team there while you learn the market.
+That second level sets it apart from most agencies here. If you're a software company entering a country where you have no salespeople, Martal can act as your sales team there while you learn the market.
 
 Its pricing page also shows a typical month for two reps: 7,500 to 12,000 emails and 1,300 to 1,700 calls, which lead to 7 to 10 booked meetings. Numbers like these are helpful when another agency promises far more from the same amount of work.
 
@@ -144,7 +144,41 @@ Here are Martal's main features:
 
 Pick Martal if you're short on salespeople as well as leads. If your own team closes well and only needs more meetings, the first level or another agency here is enough.
 
-### 4. SalesRoads
+### 4. Abstrakt
+
+- **Best for:** Contractors, IT providers and other companies that sell in a set area
+- **Pricing:** Outbound appointment setting [starts at $5,000 a month](https://www.abstraktmg.com/appointment-setting-cost/). Adding inbound leads and sales materials brings the starting price to $6,500
+
+Abstrakt is an appointment setting agency that works mostly with commercial contractors and local B2B companies. Its US team contacts facility managers, property owners and other buyers by phone, email, LinkedIn and posted letters.
+
+It takes one client per trade in each territory. If you run a roofing company in Denver and sign first, Abstrakt says it won't run the same program for a direct competitor there. Ask whether your area is still open before you spend time on a proposal.
+
+The smallest program suits one or two people taking meetings. It includes at least 650 calls and 125 letters a month, and the larger ones raise both numbers.
+
+Here are Abstrakt's main features:
+
+- **Outreach on four channels:** phone, email, LinkedIn and direct mail
+- **List building:** you approve the list before the calls begin
+- **Meeting checks:** each one is scored before it reaches you
+- **Long follow-up:** people who say "not now" are contacted again later
+- **Results portal:** calls, recordings and meetings in one place
+- **Appointment guarantee:** a yearly number written into your agreement
+
+**Pros**
+
+- **A written guarantee:** If the yearly number is missed, Abstrakt says it keeps working for free until it's reached.
+- **Knows the trades:** Its programs cover areas such as heating and cooling, roofing, cleaning and fire protection.
+- **Public starting price:** You can check your budget before the first call.
+
+**Cons**
+
+- **The guarantee is measured over a year:** A slow first quarter may not count as a miss, so ask what happens if you want to stop early.
+- **The final quote can be higher:** The size of your area and list affects it.
+- **Your territory may be taken:** Another company in your trade could already have it.
+
+Abstrakt is a strong choice if you sell service contracts to local businesses. Software companies selling across the country will probably get more from memoryBlue or Belkins.
+
+### 5. SalesRoads
 
 - **Best for:** Selling to buyers who answer the phone more than email
 - **Pricing:** [$11,950 for one rep](https://salesroads.com/pricing/), $16,750 for two or $23,500 for three, billed every four weeks
@@ -179,7 +213,112 @@ Here are SalesRoads's main features:
 
 SalesRoads fits companies with large deals and buyers who pick up the phone. Its FAQ suggests planning for 12 weeks, which is three bills, or $35,850 with one rep. If your buyers reply to email, a cheaper option will do.
 
-### 5. Callbox
+### 6. SalesHive
+
+- **Best for:** Testing calls and email with a monthly agreement
+- **Pricing:** [By quote](https://saleshive.com/pricing/), with one monthly fee. The quote shows a monthly and a yearly rate
+
+SalesHive is a B2B sales agency that supplies outsourced sales reps along with its own outreach software. The reps call and email your buyers, and a strategist looks after the targeting and messages.
+
+You can choose reps in the US or a lower-cost team in the Philippines. Starter is phone only, with one rep and more than 100 contacts a day. Growth adds email and raises that to 250, while Crush doubles the reps and the daily work.
+
+You see everything before you pay. You meet the team, review the plan and approve the messages, and SalesHive says you owe nothing if you decide not to launch.
+
+Here are SalesHive's main features:
+
+- **Cold calling:** with US or Philippines reps
+- **Personalized email:** on Growth and Crush
+- **List building:** included in the monthly fee
+- **Call recording and coaching:** reps get regular feedback
+- **CRM connections:** sends activity to Salesforce, HubSpot, Pipedrive or Zoho CRM
+- **Your own login:** follow the outreach and booked meetings
+
+**Pros**
+
+- **Low risk before launch:** Nothing is due until you've approved the reps, the plan and the messages.
+- **A monthly option:** You aren't required to sign for a year.
+- **Data and software are included:** There are fewer separate bills to add up.
+
+**Cons**
+
+- **No public prices:** You'll need a 30-minute call to get a figure.
+- **Reps may be shared:** An assigned rep also supports other clients, so ask for a dedicated one if your product takes time to learn.
+- **No guaranteed number of meetings:** SalesHive commits to daily activity instead.
+- **Cancellation takes time:** Billing ends at the end of the next billing month after you give notice.
+
+SalesHive is worth a call if you want to try outbound sales without a long commitment. If you want a rep who works only for you as standard, compare SalesRoads and memoryBlue.
+
+### 7. memoryBlue
+
+- **Best for:** Technology companies that may want to hire their reps later
+- **Pricing:** [Custom pricing](https://memoryblue.com/services/sales/sdr-services/), based on team size, markets and scope
+
+memoryBlue is a sales development agency for B2B technology and professional services companies. It hires, trains and manages reps who work full time on your account, using phone, email and LinkedIn.
+
+If a rep does well, you can move them onto your own payroll. That's a helpful option for a growing software company, because you've already seen the person work with your buyers.
+
+memoryBlue also gives a useful idea of results. It says most programs reach 8 to 12 booked outbound meetings per rep each month once they're fully running. Use that figure to work out a cost per meeting when your quote arrives.
+
+Here are memoryBlue's main features:
+
+- **Dedicated reps:** each one works on a single account
+- **Six weeks of training:** before a rep starts with a client
+- **Managers included:** a delivery manager and a managing director
+- **International teams:** Europe, Asia-Pacific and Latin America as well as North America
+- **Your tools or theirs:** reps can work in your Salesforce or HubSpot account
+- **Closing help:** account executives can take deals further
+- **Customer portal:** calls, meetings and lead scores
+
+**Pros**
+
+- **A path to hiring:** You can keep a rep who already knows your product.
+- **No bill for setup:** The first two weeks or so of preparation aren't charged.
+- **Regular reviews:** You get weekly, monthly and quarterly meetings.
+
+**Cons**
+
+- **No price on the site:** You'll have to speak to sales.
+- **Narrow choice of industries:** It focuses on technology and professional services.
+- **A poor fit for small, simple deals:** memoryBlue says so itself, because a full-time rep costs too much for them.
+
+Choose memoryBlue if you sell software or IT services with larger contracts and expect to build your own sales team. For local trades and service companies, Abstrakt is a closer match.
+
+### 8. EBQ
+
+- **Best for:** Sharing the cost of a US rep when you don't need one full time
+- **Pricing:** [$5,000 a month](https://ebq.com/ebq-pricing/) for a half-time specialist or $10,000 for full time, with an annual commitment
+
+EBQ is an outsourced sales and marketing company that adds its own trained employees to your team. For lead generation, you'd get a business development rep who calls new accounts, answers inbound leads and books meetings.
+
+The half-time plan is useful if your market is small. A company with 400 possible customers may not have enough work for a full-time caller, but it could still use steady outreach every week.
+
+You can also add people for other jobs. EBQ has specialists for Salesforce and HubSpot, marketing, customer service and contact data, so the same company can fix a messy CRM before the calls begin.
+
+Here are EBQ's main features:
+
+- **Appointment setting:** calls, lead qualification and booked meetings
+- **Inbound follow-up:** replies to people who contact you first
+- **US employees:** salaried staff who work in your systems
+- **Project manager:** one for each service
+- **Weekly management meeting:** included in both plans
+- **Contact data and CRM help:** available as other services
+- **Outsourced sales reps:** can take deals through to closing
+
+**Pros**
+
+- **Clear prices:** There are two monthly rates, and both are on the website.
+- **A half-time choice:** You can have a named rep for less than half of SalesRoads' price for one.
+- **Management is included:** The fee covers a consultant, a project manager and EBQ's tools.
+
+**Cons**
+
+- **The listed rates need a yearly commitment:** A half-time specialist comes to $60,000 over the year.
+- **Half-time means fewer calls:** Expect results to build more slowly.
+- **Outreach isn't its only business:** Ask how many clients like you the lead generation team serves now.
+
+EBQ is a good fit if you want a steady, long-term addition to your team and expect to need CRM or marketing help too. If you only want to test an idea for a few months, SalesHive or Belkins is easier to try.
+
+### 9. Callbox
 
 - **Best for:** Campaigns in several countries and languages, and follow-up after events
 - **Pricing:** [By quote](https://www.callboxinc.com/)
@@ -213,7 +352,75 @@ Here are Callbox's main features:
 
 Choose Callbox if you're selling abroad or rely on events. If you only sell in one English-speaking market, the language coverage won't help you much, and CIENCE is easier to budget for.
 
-### 6. Cleverly
+### 10. RevBoss
+
+- **Best for:** Consultants, agencies and founders whose name helps bring in business
+- **Pricing:** Monthly programs [start at $3,000](https://revboss.com/pricing), and the total depends on how many people it writes for
+
+RevBoss is a B2B marketing and lead generation agency that builds an audience first and then contacts the people who pay attention. It writes LinkedIn posts and email newsletters in your name, watches who responds and starts conversations with them.
+
+This is a gentler approach than calling strangers. Say you run a small consulting firm. A buyer might read three of your posts, sign up for a guide, and then get a message about something they've already shown interest in.
+
+It does take more of your time at the start. The writing needs your opinions and experience, and you'll have to connect your LinkedIn account to the apps RevBoss uses.
+
+Here are RevBoss's main features:
+
+- **LinkedIn content:** written for one or more people on your team
+- **Email newsletters:** stay in touch with buyers who aren't ready
+- **Offers and events:** give people a reason to start talking
+- **LinkedIn and email outreach:** personal messages to people who know your name
+- **Reply handling:** included in the program
+- **Weekly report:** replies, meetings and pipeline
+
+**Pros**
+
+- **Month to month:** You don't have to sign a long contract.
+- **The content keeps its value:** Posts and newsletters can help you after a campaign ends.
+- **Replies are handled for you:** Your team can focus on the meetings.
+
+**Cons**
+
+- **No cold calling:** It isn't listed among RevBoss's services, so phone-first buyers need another agency.
+- **An audience takes time:** Allow longer than you would for a calling campaign.
+- **Connected apps can carry risk:** Ask what each one does on LinkedIn, and check it against LinkedIn's rules.
+
+RevBoss makes sense when people buy from you because they trust your knowledge. If you only need a list contacted this month, choose CIENCE or Cleverly.
+
+### 11. Intelemark
+
+- **Best for:** Healthcare, education and other fields where buyers expect an experienced caller
+- **Pricing:** Custom pricing through sales. You [pay for the callers' time](https://www.intelemark.com/), and there's no fee per meeting
+
+Intelemark is a phone-based appointment setting agency with callers in North America. They call as if they were part of your company, and they book meetings with directors and senior leaders.
+
+Every new client starts with a test campaign. At least two callers work on it, so you can see how many meetings to expect before you agree to more. Intelemark says it can usually begin within about two weeks.
+
+Because callers are paid for their time, they have no reason to book a weak meeting to earn a fee. You should still agree in writing on what a good lead looks like.
+
+Here are Intelemark's main features:
+
+- **Appointment setting by phone:** using your company name
+- **Test campaign:** shows a normal number of meetings before you add callers
+- **Account and data managers:** assigned to each campaign
+- **List cleaning or building:** use your contacts or get new ones
+- **Call notes and recordings:** with daily reports
+- **Event calls:** invite people and follow up afterwards
+
+**Pros**
+
+- **Experienced callers:** Agents come with a background in sales, and many know the industry they call.
+- **You learn before you grow:** The test gives you real numbers to plan with.
+- **No long-term commitment:** Intelemark says so on its website.
+
+**Cons**
+
+- **No prices on the site:** You'll have to ask for the hourly rate and the size of the test.
+- **You pay even in a slow week:** The cost depends on hours, whatever the calls produce.
+- **Mostly phone work:** Buyers who prefer email or LinkedIn may be easier to reach through Belkins.
+
+Intelemark suits complicated products where a careful conversation matters more than a high number of calls. If you'd like to compare exact prices first, SalesRoads publishes its rates.
+
+### 12. Cleverly
 
 - **Best for:** Trying outreach on LinkedIn or email with a small budget
 - **Pricing:** LinkedIn lead generation is [$397 to $997 a month](https://www.cleverly.co/faq). Cold email is charged per meeting-ready lead
@@ -247,21 +454,27 @@ Here are Cleverly's main features:
 
 Cleverly is a sensible first test if you have someone who can reply quickly. If you want meetings delivered straight to your calendar, ask for Appointment Setting or start with ten meetings from Belkins.
 
-## All 6 compared
+## All 12 compared
 
 ```tools
 Tool | Domain | Main channels | Starts at | Best for
 Belkins | belkins.io | Email, LinkedIn, phone | Quote | Paying per meeting
 CIENCE | cience.com | Phone, email, LinkedIn | $4,249 a month | A price you can plan around
 Martal | martal.ca | Email, LinkedIn, phone | Quote | Closing deals in a new market
+Abstrakt | abstraktmg.com | Phone, email, LinkedIn, letters | $5,000 a month | Contractors and local B2B
 SalesRoads | salesroads.com | Phone, with email | $11,950 for four weeks | Buyers who answer calls
+SalesHive | saleshive.com | Phone, email | Quote | A monthly agreement
+memoryBlue | memoryblue.com | Phone, email, LinkedIn | Quote | Tech companies hiring later
+EBQ | ebq.com | Phone, email | $5,000 a month, half time | A part-time US rep
 Callbox | callboxinc.com | Phone, email, LinkedIn | Quote | Several countries and languages
+RevBoss | revboss.com | LinkedIn, email | $3,000 a month | Firms selling expertise
+Intelemark | intelemark.com | Phone | Quote | Experienced callers
 Cleverly | cleverly.co | LinkedIn, email | $397 a month | A low-cost first test
 ```
 
 ![Starting prices the agencies publish: Cleverly $397 a month, CIENCE $4,249 a month, SalesRoads $11,950 for four weeks](/assets/blog/best-lead-generation-agencies/start.svg)
 
-These three prices cover different things. Cleverly sends LinkedIn messages, while CIENCE and SalesRoads give you a rep, so compare them by what a held meeting would cost you.
+Six of the agencies publish a starting price, and the chart shows three of them. These prices cover different things. Cleverly sends LinkedIn messages, while CIENCE and SalesRoads give you a rep, so compare them by what a held meeting would cost you.
 
 ## How to work out your cost per customer
 
@@ -343,7 +556,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 ```try
@@ -358,6 +570,8 @@ The two also work together. An agency can book the meetings while your CRM keeps
 
 Start with your buyers and your budget. SalesRoads is the strongest fit for phone-first buyers, and CIENCE is the easiest to budget for. Belkins lets you buy ten meetings before a longer commitment. For a new market, compare Martal, which can close deals for you, with Callbox, which covers more languages. Cleverly is the low-cost way to test LinkedIn or email.
 
+Your type of business can narrow it down too. Contractors and local service companies should call Abstrakt, and technology companies can start with memoryBlue. RevBoss is a good match for firms that sell expertise, while Intelemark suits healthcare and education. EBQ has a half-time rep, and SalesHive offers a monthly agreement.
+
 If you have the people and mainly need help finding and contacting buyers, see how [prospecting works in Omniscient](/product/prospecting/).
 
 Whichever way you go, shortlist two and ask both the same eight questions. The answers will make the difference between them much clearer, and we hope they lead you to a partner who brings you customers you enjoy working with.
@@ -369,7 +583,7 @@ Q: What does a lead generation agency do?
 A: It finds companies that might buy from you, contacts them by email, phone or LinkedIn, and books meetings with the ones who are interested. Some, such as Martal, can also run the sales process through to a signed contract.
 
 Q: How much does a lead generation agency cost?
-A: Published prices range from $397 a month for LinkedIn outreach with Cleverly to $11,950 for four weeks with a dedicated SalesRoads rep. Belkins, Martal and Callbox only give a price by quote.
+A: Published prices range from $397 a month for LinkedIn outreach with Cleverly to $11,950 for four weeks with a dedicated SalesRoads rep. Several agencies, including Belkins, Martal and SalesHive, only give a price by quote.
 
 Q: Are lead generation agencies worth it?
 A: They can be if you already know who buys and one customer is worth much more than the meetings it takes to win them. For small deals, the cost per customer is often too high.

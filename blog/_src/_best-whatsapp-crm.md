@@ -1,19 +1,19 @@
 ---
-title: "8 Best WhatsApp CRMs in 2027"
+title: "11 Best WhatsApp CRMs in 2027"
 slug: best-whatsapp-crm
 target_keyword: "whatsapp crm"
-meta_description: "Compare 8 CRMs that work with WhatsApp. See which are built for chat, which work with a personal number, what a team of four pays and the 24-hour rule."
+meta_description: "Compare 11 CRMs that work with WhatsApp. See which are built for chat, which work with a personal number, what a team of four pays and the 24-hour rule."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best WhatsApp CRMs, which number each one needs, what a team of four pays, and what WhatsApp itself charges."
+updated: 2026-12-31
+summary: "The 11 best WhatsApp CRMs, which number each one needs, what a team of four pays, and what WhatsApp itself charges."
 ---
 
-# 8 Best WhatsApp CRMs in 2027
+# 11 Best WhatsApp CRMs in 2027
 
 Selling on WhatsApp is convenient, because customers can ask a question and place an order in the same chat. It becomes harder as your team grows. Orders, prices and promises stay on one person's phone, so nobody else can help when that person is away.
 
-A WhatsApp CRM puts each chat next to the customer's name, details and orders, where your whole team can see it. This guide will help you choose one. It covers the main features, pros, cons and prices of the 8 best options, along with the type of number you need, the 24-hour rule, and the fees WhatsApp itself charges, which changed in October 2026.
+A WhatsApp CRM puts each chat next to the customer's name, details and orders, where your whole team can see it. This guide will help you choose one. It covers the main features, pros, cons and prices of the 11 best options, along with the type of number you need, the 24-hour rule, and the fees WhatsApp itself charges, which changed in October 2026.
 
 These three cover the most common needs:
 
@@ -63,7 +63,7 @@ A few more points are worth checking before you pay:
 
 The examples follow a company of four people that sells tiles to builders and hotels.
 
-## 8 best WhatsApp CRMs in 2027
+## 11 best WhatsApp CRMs in 2027
 
 The table shows which number each tool uses and what four people would pay:
 
@@ -74,14 +74,17 @@ respond.io | respond.io | Business | [$79](https://respond.io/pricing) | Lots of
 Omniscient | tryomniscient.com | Business | [$236](/pricing/) | Sales that also happen by email and on calls
 Zoho CRM | zoho.com | Business | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Automatic updates
 NetHunt CRM | nethunt.com | Business or personal | [$136](https://nethunt.com/pricing) | Teams in Gmail
+SleekFlow | sleekflow.io | Business | [$64](https://sleekflow.io/pricing) | Selling in several chat apps
+Bigin | bigin.com | Business | [$28](https://www.bigin.com/pricing.html) | A simple, low-cost CRM
 Pipedrive | pipedrive.com | Business | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear pipeline
 HubSpot | hubspot.com | Business | [See pricing](https://www.hubspot.com/pricing/sales) | Customer support
+Rasayel | rasayel.io | Business | [$150, for five seats](https://www.rasayel.io/pricing) | Adding WhatsApp to your CRM
 folk | folk.app | Personal | [$96](https://www.folk.app/pricing) | Saving your own chats
 ```
 
 ![Monthly price for a team of four: respond.io $79, folk $96, Kommo $100, NetHunt $136, Omniscient $236](/assets/blog/best-whatsapp-crm/team-of-four.svg)
 
-Kommo's price is for six months paid at once, and the others are for yearly billing. WhatsApp's own fees can come on top, and they're explained after the reviews.
+The chart shows five of the tools, and the table has the rest. Kommo's price is for six months paid at once, and the others in the chart are for yearly billing. WhatsApp's own fees can come on top, and they're explained after the reviews.
 
 ### 1. Kommo
 
@@ -192,7 +195,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -288,7 +290,77 @@ Here are NetHunt CRM's main features:
 
 NetHunt is a natural fit for a team that works in Gmail. Four people pay $136 a month on Basic Plus. If you don't use Gmail much, Kommo costs less and does more with chats.
 
-### 6. Pipedrive
+### 6. SleekFlow
+
+- **Best for:** Shops and service companies that sell in several messaging apps
+- **Pricing:** Essential is $49 a month with 3 seats, and Pro is $109 with 10 seats, both billed yearly. Extra Essential seats are $15 each
+
+SleekFlow is a customer messaging platform with a built-in contact database, which it calls a social CRM. WhatsApp, Instagram, Facebook, SMS, email and calls all arrive in one team inbox, with the customer's details beside the chat.
+
+Each contact moves along a board of stages that you name yourself, such as "asked for samples" and "ordered". You can also save extra details and group customers by them. If you want to write to every builder who bought floor tiles last spring, that group is ready to message once you've saved the information.
+
+The price depends on active contacts, which are the people you exchange messages with in a month. Essential and Pro both start with 500. If the tile company talks to more people than that, it would pay $20 for each extra 100.
+
+Here are SleekFlow's main features:
+
+- **Team inbox:** WhatsApp, other messaging apps, email and calls, on every plan
+- **Stage board:** see where each contact is in the sale
+- **Simple automations:** from Essential
+- **Broadcasts and Flow Builder:** message many people and automate replies, from Pro
+- **AI agents:** answer common questions from your own files, from Pro
+- **Shopify, Google Sheets and Zapier:** from Pro
+- **HubSpot and Zoho CRM connections:** from Premium, at $279 a month
+
+**Pros**
+
+- **Unlimited channels on every plan:** You can connect a number for each shop without moving up a plan, although hosting fees apply after the first WhatsApp number.
+- **Seats are shared out generously on Pro:** Ten people are included in the price.
+- **Useful customer groups:** Saved details decide who gets which message.
+
+**Cons**
+
+- **Essential isn't sold everywhere yet:** SleekFlow says it's being introduced country by country, so ask before you plan around it.
+- **Busy months cost more:** Extra active contacts are charged in blocks of 100.
+- **CRM connections come late:** Linking HubSpot or Zoho CRM needs the $279 plan.
+
+SleekFlow suits a company that takes orders in chat and wants marketing messages from the same tool. Four people pay $64 a month on Essential with one extra seat, or $109 on Pro if you want to send broadcasts. If you need a deeper pipeline with deals and forecasts, Kommo or Zoho CRM is a better choice.
+
+### 7. Bigin
+
+- **Best for:** Small teams that want WhatsApp in a simple, low-cost CRM
+- **Pricing:** Express is $7 per user a month, billed yearly, and it's the first plan with WhatsApp
+
+Bigin is a small-business CRM from Zoho, with pipelines for sales and other customer work. When you connect a WhatsApp Business number, it adds a Messages area where the whole team can read and answer chats.
+
+Each new message creates a contact if the person isn't in Bigin already, and the chat is given to someone on your team in turn. You can add an order to a pipeline straight from the conversation. Approved templates can go out by themselves too, for example when a deal moves to the "ready to collect" stage.
+
+There's one change to prepare for. Bigin's help page says a number can be used in Bigin or on your phone, and you'd have to remove the WhatsApp account from the phone first. A separate number for the business is the easier route.
+
+Here are Bigin's main features:
+
+- **WhatsApp messages:** saved with the contact, from Express
+- **Automatic assignment:** new chats are shared among the team
+- **Templates:** up to 200, with up to 10 personal details in each
+- **Quick replies:** saved answers to common questions
+- **Pipelines:** three on Express and five on Premier
+- **Built-in phone:** on every plan
+- **Mobile apps:** answer chats on iPhone and Android
+
+**Pros**
+
+- **Very low price:** Four people pay $28 a month.
+- **Orders start in the chat:** You can create the deal without copying the customer's details.
+- **Two levels of access:** Some people can reply, while others can only read.
+
+**Cons**
+
+- **Your number leaves the phone app:** Anyone used to answering there will need to switch to Bigin's app.
+- **WhatsApp isn't on the free plan:** You'll need Express for the shared messages.
+- **Limited record keeping:** Express allows 10 custom fields for each type of record.
+
+Bigin is a very good first CRM for a small shop or trade business that uses WhatsApp every day. Choose Zoho CRM if you'll need forecasting and detailed processes, or Kommo if you also sell through Instagram and Facebook messages.
+
+### 8. Pipedrive
 
 - **Best for:** Teams that organize their work around deals
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). WhatsApp needs Growth or higher
@@ -327,7 +399,7 @@ Here are Pipedrive's main features:
 
 Choose Pipedrive if a strong pipeline is your priority and WhatsApp is a useful extra. If WhatsApp is essential, confirm that your account has access before you pay, or choose Kommo.
 
-### 7. HubSpot
+### 9. HubSpot
 
 - **Best for:** Answering support questions as a team
 - **Pricing:** WhatsApp needs Marketing Hub or Service Hub Professional, so [check the price](https://www.hubspot.com/pricing/sales) for those
@@ -368,7 +440,42 @@ Here are HubSpot's main features:
 
 HubSpot makes sense if you already pay for Marketing Hub or Service Hub Professional. If WhatsApp is the main reason you're buying, respond.io and Kommo are built around chat and are simpler to start with.
 
-### 8. folk
+### 10. Rasayel
+
+- **Best for:** B2B sales teams of five or more that already have a CRM
+- **Pricing:** Start is $30 per user a month with a five-person minimum. Grow is $40 with a minimum of ten
+
+Rasayel is a WhatsApp inbox made for B2B sales teams, and it's designed to work beside a CRM such as Pipedrive, HubSpot or Salesforce. The deals stay in your CRM, and Rasayel handles the conversations.
+
+It has more tools for selling than a basic shared inbox. A chatbot can ask new leads a few questions before a person joins, and a sequence can send planned follow-ups. With WhatsApp's own forms, a hotel buyer could enter the number of rooms and the delivery date without leaving the chat.
+
+Which CRM you use affects the price. Pipedrive and Zapier are part of Start, while HubSpot and Salesforce need Grow.
+
+Here are Rasayel's main features:
+
+- **Team inbox:** notes, mentions and saved replies
+- **Chatbot builder:** ask questions and pass the chat to the right person
+- **Sequences:** several planned messages, with rules for when to stop
+- **WhatsApp forms:** collect details inside the chat
+- **Broadcasts:** up to 250 people a day on Start and 5,000 on Grow
+- **Voice note transcripts:** read a voice message as text
+- **API and webhooks:** from Start
+
+**Pros**
+
+- **Keeps your existing CRM:** You can add WhatsApp without moving your deals.
+- **No added message fees:** You pay WhatsApp's charges directly to Meta.
+- **Voice notes are easier to handle:** A written version saves time when customers send long ones.
+
+**Cons**
+
+- **Small teams pay for empty seats:** Four people would be billed for five, which is $150 a month.
+- **Not a full CRM:** You'll need another tool for deals and reports.
+- **Some features are still on the way:** The pricing page marks scheduled broadcasts and WhatsApp groups as coming soon.
+
+Rasayel makes sense if you're happy with your CRM and WhatsApp is the missing part. If you don't have a CRM yet, Kommo or Bigin gives you both in one subscription.
+
+### 11. folk
 
 - **Best for:** Saving your own chats without changing how you use WhatsApp
 - **Pricing:** Standard is $24 per user a month, billed yearly
@@ -448,6 +555,8 @@ Some customers will keep writing to Nour's own phone, and that's fine. She can a
 Kommo is the best choice if you sell mainly through chat, since it combines the inbox with a sales pipeline from $25 a user.
 
 If you have more messages than your team can easily handle, choose respond.io. folk is the simplest way to save your own chats, and Zoho CRM is good value if you want automatic order updates in a full CRM. NetHunt suits Gmail teams, Pipedrive is best for managing deals, and HubSpot works well for support.
+
+Bigin costs the least for a small team that wants a shared business number. SleekFlow is a good match if you sell in several chat apps, and Rasayel adds WhatsApp to a CRM you already use.
 
 If your customers also email you and meet you on calls, [Omniscient brings WhatsApp together with the rest](/product/whatsapp/).
 

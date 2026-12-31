@@ -1,17 +1,17 @@
 ---
-title: "8 Best Sales Call Recording Tools in 2027"
+title: "14 Best Sales Call Recording Tools in 2027"
 slug: best-call-recording-software
 target_keyword: "call recording software"
-meta_description: "Compare 8 sales call recording tools for a team that sells by phone or video. See how each one captures calls, what six people pay and how to use them well."
+meta_description: "Compare 14 sales call recording tools for a team that sells by phone or video. See how each one captures calls, what six people pay and how to use them well."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best sales call recording tools compared for a team of six, with prices, pros and cons, and a 20-minute weekly plan for learning from calls."
+updated: 2026-12-31
+summary: "The 14 best sales call recording tools compared for a team of six, with prices, pros and cons, and a 20-minute weekly plan for learning from calls."
 ---
 
-# 8 Best Sales Call Recording Tools in 2027
+# 14 Best Sales Call Recording Tools in 2027
 
-Recording sales calls is the easy part, and all 8 tools in this guide can do it. The harder part is getting value from the recordings afterwards. A small team can collect 1,400 calls in a few months, and nobody has time to listen to them all.
+Recording sales calls is the easy part, and all 14 tools in this guide can do it. The harder part is getting value from the recordings afterwards. A small team can collect 1,400 calls in a few months, and nobody has time to listen to them all.
 
 So the best choice is usually the tool that takes you straight to the 40 seconds you need. Some do that with search, some with clips, and some by scoring calls or attaching them to the customer's record.
 
@@ -36,7 +36,7 @@ How do you mostly talk to customers?
     30 or more: Gong
 ```
 
-## The 8 best sales call recording tools
+## The 14 best sales call recording tools
 
 ### 1. Gong
 
@@ -190,11 +190,95 @@ Here are tl;dv's main features:
 - Pro: $18/month
 - Business: $29/month
 
-tl;dv fits teams that mix online meetings and customer visits. If most of your work is outbound calling, choose one of the four phone tools below.
+tl;dv fits teams that mix online meetings and customer visits. If most of your work is outbound calling, choose one of the phone tools below.
 
 **Six people pay:** $108 a month on Pro, or $174 on Business
 
-### 5. Close
+### 5. Fathom
+
+- **Best for:** Teams that want call summaries in their CRM at a low price
+- **Pricing:** [Free for unlimited recordings](https://www.fathom.ai/pricing). Team is $15 per user a month and Business is $25, billed yearly, with at least two users
+
+Fathom is an AI notetaker that records and transcribes meetings on Zoom, Google Meet and Teams. The free plan doesn't limit how many calls you record, so a rep can use it for a full month before you decide to pay.
+
+Business is the plan to look at for a sales team. It fills in CRM fields, shows the calls on each deal together and scores conversations against the points you choose, such as asking about the budget.
+
+You can record with a bot or without one. The bot-free option can save video, audio or only the transcript, and it's still in beta on Mac.
+
+Here are Fathom's main features:
+
+- **Unlimited recording and transcripts:** on every plan
+- **Call summaries:** ready soon after the meeting
+- **CRM field sync:** from Business
+- **Deal View:** every call on a deal in one place, on Business
+- **AI scorecards and coaching numbers:** on Business
+- **Bot or bot-free capture:** choose what suits the customer
+
+**Pros**
+
+- **A generous free plan:** You keep the recordings and transcripts at no cost.
+- **Coaching at a fair price:** Six people pay $150 a month for scorecards.
+- **A long guarantee:** You can ask for your money back within 90 days.
+
+**Cons**
+
+- **CRM sync is limited below Business:** Up to three people per company can use it.
+- **Made for online meetings:** You'll need a phone system for ordinary calls.
+- **Two users at least:** The team plans aren't sold for one person.
+
+**Pricing (per user, billed yearly):**
+
+- Free: $0
+- Premium: $16/month
+- Team: $15/month
+- Business: $25/month
+
+Fathom is a very good choice for a small video sales team that keeps a tidy CRM. If you share a lot of clips with other departments, compare Grain.
+
+**Six people pay:** $90 a month on Team, or $150 on Business
+
+### 6. Avoma
+
+- **Best for:** Adding coaching tools only for the people who need them
+- **Pricing:** [Startup is $19 per recorder seat](https://www.avoma.com/pricing) a month, billed yearly. Conversation Intelligence adds $29 a seat
+
+Avoma is an AI meeting assistant with optional tools for coaching and tracking deals. It records your meetings and writes notes, and it also connects to phone systems such as Aircall, Dialpad and RingCentral.
+
+You build the price from parts. Everyone who records needs a seat, while people who only watch are free. Call scoring, talk patterns and topic tracking come with the Conversation Intelligence add-on, which you could buy for the reps you're training.
+
+Here are Avoma's main features:
+
+- **Recording and notes:** Zoom, Google Meet, Teams, Webex and others
+- **Phone system connections:** bring in calls from your dialer
+- **More than 70 languages:** for transcripts
+- **CRM connections:** Salesforce, HubSpot, Zoho, Pipedrive and Copper
+- **AI scoring and topic tracking:** with the add-on
+- **Bot or bot-free recording:** use either one
+
+**Pros**
+
+- **Phone and video together:** Calls from both can be reviewed in one library.
+- **Free viewers:** Managers and product teams can watch without a paid seat.
+- **You choose what to add:** Basic recording stays affordable.
+
+**Cons**
+
+- **Coaching more than doubles the price:** With the add-on, a $19 seat becomes $48.
+- **More decisions to make:** You'll need to plan who gets which extras.
+- **Startup has a seat limit:** It covers up to 25 paid seats.
+
+**Pricing (per recorder seat, billed yearly):**
+
+- Startup: $19/month
+- Organization: $29/month
+- Conversation Intelligence: $29/month extra
+- 14-day trial
+
+Avoma fits teams that sell by phone and video and want one place for both. If you only need notes from online meetings, Fathom's free plan is a simpler start.
+
+**Six people pay:** $114 a month on Startup, or $288 with Conversation Intelligence for everyone
+
+### 7. Close
 
 - **Best for:** Phone teams that also need a CRM
 - **Pricing:** [From $9 a month for one person](https://www.close.com/pricing), or $35 per user on Essentials, billed yearly. Calls are billed on top
@@ -235,7 +319,7 @@ Choose Close if you're ready to replace your CRM and your phone system together.
 
 **Six people pay:** $210 a month on Essentials, plus minutes
 
-### 6. Aircall
+### 8. Aircall
 
 - **Best for:** Phone teams that want to keep their current CRM
 - **Pricing:** [From $30 per license a month](https://aircall.io/pricing/), billed yearly, with at least three licenses
@@ -275,7 +359,7 @@ Aircall suits a sales or support team with a shared line and a CRM it likes. Tea
 
 **Six people pay:** $180 a month on Essentials, or $300 on Professional
 
-### 7. JustCall
+### 9. JustCall
 
 - **Best for:** Teams that call across areas with different consent rules
 - **Pricing:** [From $29 per user a month](https://justcall.io/pricing/), billed yearly, with at least two users
@@ -315,7 +399,49 @@ JustCall is a good fit for US teams that call many states. The consent rules hel
 
 **Six people pay:** $174 a month on Team
 
-### 8. Dialpad
+### 10. CloudTalk
+
+- **Best for:** Small phone teams that call several countries
+- **Pricing:** [From $25 per user a month](https://www.cloudtalk.io/pricing/), billed yearly. Phone numbers and calls outside your plan cost extra
+
+CloudTalk is a cloud phone system for sales and support teams. Every plan records calls, and you can buy a single license, which makes it easy to try with one rep.
+
+Check how long you need to keep recordings. The Starter plan stores them for a month, so it suits teams that review calls every week.
+
+Call analysis is separate. Conversation Intelligence starts at $9, and it's an add-on to your plan. The power dialer is $15 more, or included with Expert.
+
+Here are CloudTalk's main features:
+
+- **Call recording:** on every plan
+- **Unlimited US and Canada calling:** on the US plans
+- **Call queues and ring groups:** from Starter
+- **95+ integrations:** CRMs and help desks, from Essential
+- **Live listening, whispering and joining:** on Expert
+- **WhatsApp:** messages in and out, on Expert
+
+**Pros**
+
+- **No minimum on the first plans:** You can start with one person.
+- **Recording from $25:** That's less than Aircall or JustCall.
+- **Good routing on Essential:** Callers can reach someone by skill or business hours.
+
+**Cons**
+
+- **Short storage on Starter:** Download important calls before the month ends.
+- **CRM connections need Essential:** That's $29 a user.
+- **Several extras:** US and Canadian customers also pay an 11% cost recovery fee.
+
+**Pricing (per user, billed yearly):**
+
+- Starter: $25/month
+- Essential: $29/month
+- Expert: $49/month, with at least three licenses
+
+CloudTalk is a good match for a phone team that wants a low starting price and calls abroad. If you'd like transcripts without an add-on, Aircall includes them.
+
+**Six people pay:** $150 a month on Starter, or $174 on Essential, before fees
+
+### 11. Dialpad
 
 - **Best for:** Coaching reps while they're on the call
 - **Pricing:** [Sell starts at $39 per user a month](https://www.dialpad.com/pricing/), billed yearly
@@ -341,7 +467,7 @@ Here are Dialpad Sell's main features:
 
 **Cons**
 
-- **A high starting price:** $39 a user is the most expensive first plan here among tools that publish prices.
+- **A high starting price:** $39 a user is more than the first plans of Aircall, JustCall and CloudTalk.
 - **Live Coach needs Advanced:** That's $59 a user.
 - **Prompts can distract:** Try them with a few reps before you turn them on for all.
 
@@ -355,17 +481,131 @@ Dialpad Sell is worth the price if you're training several new reps on the phone
 
 **Six people pay:** $234 a month on Essentials, or $354 on Advanced
 
-## The 8 tools compared
+### 12. Aloware
+
+- **Best for:** Phone teams on HubSpot with ten or more people
+- **Pricing:** [iPro is $30 per user a month](https://aloware.com/pricing) with at least ten users. uPro is $60 with at least five, billed yearly
+
+Aloware is a business phone and texting system that works closely with your CRM. Calls, recordings and transcripts are saved to the customer's record, and reps can dial from HubSpot, Pipedrive or Zoho.
+
+The main plan for sales is uPro. It adds a power dialer, summaries, sentiment analysis and coaching, so a manager can hear how a customer reacted without playing every call.
+
+Here are Aloware's main features:
+
+- **Call recording:** on every plan
+- **AI transcripts and summaries:** from uPro
+- **Listen and join:** managers can coach live, from uPro
+- **Power Dialer:** from uPro
+- **Keyword search:** find a topic across calls, on xPro
+- **Bulk texting:** on every plan
+
+**Pros**
+
+- **Unlimited agent minutes:** Aloware includes both incoming and outgoing calls.
+- **Close HubSpot connection:** Workflows and contact lists work with the dialer.
+- **Easy to try:** There's a 7-day trial with no card.
+
+**Cons**
+
+- **High minimums:** Six people would pay for ten seats on iPro.
+- **Salesforce is on the top plan:** xPro costs $85 a user.
+- **Local numbers cost extra:** Local Presence is $300 a month.
+
+**Pricing (per user, billed yearly):**
+
+- iPro: $30/month, at least ten users
+- uPro: $60/month, at least five users
+- xPro: $85/month
+
+Aloware makes sense for a larger HubSpot team that calls and texts all day. For six people, JustCall or Aircall will usually cost much less.
+
+**Six people pay:** $300 a month for ten iPro seats, or $360 on uPro
+
+### 13. Jiminny
+
+- **Best for:** Managers who coach a small or medium team every week
+- **Pricing:** [By quote](https://jiminny.com/pricing), with a yearly contract and a one-time setup fee. There's no platform fee
+
+Jiminny is a conversation intelligence platform that records phone calls, video meetings and emails. It's built around coaching, with scorecards, AI feedback and playlists of good calls for new reps.
+
+You pay by the type of seat. Reps need a recording seat, managers can have an analyst seat, and people who only read transcripts get a listener seat. Tell Jiminny how many of each you need, and the quote will be more accurate.
+
+Here are Jiminny's main features:
+
+- **Phone and video recording:** works with tools such as Aircall
+- **Transcripts in 60+ languages:** with search
+- **Scorecards and AI feedback:** measure the same skills for each rep
+- **Playlists:** collect your best calls for training
+- **Deal risk alerts:** based on what buyers said
+- **CRM updates:** notes and summaries go to the customer's record
+
+**Pros**
+
+- **Coaching is the focus:** It suits the weekly routine described later in this guide.
+- **No platform fee:** Gong charges one on top of its user price.
+- **A full trial:** You can use everything for 14 days without a card.
+
+**Cons**
+
+- **No public prices:** You'll have to compare quotes.
+- **A 12-month contract at least:** It's billed yearly.
+- **A setup fee:** Ask for the exact amount before you agree.
+
+Jiminny is worth a quote if Gong looks too large for your team but coaching is your main reason to record. If you mostly need notes, Fireflies or Fathom costs less.
+
+**Six people pay:** ask Jiminny for a quote
+
+### 14. Chorus
+
+- **Best for:** Companies that already pay for ZoomInfo
+- **Pricing:** Included in [ZoomInfo's packages](https://www.zoominfo.com/pricing), which start at $3,000 a year
+
+Chorus is a conversation intelligence tool that belongs to ZoomInfo, the business contact database. It records and analyzes calls, meetings and emails, then shows patterns in the deals you win and lose.
+
+The contact data and the recordings support each other. When you open a company, you can see earlier conversations along with ZoomInfo's details about the people who work there.
+
+Here are Chorus's main features:
+
+- **Recording and transcripts:** for calls and meetings
+- **Team performance:** find what your best reps do differently
+- **Deal intelligence:** see how each opportunity is progressing
+- **Market insights:** track what customers say about competitors
+- **CRM sync:** save contacts and activity automatically
+- **ZoomInfo data:** company and contact details next to each conversation
+
+**Pros**
+
+- **No separate purchase:** ZoomInfo customers may already have access to it.
+- **Useful for win and loss reviews:** You can study a group of deals together.
+- **Covers email too:** You see more than the calls.
+
+**Cons**
+
+- **A large package if you only want recording:** You'd be paying for a contact database as well.
+- **Some usage is metered:** Ask what your credits cover before you sign.
+- **Yearly prices:** It's harder to try for a month.
+
+Chorus is a sensible choice if ZoomInfo is already part of your budget. A small team that has its own leads will get better value from Fathom, Fireflies or Avoma.
+
+**Six people pay:** from $3,000 a year for ZoomInfo's Starter package, so ask what it includes for six
+
+## The 14 tools compared
 
 ```tools
 Tool | Domain | Phone or video? | Six people a month | Best for
+Fathom | fathom.ai | Video | $90 on Team | Notes in your CRM
 tl;dv | tldv.io | Video and in person | $108 on Pro | Replaying a moment
 Fireflies | fireflies.ai | Video | $114 | Searching all calls
 Grain | grain.com | Video | $114 | Sharing clips
+Avoma | avoma.com | Both | $114 | Coaching as an add-on
+CloudTalk | cloudtalk.io | Phone | $150 before fees | Calling several countries
 JustCall | justcall.io | Phone | $174 | Consent rules
 Aircall | aircall.io | Phone | $180 | Keeping your CRM
 Close | close.com | Phone | $210 plus minutes | CRM and phone in one
 Dialpad | dialpad.com | Phone | $234 | Coaching during calls
+Aloware | aloware.com | Phone | $300 for ten seats | HubSpot phone teams
+Chorus | zoominfo.com | Both | From $3,000 a year | ZoomInfo customers
+Jiminny | jiminny.com | Both | Ask Jiminny | Weekly coaching
 Gong | gong.io | Both | Ask Gong | Large teams
 ```
 
@@ -439,7 +679,6 @@ Here are Omniscient's main features:
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 ```try
@@ -448,7 +687,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Which call recording tool should you choose?
 
-For video calls, Fireflies is the easiest place to start, and Grain is the better choice for sharing clips. tl;dv suits teams that also meet customers in person. For phone sales, choose Close if you need a CRM, Aircall if you have one, JustCall for consent rules, or Dialpad for live coaching. Consider Gong once you have around thirty sellers and someone to run it.
+For video calls, Fireflies is the easiest place to start, and Grain is the better choice for sharing clips. tl;dv suits teams that also meet customers in person, and Fathom is a low-cost way to get notes into your CRM. Avoma covers phone and video together. For phone sales, choose Close if you need a CRM, Aircall if you have one, JustCall for consent rules, or Dialpad for live coaching. CloudTalk has the lowest first price of the phone systems, and Aloware suits larger teams on HubSpot.
+
+Consider Gong once you have around thirty sellers and someone to run it. Jiminny is a good one to compare for coaching, and Chorus makes sense if you already use ZoomInfo.
 
 If the recordings are fine but promises still get missed, see how [Omniscient reads calls](/product/calls-email-intelligence/) and updates the deal.
 
@@ -464,7 +705,7 @@ Q: Is it legal to record sales calls?
 A: It depends on where you and the customer are. Some places need everybody's permission. Tell people at the start, and check the rules that apply.
 
 Q: Is there free sales call recording software?
-A: Fireflies, Grain and tl;dv have free plans with limits. They're a good way to try each tool with real calls.
+A: Fireflies, Grain, tl;dv and Fathom have free plans with limits. They're a good way to try each tool with real calls.
 
 Q: How long should you keep recordings?
 A: Only as long as you use them. A year is enough for many teams, and some customers or laws will ask for less.

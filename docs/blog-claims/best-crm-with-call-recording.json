@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "The call recording and pricing pages of Close, Clarify, Attio, folk, Nutshell, Twenty and Zoho CRM, Omniscient's own pages, read December 27, 2026",
+  "evidence_scope": "The call recording and pricing pages of Close, Clarify, Attio, folk, Nutshell, Twenty and Zoho CRM, Omniscient's own pages, read December 27, 2026; HubSpot, Freshsales, Bigin and HighLevel pricing and help pages, read December 30 and 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -223,6 +223,60 @@
       "claim": "Five people on Omniscient: 5 x 59 = $295, above Close at $225 and below Attio at $416",
       "status": "math",
       "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Sales Hub Starter from $20 a seat, Professional $90 to $100 a seat by how you pay plus $1,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales, read December 30, 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-recording",
+      "claim": "Call settings for Starter, Professional and Enterprise: recording by direction, number, user or region, consent message for inbound calls, pooled minutes, more minutes only on Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/calling/manage-call-settings-and-preferences, read December 31, 2026"
+    },
+    {
+      "id": "hubspot-transcripts",
+      "claim": "Only recordings by users with Sales Hub or Service Hub Professional or Enterprise seats are transcribed; Zoom and Teams recordings create meeting records; over 2,000 apps",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/calling/review-call-recordings-and-transcripts, read December 31, 2026, and https://www.hubspot.com/products/crm (docs/blog-features.md)"
+    },
+    {
+      "id": "freshsales-plans",
+      "claim": "Growth $9, Pro $39, Enterprise $59 a user billed yearly; chat, email and phone from Growth; sequences and contact scoring from Pro; field permissions on Enterprise; no transcripts on the page",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "freshsales-recording",
+      "claim": "Call logs and recordings in the CRM with one-click calls; Freshcaller records all calls by default, per-number settings with a manual choice, $0.003 a minute",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/features/ and https://crmsupport.freshworks.com/support/solutions/articles/50000005718-configuring-call-recording-options, read December 31, 2026"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Free for 1 user and 500 records, Express $7, Premier $12 a user billed yearly; built-in phone that makes, receives and records calls, automated voice responses and routing on every plan; 100+ third-party phone providers; 1, 3 and 5 pipelines; 3, 30 and 50 automations; no transcripts or call rates on the page",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html, prices read December 30, 2026 and features December 31, 2026"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "Starter $97 a month or $970 a year, unlimited contacts and users; phone usage billed on top",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "highlevel-phone",
+      "claim": "Local numbers $1.15 a month; recording $0.0025 a minute, storage $0.0005 a minute a month, transcription $0.024 a minute, outbound US calls $0.0166 a minute; transcripts only for calls after it is enabled, shown under the recording",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/48001223556 and https://help.gohighlevel.com/support/solutions/articles/155000002841-how-to-enable-call-transcriptions-for-recorded-calls, read December 31, 2026"
+    },
+    {
+      "id": "five-new",
+      "claim": "HubSpot 5 x $20 = $100 and 5 x $90 = $450; Freshsales 5 x $9 = $45 and 5 x $39 = $195, 1,000 x $0.003 = $3; Bigin 5 x $7 = $35; HighLevel $970 / 12 = $81, 1,000 x ($0.0025 + $0.024) = $26.50 and 1,000 x $0.0166 = $16.60, about $17",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

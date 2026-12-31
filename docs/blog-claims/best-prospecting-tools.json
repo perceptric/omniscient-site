@@ -180,7 +180,7 @@
       "id": "hunter-source",
       "claim": "Hunter shows the public web page behind each address",
       "status": "supported",
-      "evidence": "https://hunter.io/our-data (from facts-best-b2b-data-providers.md, December 31, 2026)"
+      "evidence": "https://hunter.io/our-data (from docs/blog-tool-facts-2026-12.md, December 31, 2026)"
     },
     {
       "id": "unify",

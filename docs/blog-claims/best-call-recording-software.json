@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Pricing and product pages of Gong, Fireflies, Grain, tl;dv, Close, Aircall, JustCall, Dialpad and Omniscient, read December 27 to 30, 2026",
+  "evidence_scope": "Pricing and product pages of Gong, Fireflies, Grain, tl;dv, Close, Aircall, JustCall, Dialpad and Omniscient, read December 27 to 30, 2026; Fathom, Avoma, CloudTalk, Aloware, Jiminny and ZoomInfo pricing pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -139,6 +139,48 @@
       "claim": "Six Omniscient seats cost $354 a month billed yearly",
       "status": "math",
       "evidence": "6 x $59 = $354. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "fathom",
+      "claim": "Free with unlimited recordings and transcripts; Premium $16, Team $15, Business $25 a user billed yearly, 2-user minimum on Team and Business; CRM sync for up to 3 users per domain below Business; field sync, Deal View, scorecards on Business; 90-day guarantee; bot-free capture in beta on Mac",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing and https://www.fathom.ai/features/bot-free-capture, read December 31, 2026"
+    },
+    {
+      "id": "avoma",
+      "claim": "Startup $19 a recorder seat billed yearly, up to 25 seats; Organization $29; Conversation Intelligence add-on $29; free view-only seats; 70+ languages; Salesforce, HubSpot, Zoho, Pipedrive, Copper; Aircall, Dialpad, RingCentral; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.avoma.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "cloudtalk",
+      "claim": "Starter $25, Essential $29, Expert $49 (3 licenses) a user billed yearly; recording with 1 month retention on Starter; unlimited US and Canada calling; 95+ integrations from Essential; Conversation Intelligence from $9; power dialer $15; 11% cost recovery fee in US and Canada; WhatsApp and live monitoring on Expert",
+      "status": "supported",
+      "evidence": "https://www.cloudtalk.io/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "aloware",
+      "claim": "iPro $30 a user, minimum 10; uPro $60, minimum 5; xPro $85, billed yearly; recording on iPro; transcripts, summaries, dialer and coaching from uPro; Salesforce and keyword search on xPro; Local Presence $300 a month; 7-day trial without a card; unlimited agent minutes",
+      "status": "supported",
+      "evidence": "https://aloware.com/pricing, read December 31, 2026"
+    },
+    {
+      "id": "jiminny",
+      "claim": "Quote only; recording, analyst and listener seats; 12-month minimum billed annually; one-time setup fee and no platform fee; 14-day trial without a card; 60+ languages; phone, video and email capture; scorecards, playlists, risk alerts",
+      "status": "supported",
+      "evidence": "https://jiminny.com/pricing and https://jiminny.com/, read December 31, 2026"
+    },
+    {
+      "id": "chorus",
+      "claim": "Chorus is included in ZoomInfo packages, Starter from $3,000 a year; calls, meetings and emails; metered workflow credits",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing and https://www.zoominfo.com/products/chorus, read December 31, 2026"
+    },
+    {
+      "id": "new-totals",
+      "claim": "Fathom 6 x $15 = $90, 6 x $25 = $150; Avoma 6 x $19 = $114, $19 + $29 = $48, 6 x $48 = $288; CloudTalk 6 x $25 = $150, 6 x $29 = $174; Aloware 10 x $30 = $300, 6 x $60 = $360; 8 + 6 = 14 tools",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }
