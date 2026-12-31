@@ -271,6 +271,60 @@
       "claim": "HubSpot Starter for three: 3 x 20 = $60 a month; transcripts from April 2027: 3 x 5 = 15 a month",
       "status": "math",
       "evidence": "https://www.hubspot.com/products/sales and https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker"
+    },
+    {
+      "id": "coffee-plan",
+      "claim": "Coffee Grande: $50 a user a month billed yearly, up to 5 people, 2,000 credits a person a month, 10 credits per meeting, 14-day trial; next plan $1,000 a month for the workspace",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-zoom",
+      "claim": "Coffee: a bot joins Zoom, Teams and Google Meet or a desktop app records; BANT, MEDDIC and SPICED notes; follow-up drafted in Gmail; suggested deal updates; briefings; agents by email or Slack; MCP; works on Salesforce or HubSpot",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/meeting-intelligence, https://www.coffee.ai/ and https://www.coffee.ai/agents (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-math",
+      "claim": "Three people pay $150 and share 6,000 credits; 25 demos a week use about 1,100 credits a month",
+      "status": "math",
+      "evidence": "3 x $50 = $150; 3 x 2,000 = 6,000; 25 x 4.33 x 10 = 1,083"
+    },
+    {
+      "id": "monday-notetaker",
+      "claim": "monday AI Notetaker joins Zoom, Teams and Google Meet and records in person; summary, action items with owners on boards, suggested deal values to approve on the CRM home page; BANT and MEDDPICC; join settings; 120 AI credits per hour; one page says it is available across plans using credits, another says it is an add-on for Pro and Enterprise",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/ai-notetaker and https://monday.com/features/notetaker (read December 31, 2026)"
+    },
+    {
+      "id": "monday-zoom-settings",
+      "claim": "The notetaker needs the passcode in the link and cannot join calls with end-to-end encryption",
+      "status": "supported",
+      "evidence": "https://monday.com/blog/ai-agents/notetaker-zoom-setup/ (read December 31, 2026)"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "monday CRM: from $12 a seat a month billed yearly, 3 seats minimum; 6,000 one-time AI credits; two-way email and 250 automations on Standard, 25,000 on Pro; 24/7 support",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "monday-hours",
+      "claim": "6,000 credits cover about 50 hours of meetings",
+      "status": "math",
+      "evidence": "6,000 / 120 = 50"
+    },
+    {
+      "id": "capsule-zoom-plan",
+      "claim": "Capsule's Zoom integration is on all paid plans and needs AI Companion on a paid Zoom plan; three people on Starter pay $54",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/support/integrations/zoom-integration/ (read December 31, 2026); 3 x $18 = $54"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews in the post"
     }
   ]
 }

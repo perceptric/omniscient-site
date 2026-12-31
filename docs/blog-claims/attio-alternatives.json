@@ -1450,15 +1450,45 @@
     },
     {
       "id": "monday-team-of-9",
-      "claim": "Nine people on monday CRM Standard pay $153 a month billed annually",
+      "claim": "Nine people on monday CRM Standard need the 10-seat pack, $170 a month billed annually",
       "status": "supported",
-      "evidence": "9 x $17 = $153, https://mondaycrm.ai/pricing"
+      "evidence": "Seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40 (https://mondaycrm.ai/pricing, read December 27, 2026, docs/blog-tool-facts.md); 10 x $17 = $170"
     },
     {
       "id": "twenty-self-host-permissions",
       "claim": "Twenty: detailed permissions need Organization, even when self-hosted",
       "status": "supported",
       "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "salesforce-prices",
+      "claim": "Salesforce Free Suite $0; Starter Suite $25 a user a month billed monthly or annually; Pro Suite $100 billed annually with a contract; Core $195 billed annually; Advanced $395; Max $550",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/small-business/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-free-users",
+      "claim": "Free Suite covers up to 2 users",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/free-crm/ (read December 30, 2026)"
+    },
+    {
+      "id": "salesforce-features",
+      "claim": "Custom objects, custom apps, flows, sandbox, quotes and forecasting from Pro Suite; 5 flows per org on Pro Suite; API access $25 a user extra on Pro Suite; approval processes, deal scoring and call insights from Core; Agentforce for Sales sold as an add-on for Core and Advanced; Gmail and Outlook on every plan; Slack workspace with Starter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/small-business/pricing/ (read December 30 and 31, 2026; docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "salesforce-team-of-9",
+      "claim": "Nine people on Salesforce Pro Suite pay $900 a month, $168 more than Attio Pro at $732",
+      "status": "math",
+      "evidence": "9 x $100 = $900; $900 - $732 = $168"
+    },
+    {
+      "id": "salesforce-rating",
+      "claim": "Salesforce rated 4.4/5",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/61368/Salesforce/reviews/"
     }
   ]
 }

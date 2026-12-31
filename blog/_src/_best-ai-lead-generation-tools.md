@@ -1,19 +1,19 @@
 ---
-title: "9 Best AI Lead Generation Tools in 2027"
+title: "12 Best AI Lead Generation Tools in 2027"
 slug: best-ai-lead-generation-tools
 target_keyword: "ai lead generation tools"
-meta_description: "See what the AI really does in 9 AI lead generation tools, from building lists to answering website visitors, with prices, limits and a simple 40-lead test."
+meta_description: "See what the AI really does in 12 AI lead generation tools, from building lists to answering website visitors, with prices, limits and a simple 40-lead test."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 AI lead generation tools, with a plain account of what the AI does in each, what stays with you and what it costs."
+summary: "12 AI lead generation tools, with a plain account of what the AI does in each, what stays with you and what it costs."
 ---
 
-# 9 Best AI Lead Generation Tools in 2027
+# 12 Best AI Lead Generation Tools in 2027
 
 Many sales products now say they use AI. That can mean an agent that researches 200 companies overnight, or a button that rewrites your subject line. Before you pay for one, it helps to know which of those you're getting.
 
-This guide looks at 9 AI lead generation tools where the AI does a real part of the job. For each one, you'll find what the AI does, what it leaves to you, the main features and the price. There's also a test with 40 leads that you can run on any of them before you commit.
+This guide looks at 12 AI lead generation tools where the AI does a real part of the job. For each one, you'll find what the AI does, what it leaves to you, the main features and the price. There's also a test with 40 leads that you can run on any of them before you commit.
 
 ## What can AI do in lead generation?
 
@@ -42,7 +42,7 @@ AI does best with work that's repetitive and easy to check, such as reading 100 
 - **Check who sends.** An email from your own address affects your own reputation. Find out how many the tool sends each day.
 - **Know what sets the bill.** It may be seats, credits, or a fee for each lead. A custom price means you'll need a sales call to compare.
 
-## The 9 best AI lead generation tools compared
+## The 12 best AI lead generation tools compared
 
 ```tools
 Tool | Domain | What the AI does | Starting price | Best for
@@ -51,9 +51,12 @@ Clay | clay.com | Researches companies | [$0](https://www.clay.com/pricing) | Pe
 Unify | unifygtm.com | Builds lists and sequences in a chat | [$0](https://www.unifygtm.com/pricing) | Reps who prospect for themselves
 Apollo | apollo.io | Suggests leads and drafts sequences | [$0](https://www.apollo.io/pricing) | A low-cost start
 HubSpot | hubspot.com | Watches accounts and drafts outreach | [$1 a lead, on a paid plan](https://www.hubspot.com/products/sales/ai-prospecting-agent) | Teams already on HubSpot
+Origami | origami.chat | Searches live web sources | [$99 a month](https://origami.chat/pricing) | Businesses that databases miss
 Common Room | commonroom.io | Ranks people who show interest | [$2,500, billed yearly](https://www.commonroom.io/pricing/) | Software with many users
+Instantly | instantly.ai | Drafts campaigns and answers replies | [$47 a month](https://instantly.ai/pricing) | Cold email in volume
 Artisan | artisan.co | Runs outbound, and chats with visitors | [Custom](https://www.artisan.co/pricing) | Handing over most of the outreach
 11x | 11x.ai | Writes outreach, and answers by voice | [Custom](https://www.11x.ai/demo) | Calling new inquiries back fast
+Warmly | warmly.ai | Identifies and chats with visitors | [$10,000 a year](https://www.warmly.ai/p/pricing) | Marketing teams with traffic
 Qualified | qualified.com | Talks to website visitors | [Custom](https://www.qualified.com/pricing) | Busy B2B sites on Salesforce
 ```
 
@@ -234,7 +237,41 @@ Here are HubSpot's main features:
 
 The agent makes sense if you're already a HubSpot customer with accounts nobody has time to watch. It would be a long way round to adopt HubSpot only for this.
 
-### 6. Common Room
+### 6. Origami
+
+- **Best for:** Finding companies that standard databases often miss
+- **Pricing:** Starter is $99, Pro is $299 and Max is $499 a month. There's a 7-day trial, which needs a card
+
+Origami is an AI lead search tool that builds a list by looking through live sources on the web. You describe who you want in a chat, and it decides where to look. The sources include Google Maps, job posts, Reddit and lists of conference attendees.
+
+**What the AI does.** It plans the search, collects the companies and finds the right people at each one. For food distributors, it might read a trade show's exhibitor list and then look for each company's operations manager. It checks several data providers for the contact details, and you aren't charged when nothing is found.
+
+**What stays with you.** You see the cost before a search runs and decide whether to go ahead. On Starter, you'd also move the finished list into your own email tool.
+
+Here are Origami's main features:
+
+- **Live sources:** more than 50, searched when you ask
+- **Volume:** about 400 people a month on Starter
+- **Contact lookup:** several providers checked in turn
+- **Email sending:** from Pro
+- **Claude and ChatGPT connector:** search from the AI app you use
+- **Unlimited team members:** no fee for each person
+
+**Pros**
+
+- **Good for local and unusual businesses:** A small distributor may be on Google Maps and missing from a sales database.
+- **You know the price of a search first:** That makes it easier to stay within a budget.
+- **The whole team can join:** Only the usage is charged.
+
+**Cons**
+
+- **No free plan:** After 7 days, you pay at least $99 a month.
+- **Sending is a big step up:** Pro costs $200 a month more than Starter.
+- **No CRM of its own to hold replies:** You'll need somewhere to keep the conversations that follow.
+
+Origami is a good choice if your buyers are hard to find by job title and industry. For office-based companies that appear in every database, Apollo or Unify will cost less.
+
+### 7. Common Room
 
 - **Best for:** Software companies that want to know which users and visitors to talk to
 - **Pricing:** Essential is $2,500 a month, billed yearly, with 5 seats. Larger plans are custom
@@ -267,7 +304,41 @@ Here are Common Room's main features:
 
 Common Room is a strong option for a software company with thousands of users and a team of reps. If you're still looking for your first customers, the search-based tools higher on this list are a better fit.
 
-### 7. Artisan
+### 8. Instantly
+
+- **Best for:** Running cold email campaigns with help from AI
+- **Pricing:** Growth is $47 a month for sending. A bundle with leads is $94, and the one with the AI Reply Agent is $194, all billed monthly
+
+Instantly is a cold email platform with its own lead database and AI agents. It's made for sending from many mailboxes, and the AI helps with the parts before and after the send.
+
+**What the AI does.** The AI Sales Agent reads your website, suggests who might buy and drafts a campaign for them. The AI Reply Agent answers people who write back. Between those two steps, Instantly warms up your mailboxes and spreads the emails across them.
+
+**What stays with you.** The first idea of your buyer comes from your homepage, so correct it before you use it. You also choose the daily volume, and that decision affects your reputation more than any other.
+
+Here are Instantly's main features:
+
+- **AI Sales Agent:** buyer profile, lead search and drafts
+- **AI Reply Agent:** answers replies, on the $194 bundle
+- **Leads:** more than 450 million, paid for with credits
+- **Mailboxes and warm-up:** unlimited on every sending plan
+- **Sending limit:** 5,000 emails a month on Growth
+- **Built-in CRM:** from Hypergrowth, at $107 a month
+
+**Pros**
+
+- **Quick to try:** The agent only needs your website address to begin.
+- **One price for many mailboxes:** You can keep the number of emails from each one low.
+- **AI replies are optional:** You can pay for sending and answer people yourself.
+
+**Cons**
+
+- **Email is the main channel:** Buyers who ignore their inbox need another approach.
+- **Leads and sending are priced apart:** Add both before you compare it with Apollo.
+- **High limits need self-control:** 5,000 emails to the wrong people can harm your domain.
+
+Instantly suits a team with a clear offer that wants to reach thousands of companies by email. For a market of 300 food distributors, a tool with deeper research will use each name better.
+
+### 9. Artisan
 
 - **Best for:** Companies that want an AI agent to run most of their outbound
 - **Pricing:** Custom, through sales. You can hire one agent or both
@@ -301,7 +372,7 @@ Here are Artisan's main features:
 
 Artisan is worth a demo if you have a proven offer and more market than your reps can cover. For a new product, write the first 100 emails yourself, then decide.
 
-### 8. 11x
+### 10. 11x
 
 - **Best for:** Companies that get many inquiries and lose some by answering late
 - **Pricing:** Custom, through sales
@@ -335,7 +406,41 @@ Here are 11x's main features:
 
 11x is a good candidate if you get dozens of inquiries a day and people expect a call. With three a day, a phone alert and a quick call from you will do more.
 
-### 9. Qualified
+### 11. Warmly
+
+- **Best for:** Marketing teams that want AI to recognize and engage website visitors
+- **Pricing:** From $10,000 a year for visitor identification, $20,000 with AI chat and $30,000 with the inbound agent
+
+Warmly is a platform of AI agents that identify the people on your website, talk to them and follow up. It works at the level of the person where it can, and at the level of the company where it can't.
+
+**What the AI does.** When a visitor arrives, Warmly looks up who they are and which pages they've read. The AI chat uses that information to start a conversation. On the top package, the inbound agent sets its own goals, qualifies the visitor, and writes the email that follows.
+
+**What stays with you.** You decide which companies count as a good fit, what the chat may offer and when a rep joins in. A person can take over a live chat, which Warmly calls warm calling.
+
+Here are Warmly's main features:
+
+- **Visitor identification:** companies and contacts, on every package
+- **AI chat:** with one agent on the middle package and unlimited agents on the top one
+- **Follow-up:** by email, and with ads on LinkedIn
+- **Slack alerts and lead routing:** tell the right rep that someone is on the site
+- **CRM sync:** visitor activity goes to your customer records
+- **Extra signals:** hiring, funding and research topics, for $10,000 more a year
+
+**Pros**
+
+- **A known visitor gets a better conversation:** The chat can skip questions it already has answers to.
+- **You can begin with one part:** Identification is sold without the chat.
+- **Quarterly payment is possible:** The first package is $4,875 a quarter, so you can test it before a full year.
+
+**Cons**
+
+- **A high entry price:** $10,000 a year is hard to justify on a small site.
+- **The full agent costs three times as much:** Chat and follow-up are on the higher packages.
+- **Privacy needs attention:** Rules on identifying a person are strict in Europe, so ask for advice before you switch it on.
+
+Warmly is worth comparing with Qualified if your site brings in several thousand business visitors a month. If you mainly want to see which companies came by, Omniscient includes that in its seat price.
+
+### 12. Qualified
 
 - **Best for:** B2B companies with a lot of website traffic and Salesforce as their CRM
 - **Pricing:** Custom, through sales, on three plans
@@ -404,10 +509,13 @@ Keep replies from interested buyers with a person for longer than the rest. Thos
 - **You're a rep and want to work in a chat:** Unify.
 - **You want to spend nothing at first:** Apollo, or the free plans from Clay and Unify.
 - **Your accounts are in HubSpot:** its prospecting agent.
+- **Your buyers are missing from the usual databases:** Origami.
+- **You want to reach thousands of companies by email:** Instantly.
 - **Many people use your product or visit your community:** Common Room.
 - **You want to hand over the whole outbound process:** Artisan.
 - **Inquiries need a call within a minute:** 11x.
 - **Your website is busy and you use Salesforce:** Qualified.
+- **You want to know who is visiting before the chat starts:** Warmly.
 
 If two tools look equal, give both the same brief and the same 40-lead test. You'll usually have a favorite by the end of the day.
 
@@ -420,7 +528,7 @@ You may find these useful as you plan:
 
 ```faq
 Q: What are the best AI agents for lead generation?
-A: For finding and contacting new people, look at Omniscient, Unify and Artisan. For research, Clay's Claygent is very flexible. For people who come to your website, Qualified and 11x answer and book meetings.
+A: For finding and contacting new people, look at Omniscient, Unify and Artisan. For research, Clay's Claygent is very flexible. Origami is useful when your buyers aren't in the usual databases. For people who come to your website, Qualified, Warmly and 11x can answer them.
 Q: Is there free AI lead generation software?
 A: Clay, Unify and Apollo have free plans. They're limited, but you can run a small test and see how well the tool understands your market before you pay.
 Q: Can an AI lead generation agent work without supervision?

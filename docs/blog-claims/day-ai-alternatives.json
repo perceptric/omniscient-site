@@ -985,6 +985,48 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "coffee-prices",
+      "claim": "Coffee: Grande $50 per person a month billed annually, up to 5 creator seats, 2,000 credits a seat a month, 14-day trial; Venti $1,000 a month per workspace with 20 creator seats, read-only seats, Visitor ID, Lead Finder and Campaigns; Trenta from $2,000",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-features",
+      "claim": "Coffee connects Google Workspace or Microsoft 365; runs as its own CRM or on Salesforce or HubSpot; creates contacts and companies, logs emails and meetings, merges duplicates; keeps field history; Compare between two dates; agents from plain words on a schedule or event by email or Slack; bot for Zoom, Teams and Google Meet; follow-up drafted in Gmail; MCP on trials too; 10 credits per agent, meeting, deal tracked, AI field and new lead",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/, https://www.coffee.ai/agents, https://www.coffee.ai/meeting-intelligence, https://www.coffee.ai/lead-generation and the FAQ on https://www.coffee.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-team-of-5",
+      "claim": "Five people on Coffee Grande pay $250 a month",
+      "status": "math",
+      "evidence": "5 x $50 = $250"
+    },
+    {
+      "id": "reevo-plans",
+      "claim": "Reevo: Core, Pro and Enterprise through sales, no onboarding fee; Core 1,000 enrichment credits, 1,000 dialer minutes and 2,500 meeting minutes per user a month, 50 active sequences, 5 custom objects; Pro 2,000 credits, 10 custom objects; intent signals and coaching insights marked Soon",
+      "status": "supported",
+      "evidence": "https://reevo.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "reevo-features",
+      "claim": "Contact database with saved searches; sequences with email, call, text and LinkedIn steps; dialer calls up to five people at once; sending domains and warm-up; stages move from emails, meetings and replies; drafts approved, edited or dismissed; answers cite the call, email or record",
+      "status": "supported",
+      "evidence": "https://reevo.ai/products/find, https://reevo.ai/products/connect, https://reevo.ai/products/manage and https://reevo.ai/products/foundation (read December 31, 2026)"
+    },
+    {
+      "id": "reevo-startups",
+      "claim": "Reevo Startup Program: 20 or fewer people, backed by a listed investor, first-year contract",
+      "status": "supported",
+      "evidence": "https://reevo.ai/startups (read December 31, 2026)"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews in the post"
     }
   ]
 }

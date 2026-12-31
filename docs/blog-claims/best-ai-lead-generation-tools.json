@@ -139,6 +139,42 @@
       "claim": "Temperature sensors for food distributors with 50 to 500 employees; 40 leads, 34, 30, 27 and 22; 80 minutes; 1 in 5; 200 companies overnight; 100 websites; 150 distributors; 50 distributors; first 100 emails; three inquiries a day; 9 p.m.",
       "status": "example",
       "evidence": "sample numbers worded with 'say' and 'if'"
+    },
+    {
+      "id": "origami",
+      "claim": "Starter $99, Pro $299, Max $499 a month; 7-day trial with a card; about 400 people a month on Starter; email sending from Pro; unlimited team members; several providers checked in turn, free if not found; cost shown before a search runs",
+      "status": "supported",
+      "evidence": "https://origami.chat/pricing (read December 31, 2026, docs/blog-claims/best-ai-prospecting-tools.json)"
+    },
+    {
+      "id": "origami-home",
+      "claim": "More than 50 live sources such as conference attendees, Google Maps, Reddit and job posts; Claude and ChatGPT connector",
+      "status": "supported",
+      "evidence": "https://origami.chat/ (read December 31, 2026, docs/blog-claims/best-ai-prospecting-tools.json)"
+    },
+    {
+      "id": "instantly",
+      "claim": "Growth $47 a month with 5,000 emails; bundle with leads $94; AI Reply Agent on the $194 bundle; Hypergrowth $107 with CRM; unlimited accounts and warm-up; 450 million+ leads with separate credits; AI Sales Agent works from a website address",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing (read December 31, 2026) and https://instantly.ai/ai-agents/sales-agent (docs/blog-claims/best-ai-sdr-tools.json)"
+    },
+    {
+      "id": "warmly",
+      "claim": "Identification from $10,000 a year or $4,875 a quarter; with AI chat (one agent) $20,000; with the inbound agent and unlimited agents $30,000; signals add-on $10,000 a year; contacts and companies; Slack alerts, routing, CRM sync; retarget by email, LinkedIn and ads; live chat takeover called warm calling",
+      "status": "supported",
+      "evidence": "https://www.warmly.ai/p/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "warmly-home",
+      "claim": "AI agents that identify visitors at the person level and engage them by chat, email and ads",
+      "status": "supported",
+      "evidence": "https://www.warmly.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "$299 - $99 = $200; $30,000 is three times $10,000; a market of 300 food distributors is a sample; 12 tools are compared",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

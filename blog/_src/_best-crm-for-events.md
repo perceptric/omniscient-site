@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Event Management in 2027"
+title: "12 Best CRMs for Event Management in 2027"
 slug: best-crm-for-events
 target_keyword: "event management crm"
-meta_description: "9 CRMs for event planners, venues and conference teams. Keep clients, sponsors and suppliers in order, follow up before people forget you, and compare prices."
+meta_description: "12 CRMs for event planners, venues and conference teams. Keep clients, sponsors and suppliers in order, follow up before people forget you, and compare prices."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for event planners, venues and festival teams, with what each one does before and after the event and what it costs."
+updated: 2026-12-31
+summary: "The 12 best CRMs for event planners, venues and festival teams, with what each one does before and after the event and what it costs."
 ---
 
-# 9 Best CRMs for Event Management in 2027
+# 12 Best CRMs for Event Management in 2027
 
 Events bring you into contact with a lot of people in a short time: clients, sponsors, suppliers, speakers and guests. Repeat business depends on staying in touch with them afterwards, just when your attention moves to the next event.
 
 Timing matters too. A sponsor may set next year's budget months before you'd normally call, so a late follow-up can cost you a booking even when they were happy with the last one. A CRM keeps those dates, conversations and promises where the whole team can see them.
 
-This guide compares the 9 best CRMs for event management, with their main features, pros and cons, and prices. The costs are based on a team of five that runs two food festivals and about 30 company events a year. At the end, you'll find a follow-up plan for the first week after an event.
+This guide compares the 12 best CRMs for event management, with their main features, pros and cons, and prices. The costs are based on a team of five that runs two food festivals and about 30 company events a year. At the end, you'll find a follow-up plan for the first week after an event.
 
 ## Do you need a CRM if you have event software?
 
@@ -31,6 +31,8 @@ You probably do if companies or sponsors pay you. Event software looks after the
 
 Supplier notes like that last one are easy to overlook, and they're very useful when you're hiring for the next event.
 
+A few products cover both sides. Planning Pod and Tripleseat are event tools with a CRM inside, and they're in this guide because they suit some planners and venues better than a general CRM.
+
 ## What to look for in an event management CRM
 
 Check these points before you start a trial:
@@ -41,7 +43,7 @@ Check these points before you start a trial:
 - **What happens after a yes:** A signed client is the start of your work, so see whether a deal can become a project.
 - **Price for the whole team:** Some tools have a minimum number of seats, and others keep important features for higher plans.
 
-## 9 best CRMs for events in 2027
+## 12 best CRMs for events in 2027
 
 This table shows how each CRM helps before and after an event, with the starting price:
 
@@ -49,8 +51,11 @@ This table shows how each CRM helps before and after an event, with the starting
 Tool | Domain | Before the event | After the event | Starting price
 Omniscient | tryomniscient.com | Finds sponsors and clients | Drafts follow-ups from what was said | [$59/seat/month](/pricing/)
 monday CRM | monday.com | Boards you shape yourself | Boards for follow-up tasks | [$36/month for 3 seats](https://monday.com/crm/pricing)
+Planning Pod | planningpod.com | Lead pipeline, holds and floor plans | Regular emails to past clients | [Custom](https://planningpod.com/event-crm)
 HubSpot | hubspot.com | Pages, forms, and chat | Email templates and tracking | [$0 for 2 users](https://www.hubspot.com/products/sales)
+Tripleseat | tripleseat.com | Inquiries, proposals and deposits | A history for each client | [$375/venue/month](https://tripleseat.com/packages/)
 folk | folk.app | Personal invitations | Personal thank-yous | [$24/user/month](https://www.folk.app/pricing)
+HoneyBook | honeybook.com | Proposal, contract and deposit | Automated emails and invoices | [$30/month](https://www.honeybook.com/pricing)
 Capsule | capsulecrm.com | Pipeline and projects | Invoices through Xero or QuickBooks | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Copper | copper.com | Work from Gmail | Projects after a win | [$23/seat/month](https://www.copper.com/pricing)
 Pipedrive | pipedrive.com | Inquiry to deposit | Shows who's been waiting | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -92,7 +97,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -150,7 +154,40 @@ Here are monday CRM's main features:
 
 Choose monday CRM if planning takes more of your time than selling. Five people pay $60 a month on Basic or $85 on Standard. Build one event board carefully, then copy it for each new event.
 
-### 3. HubSpot
+### 3. Planning Pod
+
+- **Best for:** Planning firms and venues that want sales and event planning in one system
+- **Pricing:** Custom, after a demo
+
+Planning Pod is an event management platform with a CRM built in. An inquiry from your website goes into a lead pipeline. Once the client says yes, the same record holds the contract, budget, floor plan and guest list.
+
+That removes a handover many teams struggle with, because the person planning the party can read what was agreed during the sale. You can also place a hold on a date while a client decides, with a reminder before the hold expires. If you list your business on WeddingWire or The Knot, inquiries from there can go into the pipeline too.
+
+Here are Planning Pod's main features:
+
+- **Lead pipeline:** drag and drop, showing how long each inquiry has waited
+- **Date and space holds:** with deadlines and reminders
+- **Proposals and contracts:** from templates, with electronic signatures
+- **Client portal:** clients can sign, pay and fill in forms
+- **Email inbox and drip sequences:** follow up with leads and past clients
+- **Floor plans, seating charts and checklists:** for planning the event itself
+- **Registration, tickets and check-in:** for events with attendees
+
+**Pros**
+
+- **One record from inquiry to event day:** Nobody has to copy details into a second tool.
+- **Past clients get attention:** You can set up regular emails to people who have booked before.
+- **Suppliers have a place as well:** The contact manager covers vendors alongside clients.
+
+**Cons**
+
+- **No prices on its website:** You'll need a demo to find out what a team of five would pay.
+- **More than some teams need:** If you already like your ticketing and floor plan tools, you'd be replacing them.
+- **You have to bring the leads:** It organizes inquiries, but finding new sponsors is still your job.
+
+Planning Pod is worth a demo if you run many events with a lot of moving parts. For a festival team that mainly needs to look after sponsors, a sales CRM such as Omniscient or folk is a closer fit.
+
+### 4. HubSpot
 
 - **Best for:** Teams that promote their own events
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -190,7 +227,40 @@ Here are HubSpot's main features:
 
 HubSpot is a great choice for conferences and festivals that sell to large audiences. Five people pay about $100 a month on Starter. If you mainly run private company events, you'd be paying for marketing tools you rarely use, and Capsule or Pipedrive will be simpler.
 
-### 4. folk
+### 5. Tripleseat
+
+- **Best for:** Restaurants, hotels and venues that host private events
+- **Pricing:** From $375 per venue a month, with unlimited users
+
+Tripleseat is an event management platform for venues that handles inquiries, proposals, bookings and payments. It has the parts of a CRM a venue uses most, including lead routing and a history for each contact and company.
+
+It speaks the language of hospitality. You can set minimum spends for food and drink, plan payments in stages and create a banquet event order, which is the document that tells the kitchen and floor staff what was promised. Someone asking about a private dinner for 40 could receive a branded proposal and sign it online.
+
+Here are Tripleseat's main features:
+
+- **Inquiry forms:** as many as you need, with leads sent to the right person
+- **Proposals, contracts and event orders:** created from the booking, with digital signatures
+- **Payments:** deposits and payment schedules in one place
+- **Lead scoring:** points your team to the most promising inquiries
+- **Direct Book:** lets guests book online at any hour, as an add-on
+- **Floor Plans:** 2D and 3D layouts, also an add-on
+- **Hotel package:** room blocks, multi-day events and a link to your property system
+
+**Pros**
+
+- **Unlimited users:** Chefs, managers and part-time staff can all have a login.
+- **Built around venue work:** Event orders and minimum spends don't need custom fields.
+- **Features aren't split across tiers:** Every plan has the full platform, and add-ons are separate.
+
+**Cons**
+
+- **A high price for one small venue:** $375 a month is $4,500 a year.
+- **Each location is charged:** Three venues would start at $1,125 a month.
+- **Not made for independent planners:** The price and the features assume you have a space to fill.
+
+Tripleseat makes sense when private events are a steady part of your income. A venue with a few bookings a month can manage well with Nutshell or Pipedrive for much less.
+
+### 6. folk
 
 - **Best for:** Events that depend on many small relationships
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
@@ -226,7 +296,39 @@ Here are folk's main features:
 
 folk suits festivals and community events where relationships matter more than reports. Five people pay $120 a month on Standard or $240 on Premium, and you'll want Premium if sponsors are part of your income. For task planning, you'd still need another tool.
 
-### 5. Capsule
+### 7. HoneyBook
+
+- **Best for:** Independent planners and small event businesses that send contracts and invoices
+- **Pricing:** Starter is $30 a month billed yearly, or $36 monthly. Essentials is $38 or $59, and Premium is $83 or $129
+
+HoneyBook is a client management tool for small service businesses, including planners, florists, DJs and venues. It follows a client through an inquiry form, a proposal, a contract and the payments. The client can choose a package, sign and pay the deposit from one file.
+
+You can shape the pipeline around your own steps, such as inquiry, tasting, contract and final payment. Automations then send the next email or reminder. HoneyBook's AI drafts replies, prepares you for meetings and suggests when to follow up with a lead.
+
+Here are HoneyBook's main features:
+
+- **Unlimited clients and projects:** on every plan
+- **Proposals, contracts and invoices:** with electronic signatures and payment plans
+- **Lead forms:** 2 on Starter, 10 on Essentials and unlimited on Premium
+- **Scheduler and automations:** from Essentials
+- **QuickBooks Online connection:** from Essentials
+- **Team members:** up to 2 on Essentials and unlimited on Premium
+
+**Pros**
+
+- **Deposits arrive sooner:** Signing and paying happen in the same step.
+- **A flat price for the business:** Five people pay $83 a month on Premium with yearly billing.
+- **Looks good with little effort:** There are ready-made templates for proposals and guides.
+
+**Cons**
+
+- **Only in four countries:** HoneyBook supports businesses in the US, Canada, the UK and Australia.
+- **Payment fees are separate:** Card payments start at 2.9% plus 25 cents.
+- **Light on sponsor work:** It follows projects and clients, so long company relationships are harder to track.
+
+HoneyBook is a lovely fit for a wedding or party planner who wants less paperwork. If most of your work comes from companies that book every year, choose a CRM that keeps a fuller history for each company.
+
+### 8. Capsule
 
 - **Best for:** Wedding planners, party planners and small agencies
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
@@ -263,9 +365,9 @@ Here are Capsule's main features:
 - **Email sync needs Growth:** That's also where automations start, at $36 a user.
 - **Limited for complex sponsorship:** Teams with many sponsors may want more detailed records.
 
-Capsule is the best option here for a very small planning business. Two people can start for free and pay $36 a month on Starter when they need more space. For a team of five, Growth comes to $180 a month, so compare it with monday CRM at that point.
+Capsule is a good option for a very small planning business that wants to start without paying. Two people can start for free and pay $36 a month on Starter when they need more space. For a team of five, Growth comes to $180 a month, so compare it with monday CRM at that point.
 
-### 6. Copper
+### 9. Copper
 
 - **Best for:** Agencies that use Google Workspace
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
@@ -305,7 +407,7 @@ Here are Copper's main features:
 
 Copper is a good fit for an agency that plans client events and works in Google. Five people pay $295 a month on Professional. If the price is hard to justify, Capsule offers a similar move from deal to project for less.
 
-### 7. Pipedrive
+### 10. Pipedrive
 
 - **Best for:** Venues with a steady flow of inquiries
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -345,7 +447,7 @@ Here are Pipedrive's main features:
 
 Pipedrive is a strong option for a venue that wants to answer inquiries faster. When you check its prices, look at Growth, because that's where email sync and automations begin. If most inquiries come through your website, Nutshell includes forms and chat from its first plan.
 
-### 8. Nutshell
+### 11. Nutshell
 
 - **Best for:** Venues that get inquiries through their website
 - **Pricing:** Starts at $13 per user a month, billed yearly
@@ -382,7 +484,7 @@ Here are Nutshell's main features:
 
 Nutshell offers excellent value for a venue. Five people pay $65 a month on Foundation or $125 on Growth, and Growth is the better choice if you have more than 100 open inquiries. It has no tools for planning the event after the booking.
 
-### 9. Zoho CRM
+### 12. Zoho CRM
 
 - **Best for:** Teams that want event software and a CRM from one company
 - **Pricing:** Free for three users. [Paid plans](https://www.zoho.com/crm/zohocrm-pricing.html) run from $14 per user a month for Standard to $23 for Professional and $40 for Enterprise, billed yearly
@@ -454,7 +556,7 @@ About two weeks after the event, send a short summary that includes that result.
 
 ## Which CRM is best for events?
 
-Choose monday CRM if planning the event is your biggest challenge. HubSpot is the best fit when you promote your own events to a large audience. Venues should compare Nutshell and Pipedrive, and a two-person business can start with Capsule for free.
+Choose monday CRM if planning the event is your biggest challenge, or ask Planning Pod for a demo if you also want floor plans and guest lists there. HubSpot is the best fit when you promote your own events to a large audience. Venues with a few bookings a month should compare Nutshell and Pipedrive, and those with private events every week should look at Tripleseat. A two-person business can start with Capsule for free, or pay for HoneyBook to have contracts and deposits handled too.
 
 If you depend on sponsors and clients who return each year, try [Omniscient](/). Connect your inbox, look up last year's sponsors, and see who you haven't spoken to recently.
 
@@ -468,7 +570,7 @@ You might also like these guides:
 
 ```faq
 Q: What is an event management CRM?
-A: It's a CRM that an event team uses to keep track of clients, sponsors, speakers and suppliers. You'd use it next to your event software, which looks after things like tickets, agendas and check-in.
+A: It's a CRM that an event team uses to keep track of clients, sponsors, speakers and suppliers. You'd usually use it next to your event software, which looks after things like tickets, agendas and check-in. Some event platforms, such as Planning Pod and Tripleseat, include a CRM.
 Q: Is a CRM necessary if you have ticketing software?
 A: If companies or sponsors pay you, it's a good idea. Your ticketing tool knows who came. A CRM helps you see who might book you, sponsor you or come back as a client next year.
 Q: What is the best free CRM for event planners?

@@ -1,19 +1,19 @@
 ---
-title: "9 Best Lead Finder Tools in 2027"
+title: "11 Best Lead Finder Tools in 2027"
 slug: best-lead-finder-tools
 target_keyword: "lead finder"
-meta_description: "Compare 9 lead finder tools that turn a type of company or person into names, emails and phone numbers. See prices, limits and what 300 contacts cost."
+meta_description: "Compare 11 lead finder tools that turn a type of company or person into names, emails and phone numbers. See prices, limits and what 300 contacts cost."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 lead finders compared on how you search, which contact details you get and what 300 contacts a month would cost."
+summary: "11 lead finders compared on how you search, which contact details you get and what 300 contacts a month would cost."
 ---
 
-# 9 Best Lead Finder Tools in 2027
+# 11 Best Lead Finder Tools in 2027
 
 You know the kind of person you'd like to sell to. Perhaps it's the practice manager at a veterinary clinic, or the head of maintenance at a hotel group. You still need their names and a way to reach them.
 
-A lead finder closes that gap. This guide compares 9 of them on that one job: you describe a type of company or person, and you get contacts back. You'll see how each search works, which details you receive and what it costs. There's also a price comparison for 300 contacts, and a way to build a search that doesn't fill your list with the wrong people.
+A lead finder closes that gap. This guide compares 11 of them on that one job: you describe a type of company or person, and you get contacts back. You'll see how each search works, which details you receive and what it costs. There's also a price comparison for 300 contacts, and a way to build a search that doesn't fill your list with the wrong people.
 
 ## What is a lead finder?
 
@@ -21,7 +21,7 @@ A lead finder closes that gap. This guide compares 9 of them on that one job: yo
 
 They don't all begin from the same place, though. Three starting points are common:
 
-- **You know the type of buyer.** You need a database search, such as Omniscient, Apollo, UpLead or Cognism.
+- **You know the type of buyer.** You need a database search, such as Omniscient, Apollo, Prospeo or Cognism.
 - **You know the company.** You need the people who work there and their email addresses. Hunter was built around this.
 - **You're looking at a person.** You've found them on LinkedIn or a website, and you need an email or a phone number. Lusha and Wiza have browser extensions for that.
 
@@ -35,7 +35,7 @@ An AI lead finder adds another way to search. You type a sentence such as "pract
 - **You can take the list with you.** Look for a limit on exports, and check that your CRM is supported on the plan you'd buy.
 - **Unused credits are explained.** Some tools carry them over and others clear them every month.
 
-## The 9 best lead finder tools compared
+## The 11 best lead finder tools compared
 
 ```tools
 Tool | Domain | You start from | Starting price | Best for
@@ -45,7 +45,9 @@ Hunter | hunter.io | A company or website | [$0](https://hunter.io/pricing) | Wo
 Lusha | lusha.com | A profile or filters | [$0](https://www.lusha.com/pricing/) | Quick lookups
 UpLead | uplead.com | Filters | [$74 a month, billed yearly](https://www.uplead.com/pricing/) | Emails and mobiles together
 Snov.io | snov.io | A sentence, filters or websites | [$0 trial plan](https://snov.io/pricing) | Teams that share one plan
+Prospeo | prospeo.io | A sentence or filters | [$0](https://prospeo.io/pricing) | Large email lists for one person
 Wiza | wiza.co | Filters or a profile | [$0](https://wiza.co/pricing) | Large lists of work emails
+RocketReach | rocketreach.co | A name, company or filters | [$399 a year](https://rocketreach.co/pricing) | Many lookups with few exports
 LinkedIn Sales Navigator | sales.linkedin.com | Filters | [$119.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Up-to-date job titles
 Cognism | cognism.com | Filters | [Custom](https://www.cognism.com/pricing) | Calling people in Europe
 ```
@@ -249,7 +251,39 @@ Here are Snov.io's main features:
 
 Snov.io offers good value for a team that shares the work of prospecting. If you only need 30 emails a month, the free plan from Hunter is simpler.
 
-### 7. Wiza
+### 7. Prospeo
+
+- **Best for:** Building lists of checked emails with very detailed filters
+- **Pricing:** Free plan. Starter is $37 a user a month billed yearly, or $49 monthly
+
+Prospeo is a B2B contact database with an email finder. You can describe your buyer to its AI Search or set the filters yourself, then spend credits on the people you'd like to contact.
+
+The database holds 143 million verified email addresses. That's fewer than some tools here count in contacts, but the number covers addresses that have been checked. For a niche like veterinary clinics, run your search on the free plan first and see how many names come back.
+
+Here are Prospeo's main features:
+
+- **Credits:** 100 on Free and 2,000 a month on Starter
+- **Cost of a contact:** 1 credit for an email and 10 for a mobile number
+- **Filters:** 28 on Free, rising to 41 on Pro
+- **AI Search:** describe the people you need in your own words
+- **HubSpot and Salesforce connections:** from Growth, at $99 a user billed monthly
+- **Job change tracking:** also from Growth, so you know when a contact moves
+
+**Pros**
+
+- **A generous first test:** The free plan has enough credits to look up 100 emails.
+- **Plenty of emails for the price:** Starter covers 300 people a month and leaves 1,700 credits over.
+- **Useful filters before you pay:** Most of them are already on the free plan.
+
+**Cons**
+
+- **Mobile numbers are costly:** 2,000 credits come to 200 numbers.
+- **Credits expire at each renewal:** A slow month means losing what you paid for.
+- **CRM connections cost more:** On Starter, you'd move your list across as a file.
+
+Prospeo is a sensible choice for one person who sends a lot of email and keeps the list in a spreadsheet. For a team of five, the price per user adds up, so compare it with Hunter or Snov.io.
+
+### 8. Wiza
 
 - **Best for:** People who need a lot of work emails and few phone numbers
 - **Pricing:** Free plan. Email is $83 a month per user, billed as $990 a year
@@ -281,7 +315,39 @@ Here are Wiza's main features:
 
 Wiza makes sense for a full-time prospector or recruiter. If you look for new leads one morning a month, a plan with credits will cost you less.
 
-### 8. LinkedIn Sales Navigator
+### 9. RocketReach
+
+- **Best for:** Looking up many people and exporting only a few of them
+- **Pricing:** Essentials is $399 a year ($33.25 a month), or $69 billed monthly
+
+RocketReach is a contact database for finding emails and phone numbers, with 700 million profiles and 60 million companies. You search by name, company or job title, and it shows the details it has for each person.
+
+Lookups and exports are counted separately, and that matters when you choose a plan. A lookup shows you someone's details on screen. An export takes them out, as a CSV file or into your CRM. Yearly plans have unlimited lookups under a fair use limit of 10,000 a month, while Essentials includes 1,200 exports for the whole year.
+
+Here are RocketReach's main features:
+
+- **Emails:** work and personal addresses
+- **Phone numbers:** from Pro + Phone, at $899 a year or $119 monthly
+- **Exports:** 1,200 a year on Essentials and 3,600 on Pro + Phone
+- **CRM connections:** Salesforce and HubSpot, from Pro + Phone
+- **Org charts and company news:** also from Pro + Phone
+- **API and MCP:** on every plan, though API lookups count as exports
+
+**Pros**
+
+- **Low yearly price for one person:** $399 covers a full year of email lookups.
+- **You can check before you export:** Look at 50 people and keep the 10 who fit.
+- **Broad coverage:** It isn't limited to one industry or region, so it's helpful for unusual roles.
+
+**Cons**
+
+- **Exports run out first:** 1,200 a year is only 100 a month.
+- **Phones more than double the price:** Essentials shows emails alone.
+- **Monthly plans are much smaller:** The $69 plan has 100 lookups.
+
+Choose RocketReach if you look people up one by one and write to them from your own inbox. If your work begins with a file of several hundred contacts each month, UpLead or Snov.io will suit you better.
+
+### 10. LinkedIn Sales Navigator
 
 - **Best for:** Finding the right person when job titles matter most
 - **Pricing:** Core is $119.99 a month, or $1,079.88 a year
@@ -312,7 +378,7 @@ Here are Sales Navigator's main features:
 
 Sales Navigator is worth it for larger deals, where reaching the right person matters more than reaching many. It works well with Hunter or Omniscient for the email address.
 
-### 9. Cognism
+### 11. Cognism
 
 - **Best for:** Sales teams that call prospects in Europe
 - **Pricing:** Custom, through sales. Standard and Pro each include 5 seats
@@ -347,16 +413,17 @@ Cognism is a sensible shortlist entry for a team that spends its days calling Eu
 
 Prices are hard to compare when every tool counts in a different way. So let's use one job: one person who needs 300 work emails a month, on yearly billing.
 
-![Monthly price for 300 work emails: Hunter $34, Lusha $37.45, Apollo $49, Omniscient $59, Wiza $83 and UpLead $149](/assets/blog/best-lead-finder-tools/three-hundred.svg "The lowest plan at each company that covers 300 emails a month for one person")
+![Monthly price for 300 work emails: RocketReach $33.25, Hunter $34, Prospeo $37, Lusha $37.45, Apollo $49, Omniscient $59, Wiza $83 and UpLead $149](/assets/blog/best-lead-finder-tools/three-hundred.svg "The lowest plan at each company that covers 300 emails a month for one person")
 
 Here's why the order looks that way:
 
-- **Hunter, Lusha and Apollo** charge 1 credit for an email, and their first paid plan covers 300.
+- **RocketReach** is the lowest because yearly plans have unlimited lookups. You can export only 1,200 contacts a year, though, so most of the 300 would stay inside RocketReach.
+- **Hunter, Prospeo, Lusha and Apollo** charge 1 credit for an email, and their first paid plan covers 300.
 - **Omniscient** includes 500 contacts, along with the outreach and the CRM.
 - **Wiza** has no email limit on this plan, so its price stays the same at 2,000.
 - **UpLead** needs its Plus plan, because Essentials has 170 credits. Each contact comes with a mobile number where one is available.
 
-Now suppose you want phone numbers too. An email and a phone take 6 credits at Lusha, so 300 people would need 1,800 credits and the Premium plan. Apollo would need 2,700, slightly more than Basic includes. UpLead's $149 stays the same, which makes it the better deal for callers.
+Now suppose you want phone numbers too. An email and a phone take 6 credits at Lusha, so 300 people would need 1,800 credits and the Premium plan. Apollo would need 2,700, slightly more than Basic includes. Prospeo would need 3,300, which is more than Starter's 2,000. UpLead's $149 stays the same, and RocketReach's Pro + Phone plan is about $75 a month if you're happy to read most of the numbers on screen.
 
 Snov.io, Sales Navigator and Cognism aren't in the chart. They either use a different way of counting, don't include emails or don't publish a price.
 
@@ -393,9 +460,10 @@ LinkedIn also has its own rules. It doesn't permit unauthorized tools that copy 
 ## Which lead finder should you choose?
 
 - **You want to find people, write to them and track the replies:** [Omniscient](/).
-- **You want the largest free start:** Apollo.
+- **You want a large search for free:** Apollo.
+- **You want the most free emails:** Prospeo.
 - **You already have a list of companies:** Hunter, or Snov.io if the list is very long.
-- **You look people up one at a time:** Lusha.
+- **You look people up one at a time:** Lusha, or RocketReach if you'd rather pay once a year.
 - **You'll call as well as email:** UpLead.
 - **You need emails in large numbers:** Wiza.
 - **The exact job title is everything:** LinkedIn Sales Navigator, with an email finder beside it.
@@ -413,11 +481,11 @@ Once you have your list, these guides cover what comes next:
 
 ```faq
 Q: What is the best free lead finder?
-A: Apollo's free plan gives you 75 credits a month and a full search, which makes it the best free starting point for most people. Hunter's free plan is a good alternative if you know the companies, with 50 credits a month.
+A: Apollo's free plan gives you 75 credits a month and a full search, which makes it the best free starting point for most people. Prospeo's free plan has 100 credits, so it goes a little further if you only need emails. Hunter's is a good alternative if you know the companies, with 50 credits a month.
 Q: What is a B2B lead finder?
 A: It's a lead finder for selling to businesses. You search by company details and job title, and get work emails or business phone numbers. It isn't meant for finding private consumers.
 Q: How does an AI lead finder work?
-A: You describe the person you want in a sentence, and the AI turns it into filters such as title, place and company size. Omniscient and Snov.io offer this for people, and Hunter's assistant does it for companies. Read the first results closely, since the AI may understand a job title differently from you.
+A: You describe the person you want in a sentence, and the AI turns it into filters such as title, place and company size. Omniscient, Snov.io and Prospeo offer this for people, and Hunter's assistant does it for companies. Read the first results closely, since the AI may understand a job title differently from you.
 Q: How accurate are lead finder tools?
 A: It varies by country and industry, and people change jobs all the time. Test 20 contacts you can confirm yourself. Verified emails help with bounces, but a working address can still belong to someone in the wrong role.
 Q: Where do lead finders get their data?

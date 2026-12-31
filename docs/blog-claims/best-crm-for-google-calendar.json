@@ -235,6 +235,60 @@
       "claim": "HubSpot's AI notetaker is on Sales Hub and Service Hub Starter, Professional and Enterprise and needs an assigned seat (Starter from $20). It works with Google Meet, Zoom and Teams and writes transcripts and notes. From April 2027, Starter accounts are limited to 5 transcribed bot meetings per seat a month, and more use HubSpot Credits",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker (read December 30, 2026)"
+    },
+    {
+      "id": "streak-calendar",
+      "claim": "Streak: past and upcoming Google Calendar events on the box when a guest is a contact on it; primary calendar only; private events hidden; only the next occurrence of a recurring meeting; Gemini notes, transcripts and recordings attached; Events columns; no-show; tasks sync to Google Calendar; deals shown in Calendar events; no setup; events from teammates; Claude or ChatGPT can review past meetings",
+      "status": "supported",
+      "evidence": "https://support.streak.com/en/articles/18357862-sync-google-calendar-meetings-to-your-boxes and https://www.streak.com/integrations/google-calendar (read December 31, 2026)"
+    },
+    {
+      "id": "streak-price",
+      "claim": "Streak: Pro $49 and Pro+ $69 a user a month billed yearly; automations from Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-calendar",
+      "claim": "Capsule Google Calendar connection on all plans: events matched by guest email, past events back to October 2020, upcoming and repeating events up to two years ahead, join Google Meet, guests can be added as contacts, events edited in Google, Log Activity by hand, tasks and events in one view, private events padlocked, Google or Outlook for the whole account",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/support/integrations/google-calendar-integration/ (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Capsule: Free for 2 users with 250 contacts and one pipeline; five pipelines, five project boards, email sync and AI summaries from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "nethunt-calendar",
+      "claim": "NetHunt: create an event from a record, link events to one or more records in Google Calendar, create a record from an event, linked events on the timeline, icons can be hidden",
+      "status": "supported",
+      "evidence": "https://help.nethunt.com/en/integrations/google-calendar-integration (read December 31, 2026)"
+    },
+    {
+      "id": "nethunt-price",
+      "claim": "NetHunt: Basic $24 a user a month billed yearly with multiple pipelines, API and MCP; WhatsApp and mass email from Basic Plus; automation and sequences from Business, $60 billed monthly; 14-day trial",
+      "status": "supported",
+      "evidence": "https://nethunt.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "nethunt-half",
+      "claim": "NetHunt Basic costs about half of Streak Pro",
+      "status": "math",
+      "evidence": "$24 / $49 = 0.49"
+    },
+    {
+      "id": "calendar-examples",
+      "claim": "Three proposals on a day full of calls",
+      "status": "example",
+      "evidence": "Illustration for the reader"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews in the post"
     }
   ]
 }

@@ -229,6 +229,30 @@
       "claim": "4 on Bigin Express: 4 x 7 = $28, the lowest bill for four; the highest is Copper at $236",
       "status": "math",
       "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "engagebay-plans",
+      "claim": "EngageBay: Free for up to 15 users and 250 contacts with email broadcasts, autoresponders, lead forms, landing pages, CRM, helpdesk and live chat; Basic 500 contacts with email templates, pop-ups, lead scoring and SMS marketing; Growth 5,000 contacts with marketing automation; free migration; yearly prices Basic $13.79 and Growth $59.79 a user",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing (read December 31, 2026), yearly prices from docs/blog-prices.md"
+    },
+    {
+      "id": "engagebay-team",
+      "claim": "Four people pay $55 a month on EngageBay Basic and $239 on Growth, billed yearly",
+      "status": "math",
+      "evidence": "4 x $13.79 = $55.16; 4 x $59.79 = $239.16"
+    },
+    {
+      "id": "engagebay-example",
+      "claim": "A form with 10% off a first booking, and a business with 600 customers",
+      "status": "example",
+      "evidence": "Illustrations for the reader"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the post"
     }
   ]
 }

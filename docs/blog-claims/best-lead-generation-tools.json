@@ -139,6 +139,18 @@
       "claim": "Say you install chargers: $18,000 project, 1,500 visitors, 2%, 30 forms, 12 fit, 6 calls; 200 people, 180 delivered, 5%, 9 replies, 5 calls; four weeks; 30 target companies; 20 people a week; 50 people to test; 200 visits; under 10 employees; $20 purchase; 200 emails and 10 good ones",
       "status": "example",
       "evidence": "sample numbers worded with 'say', 'suppose' and 'if'"
+    },
+    {
+      "id": "calendly",
+      "claim": "Free with one event type, one calendar and unlimited one-on-one meetings; Standard $10 a seat yearly with unlimited event types, reminders, HubSpot; Teams $16 with round robin, forms that screen and route from Calendly, HubSpot, Pardot or Marketo forms, and Salesforce",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "calendly-math",
+      "claim": "5 x $16 = $80 a month; Friday to Tuesday at 10 is a sample; 11 tools are compared",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

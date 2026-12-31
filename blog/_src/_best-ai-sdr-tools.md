@@ -1,19 +1,19 @@
 ---
-title: "8 Best AI SDR Tools in 2027"
+title: "12 Best AI SDR Tools in 2027"
 slug: best-ai-sdr-tools
 target_keyword: "ai sdr tools"
-meta_description: "Compare 8 AI SDR tools that find leads, write first emails and book meetings. See main features, pros and cons, real prices and how much each does alone."
+meta_description: "Compare 12 AI SDR tools that find leads, write first emails and book meetings. See main features, pros and cons, real prices and how much each does alone."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 AI SDR tools compared, plus how to work out what one meeting costs and how to protect your reputation while you send."
+updated: 2026-12-31
+summary: "12 AI SDR tools compared, plus how to work out what one meeting costs and how to protect your reputation while you send."
 ---
 
-# 8 Best AI SDR Tools in 2027
+# 12 Best AI SDR Tools in 2027
 
 An AI SDR can research and email more people in a morning than a person can in a week. That's helpful when the message is right, and costly when it isn't, because every email goes out under your company's name.
 
-This guide compares the 8 best AI SDR tools for small companies, so you can choose one that matches how much of the work you want to hand over. You'll see what each tool does by itself, its main features, the pros and cons, and the price. There's also a simple way to estimate what one booked meeting will cost you.
+This guide compares the 12 best AI SDR tools for small companies, so you can choose one that matches how much of the work you want to hand over. You'll see what each tool does by itself, its main features, the pros and cons, and the price. There's also a simple way to estimate what one booked meeting will cost you.
 
 ## What is an AI SDR?
 
@@ -44,7 +44,7 @@ If the first question stopped you, that's normal for a young company. A few week
 - **Who it leaves out:** It should skip your customers and anyone your team is already talking to.
 - **What happens to replies:** Many people will say "not now", so you need a place to record when to contact them again.
 
-## 8 best AI SDR tools in 2027
+## 12 best AI SDR tools in 2027
 
 These are the best AI SDR tools:
 
@@ -53,10 +53,14 @@ Tool | Domain | How much it does alone | Starting price | Best for
 Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$59/seat/month billed yearly](/pricing/) | Outreach and a CRM in one
 Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank from $499 | Handing over the whole job
 11x | 11x.ai | Research and writing. Your reps call | [Ask for a price](https://www.11x.ai/) | Larger teams
+AiSDR | aisdr.com | All of it, or drafts for you to approve | [$1.50 per person](https://aisdr.com/pricing/) | A small, low-risk test
 Instantly | instantly.ai | Finds people and drafts | [$47/month](https://instantly.ai/pricing) | Trying cold email
 Apollo | apollo.io | Shows you lists and drafts | [$0](https://www.apollo.io/pricing) | Checking each step
+Artisan | artisan.co | All of it, with limits you set | [Ask for a price](https://www.artisan.co/pricing) | Cold outreach and website visitors
 lemlist | lemlist.com | Suggests who and when | [$55/month billed yearly](https://www.lemlist.com/pricing) | Well-timed messages
+Floworks | floworks.ai | Writes, replies, and books | [$498/month](https://www.floworks.ai/pricing) | A hands-off email agent
 Salesforce Agentforce | salesforce.com | You choose | [$0 to start](https://www.salesforce.com/agentforce/pricing/) | Teams on Salesforce
+Qualified | qualified.com | Talks to website visitors and books | [Ask for a price](https://www.qualified.com/pricing) | Busy websites
 Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | Custom research
 ```
 
@@ -94,7 +98,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -136,7 +139,7 @@ Here are the main features you get with Salesforge and Agent Frank:
 
 **Pros**
 
-- **Covers the full job:** Frank goes from finding a contact to booking the meeting, which most tools here don't do by themselves.
+- **Covers the full job:** Frank goes from finding a contact to booking the meeting, which only a few tools here do by themselves.
 - **You control the pace:** You can move from co-pilot to auto-pilot when you trust the results.
 - **A person to help:** An account manager is included, so you aren't setting it up alone.
 
@@ -183,7 +186,41 @@ Here are 11x's main features:
 
 11x is a good match for a company with several reps who should spend their day talking to buyers. It's more than a founder with a list of 200 companies needs.
 
-### 4. Instantly
+### 4. AiSDR
+
+- **Best for:** Paying only for the people you contact
+- **Pricing:** $1.50 per person on pay as you go, with no contract. Team plans start at 1,000 people a month, by quote
+
+AiSDR is an AI outreach platform that runs email and LinkedIn campaigns through an agent named Ami. You give it your website, and it comes back with an audience, a reason to contact them and a first message. You can change any of these before the campaign starts.
+
+Because the price is per person, you can work out the cost of a test in advance. The 20 bakeries you know best would cost $30. For the full 1,000 people in the example further down, you'd pay $1,500.
+
+When someone replies, Ami can answer or write a draft for you to approve. Choose drafts at the start, so you can see how it handles a question about price or delivery.
+
+Here are AiSDR's main features:
+
+- **Campaign setup:** audience, buying signals and message, based on your website
+- **Your own lists:** from a file, Sales Navigator, HubSpot or Salesforce
+- **LinkedIn steps:** messages, InMail and voice notes
+- **Reply handling:** automatic, or as drafts in co-pilot mode
+- **Deliverability tools:** extra domains, warm-up and bounce checks
+- **CRM sync:** two-way with HubSpot on pay as you go, and with Salesforce on team plans
+
+**Pros**
+
+- **A small first bill:** You can learn whether it works for less than the price of one software seat.
+- **No sales call to begin:** The price is on the website, and you can stop whenever you want.
+- **Research costs nothing extra:** You're charged when a person is contacted.
+
+**Cons**
+
+- **Volume gets expensive:** 1,000 people a month costs far more than an Instantly bundle.
+- **Salesforce users need a team plan:** Those run on quarterly contracts.
+- **A mailbox may be extra:** A ready-warmed one is $33.
+
+AiSDR is one of the easiest ways to find out what a hands-off agent can do for you. If the test goes well and you want to write to hundreds of people each week, ask for a team quote and compare it with Agent Frank.
+
+### 5. Instantly
 
 - **Best for:** Trying an AI SDR without a sales call
 - **Pricing:** $47 a month for 5,000 emails, billed monthly, and leads cost extra
@@ -217,7 +254,7 @@ Here are Instantly's main features:
 
 Instantly is a sensible way to learn if cold email works for you. Expect to pay $94 a month with leads. If you'd like to approve every contact first, Apollo gives you more review along the way.
 
-### 5. Apollo
+### 6. Apollo
 
 - **Best for:** People who like to check each step
 - **Pricing:** Free plan, then Basic at $49 per seat a month and Professional at $79, both billed yearly
@@ -253,7 +290,41 @@ Here are Apollo's main features:
 
 Apollo is a low-risk way to start, because you can learn the database and the campaigns on Free. For three people, Basic costs $147 a month and Professional costs $237, both billed yearly. Teams that want the job taken over completely will find it too hands-on.
 
-### 6. lemlist
+### 7. Artisan
+
+- **Best for:** Companies that want separate agents for cold outreach and website visitors
+- **Pricing:** By quote, for one agent or both
+
+Artisan is an AI sales platform with two agents: Ava writes to people who don't know you, and Aaron speaks with visitors on your website. They share what they learn, so someone who leaves your site without booking can be followed up by Ava.
+
+Ava works alone unless you tell her otherwise. She picks contacts, writes to each one, answers questions and books the call. You can lock the tone, the length, the channels and the budget, and you can add an approval step wherever you'd like one.
+
+A team of bakery software sellers could let Ava handle small bakeries and keep the large chains for a person, for example.
+
+Here are Artisan's main features:
+
+- **Ava for outbound:** more than 300 million contacts, with research on each person
+- **Aaron for inbound:** answers by text or video, checks fit and books meetings
+- **CRM reactivation:** writes to older contacts who stopped answering
+- **Ads:** shown to the people in your campaigns
+- **Dialer for your reps:** Ava prepares the list, and a person calls
+- **Salesforce and HubSpot sync:** with help setting up your CRM
+
+**Pros**
+
+- **Both kinds of lead are covered:** New prospects and website visitors go through one system.
+- **Clear limits:** You decide what the agent may say, spend and send.
+- **Help is included:** Every plan comes with onboarding and a customer success manager.
+
+**Cons**
+
+- **Prices aren't published:** You'll need a call before you can plan a budget.
+- **Autonomy is the default:** Turn on approvals before the first campaign, or messages will go out unread.
+- **Few CRM choices:** Teams on Pipedrive or Zoho should ask how their data would connect.
+
+Artisan suits a company that already gets website traffic and also sells through cold outreach. If you only need cold email, you can start with Instantly or AiSDR today and spend less.
+
+### 8. lemlist
 
 - **Best for:** Contacting people when something has just changed
 - **Pricing:** $55 a month, billed yearly, for the Email plan
@@ -286,9 +357,41 @@ Here are lemlist's main features:
 - **You run the campaigns:** The agents make suggestions, and the rest is up to you.
 - **No free plan:** You get a 14-day trial.
 
-Choose lemlist if you'd rather write to 50 well-chosen companies than 1,000 random ones. For a small team that only sends email, $55 in total is good value. If you want an agent that also books the meeting, look at Agent Frank.
+Choose lemlist if you'd rather write to 50 well-chosen companies than 1,000 random ones. For a small team that only sends email, $55 in total is good value. If you want an agent that also books the meeting, look at Agent Frank or AiSDR.
 
-### 7. Salesforce Agentforce
+### 9. Floworks
+
+- **Best for:** Small teams that want a hands-off email agent at a published price
+- **Pricing:** Ultra is $498 a month for 1,000 contacts, or $398 a month billed yearly. A pay-per-meeting plan is by quote
+
+Floworks is a company that makes AI sales agents, each with its own job. Alisha handles email, Linda handles LinkedIn, Jesse searches for buyers, and Sam answers incoming calls.
+
+Alisha is the main AI SDR. She looks up news and discussions about a prospect, writes the email, responds to objections and arranges a time that suits everyone's calendar. You can upload an FAQ about your product, which gives her better material for those answers.
+
+Here are Floworks's main features:
+
+- **Alisha:** personal emails, replies to objections and meeting booking
+- **Linda:** connection requests and messages on LinkedIn
+- **Jesse:** finds companies using intent data and web research, with a free start
+- **Monthly allowance:** 7,500 email and LinkedIn messages on Ultra
+- **Warm-up:** for the inboxes you connect
+- **CRM connection:** on annual plans only
+
+**Pros**
+
+- **You know the price in advance:** Larger allowances, up to 5,000 contacts, can be chosen on the pricing page.
+- **Meetings can be the unit you pay for:** The Pro plan charges for meetings booked.
+- **Scheduling is part of the job:** Alisha deals with the emails about times and calendars.
+
+**Cons**
+
+- **No CRM connection on monthly billing:** You'd have to update your records by hand.
+- **Fast replies can go wrong:** The agent answers objections itself, so read those conversations often.
+- **LinkedIn automation has risks:** LinkedIn can restrict accounts that use unauthorized tools.
+
+Floworks is worth comparing with Agent Frank, since the two cost about the same each month. Ask both to write to the same ten companies, and choose the one whose emails you'd be happy to sign.
+
+### 10. Salesforce Agentforce
 
 - **Best for:** Companies that already have everything in Salesforce
 - **Pricing:** $0 to start, then $500 for 100,000 credits or $2 per conversation
@@ -322,7 +425,39 @@ Here are Agentforce's main features:
 
 If you run on Salesforce, ask your admin about Agentforce before you add another tool. For everyone else, the cost of moving CRMs is too high to justify it.
 
-### 8. Clay
+### 11. Qualified
+
+- **Best for:** Companies with a lot of website visitors and a Salesforce CRM
+- **Pricing:** By quote, on three plans
+
+Qualified is an inbound sales platform built around Piper, an AI SDR who talks to the people on your website. Most tools in this guide contact strangers. Piper works with visitors who have already found you, by text, voice or video.
+
+She answers their questions, checks if they're a fit and books a meeting with the right rep. If a visitor leaves too soon, Piper can continue by email. That's valuable when a buyer comes to your pricing page in the evening and nobody is at their desk.
+
+Here are Qualified's main features:
+
+- **Website conversations:** by text, voice and video
+- **Email follow-up:** 2,500 active contacts a month on Premier
+- **Traffic allowance:** 250,000 web sessions a month on Premier
+- **Meeting routing:** sends each buyer to the right person
+- **Handoff to other agents, MCP and API:** from Enterprise
+- **Connections:** Salesforce and more than 20 sales and marketing systems
+
+**Pros**
+
+- **Warmer conversations:** The buyer has chosen to visit you, so there's no cold email to defend.
+- **No sending reputation to build:** You can start without new domains or warm-up.
+- **Reporting inside Salesforce:** Managers can see the results where they already work.
+
+**Cons**
+
+- **It needs traffic:** A site with 500 visitors a month won't give Piper enough to do.
+- **No published price:** The plans are sized for large companies, so expect a sales process.
+- **Outbound isn't its purpose:** You'd need another tool to reach new companies.
+
+Choose Qualified if people already come to your website and too many leave without speaking to anyone. If your problem is that nobody has heard of you yet, start with one of the outbound tools above.
+
+### 12. Clay
 
 - **Best for:** Teams that want to build their own research and outreach
 - **Pricing:** Free plan, then $50 a month on Flex or from $185 a month on Launch, billed monthly
@@ -418,7 +553,10 @@ The last point is easy to overlook. After two weeks, a good SDR might tell you t
 
 It depends on how much you want to hand over:
 
-- **As much as possible:** Agent Frank, or 11x if you have a bigger team
+- **As much as possible:** Agent Frank or Floworks, or 11x if you have a bigger team
+- **Everything, but only as a small test:** AiSDR
+- **Cold outreach and website chat from one vendor:** Artisan
+- **The visitors already on your website:** Qualified
 - **Enough to test cold email:** Instantly
 - **The search and the first draft:** Apollo
 - **Finding the right moment:** lemlist
@@ -435,7 +573,7 @@ Q: What is an AI SDR?
 A: It's software that does the first part of selling. It finds people, writes to them, follows up, and books meetings, so your team can start with the conversation.
 
 Q: How much does an AI SDR cost?
-A: Apollo and Clay have free plans, and the other tools you run yourself start at about $47 to $59 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, start at $499 a month or need a quote.
+A: Apollo and Clay have free plans, and the other tools you run yourself start at about $47 to $59 a month. Check how many contacts that includes. Agents that do more of the job cost more: Floworks and Agent Frank are about $500 a month, and 11x, Artisan and Qualified need a quote. AiSDR charges $1.50 for each person it contacts, so a small test is affordable.
 
 Q: Will AI replace SDRs?
 A: It can take over research, first drafts, and follow-ups. People are still better at replies, phone calls, and noticing that the offer isn't working.

@@ -1345,6 +1345,24 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "6 x $90 = $540; $540 - $495 = $45"
+    },
+    {
+      "id": "activecampaign-prices",
+      "claim": "ActiveCampaign for 1,000 contacts billed yearly: Starter $15, Plus $49, Pro $79, Enterprise $145 a month",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (prices read in December 2026, logged in docs/blog-claims/best-crm-for-marketing-teams.json and best-email-sequence-software.json)"
+    },
+    {
+      "id": "activecampaign-features",
+      "claim": "Multi-step automation, 950+ recipes, 250+ templates, site tracking, AI automation and campaign builders, MCP, standard CRM integrations (Freshsales, Pipedrive, Zoho) on every plan; 5 actions per automation on Starter; landing pages, SMS and WhatsApp add-ons and the Pipelines and Sales Engagement add-ons from Plus; lead scoring in Pipelines; predictive sending from Pro; 1 user on Starter and Plus, 3 on Pro; price scales with contacts; migration support and training; 30-day money-back guarantee",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the post"
     }
   ]
 }

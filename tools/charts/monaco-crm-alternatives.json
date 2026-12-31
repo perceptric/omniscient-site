@@ -2,7 +2,7 @@
  {
   "file": "how-they-charge.svg",
   "svgTitle": "How Monaco and its alternatives charge",
-  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Monaco: a $10,000 upfront commit in usage credits, then pay as you go, with no seats and no platform fee. Omniscient, HubSpot, Apollo.io, Close and folk: a price per seat. Attio: a monthly workspace fee that includes one seat, then a price for each added seat. Day AI: a price per agent, with teammates free once a Professional agent is on the workspace. Clarify: unlimited seats, with plans priced by monthly credits. Lightfield: yearly plans through sales.",
+  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Monaco: a $10,000 upfront commit in usage credits, then pay as you go, with no seats and no platform fee. Omniscient, HubSpot, Apollo.io, Coffee, Close, Salesflare and folk: a price per seat. Attio: a monthly workspace fee that includes one seat, then a price for each added seat. Day AI: a price per agent, with teammates free once a Professional agent is on the workspace. Clarify: unlimited seats, with plans priced by monthly credits. Lightfield and Reevo: plans through sales. Not shown: Instantly, priced by emails and contacts, and Amplemarket, a package for 2 users.",
   "type": "cards",
   "label": "Pricing",
   "title": "Six ways to pay",
@@ -19,7 +19,7 @@
    {
     "icon": "user",
     "name": "Per seat",
-    "text": "A set price for each person, also on Apollo.io, Close and folk",
+    "text": "A set price for each person, also on Apollo.io, Coffee, Close, Salesflare and folk",
     "hero": true,
     "logos": [
      "tryomniscient.com",
@@ -53,18 +53,18 @@
    {
     "icon": "briefcase",
     "name": "Through sales",
-    "text": "Yearly plans for up to 20 seats or more",
+    "text": "A quote after a sales call, also on Reevo",
     "logos": [
      "lightfield.com"
     ]
    }
   ],
-  "foot": "From each vendor's site, December 2026."
+  "foot": "Not shown: Instantly (by emails and contacts) and Amplemarket (a package for 2 users). From each vendor's site, December 2026."
  },
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month on each Monaco alternative, billed yearly",
-  "desc": "What a team of 5 pays a month to start, billed yearly, from each vendor's site in December 2026: Omniscient $295; Clarify Starter $40 for unlimited seats with 5,000 credits a month; Day AI $60 for one Professional agent, with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245. Not shown: Monaco, which starts with a $10,000 upfront commit in credits, and Lightfield, which sells yearly plans through sales.",
+  "desc": "What a team of 5 pays a month to start, billed yearly, from each vendor's site in December 2026: Omniscient $295; Clarify Starter $40 for unlimited seats with 5,000 credits a month; Day AI $60 for one Professional agent, with teammates free; Instantly Hypergrowth $85.58 for unlimited seats; HubSpot Starter from $100; folk Standard $120; Salesflare Growth $145; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245; Coffee Grande $250. Not shown: Monaco, which starts with a $10,000 upfront commit in credits, Lightfield and Reevo, which sell through sales, and Amplemarket, $600 for 2 users.",
   "type": "bars",
   "label": "Team of 5",
   "title": "A team of 5, a month, billed yearly",
@@ -92,6 +92,13 @@
     "group": 2
    },
    {
+    "label": "Instantly Hypergrowth, unlimited seats",
+    "logo": "instantly.ai",
+    "value": 85.58,
+    "display": "$85.58",
+    "group": 2
+   },
+   {
     "label": "HubSpot Starter",
     "logo": "hubspot.com",
     "value": 100,
@@ -103,6 +110,13 @@
     "logo": "folk.app",
     "value": 120,
     "display": "$120",
+    "group": 2
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 145,
+    "display": "$145",
     "group": 2
    },
    {
@@ -125,8 +139,15 @@
     "value": 245,
     "display": "$245",
     "group": 2
+   },
+   {
+    "label": "Coffee Grande",
+    "logo": "coffee.ai",
+    "value": 250,
+    "display": "$250",
+    "group": 2
    }
   ],
-  "foot": "Monaco starts with a $10,000 upfront commit in credits, and Lightfield sells yearly plans through sales. From each vendor's site, December 2026."
+  "foot": "Monaco starts with a $10,000 upfront commit in credits, Amplemarket is $600 for 2 users, and Lightfield and Reevo sell through sales. From each vendor's site, December 2026."
  }
 ]

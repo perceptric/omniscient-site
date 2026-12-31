@@ -1015,6 +1015,66 @@
       "id": "clarify-reread",
       "claim": "Clarify warns at 80%, 90% and 100% of credits and paid plans can set a dollar spend cap; recording is never credit-gated",
       "evidence": "https://www.clarify.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "coffee-prices",
+      "claim": "Coffee: Grande $50 per person a month billed annually, up to 5 creator seats, 2,000 credits a seat, 14-day trial; Venti $1,000 a month with 20 creator seats, Lead Finder, Visitor ID and Campaigns; Trenta from $2,000; 10 credits per meeting and per deal tracked",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-features",
+      "claim": "Bot joins Zoom, Teams and Google Meet; desktop recorder; notes in BANT, MEDDIC or SPICED; follow-up drafted in Gmail for review; suggested deal updates; attendee briefings; Gong and Granola connect; works on Salesforce or HubSpot or alone; field history; agents by email or Slack",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/meeting-intelligence, https://www.coffee.ai/ and https://www.coffee.ai/agents (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-prices",
+      "claim": "Salesflare: Growth $29 yearly or $39 monthly, Pro $49, Enterprise $99 with at least 5 users; 30-day trial, no card; 5 lead credits on Growth and 250 more for $39 a month; no hidden limits on contacts, custom fields or pipelines",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-features",
+      "claim": "AI features on every plan: timeline summaries, next steps and questions, follow-up, reply and add-notes reminders, lead scoring; emails and meetings logged through Gmail or Outlook; opens, clicks and website visits tracked; sequences and custom dashboards from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/sales-intelligence/ai-crm, https://salesflare.com/sales-crm/email-integration and https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-team",
+      "claim": "Six people on Salesflare Growth pay $174 a month; five pay $145",
+      "status": "math",
+      "evidence": "6 x $29 = $174; 5 x $29 = $145"
+    },
+    {
+      "id": "twenty-plans",
+      "claim": "Twenty: Pro $9, Organization $19, Enterprise $39 a user a month billed yearly; self-hosted Pro free; 10 free call recording hours per user a month shared by the workspace from Organization, none on Pro; LinkedIn messaging and validation rules from Organization; 1 credit per user a month on Pro, extra packs from $20; 30-day trial, no card; MCP on every Cloud plan",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "twenty-team",
+      "claim": "Six people on Twenty Organization pay $114 a month and share 60 recording hours; five on Pro pay $45",
+      "status": "math",
+      "evidence": "6 x $19 = $114; 6 x 10 = 60; 5 x $9 = $45"
+    },
+    {
+      "id": "capterra-ratings",
+      "claim": "HubSpot 4.5/5, Close 4.7/5, folk 4.5/5 and Salesflare 4.7/5 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/152373/HubSpot-CRM/reviews/, https://www.capterra.com/p/132667/Close-io/reviews/, https://www.capterra.com/p/251534/folk/reviews/ and https://www.capterra.com/p/149522/Salesflare/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews in the post"
+    },
+    {
+      "id": "coffee-team",
+      "claim": "Five people on Coffee Grande pay $250 a month",
+      "status": "math",
+      "evidence": "5 x $50 = $250"
     }
   ]
 }

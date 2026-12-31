@@ -1,19 +1,19 @@
 ---
-title: "13 Best Attio Alternatives in 2027"
+title: "14 Best Attio Alternatives in 2027"
 slug: attio-alternatives
 target_keyword: "attio alternatives"
-meta_description: "We compare the 13 best Attio alternatives in 2027, including Omniscient, HubSpot and Pipedrive, with pros, cons, current prices and tips for switching."
+meta_description: "We compare the 14 best Attio alternatives in 2027, including Omniscient, HubSpot and Pipedrive, with pros, cons, current prices and tips for switching."
 type: alternatives
 topic: crm
-updated: 2026-12-30
-summary: "The 13 best Attio alternatives, what each one is best for, its main features, and what it costs."
+updated: 2026-12-31
+summary: "The 14 best Attio alternatives, what each one is best for, its main features, and what it costs."
 ---
 
-# 13 Best Attio Alternatives in 2027
+# 14 Best Attio Alternatives in 2027
 
 Attio is a flexible CRM that fills in contacts and companies from your inbox and lets you design almost everything else. That flexibility takes time, though. Someone has to build the setup and look after it, and automated email sequences only start on the Pro plan.
 
-If you'd like a CRM that needs less upkeep, or one that costs less for the features you use, this guide will help you find it. It covers 13 Attio alternatives, with the main features, pros, cons and price of each one. You'll also find advice on when to stay with Attio, and a plan for moving your data if you decide to switch.
+If you'd like a CRM that needs less upkeep, or one that costs less for the features you use, this guide will help you find it. It covers 14 Attio alternatives, with the main features, pros, cons and price of each one. You'll also find advice on when to stay with Attio, and a plan for moving your data if you decide to switch.
 
 ## What is an Attio alternative?
 
@@ -55,7 +55,7 @@ Plus also stops at 10 seats, so a team of nine can add only one more person befo
 - **What happens when credits run out:** Some tools bill you for more and others pause the AI. Find out before you rely on it.
 - **Custom objects:** If you've built a lot in Attio, check that your new CRM has somewhere to put it.
 
-## 13 best Attio alternatives in 2027
+## 14 best Attio alternatives in 2027
 
 The ratings are from Capterra, and the prices are in US dollars, billed yearly:
 
@@ -73,6 +73,7 @@ Lightfield | lightfield.com | Not rated | Moving a complicated CRM | [Custom pri
 Clarify | clarify.ai | Not rated | Giving everyone a login | [Free, then $40/month for the workspace](https://www.clarify.ai/pricing)
 Twenty | twenty.com | Not rated | People who like to build | [$9/user/month](https://twenty.com/pricing)
 Copper | copper.com | 4.4/5 | Teams that live in Gmail | [$23/seat/month](https://www.copper.com/pricing)
+Salesforce | salesforce.com | 4.4/5 | Larger teams with strict processes | [Free for 2 users, then from $25/user/month](https://www.salesforce.com/sales/pricing/)
 Affinity | affinity.co | Not rated | Investors | [$2,000/user/year](https://www.affinity.co/pricing)
 ```
 
@@ -93,6 +94,7 @@ What do you need from your next CRM?
   A tool for one setting: Which setting?
     Marketing and sales together: HubSpot
     Gmail all day: Copper
+    A bigger team with strict processes: Salesforce
     A fund's deal flow: Affinity
 ```
 
@@ -333,7 +335,7 @@ Here are monday CRM's main features:
 - **AI credits are given once:** After the first 6,000, you pay for more.
 - **Sequences need Pro:** So do mass emails, at $28 a seat.
 
-monday CRM makes most sense if your company already runs projects on monday.com. Plan for Standard at least, because two-way email starts there. Nine people pay $153 a month.
+monday CRM makes most sense if your company already runs projects on monday.com. Plan for Standard at least, because two-way email starts there. Seats are sold in packs, so nine people pay for ten, which is $170 a month.
 
 ### 6. Close
 
@@ -612,7 +614,48 @@ Here are Copper's main features:
 
 Copper is a comfortable choice for a service firm that runs on Google. If some of your team use Outlook, Salesflare offers a similar sidebar for less.
 
-### 13. Affinity
+### 13. Salesforce
+
+```rating
+4.4 | Capterra | https://www.capterra.com/p/61368/Salesforce/reviews/
+```
+
+- **Best for:** Growing companies that need strict processes and have an admin to run them
+- **Pricing:** [Free for 2 users](https://www.salesforce.com/sales/pricing/). Starter Suite is $25 per user a month, Pro Suite is $100, and Core is $195
+
+Salesforce is a customizable CRM platform for sales, service and marketing teams. Like Attio, it lets you add your own objects and fields and link them together. It goes further on rules, so you can require approval for a big discount or decide which region sees which accounts, though approvals only start on Core.
+
+Starter Suite is a fixed setup with sales, service and email marketing in one app. The version that compares with your Attio workspace is Pro Suite, because custom objects start there. Nine people pay $900 a month for it, which is $168 more than Attio Pro.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing and commerce:** in one app, from Starter Suite
+- **Automatic sync:** emails, events and contacts, from Starter Suite
+- **Gmail and Outlook integration:** on every plan, including Free Suite
+- **Slack:** a free workspace connected to your CRM, on Starter Suite
+- **Custom objects and apps:** from Pro Suite
+- **Flows:** automations you build on a canvas, with 5 on Pro Suite
+- **Sandbox:** a copy of your CRM where you can try changes safely, from Pro Suite
+- **Quotes and forecasting:** from Pro Suite
+- **Approval processes, deal scoring and call insights:** from Core
+- **Agentforce:** AI sales agents, sold as an add-on for Core and Advanced
+
+**Pros**
+
+- **Room for complicated processes:** Approvals, territories and detailed permissions are there when a larger team needs them.
+- **A safe place to test:** The Pro Suite sandbox lets you try a change before your team sees it.
+- **A low first step:** Starter Suite is $25 and can be billed monthly, so you can try the basics without a yearly contract.
+
+**Cons**
+
+- **Custom objects cost more than Attio's:** Pro Suite is $100 a user, billed yearly with a contract. An extra seat on Attio Pro is $79.
+- **Five automations on Pro Suite:** A team that relies on Attio's workflows could use those up in a few weeks.
+- **API access is extra:** It adds $25 a user on Pro Suite.
+- **More upkeep:** Someone has to look after the objects, permissions and flows, and that's often a dedicated admin.
+
+Salesforce makes sense if you've outgrown Attio because of approvals, regions or a large sales team. If the upkeep is your reason for leaving, it will ask for more of it, and Pipedrive or Salesflare will be easier to live with.
+
+### 14. Affinity
 
 - **Best for:** Venture capital and private equity firms
 - **Pricing:** [Essential is $2,000 per user a year](https://www.affinity.co/pricing), Scale is $2,300, Advanced is $2,700, and Enterprise is custom
@@ -652,7 +695,7 @@ Affinity is a strong choice for a fund that wins deals through its network. For 
 
 Here's what each plan costs per seat, for the tools that charge that way:
 
-![Price per seat a month for each plan, from each vendor in December 2026: Omniscient $59; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Omniscient $59; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Salesforce Starter Suite $25, Pro Suite $100 and Core $195; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 Many of the tools have a wide gap between the first plan and the second or third. The features sales teams ask for most, such as sequences and deal tracking, are often on the other side of it, so compare the plan you'd really use.
 
@@ -727,6 +770,7 @@ It depends on what you'd like to change:
 - **Access for people who only need to look:** Clarify, at $40 a month for everyone
 - **Marketing on the same record:** HubSpot
 - **Selling by phone:** Close
+- **More control as the team grows:** Salesforce, once you have someone to run it
 
 Once you have two favorites, connect the same inbox to both and wait a couple of days. Then open a deal you know well. The people, the last email and the notes should be there without any typing, like this:
 

@@ -2,7 +2,7 @@
  {
   "file": "bills.svg",
   "svgTitle": "Monthly bill for a four-person company",
-  "desc": "Freshsales $36, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Copper $236, and Omniscient $236.",
+  "desc": "Freshsales $36, EngageBay Basic $55, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Copper $236, and Omniscient $236.",
   "type": "bars",
   "label": "Four people, billed yearly",
   "title": "What a team of four pays a month",
@@ -12,6 +12,12 @@
     "logo": "freshsales.io",
     "value": 36,
     "display": "$36"
+   },
+   {
+    "label": "EngageBay Basic, 500 contacts",
+    "logo": "engagebay.com",
+    "value": 55,
+    "display": "$55"
    },
    {
     "label": "Less Annoying CRM",

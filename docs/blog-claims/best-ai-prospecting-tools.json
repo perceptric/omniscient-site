@@ -133,6 +133,30 @@
       "claim": "Water treatment for food producers in Wisconsin with 50 to 300 employees; 25 results a round with 9, 15, 20 and 22 good matches; 20 minutes; frozen meals maker with 140 employees and a score of 87; 10 rows before 1,000; 50 or five customers; 20 relationships and 2,000 names; three customers",
       "status": "example",
       "evidence": "sample numbers worded with 'say', 'if' and 'example'"
+    },
+    {
+      "id": "landbase",
+      "claim": "1,000 free credits, no card; Personal $49 a month with 1,000 credits; Business $499 with 15,000; email 1 credit, verified mobile 10, search about 25 to 50, AI research 1, lookalikes free, misses not charged; Enterprise custom",
+      "status": "supported",
+      "evidence": "https://www.landbase.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "landbase-home",
+      "claim": "People and company data for AI agents; 800M+ (800 million) people and 40M+ companies; describe who you need and get a ranked list; MCP and command line for Claude, Codex and others",
+      "status": "supported",
+      "evidence": "https://www.landbase.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "lusha",
+      "claim": "Free 40 credits a month; Starter $37.45 yearly with 400; Pro $52.45 yearly with 600 for 2 users; Premium $299.95 with automatic CRM sync; email 1 credit, phone 5, CRM export 1 a contact; rollover only on monthly Pro and Premium; extension, lookalikes, AI assistant and sequences on every plan; website visitors from Pro; 515 million+ contacts; 32 signal types; confidence score and date on each email",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (read December 31, 2026, docs/blog-claims/lusha-alternatives.json and best-sales-intelligence-tools.json)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "400 / 5 = 80 numbers; three states is a sample; 11 tools are compared",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

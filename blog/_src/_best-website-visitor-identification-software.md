@@ -1,19 +1,19 @@
 ---
-title: "9 Best Website Visitor Identification Software Tools in 2027"
+title: "11 Best Website Visitor Identification Software Tools in 2027"
 slug: best-website-visitor-identification-software
 target_keyword: "website visitor identification software"
-meta_description: "Compare 9 of the best website visitor identification software tools in 2027, with prices, pros, cons, company versus person matching, and what privacy law says."
+meta_description: "Compare 11 of the best website visitor identification software tools in 2027, with prices, pros and cons, company versus person matching, and privacy law."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 9 best tools for seeing which companies visit your website, with prices, honest pros and cons, and a weekly routine for turning visits into conversations."
+summary: "The 11 best tools for seeing which companies visit your website, with prices, honest pros and cons, and a weekly routine for turning visits into conversations."
 ---
 
-# 9 Best Website Visitor Identification Software Tools in 2027
+# 11 Best Website Visitor Identification Software Tools in 2027
 
 Some of your next customers have probably been on your website already. They read a page or two, looked at your prices and left without filling in a form.
 
-Website visitor identification software can tell you which companies those visitors came from, so you can get in touch while they're still interested. In this guide you'll compare nine tools, with their prices, strengths and limits. You'll also learn what these tools can and can't legally tell you, and how to follow up in a way people are happy to receive.
+Website visitor identification software can tell you which companies those visitors came from, so you can get in touch while they're still interested. In this guide you'll compare 11 tools, with their prices, strengths and limits. You'll also learn what these tools can and can't legally tell you, and how to follow up in a way people are happy to receive.
 
 ## Do you need company names or personal names?
 
@@ -33,7 +33,7 @@ Personal names sound better, and they do save time. They also come with tighter 
 - **What happens after the match:** Some tools send an alert and stop there. Others add contact details, an email sequence or a chat window.
 - **How many matches you get from your own traffic:** People working from home are harder to match, and results vary from site to site. Use the free trial on your real website and judge by that number.
 
-## 9 best website visitor identification software tools in 2027
+## 11 best website visitor identification software tools in 2027
 
 ```tools
 Tool | Domain | Who it identifies | Starting price | Best for
@@ -44,7 +44,9 @@ RB2B | rb2b.com | People in the US, companies elsewhere | [$0](https://www.rb2b.
 HubSpot | hubspot.com | Companies | [$0](https://www.hubspot.com/pricing/marketing) | Teams that already use HubSpot
 Albacross | albacross.com | Companies | [€59 a month](https://albacross.com/pricing) | Email and LinkedIn follow-up in one tool
 Happierleads | happierleads.com | People and companies | [$69 a month](https://happierleads.com/pricing) | Every feature at a small volume
+Salespanel | salespanel.io | Companies, and known leads | [$99 a month](https://salespanel.io/pricing/) | Long buying decisions
 Warmly | warmly.ai | People and companies | [$10,000 a year](https://www.warmly.ai/p/pricing) | Talking to visitors while they're on the site
+Factors.ai | factors.ai | Companies | [$199 a month](https://www.factors.ai/pricing) | Teams that run LinkedIn ads
 Lead Forensics | leadforensics.com | Companies | [Quoted after a trial](https://www.leadforensics.com/pricing/) | Larger sites that want a dedicated contact
 ```
 
@@ -273,7 +275,39 @@ Here are Happierleads' main features, on every plan:
 
 Happierleads is good value for a team that wants several jobs done by one small tool. If you want deep marketing reports, look at Leadfeeder.
 
-### 8. Warmly
+### 8. Salespanel
+
+- **Best for:** Marketing teams that want to follow a buyer from the first visit to a sales call
+- **Pricing:** Both main plans start at $99 a month, billed yearly. There's also a limited free version
+
+Salespanel is a visitor tracking tool that identifies companies, follows known leads and scores how interested each one is. It keeps the full path together. When somebody fills in a form in May, you can still see the article they read in March.
+
+The two main plans have the same starting price and suit different needs. Customer Data Platform includes 10,000 visitors a month and names up to 10% of your traffic. Account Reveal includes 2,000 visitors and names up to 60%, so it's the one to look at if company names are your main goal. The match rates are Salespanel's own figures, and a trial will show you the rate for your site.
+
+Here are Salespanel's main features:
+
+- **Company lookup:** by IP address, with details about the business
+- **Lead journeys:** website, form, live chat and newsletter activity on one record
+- **Lead scoring:** in real time, on Account Reveal
+- **CRM connections:** Pipedrive, Salesforce, Zoho, Copper and Close
+- **Consent-based tracking:** with tools to export or delete a person's data
+- **Data history:** kept for 365 days
+
+**Pros**
+
+- **Longer memory than most entry plans:** A year of history suits products with a slow buying decision.
+- **The whole team is included:** Seats are unlimited.
+- **Easy to test:** The 14-day trial doesn't ask for a card.
+
+**Cons**
+
+- **Extra visitors add up:** Account Reveal charges $40 a month for each additional 1,000.
+- **You pay for all visitors:** The allowance counts everyone tracked, including people who are never matched.
+- **Paid plans run for a year:** You can move up during that time, but you can't move down.
+
+Salespanel is a good match for a small marketing team with a long sales cycle and modest traffic. With 10,000 visitors a month, Account Reveal would cost $419, so compare that with Snitcher's price per company.
+
+### 9. Warmly
 
 - **Best for:** Sales teams that want to speak with good-fit visitors right away
 - **Pricing:** From $10,000 a year for visitor identification, $20,000 with AI chat and $30,000 with its automated inbound agent
@@ -298,13 +332,45 @@ Here are Warmly's main features:
 
 **Cons**
 
-- **A serious budget:** Even the entry package is far above the other prices listed here.
+- **A serious budget:** Even the entry package is far above the other starting prices in this guide.
 - **It needs traffic:** With a handful of visitors a day, live chat won't have much to do.
 - **Someone has to be available:** Alerts only help if a rep can respond.
 
 Warmly makes sense if you get plenty of good-fit visitors and each new customer is worth thousands. With a small site, begin with a tool under $100 and come back to this later.
 
-### 9. Lead Forensics
+### 10. Factors.ai
+
+- **Best for:** B2B marketers who spend a good part of their budget on LinkedIn ads
+- **Pricing:** Lite is $199 a month. Basic is $6,000, Growth is $20,000 and Enterprise starts at $36,000 a year
+
+Factors.ai is an account-based marketing platform that identifies the companies on your website and connects those visits to your ads. Account-based marketing means choosing the companies you want first, then aiming your ads and outreach at them.
+
+Visits are one part of a larger picture here. You can see that a company saw your LinkedIn ad, came to the site a week later and then read the pricing page. This helps you judge an ad by the companies it brings, even when nobody clicks on it.
+
+Here are Factors.ai's main features:
+
+- **Company identification and traffic reports:** from Lite
+- **Slack and Microsoft Teams alerts:** from Lite
+- **CRM sync and company filters:** from Basic
+- **LinkedIn ad influence:** which companies saw your ads, from Basic
+- **Account scoring:** on Growth, with your own rules
+- **Ad audiences for LinkedIn and Google:** updated automatically, on Enterprise
+
+**Pros**
+
+- **Ads and visits in one timeline:** You can explain where a new opportunity came from.
+- **The entry plan is self-serve:** You can start a trial of Lite without a card, and cancel at any time.
+- **Page alerts for chosen companies:** Your team hears about it when a target account opens a page you picked.
+
+**Cons**
+
+- **Lite doesn't sync with your CRM:** That starts at $6,000 a year.
+- **Large steps between plans:** Growth costs more than three times as much as Basic.
+- **Too broad for a simple list:** Without ads to measure, you'd use a small part of it.
+
+Factors.ai is worth a trial if you run LinkedIn campaigns and have to show what they bring in. If your visitors mostly come from search or referrals, Leadfeeder will answer the same questions for less.
+
+### 11. Lead Forensics
 
 - **Best for:** Companies with steady business traffic that want a person to guide them
 - **Pricing:** Quoted after a trial, based on your traffic and how many companies it matches
@@ -382,6 +448,8 @@ Before you switch on a tool:
 - **You sell in the US and want names:** RB2B if you're a small team, and Warmly if you have the traffic and the budget.
 - **You want everything in one small plan:** Happierleads.
 - **You need a CRM and outreach as well:** Omniscient. If HubSpot is already your CRM, stay with it and try its own feature first.
+- **Your buyers take months to decide:** Salespanel, for the longer history.
+- **You want to know which ads bring good companies:** Leadfeeder, or Factors.ai if most of your budget goes to LinkedIn.
 - **You'd rather have a person help you:** Lead Forensics.
 
 You can run two trials side by side in the same two weeks. Compare the companies they both found with a list of people who did fill in a form, and you'll soon see which one knows your market better.
@@ -401,7 +469,7 @@ A: Sometimes. RB2B, Warmly and Happierleads can name some visitors, mostly depen
 Q: Is website visitor identification legal?
 A: It depends on where your visitors are, which data the tool uses and what you tell people. Europe and California both have rules that can apply. Update your privacy policy, ask the vendor for its documents, and check your own case with a lawyer.
 Q: Is there a free website visitor identification tool?
-A: Yes. Leadfeeder Lite shows the last 100 companies a month, RB2B's free plan includes 150 company matches, and HubSpot shows up to 20 companies per view.
+A: Yes. Leadfeeder Lite shows the last 100 companies a month, RB2B's free plan includes 150 company matches, and HubSpot shows up to 20 companies per view. Salespanel has a limited free version too.
 Q: Can Google Analytics tell me which companies visit my site?
 A: It reports on traffic in groups, such as country or channel, and it isn't made to name companies. Some tools on this list, such as Snitcher, can add company details to your Google Analytics reports.
 ```

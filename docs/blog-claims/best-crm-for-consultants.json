@@ -157,6 +157,60 @@
       "claim": "Bigin billed yearly: Express $7 a user a month, Premier $12 (monthly billing $9 and $15); Express holds 50,000 records",
       "status": "supported",
       "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "honeybook-plans",
+      "claim": "HoneyBook: Starter $30 a month yearly or $36 monthly with unlimited clients and projects, invoices, proposals, contracts, client portal, 2 lead forms and all templates; Essentials $38 with scheduler, automations, QuickBooks Online and 10 forms; card fees from 2.9% plus 25 cents; US, Canada, UK and Australia; payment plans, reminders, AI email drafts, notetaker and follow-up suggestions",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "honeybook-fee",
+      "claim": "The card fee on a $5,000 invoice is about $145",
+      "status": "math",
+      "evidence": "$5,000 x 2.9% + $0.25 = $145.25"
+    },
+    {
+      "id": "nimble-plan",
+      "claim": "Nimble: $29.90 a month yearly or $35.90 monthly, one plan; 25,000 contacts; 1,000 group messages a month; Prospector; sequences; Google Workspace and Microsoft 365; enrichment $10 per 100 credits; 14-day trial with no card",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "nimble-mcp",
+      "claim": "Nimble connects to Claude and ChatGPT; a prompt finds clients not spoken to in 60 days; it can log a call from a sentence",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/mcp/ (read December 31, 2026)"
+    },
+    {
+      "id": "dex-half",
+      "claim": "Dex costs less than half of Nimble",
+      "status": "math",
+      "evidence": "$12 / $29.90 = 0.40"
+    },
+    {
+      "id": "salesflare-plan",
+      "claim": "Salesflare: Growth $29 a month yearly or $39 monthly, Pro $49 with sequences and custom dashboards; 30-day trial; logs emails and meetings; signatures; LinkedIn sidebar; tracking",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-consultants",
+      "claim": "Salesflare for consultants: every stakeholder under one account, who knows whom, separate pipelines for renewals and partnerships, reminders; project planning, time tracking and invoicing belong in other tools",
+      "status": "supported",
+      "evidence": "https://salesflare.com/customers/consulting (read December 31, 2026)"
+    },
+    {
+      "id": "lacrm-half",
+      "claim": "Less Annoying CRM costs about half of Salesflare Growth",
+      "status": "math",
+      "evidence": "$15 / $29 = 0.52"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews in the post"
     }
   ]
 }

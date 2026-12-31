@@ -1,21 +1,21 @@
 ---
-title: "9 Best Lightfield Alternatives in 2027"
+title: "12 Best Lightfield Alternatives in 2027"
 slug: lightfield-alternatives
 target_keyword: "lightfield crm alternatives"
-meta_description: "Compare the 9 best Lightfield CRM alternatives in 2027. See what each one fills in for you, what it costs a team of six, and what you still type yourself."
+meta_description: "Compare the 12 best Lightfield CRM alternatives in 2027. See what each one fills in for you, what it costs a team of six, and what you still type yourself."
 type: alternatives
 topic: crm
-updated: 2026-12-30
-summary: "9 Lightfield alternatives, their main features, what they cost a team of six, and what you'd still type yourself."
+updated: 2026-12-31
+summary: "12 Lightfield alternatives, their main features, what they cost a team of six, and what you'd still type yourself."
 ---
 
-# 9 Best Lightfield Alternatives in 2027
+# 12 Best Lightfield Alternatives in 2027
 
 Lightfield takes a lot of typing out of sales. When a call ends, you get a recording, a transcript and a suggested update for the deal.
 
 The price is harder to pin down. Both plans say "Talk to sales" and are billed yearly. One of the few numbers on the pricing page is $200 a month for each extra person whose calls you want captured.
 
-If you'd like to compare tools with a price you can see, this guide will help. For each of the 9 best Lightfield alternatives, you'll find how it works, its main features, pros and cons, what a team of six would pay, and what you'd still have to type yourself.
+If you'd like to compare tools with a price you can see, this guide will help. For each of the 12 best Lightfield alternatives, you'll find how it works, its main features, pros and cons, what a team of six would pay, and what you'd still have to type yourself.
 
 ## What is a Lightfield alternative?
 
@@ -46,7 +46,7 @@ A fair way to compare these tools is to take one real customer meeting from this
 - **Who needs a paid seat:** Count everyone who talks to customers, including support and customer success.
 - **What happens when credits run out:** Some tools pause and others bill you, so check before a busy month.
 
-None of these tools removes typing completely. Here's what six of them leave to you:
+None of these tools removes typing completely. Here's what seven of them leave to you:
 
 ```graphic
 kind: table
@@ -57,24 +57,28 @@ Tool | Fills in for you | Still yours
 {attio.com} Attio Plus | People and companies from your inbox | [- Meeting notes]
 {close.com} Close | Calls and texts on the lead | [~ Notes, or pay for transcripts]
 {apollo.io} Apollo.io Basic | Contact details from its database | [- Meeting notes]
+{salesflare.com} Salesflare | Contact details, emails and meetings | [- Meeting notes]
 {folk.app} folk Standard | Emails, chats and call transcripts | [- Pipeline totals]
 ```
 
-## The 9 best Lightfield alternatives in 2027
+## The 12 best Lightfield alternatives in 2027
 
-Prices are from each company's own site in December 2026:
+Ratings are from Capterra. Prices are from each company's own site in December 2026:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
 Omniscient | tryomniscient.com | Not rated | Meeting notes, deal updates and new leads | [$59/seat/month billed annually](/pricing/)
-HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
+HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Free teammates | [$60/month for the first agent, billed annually](https://day.ai/pricing)
 Clarify | clarify.ai | Not rated | Unlimited seats on every plan | [Free, then from $40/month billed annually](https://www.clarify.ai/pricing)
+Coffee | coffee.ai | Not rated | Works on top of Salesforce or HubSpot | [$50/user/month billed annually](https://www.coffee.ai/pricing)
+Salesflare | salesflare.com | 4.7/5 | Fills in contacts from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
 Monaco | monaco.com | Not rated | Builds your target list for you | [$10,000 upfront in credits](https://www.monaco.com/pricing)
 Apollo.io | apollo.io | Not rated | Large contact database | [Free, then $49/seat/month billed annually](https://www.apollo.io/pricing)
-Close | close.com | Not rated | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
-folk | folk.app | Not rated | Saves people from LinkedIn | [$24/user/month billed annually](https://www.folk.app/pricing)
+Close | close.com | 4.7/5 | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
+folk | folk.app | 4.5/5 | Saves people from LinkedIn | [$24/user/month billed annually](https://www.folk.app/pricing)
+Twenty | twenty.com | Not rated | Open source, with AI agents | [$9/user/month billed annually](https://twenty.com/pricing)
 ```
 
 If you already know your main need, start here:
@@ -87,6 +91,8 @@ What do you need most?
     A free plan for a small team: HubSpot, Attio
     Unlimited seats: Clarify
     Agents priced by the job: Day AI
+    One low price per person: Salesflare, Twenty
+  AI on top of Salesforce or HubSpot: Coffee
   Help finding buyers: What kind of help?
     A big contact database: Apollo.io
     A team that builds your market: Monaco
@@ -323,7 +329,83 @@ Here are Clarify's main features:
 
 Clarify is a sensible first choice if you mainly want your meetings written up at a low cost. Teams that rely on automated workflows should compare it with Attio, which includes them on every plan.
 
-### 6. Monaco
+### 6. Coffee
+
+- **Best for:** Teams of up to 5 that want captured calls without changing their CRM
+- **Pricing:** [Grande is $50 per user a month](https://www.coffee.ai/pricing) billed yearly, with a 14-day trial. Venti is $1,000 a month for up to 20 people, and Trenta starts at $2,000
+
+Coffee is an AI CRM that can also run as an assistant for Salesforce or HubSpot. A bot joins your Zoom, Teams or Google Meet calls. Afterwards you get the recording, notes, a drafted follow-up email and suggested changes to the deal, which is very close to what Lightfield does.
+
+You can ask for the notes in a set format, such as BANT or MEDDIC. Those are checklists for judging a deal, covering things like budget and who decides. With a shared format, every rep's notes cover the same points.
+
+What you'd still do yourself is send the follow-up. It waits as a draft in Gmail until you've read it.
+
+Here are Coffee's main features:
+
+- **Call recorder:** a bot in the meeting or an app on your computer
+- **Notes in your format:** BANT, MEDDIC or SPICED
+- **Suggested deal updates:** after each call
+- **Automatic contacts and companies:** from your email and calendar, with duplicates merged
+- **Meeting briefings:** who's coming, their role and your history with them
+- **Compare:** the changes in your pipeline between two dates
+- **AI agents:** jobs you describe in plain words, with results by email or Slack
+- **Gong and Granola:** connect them if you already record calls there
+- **Lead Finder, Visitor ID and Campaigns:** from Venti
+
+**Pros**
+
+- **The price is public:** You can work out your bill without a sales call and test it for 14 days.
+- **No need to move first:** It can update your Salesforce or HubSpot records, and you can switch fully later if you want to.
+- **Consistent notes:** Every call is written up in the sales method you choose.
+- **A record of changes:** You can see what a field said before and where the new value came from.
+
+**Cons**
+
+- **Six people don't fit on Grande:** It stops at 5, so a team of six would pay $1,000 a month for Venti.
+- **Credits limit busy teams:** Each meeting and each tracked deal takes 10, from 2,000 per person a month.
+- **Outreach costs more:** Lightfield includes sequences and list building on Growth, while Coffee keeps them for Venti.
+
+Coffee fits a small sales team that likes Lightfield's call notes and has to stay on Salesforce or HubSpot. If you have six or more people who talk to customers, compare the price of Venti with a Lightfield quote before you decide.
+
+### 7. Salesflare
+
+- **Best for:** Small B2B teams that work mostly by email
+- **Pricing:** [Growth is $29 per user a month](https://salesflare.com/pricing) billed yearly, Pro is $49, and Enterprise is $99 with at least 5 users
+
+Salesflare is a CRM for small B2B teams that builds its records from your inbox and calendar. It suggests people and companies you've been in touch with, reads phone numbers from email signatures, and logs your emails and meetings.
+
+An AI assistant sits in each customer's timeline. You can ask it to sum up the history before a call, or to suggest a next step. It also reminds you when an important email hasn't had an answer.
+
+The write-up after a call is still yours. Salesflare reminds you to add your notes, where Lightfield would draft them from the recording. In return, everyone's emails and meetings are captured for the price of a normal seat. Six people pay $174 a month on Growth, which is less than one extra capture seat on Lightfield.
+
+Here are Salesflare's main features:
+
+- **Automatic contact details:** from emails, signatures and social profiles
+- **Email and meeting logging:** through Gmail or Outlook
+- **AI in the timeline:** summaries, next steps and answers about a customer
+- **Follow-up and reply reminders:** so an open question gets an answer
+- **Lead scoring:** a notification when someone becomes more active
+- **Email and website tracking:** see opens, clicks and the pages people visit
+- **Sidebar:** works in Gmail, Outlook, and LinkedIn
+- **Multi-step email sequences:** from Pro
+- **Custom dashboards and permissions:** from Pro
+
+**Pros**
+
+- **AI features on every plan:** Timeline summaries, reminders and lead scoring are part of Growth.
+- **Easy to budget:** There are no limits on contacts, pipelines or custom fields that would push you to a higher plan.
+- **Plenty of time to test:** The trial is 30 days, with no credit card.
+- **Monthly billing is available:** Growth is $39 a user if you'd rather not commit to a year.
+
+**Cons**
+
+- **You write the call notes:** If saved calls are your main reason to use Lightfield, Clarify or Omniscient will do more.
+- **Sequences need Pro:** A follow-up after the first email takes the seat from $29 to $49.
+- **Few leads included:** Growth comes with 5 lead credits, and 250 more cost $39 a month.
+
+Salesflare is a good choice when customers mostly write to you and you want the contact details kept up for a low, fixed price. Teams that hold long video calls every day will miss the automatic notes.
+
+### 8. Monaco
 
 - **Best for:** Funded startups that need help finding customers
 - **Pricing:** [$10,000 upfront in credits](https://www.monaco.com/pricing), then monthly billing for what you use
@@ -360,7 +442,7 @@ Here are Monaco's main features:
 
 Monaco makes sense if you have funding and few contacts. If your team already has plenty of buyers to talk to, you'd be paying for help you may not need.
 
-### 7. Apollo.io
+### 9. Apollo.io
 
 - **Best for:** Finding people to have meetings with
 - **Pricing:** [Free](https://www.apollo.io/pricing), then from $49 per seat a month, billed yearly
@@ -394,7 +476,7 @@ Here are Apollo.io's main features:
 
 Choose Apollo.io if your main problem is a lack of meetings. For keeping track of what customers say afterwards, pair it with a CRM that captures conversations.
 
-### 8. Close
+### 10. Close
 
 - **Best for:** Sales teams on the phone
 - **Pricing:** [Solo is $9 a month for one user](https://www.close.com/pricing), then $35 per user on Essentials, billed yearly
@@ -434,7 +516,7 @@ Here are Close's main features:
 
 Close is the clear pick for phone teams. If you mostly hold booked video calls, one of the tools above will capture more for you.
 
-### 9. folk
+### 11. folk
 
 - **Best for:** People who sell through events, intros and LinkedIn
 - **Pricing:** [Starts at $24 per user a month](https://www.folk.app/pricing), billed yearly
@@ -474,6 +556,44 @@ Here are folk's main features:
 
 folk works well when most of your business comes through people you know. It's a weaker choice for a sales team with a large pipeline to forecast.
 
+### 12. Twenty
+
+- **Best for:** Technical teams that want to shape the CRM and own the data
+- **Pricing:** [Pro is $9 per user a month](https://twenty.com/pricing) billed yearly, Organization is $19 and Enterprise is $39. Hosting Pro on your own server is free
+
+Twenty is an open-source CRM, so anyone can read and change its code. You can run it on your own server or use the hosted version. Email and calendar sync come with Pro, and AI agents can score leads and draft follow-up emails.
+
+For call recording, look at Organization. It includes 10 hours per user a month, shared by everyone in the workspace. A team of six gets 60 hours for $114 a month in total.
+
+More of the setup is up to you than with Lightfield. You decide which records and fields exist, and you build the workflows that act on them. Plan some time for that before you invite the team.
+
+Here are Twenty's main features:
+
+- **Your own objects, fields and views:** unlimited on every plan
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **AI agents:** score leads and draft emails, from Pro
+- **Workflows:** automatic steps you build without code
+- **Dashboards:** as many as you want, from Pro
+- **Claude, ChatGPT, and Cursor:** connect over MCP on every Cloud plan
+- **Call recording:** included hours start on Organization
+- **LinkedIn messages:** synced from Organization
+- **Rules for data:** such as requiring an amount before a deal is won, from Organization
+
+**Pros**
+
+- **A low price per person:** Recording hours are shared, so nobody needs a separate capture seat.
+- **Your data can stay with you:** Self-hosting keeps customer records on a server you control.
+- **No limit on structure:** You can add any type of record without moving to a higher plan.
+- **An easy start:** The trial is 30 days, with no credit card.
+
+**Cons**
+
+- **More to build:** Lightfield arrives with its agents and workflows designed for sales, and here you'd set up your own.
+- **No free recording hours on Pro:** Plan on $19 a user if calls matter.
+- **Shared credits are small:** Pro gives 1 workspace credit per user a month, and extra packs start at $20.
+
+Choose Twenty if someone on your team enjoys setting up software, or if you need to host customer data yourself. If you want notes and deal updates working by tomorrow, start with Clarify or Omniscient.
+
 ## What Lightfield does best
 
 Lightfield may still be the right tool for you. It can replace your CRM, call recorder, sequencer and enrichment service. If you're paying for all four, add up those bills before you decide the quote is too high.
@@ -510,7 +630,7 @@ Lightfield charges for a yearly plan that comes with a shared pool of credits. G
 
 The other tools use several different models:
 
-![Six ways these tools charge: Lightfield, yearly plans through sales plus $200 a month for each extra capture seat; Omniscient, HubSpot, Apollo.io, Close and folk, a price per seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Clarify, unlimited seats with a free plan, then Starter from $40 a month; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
+![Six ways these tools charge: Lightfield, yearly plans through sales plus $200 a month for each extra capture seat; Omniscient, HubSpot, Coffee, Salesflare, Apollo.io, Close, folk and Twenty, a price per seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Clarify, unlimited seats with a free plan, then Starter from $40 a month; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
 
 If you do take the sales call with Lightfield, these questions will give you a number you can compare:
 
@@ -520,7 +640,7 @@ If you do take the sales call with Lightfield, these questions will give you a n
 
 This chart shows what a team of five would pay for the others:
 
-![What a team of 5 pays a month on yearly billing: Omniscient $295; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient $295; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; Twenty Pro $45; HubSpot Starter from $100; folk Standard $120; Salesflare Growth $145; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245; Coffee Grande $250. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
 ## How to move from Lightfield to another CRM
 
@@ -550,6 +670,8 @@ For other situations:
 - **You need more people to talk to:** Apollo.io, or Monaco if you have the budget
 - **Your website brings in the leads:** HubSpot
 - **You sell through your network:** folk
+- **You have to stay on Salesforce or HubSpot:** Coffee
+- **You want a low, fixed price per person:** Salesflare, or Twenty if you like to build
 
 If Omniscient is on your shortlist, [try it free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-alternatives&start=crm) on tomorrow's first meeting and compare its notes with your own.
 

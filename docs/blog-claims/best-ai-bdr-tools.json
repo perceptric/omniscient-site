@@ -115,6 +115,72 @@
       "claim": "Warehouse inspection software moving from Illinois to Ohio and Michigan; 60 accounts, 180 people, 100 to 800 employees; 45, 9, 4 and 3; six and two hours; first 10 drafts, 20 or 30 companies; teams of one to five",
       "status": "example",
       "evidence": "sample numbers worded with 'say', 'if' and 'example'"
+    },
+    {
+      "id": "hubspot-agent",
+      "claim": "Prospecting agent built into HubSpot CRM; $1 for each lead it recommends outreach for (100 HubSpot Credits); available on Starter, Professional and Enterprise; monitors funding, leadership changes, site visits; sources the buying committee from ZoomInfo, Apollo, Surfe and Seamless; plays; review and edit, or fully autonomous mode",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot-agent-help",
+      "claim": "Outreach queue with recommended companies and signals; automatic enrollment by page view, form, days since last engagement or list; considers engagements up to the past year",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/prospecting/use-the-prospecting-agent (read December 31, 2026)"
+    },
+    {
+      "id": "valley",
+      "claim": "Self-serve $149 a month paid upfront monthly, 7-day money-back guarantee, no free trial; Studios $1,000 a month plus $50 per interested reply, 20 interested replies in 90 days or a refund for each missed; approve every message; LinkedIn and email; Gmail or Microsoft inbox; new prospects and email checks use credits",
+      "status": "supported",
+      "evidence": "https://www.joinvalley.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "valley-product",
+      "claim": "Signals, fit check with explanation and corrections, sources behind findings, style matching, sequence stops on reply, one seat connects one LinkedIn account",
+      "status": "supported",
+      "evidence": "https://www.joinvalley.co/product (read December 31, 2026)"
+    },
+    {
+      "id": "coldreach",
+      "claim": "Starter $899 a month, about 3,500 outreaches a month, 1 LinkedIn account, HubSpot sync; Growth $1,349, about 7,000, 3 LinkedIn accounts, two-way HubSpot sync; Scale custom with Salesforce sync; 3 month term, 20% off annual; no per-seat fees",
+      "status": "supported",
+      "evidence": "https://coldreach.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "coldreach-product",
+      "claim": "113M+ companies (113 million); plain English signals with evidence; Reveal mode and Autopilot with an outbound manager; sends from domains it owns and warms; proposes new angles from replies",
+      "status": "supported",
+      "evidence": "https://coldreach.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "11x",
+      "claim": "400M (400 million) contacts or CRM leads; researches every account; reps make the calls with a power dialer; live signals, website visitors, managed deliverability; next outbound play running in 2 weeks; Salesforce, HubSpot, Pipedrive and Zoho two-way sync; voice agent for inbound at any hour",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/outbound (read December 31, 2026) and https://www.11x.ai/inbound (docs/blog-claims/best-ai-lead-generation-tools.json)"
+    },
+    {
+      "id": "11x-terms",
+      "claim": "No public price; prepaid credits are non-refundable",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/demo and https://www.11x.ai/legal/terms (read December 30, 2026, docs/blog-claims/11x-review.json)"
+    },
+    {
+      "id": "alta",
+      "claim": "Plans start at $1,400 a month, by quote; SOC 2 Type 2 and ISO 27001",
+      "status": "supported",
+      "evidence": "https://www.altahq.com/plans (read December 31, 2026)"
+    },
+    {
+      "id": "alta-agents",
+      "claim": "Outbound agent uses CRM and 50+ data sources, email, LinkedIn, SMS, WhatsApp and phone calls; HubSpot, Salesforce, Pipedrive and Zoho; calling agent in 20+ languages updates the CRM and handles outbound and inbound; inbound agent; re-engages lost deals",
+      "status": "supported",
+      "evidence": "https://www.altahq.com/ai-outbound, https://www.altahq.com/ai-calling-agent and https://www.altahq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "60 leads x $1 = $60; 180 x $1 = $180; 3 x $899 = $2,697; $1,400 x 12 = $16,800; first month Valley $149 (149) and Coldreach $899 (899)",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

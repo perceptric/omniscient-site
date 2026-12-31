@@ -133,6 +133,36 @@
       "claim": "Several tools have an entry price under $100 a month",
       "status": "math",
       "evidence": "Snitcher $49, Happierleads $69, RB2B $79"
+    },
+    {
+      "id": "salespanel",
+      "claim": "Customer Data Platform from $99 a month billed annually, 10,000 visitors, up to 10% of traffic identified, $10 per extra 1,000; Account Reveal from $99 billed annually, 2,000 visitors, up to 60%, then $40 a month per 1,000; 14-day trial without a card; limited free version; unlimited seats; 365-day retention; upgrades only during the annual term; real-time lead scoring on Account Reveal; consent-based tracking, export and deletion; CRMs Pipedrive, Salesforce, Zoho, Copper, Close; forms, live chat, newsletters",
+      "status": "supported",
+      "evidence": "https://salespanel.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salespanel-home",
+      "claim": "First-party data layer that identifies visiting companies and connects known-lead journeys",
+      "status": "supported",
+      "evidence": "https://salespanel.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "factors",
+      "claim": "Lite $199 a month after a trial, no card, cancel anytime, company identification, traffic, Slack and Teams alerts; Basic $6K ($6,000) a year with CRM sync, filters, LinkedIn ad influence; Growth $20K ($20,000) with custom account scoring; Enterprise from $36K ($36,000) with audience sync to Google and LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.factors.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "factors-home",
+      "claim": "Account-based marketing platform; one timeline of ads and website visits; alerts when a named account visits a chosen page",
+      "status": "supported",
+      "evidence": "https://www.factors.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "$99 + 8 x $40 = $419 for 10,000 visitors on Account Reveal; $20,000 / $6,000 = 3.3; 11 tools are compared",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

@@ -1,21 +1,21 @@
 ---
-title: "13 Best CRMs for Small Business in 2027"
+title: "14 Best CRMs for Small Business in 2027"
 slug: best-crm-for-small-business
 target_keyword: "best crm for small business"
-meta_description: "13 CRMs for small business, with the monthly bill worked out for the same four-person company. See what you'd pay, who each one suits and where it falls short."
+meta_description: "14 CRMs for small business, with the monthly bill worked out for the same four-person company. See what you'd pay, who each one suits and where it falls short."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 13 best CRMs for small business, with pros, cons and what a team of four would pay each month."
+updated: 2026-12-31
+summary: "The 14 best CRMs for small business, with pros, cons and what a team of four would pay each month."
 ---
 
-# 13 Best CRMs for Small Business in 2027
+# 14 Best CRMs for Small Business in 2027
 
 Most small businesses begin with a spreadsheet and a shared inbox, and that can work well for a while. It gets harder when two people email the same customer, or when a quote goes out and nobody remembers to follow up.
 
 A CRM solves that, but the prices can be confusing. The number on the pricing page often belongs to a plan without email sync or reminders, so the real cost is higher.
 
-To make the choice easier, this guide compares the 13 best CRMs for small business using the same example throughout: a team of four, on the plan they'd most likely need. You'll see what each CRM does, its pros and cons, and the monthly bill.
+To make the choice easier, this guide compares the 14 best CRMs for small business using the same example throughout: a team of four, on the plan they'd most likely need. You'll see what each CRM does, its pros and cons, and the monthly bill.
 
 ## What is a small business CRM?
 
@@ -40,7 +40,7 @@ Six things make the biggest difference for a small team:
 - **Support:** Access to a real person matters when you don't have an IT team.
 - **Getting new customers:** Most CRMs store the customers you already have. A few also help you find more.
 
-## 13 best CRMs for small business in 2027
+## 14 best CRMs for small business in 2027
 
 The table below lists each CRM's lowest price, billed yearly. The last column shows the monthly bill for four people on the plan that suits most small teams:
 
@@ -55,6 +55,7 @@ Capsule | capsulecrm.com | Sales and projects together | [$0 for two users](http
 Nutshell | nutshell.com | Help with setup | [$13/user/month](https://www.nutshell.com/pricing) | $100
 monday CRM | monday.com | Custom boards | [$12/seat/month](https://mondaycrm.ai/pricing) | $85 for 5 seats
 Freshsales | freshsales.io | Calls and chat on a budget | [$9/user/month](https://www.freshworks.com/crm/pricing/) | $36
+EngageBay | engagebay.com | Email marketing with a CRM | [$0 for 15 users](https://www.engagebay.com/pricing) | $55 on Basic
 Copper | copper.com | Google Workspace | [$23/seat/month](https://www.copper.com/pricing) | $236
 Salesflare | salesflare.com | No data entry | [$29/user/month](https://salesflare.com/pricing) | $116
 Salesforce Starter Suite | salesforce.com | Businesses that plan to grow | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $100
@@ -442,7 +443,44 @@ Here are Freshsales' main features:
 
 Freshsales offers very good value for teams that answer calls and messages all day. Four people [pay $36 a month](https://www.freshworks.com/crm/pricing/) on Growth. If you know you'll need sequences, compare its $39 plan with Omniscient and Nutshell first.
 
-### 10. Copper
+### 10. EngageBay
+
+- **Best for:** Shops and local businesses that send newsletters and offers
+- **Pricing:** Free for up to 15 users, then $13.79 per user a month on Basic, billed yearly
+
+EngageBay is a business platform that combines email marketing, landing pages, a sales CRM and a helpdesk. It suits owners who keep in touch with a list of customers and also have quotes to follow up.
+
+For example, you could put a "10% off your first booking" form on your website. Each person who fills it in gets a welcome email, and you can open a deal for anyone who asks for a price. If a customer has a problem later, their support request sits in the same place.
+
+The number of contacts decides which plan you need. Free holds 250 people, Basic holds 500 and Growth holds 5,000, so count your customer list before you compare prices.
+
+Here are EngageBay's main features:
+
+- **Newsletters and broadcasts:** send one email to your whole list, on every plan
+- **Autoresponders:** an automatic reply when someone signs up, on every plan
+- **Forms and landing pages:** collect new leads, on every plan
+- **CRM and deals:** contacts and a sales pipeline, on every plan
+- **Helpdesk and live chat:** on every plan
+- **Email templates and web pop-ups:** from Basic
+- **Lead scoring:** shows who's most interested, from Basic
+- **Text message marketing:** from Basic
+- **Marketing automation:** longer paths that react to each customer, from Growth
+
+**Pros**
+
+- **Room for everyone on Free:** Up to 15 people can log in at no cost.
+- **Marketing and sales in one bill:** You may be able to cancel a separate newsletter tool.
+- **Help moving over:** EngageBay moves your data from another platform for free.
+
+**Cons**
+
+- **Small contact limits:** A business with 600 customers already needs Growth.
+- **A big step to Growth:** The price goes from $13.79 to $59.79 a user.
+- **A lot of menus:** If you only want to track customers, you'd be learning tools you don't use.
+
+EngageBay is a good choice if repeat customers and email offers matter to your business. Four people pay [$55 a month on Basic](https://www.engagebay.com/pricing) with up to 500 contacts, and $239 on Growth. If you just need a simple customer list, Less Annoying CRM is easier to live with.
+
+### 11. Copper
 
 - **Best for:** Businesses that run on Google Workspace
 - **Pricing:** Starts at $23 per seat a month, billed yearly
@@ -480,7 +518,7 @@ Here are Copper's main features:
 
 Copper is a comfortable fit for a Google team that dislikes separate software. Budget for Professional, which is [$236 a month](https://www.copper.com/pricing) for four people, compared with $92 on Basic. That ties it with Omniscient as the most expensive option here, so try a cheaper one such as Salesflare as well.
 
-### 11. Salesflare
+### 12. Salesflare
 
 - **Best for:** Small B2B teams that struggle to keep a CRM up to date
 - **Pricing:** Starts at $29 per user a month, billed yearly
@@ -517,7 +555,7 @@ Here are Salesflare's main features:
 
 Salesflare is worth trying if data entry is the reason an earlier CRM didn't last. It costs [$116 a month for four people](https://salesflare.com/pricing) on Growth.
 
-### 12. Salesforce Starter Suite
+### 13. Salesforce Starter Suite
 
 - **Best for:** Small businesses that expect to grow a lot
 - **Pricing:** Starts at $25 per user a month, billed monthly or yearly
@@ -554,7 +592,7 @@ Here are Salesforce's main features:
 
 Starter Suite suits a business with firm plans to grow. A team of four [pays $100 a month](https://www.salesforce.com/sales/pricing/). If you'd need quotes soon, include the Pro Suite price in your decision.
 
-### 13. Close
+### 14. Close
 
 - **Best for:** Small teams that sell over the phone
 - **Pricing:** $9 a month if you work alone, or $35 per user for teams, billed yearly. Calls and texts are extra
@@ -596,7 +634,7 @@ Close is the strongest CRM here for phone sales. Four people [pay $140 a month](
 
 Here's the monthly bill for a team of four on each CRM, from lowest to highest:
 
-![Monthly bill for a four-person company: Freshsales $36, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Copper $236, and Omniscient $236](/assets/blog/best-crm-for-small-business/bills.svg)
+![Monthly bill for a four-person company: Freshsales $36, EngageBay Basic $55, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Copper $236, and Omniscient $236](/assets/blog/best-crm-for-small-business/bills.svg)
 
 Two CRMs aren't in the chart. Bigin would come to $28 a month on Express, and Pipedrive's US prices couldn't be read, so check its page.
 
@@ -620,6 +658,7 @@ It comes down to what you need most:
 
 - **Something simple:** Less Annoying CRM has one plan and free phone support.
 - **A free start:** HubSpot is the best option for two people with a website.
+- **Newsletters and sales together:** EngageBay has both on every plan, including the free one.
 - **Phone sales:** Close has calling built into every plan.
 - **More business customers:** [Omniscient](/) finds leads, emails them and saves the replies, and you can try it free for 14 days.
 
@@ -637,7 +676,7 @@ A: It depends on what you need. Omniscient is a strong choice if you sell to oth
 Q: How much should a small business pay for a CRM?
 A: A team of four pays between $28 and $236 a month on the plans compared here. Plans that save your emails start at $7 per person, though most cost between $15 and $40.
 Q: Is there a free CRM for small business?
-A: Yes. HubSpot is free for two users, Zoho CRM for three, Capsule for two and Bigin for one. They're a good way to start, though automated follow-up usually needs a paid plan.
+A: Yes. HubSpot is free for two users, EngageBay for 15, Zoho CRM for three, Capsule for two and Bigin for one. They're a good way to start, though automated follow-up usually needs a paid plan.
 Q: What is the easiest CRM for a small business?
 A: Less Annoying CRM and Pipedrive are both easy to learn. The first has one plan and very few settings, and the second is a simple board you drag deals across.
 Q: Is a spreadsheet enough for a small business?

@@ -199,6 +199,42 @@
       "claim": "Five people a month: Standard 5 x $14 = $70; Professional 5 x $23 = $115",
       "status": "math",
       "evidence": "zoho-prices; seats x the seat price"
+    },
+    {
+      "id": "planningpod",
+      "claim": "Event management software with a CRM; lead pipeline with time in stage, date and space holds with deadlines and reminders, WeddingWire and The Knot leads, client portal to sign, pay and complete forms, central inbox, drip sequences to leads and past clients, contact manager",
+      "status": "supported",
+      "evidence": "https://planningpod.com/event-crm (read December 31, 2026)"
+    },
+    {
+      "id": "planningpod-events",
+      "claim": "Proposals and contracts with e-signatures, floor plans, seating charts, checklists, budgets, registration, ticket sales and check-in, vendors; no prices on the site, only Schedule a Demo",
+      "status": "supported",
+      "evidence": "https://planningpod.com/ , https://planningpod.com/solutions/use-cases/crm and https://planningpod.com/solutions/use-cases/event-planning-and-management (read December 31, 2026)"
+    },
+    {
+      "id": "tripleseat",
+      "claim": "Starts at $375 per venue per month; unlimited users, integrations and full feature access; Direct Book and Floor Plans (2D/3D) as packages or add-ons; hotel package with PMS integration, room blocks and multi-day events",
+      "status": "supported",
+      "evidence": "https://tripleseat.com/packages/ (read December 31, 2026)"
+    },
+    {
+      "id": "tripleseat-features",
+      "claim": "Unlimited inquiry forms, lead routing, contact and company history; proposals, BEOs and contracts with digital signature; F&B minimums, deposits and payment schedules; Lead Scoring",
+      "status": "supported",
+      "evidence": "https://tripleseat.com/platform/capture/ , https://tripleseat.com/platform/book/ and https://tripleseat.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "honeybook",
+      "claim": "Starter $30 yearly or $36 monthly, 2 lead forms; Essentials $38 or $59, scheduler, automations, QuickBooks, 2 team members, 10 forms; Premium $83 or $129, unlimited team members and forms; unlimited clients and projects; card fees from 2.9% + 25 cents; US, Canada, UK and Australia only; proposals to book, sign and pay from one file; AI drafts, meeting prep, follow-up suggestions",
+      "status": "supported",
+      "evidence": "https://www.honeybook.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "$375 x 12 = $4,500; 3 x $375 = $1,125; a private dinner for 40 is a sample",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

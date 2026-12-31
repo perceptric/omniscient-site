@@ -39,7 +39,7 @@
 {
 "file": "first-month.svg",
 "svgTitle": "What the first month costs for 180 people",
-"desc": "Unify Base 20 dollars, RegieGO Pro 49, Omniscient 71, AiSDR 270, Topo 387, Jason AI 500 and Amplemarket 600.",
+"desc": "Unify Base 20 dollars, RegieGO Pro 49, Omniscient 71, Valley 149, AiSDR 270, Topo 387, Jason AI 500, Amplemarket 600 and Coldreach 899.",
 "type": "bars",
 "label": "180 people, one user",
 "title": "First month, on the lowest paid plan",
@@ -61,6 +61,11 @@
 "hero": true
 },
 {
+"label": "Valley",
+"value": 149,
+"display": "$149"
+},
+{
 "label": "AiSDR",
 "value": 270,
 "display": "$270"
@@ -79,6 +84,11 @@
 "label": "Amplemarket, yearly",
 "value": 600,
 "display": "$600"
+},
+{
+"label": "Coldreach, 3 months",
+"value": 899,
+"display": "$899"
 }
 ],
 "foot": "Extra credits, mailboxes and phone numbers can add to these prices."

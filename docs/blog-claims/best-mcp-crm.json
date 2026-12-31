@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "MCP guides and pricing pages of the nine vendors, plus monday CRM, Nutshell and Streak, read December 27, 2026",
+  "evidence_scope": "MCP guides and pricing pages of the 14 vendors, plus monday CRM and Nutshell, read in December 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -193,6 +193,84 @@
       "claim": "Pipedrive has a 14-day free trial",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zoho-mcp",
+      "claim": "Zoho CRM MCP: one global server and four quick start servers (automation, customization, data operations, data insights) plus custom servers with chosen tools; activity logs; role permissions apply; deleted records go to the recycle bin; in Claude's directory with tools that include delete records and create field",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/developer/docs/mcp/servers.html (read December 27, 2026), https://www.zoho.com/crm/developer/docs/mcp/faqs.html (read December 31, 2026) and https://claude.com/marketplace/plugins/zoho-crm (read December 27, 2026)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: Free for 3 users with 5,000 records; Standard $14 a user a month billed yearly with 100,000 records and 10 custom fields per module, Professional 155; workflow on every plan; cadences, calling and forecasting from Standard; Blueprint, AI agents and transcripts from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (docs/blog-prices.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "streak-mcp",
+      "claim": "Streak MCP: reads boxes, contacts, email threads, meetings, Gemini notes, files and who moved a deal; creates and updates boxes, tasks, calls; adding or resuming people in an active mail merge sends emails right away; Claude can allow or block each action; ChatGPT plugin; Cursor and VS Code; Gemini cannot connect",
+      "status": "supported",
+      "evidence": "https://support.streak.com/en/articles/13931874-connect-streak-to-ai-tools-via-mcp (read December 31, 2026)"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Streak: Pro $49 and Pro+ $69 a user a month billed yearly; MCP on every paid plan; 20 and 150 AI credits a user a month; automations, Zapier and Slack from Pro+; one plan per team; unlimited contacts and pipelines",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-mcp",
+      "claim": "Capsule AI connectors on Growth, Advanced and Ultimate: Claude directory, ChatGPT plugin, Copilot in beta; create and update, no delete; one record at a time, bulk changes for administrators; custom field values overwritten; 100 results at a time; follows access controls",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/support/integrations/ai-connectors/ (read December 31, 2026)"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Capsule: 30,000 contacts on Starter, 60,000 on Growth, 5 pipelines and 5 project boards on Growth; email sync, automations, AI enrichment and summaries, connectors and custom MCP from Growth; 14-day trial",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "nimble-mcp",
+      "claim": "Nimble MCP: included in every plan and seat; Claude on any plan, ChatGPT Pro, Business, Enterprise, Edu; logs calls, notes, tasks; checks duplicates; adds to fields; trash bin; does not send email; won or lost is marked in Nimble; meetings only on the Nimble calendar; 82 prompts",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/mcp/ (read December 31, 2026)"
+    },
+    {
+      "id": "nimble-plans",
+      "claim": "Nimble: $29.90 a seat a month yearly or $35.90 monthly; 25,000 contacts per account; 1,000 group messages a user a month",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-mcp-setup",
+      "claim": "Salesforce in Claude: Enterprise Edition or higher with Flex Credits, Claude Team or Enterprise plan, set up by a Salesforce admin and a Claude Owner with a key and a secret; asks for approval by default; permissions respected; ready-made skills; ChatGPT plugin in beta with read-only tools as a choice; a sandbox address",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/16952184-set-up-salesforce-in-claude-for-your-organization, https://claude.com/resources/articles/salesforce-in-claude and https://help.openai.com/en/articles/20001727-salesforce-plugin-in-chatgpt (read December 27, 2026, docs/blog-claims/salesforce-mcp.json)"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Salesforce Core $195 a user a month billed yearly, formerly Enterprise; custom objects, quotes, forecasting and 5 flows from Pro Suite; deal scoring and call insights from Core; Slack from Starter; Agentforce as an add-on",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "monday-nutshell-mcp",
+      "claim": "monday MCP is on all plans at no extra cost, admins install the app, access can be limited to workspaces; Nutshell MCP is on every plan with a ChatGPT plugin",
+      "status": "supported",
+      "evidence": "https://monday.com/w/mcp and https://support.nutshell.com/en/articles/12631143 (read December 31, 2026)"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the post"
+    },
+    {
+      "id": "nimble-definition",
+      "claim": "Nimble is a contact-focused CRM that works with Google Workspace and Microsoft 365",
+      "status": "supported",
+      "evidence": "docs/blog-tool-definitions.md"
     }
   ]
 }

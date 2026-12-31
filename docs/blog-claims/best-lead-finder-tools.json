@@ -115,6 +115,24 @@
       "claim": "Appointment software for vet clinics in Texas: 1,900, 1,150, 420, 340 and 300; 10 to 50 employees; 20 checked by hand; 3 wrong; 15 people a day; 20,000 results; 1,000 contacts at once; 100 target businesses; 2,000 exhibitors; 5 good clients; 30 emails; sample of 50 people",
       "status": "example",
       "evidence": "sample numbers worded with 'say' and 'if'"
+    },
+    {
+      "id": "prospeo-grow",
+      "claim": "Prospeo: Free 100 credits; Starter $37 a user yearly or $49 monthly, 2,000 credits; Growth $99 monthly with HubSpot, Salesforce and job change tracking; email 1 credit, mobile 10; 28 filters on Free, 41 on Pro; AI Search; credits expire at renewal; 143 million verified emails; a B2B contact database and email finder",
+      "status": "supported",
+      "evidence": "https://prospeo.io/pricing and https://prospeo.io/ (read December 31, 2026, docs/blog-claims/best-email-finder-tools.json)"
+    },
+    {
+      "id": "rocketreach-grow",
+      "claim": "RocketReach: Essentials $399 a year ($33.25 a month) or $69 monthly with 100 lookups; Pro + Phone $899 a year (about $75 a month) or $119; 700 million profiles, 60 million companies; 1,200 and 3,600 exports a year; unlimited lookups on yearly plans with a 10,000 a month fair use limit; phones, org charts, news, Salesforce and HubSpot from Pro + Phone; MCP and API on every plan; API, CSV and CRM use exports; work and personal emails",
+      "status": "supported",
+      "evidence": "https://rocketreach.co/pricing and https://rocketreach.co/resources/unlimitedcredits-faq/ (read December 31, 2026, docs/blog-claims/lusha-alternatives.json)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "2,000 / 10 = 200 mobiles; 2,000 - 300 = 1,700 left; 1,200 / 12 = 100 exports a month; 300 x 11 = 3,300 Prospeo credits; $399 / 12 = $33.25; $899 / 12 = about $75; look at 50 people and keep 10 is a sample",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

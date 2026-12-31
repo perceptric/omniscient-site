@@ -1009,6 +1009,102 @@
       "id": "lightfield-ai-fill",
       "claim": "Each Lightfield field can be set to Off, Suggest or Auto",
       "evidence": "https://lightfield.com/enterprise (read December 30, 2026)"
+    },
+    {
+      "id": "reevo-plans",
+      "claim": "Reevo: Core, Pro and Enterprise through sales; Core 1,000 enrichment credits, 1,000 dialer minutes and 2,500 meeting minutes per user a month, 50 active sequences, 5 custom objects; Pro 10 custom objects; no onboarding fee; a phone number for each user; intent signals and coaching insights marked Soon",
+      "status": "supported",
+      "evidence": "https://reevo.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "reevo-features",
+      "claim": "Contact database with saved searches that refresh, web research; email, call, text and LinkedIn steps in one sequence; parallel dialer up to five people; domains and inbox warming; deal stages move from emails, meetings and replies; Ask Reevo cites its source; drafts can be approved, edited or dismissed",
+      "status": "supported",
+      "evidence": "https://reevo.ai/products/find, https://reevo.ai/products/connect, https://reevo.ai/products/manage and https://reevo.ai/products/foundation (read December 31, 2026)"
+    },
+    {
+      "id": "reevo-startups",
+      "claim": "Reevo Startup Program: first-year contract, up to 10 seats, 20 or fewer people, a listed investor",
+      "status": "supported",
+      "evidence": "https://reevo.ai/startups (read December 31, 2026)"
+    },
+    {
+      "id": "amplemarket-plans",
+      "claim": "Amplemarket: Startup $600 a month on an annual term with 2 users and 27,000 contacts, 13,500 email and 600 phone credits per user a year, 500 job change alerts, scaled CSM and weekly expert sessions; Growth and Elite custom; free trial on all plans; Duo Voice from Growth; Duo Inbox an add-on until Elite; Duo Copilot, signals, sequences, dialer, deliverability tools, CRM enrichment and MCP",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "amplemarket-year",
+      "claim": "Amplemarket Startup costs $7,200 a year for 2 users",
+      "status": "math",
+      "evidence": "12 x $600 = $7,200"
+    },
+    {
+      "id": "instantly-plans",
+      "claim": "Instantly billed yearly: Growth $37.60 a month with 1,000 contacts and 5,000 emails, Hypergrowth $85.58 with 25,000 contacts, 125,000 emails and the CRM; unlimited accounts and warm-up; lead credits from $47 a month for 1,500; more than 450 million contacts; AI Sales Agent in the bundles",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "instantly-crm",
+      "claim": "Instantly CRM: email, calls, texts and tasks in one inbox, unlimited seats, HubSpot through the API and webhooks",
+      "status": "supported",
+      "evidence": "https://instantly.ai/crm (read December 31, 2026)"
+    },
+    {
+      "id": "instantly-year",
+      "claim": "Instantly Hypergrowth costs $1,027 a year",
+      "status": "math",
+      "evidence": "12 x $85.58 = $1,026.96"
+    },
+    {
+      "id": "instantly-example",
+      "claim": "A test with 300 heads of finance and 300 founders",
+      "status": "example",
+      "evidence": "An illustration of how to compare two groups"
+    },
+    {
+      "id": "coffee-plans",
+      "claim": "Coffee: Grande $50 per user a month billed yearly, up to 5 people, 2,000 credits a person a month, 14-day trial; Venti $1,000 a month billed yearly with Lead Finder, Visitor ID and Campaigns; 10 credits per meeting, deal tracked and agent",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-features",
+      "claim": "Bot joins Zoom, Teams and Google Meet; BANT, MEDDIC and SPICED notes; follow-up drafted in Gmail; suggested deal updates; briefings; custom agents by schedule or event with Slack results; Compare; MCP; works alone or with HubSpot or Salesforce",
+      "status": "supported",
+      "evidence": "https://www.coffee.ai/, https://www.coffee.ai/meeting-intelligence and https://www.coffee.ai/agents (read December 31, 2026)"
+    },
+    {
+      "id": "coffee-year",
+      "claim": "Coffee: $1,800 a year for three on Grande, $250 a month for five, $12,000 a year on Venti",
+      "status": "math",
+      "evidence": "3 x $50 x 12 = $1,800; 5 x $50 = $250; 12 x $1,000 = $12,000"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Salesflare: Growth $29 yearly or $39 monthly, Pro $49; 5 lead credits on Growth, 250 more for $39 a month; email campaigns on Growth, multi-step sequences from Pro; 30-day trial",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-features",
+      "claim": "Suggested contacts and accounts, enrichment from signatures and public sources, LinkedIn sidebar with email finder, open, click and website tracking, follow-up and reply reminders, AI timeline summaries, relationship intelligence showing who knows whom, mobile app",
+      "status": "supported",
+      "evidence": "https://salesflare.com/customers/consulting, https://salesflare.com/sales-intelligence/ai-crm and https://salesflare.com/sales-crm/email-integration (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-year",
+      "claim": "Salesflare: $1,044 a year for three on Growth, $1,764 on Pro, $145 a month for five on Growth",
+      "status": "math",
+      "evidence": "3 x $29 x 12 = $1,044; 3 x $49 x 12 = $1,764; 5 x $29 = $145"
+    },
+    {
+      "id": "tool-count",
+      "claim": "The post covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews in the post"
     }
   ]
 }

@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Zoom Users (2027)"
+title: "11 Best CRMs for Zoom Users (2027)"
 slug: best-crm-for-zoom
 target_keyword: "crm for zoom"
-meta_description: "Compare 9 CRMs that work with Zoom on what they save after a call, including which ones need cloud recording, a paid Zoom plan or a recorder in the meeting."
+meta_description: "Compare 11 CRMs that work with Zoom on what they save after a call, including which ones need cloud recording, a paid Zoom plan or a recorder in the meeting."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Zoom, what each one saves after a call, and what you'll need to turn on first."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Zoom, what each one saves after a call, and what you'll need to turn on first."
 ---
 
-# 9 Best CRMs for Zoom Users (2027)
+# 11 Best CRMs for Zoom Users (2027)
 
 If your team sells over Zoom, the right CRM can take care of the work that follows each call: writing up what was said, updating the deal and sending the follow-up.
 
 The difficulty is that "works with Zoom" describes very different things. One CRM saves a full summary on the deal, while another only adds a meeting link to your calendar invite.
 
-This guide compares the 9 best CRMs for Zoom by what you'll find in each one after a call ends. You'll also see which Zoom settings it depends on, which plan you'd need, and what it costs for a small team.
+This guide compares the 11 best CRMs for Zoom by what you'll find in each one after a call ends. You'll also see which Zoom settings it depends on, which plan you'd need, and what it costs for a small team.
 
 ## What to look for in a CRM for Zoom
 
@@ -26,7 +26,7 @@ kind: rows
 # What "works with Zoom" can mean
 It adds a link | [= Basic] | Creates a Zoom link when you book. Nothing comes back after the call. Freshsales and Zoho CRM do this
 It saves the recording | [~ Good] | The video is linked to the customer's record, if your Zoom plan records to the cloud. Close does this
-It sends a recorder | [+ Better] | A notetaker joins, records and writes a summary. Attio and Clarify do this
+It sends a recorder | [+ Better] | A notetaker joins, records and writes a summary. Attio, Clarify and Coffee do this
 It reads Zoom's own notes | [+ Better] | No extra guest in the call, because Zoom makes the transcript. Omniscient and Capsule do this
 ```
 
@@ -39,7 +39,7 @@ Then check these four points for each tool:
 
 To make the costs easy to compare, this guide uses one example throughout: a team of three that sells payroll software to dental clinics and runs about 25 Zoom demos a week.
 
-## 9 best CRMs for Zoom in 2027
+## 11 best CRMs for Zoom in 2027
 
 Here are the best CRMs that work with Zoom:
 
@@ -48,11 +48,13 @@ Tool | Domain | After the call you get | Extra guest in the call? | Plan you nee
 Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [One plan, $59/seat](/pricing/)
 Attio | attio.com | Recording and transcript | Yes | [Pro, from $100/month](https://attio.com/pricing)
 Clarify | clarify.ai | Summary and tasks | Yes | [Free, 1,000 credits](https://www.clarify.ai/pricing)
-Capsule | capsulecrm.com | Zoom's summary and tasks | No | [Check your plan](https://capsulecrm.com/pricing/)
+Coffee | coffee.ai | Notes and a drafted email | Yes | [Grande, $50/user](https://www.coffee.ai/pricing)
+Capsule | capsulecrm.com | Zoom's summary and tasks | No | [Any paid plan, from $18/user](https://capsulecrm.com/pricing/)
 Close | close.com | Cloud recording or notes | Only with its notetaker | [Essentials, $35/user](https://www.close.com/pricing)
 HubSpot | hubspot.com | Transcript and summary | Yes, its notetaker | [Starter, from $20/seat](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Log, then summary | No, uses cloud recording | [Business, $59/user](https://www.nutshell.com/pricing)
 Pipedrive | pipedrive.com | Summary and updates | Optional | [All plans](https://www.pipedrive.com/en/pricing)
+monday CRM | monday.com | Summary and suggested updates | Yes | [From $12/seat, plus AI credits](https://mondaycrm.ai/pricing)
 Day AI | day.ai | Summary and action items | Yes | [Professional, $60/agent](https://day.ai/pricing)
 ```
 
@@ -191,7 +193,44 @@ Here are Clarify's main features:
 
 Clarify is the best free option here, and Starter is good value for a team with a steady number of calls. If you expect to need automated workflows, compare the Growth price with other CRMs before you move your data in.
 
-### 4. Capsule
+### 4. Coffee
+
+- **Best for:** Adding call notes to Salesforce or HubSpot
+- **Pricing:** [$50 per user a month](https://www.coffee.ai/pricing) on Grande, billed yearly, for up to 5 people
+
+Coffee is an AI CRM that can also work on top of Salesforce or HubSpot. Its bot joins the Zoom call, and when you hang up you have a recording, notes, a list of next steps and a follow-up email waiting in Gmail as a draft.
+
+You can choose how the notes are laid out. If your team checks every deal for budget, authority, need and timing, which salespeople call BANT, each demo is written up under those four headings. That makes it easier to compare two clinics side by side.
+
+The credits should be enough for the payroll team. Each call uses 10, and three people get 6,000 a month between them. Their 25 demos a week come to about 1,100 credits, which leaves room for tracking deals.
+
+Here are Coffee's main features:
+
+- **Zoom recorder:** a bot in the call, or a desktop app instead
+- **Notes in a set format:** BANT, MEDDIC or SPICED
+- **Follow-up drafts:** ready in Gmail after the call
+- **Suggested deal updates:** you accept or change them
+- **Call briefings:** who's joining, their role and your history
+- **Automatic contacts:** created from your email and calendar
+- **Agents:** describe a repeating job, and get the result by email or Slack
+- **Teams and Google Meet:** covered as well
+- **MCP:** ask about past calls from Claude or ChatGPT
+
+**Pros**
+
+- **Keep your current CRM:** Notes and updates go into Salesforce or HubSpot if you use one.
+- **The follow-up is started for you:** You read it, change what you like and press send.
+- **Every call in the same format:** A manager can read five demos quickly.
+
+**Cons**
+
+- **Someone joins the call:** With the bot, customers see an extra guest. The desktop app avoids that.
+- **Five people at most on Grande:** The next plan is $1,000 a month for the workspace.
+- **No free plan:** You have 14 days to test it.
+
+Coffee is a very good fit for a small team that wants thorough notes without switching CRMs. Three people pay $150 a month. If you're starting fresh and want the lowest price, Clarify gives you call notes for the whole team at $40.
+
+### 5. Capsule
 
 - **Best for:** Small teams that already use Zoom's AI Companion
 - **Pricing:** Free for two users, then from $18 per user a month
@@ -228,9 +267,9 @@ Here are Capsule's main features:
 - **Small free plan:** It stops at 250 contacts and one pipeline.
 - **Email sync costs more:** It starts on Growth, at $36 per user.
 
-Capsule is a sensible pick if AI Companion is already part of your Zoom account and you want an uncomplicated CRM. Before you pay, ask which Capsule plan includes the Zoom connection. If you also want deal fields updated from the call, choose a tool that suggests those changes for you.
+Capsule is a sensible pick if AI Companion is already part of your Zoom account and you want an uncomplicated CRM. The Zoom connection is on every paid Capsule plan, and it needs a paid Zoom plan with AI Companion. If you also want deal fields updated from the call, choose a tool that suggests those changes for you.
 
-### 5. Close
+### 6. Close
 
 - **Best for:** Teams that mix phone calls and Zoom
 - **Pricing:** Essentials is $35 per user a month, billed yearly
@@ -270,7 +309,7 @@ Here are Close's main features:
 
 Close is the strongest choice here when the phone is a large part of your week. Three people on Essentials pay $105 a month before calls and texts. If every conversation happens on Zoom, another tool will suit you better, because calling is what you'd be paying for.
 
-### 6. HubSpot
+### 7. HubSpot
 
 - **Best for:** Teams that want marketing and support in the same place
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -311,7 +350,7 @@ Here are HubSpot's main features:
 
 HubSpot is a safe long-term choice if marketing or support will share the CRM. Three people pay from $60 a month on Starter, or $270 to $300 on Professional plus the onboarding fee. A sales team that only wants its demos written up can do that for less with Clarify.
 
-### 7. Nutshell
+### 8. Nutshell
 
 - **Best for:** Teams that run webinars on Zoom
 - **Pricing:** Starts at $13 per user a month, billed yearly. Call summaries are on Business, at $59
@@ -348,7 +387,7 @@ Here are Nutshell's main features:
 
 Pick Nutshell if webinars bring in a good share of your customers. Three people on Business pay $177 a month. If you just need each demo summarized, Clarify and Day AI do that at a lower price.
 
-### 8. Pipedrive
+### 9. Pipedrive
 
 - **Best for:** People who want a simple pipeline with some AI help
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
@@ -389,7 +428,44 @@ Here are Pipedrive's main features:
 
 Pipedrive is a good fit for a team that wants a clear list of deals and practical help with meetings. Use the trial to run Nova on a few real demos. Teams that depend on email sync or automations should price Growth, because Lite has neither.
 
-### 9. Day AI
+### 10. monday CRM
+
+- **Best for:** Turning what was agreed on a call into tasks for the team
+- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least three seats. The notetaker runs on AI credits
+
+monday CRM is a sales CRM built from boards that you arrange yourself. Its AI Notetaker connects to your calendar and joins your Zoom calls. Afterwards, you get the recording, a summary and action items, and each item can go on a board with a name next to it.
+
+That's useful when a sale involves more than the salesperson. If a clinic asks for a security document and a data import, one task can go to IT and the other to onboarding.
+
+It also suggests new values for the deal, such as the amount or the next step. They appear on your CRM home page, where you approve or change them.
+
+Here are monday CRM's main features:
+
+- **AI Notetaker:** for Zoom, Teams, Google Meet and in-person meetings
+- **Action items on boards:** each with an owner
+- **Suggested deal updates:** to approve, edit or skip
+- **Summary formats:** including BANT and MEDDPICC
+- **Join settings:** all meetings, external only or by invitation
+- **Unlimited pipelines:** on every plan
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **24/7 support:** on every plan
+
+**Pros**
+
+- **Follow-ups get an owner:** Tasks from the call go straight to the person who'll do them.
+- **You choose which calls it joins:** Internal meetings can stay private.
+- **Useful for the whole company:** Sales, onboarding and support can work on connected boards.
+
+**Cons**
+
+- **Credits run out quickly:** An hour of meetings uses 120, so the 6,000 credits you get once cover about 50 hours.
+- **The plan isn't clear:** One monday page offers the notetaker on all plans and another on the higher ones, so ask before you buy.
+- **Some Zoom settings block it:** It can't join if the passcode isn't in the link or the call uses end-to-end encryption.
+
+monday CRM makes sense if you already plan your work there and want calls to create tasks. With 25 demos a week, get a price for extra credits first. If you only need the notes, Coffee or Clarify has a price that's easier to work out.
+
+### 11. Day AI
 
 - **Best for:** Teams that want records kept up to date from conversations
 - **Pricing:** Professional is $60 a month per agent, billed yearly
@@ -430,12 +506,16 @@ Because call notes often sit on a higher plan, starting prices are a poor guide.
 | Tool | Plan with call notes | Three people, per month |
 |---|---|---|
 | Clarify | Starter, for the extra credits | $40 |
+| Capsule | Starter, using Zoom's notes | $54 |
 | Day AI | Professional, one agent | $60 |
+| Coffee | Grande | $150 |
 | Nutshell | Business | $177 |
 | Omniscient | The only plan | $177 |
 | Attio | Pro | $258 |
 
-Omniscient costs the same as Nutshell and much more than Clarify or Day AI. Its price also covers deal updates, follow-up drafts, lead lists, email outreach and 500 verified contacts per seat each month. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
+monday CRM isn't in the table, because its notetaker uses AI credits on top of the seats.
+
+Omniscient costs the same as Nutshell and much more than Clarify, Capsule or Day AI. Its price also covers deal updates, follow-up drafts, lead lists, email outreach and 500 verified contacts per seat each month. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
 
 Remember to include Zoom in your budget. A CRM that uses cloud recording means you'll need a paid Zoom plan too.
 
@@ -466,7 +546,7 @@ Recording rules differ from place to place, so look up what applies where you an
 
 ## Which CRM is best for Zoom?
 
-For low-cost call summaries, start with Clarify's free plan. If you already use Zoom's AI Companion, look at Capsule. Close is the better choice when many of your conversations happen by phone, and Pipedrive is worth a trial if you want meeting notes alongside a simple pipeline.
+For low-cost call summaries, start with Clarify's free plan. If you already use Zoom's AI Companion, look at Capsule. If you want to stay on Salesforce or HubSpot, Coffee can add the notes there. Close is the better choice when many of your conversations happen by phone, and Pipedrive is worth a trial if you want meeting notes alongside a simple pipeline.
 
 If demos are where your deals are won and you'd like the notes, deal updates and follow-up email handled together, consider [Omniscient](/).
 
@@ -484,7 +564,7 @@ A: No. Zoom handles your meetings, recordings, and AI summaries. You connect it 
 Q: Can a CRM record Zoom calls without a bot?
 A: Yes. Omniscient and Capsule use the transcript or summary that Zoom makes, so there's no extra guest. Pipedrive's Nova has a desktop app that transcribes without joining. Close and Nutshell can use your Zoom cloud recordings.
 Q: Do you need a paid Zoom plan to connect a CRM?
-A: You do if the CRM uses Zoom's cloud recordings, like Close does. If it sends its own recorder, like Attio and Clarify, your Zoom plan matters less.
+A: You do if the CRM uses Zoom's cloud recordings, like Close does. Capsule needs one too, because it uses AI Companion. If the CRM sends its own recorder, like Attio, Clarify and Coffee, your Zoom plan matters less.
 Q: What is the best free CRM for Zoom?
 A: Clarify. The free plan includes the call recorder and 1,000 credits a month, which covers about 33 meeting summaries.
 ```

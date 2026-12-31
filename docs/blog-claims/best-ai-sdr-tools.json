@@ -187,6 +187,54 @@
       "claim": "Apollo Free has an AI Assistant with 5 chats and AI research at 1 credit a run",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, opened in a browser (December 30, 2026), same reading as docs/blog-claims/best-free-ai-crm.json"
+    },
+    {
+      "id": "aisdr-grow",
+      "claim": "$1.50 per person prospected with no contract, stop anytime; team plans from 1,000 people a month by quote with quarterly contracts; research, lists and writing cost nothing extra; two-way HubSpot sync on pay as you go, Salesforce on team plans; warmed-up mailbox $33; lookalike domains, warm-up and bounce checks; LinkedIn messages, InMail, voice notes; co-pilot mode for replies",
+      "status": "supported",
+      "evidence": "https://aisdr.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "aisdr-home",
+      "claim": "Ami builds a campaign from your website; lists from CSV, Sales Navigator, HubSpot or Salesforce",
+      "status": "supported",
+      "evidence": "https://aisdr.com/ (read December 31, 2026, docs/blog-claims/best-ai-bdr-tools.json)"
+    },
+    {
+      "id": "artisan-grow",
+      "claim": "By quote for Ava, Aaron or both; Salesforce and HubSpot sync, CRM setup, onboarding and a customer success manager on every plan; dialer for reps; paid ads",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "artisan-agents",
+      "claim": "Ava: 300 million+ contacts, writes, replies, books, autonomous by default with approvals at any stage, locks on tone, length, channels and budget, CRM reactivation, cannot make calls. Aaron: answers visitors by text or video, qualifies, books; visitors can move into Ava campaigns",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/ai-sales-agent and https://www.artisan.co/aaron (read December 31, 2026, docs/blog-claims/artisan-alternatives.json)"
+    },
+    {
+      "id": "floworks",
+      "claim": "Ultra $498 a month billed monthly or $398 billed annually for 1,000 contacts and 7,500 email and LinkedIn reachouts; contact tiers up to 5,000; Pro is pay per meeting through sales; CRM integration on annual plans only; warm-up; Advanced by quote",
+      "status": "supported",
+      "evidence": "https://www.floworks.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "floworks-agents",
+      "claim": "Alisha for email, objections and scheduling; Linda for LinkedIn; Jesse finds buyers with intent data, free start without a card; Sam answers inbound calls; upload an FAQ. Database size left out because two pages disagree (275M and 700M)",
+      "status": "supported",
+      "evidence": "https://www.floworks.ai/ , https://www.floworks.ai/product/alisha and https://www.floworks.ai/how-it-works (read December 31, 2026)"
+    },
+    {
+      "id": "qualified-grow",
+      "claim": "Three plans by quote; Premier has 250,000 web sessions and 2,500 active email contacts a month; text, voice and video; email conversations; meeting routing; handoff, MCP and API from Enterprise; Salesforce and 20+ systems; Salesforce reporting",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "20 x $1.50 = $30; 1,000 x $1.50 = $1,500; a site with 500 visitors a month is a sample; $499 and $498 are about $500; 12 tools are compared",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

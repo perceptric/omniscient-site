@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for DocuSign Users (2027)"
+title: "11 Best CRMs for DocuSign Users (2027)"
 slug: best-crm-for-docusign
 target_keyword: "crm docusign integration"
-meta_description: "9 CRMs for teams that sign with DocuSign. See which ones fill in the contract from the deal, which bring the signed copy back and which need Zapier to do it."
+meta_description: "11 CRMs for teams that sign with DocuSign. See which ones fill in the contract from the deal, which bring the signed copy back and which need Zapier to do it."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for DocuSign, what each connection does and what you'll pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for DocuSign, what each connection does and what you'll pay."
 ---
 
-# 9 Best CRMs for DocuSign Users (2027)
+# 11 Best CRMs for DocuSign Users (2027)
 
 When a customer agrees to buy, your CRM already has their name, the price and the start date. If it's connected to DocuSign, those details can go straight into the contract, and the deal can move forward once everyone has signed.
 
 How much of that happens depends on the CRM. Some fill in the contract, send it and save the signed copy. Others only update a field through Zapier when an envelope is completed.
 
-This guide compares the 9 best CRMs for DocuSign by what each connection does, along with the main features, pros, cons and price. You'll also find a safe way to set it up and a few habits that help contracts get signed sooner.
+This guide compares the 11 best CRMs for DocuSign by what each connection does, along with the main features, pros, cons and price. You'll also find a safe way to set it up and a few habits that help contracts get signed sooner.
 
 ## What should a DocuSign integration do?
 
@@ -30,7 +30,7 @@ If you send three contracts a month, the last two may be all you need. If you se
 
 It's also worth checking two practical details before you pay. Find out which DocuSign plan the connection needs, and whether each person connects their own account or the whole team sends from one.
 
-## 9 best CRMs for DocuSign in 2027
+## 11 best CRMs for DocuSign in 2027
 
 Here's what each CRM's DocuSign connection covers, with the lowest price, billed yearly where there's a choice:
 
@@ -40,6 +40,8 @@ Omniscient | tryomniscient.com | No | By hand | [$59/seat/month](/pricing/)
 Pipedrive | pipedrive.com | Yes | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Yes, with templates | Activity only | [$0 for 3 seats](https://attio.com/pricing)
 Copper | copper.com | Yes, with templates | Yes | [$23/seat/month, DocuSign from $59](https://www.copper.com/pricing)
+Zoho CRM | zoho.com | Yes, with templates | Status and dates | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+monday CRM | monday.com | Yes | Yes | [$12/seat/month, 3 seats minimum](https://mondaycrm.ai/pricing)
 Nutshell | nutshell.com | No | No, stays in DocuSign | [$13/user/month](https://www.nutshell.com/pricing)
 Capsule | capsulecrm.com | With Zapier | No | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Day AI | day.ai | Yes, by asking | Not listed | [$60/agent/month](https://day.ai/pricing)
@@ -214,7 +216,81 @@ Here are Copper's main features:
 
 Copper is a comfortable fit if your contracts are in Google Drive and your day is spent in Gmail. Five people on Professional pay $295 a month. If you don't need the signed copy in your CRM, five people pay $180 on Attio's Plus plan.
 
-### 5. Nutshell
+### 5. Zoho CRM
+
+- **Best for:** Getting quotes and orders signed as well as contracts
+- **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Standard, billed yearly
+
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. Its DocuSign extension adds a "Send for DocuSign" button to leads, contacts, accounts and deals. You can upload a file or choose a DocuSign template, and fields such as the name and price can be filled in from the CRM.
+
+The button also works on quotes, invoices and orders. Zoho turns the quote into a PDF using your own layout, and you send that for signature. If a signed quote is your contract, you won't need to prepare a second document.
+
+Each record lists its envelopes, with the dates they were sent and signed. You can build an automation on top of that, such as moving the deal forward when an envelope is signed.
+
+Here are Zoho CRM's main features:
+
+- **DocuSign extension:** for leads, contacts, deals, quotes and orders
+- **Reminders and expiry dates:** set them when you send
+- **Signing order:** the second person gets the document once the first has signed
+- **Leads, contacts and deals:** 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups, from Standard
+- **Forecasting and built-in calling:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents and writing help:** from Professional
+
+**Pros**
+
+- **Quotes can be signed directly:** You don't have to copy prices into another file.
+- **Two ways to send:** Use a template for standard contracts, or upload a file for a one-off.
+- **Clear signing history:** The CRM records who had to sign, in which order and when.
+
+**Cons**
+
+- **Limited to some regions:** The extension works for Zoho accounts hosted in the US, India, Australia, Canada and Japan, so European teams need to check first.
+- **An admin has to install it:** After that, they choose which people can use it.
+- **File limits:** You can send up to 5 files at once, and they're combined into one PDF.
+
+Zoho CRM is a strong low-cost choice if your sales end with a quote. If you mostly want the signed contract saved next to the deal, Pipedrive, Copper or monday CRM makes that easier.
+
+### 6. monday CRM
+
+- **Best for:** Teams that hand signed deals over to another department
+- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least three seats
+
+monday CRM is a sales CRM made of boards you can change yourself. DocuSign's app adds a signing panel to each deal. You add the file and the people who need to sign, place the signature boxes, and send it from there.
+
+While you wait, two columns on the board show the envelope's status and when it last changed. Your whole team can see which contracts are still open without asking you. Once everyone has signed, the finished document and a summary page are saved in the deal's file column.
+
+That's handy when the work continues after the signature. A status change on one board can start a project on another, so the people who deliver the work know the contract is ready.
+
+Here are monday CRM's main features:
+
+- **DocuSign app:** prepare, send and track envelopes from a deal
+- **Signed files on the deal:** with DocuSign's summary document
+- **Unlimited pipelines:** on every plan
+- **Free viewers:** read-only access for people such as your lawyer
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences:** from Pro
+- **24/7 support:** on every plan
+
+**Pros**
+
+- **The signed copy comes back:** Nobody needs to download it from DocuSign and upload it again.
+- **Status for everyone:** You can sort the board by contracts that are still waiting.
+- **Customer details filled in:** Contact fields come from the CRM, which means fewer typing mistakes.
+
+**Cons**
+
+- **Setup on each board:** You add the app and choose the columns it should update.
+- **Seats come in packs:** Three is the minimum, and a team of four pays for five.
+- **Basic is tight:** It allows 5 columns on a board, and the status, date and file already use three of them.
+
+monday CRM is a good match if contracts start a project with several steps. If you'd like something ready to use with less setup, Pipedrive covers the same signing process.
+
+### 7. Nutshell
 
 - **Best for:** Small teams that want to see what's been signed
 - **Pricing:** Starts at $13 per user a month, billed yearly
@@ -251,7 +327,7 @@ Here are Nutshell's main features:
 
 Nutshell is enough if you only need status updates and want an affordable CRM. If you copy customer details into contracts every week, a CRM that fills in templates will save you more time.
 
-### 6. Capsule
+### 8. Capsule
 
 - **Best for:** Very small teams that want to start for free
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
@@ -288,7 +364,7 @@ Here are Capsule's main features:
 
 Capsule is a good fit if you send a few contracts a month and then have a project to run. For higher volumes, starting envelopes from the deal in Pipedrive will be quicker.
 
-### 7. Day AI
+### 9. Day AI
 
 - **Best for:** Teams that like working through an AI assistant
 - **Pricing:** Professional is $60 a month per agent, billed yearly
@@ -322,7 +398,7 @@ Here are Day AI's main features:
 
 Day AI is worth a look if you already use AI for much of your work. If your contracts need a fixed, repeatable process, the template-based options from Attio and HubSpot are easier to control.
 
-### 8. HubSpot
+### 10. HubSpot
 
 - **Best for:** Teams that already have HubSpot
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -361,7 +437,7 @@ Here are HubSpot's main features:
 
 If your team already uses HubSpot, connect DocuSign and keep the CRM you have. It's also a strong option for new customers who want sales and marketing together. If you only need a sales pipeline with contracts, Pipedrive is simpler.
 
-### 9. Salesforce
+### 11. Salesforce
 
 - **Best for:** Bigger companies with a legal team
 - **Pricing:** Starter is $25 per user a month and Pro Suite is $100, billed yearly
@@ -434,6 +510,8 @@ Your current tools and the number of contracts you send should guide the decisio
 - **Many contracts each week:** Pipedrive, because they start on the deal and come back to it.
 - **You already use HubSpot:** Stay there and connect DocuSign.
 - **A small startup with a few templates:** Attio.
+- **A signed quote is your contract:** Zoho CRM.
+- **A project starts after the signature:** monday CRM.
 - **Google Workspace and Drive:** Copper, on Professional.
 - **You need more customers first:** [Omniscient](/). You'd still send the envelope from DocuSign.
 
@@ -449,7 +527,7 @@ To compare a few of them in more detail, see:
 Q: Does DocuSign have a CRM?
 A: No. DocuSign handles agreements and signatures. You connect it to a CRM to fill in contracts with customer details and to update deals when they're signed.
 Q: Which CRM works best with DocuSign?
-A: Pipedrive, HubSpot and Attio all let you start an envelope from a deal or record. Pipedrive also stores the signed document. Salesforce is better for larger companies with several types of contracts.
+A: Pipedrive, HubSpot, Attio, Zoho CRM and monday CRM all let you start an envelope from a deal or record. Pipedrive and monday CRM also store the signed document. Salesforce is better for larger companies with several types of contracts.
 Q: Can you connect DocuSign to a CRM for free?
 A: The CRM can be free. Attio has a free plan for three seats, HubSpot has one for two users, and so does Capsule. HubSpot's connection needs a paid DocuSign plan, and Capsule needs Zapier.
 Q: Can a signed contract mark a deal as won automatically?

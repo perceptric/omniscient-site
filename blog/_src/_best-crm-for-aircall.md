@@ -1,25 +1,25 @@
 ---
-title: "9 Best CRMs for Aircall and RingCentral Users (2027)"
+title: "11 Best CRMs for Aircall and RingCentral Users (2027)"
 slug: best-crm-for-aircall
 target_keyword: "aircall crm integration"
-meta_description: "9 CRMs for teams on Aircall, RingCentral or Ringover. See which ones log calls by themselves, which show who's ringing and which have a phone built in."
+meta_description: "11 CRMs for teams on Aircall, RingCentral or Ringover. See which ones log calls by themselves, which show who's ringing and which have a phone built in."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Aircall and RingCentral, what gets saved after each call and what you'll pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Aircall and RingCentral, what gets saved after each call and what you'll pay."
 ---
 
-# 9 Best CRMs for Aircall and RingCentral Users (2027)
+# 11 Best CRMs for Aircall and RingCentral Users (2027)
 
 If your team spends much of the day on the phone, the gap between calls is short. There's little time to find the right contact, write a note and set a reminder before the next one comes in, so details get lost.
 
 Connecting your phone system to your CRM solves most of that. The call is saved to the right person, and some tools add a summary of what was said. The quality of these connections varies, though, and some depend on a third-party tool or a higher plan.
 
-This guide compares the 9 best CRMs for Aircall and RingCentral users, and includes Ringover where a CRM supports it. You'll see what each connection saves, which plan you need, the main features, and the pros and cons.
+This guide compares the 11 best CRMs for Aircall and RingCentral users, and includes Ringover where a CRM supports it. You'll see what each connection saves, which plan you need, the main features, and the pros and cons.
 
 ## Which phone system works with which CRM?
 
-Start here, because it narrows the list fastest. This is what the CRMs say on their own integration pages:
+Start here, because it narrows the list fastest. This comes from the integration pages of the CRMs, Aircall, RingCentral and Zapier:
 
 | CRM | Aircall | RingCentral | Ringover |
 |---|---|---|---|
@@ -28,12 +28,15 @@ Start here, because it narrows the list fastest. This is what the CRMs say on th
 | Copper | Not listed | Yes | Yes |
 | Capsule | Yes, with a Zapier plan | Not listed | Not listed |
 | Attio | Yes | Yes | Not listed |
-| HubSpot, Pipedrive, Salesforce | With Zapier | With Zapier | Not checked |
+| Zoho CRM | Yes, Aircall's app | With Zapier | Not checked |
+| monday CRM | Yes, Aircall's app | Not checked | Not checked |
+| HubSpot | Yes, Aircall's app | With Zapier | Not checked |
+| Pipedrive, Salesforce | Yes, Aircall's app | Yes, RingCentral's app | Not checked |
 | Omniscient | No | No | No |
 
 Zapier is a tool that passes information between two apps. When a call ends in one, it can create a note in the other. It works well for simple steps, but it's an extra account to pay for and maintain.
 
-The phone companies also make their own apps for the larger CRMs. Aircall's and RingCentral's websites couldn't be read for this guide, so check your phone system's app list before you settle on Zapier. You may find a deeper connection there.
+The phone companies also make their own apps for the larger CRMs, and these usually save more than Zapier does. You can look through [Aircall's integrations](https://aircall.io/integrations/) and [RingCentral's app gallery](https://www.ringcentral.com/apps/) before you decide. Check your phone plan too. Aircall's Salesforce connection, for example, needs its Professional plan.
 
 ## What to look for in a CRM for phone calls
 
@@ -48,7 +51,7 @@ The phone companies also make their own apps for the larger CRMs. Aircall's and 
 
 The examples in this guide use a company of eight that sells and repairs commercial coffee machines, where six people answer the phone. For them, the first two points matter most. When a café calls about a repair, whoever answers should see that they also asked for a price last week.
 
-## 9 best CRMs for Aircall and RingCentral in 2027
+## 11 best CRMs for Aircall and RingCentral in 2027
 
 This table compares how each CRM handles phone calls, with the lowest price that applies:
 
@@ -58,11 +61,13 @@ Nutshell | nutshell.com | Yes | Yes, with a monthly limit | [$13/user/month](htt
 Close | close.com | Yes, own phone | As a paid extra | [$35/user/month for teams, plus calls](https://www.close.com/pricing)
 Omniscient | tryomniscient.com | No, online meetings only | Online meetings only | [$59/seat/month](/pricing/)
 Copper | copper.com | Yes | Not listed | [$59/seat/month](https://www.copper.com/pricing)
+Zoho CRM | zoho.com | Yes, with Aircall's app | From Aircall | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
 Capsule | capsulecrm.com | Yes | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Attio | attio.com | A note after the call | Not listed for phones | [$0 for 3 seats](https://attio.com/pricing)
-HubSpot | hubspot.com | Depends on the app | Depends on the app | [$0 for 2 users](https://www.hubspot.com/products/sales)
-Pipedrive | pipedrive.com | Depends on the app | Depends on the app | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Salesforce | salesforce.com | Depends on the app | Depends on the app | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+monday CRM | monday.com | Yes, with Aircall's app | Topics and action items from Aircall | [$12/seat/month](https://mondaycrm.ai/pricing)
+HubSpot | hubspot.com | Yes, with Aircall's app | Depends on the app | [$0 for 2 users](https://www.hubspot.com/products/sales)
+Pipedrive | pipedrive.com | Yes, with Aircall's app | From Aircall | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+Salesforce | salesforce.com | Yes, with Aircall's app | Depends on the app | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 ```
 
 ### 1. Nutshell
@@ -185,7 +190,6 @@ Here are Omniscient's main features:
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -244,9 +248,46 @@ Here are Copper's main features:
 - **Aircall isn't listed:** It doesn't appear on Copper's integrations page.
 - **Contact limit:** Professional stops at 15,000 contacts.
 
-Copper is a good choice for a company that already uses Google and RingCentral. Six seats cost $354 a month on Professional. If you use Aircall, choose Nutshell, Capsule or Attio.
+Copper is a good choice for a company that already uses Google and RingCentral. Six seats cost $354 a month on Professional. If you use Aircall, choose Nutshell, Zoho CRM or Capsule.
 
-### 5. Capsule
+### 5. Zoho CRM
+
+- **Best for:** Aircall teams that want detailed call records at a low CRM price
+- **Pricing:** Free for three users. Standard is $14 per user a month and Professional is $23, both billed yearly
+
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. Aircall makes its own app for it. Each call is saved as an activity, with the line that was used, the comments and a link to the recording.
+
+You can tell it where to look first when a number comes in: leads, contacts or accounts. That setting helps if the same person appears twice. For a caller who isn't in the CRM yet, Aircall can create the contact and a linked deal, so a café that rings for the first time doesn't get lost.
+
+For RingCentral, the connection confirmed here is through Zapier.
+
+Here are Zoho CRM's main features:
+
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Records:** 5,000 on Free and 100,000 on Standard
+- **Its own calling features:** from Standard
+- **Cadences:** planned follow-ups by email, task, call or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides each deal through the same steps, from Professional
+- **AI agents and writing help:** from Professional
+- **Mass email:** 250 a day for the whole company on Standard
+
+**Pros**
+
+- **The caller's details appear as it rings:** You can choose up to five fields to show, such as the last order or the open deal.
+- **Summaries can be saved to the record:** They come from Aircall, along with action items and the full transcript.
+- **New callers are added for you:** Nobody has to create a contact while the customer waits.
+
+**Cons**
+
+- **Summaries depend on your Aircall plan:** They're included with Aircall Professional and cost extra on Essentials.
+- **RingCentral needs Zapier:** Expect less detail than Aircall's own app provides.
+- **Plenty of settings:** Set aside a day to decide which fields and screens your team needs.
+
+Zoho CRM is a strong choice for an Aircall team that wants to spend less on the CRM itself. Six people pay $84 a month on Standard or $138 on Professional. For RingCentral, start with Nutshell or Copper.
+
+### 6. Capsule
 
 - **Best for:** Small companies on Aircall that also manage jobs or projects
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
@@ -285,7 +326,7 @@ Here are Capsule's main features:
 
 Capsule suits a small company where a phone call is the start of a job. Six people pay $108 a month on Starter or $216 on Growth, plus Zapier. If you only need calls logged and summarized, Nutshell is simpler.
 
-### 6. Attio
+### 7. Attio
 
 - **Best for:** Startups that make calls from their desks
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra seat, billed yearly
@@ -323,7 +364,42 @@ Here are Attio's main features:
 
 Attio is a very good CRM with a basic phone connection. Six people pay $215 a month on Plus or $495 on Pro. Choose it for its flexible records, and pick another tool if detailed call logs are your priority.
 
-### 7. HubSpot
+### 8. monday CRM
+
+- **Best for:** Aircall teams that plan jobs and follow-ups on boards
+- **Pricing:** Basic is $12 per seat a month and Standard is $17, billed yearly. Seats come in packs, starting at three
+
+monday CRM is a sales CRM built on monday.com's customizable boards. With Aircall's app, calls, recordings and texts are added to your boards and to each contact's timeline.
+
+The useful part is what you can set off with a call. If someone tags it "Support issue" in Aircall, that can create a task for the repair team. It works in the other direction as well: moving a job to "Ready to collect" on the board can send the customer a text from your Aircall number.
+
+RingCentral wasn't confirmed for this guide, so ask before you choose monday CRM for it.
+
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change the stages yourself, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard and 100,000 on Pro
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Email sequences:** from Pro
+- **Free viewers:** let others read the boards without paying for a seat
+- **Help at any hour:** 24/7 support on every plan
+
+**Pros**
+
+- **A call can start the next job:** Tags turn into tasks without anyone copying them over.
+- **Photos can be saved too:** Pictures sent by WhatsApp are logged, which helps when a customer wants to show you a fault.
+- **Simple to rearrange:** You can add a column for a serial number or a warranty date yourself.
+
+**Cons**
+
+- **You pay by the pack:** Six people need the pack of 10 seats.
+- **Automations can run out:** A busy phone team could use Standard's 250 a month within days.
+- **Basic is small:** It holds 1,000 contacts and deals and doesn't sync email.
+
+monday CRM suits a company where each call leads to work for somebody else. A team of six pays $170 a month on Standard, since the pack covers 10 seats. If you only need calls saved to a contact, Nutshell and Zoho CRM cost less.
+
+### 9. HubSpot
 
 - **Best for:** Companies where sales and support speak to the same customers
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -332,7 +408,7 @@ HubSpot is a customer platform that joins a CRM with sales, marketing and suppor
 
 That shared view is useful for a business that sells and repairs. If a café reports a leaking machine on Monday, the salesperson planning to offer them a second one on Tuesday will see the open problem first.
 
-Zapier connects HubSpot with Aircall and RingCentral. Check your phone system's own HubSpot app before you use it, because it may save more detail.
+Aircall's own HubSpot app logs calls and texts on contacts, deals and tickets, with the recording, the outcome and a transcript. It also shows the customer's history before you answer. RingCentral connects through Zapier, so ask RingCentral what its own app would save.
 
 Here are HubSpot's main features:
 
@@ -357,13 +433,13 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Call details depend on the connection:** What's saved varies by the app you choose.
+- **Call details depend on the connection:** Aircall's app saves far more than a simple Zap would.
 - **Costly automation:** Sequences and forecasting need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Free covers two users:** A team of six answering calls needs a paid plan.
 
-HubSpot is a good choice if the phone is one of several ways customers reach you. Six people pay $120 a month on Starter. If logging calls is your main goal, Nutshell takes less setup.
+HubSpot is a good choice if the phone is one of several ways customers reach you. Six people pay $120 a month on Starter. If logging calls is your main goal, Nutshell costs less.
 
-### 8. Pipedrive
+### 10. Pipedrive
 
 - **Best for:** Salespeople who make many calls and manage a lot of deals
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -372,7 +448,7 @@ Pipedrive is a CRM built around a visual pipeline. After each call, you move the
 
 You can also have deals turn red when they've been in one stage for too long, which shows you who to call next.
 
-Zapier connects Pipedrive to Aircall and RingCentral, and your phone company may have its own app.
+Aircall's own app logs calls, texts and WhatsApp messages in Pipedrive, along with an AI summary and the caller's mood. You can also load a list from Pipedrive and call through it. RingCentral lists Pipedrive in its app gallery, so ask for a demo of what that saves.
 
 Here are Pipedrive's main features:
 
@@ -397,20 +473,20 @@ Here are Pipedrive's main features:
 
 **Cons**
 
-- **No direct phone connection confirmed:** You'll rely on Zapier or your phone company's app.
+- **No phone details from Pipedrive itself:** What's saved depends on your phone company's app and plan.
 - **Email sync starts on Growth:** Automations start there too.
 - **Prices need checking:** They aren't listed in this guide, so look them up for your team size.
 
 Pipedrive is a good fit if tracking deals matters more to you than detailed call notes. Use the 14-day trial to test the phone connection with real calls. If it saves too little, compare it with Nutshell or Close.
 
-### 9. Salesforce
+### 11. Salesforce
 
 - **Best for:** Larger companies with a dedicated call center
 - **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
 
 Salesforce is a customizable CRM platform for sales, service and marketing teams. It can be adapted to several teams with different processes, which makes it a natural option for companies with supervisors, call queues and an administrator.
 
-Zapier connects it to Aircall and RingCentral. For a larger team, ask your phone company to demonstrate its own Salesforce app and show what's saved to the record after a call.
+Aircall and RingCentral both make apps that put the phone inside Salesforce. Aircall's saves recordings and call data to the caller's history, and you can use them in Salesforce reports. For a larger team, ask your phone company to show you what's on the record after a call.
 
 Here are Salesforce's main features:
 
@@ -487,7 +563,7 @@ If you record calls, check the rules on telling people first. They vary by count
 
 ## Which CRM is best for Aircall and RingCentral?
 
-Nutshell is the best choice for most small teams. It works with both systems, logs calls and starts at $13 a user. It writes AI summaries too, within a monthly limit.
+Nutshell is the best choice for most small teams. It works with both systems, logs calls and starts at $13 a user. It writes AI summaries too, within a monthly limit. If you use Aircall and want more detail on the record, compare it with Zoho CRM. For a team that turns calls into jobs, monday CRM is worth a trial.
 
 Copper is a good option for companies on Google Workspace with RingCentral or Ringover. If your team makes outbound calls all day, Close could replace your phone system.
 
@@ -503,7 +579,7 @@ These guides go into more detail:
 
 ```faq
 Q: Which CRM works best with Aircall?
-A: Nutshell, Capsule and Attio all describe an Aircall connection on their sites. Nutshell adds AI call summaries. Capsule also saves texts and voicemails, but it needs a Zapier plan.
+A: Nutshell is the easiest place to start, since call summaries are on every plan. Aircall also makes its own apps for Zoho CRM, monday CRM, HubSpot, Pipedrive and Salesforce. Capsule saves texts and voicemails too, but it needs a Zapier plan.
 Q: Which CRM works best with RingCentral?
 A: Nutshell and Copper both log RingCentral calls. Nutshell includes it on every plan, and Copper needs Professional or Business.
 Q: Is Aircall still necessary if your CRM has calling?
