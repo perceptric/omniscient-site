@@ -109,6 +109,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "folk-calls",
+      "claim": "folk records calls from its mobile app with a transcript and summary on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "tw-calls",
+      "claim": "Twenty includes 10 free call recording hours per user a month from Organization ($19); Pro has none and gets 1 credit per user a month",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "cl-33",
+      "claim": "1,000 credits / 30 a summary = about 33 summaries",
+      "status": "math",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "example-2",
+      "claim": "30 support emails, 25 groomers at a trade show, 11 PM, salons in Texas and three groomers asking for a text are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; AI sales agent: on every plan, including Free; Unlimited seats: invite everyone, on every plan; Deal and meeting intelligence: keeps your deals up to date from what was said; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-day-ai",
+      "claim": "Feature list: Pipeline management: the agent looks after your deals, from Professional; Campaign sequences: drafts and sends them, from Professional; Flat price per agent: no seat fees and no usage fees; Free teammates: their meetings and emails still get captured, once you have a Professional agent; Automated skill slots: 2 on Turbo, 5 on Professional, and 10 on Executive and Super; Campaigns from your own lists: from Executive; Contact identification: finds the right people at a target account, from Executive; Prospecting: finds brand-new companies, on Super",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-lightfield",
+      "claim": "Feature list: Email and Slack capture: for everyone with a capture seat; Meeting recording: with suggested updates to your records; Chat: ask questions about your records, even with a viewer seat; Email and LinkedIn sequences: on Growth; Prospecting and list building: on Growth; Enrichment: fills in missing details, on Growth; Shared credits: pooled across the team, with a hard cap if you want one; Two-way CRM sync and custom integrations: on Enterprise; Custom roles and audit logs: on Enterprise",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Reporting dashboard: one place for your sales, marketing, and support numbers; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Email campaigns: personalized emails to a list, on every plan; Relationship view: see who on your team knows whom; No hidden limits: on contacts, custom fields, or pipelines; Mobile apps: for iPhone and Android; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro; Lead credits: 5 on Growth and 100 on Pro, for finding new people",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; AI agents: score leads and draft follow-ups, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Workflows: automate steps without code, on shared credits; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization; Detailed permissions and validation rules: from Organization; SSO: on Enterprise in the cloud",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

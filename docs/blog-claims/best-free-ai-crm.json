@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Vendors' pricing pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' pricing and product pages, reread December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "clarify",
@@ -28,9 +28,9 @@
     },
     {
       "id": "zoho",
-      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "claim": "Free at $0 for three users with 5,000 records, web forms and workflows; US paid prices don't load on a plain request",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/free-crm.html"
+      "evidence": "https://www.zoho.com/crm/free-crm.html (read December 30, 2026)"
     },
     {
       "id": "capsule",
@@ -76,21 +76,21 @@
     },
     {
       "id": "fa-clar",
-      "claim": "Clarify Free gives 1,000 credits a month with the AI sales agent, meeting intelligence, call recorder and enrichment; a meeting summary costs 30 credits",
+      "claim": "Clarify Free gives 1,000 credits a month with the AI sales agent, meeting intelligence, call recorder and enrichment; a meeting summary costs 30 credits; when credits run out AI pauses until the next cycle but recording goes on; emails at 80%, 90% and 100% of the allowance; US-only hosting, with EU hosting planned",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/pricing"
+      "evidence": "https://www.clarify.ai/pricing and https://www.clarify.ai/security (read December 30, 2026)"
     },
     {
       "id": "fa-sf",
-      "claim": "Salesforce Free Suite includes AI that summarizes customer details and drafts emails, plus landing pages and 100 marketing emails a month",
+      "claim": "Salesforce Free Suite is for up to two users with a login at least once every 60 days; built-in AI summarizes customer details and drafts emails with no technical setup; leads, accounts, opportunities, cases, reports and dashboards, landing pages, 100 emails a month and CRM data in Slack. The mobile app and automatic sync start on Starter",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/crm/free-crm/"
+      "evidence": "https://www.salesforce.com/crm/free-crm/ and https://www.salesforce.com/sales/pricing/ (read December 30, 2026)"
     },
     {
       "id": "fa-tw",
-      "claim": "Twenty cloud Pro includes about 100 AI tasks a week per member; AI agents and email sync from Pro; an MCP server on every cloud workspace",
+      "claim": "Twenty cloud Pro includes about 100 AI tasks a week per member, where a task is one chat request; AI agents score leads and draft follow-up emails; unlimited seats, records and custom fields; an MCP server on every cloud workspace; self-hosted Pro is free",
       "status": "supported",
-      "evidence": "https://twenty.com/pricing"
+      "evidence": "https://twenty.com/pricing (read December 30, 2026)"
     },
     {
       "id": "fa-cap",
@@ -106,15 +106,15 @@
     },
     {
       "id": "fa-br",
-      "claim": "Brevo's AI content generator and MCP start on Starter",
+      "claim": "Brevo Free includes the AI content generator, Aura AI that drafts copy and summarizes chats, and MCP for ChatGPT and Claude; 300 emails a day; a single user; Sales Free has 1 pipeline, 50 open deals, booking pages, live chat, revenue and sales cycle reports, forecasting and the AI conversations agent; AI object summaries only in Sales Advanced; marketing automation and AI send time from Standard",
       "status": "supported",
-      "evidence": "https://www.brevo.com/pricing/"
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ (read December 30, 2026)"
     },
     {
       "id": "fa-ap",
-      "claim": "Apollo lists AI features and call recording under Professional",
+      "claim": "Apollo Free has 900 credits, an AI Assistant with 5 chats of 10 messages, AI research at 1 credit a run, 5,000 AI words a month, pre-meeting AI insights, 150 minutes of call recording, 2 sequences per team, 20 companies a month from website visitors, and prospecting, Gmail and Salesforce extensions; Basic $49 and Professional $79 a seat billed annually, with AI lead scoring and 4,000 minutes on Professional; credits don't roll over; one plan per account",
       "status": "supported",
-      "evidence": "https://www.apollo.io/pricing"
+      "evidence": "https://www.apollo.io/pricing, opened in a browser (read December 30, 2026)"
     },
     {
       "id": "trial",
@@ -124,21 +124,21 @@
     },
     {
       "id": "math",
-      "claim": "30 summaries x 30 credits = 900; 1,000 / 30 = 33 calls a month, about eight a week",
+      "claim": "30 summaries x 30 credits = 900; 1,000 / 30 = 33 calls a month, about eight a week; 1,000 / 300 = 3.3, so four days",
       "status": "math",
-      "evidence": "https://www.clarify.ai/pricing"
+      "evidence": "https://www.clarify.ai/pricing and https://www.brevo.com/pricing/see-all-features/"
     },
     {
       "id": "example",
-      "claim": "The company with two people, 30 calls and 200 questions is an illustration",
+      "claim": "The coffee machine company with two people, 30 calls and 200 questions, the dentist's office with 25 staff, offices with 20 to 100 staff, and the list of 1,000 are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
     {
       "id": "count",
-      "claim": "4 tools are ranked and 5 are listed as charging for AI, 9 in total",
+      "claim": "7 tools are ranked and 2 are listed as charging for AI, 9 in total. HubSpot, Apollo and Brevo moved up from the paid list after their pages were reread on December 30, 2026",
       "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "evidence": "https://www.hubspot.com/products/crm, https://www.apollo.io/pricing, https://www.brevo.com/pricing/see-all-features/"
     },
     {
       "id": "omniscient-full",
@@ -151,6 +151,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "fa-hs",
+      "claim": "HubSpot's free CRM includes Breeze Assistant, which researches companies, preps for sales calls and summarizes CRM records; more advanced AI such as the customer agent is on paid editions; connectors for Claude and ChatGPT work with the free CRM; up to two users and 1,000 contacts, with no expiration date",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (read December 30, 2026)"
+    },
+    {
+      "id": "features-clarify-free-plan",
+      "claim": "Feature list: Unlimited seats: add the whole team for free; 1,000 credits a month: shared by everyone; Call recorder: recording doesn't use credits; Meeting summaries: 30 credits each, so about 33 a month; AI sales agent: included on Free; Deal and meeting intelligence: keeps your deals up to date; Enrichment: fills in contact details without using credits; 20,000 records: plenty for a small team; One email campaign: at a time; On Starter: LinkedIn, custom objects, and 5,000 credits a month",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio-free-plan",
+      "claim": "Feature list: Three seats and 50,000 records: a lot of room for free; Email and calendar sync: your team sees subject lines but not the full emails; Automatic records: contacts and companies get created from your inbox; Automatic enrichment: company details get filled in for you; Workflows: with 250 workspace credits a month; Ask Attio: 200 AI credits per user a month; MCP: connect Claude or ChatGPT to your CRM; On Pro: sequences, call intelligence, and custom objects",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot-free-plan",
+      "claim": "Feature list: Breeze: an AI assistant that researches companies and sums up records; Contact management: up to 1,000 contacts with their full history; Deal pipeline: see your sales on a board; Email tracking: find out when someone opens your email; Email templates: reuse your best emails; Reporting dashboard: see how sales are going; Forms and chatbot builder: collect leads from your website; Shared inbox and ticketing: keep customer questions in one place; Mobile app: for iPhone and Android; Over 2,000 app connections: through the HubSpot marketplace",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; AI agents: score leads and draft follow-ups, from Pro; Workflows: automate steps without code, on shared credits; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

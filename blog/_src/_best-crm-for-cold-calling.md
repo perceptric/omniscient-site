@@ -5,224 +5,343 @@ target_keyword: "crm for cold calling"
 meta_description: "Compare 7 CRMs for cold calling teams. See which have a power dialer built in, which need a phone add-on, and what three callers pay once calls count."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Three callers, 180 numbers, one Tuesday. We compare 7 CRMs by what happens between two calls, because that's where the day goes."
+updated: 2026-12-30
+summary: "The 7 best CRMs for cold calling, which ones dial through a list for you, and what three callers pay a month."
 ---
 
 # 7 Best CRMs for Cold Calling in 2027
 
-Watch someone make cold calls for ten minutes. Bring a stopwatch.
+It's 9:40 in the morning and you've made 14 calls since 9. Nine went to voicemail, three were wrong numbers, and one was a fax machine, which screamed at you.
 
-Dial. Ring, ring, ring. Voicemail. Hang up. Click back. Type "vm". Find the next number. Copy it. Paste it. Dial. Ring.
+You've had exactly one conversation. It was nice! It lasted two minutes.
 
-You'll see about two minutes of talking. The rest is admin with a dial tone.
+So where did the other 38 go? Mostly into tiny chores. You typed "left vm", you went back to the list, you found the next number, you copied it, you pasted it, and you listened to it ring. Then you did all of that again.
 
-A CRM for cold calling has one job, and it's to shrink the rest. We compared 7 for three people who each make 60 calls a day. Our own, Omniscient, is among them, and it can't make a phone call at all. We'll explain why it's on the list when we get there.
+A good CRM for cold calling takes those chores away, so that more of your morning is spent talking to people. Some of them will even dial the whole list for you.
 
-## What decides it: the gap between calls
+I'll go over the 7 best ones, what kind of calling each one suits, and what three callers would pay.
+
+One thing before we start. We make Omniscient, and it's the last one on this list because it can't make phone calls. It finds the people you should be calling, though, so I'll explain where it fits when we get there.
+
+## What to look for in a CRM for cold calling
+
+For the examples in this post, let's say there are three of you, you sell shelving to warehouses, and each of you makes 60 calls a day. That's 180 numbers every day, so small things add up fast.
+
+Here's what I'd look at:
+
+- **How it dials:** This makes the biggest difference by far. I'll explain the three types in a second.
+- **Voicemail drop:** You record one message in the morning, and the CRM leaves it for you with a click. Your 30th voicemail will sound as cheerful as the first.
+- **The person's page:** When someone picks up, you want their name, company, and history in front of you before you've finished saying hello.
+- **Logging:** The call should be saved by itself. If you have to type it in, by 4 PM you won't.
+- **The cost of the calls:** Most of these charge for calls on top of the seats, so the price on the page isn't quite the price you'll pay.
+
+Now, about those three types of dialing:
 
 ```graphic
 kind: cols
-# Three kinds of dialing
-> From your finger to a machine gun
-col: Click to call | [~ Up to 30 a day]
-+ You choose each person
-+ Included in most CRMs
+# Three ways to dial
+> The right one depends on how many calls you make
+col: Click to call | [~ Up to 30 calls a day]
++ You pick each person yourself
++ Lots of CRMs have it
 - You still do every click
-col: Power dialer | [+ 40 to 100 a day]
-+ Goes down the list for you
-+ Drops a recorded voicemail
-- Costs more
+col: Power dialer | [+ 40 to 100 calls a day]
++ Calls the next person on your list for you
++ One call at a time, so you're always there when they answer
+- You'll need a higher plan
 col: Predictive dialer | [~ Big teams]
 + Rings several people at once
-+ Connects whoever picks up
-- "Hello? ... Hello?"
++ Connects you to whoever picks up
+- They may hear a short pause before you say hello
 ```
 
-That pause at the end of a predictive call is why people hang up. For three callers, a power dialer is plenty.
+You know that pause. You pick up, there's nothing, you say "Hello? Hello?" and you've already decided to hang up. So for a team of three, I'd go with a power dialer.
 
-## The 7 best CRMs for cold calling
+## 7 best CRMs for cold calling in 2027
+
+Here are the best CRMs for cold calling, with what three people would pay for the plan I'd pick:
+
+```tools
+Tool | Domain | Dialer | Three callers a month | Best for
+Close | close.com | Power dialer, built in | $297 plus calls | Calling all day
+Freshsales | freshsales.io | Click to call | $27, and ask about call costs | Starting small
+HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, then texting
+Pipedrive with Aircall | pipedrive.com | Power dialer, in Aircall | $150 plus Pipedrive | A full phone system
+HubSpot | hubspot.com | Click to call | $60 | Warmer calls
+Zoho CRM | zoho.com | Click to call | [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
+Omniscient | tryomniscient.com | None | $39 for one person | Finding people to call
+```
+
+And here's how those prices look next to each other, before any call charges:
+
+![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $39, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
 
 ### 1. Close
 
-**Best for:** people who call for a living
+- **Best for:** Teams that call for a living
+- **Pricing:** Growth, the plan with the Power Dialer, is $99 per user a month, billed yearly
+- **What I like:** The phone is inside the CRM
 
-The phone is inside the CRM. Load a list, press start, and Close rings one after the other. No answer? It leaves the voicemail you recorded this morning when you still sounded fresh, and moves on. When someone picks up, their page is open in front of you.
+If cold calling is your whole job, start here.
 
-The power dialer is on Growth. If your boss would like to listen in or ring several numbers at once, that's Scale.
+You make a list in Close, press start, and the Power Dialer works through it one person at a time. If nobody answers, you click once to leave the voicemail you recorded earlier, and it moves on. When someone does pick up, their page is already open, with every call, text, and email you've had with them.
 
-**Pros:**
+It can also show a local number. So when you ring a warehouse in Ohio, they see an Ohio area code, and that feels a lot less suspicious than a number from three states away.
 
-- Power dialer built in
-- Voicemail with one click
-- Shows a local number when you call
+For your team of three, Growth comes to $297 a month. Calls are billed on top, and Close says most outbound ones cost about 2 cents a minute.
 
-**Cons:**
+Here are Close's main features:
 
-- Everyone has to be on Growth
-- Calls are billed on top
-- Transcripts cost extra
+- **Built-in calling:** on every plan, with calls billed on top
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer:** on Scale
+- **Texting:** send texts from the CRM, also billed on top
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Close:
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+- Calls, texts, and emails are all in one place
+- Voicemail drop saves your voice, from Growth
+- You can try it for 14 days without a card
 
-**Three callers pay:** $297 a month on Growth, plus calls
+Here are some cons:
+
+- Everyone has to be on the same plan, so one power dialer means three Growth seats
+- Call transcripts cost extra
+- You'll need to bring your own list
+
+Overall, it's my top pick for cold calling. It's a lot of money if you only call on Fridays, but at 60 calls a day each, you'll get it back in time.
 
 ### 2. Freshsales
 
-**Best for:** getting started for under $30
+- **Best for:** Small teams that make 20 or 30 calls a day
+- **Pricing:** Growth is $9 per user a month, billed yearly
+- **What I like:** You get a phone on the cheapest plan
 
-Phone, email and chat come with the cheapest plan. You click a number and it rings. It won't race down a list for you, so for 60 calls a day your clicking finger will get strong. For 20, it's a bargain.
+Freshsales is the budget option, and it's a good one. Phone, email, and chat are all built into the $9 plan. You click a number, you talk, and you go on to the next.
 
-**Pros:**
+The pricing page doesn't mention a power dialer, so plan on starting each call yourself. If you've got 20 good numbers for the day, that's no trouble at all. With 60, your clicking finger is going to have opinions.
 
-- Phone included from $9
-- Email and chat, too
-- Quick to set up
+Contact scoring comes in on Pro, which is $39. It ranks people for you, so you'd call the most promising warehouses first, while you've still got energy.
 
-**Cons:**
+Here are Freshsales' main features:
 
-- One call at a time
-- Email series from Pro
-- Minutes cost extra
+- **Phone, chat, and email:** built in, from Growth
+- **Contact scoring:** see who to call first, from Pro
+- **Sales sequences:** automated follow-ups, from Pro
+- **Basic workflows:** from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Deal insights and territories:** from Pro
+- **Forecasting insights:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Freshsales:
 
-- Growth: [$9/month](https://www.freshworks.com/crm/pricing/)
-- Pro: $39/month
-- Enterprise: $59/month
+- $27 a month for all three of you
+- Phone, email, and chat are in the same place
+- The trial opens the whole CRM for 14 days
 
-**Three callers pay:** $27 a month on Growth
+Here are some cons:
+
+- Automatic follow-ups start on Pro, at $39
+- You're clicking to start every call
+- Its pricing page doesn't say what the calls themselves cost, so ask first
+
+Overall, it's the easiest one to say yes to. I'd start here if you're not sure yet that cold calling will work for you, and move to a power dialer once you know it does.
 
 ### 3. HighLevel
 
-**Best for:** calling, then texting, then calling again
+- **Best for:** People who call and then text
+- **Pricing:** Starter is $97 a month for the whole business
+- **What I like:** You don't pay per person
 
-HighLevel is one price for the whole company, however many callers you have. A missed call gets a text by itself: "Sorry I missed you, what's a good time?" It's popular with agencies who run this for their clients.
+Some people will never pick up a number they don't know, but they'll read a text within a minute. If that sounds like your customers, take a look at HighLevel.
 
-It does everything, and it looks like it.
+When you miss a call, it can send a text by itself, something like "Sorry I missed you, when's a good time to call back?" The texts and other messages with that person are then in one conversation, so you can see how it's going without jumping between apps.
 
-**Pros:**
+The price is per business. With three callers you pay $97, and if you hire a fourth, you still pay $97.
 
-- One price for all callers
-- Texts after missed calls
-- Calls and texts in one thread
+It does come with a lot of stuff, though. There are websites, funnels, calendars, and a social media planner in there. Many agencies set it up for their own clients, and you can tell.
 
-**Cons:**
+Here are HighLevel's main features:
 
-- Takes days to set up
+- **Phone system:** buy numbers, make calls, and send texts, on every plan and billed by use
+- **Missed call text-back:** sends a text when you can't pick up
+- **One conversation view:** texts, Messenger, Instagram, WhatsApp, and live chat together
+- **Workflows:** automatic follow-ups and reminders
+- **Calendars and forms:** people can book a time with you
+- **Funnels and websites:** build pages that collect new leads
+- **Social planner:** schedule posts for your social accounts
+- **Email system:** on every plan, also billed by use
+- **WhatsApp add-on:** from $10 a month plus usage
+
+Here are some things I like about HighLevel:
+
+- One price, however many callers you have
+- It follows up on missed calls for you
+- You can also use it for your website and booking page
+
+Here are some cons:
+
+- You'll want to set aside some days to set it up
 - Phone use is billed on top
-- Easy to get lost
+- It's a lot of software if you only want to call people
 
-**Pricing:**
-
-- Starter: [$97/month](https://www.gohighlevel.com/pricing) for the whole business
-- Unlimited: $297/month
-- Agency Pro: $497/month
-
-**Three callers pay:** $97 a month on Starter, plus phone use
+Overall, it's great value for a team that calls and texts all day. If you only need a phone and a list, it'll feel like renting a whole house because you liked the kitchen.
 
 ### 4. Pipedrive with Aircall
 
-**Best for:** adding a real phone to a CRM you like
+- **Best for:** Teams that want a full phone system next to a simple CRM
+- **Pricing:** Aircall Professional is $50 per user a month, and [Pipedrive's plans](https://www.pipedrive.com/en/pricing) are on top
+- **What I like:** You can keep the CRM you already like
 
-Pipedrive keeps the deals. Aircall is the phone, and it links to Pipedrive so calls log themselves. Its power dialer takes a list of up to 1,000 numbers and works through it, with a pause between calls for your notes.
+This one is two tools working together. Pipedrive is where your deals live, on a board you can drag around. Aircall is the phone.
 
-Two bills, though. And Aircall wants at least three users, which you happen to be.
+You load a list from Pipedrive into Aircall's Power Dialer, up to 1,000 numbers at once, and it calls them in order. There's a pause between calls so you can write a note, and the calls and notes are saved on the right record in Pipedrive.
 
-**Pros:**
+It also shows you the person's details while the phone's ringing. That's handy on your 47th call, when all the warehouses have started to blend together.
 
-- A proper phone system
-- Clear deals board
-- Swap either one later
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-- Two tools, two bills
-- Three users at least
-- The dialer isn't on Aircall's lowest plan
+And here's what Aircall adds:
 
-**Pricing:**
+- **Power Dialer:** up to 1,000 numbers in a row, from Professional
+- **Calling campaigns:** with automatic retries, from Professional
+- **Unlimited calls:** within the US and Canada, on every plan
+- **Recordings and transcripts:** on every plan
+- **AI call summaries:** from Professional
+- **Listening in:** a manager can whisper advice or join a call, from Professional
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
-- Aircall: [$30 or $50 per user](https://aircall.io/pricing/) a month on top
+Here are some things I like about this pair:
 
-**Three callers pay:** $150 a month for Aircall Professional, plus Pipedrive
+- Calls within the US and Canada are included
+- Your calls log themselves in Pipedrive
+- You can swap out either tool later
+
+Here are some cons:
+
+- Two tools means two bills
+- Aircall needs at least three users
+- Its $30 plan doesn't have the Power Dialer
+
+Overall, it's a really good setup if your team already likes Pipedrive. Three people pay $150 a month for Aircall, so add your Pipedrive seats to that before you compare it with Close.
 
 ### 5. HubSpot
 
-**Best for:** warm-ish calls
+- **Best for:** Calling people who've already heard of you
+- **Pricing:** Free for two users, then Starter from $20 per seat a month
+- **What I like:** You can see what they've read and opened before you call
 
-Call from a contact's page, and the call's saved with a note. Each plan has a number of minutes a month, and when they're used up, you wait for the first of next month. That tells you who it's for: people who call after an email or a form.
+HubSpot is better for warm calls than for cold ones. Say a warehouse manager filled in a form on your website last night. You open her page, see the form and the email she opened, and call her from right there. The call is saved with your notes.
 
-For real volume, add a dialer. JustCall and Kixie both have one.
+There's a limit on calling minutes, and how many you get depends on your plan. They reset on the first of the month. With 180 calls a day, I'd check that number before anything else.
 
-**Pros:**
+If your team outgrows it, you can connect a dialer. JustCall and Kixie both have one.
 
-- Emails, forms and calls on one page
-- Free for two people
-- Many dialers connect to it
+Here are HubSpot's main features:
 
-**Cons:**
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email tracking:** get a notification when someone opens your email
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Meeting links:** let people book a time on your calendar
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email templates:** save your best emails and share them with your team
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
 
-- Monthly limit on minutes
-- No list dialing on low plans
-- Sequences cost $100 a seat
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- Forms, emails, and calls are on the same page
+- Two people can use it for free
+- There are lots of dialers you can connect
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Three callers pay:** $60 a month on Starter
+- Calling minutes are limited each month
+- Sequences need Professional, from $100 a seat plus $1,500 for onboarding
+- Free stops at two users, and there are three of you
+
+Overall, go with HubSpot if your calls start with a form or an email. For a list of strangers, you'll be happier with one of the tools above.
 
 ### 6. Zoho CRM
 
-**Best for:** teams with a phone system already
+- **Best for:** Teams that already pay for a phone system
+- **Pricing:** Free for three users, with calling from Standard. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** It works with lots of different phone providers
 
-Zoho isn't picky. It works with many phone providers, puts a call button on every number and logs the call afterwards. If your office already pays for phones, start there and save money.
+Maybe your office already has phones and a contract that nobody wants to touch. That's fine, because Zoho connects to many phone providers. You call with one click, you see the person's details while you talk, and the call gets logged afterward.
 
-**Pros:**
+There's also something called cadences, from Standard. A cadence is a planned series of follow-ups, like a call on Monday, an email on Wednesday, and another call on Friday. If you've ever forgotten to try someone a second time, that'll help a lot.
 
-- Works with many phone systems
-- Free for three to try
-- Call lists by any rule you like
+You could keep your list on the Free plan to see if you like it. For the calling itself, the plan comparison lists it from Standard.
 
-**Cons:**
+Here are Zoho CRM's main features:
 
-- You set up the phone part
-- Some dull screens
-- Better plans for better calling
+- **Built-in calling:** from Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Sales forecasting:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-**Pricing:**
+Here are some things I like about Zoho CRM:
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- You keep your phone provider
+- Cadences remember who to call next
+- Free for three people to try
 
-**Three callers pay:** $0 to start, plus your phone provider
+Here are some cons:
+
+- You have to connect the phone part yourself
+- Call transcripts start on Professional
+- There are a lot of menus to learn
+
+Overall, it's a sensible choice if the phones are already paid for. I couldn't confirm its US prices because they don't load for our reader, so have a look at its pricing page.
 
 ### 7. Omniscient
 
-**Best for:** the list, and the hour before the calls
+- **Best for:** Building the list and knowing who you're calling
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** You've got something to say when they pick up
 
-Omniscient has no dialer. It doesn't have a phone line. If that's what you came for, Close is up there, and we mean it.
+[Omniscient](/) doesn't have a dialer or a phone line. If you came here for one, go with Close, and I say that as someone who works on Omniscient.
 
-But most bad days on the phone start with a bad list. Wrong person, left last year, company of two. [Omniscient finds the right ones](/product/find-leads/), with mobile numbers if you want them (a mobile number uses 10 of your verified contacts, so one Email seat covers 75 a month). It tells you why each is worth calling. And it writes the email that goes out after "just send me something", which is what they'll say.
+So what's it doing on this list? Well, think back to that morning with the fax machine. Three wrong numbers is a list problem, and a faster dialer would only get you to them sooner.
 
-![A brief about a company and the person to talk to](/assets/blog/product/meeting-prep.webp "Thirty seconds of reading before you dial")
+With Omniscient, you [describe who you want to reach](/product/find-leads/) in a sentence, like "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so one seat on the Email plan covers up to 75 numbers a month.
 
-Use it next to whatever phone you like.
+You can also see which companies are hiring. If a warehouse is looking for 20 more packers, it might need more shelves soon, and now you've got a reason to call.
 
-You can also read up on the person first. The Chrome extension shows their record beside their LinkedIn profile, so you know what was said last time.
+When there's already a meeting on the calendar, Pro writes you a short brief to read first:
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Deals, emails, and notes next to a profile")
+![A meeting brief in Omniscient with the reason for the meeting, who's coming and questions to ask](/assets/blog/product/meeting-prep.webp "Everything you need to know before the second call")
+
+And if you like to look people up on LinkedIn before you dial, the Chrome extension opens their record beside the page. You'll see if someone on your team has talked to them before, which saves you from a pretty awkward opening line.
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Their details and a short summary, next to their profile")
+
+Then there's the thing most people say to a cold caller: "Just send me something." Omniscient can send that email from your own mailbox and follow up until they reply.
 
 Here are Omniscient's main features:
 
@@ -244,87 +363,80 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- Finds people to call, with their mobile numbers
+- Shows you the history before you dial
+- Sends the follow-up emails for you
+
+Here are some cons:
+
+- You can't call from it, so you'll need a phone tool as well
+- Mobile numbers use up your contacts 10 times faster than emails
+- Call notes and meeting briefs are on Pro, at $139
+
+Overall, get it for the list and the follow-up, and use it next to whatever phone you like. One of you can build lists for all three on a $39 seat.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-cold-calling&start=crm
 ```
 
-**Pros:**
+## How to start a cold call
 
-- Finds people and their mobile numbers
-- Something real to say when they pick up
-- Sends the follow-up email
+So your CRM got you a live person. Now you've got about 20 seconds before they decide if they like you.
 
-**Cons:**
-
-- Can't call
-- You need a phone tool as well
-- Mobile numbers use up contacts faster
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**One person pays:** $39 a month on Email to build lists for everyone
-
-## The 7 compared
-
-```tools
-Tool | Domain | Dialer | Three callers a month | Best for
-Close | close.com | Power, built in | $297 plus calls | Calling all day
-Freshsales | freshsales.io | Click to call | $27 plus calls | Starting small
-HighLevel | gohighlevel.com | Calls and texts | $97 plus phone | Call, then text
-Pipedrive with Aircall | pipedrive.com | Power, in Aircall | $150 plus Pipedrive | A real phone system
-HubSpot | hubspot.com | Click to call | $60 | Warmer calls
-Zoho CRM | zoho.com | Your own provider | $0 plus phone | Phones you already have
-Omniscient | tryomniscient.com | None | $39 for one person | Better lists
-```
-
-![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $39, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
-
-## The first 20 seconds
-
-You've saved the time between calls. Now don't waste the call. Here's a shape that works for normal humans.
+Here's an opening that works without any tricks. Let's say you're calling Dana, who runs a warehouse:
 
 ```steps
-1. Say who you are, plainly: "Hi Dana, this is Leo from Northside Racking. We haven't spoken before."
-2. Admit it: "This is a cold call. Can I have 20 seconds, and then you can hang up?" People laugh. Then they give you 20 seconds.
-3. Say why them: "You're opening a second warehouse in March."
-4. Ask about their problem: "Who's sorting out the shelving?" And then be quiet.
-5. Get one small yes: "Can I ring Thursday at 9?" Put it in while you're still talking.
+1. Say who you are: "Hi Dana, this is Leo from Northside Racking. We haven't spoken before."
+2. Tell her it's a cold call: "I'm calling out of the blue. Could I have 20 seconds, and then you can hang up on me?" Most people laugh a little, and then they let you talk.
+3. Say why you picked her: "I saw you're opening a second warehouse in March."
+4. Ask one question: "Who's sorting out the shelving for that?" Then stop talking, even if it gets uncomfortable.
+5. Agree on something small: "Could I call you Thursday at 9?" Put it in the CRM while she's still on the line.
 ```
 
-Number 3 is the one that needs homework, and it's the one that separates you from the four other calls Dana's had since breakfast.
+Step 3 is where the good calls come from. Dana has probably had a few of these today, and you might be the only one who knows about the new building.
 
-A few habits that pay off. Call the same list at different hours, since someone who never answers at 10 may answer at 4:50. Try five times before you give up. And mark the ones who said no kindly, because in a year they'll have a different boss.
+You won't find a detail like that for all 180 people. So try it for your best 10 each day, and see if those calls go differently.
 
-One more thing: there are rules about who you may call and when, and they change from country to country. In the US, look at do-not-call lists and at what your state says about recording. Check before you load 1,000 numbers.
+## How to get more people to pick up
 
-## Conclusion
+A few small habits help more than a clever script:
 
-Close, if calling is the job. It's the only one here where the dialer, the texts and the CRM are truly one thing. Freshsales if you make 20 calls a day and like your money. HighLevel if you text as much as you talk.
+- **Change the time.** Someone who never answers at 10 might pick up at 4:50, when the day's winding down.
+- **Try more than once.** I'd give each person around five tries over a few weeks before you move on.
+- **Leave short voicemails.** Your name, one reason, and your number. If it takes longer than a sneeze and a half, trim it.
+- **Write down the friendly no's.** "Not this year, we just bought some" is a great call to make next year.
 
-Whichever phone you pick, give it a good list. [Otto can have one ready by tomorrow morning](/).
+And please check the rules before you load 1,000 numbers. They're different in every country, and sometimes between states. In the US, there's a [National Do Not Call Registry](https://www.donotcall.gov/), and some states have their own rules about calling and recording. If you're not sure what applies to you, ask someone who knows the law where you're calling.
 
-**Read more:** [Our Close CRM review](/blog/close-crm-review/) and [Close CRM pricing](/blog/close-crm-pricing/).
+## Which CRM is best for cold calling?
+
+If you call all day, get Close. The dialer, the texts, and the CRM are all one thing, and that's what gives you your morning back.
+
+If you make 20 or 30 calls a day, Freshsales does the job for $9 a person. HighLevel is the one for people who text as much as they talk, and Pipedrive with Aircall is great if you'd like a full phone system without leaving Pipedrive.
+
+And if the calls are fine but the list is bad, [try Omniscient](/) for that part. You can keep your phone.
+
+Here are a few more pages that might help:
+
+- [Close CRM review](/blog/close-crm-review/)
+- [Close CRM pricing](/blog/close-crm-pricing/)
+- [How Omniscient finds leads](/product/find-leads/)
 
 ```faq
 Q: What's the best CRM for cold calling?
-A: Close, for most teams. It has a power dialer, voicemail drop, texts and email built in. The dialer starts on the Growth plan.
-
+A: Close, for most teams that call all day. It has calling, texting and email built in, and its Power Dialer goes through your list one person at a time. The dialer starts on the Growth plan.
 Q: What's a power dialer?
-A: It calls the next number on your list as soon as you're done with the last one. A predictive dialer calls several people at once and connects you to whoever answers.
-
+A: It calls the next person on your list as soon as you're done with the last one. A predictive dialer rings several people at once and connects you to whoever answers first.
 Q: Can I cold call with a free CRM?
-A: You can keep the list in one. HubSpot is free for two people and Zoho for three. The calls themselves will cost money through a phone provider.
-
+A: You can keep your list in one. HubSpot is free for two people and Zoho CRM for three. You'll usually need a paid plan or a phone provider once you start making a lot of calls.
+Q: How many cold calls can you make in a day?
+A: It depends on how you dial and how long you talk. As a rough guide, clicking each number yourself works up to about 30 calls a day, and a power dialer makes sense from about 40.
 Q: Does Omniscient have a dialer?
-A: No. It finds people to call, gives you their details and writes the follow-up. For the calls, use Close, Aircall or another phone tool.
+A: No. It finds people to call, gives you their details and sends the follow-up emails. For the calls, use Close, Aircall or another phone tool.
 ```
 
 ```cta
-Bad list, bad day. Get 300 good names in the free trial.
+Build a list of people worth calling, with their emails and mobile numbers.
 ```

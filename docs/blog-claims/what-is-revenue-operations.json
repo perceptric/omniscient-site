@@ -11,9 +11,9 @@
     },
     {
       "id": "example",
-      "claim": "300 leads counted by marketing, 140 by sales; 85 duplicate companies; a 30-minute meeting; leads of 200, 60 and 40 with 2, 12 and 4 customers",
+      "claim": "300 leads counted by marketing, 140 by sales; 85 duplicate companies; a 30-minute meeting; leads of 200, 60 and 40 with 2, 12 and 4 customers; 14 required fields; two hours a week",
       "status": "example",
-      "evidence": "Sample week and sample quarter"
+      "evidence": "Sample week and sample quarter for a company that sells booking software to climbing gyms"
     },
     {
       "id": "rates",

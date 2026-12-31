@@ -79,6 +79,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-travefy",
+      "claim": "Branded day-by-day itineraries with content from 200+ connected suppliers; up to three options side by side with approval and payment details from one link; Smart Import builds the trip from a forwarded confirmation; one client profile with trips, bookings, forms, emails and notes; forms with passport uploads and card authorizations; Trip Plans app with live flight updates and offline access; commission tracking; automated workflows; tasks; website builder with inquiry forms into Contacts; branded invoices. One plan with every tool, AI at no extra cost. 10-day trial, no card. Monthly billing: $49 for the first advisor and $35 for each extra one. Smart Reconcile for supplier statements is for agencies of 10 or more; marketing campaigns coming soon",
+      "status": "supported",
+      "evidence": "https://travefy.com/plans/pricing and https://travefy.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-kommo",
+      "claim": "Unified inbox, sales pipelines, AI reply suggestions, summaries and writing help on Base; 750 AI credits a user a month on Base; 2,500 leads a user on Base and 5,000 on Advanced; 1 WhatsApp number and 1 Instagram account on Base, 3 and 3 on Advanced, 1 more channel per added user; pipeline automation, broadcasting and no-code bots from Advanced; booking page on Pro; WhatsApp, Instagram, Facebook, Telegram and email channels; comment-to-DM and story replies; iPhone and Android apps",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.kommo.com/buy/tariff/ (read December 30, 2026)"
+    },
+    {
+      "id": "kommo-six",
+      "claim": "3 people x $150 for six months on Base = $450",
+      "status": "math",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Zoho CRM Standard $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "examples-2",
+      "claim": "Greg turns 60; 14 spreadsheet tabs; 6 AM at the airport; software companies with 50 to 200 employees; 60 people on a retreat; a 40-question form; a brochure with 48 pages; married 30 years, a 30th anniversary; 2019 in Crete",
+      "status": "example",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Email sync: connect your Google or Outlook inbox and emails get logged for you; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sync: from Growth, with one account a user; Unlimited contacts: no cap on any plan; Automations: 50 per company on Growth and 150 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

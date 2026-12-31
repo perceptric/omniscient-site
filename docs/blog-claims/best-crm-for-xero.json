@@ -63,12 +63,6 @@
       "evidence": "https://www.nutshell.com/integrations/xero"
     },
     {
-      "id": "cop-x",
-      "claim": "Xero listed under accounting and invoicing",
-      "status": "supported",
-      "evidence": "https://www.copper.com/integrations"
-    },
-    {
       "id": "zap-x",
       "claim": "Pipedrive and Zoho CRM pair with Xero on Zapier",
       "status": "supported",
@@ -97,6 +91,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "cop-x",
+      "status": "supported",
+      "claim": "Copper's Xero integration, made by Copper, is on Professional and Business: open, paid and overdue invoices with number, due date and balance, and invoice updates in the activity feed",
+      "evidence": "https://www.copper.com/integrations/xero (read December 30, 2026)"
+    },
+    {
+      "id": "pd-x",
+      "status": "supported",
+      "claim": "Cloudify's Xero app in Pipedrive's marketplace creates invoices or quotes from the stage you choose and shows if an invoice is draft, awaiting payment or paid; starts free with 30 syncs",
+      "evidence": "https://pipedrive.com/en/marketplace/app/xero/b217602d14d86f39 (read December 30, 2026)"
+    },
+    {
+      "id": "hs-x-2",
+      "status": "supported",
+      "claim": "Invoices created in HubSpot must be edited in HubSpot or they fail to sync; custom field mappings need Data Hub Starter; invoices can sync both ways",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync (read December 30, 2026)"
+    },
+    {
+      "id": "nut-x-2",
+      "status": "supported",
+      "claim": "The Xero integration is on every Nutshell plan at no extra cost, and Nutshell covers setup and Zapier costs",
+      "evidence": "https://www.nutshell.com/integrations/xero (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "status": "supported",
+      "claim": "Zoho CRM Standard $14 a user a month billed yearly",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "three-b",
+      "status": "math",
+      "claim": "Copper Professional 3 x $59 = $177; Nutshell Foundation 3 x $13 = $39",
+      "evidence": "https://www.copper.com/pricing and https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "examples-2",
+      "status": "example",
+      "claim": "An invoice 60 days late; 40 cafés thinking it over; ten best customers, seven with two or more cafés; two years without an invoice",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Accounting: connects to Xero and QuickBooks; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Project boards: manage the work after you win it, with five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Email templates: on every plan; Mobile apps: on every plan; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

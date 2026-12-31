@@ -50,6 +50,12 @@
       "claim": "Stage and amount are suggested from calls for approval",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "examples-2",
+      "claim": "A watch that asks for 10,000 steps; $60,000 of $75,000 is 80% and $90,000 is 120%; 85% is better than 60%; twenty minutes with Rob; 21 opportunities and 7 won; 20 x 30% x $11,000 = $66,000",
+      "status": "example",
+      "evidence": "sample figures; $60,000 / $75,000 = 80%, $90,000 / $75,000 = 120%"
     }
   ]
 }

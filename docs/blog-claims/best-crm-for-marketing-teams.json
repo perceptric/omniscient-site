@@ -81,12 +81,6 @@
       "evidence": "https://monday.com/crm/pricing"
     },
     {
-      "id": "example",
-      "claim": "The school air monitor company, 212 sign-ups, 500 pupils, 14 schools, 1950s buildings, nine and three leads are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -103,6 +97,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-activecampaign",
+      "claim": "Marketing automation on every plan with 5 actions per automation on Starter; AI automation and campaign builders on every plan; 250+ templates; 950+ automation recipes; standard inline forms on Starter; landing pages, ads (Google, Facebook, LinkedIn) and AI content and images from Plus; revenue attribution and predictive sending from Pro; pipelines and lead scoring in a paid add-on from Plus; 1 user on Starter and Plus, 3 on Pro",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-brevo",
+      "claim": "Free plan with a custom sales pipeline; Starter with drag and drop editor, templates, forms, unlimited segments and MCP for ChatGPT and Claude; Standard with unlimited automation workflows, A/B testing and one landing page; Professional $499 with contact scoring, WhatsApp and push",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/products/sales-platform/ (read December 30, 2026)"
+    },
+    {
+      "id": "hs-mkt-more",
+      "claim": "HubSpot's marketing page lists personalized content on Professional and revenue tracking on Enterprise from $3,600 a month",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/marketing (read December 30, 2026)"
+    },
+    {
+      "id": "sister-products",
+      "claim": "Freshworks also makes Freshmarketer; Zoho has a separate Zoho Campaigns product",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (read December 30, 2026) and docs/blog-claims/zoho-crm-review.json"
+    },
+    {
+      "id": "nutshell-sum",
+      "claim": "Eight Nutshell users and email marketing cost $129 a month",
+      "status": "math",
+      "evidence": "8 x $13 = $104; $104 + $25 = $129"
+    },
+    {
+      "id": "example",
+      "claim": "The school air monitor company, three marketers and five salespeople, 212 sign-ups, the best ten leads, 14 schools, 1950s buildings, nine names and three customers, forty small jobs, nine branches and nine tabs are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Reporting dashboard: one place for your sales, marketing, and support numbers; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Web chat, forms, and landing pages: to catch leads from your website, on every plan; Email marketing: an add-on, at $25 a month for 1,000 contacts; AI chatbot: on every plan; Lead assignment rules: send new leads to the right rep, from Growth; Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Contact scoring: see who to call first, from Pro; Phone, chat, and email: built in, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Kanban view: see your deals on a board, from Growth; Email templates and custom fields: from Growth; Basic workflows: from Growth; Sales sequences: automated follow-ups, from Pro; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Email sequences and mass emails: from Pro; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Web forms: on every plan; Workflow automation: on every plan, including Free; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

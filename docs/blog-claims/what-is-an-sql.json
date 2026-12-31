@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Definitions checked against Cognism's sales qualification and MQL vs SQL guides; tryomniscient.com product pages; the restaurant training company is a worked example",
+  "evidence_scope": "Definitions checked against Cognism's sales qualification and MQL vs SQL guides; tryomniscient.com product pages; the hotel training company is a worked example",
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
@@ -11,9 +11,9 @@
     },
     {
       "id": "example",
-      "claim": "300 leads, 60 MQLs, 24 SQLs, 6 customers; a chain with 90 sites; Tandoor House with 14 restaurants and approval over $15,000",
+      "claim": "300 leads, 60 MQLs, 24 SQLs, 6 customers; a group with 90 hotels; a four-room guesthouse; six hotels by June; a group with 14 hotels and approval over $15,000; calls at 10 AM, 10:04 and 2 PM; a bonus that takes the team to 48 SQLs",
       "status": "example",
-      "evidence": "Sample month and a sample handover note"
+      "evidence": "Sample month and a sample handover note, worded as 'say' and 'let's say'"
     },
     {
       "id": "mqlsql",
@@ -29,15 +29,21 @@
     },
     {
       "id": "omniscient-notes",
-      "claim": "Call notes with action items and the buyer's quotes are saved on the deal",
+      "claim": "On Pro, Omniscient writes call notes with next steps from the transcript, and keeps emails, meetings and notes on one record",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
     },
     {
       "id": "omniscient-ask",
       "claim": "Ask what was said and get the quote and date",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "bonus",
+      "claim": "6 of 48 = 12.5%; 48 is twice 24",
+      "status": "math",
+      "evidence": "6 / 48 = 0.125; 24 x 2 = 48"
     }
   ]
 }

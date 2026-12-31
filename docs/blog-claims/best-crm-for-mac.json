@@ -76,21 +76,21 @@
     },
     {
       "id": "cop-mac",
-      "claim": "iPad app runs on Mac with macOS 13.0 or later and M1; Chrome extension for Gmail",
+      "claim": "Mobile app can be installed on Macs with macOS 13.0 or later and M1, marked Not verified for macOS; the Gmail panel is a Chrome extension",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/copper-crm/id941438829 and https://www.copper.com/"
+      "evidence": "https://apps.apple.com/us/app/copper-crm/id941438829 and https://www.copper.com/ (read December 30, 2026)"
     },
     {
       "id": "str-mac",
-      "claim": "App runs on Mac with macOS 15.6 or later and M1; Chrome extension",
+      "claim": "Mobile app can be installed on Macs with macOS 15.6 or later and M1, marked Not verified for macOS; Chrome extension for Gmail",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/streak-crm-for-gmail/id674067680 and https://www.streak.com/"
+      "evidence": "https://apps.apple.com/us/app/streak-crm-for-gmail/id674067680 and https://www.streak.com/ (read December 30, 2026)"
     },
     {
       "id": "cap-mac",
-      "claim": "Phone app runs on Mac with macOS 12.0 or later and M1",
+      "claim": "iPhone app can be installed on Macs with macOS 12.0 or later and M1, marked Not verified for macOS",
       "status": "supported",
-      "evidence": "https://apps.apple.com/us/app/capsule-crm/id660292932"
+      "evidence": "https://apps.apple.com/us/app/capsule-crm/id660292932 (read December 30, 2026)"
     },
     {
       "id": "two",
@@ -100,7 +100,7 @@
     },
     {
       "id": "example",
-      "claim": "Forty-one tabs, a 14-inch screen",
+      "claim": "A studio of two that photographs furniture, nine apps in the Dock, 30 old clients, first ten clients, four quotes waiting, three or four jobs a month, three hours on a lamp and ten minutes on an email",
       "status": "example",
       "evidence": "a sample studio of two"
     },
@@ -115,6 +115,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "safari-dock",
+      "claim": "From macOS Sonoma 14, File > Add to Dock in Safari saves a page as a web app with its own icon, red badge for notifications, login item, saved in the home Applications folder",
+      "status": "supported",
+      "evidence": "https://support.apple.com/en-us/104996 (read December 30, 2026)"
+    },
+    {
+      "id": "chrome-app",
+      "claim": "Chrome: More > Cast, save, and share > Install page as app",
+      "status": "supported",
+      "evidence": "https://support.google.com/chrome/answer/9658361 (read December 30, 2026)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Reporting dashboard: one place for your sales, marketing, and support numbers; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Snippets: reusable bits of text for emails you write a lot; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -3,12 +3,6 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
-    },
-    {
       "id": "attio-plans",
       "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
       "status": "supported",
@@ -105,22 +99,10 @@
       "evidence": "https://zapier.com/apps/granola/integrations/pipedrive, https://zapier.com/apps/granola/integrations/zoho-crm and https://zapier.com/apps/granola/integrations/folk"
     },
     {
-      "id": "five",
-      "claim": "5 x $69 = $345; $40 + 4 x $35 = $180; 5 x $20 = $100; 5 x $25 = $125; 5 x $2,000 = $10,000 a year, $833 a month; 5 x $48 = $240; 5 x $14 = $70",
-      "status": "math",
-      "evidence": "sums from the pricing pages"
-    },
-    {
       "id": "chart",
       "claim": "$40 + $70 = $110; $100 + $70 = $170; $125 + $70 = $195; $180 + $70 = $250; $240 + $70 = $310",
       "status": "math",
       "evidence": "sums from the prices above"
-    },
-    {
-      "id": "example",
-      "claim": "Jen, mar 14 and the 14th in the sample note, in a week; nine calls; six deals",
-      "status": "example",
-      "evidence": "a sample call"
     },
     {
       "id": "omniscient-new-plans",
@@ -145,6 +127,108 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Email $39 a seat a month billed yearly, Multichannel $79, Pro $139 with 1,500 verified contacts, call notes, briefs, deal updates and Ask Otto; Enterprise custom. 14-day trial of Pro, no card, no Free plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai; Granola isn't on that list. Notes from Google Meet, Zoom and Teams with no bot in the call",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing, docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md (read December 30, 2026)"
+    },
+    {
+      "id": "granola-startups",
+      "claim": "Accepted startups get 12 months of Granola Business free; Business is $14 a user a month, billed monthly; Basic has no CRM integrations, Zapier or API",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "granola-hubspot-limits",
+      "claim": "Needs a Google Workspace or Microsoft 365 account; matches attendees by email; no matching contact or company means nothing is created; Meeting is the default",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/integrations/hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "granola-attio-team",
+      "claim": "The team connects Granola once and it's set up for everyone",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/granola (read December 30, 2026)"
+    },
+    {
+      "id": "granola-affinity-key",
+      "claim": "Each person connects with their own Affinity API key and the same email address in both tools",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/integrations/affinity (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and docs/blog-prices.md"
+    },
+    {
+      "id": "clarify-pause",
+      "claim": "AI features pause when the credits run out; workflow automation starts on Growth, from $1,000 a month",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "five",
+      "claim": "5 x $139 = $695; $40 + 4 x $35 = $180; 5 x $20 = $100; 5 x $25 = $125; 5 x $2,000 = $10,000 a year, $833 a month; 5 x $48 = $240; 5 x $14 = $70 for Granola Business and for Zoho CRM Standard; $70 + $70 = $140",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Theo, Marisol, March 14 and the 14th, 2 groups, six hotel managers, four or twenty calls a week, eighteen months, five years of history",
+      "status": "example",
+      "evidence": "a sample team that sells language classes to hotels"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro; Sequences: automated outreach, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Forms and live chat: leads from your website go straight into the CRM; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Unlimited seats: invite everyone, on every plan; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Enrichment: fills in contact details without using credits; LinkedIn integration: from Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-affinity",
+      "claim": "Feature list: Automatic email and calendar capture: on every plan; Relationship scoring: shows who can make the warmest introduction, on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Forecast view: your expected revenue by stage, from Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; API, Zapier, and Make: from Premium; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "bigin",
-      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI; US prices don't load",
+      "claim": "Free at $0 for one user with 500 records (contacts, companies, pipelines, activities, products and notes all count), one pipeline, 3 automations, booking page, built-in phone, web forms and card scanner; Express $7 a user a month billed yearly with email, 50,000 records, QuickBooks and payment links; Premier $12 billed yearly",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
     },
     {
       "id": "capsule",
@@ -58,13 +58,13 @@
     },
     {
       "id": "math",
-      "claim": "One person, 12 months: Capsule 12 x 18 = $216; HubSpot 12 x 20 = $240; Dex 12 x 12 = $144; LACRM 12 x 15 = $180; folk 12 x 24 = $288; Omniscient 12 x 39 = $468; Streak 12 x 49 = $588",
+      "claim": "One person, 12 months: Bigin Express 12 x 7 = $84; Capsule 12 x 18 = $216; Dex 12 x 12 = $144 and 12 x 20 = $240; LACRM 12 x 15 = $180; folk 12 x 24 = $288 and 12 x 48 = $576; Omniscient 12 x 39 = $468; Streak 12 x 49 = $588",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
     {
       "id": "example",
-      "claim": "The writer with 11 clients and 34 past clients, a $5,000 client, 4,000 words, a company of 50, 12 editors, the 14th to the 25th and 30 people are illustrations",
+      "claim": "34 past clients with nine good ones and six not written to, a $5,000 client, a $1,200 project, 30 people, 40 or 50 clients, furniture brands with 20 to 100 people, March 14 to 25 and six working days are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -85,6 +85,54 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-bigin-free-plan",
+      "claim": "Feature list: One pipeline: with stages you can rename; 500 records: contacts, companies, deals, activities, and notes all count; Built-in phone: make, receive, and record calls; Booking page: let clients pick a time; Web forms: collect leads from your site without code; Business card scanner: turns a card into a contact; Mobile apps: for iPhone, iPad, Android, and Mac; Zapier and MCP: connect other apps and AI tools; On Express: email and WhatsApp, 50,000 records, and QuickBooks",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Accounting: connects to Xero and QuickBooks; Email templates: from Starter; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot-free-plan",
+      "claim": "Feature list: Forms and chatbot builder: collect leads from your website; Contact management: up to 1,000 contacts with their full history; Email tracking: find out when someone opens your email; Deal pipeline: see your sales on a board; Email templates: reuse your best emails; Breeze: an AI assistant that researches companies and sums up records; Mobile app: for iPhone and Android; Over 2,000 app connections: through the HubSpot marketplace",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio-free-plan",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your inbox; Email and calendar sync: your team sees subject lines but not the full emails; Ask Attio: 200 AI credits per user a month; Three seats and 50,000 records: a lot of room for free; Automatic enrichment: company details get filled in for you; Workflows: with 250 workspace credits a month; MCP: connect Claude or ChatGPT to your CRM; On Pro: sequences, call intelligence, and custom objects",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: Keep-in-touch reminders: so you don't lose touch with people; Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Birthday alerts: an easy reason to say hi; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional; Apps everywhere: mobile, web, desktop, and a browser extension",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Pipelines: track each lead from start to close; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Email, calendar, and WhatsApp sync: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Unlimited contacts, pipelines, and records: on every paid plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Automations and integrations: Zapier, Slack, and Calendly, from Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

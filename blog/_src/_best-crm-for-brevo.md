@@ -5,60 +5,94 @@ target_keyword: "crm for brevo"
 meta_description: "Compare 8 CRMs for Brevo users, including Brevo's own. See what syncs, which way it goes, which links need a bigger Brevo plan, and what three people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Which CRM fits next to Brevo? We compare 8 by what syncs, which Brevo plan the link needs, and what three people pay."
+updated: 2026-12-30
+summary: "The 8 best CRMs to use with Brevo, how each one connects, which Brevo plan you need, and what three people would pay."
 ---
 
 # 8 Best CRMs for Brevo Users (2027)
 
-Your newsletter goes out from Brevo on Tuesday morning. By lunch, eleven people have clicked the pricing link. Who calls them?
+Your Brevo newsletter went out this morning, and it's a hit. By lunch, eleven people have clicked on your price list.
 
-If the answer is "whoever remembers to look", you need a CRM next to Brevo. Brevo knows who opened, clicked and signed up. A CRM knows who's been called, what they said and what happens next. The trouble starts when the two don't talk, or when they do, but only if you buy a bigger Brevo plan than the one you have.
+Brilliant! So, who's calling them?
 
-That last part surprised us, so we've put it up front. For each of the 8 CRMs here, we checked what Brevo says will sync and what the link needs. For the cost, picture a training company with three people and 4,000 contacts on its Brevo list. We make Omniscient, which is first below, so read that one with a raised eyebrow.
+You look at your coworker. Your coworker looks at the plant.
 
-## Before you pick: do you even need a second tool?
+This is where a CRM comes in. Brevo can tell you who opened and clicked. A CRM is where you keep track of who's been called, what they said, and what happens next. When the two work together, a click turns into a conversation with somebody's name on it.
 
-Brevo has a CRM of its own. It's called the sales platform, and you can build a pipeline on the free plan. If you have a handful of open deals and one person selling, use that and close this tab.
+Connecting them can get a little tricky, though. Some CRMs link to Brevo in ten minutes. For others, you'll need one of Brevo's bigger plans, and that can cost a lot more than the CRM itself.
 
-You'll want something more when one of these is true:
+I'll go over the 8 best options, including the CRM that's already inside Brevo. You'll see how each one connects, what you can do with it, and what you'd pay.
 
-- **You need to find customers, not just write to the ones you have.** Brevo sends to your list. It doesn't grow it with strangers who fit.
-- **Sales happens in your inbox and on calls.** A newsletter tool sees clicks. It doesn't know a buyer wrote back to you personally and asked for a discount.
-- **More than one person sells.** Then you need owners, stages and a shared history.
+One of them is Omniscient, which we make. It doesn't have a ready-made Brevo connection, and I'll be upfront about when you're better off with something else.
 
-## The 8 best CRMs for Brevo users
+## Do you even need another CRM?
+
+Maybe not! Brevo has a small CRM of its own, and you can start using it for free. If you're the only one selling and you've got a handful of deals, have a look at number 2 on this list first.
+
+I'd get a separate one if any of these sound like you:
+
+- **You need new customers.** Brevo writes to people who are already on your list. It won't go out and find more.
+- **You sell by email and on calls.** You'll want your personal emails and call notes in the same place as the deal.
+- **There are several of you selling.** Then everyone needs to see who's talking to whom.
+
+## What to look for in a CRM for Brevo
+
+- **How it connects:** Some have their own link. Others go through Zapier, a service that passes information from one app to another.
+- **Which Brevo plan you need:** The Zapier link is included in every Brevo plan. The Salesforce one needs Professional or Enterprise.
+- **Which way things move:** Do sign-ups go to your CRM, do deals go to Brevo, or both?
+- **How many contacts fit:** Your newsletter list may be far bigger than your CRM's free plan.
+
+Here's what Brevo and Zapier say on their own pages:
 
 ```graphic
 kind: table
 # How each CRM connects to Brevo
-> From Brevo's and Zapier's own pages, December 2026
 CRM | The link | What to know
-{brevo.com} Brevo Sales | [+ Built in] | Same contacts, nothing to sync
-{hubspot.com} HubSpot | [+ Two-way] | Set up with Brevo's Enterprise team
+{tryomniscient.com} Omniscient | [~ File or API] | No Brevo button today
+{brevo.com} Brevo Sales | [+ Built in] | Same contacts, nothing to connect
+{hubspot.com} HubSpot | [+ Two-way] | Brevo's Enterprise team sets it up
+{pipedrive.com} Pipedrive | [+ Two-way] | Through Zapier, Make, or n8n
 {salesforce.com} Salesforce | [+ Two-way] | Brevo Professional or Enterprise only
-{pipedrive.com} Pipedrive | [+ Direct] | Deals and activities flow into Brevo
 {attio.com} Attio | [~ Zapier] | You choose the steps
 {zoho.com} Zoho CRM | [~ Zapier] | Or through ApiX-Drive
 {salesflare.com} Salesflare | [~ Zapier] | You choose the steps
-{tryomniscient.com} Omniscient | [~ File or API] | No Brevo button today
+```
+
+## 8 best CRMs for Brevo in 2027
+
+For the prices, let's say you run a training company. There are three of you, and you have 4,000 people on your Brevo list:
+
+```tools
+Tool | Domain | Best for | How it links to Brevo | Three people a month
+Omniscient | tryomniscient.com | Finding new customers | File, API or webhooks | [$117](/pricing/)
+Brevo Sales | brevo.com | A short list of deals | Part of Brevo | [$0 to start](https://www.brevo.com/pricing/see-all-features/)
+HubSpot | hubspot.com | Keeping both in sync | Two-way sync | [$60](https://www.hubspot.com/products/sales)
+Pipedrive | pipedrive.com | Emails when a deal moves | Zapier, Make or n8n | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+Salesforce | salesforce.com | Brevo Professional users | Two-way sync | [$75](https://www.salesforce.com/sales/pricing/)
+Attio | attio.com | Three people, no budget | Zapier | [$0](https://attio.com/pricing)
+Zoho CRM | zoho.com | Teams already on Zoho | Zapier or ApiX-Drive | [$0 to start](https://www.zoho.com/crm/zohocrm-pricing.html)
+Salesflare | salesflare.com | People who hate typing | Zapier | [$87](https://salesflare.com/pricing)
 ```
 
 ### 1. Omniscient
 
-**Best for:** finding new companies to sell to while Brevo looks after the list
+- **Best for:** Finding new customers while Brevo looks after your list
+- **Pricing:** From $39 per seat a month, billed yearly
+- **What I like:** You describe who you want to sell to, and you get a list of people
 
-Omniscient is an agentic CRM that covers the part of the job Brevo doesn't: finding people who've never heard of you, writing to them one by one and following up until they answer. You describe the buyer in a sentence, such as "HR managers at manufacturers in Ohio with 200 to 1,000 people", and Otto, the agent inside, comes back with names and work emails.
+This one's ours. Omniscient does the part of the job that a newsletter can't, which is talking to people who've never heard of you.
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Brevo writes to the list you have. This is how you get more people to talk to")
+Say you'd like to sell your training to factories. You'd write "HR managers at manufacturers in Ohio with 200 to 1,000 people", and Otto, our AI agent, finds them. You can then email them one by one from your own address, with follow-ups that stop when someone answers.
 
-Those emails go out from your own mailbox, and they stop when someone replies. That's a different thing from a newsletter. Please keep the newsletter in Brevo. Omniscient isn't made for sending one email to 4,000 people, and Brevo is.
+![A list of people that Otto found from one sentence, with their names, job titles, and companies](/assets/blog/product/otto-find-leads.webp "Say who you're looking for, and get a list of people back")
 
-Now the honest bit. We don't have a Brevo button on our integrations page. You'd bring your contacts over in a CSV file, and use the API or webhooks if you want the two to stay in step. If a live sync of clicks is the thing you're after, HubSpot or Pipedrive will suit you better.
+Please keep your newsletter in Brevo, though. Omniscient isn't made to send one email to 4,000 people, and Brevo is.
 
-If your posts get comments on LinkedIn, the Chrome extension can save those people, up to 10 at a time, and look up their work emails.
+We don't have a Brevo button yet either. You'd bring your contacts over in a file, or use our API and webhooks if someone on your team can set that up. If you want clicks from your newsletter to show up in your CRM automatically, Pipedrive or Attio will be easier.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
+There's also a Chrome extension. If people comment on one of your LinkedIn posts, you can save them right there and have their work emails looked up:
+
+![People who commented on a LinkedIn post, listed in the Omniscient side panel and ready to save](/assets/blog/product/extension-post-comments.webp "Four comments, four people to talk to")
 
 Here are Omniscient's main features:
 
@@ -84,285 +118,332 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brevo&start=crm
 ```
 
-**Pros:**
+Here are some things I like about Omniscient:
 
-- [Finds new buyers from a plain description](/product/find-leads/)
-- [Follows up from your own mailbox](/product/outreach/)
-- Emails and meetings land on the right contact by themselves
+- [You can find new people from a short description](/product/find-leads/)
+- [Your follow-ups go out from your own mailbox](/product/outreach/)
+- Emails and meetings show up on the right contact
 
-**Cons:**
+Here are some cons:
 
-- No ready-made Brevo connection
-- Not a newsletter tool
-- No free plan
+- There's no ready-made Brevo connection
+- It doesn't send newsletters
+- There's no free plan, but you get a 14-day trial
 
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Three people pay:** $117 a month on Email, with 2,250 verified contacts included
+Overall, it goes well with Brevo if your newsletter is fine and your calendar is a bit empty. For the three of you, it's $117 a month with 2,250 verified contacts.
 
 ### 2. Brevo Sales
 
-**Best for:** one or two people with a short list of open deals
+- **Best for:** One or two people with a short list of deals
+- **Pricing:** Free to start, and the bigger sales packages cost extra
+- **What I like:** You already have it
 
-This is the CRM you may already have. Brevo's sales platform gives you a pipeline, tasks, a shared inbox, calls and a meeting page, all on the contacts you send newsletters to. Nothing needs syncing because there's nothing to sync.
+You may have scrolled past this in your Brevo menu. It's a simple CRM that uses the same contacts as your newsletters. So there's nothing to connect, and nothing that can stop syncing on a Friday evening.
 
-The free version is a real one, with two limits worth writing down: 50 open deals and one pipeline. Sales Essentials lifts both. Sales Advanced only comes with Brevo's two biggest plans.
+The free version gives you one pipeline and up to 50 open deals. A pipeline is a board that shows each deal and how far along it is. For a training company with twenty quotes out, that's plenty of room.
 
-So a training company with twenty live quotes could run on this for a good while. One that sells both courses and consulting would want a second pipeline almost at once.
+You'd grow out of it once you want a second pipeline, say one for courses and one for consulting. Then you'd need Sales Essentials.
 
-**Pros:**
+Here are Brevo Sales' main features:
 
-- Same contacts, same login
-- Start for free
-- Calls and booking pages included in the platform
+- **Sales pipeline:** one on the free version, and more from Sales Essentials
+- **Deals:** up to 50 open ones for free
+- **Tasks:** remember who to call and when
+- **Booking pages:** let people pick a time to meet, on every sales package
+- **Live chat:** talk to visitors on your website, on every sales package
+- **Shared inbox:** answer messages from one place
+- **Phone calls:** in Sales Advanced
+- **Reports:** revenue, sales cycle, and a simple forecast
 
-**Cons:**
+Here are some things I like about Brevo Sales:
 
-- 50 open deals on the free version
-- Sales packages are priced apart from your email plan
-- It works with people you already know
+- One login and one list of contacts
+- You can try it today without moving anything
+- Booking pages come with the free version
 
-**Pricing:**
+Here are some cons:
 
-- Sales Free: a pipeline with up to 50 open deals
-- Sales Essentials and Sales Advanced: [See Brevo's pricing](https://www.brevo.com/pricing/see-all-features/)
-- Brevo's email plans: Starter from $9/month, Standard from $18, Professional from $499
+- You'll need to pay after 50 open deals
+- Brevo's free plan is for one user
+- It only works with people you already know
 
-**Three people pay:** nothing, until deal number 51
+Overall, start here if you're not sure. You can always move your deals to a bigger CRM later, and by then you'll know what you're missing.
 
 ### 3. HubSpot
 
-**Best for:** a proper two-way sync, if you don't mind some help setting it up
+- **Best for:** Teams who want both tools to always match
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** Changes go both ways
 
-HubSpot is a CRM for sales and marketing, and Brevo syncs with it in both directions. Change a contact in one and the other follows. Contacts, companies, deals and email preferences can all come across, and campaign results show up in HubSpot where your salespeople look.
+Change a phone number in HubSpot, and it changes in Brevo too. Contacts, companies, deals, and email preferences can all come across. You can see how your campaigns did inside HubSpot as well.
 
-Brevo's page describes the setup as something its Enterprise team does with you. Ask which plan that means before you get excited.
+The catch is the setup. Brevo's page says its Enterprise team does it with you, so ask which plan you'd need before you fall in love with the idea.
 
-And ask yourself a blunt question. HubSpot sends marketing email too. If you're about to pay for both, is there a reason? There can be: Brevo prices by emails, and a big list you write to twice a month is cheap there.
+I'd also ask you something else. HubSpot sends marketing emails too, so do you want to pay for both? You might! Brevo charges by how many emails you send. If you have a big list and only write to it twice a month, that can be a good deal.
 
-**Pros:**
+Here are HubSpot's main features:
 
-- Syncs both ways
-- Brings deals across, so you can email people by stage
-- Free CRM for two people
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Cons:**
+Here are some things I like about HubSpot:
 
-- 1,000 contacts on the free plan, and our training company has 4,000
-- Two marketing tools under one roof
-- Automated sales sequences need Professional
+- You can send Brevo emails based on where a deal is
+- Unsubscribes can come across too
+- Two people can use the CRM for free
 
-**Pricing (per seat):**
+Here are some cons:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- The free plan holds 1,000 contacts, and you have 4,000
+- You'd have two tools that both send newsletters
+- Automated follow-ups are on Professional, from $100 a seat
 
-**Three people pay:** $60 a month on Starter
+Overall, it's the closest link on this list if you're on a big Brevo plan. On a small one, I'd go with Pipedrive and save yourself a sales call.
 
 ### 4. Pipedrive
 
-**Best for:** sending the right email when a deal moves
+- **Best for:** Sending the right email when a deal moves
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** Your deals can decide which email goes out
 
-Pipedrive is a sales CRM built around a board of deals. Brevo can take in its deals, activities and the products on each deal. That means you can do something useful: when a deal moves to "Quote sent", Brevo sends the case study. When someone marks the demo as done, Brevo sends the recap.
+Pipedrive shows your deals on a board, and you drag them along as things happen. It's one of the easiest CRMs to learn.
 
-You connect it with an API key and match the fields yourself. No enterprise team involved. For most small companies on Brevo Standard, this is the most natural fit on the page.
+It gets fun when you connect it to Brevo. You move a deal to "Quote sent", and Brevo sends that person a story about a similar customer. You mark a demo as done, and Brevo sends the recording. You were going to do that by hand, and you were going to forget it by Thursday.
 
-**Pros:**
+You connect them through Zapier, Make, or n8n. These are all tools where you build a little chain: when this happens here, do that over there. You don't need to know how to code. You'll just need your Brevo API key, which is like a password for apps.
 
-- Deal stages can start a Brevo campaign
-- You set it up yourself
-- No limit on contacts
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
 
-- Email sync with your own inbox starts on Growth
-- 2,500 deals a seat on Lite, old ones included
-- AI email writing starts on Premium
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- You can set up the Brevo link by yourself
+- There's no limit on contacts, so all 4,000 fit
+- New coworkers understand the board right away
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Three people pay:** depends on the plan, so look at Growth first
+- Syncing your own email starts on the Growth plan
+- Lite holds 2,500 deals and leads for each person
+- I couldn't read its prices, as the page blocks automated readers
+
+Overall, this would be my first choice for the training company. It's simple, and the deals and emails can work together without a big Brevo plan.
 
 ### 5. Salesforce
 
-**Best for:** companies already on Brevo Professional
+- **Best for:** Companies already on Brevo Professional
+- **Pricing:** From $25 per user a month
+- **What I like:** You choose which fields match up
 
-Salesforce is the CRM larger companies run on. The Brevo connection is a serious one: leads and contacts go both ways, you map your own fields, and reps see campaign results inside Salesforce.
+Salesforce is made for larger teams, and it has a proper Brevo connection. Leads and contacts go both ways, and your salespeople can see campaign results on the Salesforce side.
 
-Here's the catch we mentioned. Brevo says it's only for Professional and Enterprise accounts, and Professional starts at $499 a month. For three people on a Starter Suite that costs $75, the connector plan would cost almost seven times the CRM.
+But you'll need Brevo Professional or Enterprise to use it, and Professional starts at $499 a month. Three people on Salesforce Starter would pay $75. So the connection costs over six times as much as the CRM. That's like buying a $20 fish and a $130 aquarium. Actually, that's how it goes with fish too.
 
-If you're already on Professional, ignore that sentence. You've paid for it, so use it.
+If you're already on Professional, forget all that. You've paid for the aquarium, so go get the fish.
 
-**Pros:**
+Here are Salesforce's main features:
 
-- Two-way sync with your own field mapping
-- Campaign results on the record
-- Starter Suite can be paid monthly
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-**Cons:**
+Here are some things I like about Salesforce:
 
-- Needs Brevo Professional or Enterprise
-- Forecasting waits until Pro Suite at $100
-- More CRM than three people need
+- The sync goes both ways
+- You can match your own custom fields
+- Starter can be paid monthly
 
-**Pricing (per user):**
+Here are some cons:
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+- It needs one of Brevo's two biggest plans
+- Forecasting starts on Pro Suite, at $100 a user
+- It's more than most teams of three need
 
-**Three people pay:** $75 a month, plus the bigger Brevo plan
+Overall, it's a good match for a larger sales team that's on Brevo Professional anyway. Nobody else should upgrade just for this.
 
 ### 6. Attio
 
-**Best for:** three people who'd like a modern CRM for nothing
+- **Best for:** Three people who don't want to pay yet
+- **Pricing:** Free for three users, then $40 a month with one seat
+- **What I like:** It builds your customer list for you
 
-Attio is a flexible CRM that builds itself from your email and calendar. It's free for up to three people, which is exactly our training company.
+Attio connects to your email and calendar and creates your contacts from them. It looks lovely, and you can shape it to fit your business. In your case, that might mean a list of courses next to your list of customers.
 
-There's no direct Brevo link, but both are on Zapier. A simple start would be: when someone joins a list in Brevo, create or update the person in Attio. Keep it to that for a month. Every extra step is one more thing to fix when a field changes.
+It's free for up to three people. There are three of you. I love it when that happens.
 
-**Pros:**
+You connect it to Brevo through Zapier. I'd start with a single step: when someone joins your Brevo list, create them in Attio. Leave it like that for a month before you add anything else, because every extra step is one more thing that can break.
 
-- Free for three
-- Email and calendar sync on every plan
-- You decide what it tracks
+Here are Attio's main features:
 
-**Cons:**
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-- The Brevo link runs through Zapier
-- On the free plan, teammates see that an email was sent, not what it said
-- Sequences start on Pro
+Here are some things I like about Attio:
 
-**Pricing (billed yearly):**
+- It's free for a team your size
+- You can ask questions about your customers in plain words
+- Contacts create themselves from your inbox
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Three people pay:** $0
+- On the free plan, teammates only see the subject lines of your emails
+- Automated follow-ups start on Pro, at $100 a month with one seat
+- You'll have to build the Brevo link yourself
+
+Overall, it's the best free option here if you want something separate from Brevo. Give yourself an afternoon to set it up.
 
 ### 7. Zoho CRM
 
-**Best for:** teams already using Zoho for something else
+- **Best for:** Teams that already use other Zoho apps
+- **Pricing:** Free for three users
+- **What I like:** You get a real forecast on the first paid plan
 
-Zoho CRM is a large CRM with a small price of entry. Brevo's page about it is mostly an invitation to leave Zoho, which tells you how close the two are. They do connect, through ApiX-Drive or Zapier.
+Brevo has a page about connecting to Zoho, and it's mostly about why you should leave Zoho. It's a bit like asking your ex for directions.
 
-Think about size before you start. The free plan covers three people and 5,000 records in total. Load 4,000 newsletter contacts and their companies, and you may hit that in the first hour. Move over the people sales will really speak to, and leave the rest in Brevo.
+They do connect, though. You use Zapier or a similar tool called ApiX-Drive, and Zoho sends its contacts and activity over to Brevo.
 
-**Pros:**
+Watch the size of your list. Zoho's free plan holds 5,000 records, and that includes companies and deals. If you bring in all 4,000 newsletter readers plus the companies they work for, it'll be full before lunch. Just add the people you're really going to call.
 
-- Free for three people
-- Sales forecasting on the first paid plan
-- Sits next to Zoho's other apps
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Built-in calling:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- No direct sync
-- 5,000 records on the free plan
-- Zoho's AI starts on Professional
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- Three people can use it for free
+- Automations are included, even on Free
+- It works with Zoho's other apps
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Three people pay:** $0 if you stay under 5,000 records
+- Brevo describes the link as going one way, from Zoho to Brevo
+- 5,000 records is tight with a newsletter list
+- The AI starts on Professional
+
+Overall, it makes sense if you're already using Zoho for invoices or support. If you aren't, Attio is nicer to start with.
 
 ### 8. Salesflare
 
-**Best for:** people who'd rather not type anything
+- **Best for:** People who'd rather not type anything
+- **Pricing:** From $29 per user a month, billed yearly
+- **What I like:** It reads email signatures so you don't have to
 
-Salesflare is a CRM for small B2B teams that fills itself in from your emails, signatures and calendar. It works beside Gmail and Outlook, so you hardly open it.
+Salesflare is a small CRM that fills itself in. When someone emails you, it picks up their phone number and job title from the signature. You can use it from a panel next to Gmail or Outlook, so you'll hardly ever open the app.
 
-It also shows which pages a contact visits on your site after they click an email. If the reason you want a CRM is "I'd like to know who's warm", that may do the job without connecting Brevo at all. When you do want them connected, Zapier links the two.
+It'll also tell you when a contact visits your website. If you mostly want a CRM to find out who's interested, that might be all you need.
 
-**Pros:**
+And when you do want to connect it to Brevo, you can use Zapier.
 
-- Fills in contact details for you
-- Shows website visits per person
-- Small email campaigns included
+Here are Salesflare's main features:
 
-**Cons:**
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **Custom dashboards and reports:** from Pro
 
-- Brevo goes through Zapier
-- Multi-step email flows start on Pro at $49
-- No free plan after the 30-day trial
+Here are some things I like about Salesflare:
 
-**Pricing (per user, billed yearly):**
+- Contact details are added for you
+- You can see who's been on your website
+- It can send small email campaigns by itself
 
-- Growth: [$29/month](https://salesflare.com/pricing)
-- Pro: $49/month
-- Enterprise: $99/month, from 5 users
+Here are some cons:
 
-**Three people pay:** $87 a month on Growth
+- Follow-ups with several steps are on Pro, at $49
+- There's no free plan, only a 30-day trial
+- Enterprise starts at five users
 
-## The 8 CRMs compared
+Overall, it's great for a small team that sells by email and forgets to update things. So, most small teams.
 
-```tools
-Tool | Domain | How it links to Brevo | Three people a month | Best for
-Omniscient | tryomniscient.com | CSV file, API or webhooks | $117 | Finding new customers
-Brevo Sales | brevo.com | It's part of Brevo | $0 up to 50 open deals | A short list of deals
-HubSpot | hubspot.com | Two-way sync | $60 | A proper two-way sync
-Pipedrive | pipedrive.com | Direct, with an API key | See Pipedrive's site | Emails when a deal moves
-Salesforce | salesforce.com | Two-way, on Brevo's bigger plans | $75 | Brevo Professional users
-Attio | attio.com | Zapier | $0 | Three people, no budget
-Zoho CRM | zoho.com | Zapier or ApiX-Drive | $0 up to 5,000 records | Teams already on Zoho
-Salesflare | salesflare.com | Zapier | $87 | People who hate typing
-```
+## How much would you pay for both?
 
-The CRM price is only half of it, because the link can decide your Brevo plan. This is the CRM plus Brevo Standard at $18, or Brevo Professional where the link needs it:
+The price of the CRM is only half of it, because the link can decide which Brevo plan you're on. Here's what the three of you would pay for the CRM plus Brevo. I've used Standard at $18 a month, and Professional for Salesforce:
 
 ![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $135, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
 
-Using Odoo? Brevo lists a connector for it as well. It's a paid add-on made by another company, TeqStars.
+Brevo's price goes up with the number of emails you send, so check yours. Zapier has its own price too if you use it a lot.
 
-## What to sync, and what to leave alone
+And if you use Odoo, Brevo lists a connection for that as well. It's a paid add-on from a company called TeqStars.
 
-Syncing everything feels safe. It isn't. You end up with 4,000 names in your CRM and no idea which twelve matter.
+## What should you sync?
 
-Start with three small rules:
+You might want to sync everything, just to be safe. But then you'll have 4,000 names in your CRM, and the twelve people you should be calling are hiding somewhere between them.
+
+I'd start with these three:
 
 ```steps
-1. New sign-up who gave a company name: Create the person in your CRM and give them an owner.
-2. Clicked pricing twice: Add a note and a reminder to call. This is the one that pays for the whole project.
-3. Deal lost: Send the person back to a gentle Brevo list, and stop the sales emails.
+1. Someone signs up and gives a company name: Create them in your CRM, and choose who looks after them.
+2. Someone clicks on your prices twice: Add a reminder to call. This one can pay for the whole project.
+3. You lose a deal: Move the person to a calmer Brevo list, and stop your sales emails.
 ```
 
-And sync unsubscribes from the first day. If someone leaves your newsletter and gets a sales email from the same company an hour later, they won't care that it came from a different tool.
+So let's go back to those eleven clicks. Maybe eight of them are just curious. Two are customers who want to check what they're paying. And one is Denise, who runs training at a company with 300 people and has now looked at your prices three times.
 
-## Conclusion
+Call Denise.
 
-If you're one or two people with a few open quotes, stay in Brevo and use its free pipeline. If you want deals and newsletters to work together, connect Pipedrive. If you're on Brevo Professional with a sales team, HubSpot and Salesforce both sync two ways.
+One more thing to set up from day one is unsubscribes. If someone leaves your newsletter and gets a sales email from you an hour later, they won't care that it came from a different tool. They'll just be cross.
 
-And if the newsletter is fine but there aren't enough new people to talk to, a sync won't fix that. Try [Omniscient](/) next to Brevo for two weeks and see who it finds.
+## Which CRM is best for Brevo?
 
-**Read more:** see the [best CRMs for startups](/blog/best-crm-for-startups/), or what an [AI CRM](/blog/what-is-an-ai-crm/) does all day.
+If you've got a few deals and it's mostly you selling, use the CRM inside Brevo. For a small team, connect Pipedrive, or go with Attio if you don't want to spend anything. If you're on Brevo Professional or Enterprise, HubSpot and Salesforce are worth the setup.
+
+And if your real problem is that there aren't enough new people to talk to, no sync will fix that. Try [Omniscient](/) next to Brevo for two weeks and see who it finds for you.
+
+Here are a few more posts you might like:
+
+- [Best CRMs for startups](/blog/best-crm-for-startups/)
+- [What is an AI CRM?](/blog/what-is-an-ai-crm/)
 
 ```faq
 Q: Does Brevo have a CRM?
-A: Yes. Brevo's sales platform has pipelines, tasks, calls and meetings. The free version covers one pipeline and up to 50 open deals.
-
+A: Yes. It has pipelines, tasks, booking pages and live chat, and it uses the same contacts as your newsletters. The free version has one pipeline and up to 50 open deals.
 Q: Which CRM integrates best with Brevo?
-A: HubSpot and Salesforce sync in both directions. The Salesforce connection needs Brevo Professional or Enterprise. Pipedrive is the easiest direct link to set up yourself, with an API key.
-
+A: HubSpot and Salesforce both sync two ways, but they're made for Brevo's bigger plans. Pipedrive is a good choice for small teams, since you can connect it yourself through Zapier, Make or n8n.
 Q: Can I use Brevo and HubSpot together?
-A: Yes. Contacts sync both ways, and Brevo can take in companies, deals and email subscriptions from HubSpot. Decide which of the two sends your marketing email, so nobody gets both.
-
+A: Yes. Contacts sync both ways, and Brevo can use your HubSpot companies, deals and email subscriptions. Decide which of the two sends your newsletter, so nobody gets it twice.
 Q: Does Omniscient replace Brevo?
-A: No. Omniscient finds new buyers and writes to them one at a time from your own mailbox. Keep Brevo for newsletters, SMS and shop emails.
+A: No. Omniscient finds new customers and emails them one at a time from your own mailbox. Keep Brevo for newsletters, texts and shop emails.
 ```
 
 ```cta
-Let Brevo keep the newsletter. Describe your next customer to Otto and start with 300 free contacts.
+Keep your newsletter in Brevo, and find your next customers with Omniscient. It's free for 14 days.
 ```

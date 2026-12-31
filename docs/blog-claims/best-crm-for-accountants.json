@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Six people: monday sells a pack of 10: 10 x 12 = $120, Standard 10 x 17 = $170; Nutshell 6 x 13 = $78, Growth 6 x 25 = $150; LACRM 6 x 15 = $90; Capsule 6 x 18 = $108, Growth 6 x 36 = $216; HubSpot 6 x 20 = $120; Nimble 6 x 29.90 = $179.40, about $179; Omniscient 6 x 39 = $234; Copper Basic 6 x 23 = $138, Professional 6 x 59 = $354",
+      "claim": "Six people: monday sells a pack of 10: 10 x 12 = $120, Standard 10 x 17 = $170; Nutshell 6 x 13 = $78, Growth 6 x 25 = $150; LACRM 6 x 15 = $90; Capsule 6 x 18 = $108, Growth 6 x 36 = $216; HubSpot 6 x 20 = $120; Nimble 6 x 29.90 = $179.40, about $179; Omniscient 6 x 39 = $234; Copper Basic 6 x 23 = $138, Professional 6 x 59 = $354; Omniscient Pro 6 x 139 = $834",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "example",
-      "claim": "The firm of six with 80 clients, 31 missing, 200 emails, December 9 and January 20 are illustrations",
+      "claim": "Let's say the firm has six people and 80 clients; the dentist with two practices, dental practices with 10 to 50 employees, a spreadsheet from 2016, January 20, about 20 employees and the document timeline are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -97,6 +97,108 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "capsule-accounting",
+      "claim": "Capsule shows QuickBooks estimates, invoices and overdue amounts inside Capsule, and Xero invoices and overdue amounts next to customer records",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/quickbooks/ and https://capsulecrm.com/integrations/xero/ (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-quickbooks",
+      "claim": "HubSpot syncs customers, products, invoices and payments with QuickBooks Online on all products and plans; non-U.S. QuickBooks Online accounts aren't supported yet",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-quickbooks-online (read December 30, 2026)"
+    },
+    {
+      "id": "lacrm-quickbooks",
+      "claim": "Less Annoying CRM's integrations page lists QuickBooks Sync, which syncs QuickBooks Online with it",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/integrations (read December 30, 2026)"
+    },
+    {
+      "id": "monday-quickbooks",
+      "claim": "monday.com's integrations page mentions integrating QuickBooks",
+      "status": "supported",
+      "evidence": "https://monday.com/integrations (read December 30, 2026)"
+    },
+    {
+      "id": "copper-quickbooks",
+      "claim": "Copper connects to QuickBooks from Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (docs/blog-features.md)"
+    },
+    {
+      "id": "omniscient-quickbooks",
+      "claim": "QuickBooks is one of the about 100 apps Omniscient connects to, on every plan; emails waiting for an answer rise to the top",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 30, 2026) and https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "zoho-books",
+      "claim": "Zoho makes Zoho Books for accounting, and Zoho CRM works with 55+ other Zoho apps",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/books/ and https://www.zoho.com/crm/integrations.html (read December 30, 2026)"
+    },
+    {
+      "id": "practice-tools",
+      "claim": "Karbon is accounting practice management software; TaxDome and Canopy are named beside it, unranked (their sites refused our reader)",
+      "status": "supported",
+      "evidence": "https://karbonhq.com/ (read December 30, 2026); https://taxdome.com/ and https://www.getcanopy.com/ returned 403"
+    },
+    {
+      "id": "facts-more",
+      "claim": "Zoho Blueprint from Professional; monday Basic has 5 columns a board; Nutshell automation and scheduler from Pro at $42; HubSpot seats can't be cut before renewal; Less Annoying CRM hosts data in the United States",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, with each vendor's page listed there"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Accounting: connects to Xero and QuickBooks; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Project boards: manage the work after you win it, with five on Growth; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Blueprint: guides every deal through the same steps, from Professional; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Stay-in-touch reminders: weekly, monthly, or whatever you choose; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; 25,000 contacts: plus deals, tasks, and pipelines; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; AI Sequences: automated follow-ups that still sound personal; Workflows: run any repeating process as a board or a list; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; Tags and saved segments: group your contacts and find them again fast; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Free help: live support, onboarding, and moving your data over; Unlimited contacts and storage: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

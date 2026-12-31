@@ -2,36 +2,75 @@
 title: "13 Best AI Tools for Sales Reps in 2027"
 slug: best-ai-tools-for-sales
 target_keyword: "ai tools for sales"
-meta_description: "Compare 13 AI tools for sales reps by the hour of the day you'd use them. See what each one does, what it costs and which three to start with this week."
+meta_description: "13 AI tools for sales reps, sorted by when you'd use them: planning the day, finding people, on calls, writing back and the boring bits. With prices for each."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Thirteen AI tools for sales reps, in the order you'd need them on a normal Tuesday. You won't need all of them. Three will do."
+updated: 2026-12-30
+summary: "13 AI tools for sales reps, from the first coffee to the last email, with prices and three sets of three to start with."
 ---
 
 # 13 Best AI Tools for Sales Reps in 2027
 
-Lena sells packaging. She's good at it. She's also got 14 tabs open, three calls today, and a proposal she promised "by end of day", which day she didn't say.
+"How was work?" someone asks you at dinner.
 
-There's an AI tool for each of those tabs. There are, in fact, about nine for each of them, and they've all emailed her this week.
+"Busy!" you say. And it was. You started at 8:30 and didn't stop. But then you try to remember what you did, and it gets a bit blurry. You sold coffee machines to offices for maybe two hours. The rest was looking for phone numbers, typing up notes, moving a meeting three times, and searching for a PDF.
 
-So instead of a ranking, we'll follow Lena through a normal Tuesday and see where a tool really helps. 13 of them turn up. One's ours. Please don't buy 13 tools. At the end we'll pick three.
+Nobody becomes a salesperson because they love searching for a PDF.
 
-## 8:30. Who needs me today?
+That's the part of the day AI is really good at. In this post, I'll go through 13 AI tools for sales reps, in the order you'd need them on a normal day. You'll see what each one does, what it costs, and where it might annoy you.
+
+Please don't get all 13. You'd spend your whole day logging in. At the end, I'll show you how to pick three.
+
+And you should know that we make the first one, Omniscient. It's first because it's about planning your day, and that's how a day starts.
+
+## What to look for in an AI sales tool
+
+You're the one who has to use it between calls, so I'd keep it simple:
+
+- **It fixes something you do every day:** Saving five minutes a day beats saving an hour twice a year.
+- **It works where you already are:** If you live in Gmail, get something that lives there too.
+- **It knows your customers, or it can learn:** An AI that's never seen your emails can only give general advice.
+- **It's free to try:** Most of these are. Use it for a normal week before you ask your boss for money.
+- **Your company allows it:** I'll come back to this one, because it's important.
+
+## 13 best AI tools for sales reps in 2027
+
+These are the best AI tools for sales reps:
+
+```tools
+Tool | Domain | When you'd use it | Starting price | Best for
+Omniscient | tryomniscient.com | Planning your day | [$39/seat/month](/pricing/) | Knowing who needs you
+Claude | claude.ai | All day | [$0](https://claude.com/pricing) | Thinking and writing
+Apollo | apollo.io | Finding people | [$0](https://www.apollo.io/pricing) | Long lists
+Lusha | lusha.com | Finding people | [$0](https://www.lusha.com/pricing/) | One phone number
+Clay | clay.com | Finding people | [$0](https://www.clay.com/pricing) | Deep research
+Granola | granola.ai | On calls | [$0](https://www.granola.ai/pricing) | Notes without a bot
+Fireflies | fireflies.ai | On calls | [$0](https://fireflies.ai/pricing) | Searching old calls
+Gong | gong.io | On calls | [Ask for a quote](https://www.gong.io/pricing) | Coaching a big team
+Mixmax | mixmax.com | Writing back | [$0](https://www.mixmax.com/pricing) | Gmail follow-ups
+lemlist | lemlist.com | Writing to new people | [$55/month](https://www.lemlist.com/pricing) | Cold email
+Calendly | calendly.com | Booking meetings | [$0](https://calendly.com/pricing) | Picking a time
+Notion | notion.com | Finding things | [$0](https://www.notion.com/pricing) | Shared documents
+Zapier | zapier.com | In the background | [$0](https://zapier.com/pricing) | Copying and pasting
+```
 
 ### 1. Omniscient
 
-**Best for:** knowing what to do first
+- **Best for:** Starting the day knowing who needs you
+- **Pricing:** From $39 per seat a month billed yearly, or $139 on Pro with call notes and answers
+- **What I like:** Your CRM fills itself in from your emails and calls
 
-Lena opens her laptop and there's a note waiting. "Atlas Cargo went quiet after the price. Verda asked for samples on Friday, and they haven't gone out. Your 10 o'clock is with someone new, here's who." That's Otto, who's read her emails and calls so she doesn't have to scroll through them.
+Before you open your inbox and lose the morning, it helps to know who's waiting. [Omniscient](/) can send you a note with today's meetings, the emails you haven't answered, and the deals that need attention:
 
-It's also where she finds new people. "Food companies near Lyon with their own packing line", and there they are with checked work emails.
+![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Your day in one email: meetings, replies you owe, and deals to look at")
 
-It's a whole CRM, mind. If your company already has one you love, your boss will have opinions.
+It's a CRM, so it's where your customers and deals live. The difference is that you do a lot less typing, because it reads your synced emails and meeting notes. You can [ask it a question](/product/ask-ai/) too, like "What did the law firm say about the lease?"
 
-When she opens someone's LinkedIn profile, the Chrome extension shows their past emails and meetings beside it.
+It can also find new people. You could type "office managers at companies with 50 to 300 people in Denver" and get names with verified work emails.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The history with one person, in one place")
+And when you're looking at someone on LinkedIn, the Chrome extension shows you the emails and meetings you've had with them:
+
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with someone, right next to their profile")
 
 Here are Omniscient's main features:
 
@@ -53,27 +92,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-**Pros:**
+Here are some things I like about Omniscient:
 
-- Tells you who's waiting
-- [Finds new buyers](/product/find-leads/)
-- Updates the deals for you
+- You don't have to log your own emails
+- It covers leads, outreach, and deals
+- You can ask it about any customer before a call
 
-**Cons:**
+Here are some cons:
 
-- Replaces your CRM
-- No phone dialer
-- Morning notes, call notes and deal updates are on Pro, at $139
+- It replaces your CRM, so it's a team decision
+- There's no phone dialer
+- Call notes, deal updates, and answers are on Pro
 
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Good morning. Three people are waiting for you")
+Overall, it's a good fit if your team is still looking for a CRM, or yours is mostly empty. If your company loves the one it has, the other 12 tools will be easier to sneak in.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-sales&start=crm
@@ -81,335 +112,380 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Claude
 
-**Best for:** thinking out loud with someone clever
+- **Best for:** Thinking something through and writing it down
+- **Pricing:** Free, then $17 a month if you pay for a year, or $20 monthly
+- **What I like:** You can practice a hard conversation on it
 
-"Here's an email from a buyer. What are they *not* saying?" Claude's good at that. It's also good at making your email half as long, and at pretending to be a grumpy purchasing manager so you can practice.
+Paste in a long email from a buyer and ask, "What are they worried about here?" Claude is good at that. It's also good at cutting your reply in half, which your buyer will appreciate.
 
-Connect it to your CRM, and it can answer with facts instead of guesses.
+My favorite use for a salesperson is practice. Tell it, "You're an office manager, and you think our coffee is too expensive." Then try to convince it. It won't laugh at you.
 
-**Pros:**
+Here are Claude's main features:
 
-- Very good with words
-- Great for practice
-- Connects to other tools
+- **Web search:** look up a company before a call
+- **Files:** read a document, or create one
+- **App connections:** connect it to tools you already use
+- **Memory:** it can remember how you like things
+- **Projects:** keep the files and instructions for one topic together, on Pro
 
-**Cons:**
+Here are some things I like about Claude:
 
-- Knows nothing about your deals until you connect it
-- Limits on the free plan
-- You still have to ask
+- It's great at shortening things
+- The free plan includes web search and app connections
 
-**Pricing:**
+Here are some cons:
 
-- Free: [$0](https://claude.com/pricing)
-- Pro: $17/month if you pay for a year, or $20
-- Max: from $100/month
+- It doesn't know your deals until you connect it or tell it
+- The free plan has usage limits
 
-## 9:15. Finding new people
+Overall, if you only try one new thing this week, make it this. You can start with whatever email you're avoiding.
 
 ### 3. Apollo
 
-**Best for:** a long list, quickly
+- **Best for:** Building a long list of people to contact
+- **Pricing:** Free plan, then from $49 per seat a month billed yearly
+- **What I like:** You can find people and email them in one place
 
-Pick a job title, a country and a company size. Apollo gives you names, and can write the first email. Then you delete the first email's opening line, because it says "I hope this finds you well".
+Say you've decided to go after dental clinics. (They have waiting rooms. Waiting rooms need coffee.) In Apollo, you'd choose the industry, the city, and the job title, and get a list from a database of over 240 million contacts.
 
-**Pros:**
+It can write the first emails too. Read them before they go out, and add one thing that only you would know.
 
-- Free plan without an end date
-- Data and sequences together
-- Works in Claude and ChatGPT, too
+Here are Apollo's main features:
 
-**Cons:**
+- **Contact database:** search for people and companies to sell to
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **Shared credits:** use them for emails and phone numbers, on every plan
+- **Call recording:** on every plan, with more minutes from Professional
+- **Outlook and other email providers:** on paid plans
+- **AI notes on your calls:** from Professional
 
-- AI features start on Professional
-- The whole team needs the same plan
-- Check addresses before a big send
+Here are some things I like about Apollo:
 
-**Pricing (per seat, billed yearly):**
+- The free plan doesn't end
+- It works inside Claude and ChatGPT
 
-- Free: [$0](https://www.apollo.io/pricing), sending from Gmail
-- Basic: $49/month
-- Professional: $79/month
+Here are some cons:
+
+- Your whole team has to be on the same plan
+- Credits you don't use expire
+
+Overall, it's the best place to start if nobody hands you leads.
 
 ### 4. Lusha
 
-**Best for:** one phone number, right now
+- **Best for:** Getting one phone number quickly
+- **Pricing:** Free with 40 credits a month, then from $37.45 a month billed yearly
+- **What I like:** You can see how recent a number is
 
-You're on someone's profile. You want to call. Lusha finds the number and says how fresh it is. Four seconds, done.
+You've found the office manager. You'd like to call her. Lusha's browser extension looks for the number while you're on her profile, and tells you when it was last updated.
 
-**Pros:**
+A phone number costs 5 credits and an email costs 1. So 40 free credits will get you up to 8 phone numbers. Save them for people you'd really like to talk to.
 
-- Fast
-- 40 free credits a month
-- Shows when it last checked
+Here are Lusha's main features:
 
-**Cons:**
+- **Browser extension:** contact details while you browse
+- **Confidence scores:** see how sure it is about an email
+- **Signals:** job changes and company news
+- **AI Assistant and email sequences:** on every plan
+- **CRM export:** on every plan, and automatic from Premium
 
-- One job only
-- Credits run out near the end of the month
-- Big jump after Pro
+Here are some things I like about Lusha:
 
-**Pricing (billed yearly):**
+- It takes no time to learn
+- It's free for a few numbers a month
 
-- Free: [$0](https://www.lusha.com/pricing/) with 40 credits a month
-- Starter: $37.45/month with 400 credits
-- Pro: $52.45/month with 600 credits
-- Premium: $299.95/month with 3,400 credits
+Here are some cons:
+
+- Phone numbers eat your credits
+- Going from Pro to Premium takes you from $52.45 to $299.95
+
+Overall, it's a handy little tool to keep in your browser.
 
 ### 5. Clay
 
-**Best for:** the rep who secretly likes spreadsheets
+- **Best for:** The person on your team who loves spreadsheets
+- **Pricing:** Free plan, then $50 a month on Flex or from $185 on Launch
+- **What I like:** It can read hundreds of websites for you
 
-Clay's agent visits 200 company websites and tells you which ones sell to supermarkets. Lena doesn't use this herself. Her colleague Bram does, and everybody's very nice to Bram.
+Let's say you want to know which of 200 companies let people bring dogs to work, because those are always nice offices to visit. Clay's agent can check each website and fill in the answer next to the name.
 
-**Pros:**
+You probably won't use this between calls. But a coworker might, and then you should be very kind to that coworker.
 
-- Finds facts nobody else sells
-- Free to try
-- As many teammates as you like
+Here are Clay's main features:
 
-**Cons:**
+- **Claygent:** an AI agent that researches companies on the web
+- **150+ data providers:** for emails and company details
+- **Reasoning trace:** see how it found an answer
+- **Unlimited seats:** on every plan
+- **CRM sync:** from Growth, at $495 a month
 
-- Takes a few evenings to learn
-- Paid plans start at $185 a month
-- Not something you'd open between calls
+Here are some things I like about Clay:
 
-**Pricing:**
+- It answers questions you can't filter for
+- You can try it for free
 
-- Free: [$0](https://www.clay.com/pricing), up to 200 rows a table
-- Launch: from $185/month
-- Growth: from $495/month
-- Enterprise: ask
+Here are some cons:
 
-## 10:00. The call
+- It takes a while to learn
+- Big tables use a lot of credits
+
+Overall, it's great for a team with a researcher in it. If you just need names, use Apollo.
 
 ### 6. Granola
 
-**Best for:** notes, without a robot in the room
+- **Best for:** Meeting notes without a bot in the call
+- **Pricing:** Free with 30 days of history, then $14 per user a month
+- **What I like:** It builds on the notes you type
 
-Granola listens through your computer. You type three words, it writes the rest around them. No bot joins the call, so nobody asks "who's *that*?" You should still tell people you're taking notes this way.
+Granola listens through your computer, so nothing joins your meeting. You type a few words like "budget, March, hates capsules", and it turns them into proper notes.
 
-**Pros:**
+Since your customer won't see a bot, tell them you're taking notes this way. It takes five seconds, and it's the polite thing to do.
 
-- No bot
-- Mixes your notes with its own
-- Works with any meeting app
+Here are Granola's main features:
 
-**Cons:**
+- **AI notes:** your own words, filled in with what was said
+- **Any meeting app:** it uses your device's audio
+- **Pre-meeting briefs:** remind you who you're meeting
+- **Chat:** ask questions about your meetings
+- **HubSpot, Attio, Notion, and Zapier:** connections on Business
 
-- Free plan keeps a limited history
-- Doesn't fix your CRM by itself
-- You have to remember to start it
+Here are some things I like about Granola:
 
-**Pricing (per user):**
+- There's no extra guest in the meeting
+- It has apps for Mac, Windows, iPhone, and Android
 
-- Basic: [$0](https://www.granola.ai/pricing), with a limited history
-- Business: $14/month
-- Enterprise: from $35/month
+Here are some cons:
+
+- The free plan only keeps 30 days
+- Sending notes to your CRM needs Business
+
+Overall, choose this one if you like taking notes and just want better ones.
 
 ### 7. Fireflies
 
-**Best for:** never writing a call down again
+- **Best for:** Searching everything your team has talked about
+- **Pricing:** Free plan, then from $10 per seat a month billed yearly
+- **What I like:** You can ask it what was said months ago
 
-This one does join the call. It writes down everything, and you can search it later for "budget". Good for teams, because everyone can find everyone's calls.
+Fireflies joins your call and writes it all down. In March, when a customer asks, "Didn't you say delivery was free?", you can search for "delivery" and find out. (Did you? Oh no.)
 
-**Pros:**
+If you'd like it without the bot, there's an option for Google Meet that uses its Chrome extension.
 
-- Cheap
-- Search every call
-- Unlimited transcripts on Pro
+Here are Fireflies' main features:
 
-**Cons:**
+- **Transcripts:** in over 100 languages
+- **AI summaries:** limited on Free, and unlimited from Pro
+- **AskFred:** an assistant that answers questions about your meetings
+- **Meeting search:** find a word in any call
+- **Conversation intelligence:** see how your calls go, from Business
 
-- A bot in the meeting
-- Video from Business
-- Long summaries, sometimes
+Here are some things I like about Fireflies:
 
-**Pricing (per seat, billed yearly):**
+- Your whole team can search the same calls
+- $10 is a good price for unlimited summaries
 
-- Free: [$0](https://fireflies.ai/pricing)
-- Pro: $10/month
-- Business: $19/month
-- Enterprise: $39/month
+Here are some cons:
+
+- Most of the time there's a bot in the call
+- The free plan's 400 minutes of storage are shared by the team
+
+Overall, it's great value for a team that talks to customers all day.
 
 ### 8. Gong
 
-**Best for:** when your manager wants to coach 30 people
+- **Best for:** Big teams with a manager who coaches
+- **Pricing:** Ask for a quote. It's per user, plus a platform fee
+- **What I like:** You get feedback on calls you really had
 
-Gong listens to everybody's calls and helps your manager coach from what was really said. You'll hear yourself talk over a buyer. It's horrible. You'll never do it again. Your company buys this one, you don't.
+Gong listens to your team's calls and helps your manager coach you. You'll probably hear yourself interrupt a customer. Everyone does, and it's a bit painful, but you'll stop.
 
-**Pros:**
+You won't buy this one yourself. It's for the company, and it can also show your manager which deals look risky.
 
-- Honest feedback
-- Learns from the whole team's calls
-- Shows deals in danger
+Here are Gong's main features:
 
-**Cons:**
+- **Call and email analysis:** learns from your conversations
+- **Coaching:** feedback based on real calls
+- **Deal risk:** see which deals need help
+- **Forecasting:** what's likely to close
+- **300+ integrations:** including your CRM
 
-- Price on request, plus a platform fee
-- Too big for small teams
-- Your manager can hear everything
+Here are some things I like about Gong:
 
-**Pricing:**
+- The feedback is specific
+- You can learn from your team's best calls
 
-- [You ask for a quote](https://www.gong.io/pricing)
-- A price per person, plus a platform fee
+Here are some cons:
 
-## 11:30. Writing back
+- No prices on the website
+- It's too much for a small team
+
+Overall, if your company offers it, say yes and listen to your own calls once a week.
 
 ### 9. Mixmax
 
-**Best for:** people who live in Gmail
+- **Best for:** People who do everything in Gmail
+- **Pricing:** Free for 50 recipients a month, then from $29 per user a month billed yearly
+- **What I like:** Every paid plan has all the features
 
-Mixmax sits inside Gmail. It can put your free times right in the email, follow up if nobody answers, and tell you when it was opened. Lena uses it for the "just checking in" emails she hates writing.
+Mixmax sits inside Gmail. You can put your free times right in an email, and the office manager clicks the one she wants. If she doesn't reply, a follow-up goes out without you having to think of a new way to say "just checking in".
 
-**Pros:**
+The price depends on how many people you write to. It's $29 for 100 a month and $89 for 1,500.
 
-- You never leave Gmail
-- Follow-ups send themselves
-- Everything's in every paid plan
+Here are Mixmax's main features:
 
-**Cons:**
+- **Sequences:** follow-ups that send themselves
+- **One-click meetings:** put your free times in an email
+- **Email tracking:** see what happens after you hit send
+- **Templates:** save the emails that work
+- **AI meeting notes:** for your calls
+- **Salesforce and HubSpot sync:** keep your CRM up to date
 
-- Gmail only
-- Price goes up with the people you write to
-- Doesn't find anybody new
+Here are some things I like about Mixmax:
 
-**Pricing (per user, billed yearly):**
+- You don't have to leave Gmail
+- There's a 14-day trial, with no card needed
 
-- Free: [$0](https://www.mixmax.com/pricing) for 50 people a month
-- $29/month for 100 people
-- $89/month for 1,500 people
-- 14-day trial
+Here are some cons:
+
+- It gets expensive if you write to a lot of people
+- The phone dialer costs extra
+
+Overall, if your inbox is your office, this is probably your favorite on the list.
 
 ### 10. lemlist
 
-**Best for:** writing to 300 strangers without sounding like it
+- **Best for:** Writing to a lot of new people
+- **Pricing:** $55 a month billed yearly for the email plan
+- **What I like:** The email plan covers your whole team
 
-lemlist writes a first line for each person, sends the emails slowly from several addresses, and mixes in a call or a message. For real outbound work, not for customers you know.
+Let's say you want to write to 300 clinics. lemlist helps you make each email a bit different, sends them from your own addresses, and warms up new addresses first. (That means sending slowly at the start, so you don't look like a spammer.)
 
-**Pros:**
+The bigger plan adds LinkedIn, texts, and calls. LinkedIn has [rules about automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so read those before you switch that part on.
 
-- Good at first lines
-- Email, calls and texts in one plan
-- Email plan covers the whole team
+Here are lemlist's main features:
 
-**Cons:**
+- **Email campaigns:** up to 50,000 emails a month on the Email plan
+- **650M+ contacts:** a database to find people in
+- **Warm-up:** gets new email addresses ready
+- **Unified inbox:** all your replies in one place
+- **LinkedIn and texts:** on Multichannel
+- **CRM connections:** including HubSpot, Pipedrive, and Salesforce
 
-- Calls and other channels cost $87 a person
-- Takes a few weeks to warm up new addresses
-- Check what's allowed before you automate anything on LinkedIn
+Here are some things I like about lemlist:
 
-**Pricing (billed yearly):**
+- One price for the email plan, with unlimited users
+- Credits you don't use roll over
 
-- Email: [$55/month](https://www.lemlist.com/pricing) for the whole team
-- Multichannel: $87/user/month
-- Enterprise: ask
+Here are some cons:
+
+- The Multichannel plan is $87 per person
+- There's no free plan, just a 14-day trial
+
+Overall, use it for people you've never met. For customers you know, a normal email is much nicer.
 
 ### 11. Calendly
 
-**Best for:** ending the "does Thursday work?" emails
+- **Best for:** Getting a meeting in the calendar
+- **Pricing:** Free, then from $10 per seat a month billed yearly
+- **What I like:** You can set it up in the time it takes to drink a coffee
 
-Send a link, they pick a time, both of you get a reminder. It's the oldest trick here and it may still save the most time. It takes notes in meetings these days too, for extra.
+You know the emails. "Does Tuesday work?" "Tuesday's bad, Wednesday?" "I'm out Wednesday!" With Calendly, you send a link, they pick a time, and you both get an invite.
 
-**Pros:**
+Some people find a link a little cold. I'd add a line like "or just send me a time that suits you".
 
-- Works in five minutes
-- Reminders mean fewer no-shows
-- Free for one kind of meeting
+Here are Calendly's main features:
 
-**Cons:**
+- **Booking page:** one type of meeting on Free, and as many as you like from Standard
+- **Reminders:** fewer people forget, from Standard
+- **HubSpot connection:** from Standard
+- **Round-robin:** share meetings across the team, from Teams
+- **Notetaker:** AI meeting notes, as an add-on
 
-- Some buyers find a link a bit cold
-- Team pages from $16
-- Notes cost extra
+Here are some things I like about Calendly:
 
-**Pricing (per seat, billed yearly):**
+- The free plan is enough for a lot of reps
+- Everybody already knows how it works
 
-- Free: [$0](https://calendly.com/pricing)
-- Standard: $10/month
-- Teams: $16/month
+Here are some cons:
 
-## 4:00. Everything else
+- Free is limited to one meeting type and one calendar
+- Salesforce needs the Teams plan, at $16
+
+Overall, it's a small thing that you'll be thankful for every day.
 
 ### 12. Notion
 
-**Best for:** finding that one case study
+- **Best for:** Finding that document you know exists
+- **Pricing:** Free, but the AI is on Business at $20 per seat a month
+- **What I like:** It answers from your team's own pages
 
-"Do we have anything about frozen food?" Ask Notion's agent, and it looks through your pages and connected apps. It's as good as what's in there. If nobody's written the case study, it can't help. Nobody can.
+Remember that PDF? If your team keeps its price lists, case studies, and answers in Notion, you can ask, "Do we have anything about dental clinics?" It'll look through your pages and other apps you've connected.
 
-**Pros:**
+It can only find what somebody wrote down, though. If the case study is in Marta's head, you'll have to ask Marta.
 
-- Answers from your own pages
-- Writes first drafts
-- Notes, docs and lists together
+Here are Notion's main features:
 
-**Cons:**
+- **Docs and databases:** a shared place for your team's knowledge
+- **Notion Agent:** answers questions and writes drafts, on Business
+- **Enterprise Search:** looks in your connected apps, on Business
+- **Notetaker:** meeting notes without a bot, on Business
+- **Calendar and forms:** included on Free
 
-- AI is on Business
-- Gets messy without a tidy person
-- Not a CRM, whatever your colleague says
+Here are some things I like about Notion:
 
-**Pricing (per seat):**
+- Everything's in one place
+- It's good for first drafts of case studies
 
-- Free: [$0](https://www.notion.com/pricing)
-- Plus: $10/month
-- Business: $20/month, with the AI in it
+Here are some cons:
+
+- You only get a trial of the AI below Business
+- It gets messy if nobody looks after it
+
+Overall, it's great if your team already writes things down. If not, start there.
 
 ### 13. Zapier
 
-**Best for:** the thing you do by hand every day
+- **Best for:** Anything you copy from one app to another
+- **Pricing:** Free with 100 tasks a month, then from $19.99 a month billed yearly
+- **What I like:** It connects over 10,000 apps
 
-Someone fills in the form, and you copy it into a sheet, then message the team. Zapier does that. Set it up once on a slow Friday.
+Somebody fills in your form. You copy them into a sheet, then tell your team about it. Zapier does that for you, and it doesn't get bored.
 
-**Pros:**
+You set it up once: when this happens, do that. The free plan can handle two steps, and you'll need Professional for longer ones.
 
-- Connects more than 10,000 apps
-- Free for small jobs
-- No code
+Here are Zapier's main features:
 
-**Cons:**
+- **Zaps:** automations between your apps
+- **10,000+ apps:** including most of this list
+- **Multi-step Zaps:** from Professional
+- **750 tasks a month:** on Professional
+- **MCP:** let your AI assistant use your apps
 
-- Gets pricey with lots of tasks
-- Breaks quietly if someone renames a column
-- Do check it now and then
+Here are some things I like about Zapier:
 
-**Pricing (billed yearly):**
+- You don't need to write code
+- Small jobs can be free
 
-- Free: [$0](https://zapier.com/pricing) with 100 tasks a month
-- Professional: from $19.99/month with 750 tasks
-- Team: from $69/month with 2,000 tasks
+Here are some cons:
 
-## All 13
+- Busy automations use up tasks fast
+- Something can stop working when you change an app, so check on it
 
-```tools
-Tool | Domain | When you'd use it | Starts at | Best for
-Omniscient | tryomniscient.com | All day | $139 on Pro | Knowing who's next
-Claude | claude.ai | All day | $0 | Thinking and writing
-Apollo | apollo.io | Finding people | $0 | Long lists
-Lusha | lusha.com | Finding people | $0 | One number
-Clay | clay.com | Finding people | $0 | Research
-Granola | granola.ai | On calls | $0 | Notes without a bot
-Fireflies | fireflies.ai | On calls | $0 | Searchable calls
-Gong | gong.io | On calls | Ask | Coaching
-Mixmax | mixmax.com | Writing | $0 | Gmail follow-ups
-lemlist | lemlist.com | Writing | $55 | Cold email
-Calendly | calendly.com | Writing | $0 | Booking times
-Notion | notion.com | Afterwards | $0 | Finding documents
-Zapier | zapier.com | Afterwards | $0 | Boring copying
-```
+Overall, make a list of what you copied this week. The thing at the top is your first Zap.
 
-## So which three?
+## Which three should you pick?
+
+Three is a good number. One for people, one for calls, and one for writing. Here's how I'd choose, depending on your job:
 
 ```graphic
 kind: cols
-# Pick your team
-> One for each part of the day
+# Three tools to start with
+> Pick the column that sounds like your week
 col: You find your own leads | [= Hunter]
-+ Omniscient or Apollo
++ Apollo or Omniscient
 + Lusha
 + Claude
-col: You run long deals | [= Closer]
+col: You work on long deals | [= Closer]
 + Omniscient
 + Granola
 + Claude
@@ -419,49 +495,66 @@ col: You live in your inbox | [= Gmail]
 + Fireflies
 ```
 
-And before you add the fourth, take one away.
+Use those three for a month. If you find a fourth one you love, check if you can drop one of the others.
 
-## Ask your AI better questions
+## How to get better answers from AI
 
-The difference between a useless answer and a good one is mostly in the question. Steal these.
+If an AI gives you a boring answer, it's often because it got a boring question. It doesn't know about your customer, so tell it a little:
 
 ```graphic
 kind: rows
-# Instead of this, try this
-"Write a follow-up email" | [+ Better] | "Write three sentences to Ana. She liked the price, worried about delivery. Ask one question"
-"Research this company" | [+ Better] | "What changed there in the last six months that would make them buy packaging?"
-"Improve this" | [+ Better] | "Cut this by half. Keep the bit about samples"
-"Any tips for my call?" | [+ Better] | "You're the buyer, you're in a hurry, and you've got a cheaper offer. Go"
+# Say a bit more
+> The same request, with some details
+"Write a follow-up email" | [+ Better] | "Write three sentences to Ana. She liked the machine and worried about the noise. Ask one question"
+"Research this company" | [+ Better] | "Has this company moved or grown in the last six months? Show me where you found it"
+"Improve this" | [+ Better] | "Cut this in half and keep the part about the free samples"
+"Any tips for my call?" | [+ Better] | "Pretend you're the buyer. You're in a hurry, and you have a cheaper offer"
 ```
 
-One rule for all of them: if it states a fact about your customer, check where it came from. A confident wrong number in an email is worse than no number.
+And if it tells you a fact about a customer, check it before you use it. AI can be wrong with a lot of confidence. So can people, but people usually blush.
 
-## Is your company fine with it?
+## Is your company okay with it?
 
-Ask before you paste a customer's email into a tool. Really. Most companies have a list of approved apps by now, and IT people are nicer when you ask first. It's also worth checking whether the tool learns from what you give it. It'll say so in the settings or the privacy page.
+Ask before you paste a customer's email into a new tool. Many companies have a list of approved apps, and the IT team is much friendlier when you ask first.
 
-## Conclusion
+I'd also check two things on the tool's website: where it keeps your data, and if it uses that data to train its AI. If you can't find the answer, that's a good question for their support team.
 
-Lena ended up with three. One that tells her who's waiting, one that takes the notes, and one to argue with. She closed eleven tabs. The proposal went out at 5:40, which counts as end of day.
+## Which AI sales tool is best for you?
 
-If you'd like to start with the one that tells you who's waiting, [here's how it works](/product/ask-ai/).
+Think about yesterday and pick the bit you'd happily give away:
 
-**Read more:** [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) and [the best AI CRMs](/blog/best-ai-crm/).
+- **Working out who needs you:** Omniscient
+- **Writing something difficult:** Claude
+- **Looking for people:** Apollo, Lusha, or Clay
+- **Taking notes:** Granola, or Fireflies if you want to search your team's calls
+- **Getting coached:** Gong
+- **Following up from Gmail:** Mixmax
+- **Writing to lots of strangers:** lemlist
+- **Finding a time:** Calendly
+- **Finding a document:** Notion
+- **Copying and pasting:** Zapier
+
+And the next time someone asks how work was, you might even remember.
+
+For more, have a look at [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/), [the best AI CRMs](/blog/best-ai-crm/), and how [asking your CRM a question](/product/ask-ai/) works.
 
 ```faq
 Q: What are the best AI tools for sales reps?
-A: One that knows your deals, one that takes notes on calls, and one that helps you write. Omniscient, Granola and Claude cover those three.
+A: I'd start with one that knows your deals, one that takes notes on calls, and one that helps you write. Omniscient, Granola, and Claude cover those three.
 
 Q: Which AI sales tools are free?
-A: Claude, Apollo, Lusha, Clay, Granola, Fireflies, Mixmax, Calendly, Notion and Zapier all have free plans.
+A: Claude, Apollo, Lusha, Clay, Granola, Fireflies, Mixmax, Calendly, Notion, and Zapier all have a free plan. Each has limits, like 30 days of history on Granola or 100 tasks a month on Zapier.
 
-Q: Can AI do my job?
-A: It can do the parts around the conversation: research, notes, reminders and drafts. The conversation is still yours.
+Q: Can AI do a sales rep's job?
+A: It can do a lot of the work around the conversation, like research, notes, reminders, and drafts. The conversation itself is still yours.
 
-Q: How many AI tools does a salesperson need?
-A: Two or three. If you're copying things from one tool into another, you've got one too many.
+Q: How many AI tools does a sales rep need?
+A: Two or three is usually plenty. Pick the thing that takes the most time each day and start there.
+
+Q: Is it safe to put customer emails into AI tools?
+A: Ask your company first, and check the tool's privacy page. Look for where the data is kept and if it's used to train AI.
 ```
 
 ```cta
-Find out who's waiting for you.
+Start the day knowing who needs you.
 ```

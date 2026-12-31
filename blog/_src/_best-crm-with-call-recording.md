@@ -5,249 +5,365 @@ target_keyword: "crm with call recording"
 meta_description: "Compare 8 CRMs with call recording for phone calls and video meetings. See what's built in, what costs extra, what five people pay and how to ask first."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "The customer says you promised free setup. Did you? We compare 8 CRMs that can play you the tape, for a team of five."
+updated: 2026-12-30
+summary: "The 8 best CRMs with call recording, which ones record phone calls or meetings, and what a team of five pays."
 ---
 
 # 8 Best CRMs With Call Recording in 2027
 
-The customer's upset. They say you promised free setup. Your salesperson says they'd never. It was a phone call in September, and there are two honest people with two different memories.
+In sports, when nobody can agree on what happened, they go and watch the replay. Two minutes later everyone knows if the ball was in or out, and the game goes on.
 
-If the call was recorded, this takes forty seconds. You search "setup", press play, and hear your own colleague say, clear as a bell, "Yeah, we can throw that in."
+Now think about the last time a customer told you, "But your colleague said setup was free." Your colleague is sure they didn't. The customer is sure they did. They're both being honest, it was back in September, and there's no replay.
 
-Oh dear. But now you know.
+With call recording in your CRM, there is one. You open the customer's page, search the call for "setup", and hear your colleague say, "Yeah, we can throw that in." Oh dear. But at least it's settled, and you can get on with it.
 
-A recording in a folder doesn't help much, though. You'd never find it. It needs to sit on the customer's page, with the words written out. So we compared 8 CRMs for a team of five that sells by phone and video. One of them's ours. It doesn't record calls, and we'll be exact about what it does.
+The recording has to be somewhere you'll find it, though, which is why it's so handy to have it in the CRM. So let's go through the 8 best options, what each one records, and what a team of five would pay.
 
-## Phone or video? Start there
+I work on one of them, Omniscient, and it doesn't record anything. It reads the transcripts your other tools make. You'll find it at number 8, along with when it's worth having and when it isn't.
 
-These are two different machines, and people mix them up all the time.
+## Do you need to record phone calls or meetings?
+
+Start with this question, because a lot of tools are made for one or the other. A couple do both.
+
+A phone recorder works when you dial a number. A meeting recorder works on Zoom, Google Meet, or Microsoft Teams. If you buy the wrong one, you'll have a lovely tool that sits there in silence all day.
 
 ```graphic
 kind: cols
 # What do you want to record?
-> Many teams need only one of these
+> You might only need one of these
 col: Phone calls | [= You dial a number]
 + Close, inside the CRM
 + Nutshell with Aircall
 + folk, from its mobile app
++ Clarify, with its built-in dialer
 + Zoho CRM, with your phone provider
-col: Video meetings | [= Zoom, Meet, Teams]
+col: Video meetings | [= You share a link]
 + Clarify, on every plan
 + Attio, on Pro
 + Twenty, on Organization
-+ Omniscient reads what your notetaker made
++ Close has a notetaker for these too
 ```
 
-## The 8 best CRMs with call recording
+## What to look for in a CRM with call recording
+
+Once you know which kind you need, here's what I'd check:
+
+- **It ends up on the right customer:** You shouldn't have to download a file and upload it somewhere else.
+- **You get the words as well:** A transcript is the written version of the call. It lets you search for "setup" and skip the other 38 minutes.
+- **How long recordings are kept:** Some plans delete them after 30 days. That's no help with a call from September.
+- **What it costs all together:** Transcripts are often an extra, and they're usually billed per minute or with credits.
+- **How you tell people:** You need to let the other person know, so it should be easy to do. I'll get to that part below.
+
+For the prices, I've used a team of five who sell by phone and video.
+
+## 8 best CRMs with call recording in 2027
+
+Here are the best CRMs with call recording:
+
+```tools
+Tool | Domain | What it records | Five people a month | Best for
+Close | close.com | Phone calls | $225 plus minutes | Phone teams
+Clarify | clarify.ai | Meetings and phone calls | $0 | Starting for free
+Attio | attio.com | Meetings | $416 | Startups with a sales method
+folk | folk.app | Calls from its mobile app | $120 | Calls on the go
+Nutshell with Aircall | nutshell.com | Phone calls | $215 | An office phone system
+Twenty | twenty.com | Meetings | $95 | Open source fans
+Zoho CRM | zoho.com | Through your phone provider | [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
+Omniscient | tryomniscient.com | Nothing, it reads your transcripts | $695 | Using what was said
+```
+
+Here's what those prices look like side by side:
+
+![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Attio $416, Omniscient $695](/assets/blog/best-crm-with-call-recording/five-people.svg)
 
 ### 1. Close
 
-**Best for:** teams that live on the phone
+- **Best for:** Teams that sell over the phone
+- **Pricing:** Essentials is $35 per user a month, billed yearly, plus $50 a month for call transcripts
+- **What I like:** You can search every call for a word
 
-You dial from Close, and Close records it. The call's on the lead's page when you hang up, with nothing to upload. Add the Call Assistant, and every call over 30 seconds gets written out and summed up, and you can search all of them for a word.
+With Close, the phone is in the CRM. You call someone from their page, and when you hang up, the recording's right there on that page. There's no file to move around.
 
-"Integration", for example.
+If you add the Call Assistant, every recorded call over 30 seconds gets written out and summed up. You can then search all of your calls at once. So if you'd like to know who else was promised free setup, you type "free setup" and find out. Maybe sit down first.
 
-**Pros:**
+For five people, that's $175 for the Essentials seats and $50 for the Call Assistant, so $225 a month. You also pay 2 cents for each recorded minute, and the calls themselves are extra.
 
-- Calling and recording in one place
-- Search every call by word
-- Works on every plan
+Check how long you need to keep things, too. Recordings stay for 30 days on Solo and Essentials and 90 days on Growth. On Scale, at $139 a user, they stay for good.
 
-**Cons:**
+Here are Close's main features:
 
-- Call Assistant is $50 a month, plus 2 cents a minute
-- Keeping recordings forever needs Scale
-- Doesn't replace a meeting recorder
+- **Call recording:** on every plan, kept from 30 days to forever
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **AI Notetaker:** notes, summaries, and next steps from your meetings, on every plan
+- **Built-in calling:** on every plan, with calls billed on top
+- **Live call coaching:** listen in or join a call, on Scale
+- **Power Dialer:** calls through a list for you, from Growth
+- **Texting:** send texts from the CRM, also billed on top
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Close:
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+- Calling and recording work without another tool
+- You can search across all of your transcripts
+- Its notetaker covers your meetings as well
 
-**Five people pay:** $225 a month on Essentials with the Call Assistant, plus minutes
+Here are some cons:
+
+- Recordings only stay for 30 days on the cheaper plans
+- Transcripts are a paid extra on every plan
+- Your bill depends on how much you call
+
+Overall, it's my pick if you spend your day on the phone. Just look at how far back you'll want to go before you choose a plan.
 
 ### 2. Clarify
 
-**Best for:** recording meetings for nothing
+- **Best for:** Recording your calls without paying for it
+- **Pricing:** Free for your whole team, then Starter is $40 a month for the workspace, billed yearly
+- **What I like:** The recorder is on the free plan
 
-Clarify has a recorder and notetaker on every plan, and the free one is free for everybody on the team. Record a meeting, and you get notes, next steps and an updated deal. Recording doesn't use up your credits. The clever bits afterwards do.
+Clarify gives you a meeting recorder and notetaker for $0, with as many teammates as you like. That's really generous.
 
-**Pros:**
+After the meeting, you get a summary, and your deal gets updated with what was said. Recording doesn't use any credits, but each summary uses 30. The Free plan has 1,000 credits a month, which works out to about 33 summaries if you don't spend them on anything else.
 
-- Recorder on the free plan
-- No price per person
-- Updates the deal after the call
+So if your five people have two meetings a week each, you'd run out by the end of the month. Your meetings would still be recorded, and the $40 plan gives you 5,000 credits.
 
-**Cons:**
+It has a phone dialer as well. You can call someone from their page or go through a whole list, and every call gets recorded and written out. Calls from your own number are included, and Clarify's local numbers are paid for with credits.
 
-- Credits run out with heavy use
-- Not a phone system
-- Young product
+Here are Clarify's main features:
 
-**Pricing:**
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Meeting summaries:** 30 credits each
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **Unlimited seats:** invite everyone, on every plan
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **AI sales agent:** on every plan, including Free
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Workflow automation:** from Growth
 
-- Free: [$0](https://www.clarify.ai/pricing) with 1,000 credits a month
-- Starter: $40/month for the whole workspace
-- Growth: from $1,000/month
+Here are some things I like about Clarify:
 
-**Five people pay:** $0, or $40 a month for all five on Starter
+- Free, with everyone on the team included
+- It updates the deal after the meeting
+- Recording never stops, even if you run out of credits
+
+Here are some cons:
+
+- Heavy use eats through the free credits
+- After Starter, the next plan is from $1,000 a month
+- The dialer page doesn't say if every plan has it, so ask before you switch your phones over
+
+Overall, I'd try this one first, especially if your calls are on Google Meet or Zoom. It costs nothing to see if you like having recordings at all.
 
 ### 3. Attio
 
-**Best for:** startups that want insights, not just a tape
+- **Best for:** Startups that follow a sales method
+- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
+- **What I like:** It fills in your template from the call
 
-Attio records the meeting, writes it out in one of more than 100 languages and links it to the company by itself. Then it fills in a template. If you use a sales method such as SPICED, the boxes are full by the time you've made coffee.
+Attio records your meeting, writes it out, and links it to the right company and people. It can write transcripts in more than 100 languages, which is great if your customers are all over the place.
 
-It's on the Pro plan.
+What makes it special is the templates. Say your team uses SPICED, which is a list of things to find out about a buyer, like their situation, their pain, and their deadline. Attio listens for those and fills them in.
 
-**Pros:**
+So when your manager asks, "What's their deadline?", the answer's in the box. You didn't have to write it on the back of an envelope.
 
-- Recordings land on the right page
-- Fills in your own template
-- Lovely to use
+Here are Attio's main features:
 
-**Cons:**
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Custom objects:** from Pro
 
-- Pro only
-- No phone line
-- $416 a month for five
+Here are some things I like about Attio:
 
-**Pricing:**
+- Recordings are linked to the right customer
+- Templates for different kinds of calls
+- You can share a clip with your team
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Five people pay:** $416 a month on Pro
+- Call recording is only on Pro and up
+- Five people pay $416 a month
+- Its call recording page is about meetings, so ask about phone calls if you make a lot of them
+
+Overall, it's a great CRM for a startup that has a sales method and wants everyone to follow it. If you only want the recordings, that's a lot to pay for them.
 
 ### 4. folk
 
-**Best for:** calls you make while walking
+- **Best for:** People who make calls while they're out
+- **Pricing:** Standard is $24 per user a month, billed yearly
+- **What I like:** It records the calls you make from your phone
 
-folk's phone app can call someone, record it, write it out and give you the summary. On every plan. So the quick call from the car park, which is usually the one where the real thing gets said, doesn't disappear.
+You know those quick calls from the parking lot? You've just left a meeting, the customer rings, and in four minutes they tell you what they really think. Then you drive off, and by dinner you've forgotten half of it.
 
-Please check the person knows. More on that below.
+folk is great for those. You call from its mobile app, and you get a recording, a transcript, and a summary on that person's page. It's included on every plan.
 
-**Pros:**
+Here are folk's main features:
 
-- Records calls from your mobile
-- Included in Standard
-- Very little to learn
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Unlimited contacts:** on every plan
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
 
-**Cons:**
+Here are some things I like about folk:
 
-- No dialer for long lists
-- Few tools for managers
-- Deals start on Premium
+- Call recording is included from the first plan
+- You can talk into the app to leave yourself a voice note
+- It's easy to learn
 
-**Pricing (per user, billed yearly):**
+Here are some cons:
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+- Deals and dashboards start on Premium, at $48
+- Standard shows only the last 30 interactions with each person
+- You have to make the call from its app for it to be recorded
 
-**Five people pay:** $120 a month on Standard
+Overall, pick folk if your best calls happen away from your desk. For a team that dials from a list all day, Close is a better match.
 
 ### 5. Nutshell with Aircall
 
-**Best for:** a proper office phone, tied to a simple CRM
+- **Best for:** Offices that want a full phone system and a simple CRM
+- **Pricing:** Nutshell from $13 per user a month, billed yearly, and Aircall from $30 per user a month
+- **What I like:** The call shows up in the CRM within seconds
 
-Aircall is the phone system, with recordings and transcripts. Nutshell is the CRM. When you hang up, the call shows up in Nutshell within seconds with a short summary. Nutshell also sums up calls made with its own click-to-call.
+Here you'd use two tools together. Aircall gives you phone numbers, menus ("press 1 for sales"), recordings, and transcripts. Nutshell is where your customers and leads are.
 
-**Pros:**
+When you hang up, the call appears in Nutshell within seconds, along with a short summary of what you talked about. It can also sum up the calls you make with Nutshell's own click-to-call.
 
-- Real phone numbers and call routing
-- Summaries appear by themselves
-- Either part can be swapped later
+Those summaries come out of a monthly allowance that your team shares. It's 10 on the $13 plan and 40 on Pro. Five busy people will get through 10 by Tuesday lunchtime, so check that before you pick a plan.
 
-**Cons:**
+Here are Nutshell's main features:
 
-- Two bills
-- Aircall wants three users or more
-- Limited number of summaries on low plans
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Free help:** live support, onboarding, and moving your data over
 
-**Pricing (per user, billed yearly):**
+And here's what Aircall adds:
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
-- Aircall: [from $30 a user](https://aircall.io/pricing/) a month on top
+- **Recordings and transcripts:** on every plan
+- **Unlimited calls:** within the US and Canada
+- **Phone menus and routing:** send each caller to the right person
+- **Shared inbox:** the team sees calls and texts together
+- **AI call summaries:** from Professional, at $50
+- **Listening in:** a manager can whisper advice or join a call, from Professional
 
-**Five people pay:** $215 a month for both
+Here are some things I like about this pair:
+
+- You get a full office phone system
+- Calls and summaries go into Nutshell by themselves
+- Nutshell helps you move your data in for free
+
+Here are some cons:
+
+- You'll have two bills, at $215 a month for five people
+- Aircall needs at least three users
+- The number of summaries is small on the lower plans
+
+Overall, this is a solid setup if customers call you as often as you call them. If you only make calls and never need a phone menu, Close is easier.
 
 ### 6. Twenty
 
-**Best for:** people who want to keep recordings on their own terms
+- **Best for:** Teams that like open source software
+- **Pricing:** Organization is $19 per user a month, billed yearly
+- **What I like:** The recording hours are shared by the team
 
-Twenty is open source. The cloud version has a call recorder, and on Organization you get 10 hours per person a month, shared by the team. After that you pay for more. If you'd rather host the whole thing yourself, that's allowed too.
+Twenty is an open source CRM, which means anyone can look at the code and run it on their own server. If you'd rather not deal with servers, there's a cloud version.
 
-**Pros:**
+On the Organization plan, you get 10 free hours of call recording per person each month, and the hours are shared. For five people, that's 50 hours. So if one of you is in meetings all day and another hates them, it evens out.
 
-- 50 free hours for a team of five
-- You can host it yourself
-- $19 a person
+The $9 Pro plan has the recorder too, but without any free hours.
 
-**Cons:**
+Here are Twenty's main features:
 
-- No free hours on Pro
-- Newer than the rest
-- No phone system
+- **Call recording:** 10 free hours per user a month, from Organization
+- **Open source:** host it yourself for free, or use the cloud version
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Workflows:** automate steps without code, on shared credits
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Twenty:
 
-- Self-hosted: [free](https://twenty.com/pricing)
-- Pro cloud: $9/month
-- Organization: $19/month
-- Enterprise: $39/month
+- 50 hours a month for a team of five
+- $95 a month for everyone
+- You can change almost anything about it
 
-**Five people pay:** $95 a month on Organization
+Here are some cons:
+
+- No free recording hours on the $9 plan
+- The pricing page doesn't say what extra hours cost
+- Running it yourself takes someone technical
+
+Overall, it's a lot of recording for the money. I'd go for the cloud version unless you've got a developer who gets excited about servers.
 
 ### 7. Zoho CRM
 
-**Best for:** teams with a phone provider they like
+- **Best for:** Teams that already have a phone provider they like
+- **Pricing:** Free for three users, with transcripts from Professional. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** You don't have to change your phone system
 
-Zoho connects to the phone system you've got and logs the calls. From Professional, its assistant can write out calls, and it can even guess the mood. Take the mood with a pinch of salt. Some people just sound like that.
+Zoho works with many phone providers. You connect the one you have, call with a click, and the call gets logged on the customer's page. The recording itself depends on your provider, so ask them if it's included.
 
-**Pros:**
+From Professional, Zoho's AI assistant can write out your calls. Its feature list also has a call summary and something that detects the emotion in a call.
 
-- Keeps your current phone provider
-- Transcripts from Professional
-- Good value
+I'd take that last one with a pinch of salt. Some people sound furious when they're having a great day.
 
-**Cons:**
+Here are Zoho CRM's main features:
 
-- Recording depends on the provider
-- Takes setting up
-- Busy to look at
+- **AI agents, call transcripts, and writing help:** from Professional
+- **Built-in calling:** from Standard
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
 
-**Pricing:**
+Here are some things I like about Zoho CRM:
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- You keep your phone numbers and your provider
+- Transcripts and summaries are inside the CRM
+- There's a free plan for three people
 
-**Five people pay:** five seats on Professional
+Here are some cons:
+
+- Whether you can record at all is up to your provider
+- Transcripts start on Professional
+- It takes some time to set up
+
+Overall, it makes sense if your phones are already sorted and you'd like the calls to land in a CRM. I couldn't read its US prices because they don't load for our reader, so I've left Zoho out of the price chart.
 
 ### 8. Omniscient
 
-**Best for:** doing something with what was said
+- **Best for:** Teams that already record calls and never listen to them
+- **Pricing:** Pro, which has the call notes, is $139 per seat a month, billed yearly
+- **What I like:** Every fact comes with the sentence it came from
 
-We don't record calls. There's no bot that joins and no phone line. Plenty of tools do that well, and you might already have one.
+Let's be clear about this one. [Omniscient](/) won't record your calls. It doesn't send a bot into your meetings, and it doesn't have a phone line. If you need a recorder, get one of the seven above.
 
-What Omniscient does is read the result. Connect Zoom, Google Meet, or a notetaker such as Fireflies, Fathom, Otter or tl;dv, or upload a file. On Pro, it takes the call apart: who decides, what they're worried about, what you promised and by when. Each fact has the sentence it came from. Then it suggests the next step and writes the follow-up email.
+But if you've had one for a while, you probably have a folder with 200 calls in it that nobody's opened. That's where we come in.
 
-And you can ask questions across all of them. "Who else have we promised free setup?" Oof. Good question.
+On Pro, Omniscient reads the transcripts that Zoom, Google Meet, and Teams already make. It also works with notetakers like Fireflies, Fathom, Otter, and tl;dv, and you can upload a recording yourself. Then it writes down what was decided, who signs, and who promised what:
 
-![Notes from a call with next steps in Omniscient](/assets/blog/product/call-notes.webp "What's left after a call: decisions, promises and next steps")
+![Notes from a call in Omniscient, with what was learned and the next steps](/assets/blog/product/call-notes.webp "What you learned, and what each person said they'd do")
 
-You can look at past calls from LinkedIn, too. The Chrome extension shows your meetings and emails with someone beside their profile.
+After that, it suggests updates to the deal, with the customer's own words next to each one, and drafts your follow-up email.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "What you've talked about so far")
+You can also ask about all of your calls at once. "Who else did we promise free setup?" gets you a list with the quote behind each name. It might be a longer list than you'd like.
+
+And if you're on LinkedIn, the Chrome extension shows your meetings and emails with someone next to their profile:
+
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your last few emails and meetings with them, plus the open deal")
 
 Here are Omniscient's main features:
 
@@ -269,105 +385,88 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- You can check any fact against what was said
+- [Ask one question](/product/ask-ai/) about all of your calls
+- Works with the notetaker you already have
+
+Here are some cons:
+
+- It doesn't record anything itself
+- Call notes need Pro, which is the highest total in the chart above
+- There's no phone line or dialer
+
+Overall, it's for teams that already have the recordings and want something to come out of them. At $695 a month for five people, it should also be your CRM and the way you find new customers. For recordings alone, Clarify costs nothing.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-with-call-recording&start=crm
 ```
 
-**Pros:**
+## Is it legal to record sales calls?
 
-- Every fact with its quote
-- [Ask across all your calls](/product/ask-ai/)
-- Works with the notetaker you have
+It depends on where you are and where the other person is. This isn't legal advice, but here's the general idea.
 
-**Cons:**
+In some places, it's enough if one person on the call agrees to the recording, and that person can be you. In others, everyone has to agree. In the US, federal law asks for one person's consent and some states ask for everyone's, according to the [Reporters Committee's recording guide](https://www.rcfp.org/introduction-to-reporters-recording-guide/). When the people on a call are in different states, the guide suggests assuming that the stricter rule applies.
 
-- Doesn't record anything itself
-- Notetakers and uploads need Pro, the highest total in our price chart
-- No phone line
+Other countries have their own rules, and there may be privacy laws about how you store recordings too. So check the rules for the places you call, or ask a lawyer who knows them.
 
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Five people pay:** $695 a month on Pro
-
-## The 8 compared
-
-```tools
-Tool | Domain | Records | Five people a month | Best for
-Close | close.com | Phone | $225 plus minutes | Phone teams
-Clarify | clarify.ai | Meetings | $0 | A free start
-Attio | attio.com | Meetings | $416 | Startups
-folk | folk.app | Calls from its app | $120 | Calls on the go
-Nutshell with Aircall | nutshell.com | Phone | $215 | An office phone
-Twenty | twenty.com | Meetings | $95 | Hosting it yourself
-Zoho CRM | zoho.com | Through your provider | See Zoho's site | Phones you have
-Omniscient | tryomniscient.com | No, it reads recordings | $695 | Using what was said
-```
-
-![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Attio $416, Omniscient $695](/assets/blog/best-crm-with-call-recording/five-people.svg)
-
-## How to ask without making it weird
-
-In many places everyone on the call has to agree to be recorded. In others, one person is enough. If your customer's somewhere else, their rules may count too. So the easy answer is: ask every time. Look up the rules where you and your customers are, or ask someone who knows.
-
-It takes one sentence, said like it's no big deal.
+The simplest habit is to ask every time. It takes one sentence:
 
 ```graphic
 kind: rows
-# Three ways to ask
-> Say it in the first ten seconds
-On the phone | [+ Short] | "I'm recording this so I don't have to type. Is that okay?"
-In a meeting | [+ Polite] | "I'd like to record so I can listen properly. All right with everyone?"
-They hesitate | [~ Let it go] | "No problem at all, I'll switch it off." And switch it off
+# How to ask
+> Do it in the first ten seconds
+On the phone | [+ Short] | "Is it okay if I record this, so I don't have to type while you talk?"
+In a meeting | [+ Friendly] | "I'd like to record so I can listen properly. Is that all right with everyone?"
+If they hesitate | [~ Let it go] | "No problem at all, I'll turn it off." Then turn it off
 ```
 
-Nearly everybody says yes to the first one. They don't want to hear you type either.
+If you say it like it's normal, it feels normal. And nobody enjoys talking over the sound of someone typing.
 
-## Five calls worth listening to again
+## Which calls should you listen to again?
 
-Nobody has time to listen to everything. Once a month, pick these.
+You're not going to listen to all of them, and you don't have to. Once a month, pick a few of these:
 
 ```graphic
 kind: cards
-# The Friday playlist
-check | The biggest win | What did you do that you could do again?
-phone | The one you lost | Find the minute it turned
-clock | The longest call | Who did the talking? Probably you
-team | A new colleague's best | Play it for them. Watch them grow
-spark | Someone who said "expensive" | And what was said next
+# Five calls worth your time
+check | Your biggest win | What did you do that you could do again?
+phone | One you lost | Find the minute where it changed
+clock | The longest one | Who did most of the talking? It may have been you
+team | A new coworker's best call | Play it for them and watch them smile
+money | One with "that's expensive" | What did you say next, and did it work?
 ```
 
-Listen together, with snacks. Start with your own worst call. After that, everyone's brave.
+Do it together, and start with one of your own bad ones. Once people have heard the boss talk over a customer for six minutes, they'll be a lot more relaxed about sharing theirs.
 
-Decide how long you keep them, too. A year is plenty for most teams. Old recordings are full of people's private bits and pieces, and you don't need them.
+It's also a good idea to decide how long you'll keep recordings. For most teams, a year is plenty. There's a lot of personal stuff in old calls, and you don't need to hold on to it.
 
-## Conclusion
+## Which CRM is best for call recording?
 
-Close for phone teams. Clarify if you'd like meetings recorded for nothing. Attio if you want your sales method filled in for you.
+If you sell by phone, go with Close, and look at how long each plan keeps your recordings. If your calls are video meetings, start with Clarify, since it's free. Attio is the one to get if you want your sales template filled in for you.
 
-If you've already got recordings and nobody ever opens them, [let Otto read them for you](/product/meetings/).
+And if you've already got recordings that nobody opens, [Omniscient can read them](/product/meetings/) and tell you what's in there.
 
-**Read more:** [Our Close CRM review](/blog/close-crm-review/) and [Attio pricing](/blog/attio-pricing/).
+Here are a few more pages you might like:
+
+- [Close CRM review](/blog/close-crm-review/)
+- [Attio pricing](/blog/attio-pricing/)
+- [How Omniscient takes meeting notes](/product/meetings/)
 
 ```faq
 Q: Which CRM has built-in call recording?
-A: Close records phone calls made from the CRM. Clarify, Attio and Twenty record video meetings. folk records calls made from its phone app.
-
+A: Close and Clarify record both phone calls and video meetings. Attio and Twenty record meetings, and folk records calls you make from its mobile app.
 Q: Is there a free CRM with call recording?
-A: Clarify includes a meeting recorder on its free plan, for the whole team.
-
+A: Yes. Clarify has a meeting recorder on its Free plan, and you can invite your whole team. Summaries use credits, and you get 1,000 credits a month.
 Q: Is it legal to record sales calls?
-A: It depends on where you and the other person are. Some places need everyone's permission. Ask at the start of every call, and check the rules for your countries.
-
+A: It depends on where you and the other person are. Some places need one person's consent and others need everyone's. Ask at the start of each call, and check the rules for the places you call.
+Q: How long do CRMs keep call recordings?
+A: It depends on the plan. Close keeps them for 30 days on Solo and Essentials, 90 days on Growth and with no limit on Scale. Check this before you buy, especially if your sales take months.
 Q: Does Omniscient record calls?
-A: No. It reads recordings and notes from Zoom, Google Meet and notetakers such as Fireflies and Fathom, and pulls out decisions, promises and next steps.
+A: No. It reads transcripts from Zoom, Google Meet, Teams and notetakers such as Fireflies and Fathom, then pulls out decisions, promises and next steps.
 ```
 
 ```cta
-You've got the recordings. Find out what's in them.
+Find out what's in all those calls, with the quote behind every answer.
 ```

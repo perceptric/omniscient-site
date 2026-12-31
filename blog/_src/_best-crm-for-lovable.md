@@ -5,86 +5,144 @@ target_keyword: "crm for lovable"
 meta_description: "Compare 6 CRMs for apps built with Lovable. See which ones your app can write to, what each plan charges for API access, and what one founder would pay."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "You built the app in a weekend. Now real people are signing up. We compare 6 CRMs your Lovable app can talk to, for a founder working alone."
+updated: 2026-12-30
+summary: "The 6 best CRMs for Lovable apps, which ones have a ready connector, and what a founder working alone would pay."
 ---
 
 # 6 Best CRMs for Lovable Users in 2027
 
-You described an app on Friday night. By Sunday it existed. It has a login, a dashboard and a little animation when you save something, which you didn't ask for but quite like.
+"Make the button friendlier," you typed. And it did! You still don't know exactly how, but the button is friendlier now.
 
-Then you posted it somewhere, and 60 strangers signed up.
+That's the fun of Lovable. You describe an app in plain words, and a while later there's an app. Then you share it somewhere, go to bed, and wake up to a new problem. People are using it.
 
-Who are they? Your database knows their email addresses. It doesn't know that number 14 runs a 200-person company, or that number 31 wrote to you twice, or that you promised number 40 a dark mode.
+Sixty of them, let's say. They have email addresses, and that's about all you know. You've got no idea that number 14 runs nine locations, or that number 31 has already asked you for the same thing twice.
 
-That's a CRM's job. We compared 6 for a founder on their own with a Lovable app and its first users. One of them, Omniscient, is ours.
+You can keep that in your head for a week or so. After that, you'll want a CRM, which is a list of people with everything you know about them, what they've said, and when to talk to them next.
 
-## Why not just ask Lovable to build one?
+This post goes over the 6 best CRMs for Lovable, how your app can talk to each one, and what you'd pay as a founder on your own. I've also written a prompt that you can paste into Lovable to connect the two.
 
-You could. You'll be tempted. A contacts page and a drag-and-drop board take an evening, and you'll feel like a genius.
+Our example is an app that helps escape rooms plan their staff shifts. It's got 60 signups, one founder, and a dark mode that everyone keeps asking for.
+
+One of these six, Omniscient, comes from us. It's second because it can find you more signups, though it isn't free and the one above it is.
+
+## Should you build your own CRM in Lovable?
+
+You'll think about it. I would too. You've got a tool that makes apps, and a CRM is an app.
+
+And the first evening would go great. You'd have a list of people, a board with four columns, and a notes field. It's what comes afterward that takes the time:
 
 ```graphic
 kind: cols
-# Build it or buy it?
-> The board is the easy part
-col: What you'd build in an evening | [+ Fun]
-+ A list of users
-+ A board with four columns
-+ A notes field
-col: What you'd still be missing | [- Not fun]
-- Every email, both ways, filed by person
-- Reminders that really arrive
-- Who works where, and what they do
-- Two people editing at once
+# Your own CRM, a month later
+> The first evening is the easy one
+col: Done by bedtime | [+ Fun]
++ A list of your users
++ A board you can drag things around on
++ A place for notes
+col: Still on the list | [- Less fun]
+- Emails that land on the right person by themselves
+- Reminders that always arrive
+- Knowing where people work and what they do
+- Fixing it when it breaks, while your users wait
 ```
 
-The last list is where the years go. Spend your evenings on the app people signed up for. Let a CRM be boring for you.
+I'd put those evenings into the app people signed up for. Nobody has ever left an escape room thinking about the owner's CRM.
 
-What you *should* ask Lovable for is the connection between the two. That's one prompt, and it's further down.
+There's one good reason to build something, though, and that's a small tool on top of a CRM. A page where customers can see their own requests, for example. Lovable is great for that, and a few of the CRMs below make it easy.
 
-## The 6 best CRMs for Lovable
+## How a Lovable app connects to a CRM
+
+There are two ways:
+
+- **A connector:** Lovable has ready-made ones for several CRMs. From this list, that's Attio, HubSpot, and Twenty. You connect your account once, and then you can ask for things in the chat, like "save each signup in Attio".
+- **An API:** This is a door that lets one app talk to another. For the other three CRMs, you give Lovable a key to that door, and it writes the code. Lovable stores the key as a secret and uses it on the server, so your visitors can't see it.
+
+Neither one needs you to write code. A connector just has fewer ways to go wrong.
+
+## What to look for in a CRM for Lovable
+
+- **API access on a plan you can afford:** With one of these, it starts at $48 a month. With others it's free.
+- **It handles someone who signs up twice:** You want one page for each person, however many times they forget their password.
+- **It tells you who they are:** A CRM that looks up someone's company saves you an evening on Google.
+- **It's fine for one person:** You don't need approval steps. You'd be approving yourself.
+
+## 6 best CRMs for Lovable in 2027
+
+Here they are:
+
+```tools
+Tool | Domain | How your app connects | One founder a month | Best for
+Attio | attio.com | Lovable connector or API | [$0](https://attio.com/pricing) | Most new apps
+Omniscient | tryomniscient.com | API, on every plan | [$39](/pricing/) | Getting more users
+HubSpot | hubspot.com | Lovable connector or API | [$0](https://www.hubspot.com/products/sales) | Forms and email tools
+Twenty | twenty.com | Lovable connector or API | [$9](https://twenty.com/pricing) | Owning the code
+folk | folk.app | API, on Premium | [$48](https://www.folk.app/pricing) | People you meet online
+Close | close.com | API | [$9](https://www.close.com/pricing) | Calling your users
+```
+
+This is what each one costs on a plan that your app can write to:
+
+![Monthly price for one founder with API access: Attio $0, HubSpot $0, Twenty $9, Close $9, Omniscient $39, folk $48](/assets/blog/best-crm-for-lovable/one-founder.svg)
 
 ### 1. Attio
 
-**Best for:** the only one here with a Lovable app
+- **Best for:** Most people with a new Lovable app
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat, billed yearly
+- **What I like:** The connection works from both sides
 
-Lovable is in Attio's app list: "Build apps and agents on your Attio CRM data." So it works in both directions. Your app can send people to Attio, and you can build new little tools that use what's in there. A page where customers see their own requests, say.
+Attio lists Lovable in its own app directory, and Lovable has a connector for Attio. So both of them want this to work, and that's a good sign.
 
-It's free for up to three people. Alone, that's a long time.
+Your app can create a person when someone signs up, and update them if they're already there. It can add notes and tasks too. You could have your app make a note when an escape room adds its tenth employee, since that's probably a good day to call them.
 
-**Pros:**
+Then Attio looks up the company for you. Number 14 stops being "info@" and turns into a business with nine locations.
 
-- Lovable is in its app list
-- API and MCP for your AI tools
-- Free for three
+It's free, and you've got two empty seats for later. The part you'd have to pay for is automatic follow-ups, called sequences. With 60 users, please write those emails yourself anyway.
 
-**Cons:**
+Here are Attio's main features:
 
-- More database than you need on day one
-- Automatic sequences on Pro
-- Own record types start on Pro
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-**Pricing:**
+Here are some things I like about Attio:
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+- You can connect it from inside Lovable
+- You find out which signups are bigger companies
+- It's $0 for as long as you're alone, or even three of you
 
-**One founder pays:** $0
+Here are some cons:
+
+- You can make it as complicated as you like, and you might
+- Your own record types, such as "escape room", start on Pro at $100 a month with one seat
+- You need to be an admin in Attio to connect it
+
+Overall, this is my first choice. It's free, and you can have your signups in there today.
 
 ### 2. Omniscient
 
-**Best for:** finding out who signed up, and getting 60 more
+- **Best for:** Getting the next 60 users
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** It looks for customers while you're building
 
-Each signup can land in Omniscient through its [API](/developers/), which every plan has. It looks up what the person does and where they work. So you'd know about number 14 on the day, and not in March.
+You got your first 60 because you posted something, and it had a good day. That's great. It's also hard to do again on purpose.
 
-Then it goes looking for people like them. It writes the email, sends it, follows up, and tells you who answered. For a founder who'd rather build than sell (hello), that's the half that never gets done.
+And if you're like most people who build things, you'd rather add dark mode than write to a stranger. I get it.
 
-![A person's company page in Omniscient with facts filled in](/assets/blog/product/company-record.webp "What a signup looks like with a bit of homework done")
+[Omniscient](/) takes a lot of that off you. You describe who the app is for, like "owners and managers of escape rooms with more than one location", and Otto, our AI agent, brings you people with their work emails. It writes to them, follows up, and sorts the replies, so you can start with the ones who are interested.
 
-If you share your build on LinkedIn, the Chrome extension can save the people who comment, and look up their work emails.
+Your app can send its signups here through our [API](/developers/), which is on every plan. Each one gets a page, and missing details about them and their company fill in. This is a company page for a customer who's been talking to the team for a while:
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "From a comment to a new contact")
+![A person's company page in Omniscient with facts filled in](/assets/blog/product/company-record.webp "The company, the open deal, and what they've said, on one page")
+
+Do you share what you're building on LinkedIn? The people who comment are often your best leads. The Chrome extension can save them together and look up their work emails:
+
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Tick the people who commented on a post, and save them in one go")
 
 Here are Omniscient's main features:
 
@@ -106,211 +164,241 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [You decide who your next users are](/product/find-leads/)
+- Someone else writes the follow-ups
+- You can [use it from Claude or ChatGPT](/product/mcp/) while you work
+
+Here are some cons:
+
+- There's no free plan, only a 14-day trial
+- It's for apps you sell to companies, so it won't help with a game or a recipe app
+- It doesn't send app emails, like password resets
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lovable&start=crm
 ```
 
-**Pros:**
-
-- [Finds more people like your users](/product/find-leads/)
-- Writes and follows up for you
-- [Works in Claude and ChatGPT](/product/mcp/)
-
-**Cons:**
-
-- No free plan
-- Made for selling to companies
-- Not for product emails, like "reset your password"
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**One founder pays:** $39 a month on Email
+Overall, get it when the app works and you need people to use it. If you're still changing the basics every day, stay on a free CRM for a while and talk to the 60 you've got.
 
 ### 3. HubSpot
 
-**Best for:** newsletters and forms, for nothing
+- **Best for:** Getting a lot of tools for free
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** Your app can use it on the free plan
 
-Your app can write to HubSpot on the free plan. Private connections get 100 requests every ten seconds, and you have 60 users, so you'll be all right.
+Lovable has a connector for HubSpot too, and it can read and write contacts, companies, and deals. So you can build a signup form in Lovable and have each person show up in HubSpot right away.
 
-You also get a form, a chat box, a booking link and simple newsletters. It's a lot for $0. Try to look only at the parts you need.
+The free plan takes up to 100 requests every ten seconds from your app. You've got 60 users. You'll be fine.
 
-**Pros:**
+What makes HubSpot different from Attio is everything around the contacts. You get forms, live chat, a link for booking calls, and templates for your emails. If you'd like one free place for all of that, this is it.
 
-- API works on the free plan
-- Forms and newsletters
-- Your AI tool can read it
+It'll also try to show you a lot of things you haven't asked for. Pick the three you need and leave the rest alone. They'll still be there when you've got a marketing department.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- Big and busy
-- HubSpot's logo on free stuff
-- Sequences cost $100 a month
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **App marketplace:** connects to over 2,000 apps
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- There's a connector in Lovable, so setup is quick
+- You can put a "book a call with me" link in your app
+- There's plenty of room on the free plan, with 1,000 contacts
 
-**One founder pays:** $0
+Here are some cons:
+
+- It's big, and it feels big
+- Automated sales follow-ups cost $100 a seat a month, plus $1,500 for onboarding
+- The free plan is for two people
+
+Overall, it's the best free option if you want more than a contact list. If you want something calm that shows you who signed up, go with Attio.
 
 ### 4. Twenty
 
-**Best for:** people who want to own the code
+- **Best for:** People who like to own what they use
+- **Pricing:** Free if you host it, or $9 per user a month in the cloud, billed yearly
+- **What I like:** You can invent your own kinds of records for free
 
-Twenty is open source. Add an "App project" record type and it gets its own API at once, just like the built-in ones. If you liked building with Lovable because you could change *anything*, you'll like this.
+Twenty is an open source CRM, so the code is there for anyone to read and change. If you enjoyed building your app because you could change anything, you'll feel right at home.
 
-Run it yourself for free, or pay $9 and let them.
+Say you want a record called "Escape room", with the number of rooms, the number of staff, and how scary it is from 1 to 10. You make it, and it gets its own API right away. On most of the other CRMs here, you'd pay a good bit more for that.
 
-**Pros:**
+Lovable has a connector for Twenty as well, so you can build little tools on top without fighting the setup.
 
-- API on every plan
-- Own record types at no extra cost
-- Free if you host it
+You can run it on your own server for nothing. I'd pay them the $9. You've already got one app to look after.
 
-**Cons:**
+Here are Twenty's main features:
 
-- Hosting it is a job
-- Fewer ready connections
-- API calls per minute are limited
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Open source:** host it yourself for free, or use the cloud version
+- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
+- **Workflows:** automate steps without code, on shared credits
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **Unlimited dashboards:** see your pipeline by stage and owner, from Pro
+- **Call recording:** 10 free hours per user a month, from Organization
+- **LinkedIn messaging:** sync your conversations, from Organization
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Twenty:
 
-- Self-hosted: [free](https://twenty.com/pricing)
-- Pro cloud: $9/month
-- Organization: $19/month
-- Enterprise: $39/month
+- Custom records don't cost extra
+- $9 a month is a friendly price
+- You can take the code and host it yourself if you ever want to
 
-**One founder pays:** $9 a month in the cloud
+Here are some cons:
+
+- Your app can make 100 requests a minute, so add old users in small groups
+- Your workspace shares a small amount of credits for automations and AI on Pro
+- Call recording starts on Organization, at $19
+
+Overall, it's a lovely fit for people who like to build. If you want the CRM to be finished when you open it, choose Attio.
 
 ### 5. folk
 
-**Best for:** founders whose users come from LinkedIn and DMs
+- **Best for:** Founders who find users in DMs and comments
+- **Pricing:** Premium is $48 per user a month, and Standard is $24, both billed yearly
+- **What I like:** Saving someone takes one click
 
-If you got your 60 by talking to people, folk is lovely. Save someone from LinkedIn in one click, put them in a group called "wants dark mode", write to the group when it's done.
+Maybe your 60 users didn't come from one big post. Maybe you wrote to escape room owners one at a time, and they were nice about it.
 
-The API is on Premium, though. On Standard you'd add signups by hand.
+folk is really good at that. You see someone on LinkedIn, click the extension, and they're saved. Then you put them in a group, like "asked for dark mode". When dark mode is ready, you write to the whole group from your own email, and each of them gets it with their name on it.
 
-**Pros:**
+Here's the catch. Your app needs the API to send signups to folk, and that's on Premium. On Standard, you'd add them yourself. With a few signups a week, that's fine. With 60 in one night, you'll want to lie down.
 
-- Quickest way to save a person
-- Groups that make sense
-- MCP on every plan
+Here are folk's main features:
 
-**Cons:**
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **API, Zapier, and Make:** from Premium
+- **Email sequences:** automated follow-ups, from Premium
+- **Unlimited contacts:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Deals and custom objects:** from Premium
 
-- API costs $48 a month
-- Short history on Standard
-- Light on reports
+Here are some things I like about folk:
 
-**Pricing (per user, billed yearly):**
+- It's quick and friendly
+- WhatsApp, email, and calendar are all in there
+- You can update it from Claude or ChatGPT on every plan
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Here are some cons:
 
-**One founder pays:** $48 a month on Premium
+- The API doubles the price, from $24 to $48
+- Standard only shows the last 30 interactions with each person
+- There's no free plan
+
+Overall, it's great for founders who grow by talking to people. For signups that arrive by themselves, Attio does it for free.
 
 ### 6. Close
 
-**Best for:** founders who'd rather ring people
+- **Best for:** Founders who'd pick up the phone
+- **Pricing:** Solo is $9 a month for one user, billed yearly
+- **What I like:** You can call someone minutes after they sign up
 
-Some do! Call a user five minutes after they sign up and they'll tell you things no survey ever will. Close has the phone, texts and email in one place, and an API without a daily limit.
+Most people would do nearly anything to avoid calling a user. If you're one of the brave ones, you've got a big advantage.
 
-Solo is $9 for exactly one person.
+Try it with your next five signups. "Hi, I made the app you just signed up for. What made you try it?" They'll be surprised, and then they'll tell you things you'd never get from a survey.
 
-**Pros:**
+Close has the phone, texts, and email in the same place, and it has an API without a daily limit. Your app can send each signup over, and you'd see a list of people to call. Solo is $9 for exactly one person, and that's you.
 
-- Phone and texts built in
-- Good API
-- Cheap for one
+Calls and texts are billed on top. When a second person joins, you'd both move to Essentials at $35 each.
 
-**Cons:**
+Here are Close's main features:
 
-- Calls cost extra
-- Second person pays $35 each
-- Automation from $99
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Chloe and AI Agents:** on every plan
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Close:
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+- $9 for a CRM with a phone in it is a good deal
+- The API doesn't cost extra
+- There's a 14-day trial, with some calling included
 
-**One founder pays:** $9 a month on Solo
+Here are some cons:
 
-## The 6 compared
+- Your calls and texts go on the bill
+- Automated follow-ups start on Growth, at $99 a user
+- Solo is for one person only
 
-```tools
-Tool | Domain | Your app can write to it | One founder a month | Best for
-Attio | attio.com | Yes, plus a Lovable app | $0 | Building on top
-Omniscient | tryomniscient.com | Yes, every plan | $39 | Finding more users
-HubSpot | hubspot.com | Yes, on Free too | $0 | Forms, newsletters
-Twenty | twenty.com | Yes, every plan | $9 | Owning the code
-folk | folk.app | From Premium | $48 | LinkedIn and DMs
-Close | close.com | Yes | $9 | Calling users
-```
+Overall, choose it if you learn best by talking to people. If the phone ringing makes your stomach drop, any of the others will do.
 
-![Monthly price for one founder with API access: Attio $0, HubSpot $0, Twenty $9, Close $9, Omniscient $39, folk $48](/assets/blog/best-crm-for-lovable/one-founder.svg)
+## The prompt that connects your app to a CRM
 
-## The prompt that connects them
+If your CRM has a connector, set that up first. If it doesn't, get an API key from the CRM's settings. When Lovable asks for the key, put it in the secret form and not in the chat.
 
-Get an API key from your CRM first. Then ask for something small:
+Then paste this, and change the parts you need:
 
 ```callout
-When someone signs up, send their name, email and signup date to my CRM's API from the server. Keep the API key as a secret. Never put it in the browser code. If the CRM doesn't answer, let the person sign up anyway and try again later. If the email is already there, update it.
+When someone signs up, send their name, email, and signup date to my CRM. Do this on the server, and keep the API key as a secret. If that email is already in the CRM, update the person and don't create a second one. If the CRM doesn't answer, let the person finish signing up and try again later.
 ```
 
-Every sentence is there because of something that goes wrong without it. The one about the key matters most. A key that ends up in the page can be read by anyone who right-clicks, and then your customer list belongs to the internet. Keep it on the server, and if you're ever unsure, make a new key and throw the old one away.
+Here's why I'd keep all of it:
 
-Test it with a friend's email. Sign up twice. There should be one of them.
+- **"On the server":** Anyone can read the code that runs in a browser. If your key is in there, a stranger could open your customer list.
+- **"Update the person":** People sign up twice. They forget, or they use the app on a new laptop.
+- **"Let the person finish":** If your CRM has a bad morning, your app shouldn't have one too.
 
-## What to track with 60 users
+Now test it. Sign up with an email of your own, and then do it again with the same one. You should find one of you in the CRM.
 
-Five things. You can add the other forty when you've got a sales team.
+## What to track about your first users
+
+You could track fifty things. I'd start with five:
 
 ```graphic
 kind: cards
-# Five fields, no more
-person | Who they are | Name, company, job
-search | How they found you | Ask them. Links lie
-check | Did they do the thing? | The one action that means they get it
-mail | Last time you talked | And who's waiting for whom
-spark | What they asked for | In their words, not yours
+# Five things to know about each user
+> You can add more when you've hired someone
+person | Who they are | Name, job, and company
+search | How they found you | Ask them, because the stats won't know
+check | Did it click? | The one thing people do when they get it
+mail | When you last talked | And whose turn it is
+spark | What they asked for | In their own words
 ```
 
-The last one is gold. When you finally ship dark mode, you'll have a list of 9 people to tell. They'll remember that you did.
+For our app, "did it click?" might be the first week of shifts they plan. If someone's done that, they'll probably stay. If they signed up and never planned a shift, write and ask what got in the way.
 
-## Conclusion
+And keep that last one up to date. When you do finish dark mode, you can look up the nine people who asked for it and tell them yourself. "You asked for this in March, and it's ready" is about the nicest email a small company can send.
 
-Start with Attio. It's free, and Lovable is already in its app list. If you'd like forms and newsletters too, HubSpot.
+## Which CRM is best for Lovable?
 
-And if the 60 were lucky and you'd like the next 60 on purpose, [ask Otto to find them](/).
+I'd start with Attio. It's free, it's got a Lovable connector, and it tells you who's behind those email addresses.
 
-**Read more:** [The best CRMs for founders](/blog/best-crm-for-founders/) and [Attio pricing](/blog/attio-pricing/).
+Take HubSpot if you want forms and a booking link in the same place, and Twenty if you'd like to change the code. If you'd rather talk to people, choose folk for messages and Close for calls.
+
+And if you're ready for the next 60, [tell Otto who they are](/). You can try it for 14 days without a card.
+
+You might also like these posts:
+
+- [Best CRM for founders](/blog/best-crm-for-founders/)
+- [Attio pricing](/blog/attio-pricing/)
 
 ```faq
 Q: Does Lovable have a CRM?
-A: Lovable builds apps, so you can ask it for a simple one. For email history, reminders and company details, it's quicker to connect a CRM that already has them.
-
-Q: Which CRM connects to Lovable?
-A: Attio lists a Lovable app. Any CRM with an API works too, including HubSpot, Twenty, Close and Omniscient.
-
+A: No, but it can build a simple one for you. If you want email history, reminders, and company details, it's quicker to connect one that already has them.
+Q: Which CRMs connect to Lovable?
+A: Lovable has connectors for Attio, HubSpot, Twenty, Pipedrive, Salesforce, and Zoho CRM. You can also use the API of others, like Close, Omniscient, and folk on its Premium plan.
 Q: Can I connect a free CRM to my Lovable app?
-A: Yes. HubSpot's free plan accepts data from your app, and Attio is free for up to three people.
-
+A: Yes. Attio is free for three people, and HubSpot is free for two. Both have a connector in Lovable.
 Q: Is it safe to connect my app to a CRM?
-A: Yes, if the API key stays on the server and never appears in the page. Give the key as few permissions as possible.
+A: Yes, as long as the API key stays on the server and never shows up in the page. Use a connector or Lovable's secrets for that, and give the key only the permissions your app needs.
 ```
 
 ```cta
-You built it. Now let Otto find who it's for.
+You built the app. Otto can find the people who need it. Try it free for 14 days.
 ```

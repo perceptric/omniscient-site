@@ -376,7 +376,7 @@ Overall, it makes sense if you have funding and no contacts. If you already have
 
 Apollo.io helps at a different point than Lightfield does. Lightfield is best once you're talking to someone. Apollo.io is for before that.
 
-You search its database for the job titles you sell to, save the right people, and start emailing them. After the first meeting, there's less for it to do. Call recording is on Professional, where six seats cost $474 a month.
+You search its database for the job titles you sell to, save the right people, and start emailing them. After the first meeting, there's less for it to do. You can record some calls on every plan, but AI notes on them start on Professional, where six seats cost $474 a month.
 
 Here are Apollo.io's main features:
 
@@ -386,7 +386,8 @@ Here are Apollo.io's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **AI features and call recording:** on Professional
+- **Call recording:** on every plan, with more minutes from Professional
+- **AI notes on your calls:** from Professional
 
 Here are some things I like about Apollo.io:
 

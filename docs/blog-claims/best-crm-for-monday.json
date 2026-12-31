@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No Free plan and no free seats. Workflows, webhooks and API on every plan; call notes and deal suggestions on Pro. No monday.com connection listed",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -82,9 +82,9 @@
     },
     {
       "id": "omni-workflow",
-      "claim": "Workflows and webhooks on Basic; free seats for people who don't sell on Pro",
+      "claim": "Workflows, API and webhooks on every plan, including an event when a deal changes stage",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/workflows/ (read December 30, 2026)"
     },
     {
       "id": "three",
@@ -94,7 +94,7 @@
     },
     {
       "id": "example",
-      "claim": "A company of twelve where three people sell and nine deliver",
+      "claim": "A company of twelve that builds trade show booths, where three people sell and nine deliver; a client board that grew from five people to 140 rows; pretend dates such as March and May",
       "status": "example",
       "evidence": "a sample team"
     },
@@ -115,6 +115,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Deal pipelines: see your whole sales cycle on a board and assign tasks; Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Power Dialer: calls through a list for you, from Growth; Workflows: automated emails, texts, and next steps, from Growth; Zoom recordings: pulls in cloud recordings if you have a paid Zoom plan; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Snippets: reusable bits of text for emails you write a lot; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "attio-free-records",
+      "claim": "The Free plan holds 50,000 records for up to 3 users; Attio's Zapier page has a trigger for updated records",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing, docs/blog-tool-facts.md and https://zapier.com/apps/attio/integrations/monday (read December 30, 2026)"
+    },
+    {
+      "id": "monday-dec30",
+      "claim": "Basic: 5 columns per board, quotes and invoices, no automations listed; Standard: 250 automations, AI meeting notetaker and meeting prep agent; seats in sizes 3, 5, 10 and up; unlimited free viewers",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 30, 2026) and docs/blog-tool-facts.md"
     }
   ]
 }

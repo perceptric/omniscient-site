@@ -5,21 +5,27 @@ target_keyword: "crm for shopify"
 meta_description: "Compare 9 CRMs for Shopify stores. See how orders, customers and abandoned carts reach each one, what three people pay, and which fit retail or wholesale."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Shoppers and wholesale buyers need different tools. We compare 9 CRMs for Shopify by what syncs, what it costs and which kind of selling they suit."
+updated: 2026-12-30
+summary: "The 9 best CRMs for Shopify stores, how your orders get into each one, and which are made for shoppers or for wholesale."
 ---
 
 # 9 Best CRMs for Shopify Users (2027)
 
-A candle shop on Shopify has two kinds of customers. There's Jess, who buys one lavender candle at 11pm. And there's the hotel group that might buy four hundred, if someone calls them back.
+Ka-ching! Your phone makes that lovely little sound, and somebody named Marco has bought one bottle of your hot sauce. It's 11 PM. Go, Marco.
 
-Shopify is brilliant with Jess. It knows her order, her address and that she nearly bought the matching diffuser. With the hotel group it has less to offer, because nothing's in a cart yet. There's an email, a sample in the post and a "we'll look at it in the new year".
+The next morning, there's a different kind of message in your contact form. "Hi! We run 14 delis and we'd love to stock you. Who do I talk to?"
 
-So before you compare CRMs, decide which of the two you're buying for. We've marked each tool on this list as retail, wholesale or both. The prices are for three people: one runs the shop, one does marketing, one looks after trade customers.
+Shopify is brilliant with Marco. It knows his order, his address, and that he almost bought the extra spicy one. But it can't do much with the deli owner, because she hasn't put anything in a cart. She needs a price list, a few samples, and a call next Tuesday.
 
-Omniscient is ours. It's firmly on the wholesale side, and if you only sell to shoppers you can skip it.
+Those are two very different customers, and they need different tools. That's why a lot of "best CRM for Shopify" lists are confusing. They mix both up.
 
-## Retail or wholesale?
+So I've sorted it out here. I'll go over the 9 best CRMs for Shopify, whether they're made for shoppers, wholesale, or both, and how your orders get in there. The prices are for a team of three: one person runs the shop, one does marketing, and one looks after stores that stock you.
+
+Omniscient comes from us, and it's only for the wholesale side. If you just want Marco to come back for a second bottle, you can skip straight to Klaviyo.
+
+## Do you need a CRM for retail or wholesale?
+
+Here's what each tool is made for, and what it gets from your store:
 
 ```graphic
 kind: table
@@ -28,34 +34,65 @@ kind: table
 CRM | Made for | What arrives
 {hubspot.com} HubSpot | [+ Both] | Customers, orders, carts, products
 {klaviyo.com} Klaviyo | [= Retail] | Shoppers and what they buy
-{capsulecrm.com} Capsule | [+ Both] | Contacts with order details
+{capsulecrm.com} Capsule | [+ Both] | Contacts with order details, by Zapier
 {nutshell.com} Nutshell | [~ Wholesale] | Paid orders and abandoned carts
 {pipedrive.com} Pipedrive | [~ Wholesale] | Carts and customers, by Zapier
 {salesforce.com} Salesforce | [+ Both] | Customers, orders, carts, by Zapier
 {close.com} Close | [~ Wholesale] | New orders, by Zapier
 {attio.com} Attio | [~ Wholesale] | New orders, by Zapier
-{tryomniscient.com} Omniscient | [~ Wholesale] | Shops and hotels you haven't met
+{tryomniscient.com} Omniscient | [~ Wholesale] | Stores and restaurants you haven't met
 ```
 
-A quick test. If your question is "how do I get more people to come back and buy?", that's retail. If it's "who haven't we replied to?", that's wholesale.
+You'll see Zapier a lot. It's a separate tool that passes information from one app to another, like "when there's a new order, create a contact".
 
-## The 9 best CRMs for Shopify stores
+If you're not sure which side you're on, think about what's bugging you. "How do I get people to buy again?" is a retail question. "Who did I forget to call back?" is a wholesale one.
+
+## What to look for in a CRM for Shopify
+
+- **How the orders get in:** A direct connection is the easiest. Zapier works too, but it's one more thing to set up and maybe pay for.
+- **What comes across:** Some bring in orders and abandoned carts. Others only bring in new orders.
+- **How you pay:** Some charge per person on your team, and some charge by the size of your list. With 5,000 shoppers and a team of three, that's a big difference.
+- **A way to keep shoppers out:** You don't want every Marco in your wholesale pipeline.
+- **Whether it can find new stores:** Most can't. If that's what you need, it's worth checking.
+
+## 9 best CRMs for Shopify in 2027
+
+These are the best CRMs for Shopify stores:
+
+```tools
+Tool | Domain | Link to Shopify | Three people a month | Best for
+Omniscient | tryomniscient.com | File import or API | [$39 for one seller](/pricing/) | Finding stores to stock you
+HubSpot | hubspot.com | Direct sync, every plan | [$60](https://www.hubspot.com/products/sales) | Retail and wholesale together
+Klaviyo | klaviyo.com | Direct | [From $20](https://www.klaviyo.com/pricing) | Bringing shoppers back
+Capsule | capsulecrm.com | Zapier | [$54](https://capsulecrm.com/pricing/) | Small shops that want it simple
+Nutshell | nutshell.com | Set up for you | [$39](https://www.nutshell.com/pricing) | Saving big carts
+Pipedrive | pipedrive.com | Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | One wholesale seller
+Close | close.com | Zapier | [$105 plus calls](https://www.close.com/pricing) | Calling new stores
+Attio | attio.com | Zapier | [$0](https://attio.com/pricing) | Your own setup
+Salesforce | salesforce.com | Zapier | [$75](https://www.salesforce.com/sales/pricing/) | Bigger brands
+```
 
 ### 1. Omniscient
 
-**Best for:** finding shops, hotels and distributors to stock your products
+- **Best for:** Finding shops, restaurants, and distributors to stock your products
+- **Pricing:** Email is $39 per seat a month billed yearly
+- **What I like:** You don't have to wait for the next deli to find you
 
-Omniscient is an agentic CRM for selling to other businesses. You write something like "boutique hotels in Vermont with 20 to 80 rooms, and the person who buys for them". Otto, the agent, comes back with names and work emails, drafts a first note, sends it from your own mailbox and follows up until they answer.
+I'll start with the bad news. [Omniscient](/) doesn't have a ready-made Shopify connection. You can bring in your wholesale customers from a file, and a developer can send new orders over with our API. That's it.
 
-![A search in Omniscient where Otto returns a list of matching people with titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Ask for the buyers you want, get a list you can write to")
+So why is it here? Because it does the part that Shopify and most CRMs don't, which is finding new places to sell.
 
-When a buyer says yes to a call, the notes and the next step land on the deal, if you're on Pro. That's the half of the business Shopify was never meant to track.
+You type something like "independent delis and food shops in Vermont, and the person who does the buying". Otto, our AI agent, gives you a list of people with their work emails:
 
-It has no Shopify connection. Past trade customers come in by CSV, and a developer can send new orders over with the API. And it has no business writing to Jess. For shoppers, you want Klaviyo.
+![A search in Omniscient where Otto returns a list of matching people with titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the buyers you want, then save the ones you like")
 
-If you find a shop that would suit your products, open its website. The Chrome extension helps you find the buyer and their work email.
+It can write the first email and the follow-ups too. They go out from your own mailbox and stop when someone replies. Then you've got a pipeline board, so you know who has samples and who's waiting for a price.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's page to the person to email")
+You can also do it one store at a time. Say you're scrolling and you find a gorgeous little food hall. Open its website, and the Chrome extension helps you find who works there:
+
+![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's website to the people who work there")
+
+And please don't use it to write to Marco. It's not made for shoppers, and he only wanted one bottle.
 
 Here are Omniscient's main features:
 
@@ -64,335 +101,392 @@ Here are Omniscient's main features:
 - **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
 - **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+
+Here are some things I like about Omniscient:
+
+- [It finds buyers from a description](/product/find-leads/)
+- [Emails and follow-ups go out from your own mailbox](/product/outreach/)
+- Leads from your Facebook and Instagram ads can come in by themselves
+
+Here are some cons:
+
+- There's no ready-made Shopify connection
+- It isn't for marketing to shoppers
+- There's no free plan, and call notes start on Pro at $139
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-shopify&start=crm
 ```
 
-**Pros:**
-
-- [Finds trade buyers by description](/product/find-leads/)
-- [Follows up from your own mailbox](/product/outreach/)
-- Instagram and Facebook lead ads can flow in
-
-**Cons:**
-
-- No ready-made Shopify connection
-- Not for consumer marketing
-- No free plan
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Three people pay:** often just $39 on Email, since only the person doing trade sales needs it. 750 verified contacts a month are included
+Overall, get it for the person who looks after wholesale. That's usually one seat, so $39 a month. If you only sell to shoppers, go with Klaviyo instead.
 
 ### 2. HubSpot
 
-**Best for:** shops that want retail and wholesale in one place
+- **Best for:** Stores that sell to both shoppers and businesses
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** The Shopify sync works on every plan, even the free one
 
-HubSpot has the most complete Shopify sync we found, and it's open to every plan. Customers, companies, products and orders can come across. So can carts, abandoned checkouts and, in beta, discount codes. After the first run, a change shows up within about ten minutes.
+This is the most complete Shopify connection I found. Customers, products, orders, carts, and abandoned checkouts can all come across. Discount codes are in there too, as a beta.
 
-You can connect several stores to one account, which is handy if the trade shop has its own address.
+So when the deli owner calls, you can see that she bought two bottles for herself in March. That's a nice way to start a conversation!
 
-Read the small print before you plan around it, though. Orders travel one way, so you can't edit them in HubSpot. Product variants don't sync, so "candle" arrives without "lavender, large". Companies only sync for stores on Shopify Plus. And changing which field goes where takes a Data Hub Starter subscription.
+There's some small print. Orders only go one way, so you can't edit them in HubSpot. Product variants don't come across, which means you'll see "hot sauce" without "extra spicy, large". And companies only sync if you're on Shopify Plus, which is Shopify's plan for big stores.
 
-**Pros:**
+Here are HubSpot's main features on the free plan:
 
-- Orders and abandoned checkouts on the contact
-- Works on the free plan
-- Several stores in one account
+- **Contact management:** up to 1,000 contacts with their full history
+- **Deal pipeline:** see your sales on a board
+- **Forms and chatbot builder:** collect leads from your website
+- **Email templates:** reuse your best emails
+- **Email tracking:** find out when someone opens your email
+- **Shared inbox and ticketing:** keep customer questions in one place
+- **Mobile app:** for iPhone and Android
+- **Over 2,000 app connections:** through the HubSpot marketplace
 
-**Cons:**
+Here are some things I like about HubSpot:
 
-- No product variants
-- Company sync needs Shopify Plus
-- Good automation starts on Professional
+- Orders and abandoned checkouts show up on each contact
+- You can start for free and see if it helps
+- Shoppers and stores can both live in it
 
-**Pricing (per seat):**
+Here are some cons:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- Changing which field goes where takes a Data Hub Starter subscription
+- Automatic follow-up sequences start on Professional, from $100 a seat
+- The free plan stops at 1,000 contacts, and a busy store gets there fast
 
-**Three people pay:** $60 a month on Starter
+Overall, it's the safest pick if you do both kinds of selling. Three people on Starter pay $60 a month.
 
 ### 3. Klaviyo
 
-**Best for:** getting shoppers to come back
+- **Best for:** Getting shoppers to buy again
+- **Pricing:** Free for up to 250 profiles, then Email is from $20 a month
+- **What I like:** It's made for online stores
 
-Klaviyo calls itself a B2C CRM, and for a store that's a fair description. It keeps a profile for each shopper and uses it to send email, texts and WhatsApp messages. The welcome note, the "you left this behind", the "running low?" six weeks later. All Klaviyo.
+Klaviyo is a CRM for shoppers. It keeps a profile for each person with what they've bought, and uses it to send emails, texts, and WhatsApp messages.
 
-You pay by the number of people you can market to, not by the number of colleagues. The free plan covers 250 profiles and 500 emails a month. It'll carry a new shop through the first few months.
+You know the ones. "Welcome, here's 10% off." "You left something in your cart." And six weeks later, "Is your bottle running low?" Good ones feel like a friendly nudge.
 
-It isn't built for a six-week chat with a hotel group. Lots of shops run Klaviyo for the Jesses and something else on this list for trade.
+You don't pay for people on your team. You pay for active profiles, which are the people you can market to. So three of you can share it for $20 a month, up to 500 profiles and 5,000 emails.
 
-**Pros:**
+It's not where I'd keep track of a six-week chat with 14 delis, though. You can use Klaviyo for shoppers and something else on this list for stores.
 
-- Made for repeat purchases
-- Free to start
-- Reviews and helpdesk tools in the same account
+Here are Klaviyo's main features:
 
-**Cons:**
+- **Campaigns and flows:** one-off emails and automatic ones, on every plan
+- **Segmentation:** group shoppers by what they do and buy, on every plan
+- **Shopify connection:** with a guided setup for your sign-up form, welcome email, and abandoned-checkout flow
+- **Texts, WhatsApp, and push messages:** some are an add-on, depending on your plan
+- **Reviews:** collect and show them, with 50 orders a month on Free
+- **Customer Hub:** a place where shoppers manage their orders and account
+- **Composer:** an AI agent that builds campaigns from a prompt
+- **Customer Agent and Helpdesk:** answer shoppers' questions, with small limits on Free
+- **A/B testing:** try two versions of an email, on paid plans
+- **Over 400 integrations:** for the rest of your store
 
-- The bill grows with your list
-- No place for a long trade deal
-- Easy to send too much
+Here are some things I like about Klaviyo:
 
-**Pricing:**
+- It's really good at bringing people back
+- You can start for free
+- Your whole team can use it for one price
 
-- Free: [$0 up to 250 profiles](https://www.klaviyo.com/pricing)
-- Email: from $20/month
-- Marketing: from $25/month
+Here are some cons:
 
-**Three people pay:** from $20 a month, whatever the size of the team
+- The bill grows as your list grows
+- It isn't designed for long wholesale deals
+- The free plan only sends 500 emails a month
+
+Overall, if you sell to shoppers, start here. You might not need anything else for a long time.
 
 ### 4. Capsule
 
-**Best for:** small shops that want something calm
+- **Best for:** Small shops that want something simple
+- **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
+- **What I like:** Big orders get their own project board
 
-Capsule is a simple CRM: contacts, deals and a project board. Its Shopify connection makes a contact the moment someone new buys, with the order number, what they bought and what they spent. It keeps an eye on carts, too.
+When someone new buys from you, Capsule can create a contact with the order number, what they bought, and how much they spent. It can also add one when somebody abandons a cart.
 
-The project board is a nice touch. A wholesale order for four hundred candles isn't finished when it's paid, and Capsule gives you somewhere to track the pouring, packing and posting.
+It does this through Zapier, and you need a Zapier plan that allows more than one step. So check that price as well before you decide.
 
-**Pros:**
+I like the project boards for wholesale. If a grocery store orders 400 bottles, getting paid is only the beginning. You still have to cook it, bottle it, label it, and find enough boxes. You can track all of that in Capsule.
 
-- Order details on every contact
-- A project board for big orders
-- Free for two people with 250 contacts
+Here are Capsule's main features:
 
-**Cons:**
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Accounting:** connects to Xero and QuickBooks
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-- 250 contacts disappear fast in a busy shop
-- Automation starts on Growth
-- Email sync starts there, too
+Here are some things I like about Capsule:
 
-**Pricing (per user, billed yearly):**
+- The Shopify connection is available on every plan, including Free
+- It's easy to pick up
+- It connects to Xero and QuickBooks
 
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
+Here are some cons:
 
-**Three people pay:** $54 a month on Starter
+- You'll need a Zapier plan on top
+- 250 contacts on Free won't last long in a busy shop
+- Email sync and automations need Growth, at $36 per user
+
+Overall, it's a lovely little CRM for a small team. Three people on Starter pay $54 a month, plus Zapier.
 
 ### 5. Nutshell
 
-**Best for:** treating big carts like sales leads
+- **Best for:** Following up on big abandoned carts
+- **Pricing:** Foundation is $13 per user a month billed yearly, Pro is $42
+- **What I like:** They set up the Shopify connection for you
 
-Nutshell turns abandoned Shopify carts into leads. For a candle, that's silly. For a $3,000 trade basket, it's the best idea on this page, because somebody can pick up the phone and ask what got in the way.
+Nutshell can turn an abandoned Shopify cart into a sales lead. For Marco's single bottle, that'd be a bit much. Imagine getting a phone call about a $9 hot sauce.
 
-Paid orders create contacts as well. It comes with every Nutshell plan at no extra cost, and their team sets up the connection.
+But let's say someone fills a cart with $3,000 worth of bottles and then disappears. That's a restaurant or a shop, and something stopped them. Maybe it was the shipping. With Nutshell, somebody on your team gets to call and ask.
 
-**Pros:**
+Paid orders can create contacts too. Nutshell's own team sets up the connection and looks after it, and it's included with every plan.
 
-- Abandoned carts become follow-ups
-- Set up by Nutshell's own people
-- Included on every plan
+Here are Nutshell's main features:
 
-**Cons:**
+- **Unlimited contacts and storage:** on every plan
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Email sync:** on every plan
+- **Sales automation:** from Pro
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **AI chatbot:** on every plan
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+- **Free help:** live support, onboarding, and moving your data over
 
-- Only 100 open leads on Foundation, so filter those carts
-- Email marketing is priced on top
-- Sales automation starts on Pro
+Here are some things I like about Nutshell:
 
-**Pricing (per user, billed yearly):**
+- Abandoned carts become people you can call
+- You don't have to touch Zapier yourself
+- Every plan comes with free live support
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+Here are some cons:
 
-**Three people pay:** $39 a month on Foundation, or $126 on Pro
+- Foundation only allows 100 open leads, so leave out the small carts
+- Email marketing costs extra, from $5 a month for 100 contacts
+- Automations start on Pro
+
+Overall, it's worth it for the cart trick alone if you get big orders online. Three people pay $39 a month on Foundation, or $126 on Pro.
 
 ### 6. Pipedrive
 
-**Best for:** one person running trade sales from a board
+- **Best for:** One person looking after wholesale
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can see every store you're talking to on one board
 
-Pipedrive shows every open deal in columns, from "sample sent" to "first order". Drag, drop, next.
+Picture a board with columns like "samples sent", "loved it", and "first order". Each store is a card, and you drag it along. That's Pipedrive, and it's a really satisfying way to work.
 
-The Shopify link runs on Zapier. An abandoned cart can become a lead, a new customer can add a note, and a fulfilled order can update the deal. There's even one that goes the other way and creates a Shopify order. Connect the one you need and ignore the rest.
+It connects to Shopify through Zapier. An abandoned cart can become a lead, a new customer can be added as a person, and a shipped order can update the deal.
 
-**Pros:**
+It even works in the other direction. You can log an activity in Pipedrive and have Zapier create the order in Shopify, so nobody has to type it in twice.
 
-- Very quick to learn
-- Can create orders, not only read them
-- No limit on contacts
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- Zapier in the middle
-- Email sync starts on Growth
-- No view of how shoppers behave
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- It's quick to learn
+- It can create Shopify orders as well as read them
+- There's no limit on contacts
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Three people pay:** one seat may be enough, if one person looks after trade
+- You need Zapier in the middle
+- Email sync and automations start on Growth
+- It won't tell you much about how your shoppers behave
+
+Overall, it's a great fit if one person does all your wholesale. You might only need one seat. I couldn't read the prices because the page blocks automated readers.
 
 ### 7. Close
 
-**Best for:** calling every new wholesale account
+- **Best for:** Calling every new store that shows up
+- **Pricing:** Solo is $9 a month for one person, and Essentials is $35 per user, billed yearly
+- **What I like:** Calls, texts, and emails are in one window
 
-Some brands phone each new stockist within the hour. If that's you, Close has the dialer, the texts and the email in one window. A Zapier recipe creates a lead for each new Shopify order, so the call list builds itself.
+Some people hate the phone. If you're the other kind, Close is for you.
 
-You'll want a filter, or you'll be phoning Jess about her candle.
+A Zapier template creates a lead in Close for each new Shopify order. So the restaurant that ordered 20 bottles this morning is on your call list by lunch. "Hi, I saw your order! What are you cooking with it?"
 
-**Pros:**
+Do add a filter, though. Otherwise you'll end up calling Marco about his one bottle, and it'll be weird for both of you.
 
-- Calls and texts built in
-- New orders become a call list
-- One-person plan at $9
+Here are Close's main features:
 
-**Cons:**
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Unlimited users and leads:** from Essentials
+- **Power Dialer:** calls through a list for you, from Growth
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-- Minutes and numbers cost extra
-- Every order comes in unless you filter
-- Not for marketing emails to shoppers
+Here are some things I like about Close:
 
-**Pricing (per user, billed yearly):**
+- The phone is built in, with no extra tool to buy
+- Solo is only $9 if you're doing this alone
+- They'll move your data over for free
 
-- Solo: [$9/month](https://www.close.com/pricing) for one person
-- Essentials: $35/month
-- Growth: $99/month
-- Scale: $139/month
+Here are some cons:
 
-**Three people pay:** $105 a month on Essentials, plus calls
+- Calls, texts, and phone numbers cost extra
+- Automatic follow-ups start on Growth, at $99 per user
+- It's made for sales conversations, so you'd still want Klaviyo for shoppers
+
+Overall, pick it if calling is how you win stores. Three people pay $105 a month on Essentials, plus calls.
 
 ### 8. Attio
 
-**Best for:** brands with their own way of organizing things
+- **Best for:** Brands that like to do things their own way
+- **Pricing:** Free for up to 3 seats
+- **What I like:** It's free for this exact team
 
-In Attio, you can create a record type called Stockist, link it to a person and an order, and look at them on one screen. Zapier can create a record for each new Shopify order.
+Attio builds your contact list from your email and calendar. So the delis you've already been writing to can show up on their own.
 
-It's free for three people, and there are three of you. The first month costs you an afternoon and nothing else.
+You can shape it however you like. On the Pro plan, you could create a record called "Stockist" (that's a shop that sells your product) and link it to orders and people. On Free, you'd work with the standard companies and people, which is plenty to start with.
 
-**Pros:**
+Zapier can create a record for each new Shopify order.
 
-- Free for this exact team
-- Record types you name yourself
-- Fills in companies from email
+Here are Attio's main features on the free plan:
 
-**Cons:**
+- **Three seats and 50,000 records:** a lot of room for free
+- **Automatic records:** contacts and companies get created from your inbox
+- **Automatic enrichment:** company details get filled in for you
+- **Email and calendar sync:** your team sees subject lines but not the full emails
+- **Workflows:** with 250 workspace credits a month
+- **Ask Attio:** 200 AI credits per user a month
+- **MCP:** connect Claude or ChatGPT to your CRM
+- **On Pro:** sequences, call intelligence, and custom objects
 
-- You design it before it's useful
-- The order link runs on Zapier
-- Sequences wait until Pro
+Here are some things I like about Attio:
 
-**Pricing (billed yearly):**
+- Three people pay nothing
+- It fills in company details for you
+- You can ask it questions in plain words
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Three people pay:** $0
+- You'll need to set it up before it's useful
+- The Shopify part goes through Zapier
+- Automatic email sequences need Pro, at $100 a month with one seat
+
+Overall, try it if you've got a free afternoon and no budget. A fourth person means moving to a paid plan.
 
 ### 9. Salesforce
 
-**Best for:** bigger brands with a sales team and somebody to run it
+- **Best for:** Bigger brands with a sales team
+- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100 billed yearly
+- **What I like:** It can handle lots of regions and teams
 
-Salesforce also sells its own shop software, so it knows this world. Alongside Shopify, Zapier can create contacts from new customers, leads from paid orders and records from abandoned carts. It can update products the other way.
+If your hot sauce is in 900 supermarkets across four countries, first of all, congratulations. Second, you'll probably want something like Salesforce.
 
-For three people it's a lot of machine. For a brand with regional reps, distributors and price lists by country, it starts to make sense.
+Through Zapier, new Shopify customers can become contacts, paid orders can become leads, and abandoned carts can become records. It can also update products in Shopify when something changes in Salesforce.
 
-**Pros:**
+For a team of three, it's a lot. You'd spend more time setting it up than talking to delis.
 
-- Handles many regions and teams
-- Customers, orders and carts can all come in
-- Plenty of consultants to help
+Here are Salesforce's main features:
 
-**Cons:**
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Gmail and Outlook integration:** on every plan
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
 
-- Too much for a small shop
-- Ask about API access, which isn't on Starter Suite
-- Someone has to own it
+Here are some things I like about Salesforce:
 
-**Pricing (per user):**
+- It'll grow with you for as long as you need
+- Sales, service, and marketing are all in Starter Suite
+- You can try it for 30 days without a card
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+Here are some cons:
 
-**Three people pay:** $75 a month on Starter Suite, or $300 on Pro Suite
+- It's more than a small shop needs
+- Starter Suite has no API access, so ask what your Shopify connection needs before you buy
+- Somebody has to look after it
 
-## Compare all 9
+Overall, keep it in mind for later. Three people pay $75 a month on Starter Suite, or $300 on Pro Suite.
 
-```tools
-Tool | Domain | Link to Shopify | Three people a month | Best for
-Omniscient | tryomniscient.com | CSV or API | $39 for one seller | Finding trade buyers
-HubSpot | hubspot.com | Direct sync, every plan | $60 | Retail and wholesale together
-Klaviyo | klaviyo.com | Direct | From $20 | Repeat shoppers
-Capsule | capsulecrm.com | Direct | $54 | Small, calm shops
-Nutshell | nutshell.com | Set up for you | $39 | Saving big carts
-Pipedrive | pipedrive.com | Zapier | See Pipedrive's site | One trade seller
-Close | close.com | Zapier | $105 plus calls | Phoning new stockists
-Attio | attio.com | Zapier | $0 | Your own setup
-Salesforce | salesforce.com | Zapier | $75 | Bigger brands
-```
+## How much does a CRM for Shopify cost?
+
+Here's what a team of three would pay each month:
 
 ![Monthly price for a team of three: Attio $0, Klaviyo from $20, Omniscient $39 for one seller, Nutshell $39, Capsule $54, HubSpot $60, Salesforce $75, Close $105](/assets/blog/best-crm-for-shopify/three-people.svg)
 
-## Don't sync every shopper
+Two things can add to that. Zapier may need its own paid plan, depending on what you connect. And Klaviyo gets more expensive as your list grows, so check the price for the list you'll have next year.
 
-It's tempting to connect the two and let everything in. Then your trade person opens the CRM on Monday and finds 1,900 people who bought a candle.
+## Should you sync all your Shopify customers to your CRM?
 
-Sort them at the door with a filter or two:
+Please don't! It's really tempting to connect everything and let it all in.
+
+Then your wholesale person opens the CRM on Monday, and there are 1,900 people in there who each bought one bottle. The deli owner is somewhere in the middle, between two Marcos.
+
+Set up a filter first. This is the one I'd use:
 
 ```graphic
 kind: table
 # Which orders go in the CRM?
-> A sorting rule for the front door
+> Sort them before they get in
 The order | Where it goes | Why
-Gave a company name | [+ CRM, with an owner] | It could be the first of many
-Bigger than usual | [~ CRM, and call them] | Nobody needs forty candles at home
+They gave a company name | [+ CRM, with an owner] | It could be the first of many
+It's much bigger than usual | [~ CRM, and call them] | Nobody needs forty bottles at home
 Everything else | [= Stay in Shopify] | Your email tool has it covered
 ```
 
-And look at shoppers with business email addresses once a month. The person who bought six candles with a spa's email address isn't having a very relaxing week. They're testing your product.
-
-## Conclusion
-
-For shoppers, start with Klaviyo and leave it there. For a shop doing both, HubSpot has the fullest sync, and it's free to try. Capsule is the calm choice for a small team, and Nutshell is worth it for the abandoned-cart trick alone.
-
-If you'd like more hotels, gift shops and distributors on the list in the first place, let [Omniscient](/) go and find them. One of them is worth an awful lot of Jesses.
+And once a month, look through your shoppers for work email addresses. If someone at a restaurant group bought six different bottles, they're probably not having a very spicy weekend. They're tasting. Send them a price list.
 
 **Read more:** compare [CRMs for startups](/blog/best-crm-for-startups/), or read what [HubSpot really costs](/blog/hubspot-crm-pricing/).
 
+## Which CRM is best for Shopify?
+
+Start with who you're selling to:
+
+- If it's shoppers, get **Klaviyo**. You can start for free.
+- If it's both, get **HubSpot**. It has the fullest Shopify sync, and you can try that for free too.
+- If you're a small team that wants something simple, go with **Capsule**.
+- If you get big carts that never check out, try **Nutshell**.
+- And if you'd like more delis, restaurants, and shops to sell to, [**Omniscient**](/) can help you find them.
+
+You may well end up with two of these, one for each kind of customer, and that's okay.
+
+Now go call that deli owner back. She runs 14 of them.
+
 ```faq
 Q: Does Shopify have a CRM?
-A: Shopify keeps customer profiles with their orders, and for a small retail shop that may be all you need. It isn't designed to track a wholesale deal over weeks of emails and calls.
-
+A: Shopify keeps a profile for each customer with their orders. For a small shop that only sells to shoppers, that might be all you need. It isn't made for tracking a wholesale deal over weeks of emails and calls.
 Q: Is HubSpot free with Shopify?
-A: The Shopify data sync works on all of HubSpot's plans, including the free one for two users. Changing the field mappings takes a Data Hub Starter subscription.
-
+A: The Shopify data sync works on all of HubSpot's plans, including the free one for two users. If you want to change how the fields are matched, you need a Data Hub Starter subscription.
 Q: What's the best CRM for a small Shopify store?
-A: Klaviyo if you sell to shoppers. Capsule or HubSpot's free plan if you also sell to other businesses.
-
+A: Go with Klaviyo if you sell to shoppers. If you also sell to other businesses, try Capsule or HubSpot's free plan.
 Q: Can I use Klaviyo and a CRM together?
-A: Yes, and many shops should. Klaviyo writes to shoppers, and the CRM holds conversations with trade buyers. Keep trade buyers out of the discount emails.
+A: Yes, and it can work really well. Klaviyo writes to your shoppers, and the CRM keeps track of your wholesale buyers. Just keep those buyers out of your discount emails.
 ```
 
 ```cta
-Describe the shops you'd love to be stocked in. Otto will find the buyers, with 300 free contacts to start.
+Tell Otto which shops you'd love to be in, and get a list of people to write to.
 ```

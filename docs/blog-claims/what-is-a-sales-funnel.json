@@ -62,6 +62,18 @@
       "claim": "A workflow can set the owner of a new lead, alert them in Slack and send the first email",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "lost-visitors",
+      "claim": "4,000 visitors and 6 customers leaves 3,994; doubling adds 4,000 more visits",
+      "status": "math",
+      "evidence": "4,000 - 6 = 3,994; 8,000 - 4,000 = 4,000"
+    },
+    {
+      "id": "example-55",
+      "claim": "A lead-to-conversation rate of 55% in spring and 40% now; a four-day wait",
+      "status": "example",
+      "evidence": "Worded as 'if your rate was' and 'you might find out'"
     }
   ]
 }

@@ -280,7 +280,8 @@ Here are Apollo.io's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **AI features and call recording:** on Professional
+- **Call recording:** on every plan, with more minutes from Professional
+- **AI notes on your calls:** from Professional
 
 Here are some things I like about Apollo.io:
 
@@ -292,7 +293,7 @@ Here are some cons:
 
 - If you're on Outlook, you have to pay before you can test a campaign
 - Yearly plans are paid upfront, so three Basic seats are $1,764 on day one
-- Everyone has to be on the same plan. If your rep needs call recording, the founders pay for it too
+- Everyone has to be on the same plan. If your rep needs AI notes on calls, the founders pay for them too
 
 Overall, it's one of the cheapest ways to find out if cold email works for you. It just won't tell you what to do next, like Monaco's person would.
 

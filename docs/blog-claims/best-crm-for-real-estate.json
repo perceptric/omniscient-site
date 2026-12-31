@@ -1,12 +1,12 @@
 {
-  "evidence_scope": "Vendors' pricing, mobile and real estate pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' pricing, mobile and real estate pages, read December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "claim": "Free at $0 for two users and 1,000 contacts, no time limit; Starter from $20 a seat, lower for new customers; Professional from $90 to $100 by how you pay, plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales"
+      "evidence": "https://www.hubspot.com/pricing/sales, https://www.hubspot.com/products/sales and https://www.hubspot.com/products/crm (read December 30, 2026)"
     },
     {
       "id": "pipedrive",
@@ -40,9 +40,9 @@
     },
     {
       "id": "zoho",
-      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "claim": "Free $0 for 3 users with 5,000 records and no inbox connection; Standard $14 a user a month billed annually with built-in calling, cadences, email integration and 100,000 records; Professional $23; Enterprise $40. US prices load in a browser",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/free-crm.html"
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/free-crm.html (read December 30, 2026)"
     },
     {
       "id": "copper",
@@ -94,13 +94,13 @@
     },
     {
       "id": "math",
-      "claim": "Five people: HubSpot 5 x 20 = $100; Omniscient 5 x 39 = $195; Close 5 x 35 = $175; Nutshell 5 x 13 = $65; LACRM 5 x 15 = $75; Copper 5 x 59 = $295; Salesforce 5 x 25 = $125",
+      "claim": "Five people: HubSpot 5 x 20 = $100; Omniscient 5 x 39 = $195; Close 5 x 35 = $175; Nutshell 5 x 13 = $65; LACRM 5 x 15 = $75; Zoho Standard 5 x 14 = $70, RouteIQ 5 x 9 = $45; Copper 5 x 59 = $295; Salesforce 5 x 25 = $125",
       "status": "math",
-      "evidence": "docs/blog-prices.md"
+      "evidence": "Prices in this log"
     },
     {
       "id": "example",
-      "claim": "The agency of five, 40 minutes, 30 enquiries, 10 p.m., 600 past clients, 200 agents, 14 Elm Street, Saturday at 10 and moving every ten years or so are illustrations",
+      "claim": "The team of five, 40 minutes, 3 o'clock, 30 people, 10 p.m., 600 past clients, 200 agents in eight offices, food companies with more than 200 people, 14 Juniper Lane, tomorrow at 5 or Saturday at 10, eight and ten years, the blue house in 2023 and all the people are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -121,6 +121,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-routeiq-price",
+      "claim": "RouteIQ is sold separately: Standard $9 and Professional $15 a user a month billed annually; routes can be changed if there are cancellations",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/routeiq/pricing.html and https://www.zoho.com/routeiq/ (read December 30, 2026)"
+    },
+    {
+      "id": "followupboss",
+      "claim": "Follow Up Boss says it integrates with over 250+ lead sources, website providers and more, Zillow included, and manages lead distribution from one place",
+      "status": "supported",
+      "evidence": "https://www.followupboss.com/ and https://www.followupboss.com/integrations (read December 30, 2026)"
+    },
+    {
+      "id": "mls",
+      "claim": "HubSpot's and Pipedrive's real estate pages don't mention the MLS or listing portals",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm/real-estate and https://www.pipedrive.com/en/industries/real-estate-crm (read December 30, 2026)"
+    },
+    {
+      "id": "copper-pipeline",
+      "claim": "When a Copper opportunity is won it can be duplicated into a new pipeline; sales tracking with won and lost isn't on Basic",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/9533612-working-with-new-pipelines (read December 30, 2026)"
+    },
+    {
+      "id": "nutshell-mobile",
+      "claim": "Nutshell's mobile app has a map view to plan a route and a business card scanner, at no extra cost on every plan",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/mobile-crm (read December 30, 2026)"
+    },
+    {
+      "id": "close-more",
+      "claim": "Close Essentials and Solo include calling, email and SMS; Growth $99 has the Power Dialer; Solo $9 billed yearly; free migration help",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Mobile app: for iPhone and Android; Email tracking: get a notification when someone opens your email; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Power Dialer: calls through a list for you, from Growth; Workflows: automated emails, texts, and next steps, from Growth; Chloe and AI Agents: on every plan; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Unlimited contacts and storage: on every plan; Free help: live support, onboarding, and moving your data over; Lead assignment rules: send new leads to the right rep, from Growth; Email sync: on every plan; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Contact history: notes, follow-ups, meetings, and emails on one page; Pipelines: track each lead from start to close; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Email sync: connect your Google or Outlook inbox and emails get logged for you; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Mobile apps: on every plan; Email templates: on every plan; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Automatic sync: emails, events, and contacts, on Starter; Sales, service, marketing, and commerce: all in one app on Starter; Mobile app: from Starter; Gmail and Outlook integration: on every plan; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

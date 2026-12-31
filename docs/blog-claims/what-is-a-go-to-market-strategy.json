@@ -17,9 +17,9 @@
     },
     {
       "id": "example",
-      "claim": "A 60-slide deck, prices of $20 a month and $20,000, property managers with 100 to 500 apartments in Chicago, $1.50 per apartment, 10 customers and 2,000 apartments by day 90, 15 interviews, 200 more like them, 50 calls against 50,000 page views",
+      "claim": "41 likes and three sign-ups on launch day, prices of $20 a month and $20,000, property managers with 100 to 500 apartments in Chicago, $1.50 per apartment, 10 customers and 2,000 apartments by day 90, 15 interviews, 200 more like them, 50 calls against 50,000 page views",
       "status": "example",
-      "evidence": "Sample plan, worded as 'say you've built'"
+      "evidence": "Sample plan, worded as let us say"
     },
     {
       "id": "fit",
@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Finds people to talk to, keeps call notes and emails, answers questions with quotes",
+      "claim": "Finds people to talk to, keeps emails and deals together; call notes and questions about them (Ask Otto) are on Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/find-leads/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/pricing (read December 30, 2026)"
     }
   ]
 }

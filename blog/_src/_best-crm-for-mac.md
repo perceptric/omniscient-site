@@ -5,169 +5,239 @@ target_keyword: "crm for mac"
 meta_description: "Compare 8 CRMs for Mac users. See which have a real desktop app, which run your iPad app on Apple chips, how to put any CRM in the Dock, and what two pay."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Some CRMs have a Mac app. Some have an iPad app that runs on a Mac. Most are a website in a trench coat. We compare 8 and show how to make any of them feel at home."
+updated: 2026-12-30
+summary: "The 8 best CRMs for Mac, which ones have a real Mac app, how to put the others in your Dock, and what two people pay."
 ---
 
 # 8 Best CRMs for Mac in 2027
 
-You press Command-Tab. Mail, Figma, Music, Messages, and then your browser, where your CRM is hiding behind forty-one other tabs.
+You have a very tidy Mac.
 
-You find it. You've been logged out.
+Your desktop is empty, except for the wallpaper you spent an evening choosing. Your Dock has nine apps in it, and they're in the right order. You might even have opinions about window corners.
 
-People who care about this kind of thing buy Macs, so let's care about it properly. A CRM that feels like a Mac app has its own icon, its own window and its own spot in Command-Tab. A CRM that's just a website can still get there, and we'll show you how in about a minute.
+And then there's your CRM. It lives in a browser tab, somewhere between a flight you didn't book and an article you'll definitely read one day. Every time you need it, you go looking for that tiny icon. Sometimes you open it again by accident, and now you have two.
 
-We compared 8 for a studio of two people and two MacBooks. Omniscient is ours, and it belongs to the website group.
+It doesn't have to be like that. A few CRMs have a proper Mac app. For most of the others, you can make one yourself in less than a minute, and I'll show you how further down.
 
-## Three ways a CRM can live on your Mac
+Below are the 8 best CRMs for Mac, and how each one runs on your computer. To keep it practical, let's say you and a friend run a small studio that photographs furniture. So there are two of you, two MacBooks, and a lot of emails about chairs.
+
+You'll see Omniscient at number 5, and that one's ours. It runs in the browser, so it won't win any prizes for being a Mac app, but it's good at finding you new clients.
+
+## Three ways to run a CRM on a Mac
+
+"Works on Mac" can mean a few different things, so here's what each company offers:
 
 ```graphic
 kind: table
-# How each one runs
-> Read from the makers' download pages and the App Store
-CRM | Own Mac app | iPhone or iPad app on Apple chips | In the Dock from Safari
-folk | [+ Yes] | [= Not listed] | [+ Yes]
-Attio | [+ Yes] | [= Not listed] | [+ Yes]
-HubSpot | [= Not listed] | [+ Yes] | [+ Yes]
-Pipedrive | [= Not listed] | [+ Yes] | [+ Yes]
-Copper | [= Not listed] | [+ Yes] | [~ Lives in Gmail]
-Streak | [= Not listed] | [+ Yes] | [~ Lives in Gmail]
-Capsule | [= Not listed] | [+ Yes] | [+ Yes]
-Omniscient | [- No] | [- No] | [+ Yes]
+# How each one runs on your Mac
+> From the download pages and the App Store, December 2026
+CRM | Its own Mac app | Phone or iPad app on Apple chips | In the Dock from Safari
+{attio.com} Attio | [+ Yes] | [= Not listed] | [+ Yes]
+{folk.app} folk | [+ Yes] | [= Not listed] | [+ Yes]
+{hubspot.com} HubSpot | [= Not listed] | [+ Yes] | [+ Yes]
+{pipedrive.com} Pipedrive | [= Not listed] | [+ Yes] | [+ Yes]
+{copper.com} Copper | [= Not listed] | [~ Not verified] | [~ Works best in Gmail]
+{streak.com} Streak | [= Not listed] | [~ Not verified] | [~ Works best in Gmail]
+{capsulecrm.com} Capsule | [= Not listed] | [~ Not verified] | [+ Yes]
+{tryomniscient.com} Omniscient | [- No] | [- No] | [+ Yes]
 ```
 
-The middle column needs an M1 chip or newer. And be honest with yourself about it: an iPhone app on a 14-inch screen is a stamp on a tablecloth.
+The middle column is for Macs with an Apple chip, so an M1 or newer. On those, you can install some iPhone and iPad apps straight from the App Store.
 
-## The 8 best CRMs for Mac
+"Not verified" is Apple's label. The App Store lets you install the app, but it says "Not verified for macOS", so nobody is promising that it works well on a computer. And an app made for a phone can look a bit lost on a big screen!
+
+## What to look for in a CRM for Mac
+
+- **Its own window:** You want to jump to it with Command-Tab, and not go hunting through your tabs.
+- **Which browser it needs:** Copper and Streak work inside Gmail through a Chrome extension. If you're a Safari person, that matters.
+- **How it gets along with your email:** Most CRMs connect to Gmail or Outlook. If you use an iCloud address for work, ask before you sign up.
+- **Your phone:** You probably have an iPhone too, so check that the app there is nice.
+- **How it feels:** I know this isn't very scientific. But you'll look at it every day, and you're much more likely to update something you enjoy looking at.
+
+## 8 best CRMs for Mac in 2027
+
+Here's what you'd get, and what the two of you would pay:
+
+```tools
+Tool | Domain | On your Mac | Two people a month | Best for
+Attio | attio.com | Its own app | [$0](https://attio.com/pricing) | People who love good design
+folk | folk.app | Its own app | [$48](https://www.folk.app/pricing) | Staying in touch
+Copper | copper.com | Inside Gmail, in Chrome | [$46](https://www.copper.com/pricing) | Google studios
+HubSpot | hubspot.com | Browser or iPad app | [$0](https://www.hubspot.com/products/sales) | Clients from your website
+Omniscient | tryomniscient.com | Browser | [$78](/pricing/) | Finding new clients
+Pipedrive | pipedrive.com | Browser or iPad app | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Dragging cards around
+Streak | streak.com | Inside Gmail, in Chrome | [$98](https://www.streak.com/pricing) | Never leaving Gmail
+Capsule | capsulecrm.com | Browser or phone app | [$0](https://capsulecrm.com/pricing/) | Keeping it small
+```
+
+![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Copper $46, folk $48, Omniscient $78, Streak $98](/assets/blog/best-crm-for-mac/two-people.svg)
 
 ### 1. Attio
 
-**Best for:** people who'd notice if an icon was a pixel off
+- **Best for:** People who care how their apps look
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat
+- **What I like:** It has a real Mac app, and it's free for two people
 
-Attio has its own app for macOS, for Apple and Intel chips. It's quick, it's clean, and you can do most things from the keyboard. If you've ever chosen an app because of how it scrolls, stop reading and try this one.
+If you showed Attio to someone and said it came with the Mac, they might believe you.
 
-It's free for up to three, and you're two.
+You download the app from Attio's website, and it runs on both Apple and Intel Macs. So even the older iMac in the corner of your studio can have it.
 
-**Pros:**
+When you connect your email and calendar, Attio makes a record for each person and company you talk to. That chair brand you've been emailing since spring is there already, along with who you spoke to and when. Then you can add your own columns, like "shoot date" or "photos sent".
 
-- Own app for both kinds of Mac
-- Looks like someone cared
-- Free for two people
+It does start out rather empty. You'll spend an hour or two deciding what goes where. If you're the type who enjoys arranging a Dock, that's a treat.
 
-**Cons:**
+Here are Attio's main features:
 
-- Starts as a blank page
-- Email sequences need Pro
-- A lot of choice for a small studio
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-**Pricing (billed yearly):**
+Here are some things I like about Attio:
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+- The Mac app works on Apple and Intel chips
+- Contacts turn up by themselves from your email
+- There's room for a third person before you pay anything
 
-**Two people pay:** $0
+Here are some cons:
+
+- You have to build your own setup
+- On the free plan, your partner only sees the subject lines of your emails
+- Automated email follow-ups start on Pro, at $100 a month with one seat
+
+Overall, this is my first choice for a Mac. It's free for the two of you, so you can download it today and see if it fits.
 
 ### 2. folk
 
-**Best for:** a studio that runs on people it knows
+- **Best for:** Keeping in touch with people you already know
+- **Pricing:** Standard is $24 per user a month, billed yearly
+- **What I like:** It feels like a much better version of Apple's Contacts
 
-folk has a Mac download as well. It feels more like Contacts than like a sales program, and in the best way: groups of people, notes, a message to all your past clients before Christmas.
+A furniture studio gets a lot of its work from people it's worked with before. The stylist who recommends you. The brand manager who changed jobs and took you with her.
 
-It works from the browser, too, where its extension saves people from the websites you visit.
+folk is great for that. You put people into groups, add notes, and write to a whole group with everyone's own name in the message. A quick hello to 30 old clients in January could fill your spring.
 
-**Pros:**
+It has a desktop app for Mac, and an extension for your browser called folkX. With that, you can save someone from LinkedIn, Gmail, or their website while you're looking at it.
 
-- Own Mac app
-- Friendly and light
-- Good for groups and past clients
+Here are folk's main features:
 
-**Cons:**
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-- No free plan
-- Connections to other apps start on Premium
-- Light on reports
+Here are some things I like about folk:
 
-**Pricing (per user, billed yearly):**
+- It has its own desktop app
+- Saving a person takes a second or two
+- WhatsApp chats sync on every plan
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Here are some cons:
 
-**Two people pay:** $48 a month on Standard
+- After the 14-day trial, there's no free plan
+- Deals start on Premium, at $48 a user
+- On Standard you see the last 30 interactions with each person
+
+Overall, folk is lovely if your work comes from relationships. If you mostly juggle quotes and dates, Attio or Pipedrive will suit you better.
 
 ### 3. Copper
 
-**Best for:** studios on Gmail and Google Calendar
+- **Best for:** Studios that run on Google
+- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
+- **What I like:** You don't have to open anything
 
-Copper sits inside Gmail in Chrome. So on a Mac it isn't really an app, it's a panel next to your email. Many people like that better. There's nothing to open, because you're already there.
+Copper takes a different route. It doesn't want a place in your Dock, because it sits next to your emails in Gmail.
 
-One warning for the faithful: the panel is a Chrome extension, so Safari fans will have to share the Dock.
+You open a message from a client, and there's a panel beside it with their details, your last few emails, and what you still owe them. You can add a task or update the deal, and then go back to your inbox. You never left it.
 
-**Pros:**
+That panel is a Chrome extension. If you've used Safari your whole life, you'd have to open Chrome for work. There's a mobile app you can put on an Apple chip Mac too, but Apple lists it as not verified, so I wouldn't plan around it.
 
-- Always next to your email
-- Finished deals become projects
-- iPad app opens on Apple chips, too
+Here are Copper's main features:
 
-**Cons:**
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 
-- Made for Chrome and Google
-- Nothing for Apple Mail
-- No free plan
+Here are some things I like about Copper:
 
-**Pricing (per user, billed yearly):**
+- It's right there while you're reading an email
+- Google Contacts and Drive are connected on every plan
+- It creates some of your to-dos for you
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+Here are some cons:
 
-**Two people pay:** $46 a month on Basic
+- You need Chrome for the Gmail panel
+- Tracking won and lost jobs starts on Professional
+- It's not for you if you use Outlook or Apple's iCloud email
+
+Overall, if you've got Gmail open all day anyway, Copper makes a lot of sense. If you'd rather keep Mail and your CRM in separate windows, choose something else.
 
 ### 4. HubSpot
 
-**Best for:** studios that get clients from their website
+- **Best for:** Getting clients from your website
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** It's free for exactly the two of you
 
-No Mac app of its own, but the phone and tablet app can be installed on an Apple chip Mac with macOS 14 or newer. We'd use the browser and put it in the Dock.
+Say a sofa brand finds your portfolio at midnight. They'd like to book you, and you're asleep.
 
-Free for two people with forms and booking pages. For a two-person studio, that's hard to argue with.
+With HubSpot you can have a form and a booking page on your site, so they can leave their details or pick a time for a call. In the morning you've got a new contact, and you haven't even had breakfast.
 
-**Pros:**
+HubSpot doesn't list a Mac app. You can install its iPad app if you have an Apple chip and macOS 14 or newer. I'd rather open it in Safari and put that in the Dock, since the full website can do more.
 
-- Free for exactly two
-- Forms and booking
-- Room for a much bigger company
+Here are HubSpot's main features:
 
-**Cons:**
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-- Doesn't feel like a Mac app
-- Upgrades jump
-- More menus than you have clients
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- Forms and booking pages come with the free plan
+- There's room for 1,000 contacts for free
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Two people pay:** $0
+- It looks like a website, because it is one
+- There are a lot of menus for two people
+- The step up to Professional is big, at $100 a seat plus $1,500 to set up
+
+Overall, it's a really good free choice if your website brings in work. If your clients all come through friends, you won't use half of it.
 
 ### 5. Omniscient
 
-**Best for:** studios whose problem isn't the CRM but the empty calendar
+- **Best for:** Filling an empty calendar
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** It does the part of the job most creative people hate
 
-You open it in Safari or Chrome. No Mac app, and we won't pretend a Dock icon is one.
+You'd rather spend three hours lighting a lamp than ten minutes writing "Hi, I'd love to work with you". I get it.
 
-What you get is somebody to do the part designers hate. Otto finds, say, hotel groups that are opening a new place, tells you why each one could need you, and writes a first email in your voice. You fix the second sentence, press send, and go back to choosing between two greys.
+[Omniscient](/) can write that email for you, and find the person to send it to. You tell Otto, our AI agent, something like "furniture brands in the Midwest with their own online shop, and whoever is in charge of marketing". You get a list of people with their work emails. Otto drafts a message for each of them, and follows up if they don't answer.
 
-![Otto answering what a client agreed to on the last call, with a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask in a sentence instead of digging in Mail")
+It also remembers your calls, on the Pro plan. After a long call with a client, you can just ask what they agreed to:
 
-If you just want a pretty address book, take Attio or folk.
+![Otto answering what a client agreed to on the last call, with a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed, and save the next step")
 
-In Chrome, you also get our extension. It saves people from LinkedIn in one click and looks up their work emails.
+There's no Mac app. You'd use it in your browser, and you can put it in your Dock like any other site. In Chrome, you also get our extension. When you're looking at someone's LinkedIn profile, you can save them with a note about how you met:
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "A LinkedIn profile, ready to save")
+![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Pick a list, add a note, and save")
 
 Here are Omniscient's main features:
 
@@ -189,170 +259,193 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [It finds clients you haven't heard of yet](/product/find-leads/)
+- [It writes to them and follows up](/product/outreach/)
+- [You can ask it about any client](/product/ask-ai/), on Pro
+
+Here are some cons:
+
+- It has no Mac app
+- There's no free plan
+- Call notes and answers need Pro, at $139 a seat
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mac&start=crm
 ```
 
-**Pros:**
-
-- [Finds new clients](/product/find-leads/)
-- Works with Gmail and Outlook accounts
-- [Answers questions](/product/ask-ai/) about your clients, on Pro
-
-**Cons:**
-
-- No Mac app
-- No free plan
-- More than a tidy address book
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Two people pay:** $78 a month on Email, with 1,500 verified contacts included
+Overall, it's worth a try if you'd like more work than you have now. If you've got enough clients and want a beautiful place to keep them, go with Attio. It's free, and it'll look better in your Dock.
 
 ### 6. Pipedrive
 
-**Best for:** dragging cards with a good trackpad
+- **Best for:** Seeing every job on one board
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** Dragging a card to "won" with a good trackpad
 
-Silly reason? Maybe. But a board you like to touch is a board you'll keep up to date. The web version is quick in Safari, and the iPad app runs on Apple chips with macOS 15.6 or newer.
+This might be a silly reason to like a CRM, but moving a card across a board with two fingers is really satisfying.
 
-**Pros:**
+And it's useful as well. You'd have columns like "asked", "quote sent", "shoot booked", and "paid". One look tells you that four people are waiting for a quote and nobody's booked for the second week of March.
 
-- Clear and fast
-- App for the iPad and phone
-- Little to learn
+There's no Mac app on its list. The website works in any browser, and the iPad app can be installed on an Apple chip Mac with macOS 15.6 or newer.
 
-**Cons:**
+Here are Pipedrive's main features:
 
-- No free plan
-- No Mac app of its own
-- Not much beyond deals
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-**Pricing:**
+Here are some things I like about Pipedrive:
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+- You can see all your jobs in one place
+- Both of you will understand it on the first day
 
-**Two people pay:** two seats on the plan you like
+Here are some cons:
+
+- You'll have to pay once the trial ends
+- Your emails only sync from Growth, the second plan
+- I couldn't check its prices, since the page doesn't open for automated readers
+
+Overall, go for Pipedrive if you've got lots of quotes out at the same time. With three or four jobs a month, a free tool will do.
 
 ### 7. Streak
 
-**Best for:** never leaving Gmail
+- **Best for:** People who refuse to leave Gmail
+- **Pricing:** Pro is $49 per user a month, billed yearly
+- **What I like:** Your jobs become part of your inbox
 
-Streak adds columns to Gmail. Clients, projects, invoices waiting: each is a row in your inbox. It comes as a Chrome extension, like Copper's panel, and it's the most "I refuse to learn a program" option we know.
+Copper sits next to your inbox. Streak moves right in with it.
 
-The free version has handy Gmail tools but no pipelines.
+Your pipeline is a set of colored rows inside Gmail. Each email belongs to a job, and each job has a stage. You could have one pipeline for shoots, one for invoices, and one for the props you keep borrowing from people.
 
-**Pros:**
+It's a Chrome extension, so on a Mac the setup is the same as with Copper. There's a mobile app as well, which the App Store marks as not verified for macOS.
 
-- Lives in the inbox
-- Bend it into anything
-- iPad app runs on Apple chips
+Be a little careful with the word "free" here. The free version has email tracking and a small mail merge, but the pipelines cost money.
 
-**Cons:**
+Here are Streak's main features:
 
-- $49 for pipelines
-- Needs Gmail and an extension
-- Can look crowded
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Streak:
 
-- Free: [$0](https://www.streak.com/pricing) for Gmail tools, no pipelines
-- Pro: $49/month
-- Pro+: $69/month
-- Enterprise: $129/month
+- There's no new app to open or learn
+- You can use it for pretty much any list
+- They help you set up your pipeline on every paid plan
 
-**Two people pay:** $98 a month on Pro
+Here are some cons:
+
+- It's the most expensive one here for two people, at $98 a month
+- It only works with Gmail
+- Automations start on Pro+, at $69 a user
+
+Overall, it's clever, and some people wouldn't use anything else. I'd still try Attio's free plan first, unless leaving Gmail really isn't an option for you.
 
 ### 8. Capsule
 
-**Best for:** wanting less
+- **Best for:** Studios with a short list of clients
+- **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
+- **What I like:** There's hardly anything to set up
 
-Capsule has people, deals and tasks. In Safari it's plain and quick. It's free for two people with 250 contacts, which for a studio might be a lifetime of clients.
+Not everybody wants to design a system. Some people just want to write down that the chair people prefer Thursdays.
 
-Its phone app can go on a Mac with an M1 or newer. It'll look like a phone.
+Capsule gives you contacts, one sales pipeline, and tasks. The free plan covers two people and 250 contacts. For a studio with a few dozen regular clients, that could last you for years.
 
-**Pros:**
+It runs in any browser, so it's an easy one to put in your Dock. You can also install the iPhone app on an Apple chip Mac, but it's made for a phone and it isn't verified for macOS. I'd stick with the website.
 
-- Free for two
-- Nothing to explain
-- Works in any browser
+Here are Capsule's main features:
 
-**Cons:**
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Accounting:** connects to Xero and QuickBooks
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-- No Mac app
-- 250 contacts, then you pay
-- Plain
+Here are some things I like about Capsule:
 
-**Pricing (per user, billed yearly):**
+- It's free for two people
+- You can explain it to your partner over one coffee
 
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
+Here are some cons:
 
-**Two people pay:** $0
+- It doesn't have a Mac app
+- Your emails are only logged from Growth, at $36 a user
 
-## The 8 compared
+Overall, it's a nice, small CRM that stays out of your way. If you'd like your emails saved for free, pick Attio.
 
-```tools
-Tool | Domain | On your Mac | Two people a month | Best for
-Attio | attio.com | Own app | $0 | Design lovers
-folk | folk.app | Own app | $48 | People you know
-Copper | copper.com | Panel in Gmail | $46 | Google studios
-HubSpot | hubspot.com | Browser or iPad app | $0 | Clients from your site
-Omniscient | tryomniscient.com | Browser | $78 | An empty calendar
-Pipedrive | pipedrive.com | Browser or iPad app | See Pipedrive's site | Dragging cards
-Streak | streak.com | Inside Gmail | $98 | Never leaving Gmail
-Capsule | capsulecrm.com | Browser or phone app | $0 | Wanting less
-```
+## How to put any CRM in your Dock
 
-![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Copper $46, folk $48, Omniscient $78, Streak $98](/assets/blog/best-crm-for-mac/two-people.svg)
+This is my favorite part, because it fixes the lost tab problem for good.
 
-## Put any CRM in your Dock
-
-You need Safari and macOS Sonoma or newer. It takes less time than finding the tab did.
+Since macOS Sonoma, Safari can turn any website into its own little app. It gets a window and an icon, and it isn't tied to Safari anymore. Here's how to do it:
 
 ```steps
-1. Open your CRM in Safari and log in: Use the page you'd like to start on, such as your board.
-2. Choose File, then Add to Dock: Give it a short name.
-3. Quit Safari: The CRM stays open in its own window, with its own place in Command-Tab.
-4. Allow notifications: The first time it asks, say yes, and then turn off all but two.
-5. Make it open at login: System Settings, General, Login Items. Now it's there before your coffee is.
+1. Open your CRM in Safari and log in: Go to the page you'd like to see first, such as your board.
+2. Click File, then Add to Dock: Give it a short name and click Add.
+3. Open it from the Dock: You may have to log in once more.
+4. Say yes to notifications: The icon can then show a red badge with the number of unread ones.
+5. Open it when your Mac starts: You can add it to your login items in System Settings.
 ```
 
-In Chrome, look in the three-dot menu under Cast, save and share for a way to install the page as an app. Tools that live in Gmail need that route, since their panel only shows up in Chrome.
+If you prefer Chrome, open the three-dot menu and look for "Cast, save, and share". There you'll find "Install page as app".
 
-Then use Focus. Make one called Selling that lets through your CRM, Mail and your phone. An hour of that is better than any app on this list.
+For Copper and Streak, stay in Chrome, because that's where their extensions run. You could install Gmail itself as an app from there.
 
-## Conclusion
+## Do you need a CRM, or will Apple's apps do?
 
-If you want a real Mac app, there are two here, and Attio is free for two people. HubSpot and Capsule are also free and live happily in the Dock.
+Every Mac comes with Contacts, Notes, Reminders, and Calendar. For your first ten clients, that's honestly fine. Here's when I'd switch:
 
-If the app isn't the problem and the calendar is, [let Otto find you some clients](/).
+```graphic
+kind: rows
+# Apple's apps or a CRM?
+> Count how many of these sound like you
+You can name every client from memory | [+ Apple's apps are fine] | Keep a note for each one
+You both email the same client | [~ Time to think about it] | One of you will repeat something
+You've forgotten to send a quote | [- Get a CRM] | That's a job you could have had
+You can't say what's coming in next month | [- Get a CRM] | A board shows you in a few seconds
+```
 
-**Read more:** our [Attio review](/blog/attio-review/) and [folk CRM review](/blog/folk-crm-review/).
+If you do switch, you won't have to type everyone in again. Select your people in Contacts, export them, and check which file types your new CRM can import. Many of them want a CSV file, which is a plain table you can open in Numbers.
+
+## Which CRM is best for Mac?
+
+Get Attio. It has a real Mac app, it looks great, and two people can use it for free.
+
+If your work comes from people you know, folk is worth the $48 a month. If you live in Gmail, look at Copper before Streak, since it costs half as much for two. And if you just want something small, put Capsule in your Dock and enjoy the peace.
+
+If the Dock is perfect and the calendar is empty, [Omniscient can help you find your next few clients](/).
+
+You might also like these posts:
+
+- [Attio review](/blog/attio-review/)
+- [folk CRM review](/blog/folk-crm-review/)
 
 ```faq
 Q: Is there a CRM made for Mac?
-A: Attio and folk both have an app you download for macOS. Many others run in the browser or let you install their iPad app on an Apple chip Mac.
-
-Q: Does Apple have a CRM?
-A: No. Contacts, Notes and Reminders can do for a handful of clients, but they don't know about deals or email history.
-
-Q: Does Salesforce or HubSpot work on a Mac?
-A: Yes, in Safari or Chrome. HubSpot's iPad app also installs on Macs with an M1 chip or newer and macOS 14.
-
-Q: Do iPad apps work on every Mac?
-A: No. You need an Apple chip, so M1 or newer, and the maker has to allow it.
+A: Attio and folk both have a desktop app you can download for macOS. Most other CRMs run in your browser, and you can add them to your Dock from Safari.
+Q: Does Apple have its own CRM?
+A: No. You can get by with Contacts, Notes, and Reminders for a handful of clients, but they won't show you your deals or your email history.
+Q: Does HubSpot work on a Mac?
+A: Yes, in any browser. You can also install its iPad app on a Mac with an M1 chip or newer and macOS 14.
+Q: Can I run iPad apps on an older Intel Mac?
+A: No, that only works on Macs with an Apple chip. On an Intel Mac, use the browser or an app like Attio's, which supports both.
 ```
 
 ```cta
-Two people, two MacBooks, 300 possible clients. Try it free for 14 days.
+Your next client is out there somewhere. Let Otto find them, and try it free for 14 days.
 ```

@@ -2,224 +2,332 @@
 title: "7 Best CRMs for Xero Users in 2027"
 slug: best-crm-for-xero
 target_keyword: "crm for xero"
-meta_description: "Compare 7 CRMs that work with Xero. See which show unpaid invoices on a customer's page, which only push new contacts across, and what three people pay."
+meta_description: "Compare 7 CRMs that work with Xero. See which show unpaid invoices on a customer's page, which turn a won deal into an invoice, and what three people pay."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Your salesperson shouldn't pitch to someone who's 60 days late. We compare 7 CRMs by what they can see in Xero, for a wholesaler with three people."
+updated: 2026-12-30
+summary: "The 7 best CRMs for Xero users, what each one can see in your accounts, and what a team of three pays."
 ---
 
 # 7 Best CRMs for Xero Users in 2027
 
-Tom rings a café to sell them a second coffee grinder. The owner goes quiet, then says, "Is this about the invoice?"
+You've just sold a café their second espresso machine. It's a big one, too, with the wooden handles. You do a little spin in your chair.
 
-It wasn't. Tom didn't know there *was* an invoice. It's been in Xero for sixty days, where Tom never looks, because Xero belongs to Fatima.
+Then Fatima from accounts leans over and says, "That's nice. They still haven't paid for the first one."
 
-Every company with Xero and a salesperson has this gap. A CRM that talks to Xero closes it: sales can see who owes what, and accounts can see what was promised.
+You had no way of knowing. It's been sitting in Xero for 60 days, and you never open Xero, because it's Fatima's and it's full of numbers. She didn't know you were selling them another one, because that was in your notes.
 
-But "integrates with Xero" can mean a lot of things, from "shows every invoice" to "copies a name across, once". We compared 7 for a coffee equipment wholesaler with three people. We make Omniscient, which has *no* Xero connection. We'll tell you why it's still here, at the end, where it belongs.
+If you connect your CRM to Xero, you both get to see the same thing. A CRM is where you keep your customers, your quotes, and what you've talked about. Xero knows who's paid. Put them together and you'd have had a very different phone call with that café.
+
+But "works with Xero" can mean a lot of things. Some CRMs show you every invoice, and some just copy a name across. So I'll go over the 7 best CRMs for Xero users, tell you what each one really does with it, and show you what three people would pay.
+
+We have a CRM on this list as well. It's Omniscient, and it doesn't have a Xero connection, so it's in last place. It's there because it's good at finding the customers who aren't in your Xero yet.
 
 ## What does "works with Xero" mean?
 
+I'd ask three questions about any CRM that says it:
+
+- **Can I see invoices?** This is the big one. You want to open a customer and see what's paid, what's due, and what's late.
+- **Can it make an invoice?** When a customer says yes, some CRMs can create the invoice for you.
+- **Which way do contacts go?** From the CRM to Xero, from Xero to the CRM, or both.
+
+Here's how the 7 compare:
+
 ```graphic
 kind: table
-# What crosses the bridge
-CRM | Contacts | Invoices and payments | How
-HubSpot | Both ways | Both ways | Its own sync, any plan
-Capsule | Capsule to Xero | Shows paid, due and estimates | Xero Marketplace
-Nutshell | To Xero | Creates one when you win | Built in, plus Marketplace
-Copper | Listed | Ask what it shows | Its integrations page
-Pipedrive | With a Zap | With a Zap | Zapier
-Zoho CRM | With a Zap | With a Zap | Zapier
-Omniscient | By import | No | A CSV file
+# What each CRM does with Xero
+CRM | Shows invoices | Makes invoices | How it connects
+HubSpot | [+ Yes] | [+ Yes] | Its own sync, on any plan
+Capsule | [+ Yes] | Not listed | Its own, on paid plans
+Nutshell | Order details | [+ Yes] | Built in, on every plan
+Pipedrive | [+ Status] | [+ Yes] | An app from another company
+Copper | [+ Yes] | Not listed | Its own, from Professional
+Zoho CRM | Not listed | Not listed | Zapier
+Omniscient | [- No] | [- No] | A file you import
 ```
 
-Decide first which program is the boss of your contacts. One of the two should win every argument about an address. If both do, you'll get two cafés called Bean There.
+"Not listed" means the pages I read didn't mention it. And Zapier is a separate service that passes things from one app to another when something happens. You set up the rules yourself.
 
-## The 7 best CRMs for Xero users
+## What else to look for
+
+Once you know it can see your invoices, check these too:
+
+- **The plan it's on:** With some CRMs, the Xero part needs a bigger plan. I've used the right one in the prices below.
+- **Who's in charge of addresses:** If a café moves, you want to change it once. Find out if the CRM or Xero wins when they disagree.
+- **Whether you'd like it without Xero:** You'll look at invoices for ten seconds a day. You'll use the rest of it for hours.
+
+For the examples, let's say you sell coffee machines and grinders to cafés. There are three of you: you sell, Fatima does the books, and Tom delivers and repairs things.
+
+## 7 best CRMs for Xero users in 2027
+
+Here are the best CRMs that work with Xero:
+
+```tools
+Tool | Domain | See unpaid invoices | Three people a month | Best for
+HubSpot | hubspot.com | Yes | [$60](https://www.hubspot.com/products/sales) | The full picture
+Capsule | capsulecrm.com | Yes | [$54](https://capsulecrm.com/pricing/) | Small teams that like it simple
+Nutshell | nutshell.com | Order details | [$75](https://www.nutshell.com/pricing) | Turning a yes into an invoice
+Pipedrive | pipedrive.com | With an add-on | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
+Copper | copper.com | Yes | [$177](https://www.copper.com/pricing) | Teams that live in Gmail
+Zoho CRM | zoho.com | Not listed | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
+Omniscient | tryomniscient.com | No | [$39 for one person](/pricing/) | Finding more customers
+```
+
+![Monthly price for a team of three: Zoho CRM $0, Omniscient for one person $39, Capsule $54, HubSpot $60, Nutshell $75, Copper $177](/assets/blog/best-crm-for-xero/team-of-three.svg)
+
+Copper is shown on Professional, because that's the plan its Xero connection starts on.
 
 ### 1. HubSpot
 
-**Best for:** seeing everything about a customer in one place
+- **Best for:** Seeing everything about a customer on one page
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** Invoices and payments can go both ways
 
-HubSpot's own Xero sync handles contacts, products, invoices and payments, one way or both ways. And it's available on every plan, even the free one, though some parts want a paid subscription.
+HubSpot made its own Xero connection, and it covers the most. It can sync your contacts, products, invoices, and payments. For each of those, you choose if it goes one way or both ways.
 
-So Tom opens the café and sees: bought a grinder in May, invoice due in October, not paid. He calls about *that*, nicely, and sells the grinder in January.
+So before you call the café, you'd open their page and see the first espresso machine, the invoice, and the fact that nobody's paid it. Then you can have a friendly chat about that first. The wooden handles can wait.
 
-**Pros:**
+If you send invoices from HubSpot, keep one rule in mind. An invoice you made in HubSpot has to be changed in HubSpot. If Fatima fixes it in Xero, it won't sync, and she'll have some words for you.
 
-- Syncs invoices and payments
-- One way or both ways, you choose
-- Free for two people
+Here are HubSpot's main features:
 
-**Cons:**
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Email tracking:** get a notification when someone opens your email
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- Third person means a paid plan
-- Take care in the setup, or you'll sync junk
-- More than some need
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- You can see invoices and payments next to your emails and notes
+- The Xero connection is available on every plan, even the free one
+- You decide what syncs, and in which direction
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Three people pay:** $60 a month on Starter
+- With three people, you're one over the free plan
+- Making your own field matches between the two needs a paid Data Hub plan
+- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
+
+Overall, it's the best pick if you want sales and accounts to look at the same page. Three people pay $60 a month on Starter.
 
 ### 2. Capsule
 
-**Best for:** small teams who just want to know who's paid
+- **Best for:** Small teams that just want to know who's paid
+- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
+- **What I like:** Overdue amounts are right next to the customer
 
-On each customer, Capsule shows what's been invoiced, what's paid, what's late and any estimates. You can add a customer to Xero from there, and Capsule stays in charge of the contact details, so an address only gets fixed once.
+Capsule shows you when a payment is due, whether it's been paid, and any estimates you've sent. It's all on the customer's page. You could check it while the phone is ringing.
 
-It's one of the calmest ways to do this. Fatima will like it, too.
+New customers can go the other way. You add the café to Xero from Capsule, and after that, Capsule keeps the contact details up to date in both. So when they move across the street, you fix the address once. You can even do this with suppliers.
 
-**Pros:**
+There's less to set up than with HubSpot, and there's less to play with. For three people, I'd call that a good thing.
 
-- Invoice status next to the notes
-- One home for addresses
-- Hard to get lost in
+Here are Capsule's main features:
 
-**Cons:**
+- **Accounting:** connects to Xero and QuickBooks
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-- Xero starts on the paid plan
-- Automation starts on Growth
-- Reports are basic
+Here are some things I like about Capsule:
 
-**Pricing (per user, billed yearly):**
+- Paid, due, and overdue are easy to see
+- Contact details live in one place
+- Fatima won't need a training course
 
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
+Here are some cons:
 
-**Three people pay:** $54 a month on Starter
+- Xero isn't on the free plan
+- Email sync and automations need Growth, at $36
+- Its page doesn't mention making invoices for you
+
+Overall, if you only want to stop calling people who owe you money, get this one. Three people pay $54 a month on Starter.
 
 ### 3. Nutshell
 
-**Best for:** turning a yes into an invoice
+- **Best for:** Turning a yes into an invoice
+- **Pricing:** Starts at $13 per user a month, billed yearly
+- **What I like:** The Xero connection is included on every plan
 
-Win the deal in Nutshell and an invoice can appear in Xero. No retyping "2x grinder, burr set, delivery Tuesday". It can also make an estimate when a new lead comes in, and it updates people's pages with what they ordered.
+The café says yes. Normally, this is where you write "2 grinders, 1 machine, deliver Tuesday" on a piece of paper and hand it to Fatima, and she types it all in again.
 
-**Pros:**
+With Nutshell, winning the deal can create the invoice in Xero. It can also create an estimate when a new lead comes in. And it adds order details to the customer's page, so you can see what they've bought.
 
-- Won deal becomes an invoice
-- Orders show on the contact
-- Reasonable price
+Some of this runs through Zapier in the background, but Nutshell sets that up and pays for it.
 
-**Cons:**
+Here are Nutshell's main features:
 
-- Automatic emails start on Pro
-- Some of it runs through their Marketplace
-- Limits on the cheapest plan
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **AI chatbot:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Free help:** live support, onboarding, and moving your data over
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Nutshell:
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+- A won deal can become an invoice without any typing
+- There's no extra charge for the Xero part
+- Their team helps you set it up for free
 
-**Three people pay:** $75 a month on Growth
+Here are some cons:
+
+- Foundation only holds 100 open leads
+- Sales automation needs Pro, at $42
+- Its page talks about orders and invoices, and doesn't promise a list of who's late
+
+Overall, choose this one if your day is full of small orders. Three people pay $75 a month on Growth, or $39 on Foundation if 100 open leads is plenty.
 
 ### 4. Pipedrive
 
-**Best for:** sales first, books second
+- **Best for:** People with lots of open quotes
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can see every quote at once
 
-If Tom's day is forty open quotes, a clear board matters more than a perfect sync. Use Zapier to start a draft invoice when a deal is won, and let Fatima check it before it goes out.
+If you've got 40 cafés thinking it over, the most useful thing is a clear view of who's where. Pipedrive gives you a board, and you drag each quote along until it's won.
 
-She should check it anyway.
+For Xero, there's an app in Pipedrive's marketplace from a company called Cloudify. You pick a stage, and when a deal gets there, the app makes the invoice or quote in Xero. It also shows if an invoice is a draft, waiting for payment, or paid. Your first 30 syncs are free, so you can see if you like it.
 
-**Pros:**
+It's from another company, though. So if something breaks, you'll be writing to them.
 
-- Best board for selling
-- Draft invoices by Zapier
-- Great on the phone
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- Doesn't show who's paid
-- Zapier costs extra as you grow
-- No free plan
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- The board is really easy to read
+- Quotes that sit too long can turn red
+- You can choose which stage creates the invoice
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Three people pay:** three seats on the plan you pick
+- The Xero app has its own maker, and you'll want to check what it costs after the free syncs
+- Email sync and automations need Growth
+- I couldn't read Pipedrive's prices, because the page blocks automated readers
+
+Overall, it's the one for you if selling is the hard part and the books are in good shape already.
 
 ### 5. Copper
 
-**Best for:** Google teams who write long emails
+- **Best for:** Teams that do everything in Gmail
+- **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
+- **What I like:** You can see invoice numbers, due dates, and balances
 
-Copper lists Xero among its accounting integrations. The main reason to buy it is Gmail, though: every email with the café is already on its page.
+I was pleasantly surprised by this one. Copper shows you a customer's open, paid, and overdue invoices, with the number, the date, and what's left to pay. When something changes in Xero, it gets added to the customer's history.
 
-Ask for a demo of the Xero part before you pay. You want to see an unpaid invoice with your own eyes.
+And Copper sits inside Gmail. So you're writing to the café about filters, and you can check their account from the same screen before you press send.
 
-**Pros:**
+The catch is the plan. Copper's Xero page lists it for Professional and Business, so the $23 price won't get you there.
 
-- Lives in Gmail
-- Little typing
-- Tidy pages for customers
+Here are Copper's main features:
 
-**Cons:**
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Email templates:** on every plan
+- **Mobile apps:** on every plan
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
 
-- Google only
-- Deals start on Professional
-- Check what the Xero link shows
+Here are some things I like about Copper:
 
-**Pricing (per seat, billed yearly):**
+- You see the balance, and which invoice it belongs to
+- Payments show up in the customer's history
+- You don't have to leave your inbox
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+Here are some cons:
 
-**Three people pay:** $69 a month on Basic
+- With Xero, three people pay $177 a month
+- It's made for Google, so it's a poor fit if you use Outlook
+- Professional stops at 15,000 contacts
+
+Overall, it's lovely if your team lives in Gmail and you've got the budget. If you're counting every dollar, Capsule does a similar thing for a lot less.
 
 ### 6. Zoho CRM
 
-**Best for:** three people with no budget
+- **Best for:** Three people with no budget
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **What I like:** Three users is exactly how many you've got
 
-It's free for three. Xero connects through Zapier, and you can send new customers across that way. Zoho also has its own accounting program, and it will mention this to you. Often.
+Zoho CRM and Xero can be connected with Zapier. So you could set up a rule like "when a deal is won, add this customer to Xero".
 
-**Pros:**
+You won't get the nice view of unpaid invoices that way, unless you enjoy building things. But you do get a CRM for free, and you can ask Fatima for a list of late payers every Monday. That works too. People did it for a hundred years.
 
-- $0 for three
-- Lots of room to customize
-- Zapier link to Xero
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Built-in calling:** from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- They'd rather you used Zoho Books
-- Setup takes patience
-- Free plan is thin
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- It costs nothing for three people
+- Automations are included, even on Free
+- There's plenty of room to grow
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Three people pay:** $0 on Free
+- You have to build the Xero part yourself
+- Free stops at 5,000 records
+- The menus take some getting used to
+
+Overall, it's a fine place to start if money is tight. Three people pay $0 on Free, though Zapier may cost extra if you use it a lot.
 
 ### 7. Omniscient
 
-**Best for:** customers who aren't in Xero yet
+- **Best for:** Finding customers who aren't in Xero yet
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** You can use your best customers to find more like them
 
-Everyone in Xero has bought from you. That's what makes it such a good starting point for finding more.
+Everyone in Xero has already bought something from you. That makes it a really good list to learn from.
 
-Take a list of your ten best customers from Xero. Show Omniscient what they have in common: cafés, two to five locations, own roaster. It finds others like them, with the owner's name and email, writes to them and follows up. When one says yes, Fatima makes the invoice the usual way.
+Ask Fatima for your ten best customers. Maybe you'll notice that seven of them have two or more cafés and roast their own beans. Now you know who you're looking for, and you can tell [Omniscient](/) in one sentence. Otto, our AI agent, [finds the owners](/product/find-leads/) with their verified work emails, writes the first email, and follows up.
 
-![A list of companies in Omniscient with facts about each one](/assets/blog/product/companies-list.webp "Companies like your best ones, in one list")
+They all go into your CRM, with their website and who's looking after them:
 
-We can't show you who's late with a payment. For that, pick one of the first three.
+![A list of companies in Omniscient with facts about each one](/assets/blog/product/companies-list.webp "Customers and prospects in one list, with an owner for each")
 
-Before you write to a café, open its website. The Chrome extension shows if it's already a customer.
+Before you write to a café, you can open its website and check if somebody on your team already knows them. The Chrome extension shows you the people and deals you have there.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "What your team knows about a company")
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Who you know there, and what's open")
+
+What it won't do is tell you who's late with a payment. You'd keep using Xero for that, or one of the CRMs above.
 
 Here are Omniscient's main features:
 
@@ -241,83 +349,74 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- You can go from "more like these ten" to a list of names
+- Follow-ups stop when someone writes back
+- On Pro, you can [ask Otto](/product/ask-ai/) what a customer said about price
+
+Here are some cons:
+
+- There's no Xero connection, so contacts come in as a file
+- You can't see invoices or payments
+- Call notes and asking Otto need Pro, at $139 a seat
+
+Overall, get this if you need more cafés. It's $39 a month for one person, and only the person who sells needs a seat. If your problem is late payers, pick HubSpot or Capsule instead.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-xero&start=crm
 ```
 
-**Pros:**
+## How to connect your CRM to Xero without making a mess
 
-- [Finds more of your best kind of customer](/product/find-leads/)
-- Writes and follows up
-- [Otto](/product/ask-ai/) answers questions about anyone, on Pro
+I know you want to press the button. But a sync copies whatever is there, so if Xero has three versions of the same café, you're about to have three in your CRM.
 
-**Cons:**
-
-- No Xero connection
-- Doesn't see payments
-- Best next to something else that does
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**One person pays:** $39 a month on Email for Tom
-
-## All 7 at a glance
-
-```tools
-Tool | Domain | Sees unpaid invoices | Three people a month | Best for
-HubSpot | hubspot.com | Yes | $60 | The full picture
-Capsule | capsulecrm.com | Yes | $54 | Calm teams
-Nutshell | nutshell.com | Shows orders | $75 | Yes to invoice
-Pipedrive | pipedrive.com | No | See Pipedrive's site | Many quotes
-Copper | copper.com | Ask | $69 | Gmail
-Zoho CRM | zoho.com | No | $0 | No budget
-Omniscient | tryomniscient.com | No | $39 for one person | Finding more customers
-```
-
-![Monthly price for a team of three: Zoho CRM $0, Omniscient for one person $39, Capsule $54, HubSpot $60, Copper $69, Nutshell $75](/assets/blog/best-crm-for-xero/team-of-three.svg)
-
-## Clean up before you connect
-
-A sync does exactly what you ask. If Xero has three versions of one café, so will your CRM, forever.
+Give it an hour first:
 
 ```steps
-1. Archive the dead: Anyone in Xero without an invoice for two years. They stay in the books, and out of your way.
-2. Merge the doubles: Sort by name. "Bean There" and "Bean There Ltd" are friends.
-3. Keep suppliers out: Your landlord doesn't need a sales call. Sync customers only.
-4. Pick the boss: CRM for names and addresses, Xero for money. Tell everyone.
-5. Try five: Connect, sync five customers, look at them in both places. Then do the rest.
+1. Archive the old ones: Anyone in Xero who hasn't had an invoice in two years. They'll still be in your books.
+2. Merge the doubles: Sort by name and look for pairs like "Bean There" and "Bean There Ltd".
+3. Leave out suppliers: Your landlord doesn't need a sales call. Start with customers.
+4. Decide who's in charge: Names and addresses in the CRM and money in Xero is a good way to split it.
+5. Try it with five: Sync five customers and compare them in both places. If they look right, do the rest.
 ```
 
-Once it's running, agree on one small rule: nobody makes a sales call without looking at the invoice line first. It takes three seconds. Ask Tom.
+Do it on a quiet day, and do it with Fatima. She knows which "Bean There" is the real one.
 
-## Conclusion
+## What to say when a customer hasn't paid
 
-HubSpot shows the most and syncs both ways. Capsule is the easiest to live with. Nutshell saves the most typing.
+So now you can see it. The café is 60 days late, and you were about to call them with an offer. What do you do?
 
-If your problem isn't late invoices but too few of them, [ask Otto for more cafés](/).
+You still call. You just start somewhere else:
 
-**Read more:** [HubSpot CRM review](/blog/hubspot-crm-review/), [Pipedrive review](/blog/pipedrive-review/).
+> Hi Marco, how's the machine doing? I also saw that the invoice from October is still open. Is something wrong with it, or did it get buried?
+
+Very often, there's a boring reason. The invoice went to someone who left. Or the grinder arrived with a dent, and Marco's been waiting for a reply since then. If you fix it, he'll pay, and he'll remember that you were nice about it.
+
+I'd agree on one small rule as a team: look at the invoice line before you call. It takes a few seconds. And when someone's late, whoever talks to them next mentions it, so Fatima doesn't always have to be the bad guy.
+
+## Which CRM is best for Xero?
+
+HubSpot does the most, because invoices and payments can go both ways. Capsule is the easiest, and it shows you who's late on the first paid plan. If you're tired of typing orders twice, go with Nutshell.
+
+And if everyone's paid and you'd just like more of them, [ask Otto to find some](/).
+
+You might like these posts too:
+
+- [HubSpot CRM review](/blog/hubspot-crm-review/)
+- [Pipedrive review](/blog/pipedrive-review/)
 
 ```faq
 Q: Does Xero have a CRM?
-A: Xero keeps contacts and their invoices, but not sales in progress, notes from calls or follow-ups. That's what a CRM adds.
-
+A: Xero keeps your contacts and their invoices. It isn't made for tracking quotes, notes from calls, or who you should follow up with, so people add a CRM for that.
 Q: Which CRM has the best Xero integration?
-A: HubSpot syncs the most: contacts, products, invoices and payments. Capsule is simpler, and shows what's paid and due on each customer.
-
+A: HubSpot syncs the most, with contacts, products, invoices, and payments. Capsule is simpler, and it shows what's paid and overdue next to each customer.
 Q: Is there a free CRM that connects to Xero?
-A: HubSpot's Xero sync is available on all plans, and it's free for two people. Some features of the sync need a paid plan.
-
+A: HubSpot's Xero sync is available on all of its plans, and HubSpot is free for two people. Some features of the sync need a paid plan.
 Q: Can a CRM create invoices in Xero?
-A: Nutshell can when you win a deal. With Pipedrive, use Zapier to make a draft. Have someone check it before it's sent.
+A: Yes. HubSpot and Nutshell can, and Pipedrive can with an app from Cloudify. Ask whoever does your books to check the first few before they go out.
 ```
 
 ```cta
-Your best customers have twins. Find the first 300 in the free trial.
+Find more customers like your ten best ones. Your trial comes with 300 verified contacts.
 ```

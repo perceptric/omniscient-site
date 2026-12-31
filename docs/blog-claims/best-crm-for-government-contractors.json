@@ -73,6 +73,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-unanet",
+      "claim": "Unanet CRM for GovCon: pipeline with configurable stages and fields, go/no-go forms, approval gates, workflows aligned with the Shipley Method, Outlook integration, mobile app, alerts, document library, dashboards with win rates, market intelligence, ERP connection, ProposalAI",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-for-government-contracting, https://unanet.com/crm-for-government-contracting/pipeline and https://unanet.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-govwin-iq",
+      "claim": "GovWin IQ: small business solutions starting at less than $400 a month; 150+ analysts; opportunities from budget signals to solicitation; federal, SLED and Canada; Smart Fit Scores; alerts; teaming partners; federal labor rates; Dela AI; Proposals and TOONs add-ons; free limited-time trials",
+      "status": "supported",
+      "evidence": "https://www.deltek.com/products/govwin/ (read December 30, 2026)"
+    },
+    {
+      "id": "unanet-fedramp",
+      "claim": "Unanet's FAQ: Unanet ERP GovCon has achieved FedRAMP Moderate Equivalency",
+      "status": "supported",
+      "evidence": "https://unanet.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "sf-gov-cloud",
+      "claim": "Government Cloud Plus maintains a FedRAMP Class D (formerly FedRAMP High) Provisional Authority to Operate; can help customers meet CMMC requirements for CUI; contractors directly supporting DoD mission owners can use Government Cloud Plus - Defense but can't purchase it for internal use",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/government/cloud/ (read December 30, 2026)"
+    },
+    {
+      "id": "ms-gov",
+      "claim": "Dynamics 365 Sales Enterprise and Professional are available in GCC, GCC High and DoD; FedRAMP JAB High P-ATO granted March 2018; customer content at rest in the US; private entities serving government or with regulated data can qualify; bought through Volume Licensing and CSP",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/power-platform/admin/microsoft-dynamics-365-government (read December 30, 2026)"
+    },
+    {
+      "id": "dyn-ent",
+      "claim": "5 x $105 = $525",
+      "status": "math",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Sales, service, marketing, and commerce: all in one app on Starter; Mobile app: from Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dynamics-365",
+      "claim": "Feature list: Accounts and contacts: with everything from the first lead to the order; Who knows whom: shows which coworker can introduce you, from Enterprise; Copilot in Outlook: create and edit records, sum up threads, and draft replies from your inbox, from Enterprise; Copilot chat: ask for customer updates, meeting prep, and news about your accounts, from Enterprise; Custom apps: built with Power Apps, from Enterprise, if you have someone technical; Sales accelerator: tells reps what to do next, with 1,500 records a month on Enterprise; Lead and deal scoring: 1,500 records a month on Enterprise, and no limit on Premium; Conversation intelligence: insights from your sales calls, limited on Enterprise",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "gov-examples",
+      "claim": "A company of 60 people; 14 months; a county help desk for 400 employees; a 20-minute call; 80 programs; two minutes of notes; more than a hundred people; growth team of 50; check in every three months",
+      "status": "example",
+      "evidence": "sample situations and our own suggestions"
     }
   ]
 }

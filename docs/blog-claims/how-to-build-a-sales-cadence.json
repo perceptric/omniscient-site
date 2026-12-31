@@ -32,6 +32,24 @@
       "claim": "Emails go from your own mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps wait in To do and are sent by hand",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "load-30",
+      "claim": "30 new prospects a day x 7 touches = 210 touches a day",
+      "status": "math",
+      "evidence": "Steady state of the sample cadence with no replies"
+    },
+    {
+      "id": "example-2",
+      "claim": "40 follow-ups, 12 days without an email, 14 steps, the pillowcase count and eight unsubscribe replies are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "omniscient-li",
+      "claim": "LinkedIn steps can wait in To do to be sent by hand, or go out from your own account, included from Multichannel; there is no phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md"
     }
   ]
 }

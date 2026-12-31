@@ -109,6 +109,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-usd",
+      "claim": "Standard $14 a user a month billed yearly, Professional $23, Enterprise $40, before local taxes; custom modules and HIPAA compliance listed on Standard; free for 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read December 30, 2026) in a browser"
+    },
+    {
+      "id": "hl-help",
+      "claim": "HighLevel accounts are not HIPAA compliant by default; the add-on is $297 a month for the account on any plan, needs a signed BAA and is turned on per sub-account; it cannot be turned off afterwards. Phone and email are billed by use on every plan; AI assistants are free for agency users, AI agents cost extra",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide and https://help.gohighlevel.com/support/solutions/articles/48000983084-hipaa-compliance-with-highlevel (read December 30, 2026). www.gohighlevel.com blocks our reader"
+    },
+    {
+      "id": "features-highlevel",
+      "claim": "Missed call text-back; one conversation stream for SMS, Messenger, Instagram, WhatsApp and live chat; social planner; phone system; email; calendars, forms and surveys; Reviews AI; mobile app with conversations, calendars and contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "the two HighLevel help articles above (read December 30, 2026), plus https://www.gohighlevel.com/ and https://www.gohighlevel.com/pricing (read December 27, 2026)"
+    },
+    {
+      "id": "features-health-cloud",
+      "claim": "Health timeline, care team and household map, care plans, referral management, clinical and insurance data models, HL7-compliant interface and EHR integration, Slack Business+; Home Health from $30 a login a month and Agentforce for Health as extras; page calls it HIPAA-ready; the pricing page does not mention a BAA; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/healthcare/cloud/pricing/ and https://www.salesforce.com/healthcare/cloud/ (read December 30, 2026)"
+    },
+    {
+      "id": "nut-no-baa",
+      "claim": "The healthcare page does not mention HIPAA or a BAA; it lists encryption, role-based access, SOC 2 Type II and linking leads to the referring organization",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/industries/healthcare (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-h2",
+      "claim": "Zoho sends its BAA template by email; no PHI until it is signed; marked ePHI fields are encrypted; the customer sets up roles and multi-factor login; HIPAA compliance is listed on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/hipaa.html and https://www.zoho.com/crm/zohocrm-pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "hs-h2",
+      "claim": "A super admin turns on Sensitive Data, selects Health/Medical Data and the HIPAA checkbox and accepts the BAA; PHI fields are marked one by one; Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-security/store-sensitive-data (read December 30, 2026)"
+    },
+    {
+      "id": "monday-h2",
+      "claim": "The BAA applies only to the enterprise tier with the HIPAA feature enabled",
+      "status": "supported",
+      "evidence": "https://monday.com/l/privacy/hipaa-baa/ (read December 30, 2026)"
+    },
+    {
+      "id": "sums-more",
+      "claim": "6 x $14 = $84; $297 / $97 = 3.06",
+      "status": "math",
+      "evidence": "plan prices from the pages above"
+    },
+    {
+      "id": "example-2",
+      "claim": "Three referrals in May; two people from a hospital and nine from a running shop; four people to hire; a call at 8:30; a five-minute visit",
+      "status": "example",
+      "evidence": "worded as examples"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Contact history: notes, follow-ups, meetings, and emails on one page; Tasks and reminders: each follow-up is linked to a contact; Pipelines: track each lead from start to close; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Team sharing: share your notes and choose who sees what; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Email templates: save your best emails and share them with your team; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

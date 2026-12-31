@@ -57,24 +57,6 @@
       "evidence": "https://salesflare.com/pricing"
     },
     {
-      "id": "lusha-credits",
-      "claim": "Email 1 credit, phone 5 credits",
-      "status": "supported",
-      "evidence": "https://www.lusha.com/pricing/"
-    },
-    {
-      "id": "lusha-plans",
-      "claim": "Free 40 credits; Pro 600 credits a month with 2 seats; CRM export on every plan; Auto-Sync from Premium",
-      "status": "supported",
-      "evidence": "https://www.lusha.com/pricing/"
-    },
-    {
-      "id": "lusha-hubspot",
-      "claim": "Push with field mapping, duplicate check before spending credits, Signals card with job changes, promotions, hiring; admin on both",
-      "status": "supported",
-      "evidence": "https://www.lusha.com/integrations/hubspot/"
-    },
-    {
       "id": "lusha-pipedrive",
       "claim": "Push, field mapping, Allow Override, duplicate check",
       "status": "supported",
@@ -91,12 +73,6 @@
       "claim": "Push leads, contacts, accounts; new leads enriched through the workflow",
       "status": "supported",
       "evidence": "https://www.lusha.com/integrations/zoho-crm/"
-    },
-    {
-      "id": "lusha-capsule",
-      "claim": "One click from the dashboard or LinkedIn extension; person and company; every Capsule plan",
-      "status": "supported",
-      "evidence": "https://capsulecrm.com/integrations/lusha/"
     },
     {
       "id": "lusha-others",
@@ -127,6 +103,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "lusha-credits",
+      "claim": "Email 1 credit, phone 5 credits. Export: a CSV of 1 to 25 results is 1 credit; to a CRM, 1 result is 1 credit",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-plans",
+      "claim": "Free 40 credits a month; Pro from 600 credits a month with 2 seats; CRM export on every plan; CRM Auto-Sync from Premium; on monthly Pro billing unused credits roll over up to twice the monthly limit",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-hubspot",
+      "claim": "Push with field mapping, duplicate check before spending credits; admin on both sides; the Lusha Signals card shows job changes, promotions and hiring and requires a Lusha Signals subscription",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/integrations/hubspot/ (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-capsule",
+      "claim": "One click from the dashboard or LinkedIn extension; person and company; Allow Override updates existing records; every Capsule plan",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/lusha/ (read December 30, 2026)"
+    },
+    {
+      "id": "export-math",
+      "claim": "100 people x 6 credits = 600; + 100 x 1 = 100 more to a CRM; 100 / 25 = 4 credits as CSV files; 2 x 750 = 1,500 contacts",
+      "status": "math",
+      "evidence": "sums from https://www.lusha.com/pricing/"
+    },
+    {
+      "id": "example-2",
+      "claim": "20,000 contacts in Salesforce, Dana's company of 80 people, 11 at night, 40 numbers, ten biggest deals",
+      "status": "example",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Sales, service, marketing, and commerce: all in one app on Starter; Quotes and forecasting: from Pro Suite; Slack: included with Starter at no extra cost; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Power Dialer: calls through a list for you, from Growth; Texting: send texts from the CRM, also billed on top; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Workflows: automated emails, texts, and next steps, from Growth; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Email campaigns: personalized emails to a list, on every plan; Relationship view: see who on your team knows whom; No hidden limits: on contacts, custom fields, or pipelines; Mobile apps: for iPhone and Android; Multi-step email workflows: automatic follow-ups, from Pro; Custom dashboards and reports: from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "find-leads-reason",
+      "claim": "Each result in a lead list shows why the person matches; the picture shows 48 people found",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads (read December 30, 2026)"
     }
   ]
 }

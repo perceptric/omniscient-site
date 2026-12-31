@@ -5,166 +5,245 @@ target_keyword: "insurance crm"
 meta_description: "Compare 8 CRMs for insurance agents. See which handle renewals and policies, what an office of four pays, and a 90-day plan that keeps clients from leaving."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Insurance is sold once and renewed for twenty years. We compare 8 CRMs by how well they handle the second part, for an office of four."
+updated: 2026-12-30
+summary: "The 8 best CRMs for insurance agents, how each one handles renewals, and what an office of four pays."
 ---
 
 # 8 Best CRMs for Insurance Agents in 2027
 
-Mrs. Alvarez has had her home and car with your office for eleven years. In that time her daughter learned to drive, she put a pool in, and she started a bakery. You found out about the bakery when you bought a croissant.
+You're buying a croissant, and the woman behind the counter says hi. It's Mrs. Alvarez! You've insured her house and her car for eleven years.
 
-Somebody else insures the bakery.
+"So you work here now?" you ask.
 
-New clients get all the attention in an insurance office, but the money is in the ones you have. A CRM for insurance has to be good at the boring, golden stuff: when does it renew, what else do they need, and when did somebody last call?
+"It's mine," she says. "We opened in March."
 
-We compared 8 for an office of four: two agents, one who does service, and one who does everything. We make one of them, Omniscient, and it only makes sense if you sell to businesses. More on that at number five.
+It's a wonderful croissant. It's also a whole bakery, with two ovens, a delivery van, and four employees, and some other agent insures all of it. She'd have called you. She just didn't know you did that.
 
-## Do you need a CRM or an agency system?
+Insurance offices put a lot of energy into finding new clients, and I get it, that's the exciting bit. But the people you already look after keep having babies, buying houses, and opening bakeries. A good CRM reminds you to ask.
 
-They get mixed up all the time, even by the people who sell them.
+So I'll go over the 8 best CRMs for insurance agents, how each one helps with renewals, and what it costs for an office of four. That's two agents, one person who looks after clients, and one who somehow does everything.
+
+You'll see our own CRM, Omniscient, at number five. It's for agents who insure businesses. If you do homes, cars, and families, the other seven will suit you better.
+
+## Do you need a CRM or an agency management system?
+
+These two get mixed up a lot, partly because some companies sell both under one name.
+
+An agency management system (AMS) looks after policies. A CRM looks after people. Here's how they split the work:
 
 ```graphic
 kind: cols
-# Two different jobs
-> Many offices use both
+# Two tools, two jobs
+> Plenty of offices use both
 col: Agency management system | [= AgencyBloc and others]
-+ Policies, carriers, commissions
++ Policies, carriers, and commissions
 + Certificates and documents
-+ What's in force right now
-- Weak at winning new clients
-col: CRM | [= HubSpot, Pipedrive and others]
-+ Quotes you've sent and who's thinking
-+ Follow-ups, birthdays, renewals
-+ Everyone who isn't a client yet
-- Doesn't talk to carriers
++ What each client has today
+- Often less helpful for winning new clients
+col: CRM | [= HubSpot, Pipedrive, and others]
++ Quotes you've sent, and who's still thinking
++ Follow-ups, life events, and renewal calls
++ People who aren't clients yet
+- Policies need your own fields
 ```
 
-If you have no system at all, get the agency system first. If you have one and people still slip away, you want a CRM next to it.
+If you don't have either one, I'd get the AMS first, because you can't run an office without knowing who's covered for what. If you've got one and people still drift away, a CRM next to it will help.
 
-## The 8 best CRMs for insurance agents
+## What to look for in an insurance CRM
+
+- **Dates:** Can it hold a renewal date and remind you well before it? This is the big one.
+- **Your own fields:** You'll want carrier, policy type, premium, and renewal month at the very least.
+- **Life events:** A new driver, a new roof, or a new business is a reason to call. You need a spot to write it down.
+- **Two boards:** Keep new quotes and renewals apart. If they share one, the shiny new quotes get all the love.
+- **Health information:** If you sell health plans, ask the vendor what you're allowed to store before you type anything medical.
+
+## 8 best CRMs for insurance agents in 2027
+
+Here are the best insurance CRMs:
+
+```tools
+Tool | Domain | Renewals | Best for | Price for 4 people
+AgencyBloc | agencybloc.com | Part of the system | Health and life | [From $109/month](https://www.agencybloc.com/pricing/)
+HubSpot | hubspot.com | Automatic series, on Professional | Automation | [$80/month](https://www.hubspot.com/products/sales)
+Less Annoying CRM | lessannoyingcrm.com | A daily email with who to call | Simple offices | [$60/month](https://www.lessannoyingcrm.com/pricing)
+Pipedrive | pipedrive.com | Their own board | Lots of open quotes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$156/month](/pricing/)
+Zoho CRM | zoho.com | Policies as their own records | People who like to build | [$56/month](https://www.zoho.com/crm/zohocrm-pricing.html)
+Freshsales | freshsales.io | Your own fields | Calling leads | [$36/month](https://www.freshworks.com/crm/pricing/)
+Salesforce | salesforce.com | Made for brokerages, on Advanced | Many offices | [$400/month](https://www.salesforce.com/sales/pricing/)
+```
 
 ### 1. AgencyBloc
 
-**Best for:** health and life agencies
+- **Best for:** Health, senior, and benefits agencies
+- **Pricing:** AMS+ starts at $109 a month
+- **What I like:** It already speaks your language
 
-AgencyBloc calls itself an agency management system and CRM for health and life insurance, and that's the reason to choose it. It isn't a general tool with a few fields renamed. If you sell Medicare plans, group health or life, someone there already knows the words you use.
+AgencyBloc is an AMS and a CRM in one, and it's made for health and life insurance. You don't have to rename "deals" to "policies" and hope for the best. Clients, policies, and carriers are what it's about.
 
-If you do homes and cars, look at a system for property and casualty instead.
+If you sell Medicare plans, look at the forms. It handles electronic Scope of Appointment and consent on every plan. It also connects to quoting and enrollment tools like SunFire and Connecture, so you're not typing the same person in twice.
 
-**Pros:**
+Do you mostly insure homes and cars? Then this one isn't for you. Look for an AMS that's made for property and casualty.
 
-- Made for health and life
-- Agency system and CRM in one
-- No translating "deals" into "policies"
+Here are AgencyBloc's main features:
 
-**Cons:**
+- **Client and policy management:** made for health, senior, and benefits agencies, on every AMS+ plan
+- **Electronic forms:** Scope of Appointment, consent, and attestations, on every plan
+- **Email marketing and lead forms:** on every plan
+- **Quoting and enrollment connections:** Ease, SunFire, Connecture, and more
+- **Servicing workflows:** basic ones on Grow, and premium ones from Accelerate
+- **Automatic lead assignment:** from Accelerate, at $139 a month
+- **Built-in phone and call recording:** on Elevate, at $169 a month
+- **Commissions+:** an add-on that checks carrier payments and pays your agents
+- **Quote+:** compare group health plans and build proposals
 
-- Not for home and car
-- No price we could find
-- More to learn than a simple CRM
+Here are some things I like about AgencyBloc:
 
-**Pricing:**
+- Policies and people are in one system
+- It's ready for Medicare and group benefits
+- Commissions can live there too
 
-- [Ask AgencyBloc](https://www.agencybloc.com/pricing/), we couldn't read a price there
+Here are some cons:
 
-**Four people pay:** ask for a quote
+- It's not made for home and car insurance
+- Commissions cost extra
+- The page says "starting at" and doesn't say how many people that covers
+
+Overall, it's my first choice for a health or life agency. Ask them for one price with your four people and commissions in it, so there are no surprises.
 
 ### 2. HubSpot
 
-**Best for:** renewals that remind themselves
+- **Best for:** Renewal reminders that run on their own
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** It has a plan for renewals, and it's a good one
 
-HubSpot has a page just for insurance agents, and it describes the plan we'd suggest as well: messages at 90, 60 and 30 days before a policy ends. A new child or a new house can start a different series.
+HubSpot has a page for insurance agents, and it suggests getting in touch 90, 60, and 30 days before a policy ends. That's a nice rhythm. Early enough to be helpful, and not so often that people hide from you.
 
-That kind of automation is on Professional, not on the cheap plan. For four people, begin with Starter and a calendar, and move up when you're sure.
+You can do the same for life events. When someone tells you about a new baby or a new house, they get a different set of messages.
 
-**Pros:**
+The thing to know is that automatic sequences start on Professional. On Starter, you'd keep the renewal date in a field and send the emails yourself. For four people, that's a perfectly fine way to begin.
 
-- Renewal and life-event series
-- Good website forms for quotes
-- Easy for non-technical people
+Here are HubSpot's main features:
 
-**Cons:**
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
 
-- The good automation costs more
-- Policies need custom fields
-- No link to carriers
+Here are some things I like about HubSpot:
 
-**Pricing (per seat):**
+- Quote requests on your website go straight to a contact
+- The renewal series can run without you
+- You don't need to be technical to use it
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Four people pay:** $80 a month on Starter, or $400 on Professional
+- Automatic sequences need Professional, plus $1,500 for onboarding
+- Policies and carriers need your own fields
+
+Overall, it's the one to pick if you want renewals to take care of themselves someday. Four people pay $80 a month on Starter and $400 on Professional. I'd start with the first one.
 
 ### 3. Less Annoying CRM
 
-**Best for:** the office where someone still uses a paper diary
+- **Best for:** The office that still has a paper diary
+- **Pricing:** $15 per user a month, plus tax
+- **What I like:** It emails you your call list every morning
 
-We like the name, and we like the price: $15, one plan, everything included. Each morning it emails your list of people to call. In insurance, that one email is half the job.
+First of all, great name.
 
-You can add your own fields for renewal month, carrier and policy type, and then look up everyone who renews in May.
+It's one plan with everything in it. Each morning, you get an email with the people you need to get back to. If you think about it, a renewal is just a person you need to call on a certain day, so that one email covers a lot.
 
-**Pros:**
+You can add as many fields as you like. I'd make one for renewal month, one for the carrier, and one for the type of policy. Then you can look up who's renewing in May before May shows up.
 
-- Daily list of who to call
-- One low price
-- Real people on the phone
+It's popular with insurance agents too, and there's a real person to call if you get stuck.
 
-**Cons:**
+Here are Less Annoying CRM's main features:
 
-- Little automation
-- No agency features
-- Looks as plain as it sounds
+- **Daily email:** a list every morning of who you need to get back to
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Pipelines:** track each lead from start to close
+- **Team sharing:** share your notes and choose who sees what
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
 
-**Pricing (per user):**
+Here are some things I like about Less Annoying CRM:
 
-- One plan: [$15/month](https://www.lessannoyingcrm.com/pricing), plus tax
-- 30-day trial, no card
+- You always know who to call today
+- There's only one price, and it's low
+- They'll sign a HIPAA agreement at no extra cost, if you handle health information
 
-**Four people pay:** $60 a month
+Here are some cons:
+
+- Its pages don't mention an automatic renewal series, so plan on reminders
+- It isn't an agency system, so there are no carriers or commissions
+- It's not the prettiest thing you'll ever look at
+
+Overall, it's what I'd give to a small office that keeps forgetting to call people back. Four of you pay $60 a month, and you can try it for 30 days without a card.
 
 ### 4. Pipedrive
 
-**Best for:** agents with a lot of quotes in the air
+- **Best for:** Agents with a lot of quotes out
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can see who's still thinking about it
 
-Quoted. Thinking. Asked spouse. Wants to wait until after the holidays. If you have forty of those at a time, you want them on a board. Pipedrive also has a page for insurance agencies, with follow-ups for renewals.
+Quoted. Thinking. Has to ask his wife. Wants to wait until after the holidays.
 
-Make two boards: one for new business, one for renewals. Don't mix them, or the renewals will always lose.
+If you've got forty people in stages like those, you want to see them on a board. You drag them along as they decide, and Pipedrive can turn a card red if nothing has happened for a while.
 
-**Pros:**
+I'd make a second board for renewals. Put each client on it three months before their policy ends, and move them from "called" to "new offer" to "renewed". Pipedrive's insurance page also describes sending automatic follow-ups when a policy is due.
 
-- Shows every open quote
-- Renewals on their own board
-- Good phone app
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- No free plan
-- Automation starts on Growth
-- No household view
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- Every open quote is on one screen
+- Renewals can have a board of their own
+- It takes very little training
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Four people pay:** four seats on the plan you pick
+- Automations and email sync start on Growth
+- You'd add policy types and premiums as your own fields
+
+Overall, it's great for agents who quote all day and lose track by Thursday. I couldn't read the price, since its page blocks automated readers, so check what four seats on Growth would cost you.
 
 ### 5. Omniscient
 
-**Best for:** agents who insure businesses
+- **Best for:** Agents who insure businesses
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** It finds the companies you'd like to insure
 
-The bakery, the roofer, the trucking company with nineteen trucks. If you sell commercial cover or group benefits, Omniscient finds companies that fit and the person who decides. It drafts a first email that mentions the nineteen trucks, follows up, and on Pro it writes down when their current policy ends as soon as they tell you.
+If you sell commercial cover or group benefits, your next client is a company. [Omniscient](/) finds those for you. You describe them in a sentence, like "owners of trucking companies in Tennessee with 10 to 50 people", and get [a list](/product/find-leads/) with verified work emails.
 
-![Notes from a call in Omniscient, with what was learned and what to do next](/assets/blog/product/call-notes.webp "What they said, and what to do next, written down for you")
+Then Otto, the AI agent inside, writes the first email and the follow-ups, and they're sent from your own mailbox. You'll hear "we're covered until April" a lot. That's fine! It's a date, so put it in a field and call them in January.
 
-For families, homes and cars, don't. We don't find private people, and you'd pay for something you can't use.
+On Pro, you get [the notes from your calls](/product/meetings/) as well. So if the owner mentions two new trucks and a leaky warehouse roof, it's all there when you write the quote:
 
-If you spot a business owner on LinkedIn, the Chrome extension saves them and fills in their company and work email.
+![Notes from a call in Omniscient, with what was learned and what to do next](/assets/blog/product/call-notes.webp "What you learned on the call, and what's next")
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact without the typing")
+If you come across a business owner on LinkedIn, you can save them with the Chrome extension. It fills in their company, job title, and work email for you.
+
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Save someone once and the details fill in")
 
 Here are Omniscient's main features:
 
@@ -186,165 +265,192 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- You can build a list of local businesses in a few minutes
+- Follow-ups go out on time, and stop when somebody answers
+- Your own fields can hold the carrier, the premium, and the end date
+
+Here are some cons:
+
+- It finds people at companies, so it's not the tool for homes, cars, and families
+- There are no carriers, policies, or commissions in it
+- Call notes need Pro, which makes it the most expensive bar in the chart below
+- There's no built-in phone dialer
+
+Overall, choose this if you'd like to insure more businesses. Four people pay $156 a month on Email or $556 on Pro. If only your two agents need it, that's $278 on Pro.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-insurance&start=crm
 ```
 
-**Pros:**
-
-- [Finds companies and who decides](/product/find-leads/)
-- [Call notes](/product/meetings/) with dates and next steps, on Pro
-- Follow-ups that keep going until April
-
-**Cons:**
-
-- Not for personal lines
-- No carriers, policies or commissions
-- No phone dialer
-- The highest total in our price chart
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Four people pay:** $556 a month on Pro, or $278 if only the two agents need it
-
 ### 6. Zoho CRM
 
-**Best for:** offices that like to build
+- **Best for:** Offices with someone who loves to tinker
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **What I like:** A policy can be its own record
 
-You can make a module called Policies, link each one to a household, give it an end date, and have Zoho open a job sixty days before. That's close to an agency system, for much less.
+In Zoho, you can make a module called Policies. (A module is just a type of record.) Each policy gets a carrier, a premium, and an end date, and you link it to the client. So a family with a house, two cars, and a boat has four policies under one name.
 
-It'll take somebody who enjoys it. Every office has one. Buy them lunch.
+Add an automation that reminds you before the end date, and you've got something that feels a lot like an agency system for much less money.
 
-**Pros:**
+Somebody does have to build it, though. Every office has that one person who enjoys this sort of thing. Buy them lunch.
 
-- Policies as their own records
-- Reminders by date
-- Low cost
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Workflow automation:** on every plan, including Free
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Built-in calling:** from Standard
+- **Web forms:** on every plan
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- Days of setup
-- Four people is one too many for free
-- Easy to overbuild
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- Policies can be separate from people
+- Automation is included on every plan
+- It's one of the cheapest options here
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Four people pay:** a paid plan, see its site
+- You'll spend a few days setting it up
+- The free plan stops at three people, and you've got four
+- Standard has a limit of 10 custom fields per module
+
+Overall, it's a great deal if you've got the time. Four people on Standard pay $56 a month, before tax.
 
 ### 7. Freshsales
 
-**Best for:** offices that call a lot, on a small budget
+- **Best for:** Calling new leads on a small budget
+- **Pricing:** Growth is $9 per user a month, billed yearly
+- **What I like:** There's a phone inside, on the cheapest plan
 
-Freshsales has a phone built in, with calls billed on top, and it sorts leads so the hot ones come first. If you buy internet leads and race to ring them, that matters.
+If you buy leads online, you know how it goes. The same person got sold to four other agents, and whoever calls first usually gets the conversation.
 
-**Pros:**
+Freshsales has a phone, chat, and email built in, so you can call the second someone comes in. From Pro, it also scores your contacts, which helps when you've got sixty names and an hour until lunch.
 
-- Calls from inside
-- $9 to start
-- Easy to look at
+Its pricing page doesn't mention insurance, so plan on adding your own fields for policies and dates.
 
-**Cons:**
+Here are Freshsales' main features:
 
-- Nothing about insurance in it
-- Better automation on Pro
-- Call minutes cost extra
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** see who to call first, from Pro
+- **Deal insights and territories:** from Pro
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Freshsales:
 
-- Growth: [$9/month](https://www.freshworks.com/crm/pricing/)
-- Pro: $39/month
-- Enterprise: $59/month
+- You can call from the CRM
+- $9 is a really low start
+- It's clean and easy to look at
 
-**Four people pay:** $36 a month on Growth
+Here are some cons:
+
+- Automatic follow-ups need Pro, at $39
+- You'd set up everything about policies yourself
+
+Overall, it's a good pick for a young office with a long list of people to call. Four people pay $36 a month on Growth.
 
 ### 8. Salesforce
 
-**Best for:** brokerages with many offices
+- **Best for:** Brokerages with several offices
+- **Pricing:** Pro Suite is $100 per user a month, and the insurance version starts at $500
+- **What I like:** There's an edition made for insurance brokerages
 
-Salesforce has an edition for finance with a part for insurance brokerages, where producers and account managers see the same customer. It's $325 a person a month for the sales version. That isn't a typo, and it isn't for an office of four.
+Salesforce sells something called Financial Services Cloud, and part of it is for insurance brokerages. The person who sells and the person who looks after the account see the same client, and it handles commissions and policy servicing too.
 
-**Pros:**
+It comes with the Advanced edition, which is $500 per user a month. No, I didn't add a zero by accident. For your office of four, that's $2,000 a month before anybody has set it up.
 
-- Made for brokerages, at the top end
-- Households, policies and claims
-- As big as you'll ever get
+You could also use the regular Salesforce on Pro Suite and add your own fields for policies. That's $400 a month, and at that point I'd look at HubSpot first.
 
-**Cons:**
+Here are Salesforce's main features:
 
-- $325 a person
-- A project, not a purchase
-- Needs an administrator
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-**Pricing (per user):**
+Here are some things I like about Salesforce:
 
-- Financial Services Cloud, Sales Core: [$325/month](https://www.salesforce.com/financial-services/cloud/), billed yearly
-- Pro Suite, without the insurance parts: $100/month billed yearly
+- There's a real insurance version, with commissions and policies
+- It can handle lots of offices and lots of rules
+- You can try either version free for 30 days
 
-**Four people pay:** $1,300 a month, or $400 on Pro Suite
+Here are some cons:
 
-## The 8 in a row
+- The insurance version costs $500 a person
+- You'll need somebody to run it
+- It's far too much for a small office
 
-```tools
-Tool | Domain | Renewals | Four people a month | Best for
-AgencyBloc | agencybloc.com | Part of the system | Ask | Health and life
-HubSpot | hubspot.com | Automatic series on Professional | $80 or $400 | Automation
-Less Annoying CRM | lessannoyingcrm.com | Daily email with who to call | $60 | Simple offices
-Pipedrive | pipedrive.com | Their own board | See Pipedrive's site | Many open quotes
-Omniscient | tryomniscient.com | Dates from your calls | $556 | Insuring businesses
-Zoho CRM | zoho.com | Reminders you build | See Zoho's site | Tinkerers
-Freshsales | freshsales.io | Simple tasks | $36 | Calling leads
-Salesforce | salesforce.com | Built for brokerages | $1,300 | Many offices
-```
+Overall, get this if you've got a hundred people and an IT team. If you've got four people and a coffee machine, pick something else from this list.
+
+## How much does an insurance CRM cost?
+
+Here's what our office of four would pay each month:
 
 ![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-insurance/office-of-four.svg)
 
-## The 90-day renewal plan
+Freshsales and HubSpot are on their cheapest paid plan here, and Omniscient is on Pro. On Omniscient's Email plan it'd be $156.
 
-People don't leave because of the price. They leave because the only letter they got from you all year was the price.
+Try comparing that with what a client is worth. Say a family brings you $300 a year in commission and stays for ten years. If a $60 CRM helps you keep three families a year that would've left, it's more than paid for.
+
+## A 90-day renewal plan you can copy
+
+Think about it from your client's side. All year, they hear nothing from you. Then a letter arrives, and it says the price is going up. You'd look around too.
+
+Here's a friendlier way to do it:
 
 ```steps
-1. 90 days before: Look at the file for two minutes. New driver? New roof? Anything we could take off?
-2. 75 days: Call. Not about the price. "Has anything changed this year?" That's how you find out about the bakery.
-3. 45 days: Get the new offer, and compare it with two others if it went up.
-4. 30 days: Send the price with one sentence on why it changed. If it went up a lot, call instead.
-5. The day after: Write "renewed" and a thank you. Then set the next date, 275 days from now.
+1. 90 days before: Read their file for two minutes. Is there a new driver? A new roof? Anything you could take off?
+2. 75 days before: Call them and leave the price out of it. Ask, "Has anything changed this year?" This is where you hear about the bakery.
+3. 45 days before: Get the new offer. If it went up, compare it with a couple of others.
+4. 30 days before: Send the price, with one line about why it changed. If it went up a lot, call them.
+5. The day after: Mark it as renewed and say thank you. Then set the next reminder for 275 days from now.
 ```
 
-Put these five in whichever tool you choose. Even Less Annoying CRM can do it with tasks.
+You can set this up in any tool on this list. In Less Annoying CRM, it's five reminders. In HubSpot, you could make most of it automatic.
 
-And do get consent before you text or call people who aren't clients. The rules differ by state and by product, so check yours.
+If you're not sure what to say on that second call, keep it simple:
 
-## Conclusion
+> Hi Mrs. Alvarez, it's Sam from the insurance office. Nothing's wrong! Your renewal comes up in a couple of months, and I wanted to ask if anything's new at home before I look at the prices.
 
-Health and life? AgencyBloc. A small office that wants to stop forgetting people? Less Annoying CRM for $60 a month. Ready to automate renewals? HubSpot.
+Then let her talk. People love to tell you about their year.
 
-And if you'd like to insure the bakery *before* you buy the croissant, [Omniscient finds businesses near you](/).
+One more thing, and it's a boring one. Before you text or call people who aren't clients yet, check that you've got their consent. The rules depend on your state and on what you sell.
 
-**Read more:** [HubSpot CRM pricing](/blog/hubspot-crm-pricing/), or [the best CRMs for founders](/blog/best-crm-for-founders/).
+## Which CRM is best for insurance agents?
+
+If you sell health or life insurance, start with AgencyBloc. If you're a small office that wants to stop forgetting people, get Less Annoying CRM. And if you want your renewals to run on their own, go with HubSpot and plan for Professional.
+
+If you'd like to insure more bakeries, builders, and trucking companies, try [Omniscient](/). You can have a list of local businesses today. (The croissants are up to you.)
+
+Here are a few more posts you might like:
+
+- [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
+- [The best CRMs for founders](/blog/best-crm-for-founders/)
 
 ```faq
 Q: What CRM do insurance agents use?
-A: Health and life agencies often use AgencyBloc. Many small offices use a general one such as HubSpot, Pipedrive or Less Annoying CRM next to their agency system.
-
+A: Health and life agencies can use one made for them, such as AgencyBloc. Many small offices use a general CRM like HubSpot, Pipedrive or Less Annoying CRM next to their agency management system.
 Q: What is the difference between an AMS and a CRM?
-A: An agency management system holds policies, carriers and commissions. A CRM holds conversations, quotes and follow-ups, including with people who aren't clients yet.
-
+A: An agency management system looks after policies, carriers and commissions. A CRM looks after conversations, quotes and follow-ups, including the ones with people who aren't clients yet.
 Q: Is there a free CRM for insurance agents?
-A: HubSpot is free for two people and Zoho CRM for three. Both can hold a renewal date and remind you.
-
+A: Yes. HubSpot is free for two users and Zoho CRM is free for three. You can keep a renewal date in either one.
 Q: Can I keep health information in a CRM?
-A: Only if the vendor supports it and signs the right agreement with you. Ask before you type anything medical, and keep it out of notes until you know.
+A: Only if the vendor supports it and signs the right agreement with you. Less Annoying CRM, for example, says it signs a HIPAA agreement on its $15 plan and asks you to use certain fields. Ask your vendor before you type anything medical.
 ```
 
 ```cta
-Find the nineteen-truck company down the road. Your first 300 contacts are free.
+Find local businesses to insure and the person who decides. Try Omniscient free for 14 days.
 ```

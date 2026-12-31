@@ -5,139 +5,219 @@ target_keyword: "crm for webflow"
 meta_description: "Compare 8 CRMs for Webflow sites. See which have an app in Webflow, which need an embed or Zapier, which keep your ad tags, and what a team of five pays."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "A Webflow form sends an email and stops. We compare 8 CRMs that take it from there, by how they connect and what they do with your ad tags."
+updated: 2026-12-30
+summary: "The 8 best CRMs for Webflow, how each one connects to your forms, and what a team of five pays."
 ---
 
 # 8 Best CRMs for Webflow Users in 2027
 
-You spent three weeks on that hero section. The scroll is smooth, the gradient does something tasteful, and the demo form has rounded corners in exactly the right amount.
+It's the big reveal. You share your screen, scroll down the new website, and everyone goes "ooooh" at the part where the pictures slide in.
 
-Then someone fills it in, and Webflow sends an email to hello@. That's where the design ends.
+Then someone from sales unmutes and asks, "So where do the demo requests go?"
 
-It's a funny place to stop. The form is the only part of the page that makes money. A CRM picks it up, works out who it is, gives it to a person and remembers which ad it came from.
+You click around for a moment. They go to hello@. Who reads hello@? Well, technically, everyone.
 
-We compared 8 for a software company with five people on sales and marketing. Omniscient is ours. Webflow has written good guides to most of these connections, and we've leaned on them.
+It happens to the nicest websites. Webflow is great at getting people to your form, and it'll save the reply and send you an email. After that, it's up to you to decide who answers, and to remember who still hasn't been answered. That's a CRM's job.
 
-## Three ways to connect a Webflow form
+So let's look at the 8 best CRMs for Webflow. I'll tell you how each one connects, since that's where they differ most, and what five people would pay. I'll also show you a small trick with hidden fields, so you can see which ads bring in real customers.
+
+As our example, let's say you sell stock-keeping software to breweries. There are five of you in sales and marketing. Your best page has a "Book a demo" button, and a brewery owner called Hanna is about to press it.
+
+One of the eight is Omniscient, which our team builds. It's fourth on the list, and for plain form replies there are easier options.
+
+## App, embed, or automation?
+
+There are three ways to connect a Webflow form to a CRM. I'd choose this before you choose the CRM, because it decides what your page will look like:
 
 ```graphic
 kind: cols
-# App, embed or automation?
-> From easiest to most yours
-col: An app in Webflow | [+ HubSpot, ActiveCampaign]
-+ Keeps your own form design
-+ Set up in minutes
-- Few CRMs have one
-col: Embed the CRM's form | [~ Pipedrive, Copper, monday]
+# Three ways to connect a Webflow form
+> Start with the form you'd like people to see
+col: An app inside Webflow | [+ HubSpot, ActiveCampaign]
++ You keep the form you designed
++ No other tool in the middle
+- Most CRMs don't have one
+col: The CRM's own form | [~ Pipedrive, Copper, monday CRM]
 + Goes straight into the CRM
-+ No middleman
-- Their design, on your page
-col: Zapier or Make | [~ Attio, Salesforce, all others]
-+ Keeps your form design
-+ Can do more steps
-- One more bill, one more thing to break
++ Quick to set up
+- You get their design on your page
+col: Zapier or something like it | [~ Attio, Salesforce, and most others]
++ You keep the form you designed
++ It can do extra steps, like a Slack message
+- Another account to pay for and look after
 ```
 
-If your designer has a say, you'll keep the native form. So look at the first and last columns.
+An embed is a bit of code you copy from one tool and paste into your page. For that you need an active Site plan or a paid Workspace in Webflow.
 
-## The 8 best CRMs for Webflow
+If your designer has strong feelings about rounded corners, and they do, go for the first or the third column.
+
+## What to look for in a CRM for Webflow
+
+- **Your own form still works:** You paid for that design, or stayed up late for it. Look for a CRM that can take replies from a native Webflow form.
+- **It remembers where people came from:** If Hanna clicked an ad, the CRM should be able to store which one. A few text fields are enough.
+- **One person gets each lead:** When five people see the same email, each of them thinks somebody else has it.
+- **It doesn't make doubles:** Hanna may download a guide in March and book a demo in May. She should still be one Hanna.
+
+## 8 best CRMs for Webflow in 2027
+
+Here are all eight:
+
+```tools
+Tool | Domain | How it connects | Five people a month | Best for
+HubSpot | hubspot.com | App in Webflow | [$100](https://www.hubspot.com/products/sales) | Most marketing teams
+Attio | attio.com | Zapier or a form tool | [$180](https://attio.com/pricing) | Software companies
+Pipedrive | pipedrive.com | Its own form or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear sales board
+Omniscient | tryomniscient.com | Its own form or the API | [$695 on Pro](/pricing/) | Visitors who don't fill in the form
+ActiveCampaign | activecampaign.com | App in Webflow | [By contacts](https://www.activecampaign.com/pricing) | Automatic emails
+Copper | copper.com | Its own form or Zapier | [$115](https://www.copper.com/pricing) | Google teams
+monday CRM | monday.com | Its own form or Zapier | [$60](https://mondaycrm.ai/pricing) | Agencies
+Salesforce | salesforce.com | Web-to-Lead or Zapier | [$125](https://www.salesforce.com/sales/pricing/) | Large companies
+```
+
+And in a chart, with the plans I'd look at first for five people:
+
+![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $695](/assets/blog/best-crm-for-webflow/five-people.svg)
+
+Ours is the tallest bar, and I'd rather you heard that from me. That's the Pro plan, which shows you the companies on your website. Our Email plan is $195 for five.
 
 ### 1. HubSpot
 
-**Best for:** the smoothest connection there is
+- **Best for:** Most marketing teams on Webflow
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** The app takes replies from the form you already have
 
-HubSpot has an app in Webflow, approved by Webflow. You match your own form's fields to HubSpot's, switch on tracking, and add a chat if you must. Then each person arrives with the pages they looked at before they wrote.
+HubSpot has an app inside Webflow, and Webflow has approved it. You install it, connect your account, and match your fields to HubSpot's. Email goes to email, brewery name goes to company name. Your form keeps its design.
 
-For a marketing team that lives in Webflow, it's the obvious start. Watch the price when you want automation.
+The app can also turn on tracking. So by the time Hanna books her demo, you can see that she's been on the pricing page twice and read your article about counting kegs. That makes for a much nicer first call.
 
-**Pros:**
+If you'd like to use HubSpot's own forms, you can put those on the page too. Styling them inside Webflow needs one of HubSpot's bigger marketing plans, though, so I'd stay with your native form.
 
-- App keeps your own form
-- Sees pages before the form
-- Free for two people
+Tracking uses cookies, so make sure your cookie notice mentions it.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- Automation starts on Professional
-- Onboarding fee there
-- Embedded HubSpot forms need styling
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email tracking:** get a notification when someone opens your email
+- **App marketplace:** connects to over 2,000 apps
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- There's no Zapier to look after
+- You can see what people read before they wrote to you
+- Marketing and sales look at the same contact
 
-**Five people pay:** $100 a month on Starter
+Here are some cons:
+
+- Automated follow-ups for sales start on Professional, from $100 a seat plus $1,500 for onboarding
+- Styling HubSpot's own forms in Webflow needs a bigger marketing plan
+- You can outgrow the price before you outgrow the tool
+
+Overall, this is where I'd start. $100 a month for five people gets you a proper connection with very little work. Before you fall for the automation, take a look at what Professional costs.
 
 ### 2. Attio
 
-**Best for:** software companies with good taste
+- **Best for:** Software companies that want a CRM that feels modern
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat and $35 for each extra seat, billed yearly
+- **What I like:** It looks up the company for you
 
-There's no Attio app in Webflow. You send the form over with Zapier, or use a form tool that writes directly to Attio and put that on the page. It adds details about the company and lines up with your emails.
+If you like Webflow, I think you'll like Attio. It's fast, it's clean, and you can change almost everything about it.
 
-If you chose Webflow because you care how things feel, you'll feel at home.
+Hanna types her email address and the name of her brewery. Attio fills in details about the company by itself, so you'll know if it's one taproom or a group with nine of them. That lets you ask for less in the form, and a short form is easier to finish.
 
-**Pros:**
+There are two ways to connect it. Zapier can pass on your native form. Or you can build the form in a tool that writes straight to Attio, such as Fillout, and embed that in Webflow. The first keeps your design, and the second saves you a Zapier account.
 
-- Beautiful and quick
-- Fills in company details
-- Bends to your process
+Here are Attio's main features:
 
-**Cons:**
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Sequences:** automated outreach, from Pro
+- **Custom objects:** from Pro
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Call intelligence:** recording and notes for your calls, from Pro
 
-- Needs Zapier or a form tool
-- Five people have to pay
-- Own record types start on Pro
+Here are some things I like about Attio:
 
-**Pricing:**
+- It's a pleasure to use, and people on your team will notice
+- Short forms still give you full company pages
+- You can add your own fields for the campaign and the page
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Five people pay:** $180 a month on Plus
+- It has no app in Webflow
+- The free plan is for three people, so five of you would pay $180 a month on Plus
+- Sequences, which are automatic follow-ups, start on Pro
+
+Overall, it's a great match for a small software company. If you've got someone who enjoys setting things up, let them loose on this one.
 
 ### 3. Pipedrive
 
-**Best for:** sales teams who want a board
+- **Best for:** Sales teams that like to see everything on a board
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** It's very clear what should happen next
 
-Neither marketplace has an app for this pair, as Webflow says itself. You can embed Pipedrive's own form or chatbot, which come with an add-on called LeadBooster. It's included from Premium. Or send your native form with Zapier.
+Neither Webflow nor Pipedrive has an app for this pair. Webflow says so on its own site, which I appreciate.
 
-**Pros:**
+You've got two options. Pipedrive has web forms and a chatbot that you can embed, and they come with LeadBooster. That's included from the Premium plan, and an add-on below it. Or you can keep your native form and connect it with Zapier.
 
-- Direct web forms and chat
-- Clear board
-- Can link to your AI assistant along with Webflow
+After that, Hanna is a card on a board: demo booked, demo done, trial started, price sent. If she sits in one place too long, the card can go red.
 
-**Cons:**
+One more thing for the curious. Both Pipedrive and Webflow can connect to AI assistants over MCP, which is a standard way for them to use other apps. You could ask one assistant about your deals and have it update a page on your site.
 
-- Forms need an add-on on lower plans
-- No Webflow app
-- No free plan
+Here are Pipedrive's main features:
 
-**Pricing:**
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Unlimited contacts:** no cap on any plan
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some things I like about Pipedrive:
 
-**Five people pay:** five seats on the plan you pick
+- New people on the team get it quickly
+- You can have a form or a chatbot without a second tool
+- There's no limit on contacts
+
+Here are some cons:
+
+- Forms cost extra unless you're on Premium or above
+- There's no app for Webflow
+- It doesn't have a free plan
+
+Overall, choose it if your sales team is the one that'll live in the CRM. If marketing will be in there more than sales, HubSpot is a better fit.
 
 ### 4. Omniscient
 
-**Best for:** the 98 people who looked and left
+- **Best for:** Finding out who looked at your site and left
+- **Pricing:** Pro is $139 per seat a month, billed yearly, and Email is $39
+- **What I like:** You can write to companies that never filled in the form
 
-Most visitors to your lovely page don't fill in anything. On Pro, Omniscient can show which *companies* came by. You ask it to find the right person there, it writes to them, and it follows up.
+Let's say 100 people look at your demo page this week. Two of them fill in the form. You've got seven CRMs on this list that'll take good care of those two.
 
-It also takes leads from its own website form and warns the owner right away. There's no Webflow app, so if a native form is sacred to you, connect it through our API or use HubSpot.
+[Omniscient](/) is for the other 98. On our Pro plan, you see which companies visited, how many pages they looked at, and how often they came back:
 
-![Companies that visited a website, listed in Omniscient](/assets/blog/product/website-visitors.webp "Who came by without saying hello")
+![Companies that visited a website, listed in Omniscient](/assets/blog/product/website-visitors.webp "The companies that visited, with the pages they viewed and their number of visits")
 
-If you see a company in that list, open its website, and the Chrome extension helps you find the right person there.
+You get the company and not the person. So if a brewery group has been by four times, the next step is finding whoever runs their stock. Otto, our AI agent, can look for them, or you can open the group's website and do it with our Chrome extension:
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people at this company, with a button to save them")
+![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department and you'll see who works there, with a button to save them")
+
+Otto can also write that first email, and the ones after it. If nobody visits this week, you can go the other way and ask for "head brewers at breweries with 20 to 200 people."
+
+For your form, there's no Webflow app. You can use our website form, which tells the person in charge when someone new comes in, or have a developer connect your native form to our API.
 
 Here are Omniscient's main features:
 
@@ -159,193 +239,230 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- You see interest that a form would never show you
+- [It finds the right person at the company](/product/find-leads/)
+- Emails, meetings, and deals are kept with each customer, so you don't need another CRM next to it
+
+Here are some cons:
+
+- There's no app in Webflow
+- Website visitors are part of Pro, which is $695 a month for five
+- It doesn't send newsletters
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-webflow&start=crm
 ```
 
-**Pros:**
-
-- Shows companies on your site, on Pro
-- [Finds the person to write to](/product/find-leads/)
-- Drafts the email, too
-
-**Cons:**
-
-- No app in Webflow
-- Doesn't build campaigns or newsletters
-- No phone dialer
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Five people pay:** $695 a month on Pro, or $195 on Email without the website visitors
+Overall, it makes sense if you pay for traffic and most of it leaves without a word. If you only need a home for your form replies, go with HubSpot and save a good bit of money.
 
 ### 5. ActiveCampaign
 
-**Best for:** a series of emails after every download
+- **Best for:** Sending a series of emails after someone fills in a form
+- **Pricing:** It goes by your number of contacts, so [see ActiveCampaign's pricing page](https://www.activecampaign.com/pricing)
+- **What I like:** Its Webflow app works on every plan
 
-ActiveCampaign built its own Webflow app in 2025, and it's free to install. It matches your form to a contact, adds a tag, and starts a series. Someone downloads the guide on Monday, gets a useful tip on Wednesday, and an offer the week after.
+ActiveCampaign brought out its own Webflow app in September 2025. It's free to install. You click on your native form, choose a list, match the fields, add a tag, and publish.
 
-There's a CRM in it. It's fine. You're here for the emails.
+Then the emails take over. Say a brewer downloads your guide to counting kegs. On Monday they get the guide, on Wednesday a tip about losses, and the week after an invitation to a demo. You write it once.
 
-**Pros:**
+It's an email tool first. There is a CRM, but the pipelines are an add-on, available from the Plus plan. Look at the users as well: Starter and Plus come with one, Pro with three, and Enterprise with five. For five people, that matters more than the price on the front page.
 
-- Own app in Webflow
-- Excellent email series
-- Works with your native form
+A small tip from Webflow's guide: if you rename a field in your form later, update it in the app too, or the answers will have nowhere to go.
 
-**Cons:**
+Here are ActiveCampaign's main features:
 
-- CRM is the smaller part
-- Price goes by contacts
-- Easy to build a maze
+- **Webflow app:** sends your native form replies to a list, with tags, on every plan
+- **Multi-step automations:** a series of emails that starts when someone signs up or gets a tag, on every plan
+- **Email campaigns:** with more than 250 templates, on every plan
+- **Site tracking:** see which pages your contacts visit
+- **Landing pages and generative AI:** from Plus
+- **Pipelines and sales engagement:** add-ons for the CRM, from Plus
+- **Conditional content and predictive sending:** from Pro
+- **Users:** 1 on Starter and Plus, 3 on Pro, and 5 on Enterprise
 
-**Pricing:**
+Here are some things I like about ActiveCampaign:
 
-- By number of contacts: [See ActiveCampaign's pricing](https://www.activecampaign.com/pricing)
+- It keeps the form you designed
+- Automations are on every plan, even the smallest
+- You can set up the Webflow part without a developer
 
-**Five people pay:** depends on how many contacts you have
+Here are some cons:
+
+- The sales pipeline costs extra
+- The smaller plans come with one user
+- It's easy to build so many automations that nobody remembers what they do
+
+Overall, it's a very good choice if your customers need a few emails before they're ready to talk. If they usually want a call straight away, you'd be paying for the wrong part.
 
 ### 6. Copper
 
-**Best for:** Google teams
+- **Best for:** Teams on Gmail and Google Calendar
+- **Pricing:** Basic is $23 per seat a month, billed yearly
+- **What I like:** Its form recognizes people who've written before
 
-Every Copper plan includes forms you can embed in Webflow. A submission creates the person, or updates them if they've written before. No doubles, which is more than most setups can say.
+Copper sits inside Gmail, so your five people don't have to learn a new place to work.
 
-**Pros:**
+It has its own forms on every plan, and you can embed them in Webflow. When someone sends one, Copper creates the contact, or updates the one that's there. So the Hanna who downloaded your guide in March is the same Hanna in May.
 
-- Forms on every plan
-- Recognizes people who come back
-- Sits in Gmail
+If you'd rather keep your native form, there's a Zapier template that turns each reply into a lead in Copper.
 
-**Cons:**
+Before you go for Basic at $115 a month, check what you need from the pipeline. Marking deals as won or lost starts on Professional, and that's $59 a seat.
 
-- Google only
-- Deals start on Professional
-- Embed won't look like your site
+Here are Copper's main features:
 
-**Pricing (per seat, billed yearly):**
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Email templates:** on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Workflow automation:** from Professional
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Mobile apps:** on every plan
+- **Bulk email and open tracking:** from Professional
+- **Email series:** automated follow-ups, on Business
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+Here are some things I like about Copper:
 
-**Five people pay:** $115 a month on Basic
+- Forms are included on the cheapest plan
+- Your team can stay in Gmail
+- You get fewer doubles
+
+Here are some cons:
+
+- It's only for Google
+- Won and lost deals, workflows, and reports start on Professional
+- An embedded form won't look quite like the rest of your page
+
+Overall, it's a comfortable choice for a Google team that sells by email. If you want to measure campaigns against won deals, plan for Professional.
 
 ### 7. monday CRM
 
-**Best for:** agencies who build sites and track the work
+- **Best for:** Agencies that build websites and manage the projects too
+- **Pricing:** Basic is $12 per seat a month, billed yearly
+- **What I like:** You can show clients their project on their own page
 
-Embed a monday form and each reply becomes an item on a board. It works the other way as well: a public board can sit inside a client page in Webflow, so clients stop asking how it's going. Nearly stop.
+Forget the breweries for a second, and say you're a Webflow agency.
 
-**Pros:**
+You embed a monday form on your site, and each reply becomes a line on a board. When the client signs, the same tool runs the project: wireframes, design, build, launch, and "waiting for the client's photos", which is where projects go to live forever.
 
-- Form to board, no middleman
-- Show progress on a client page
-- Sale and project together
+It works in the other direction as well. You can put a public view of a board inside a page in Webflow. So your client opens their own little portal and sees how far along things are, and you get fewer "any news?" emails.
 
-**Cons:**
+Hiding monday's branding on the form needs one of the bigger plans. And keep in mind that seats are sold in packs. Five is one of them, but a sixth person means paying for ten.
 
-- monday's logo on forms below Pro
-- No Webflow app
-- Light on email
+Here are monday CRM's main features:
 
-**Pricing (per seat, billed yearly):**
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **AI credits:** 6,000 one-time credits to try the AI features
+- **24/7 support:** on every plan
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Seats come in packs of 3, 5, 10, 15 and up
+Here are some things I like about monday CRM:
 
-**Five people pay:** $60 a month on Basic
+- You can sell a project and run it in one place
+- Clients can follow along without an account
+- It's $60 a month for five
+
+Here are some cons:
+
+- Basic stops at 1,000 active contacts and deals
+- Two-way email starts on Standard, and email sequences on Pro
+- monday.com has no app in Webflow
+
+Overall, I'd recommend it to agencies in a heartbeat. For our brewery software company, HubSpot or Attio would be a more natural fit.
 
 ### 8. Salesforce
 
-**Best for:** companies where Salesforce is already the law
+- **Best for:** Companies that already run on Salesforce
+- **Pricing:** Starter Suite is $25 per user a month
+- **What I like:** Your form can post straight into it
 
-Salesforce doesn't publish a Webflow app. You can post a form straight into it with Web-to-Lead, which is old, plain and reliable. Bigger sites on Webflow Enterprise can use Salesforce data to show different pages to different visitors.
+If your company is on Salesforce, the choice has been made for you. All that's left is getting the website to talk to it.
 
-**Pros:**
+Salesforce doesn't publish an app for Webflow. What it does have is Web-to-Lead. It's a simple way for a form to send its answers directly to Salesforce as a new lead, with no other tool involved. Ask your admin to check that your plan has it. There's also an app by another company, called Form Connector, that passes native Webflow forms on to Salesforce.
 
-- Web-to-Lead needs no middleman
-- Personal pages for big teams
-- Endless control
+For large companies on Webflow Enterprise, there's something nice on top. Webflow Optimize can use Salesforce data to show different versions of a page to different visitors.
 
-**Cons:**
+Here are Salesforce's main features:
 
-- Someone technical has to set it up
-- No simple app
-- Costs climb quickly
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Slack:** included with Starter at no extra cost
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-**Pricing (per user):**
+Here are some things I like about Salesforce:
 
-- Starter Suite: [$25/month](https://www.salesforce.com/sales/pricing/), billed monthly or yearly
-- Pro Suite: $100/month billed yearly
-- Core: $195/month billed yearly
+- It can handle very complicated sales teams
+- Web-to-Lead has no middleman
+- It can shape what people see on your site, if you're on the big plans
 
-**Five people pay:** $125 a month on Starter Suite
+Here are some cons:
 
-## The 8 side by side
+- You'll need someone technical, or a patient admin
+- API access is an extra $25 a user on Pro Suite, and Starter doesn't have it
+- Quotes and forecasting start on Pro Suite, at $100 a user
 
-```tools
-Tool | Domain | Connects by | Five people a month | Best for
-HubSpot | hubspot.com | Webflow app | $100 | Marketing teams
-Attio | attio.com | Zapier or form tool | $180 | Software companies
-Pipedrive | pipedrive.com | Embed or Zapier | See Pipedrive's site | A clear board
-Omniscient | tryomniscient.com | Own form or API | $695 | Silent visitors
-ActiveCampaign | activecampaign.com | Webflow app | By contacts | Email series
-Copper | copper.com | Embed or Zapier | $115 | Google teams
-monday CRM | monday.com | Embed or Zapier | $60 | Agencies
-Salesforce | salesforce.com | Web-to-Lead or Zapier | $125 | Large companies
-```
+Overall, connect it if you've got it. I wouldn't pick it for five people and one website.
 
-![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $695](/assets/blog/best-crm-for-webflow/five-people.svg)
+## How to see which ads bring in customers
 
-Ours is the highest bill here, because showing which companies visited is part of Pro. If you only need the people who fill in the form, HubSpot at $100 is the simpler choice.
+You pay $40 for a click. Hanna books a demo. Three months later she becomes a customer, and in the CRM, next to "Source", it says "Website".
 
-## Don't lose the ad on the way
+Thanks. Very helpful.
 
-You pay $40 for a click. The person fills in the form. In the CRM it says "Source: website". Well, yes.
-
-The fix is a few hidden fields. Ask whoever built the site for ten minutes.
+You can fix that with hidden fields, which are form fields that visitors don't see. If you're using a native Webflow form, whoever built your site can add them in a few minutes:
 
 ```steps
-1. Add hidden fields to the form: One each for source, campaign and the page they landed on.
-2. Fill them from the link: A tiny script copies the tags from the address bar into the fields.
-3. Remember them for later: People land on one page and write from another. Keep the tags until they do.
-4. Match them in the CRM: Three plain text fields with the same names.
-5. Test with a silly campaign: Call it "banana". If the CRM says banana, it works.
+1. Add three hidden fields to your form: Source, campaign, and the page they landed on.
+2. Fill them from the link: Ads add tags to the end of a link, like utm_campaign=kegs. A small script copies those into your hidden fields.
+3. Keep them while people look around: Someone may land on one page and fill in the form on another, so the script should remember the tags.
+4. Make the same three fields in your CRM: Plain text is fine. Then match them, the way you matched name and email.
+5. Test it with a silly name: Put "banana" as the campaign and fill in the form. If the CRM says banana, you're done.
 ```
 
-After a month, sort won deals by campaign. There'll be one that everyone loved in meetings and that sold nothing. Now you can be brave about it.
+Give it a couple of months, and then look at the deals you've won, sorted by campaign. You might find that the ad everybody loved in the meeting brought in 60 downloads and no customers, and the boring one about keg deposits paid for all of it.
 
-## Conclusion
+## Who should answer the form?
 
-HubSpot has the best link to Webflow, and ActiveCampaign is close behind if you mostly want emails. Pick Attio if you're a software company, and monday if you build sites for others.
+Pick a name. I'm serious, one name.
 
-If 98 of 100 visitors leave without a word, [go and say hello first](/).
+For five people, I'd take turns by week. Whoever's on duty gets every new demo request, and writes back the same day. Put it in the calendar, so nobody has to ask.
 
-**Read more:** [Attio vs HubSpot](/blog/attio-vs-hubspot/) and [the best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/).
+And if you're away, swap with someone before you go. hello@ is a lovely address, but it's never booked a demo in its life.
+
+## Which CRM is best for Webflow?
+
+For most teams, it's HubSpot. The app works with your own form, and $100 a month for five is fair.
+
+If your customers like a few emails first, go for ActiveCampaign. If you're a software company with taste, you'll enjoy Attio. And if you build sites for clients, look at monday CRM.
+
+If plenty of people visit and hardly any of them say hello, [Omniscient can show you which companies they're from](/). You can see it on your own traffic in the 14-day trial.
+
+You might also like these posts:
+
+- [Attio vs HubSpot](/blog/attio-vs-hubspot/)
+- [Best CRM for B2B SaaS](/blog/best-crm-for-b2b-saas/)
 
 ```faq
 Q: Does Webflow have a CRM?
-A: No. It stores form replies and emails them to you. To follow up, assign and track them, connect a CRM.
-
-Q: What's the best CRM for Webflow?
-A: HubSpot for most teams, because its app works with your own form design. ActiveCampaign also has an app, and Attio works well through Zapier.
-
+A: No. It saves your form replies and emails them to you. To give each lead to someone and follow up, you'd connect a CRM.
+Q: What is the best CRM for Webflow?
+A: HubSpot for most teams, because its app takes replies from your own form. ActiveCampaign has an app too, and Attio works well with Zapier.
 Q: Can I connect Webflow to a CRM without Zapier?
-A: Yes. Use an app (HubSpot, ActiveCampaign), embed the CRM's form (Pipedrive, Copper, monday), or have a developer use the API.
-
-Q: Do I need a paid Webflow plan?
-A: To embed another tool's form you need an active Site plan or a paid Workspace. A link to a form on another page works on any plan.
+A: Yes. You can install an app (HubSpot or ActiveCampaign), embed the CRM's own form (Pipedrive, Copper, or monday CRM), or have a developer use the API.
+Q: Do I need a paid Webflow plan to embed a form?
+A: Yes, you need an active Site plan or a paid Workspace to embed code. If you don't have one, you can link a button to a form that lives on another page.
 ```
 
 ```cta
-They read your pricing page and left. Find out who, and write first.
+See which companies visited your Webflow site this week. Try everything in Pro free for 14 days.
 ```

@@ -9,12 +9,6 @@
       "evidence": "https://www.kommo.com/pricing/"
     },
     {
-      "id": "respond-plans",
-      "claim": "Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199), Advanced $279 ($349). 1,000 active contacts to start from Growth. Extra users $12 to $30. Zapier and Make on Advanced. WhatsApp, Messenger, Instagram, calls",
-      "status": "supported",
-      "evidence": "https://respond.io/pricing"
-    },
-    {
       "id": "zoho-plans",
       "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
       "status": "supported",
@@ -57,12 +51,6 @@
       "evidence": "https://www.kommo.com/buy/tariff/"
     },
     {
-      "id": "res",
-      "claim": "WhatsApp calls, assigning chats; Zapier and Make on Advanced; Meta's fees not included",
-      "status": "supported",
-      "evidence": "https://respond.io/pricing"
-    },
-    {
       "id": "zoh",
       "claim": "WhatsApp messages on records, notifications, templates and automatic notifications by workflow",
       "status": "supported",
@@ -73,12 +61,6 @@
       "claim": "Customer records from WhatsApp chats, history saved, personal messengers",
       "status": "supported",
       "evidence": "https://nethunt.com/integrations/whatsapp and https://nethunt.com/pricing"
-    },
-    {
-      "id": "pip",
-      "claim": "WhatsApp Business app built by Pipedrive, links chats to deals",
-      "status": "supported",
-      "evidence": "https://www.pipedrive.com/en/marketplace"
     },
     {
       "id": "own",
@@ -103,12 +85,6 @@
       "claim": "The WhatsApp Business app is free and made for small businesses",
       "status": "supported",
       "evidence": "https://www.kommo.com/blog/whatsapp-crm/"
-    },
-    {
-      "id": "wa-fee",
-      "claim": "Incoming messages are free; template prices vary by country and category",
-      "status": "supported",
-      "evidence": "https://respond.io/pricing and https://www.wati.io/pricing/"
     },
     {
       "id": "four",
@@ -139,6 +115,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "respond-plans",
+      "status": "supported",
+      "claim": "respond.io Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199) with 10 users, Advanced $279 ($349). Starter: team and custom inboxes, mobile app, AI Assist, basic reports. From Growth: broadcasts, workflows, AI agents, Zapier and Make, developer API. SSO from Advanced. Price rises with monthly active contacts. 24/7 support. Calls, HubSpot and Salesforce integrations, lifecycle. WhatsApp fees not included",
+      "evidence": "https://respond.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "pip",
+      "status": "supported",
+      "claim": "Pipedrive's own WhatsApp integration is a beta on Growth and above, not available to all customers yet; chats in the Sales Inbox and a WhatsApp tab on deals and people; files and audio; notifications for linked chats; messages before connecting aren't synced; no media templates or buttons",
+      "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration.md (read December 30, 2026)"
+    },
+    {
+      "id": "wa-fee",
+      "status": "supported",
+      "claim": "Since October 1, 2026 Meta charges per message for replies in the 24-hour window after the first 1,000 service messages a month for each business phone number; templates are charged per message, with prices by country and category; messages from customers are free; messages after a click on certain ads are free for a while",
+      "evidence": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing.md (read December 30, 2026)"
+    },
+    {
+      "id": "wa-app-fee",
+      "status": "supported",
+      "claim": "The new fees do not affect the WhatsApp and WhatsApp Business apps used without the API",
+      "evidence": "https://support.wati.io/en/articles/16954666-whatsapp-business-platform-api-pricing-changes-service-messages-and-click-to-message-ads (read December 30, 2026)"
+    },
+    {
+      "id": "features-kommo",
+      "status": "supported",
+      "claim": "Unified inbox, pipelines, AI reply suggestions, summaries and writing help on Base; 1, 3 and unlimited WhatsApp numbers; 2,500, 5,000 and 10,000 leads a user; bots and broadcasting from Advanced; up to 3 AI agents on Advanced and 50 on Pro; booking page on Pro; same plan for every user; iPhone and Android apps; $150 a user for six months of Base",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.kommo.com/buy/tariff/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-nethunt",
+      "status": "supported",
+      "claim": "Every plan: Google Workspace integration, leads and deals, multiple pipelines, tasks and reminders, API and MCP. Basic Plus: mass email with analytics, personal messengers, WhatsApp. Business: sales automation, multi-channel sequences",
+      "evidence": "https://nethunt.com/pricing and https://nethunt.com/integrations/whatsapp (read December 30, 2026)"
+    },
+    {
+      "id": "hub-2",
+      "status": "supported",
+      "claim": "HubSpot: older conversations don't sync, messages no longer appear in the phone app after connecting, and the requirements mention WhatsApp coexistence; 1,000 template messages a month shared by all connected accounts",
+      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox (read December 30, 2026)"
+    },
+    {
+      "id": "own-old",
+      "status": "supported",
+      "claim": "When you connect WhatsApp to Omniscient, your old chats come over",
+      "evidence": "docs/blog-owner-facts.md, confirmed December 28, 2026"
+    },
+    {
+      "id": "zoho-price",
+      "status": "supported",
+      "claim": "Zoho CRM Standard $14 a user a month billed yearly",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "four-b",
+      "status": "math",
+      "claim": "Zoho 4 x $14 = $56; Kommo 4 x $150 = $600 for six months; 1,300 replies - 1,000 free = 300",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "examples-2",
+      "status": "example",
+      "claim": "400 square meters of tile; 200 new chats after an ad; 900 replies in a month; Nour with nine years; a four-minute voice note",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Workflow automation: on every plan, including Free; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Built-in calling: from Standard; Web forms: on every plan; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Mobile app: for iPhone and Android; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

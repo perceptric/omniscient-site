@@ -103,6 +103,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-11x",
+      "claim": "Outbound with a 400M contact database, research on screen before the rep dials, emails and social messages, website visitors, objection handling, two-way CRM sync, running in 2 weeks; Inbound answers by voice or chat in under a minute, qualifies and books; no prices",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/outbound and https://www.11x.ai/inbound (read December 30, 2026)"
+    },
+    {
+      "id": "features-instantly",
+      "claim": "AI Sales Agent from a website address; unlimited email accounts and warm-up; 450M+ leads with separate credits from $47 a month; bundles from $94; A/Z testing; AI Reply Agent on the $194 bundle; built-in CRM from Hypergrowth at $107; up to 500,000 emails a month on Light Speed",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing and https://instantly.ai/ai-agents/sales-agent (read December 30, 2026)"
+    },
+    {
+      "id": "features-lemlist",
+      "claim": "Intent signal agents; 650M+ contacts; Email plan with unlimited users and 50,000 emails; warm-up; unified inbox; LinkedIn and SMS on Multichannel at $87; CRM connections and API; credits roll over; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing and https://www.lemlist.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-agentforce",
+      "claim": "Ranks prospects, researches and writes outreach; greets website visitors and creates leads; books meetings and hands over to reps; deal updates in suggestive or autonomous mode; Slack; Foundations $0; $500 per 100,000 (100k) Flex Credits; a standard action is 20 credits; or $2 per conversation",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ and https://www.salesforce.com/sales/ai-sales-agent/ (read December 30, 2026)"
+    },
+    {
+      "id": "agentforce-action",
+      "claim": "$500 / 100,000 x 20 = $0.10, 10 cents an action",
+      "status": "math",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-clay",
+      "claim": "Claygent with a reasoning trace; 150+ data providers; unlimited seats; Flex $50 a month with up to 1,000 active leads in campaigns; Launch from $185 with job change signals; CRM sync from Growth at $495",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent (read December 30, 2026)"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn does not permit unauthorized third-party software that automates activity on its website, and can restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 30, 2026)"
+    },
+    {
+      "id": "example-doors",
+      "claim": "1,000 doors, 40 a day, 12 doors, 200 bakeries, 20 calls, 50 emails, bakery software at $50 a month, six years a customer, thirty years in sales",
+      "status": "example",
+      "evidence": "examples in the post"
+    },
+    {
+      "id": "features-apollo",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Outlook and other email providers: on paid plans; Deal pipelines: track deals next to your outreach; CRM connections: works with Salesforce and HubSpot; Call recording: on every plan, with more minutes from Professional; AI notes on your calls: from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "frank-deals",
+      "claim": "Agent Frank is suited to deals of $5,000 to $100,000 ($5K to $100K on the page)",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/agent/frank"
     }
   ]
 }

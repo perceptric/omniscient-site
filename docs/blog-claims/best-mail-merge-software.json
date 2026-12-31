@@ -70,9 +70,9 @@
     },
     {
       "id": "folk2",
-      "claim": "5,000 messages a member a month, duplicates merged, campaign analytics",
+      "claim": "folk messages: 2,000 a member a month on Standard and 5,000 on Premium; templates with variables, usable in LinkedIn and Gmail; exact duplicates merged; sequences not included on Standard",
       "status": "supported",
-      "evidence": "https://www.folk.app/pricing"
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     },
     {
       "id": "nim",
@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "200 people, 10 a day then 1,900, Rosa, 2009",
+      "claim": "Garden center with 200 customers, 4,000 on a newsletter, 50 office buildings, 40 regulars, Marta in Salem, 10 a day then 1,900, ten minutes, first ten, 200 envelopes, four days (200 / 50)",
       "status": "example",
       "evidence": "the examples in the post"
     },
@@ -103,6 +103,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-gmail",
+      "claim": "Gmail mail merge: tags for first, last and full name, email or any sheet column; Google Contacts or Sheets; 1,500 emails a day counting regular emails too; replies in separate threads; automatic unsubscribe link; default values and an error for missing names; attachments copied to each recipient; no tags in subject lines, no schedule send; plans Workspace Individual, Business Standard, Business Plus and higher",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/12921167 (read December 30, 2026)"
+    },
+    {
+      "id": "gmail-price",
+      "claim": "Business Standard is $14 a user a month with a one-year commitment and includes mail merge",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-word",
+      "claim": "Word mail merge: letters, email, envelopes, labels, directories; Excel, Outlook contacts or a list typed in Word; Windows and Mac desktop apps; Word for the web can't perform a merge",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes (read December 30, 2026)"
+    },
+    {
+      "id": "features-mixmax",
+      "claim": "Mixmax: sequences until someone replies, tracking of opens, clicks and replies, polls, templates and snippets, one-click scheduling, reminders, AI in the inbox, AI meeting notes, CRM sync, Claude and ChatGPT, all on every paid plan; free plan has limited features; 14-day trial without a card; priced by people added to a sequence each month",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-brevo-email",
+      "claim": "Brevo: free with no card, 300 emails a day; Starter from $9 a month ($8.08 billed yearly) with 5,000 emails a month, drag and drop editor, templates, AI content, segmentation, forms, open and click reports; Standard from $18 ($16.17 yearly) with automation and A/B testing; removing the logo costs $10.80 a month on Starter; SMS sold separately",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ (read December 30, 2026) and docs/blog-features.md"
+    },
+    {
+      "id": "omniscient-send",
+      "claim": "Unlimited outreach emails with a safe daily limit per mailbox; opens and clicks from Multichannel $79; sorted replies on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
+    },
+    {
+      "id": "picture-draft",
+      "claim": "The picture otto-email-draft.webp shows a draft with the price of 80 more seats",
+      "status": "example",
+      "evidence": "the picture /assets/blog/product/otto-email-draft.webp"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Mail merge: 50 sends a day on the free plan, and more when you pay; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Contact enrichment: fills in details about your contacts, on every paid plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email sequences: automated follow-ups, from Premium; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; AI Sequences: automated follow-ups that still sound personal; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Tags and saved segments: group your contacts and find them again fast; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; 25,000 contacts: plus deals, tasks, and pipelines; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -58,33 +58,33 @@
     },
     {
       "id": "fc",
-      "claim": "Active installations 80,000+; unlimited contacts and emails, WooCommerce segments, sequences",
+      "claim": "Active installations 80,000+; unlimited contacts and emails, automations on sign-up, form and purchase, notes and calls in the profile, WooCommerce segments, revenue per campaign, unsubscribe reasons, self-hosted",
       "status": "supported",
-      "evidence": "https://wordpress.org/plugins/fluent-crm/"
+      "evidence": "https://wordpress.org/plugins/fluent-crm/ (read December 30, 2026)"
     },
     {
       "id": "zoho-wp",
-      "claim": "Active installations 3,000+; plugin free of cost; web forms to leads; rated 3.2 of 5",
+      "claim": "Active installations 3,000+; plugin free of cost; web forms and Contact Form 7 to leads; rated 3.2 of 5; last updated two days before reading",
       "status": "supported",
-      "evidence": "https://wordpress.org/plugins/zoho-crm-forms/"
+      "evidence": "https://wordpress.org/plugins/zoho-crm-forms/ (read December 30, 2026)"
     },
     {
       "id": "sf-wp",
-      "claim": "CRM Perks plugin for Contact Form 7 and Salesforce, active installations 1,000+",
+      "claim": "CRM Perks plugin for Contact Form 7, WPForms, Elementor and others to Salesforce, active installations 1,000+; can use Web2Lead if API access is off",
       "status": "supported",
-      "evidence": "https://wordpress.org/plugins/cf7-salesforce/"
+      "evidence": "https://wordpress.org/plugins/cf7-salesforce/ (read December 30, 2026)"
     },
     {
       "id": "nut-wp",
-      "claim": "Leads from WordPress forms, Zapier or AppConnect with team help, all plans from $13",
+      "claim": "WordPress forms to contacts by Zapier or AppConnect with team help; setup and Zapier fees covered; own forms on every plan; from $13",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/integrations/wordpress"
+      "evidence": "https://www.nutshell.com/integrations/wordpress (read December 30, 2026)"
     },
     {
       "id": "zap",
-      "claim": "WordPress pairs with Pipedrive, Attio and HubSpot on Zapier",
+      "claim": "Zapier pairs Gravity Forms and WPForms with Pipedrive and Attio, with recipes that add Gravity Forms submissions to Pipedrive as people. The WordPress app itself is about posts, so forms go through the form plugin. WPForms lists its own Pipedrive integration",
       "status": "supported",
-      "evidence": "https://zapier.com/apps/wordpress/integrations/pipedrive and https://zapier.com/apps/attio/integrations/wordpress"
+      "evidence": "https://zapier.com/apps/gravity-forms/integrations/pipedrive, https://zapier.com/apps/gravity-forms/integrations/attio, https://zapier.com/apps/wpforms/integrations/attio and https://wpforms.com/pricing/ (read December 30, 2026)"
     },
     {
       "id": "three",
@@ -94,9 +94,9 @@
     },
     {
       "id": "example",
-      "claim": "A form at 9:40 on a Tuesday; 2,000 newsletters",
+      "claim": "Fourteen plugins, 23 form entries, 11 PM, 2,000 newsletters, a grown company of 60 people, a company of three",
       "status": "example",
-      "evidence": "a sample landscaping company"
+      "evidence": "a sample garden sauna company"
     },
     {
       "id": "omniscient-full",
@@ -109,6 +109,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "jp-price",
+      "claim": "Freelancer $11 a month billed yearly with 4 extensions, Entrepreneur $17 with all 30+ extensions, single site; free users get forum support; part of the Automattic family",
+      "status": "supported",
+      "evidence": "https://jetpackcrm.com/pricing/ and https://wordpress.org/plugins/zero-bs-crm/ (read December 30, 2026)"
+    },
+    {
+      "id": "fc-price",
+      "claim": "FluentCRM Pro is $129 a year for a single site (shown at $90 for the first year), priced by website and not by list size",
+      "status": "supported",
+      "evidence": "https://fluentcrm.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "form-webhooks",
+      "claim": "WPForms and Gravity Forms can send webhooks (Gravity Forms on Elite or Nonprofit)",
+      "status": "supported",
+      "evidence": "https://wpforms.com/pricing/ and https://www.gravityforms.com/add-ons/webhooks/ (read December 30, 2026)"
+    },
+    {
+      "id": "own-forms",
+      "claim": "Website forms, webhooks, and Facebook and Instagram lead ads bring in leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/solutions/inbound/"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Standard $14 a user a month billed yearly, with email integration",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Web chat, forms, and landing pages: to catch leads from your website, on every plan; Email sync: on every plan; Unlimited contacts and storage: on every plan; Free help: live support, onboarding, and moving your data over; Lead assignment rules: send new leads to the right rep, from Growth; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

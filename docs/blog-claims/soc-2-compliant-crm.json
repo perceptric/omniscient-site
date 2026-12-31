@@ -139,6 +139,114 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "so-hub",
+      "claim": "HubSpot has a public SOC 3 report and a SOC 2 Type 2 report that customers and prospects can download, and provides bridge letters",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/security (read December 30, 2026)"
+    },
+    {
+      "id": "so-pd-settings",
+      "claim": "Pipedrive has a security dashboard with alerts, two-factor login that can be enforced, IP and time-based access limits and user login times and locations for the last 60 days",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/privacy-security (read December 30, 2026)"
+    },
+    {
+      "id": "so-mon3",
+      "claim": "monday.com's trust center also lists a SOC 3 report and a HIPAA Business Associate Agreement",
+      "status": "supported",
+      "evidence": "https://monday.com/trustcenter (read December 30, 2026)"
+    },
+    {
+      "id": "so-nut-more",
+      "claim": "Nutshell encrypts data in transit and at rest, takes daily, weekly and monthly snapshots, staff can't access passwords, and SSO is for Enterprise customers ($79 a user)",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/security and https://www.nutshell.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "so-clar-more",
+      "claim": "Clarify has a yearly penetration test by outside firms and a Business Associate Agreement; SSO is on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/security and https://www.clarify.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "so-day-more",
+      "claim": "Day AI shares its SOC 2 Type II report with customers and prospects under NDA, requested by email, and lists subprocessors and data retention on the same page",
+      "status": "supported",
+      "evidence": "https://day.ai/trust (read December 30, 2026)"
+    },
+    {
+      "id": "so-zoho-more",
+      "claim": "Zoho's SOC 2 covers all of its cloud services; its audit period runs December to November and the final report takes about three months after that",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/compliance.html (read December 30, 2026)"
+    },
+    {
+      "id": "soc-guide",
+      "claim": "General guidance on reading a report (opinion, dates, scope, exceptions, customer duties) and what a SOC 3 report and a bridge letter are",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/security (SOC 3 public, SOC 2 confidential, bridge letters) and standard SOC 2 report sections"
+    },
+    {
+      "id": "example-2",
+      "claim": "The German insurer, the four-person cleaning company, the 3 AM login and the team member in Berlin are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Workflows: automated emails, texts, and next steps, from Growth; Zoom recordings: pulls in cloud recordings if you have a paid Zoom plan; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Free viewers: as many read-only users as you want, on every plan; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Free help: live support, onboarding, and moving your data over; Sales automation: from Pro; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Unlimited seats: invite everyone, on every plan; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-day-ai",
+      "claim": "Feature list: Pipeline management: the agent looks after your deals, from Professional; Free teammates: their meetings and emails still get captured, once you have a Professional agent; Flat price per agent: no seat fees and no usage fees; Automated skill slots: 2 on Turbo, 5 on Professional, and 10 on Executive and Super; Campaign sequences: drafts and sends them, from Professional; Campaigns from your own lists: from Executive; Contact identification: finds the right people at a target account, from Executive; Prospecting: finds brand-new companies, on Super",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-lightfield",
+      "claim": "Feature list: Email and Slack capture: for everyone with a capture seat; Meeting recording: with suggested updates to your records; Chat: ask questions about your records, even with a viewer seat; Email and LinkedIn sequences: on Growth; Prospecting and list building: on Growth; Enrichment: fills in missing details, on Growth; Shared credits: pooled across the team, with a hard cap if you want one; Two-way CRM sync and custom integrations: on Enterprise; Custom roles and audit logs: on Enterprise",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

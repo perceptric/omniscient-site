@@ -67,6 +67,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-trainerize",
+      "claim": "Trainerize: up to 30 clients $79 a month billed monthly, up to 50 $135; $9 and $23 a month for Grow and Pro 5 billed yearly; appointments and classes on paid plans; Stripe payments add-on $10 a month; Smart Meal Planner in the nutrition add-on; AI Workout Builder and Garmin, Fitbit and MyFitnessPal from Grow; custom videos, challenges and advanced messaging from Pro; clients auto-tagged by activity, last sign in date and compliance on the client profile",
+      "status": "supported",
+      "evidence": "https://www.trainerize.com/pricing/ (comparison table, size 'Up to 30 clients') and https://www.trainerize.com/features/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-kommo",
+      "claim": "Kommo features by plan: Base has pipelines, unified inbox, calendar, AI reply suggestions, summaries and writing help, 1 WhatsApp number and 1 Instagram account; Advanced adds no-code bots, broadcasting, up to 3 AI agents; Pro adds booking page and up to 50 AI agents; comment keyword to DM. Base is $150 for 6 months, the minimum",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.kommo.com/instagram/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-mindbody",
+      "claim": "Mindbody: scheduling, payments, app listing, unlimited users, website and widgets on every plan; resources, Pick-a-Spot and promo codes from Accelerate; email and SMS marketing and lead dashboard on Ultimate; AI Concierge add-on on Accelerate, included on Ultimate; setup training and data migration help",
+      "status": "supported",
+      "evidence": "https://www.mindbodyonline.com/business/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "week-hours",
+      "claim": "168 hours in a week - 2 = 166",
+      "status": "math",
+      "evidence": "7 x 24 = 168"
+    },
+    {
+      "id": "trainer-examples",
+      "claim": "Six questions on a post; day four; Tuesday at 7; 6 am class; companies with 50 to 200 people; ten free minutes; five minutes on Sunday; 15 clients; 15 minutes away; ten more clients; three months; ten seconds; six-week challenge",
+      "status": "example",
+      "evidence": "sample situations and our own suggestions"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Contact history: notes, follow-ups, meetings, and emails on one page; Tasks and reminders: each follow-up is linked to a contact; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Email sync: connect your Google or Outlook inbox and emails get logged for you; Pipelines: track each lead from start to close; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Meeting links: let people book a time on your calendar; Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Mobile app: for iPhone and Android; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-highlevel",
+      "claim": "HighLevel: missed call text-back; one conversation stream; social planner; calendars and forms; funnels and websites; workflows; phone and email systems billed by use; WhatsApp add-on from $10 a month plus usage; one price per business",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide and https://help.gohighlevel.com/support/solutions (read December 30, 2026), and https://www.gohighlevel.com/ (read December 27, 2026; blocked by a security check on December 30)"
+    },
+    {
+      "id": "trainer-numbers",
+      "claim": "One trainer with 25 clients; 8 clients; an office with 90 people; 4 people asking about prices",
+      "status": "example",
+      "evidence": "the example trainer used in the post"
     }
   ]
 }

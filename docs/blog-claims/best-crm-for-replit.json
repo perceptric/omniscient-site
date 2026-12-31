@@ -21,12 +21,6 @@
       "evidence": "https://twenty.com/pricing"
     },
     {
-      "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
-    },
-    {
       "id": "zoho-plans",
       "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
       "status": "supported",
@@ -43,12 +37,6 @@
       "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/"
-    },
-    {
-      "id": "rp-450",
-      "claim": "Replit Integrations, Browse 450+ Connectors",
-      "status": "supported",
-      "evidence": "https://replit.com/integrations"
     },
     {
       "id": "rp-sec",
@@ -105,12 +93,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "Marek, ten salespeople, Leeds",
-      "status": "example",
-      "evidence": "the example company"
-    },
-    {
       "id": "omniscient-new-plans",
       "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
       "status": "supported",
@@ -127,6 +109,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "rp-connectors",
+      "claim": "Replit has first-party connectors for Salesforce and HubSpot, signed in once; most connectors need a paid Replit plan; the Secrets tool stores and encrypts API keys",
+      "status": "supported",
+      "evidence": "https://docs.replit.com/replitai/integrations and https://docs.replit.com/core-concepts/project-editor/app-setup/secrets (read December 30, 2026)"
+    },
+    {
+      "id": "hs-day",
+      "claim": "Privately distributed apps on Free and Starter: 100 requests per 10 seconds per app and 250,000 a day per account",
+      "status": "supported",
+      "evidence": "https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-objects",
+      "claim": "HubSpot lists custom objects under Sales Hub Enterprise",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales (read December 30, 2026, logged in docs/blog-claims/best-crm-for-airtable.json)"
+    },
+    {
+      "id": "tw-limit",
+      "claim": "Twenty's cloud API allows 100 requests per minute per workspace",
+      "status": "supported",
+      "evidence": "https://docs.twenty.com/developers/extend/api (read December 30, 2026)"
+    },
+    {
+      "id": "zo-credits",
+      "claim": "Free gets 5,000 credits in 24 hours; Standard 50,000 plus 250 a user, so 52,500 with 10 users; convert lead costs 5, send mail 20",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/developer/docs/api/v8/api-limits.html (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "ten-more",
+      "claim": "Zoho 10 x $14 = $140; Attio Pro $100 + 9 x $79 = $811; Close Growth 10 x $99 = $990",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Noor, a company that rents coffee machines to offices, ten salespeople, Leeds, offices with 50 to 300 people, rentals that end in 60 days, 30 requests from each rep, parking space six",
+      "status": "example",
+      "evidence": "the example company"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; App marketplace: connects to over 2,000 apps; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Mobile app: for iPhone and Android; Reporting dashboard: one place for your sales, marketing, and support numbers; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Custom objects: from Pro; Workflows: automations that run on monthly credits, on every plan; Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Custom objects, fields, and views: as many as you want, on every plan; Open source: host it yourself for free, or use the cloud version; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Email and calendar sync: with Google and Microsoft, from Pro; Call recording: 10 free hours per user a month, from Organization; Detailed permissions and validation rules: from Organization; SSO: on Enterprise in the cloud",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Sales forecasting: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; Web forms: on every plan; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; MCP: use Close from ChatGPT or Claude, on every plan; Chloe and AI Agents: on every plan; Unlimited users and leads: from Essentials; Calendar search: finds past and upcoming meetings with your contacts; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: API access: a paid extra on Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Quotes and forecasting: from Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans; Slack: included with Starter at no extra cost; Mobile app: from Starter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-seat-prices",
+      "claim": "Omniscient: Email $39, Multichannel $79 and Pro $139 per seat a month, billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 30, 2026)"
     }
   ]
 }

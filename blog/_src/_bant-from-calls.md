@@ -98,7 +98,7 @@ How automatic that gets depends on your CRM. In HubSpot, [deal progression](http
 
 In Omniscient, our CRM, [budget, decision maker and timing](/product/meetings/) are filled in after a call on the Pro plan, with the buyer's words behind each one. You can add your own fields too, such as a 0 to 2 for each letter, and write down the rule for filling them.
 
-![A deal in Omniscient with a suggested close date and next step, each with accept and dismiss buttons](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
+![A deal in Omniscient with a suggested close date and next step, each with accept and dismiss buttons](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 If you'd rather not add fields at all, ask. "Which deals from last week's calls have a budget and a date?" gets you a list with the quotes.
 

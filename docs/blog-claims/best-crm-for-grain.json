@@ -87,12 +87,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "The other 29 minutes; Clip 14",
-      "status": "example",
-      "evidence": "a sample call"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -103,6 +97,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "grain-prices",
+      "claim": "Grain Business is $29 a seat a month billed yearly or $39 monthly, 2 seat minimum, with the HubSpot and Salesforce integrations and free Lite seats. Zapier is on every plan. Clips up to 10 minutes. Lite seats can view, comment and collaborate",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "grain-hubspot-note",
+      "claim": "The HubSpot note has a link to the recording, participants, an AI summary and key points with clickable timestamps",
+      "status": "supported",
+      "evidence": "https://grain.com/integrations/hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "grain-zap-triggers",
+      "claim": "Grain's Zapier triggers include a new recording and a new highlight",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/grain/integrations/pipedrive (read December 30, 2026)"
+    },
+    {
+      "id": "close-notetaker",
+      "claim": "Close's AI Notetaker for meetings is on every plan; Call Assistant is the paid one for phone calls",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "viewer-seats",
+      "claim": "HubSpot view-only seats are free and unlimited on Starter, Professional and Enterprise; monday CRM has unlimited free viewers on every plan; every Less Annoying CRM user costs the same",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats, https://mondaycrm.ai/pricing, https://www.lessannoyingcrm.com/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "three-pay",
+      "claim": "3 x $20 = $60; 3 x $12 = $36; 3 x $139 = $417; 2 x $29 = $58; $60 + $58 = $118",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "A studio of six that designs museum exhibits, Odette, the June opening, ten seconds of a call, the other 40 minutes, Clip 14",
+      "status": "example",
+      "evidence": "a sample studio"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Deal scoring and call insights: from Core, at $195 a user",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Forecast view: your expected revenue by stage, from Growth; Unlimited contacts: no cap on any plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Workflows: automations that run on monthly credits, on every plan; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; Sequences: automated outreach, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Calendar search: finds past and upcoming meetings with your contacts; Unlimited users and leads: from Essentials; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Daily email: a list every morning of who you need to get back to; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; Integrations: Mailchimp and Zapier; Free phone and email support: for everyone, even during the trial; Mobile app: for iPhone and Android",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

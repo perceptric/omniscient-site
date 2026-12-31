@@ -70,9 +70,9 @@
     },
     {
       "id": "pd-hubspot",
-      "claim": "Create documents in HubSpot with a two-way sync",
+      "claim": "Create documents in HubSpot with a two-way sync; line items and product information kept in sync; status tracked on the deal, contact or company; PandaDoc CPQ for HubSpot sets conditional rules for products and pricing",
       "status": "supported",
-      "evidence": "https://www.pandadoc.com/integrations/crm/hubspot/"
+      "evidence": "https://www.pandadoc.com/integrations/crm/hubspot/ (read December 30, 2026)"
     },
     {
       "id": "pd-attio",
@@ -82,15 +82,15 @@
     },
     {
       "id": "pd-nutshell",
-      "claim": "Name, email, address, phone, products and lead value sync; signed documents update the lead and log an activity; all plans; Nutshell covers Zapier",
+      "claim": "Name, email, address, phone, products and lead value sync; create, track and send quotes from Nutshell; signed documents update the lead and log an activity; all plans; Nutshell sets up, maintains and pays for Zapier; its page says PandaDoc starts at $19",
       "status": "supported",
-      "evidence": "https://www.nutshell.com/integrations/pandadoc"
+      "evidence": "https://www.nutshell.com/integrations/pandadoc (read December 30, 2026)"
     },
     {
       "id": "pd-folk",
-      "claim": "Create PandaDoc documents with folk data",
+      "claim": "Create PandaDoc documents with folk contact and company data; connected with a folk API key, and the API starts on Premium",
       "status": "supported",
-      "evidence": "https://www.folk.app/integrations/pandadoc"
+      "evidence": "https://www.folk.app/integrations/pandadoc and https://www.folk.app/pricing (read December 30, 2026)"
     },
     {
       "id": "pd-zapier",
@@ -112,7 +112,7 @@
     },
     {
       "id": "example",
-      "claim": "A twelve-page document opened at 9:40; thirty quotes a week or three; forty checks a month",
+      "claim": "A quote of $1,850 that should have been $18,500; 30 quotes a week or three; a company with four people that builds playgrounds for schools; quotes with 20 lines",
       "status": "example",
       "evidence": "a sample team"
     },
@@ -127,6 +127,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "pd-pipedrive",
+      "claim": "Create documents from a deal, contact or organization; contact, pricing and product data fill in; see who opened, viewed, commented and completed, and when; browser add-on, minutes to set up; PandaDoc CPQ for Pipedrive",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/pipedrive/ (read December 30, 2026)"
+    },
+    {
+      "id": "pd-salesforce",
+      "claim": "Create, send and track documents in Salesforce with two-way sync; shows who interacts with documents and when; PandaDoc CPQ for Salesforce automates pricing and approvals; paid add-on on Business",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/salesforce/ and https://www.pandadoc.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "pd-zoho",
+      "claim": "Create from a deal or account; deal, customer, product and pricing details fill in from standard or custom fields; deal or account contacts added as signers; notifications when opened, viewed and completed, shown in Zoho CRM",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/zoho/ (read December 30, 2026)"
+    },
+    {
+      "id": "pd-freshsales",
+      "claim": "Freshsales data fills the template; notifications when a recipient reads or approves; statuses in Freshsales",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/freshsales/ (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-sums",
+      "claim": "4 x $39 = $156 on Email; 2 x $49 = $98 for two PandaDoc Business seats",
+      "status": "math",
+      "evidence": "Prices from https://tryomniscient.com/pricing and https://www.pandadoc.com/pricing/"
+    },
+    {
+      "id": "freshsales-bot",
+      "claim": "500 AI agent sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omni-pandadoc",
+      "claim": "No PandaDoc connection listed; URL fields can hold a link; workflows wait, check for a reply and send the team's own template",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/, https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/data-model/"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Deal pipelines: see your whole sales cycle on a board and assign tasks; Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Forecast view: your expected revenue by stage, from Growth; Email sync: from Growth, with one account a user; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Quotes and forecasting: from Pro Suite; Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Phone, chat, and email: built in, from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Basic workflows: from Growth; Sales sequences: automated follow-ups, from Pro; Contact scoring: see who to call first, from Pro; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

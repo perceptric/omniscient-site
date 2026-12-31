@@ -56,6 +56,18 @@
       "claim": "After a call it suggests amount, stage and next step for approval, with quotes",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "bakery",
+      "claim": "A bakery at 4 a.m.; three huge contracts a year; fewer than 30 deals in about an hour; a sale that takes ten weeks; 0.25 of a contract a month (3 / 12); four out of ten is 40%; ten deals fit a spreadsheet",
+      "status": "example",
+      "evidence": "Sample bakery and advice"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Call notes, suggested amount, close date and next step with the customer's words, and the forecast are on Pro; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
     }
   ]
 }

@@ -5,143 +5,214 @@ target_keyword: "churn rate"
 meta_description: "Churn rate is the share of customers who leave in a given time. Learn the formula, what it adds up to over a year, why people go and seven ways to keep them."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "How to calculate churn, why a small monthly number is a big yearly one, and what makes customers stay."
+updated: 2026-12-30
+summary: "What churn rate is, how to calculate it with a worked example, why customers leave and seven ways to keep more of them."
 ---
 
 # What Is Churn Rate? Formula and How to Lower It
 
-Losing customers is quiet. When you win one, somebody rings a bell and there's a message in the group chat. When one leaves, an email arrives on a Thursday: "We've decided not to renew. Thanks for everything."
+It's the last day of March, and it's been a great month. You signed eight new customers, and somebody even brought in cake.
 
-And you think, well, that's one. It happens.
+Then you look at the total. You started with 200 customers, so you should have 208. The screen says 202.
 
-It does happen. The question is how often, and churn rate is how you find out.
+You count again. Still 202. Six customers have slipped out the back door while everyone was eating.
 
-**Churn rate is the percentage of your customers who leave during a period, such as a month or a year.** The opposite is **retention rate**, the percentage who stay. If 5% leave, 95% stay.
+That's churn. It happens to every business, and it's easy to miss, because new customers come with cake and the ones who leave just send a polite email.
 
-## The churn rate formula
+In this post, I'll show you how to work out your churn rate, what it adds up to over a year, and why customers go. Then we'll get to the useful part, which is how to keep more of them.
+
+## What is churn rate?
+
+**Churn rate is the percentage of your customers who leave during a certain time, like a month or a year.**
+
+The opposite is called **retention rate**, which is the percentage who stay. They always add up to 100. So if 5% of your customers leave, your retention rate is 95%.
+
+You'll hear about churn a lot in software companies, where people pay every month. But it works for anything customers come back for, like a gym, a cleaning service, or an accountant.
+
+## How do you calculate churn rate?
+
+Here's the formula:
 
 **Churn rate = customers who left ÷ customers you had at the start**
 
-Say you deliver fruit baskets and snacks to offices. On March 1 you had 200 customers. During March, 6 stopped.
+Let's say you deliver fruit and snacks to offices. On March 1, you had 200 customers. By the end of the month, 6 of them had canceled.
 
-6 ÷ 200 = **3% churn** for the month.
+6 ÷ 200 = 3%, so your churn rate for March is **3%**.
 
-Don't count the new ones who joined in March, on either side of the line. You want to know how many of *those 200* are still here.
+What about the eight new ones? Leave them out completely. You're asking how many of those first 200 are still around, and the new people weren't there on March 1.
 
-## Why 3% a month is worse than it sounds
+This is the most common mistake, by the way. If you mix in the new customers, a good month for sales can hide a bad month for churn.
 
-Three percent. That's nothing, is it? Watch what happens to those 200 if you don't add anyone:
+## Is 3% a month bad?
+
+It sounds tiny, doesn't it? If your phone lost 3% of its battery, you wouldn't even look up.
+
+But it happens again in April, and in May, and so on. Here's what your 200 offices look like if you lose 3% every month and don't add anyone:
 
 ```graphic
 kind: rows
 # 200 customers, losing 3% a month
-Start | [= 200] | Everyone's here
+Start | [= 200] | Everybody's here
 After 3 months | [~ 183] | You haven't really noticed
-After 6 months | [~ 167] | A quiet spring, you think
-After 12 months | [- 139] | Nearly a third are gone
+After 6 months | [~ 167] | You think it's just a slow spring
+After 12 months | [- 139] | Nearly a third of them are gone
 ```
 
-Each month you keep 97%. Twelve times over, that's 0.97¹² = 69%, so about 31% leave in a year.
+You keep 97% each month. Do that twelve times and you've got 69% left, so about 31% of your customers leave in a year.
 
-In other words, you need to win 61 new customers a year just to stand still. Get monthly churn down to 1.5% and you'd lose about 33 instead. That's 28 customers you don't have to go out and find.
+That means you'd have to find 61 new customers just to end the year where you started. That's 61 sales calls that went well, and zero growth to show for it.
 
-## Customers or money?
+Now say you get your monthly churn down to 1.5%. You'd lose about 33 customers instead of 61. That's 28 you get to keep, without a single cold email.
 
-You can count churn two ways, and they can tell you opposite stories.
+## What's the difference between customer churn and revenue churn?
 
-**Customer churn** counts heads. **Revenue churn** counts money: monthly revenue lost ÷ monthly revenue at the start.
+There are two ways to count, and it's worth knowing both.
 
-Say the 6 who left were small offices paying $80 a month, $480 in all, and your 200 customers pay $40,000 together. Revenue churn is $480 ÷ $40,000 = 1.2%. Annoying, but fine.
+**Customer churn** counts people. Six customers left, so that's 3%.
 
-If the 6 included a bank with four floors paying $3,000 a month, you'd have the same customer churn and a very different Thursday.
+**Revenue churn** counts money. You divide the monthly income you lost by the monthly income you had at the start.
 
-If existing customers also buy more, you can take that into account. Suppose others added $900 of extra snacks in March. Then you lost $480 and gained $900 from people you already had. That's called **net negative churn**, and it means you'd grow even if nobody new ever called.
+Let's go back to March. Say your 200 offices pay you $40,000 a month in total, and the six who left were small ones paying $80 each.
+
+```graphic
+kind: table
+# The same March, counted two ways
+ | You had | You lost | Churn
+Customers | 200 offices | 6 offices | 3%
+Money | $40,000 a month | 6 × $80 = $480 a month | 1.2%
+```
+
+So you lost 3% of your customers, but only 1.2% of your money. It's annoying, and you'll be fine.
+
+But imagine one of those six was a bank with four floors, paying $3,000 a month. Your customer churn is still 3%. Your month feels very different.
+
+### What is negative churn?
+
+You might hear someone at a software company brag about this one.
+
+It means your existing customers added more money than you lost. Say a few offices ordered extra snacks in March, and that came to $900 more a month. You lost $480 and gained $900 from people you already had. That puts you $420 ahead before you count any new customers.
+
+Its full name is **net negative churn**, and it's a lovely thing to have. You'd grow even if nobody new ever called.
 
 ## What is a good churn rate?
 
-It depends so much on what you sell that a single figure would mislead you. A phone subscription, a gym and a bank software contract live in different worlds. Large companies with yearly contracts tend to leave less often than small ones paying by the month.
+I know you'd like a number here, and I'd love to give you one. But it depends so much on what you sell that it wouldn't help you.
 
-So compare with yourself. Is this quarter lower than last quarter? Then look for differences inside your own customers, where the useful answers are:
+A gym, a phone plan, and a bank's accounting software all lose customers at very different speeds. Big companies on yearly contracts tend to leave less often than small ones who pay by the month.
 
-| Group | Start | Left in a year | Churn |
+So I'd compare yourself with yourself. Is this quarter better than the last one?
+
+Then split your customers into groups. This is where it gets interesting. Say you look at a whole year of your snack business and it comes out like this:
+
+| Group | Customers at the start | Left in a year | Churn |
 |---|---|---|---|
 | Offices under 20 people | 90 | 40 | 44% |
-| Offices of 20 to 100 | 80 | 17 | 21% |
-| Offices over 100 | 30 | 3 | 10% |
+| Offices of 20 to 100 people | 80 | 17 | 21% |
+| Offices over 100 people | 30 | 3 | 10% |
 
-Here you'd stop asking "how do we reduce churn?" and start asking "why do we keep selling to tiny offices?"
+Tiny offices are leaving four times as often as big ones. So you may not have a snack problem at all. You might just be selling to a lot of offices that are too small to need a weekly delivery.
+
+You can split them in other ways, too. Try it by who sold them, how they found you, or which month they joined.
 
 ## Why do customers leave?
 
-Ask them, and ask on the phone. An exit survey gets you "too expensive", because it's the politest box to tick. A five-minute call gets you the real thing.
+The easy way to find out is to send a survey. The trouble is that most people will tick "too expensive", because it's polite and it ends the conversation.
 
-It's usually one of these:
+If you can, call them instead. You could say something like:
 
-- **They never got going.** The first two weeks were confusing and they gave up.
-- **Your person there left.** The new office manager has their own favorite fruit company.
-- **They stopped using it.** Quietly, months before they told you.
-- **Something small kept going wrong.** Brown bananas. Three times.
-- **They were never a good fit.** Somebody talked them into it.
-- **They closed, moved or merged.** Not your fault, and not everything is.
+> Hi Tomas, I saw you've canceled, and that's completely fine. I'm not calling to change your mind. Could you tell me what we could've done better? It'd really help the next office.
 
-Notice that price isn't on the list. It comes up all the time, but a customer who loves it rarely leaves over ten percent.
+Then stop talking and take notes. You'll probably hear one of these:
+
+- **They never really got started.** The first two weeks were confusing, and they gave up.
+- **Your contact left.** The new office manager has a favorite fruit company, and it isn't you.
+- **They stopped using it.** This often happens months before they cancel.
+- **Something small kept going wrong.** Brown bananas, three weeks in a row.
+- **It was never a good fit.** Somebody talked them into it.
+- **They closed, moved, or merged.** You couldn't have done anything about that one.
+
+Price does come up, and sometimes it's the real reason. But if somebody says it, I'd still ask, "Was it worth it before?" You may find your way back to the bananas.
 
 ## How to lower your churn rate
 
-### 1. Get the first month right
+You don't need to do all seven of these at once. Pick the one that matches what people told you on the phone.
 
-Most people decide early. Call after the first delivery. Fix whatever's wrong that day. Make sure they've got what they signed up for by the end of week two.
+### 1. Make the first month great
 
-### 2. Know two people at every customer
+A lot of people decide early on if they'll stay. So call them after the first delivery and ask how it went. If something's wrong, fix it the same day.
 
-If only one person there knows you, you're one resignation away from a cancellation. Say hello to a second one early on.
+### 2. Get to know two people
 
-### 3. Watch for silence
+If only one person at a company knows you, then you're one resignation away from losing the account. When you visit, say hello to someone else as well. It can be as easy as, "Who should I ask for when you're on vacation?"
 
-Fewer orders, fewer replies, nobody opens the monthly email. Silence comes before the cancellation, often by months. Once a month, list everybody you haven't heard from in 60 days and call five.
+### 3. Look for customers who've gone quiet
 
-### 4. Answer complaints fast
+They order less, they don't reply, and they stop opening your emails. That can start long before they cancel.
 
-Someone who complains is still hoping you'll fix it. The ones to worry about are those who've stopped.
+Once a month, make a list of everyone you haven't heard from in 60 days. Call five of them. You don't need a reason beyond "I wanted to see how it's going."
+
+### 4. Answer complaints quickly
+
+I know complaints aren't fun. But someone who writes to you about bananas still wants you to fix the bananas. Thank them, sort it out, and tell them when it's done.
 
 ### 5. Talk before the renewal
 
-Two or three months ahead, ask what's worked and what hasn't. If the first they hear from you all year is an invoice, they'll wonder what they're paying for.
+If your customers sign up for a year, get in touch two or three months before it ends. Ask what's working and what isn't. You don't want the invoice to be the first thing they've heard from you since last winter.
 
-### 6. Stop selling to people who leave
+### 6. Sell to people who'll stay
 
-It feels wrong to turn down money. But if tiny offices leave at 44%, you're paying to win them and then paying to replace them.
+This one's hard, because it means turning down money. But look at that table again. If 44% of the tiny offices leave within a year, you're doing a lot of work to win customers you won't have next Christmas.
+
+You could stop selling to them, or you could offer something that suits them better, like a small box every two weeks.
 
 ### 7. Call the ones who left
 
-Six months later: "We've changed the banana supplier. Want to try again?" Some will.
+Wait six months, then tell them what's new: "We've changed our banana supplier. Can I send you a free box?" Some of them will say yes. They already know who you are, which is more than you can say for a stranger.
 
-## Spotting it early
+## How can a CRM help with churn?
 
-Numbers three and five are really about remembering, and with 200 customers nobody can. It gets easier when you can ask your CRM. In [Omniscient](/for/customer-success/) you can ask which customers have gone quiet, or what a customer complained about last time, and read the answer with the quote and the date. Before a renewal talk, the whole history is there, including things they told a colleague of yours who's since left.
+With 20 customers, you can keep all of this in your head. With 200, you can't, and that's normal.
 
-![The Omniscient morning digest with what changed and who needs attention](/assets/blog/product/morning-digest.webp "Who needs you today, before they've decided to go")
+A CRM is software that keeps your customers and all your conversations with them in one place. At the very least, it can show you when you last spoke to someone.
 
-## Conclusion
+We make one called [Omniscient](/for/customer-success/). On its Pro plan, you can ask which customers have gone quiet, or what an office complained about last time, and you'll get an answer with the quote and the date. That's really useful before a renewal call, especially if the person who used to look after that customer has moved on.
 
-Churn is a leak, and a leak is easier to live with than to look at. Divide the customers who left by the ones you had, once a month, and write it on the wall.
+It'll also send you a short summary each morning, so today's follow-ups don't get buried:
 
-Then pick up the phone. Call the last three who left and ask what you could have done. The first call is the hardest one, and you'll probably want to fix something by lunch.
+![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "What's on today, and who's waiting for you")
+
+If you'd rather start small, use a spreadsheet with three columns: the customer, the last time you spoke, and how it's going. Look at it on the first Monday of every month.
+
+## Common mistakes when measuring churn
+
+If your number looks odd, it's usually one of these:
+
+- **Counting new customers.** Only use the ones you had at the start.
+- **Multiplying by 12.** A churn of 3% a month isn't 36% a year. It's about 31%, because you lose 3% of a smaller group each time.
+- **Changing what "left" means.** Is it the day they cancel, or the day their contract ends? Either one's fine. Just choose one and stick with it.
+- **Panicking over one month.** If you have 20 customers and one leaves, that's 5%. It's also just one customer. Look at three or six months together.
+
+## Final thoughts
+
+It's a bit uncomfortable to look at your churn for the first time. I'd do it anyway, because it's usually easier to keep a customer who likes you than to find a new one.
+
+So here's a small plan for this week. Take the customers you had at the start of last month, count how many have left, and divide. Then call the last three who went and ask what you could've done better.
+
+You'll probably have something to fix by lunch. And next time there's cake, you'll know exactly how many people it's for.
 
 ```faq
-Q: What is churn rate?
-A: It's the percentage of customers who stop buying from you or cancel during a period, such as a month, a quarter or a year.
+Q: What is churn rate in simple words?
+A: It's the percentage of your customers who stop buying from you during a certain time, such as a month or a year. If you start with 200 customers and 6 leave, your churn rate is 3%.
 Q: How do you calculate churn rate?
-A: Divide the customers who left during the period by the customers you had at the start. 6 lost out of 200 is 3%. Leave out customers who joined during the period.
+A: Divide the customers who left by the customers you had at the start of the period. For example, 6 ÷ 200 is 3%. Leave out anyone who joined during that time.
 Q: What is the difference between customer churn and revenue churn?
-A: Customer churn counts how many customers left. Revenue churn counts how much income left with them. Losing one large customer can mean low customer churn and high revenue churn.
+A: Customer churn counts how many customers left. Revenue churn counts how much income went with them. If one very large customer leaves, your customer churn can be low while your revenue churn is high.
 Q: What is negative churn?
-A: It means existing customers added more revenue, through upgrades or extra orders, than you lost from those who left or bought less.
+A: It means your existing customers added more income, through upgrades or extra orders, than you lost from the ones who left or cut back.
 Q: How can I reduce churn quickly?
-A: Call everyone you haven't heard from in two months and fix what they tell you. Then improve the first month for new customers, since many people decide early whether to stay.
+A: Call the customers you haven't heard from in two months and fix what they tell you. After that, work on the first month for new customers, because many people decide early whether they'll stay.
 ```
 
 ```cta
-Find out which customers have gone quiet, and call them first.
+Ask which customers have gone quiet, and give them a call today. Try Omniscient free for 14 days.
 ```

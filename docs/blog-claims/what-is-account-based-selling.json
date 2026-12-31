@@ -11,13 +11,13 @@
     },
     {
       "id": "cost",
-      "claim": "40 hours x $60 = $2,400 per company; at one in five wins, 5 x $2,400 = $12,000 per customer; $12,000 / $3,000 = four years; against $90,000 a year",
+      "claim": "40 hours x $60 = $2,400 per company; at one in five wins, 5 x $2,400 = $12,000 per customer; $12,000 / $3,000 = four years; $12,000 / $12,000 = one year; $12,000 / ($90,000 / 12) = 1.6 months, under two",
       "status": "math",
       "evidence": "Sample numbers, worded as 'say'"
     },
     {
       "id": "example",
-      "claim": "A list of 20 companies, a 20-minute weekly meeting",
+      "claim": "A list of 20 companies, a 20-minute weekly meeting, 100 CVs, a $30 a month product",
       "status": "example",
       "evidence": "Suggested sizes"
     },

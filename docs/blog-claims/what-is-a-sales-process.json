@@ -13,13 +13,13 @@
       "id": "example",
       "claim": "Time tracking for architects: 15-minute call, more than 10 staff, 40-minute discovery, about six hours a week lost, 20 minutes of forms",
       "status": "example",
-      "evidence": "A sample process, worded as 'say you sell'"
+      "evidence": "A sample process, worded as 'let's say you sell'"
     },
     {
       "id": "funnel",
       "claim": "36 of 60 = 60%, 27 of 36 = 75%, 24 of 27 = 89%, 6 of 24 = 25%, 24 - 6 = 18 lost",
       "status": "math",
-      "evidence": "Sample counts, worded as 'suppose'"
+      "evidence": "Sample counts, worded as 'say 60 firms'"
     },
     {
       "id": "omniscient-skills",
@@ -32,6 +32,18 @@
       "claim": "It reads call notes and suggests deal updates to accept",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "example-deal",
+      "claim": "An 18-person firm misses about six billable hours a week; at $90 an hour that's 6 x 90 = $540 a week",
+      "status": "math",
+      "evidence": "Sample figures, worded as 'here's how one deal might go' and 'if they charge'"
+    },
+    {
+      "id": "omniscient-skills-pro",
+      "claim": "Skills and call notes are on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (docs/omniscient-description.md, read December 29, 2026)"
     }
   ]
 }

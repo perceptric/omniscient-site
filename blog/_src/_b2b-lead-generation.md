@@ -5,161 +5,209 @@ target_keyword: "b2b lead generation"
 meta_description: "B2B lead generation is how you find companies that may buy and get them talking. Compare eight strategies by speed and cost, then pick two for your first month."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Eight B2B lead generation strategies compared, how to pick two, and how to work out what a lead really costs."
+updated: 2026-12-30
+summary: "What B2B lead generation is, eight strategies compared with examples, and how to work out what each customer costs you."
 ---
 
 # What Is B2B Lead Generation? Strategies and Examples
 
-There's a moment in every young company when the friends run out. The first six customers came from people who knew you. The seventh has to come from somewhere else, and nobody's sure where.
+You finally get a message through the contact form on your website. You open it, slightly excited, and it's from a company that wants to sell you lead generation.
 
-That's when people start talking about lead generation. Usually someone suggests a webinar.
+Well, at least somebody's doing it.
 
-Before you book one, it's worth knowing what your options are, because they differ enormously in how fast they work and what they cost you.
+If your first few customers came from people you already knew, this can be a strange phase. You know that your product works. You just don't know where the next customer is supposed to come from, and everyone you ask has a different answer. Run some ads! Start a podcast! Post every day!
 
-**B2B lead generation is finding companies that might buy from you and getting the right people there to talk to you.** A lead is one of those people: a name, a company and some reason to believe they'd be interested. You can go to them, or give them a reason to come to you.
+You don't need all of that. In this post, I'll explain what B2B lead generation is and go over eight ways to do it, with an example of each. Then I'll help you pick two and work out if they're worth the money.
 
-## Two directions: outbound and inbound
+Quick heads-up that we make Omniscient, a CRM that helps with some of this. I'll show you where it fits toward the end.
 
-Everything below falls into one of two groups.
+## What is B2B lead generation?
 
-**Outbound** means you start the conversation. You choose the company, so the fit is good, but they weren't expecting you. It works from day one and stops the day you stop.
+**B2B lead generation is how you find companies that might buy from you and get the right people there to start a conversation.** B2B means "business to business", so your customers are other companies.
 
-**Inbound** means they start it. They read something you wrote, or somebody mentioned you, and they get in touch. Those conversations are easier. They also take months to get going.
+A lead is one of those people. You've got a name, a company, and some reason to think they'd be interested. The reason matters. A random person in a spreadsheet isn't a lead yet, they're just a person in a spreadsheet.
 
-If you need customers this quarter, start with outbound. If you'd like to need less outbound next year, start on inbound now as well.
+Let's use a pest control company as our example for the rest of this post. They want restaurants as customers. A list of every restaurant in the city is a good place to start. The owner of a new restaurant that opens in three weeks, who needs an inspection first, is a lead.
 
-## Eight B2B lead generation strategies
+## What's the difference between inbound and outbound?
+
+You'll see these two words everywhere, and they're simpler than they sound:
+
+- **Outbound** means that you start the conversation. You choose who to call or email.
+- **Inbound** means that they start it. They read your article, saw your ad, or heard about you from a friend.
+
+```graphic
+kind: cols
+# Outbound and inbound, side by side
+col: Outbound | [+ Quick to start]
++ You can begin today
++ You choose the companies
+- They weren't expecting you
+- It stops when you stop
+col: Inbound | [~ Slow to build]
++ They already have a question
++ An old article can still bring people in
+- It takes months to get going
+- You can't choose who shows up
+```
+
+If you need customers in the next few weeks, go with outbound. If you'd like an easier time next year, start something inbound on the side.
+
+## 8 B2B lead generation strategies
+
+Here's how they compare. The speeds are my rough guess for a small company starting from zero:
 
 ```graphic
 kind: table
-# How the eight strategies differ
-Strategy | How fast | What it costs you | Good when
-Cold email and calls | [+ Days] | Time | You know exactly who you want
-Referrals | [+ Days] | Courage | You have a few happy customers
-LinkedIn | [~ Weeks] | Time | Your buyers are active there
-Events | [~ Weeks] | Money and travel | Deals are big and personal
+# Eight ways to get B2B leads
+Strategy | First results | What it takes | Try it if
+Cold emails and calls | [+ Days] | Your time | You know exactly who you want
+Referrals | [+ Days] | A bit of courage | You have a few happy customers
+LinkedIn | [~ Weeks] | Your time | Your buyers hang out there
+Events | [~ Weeks] | Money and travel | Each deal is worth a lot
 Partners | [~ Months] | Patience | Someone else already sells to your buyers
-Search and articles | [- Months] | Writing | People look up the problem you solve
+Articles and search | [- Months] | Lots of writing | People google the problem you solve
 Paid ads | [+ Days] | Money | You know what a customer is worth
-Free tools and templates | [~ Months] | Building it | Your buyers do a fiddly job by hand
+Free tools and templates | [~ Months] | Time to build it | Your buyers do something fiddly by hand
 ```
 
-A few words on each, with an example of how it looks in practice.
+### 1. Cold emails and calls
 
-### 1. Cold email and calls
+You pick a small group of companies and contact one person at each. It works best when you've got a reason to get in touch right now.
 
-You pick 50 companies and write to one person at each about something true for them. A pest control firm could go through new restaurant openings every Friday and call on Monday, before the kitchen is in use.
+Our pest control company could check for new restaurant openings every Friday, then call the owners on Monday. That's a much better call than "Hi, do you have mice?"
 
 ### 2. Referrals
 
-You ask happy customers for one name. Do it right after something went well. "You mentioned your sister runs a clinic too. Would she want this?" is a perfectly good lead generation strategy.
+You ask a happy customer if they know someone else with the same problem. It feels awkward the first time, and then you wonder why you waited.
+
+Ask right after something went well, and be specific. "You mentioned your sister is opening a café. Would she want us to take a look before she opens?" is really easy to answer. "Do you know anyone who needs pest control?" makes people go blank.
 
 ### 3. LinkedIn
 
-Post about the problem, not the product. A payroll consultant who explains one confusing rule a week will be the person people think of when payroll goes wrong. Then write to the people who comment.
+You post about the problems your buyers have, and you talk to the people who respond. You don't need to become an influencer or share what your morning run taught you about sales.
+
+A payroll consultant could explain one confusing rule every week. After a few months, she's the first person people think of when their payroll goes wrong. This one depends a lot on who you sell to, though. Restaurant owners might be too busy cooking.
 
 ### 4. Events
 
-Trade shows, breakfast talks, a table at a local conference. Go with a list of the ten people you'd like to meet, and write to them beforehand. If you go without a list, you'll come home with a bag of pens.
+This could be a trade show, a local breakfast, or a table at a conference. Meeting someone in person is hard to beat, especially if you sell something expensive.
+
+Before you go, write down ten people you'd like to meet and message them. If you just turn up and hope, there's a good chance you'll come home with sore feet and 14 free pens.
 
 ### 5. Partners
 
-Find a company that already sells to your buyers and doesn't compete with you. The firm that installs restaurant kitchens knows every new restaurant. If you send them work too, they'll send you some.
+Find a company that sells to the same people but isn't a competitor. The one that installs restaurant kitchens knows about every new restaurant in town, often months before you do.
 
-### 6. Search and articles
+Offer to send them work as well. It's a lot easier to get a favor from someone you've already done one for.
 
-Write the best answer to a question your buyers type into Google. "How often should a restaurant have a pest inspection?" will be read by exactly the right people for years. It'll also be read by almost nobody for the first few months, so start early.
+### 6. Articles and search
+
+You write a really good answer to a question that your buyers look up. "How often does a restaurant need a pest inspection?" isn't going to go viral. But the few people who search for it are the ones you want to meet.
+
+It'll be quiet for the first few months. That's normal, so don't give up in week three.
 
 ### 7. Paid ads
 
-You pay to be at the top today. It works well for urgent problems ("mice in restaurant kitchen") and badly for things nobody is searching for. Set a small budget and check what comes in every week.
+You pay to show up at the top right away. It's great for urgent problems. Someone who searches "mice in restaurant kitchen" at 7 AM is going to call the first number they see.
+
+It's not so great if people don't know your type of product exists, since nobody will be searching for it. Either way, set a small budget and check it every week.
 
 ### 8. Free tools and templates
 
-A checklist, a calculator, a spreadsheet that saves somebody an hour. An inspection log that a restaurant can print and hang in the kitchen has your name on it, every day.
+You make something useful and give it away, like a checklist or a calculator. Our pest control company could make an inspection log that restaurants print out and hang in the kitchen. The company's name and number are at the bottom, and the kitchen team sees it every day.
 
-## How to pick your first two
+You can also ask for an email address in return. Just make sure that what you're giving away is worth it.
 
-Pick one that's fast and one that builds up. Then ask two questions about each:
+## Which lead generation strategy should you pick?
 
-1. **Are my buyers really there?** Software people are on LinkedIn. Farmers mostly aren't.
-2. **Will I still be doing this in week eight?** If you hate writing, a blog isn't your strategy, whatever anyone says.
+I'd pick two. One should be quick, so you get some conversations soon. The other can be slower and build up over time.
 
-The pest control firm might choose calls to new restaurants, plus partnering with the kitchen installer. Both lead to the same people, at the same moment, from two sides.
+For each one, ask yourself these two questions:
 
-Then stick with those two for three months. Trying something for two weeks tells you very little, except that new things are slow.
+1. **Are my buyers actually there?** Lots of software people are on LinkedIn. Fewer farmers are.
+2. **Will I still want to do this in two months?** If you hate writing, a blog is going to feel like homework.
 
-## What does a lead cost?
+Our pest control company might go with calls to new restaurants and a partnership with the kitchen installer. They fit together well, because both lead to the same person at the same moment.
 
-This is the sum that decides where your money goes. Say you spent this on two channels last quarter:
+Then give it about three months. I know that's hard when a friend tells you about some amazing new trick in week two. But if you keep switching, you'll only ever see the slow part.
 
-| | Trade show | Phone calls to new openings |
+## How much does a B2B lead cost?
+
+This is where a lot of people get fooled, so let's do the math together. Say the pest control company tried two things last quarter:
+
+| | Trade show | Calls to new restaurants |
 |---|---|---|
-| Cost, including your time | $4,800 | $3,000 |
+| What they spent, including their time | $4,800 | $3,000 |
 | Leads | 80 | 25 |
-| Cost per lead | $60 | $120 |
-| Customers | 2 | 5 |
+| **Cost per lead** | **$60** | **$120** |
+| New customers | 2 | 5 |
 | **Cost per customer** | **$2,400** | **$600** |
 
-If you stop at the third row, the trade show wins. It brought in more leads for half the price each. Go one row further and the calls win by a mile.
+If you only look at the cost per lead, the trade show looks great. It's half the price!
 
-Both sums are easy. Cost per lead is what you spent divided by the number of leads. Cost per customer is what you spent divided by the number of customers. Always do the second one. A bowl of business cards is cheap for a reason.
+But only 2 of those 80 people became customers. The calls brought in 5 customers from 25 leads, so each new customer cost a quarter as much.
 
-## How to set up lead generation, step by step
+You can work it out in a minute:
 
-### Step 1: Write down who you want
+- **Cost per lead:** what you spent, divided by the number of leads
+- **Cost per customer:** what you spent, divided by the number of new customers
 
-One sentence: the kind of company, the size, and what's happening there. It's tempting to skip this because "we'll know it when we see it". In practice, nobody does.
+Always do the second one. Somebody who dropped a business card in a bowl to win a tablet counts as a lead on paper. They mostly just want the tablet.
 
-### Step 2: Give people a next step
+## How do you set up B2B lead generation?
 
-Whatever brings them to you should lead somewhere small and clear: a number to call, a form with three boxes, a page that says what happens next. If your contact form asks for company revenue, ask yourself who that's for.
+Whatever you pick, you need a few basics in place, or your leads will slip away as fast as you find them.
 
-### Step 3: Decide who answers, and how fast
+```steps
+1. Describe who you want: Write one sentence with the type of company, the size, and what's going on there. For example, "Restaurants in our city that open in the next two months."
+2. Give people an easy next step: A phone number, or a form with three fields. Nobody wants to tell you their yearly revenue before they've said hello.
+3. Decide who replies: Pick one person, plus someone who covers for them. A lead who writes to you at 10 AM is thinking about it at 10 AM.
+4. Keep every lead in one place: Add the date and where they came from. You'll need both to work out your costs.
+5. Look back once a month: See which leads turned into customers, and do more of what brought them in.
+```
 
-A lead who writes at 10 AM is thinking about the problem at 10 AM. By tomorrow they're thinking about something else. Name one person who answers, and somebody who covers when they're out.
+If you only have time for one of these today, make it number three. It's free, and it's the one that customers notice.
 
-### Step 4: Put every lead in one place
+## Can software help with lead generation?
 
-With the date and where it came from. You'll want both when you do the cost table in three months, and nobody remembers.
+Yes, mostly with the boring parts. For your first 20 leads, a spreadsheet is totally fine. Once you've got more than that, or more than one person replying, it's worth getting a CRM. That's a tool that keeps your customers, conversations, and deals together.
 
-### Step 5: Review it monthly
+[Omniscient](/solutions/outbound/) is the one we make, and it can help in both directions:
 
-Which leads became conversations? Which became customers? Do a bit more of that.
+- **For outbound:** You describe who you're looking for in plain words and get a list of people with verified work emails. Then you can write to them from your own mailbox, and the follow-ups stop when someone replies.
+- **For inbound:** When someone fills in your form, they show up as a new record. A [workflow](/product/workflows/) can give that lead to the right person and send a first email right away.
 
-## Where Omniscient helps
+On the Pro plan, you can also see which companies have been looking at your website, even if they never filled in the form:
 
-We make a CRM, so this is our corner. [Omniscient](/solutions/outbound/) helps with both directions. For outbound, you describe the companies and people you're after, and get a list with work emails to write to. For inbound, leads from your website form come in as records, and a [workflow](/product/workflows/) can assign them and send a first email while they're still at their desk.
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "If a company keeps coming back to your pricing page, it might be worth an email")
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that looked at your website are leads too")
+It won't help you with the trade show, sorry. You'll have to stand there yourself.
 
-It won't do the trade show for you. You'll still have to stand there.
+## What are the most common lead generation mistakes?
 
-## Common mistakes
+- **Celebrating leads and forgetting about customers.** Eighty leads feels amazing. Check how many of them bought something.
+- **Buying a giant list.** Those 10,000 contacts have probably been sold to plenty of other companies as well. Fifty people you chose yourself will usually get you further.
+- **Trying six things at once.** You'll do a little of each, and none of them will get a fair chance.
+- **Never going back to old leads.** If someone told you "maybe next year", put it in your calendar. When next year comes, you'll be the one who remembered.
 
-- **Counting leads and not customers.** See the table above.
-- **Buying a big list.** A list of 10,000 names that thousands of others have bought is noise. Fifty you chose yourself will do more.
-- **Doing six things at once.** Each gets a sixth of your attention, and none of them gets far enough to work.
-- **Forgetting old leads.** Someone who said "next year" said it a year ago. Call them.
+## Final thoughts
 
-## Conclusion
+Lead generation sounds like a big, complicated thing, but you're really just working out who you can help and finding a good way to meet them. Pick two strategies, stick with them for three months, and keep an eye on what each customer costs you.
 
-B2B lead generation comes down to two choices, who you want and where you'll meet them, and then a few months of doing it steadily.
-
-If the friends have just run out, don't start with a webinar. Write to one happy customer today and ask who else has the problem you solved for them. It's free, and you'll have an answer by tomorrow.
+And if you'd like to start right now, send a message to your happiest customer. Ask if they know one other person with the same problem. It takes two minutes, and it beats waiting for that contact form.
 
 ```faq
 Q: What is B2B lead generation?
-A: It's finding companies that might buy from you and getting the right people there interested in talking. You can reach out to them (outbound) or publish and promote things that bring them to you (inbound).
+A: It's how you find companies that might buy from you and start a conversation with the right people there. You can contact them first, which is called outbound, or give them a reason to come to you, which is called inbound.
 Q: What is an example of B2B lead generation?
-A: A pest control firm checks which restaurants are opening in its city each week, calls the owners before opening day, and offers an inspection. Each owner who says "tell me more" is a lead.
+A: A pest control company looks up which restaurants are opening soon and calls the owners to offer an inspection. Each owner who wants to hear more is a lead.
 Q: What is the best B2B lead generation strategy?
-A: The one that reaches your buyers and that you'll keep doing. Referrals and cold outreach are usually the quickest to start. Articles and partners take longer and keep working for years.
+A: It's the one that reaches your buyers and that you'll stick with. Referrals and cold outreach are good if you need results soon. Articles and partners are slower to start, and they can keep bringing people in for a long time.
 Q: How do you measure lead generation?
-A: Count leads, conversations and customers for each source, and divide what you spent by the number of customers. Cost per customer tells you more than cost per lead.
+A: For each source, count your leads and your new customers. Then divide what you spent by the number of customers. That number tells you much more than the cost per lead does.
 Q: What is the difference between lead generation and prospecting?
-A: Lead generation is the wider job and includes everything that brings people to you, such as ads and articles. Prospecting is the outbound part, where you choose companies and contact them yourself.
+A: Prospecting is one part of lead generation. It's when you choose companies and contact them yourself. Lead generation also covers the ways people find you, like ads, articles and referrals.
 ```
 
 ```cta

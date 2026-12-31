@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No Free plan and no free seats. Call notes from Zoom, Google Meet and Teams and uploaded recordings on Pro. No phone dialer and no Quo connection listed; texts are a step in outreach",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing, https://tryomniscient.com/integrations/ and .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "ghl-price",
@@ -58,9 +58,9 @@
     },
     {
       "id": "quo-plans",
-      "claim": "Business $23 a user a month billed yearly or $33 monthly; call summaries, recording, HubSpot and Salesforce integrations on Business",
+      "claim": "Business $23 a user a month billed yearly or $33 monthly; AI summaries and transcripts for all calls from Business; HubSpot, Salesforce, Pipedrive, Zoho CRM, Attio, HighLevel and monday CRM connections on Business and Scale; taxes and fees added at checkout; US texting registration costs $19.50 once and $1.50 to $3 a month",
       "status": "supported",
-      "evidence": "https://www.quo.com/pricing"
+      "evidence": "https://www.quo.com/pricing and the Plans line on each https://www.quo.com/integrations page (read December 30, 2026)"
     },
     {
       "id": "quo-hubspot",
@@ -88,9 +88,9 @@
     },
     {
       "id": "quo-attio",
-      "claim": "Bi-directional contacts, calls, texts, voicemails, click-to-call; per-number settings; owner or admin",
+      "claim": "Quo's page: bi-directional contacts, calls, texts, voicemails, summaries, click-to-call, per-number settings. Attio's page: Attio contacts flow into Quo; Quo owner or admin on Business or Scale sets it up",
       "status": "supported",
-      "evidence": "https://www.quo.com/integrations/attio and https://attio.com/apps/quo"
+      "evidence": "https://www.quo.com/integrations/attio and https://attio.com/apps/quo (read December 30, 2026)"
     },
     {
       "id": "quo-hl",
@@ -100,9 +100,9 @@
     },
     {
       "id": "quo-monday",
-      "claim": "Contact edits both ways, calls and texts logged automatically",
+      "claim": "Contacts sync from monday to Quo, and updates to a synced contact in Quo go back; calls and texts logged with summaries and recording links on the contact's timeline; Owner or Admin connects it; Business and Scale",
       "status": "supported",
-      "evidence": "https://www.quo.com/pricing"
+      "evidence": "https://www.quo.com/integrations/monday-crm (read December 30, 2026)"
     },
     {
       "id": "quo-nutshell",
@@ -112,13 +112,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $20 = $60; 3 x $12 = $36; 3 x $25 = $75; 3 x $13 = $39; 3 x $69 = $207; Quo 3 x $23 = $69",
+      "claim": "3 x $20 = $60; 3 x $12 = $36; 3 x $17 = $51; 3 x $25 = $75; 3 x $13 = $39; Quo 3 x $23 = $69",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "chart",
-      "claim": "$69 + $36 = $105; $69 + $60 = $129; $69 + $75 = $144",
+      "claim": "$69 + $36 = $105; $69 + $60 = $129; $69 + $75 = $144; $69 + $97 = $166",
       "status": "math",
       "evidence": "sums from the prices above"
     },
@@ -145,6 +145,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-highlevel",
+      "claim": "$97 a month with 3 sub-accounts, $297 unlimited; phone system and email system on every plan with usage billed on top, email at $0.675 per 1,000; AI assistants free for agency users on every plan, AI agents paid; one conversation stream for texts, Messenger, Instagram, WhatsApp and live chat; social planner; missed call text-back",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide (read December 30, 2026), https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+    },
+    {
+      "id": "example",
+      "claim": "A pool cleaning company with three people; an agency with nine pool companies as clients; a check after ten calls",
+      "status": "example",
+      "evidence": "a sample team"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Mobile app: for iPhone and Android; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Mobile app: from Starter; Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

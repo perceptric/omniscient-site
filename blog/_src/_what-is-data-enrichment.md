@@ -5,140 +5,210 @@ target_keyword: "data enrichment"
 meta_description: "Data enrichment fills in what you don't know about a contact or company, such as job title, size and industry. See a before-and-after example and how to start."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What data enrichment is, a record before and after, and how to do it without filling your CRM with junk."
+updated: 2026-12-30
+summary: "What data enrichment is, one contact before and after, and how to fill in your list without filling it with mistakes."
 ---
 
 # What Is Data Enrichment? Definition, Types and Examples
 
-Someone called "j.moreau@brightpath.io" signs up for your newsletter at midnight.
+Someone hands you the customer list and says, "Everything's in there."
 
-Is that the chief executive of a 400-person company, or an intern? Should you call? Would you say "bonjour"? The email address alone can't tell you, so most teams do nothing, and Moreau goes on the list with everybody else.
+You open it. The first row has a name and no company. The second has a company and no name. The third has a phone number with a note that says "ask Dave". You don't know a Dave.
 
-Two minutes of looking around would have told you that Julie Moreau runs operations at a logistics software company in Lyon with 85 people, and that they're hiring. Data enrichment does those two minutes for you, for every name on the list.
+Pretty much every list looks like this after a while. People type in what they have, promise to add the rest later, and then lunch happens.
 
-**Data enrichment is adding missing details to the records you already have, using outside sources.** You start with a little, such as an email address or a company name, and end up with job title, company size, industry, location and whatever else helps you decide what to do next.
+Data enrichment is how you fill in those empty boxes without looking up every single person yourself. In this post, I'll explain what it is, show you one contact before and after, and walk you through trying it on your own list. I'll also tell you how to check if the new details are any good, because sometimes they aren't.
 
-## A record, before and after
+## What is data enrichment?
+
+**Data enrichment means adding missing details to the contacts and companies you already have, using other sources.**
+
+You start with something small, like a work email. You end up with a job title, a company, how big that company is, and where it's based.
+
+It's a bit like getting a phone call from an unknown number. The number alone tells you nothing. If your phone says "Dentist, Main Street", you know who it is, what it's about, and that you've been avoiding it.
+
+## What does enriched data look like?
+
+Let's say a new person signs up for your newsletter. All you've got is an email address.
+
+Here's that record before and after:
 
 ```graphic
 kind: table
-# The same person, enriched
+# One contact, before and after
 Field | Before | After
-Email | j.moreau@brightpath.io | j.moreau@brightpath.io
-Name | [- Empty] | Julie Moreau
+Email | j.moreau@mirabelroutes.com | j.moreau@mirabelroutes.com
+Name | [- Empty] | [+ Added] Julie Moreau
 Job title | [- Empty] | [+ Added] Head of Operations
-Company | [- Empty] | [+ Added] Brightpath
+Company | [- Empty] | [+ Added] Mirabel Routes
 Industry | [- Empty] | [+ Added] Logistics software
 Employees | [- Empty] | [+ Added] 85
 Location | [- Empty] | [+ Added] Lyon, France
 ```
 
-On the left, you've got something to send a newsletter to. On the right, you've got somebody to talk to. You know she fits (if you sell to mid-sized software companies), you know roughly what she worries about, and you know what time it is where she lives.
+With the first version, about all you can do is send the newsletter.
 
-## Types of data you can add
+With the second one, you've got a person. She runs operations, so she probably cares about things arriving on time. Her company is big enough to have a budget. And she's in France, so you won't call her at 3 in the morning.
 
-There are five kinds you'll hear about. You won't need all of them.
+If you sell to software companies of that size, you'd want to talk to Julie today.
 
-| Type | What it covers | A question it answers |
+## What types of data can you add?
+
+You'll hear a few long words here. They're all simpler than they sound:
+
+| Type | What it means | What it helps you answer |
 |---|---|---|
-| Contact data | Job title, work email, phone | Is this the right person, and how do I reach them? |
-| Firmographic data | Industry, size, revenue, location | Is this the right company? |
-| Technographic data | The software they use | Would our product fit with what they have? |
-| Event data | Funding, hiring, new office, job change | Why would they need this now? |
-| Your own data | Emails, calls, purchases | What do we already know? |
+| Contact data | Job title, work email, phone number | Is this the right person? |
+| Firmographic data | A company's industry, size, and location | Is this the right company? |
+| Technographic data | The software a company uses | Will our product fit in? |
+| Event data | Hiring, funding, a new office, a new job | Why would they need us now? |
+| Your own data | Past emails, calls, and orders | Do we know them already? |
 
-That last row is the one people forget. The best information about Julie might be in a colleague's inbox. She may have spoken to you two years ago from another company. Look at home before you go shopping.
+People tend to forget the last one. Julie might have talked to someone on your team two years ago, when she worked somewhere else. That's worth more than her exact employee count, and it's free. So check your own inboxes first.
 
-## Data enrichment vs data cleansing
+(Maybe that's what Dave knows.)
 
-They're often done together, and they're two jobs.
+## Is data enrichment the same as data cleansing?
 
-**Cleansing** fixes what's wrong. It merges the two records for Julie, corrects "Brihgtpath" and removes the email that bounces.
+No, but they go well together.
+
+**Cleansing** fixes what's wrong. You merge the two records for Julie, correct "Mirable", and delete the address that bounces.
 
 **Enrichment** adds what's missing.
 
-Do them in that order. If you enrich first, you'll have two beautifully complete records for the same person.
+Clean first, then enrich. If you do it the other way around, you'll have two very detailed records for the same Julie, and you might have paid for both.
 
-## What do people use it for?
+## Why would you enrich your data?
 
-**Shorter forms.** If you can look up company size and industry, you don't have to ask. A form with one box gets filled in more often than a form with eight, and nobody ever enjoyed choosing their industry from a list.
+Here are the main reasons teams do it:
 
-**Sending leads to the right person.** If one colleague looks after companies under 50 people and another looks after the rest, you need the number of employees before you can decide who gets Julie.
+- **Shorter forms:** If you can look up the company size, you don't have to ask for it. Nobody has ever enjoyed picking their industry from a list of 140.
+- **Getting leads to the right person:** Say one coworker handles companies under 50 people, and you handle the bigger ones. You need that number before anyone can say hello.
+- **Knowing who to call first:** You can only sort your leads by how well they fit if you know something about them.
+- **Writing better emails:** "I saw you're hiring drivers in Lyon" gets more attention than "I hope you're well".
+- **Waking up an old list:** Some of those people have changed jobs since you met. A few of them could be running the department now.
 
-**Scoring.** You can only rank leads by fit if you know something about them.
+If none of those sound like you, that's useful to know as well. A baker with 60 regular customers doesn't need anyone's revenue range.
 
-**Better first messages.** "I see you're hiring drivers in Lyon" is a sentence you can only write if someone looked.
+## How does data enrichment work?
 
-**Reviving an old list.** You've got 2,000 contacts from the last five years. Some have changed jobs, some of the companies are gone, and a few people are now in charge of exactly the budget you need.
+There are three ways to do it, and you can mix them.
 
-## How data enrichment works
+### By hand
 
-You can do it by hand, with a tool, or let your CRM take care of it.
+You open the company's website and LinkedIn, and you type in what you find. Let's say that takes two minutes per person. It's free, and you'll notice things a tool wouldn't, like the fact that they closed last month.
 
-1. **By hand.** You look up the website and LinkedIn. It's free and accurate, and it takes about two minutes a record. For your top 30 accounts, this is still the best way.
-2. **In bulk.** You upload a list to a data provider, and it comes back filled in. That's good for a one-time cleanup.
-3. **As they arrive.** Your CRM looks up each new contact automatically. That's best for the long run, because the data is there when you need it.
+For your 30 most important accounts, I'd still do it this way.
 
-Under the hood, options two and three match something you have, usually the email address or the company's web domain, against a large database. No match, no data. That's why personal addresses like Gmail are hard to enrich, and why the domain is worth collecting if you collect nothing else.
+### All at once
 
-[Omniscient](/product/clean-data/) works the third way. It fills in missing emails and company details, merges duplicates with their full history, and lets you undo a change if you don't like it.
+You upload your list to a data provider, and it comes back with the gaps filled in. That's handy when you have an old list to rescue. At two minutes each, 2,000 contacts would take you about 67 hours by hand. Nobody has that kind of week.
 
-![The People table in Omniscient with names, emails, titles and companies](/assets/blog/product/people-list.webp "Names, titles and companies filled in and matched up")
+### As people come in
 
-## How to enrich your data, step by step
+Your CRM looks up each new contact when it's added. A CRM is the software where you keep your customers and your conversations with them. This way you don't have to plan a big cleanup every year, because the details are there from the start.
 
-### 1. Decide which fields you'd use
+The last two work in a similar way. The tool takes something you have, usually a work email or a website address, and looks for a match in a big database. If there's no match, you get nothing back.
 
-For each field, finish the sentence "if I knew this, I would...". If you knew the company size, you'd send it to the right colleague. If you knew the founding year, you'd... do nothing. Skip the founding year.
+That's why a Gmail address is hard to enrich. It doesn't say where someone works. So if you only ask for one thing on your form, ask for a work email.
 
-Most small teams end up with five: job title, company, industry, size and location.
+Our own CRM, [Omniscient](/product/clean-data/), does it the third way. You save a company, and its industry, size, and location get filled in. You save a person, and it looks for their work email. You can see where each detail came from, and undo it if it's wrong.
 
-### 2. Clean up first
+![The People table in Omniscient with names, emails, titles and companies](/assets/blog/product/people-list.webp "Every person has an email, a job title and a company")
 
-Merge duplicates and delete the obvious junk. It's dull, it takes an afternoon, and it means you only pay to enrich records you're going to keep.
+## How to enrich your data in five steps
 
-### 3. Test 50 records
+You can try this on a small part of your list this week.
 
-Before you do all 2,000, take 50 where you know the right answers. Enrich them and count two things: how many came back with something, and how many of those were right.
+### 1. Pick the fields you'll really use
 
-Say 41 of the 50 come back, which is 82%. You check those 41 and 37 are correct, or about 90%. Now you know what to expect: out of 2,000 contacts you'd get data for about 1,640, and roughly 160 of those would be wrong. Whether that's good enough depends on what you'll do with it.
+For each one, finish this sentence: "If I knew this, I would..."
 
-### 4. Decide who wins when they disagree
+If you knew the company size, you'd send the lead to the right coworker. If you knew the year they were founded, you'd... think "huh". Skip that one.
 
-Your record says Julie is "Ops Lead". The provider says "Head of Operations". Which do you keep?
+For most small teams, five is enough: job title, company, industry, size, and location.
 
-A sensible rule: anything a person typed in or the customer told you stays. Outside data only fills in empty fields. You can make exceptions, but start there, because nothing annoys a sales team like software overwriting what they learned on a call.
+### 2. Clean up the list
 
-### 5. Do it again
+Merge the duplicates, and delete the test contacts called "asdf". Put some music on, because it's not exciting. But you won't pay to look up people you were about to delete anyway.
 
-People change jobs and companies move. A record you enriched last January is a year out of date. Refresh the ones you're actively working on every few months, and the rest once a year.
+### 3. Test it on 50 people you know
+
+This is the step I'd never skip. Pick 50 contacts where you already know the right answers, run them through the tool, and compare.
+
+Let's say 41 of the 50 come back with something. That's 82%. You check those 41, and 37 of them are right, which is about 90%.
+
+Now you can guess what happens with your full list of 2,000:
+
+```graphic
+kind: rows
+# What a test of 50 tells you about 2,000
+2,000 contacts | [= Your list] | After you've cleaned it up
+About 1,640 | [+ Come back] | 82% have a match
+About 1,480 | [+ Correct] | 90% of those are right
+About 160 | [- Wrong] | They look exactly as confident as the others
+```
+
+Is that good enough? If you're sorting leads into groups, probably. If you're printing names on 2,000 gift boxes, please check them first.
+
+### 4. Decide who wins
+
+Your record says Julie is "Ops Lead", and the tool says "Head of Operations". Which one do you keep?
+
+I'd go with a simple rule. If a customer told you something, or a coworker typed it in, it stays. The tool only gets to fill in empty boxes.
+
+You can make exceptions later. But start with that, because it's really annoying to learn something on a call and have software replace it overnight.
+
+### 5. Do it again now and then
+
+People switch jobs, and companies move. A record you filled in last January might describe someone who's left.
+
+For people you're talking to right now, check every few months. Once a year is fine for everyone else.
 
 ## Is data enrichment legal?
 
-You're handling information about real people, so yes, there are rules, and they depend on where those people live. Privacy laws such as GDPR in Europe ask you to have a good reason for holding someone's data, to tell them, and to delete it if they ask.
+It can be, but there are rules, since you're storing details about real people. They depend on where those people live.
 
-In practice, that means choosing a provider that explains where its data comes from, keeping only what you use, and answering quickly when somebody asks to be removed. If you deal with a lot of European contacts, a short conversation with a privacy lawyer is money well spent.
+In Europe, for example, there's a privacy law called GDPR. You need a proper reason to hold someone's data, you have to tell them about it, and you have to delete it if they ask.
 
-## Conclusion
+So here's what I'd do:
 
-Data enrichment turns a name on a list into someone you know a little about. Used lightly, on a handful of fields you act on, it saves a lot of looking around.
+- Pick a provider that explains where its data comes from
+- Only keep the fields you use
+- Answer quickly when someone wants to be removed
 
-Try it by hand first. Take the last ten people who signed up for anything of yours, and give each of them two minutes. If three turn out to be someone you should have called, you've found your reason to automate it.
+If a lot of your contacts are in Europe, talk to a privacy lawyer before you upload anything big. An hour of that costs less than fixing it later.
+
+## What can go wrong?
+
+These are the slips I'd watch out for:
+
+- **Trusting every detail:** An employee count is often an estimate. Treat it as a hint.
+- **Adding 30 fields because you can:** You'll scroll past 25 of them forever.
+- **Being a bit creepy:** Just because you know something doesn't mean you should say it. "I see you've been in your role for 14 months" isn't a great opening line.
+- **Forgetting to ask:** Sometimes the fastest way to learn what someone does is to ask them.
+
+## Final thoughts
+
+Data enrichment turns "j.moreau" into Julie, who runs operations and works in Lyon. That's all it is, and it can save you a lot of looking around.
+
+I'd start by hand. Take the last ten people who contacted you, and spend two minutes on each. If you find a couple you should have called right away, that's a good sign it's worth automating.
+
+And if you ever meet Dave, write down what he knows.
 
 ```faq
 Q: What is data enrichment in simple words?
-A: It's filling in the blanks. You have an email address or a company name, and you add details such as job title, industry and company size from other sources.
+A: It's filling in the blanks. You have an email address or a company name, and you add things like job title, industry and company size from other sources.
 Q: What is an example of data enrichment?
-A: A person signs up with only a work email. Enrichment adds that she's head of operations at an 85-person logistics software company in Lyon, so you know whether to call and what to talk about.
+A: Someone signs up with only a work email. Enrichment adds that she's the head of operations at a logistics software company in Lyon with 85 people. Now you know if you should call, and what to talk about.
 Q: What is the difference between data enrichment and data cleansing?
-A: Cleansing fixes or removes what's wrong, such as duplicates and typos. Enrichment adds what's missing. Clean first, then enrich.
+A: Cleansing fixes what's wrong, like duplicates and typos. Enrichment adds what's missing. It's best to clean first.
 Q: How often should you enrich your CRM data?
-A: When a new record comes in, then every few months for people you're actively selling to. For everyone else, once a year is usually enough.
+A: Do it when a new contact comes in, then every few months for the people you're talking to. Once a year is usually enough for everyone else.
 Q: Can you enrich data for free?
-A: Yes, by hand. Company websites and LinkedIn cover most of what you need at about two minutes per person. That's fine for a short list and slow for a long one.
+A: Yes, if you do it by hand. Company websites and LinkedIn have most of what you need. It works well for a short list and takes forever with a long one.
 ```
 
 ```cta
-Let missing emails and company details fill themselves in.
+Save a company, and see its industry, size and location fill in.
 ```

@@ -11,13 +11,13 @@
     },
     {
       "id": "example",
-      "claim": "A 30-day plan, 40 slides, 10 recorded calls, 16 weeks down to 11, 15 minutes to prepare a call",
+      "claim": "A 30-day plan, 40 slides, 20 lost deals, 10 recorded calls, 16 weeks down to 11, 15 minutes to prepare a call",
       "status": "example",
-      "evidence": "Sample cases for a safety floor company"
+      "evidence": "Sample cases for a safety flooring company, and our own rough advice"
     },
     {
       "id": "win",
-      "claim": "10 / 50 = 20%; 13 / 50 = 26%; three more",
+      "claim": "10 / 50 = 20%; 13 / 50 = 26%; 13 - 10 = 3 more",
       "status": "math",
       "evidence": "Sample win rates"
     },
@@ -32,6 +32,18 @@
       "claim": "Ask what was said and see the quote",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "sf-60",
+      "claim": "Reps spend around 60% of their week on non-selling work like data entry and prospecting",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/enablement/what-is-sales-enablement/ (read December 30, 2026)"
+    },
+    {
+      "id": "terms",
+      "claim": "Training is one piece of enablement, focused on one skill; sales operations owns the systems, territories and reporting; larger companies often have an enablement manager or team",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/enablement/what-is-sales-enablement/ (read December 30, 2026)"
     }
   ]
 }

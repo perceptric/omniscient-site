@@ -44,6 +44,24 @@
       "claim": "Ask which customers have gone quiet; answers come with the quote and date",
       "status": "supported",
       "evidence": "https://tryomniscient.com/for/customer-success/ and https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "march-total",
+      "claim": "200 + 8 = 208; 208 - 6 = 202; $900 - $480 = $420; 44% / 10% is about 4 times; 3% x 12 = 36%; 1 / 20 = 5%",
+      "status": "math",
+      "evidence": "sample month"
+    },
+    {
+      "id": "trial",
+      "claim": "14-day free trial of everything in Pro; asking Otto about any customer is on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "digest",
+      "claim": "The morning digest picture shows today's meetings, emails to answer and deals that need attention",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/ and /assets/blog/product/morning-digest.webp"
     }
   ]
 }

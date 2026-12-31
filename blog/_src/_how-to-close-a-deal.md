@@ -5,139 +5,190 @@ target_keyword: "how to close a deal"
 meta_description: "Closing a deal means getting a clear yes and a signature. Follow six steps, borrow five ways to ask that don't feel pushy and learn what to do when they stall."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Six steps to a signature, five natural ways to ask for it, and what to do when a good deal goes quiet."
+updated: 2026-12-30
+summary: "Six steps from a warm maybe to a signature, five friendly ways to ask, and what to write when a good deal goes quiet."
 ---
 
 # How to Close a Sales Deal: Steps and Techniques
 
-Everything went well. They loved the demo. They laughed at your joke. They said "this looks really great, let us talk about it internally and get back to you."
+You've spent all week on a jigsaw puzzle. The sky is done, the horse is done, and there's one piece left. You look in the box. You look under the table. You look at the dog.
 
-It's been 19 days.
+That's how it feels when a deal is almost closed. They loved the demo, they laughed at your joke, and they said, "This looks great, let us talk about it and get back to you."
 
-The movies have taught us that closing is one big moment, with a pen and a clever line. In real life, deals are won or lost a lot earlier, by whether anybody agreed on what happens next. When you do reach the end, the clever line is usually "so, shall we go ahead?"
+That was 19 days ago.
 
-**Closing a deal means getting a clear decision from the customer, and when it's a yes, the signature.** To do it well: find out how they decide, solve what's in the way, agree on a plan with dates, ask directly, and make saying yes easy.
+In the movies, closing is one big moment with a pen and a clever line. In real life, the missing piece is usually something small from weeks earlier. Someone else had to approve it, or nobody agreed on a date.
 
-## How to know someone's ready
+So let's find that piece. I'll take you through six steps with one deal from start to finish. You'll also get five ways to ask for a yes that won't make you cringe, and some help for deals that have gone quiet.
 
-People tell you, mostly by what they ask. Early questions are about the product. Late questions are about living with it.
+## What does it mean to close a deal?
 
-| Early | Late |
+**Closing a deal means getting a clear decision from the customer and, if it's a yes, a signature. To get there, find out how they decide, agree on dates, clear up their worries, and then ask them directly.**
+
+A clear no counts too, by the way. It's not as fun, but it frees up your afternoon.
+
+What you don't want is a "maybe" that lives in your pipeline until spring. (Your pipeline is the list of deals you're working on.)
+
+## How do you know when someone's ready to buy?
+
+Listen to their questions. At first, people ask about the product. Later, they start asking what life will be like once they have it.
+
+| Still looking | Nearly there |
 |---|---|
 | What does it do? | How long does setup take? |
 | Who else uses it? | Could we start on the first of the month? |
 | What does it cost? | Can we pay in two parts? |
-| Can you send information? | Can you explain this to my boss? |
+| Can you send me some information? | Could you explain this to my boss? |
 
-When you start hearing the right column, stop explaining. You can talk someone out of a deal they'd already decided on.
+When you hear questions from the right side, you can stop selling. I know it's tempting to show them one more feature. But they've already decided, and now you're giving them new things to think about.
 
-## How to close a deal in six steps
+## How to close a deal in 6 steps
 
-Say you sell large tents to a company that organizes summer festivals. $18,000, and they need it by May 20.
+Let's say you sell big event tents. A company that runs summer festivals wants one for $18,000, and it has to be up on May 20.
 
 ### Step 1: Ask early how they decide
 
-In the first or second conversation: "If you like this, what happens then? Who else would have a look?" It's a normal question when you ask it early. In week six it sounds like panic.
+Do this in your first or second conversation. You could say:
 
-Suppose they tell you that Nadia chooses, Oliver signs, and the insurer has to approve the fire rating. Without asking, you'd have found out about the insurer in May.
+> "If you like this, what happens next on your side? Who else would want to take a look?"
 
-### Step 2: Work backwards from their date
+Early on, that's a normal question. In week six, it sounds like you're panicking, because you are.
+
+Say they tell you that Nadia picks the tent, Oliver signs, and their insurance company has to approve the fire rating. You'd never have guessed the last one. And you'd much rather hear it in March than on May 12.
+
+### Step 2: Work backward from their date
+
+Take the day they need it and count back. Here's how that looks for the tent:
 
 ```graphic
 kind: table
-# Backwards from the festival
-Date | What | Who
-May 20 | Tent stands on the field | You
+# Working backward from the festival
+> Share this with the customer, and keep it to one page
+Date | What needs to happen | Who does it
+May 20 | The tent is up | You
 April 22 | Production starts | You
-April 20 | Order signed | Oliver
-April 13 | Insurer says yes | Nadia
-April 6 | Fire certificate and price sent | You
+April 20 | The order is signed | Oliver
+April 13 | The insurance company says yes | Nadia
+April 6 | They have the price and fire certificate | You
 ```
 
-Share this with them. Now April 20 isn't *your* deadline. It's what happens if they'd like a tent on May 20. You never have to say "just checking in" again, because you can ask how it's going with the insurer.
+Salespeople call this a mutual action plan, which is a big name for a small table.
 
-### Step 3: Clear up what's still in the way
+It changes the mood, too. April 20 isn't a deadline you invented to hit your target. It's just what has to happen if they'd like a tent on May 20.
 
-Ask directly: "Is there anything that would stop you from going ahead?"
+And you've got a real reason to get in touch now. "Did the insurance company get what they need?" is a lot more useful than "just checking in!"
 
-Then wait. It'll feel long. If something's bothering them, you want it on the table, where you can do something about it. If Oliver thinks white gets dirty, there's a gray one.
+### Step 3: Ask what could get in the way
 
-### Step 4: Say it back
+You can be very direct here:
 
-Before you ask for the decision, sum up in their words: "So you need something that's up in a day, holds 400 people and won't scare the insurer. This does those three, and we'd have it there on the 20th."
+> "Is there anything that would stop you from going ahead?"
 
-If you got it right, they nod. If you got it wrong, you've just saved yourself a surprise.
+Then wait. It'll feel like a long time. Take a sip of water and let them think.
 
-### Step 5: Ask
+Maybe Oliver is worried that a white tent will look terrible after one rainy weekend. That's great to know, because you also make a gray one. If he'd kept it to himself, you'd have been wondering for weeks why he stopped answering.
 
-"Shall we go ahead?"
+### Step 4: Tell them what you heard
 
-Then be quiet. Don't add "or if you need more time, that's also fine, no pressure, whatever works." It hands them the way out before they have answered.
+Before you ask for a decision, sum it up in their words:
 
-### Step 6: Make yes easy
+> "So you need a tent that goes up in a day, fits 400 people, and keeps your insurance company happy. This one does all of that, and we'd have it there for May 20."
 
-The paper should be with them within an hour. Short, right names, right amounts, one place to sign. Tell them what happens tomorrow. Every extra day between "yes" and the signature is a day in which someone can have a better idea.
+If you got it right, they'll nod. If you didn't, they'll correct you, and you've just avoided a nasty surprise.
 
-## Five closing techniques that don't feel pushy
+### Step 5: Ask for the yes
 
-**The plain question.** "Would you like to go ahead?" Use this one most of the time.
+Here's the clever line you've been waiting for:
 
-**The choice.** "The gray or the white?" It works well when the decision's really made and only the details are open. When it isn't, it's a trick, and people notice.
+> "Shall we go ahead?"
 
-**The first small step.** "Shall I put the 22nd on hold in the workshop for you? It costs nothing until Friday." Something small and real that moves things along.
+That's it. Now comes the hard part, which is to stop talking.
 
-**The scale.** "From one to ten, how sure are you?" If they say seven, ask "what would make it an eight?" You'll get the thing they hadn't mentioned.
+Most of us get nervous and add something like "or take more time, no pressure, whatever works for you!" You've just asked a question and answered it for them. Let them have a turn.
 
-**The honest no.** "If this isn't right for you, it's fine to say so. Should I leave it?" For deals that have gone quiet. It's surprising how often people write back, "No, no, we do want it."
+### Step 6: Make it easy to sign
 
-What about "this price is only good until midnight"? If it's true, tell them. If it's not, don't. You'd win a tent order and lose every festival after it.
+Send the order within the hour, while they're still excited. Keep it short, check that the names and amounts are right, and make sure there's one place to sign.
 
-## What to do when a deal stalls
+Tell them what happens next as well. "Once Oliver signs, you'll hear from Marta in the workshop tomorrow, and she'll ask about the flooring."
 
-| What they say | What may be going on | Try |
-|---|---|---|
-| "We need to think about it" | There's a worry they haven't mentioned | "Of course. What's the part you're least sure about?" |
-| "It has to go through my boss" | They have to sell it for you now | Offer a half-page summary, or a call together |
-| "Can you do it for less?" | They want it, or they've been told to ask | Change what's included before you change the price |
-| "Not this quarter" | Budget, or it isn't urgent | Agree on a date to talk, then keep it |
-| Nothing at all | Busy, embarrassed or gone | One useful message, one honest question, then let go |
+Try not to let days go by between the yes and the signature. That's when someone's cousin turns out to know a guy with a tent.
 
-On discounts: if you lower the price, get something back. A longer contract, payment up front, a second tent. If you drop $1,000 because they asked nicely, they'll wonder what would have happened if they'd asked rudely.
+## 5 closing techniques that don't feel pushy
+
+You'll find long lists of closing techniques online, and some of them sound like wrestling moves. These five are the ones I'd be happy to have used on me:
+
+1. **The plain question.** "Would you like to go ahead?" Use this one most of the time. It's honest, and nobody gets confused.
+2. **The choice.** "Would you like the gray one or the white one?" This is good when they've already decided and you're down to the details. If they haven't, it feels like a trick.
+3. **The small step.** "Shall I hold April 22 in the workshop for you? It's free until Friday." They get something useful, and the deal moves forward a little.
+4. **The scale.** "From one to ten, how sure are you?" If they say seven, ask what would make it an eight. That's how you hear about the thing they haven't mentioned.
+5. **The honest way out.** "If this isn't right for you, that's okay. Should I close it on my side?" Save it for deals that have gone quiet. It's easier to answer than another reminder, and sometimes the answer is "No, wait, we want it!"
+
+And what about "This price is only good until midnight"? If it's true, tell them. If it isn't, please don't. You might win one tent order that way, but you'd probably lose the next five festivals.
+
+## What should you do when a deal stalls?
+
+First, try to work out what's really going on. The words people use are often a polite cover for something else:
+
+```graphic
+kind: table
+# What a stalled deal might be telling you
+What they say | What it might mean | What you could try
+"We need to think about it" | Something's bothering them | "Of course. Which part are you least sure about?"
+"It has to go through my boss" | Now they have to sell it for you | Write them half a page, or offer to join the call
+"Can you do it for less?" | They want it, or someone told them to ask | Change what's included before you change the price
+"Not this quarter" | No budget, or it's not urgent | Agree on a day to talk, and put it in your calendar
+Nothing | They're busy, embarrassed, or gone | Send something useful, ask one honest question, then let go
+```
+
+If you do lower the price, get something in return. It could be a longer contract, payment up front, or an order for a second tent.
+
+Say you take $1,000 off just because they asked. Next year they'll ask again, and they'll wonder what the real price was all along.
 
 ## How many deals should you close?
 
-You won't win them all, and trying to would mean chasing people who don't need a tent. Keep track of how many finished deals you win. If you win 9 out of 30, that's 30%.
+You won't win them all, and you wouldn't want to. Some people really don't need a tent.
 
-Then look at the ones you lost and note *where*. You may find that a lot of them didn't go to a competitor at all. They ended in nothing: no decision, no answer. Those are the ones that steps 1 and 2 are for.
+What helps is knowing your own number. It's called your win rate, and it's the share of finished deals that you won. If you finished 30 deals and won 9, that's 30%.
 
-## Don't lose it in the last week
+Then look at the 21 you didn't win and write down where each one ended. You might notice that many of them never went to a competitor. They just faded out, with no yes and no no. Steps 1 and 2 are the best cure I know for that.
 
-Deals at the end have many small moving parts. The insurer's email went to Nadia. Oliver asked for two invoices. You promised the certificate by Friday. If one of these falls on the floor, so does May 20.
+## Common mistakes in the last week
 
-In [Omniscient](/product/ask-ai/) you can ask "what did they agree to, and what's still open?" before you call, and get the list with the quotes. After a call, the next step is suggested for you. And if a deal has gone quiet, that's easy to [see](/for/founders/) before the date is gone.
+A deal has a lot of loose ends just before it closes. Here's what tends to go wrong:
 
-![Otto listing what a buyer agreed to on the last call and what is still open](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what's still missing")
+- **You only talk to your favorite person.** Nadia's lovely, but Oliver signs. Make sure he has heard from you at least once.
+- **You forget something you promised.** The fire certificate was due Friday, and it's now Tuesday.
+- **You keep adding extras.** A new offer means a new discussion, so save the matching flags for later.
+- **You assume a yes on the phone is a yes on paper.** Be happy, but keep going until it's signed.
 
-## Conclusion
+A checklist for each deal takes care of most of this, and a sticky note is fine if you only have three.
 
-Closing gets easy when the earlier parts are done. Know who decides, work backwards from their date, clear away what's bothering them, and then ask in five plain words.
+Once you've got more than that, a CRM helps. We make one called [Omniscient](/product/ask-ai/), and on the Pro plan you can ask Otto, its agent, what a customer agreed to and what's still open. Otto goes back through your calls and emails so you don't have to:
 
-Look at your open deals and find one that's been "thinking about it" for more than two weeks. Write to them today: "What's the part you're least sure about?"
+![Otto listing what a buyer agreed to on the last call and what is still open](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
+
+If you're a founder with a hundred other things to do, you can also [see which deals have gone quiet](/for/founders/) and pick one to rescue before lunch.
+
+## Final thoughts
+
+Closing feels scary when you save everything for the last conversation. If you already know who decides, what they're worried about, and which date matters, the end is just a short question.
+
+So go and look at your open deals. Find the one that's been "thinking about it" the longest, and send them this today: "Which part are you least sure about?" That might be the missing piece. If not, check the dog.
 
 ```faq
 Q: How do you close a sales deal?
-A: Find out early who decides and how, agree on a plan with dates, clear up any worries, sum up what they need, ask directly whether they'd like to go ahead, and send the paperwork the same day.
+A: Find out early who decides and how. Agree on a plan with dates, clear up any worries and sum up what they need. Then ask if they'd like to go ahead, and send the paperwork the same day.
 Q: What is the best closing technique?
-A: A plain question, such as "Would you like to go ahead?", asked once you've dealt with their concerns. Most other techniques are ways to get to that question.
+A: A plain question, such as "Would you like to go ahead?" It works best once you've dealt with their worries.
 Q: What do you say to close a deal?
-A: Sum up what they told you they need, say how you'd deliver it and when, then ask "Shall we go ahead?" and wait for the answer.
+A: Sum up what they told you they need, tell them how and when you'd deliver it, and ask "Shall we go ahead?" Then give them time to answer.
 Q: Why do sales deals fail at the last step?
-A: Often someone who has a say was never involved, a worry wasn't mentioned, or nobody agreed on the next date. All three can be prevented earlier in the sale.
+A: Often there's someone with a say who was never involved, a worry nobody mentioned, or no agreed date. You can prevent all three earlier in the sale.
 Q: How long should it take to close a deal?
-A: It depends on the price and the number of people who decide. Compare with your own won deals, and pay attention when one takes much longer than usual.
+A: It depends on the price and on how many people decide. Look at how long your own won deals took, and check in when one takes much longer.
 ```
 
 ```cta
-Know what's still open on every deal before you make the call.
+Know what's still open on every deal before you call.
 ```

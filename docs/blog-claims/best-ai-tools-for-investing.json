@@ -82,13 +82,13 @@
     },
     {
       "id": "sum",
-      "claim": "1,000 - 6 = 994; $0 Attio + $42 (3 x $14 Granola) + $0 Notion + $20 = $62, under $100",
+      "claim": "3 x $14 = $42 Granola + $20 ChatGPT = $62; 3 x $2,300 = $6,900 Affinity Scale",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Parking founder in 2023, $20 million, 1,000 companies, 200 calls, 40 looks, 300 to watch, 14 investments, 600 people, 3 p.m., since 2024",
+      "claim": "Noor and oyster farms two years ago, 1,000 startups, 200 calls, 40 looks, 6 investments, 300 to watch, top 50, 40 contacts in Lisbon, 14 investments, 20 farms for six months, 2 PM and 3 PM, fewer than 20 people, ten minutes a week",
       "status": "example",
       "evidence": "the example fund"
     },
@@ -103,6 +103,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-granola",
+      "claim": "Granola: AI notes, bot-free device audio, any meeting app, iOS, Android and Apple Watch, templates, chat across meetings, shared folders and a per-user training opt-out on every plan; history 30 days on Basic, unlimited from Business; briefs and Attio, Affinity and Notion integrations from Business; audio deleted after transcription",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-notion",
+      "claim": "Notion: pages and databases and basic forms on Free; 10 guests; page history 7, 30 and 90 days on Free, Plus and Business; private teamspaces, Notion Agent, Notetaker and Enterprise Search across Slack and Google Drive on Business $20, with an AI trial on Free and Plus; contracts with AI subprocessors prohibit training on customer data",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai (read December 30, 2026)"
+    },
+    {
+      "id": "features-chatgpt",
+      "claim": "ChatGPT: unlimited text chats on Free; limited uploads and deep research on Free, expanded on Plus $20; data analysis, voice, projects, scheduled tasks; training opt-out available on Free, Go and Plus",
+      "status": "supported",
+      "evidence": "https://chatgpt.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "affinity-ascend-vc",
+      "claim": "Affinity Ascend prepares founder briefs, drafts memos from notes, records why you passed, shows founders who have gone quiet and keeps a leaver's relationships; notetaker, AI chat, agents, mobile app and add-ins from Scale $2,300",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/industries/venture-capital and https://www.affinity.co/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "dex-trial",
+      "claim": "Dex Premium trial lasts 7 days and needs a card; Outlook, mail merge, API and Zapier listed on Professional $20; Team $39 a seat, at least 2 seats",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-affinity",
+      "claim": "Feature list: Relationship scoring: shows who can make the warmest introduction, on every plan; Notetaker and AI Chat: from Scale; Deal pipelines: on every plan; Automatic email and calendar capture: on every plan; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced; Slack and Salesforce integrations: from Advanced; PitchBook data: from Advanced, if you have your own PitchBook subscription",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Keep-in-touch reminders: so you don't lose touch with people; Birthday alerts: an easy reason to say hi; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional; Shared network: see who on your team knows whom, on Team; Apps everywhere: mobile, web, desktop, and a browser extension",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

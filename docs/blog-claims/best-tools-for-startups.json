@@ -46,9 +46,9 @@
     },
     {
       "id": "goog",
-      "claim": "Workspace prices vary; not readable here, so none given",
+      "claim": "Google Workspace: Starter $7, Standard $14, Plus $22 a user a month with a one-year commitment; 14-day trial; 30 GB, 2 TB and 5 TB of storage a person; meetings for 100, 150 and 500 people, recording from Standard; Gemini in Gmail on every plan, in Docs and Meet from Standard; booking pages and mail merge from Standard",
       "status": "supported",
-      "evidence": "https://workspace.google.com/pricing"
+      "evidence": "https://workspace.google.com/pricing (read December 30, 2026)"
     },
     {
       "id": "lov",
@@ -70,13 +70,13 @@
     },
     {
       "id": "four",
-      "claim": "4 x $7.25 = $29; 4 x $10 = $40 (Notion Plus, Calendly Standard); 4 x $17 = $68; 4 x $14 = $56; 4 x $39 = $156; total 29 + 40 + 68 + 25 + 56 + 40 + 156 + 19.99 = $433.99, about $434",
+      "claim": "4 x $7 = $28; 4 x $7.25 = $29; 4 x $10 = $40 (Notion Plus, Calendly Standard); 4 x $17 = $68; 4 x $14 = $56; 4 x $39 = $156; 29 + 40 + 68 + 25 + 56 + 40 + 156 + 19.99 = $433.99, plus $28 = $461.99, about $462; $28 + 2 x $17 = $62",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Blurbly $29 a month, 31 logins, 60 pages, ten customers, 100 users, 20 a day",
+      "claim": "School band app: Ana, Tim, Priya and Joe, 26 tools, 90 teenagers, 60 pages, four channels, 20 calls, ten customers, five people shown, 100 users, 20 questions a day, 7:10 in the morning, tubatracker.startup.2027",
       "status": "example",
       "evidence": "the example startup"
     },
@@ -91,6 +91,48 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-slack",
+      "claim": "Slack: 90 days of history, 10 apps, 1:1 huddles and 1:1 external messages on Free; unlimited history and apps, group meetings, shared channels and AI conversation summaries from Pro; AI search, daily recaps and Slackbot from Business+; 2,600+ apps; 50% off for 3 months",
+      "status": "supported",
+      "evidence": "https://slack.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-notion",
+      "claim": "Notion: file uploads up to 5 MB on Free and 5 GB on paid plans; 10 guests on Free; page history 7 and 30 days on Free and Plus; basic forms and sites on Free; Notion Agent, Notetaker and Enterprise Search on Business $20, trial on lower plans; workspace export",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-claude",
+      "claim": "Claude: web search, file creation, connectors on every plan; projects up to 5 on Free; Claude Code, Research and Microsoft 365 apps on paid plans; Team from $20 a seat a month billed yearly with central billing and SSO",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-lovable",
+      "claim": "Lovable: unlimited collaborators on every plan; Free has 5 build credits a day up to 30 a month; Pro $25 with 100 credits, custom domains, badge removal and daily credits; Business $50 with a security center and design templates; button colour 0.50 credits, landing page 1.70; you own your code",
+      "status": "supported",
+      "evidence": "https://lovable.dev/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-granola",
+      "claim": "Granola: notes, any meeting app, iPhone and Android apps, chat across meetings, shared folders and Slack on every plan; history 30 days on Basic, unlimited from Business; Notion, HubSpot, Zapier and follow-up emails from Business; accepted startups get 12 months of Business free",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-calendly",
+      "claim": "Calendly Free: one event type, one calendar, unlimited one-on-one meetings, browser extension; Standard: unlimited event types, up to 6 calendars, reminders, Stripe and PayPal payments; Teams: round-robin; invitees need no account",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-zapier",
+      "claim": "Zapier: 10,000+ apps; two-step Zaps, MCP and 100 tasks on Free; multi-step Zaps, webhooks and 750 tasks from Professional; Team $69 with 25 users and shared Zaps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
     }
   ]
 }

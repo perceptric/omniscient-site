@@ -5,137 +5,183 @@ target_keyword: "sales engagement"
 meta_description: "Sales engagement is every contact between a salesperson and a buyer, from the first email to the signature. See examples, what to count and how to get replies."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What sales engagement means, what a good one looks like from the buyer's side, and what the software does."
+updated: 2026-12-30
+summary: "What sales engagement means, two weeks of good and bad follow-ups side by side, what to measure, and what the software does."
 ---
 
 # What Is Sales Engagement? Definition and Examples
 
-Here's one deal, seen from the salesperson's side: nine emails, four calls, two meetings. Very engaged.
+We've all got one of those text threads where every bubble is on the right side of the screen.
 
-Here's the same deal from the buyer's side: six emails that said the same thing, one that was useful, a call while they were driving, a meeting that could have been shorter, and a good one.
+"Hey, long time!" "Are you around this weekend?" "No worries if not!" "Did you see that thing I sent?" You scroll up and up, and it's just you in there, having a lovely time by yourself.
 
-Both are describing sales engagement. Only one of them decides.
+A lot of sales follow-up looks exactly like that. From your side, it feels like you're working hard. You've sent nine emails and made four calls! From the other side, it's a stranger who keeps asking if they got the last message.
 
-**Sales engagement is all the contact between a salesperson and a potential customer: emails, calls, messages, meetings and everything in between.** People also use it for the *software* that helps with this, so when someone says "we need sales engagement", ask which one they mean.
+Sales engagement is about getting some bubbles on the left. In this post, I'll explain what it means, compare two versions of the same two weeks, and show you what to measure. I'll also cover sales engagement software, because half the time that's what people mean when they say it.
+
+## What is sales engagement?
+
+**Sales engagement is all the contact between a salesperson and a potential customer, including emails, calls, messages, and meetings. It starts with your first message and goes all the way to the signature.**
+
+People also use the term for the software that helps you do it. So if your boss says "we need better sales engagement", ask which one they mean. You could save yourself a week of product demos.
 
 ## What counts as sales engagement?
 
-Anything where there are two sides to it.
+Anything where you do something and the other person can do something back:
 
-| You do | They do |
+| What you do | What they might do |
 |---|---|
-| Send an email | Open it, click, answer |
-| Call | Pick up, call back, ask something |
-| Share a price | Forward it to their boss |
-| Invite them to a meeting | Show up, bring a colleague |
-| Send a video | Watch it twice |
+| Send an email | Reply, or click your link |
+| Call them | Pick up, or call you back |
+| Send a price | Forward it to their boss |
+| Invite them to a meeting | Show up and bring a coworker |
+| Send a short video | Watch it, then ask a question |
 
-The right column is the one to look at. You can fill the left one all day without anything happening. If somebody forwards your price to their boss, one row on the right just told you more than nine on the left.
+It's really easy to fill in the left column. You can do that all day without anyone else being involved.
 
-## Good sales engagement: an example
+The right column is where you find out if it's working. If somebody forwards your price to their boss, that tells you more than a month of your own sent emails. They're now selling it for you, inside a building you can't get into.
 
-Say you sell sound systems to churches and small theaters. A theater manager, Priya, asked a question on your website. Compare two ways this could go.
+## What does good sales engagement look like?
+
+Say you sell sound systems to churches and small theaters. Priya manages a theater, and she's just sent you a question through your website.
+
+Here are two ways the next two weeks could go:
 
 ```graphic
 kind: cols
 # Two weeks with Priya
-col: What everyone does | [- About the salesperson]
-- Day 1: "Thanks for your interest" and a 30-page catalog
+col: The usual follow-up | [- All about you]
+- Day 1: "Thanks for your interest!" and a 30-page catalog
 - Day 3: "Just checking in"
 - Day 6: "Did you get my last email?"
 - Day 9: "Bumping this to the top of your inbox"
 - Day 14: "I'll assume you're not interested"
-col: What she'd answer | [+ About her theater]
-+ Day 1: "How many seats, and where does it sound worst?"
-+ Day 3: A two-minute recording from a room her size
+col: A better one | [+ All about her theater]
++ Day 1: "How many seats do you have, and where does it sound worst?"
++ Day 3: A two-minute recording from a room the size of hers
 + Day 6: A call at 4 PM, before the evening show
-+ Day 9: "The council opened grants for small stages, here's the link"
-+ Day 14: "Shall I come by on a Monday, when you're dark?"
++ Day 9: "The city just opened a grant for small stages. Here's the link"
++ Day 14: "Should I come by on a Monday, when there's no show?"
 ```
 
-It's five contacts in both columns. The second is about her theater, and each one gives her something. The first is about the salesperson's list.
+Both columns have five messages in them, sent on the same five days. The only thing that changed is who they're about.
 
-Also look at the times. A theater manager is busy in the evening and free on Monday. You only know that if you think about her day for half a minute.
+In the first one, Priya never learns anything. By day 9 she knows that you'd like a reply, which she knew on day 3.
 
-## How to get better at sales engagement
+In the second one, she gets something each time. The recording lets her hear the difference. The grant might even pay for it. And if she never buys anything from you, she still had a pretty nice two weeks.
 
-**Bring something every time.** An answer, an example, a useful link, a smaller first step. If you've got nothing to add, wait a day until you do.
+Look at the timing as well. A theater manager is busy in the evening and has some quiet on a Monday. You can work that out in about 30 seconds if you stop and picture her day.
 
-**Use the channel they use.** If Priya answers texts and never emails, text. The channel you like best is irrelevant.
+## How do you get better at sales engagement?
 
-**Ask things that are easy to answer.** "How many seats?" gets a reply from a phone in a corridor. "What are your key priorities for this year?" gets postponed until never.
+You don't have to send more. These five habits will get you a lot further:
 
-**React.** When they open your price list for the third time on a Tuesday, that's the day to call. When they go on vacation, leave them be.
+### 1. Bring something each time
 
-**Slow down after a yes.** Once they're talking to you, stop the automatic messages. Nothing says "I'm on a list" like getting "just checking in" an hour after a good phone call.
+Before you hit send, ask yourself what they get out of opening this. It could be an answer, an example, a useful link, or an easier first step.
 
-## What to measure
+If you can't think of anything, wait until tomorrow. Something usually turns up.
 
-You can count four things that mean something:
+### 2. Use the channel they use
 
-- **Reply rate:** replies ÷ people contacted. If you wrote to 80 people and 12 answered, that's 15%.
-- **Positive replies.** "Please stop" is a reply as well.
-- **Meetings held.** Count the ones that happened. Booked is a promise.
-- **How many people at the company are involved.** Two or three is healthier than one.
+If Priya answers texts in two minutes and hasn't replied to an email since spring, text her. It doesn't matter that all of your best templates are emails.
 
-Emails sent and calls made are useful for noticing a slow week. They don't tell you whether it's working. Neither do email opens, much, since some mail apps load images on their own and count as an "open" when nobody has looked.
+### 3. Ask things that are easy to answer
+
+"How many seats do you have?" can be answered from a hallway with one thumb.
+
+"What are your key priorities for the coming year?" needs a quiet room and a cup of tea. She'll get to it later, and we both know when later is.
+
+### 4. Pay attention to what they do
+
+If she replies with a question about installation, she's picturing it in her theater, so call her that day. If she says it's opening week, leave her alone until it's over. She'll remember that you did.
+
+### 5. Turn off the automatic messages once they reply
+
+Nothing ruins a good phone call like an email that shows up an hour later and says "just wondering if you've had a chance to think about this".
+
+Now she knows she's on a list. You were doing so well!
+
+## How do you measure sales engagement?
+
+Count the things that need another person. I'd look at these four:
+
+- **Reply rate:** The number of replies divided by the number of people you contacted. If you write to 80 people and 12 answer, that's 15%.
+- **Positive replies:** "Please stop emailing me" is technically a reply, so count the good ones separately.
+- **Meetings that happened:** Skip the ones that were only booked. People book all sorts of things.
+- **People involved:** How many people at the company are talking to you. If it's two or three, the deal doesn't fall over when one of them goes on vacation.
+
+Here's how much I'd trust the numbers you'll see in most tools:
+
+```graphic
+kind: rows
+# What each number tells you
+Positive replies | [+ A lot] | Someone wants to keep talking
+Meetings that happened | [+ A lot] | They gave you their time
+Email opens | [~ A little] | Some email apps load images by themselves, which can count as an open
+Emails sent | [= Not much] | You were busy, and that's all it can say
+```
 
 ## What is a sales engagement platform?
 
-It's software that helps you contact many people in an organized way. Typically it lets you:
+A sales engagement platform is software that helps you contact a lot of people without losing track of anyone. Most of them do some version of this:
 
-1. Build a sequence of emails and calls over several days
-2. Send the emails at the right time, and stop when someone answers
-3. See who's opened, clicked and replied
-4. Make calls and take notes
-5. Pass all that on to the CRM
+1. You build a sequence, which is a series of emails and calls spread over a couple of weeks
+2. It sends each email at the right time and stops when someone answers
+3. You see who's clicked and replied
+4. You make calls and take notes
+5. All of that gets passed on to your CRM, the place where you keep your customers and deals
 
-The fifth is where trouble starts. The engagement tool knows what you sent, the CRM knows who the customer is, and a cable between them breaks once a month. Then you email someone who became a customer on Friday.
+Number five is the one to ask about before you buy. If the two tools don't stay in sync, your outreach tool doesn't know that somebody signed on Friday. So on Monday, your brand-new customer gets an email asking if they've ever heard of you.
 
-That's the reason some newer CRMs do both. In [Omniscient](/product/outreach/), the emails go out from your own mailbox and follow-ups stop when someone replies or books a meeting. The replies, calls and meetings are saved on the same record as the deal. LinkedIn messages can go out from your own account in the same workflow, from the Multichannel plan, or wait in your to-do list until you send them.
+One way around that is to have both in the same place. That's how we built [Omniscient](/product/outreach/), which is a CRM that also does your outreach. Your emails go out from your own mailbox, and the follow-ups stop when someone replies or books a meeting. You can add LinkedIn messages to the same sequence, too, and one LinkedIn account is included from the Multichannel plan.
 
-![The email list in Omniscient with replies that need an answer](/assets/blog/product/emails-list.webp "Replies first, since those are the people who are talking to you")
+Every email is saved with the company it belongs to, so whoever picks up the phone can see what's already been said:
 
-If you contact fewer than 20 new people a week, you don't need a platform. A calendar and a bit of discipline will do. It pays off when you start forgetting who's owed what.
+![The email list in Omniscient with the company, the people and the time of each email](/assets/blog/product/emails-list.webp "Sent and received emails, each one linked to its company")
 
-## Sales engagement vs sales enablement vs CRM
+Do you need a platform at all, though? If you contact fewer than 20 new people a week, probably not. A calendar and a list will do fine. It starts to pay off when you catch yourself wondering, "Wait, did I ever get back to her?"
 
-- **Sales engagement** is your contact with buyers.
-- **Sales enablement** is preparing salespeople for that contact, with training, answers and materials.
-- A **CRM** is where it's all remembered.
+## Sales engagement vs. sales enablement vs. CRM
 
-Engagement happens on stage, enablement is the rehearsal, and the CRM is the program that says who's who. The three words sound alike, which has confused a lot of meetings.
+These sound so alike that you can sit through a whole meeting before you notice you're all talking about different things. Here's how they fit together:
 
-## Mistakes to avoid
+| | What it is | With Priya |
+|---|---|---|
+| Sales engagement | Your contact with the buyer | The recording, the call at 4 PM, and her replies |
+| Sales enablement | Getting your salespeople ready for that contact | Someone showed you how to explain sound to a person who isn't an engineer |
+| CRM | Where you keep track of it all | A note that says "no calls after 5, she has shows" |
 
-**Automating the bit that needed a person.** A first message to 200 people can be a template. The answer to a reply can't.
+If it helps, think of her theater. Enablement is the rehearsal, engagement is the show, and the CRM is the binder backstage where someone wrote down who stands where.
 
-**Counting contacts as progress.** Eleven emails with no reply is one long silence.
+## Common sales engagement mistakes
 
-**Several colleagues at once.** If three of you write to Priya in the same week, she'll notice, even if you don't.
+Most of us have done at least one of these:
 
-**Going silent after the sale.** They heard from you every three days until they signed. Then nothing until the renewal. People draw conclusions.
+- **Automating the replies.** A template is fine for a first message to 200 people. Once someone writes back, they should hear from a person.
+- **Counting your own messages as progress.** Eleven emails and no answer is a thread with all the bubbles on the right.
+- **Writing to the same person from three desks.** If you, your coworker, and your boss all email Priya in one week, she'll notice. You three might not.
+- **Disappearing after the sale.** They heard from you every three days until they signed, and then nothing until the renewal. That doesn't feel great.
 
-## Conclusion
+## Final thoughts
 
-Sales engagement is a conversation, so judge it by whether the other person is talking. Bring something each time, pick a moment that suits them, and stop the machine when a human answers.
+Sales engagement is a conversation, so the best way to judge it is to see if the other person is talking. Bring something each time, pick a moment that suits them, and let a real person answer the replies.
 
-Open your last ten sent sales emails. Cross out every one that gave the reader nothing. Then rewrite the worst one and send it to someone who's gone quiet.
+Here's something you can do in the next ten minutes. Open your last ten sales emails and read them as if you were getting them. Find the one that gives the reader the least, rewrite it so there's something in it for them, and send that to someone who's gone silent on you.
 
 ```faq
 Q: What is sales engagement?
 A: It's all the contact between a salesperson and a potential customer, such as emails, calls, messages and meetings. The term is also used for the software that helps organize it.
 Q: What is an example of sales engagement?
-A: A salesperson sends a theater manager a recording from a similar room, calls before the evening show, and offers to visit on a Monday. Each contact and each reaction is engagement.
+A: You send a theater manager a recording from a room like hers, call before the evening show, and offer to visit on a Monday. Each of those contacts, and each of her replies, is sales engagement.
 Q: What is a sales engagement platform?
-A: Software for contacting many people in an organized way. It sends sequences of emails, reminds you to call, tracks replies and stops when someone answers.
+A: It's software for contacting many people in an organized way. It sends sequences of emails, helps you keep up with calls, tracks replies and stops when someone answers.
 Q: What is the difference between sales engagement and sales enablement?
-A: Engagement is the contact with buyers. Enablement is preparing salespeople for it with training, information and materials.
+A: Engagement is your contact with buyers. Enablement is getting salespeople ready for that contact with training, information and content.
 Q: How do you measure sales engagement?
-A: Look at replies, positive replies, meetings that took place and how many people at the company are involved. The number of emails sent says little by itself.
+A: Look at your reply rate, positive replies, meetings that took place and how many people at the company are involved. The number of emails you sent doesn't say much by itself.
 ```
 
 ```cta
-Send, follow up and answer from the same place your deals live.
+Send your outreach, get the replies and keep the deal, all in one place.
 ```

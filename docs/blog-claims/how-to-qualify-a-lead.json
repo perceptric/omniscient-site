@@ -26,6 +26,18 @@
       "claim": "Notes from Zoom, Google Meet and Teams; budget, decision maker and timing filled in with the buyer's words; you approve before anything saves",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Call notes and the filled-in budget, decision maker and timing are on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "bands",
+      "claim": "The score bands 7 to 10, 4 to 6 and 0 to 3, three leads a week, four calls and two minutes are suggestions and illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

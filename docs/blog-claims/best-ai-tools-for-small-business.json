@@ -127,6 +127,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-quo",
+      "claim": "Sona on every plan with 1,000 free credits (10 calls), more from $25 a month for 40 calls; shared numbers; calls and texts to US and Canada; summaries for all calls from Business at $23; US texting registration fees; ChatGPT and Claude; 7-day trial",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-kommo",
+      "claim": "One inbox, pipelines, AI reply suggestions and summaries on Base at $25; no-code bots and up to 3 AI agents from Advanced at $35; up to 50 AI agents on Pro; billed for six months; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-chatgpt",
+      "claim": "Free with unlimited everyday text messages, web search, file uploads and image creation with limits; ads in some countries; Go $8 a month; Plus $20",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq and https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus (read December 30, 2026)"
+    },
+    {
+      "id": "features-claude",
+      "claim": "Free plan with web search, files, memory and app connections; Projects from Pro; Pro $17 a month billed yearly or $20 monthly; usage limits",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-notion",
+      "claim": "Free with calendar, forms and an AI trial; Notion Agent and Notetaker on Business at $20",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-brevo",
+      "claim": "Free with 300 emails a day; Starter from $9 with AI content generator and forms; Standard from $18 with automation; SMS credits separate",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-klaviyo",
+      "claim": "Free up to 250 profiles; Email from $20; segments, flows, Composer AI agent, Customer Agent, 400+ integrations",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing and https://www.klaviyo.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-calendly",
+      "claim": "One event type on Free; unlimited event types, reminders, Stripe and PayPal from Standard at $10; Notetaker is an add-on",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-otter",
+      "claim": "Free with 300 minutes a month, 30 minutes per conversation and the 25 most recent conversations; live transcription, speaker identification, AI chat, iOS and Android apps; Pro $16.99 monthly with 90 minutes per meeting",
+      "status": "supported",
+      "evidence": "https://otter.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-granola",
+      "claim": "Basic $0 with 30 days of history, AI notes, chat and templates; device audio in any meeting app, no bot; Business $14",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-zapier",
+      "claim": "Free 100 tasks and two-step Zaps; multi-step from Professional at $19.99 with 750 tasks; 10,000+ apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "worth",
+      "claim": "At $30 an hour and 4 weeks a month: 10 minutes x 4 = 40 minutes = $20; 30 minutes x 4 = 2 hours = $60; 1 hour x 4 = $120",
+      "status": "math",
+      "evidence": "the sums in the table"
+    },
+    {
+      "id": "example-bikes",
+      "claim": "A bike shop with four people, 19 subscriptions, 10:40 at night, 25 opinions, a hotel that wants 20 bikes, three weeks, nine messages, a two-star review",
+      "status": "example",
+      "evidence": "examples in the post"
+    },
+    {
+      "id": "features-hubspot-free-plan",
+      "claim": "Feature list: Contact management: up to 1,000 contacts with their full history; Deal pipeline: see your sales on a board; Breeze: an AI assistant that researches companies and sums up records; Forms and chatbot builder: collect leads from your website; Email tracking: find out when someone opens your email; Email templates: reuse your best emails; Shared inbox and ticketing: keep customer questions in one place; Mobile app: for iPhone and Android",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

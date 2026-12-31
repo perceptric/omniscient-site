@@ -64,25 +64,25 @@
     },
     {
       "id": "np-sf",
-      "claim": "Salesforce gives eligible nonprofits 10 free licenses",
+      "claim": "Power of Us Program: any eligible nonprofit receives 10 free Nonprofit Cloud or Sales/Service Cloud licenses, with discounts on more; Salesforce strongly recommends a system administrator and a consulting partner; a trial org doesn't convert to production",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/nonprofit/"
+      "evidence": "https://www.salesforce.com/nonprofit/ and https://www.salesforce.com/company/power-of-us/ (read December 30, 2026)"
     },
     {
       "id": "np-hs",
-      "claim": "HubSpot gives eligible nonprofits 40% off list prices, not for existing subscriptions",
+      "claim": "HubSpot gives eligible nonprofits 40% off list prices on net-new Professional or Enterprise products; Starter is excluded; new customers with a one-year contract, registered in North America, Australia or New Zealand; not for existing subscriptions; Donorbox and Fundraise Up connect",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/nonprofits"
+      "evidence": "https://www.hubspot.com/nonprofits (read December 30, 2026)"
     },
     {
       "id": "math",
-      "claim": "Four people: HubSpot 4 x 20 = $80, less 40% = $48; LACRM 4 x 15 = $60; Capsule 4 x 18 = $72, 4 x 36 = $144; Omniscient 4 x 39 = $156; folk 4 x 24 = $96; Attio 40 + 3 x 35 = $145",
+      "claim": "Four people: HubSpot Starter 4 x 20 = $80; Professional $100 less 40% = $60, 4 x 60 = $240; LACRM 4 x 15 = $60; Capsule 4 x 18 = $72, less 30% = $50.40, about $50; Omniscient 4 x 39 = $156; folk 4 x 24 = $96; Attio 40 + 3 x 35 = $145; Mrs. Ferreira 12 x 50 = $600; 1,300 / 300 = 4.3, so five days; 3 x 1,300 = 3,900 of 5,000 emails",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
     {
       "id": "example",
-      "claim": "Mrs. Ferreira's 50 a month for nine years, the river charity with 1,300 donors and 40 partners, 20 grants, 30 letters, 14 months and 11 kilometers are illustrations",
+      "claim": "The foundation of eleven years, the music program with a nine-year-old and a tuba, 1,300 donors and 40 partners, 20 grants, Mrs. Ferreira's $50 a month for nine years, companies near Pittsburgh with 50 to 200 people, 30 emails, three weeks, two days, eleven months and 14 months are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -103,6 +103,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-salesforce-nonprofit",
+      "claim": "Nonprofit Cloud: fundraising, volunteer management, program and outcome management, grantmaking, case management, Slack, Agentforce; Sales & Service Core $70 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/nonprofit/pricing/ and https://www.salesforce.com/nonprofit/ (read December 30, 2026)"
+    },
+    {
+      "id": "np-zoho",
+      "claim": "Zoho for Nonprofits: a one-time $5,000 credit, Zoho covers half of each purchase ($500 costs $250); apply through TechSoup, or directly in India, Australia, New Zealand, the UK, USA or Canada; 7 to 10 business days; a few apps aren't covered; credits work for new purchases, upgrades and renewals",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/nonprofits/ (read December 30, 2026)"
+    },
+    {
+      "id": "np-capsule",
+      "claim": "Capsule offers a 30% discount for nonprofits; connects to QuickBooks and Xero",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/industries/crm-for-nonprofits/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot-free-plan",
+      "claim": "Feature list: Contact management: up to 1,000 contacts with their full history; Forms and chatbot builder: collect leads from your website; Email templates: reuse your best emails; Email tracking: find out when someone opens your email; Reporting dashboard: see how sales are going; Shared inbox and ticketing: keep customer questions in one place; Breeze: an AI assistant that researches companies and sums up records; Mobile app: for iPhone and Android; Over 2,000 app connections: through the HubSpot marketplace",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Daily email: a list every morning of who you need to get back to; Team sharing: share your notes and choose who sees what; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Pipelines: track each lead from start to close; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Project boards: manage the work after you win it, with five on Growth; Sales pipelines: one on Free and five on Growth; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email templates: from Starter; Accounting: connects to Xero and QuickBooks; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-brevo-free-plan",
+      "claim": "Feature list: Email campaigns: up to 300 emails a day; Custom sales pipeline: track your deals at every stage, on the free plan; Transactional emails: receipts, password resets, and the like, on every plan; More sales tools: phone calls, meeting booking, a shared inbox, sales reports, and an AI sales assistant, but check which plan you need for each; On Standard: marketing automation, A/B testing, and landing pages",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/products/sales-platform/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Custom objects: from Pro; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

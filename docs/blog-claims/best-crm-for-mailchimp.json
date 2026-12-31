@@ -94,9 +94,9 @@
     },
     {
       "id": "mc-pd",
-      "claim": "Pipedrive syncs chosen contacts to a Mailchimp audience with a syncbot or manual export, and adds new ones as subscribed",
+      "claim": "Pipedrive's new Mailchimp sync (Outfunnel by Pipedrive) works one-way or two-way, from Growth, shows opens, clicks and unsubscribes on the contact, matches by email, lets you choose which app wins; the first sync subscribes people, including those manually unsubscribed, unless removed from the source; the help page recommends a few test contacts. The older one-way syncbot integration is being sunset and isn't available to new users",
       "status": "supported",
-      "evidence": "https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp"
+      "evidence": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-mailchimp and https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp (read December 30, 2026)"
     },
     {
       "id": "bee-zap",
@@ -127,6 +127,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "mc-nut-more",
+      "claim": "Nutshell's Mailchimp integration is free on every plan, and a contact can be in a newsletter and an onboarding campaign at the same time",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/mailchimp (read December 30, 2026)"
+    },
+    {
+      "id": "features-brevo",
+      "claim": "Brevo: free up to 300 emails a day with a custom sales pipeline; Starter from 5,000 emails with drag and drop editor, segmentation, forms, basic open and click reports and MCP for ChatGPT and Claude; Standard $18 adds marketing automation, A/B testing, advanced reports and landing pages with 1 page included; sales tools: phone, meetings, shared inbox, sales reports; no credit card to sign up",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/products/sales-platform/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-activecampaign",
+      "claim": "ActiveCampaign: multi-step automation on every plan, 5 actions per automation on Starter; 950+ automation recipes; 250+ templates; site and link tracking; AI campaign builder; email sends 10x the contact limit on Starter and Plus; landing pages and cross-channel from Plus; Pipelines add-on with lead scoring from Plus; conditional content and predictive sending from Pro; SSO and Salesforce integration on Enterprise; Starter has 1 user; 30-day money-back guarantee",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (read December 30, 2026; feature table only, prices load by script)"
+    },
+    {
+      "id": "bee-list",
+      "claim": "beehiiv's integrations page lists Salesforce, and HubSpot through Zapier",
+      "status": "supported",
+      "evidence": "https://www.beehiiv.com/integrations (read December 30, 2026)"
+    },
+    {
+      "id": "example-2",
+      "claim": "The 212 people missing from one tool, 30 comments, 40 warehouse managers and 14 days are illustrations; 4,200 readers / 300 emails a day = 14 days",
+      "status": "math",
+      "evidence": "4,200 / 300 = 14"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Bulk email and open tracking: from Professional; Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Email marketing: an add-on, at $25 a month for 1,000 contacts; Unlimited contacts and storage: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Sales automation: from Pro; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Meeting scheduler: from Pro; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Integrations: Mailchimp and Zapier; Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Pipelines: track each lead from start to close; Daily email: a list every morning of who you need to get back to; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Workflows: automations that run on monthly credits, on every plan; Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Reporting dashboard: one place for your sales, marketing, and support numbers; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

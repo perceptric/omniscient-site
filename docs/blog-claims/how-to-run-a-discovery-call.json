@@ -11,7 +11,7 @@
     },
     {
       "id": "plan",
-      "claim": "A 30-minute plan: minutes 3 to 10, 10 to 20, 20 to 25, 25 to 28 and 28 to 30; 15 minutes for a small product, 45 for a complicated one",
+      "claim": "A 30-minute plan: minutes 3 to 10, 10 to 20, 20 to 25, 25 to 28 and 28 to 30; the sample call is 12 minutes in; 15 minutes for a small product, 45 for a complicated one",
       "status": "example",
       "evidence": "Suggested schedule and a list of 15 questions, 11 to 15 numbered"
     },
@@ -32,6 +32,12 @@
       "claim": "Notes, action items and key quotes after the call, and a drafted follow-up you send",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-plan",
+      "claim": "Meeting briefs, call notes from Zoom, Google Meet and Teams and drafted follow-ups are on the Pro plan",
+      "evidence": "https://tryomniscient.com/pricing (read December 30, 2026)",
+      "status": "supported"
     }
   ]
 }

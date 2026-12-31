@@ -79,6 +79,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "bigin-prices",
+      "claim": "Bigin Free is $0 for a single user with 1 booking page; Express $7 a user a month billed yearly or $9 monthly, with email and QuickBooks; Premier $12 or $15",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "bigin-records",
+      "claim": "Bigin Free: 500 records, counting contacts, companies, deals, activities and notes",
+      "status": "supported",
+      "evidence": "docs/blog-features.md, https://www.bigin.com/pricing.html"
+    },
+    {
+      "id": "dex-jobs",
+      "claim": "Dex syncs new job titles automatically from LinkedIn",
+      "status": "supported",
+      "evidence": "https://getdex.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "folk-accounts",
+      "claim": "Standard lets each member sync 1 account, and a WhatsApp account counts as one",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, https://www.folk.app/pricing"
+    },
+    {
+      "id": "lacrm-email",
+      "claim": "Less Annoying CRM emails you every morning with everything due that day; syncs Google or Outlook email and calendar",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "math-notes",
+      "claim": "40 past clients x 4 notes = 160 a year, about 3 a week; 250 contacts at 10 enquiries a month = 25 months, about two years",
+      "status": "math",
+      "evidence": "160 / 52 = 3.1; 250 / 10 = 25"
+    },
+    {
+      "id": "example-2",
+      "claim": "Heads of people at companies with 100 to 500 employees, three sessions, Thursday at 8 and the sixth call of the day are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-bigin",
+      "claim": "Feature list: Booking page: let clients pick a time, on every plan; Web forms: collect leads from your site without code, on every plan; Pipelines: one on Free, three on Express, and five on Premier; Records: 500 on Free, 50,000 on Express, and 100,000 on Premier; Built-in phone: make, receive, and record calls, on every plan; Business card scanner: on every plan; Automations: 3 on Free, 30 on Express, and 50 on Premier; Mobile apps: for iPhone, iPad, Android, and Mac; Email and WhatsApp: connect Gmail, Outlook, or WhatsApp Business, from Express; QuickBooks and payment links: from Express; Sequences and AI writing: from Premier",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Keep-in-touch reminders: so you don't lose touch with people; Birthday alerts: an easy reason to say hi; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional; Shared network: see who on your team knows whom, on Team; Apps everywhere: mobile, web, desktop, and a browser extension",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Daily email: a list every morning of who you need to get back to; Tasks and reminders: each follow-up is linked to a contact; Contact history: notes, follow-ups, meetings, and emails on one page; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Email sync: connect your Google or Outlook inbox and emails get logged for you; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Snippets: reusable bits of text for emails you write a lot; Email and link tracking: see who opened and clicked, even on the free plan; Unlimited contacts, pipelines, and records: on every paid plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -73,6 +73,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-zoominfo",
+      "claim": "Company and contact data; intent and buying signals; champion job changes; agents and playbooks; meeting briefs, recaps and follow-up emails; WebSights website visitors; Chorus call recording; Do Not Call lists; unlimited users; every capability in every package; pay once per record with 12 months of free updates; agent work pauses when credits run out; from $3K a year; free trial",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-cognism",
+      "claim": "Phone-verified mobiles; Standard and Pro with 5 seats included; 1 credit = 1 revealed contact, charged again only if they change jobs; firmographic and technographic filters; hiring, funding and job change signals; decision-maker data refreshed every 30 days; CSV enrichment; MCP and API; intent data and on-demand mobile verification on Pro; CRM enrichment is an add-on",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-salesnav",
+      "claim": "50+ filters; alerts; lead lists; Account IQ and Lead IQ; Message Assist; 50 InMails a month; Relationship Explorer; TeamLink from Advanced; CRM sync on Advanced Plus; Core $119.99 a month",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 30, 2026)"
+    },
+    {
+      "id": "features-clay",
+      "claim": "Claygent with a reasoning trace, natural-language prompts and scheduled runs; 150+ data providers; unlimited seats; Flex $50 a month; job change signals from Launch at $185; native email campaigns on paid plans; CRM sync from Growth at $495",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent (read December 30, 2026)"
+    },
+    {
+      "id": "features-gong",
+      "claim": "Captures and analyzes calls and emails; agents for deal risk, pipeline review and coaching; forecasting; Engage; custom agents in plain English; 300+ integrations; per-user licenses plus a platform fee",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform (read December 30, 2026)"
+    },
+    {
+      "id": "features-lusha",
+      "claim": "Browser extension; 515M+ contacts; confidence scores and last-updated dates; 32 signal types; lookalikes, AI Assistant, email sequences, API and MCP on every plan; website visitors from Pro; automatic CRM sync from Premium; unused credits do not roll over on Free and Starter",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-credits",
+      "claim": "An email is 1 credit and a phone number is 5: 40 / 5 = 8 numbers on Free; 400 / 5 = 80 on Starter",
+      "status": "math",
+      "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "example-peas",
+      "claim": "Ingrid and the frozen pea company, a second factory in Leeds, 400 food companies, 40 salespeople with six joined calls, nine of ten right in the UK and three of ten in Spain, an hour for the test",
+      "status": "example",
+      "evidence": "examples in the post"
+    },
+    {
+      "id": "features-apollo",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Shared credits: use them for emails and phone numbers, on every plan; Email campaigns: on every plan, though Free only sends from Gmail; CRM connections: works with Salesforce and HubSpot; Deal pipelines: track deals next to your outreach; Outlook and other email providers: on paid plans; Call recording: on every plan, with more minutes from Professional; AI notes on your calls: from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

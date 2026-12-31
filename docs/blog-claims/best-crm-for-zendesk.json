@@ -51,22 +51,10 @@
       "evidence": "https://www.zendesk.com/sell/features/"
     },
     {
-      "id": "zs-price",
-      "claim": "The Sell pricing address opens Zendesk's main price list, without a Sell plan, on December 27, 2026",
-      "status": "supported",
-      "evidence": "https://www.zendesk.com/pricing/sell/"
-    },
-    {
       "id": "cap-z",
       "claim": "Capsule connects with Zendesk, a premium integration from Starter",
       "status": "supported",
       "evidence": "https://capsulecrm.com/integrations/"
-    },
-    {
-      "id": "cop-z",
-      "claim": "Zendesk integration; view support tickets on related records",
-      "status": "supported",
-      "evidence": "https://www.copper.com/integrations/zendesk and https://www.copper.com/pricing"
     },
     {
       "id": "zap-z",
@@ -103,6 +91,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zs-price",
+      "status": "supported",
+      "claim": "Zendesk's Sell page lists plans from $19 a month (Team $19, Growth $55, Professional $115, Enterprise $169); the main price list that its pricing link opens doesn't show Sell",
+      "evidence": "https://www.zendesk.com/sell/ and https://www.zendesk.com/pricing/sell/ (read December 30, 2026)"
+    },
+    {
+      "id": "zs-retire",
+      "status": "supported",
+      "claim": "Zendesk retires Sell and its mobile app on August 31, 2027; full access until then; data is deleted when the subscription ends or from that date, whichever is first; Pipedrive is the transition partner",
+      "evidence": "https://support.zendesk.com/hc/en-us/articles/9591462550042-Announcing-the-retiring-of-Zendesk-Sell (blocks our reader, seen in search results December 30, 2026), date and deletion confirmed on https://www.salesforce.com/small-business/sales/zendesk-sell/ (read December 30, 2026)"
+    },
+    {
+      "id": "pd-z",
+      "status": "supported",
+      "claim": "Pipedrive has a guide to migrate from Zendesk Sell, and its Zendesk app shows ticket number, subject and status on deals",
+      "evidence": "https://support.pipedrive.com/en/article/zendesk-to-pipedrive-migration and https://www.pipedrive.com/en/marketplace/app/zendesk/9f4e9473a7310450 (read December 30, 2026)"
+    },
+    {
+      "id": "features-zendesk-sell",
+      "status": "supported",
+      "claim": "Contacts, leads and deals; Sell and Support exchange key data; email sync with alerts, templates and tracking; calls and texts logged from a lead, contact or deal; power dialer; sequences; bulk emails to a smart list; forecasting, reports and custom dashboards; app on the App Store and Google Play",
+      "evidence": "https://www.zendesk.com/sell/features/ and https://www.zendesk.com/sell/ (read December 30, 2026)"
+    },
+    {
+      "id": "cop-z",
+      "status": "supported",
+      "claim": "Copper Zendesk integration on Professional and Business: syncs new, open, pending and solved tickets, shown on Lead, Person, Company or Opportunity; choose which teams have access; opening a ticket needs a Zendesk subscription",
+      "evidence": "https://www.copper.com/integrations/zendesk (read December 30, 2026)"
+    },
+    {
+      "id": "nut-z-2",
+      "status": "supported",
+      "claim": "Zendesk integration on every Nutshell plan at no extra cost; setup takes 10 to 15 minutes; a form in Zendesk creates a new person",
+      "evidence": "https://www.nutshell.com/integrations/zendesk (read December 30, 2026)"
+    },
+    {
+      "id": "hs-z",
+      "status": "supported",
+      "claim": "Zendesk's app for HubSpot puts ticket activity on the contact timeline and adds new contacts, rated 2.2 of 5 from 39 ratings; HubSpot's Data Sync app syncs users and organizations both ways and tickets one way, rated 2.7 of 5 from 25 ratings; both list a Zendesk Suite plan as a requirement",
+      "evidence": "https://ecosystem.hubspot.com/marketplace/listing/zendesk and https://ecosystem.hubspot.com/marketplace/listing/zendesk-data-sync (read December 30, 2026)"
+    },
+    {
+      "id": "examples-2",
+      "status": "example",
+      "claim": "34 messages; a gym chain with 80 locations; 50 salespeople; Luis, Dana; three calls on a Friday; $65 is about a tenth of $695",
+      "evidence": "sample situations; $65 / $695 = 9%"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Email sync: on every plan; Unlimited contacts and storage: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Email templates: save your best emails and share them with your team; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email templates: from Starter; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Task automation: creates your to-dos for you, on every plan; Workflow automation: from Professional; Email templates: on every plan; Mobile apps: on every plan; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Slack: included with Starter at no extra cost; Mobile app: from Starter; Sales, service, marketing, and commerce: all in one app on Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -153,7 +153,7 @@ set: Close date | Jun 30 | Apr 30
 
 And it's right there on the deal:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 There's also [Clean data](/product/clean-data/), which merges duplicates so two of you don't email the same person. If it gets something wrong, you can undo it.
 

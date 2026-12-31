@@ -27,7 +27,8 @@ Source: https://www.apollo.io/pricing
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **AI features and call recording:** on Professional
+- **Call recording:** on every plan, with more minutes from Professional
+- **AI notes on your calls:** from Professional
 
 ## Attio
 
@@ -158,16 +159,16 @@ Source: https://getdex.com/pricing
 
 Source: https://learn.microsoft.com/en-us/dynamics365/sales/overview
 
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
-- **Copilot in Teams:** the same help where your team already chats
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Marketing lists and campaigns:** reach a whole group of people at once
 - **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 ## folk
 

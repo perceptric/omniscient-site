@@ -11,15 +11,15 @@
     },
     {
       "id": "company",
-      "claim": "Aged 34 in Porto; a bike part maker with 120 employees, up from 90 (30 hired), $24 million revenue, founded in 1998; revenue shown as $10M to $50M; companies with 15 or 400 people",
+      "claim": "A tile maker in Porto with 120 employees, up from 90 (30 hired), $24 million revenue, founded in 1998, selling in six countries; revenue shown as $10M to $50M; offices with 15 or 400 people; a three-year contract",
       "status": "example",
       "evidence": "Sample descriptions"
     },
     {
       "id": "segments",
-      "claim": "90 customers: 40 with 1 to 19 staff at $1,200, 35 with 20 to 99 at $4,800, 15 with 100 to 500 at $11,000; 12, 2 and 3 left",
+      "claim": "90 coffee machine customers: 40 with 1 to 19 staff at $1,200, 35 with 20 to 99 at $4,800, 15 with 100 to 500 at $11,000; 12, 2 and 3 left",
       "status": "example",
-      "evidence": "Sample customer list, worded as 'say you sell'; 40 + 35 + 15 = 90"
+      "evidence": "Sample customer list, worded as 'let's say'; 40 + 35 + 15 = 90"
     },
     {
       "id": "churn",

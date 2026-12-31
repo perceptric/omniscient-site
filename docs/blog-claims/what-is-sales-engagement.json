@@ -11,9 +11,9 @@
     },
     {
       "id": "example",
-      "claim": "A 30-page catalog; day 14; five contacts in two weeks; 200 people; fewer than 20 new people a week",
+      "claim": "A 30-page catalog; day 14; five contacts in two weeks; 30 seconds of thought; 200 people; fewer than 20 new people a week",
       "status": "example",
-      "evidence": "Sample contacts and advice"
+      "evidence": "Sample contacts with a theater manager, and our own rough advice"
     },
     {
       "id": "reply",
@@ -26,6 +26,12 @@
       "claim": "Emails go out from your mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps go out from your own account from Multichannel, or are done by hand",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "omniscient-emails",
+      "claim": "Every email lands on the right company and person; LinkedIn requests and messages can be steps in the same workflow",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/product/outreach/"
     }
   ]
 }

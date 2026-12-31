@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Vendors' security, hosting and pricing pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' security, hosting and pricing pages, reread December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "hubspot",
@@ -16,9 +16,9 @@
     },
     {
       "id": "zoho",
-      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "claim": "Free at $0 for three users with 5,000 records, web forms and workflows; US paid prices don't load on a plain request",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/free-crm.html"
+      "evidence": "https://www.zoho.com/crm/free-crm.html (read December 30, 2026)"
     },
     {
       "id": "brevo",
@@ -82,45 +82,45 @@
     },
     {
       "id": "eu-hs",
-      "claim": "HubSpot hosts accounts in the US, Canada, Australia or the European Union (Germany), on AWS; usage data goes to the US",
+      "claim": "HubSpot hosts accounts in the US, Canada, Australia or the European Union (Germany), on AWS, with backups inside the regional hosting location; the data center is assigned from the IP address at sign-up; paid accounts can change it and free tools must upgrade first; it shows in Privacy & Consent settings; usage data goes to the US, support staff may access data from other regions and connected apps may move data",
       "status": "supported",
-      "evidence": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
+      "evidence": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions (read December 30, 2026)"
     },
     {
       "id": "eu-pd",
-      "claim": "Pipedrive uses AWS data centers in Europe and the US; EU customers contract with its Estonian company",
+      "claim": "Pipedrive uses AWS data centers in Europe and the US; you can export data or ask Pipedrive to delete it; it has a data protection officer, visibility groups and login alerts; EU and EEA customers contract with Pipedrive OÜ in Tallinn, Estonia",
       "status": "supported",
-      "evidence": "https://www.pipedrive.com/en/features/privacy-security"
+      "evidence": "https://www.pipedrive.com/en/features/privacy-security and https://www.pipedrive.com/en/terms-of-service (read December 30, 2026)"
     },
     {
       "id": "eu-zo",
-      "claim": "Zoho's EU data center is in Amsterdam with a second in Dublin",
+      "claim": "Zoho's EU data center is in Amsterdam with a second in Dublin; the country chosen at sign-up, preselected from the IP address, decides the data center; a DPA is requested from Zoho's legal team by email naming the data center; customers are told of a breach within 72 hours after Zoho becomes aware",
       "status": "supported",
-      "evidence": "https://www.zoho.com/know-your-datacenter.html"
+      "evidence": "https://www.zoho.com/know-your-datacenter.html and https://www.zoho.com/gdpr.html (read December 30, 2026)"
     },
     {
       "id": "eu-br",
-      "claim": "Brevo is hosted in the EU and GDPR compliant",
+      "claim": "Brevo says it is hosted in the EU and GDPR compliant; deleting a contact from your lists erases their personal data; contacts export as a CSV; it recommends a different opt-in for each use",
       "status": "supported",
-      "evidence": "https://www.brevo.com/gdpr/"
+      "evidence": "https://www.brevo.com/gdpr/ (read December 30, 2026)"
     },
     {
       "id": "eu-sf",
-      "claim": "Salesforce offers an EU operating zone on Hyperforce to control storage and processing of EU customer data",
+      "claim": "Salesforce Hyperforce offers regions including Germany at no additional cost; the EU Operating Zone is a paid offering that stores and processes EU customer data in the EU with EU-based support; some products have components that run in different countries",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/platform/public-cloud-infrastructure/"
+      "evidence": "https://www.salesforce.com/platform/public-cloud-infrastructure/ (read December 30, 2026)"
     },
     {
       "id": "eu-ms",
-      "claim": "Microsoft's EU Data Boundary stores and processes customer data in the EU and EFTA for its cloud",
+      "claim": "Microsoft's EU Data Boundary is a commitment to store and process customer data in the EU and EFTA for its cloud, with transparency documentation about data flows",
       "status": "supported",
-      "evidence": "https://www.microsoft.com/en-us/trust-center/privacy/european-data-boundary-eudb"
+      "evidence": "https://www.microsoft.com/en-us/trust-center/privacy/european-data-boundary-eudb, opened in a browser (read December 30, 2026)"
     },
     {
       "id": "eu-tw",
-      "claim": "Twenty can be self-hosted on your own infrastructure",
+      "claim": "Twenty can be self-hosted on your own infrastructure, and its guide names data residency as a reason; the pages read don't name a location for the cloud version; unlimited seats and records",
       "status": "supported",
-      "evidence": "https://docs.twenty.com/developers/self-host/self-host"
+      "evidence": "https://docs.twenty.com/developers/self-host/self-host and https://twenty.com/pricing (read December 30, 2026)"
     },
     {
       "id": "eu-law",
@@ -148,7 +148,7 @@
     },
     {
       "id": "example",
-      "claim": "Pieter's request, the 28th, 30 days after leaving and ten random notes are illustrations",
+      "claim": "The customer in Munich, Marieke's request, the 28th and ten random notes are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -157,6 +157,66 @@
       "claim": "The list covers 7 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hs-delete",
+      "claim": "HubSpot has a permanent delete for contacts, and it may take up to 30 days to complete",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/privacy-and-consent/how-do-i-perform-a-gdpr-delete-in-hubspot (read December 30, 2026)"
+    },
+    {
+      "id": "brevo-sales",
+      "claim": "Brevo's Sales Free has 1 pipeline and 50 open deals with booking pages and live chat on every sales package; phone in Sales Advanced; AI content generator on every plan; Free is for a single user with 300 emails a day; landing pages and automation from Standard at $18",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/see-all-features/ and https://www.brevo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "eu-time",
+      "claim": "A data request must be answered within one month of receipt, extended by up to two further months where necessary if the person is told why within the first month; processing by a processor needs a contract",
+      "status": "supported",
+      "evidence": "https://gdpr-info.eu/art-12-gdpr/ and https://gdpr-info.eu/art-28-gdpr/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Detailed permissions and validation rules: from Organization; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization; SSO: on Enterprise in the cloud",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dynamics-365",
+      "claim": "Feature list: Copilot in Outlook: create and edit records, sum up threads, and draft replies from your inbox; Copilot in Teams: the same help where your team already chats; Copilot chat: ask for customer updates, meeting prep, and news about your accounts; Accounts and contacts: with everything from the first lead to the order; Sales accelerator: tells reps what to do next, with 1,500 records a month on Enterprise; Lead and deal scoring: 1,500 records a month on Enterprise, and no limit on Premium; Conversation intelligence: insights from your sales calls, limited on Enterprise; Who knows whom: shows which coworker can introduce you, from Enterprise",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "eu-capsule",
+      "claim": "Capsule's GDPR page says data runs on AWS and is transferred only to countries the European Commission finds adequate or to providers under standard contractual clauses",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/gdpr/ (read December 30, 2026)"
     }
   ]
 }

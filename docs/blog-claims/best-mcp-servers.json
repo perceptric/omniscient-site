@@ -39,84 +39,6 @@
       "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
     },
     {
-      "id": "hs",
-      "claim": "First CRM with MCP, in production for over a year; agents see only what the user can; writes wait for approval and are logged; every seat includes access at no additional cost",
-      "status": "supported",
-      "evidence": "https://developers.hubspot.com/ai-tools/mcp"
-    },
-    {
-      "id": "zap",
-      "claim": "Zapier MCP reaches 10,000+ apps; credentials managed by Zapier; usage counts in tasks",
-      "status": "supported",
-      "evidence": "https://zapier.com/mcp"
-    },
-    {
-      "id": "own",
-      "claim": "One address, sign-in by an owner or admin, read only or read and write, works in Claude, ChatGPT and Cursor; on every plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/"
-    },
-    {
-      "id": "att",
-      "claim": "Search, create and update records, notes, tasks, call transcripts, data model setup; reads auto-approved, writes ask; on every plan",
-      "status": "supported",
-      "evidence": "https://docs.attio.com/mcp/overview and https://attio.com/pricing"
-    },
-    {
-      "id": "clo",
-      "claim": "Official connector in Claude, app in ChatGPT; scopes mcp.read, mcp.write_safe and mcp.write_destructive",
-      "status": "supported",
-      "evidence": "https://close.com/mcp and https://help.close.com/integrations/close-mcp-server"
-    },
-    {
-      "id": "gra",
-      "claim": "Finds the exact passage and cites the meeting; off by default for enterprises",
-      "status": "supported",
-      "evidence": "https://www.granola.ai/mcp"
-    },
-    {
-      "id": "sla",
-      "claim": "Search messages, files, channels; read and send messages",
-      "status": "supported",
-      "evidence": "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack"
-    },
-    {
-      "id": "not",
-      "claim": "Reads and writes Notion pages from Claude, ChatGPT and Cursor",
-      "status": "supported",
-      "evidence": "https://www.notion.com/help/notion-mcp"
-    },
-    {
-      "id": "cla",
-      "claim": "Searches Clay's company and people database, enriches across 200+ vendors, spend controls",
-      "status": "supported",
-      "evidence": "https://www.clay.com/mcp"
-    },
-    {
-      "id": "lem",
-      "claim": "lemlist MCP and CLI on its plans",
-      "status": "supported",
-      "evidence": "https://www.lemlist.com/pricing"
-    },
-    {
-      "id": "fol",
-      "claim": "MCP lets Claude and ChatGPT search and update the folk workspace, on every plan",
-      "status": "supported",
-      "evidence": "https://www.folk.app/pricing"
-    },
-    {
-      "id": "pip",
-      "claim": "Pipedrive's MCP server is on every plan with usage metered against a token allowance",
-      "status": "supported",
-      "evidence": "https://webflow.com/integrations/pipedrive and https://www.pipedrive.com/en/marketplace"
-    },
-    {
-      "id": "mon",
-      "claim": "monday MCP connects Claude, ChatGPT, Copilot and Cursor to boards",
-      "status": "supported",
-      "evidence": "https://monday.com/w/mcp"
-    },
-    {
       "id": "inj",
       "claim": "Servers that fetch external content can expose you to prompt injection",
       "status": "supported",
@@ -129,18 +51,6 @@
       "evidence": "https://www.anthropic.com/research/code-execution-with-mcp"
     },
     {
-      "id": "example",
-      "claim": "Harbor & Pine, a thread with 31 messages, a channel with 200 people, a tool from 2014, ten people, fifty actions",
-      "status": "example",
-      "evidence": "the example sales team"
-    },
-    {
-      "id": "count",
-      "claim": "The article covers 13 servers; an example at 11 p.m.",
-      "status": "math",
-      "evidence": "counted in the article"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -151,6 +61,102 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-hubspot-mcp",
+      "claim": "HubSpot MCP: connectors for Claude, ChatGPT, Gemini and Microsoft Copilot with no custom setup; search and manage CRM objects; writes wait for approval; every change logged; same permissions as the user; first CRM with MCP, in production over a year",
+      "status": "supported",
+      "evidence": "https://developers.hubspot.com/ai-tools/mcp (read December 30, 2026)"
+    },
+    {
+      "id": "features-zapier-mcp",
+      "claim": "Zapier MCP: 10,000+ apps; you choose apps and actions; credentials kept out of the model; builds Zaps from the chat; available to all accounts; calls free through noon Eastern on January 5, 2027, then 1 task per successful call; tasks shared across the account. Free $0 with 100 tasks, Professional from $19.99 a month billed annually with 750 tasks",
+      "status": "supported",
+      "evidence": "https://zapier.com/mcp, https://zapier.com/pricing and https://docs.zapier.com/mcp/get-started/quickstart.md (read December 30, 2026)"
+    },
+    {
+      "id": "own",
+      "claim": "Omniscient MCP: one address, search, get and list records, update a record, add a note; an owner or admin approves; read only or read and write; turn off any time; Claude, ChatGPT and Cursor; every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/ (read December 30, 2026) and docs/omniscient-description.md"
+    },
+    {
+      "id": "features-attio-mcp",
+      "claim": "Attio MCP: search, create, update and merge records; notes, tasks, lists, attributes, reporting; call recordings and transcripts; reads auto-approved, writes ask for confirmation; OAuth with no API key; every plan",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/mcp/overview (read December 30, 2026) and https://attio.com/pricing"
+    },
+    {
+      "id": "features-close-mcp",
+      "claim": "Close MCP: official connector in Claude, app in ChatGPT; calls, transcripts, emails, SMS, meetings and notes; mcp.read, mcp.write_safe and mcp.write_destructive; draft emails and tasks; cards for leads, contacts, opportunities and tasks; completing a task on a card needs write_destructive; every plan",
+      "status": "supported",
+      "evidence": "https://close.com/mcp and https://help.close.com/integrations/close-mcp-server (read December 30, 2026); docs/blog-features.md"
+    },
+    {
+      "id": "features-granola-mcp",
+      "claim": "Granola MCP: Smart Search cites the meeting; transcripts, workspace notes and write tools on Business; Agent Brief; transcripts never edited; off by default for enterprises; Free covers your own notes from the last 30 days. Basic $0, Business $14 a user a month, Enterprise from $35; no bot in the call",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/mcp and https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-slack-mcp",
+      "claim": "Slack MCP: search messages, files, users and channels; read channels and threads; send, schedule and draft messages; canvases, lists and to-dos; partner apps include Claude, ChatGPT, Cursor and Perplexity; admin approval of the integration. Free plan, Pro $7.25 a user a month paid annually",
+      "status": "supported",
+      "evidence": "https://docs.slack.dev/ai/slack-mcp-server/, https://docs.slack.dev/ai/slack-mcp-server/connect-to-claude, https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack and https://slack.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-notion-mcp",
+      "claim": "Notion MCP: reads and writes pages, search, acts with your full Notion permissions, setup prompt, gallery of apps, Enterprise admins manage which clients connect. Free $0, Plus $10 a seat a month",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/notion-mcp, https://developers.notion.com/guides/mcp/get-started-with-mcp and https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-clay-mcp",
+      "claim": "Clay MCP: natural language search of companies and people, up to 1,000 People Search results; emails and phones through 200+ providers; CRM duplicate check; Functions; push to CRM and sequencer; spend controls; Free $0 with 100 data credits a month and no phone enrichment, Flex $50 a month; MCP row included on every plan",
+      "status": "supported",
+      "evidence": "https://www.clay.com/mcp and https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-lemlist-mcp",
+      "claim": "lemlist MCP: campaigns, leads, lead database, email finding and verification with credits and a warning first, performance metrics, buckets of tools; OAuth name must not contain lemlist, the guide uses lm; official ChatGPT plugin. Email plan $55 a month yearly or $69 monthly, Multichannel $87 or $109; MCP from the Email plan",
+      "status": "supported",
+      "evidence": "https://developer.lemlist.com/mcp/setup.md and https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-folk-mcp",
+      "claim": "folk MCP: search people, companies and groups; create and update contacts, notes and custom fields; move deals; summaries; enrichment and company research with credits; OAuth; every plan",
+      "status": "supported",
+      "evidence": "https://developer.folk.app/mcp/overview.md, https://developer.folk.app/mcp/tools.md and https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-pipedrive-mcp",
+      "claim": "Pipedrive MCP: deals, leads, people, organizations, activities, notes, emails (needs email sync), Projects add-on; convert a lead; add a contact from a photo of a business card; connector in Claude; inherits permissions; every plan with usage metered against the plan's token allowance",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/mcp, https://support.pipedrive.com/en/article/mcp-tools, https://support.pipedrive.com/en/article/mcp-claude, https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and https://webflow.com/integrations/pipedrive (read December 30, 2026)"
+    },
+    {
+      "id": "features-monday-mcp",
+      "claim": "monday MCP: tasks, boards, analysis; account permissions; limit to workspaces; Claude, ChatGPT, Microsoft Copilot, Cursor; all plans at no additional cost; admins must install the app. Free plan up to 3 boards, Basic $9 a seat a month billed annually",
+      "status": "supported",
+      "evidence": "https://monday.com/w/mcp and https://monday.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "setup",
+      "claim": "Claude: Customize, Connectors, search or Add custom connector; free users get one custom connector; only owners add them on Team. ChatGPT: Settings, Plugins; availability depends on plan and workspace",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp, https://support.pipedrive.com/en/article/mcp-claude and https://help.openai.com/en/articles/11487775-connectors-in-chatgpt (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "Birchwood Dental, a quote for 12 chairs, a holiday with 400 Slack messages and four that matter, a channel with 200 people, ten people in Ohio, six months in Berlin, an example at 11 p.m.",
+      "status": "example",
+      "evidence": "the example sales team"
+    },
+    {
+      "id": "count",
+      "claim": "The article covers 13 servers, and four house rules",
+      "status": "math",
+      "evidence": "counted in the article"
     }
   ]
 }

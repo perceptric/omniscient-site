@@ -5,167 +5,238 @@ target_keyword: "crm australia"
 meta_description: "Compare 8 CRMs for small businesses in Australia. See which store data in Sydney, which talk to Xero, who bills in Australian dollars and what four pay."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Which CRMs keep your data in Sydney, talk to Xero and bill in Australian dollars? We compare 8 for a small Australian team of four."
+updated: 2026-12-30
+summary: "The 8 best CRMs for small businesses in Australia, with where your data sits, how each one connects to Xero and what four people pay."
 ---
 
 # 8 Best CRMs for Small Business in Australia (2027)
 
-It's 9:15 on a Tuesday in Geelong. You've got a question about your CRM, so you open the support chat. "Our team is back in 13 hours."
+You book a software demo for 9 am on Thursday. Lovely. Then the calendar invite lands, and it turns out they meant 9 am in San Francisco. For you in Sydney, that's 4 am on Friday.
 
-That's the first thing nobody tells you about buying software from the other side of the planet. The second is the bill, which says $25 and then isn't.
+If you run a business in Australia, you're probably used to this. Most software gets made on the other side of the world, and you find out the details later. The price was in US dollars. The data lives in Virginia. The accounting connection is for a program you've never heard of.
 
-So we compared 8 CRMs the way a small Australian business would want: where the data sits, whether it talks to Xero, which dollars it charges, and whether it's any good. Our example is a pool builder with four people. Two quote, one runs the jobs, one does the books.
+So I went looking for those details first. In this post, I'll go over the 8 best CRMs for small businesses in Australia, including where each one keeps your data, how it connects to Xero, and what four people would pay.
 
-One of the 8 is ours, Omniscient. We'll be fair about it.
+If you're new to all this, a CRM is where you keep your customers, your quotes, and every chat you've had about them. It's what comes after the spreadsheet called "customers FINAL (2)".
 
-## Four things to check from here
+A quick heads-up about number five, Omniscient: that one's ours. We charge in US dollars and we don't connect to Xero, so I promise you won't find us at the top of every table.
+
+## What to look for in a CRM in Australia
+
+The usual advice still applies: it should be easy to use, and the price should make sense for the whole team. But there are four extra things I'd check from here:
+
+- **Where your data is stored:** For lots of small businesses, this is just nice to know. If you work with government or health, it might be the first thing a client asks.
+- **Xero:** If your invoices are in Xero, it's great to see who's paid without asking whoever does the books.
+- **The currency:** US$20 turns into a different number on your card, and your bank may add a fee.
+- **Support hours:** Ask when their help desk is awake. Send them a question at 10 in the morning during your trial and see how long it takes.
+
+Here's what I found for each one:
 
 ```graphic
 kind: table
 # The Australian checklist
 CRM | Data in Australia | Xero | Prices we found
-Zoho CRM | Sydney and Melbourne | By Zapier | See its site
 HubSpot | Sydney | Yes | US dollars
-Salesforce | Ask | By Zapier | Australian dollars
+Zoho CRM | Sydney and Melbourne | By Zapier | US dollars
 Capsule | Not listed | Yes | US dollars
-Pipedrive | Not listed | By Zapier | See its site
-Attio | Not listed | By Zapier | US dollars
-monday CRM | Not listed | By Zapier | US dollars
+Salesforce | Some products, so ask | By Zapier | Australian dollars
 Omniscient | Not listed | No | US dollars
+Pipedrive | Not listed | By an add-on or Zapier | See its site
+monday CRM | Has a Sydney data region | By Zapier | US dollars
+Attio | Not listed | By Zapier | US dollars
 ```
 
-"Not listed" means we didn't find it on their pages, so ask if it matters to you. For most small businesses it's nice to have. If you work for government or health, it may be the first question.
+"Not listed" means I didn't find it on the pages I read, so ask if it matters to you. And Zapier is a separate tool that passes information between apps, a bit like a courier.
 
-About the dollars: a US price turns into something else on your card, plus whatever your bank likes to add. Look at the total after the first month, before you pay for a year.
+For the examples, let's say you build pools near Geelong with a team of four. Two of you do quotes, one runs the jobs, and one looks after the books.
 
-## The 8 best CRMs for Australian small businesses
+## 8 best CRMs for Australian small businesses in 2027
+
+Here are the best CRMs for small businesses in Australia:
+
+```tools
+Tool | Domain | For Australians | Four people a month | Best for
+HubSpot | hubspot.com | Data in Sydney, Xero | [US$80](https://www.hubspot.com/products/sales) | Online inquiries
+Zoho CRM | zoho.com | Sydney and Melbourne | [US$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
+Capsule | capsulecrm.com | Its own Xero link | [US$72](https://capsulecrm.com/pricing/) | Simple teams
+Salesforce | salesforce.com | Priced in A$ | [A$140](https://www.salesforce.com/au/sales/pricing/) | Growing fast
+Omniscient | tryomniscient.com | Finds companies here | [US$156](/pricing/) | Selling to businesses
+Pipedrive | pipedrive.com | Phone app works offline | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Quotes on the road
+monday CRM | monday.com | Sydney data region | [US$60](https://mondaycrm.ai/pricing) | Running the job too
+Attio | attio.com | Free for three seats | [US$145](https://attio.com/pricing) | Startups
+```
+
+![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $156](/assets/blog/best-crm-australia/four-people.svg)
 
 ### 1. HubSpot
 
-**Best for:** most small businesses that get inquiries online
+- **Best for:** Small businesses that get inquiries online
+- **Pricing:** Free for two users, then from US$20 per seat a month
+- **What I like:** It has a Sydney data center and a proper Xero connection
 
-HubSpot has a data center in Sydney and connects to Xero. For a pool builder that's a nice pair: the person who filled in the form in March is the same person whose invoice is late in October, and you can see both.
+Someone in Torquay fills in the form on your website in March. They get a quote, they say yes, and in October their last invoice is three weeks late.
 
-It gives you a data center based on where you sign up, so sign up from home and not from a beach in Bali. On a paid plan you can change it later.
+With HubSpot, all of that can be on one page. The form goes straight into the CRM, and the Xero connection can bring in the contact, the invoices, and the payments. So before you ring them, you know the full story.
 
-**Pros:**
+There's one little catch with the Sydney data center. HubSpot picks your location from where you are when you buy, so do it from home and not from a beach in Bali. On a paid plan, you can move it later.
 
-- Data in Sydney
-- Syncs with Xero
-- Free for two people
+Here are HubSpot's main features:
 
-**Cons:**
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email tracking:** get a notification when someone opens your email
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- Billed in US dollars, from what we read
-- Big jump to Professional
-- More features than four people need
+Here are some things I like about HubSpot:
 
-**Pricing (per seat, US dollars):**
+- Your data can stay in Australia
+- Invoices from Xero show up beside the customer
+- Two people can use it for free
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+Here are some cons:
 
-**Four people pay:** US$80 a month on Starter
+- The prices I found are in US dollars
+- Going from Starter to Professional is a big jump, from US$100 a seat plus US$1,500 for onboarding
+- There's a lot in there you'll never open
+
+Overall, it's where I'd start if people find you through your website. Four people pay US$80 a month on Starter.
 
 ### 2. Zoho CRM
 
-**Best for:** keeping data here on a small budget
+- **Best for:** Keeping your data here on a small budget
+- **Pricing:** Free for three users, then Standard is US$14 per user a month, billed yearly
+- **What I like:** It has two data centers in Australia
 
-Zoho lists two Australian data centers, Sydney with Melbourne as backup. It's the clearest answer we found from anyone. The CRM itself can do quotes, orders and reminders, and it's cheap.
+Zoho lists its main Australian data center in Sydney and a second one in Melbourne. That's the clearest answer I found from anybody on this list.
 
-You'll spend a weekend setting it up. The long one in January would do.
+It also does a lot for the price. You can get follow-ups, sales forecasts, and built-in calling on the first paid plan. You will spend a weekend setting it up, though, because there's a setting for everything. A rainy long weekend would be perfect.
 
-**Pros:**
+Your account's location depends on the country you choose at sign-up, so have a look at that box before you click past it.
 
-- Sydney and Melbourne data centers
-- Free for three people
-- A lot for the money
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Built-in calling:** from Standard
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- You're the fourth person
-- Busy screens
-- Works best with other Zoho apps
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- Sydney and Melbourne are both on its data center page
+- Three people can use it for free
+- You get a lot on the cheaper plans
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Four people pay:** a paid plan, see its site
+- With a team of four, you're one person over the free plan
+- The screens are pretty busy
+- Xero goes through Zapier
+
+Overall, it's a great deal if you don't mind a bit of tinkering. Four people pay US$56 a month on Standard. That's the US price, so check what your page shows, and add GST.
 
 ### 3. Capsule
 
-**Best for:** Xero people who like things simple
+- **Best for:** Xero users who like things simple
+- **Pricing:** Free for two users, then from US$18 per user a month, billed yearly
+- **What I like:** You can see who owes you money
 
-Capsule's Xero connection is one of the older and better ones. On a customer's page you see their estimates, what's been paid and what's overdue. So before you ring Mrs. Nguyen about the spa upgrade, you'll know if she's still waiting to pay for the filter.
+Say you're about to ring Mrs. Nguyen about adding a spa. In Capsule, you'd open her page and see her estimates, what she's paid, and what's overdue. If the filter invoice is still open, maybe start with that.
 
-The rest is plain contacts, deals and tasks. There's not much to get wrong.
+You can also add a new customer to Xero from inside Capsule, so nobody types the same address twice.
 
-**Pros:**
+Everything else is simple. You get contacts, deals, and tasks, and there's not much to get wrong.
 
-- Invoices next to the customer
-- Quick to learn
-- Free for two people
+Here are Capsule's main features:
 
-**Cons:**
+- **Accounting:** connects to Xero and QuickBooks
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+
+Here are some things I like about Capsule:
+
+- Invoices and overdue amounts are next to the customer
+- You can learn it in a morning
+- Project boards can follow the job after the sale
+
+Here are some cons:
 
 - Xero needs a paid plan
-- Automation starts on Growth
-- We found no Australian data center
+- Email sync and automations start on Growth, at US$36
+- I didn't find an Australian data center on its pages
 
-**Pricing (per user, billed yearly, US dollars):**
-
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
-
-**Four people pay:** US$72 a month on Starter
+Overall, if your whole business runs through Xero, this is the easiest match. Four people pay US$72 a month on Starter.
 
 ### 4. Salesforce
 
-**Best for:** companies that will be fifty people soon
+- **Best for:** Companies that plan to grow a lot
+- **Pricing:** Starter Suite is A$35 per user a month, and Pro Suite is A$140, billed yearly
+- **What I like:** The prices are in Australian dollars
 
-Salesforce shows Australian prices, which is refreshing. Starter Suite is A$35 a person, monthly if you like. It covers leads, contacts and simple emails.
+It's a small thing, but it's nice to see a price and have it be the price. Salesforce has an Australian page, and Starter Suite is A$35 whether you pay monthly or yearly.
 
-Growing means moving to Pro at A$140 and finding somebody to look after it. There are plenty of consultants in Sydney and Melbourne. They're not shy about their day rate.
+Starter covers the basics, like leads, customers, and marketing emails. The trouble comes later. Once you need quotes and forecasts, you're on Pro Suite at four times the price, and you'll probably want someone to look after it.
 
-**Pros:**
+On data, Salesforce has announced local hosting in Australia for some of its products. Ask which ones apply to the plan you're buying.
 
-- Priced in Australian dollars
-- Lots of local help
-- Grows forever
+Here are Salesforce's main features:
 
-**Cons:**
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-- Gets expensive quickly
-- Needs looking after
-- Too heavy for a pool builder
+Here are some things I like about Salesforce:
 
-**Pricing (per user, Australian dollars):**
+- You can budget in Australian dollars
+- Starter can be paid monthly
+- You won't outgrow it
 
-- Starter Suite: [A$35/month](https://www.salesforce.com/au/sales/pricing/)
-- Pro Suite: A$140/month billed yearly
-- Core: A$273/month billed yearly
+Here are some cons:
 
-**Four people pay:** A$140 a month on Starter Suite
+- Quotes need Pro Suite
+- Bigger setups usually need a consultant
+- It's a lot of software for a pool builder
+
+Overall, it's worth it if you'll be 50 people in a few years. Four people pay A$140 a month on Starter Suite.
 
 ### 5. Omniscient
 
-**Best for:** selling to other businesses across the country
+- **Best for:** Selling to other businesses around Australia
+- **Pricing:** Starts at US$39 per seat a month, billed yearly
+- **What I like:** It finds the customers who don't come to you
 
-A pool builder gets most work from families. But the bigger jobs come from architects, retirement villages and body corporates, and those don't google "pools near me".
+Most of your pools are for families, and they'll find you on their own. But the bigger jobs come from architects, retirement villages, and body corporates. They don't type "pools near me" into anything.
 
-Omniscient finds them: companies in Victoria that fit, the person who decides, and an email address that's been checked. It writes first, follows up, and keeps the answers. The searching happens overnight as easily as at nine in the morning.
+[Omniscient](/) finds them. You'd ask for something like "development managers at retirement village operators in Victoria," and Otto, our AI agent, builds a list of people with verified work emails. We [cover 249 countries](/product/find-leads/), and yes, this is one of them.
 
-![Companies and people found for a request in Omniscient](/assets/blog/product/otto-find-leads.webp "Ask in your own words, by place and by type of company")
+In the example below, someone's after logistics companies in the American Midwest, but it works the same way:
 
-If you come across an architect on LinkedIn, the Chrome extension saves them in one click and looks up their work email.
+![Companies and people found for a request in Omniscient](/assets/blog/product/otto-find-leads.webp "Ask by place, job, and type of company")
+
+Otto writes the first email and the follow-ups too, and they go out from your own mailbox. And nobody has to wait for San Francisco to wake up.
+
+If you come across an architect on LinkedIn, you can save them with the Chrome extension, and it'll look up their work email:
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone without leaving their profile")
 
@@ -189,168 +260,188 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- You get a list of companies to call, by area and type
+- Follow-ups go out on their own and stop when someone replies
+- On Pro, you can [ask it anything](/product/ask-ai/) about a customer
+
+Here are some cons:
+
+- It finds people at companies, so it won't help you find families
+- There's no Xero connection
+- Call notes and asking Otto need Pro, at US$139
+
+Overall, get this if you sell to other businesses. Four people pay US$156 a month on Email, or US$78 if only the two who quote need it. If all your work comes from homeowners, HubSpot or Capsule is a better choice.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-australia&start=crm
 ```
 
-**Pros:**
-
-- [Finds companies in 249 countries](/product/find-leads/), this one included
-- Follow-ups on autopilot
-- [Ask it anything](/product/ask-ai/) about your customers, on Pro
-
-**Cons:**
-
-- Doesn't find families or homeowners
-- No Xero connection
-- No phone dialer
-
-**Pricing (per seat, billed yearly, US dollars):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Four people pay:** US$156 a month on Email. If only the two who quote use it, that's US$78
-
 ### 6. Pipedrive
 
-**Best for:** quoting businesses that drive a lot
+- **Best for:** Businesses that quote on the road
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** The phone app works without signal
 
-Site visit, quote, colour chosen, deposit, dig. Pipedrive shows the lot on one board, and the phone app works when you've no signal out past Colac. It catches up when you're back in town.
+You're at a site somewhere past Colac. You've got a tape measure, a dog that's decided to help, and no bars on your phone.
 
-Xero connects through Zapier, so a won job can start an invoice.
+Pipedrive's app works offline, so you can add your notes right there and it'll sync when you're back in town. The rest is a simple board. Site visit, quote, tile chosen, deposit paid, dig.
 
-**Pros:**
+For Xero, there's an add-on in Pipedrive's marketplace, made by another company, that turns a won job into an invoice.
 
-- Clear board
-- App works offline
-- No training needed
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- No free plan
-- Xero needs Zapier
+Here are some things I like about Pipedrive:
+
+- It's easy to see where every quote is
+- Old quotes can turn red, so they don't get forgotten
+- You can use it far from town
+
+Here are some cons:
+
+- There's no free plan
 - Email sync starts on Growth
+- For Xero, you'll need another company's add-on, or Zapier
 
-**Pricing:**
-
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
-
-**Four people pay:** four seats on the plan you pick
+Overall, it's a lovely fit for anyone who sells from a ute. Its pricing page blocks automated readers, so I couldn't confirm the current prices. Have a look at the total for four people before you start the trial.
 
 ### 7. monday CRM
 
-**Best for:** when building the thing is harder than selling it
+- **Best for:** Teams where the job is harder than the sale
+- **Pricing:** Basic is US$12 per seat a month, billed yearly
+- **What I like:** The sale and the job can live in the same place
 
-Council approval, fence, concrete, tiler who's gone surfing. If your headaches begin after the deposit, monday can hold both the sale and the job.
+Winning the pool is the easy part. Then there's council approval, the fence, the concrete, and a tiler who said Tuesday but didn't say which one.
 
-Seats come in packs, so four people pay for five. Use the spare one for the tiler.
+monday is built around project-style boards, so it's great at showing who's doing what and what's late. You can track a quote on one board and the build on the next.
 
-**Pros:**
+The company also has a data region in Sydney. Before you sign up, ask whether your account will be placed there.
 
-- Sale and job together
-- Easy to see who's late
-- Good templates
+Here are monday CRM's main features:
 
-**Cons:**
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
 
-- Pays for five
-- Weaker on email
-- Xero through Zapier
+Here are some things I like about monday CRM:
 
-**Pricing (per seat, billed yearly, US dollars):**
+- You can follow a customer from the quote to the first swim
+- People who only need to look don't cost anything
+- It's the cheapest paid option in this post for our team, apart from Zoho
 
-- Basic: [$12/month](https://mondaycrm.ai/pricing)
-- Standard: $17/month
-- Pro: $28/month
-- Seats come in packs of 3, 5, 10, 15 and up
+Here are some cons:
 
-**Four people pay:** US$60 a month on Basic
+- Seats come in packs, so four people pay for five
+- Two-way email starts on Standard, at US$17
+- Xero goes through Zapier
+
+Overall, choose this if your headaches start after the deposit. Five seats on Basic are US$60 a month, so you've got a spare one for the tiler.
 
 ### 8. Attio
 
-**Best for:** startups in Sydney and Melbourne
+- **Best for:** Startups in Sydney and Melbourne
+- **Pricing:** Free for three seats, then Plus is US$40 a month with one seat and US$35 for each extra one
+- **What I like:** It builds itself from your inbox
 
-If you're not digging holes but selling software from a shared office in Surry Hills, look at Attio. It's quick, you can shape it around how you sell, and investors have usually seen it before.
+If you're not digging holes and you're selling software from a shared office in Surry Hills, have a look at Attio.
 
-It's the least "small business" tool in this list, in a good way and in a bad way.
+You connect your email, and it creates your contacts and companies for you. After that, you can shape it however you like. It's fast, it's tidy, and it's a nice place to spend the day.
 
-**Pros:**
+It isn't really made for trades, though. You won't find job sheets or anything about tilers.
 
-- Free for three people
-- Fast and flexible
-- Good with Gmail and Outlook
+Here are Attio's main features:
 
-**Cons:**
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-- Nothing for trades
-- You design it yourself
-- Prices in US dollars
+Here are some things I like about Attio:
 
-**Pricing (US dollars):**
+- Three founders can use it for free
+- Contacts and companies fill in on their own
+- You can change it as you grow
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Four people pay:** US$145 a month on Plus
+- You design most of it yourself
+- Automated outreach and call notes need Pro, at US$100 a month with one seat
+- I didn't find an Australian data center on its pricing page
 
-## All 8 in a row
+Overall, it's my pick for a small tech company. Four people pay US$145 a month on Plus.
 
-```tools
-Tool | Domain | For Australians | Four people a month | Best for
-HubSpot | hubspot.com | Data in Sydney, Xero | US$80 | Online inquiries
-Zoho CRM | zoho.com | Sydney and Melbourne | See Zoho's site | Small budgets
-Capsule | capsulecrm.com | Good Xero link | US$72 | Simple teams
-Salesforce | salesforce.com | Priced in A$ | A$140 | Growing fast
-Omniscient | tryomniscient.com | Finds companies here | US$156 | Selling to businesses
-Pipedrive | pipedrive.com | Works offline | See Pipedrive's site | Quotes on the road
-monday CRM | monday.com | Job and sale | US$60 | Builders
-Attio | attio.com | For startups | US$145 | Software companies
-```
+## How to get ready for the end of the financial year
 
-![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $156](/assets/blog/best-crm-australia/four-people.svg)
-
-## Get it ready before June 30
-
-The end of the financial year is when customers have money to spend and forms to fill in. Start in May and your CRM will pay for itself.
+The weeks before June 30 can be busy, because some customers would rather spend the money this year than next. If you start in May, here's what I'd do:
 
 ```steps
-1. Week one: Bring in your customers from Xero. They're the ones who've already paid you once.
-2. Week two: Add a field for suburb or postcode, and one for what they bought.
-3. Week three: List every quote from the last twelve months that nobody answered.
-4. Week four: Call ten a day. "Still thinking about it? We've got a gap before the end of June."
-5. July: Mark who's worth calling in spring, and set the reminder now.
+1. Week one: Bring in your customers from Xero. They've already paid you once, so they're the best list you've got.
+2. Week two: Add a field for their postcode and one for what they bought.
+3. Week three: Find every quote from the last twelve months that nobody answered.
+4. Week four: Call ten of them a day and ask if they're still thinking about it.
+5. July: Mark who to call in spring, and set the reminder while you remember.
 ```
 
-Week three is the good one. Old quotes are warm, they're free, and your competitor hasn't got them.
+Week three is the one I'd get excited about. Say you find 40 old quotes, and three of them turn into pools. You didn't pay for a single ad.
 
-If you're going to send marketing emails or texts, Australia has its own spam rules. You'll need permission, your name in the message and a way to stop it. Read the official page before the first big send, not after.
+You don't need a clever script for the call. Something like this is plenty:
 
-## Conclusion
+> Hi Priya, it's Dan from the pool place. We quoted you last August, and I was wondering if you're still keen. We've got a gap in June if you'd like to get started before summer.
 
-HubSpot if inquiries come from your website. Zoho if data must stay here and money's tight. Capsule if you live in Xero. And monday if the tiler is your real problem.
+If they've gone with someone else, say congratulations and ask how it's going. People remember that.
 
-To find the retirement villages, [ask Otto](/). It's awake now.
+## What about spam and privacy rules?
 
-**Read more:** [HubSpot CRM pricing](/blog/hubspot-crm-pricing/), or [Pipedrive alternatives](/blog/pipedrive-alternatives/).
+I'm not a lawyer, so treat this as a friendly nudge to go and read the official pages.
+
+Australia has rules for marketing emails and texts. In short, you need permission, you need to say who you are, and there has to be an easy way to opt out. The Australian Communications and Media Authority explains it on its website.
+
+There's also the Privacy Act. Some small businesses are covered by it and some aren't, so check the regulator's website, especially if you hold any health information.
+
+Your CRM can help with both. Add a field for "said yes to marketing" with the date, and you'll never have to guess.
+
+## Which CRM is best for a small business in Australia?
+
+For most small businesses, I'd start with HubSpot. It's free for two people, your data can stay in Sydney, and it connects to Xero. If you want something simpler, go with Capsule. If you want the lowest price with an Australian data center, set aside a weekend for Zoho CRM.
+
+If you're always on the road, look at Pipedrive. If the tiler is your real problem, get monday CRM.
+
+And if you'd like to meet the architects and retirement villages in your state, try [Omniscient](/). Otto works at 4 am, so you don't have to.
+
+Here are a couple more posts you might like:
+
+- [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
+- [Pipedrive alternatives](/blog/pipedrive-alternatives/)
 
 ```faq
 Q: What is the best CRM for small business in Australia?
-A: HubSpot suits most: it has a data center in Sydney, connects to Xero and is free for two people. Capsule is simpler, and Zoho CRM is cheaper for bigger teams.
-
+A: HubSpot suits a lot of them. It has a data center in Sydney, connects to Xero and is free for two people. Capsule is simpler, and Zoho CRM is a good choice on a small budget.
 Q: Which CRMs store data in Australia?
-A: Zoho lists Sydney and Melbourne, and HubSpot lists Sydney. For any other CRM, ask before you sign up, and ask where the backups are.
-
+A: Zoho lists data centers in Sydney and Melbourne, and HubSpot lists Sydney. monday.com has a Sydney data region, so ask if your account would be in it. For any other CRM, ask before you sign up, and ask about backups too.
 Q: Which CRM works best with Xero?
-A: Capsule and HubSpot have their own connection. Pipedrive, Salesforce, Attio and monday CRM connect through Zapier.
-
+A: Capsule and HubSpot each have their own Xero connection. Pipedrive has an add-on from another company in its marketplace. Salesforce, Attio, Zoho CRM and monday CRM can connect through Zapier.
 Q: Do CRMs charge GST in Australia?
-A: Many overseas companies add it to the bill. Check the last step of the checkout, and give them your ABN if they ask for it.
+A: Many overseas companies add it at the end, and Zoho's pricing page says local taxes such as GST are extra. Look at the last step of the checkout before you pay for a year.
 ```
 
 ```cta

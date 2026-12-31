@@ -50,6 +50,24 @@
       "claim": "Emails, calls and meetings are logged automatically and follow-ups drafted",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "example-2",
+      "claim": "A free puppy; two evenings and three days of work; a 2.8 ratio; five seconds to ask; twelve kitchens; one kitchen growing to nine",
+      "status": "example",
+      "evidence": "Worded as examples"
+    },
+    {
+      "id": "referral",
+      "claim": "6 x $400 = $2,400, about one ad customer at $2,500; $500 / 5 = $100",
+      "status": "math",
+      "evidence": "Sample split"
+    },
+    {
+      "id": "omniscient-2",
+      "claim": "Emails and meetings are saved on every plan and call notes start on Pro; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md (read December 29, 2026)"
     }
   ]
 }

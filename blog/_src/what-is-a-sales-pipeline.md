@@ -153,9 +153,9 @@ This is the hard part. Everyone starts out motivated, and by week three the boar
 
 Two things help. Write down the next step while you're still on the call. And use one place for everything, not a spreadsheet plus a notebook plus your memory.
 
-You can also let software do it. That's a big part of what we built [Omniscient](/product/agentic-crm/) for (it's our own CRM, so I'm a little biased). On the Pro plan, it reads your call notes and suggests the new stage, amount, or next step. You see what the buyer said right next to it:
+You can also let software do it. That's a big part of what we built [Omniscient](/product/agentic-crm/) for (it's our own CRM, so I'm a little biased). On the Pro plan, it reads your call notes and suggests the new stage, amount, or next step. You can also see what the buyer said. Here are two suggestions on a deal:
 
-![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The buyer said it on the call, and the deal is one click from up to date")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 If it's just you and ten deals, stick with a spreadsheet for now. It's free and it works. When a second person joins or things start slipping, check out our list of the [best CRMs for startups](/blog/best-crm-for-startups/).
 

@@ -76,13 +76,13 @@
     },
     {
       "id": "example",
-      "claim": "The fund with 11 people and 400 allocators, the pension fund with 20 million, 60 emails, and the 90 days rule are illustrations",
+      "claim": "Let's say the firm has 11 people and 400 allocators; the pension fund's fee question, twenty minutes of searching, a consultant with six funds and two vehicles, five meetings in a day, nine opened emails, a 40-page supplier form, 50 million minimum and 100 million strategy, papers three weeks before, the two-week limit and the 90 days rule are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
     {
       "id": "fifty",
-      "claim": "More than 50 people is our own rule of thumb for having a Salesforce admin; 2009 is a joke",
+      "claim": "More than 50 people is our own rule of thumb for having a Salesforce admin",
       "status": "example",
       "evidence": "In the text"
     },
@@ -109,6 +109,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "salesforce-finance",
+      "claim": "Financial Services Cloud from $325 a user a month billed annually, with industry-specific data models built on Sales Cloud Core Edition",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/financial-services/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "math-more",
+      "claim": "11 x 325 = $3,575 a month on Financial Services Cloud; Dynamics Enterprise 11 x 105 = $1,155 a month",
+      "status": "math",
+      "evidence": "Prices in salesforce-finance and dynamics"
+    },
+    {
+      "id": "specialists",
+      "claim": "DealCloud, Dynamo and Backstop are named as specialist systems for investment firms, unranked; their sites refused our reader (403)",
+      "status": "supported",
+      "evidence": "https://www.intapp.com/dealcloud/, https://www.dynamosoftware.com/, https://www.backstopsolutions.com/ (tried December 30, 2026)"
+    },
+    {
+      "id": "facts-more",
+      "claim": "Affinity's add-ins and app start on Scale and single sign-on on Enterprise; folk's group permissions start on Enterprise; HubSpot seats can't be cut before renewal; Attio SSO and audit logs are an add-on on Pro; Pro Suite allows 5 flows; Pipedrive Growth syncs one email account a user",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, with each vendor's page listed there"
+    },
+    {
+      "id": "features-affinity",
+      "claim": "Feature list: Relationship scoring: shows who can make the warmest introduction, on every plan; Automatic email and calendar capture: on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced; Slack and Salesforce integrations: from Advanced; PitchBook data: from Advanced, if you have your own PitchBook subscription; Single sign-on: on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Gmail and Outlook integration: on every plan; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; API access: a paid extra on Pro Suite; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dynamics-365",
+      "claim": "Feature list: Copilot in Outlook: create and edit records, sum up threads, and draft replies from your inbox; Who knows whom: shows which coworker can introduce you, from Enterprise; Copilot in Teams: the same help where your team already chats; Copilot chat: ask for customer updates, meeting prep, and news about your accounts; Accounts and contacts: with everything from the first lead to the order; Marketing lists and campaigns: reach a whole group of people at once; Sales accelerator: tells reps what to do next, with 1,500 records a month on Enterprise; Lead and deal scoring: 1,500 records a month on Enterprise, and no limit on Premium; Conversation intelligence: insights from your sales calls, limited on Enterprise; Custom apps: built with Power Apps, if you have someone technical",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Custom objects: from Pro; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email, calendar, and WhatsApp sync: on every plan; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Deals and custom objects: from Premium; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Email sync: from Growth, with one account a user; Forecast view: your expected revenue by stage, from Growth; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "folk-messages",
+      "claim": "folk sends personalised emails to one contact or a whole group, with templates and variables",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     }
   ]
 }

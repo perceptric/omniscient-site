@@ -5,141 +5,207 @@ target_keyword: "b2b sales"
 meta_description: "B2B sales is one business selling to another. See how it differs from selling to consumers, who's involved, and what one real-life deal looks like week by week."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What B2B sales is, how it differs from selling to consumers, and one deal followed from first email to signature."
+updated: 2026-12-30
+summary: "What B2B sales is, how it's different from selling to consumers, the seven steps, and one deal followed week by week."
 ---
 
 # What Is B2B Sales? Definition, Process and Examples
 
-You can buy a chair for your kitchen in four minutes. You sit on it, you like it, you pay.
+Buying a chair for your kitchen takes about four minutes. You sit on it, it doesn't wobble, you pay.
 
-Now try buying 60 chairs for an office. Somebody measures the floor. Somebody asks about the fire rating. The finance person wants to know if they can pay in two parts, and the woman who'll sit in one for eight hours a day would like a word about the armrests. It's the same chair. It's a completely different sale.
+Now imagine you need 60 chairs for an office.
 
-**B2B sales, short for business-to-business sales, is when one company sells its products or services to another company.** It covers everything from printer paper to aircraft engines. Compared with selling to consumers, there are usually more people involved, the amounts are bigger, and it takes longer.
+Suddenly there's a person measuring the floor. Finance wants to know if you can pay in two parts. Someone from HR asks about back support. And the woman who'll be sitting in one for eight hours a day has some thoughts about the armrests. It could be the exact same chair, but buying it has turned into a project.
 
-## B2B vs B2C sales
+That's B2B sales in a nutshell. If you're thinking about a job in it, or you just started a business and you've realized that you're the sales team now, this post is for you.
 
-B2C is business-to-consumer: shops, streaming, your phone plan. The easiest way to see the difference is to follow our chair.
+I'll go over what B2B sales means, how it works step by step, and who you'll meet along the way. Then we'll follow those 60 chairs from the first email to the signature.
+
+## What is B2B sales?
+
+**B2B sales stands for business-to-business sales. It's when one company sells its products or services to another company.**
+
+That covers a huge range of things. A company selling printer paper to a school supplier is doing B2B sales. So is one selling engines to an airline.
+
+You're still talking to people, of course. But they're buying for their company, so they usually have to explain the decision to somebody else. A lot of your job is helping them do that.
+
+## What's the difference between B2B and B2C sales?
+
+B2C means business-to-consumer. That's a company selling to you as a person, like a shop, a streaming service, or your phone plan.
+
+Here's how our chair looks from both sides:
 
 | | B2C: one chair | B2B: 60 chairs |
 |---|---|---|
-| Who decides | You | Office manager, finance, someone from HR |
-| Why they buy | You like it | People have back pain, and the lease on the new floor starts in May |
+| Who decides | You | The office manager, finance, and someone from HR |
+| Why they buy | You like it | People have back pain, and they're moving to a new floor in May |
 | How long it takes | Minutes | Weeks or months |
-| Price | On the label | Asked for, discussed, agreed in writing |
-| What happens after | You take it home | Delivery, assembly, invoice, maybe 40 more next year |
+| Price | It's on the label | You ask for a quote, talk about it, and agree in writing |
+| What happens after | You take it home | Delivery, assembly, an invoice, and maybe 40 more next year |
 
-The last row is where B2B gets interesting. A good customer comes back for years, so the second sale is often easier and more valuable than the first.
+That last row is my favorite part of B2B. A happy customer can come back for years. And the second sale tends to be easier, because they already know you and you already know where the freight elevator is.
 
-## Types of B2B sales
+## What are the types of B2B sales?
 
-People slice this in different ways. Two are useful when you're new.
+There are two ways to split it up that I think are useful when you're new.
 
-**By what's sold:**
+The first is **what you're selling:**
 
-- **Supplies:** things a business uses up, like packaging or coffee. Small orders, often repeated.
-- **Equipment:** machines, vehicles, furniture. Bigger decisions, made now and then.
-- **Services:** accounting, cleaning, design, legal help. You're selling trust in people.
-- **Software:** usually paid monthly or yearly, so keeping the customer matters as much as winning them.
+- **Supplies:** Things a business uses up, like packaging or coffee. The orders are small, but they keep coming.
+- **Equipment:** Machines, vehicles, or furniture. These are bigger decisions that don't happen very often.
+- **Services:** Accounting, cleaning, design, or legal help. People are buying you and your team as much as the work.
+- **Software:** Customers often pay every month or year, so you have to keep them happy to keep them.
 
-**By who starts it:**
+The second is **who starts the conversation:**
 
-- **Inbound:** they find you and get in touch.
-- **Outbound:** you find them and get in touch.
+- **Inbound sales:** They find you and get in touch.
+- **Outbound sales:** You find them and get in touch.
 
-Most companies do some of each.
+Most companies end up doing a bit of both.
 
-## The B2B sales process
+## What does the B2B sales process look like?
 
-The steps have a dozen different names, but they go like this:
+A sales process is just the steps you take to turn a stranger into a customer. Every company has its own names for them, but they look something like this:
 
 ```graphic
 kind: cards
-# Seven steps from stranger to customer
-search | 1. Find | Look for companies with the problem you solve
-mail | 2. Reach out | Email, call or meet the right person
-doc | 3. Qualify | Check there's a need, a budget and a date
-call | 4. Discover | Ask questions until you understand the problem
-person | 5. Show | Demo, sample, site visit
-money | 6. Agree | Price, terms, paperwork
-check | 7. Look after | Deliver, check in, sell again
+# The B2B sales process in seven steps
+search | 1. Find | Look for companies that have the problem you solve
+mail | 2. Reach out | Email, call, or meet the right person
+doc | 3. Qualify | Check that there's a need, a budget, and a date
+call | 4. Discover | Ask questions until you really get the problem
+person | 5. Show | Give a demo, send a sample, or visit
+money | 6. Agree | Sort out the price, the terms, and the paperwork
+check | 7. Look after | Deliver, check in, and sell again
 ```
 
-Beginners tend to hurry from step 2 to step 5, because showing the product is the fun bit. The time goes into step 4 for anyone who's been doing this a while. When you know exactly why they need 60 chairs, you know which three to show them.
+"Qualify" is a word you'll hear a lot. It means finding out if this could really turn into a sale before you spend three weeks on it.
+
+And if you're new, watch out for step 4. It's really tempting to skip it, because showing off your product is the fun part. But once you know why they need 60 chairs, you'll know which three to show them. If you skip it, you're the person who brings a gaming chair to a law firm.
 
 ## A B2B sales example, week by week
 
-Let's follow the office chairs. You work for the furniture company, and the average order like this is around $24,000.
+Okay, let's see how this works in real life. Say you work for a company that sells office furniture, and an order like this one is worth about $24,000.
 
-**Week 1.** You see that a design agency is moving to a bigger floor. You email Nadia, the office manager: "Congratulations on the new place. Are you bringing the chairs with you or starting fresh?" She writes back that half of them are broken.
+### Week 1: The first email
 
-**Week 2.** A 20-minute call. You ask what's wrong with the old ones, who else has a say, and when the move is. You learn that three people have complained about their backs, that Paul in finance approves anything over $10,000, and that the move is on May 1.
+You see that a design agency is moving to a bigger floor. You write to Nadia, the office manager:
 
-You also learn that they've had one other quote. Good to know.
+> Congratulations on the new place! Are you bringing the chairs with you or starting fresh?
 
-**Week 3.** You drop off three sample chairs. You ask Nadia to let the people with sore backs try them, and not only the boss.
+She writes back that half of them are broken. That's steps one and two done.
 
-**Week 4.** She likes the second one. You send a price for 60, with delivery on April 28. You also write a half-page for Paul with the price per chair per year over a ten-year life: $24,000 ÷ 60 chairs ÷ 10 years is $40.
+### Week 2: The first call
 
-**Week 5.** Silence. This is the week new salespeople lose the deal. You call Nadia and ask what's happening, and it turns out Paul is worried about paying it all in the month of the move. Half now, half in June. Done.
+You talk for 20 minutes, and you mostly ask questions. What's wrong with the old chairs? Who else gets a say? When's the move?
 
-**Week 6.** Signed.
+You find out that three people have complained about their backs. The move is on May 1. And Paul in finance has to approve anything over $10,000.
 
-**Six months later.** You call to ask how everyone's backs are. They've hired nine more people.
+She also mentions that they've got a quote from someone else. It's good to know that now.
 
-Count the people involved: Nadia, Paul and three testers. That's a small, simple B2B sale.
+### Week 3: The samples
 
-## Who's who in a B2B sale
+You drop off three chairs. And you ask Nadia to let the people with sore backs try them, since they're the ones who'll complain if you get it wrong.
 
-On the buying side, you'll meet some or all of these, whatever their job titles say:
+### Week 4: The price
 
-- **The person with the problem.** They'll use it, and they feel the pain.
-- **The champion.** They want you to win and will argue for you when you're not in the room. That was Nadia.
-- **The one who signs.** They may join late and ask one hard question.
-- **The one who can stop it.** Legal, IT, security. Bring them in early and they're friendly.
+They like the second one. You send Nadia a price for 60 chairs, delivered on April 28.
 
-On your side, a small company has one person doing everything. Bigger teams split it: a sales development rep (SDR) finds and qualifies, an account executive (AE) runs the deal, and an account manager looks after the customer from then on.
+You also write half a page for Paul, because he hasn't sat in any of these chairs and he just sees a big number. So you show him what it costs over ten years:
 
-## Skills that help
+$24,000 ÷ 60 chairs ÷ 10 years = $40 per chair, per year.
 
-You don't need to be loud. Some of the best B2B sellers are quiet people who write things down.
+That's a lot easier to say yes to.
 
-1. **Asking a second question.** "Half of them are broken" is an answer. "What happens when one breaks?" gets you the real one.
-2. **Writing clearly.** Most of the deal happens in emails that get forwarded to people you'll never meet.
-3. **Remembering.** If Nadia told you the move is on May 1, don't ask her again in week 4.
-4. **Following up.** Kindly, with a reason, and for longer than feels natural.
+### Week 5: Silence
 
-The third one is where tools earn their keep. A CRM stores what each person said and when. In [Omniscient](/product/omniscience/), emails and call notes are filed on the deal by themselves, so before you call Paul you can ask what he was worried about and get his own words back.
+Nothing. No reply at all.
 
-![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What did they say last time? Ask before you call")
+This is where a lot of new salespeople give up, or send "just checking in" and hope for the best. You call Nadia and ask what's going on. It turns out Paul likes the chairs, but he doesn't want to pay for everything in the same month as the move.
+
+So you offer half now and half in June. Problem solved.
+
+### Week 6: Signed
+
+The contract comes back, and you do a little dance at your desk.
+
+Six months later, you call to ask how everyone's backs are doing. They're great. Also, they've hired nine more people, and those people need somewhere to sit.
+
+## Who's involved in a B2B sale?
+
+In that example, you had Nadia, Paul, and three people with sore backs. And that was a pretty simple sale.
+
+Here's who you'll usually run into, whatever it says on their business card:
+
+```graphic
+kind: rows
+# The people you'll meet on the buying side
+The person with the problem | [= The testers] | They'll use it every day, so ask them what's wrong with what they have now
+Your champion | [+ Nadia] | They want you to win, and they'll speak up for you when you're not in the room
+The person who signs | [~ Paul] | They might show up late and ask one really hard question
+The person who can stop it | [- Legal, IT or security] | Talk to them early, so they don't find out about you at the end
+```
+
+On your own side, a small company might have one person doing the whole thing. In bigger teams, you'll hear these job titles:
+
+- **Sales development rep (SDR):** Finds new leads and checks if they're a good fit.
+- **Account executive (AE):** Runs the deal from the first real call to the signature.
+- **Account manager:** Looks after the customer once they've bought.
+
+If you're looking for your first job in sales, SDR is a common place to start.
+
+## What skills do you need for B2B sales?
+
+You don't have to be loud, and you don't need a firm handshake and a shiny watch. Plenty of great salespeople are quiet people who take really good notes.
+
+These are the skills I'd work on first:
+
+1. **Asking one more question.** "Half of them are broken" is a good answer. But then ask, "What do you do when one breaks?" That's when you hear about the intern sitting on a box.
+2. **Writing clearly.** Your emails get forwarded to people you'll never meet. They should make sense to somebody who wasn't on the call.
+3. **Remembering things.** If Nadia told you the move is on May 1, please don't ask her again in week four.
+4. **Following up.** Be kind, have a reason to write, and keep going a bit longer than feels comfortable.
+
+Number three gets hard once you have 20 deals going at the same time. That's what a CRM is for. It's software that keeps your customers, conversations, and deals in one place.
+
+We make one called [Omniscient](/product/omniscience/). It saves your emails and call notes on the right deal, so you can ask what Paul was worried about before you call him, and get the answer in his own words:
+
+![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Look up what they agreed to before you call them again")
+
+If you've only got a few deals, a notebook works too. Just write it down somewhere.
 
 ## Is B2B sales hard?
 
-It has hard parts. Most people you contact won't answer. Deals you were sure about fall through because a stranger in another city froze the budget.
+Parts of it are, yeah.
 
-It also has a side that people outside don't see. You get to look inside a lot of businesses, you learn how they work, and you get paid to fix something that annoyed someone every day. If you're curious about people and don't mind a "no", you'll like it.
+Most of the people you contact won't write back. And sometimes a deal you were sure about falls apart because someone you've never met froze the budget. It's not much fun, and it happens to everybody.
 
-If you're starting next week, spend your first few days listening to calls and reading old email threads of deals that were won. It's quicker than any course.
+But there's a really nice side to it. You get to see how all kinds of businesses work. You meet people you'd never run into otherwise. And when it goes well, you've fixed something that was bugging someone every single day.
 
-## Conclusion
+If you're curious about people and you can shake off a "no", I think you'd like it.
 
-B2B sales is helping a group of people at another company agree on something. The product matters, but so does knowing who's in the group, what each of them worries about, and what date they're working toward.
+And if you're starting next week, here's a tip. Ask if you can listen to a few recorded calls and read the emails from a deal your team won. You'll learn a lot in an afternoon.
 
-Next time you're in a meeting with a buyer, ask one extra question before you show anything: "who else will be sitting on these?"
+## Final thoughts
+
+B2B sales is really about helping a group of people agree on something. Your product matters. But you also need to know who's in the group, what each of them is worried about, and when they need it by.
+
+So the next time you talk to a buyer, try asking one extra question before you show them anything: "Who else is going to be using this?"
+
+You'll probably hear about a Paul.
 
 ```faq
 Q: What does B2B sales mean?
-A: B2B sales means one business selling to another business, such as a furniture company selling chairs to an office. The opposite is B2C, where a business sells to people for their own use.
+A: It means one business sells to another business, like a furniture company selling chairs to an office. The opposite is B2C, where a business sells to people who are buying for themselves.
 Q: What is an example of B2B sales?
-A: A software company selling scheduling tools to hospitals, a bakery supplying hotels, or an accountant working for local shops. In each case the buyer is a company, and the purchase helps it do its own work.
+A: A software company selling scheduling tools to hospitals, a bakery supplying hotels, or an accountant who works for local shops. The buyer is always a company, and it's buying something that helps it do its work.
 Q: How long does a B2B sale take?
-A: It depends on the price and how many people decide. Small orders can close in a day. A larger purchase with several approvals can take months. Your own past deals are the best guide.
+A: It depends on the price and on how many people have to agree. A small order can be done in a day, and a big one with several approvals can take months. Your own past deals will give you the best estimate.
 Q: What is the difference between B2B sales and B2B marketing?
-A: Marketing makes sure the right companies have heard of you and are interested. Sales talks to them one at a time and helps them decide. In a small company the same person often does both.
+A: Marketing gets the right companies to notice you and become interested. Sales talks to them one by one and helps them decide. In a small company, it's often the same person doing both.
 Q: Do I need experience to get into B2B sales?
-A: Many people start as a sales development rep without any. Employers tend to look for curiosity, clear writing and the patience to keep following up.
+A: Not always. Many people start as a sales development rep without any sales experience. It helps if you're curious, write clearly and don't mind following up.
 ```
 
 ```cta
-Keep every email, call and promise on the deal, so you always know what they said last time.
+Keep every email, call and promise on the right deal, so you always know what they said last time.
 ```

@@ -16,7 +16,7 @@
     },
     {
       "id": "highlevel-plans",
-      "claim": "Starter $97 a month, Unlimited $297, Agency Pro $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+      "claim": "Starter $97 a month, Unlimited $297 and a top plan at $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
       "status": "supported",
       "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
     },
@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "Three callers with 60 calls a day, a call to Dana at 9, 180 numbers, 20 seconds, 10 and 4:50, 20, 30, 40 and 100 calls a day as a rule of thumb",
+      "claim": "Three callers who sell warehouse shelving, 60 calls each, 180 numbers a day; 9:40, 14 calls, 38 minutes, the 47th call, the 30th voicemail, 20 packers, a warehouse with more than 50 people; a call to Dana, 20 seconds; 10 and 4:50; best 10 a day; 20, 30, 40 and 100 calls a day as a rough guide",
       "status": "example",
       "evidence": "the example team and our own rough guide"
     },
@@ -127,6 +127,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-highlevel",
+      "claim": "Missed call text-back; one conversation stream; social planner; calendars and forms; funnels and websites; workflows; phone and email systems on every plan, billed by use; WhatsApp add-on from $10 a month plus usage; one price per business",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide and https://help.gohighlevel.com/support/solutions (read December 30, 2026), and https://www.gohighlevel.com/ (read December 27, 2026; blocked by a security check on December 30)"
+    },
+    {
+      "id": "features-aircall",
+      "claim": "Power Dialer for up to 1,000 numbers, outbound campaigns with automated retries, AI call summaries, whispering and barge on Professional at $50; unlimited calls within the US and Canada, recordings and AI transcripts from Essentials at $30; 3 users minimum",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "aircall-pipedrive",
+      "claim": "Insight Cards show contact details during a call; calls and notes log to the right Pipedrive record; power dial after loading a list from Pipedrive",
+      "status": "supported",
+      "evidence": "https://aircall.io/integrations/pipedrive/ (read December 30, 2026)"
+    },
+    {
+      "id": "close-growth",
+      "claim": "Voicemail Drop starts on Growth; Local Presence from Essentials; most outbound calls cost about $0.02 (2 cents) a minute",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-calling",
+      "claim": "Built-in calling is listed from Standard, and Free doesn't list it",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "dnc",
+      "claim": "The US has a National Do Not Call Registry; recording rules differ between states",
+      "status": "supported",
+      "evidence": "https://www.donotcall.gov/ and https://www.rcfp.org/introduction-to-reporters-recording-guide/ (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-hiring",
+      "claim": "Market Signals shows which companies are hiring, on every plan; follow-ups go out from your own mailbox and stop on a reply",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Texting: send texts from the CRM, also billed on top; Workflows: automated emails, texts, and next steps, from Growth; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Phone, chat, and email: built in, from Growth; Contact scoring: see who to call first, from Pro; Sales sequences: automated follow-ups, from Pro; Basic workflows: from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Automations: 50 per company on Growth and 150 on Premium; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Meeting links: let people book a time on your calendar; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Sales forecasting: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "fresh-click",
+      "claim": "Make calls from the CRM with a single click, with call logs and recordings; the pricing page lists phone on Growth and gives no call rates",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/features/ and https://www.freshworks.com/crm/pricing/ (read December 30, 2026)"
     }
   ]
 }

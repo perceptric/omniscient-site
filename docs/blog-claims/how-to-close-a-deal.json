@@ -10,28 +10,28 @@
       "evidence": "https://www.salesforce.com/blog/sales/sales-closing-techniques/"
     },
     {
+      "id": "omniscient-quiet",
+      "claim": "Shows deals that have gone quiet",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/founders/"
+    },
+    {
       "id": "example",
-      "claim": "19 days of silence, an $18,000 tent, 400 people, the dates May 20, April 22, April 20, April 13 and April 6, holding the 22nd, a $1,000 discount",
+      "claim": "19 days of silence, an $18,000 tent, 400 people, the dates May 20, May 12, April 22, April 20, April 13 and April 6, holding April 22, a $1,000 discount",
       "status": "example",
       "evidence": "Sample deal"
     },
     {
       "id": "rate",
-      "claim": "9 / 30 = 30%",
+      "claim": "9 / 30 = 30%, and 30 - 9 = 21 not won",
       "status": "math",
       "evidence": "Sample win rate"
     },
     {
       "id": "omniscient-ask",
-      "claim": "Ask what they agreed to and what's open, with quotes; next step suggested for approval",
+      "claim": "Ask Otto what they agreed to and what's still open, across calls and emails, on Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
-    },
-    {
-      "id": "omniscient-quiet",
-      "claim": "Shows deals that have gone quiet",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/for/founders/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/; Pro plan per https://tryomniscient.com/pricing"
     }
   ]
 }

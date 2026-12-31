@@ -292,9 +292,9 @@ On Pro, you can also see which companies are looking at your website:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
 
-And if nobody trusts the numbers in your CRM, Pro helps with that too. After a call, Otto suggests what should change on the deal and shows you what the buyer said:
+And if nobody trusts the numbers in your CRM, Pro helps with that too. After a call, Otto suggests what should change on the deal and shows you what the buyer said. The suggestions sit right on the deal:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 You can also just ask which deals need attention this week:
 

@@ -5,167 +5,245 @@ target_keyword: "crm for klaviyo"
 meta_description: "Compare 8 CRMs for Klaviyo users. See when Klaviyo alone is enough, which CRMs suit your wholesale buyers, what three people pay, and how to keep lists apart."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Klaviyo talks to 4,000 shoppers. Who talks to the 40 shops that stock you? We compare 8 CRMs for the part of the business Klaviyo doesn't cover."
+updated: 2026-12-30
+summary: "The 8 best CRMs to use with Klaviyo, what crosses over between the two, and what a team of three pays."
 ---
 
 # 8 Best CRMs for Klaviyo Users (2027)
 
-You sell candles. Four thousand people get your emails, and Klaviyo knows them better than their mothers do. It knows who buys in October, who only buys on sale, and who hasn't been back since the lavender one.
+Your best salesperson might be an email that goes out at 3 AM.
 
-Then there's Priya. Priya runs a gift shop with three branches, orders 200 candles at a time, and would like a better price if she takes the winter range. She's in your phone, in two email threads and on the back of an envelope.
+Say you make soap. Somebody puts a bar of the rosemary one in their cart, gets distracted by a dog, and forgets about it. Klaviyo sends them a friendly nudge, they come back, and you wake up to an order. You didn't lift a finger.
 
-Klaviyo isn't made for Priya. A CRM is.
+Then Ingrid writes to you. She runs six small hotels and wants your soap in every bathroom. That's 900 bars every three months! But first she'd like some samples, a price for that many bars, and to know if you can make them a bit smaller.
 
-So this list is for brands with both kinds of customer. We compared 8 options for a team of three. The first is to stay with Klaviyo alone, because for some of you that's right. One of the others is Omniscient, which is ours.
+A 3 AM email with 10% off isn't going to help with Ingrid. She needs a person who remembers what she asked for. And that person needs somewhere to keep track of it, which is what a CRM is for. (It stands for customer relationship management, but think of it as a shared memory for your customers.)
 
-## Shoppers here, shops there
+I'll go over the 8 best CRMs to use with Klaviyo, what gets passed between the two, and what each one costs for a team of three. I'll also tell you when you don't need one at all.
+
+One of the 8 is ours. It's called Omniscient, it doesn't connect to Klaviyo, and I'll explain why it still made the list.
+
+## Do you need a CRM if you have Klaviyo?
+
+If you only sell to shoppers, probably not. Klaviyo calls itself a CRM for consumer brands, and it already keeps each shopper's details, orders, and messages together.
+
+It gets trickier when other businesses buy from you. Here's how I'd split it up:
 
 ```graphic
 kind: cols
 # Two kinds of customer
 > Keep them in two places, and let a few details cross
-col: Klaviyo | [+ People who buy one]
+col: Klaviyo | [+ People who buy one bar]
 + Welcome emails and abandoned carts
-+ Sales, launches, birthdays
++ Sales, launches, and birthdays
 + Text messages
 - A price talk that takes six weeks
-col: Your CRM | [+ People who buy 200]
-+ Shops, hotels, gift companies
-+ Quotes, samples, delivery dates
+col: Your CRM | [+ People who buy 900]
++ Hotels, shops, and gift companies
++ Quotes, samples, and delivery dates
 + Who promised what, and when
-- Newsletters to 4,000 people
+- Newsletters to thousands of people
 ```
 
-## The 8 best CRMs for Klaviyo users
+So you'll use both, and each does the part it's good at.
+
+## What to look for in a CRM for Klaviyo
+
+- **Which way the contacts go:** Some connections send new Klaviyo sign-ups to your CRM. Others send your CRM contacts to Klaviyo. Think about which one would save you more time.
+- **A way to filter:** You want Ingrid in your CRM. You don't want the 4,000 people who bought one bar.
+- **How it handles unsubscribes:** If somebody tells you they don't want emails anymore, both tools should know.
+- **What sits in the middle:** Most of these connect with Zapier, a separate tool that passes information from one app to another. It's easy to use, but it can be an extra bill.
+- **Who pays for what:** Klaviyo charges by the size of your list. Most CRMs charge by the person on your team. It's worth adding up both.
+
+## 8 best CRMs for Klaviyo users in 2027
+
+Here are my picks, with the price for three people:
+
+```tools
+Tool | Domain | What crosses over | Three people a month | Best for
+Klaviyo by itself | klaviyo.com | Nothing to connect | [From $20, by list size](https://www.klaviyo.com/pricing) | Selling to shoppers only
+HubSpot | hubspot.com | Contacts, both ways | [$60](https://www.hubspot.com/products/sales) | A growing wholesale side
+Pipedrive | pipedrive.com | Trade sign-ups become deals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade shows
+Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutshell.com/pricing) | A trade newsletter
+Omniscient | tryomniscient.com | Nothing directly | [$117](/pricing/) | Finding new stockists
+Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
+Capsule | capsulecrm.com | New profiles become contacts | [$54](https://capsulecrm.com/pricing/) | Keeping it simple
+Zoho CRM | zoho.com | Leads, both ways | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
+```
+
+![Monthly CRM price for three people: Attio $0, Zoho CRM $0, Nutshell $39, Capsule $54, HubSpot $60, Omniscient $117](/assets/blog/best-crm-for-klaviyo/three-people.svg)
+
+These prices are on top of your Klaviyo bill, and most of them are what you'd pay on a yearly plan.
 
 ### 1. Klaviyo by itself
 
-**Best for:** brands that only sell to shoppers
+- **Best for:** Brands that only sell to shoppers
+- **Pricing:** Free for 250 active profiles, then email starts at $20 a month
+- **What I like:** You don't have to connect anything
 
-Klaviyo calls itself a B2C CRM, and that's fair. Orders, emails, texts, reviews and support questions are on one profile. If nobody ever buys from you by the box, you can close this page now. We won't be offended.
+I'm starting with the cheapest advice in this post. If nobody ever buys from you by the box, you can stay right where you are.
 
-The free plan covers 250 active profiles. After that, email starts at $20 a month and grows with your list.
+Klaviyo already does a lot of what people want from a CRM. You can see what a shopper bought, which emails they got, and what they wrote in a review. There's even a small helpdesk for customer questions.
 
-**Pros:**
+You'll notice the gap when a sale takes longer than one click. There's no neat way to see that Ingrid has the samples, is waiting for a price, and wanted an answer by Friday.
 
-- All shopper data in one place
-- Nothing to connect
-- Service and reviews included in small amounts
+Here are Klaviyo's main features:
 
-**Cons:**
+- **Campaigns and flows:** one-off emails, plus automatic ones like a welcome or an abandoned cart, on every plan
+- **Segments:** group people by what they buy and do, on every plan
+- **Free plan:** up to 250 active profiles and 500 emails a month
+- **A/B testing:** try two versions of an email, on paid plans
+- **Text messages and WhatsApp:** added to your plan, and priced by how many you send
+- **Reviews:** collect and show them on your site, with 50 orders a month on Free
+- **Helpdesk:** 10 tickets a month on Free
+- **Customer Agent:** an AI that answers shoppers' questions, with 10 solved chats a month on Free
+- **Integrations:** over 400 apps
 
-- No pipeline for wholesale deals
-- The price grows with the list
-- Personal selling isn't its thing
+Here are some things I like about Klaviyo:
 
-**Pricing:**
+- Everything about a shopper is in one profile
+- The free plan is a real way to start
+- Your whole team can work from the same data
 
-- Free: [$0](https://www.klaviyo.com/pricing) for 250 active profiles
-- Email: from $20/month
-- Marketing: from $25/month
+Here are some cons:
 
-**Three people pay:** the price follows your list, not your team
+- It's built for shoppers, so long business deals don't have a natural home
+- The price goes up as your list grows
+- Free includes email support for the first 60 days only
+
+Overall, if you sell one bar at a time, this is all you need. Come back when your first Ingrid shows up.
 
 ### 2. HubSpot
 
-**Best for:** brands where wholesale is getting serious
+- **Best for:** Brands with a growing wholesale side
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** Contacts can go in both directions
 
-Zapier has a long list of recipes for these two. A stockist fills in your trade form in Klaviyo and becomes a HubSpot contact. A new HubSpot contact joins a Klaviyo list. And the one we'd set up first: when someone in HubSpot says no more emails, Klaviyo stops as well.
+This is the most flexible pairing on the list. Zapier has ready-made recipes that add new HubSpot contacts to a Klaviyo list, and others that create a HubSpot contact when something happens in Klaviyo.
 
-HubSpot can send newsletters too. Don't let it. One tool for that is plenty.
+Let's say you put a "Stock our soap" form on your site. A hotel fills it in, and it shows up in HubSpot as a new contact. Later you add them to your trade list, and they get the same news about the winter range as everyone else.
 
-**Pros:**
+If I had to pick one recipe to set up first, it would be the one for unsubscribes. When you mark somebody in HubSpot as "no more emails", Klaviyo can stop too. Ingrid will like you more for it.
 
-- Ready recipes in both directions
-- Unsubscribes can follow
-- Room to grow
+One warning, though. HubSpot also sends newsletters, and it'll happily offer to send yours. Pick one tool for that and stick with it, or you'll never know who got what.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- Two tools that would both like to send your emails
-- The third person needs a paid plan
-- Marketing features get expensive
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Email templates:** save your best emails and share them with your team
+- **App marketplace:** connects to over 2,000 apps
+- **Meeting links:** let people book a time on your calendar
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- Ready recipes for both directions
+- Two people can use it for free
+- You won't outgrow it any time soon
 
-**Three people pay:** $60 a month on Starter
+Here are some cons:
+
+- With three people, you'll need Starter
+- It overlaps with Klaviyo, so decide early which one sends your emails
+- Automated follow-ups are on Professional, from $100 a seat plus a $1,500 setup fee
+
+Overall, go for HubSpot if wholesale is becoming a real part of your business. If you've got eight stockists and a notebook, start with something smaller.
 
 ### 3. Pipedrive
 
-**Best for:** a trade show and a stack of cards
+- **Best for:** People who sell at trade shows
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** You can see every stockist's next step at a glance
 
-You come home from the fair with thirty cards. Put them in Pipedrive, and each shop moves from "sent samples" to "first order" to "reordered". When someone joins your trade list in Klaviyo, Zapier can open the lead or the deal for you.
+You've just spent two days at a gift fair, smiling at people and handing out tiny soaps. Now you have a list of 30 shops who said "send me something".
 
-It's the board most people understand without being shown.
+In Pipedrive, each of them is a card on a board. You'd drag a shop from "sent samples" to "first order" to "ordered again". And if one sits in "sent samples" for too long, Pipedrive can turn it red. (You have to switch that on.)
 
-**Pros:**
+On the Klaviyo side, Zapier can create a lead or a deal whenever somebody joins a certain list. So a trade sign-up on your website lands on the same board as the people from the fair.
 
-- Join a list, get a deal
-- Clear stages for samples and orders
-- Good on a phone at a fair
+Here are Pipedrive's main features:
 
-**Cons:**
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- No free plan
-- Email sync starts on Growth
-- Nothing about stock or invoices
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- Joining a list can create a deal
+- The board is really easy to understand
+- There's no limit on contacts
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+Here are some cons:
 
-**Three people pay:** it depends on the plan. Take the trial during a fair
+- There's no way to keep using it for free after the trial
+- Email sync starts on Growth, the second plan
+- Its price page blocks automated readers, so I can't list the prices here
+
+Overall, it's a lovely fit if you sell face to face and follow up afterwards. Start the trial the week of a fair, so you have something real to put in it.
 
 ### 4. Nutshell
 
-**Best for:** putting new stockists on the trade newsletter
+- **Best for:** Getting every stockist on your trade newsletter
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+- **What I like:** The Klaviyo connection doesn't cost extra
 
-This one goes the other way. When you add a shop in Nutshell, it joins your Klaviyo list, and when you change its details they change there, too. Nutshell runs the connection and it's included on every plan.
+Most of the connections on this list bring people from Klaviyo into the CRM. Nutshell's goes the other way.
 
-So your forty stockists hear about the winter range without anyone exporting a file.
+When you add a hotel to Nutshell, it joins your Klaviyo list. When you correct an email address, it gets corrected in Klaviyo as well. So once you've set it up, you'll never again send the winter catalog to 39 stockists and forget the 40th.
 
-**Pros:**
+Zapier runs it in the background, but Nutshell includes it on every plan.
 
-- New contacts go to Klaviyo
-- No Zapier bill
-- $13 a person
+Here are Nutshell's main features:
 
-**Cons:**
+- **Email sync:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Free help:** live support, onboarding, and moving your data over
+- **Sales automation:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-- Shoppers don't come back the other way
-- 100 open leads on Foundation
-- Has email marketing of its own that you'd ignore
+Here are some things I like about Nutshell:
 
-**Pricing (per user, billed yearly):**
+- New contacts and changes go to Klaviyo by themselves
+- Three people pay $39 a month
+- You can get help from a real person for free
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+Here are some cons:
 
-**Three people pay:** $39 a month on Foundation
+- Its Klaviyo page only describes contacts going out to Klaviyo
+- Foundation has room for 100 open leads
+- Sales automation starts on Pro, at $42 a user
+
+Overall, this is my favorite for a small brand that already has its stockists and wants to keep them in the loop. It's cheap, and the connection does exactly one useful thing.
 
 ### 5. Omniscient
 
-**Best for:** finding the next forty shops
+- **Best for:** Finding the next 40 places to stock you
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** You describe the buyer, and it brings you a list
 
-Your stockists found you, mostly. Omniscient is for going out and finding more. "Independent gift shops in Ohio with more than one branch." Otto makes the list, says why each shop fits, and drafts a first email you can change.
+Did Ingrid find you, or did you find her? For a lot of small brands, every big customer so far has been a happy accident.
 
-![An email drafted by Otto in Omniscient, ready to be changed and sent](/assets/blog/product/otto-email-draft.webp "Otto writes the first version, you add the charm")
+[Omniscient](/) is for when you want to go looking. You could type "small hotel groups in Oregon, and the person who buys supplies for the rooms". Otto, the AI agent inside, gives you a list of people with their work emails. Then it can write your first email and the follow-ups, which go out from your own mailbox.
 
-It keeps the talks going, too, and it tells you when Priya hasn't answered for ten days. What it doesn't do is email 4,000 shoppers. That stays in Klaviyo. There's no ready-made link between the two, and since they hold different people, you may not miss it.
+It helps once they reply, too. You can ask for a draft in plain words, and it'll write one based on what the customer asked:
 
-You can add shops you find yourself, too. Open their website, and the Chrome extension helps you find the buyer.
+![An email drafted by Otto in Omniscient, ready to be changed and sent](/assets/blog/product/otto-email-draft.webp "Ask Otto for a reply, then open the draft in Gmail")
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people at this company, with a button to save them")
+You can also go one company at a time. Say you see a beautiful little hotel in a magazine. Open its website, and the Chrome extension can show you who works there:
+
+![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People who work at the company you're looking at, with their emails")
+
+So what about Klaviyo? There's no ready-made link between the two. For most brands that's fine, because they hold different people. Your shoppers stay in Klaviyo, and your hotels live in Omniscient. If you do want new stockists on your trade newsletter, a developer could use our API, or you can add them by hand once a month.
 
 Here are Omniscient's main features:
 
@@ -187,172 +265,195 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [It finds businesses that fit your description](/product/find-leads/)
+- [It writes the emails and the follow-ups](/product/outreach/)
+- Follow-ups stop by themselves when somebody answers
+
+Here are some cons:
+
+- It has no Klaviyo connection
+- It doesn't send newsletters or abandoned cart emails
+- There's no free plan, and answers about your customers start on Pro at $139
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-klaviyo&start=crm
 ```
 
-**Pros:**
-
-- [Finds shops that fit](/product/find-leads/)
-- [Drafts and follows up](/product/outreach/)
-- Notes from calls with buyers, on Pro
-
-**Cons:**
-
-- No Klaviyo connection
-- Not for newsletters or shop carts
-- No free plan
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Three people pay:** $117 a month on Email
+Overall, pick this one if you need more wholesale customers. You may only need a seat for the person who does the selling, so that's $39 instead of $117. If you have plenty of stockists already and just want them organized, Nutshell or Attio will cost you less.
 
 ### 6. Attio
 
-**Best for:** brands with stockists, press and creators
+- **Best for:** Brands that deal with shops, press, and creators
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat
+- **What I like:** You can have a separate list for each kind of person
 
-Shops, journalists, the woman with the candle channel. Attio lets you keep a separate list for each, with its own columns. A Zapier recipe creates or updates a record when a new profile shows up in Klaviyo.
+A soap brand knows some funny combinations of people. There are the hotels. There's the journalist who does gift guides every October. And there's the woman with 80,000 followers who films herself washing her hands.
 
-Filter that. You want the forty trade buyers in Attio, not the four thousand.
+You wouldn't want the same columns for all of them. In Attio you can set up a list for each group, with the details that matter for that one.
 
-**Pros:**
+Zapier has a recipe that creates or updates an Attio record when there's a new profile in Klaviyo. Please add a filter to that before you switch it on! Without one, every person who signs up for 10% off will turn up in your CRM.
 
-- A list for each kind of person
-- Free for three
-- Looks as nice as your packaging
+Here are Attio's main features:
 
-**Cons:**
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Sequences:** automated outreach, from Pro
+- **Custom objects:** from Pro
 
-- Set up a filter first
-- Zapier needed
-- Sequences start on Pro
+Here are some things I like about Attio:
 
-**Pricing (billed yearly):**
+- Three people can use it for free
+- It's flexible, so it fits a business that's a bit unusual
+- It fills in details about companies for you
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some cons:
 
-**Three people pay:** $0
+- You'll need to set up that filter and have a Zapier account
+- On Free, your teammates only see the subject lines of your emails
+- Automated follow-ups need Pro, at $100 a month with one seat
+
+Overall, it's the best free start for a team of three. Give yourself an afternoon to set it up the way you like it.
 
 ### 7. Capsule
 
-**Best for:** a small team that wants calm
+- **Best for:** Small teams that want something simple
+- **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
+- **What I like:** The Klaviyo link works on the free plan too
 
-A person signs up through your trade form in Klaviyo and appears in Capsule, through Zapier or Make. Capsule has people, sales, tasks and a calendar, and not much else.
+When someone new appears in Klaviyo, Capsule can add them as a contact. You set that up with Zapier or with Make, which is a similar tool. Capsule has a short guide for both.
 
-There's a free plan for two people and 250 contacts. Your forty shops fit in it six times.
+After that you've got contacts, sales, tasks, and not a lot to get lost in. If you have a colleague who sighs whenever you say "new software", this is the one to show them.
 
-**Pros:**
+The free plan holds 250 contacts. That's plenty of room for 40 stockists, but it'll fill up in a day if you forget to filter out the shoppers.
 
-- Easy from the first morning
-- New profiles become contacts
-- Low prices
+Here are Capsule's main features:
 
-**Cons:**
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Email templates:** from Starter
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Accounting:** connects to Xero and QuickBooks
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 
-- Free for two, and you're three
-- Email sync starts on Growth
-- No calls or texts
+Here are some things I like about Capsule:
 
-**Pricing (per user, billed yearly):**
+- It's quick to understand
+- New Klaviyo profiles become contacts
+- It works with Xero and QuickBooks, which is handy for wholesale invoices
 
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
+Here are some cons:
 
-**Three people pay:** $54 a month on Starter
+- Free stops at two people, so three of you pay $54 a month
+- Your emails only get logged from Growth, at $36 a user
+- Contacts only come over from Klaviyo, as far as its page says
+
+Overall, it's a calm little CRM for a calm little team. If you want emails to be saved automatically on a budget, look at Nutshell first.
 
 ### 8. Zoho CRM
 
-**Best for:** brands that also want invoices and stock
+- **Best for:** Three people with no budget
+- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **What I like:** You get simple automations without paying
 
-Zoho makes a tool for everything, including stock and invoices for wholesale orders. Free for three people, and Zapier links it with Klaviyo.
+Zoho CRM is free for three people, and there happen to be three of you.
 
-It's a lot of Zoho. If you like one company for the whole back office, that's the point.
+Zapier can create a Zoho lead from something that happens in Klaviyo, and it can add new Zoho leads to a Klaviyo list. So you can cover both directions, like with HubSpot.
 
-**Pros:**
+Zoho also makes a lot of other business software, so you could get your stock and invoices from the same company later on. The price you pay for all this is time. There are plenty of menus, and you'll want to hide the ones you don't use.
 
-- Free for three
-- Orders and invoices in the family
-- Grows with you
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **AI agents, call transcripts, and writing help:** from Professional
 
-- Setup eats a weekend
-- Not much charm
-- Its AI starts on Professional
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- Free for three people
+- Leads can go to and from Klaviyo
+- The paid plans don't cost much either
 
-- Free: up to 3 users and 5,000 records
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
 
-**Three people pay:** $0
+- It takes a while to set up
+- The free plan holds 5,000 records, so keep your shoppers out of it
+- The AI features start on Professional
 
-## Quick comparison
+Overall, it's a lot of CRM for nothing. I'd choose Attio if you care about how it looks, and Zoho if you'd like to add invoices and stock from the same place.
 
-```tools
-Tool | Domain | What crosses over | Three people a month | Best for
-Klaviyo by itself | klaviyo.com | Nothing to connect | From $20, by list size | Shoppers only
-HubSpot | hubspot.com | Contacts, both ways | $60 | Serious wholesale
-Pipedrive | pipedrive.com | Trade sign-ups become deals | See Pipedrive's site | Trade shows
-Nutshell | nutshell.com | New shops join a list | $39 | Trade newsletter
-Omniscient | tryomniscient.com | Nothing directly | $117 | Finding shops
-Attio | attio.com | New profiles become records | $0 | Many kinds of people
-Capsule | capsulecrm.com | New profiles become contacts | $54 | Calm and small
-Zoho CRM | zoho.com | By Zapier | $0 | Stock and invoices
-```
+## How to keep shoppers out of your CRM
 
-![Monthly CRM price for three people: Attio $0, Zoho CRM $0, Nutshell $39, Capsule $54, HubSpot $60, Omniscient $117](/assets/blog/best-crm-for-klaviyo/three-people.svg)
+This is the best hour you'll spend on any of this.
 
-## Make a separate form for shops
+Make a page called "Stock our soap", and give it its own Klaviyo form and its own list. Then connect only that list to your CRM. That way a hotel goes one way, a shopper goes the other, and nobody has to sort them by hand.
 
-This is the best hour you'll spend. Put a "Stock our candles" page on your site with its own Klaviyo form and its own list. Only that list goes to the CRM.
+Keep the form short. Here's what I'd ask:
 
 ```graphic
 kind: rows
 # The trade form
-> Four questions, one list
-Shop name and website | [+ Ask] | You can look at the shelves before you answer
-Where do you sell? | [+ Ask] | One branch, five, online only
-When would you like stock? | [~ Ask] | Christmas orders come in August
-Can we email you about new ranges? | [+ Ask, with a box to tick] | Their yes, in writing
-How did you hear about us? | [- Skip] | Ask on the phone, it starts a nice chat
+> Four questions, and one you can skip
+Business name and website | [+ Ask] | So you can take a look before you answer
+Where do you sell or use it? | [+ Ask] | One shop, six hotels, or online only
+When would you like stock? | [~ Ask] | It tells you who to call first
+Can we email you about new ranges? | [+ Ask, with a box to tick] | Now you have their yes in writing
+How did you hear about us? | [- Skip] | It's a nice way to start the first call
 ```
 
-Now nobody who bought one candle gets a sales call, and no shop with three branches gets "10% off your next order!"
+Then test it. Fill in the form as "Ingrid Test", and check that she shows up in your CRM and not in your shopper list.
 
-## Conclusion
+And do a quick clean-up every few months. If somebody signed up as a shop and turned out to want one bar for their sister, move them over.
 
-If you only sell to shoppers, stay in Klaviyo. If you sell to shops as well, start free with Attio, or take Nutshell so that every new stockist lands on the trade newsletter by itself. HubSpot is the one to grow into.
+## What does Klaviyo plus a CRM cost?
 
-When you'd like more Priyas, [ask Omniscient to find some](/). The first 300 are free with the trial.
+Let's say you have 500 active profiles in Klaviyo, and three people who need the CRM. Klaviyo's email plan is $20 a month for that. Then you'd add:
 
-**Read more:** [the best CRMs for founders](/blog/best-crm-for-founders/), or [our list of AI CRMs](/blog/best-ai-crm/).
+| CRM | CRM for three | Together with Klaviyo |
+|---|---|---|
+| Attio or Zoho CRM | $0 | $20 |
+| Nutshell | $39 | $59 |
+| Capsule | $54 | $74 |
+| HubSpot | $60 | $80 |
+| Omniscient | $117 | $137 |
+
+Your Klaviyo price will go up with your list, so check the slider on its pricing page. You might also need a paid Zapier plan if a lot of people sign up each month.
+
+It also helps to keep trade buyers off your shopper list in the first place, since Klaviyo counts everyone you can market to.
+
+## Which CRM is best for Klaviyo?
+
+If you only sell to shoppers, stay with Klaviyo and spend the money on nicer packaging.
+
+If you sell to businesses too, start with Attio, because it's free for three people. Choose Nutshell if you'd like every new stockist to land on your trade newsletter, and HubSpot if you're planning to grow the wholesale side a lot.
+
+And if you'd like a few more Ingrids, [see who Omniscient can find](/). The trial comes with 300 verified contacts.
+
+You might also like these posts:
+
+- [Best CRM for founders](/blog/best-crm-for-founders/)
+- [Best AI CRM](/blog/best-ai-crm/)
 
 ```faq
 Q: Is Klaviyo a CRM?
-A: For shoppers, yes. It keeps orders, messages, reviews and support on one profile. For wholesale deals with quotes and stages you'd want a sales CRM.
-
+A: For shoppers, yes. It keeps their orders, messages, and reviews in one profile. If you have wholesale deals with samples and quotes, you'll want a sales CRM next to it.
 Q: Does Klaviyo integrate with HubSpot?
-A: Yes, through Zapier. Ready recipes create contacts, add subscribers to lists and unsubscribe people in Klaviyo when a HubSpot property changes.
-
-Q: Should shoppers and wholesale buyers be in one list?
-A: No. They need different messages, and Klaviyo charges by active profile. Use a separate form and list for trade.
-
+A: Yes, through Zapier. There are ready recipes to create HubSpot contacts, add people to a Klaviyo list, and unsubscribe someone in Klaviyo when a detail changes in HubSpot.
+Q: Should shoppers and wholesale buyers be on the same list?
+A: I'd keep them apart. They need very different emails, and nobody who orders 900 bars wants "10% off your first order". Give trade buyers their own form and list.
 Q: How much does Klaviyo cost?
-A: It's free for up to 250 active profiles and 500 emails a month. Email starts at $20 a month and Marketing at $25, both for 500 active profiles.
+A: It's free for up to 250 active profiles and 500 emails a month. After that, Email starts at $20 a month and Marketing at $25, both for 500 active profiles.
 ```
 
 ```cta
-Describe the shops you'd love to be in, and Otto finds the first 300 in your free trial.
+Describe the places you'd love to be stocked in, and get your first 300 contacts free.
 ```
