@@ -175,6 +175,54 @@
       "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "aisdr",
+      "claim": "AiSDR: $1.50 per person contacted, no contract; team plans from 1,000 people a month by quote with quarterly contracts; Salesforce on team plans; two-way HubSpot sync on pay as you go; LinkedIn requests, messages and voice notes; replies in minutes or co-pilot drafts; domains, warm-up and bounce checks; Ami builds campaigns from your website; CSV, HubSpot and Sales Navigator lists",
+      "status": "supported",
+      "evidence": "https://aisdr.com/pricing/ and https://aisdr.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "artisan",
+      "claim": "Artisan: Ava (outbound) and Aaron (inbound, chat and video), price through sales; 300M+ (300 million) contacts; autonomous by default with approvals at any stage, most teams start with approvals; reactivation; ads; dialer for reps, Ava makes no calls; Salesforce and HubSpot sync, onboarding and a customer success manager on every plan; visitors can move into Ava campaigns",
+      "status": "supported",
+      "evidence": "https://www.artisan.co/pricing, https://www.artisan.co/ai-sales-agent and https://www.artisan.co/aaron (read December 31, 2026)"
+    },
+    {
+      "id": "regie",
+      "claim": "RegieGO: Free with 1,000 one-time credits a person, up to 10 people, no card; Pro $41 a month yearly, 5,000 credits; Team $125 a seat, two seats minimum, 15,000 credits a seat; parallel dialer up to five lines on paid plans; built-in CRM, HubSpot, Salesforce; credits reset; no charge when nothing is found; nothing sends without approval",
+      "status": "supported",
+      "evidence": "https://www.regie.ai/pricing and https://www.regie.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "qualified",
+      "claim": "Qualified: Premier, Enterprise and Ultimate by quote; Premier 250,000 sessions and 2,500 active email contacts a month; Piper talks by text, voice and video, follows up by email, books meetings, shows offers, works in Slack; Salesforce and 20+ systems; agent handoff, MCP and API from Enterprise; site is copyright Salesforce",
+      "status": "supported",
+      "evidence": "https://www.qualified.com/pricing and https://www.qualified.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "jason",
+      "claim": "Jason AI by Reply.io: from $500 a month yearly or $800 monthly for 1,000 active contacts, unlimited users; 50+ languages; 1+ billion contacts; source links; approval modes for messages and replies; knowledge base and offers; call tasks with a script; Google Calendar",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ and https://reply.io/jason-ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "amplemarket",
+      "claim": "Amplemarket: Startup $600 a month on an annual term with 2 users; 13,500 email credits and 600 phone credits per user a year; Duo Copilot suggests people every 24 hours with a drafted sequence and learns from choices; job changes, competitor reviews and CRM signals; parallel dialer; mailbox rotation, warm-up and spam checks; Duo Inbox on Elite",
+      "status": "supported",
+      "evidence": "https://www.amplemarket.com/pricing and https://www.amplemarket.com/duo (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "40 x $1.50 = $60; 1,000 x $1.50 = $1,500; 5 x 100 x $1.50 = $750; 12 x $600 = $7,200; 600 / 12 = 50",
+      "status": "math",
+      "evidence": "sums from the aisdr and amplemarket claims"
+    },
+    {
+      "id": "example-new",
+      "claim": "200 old cleaning quotes and reading the first 20 messages are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

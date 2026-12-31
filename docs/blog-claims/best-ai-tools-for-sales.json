@@ -235,6 +235,24 @@
       "claim": "Five people: 5 x $59 = $295",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "chatgpt",
+      "claim": "ChatGPT: Free with unlimited everyday text messages and limits on other tools; Plus $20 a month; Business $20 a seat billed yearly, with no training on business data by default",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq and https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus (read December 30, 2026) and https://openai.com/business/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "chatgpt-features",
+      "claim": "Deep research gives a report with sources; projects keep chats, files and instructions; 3 active scheduled tasks on Free; connected apps; voice conversations; data analysis with limits on Free; Free and Plus chats may train models until turned off",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt, https://help.openai.com/en/articles/10169521-projects-in-chatgpt, https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt, https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt, https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance and https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq (read for the ChatGPT for sales guide and others, December 27 to 30, 2026)"
+    },
+    {
+      "id": "count-list",
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "13 + 1 = 14 numbered reviews in the post"
     }
   ]
 }

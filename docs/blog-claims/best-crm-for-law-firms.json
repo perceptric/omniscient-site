@@ -163,6 +163,60 @@
       "claim": "The list covers 9 tools; four things to ask on a demo; eight situations; three legal tools without public prices",
       "status": "math",
       "evidence": "Counted in the post"
+    },
+    {
+      "id": "smokeball",
+      "claim": "Four plans (Bill, Boost, Grow, Prosper+) quoted by users, plan and contract term; intake included in Prosper+ and an add-on elsewhere; document automation from Grow; automatic time in Prosper+",
+      "status": "supported",
+      "evidence": "https://www.smokeball.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "smokeball-intake",
+      "claim": "Website forms, alerts, booking and payment of consultations, speak or type in a preferred language, forms by jurisdiction and practice area, autofill; leads dashboard by stage, workflows by lead type, lost reasons, one-step conversion to a matter",
+      "status": "supported",
+      "evidence": "https://www.smokeball.com/features/get/intake and https://www.smokeball.com/features/get/lead-management (read December 31, 2026)"
+    },
+    {
+      "id": "lawcus",
+      "claim": "Essential $39, Growth $59, Elite $79 per user a month billed annually ($49, $69, $89 monthly); lead management, intake forms and marketing automation from Elite; scheduler and client portal from Growth; trust accounting on Essential; e-signatures 3, 5 and 45 per user a month; texting $10 per attorney a month plus a registration fee; free one-on-one and group training; no refunds; no conflict check listed",
+      "status": "supported",
+      "evidence": "https://lawcus.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "litify",
+      "claim": "Built on Salesforce; plaintiff, insurance defense and immigration firms; live call playbooks, citation-backed pre-fills, predictive lead scoring, 20+ VoIP providers, marketing spend and ROI, matter plans, medical chronologies and demand packets, Outlook; no price shown, demo request",
+      "status": "supported",
+      "evidence": "https://www.litify.com/plaintiff-practice-management-software and https://www.litify.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "actionstep",
+      "claim": "Packages Foundation, Connection, Performance, Intelligence, priced on request and different by region; CRM, client intake and legal accounting in Foundation; AI from Performance",
+      "status": "supported",
+      "evidence": "https://www.actionstep.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "actionstep-features",
+      "claim": "Conflict check across emails, matters and contacts, saved to PDF or Excel with date and terms, limited by permissions; referral tracking; marketing files with budgets and income; conditional intake forms; client portal and texts",
+      "status": "supported",
+      "evidence": "https://www.actionstep.com/conflict-check/, /marketing-business-development/, /client-intake/ and /client-management/ (read December 31, 2026)"
+    },
+    {
+      "id": "cosmolex",
+      "claim": "Launch $49, Core $99, Pro $129 a user a month billed yearly ($59, $109, $139 monthly); trust accounting and compliance reports on every plan; lead capture, logic-based intake forms, AI form builder and bank reconciliation from Core; intake workflow automation, general ledger and bank feeds on Pro; CRM is an add-on with no price shown; no conflict check listed",
+      "status": "supported",
+      "evidence": "https://www.cosmolex.com/pricing/ (yearly and monthly views read December 31, 2026)"
+    },
+    {
+      "id": "cosmolex-crm",
+      "claim": "CosmoLex CRM: email and text drip campaigns, one-click e-signature, forms by practice area, leads converted to matters; 10-day trial with no card; no closing notice on the homepage",
+      "status": "supported",
+      "evidence": "https://www.cosmolex.com/features/legal-crm-software/ and https://www.cosmolex.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "grow-math",
+      "claim": "Lawcus 5 x $79 = $395; $500 - $395 = $105; CosmoLex 5 x $99 = $495; 14 CRMs compared",
+      "status": "math",
+      "evidence": "sums from the prices"
     }
   ]
 }

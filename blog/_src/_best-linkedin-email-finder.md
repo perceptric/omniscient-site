@@ -1,21 +1,21 @@
 ---
-title: "8 Best LinkedIn Email Finders in 2027"
+title: "14 Best LinkedIn Email Finders in 2027"
 slug: best-linkedin-email-finder
 target_keyword: "email finder for linkedin"
-meta_description: "Compare 8 LinkedIn email finder extensions by where they work, what they cost for one rep and how they fit LinkedIn's rules, plus a calm daily routine."
+meta_description: "Compare 14 LinkedIn email finder extensions by where they work, what they cost for one rep and how they fit LinkedIn's rules, plus a calm daily routine."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "8 LinkedIn email finder extensions compared by where they work, what one rep would pay and what LinkedIn's rules mean for you."
+summary: "14 LinkedIn email finder extensions compared by where they work, what one rep would pay and what LinkedIn's rules mean for you."
 ---
 
-# 8 Best LinkedIn Email Finders in 2027
+# 14 Best LinkedIn Email Finders in 2027
 
 You're looking at someone's LinkedIn profile, and they're exactly the person you hoped to find. A LinkedIn message might sit unread for weeks, so you'd like their work email as well. A browser extension can look it up while the profile is still open.
 
-This guide covers eight extensions that do that. You'll see where each one works, what it does with the person after you've found their email, and what it would cost for one salesperson. LinkedIn has rules about tools like these, so they're explained first, in plain words.
+This guide covers 14 extensions that do that. You'll see where each one works, what it does with the person after you've found their email, and what it would cost for one salesperson. LinkedIn has rules about tools like these, so they're explained first, in plain words.
 
-Everything about prices and features comes from the vendors' own pages, read in December 2026.
+Everything about prices and features comes from the vendors' own pages and Chrome Web Store listings, read in December 2026.
 
 ## How an email finder extension for LinkedIn works
 
@@ -56,31 +56,43 @@ If your account matters a great deal to your work, the last option is a sensible
 
 ```graphic
 kind: table
-# Eight extensions, page by page
+# 14 extensions, page by page
 > "Ask first" means the vendor's own pages don't make it clear
 Tool | A LinkedIn profile | Several people at once | Company websites
 {tryomniscient.com} Omniscient | [+ Yes] | [+ Up to 10 a click] | [+ Yes]
 {skrapp.io} Skrapp | [+ Yes] | [+ Paid plans] | [+ Yes]
 {wiza.co} Wiza | [+ Yes] | [~ Ask first] | [~ In beta]
+{apollo.io} Apollo | [+ Yes] | [+ Yes] | [+ Yes]
 {kaspr.io} Kaspr | [+ Yes] | [+ Yes] | [~ Ask first]
 {surfe.com} Surfe | [+ Yes] | [+ Yes] | [~ Ask first]
 {lusha.com} Lusha | [+ Yes] | [+ Yes] | [+ Yes]
+{leadiq.com} LeadIQ | [+ Yes] | [~ Ask first] | [~ Ask first]
 {contactout.com} ContactOut | [+ Yes] | [+ Yes] | [+ Yes]
+{snov.io} Snov.io | [+ Yes] | [+ Yes] | [~ Second extension]
 {getprospect.com} GetProspect | [+ Yes] | [+ Yes] | [+ Yes]
+{signalhire.com} SignalHire | [+ Yes] | [+ Yes] | [~ Ask first]
+{uplead.com} UpLead | [+ Yes] | [~ Ask first] | [+ Yes]
+{evaboot.com} Evaboot | [- No] | [+ Sales Navigator only] | [- No]
 ```
 
-## 8 best LinkedIn email finders in 2027
+## 14 best LinkedIn email finders in 2027
 
 ```tools
 Tool | Domain | What you see beside the profile | Starting price | Best for
 Omniscient | tryomniscient.com | Work email, fit score and your team's history | [$59/seat, billed yearly](/pricing/) | B2B teams that want the person in a CRM
 Skrapp | skrapp.io | Work email with its status | [$0, then $39](https://skrapp.io/pricing) | A low-cost email finder for two people
 Wiza | wiza.co | Email, phone and CRM fields | [$0, then $49/user](https://wiza.co/pricing) | Clear labels on uncertain emails
+Apollo | apollo.io | Email, phone and lists | [$0, then $49/user, billed yearly](https://www.apollo.io/pricing) | Finding and emailing in one tool
 Kaspr | kaspr.io | Phone numbers and emails | [$0, then $49/user, billed yearly](https://www.kaspr.io/pricing) | Calling people in Europe
 Surfe | surfe.com | Email, mobile and the CRM record | [$0, then $39/user, billed yearly](https://www.surfe.com/pricing) | Teams on HubSpot, Salesforce, Pipedrive or Copper
 Lusha | lusha.com | Emails and phone numbers | [$0, then $37.45, billed yearly](https://www.lusha.com/pricing/) | Using one tool across many websites
+LeadIQ | leadiq.com | Email, phone and CRM owner | [$0, then $20 for 5 users](https://leadiq.com/pricing) | Small teams with light use
 ContactOut | contactout.com | Work and personal emails | [$0, then $49](https://contactout.com/pricing) | Recruiters working alone
+Snov.io | snov.io | Email, job and work history | [$0, then $36.75, billed yearly](https://snov.io/pricing) | Shared plans with email campaigns
 GetProspect | getprospect.com | Work email, saved to a list | [$0, then $49](https://getprospect.com/pricing) | Teams that share one balance
+SignalHire | signalhire.com | Emails and phone numbers | [$0, then $69](https://www.signalhire.com/pricing) | Hiring on LinkedIn and GitHub
+UpLead | uplead.com | Email and mobile together | [$74, billed yearly](https://www.uplead.com/pricing/) | Company research and calls
+Evaboot | evaboot.com | Exports from Sales Navigator | [$9, billed yearly](https://evaboot.com/pricing) | Lists from Sales Navigator
 ```
 
 ### 1. Omniscient
@@ -136,7 +148,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Skrapp
 
 - **Best for:** One or two people who want work emails at a low price
-- **Pricing:** Free for 50 credits. Professional lists at $39 a month for 2,000 credits and 2 users, with a New Year discount until January 7
+- **Pricing:** Free for 50 credits. Professional lists at $39 a month for 2,000 credits and 2 users
 
 [Skrapp](https://skrapp.io/) is an email finder made for LinkedIn, Sales Navigator and company websites. On a profile, its sidebar shows the person's work email with a status and a confidence score, along with their role and seniority.
 
@@ -194,7 +206,39 @@ Here are Wiza's main features:
 
 Wiza is a good match for one or two reps who look people up through the day. If you'll use it all year, the $83 plan removes the counting.
 
-### 4. Kaspr
+### 4. Apollo
+
+- **Best for:** Reps who want to find the email and start a sequence in the same place
+- **Pricing:** Free with 75 credits a month. Basic is $65 a user a month, or $49 billed yearly
+
+[Apollo](https://www.apollo.io/) is a sales platform with a large contact database, email campaigns and a dialer. Its Chrome extension works on LinkedIn, in Gmail, on company websites and on top of Salesforce or HubSpot. You can look up an email, then add the person to a list or a series of emails.
+
+An email uses one credit and a phone number uses eight. That makes the free plan enough for around three emails a day, which is plenty for seeing how often it finds the people you sell to.
+
+Here are Apollo's main features:
+
+- **Chrome extension:** on every plan, including Free
+- **Emails and phone numbers:** paid from the same credits
+- **Email sequences:** follow-ups that send on a schedule
+- **Contact search:** filter the database without opening LinkedIn
+- **Calling:** from the extension or the app
+- **CRM connections:** Salesforce and HubSpot
+
+**Pros**
+
+- **Finding and writing together:** You don't have to export a list before you can email it.
+- **Plenty of credits on Basic:** You get 2,500 a month on monthly billing.
+- **Works in your inbox and CRM too:** The same extension follows you to Gmail and HubSpot.
+
+**Cons**
+
+- **Credits expire:** What you don't use is gone at the end of the billing cycle.
+- **Its LinkedIn features go further than a lookup:** The store listing mentions saving search results in bulk and automating LinkedIn prospecting, and both fall under LinkedIn's rules.
+- **A lot to learn:** If you want one email at a time, most of the platform will go unused.
+
+Apollo is a good choice for a rep who has no email tool yet. If you already send campaigns somewhere else, Skrapp or LeadIQ will find the address for less.
+
+### 5. Kaspr
 
 - **Best for:** Reps who call people in Europe
 - **Pricing:** Free plan with 5 phone numbers a month. Starter is $49 a user a month billed yearly, or $65 billed monthly
@@ -226,7 +270,7 @@ Here are Kaspr's main features:
 
 Kaspr earns its place when calling is half of your work. If you only send emails, you'd be paying for numbers you don't use.
 
-### 5. Surfe
+### 6. Surfe
 
 - **Best for:** Teams whose CRM is HubSpot, Salesforce, Pipedrive or Copper
 - **Pricing:** Free for 20 emails and 5 mobiles a month. Essential is $49 a user a month, or $39 billed yearly
@@ -257,7 +301,7 @@ Here are Surfe's main features:
 
 Surfe is the natural pick if your team already lives in one of those four CRMs. If you haven't chosen a CRM yet, [this list of CRMs for LinkedIn](/blog/best-crm-for-linkedin/) is a better place to start.
 
-### 6. Lusha
+### 7. Lusha
 
 - **Best for:** People who research on LinkedIn, company websites and inside their CRM
 - **Pricing:** Free for 40 credits a month. Starter is $49.90 a month, or $37.45 billed yearly, with 400 credits
@@ -288,7 +332,38 @@ Here are Lusha's main features:
 
 Lusha is a comfortable choice for someone who moves between sites all day. Compare its free results with Kaspr's if phone numbers are what you're after.
 
-### 7. ContactOut
+### 8. LeadIQ
+
+- **Best for:** Teams of up to five that look up a few people each day
+- **Pricing:** Free with 50 credits. Pro starts at $20 a month for 200 credits and 5 users
+
+[LeadIQ](https://leadiq.com/) is a prospecting tool that finds contact details and sends them to your CRM. Open the extension while you're on someone's profile, and it shows the email and phone number it has for them. You'll also see whether they're already in your CRM and who looks after them.
+
+An email takes one credit and a phone number takes ten. On the $20 plan, that comes to 200 emails or 20 phone numbers a month for the whole team, so it suits people who mostly write.
+
+Here are LeadIQ's main features:
+
+- **Chrome extension:** on every plan
+- **CRM check:** shows existing records and their owners
+- **One-click saving:** to Salesforce, HubSpot, Outreach, Salesloft and Gong
+- **AI message writer:** drafts a personal email you can edit
+- **Job change tracking:** tells you when a past customer moves to a new company
+- **Company details:** size, industry, funding and recent news
+
+**Pros**
+
+- **A small first bill:** $20 covers five people, as long as they share 200 credits.
+- **Stops double work:** You'll know a colleague owns the account before you write.
+- **Useful for old customers:** Someone who liked you at their last job is a good person to contact at the next.
+
+**Cons**
+
+- **Phone numbers are expensive:** Ten credits each will empty a small plan in a day or two.
+- **Few credits per person:** Five people sharing 200 have 40 each a month.
+
+LeadIQ is the cheapest way here to look up around 200 emails a month. If your team needs many more, Skrapp's 2,000 credits for $39 go further.
+
+### 9. ContactOut
 
 - **Best for:** Independent recruiters who need personal emails
 - **Pricing:** Free for 5 emails a day. The Email plan is $49 a month, shown as a discount from $99, with 300 exports
@@ -320,7 +395,39 @@ Here are ContactOut's main features:
 
 ContactOut suits a recruiter who works alone and mostly on LinkedIn. Sales teams will usually be better served by one of the work email tools above.
 
-### 8. GetProspect
+### 10. Snov.io
+
+- **Best for:** Small teams that want unlimited seats and email campaigns
+- **Pricing:** Free trial with 50 credits. Starter is $49 a month, or $36.75 billed yearly, with 1,500 credits
+
+[Snov.io](https://snov.io/) is a sales platform with an email finder, campaigns and a simple CRM. Its LinkedIn extension is called LI Prospect Finder. Open a profile and the sidebar shows the person's job, company and email, and you can save them to a list.
+
+It can also work through several pages of search results without you. In that mode it visits profiles one after another and waits a few seconds between them, so the activity looks human. LinkedIn's rules cover this kind of automation, so it's safer to leave that mode off and save people from their own profiles.
+
+Here are Snov.io's main features:
+
+- **LinkedIn sidebar:** for profiles, company pages, events and Sales Navigator
+- **Email Finder extension:** a second one, for company websites
+- **Email checks:** one credit for each address
+- **Email campaigns:** to 5,000 recipients a month on Starter
+- **Duplicate check:** can skip people you or a teammate have saved
+- **CRM connections:** HubSpot, Pipedrive and others
+
+**Pros**
+
+- **No charge per person:** Everyone on your team can have a seat.
+- **Fuller profiles one at a time:** Saving a single person brings in their work history as well, which helps you write to them.
+- **Campaigns included:** Starter covers finding, checking and emailing.
+
+**Cons**
+
+- **Two extensions to install:** LinkedIn and company websites each have their own.
+- **The bulk search is risky:** It opens profiles for you.
+- **LinkedIn messages cost extra:** That add-on is $69 a month for each account.
+
+Snov.io makes sense for two or more people who'd like to share a plan and send campaigns. If you're on your own and only want addresses, you can pay less.
+
+### 11. GetProspect
 
 - **Best for:** Teams that want everyone to share one balance
 - **Pricing:** Free for 50 emails a month. Starter is $49 a month, billed monthly
@@ -351,13 +458,114 @@ Here are GetProspect's main features:
 
 GetProspect is good value for a team of four or five who each look up a few people a day. Stay with single profiles, and it does a tidy job.
 
+### 12. SignalHire
+
+- **Best for:** Recruiters and sellers who also look for people on GitHub
+- **Pricing:** 10 free credits a month with the extension. Paid plans start at $69 a month, on offer from $82
+
+[SignalHire](https://www.signalhire.com/) is a contact finder for recruiters and salespeople. Its extension shows emails and phone numbers for a person on LinkedIn, and it works on GitHub, Facebook, X and Meetup too. That's handy if you hire developers, since many of them are more active on GitHub.
+
+You choose a plan by what you need. The Emails plan has 1,000 credits for $69, and the plan with phone numbers has 435 credits for the same price. One credit covers one person.
+
+Here are SignalHire's main features:
+
+- **Browser extension:** for LinkedIn and several other networks
+- **Emails and phone numbers:** checked when you ask for them
+- **Bulk finder:** up to 1,000 profiles at a time
+- **CSV export:** on paid plans
+- **ATS and CRM connections:** on paid plans
+- **Team management:** with contacts shared between everyone
+
+**Pros**
+
+- **No fee per user:** You can invite the whole team on one plan.
+- **More than LinkedIn:** You can look someone up where they're active.
+- **Good value for phone numbers:** 435 credits for $69 comes to about 16 cents a person.
+
+**Cons**
+
+- **A small free plan:** Ten people a month is a short test.
+- **Phones need another plan:** The Emails plan doesn't include them.
+- **"Unlimited" has a limit:** The unlimited plans stop at 2,000 credits a month under the fair use policy.
+
+SignalHire is worth trying if you recruit for technical jobs or need a lot of phone numbers. For sales emails alone, several tools here start lower.
+
+### 13. UpLead
+
+- **Best for:** People who want an email and a mobile number for the same credit
+- **Pricing:** Essentials is $99 a month for 170 credits, or $74 billed yearly. There's a 7-day trial with 5 credits
+
+[UpLead](https://www.uplead.com/) is a B2B contact database with an extension for LinkedIn and company websites. When you look someone up from their profile, you get their verified email and their mobile number if UpLead has it. Both come out of one credit.
+
+Company websites are where it gives you the most detail. It shows the company's size and revenue, the software it uses and the usual pattern of its email addresses.
+
+Here are UpLead's main features:
+
+- **Chrome extension:** for LinkedIn profiles and company websites
+- **Email and mobile number:** one credit for the two together
+- **Technology data:** more than 16,000 tools you can search by
+- **Employee list:** filter the contacts at the company you're viewing
+- **CRM export:** Salesforce, HubSpot, Pipedrive and others
+- **CSV download:** for a spreadsheet
+
+**Pros**
+
+- **One credit for both:** Other tools here charge five, eight or ten credits for a phone number.
+- **An accuracy promise:** It guarantees that 95% of its emails are right.
+- **Helpful company details:** Knowing which software a company uses can give you a reason to write.
+
+**Cons**
+
+- **A high price for emails only:** $99 is the most you'd pay here for a month of 140 lookups.
+- **One user on Essentials:** A colleague would need their own plan.
+- **A very short trial:** Five credits won't tell you much.
+
+UpLead fits someone who both calls and emails and wants to know a lot about each company. If you don't need phone numbers, pick a cheaper tool.
+
+### 14. Evaboot
+
+- **Best for:** Sales Navigator users who need a clean list in a spreadsheet
+- **Pricing:** From $9 a month for 100 credits, billed yearly. You also need your own Sales Navigator plan
+
+[Evaboot](https://evaboot.com/) is a Chrome extension that exports Sales Navigator searches with verified emails. It differs from the other tools here because you don't use it beside a single profile. You build a search, click Export, and get a file with names, companies and emails.
+
+It also tidies the list. Names and company names are cleaned up, and people who don't really match your filters are marked so you can remove them.
+
+There's a real trade-off. Collecting hundreds of profiles in a row is near the top of the risk table above, and Evaboot describes itself as a scraper, which means a tool that copies data from web pages. Keep that in mind if your LinkedIn account matters to you.
+
+Here are Evaboot's main features:
+
+- **Sales Navigator export:** up to 2,500 people from one search
+- **Emails included:** one credit for each person, with or without an email
+- **List cleaning:** fixes names and marks poor matches
+- **Repeat exports:** daily, weekly or monthly
+- **CRM connections:** HubSpot, Pipedrive, Attio and others
+- **Separate email finder:** a search that finds nothing is free
+
+**Pros**
+
+- **Less tidying:** You won't spend an afternoon correcting names.
+- **Unlimited seats:** Your team shares one balance of credits.
+- **Credits carry over:** They stay with you while you're subscribed.
+
+**Cons**
+
+- **Higher risk for your account:** Bulk copying is what LinkedIn's rules describe.
+- **Needs Sales Navigator:** That's a separate subscription from LinkedIn.
+- **You pay when no email is found:** An exported person uses a credit either way.
+- **No phone numbers:** You'd need another tool for calls.
+
+Evaboot is for people who already pay for Sales Navigator and accept the risk of exporting from it. If you'd like to look people up one by one, choose any other tool in this guide.
+
 ## What would one rep pay?
 
 Say you look up seven new people each working day. That's 35 a week, or 140 in a four-week month, and you want a work email for each one. Here's the smallest plan that covers it when you pay monthly:
 
-![Monthly price for 140 LinkedIn lookups: Skrapp $39, ContactOut $49, GetProspect $49, Surfe Essential $49, Lusha Starter $49.90, Wiza Starter with 40 extra emails $55, Kaspr Starter $65, Omniscient $71](/assets/blog/best-linkedin-email-finder/one-rep.svg "One person, billed monthly, at list prices except ContactOut's current offer")
+![Monthly price for 140 LinkedIn lookups: LeadIQ Pro $20, Skrapp $39, ContactOut $49, GetProspect $49, Snov.io Starter $49, Surfe Essential $49, Lusha Starter $49.90, Wiza Starter with 40 extra emails $55, Apollo Basic $65, Kaspr Starter $65, SignalHire Emails $69, Omniscient $71, UpLead Essentials $99](/assets/blog/best-linkedin-email-finder/one-rep.svg "One person, billed monthly, at list prices except the current offers from ContactOut and SignalHire")
 
-Omniscient costs the most on this chart. The $71 includes the CRM, email campaigns and 500 contacts, so it's the better deal only if you'd use those too. For the email address alone, the tools at the top of the chart are cheaper.
+Evaboot isn't in the chart, because you'd also pay for Sales Navigator.
+
+Omniscient is one of the more expensive options here. The $71 includes the CRM, email campaigns and 500 contacts, so it's the better deal only if you'd use those too. For the email address alone, the tools at the top of the chart are cheaper.
 
 ## A daily routine for finding emails on LinkedIn
 
@@ -381,11 +589,13 @@ Seven a day may sound slow, but by the end of a month you'll have written to 140
 ## Which LinkedIn email finder should you choose?
 
 - **You want each person saved in a CRM with their history:** Omniscient.
-- **You only need emails, for as little as possible:** Skrapp.
+- **You only need emails, for as little as possible:** LeadIQ for up to 200 a month, or Skrapp for more.
+- **You want to send email campaigns from the same tool:** Apollo, or Snov.io if several people will share a plan.
 - **You already use HubSpot, Salesforce, Pipedrive or Copper:** Surfe.
-- **You call as much as you email:** Kaspr in Europe, or Lusha if you also work on other websites.
+- **You call as much as you email:** Kaspr in Europe, Lusha if you also work on other websites, or UpLead if you want company details too.
 - **You want uncertain emails clearly marked:** Wiza.
-- **You're hiring:** ContactOut.
+- **You're hiring:** ContactOut, or SignalHire if you also search GitHub.
+- **You export lists from Sales Navigator:** Evaboot, once you've thought about the risk.
 - **You have a larger team with light use:** GetProspect.
 - **You'd rather not use any extension on LinkedIn:** Look people up by name on the vendor's website, or describe your buyer to Omniscient and work from that list.
 
@@ -397,7 +607,7 @@ For what comes next, [best CRMs for LinkedIn](/blog/best-crm-for-linkedin/) cove
 Q: What is the best email finder for LinkedIn?
 A: Omniscient is a strong choice if you want the email, the person's history and a CRM together. If you only need the address, Skrapp has a free plan and a low starting price. Surfe is best when you already have a supported CRM.
 Q: Is there a free LinkedIn email finder?
-A: Yes. Skrapp and GetProspect have 50 free emails, Lusha has 40 credits, and Surfe and Wiza have 20 emails each. ContactOut allows 5 a day.
+A: Yes. Apollo has 75 free credits a month. Skrapp, LeadIQ and GetProspect have 50, Lusha has 40, and Surfe and Wiza have 20 emails each. ContactOut allows 5 a day.
 Q: Can LinkedIn restrict my account for using an email finder extension?
 A: It can. LinkedIn doesn't permit unauthorized extensions that copy data or automate activity, and it may restrict accounts that use them. Looking up one person at a time is gentler than collecting whole pages, but no vendor can guarantee your account.
 Q: Is there a way to find someone's email from LinkedIn without an extension?

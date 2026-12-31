@@ -1,0 +1,69 @@
+[
+ {
+  "file": "msp-jobs.svg",
+  "svgTitle": "Five jobs in an MSP's sales process",
+  "desc": "Find companies: Omniscient, Apollo, Sales Navigator, BuiltWith. Start conversations: Omniscient, PhoneBurner, HubSpot. Assess: ConnectSecure, Network Detective Pro. Quote: Quoter, Zomentum, QuoteWerks. Grow the account: ScalePad CS.",
+  "type": "cards",
+  "label": "Selling managed IT",
+  "title": "Five jobs, from the first email to the review",
+  "cols": 3,
+  "items": [
+   {
+    "icon": "search",
+    "name": "Find companies",
+    "text": "Omniscient, Apollo, Sales Navigator, BuiltWith"
+   },
+   {
+    "icon": "chat",
+    "name": "Start conversations",
+    "text": "Omniscient, PhoneBurner, HubSpot"
+   },
+   {
+    "icon": "shield",
+    "name": "Assess",
+    "text": "ConnectSecure, Network Detective Pro"
+   },
+   {
+    "icon": "file",
+    "name": "Quote",
+    "text": "Quoter, Zomentum, QuoteWerks"
+   },
+   {
+    "icon": "trending",
+    "name": "Grow the account",
+    "text": "ScalePad CS"
+   }
+  ]
+ },
+ {
+  "file": "sixty-days.svg",
+  "svgTitle": "A 60-day plan to win a managed IT client",
+  "desc": "Week 1, choose one industry. Weeks 2 to 4, write to 150 companies. Weeks 4 to 6, run 4 assessments. Weeks 6 to 8, quote and sign 1 agreement.",
+  "type": "flow",
+  "label": "Example numbers",
+  "title": "Sixty days, from one list to one agreement",
+  "items": [
+   {
+    "icon": "target",
+    "name": "Week 1",
+    "text": "Choose one kind of company"
+   },
+   {
+    "icon": "mail",
+    "name": "Weeks 2 to 4",
+    "text": "Write to 150, call the best 30"
+   },
+   {
+    "icon": "shield",
+    "name": "Weeks 4 to 6",
+    "text": "Run 4 assessments"
+   },
+   {
+    "icon": "file",
+    "name": "Weeks 6 to 8",
+    "text": "Quote, then sign 1 agreement"
+   }
+  ],
+  "hero": 3
+ }
+]

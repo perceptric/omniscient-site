@@ -229,6 +229,36 @@
       "claim": "Conveyor parts, plants with 100 to 1,000 people, 316 stainless brackets and 1,000 pieces, five best customers, a list of 50 plants, 20 largest accounts",
       "status": "example",
       "evidence": "Sample searches, a sample email and suggested starting sizes"
+    },
+    {
+      "id": "odoo-price",
+      "claim": "Odoo: One App Free with unlimited users; Standard $24.90 a user a month billed yearly for the first 12 months, then $31.10; Custom $49 with external API; Standard includes all apps",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-features",
+      "claim": "CRM pipeline, planned activities, AI lead scoring, quotes from the catalog; manufacturing orders, bills of materials, planning, Shop Floor, quality, PLM, inventory and purchase; manufacturing scheduled based on sales",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/app/crm and https://www.odoo.com/app/manufacturing (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-5",
+      "claim": "5 x $24.90 = $124.50 in year one, 5 x $31.10 = $155.50 after",
+      "status": "math",
+      "evidence": "odoo-price claim"
+    },
+    {
+      "id": "repfabric",
+      "claim": "Repfabric: price on request; for manufacturers, reps and distributors; quotes, purchase orders, invoices, payments and commissions with splits; CRMSync to Salesforce, SugarCRM and Microsoft Dynamics; Outlook and Gmail; AutoQuotes, NetSuite and Fishbowl; mobile app with voice-to-text, expenses and Nearby; industries include electrical, plumbing and electronics",
+      "status": "supported",
+      "evidence": "https://repfabric.com/pricing/, https://repfabric.com/ and https://repfabric.com/solutions/sales-commission-tracking/ (read December 31, 2026)"
+    },
+    {
+      "id": "count-list",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "9 + 2 = 11 numbered reviews in the post"
     }
   ]
 }

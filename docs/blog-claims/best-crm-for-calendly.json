@@ -124,7 +124,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 11 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -235,6 +235,36 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
       "status": "supported",
       "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "activecampaign",
+      "claim": "ActiveCampaign, 1,000 contacts billed yearly: Starter $15, Plus $49; 1 user on Starter and Plus; 950+ automations, 250+ templates; site tracking and AI campaign builder on every plan; landing pages from Plus; predictive sending from Pro; pipelines and lead scoring in a paid add-on from Plus; price scales with contacts",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "cal-ac",
+      "claim": "ActiveCampaign built its Calendly integration; adds contacts to lists or segments, creates or updates deals when a meeting is booked, changed or canceled, maps custom questions to custom fields; included with Plus, Professional and Enterprise; works with every Calendly plan, including Free",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/apps/calendly-integration and https://calendly.com/integration/activecampaign (read December 31, 2026)"
+    },
+    {
+      "id": "streak",
+      "claim": "Streak: Pro $49 and Pro+ $69 a user a month billed yearly; pipelines, enrichment and setup help on every paid plan; 150 AI credits a user a month on Pro+; email and link tracking on every plan; works in Gmail",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "cal-streak",
+      "claim": "Streak built its Calendly integration, on Pro+ and Enterprise, and needs Calendly Standard or higher; creates or updates a deal by matching name, adds the contact, saves the meeting time; tasks, Slack, mail merge, AI summary of past emails; round robin with everyone's bookings; nothing changes on cancellation; past bookings are not added; no Zapier",
+      "status": "supported",
+      "evidence": "https://www.streak.com/integrations/calendly (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "3 x $69 = $207 on Streak Pro+; Copper Basic $23 is a third of $69",
+      "status": "math",
+      "evidence": "streak and copper claims"
     }
   ]
 }

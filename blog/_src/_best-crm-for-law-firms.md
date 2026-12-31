@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Law Firms in 2027"
+title: "14 Best CRMs for Law Firms in 2027"
 slug: best-crm-for-law-firms
 target_keyword: "crm for law firms"
-meta_description: "Compare 9 CRMs for law firms, with what each costs, how it handles intake, conflict checks and referrals, and whether it suits consumer or business practices."
+meta_description: "Compare 14 CRMs for law firms, with what each costs, how it handles intake, conflict checks and referrals, and whether it suits consumer or business practices."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 9 best CRMs for law firms, sorted by how your clients find you, with prices and what each one leaves out."
+summary: "The 14 best CRMs for law firms, sorted by how your clients find you, with prices and what each one leaves out."
 ---
 
-# 9 Best CRMs for Law Firms in 2027
+# 14 Best CRMs for Law Firms in 2027
 
 You probably already have a system for running cases. A CRM looks after the part that comes before: the people who call, fill in a form or get sent to you by another lawyer, and haven't hired you yet.
 
 What you need from it depends on who your clients are. A family law or injury firm may get dozens of inquiries a week from people it has never met, so speed matters most. A firm that advises companies might win a few large clients a year, usually through people its partners have known for a long time.
 
-This guide covers the 9 best CRMs for law firms of both kinds. For each one, you'll see what it does, what it costs, where it falls short and who would be better off with something else.
+This guide covers the 14 best CRMs for law firms of both kinds. For each one, you'll see what it does, what it costs, where it falls short and who would be better off with something else.
 
 ## What should a CRM for law firms do?
 
@@ -34,7 +34,7 @@ Whichever group you're in, these four things are worth asking about on a demo:
 
 Confidentiality starts earlier than many people expect. Under [North Carolina's Rule 1.18](https://www.ncbar.gov/for-lawyers/ethics/rules-of-professional-conduct/rule-118-duties-to-prospective-client/), for example, a lawyer has duties to someone who only consults about a matter, even if that person never becomes a client. Your own state has its own wording, so look it up before you set up your forms.
 
-## 9 best CRMs for law firms in 2027
+## 14 best CRMs for law firms in 2027
 
 Here's the short version. Prices are for one person each month on yearly billing, unless the cell says otherwise:
 
@@ -46,14 +46,19 @@ MyCase | mycase.com | Intake and cases together | Consumer | [$100 with CRM](htt
 Law Ruler | lawruler.com | Firms that call and text leads | Consumer | [Custom](https://www.lawruler.com/pricing/) | Setup fee
 Lead Docket | filevine.com | Injury firms with many leads | Consumer | [Custom](https://www.filevine.com/pricing/) | Part of a larger platform
 PracticePanther | practicepanther.com | Simple intake with billing | Either | [$89 with intake forms](https://www.practicepanther.com/pricing/) | Lighter on marketing
+CosmoLex | cosmolex.com | Intake with legal accounting | Either | [$99 with intake forms](https://www.cosmolex.com/pricing/) | CRM is an add-on
+Smokeball | smokeball.com | Intake that feeds documents | Consumer | [Custom](https://www.smokeball.com/pricing) | Intake can be an add-on
+Lawcus | lawcus.com | Leads and cases on a board | Either | [$79 with intake](https://lawcus.com/pricing/) | Texting costs extra
+Litify | litify.com | Large intake teams | Consumer | [Custom](https://www.litify.com/plaintiff-practice-management-software) | Too much for a small firm
+Actionstep | actionstep.com | Midsize firms | Either | [Custom](https://www.actionstep.com/pricing/) | AI on higher packages
 InterAction+ | lexisnexis.com | Large partner networks | Business | [Through sales](https://www.lexisnexis.com/en-us/products/interaction/default.page) | More than a small firm needs
 HubSpot | hubspot.com | Firms that publish content | Either | [$0](https://www.hubspot.com/products/sales) | Not made for law firms
 Capsule | capsulecrm.com | A simple contact list | Business | [$18](https://capsulecrm.com/pricing/) | Email logging on Growth
 ```
 
-Three of the legal tools don't publish prices, and InterAction+ asks you to request a demo. For the other five, here's what a team of five would pay on the plan with the features most firms want:
+Six of the legal tools don't publish prices, and InterAction+ asks you to request a demo. For the other seven, here's what a team of five would pay on the plan with the features most firms want:
 
-![Monthly price for five people: HubSpot from $100, Capsule $180, Omniscient $295, PracticePanther $445 and MyCase $500](/assets/blog/best-crm-for-law-firms/price-for-five.svg "MyCase and PracticePanther also run your cases and billing, so they can replace another subscription")
+![Monthly price for five people: HubSpot from $100, Capsule $180, Omniscient $295, Lawcus $395, PracticePanther $445, CosmoLex $495 and MyCase $500](/assets/blog/best-crm-for-law-firms/price-for-five.svg "MyCase, CosmoLex, PracticePanther and Lawcus also run your cases and billing, so they can replace another subscription")
 
 ### 1. Lawmatics
 
@@ -185,7 +190,7 @@ MyCase is a sensible choice for a small firm that's ready to replace several too
 - **Best for:** Firms with an intake team that calls and texts all day
 - **Pricing:** Custom, through sales, plus a one-time onboarding fee on Pro and Premium
 
-Law Ruler is a legal CRM with client intake, marketing automation and a built-in phone. The phone is what sets it apart. Your intake staff can call a new lead from the record, and the system helps decide whom to call next.
+Law Ruler is a legal CRM with client intake, marketing automation and a built-in phone. The phone is its strongest point. Your intake staff can call a new lead from the record, and the system helps decide whom to call next.
 
 If nobody picks up, follow-up texts and emails can go out on a schedule. Forms adapt to the answers people give and can be different for each practice area, so a mass tort lead and an immigration lead see their own questions. Conflict checks are part of the intake tools too.
 
@@ -282,7 +287,183 @@ Here are PracticePanther's main features:
 
 PracticePanther works well for a small general practice with a modest number of inquiries. If you run large ad campaigns or need long follow-up series, Lawmatics or Law Ruler goes further.
 
-### 7. InterAction+
+### 7. CosmoLex
+
+- **Best for:** Firms that want intake and full legal accounting in one place
+- **Pricing:** Launch is $49 a month per person, Core with intake is $99 and Pro is $129, all billed yearly. The CRM is an add-on
+
+CosmoLex is a practice management platform for law firms with accounting built in and an optional legal CRM. Trust accounts, billing and matters are the base, and the intake tools bring new clients into the same records.
+
+There are two levels of intake, and it helps to know which one you need. Core has online forms that change with each answer, and you can turn a lead into a matter. The CRM add-on is for following up over time. It can send a series of emails and texts to someone who had a consultation but hasn't decided yet.
+
+The accounting matters at the moment a client signs. Their first retainer goes into a trust account, which holds client money separately, and CosmoLex records it beside the matter.
+
+Here are CosmoLex's main features:
+
+- **Lead capture and intake forms:** from Core
+- **AI form builder:** drafts an intake form for you, from Core
+- **Intake workflow automation:** on Pro
+- **Email and text series:** with the CRM add-on
+- **E-signature:** one click for the client, with the CRM add-on
+- **Trust accounting:** on every plan, with compliance reports
+- **Bank reconciliation:** checks your books against the bank, from Core
+- **Full general ledger and bank feeds:** on Pro
+
+**Pros**
+
+- **Client money and intake together:** You can follow a new client from the first form to the first deposit.
+- **Two ways to start:** Begin with the forms on Core, and add the CRM if you need longer follow-up.
+- **Clear plan prices:** They're on the website, along with a 10-day trial that doesn't ask for a card.
+
+**Cons**
+
+- **The CRM costs extra:** Its price isn't shown beside the plans, so ask before you compare totals.
+- **Launch has no intake forms:** The $49 plan covers matters, billing and trust accounts.
+- **Conflict checks aren't on the plan list:** Ask to see how you'd search for one during the trial.
+
+CosmoLex is worth a look for a small firm that would like to stop using separate accounting software. If your books are in good order and you only need better follow-up, Lawmatics is more focused.
+
+### 8. Smokeball
+
+- **Best for:** Small firms that draft a lot of standard documents
+- **Pricing:** Four plans, all quoted through sales. Intake is included in Prosper+ and sold as an add-on elsewhere
+
+Smokeball is a legal practice management platform with lead tracking and online intake. Its document tools come with templates for each practice area, so the details from an intake form can go straight into the paperwork.
+
+You put a form on your website, and each inquiry lands on a leads dashboard while the right person gets an alert. Someone who's ready can book a consultation and pay for it in the same step. Clients can type or speak their answers, in the language they prefer, which helps when a long form would put them off.
+
+When a person signs, you turn the lead into a matter in one step. Their contacts, documents, emails and notes go with them.
+
+Here are Smokeball's main features:
+
+- **Leads dashboard:** every inquiry by stage, including those that have gone quiet
+- **Intake forms:** ready-made by practice area and location, or built by dragging in questions
+- **Paid consultations:** booking and payment together
+- **Lead workflows:** tasks with a person and a due date, chosen by the type of lead
+- **Lost-lead reasons:** see why people decided against hiring you
+- **Document automation and templates:** from Grow
+- **Automatic time tracking:** included with Prosper+
+
+**Pros**
+
+- **Less retyping in paperwork:** Intake answers can fill in later forms and documents.
+- **Paid bookings reduce no-shows:** Someone who has paid is more likely to come.
+- **Helpful reasons for lost leads:** If "too expensive" comes up often, you can explain your fees sooner.
+
+**Cons**
+
+- **Intake isn't in every plan:** Ask for a price with the add-on included.
+- **Quotes only:** The price depends on your users, plan and contract length.
+- **A full change of system:** You'd move your cases too, which takes planning.
+
+Smokeball is a good candidate for a family, estate or real estate practice that produces similar documents every week. If you want to keep your present case system, choose Lawmatics.
+
+### 9. Lawcus
+
+- **Best for:** Small firms that like to see their work on a board
+- **Pricing:** Essential is $39 a month per person, Growth is $59 and Elite, with lead management, is $79, all billed yearly
+
+Lawcus is a practice management platform for law firms with a client intake and CRM section. It shows leads and matters as cards on a board, and you move each card along as the work progresses.
+
+This view is handy in a Monday meeting. Everyone can see that four people are waiting for an agreement and two haven't booked a consultation yet, so the next jobs are clear.
+
+For intake, look at Elite. The lower plans run your cases and billing, and Elite adds lead tracking, branded intake forms and email campaigns to people who haven't decided yet.
+
+Here are Lawcus's main features:
+
+- **Lead management:** on Elite, with each lead's stage in view
+- **Intake forms and questionnaires:** on Elite, with your own branding
+- **Marketing automation:** a series of emails for leads and clients, on Elite
+- **Appointment scheduler:** clients choose a time online, from Growth
+- **Client portal:** updates, messages and invoices, from Growth
+- **Trust accounting and billing:** on every plan
+- **E-signatures:** 3 a month per person on Essential, 5 on Growth and 45 on Elite
+
+**Pros**
+
+- **Prices are public:** Five people on Elite cost $395 a month, which is $105 less than MyCase Pro.
+- **Easy to read at a glance:** A board shows where a lead is stuck without running a report.
+- **Training is included:** One-on-one and group sessions don't cost extra.
+
+**Cons**
+
+- **Intake needs the $79 plan:** Essential and Growth don't have lead management.
+- **Texting costs more:** It's $10 a month per lawyer, plus a one-time fee to register your number.
+- **No refunds:** Use the trial fully before you pay for a year.
+
+Lawcus suits a small firm that wants intake, cases and billing at a known price. Its pricing page doesn't list a conflict check, so compare it with PracticePanther if that's on your must-have list.
+
+### 10. Litify
+
+- **Best for:** Large injury firms with a full intake department
+- **Pricing:** Custom, through sales, after a demo
+
+Litify is a legal platform built on Salesforce that covers intake, matters, documents and reporting. It's designed for plaintiff firms with a high volume of calls, along with insurance defense and immigration practices.
+
+During a call, the system guides your staff with a playbook and moves to the next relevant question on its own. It can fill in answers from what the caller says and show where each one came from. A score then helps you judge which leads look most like the cases you accept.
+
+Voicemails and calls become structured records too. For a firm that pays a lot for each phone call, this makes it easier to follow up with everyone.
+
+Here are Litify's main features:
+
+- **Live call playbooks:** questions and next steps while staff are on the phone
+- **Phone connections:** works with more than 20 internet phone providers
+- **Lead scoring:** compares new inquiries with the cases you want
+- **Marketing reports:** spending and return across your campaigns
+- **Matter plans:** stages and tasks created when a case opens
+- **Medical timelines and demand packets:** drafted by AI, with links to the source
+- **Outlook connection:** emails, calendar events and documents
+
+**Pros**
+
+- **Consistent calls:** A new intake specialist can follow the same steps as your most experienced one.
+- **From the first call to the settlement:** You can study the results of a campaign long after the lead came in.
+- **Adapts to complex firms:** Workflows can differ by department and office.
+
+**Cons**
+
+- **No public price:** Plan for a demo and a longer buying process.
+- **It takes people to run:** A configurable system on Salesforce needs somebody to look after it.
+- **Far more than a small office needs:** The call tools only pay off with steady volume.
+
+Litify is one to compare with Lead Docket once you have an intake team and several offices. If you're a firm of five, start with something you can set up in a week.
+
+### 11. Actionstep
+
+- **Best for:** Midsize firms that want intake, conflict checks and accounting together
+- **Pricing:** Four packages, priced on request
+
+Actionstep is a law firm management platform with a CRM, client intake and legal accounting. Every package includes the CRM and intake forms, and the higher ones add connections, AI features and automation.
+
+Its conflict check is one of the more thorough ones here. A single search goes through your emails, matters and contacts. You can save the result as a PDF or spreadsheet, with the date and the terms you used, and attach it to the matter. If anyone asks later how you checked, the record is there.
+
+It also treats marketing like a piece of work with a budget. You could create a file for a seminar, record what it cost, and later see the income from clients who came through it.
+
+Here are Actionstep's main features:
+
+- **Client intake forms:** later questions depend on earlier answers
+- **Conflict checking:** one search across the firm's records, limited to what each person may see
+- **Referral tracking:** find out who sends you the most work
+- **Campaign tracking:** budgets, tasks and return for each activity
+- **Workflow automation:** set steps for intake, matters and billing
+- **Client portal and text updates:** keep people informed about their case
+- **Legal accounting:** with trust accounting and invoices
+
+**Pros**
+
+- **A saved record of each conflict check:** That's useful if a question comes up years later.
+- **Marketing linked to real income:** You can compare a seminar with a sponsorship on the same terms.
+- **CRM on every package:** You don't have to reach the top level to track leads.
+
+**Cons**
+
+- **No public price:** Packages differ by region, so ask for a quote for your country.
+- **AI starts on the third package:** Automatic time capture isn't part of Foundation or Connection.
+- **Setup takes thought:** Workflows are most useful once you've agreed how your firm does things.
+
+Actionstep makes sense for a firm of a few dozen people with several practice areas. If you only need a better way to answer web inquiries, Lawmatics is a smaller change.
+
+### 12. InterAction+
 
 - **Best for:** Larger business firms with many partners
 - **Pricing:** Through sales, after a demo
@@ -315,7 +496,7 @@ Here are InterAction+'s main features:
 
 InterAction+ is worth a demo once your firm has enough partners that nobody can remember everyone's contacts. A smaller practice can start with Omniscient or Capsule.
 
-### 8. HubSpot
+### 13. HubSpot
 
 - **Best for:** Firms that attract clients with articles, guides or events
 - **Pricing:** Free for up to two users. Starter is from $20 per seat a month, and Professional is $90 to $100
@@ -347,7 +528,7 @@ Here are HubSpot's main features:
 
 HubSpot is a fine place to begin for a business or advisory practice that publishes often. If most of your leads are individuals who need help this week, a legal intake tool will save you a good deal of setup.
 
-### 9. Capsule
+### 14. Capsule
 
 - **Best for:** Small business practices that want something simple
 - **Pricing:** Starter is $18 a month per person and Growth is $36, billed yearly. There's a free plan for two users
@@ -436,8 +617,10 @@ Think about how your last ten clients found you, and start there:
 
 - **Individuals who call or fill in a form:** Look at Lawmatics first.
 - **Mostly phone leads, with staff to call them back:** Law Ruler has the phone built in.
-- **Heavy ad spending on injury cases:** Lead Docket shows what each client cost to win.
-- **You want one system for leads, cases and billing:** Compare MyCase Pro with PracticePanther Business.
+- **Many referrals to and from other firms:** Law Ruler follows the cases you send out, and Lead Docket tracks the fees.
+- **Heavy ad spending on injury cases:** Lead Docket shows what each client cost to win. Compare it with Litify if you have a large intake team.
+- **You want one system for leads, cases and billing:** Compare MyCase Pro with PracticePanther Business and Lawcus Elite. Add Smokeball if you draft many standard documents, or CosmoLex if you want full accounting too.
+- **Several practice areas and a few dozen people:** Actionstep, for its conflict search and accounting.
 - **Companies you'd like to meet:** [Omniscient](/) finds the right people and keeps your outreach organized.
 - **Referrals, on a small budget:** Capsule is enough for a well-kept list.
 - **Dozens of partners with their own contacts:** Ask for an InterAction+ demo.
@@ -460,7 +643,7 @@ A: For firms that represent individuals, Lawmatics is a strong first choice beca
 Q: Do small law firms need a CRM?
 A: If you get more than a few inquiries a week, or you've ever forgotten to call someone back, it will help. With fewer than that, a shared spreadsheet with a next-contact date can work well for now.
 Q: Can a CRM run conflict checks?
-A: Some can. Lawmatics, Law Ruler, MyCase and PracticePanther all describe conflict checks. A search only covers the records inside that tool, so make sure it includes past clients and opposing parties, and have a lawyer review the result.
+A: Some can. Lawmatics, Law Ruler, MyCase, PracticePanther and Actionstep all describe conflict checks. A search only covers the records inside that tool, so make sure it includes past clients and opposing parties, and have a lawyer review the result.
 Q: Is lead generation for law firms allowed?
 A: Yes, in many forms, including websites, articles and advertising. Direct contact with people who haven't asked for it is more restricted, and the details vary by state. Read your bar's rules on solicitation before you begin.
 ```

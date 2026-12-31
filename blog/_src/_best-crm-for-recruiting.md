@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Recruiting Agencies in 2027"
+title: "14 Best CRMs for Recruiting Agencies in 2027"
 slug: best-crm-for-recruiting
 target_keyword: "recruiting crm"
-meta_description: "9 CRMs for recruiting, staffing and executive search firms. See which help you win clients, which can hold candidates too, and what three recruiters pay."
+meta_description: "14 CRMs for recruiting, staffing and executive search firms. See which help you win clients, which can hold candidates too, and what three recruiters pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for recruiting agencies, which ones can hold candidates too, and what a team of three pays."
+updated: 2026-12-31
+summary: "The 14 best CRMs for recruiting agencies, which ones can hold candidates too, and what a team of three pays."
 ---
 
-# 9 Best CRMs for Recruiting Agencies in 2027
+# 14 Best CRMs for Recruiting Agencies in 2027
 
 Candidates tend to fill a recruiter's day, so client relationships get whatever time is left. That can be expensive. A finance director you placed two years ago might start a new job and need four hires, and the agency she calls may well be the one she's heard from recently.
 
 A recruiting CRM helps you stay in touch. It records who you've worked with, what they told you and when to contact them again.
 
-This guide covers the 9 best CRMs for recruiting agencies. You'll see how each one supports client work, whether it can hold candidates too, its strengths and limits, and what three recruiters would pay.
+This guide covers the 14 best CRMs for recruiting agencies. You'll see how each one supports client work, whether it can hold candidates too, its strengths and limits, and what three recruiters would pay.
 
 ## Do you need a recruiting CRM or an ATS?
 
@@ -28,9 +28,9 @@ The two are often mentioned together, but they do different jobs. An ATS is an a
 | You search by | Skill, salary, notice period | Last contact, growth, who moved |
 | It pays off | This month | For years |
 
-Some tools for agencies do both, such as Bullhorn and Recruit CRM. If you get hundreds of applications a week, start with one of those.
+Some tools for agencies do both. If you get hundreds of applications a week, start with one of those.
 
-The nine tools below are for the client side. A few can also hold a small candidate list, and the reviews say which ones.
+Five of the 14 tools below are full recruiting systems with an ATS and a client side: Recruit CRM, Bullhorn, Manatal, Recruiterflow and Loxo. The other nine are general CRMs for client work. A few of them can also hold a small candidate list, and the reviews say which ones.
 
 ## What to look for in a CRM for recruiting
 
@@ -44,17 +44,22 @@ These points matter most in daily agency work:
 
 For the examples, say your agency has three recruiters who fill finance and operations roles, and you've worked with 90 companies at least once.
 
-## 9 best CRMs for recruiting agencies in 2027
+## 14 best CRMs for recruiting agencies in 2027
 
 Here are the best CRMs for recruiters, with the monthly price for a team of three:
 
 ```tools
 Tool | Domain | Client side | Candidate side | Price for 3 people
 Omniscient | tryomniscient.com | Job changes, hiring signals, history | No | [$177/month](/pricing/)
+Recruit CRM | recruitcrm.io | Deals and a client portal | Full ATS | [$405/month](https://recruitcrm.io/pricing/)
 Attio | attio.com | Good | Small, careful lists | [$0](https://attio.com/pricing)
+Bullhorn | bullhorn.com | Records, with deals on Pro | Full ATS | [$297/month](https://www.bullhorn.com/pricing/)
 folk | folk.app | Good | Long-term contacts | [$144/month](https://www.folk.app/pricing)
+Manatal | manatal.com | Good | Full ATS | [$45/month](https://www.manatal.com/pricing)
+Recruiterflow | recruiterflow.com | Deals and follow-ups | Full ATS | [$357/month](https://recruiterflow.com/pricing)
 Pipedrive | pipedrive.com | Good | One pipeline per role | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Close | close.com | By phone | No | [$105/month plus calls](https://www.close.com/pricing)
+Loxo | loxo.co | Deals and invoices | Full ATS | [$447/month](https://www.loxo.co/pricing)
 HubSpot | hubspot.com | Content and forms | Basic | [$60/month](https://www.hubspot.com/products/sales)
 Copper | copper.com | From Gmail | Basic | [$177/month](https://www.copper.com/pricing)
 Zoho CRM | zoho.com | Good | With Zoho Recruit | [$0, or $42/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -110,7 +115,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Not an ATS:** It doesn't parse CVs or post to job boards, so you'd keep a separate tool for candidates.
-- **One of the higher prices here:** Three people pay $177 a month, the same as Copper and more than folk or HubSpot.
+- **Higher price than many general CRMs:** Three people pay $177 a month, the same as Copper and more than folk or HubSpot.
 - **No phone dialer:** If you win clients through cold calls, Close is a better fit.
 
 Omniscient suits agencies that are short on clients. Three recruiters pay $177 a month. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
@@ -119,7 +124,42 @@ Omniscient suits agencies that are short on clients. Three recruiters pay $177 a
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-recruiting&start=crm
 ```
 
-### 2. Attio
+### 2. Recruit CRM
+
+- **Best for:** Agencies that want clients and candidates in one system
+- **Pricing:** Business is $135 per user a month, billed yearly, or $159 billed monthly
+
+Recruit CRM is an applicant tracking system and CRM made for recruitment agencies and executive search firms. Candidates, client contacts, jobs and deals all sit in the same place, so you can open a company and see the roles you've filled there along with the emails behind them.
+
+On the client side, you move contacts through your own sales stages and mark the companies you're targeting. Clients get a portal where they can review candidates, leave feedback and send you a new role. When a placement is made, you can create the invoice from it.
+
+Here are Recruit CRM's main features:
+
+- **Deal pipelines:** for companies and contacts, on every plan
+- **Jobs and candidates:** unlimited on every plan, with 100 hiring pipelines on Business
+- **Resume parsing:** turns a CV into a candidate record
+- **Mailbox:** send and receive from Gmail, Outlook or IMAP, with messages saved to the right record
+- **Sequences:** follow-ups by email, LinkedIn and SMS, for up to 500 people at a time on Business
+- **Hiring manager portal:** feedback and new job requests from clients
+- **AI agents:** they screen candidates, draft submissions and write outreach
+- **Job change alerts:** paid for with credits
+- **Job posting:** to more than 3,000 boards, at 25 credits a job
+
+**Pros**
+
+- **Both sides are connected:** A client, their open roles and the people you've sent them are linked.
+- **Clients can reply in the portal:** They can leave feedback on candidates there, so it doesn't get lost in email threads.
+- **A long trial:** You get 30 days, which is enough to run a real search through it.
+
+**Cons**
+
+- **A large step up in price:** Three recruiters pay $405 a month on yearly billing.
+- **Credits for some features:** Contact lookups, job posting and LinkedIn messaging draw on a shared pool, and Business includes 200 credits per user a month.
+- **More than a client list needs:** If you already like your ATS, you'd be paying for a second one.
+
+Recruit CRM suits a growing agency that's ready to replace separate tools with one system. Go through the credit table before you sign, because heavy use of sourcing or LinkedIn can raise the bill. A firm that only needs to look after clients can spend much less with folk or Attio.
+
+### 3. Attio
 
 - **Best for:** Small search firms with a few roles at a time
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
@@ -153,9 +193,45 @@ Here are Attio's main features:
 - **Custom objects need Pro:** Building your own record types starts at $100 a month with one seat.
 - **You design the setup:** Someone has to decide how clients, roles and candidates connect.
 
-Attio is the best free option here for a small search firm. Three people on Plus pay $110 a month, and that's worth it once you need to read each other's emails. High-volume agencies should choose an ATS with client features instead.
+Attio is the best free option here for a small search firm. Three people on Plus pay $110 a month, and that's worth it once you need to read each other's emails. High-volume agencies should choose an ATS with client features, such as Bullhorn or Recruit CRM, instead.
 
-### 3. folk
+### 4. Bullhorn
+
+- **Best for:** Staffing agencies that expect to grow or run temp desks
+- **Pricing:** Starter is $99 per user a month and Core is $165. Pro and Max need a quote
+
+Bullhorn is a recruitment platform for staffing agencies that combines an applicant tracking system with client management. It covers the path from a job order to a placement, and larger agencies can add timesheets, invoicing and pay.
+
+Look closely at what each plan includes for clients. Starter and Core have client management, so you can store companies, contacts and their jobs. The sales pipeline, which Bullhorn calls Recruitment CRM, starts on Pro. That's the part you'd use to track new business from first call to signed terms.
+
+Here are Bullhorn's main features:
+
+- **Applicant tracking:** on every plan
+- **Resume parsing:** on every plan
+- **Job posting and a career portal:** on every plan
+- **Gmail and Outlook tools:** save CVs, notes and tasks from your inbox, with the email sidebar from Core
+- **Custom fields and workflows:** from Core
+- **LinkedIn connections:** Recruiter System Connect and Apply Connect, from Core
+- **App marketplace:** more than 300 partners, from Core
+- **Sales pipeline:** from Pro
+- **AI search and match:** ranks people in your database against a job, from Pro
+- **Automated outreach and screening:** on Max
+
+**Pros**
+
+- **Room to grow:** A small agency can start on Starter and move up to plans with billing and shift tools.
+- **Free setup on small agency plans:** Implementation is included with Starter, Core and Pro.
+- **Wide choice of add-ons:** The marketplace has more than 300 partners that connect to your account.
+
+**Cons**
+
+- **Client pipeline is on a higher plan:** You need Pro to track new business as deals.
+- **No public price for Pro:** You have to ask for a quote before you can compare it.
+- **Few extras on Starter:** Custom fields and the app marketplace begin on Core, at $495 a month for three.
+
+Bullhorn makes sense for a staffing agency with plenty of candidates and plans to add recruiters. Three people pay $297 a month on Starter. If winning clients is your main concern, ask for the Pro price and compare it with a sales CRM used beside your current ATS.
+
+### 5. folk
 
 - **Best for:** Executive search firms that build relationships over years
 - **Pricing:** Starts at $24 per user a month, billed yearly. Deals start at $48
@@ -191,7 +267,77 @@ Here are folk's main features:
 
 folk is a strong choice if your business depends on people you've known for years. Choose Premium, at $144 a month for three, because 30 interactions won't cover a long relationship. Agencies that mainly need to track many open roles will prefer Pipedrive.
 
-### 4. Pipedrive
+### 6. Manatal
+
+- **Best for:** Small agencies that want an ATS and a CRM on a tight budget
+- **Pricing:** Professional is $15 per user a month, billed yearly, or $19 billed monthly
+
+Manatal is a recruitment platform that brings applicant tracking, candidate sourcing and a CRM for clients together. The CRM comes with every plan. You can set up the stages for new business, add contacts and notes, and link revenue to the client and the recruiter who earned it.
+
+Its browser extension saves companies and contacts from LinkedIn as well as candidates. Clients can follow a search through a guest portal, where you decide what they're allowed to see.
+
+Here are Manatal's main features:
+
+- **Client pipeline:** stages you can change, on every plan
+- **Candidate limit:** 10,000 on Professional and unlimited on Enterprise
+- **Open jobs:** 15 per account on Professional and unlimited on Enterprise
+- **CV parsing:** reads a resume and fills in the profile
+- **AI recommendations:** suggests candidates who fit a job description
+- **LinkedIn extension:** saves people and companies, on every plan
+- **Guest portal:** shares jobs and candidates with clients
+- **Workflow automation:** from Enterprise, at $35 a user billed yearly
+- **Claude and ChatGPT connection:** on Enterprise Plus, at $55 a user billed yearly
+
+**Pros**
+
+- **Low cost for both sides:** Three recruiters get an ATS and a client CRM for $45 a month.
+- **Hiring managers don't add to the bill:** Every plan has unlimited hiring managers.
+- **Revenue by client:** You can see which companies bring in the most fees.
+
+**Cons**
+
+- **Job cap on Professional:** The 15 open jobs are shared by the whole account, so three busy recruiters could fill them.
+- **Automation costs more:** Workflows start on Enterprise, which is $105 a month for three.
+- **Contact lookups are an add-on:** Finding a client's email address or phone number is charged separately.
+
+Manatal has the lowest starting price of the five full recruiting systems here. Pick Professional if you rarely have more than 15 roles open, and Enterprise if you do. Agencies with temp workers should look at Bullhorn, whose larger plans cover timesheets and pay.
+
+### 7. Recruiterflow
+
+- **Best for:** Search firms that want automatic follow-ups for candidates and clients
+- **Pricing:** Platform is $119 per user a month, billed yearly, or $149 billed monthly
+
+Recruiterflow is an ATS and CRM for recruiting agencies and executive search firms. It gives business development its own deal pipeline, and the same automation tools that move candidates along can follow up with clients.
+
+One feature is built around a common way to win work: pitching a strong candidate to several companies before they've advertised. You pick the person, choose the contacts and send the pitch from the system.
+
+Here are Recruiterflow's main features:
+
+- **ATS and CRM:** unlimited jobs, candidates, contacts and companies, on every plan
+- **Deal pipeline:** track new business from first contact to signed client
+- **Multichannel sequences:** follow-ups by email, call and text, on every plan
+- **Recruitment and sales automation:** actions that run when a job or a deal changes stage
+- **Chrome extension:** save people in bulk while you source
+- **Client access:** clients can add notes and feedback on candidates
+- **API:** on every plan
+- **Job change alerts:** on the AIRA plan
+- **AI notetaker and task agent:** on the AIRA plan
+
+**Pros**
+
+- **Sales automation in the main plan:** You don't have to move up a tier for client follow-ups.
+- **Candidate pitching built in:** It supports a method many agencies already use to open doors.
+- **No separate add-ons:** Each feature belongs to one of the two plans.
+
+**Cons**
+
+- **Job change alerts cost more:** They're on the AIRA plan, which has custom pricing.
+- **LinkedIn messages sync on AIRA only:** Platform covers email, calls and texts.
+- **Paid help with moving data:** You can import a spreadsheet free, but a full migration by their team is charged and usually takes 6 to 8 weeks.
+
+Recruiterflow is a good match for a search firm that wants its follow-ups to run on a schedule. Three people pay $357 a month on Platform. If you'd mainly use it to store clients, a general CRM such as Pipedrive will be easier to justify.
+
+### 8. Pipedrive
 
 - **Best for:** Agencies that want to see every role on a board
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -229,7 +375,7 @@ Here are Pipedrive's main features:
 
 Pipedrive is a good fit for a small agency with a steady number of roles. Compare the current price of Growth, since that's the plan with email sync. If you process a high number of applicants, use a dedicated ATS.
 
-### 5. Close
+### 9. Close
 
 - **Best for:** Agencies that win clients by phone
 - **Pricing:** Essentials is $35 per user a month, billed yearly, and calls are extra
@@ -267,7 +413,42 @@ Here are Close's main features:
 
 Close is the best tool on this list for cold calling. Three recruiters pay $105 a month on Essentials, plus calls. If most of your clients come through LinkedIn and referrals, you'd be paying for calling tools you rarely use.
 
-### 6. HubSpot
+### 10. Loxo
+
+- **Best for:** Executive search and direct hire firms that source a lot of new people
+- **Pricing:** Core starts at $149 per user a month, billed yearly. Professional needs a demo
+
+Loxo is a recruiting platform that combines an ATS, a CRM and a database of professionals you can search for candidates. It also has a sales CRM for the client side, with deals, forecasts and reminders to stay in touch.
+
+You can link a job to a deal, create the invoice from it and choose what makes the payment due. That's handy for retained search, where a fee is often split into stages.
+
+Here are Loxo's main features:
+
+- **ATS and recruiting CRM:** unlimited jobs, candidates and companies, on every plan
+- **Search in plain language:** describe the person you need, on every plan
+- **Email and calendar sync:** on every plan
+- **Chrome extension:** save people from the web, on every plan
+- **MCP:** connect Loxo to AI tools you already use, on every plan
+- **Sales CRM:** pipelines, forecasts and invoice tracking for client work
+- **Loxo Source:** more than 850M professional profiles, from Professional
+- **Outreach campaigns:** from Professional
+- **AI agents:** for sourcing, data cleanup and candidate summaries, from Professional
+
+**Pros**
+
+- **Sourcing and tracking together:** On Professional, people you find go straight into the search you're running.
+- **Invoices tied to jobs:** You can see which fees are due without opening another system.
+- **Free data move for teams of three:** Core includes migration from three seats up.
+
+**Cons**
+
+- **Yearly payment up front:** Three seats on Core come to $5,364 for the year.
+- **The candidate database isn't on Core:** You need Professional, and its price is shared in a demo.
+- **Outreach also needs Professional:** Core users would send campaigns from another tool.
+
+Loxo is worth a demo if finding hard-to-reach candidates takes up most of your week. Core works out at $447 a month for three people. Agencies that already pay for a sourcing tool, or that mostly place people they know, will probably get better value from Recruit CRM or folk.
+
+### 11. HubSpot
 
 - **Best for:** Agencies that publish salary guides and reports
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -305,7 +486,7 @@ Here are HubSpot's main features:
 
 HubSpot is worth it if you create content that hiring managers want. Three people on Starter pay $60 a month. If job ads are the only thing you publish, a simpler CRM such as Attio or Pipedrive will do more for you.
 
-### 7. Copper
+### 12. Copper
 
 - **Best for:** Agencies that work in Gmail
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
@@ -343,7 +524,7 @@ Here are Copper's main features:
 
 Copper is a comfortable option for an agency on Google Workspace. Choose Professional, at $177 a month for three, because Basic leaves out too much for tracking roles. If you want a free start, Attio also builds records from Gmail.
 
-### 8. Zoho CRM
+### 13. Zoho CRM
 
 - **Best for:** Agencies that want client and candidate tools from one company
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
@@ -379,7 +560,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM makes sense if you need both sides and want to keep costs down. Three people can use the CRM free, or pay $42 a month on Standard to connect their inboxes. Zoho Recruit is a separate bill, so check its price too. If you only need client relationships, folk or Attio is easier to set up.
 
-### 9. monday CRM
+### 14. monday CRM
 
 - **Best for:** Temp and project staffing
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
@@ -452,7 +633,7 @@ Keep your notes factual and respectful. In many countries, candidates and client
 
 ## Which CRM is best for recruiting?
 
-If managing candidates is the hard part, choose an ATS that's made for agencies. For executive search with a handful of roles, folk is a good fit, and Attio lets you start for free. If you win clients by phone, choose Close.
+If managing candidates is the hard part, choose a system that's made for agencies. Manatal costs the least, Recruit CRM connects clients and candidates well, and Bullhorn has the most room to grow with a staffing business. For executive search with a handful of roles, folk is a good fit, and Attio lets you start for free. If you win clients by phone, choose Close.
 
 If you need more clients, try [Omniscient](/) next to the ATS you already have.
 
@@ -466,11 +647,11 @@ You may also find these posts useful:
 
 ```faq
 Q: What is the difference between an ATS and a recruiting CRM?
-A: An ATS manages candidates and applications for open roles. A CRM manages clients and long-term relationships. Some tools for agencies, such as Bullhorn and Recruit CRM, do both.
+A: An ATS manages candidates and applications for open roles. A CRM manages clients and long-term relationships. Some tools for agencies, such as Bullhorn, Recruit CRM and Manatal, do both.
 Q: What is the best free CRM for recruiters?
 A: Attio is free for up to three seats, and you can use it for clients, roles and a small candidate list. Zoho CRM is also free for three users, but the free plan doesn't connect to your inbox.
 Q: What CRM should an executive search firm use?
-A: If you only run a few searches at a time, a flexible tool like folk or Attio works well. Bigger search firms often want a system that's made for search and handles candidates too.
+A: If you only run a few searches at a time, a flexible tool like folk or Attio works well. Bigger search firms often want a system that handles candidates too, such as Loxo or Recruiterflow.
 Q: How do recruitment agencies find new clients?
 A: Watch for signs of hiring, such as a new leader, new funding or a second site. And stay in touch with the people you've placed, because they become hiring managers.
 ```

@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Google's help pages and the product and pricing pages of the 8 tools, read December 27, 2026",
+  "evidence_scope": "Google's help pages and the product and pricing pages of the 8 tools, read December 27, 2026; ContactsPlus, Bigin, Mesh and Covve pricing pages read December 31, 2026; Attio and Copper pricing pages read December 26, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -187,6 +187,54 @@
       "claim": "Three people: 3 x $59 = $177; half of that is $88.50, above Less Annoying CRM $45, Capsule $54 and folk $72",
       "status": "math",
       "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "cplus",
+      "claim": "ContactsPlus: Free with 1 synced account, 1,000 contacts and daily sync; Premium from $10.99 a month billed yearly with 5 accounts, 25,000 contacts, sync about every 15 minutes, enrichment, duplicate merge and 500 card scans a month; Teams from $12.99 a user a month billed yearly with 10 accounts, shared address book, roles, shared notes, up to 50 members; 3 deals on Free; web, iOS and Android apps; replies tracked",
+      "status": "supported",
+      "evidence": "https://www.contactsplus.com/pricing/ and https://www.contactsplus.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin Free for one user with 500 records; Express $7 and Premier $12 a user a month billed yearly, with 50,000 and 100,000 records; automations 3, 30, 50; card scanner, phone, web form and booking on Free; email and WhatsApp Business from Express; 10 custom fields a module on Express; duplicate cleanup and enrichment from Premier; phone, email and chat support and data import help on paid plans; iOS, iPadOS, Android and macOS apps",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Attio Free for up to 3 seats and 50,000 records; Plus $40 a month with 1 seat then $35 a seat billed yearly; 200 Ask Attio credits a user a month on Free; subject lines only shared on Free; custom objects from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read December 26, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Copper Basic $23, Professional $59 and Business $99 a seat a month billed yearly; contacts 2,500, 15,000 and unlimited; Gmail extension, Contacts and Drive sync, LinkedIn capture, task automation and templates on every plan; bulk email, open tracking and reports from Professional; 14-day trial, no card, no free plan",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 26, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "mesh",
+      "claim": "Mesh Personal is free up to 1,000 contacts with import, reminders, birthdays and life updates; Pro $10 a month billed yearly or $20 monthly with unlimited contacts and spreadsheet import; Team $40 a seat a month billed yearly, adding up to 4 team members; Mac, Windows, web, Android and iOS; owned by Automattic",
+      "status": "supported",
+      "evidence": "https://me.sh/pricing and https://me.sh/ (read December 31, 2026)"
+    },
+    {
+      "id": "covve",
+      "claim": "Covve Essential $9.92 and Pro $16.59 a seat a month billed yearly; unlimited card and QR scanning, 60+ languages, offline, notes and groups, Google Contacts, Outlook and Zapier; Pro adds badge scanning, custom fields, web portal; CRM integrations an add-on on Pro and included in Enterprise; 14-day Pro trial, Essential trial with the annual plan; voice capture",
+      "status": "supported",
+      "evidence": "https://covve.com/pricing and https://covve.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-totals",
+      "claim": "Three people a month: ContactsPlus Teams $38.97, Bigin Express $21 and Premier $36, Attio Plus $110, Copper Basic $69, Mesh Team $120, Covve Pro $49.77; four on Attio Plus $145",
+      "status": "math",
+      "evidence": "3 x $12.99; 3 x $7; 3 x $12; $40 + 2 x $35; 3 x $23; 3 x $40; 3 x $16.59; $40 + 3 x $35"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "14 numbered reviews and 14 rows in the tools table"
     }
   ]
 }

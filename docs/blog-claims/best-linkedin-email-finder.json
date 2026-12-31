@@ -148,7 +148,7 @@
     },
     {
       "id": "chart",
-      "claim": "Skrapp $39, ContactOut $49, GetProspect $49, Surfe $49, Lusha $49.90, Wiza $55, Kaspr $65, Omniscient $71",
+      "claim": "LeadIQ $20, Skrapp $39, ContactOut $49, GetProspect $49, Snov.io $49, Surfe $49, Lusha $49.90, Wiza $55, Apollo $65, Kaspr $65, SignalHire $69, Omniscient $71, UpLead $99",
       "status": "math",
       "evidence": "smallest monthly plan covering 140: Wiza $49 + 40 x $0.15 = $55"
     },
@@ -157,6 +157,108 @@
       "claim": "About 20 minutes a day; \"after thirty profiles\"",
       "status": "example",
       "evidence": "A suggested pace"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free 75 credits a month; Basic $65 a user monthly or $49 yearly, 2,500 credits a month on monthly billing; email 1 credit, phone 8; unused credits expire each cycle; extension on every plan",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and https://www.apollo.io/product/chrome-extension (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-li",
+      "claim": "Apollo's store listing (updated December 22, 2026): works on Gmail, Salesforce, HubSpot and company websites, and on LinkedIn it automates prospecting and saves contact search results in bulk",
+      "status": "supported",
+      "evidence": "https://chromewebstore.google.com/detail/apolloio-free-b2b-phone-n/alhgpfoeiimagjlnfekdhkjlkiomcapa (read December 31, 2026)"
+    },
+    {
+      "id": "apollo-day",
+      "claim": "75 free credits are around three emails a working day",
+      "status": "supported",
+      "evidence": "75 / 22 working days = 3.4, from https://www.apollo.io/pricing"
+    },
+    {
+      "id": "leadiq",
+      "claim": "LeadIQ: Free 50 credits and 1 user; Pro $20 a month for 200 credits with up to 5 users; email 1 credit, phone 10; extension on every plan; job change tracking and AI messages",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq-ext",
+      "claim": "LeadIQ's extension shows email and phone on a LinkedIn profile, CRM sync status and record owner, and company size, industry, news and funding; sends to Salesforce, HubSpot, Outreach, Salesloft and Gong",
+      "status": "supported",
+      "evidence": "https://leadiq.com/chrome-extension, https://leadiq.com/blog/how-to-find-someones-email-or-phone-number-on-linkedin and https://chromewebstore.google.com/detail/leadiq-contact-data-in-on/befngoippmpmobkkpkdoblkmofpjihnk (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq-math",
+      "claim": "200 credits are 200 emails or 20 phone numbers; five people sharing 200 have 40 each",
+      "status": "supported",
+      "evidence": "200 / 10 = 20; 200 / 5 = 40, from https://leadiq.com/pricing"
+    },
+    {
+      "id": "snov",
+      "claim": "Snov.io: trial with 50 credits; Starter $49 monthly or $36.75 yearly, 1,500 credits, 5,000 recipients; unlimited seats; finding and checking cost 1 credit each; LinkedIn automation $69 a slot a month",
+      "status": "supported",
+      "evidence": "https://snov.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "snov-ext",
+      "claim": "Snov.io's LI Prospect Finder shows position, company and email on a profile; single saves include work history; Multipage search visits profiles with a delay of a few seconds between them so the activity looks human; duplicates can be skipped; a separate Email Finder extension covers websites",
+      "status": "supported",
+      "evidence": "https://snov.io/knowledgebase/how-to-use-li-prospect-finder-chrome-extension/ and https://snov.io/linkedin-email-finder (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire",
+      "claim": "SignalHire: 10 free credits a month with the extension; Emails $69 a month (shown against $82) for 1,000 credits; Emails & Phones $69 for 435 credits; unlimited plans capped at 2,000 credits a month by fair use; no charge per seat; extension on LinkedIn, Facebook, GitHub, X and Meetup",
+      "status": "supported",
+      "evidence": "https://www.signalhire.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire-ext",
+      "claim": "SignalHire: one credit is email and phone for one person; bulk finder up to 1,000 profiles at a time",
+      "status": "supported",
+      "evidence": "https://chromewebstore.google.com/detail/signalhire-find-email-or/aeidadjhdppdffggfgjpanbafaedankd (read December 31, 2026)"
+    },
+    {
+      "id": "signalhire-math",
+      "claim": "435 credits for $69 is about 16 cents a person",
+      "status": "supported",
+      "evidence": "69 / 435 = 0.159, from https://www.signalhire.com/pricing"
+    },
+    {
+      "id": "uplead",
+      "claim": "UpLead: Essentials $99 a month or $74 yearly, 170 credits, one user; 7-day trial with 5 credits; one credit is a contact with email and mobile; 95% data accuracy; 16,000+ technologies",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "uplead-ext",
+      "claim": "UpLead's extension works on LinkedIn profiles and company websites, shows location, revenue, size, technologies and the email pattern, filters contacts within a company, and exports to a CRM or CSV",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/chrome-extension/ (read December 31, 2026)"
+    },
+    {
+      "id": "phone-credits",
+      "claim": "Other tools charge five (Lusha), eight (Apollo) or ten (LeadIQ) credits for a phone number",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/, https://www.apollo.io/pricing and https://leadiq.com/pricing"
+    },
+    {
+      "id": "evaboot",
+      "claim": "Evaboot: $9 a month for 100 credits billed yearly; one credit a lead, with or without an email; needs your own Sales Navigator seat; up to 2,500 leads a search; credits roll over; unlimited seats; no phone numbers; an Email Finder search with no result is free",
+      "status": "supported",
+      "evidence": "https://evaboot.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "evaboot-home",
+      "claim": "Evaboot calls itself a Sales Navigator scraper; cleans names, marks non-matching leads, repeats exports daily, weekly or monthly, pushes to HubSpot, Pipedrive, Attio, lemlist and Instantly",
+      "status": "supported",
+      "evidence": "https://evaboot.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 14 extensions",
+      "status": "supported",
+      "evidence": "https://chromewebstore.google.com/ and the vendor pages in the claims above"
     }
   ]
 }

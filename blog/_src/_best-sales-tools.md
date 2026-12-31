@@ -1,19 +1,19 @@
 ---
-title: "13 Best Sales Tools in 2027"
+title: "14 Best Sales Tools in 2027"
 slug: best-sales-tools
 target_keyword: "sales tools"
-meta_description: "Compare the 13 best sales tools for finding customers, outreach, calls, notes, deals and documents, with prices, pros, cons and three stacks by team size."
+meta_description: "Compare the 14 best sales tools for finding customers, outreach, calls, notes, deals and documents, with prices, pros, cons and three stacks by team size."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 13 best sales tools sorted by the problem each one solves, with prices, pros and cons, and worked monthly costs for one, five and twelve people."
+summary: "The 14 best sales tools sorted by the problem each one solves, with prices, pros and cons, and worked monthly costs for one, five and twelve people."
 ---
 
-# 13 Best Sales Tools in 2027
+# 14 Best Sales Tools in 2027
 
 If you're choosing sales tools for the first time, or tidying up a set that grew over the years, the hard part is knowing which ones you need. Many of them do several jobs now, so two products with very different names can end up doing the same work.
 
-This guide sorts the 13 best sales tools by the problem each one solves. You'll see what each tool does, what it costs, and who should look elsewhere. After that, there are three example stacks, for one person, five people and twelve, with the monthly cost added up and the overlaps taken out.
+This guide sorts the 14 best sales tools by the problem each one solves. You'll see what each tool does, what it costs, and who should look elsewhere. After that, there are three example stacks, for one person, five people and twelve, with the monthly cost added up and the overlaps taken out.
 
 ## What do sales tools help you do?
 
@@ -26,7 +26,7 @@ Start with the sentence below that sounds most like your week, because that's wh
 | What you notice | What you need | Tools to look at |
 |---|---|---|
 | "We don't have enough people to talk to" | Contact data | Omniscient, Sales Navigator, Apollo, Clay, ZoomInfo |
-| "We have a list, but nobody writes to it" | Outreach | lemlist, Apollo, Omniscient |
+| "We have a list, but nobody writes to it" | Outreach | lemlist, Apollo, Omniscient, Salesloft |
 | "It takes five emails to agree on a time" | Scheduling | Calendly |
 | "It's hard to remember what was said on calls" | Meeting notes | Fireflies |
 | "Nobody knows where each deal stands" | A CRM | HubSpot, Pipedrive, Omniscient |
@@ -43,7 +43,7 @@ A CRM (customer relationship management software) is where your contacts, deals 
 - **Which plan has the feature you came for:** The first plan often leaves out one important thing, and the price to compare is the plan you'd really buy.
 - **How it treats LinkedIn:** LinkedIn [doesn't permit unauthorized tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that copy data or automate activity on its site, and says accounts can be restricted. If your LinkedIn account matters a lot to you, keep those steps manual. Tools such as Omniscient and lemlist let you do that.
 
-## 13 best sales tools in 2027
+## 14 best sales tools in 2027
 
 Prices are for one person per month with yearly billing, unless the table says otherwise:
 
@@ -61,6 +61,7 @@ Aircall | aircall.io | Calling | [$30, 3 licenses minimum](https://aircall.io/pr
 Calendly | calendly.com | Booking meetings | [$0](https://calendly.com/pricing) | Agreeing on a time
 Fireflies | fireflies.ai | Meeting notes | [$0](https://fireflies.ai/pricing) | Searching old calls
 PandaDoc | pandadoc.com | Documents | [$0](https://www.pandadoc.com/pricing/) | Proposals and signatures
+Salesloft | salesloft.com | Outreach for larger teams | [Custom, through sales](https://www.salesloft.com/pricing) | Departments with a set process
 Gong | gong.io | Coaching | [Custom, through sales](https://www.gong.io/pricing) | Managers with a larger team
 ```
 
@@ -487,7 +488,40 @@ Here are PandaDoc's main features:
 
 PandaDoc is worth having when proposals slow your deals down. Give seats only to the people who send documents. If you just need a signature on a PDF now and then, the free plan will cover it.
 
-### 13. Gong
+### 13. Salesloft
+
+- **Best for:** Sales departments that want every rep to follow the same outreach plan
+- **Pricing:** Custom pricing, through sales. It's charged per user, with no platform fee
+
+Salesloft is a sales engagement platform, which means it organizes the emails, calls and social messages a team sends to buyers. A manager can set up the steps once, and each rep then works through them with their own contacts. It merged with Clari, a forecasting company, in December 2025, and both now use the Salesloft name.
+
+Its daily task list is called Rhythm. It collects signals from your sales tools and suggests what to do first. That's helpful when someone has 200 people at different stages and can't tell who needs attention.
+
+Here are Salesloft's main features:
+
+- **Cadence:** planned steps by email, phone and social, in the sales execution package
+- **Rhythm:** tasks sorted by priority, in the same package
+- **Conversation Intelligence:** call notes and coaching points, in every package
+- **CRM sync and analytics:** in every package
+- **Clari Forecast and Inspect:** revenue predictions and pipeline checks, in the package for sales leaders
+- **Dialer and Messenger:** calls and texts, as an add-on per seat
+- **Account Research Agent:** gathers details about a company, as an add-on per seat
+
+**Pros**
+
+- **One way of working:** New reps can use steps that already bring in replies for others.
+- **No usage credits:** The price depends on your package and team size, so a busy month doesn't add to it.
+- **Call analysis is included:** A growing team may not need a separate tool for it.
+
+**Cons**
+
+- **No public price:** The quote starts with a 15-minute call.
+- **Calling is an add-on:** Teams that phone buyers should ask for that cost at the same time.
+- **You still need a CRM and contact data:** Salesloft works beside them, so it's an extra line in the budget.
+
+Salesloft is worth a quote if you have a sales department, a CRM in place and someone to manage the process. For a team of five, lemlist or Apollo Basic covers planned follow-ups at a published price.
+
+### 14. Gong
 
 - **Best for:** Managers who coach a larger sales team
 - **Pricing:** Custom pricing, through sales. There's a license for each user and a platform fee based on team size
@@ -581,8 +615,8 @@ Duplicates are easy to miss, because tools add features after you've bought them
 | Feature | Where you may already have it |
 |---|---|
 | Contact search | Apollo, ZoomInfo, Clay, lemlist, Omniscient, and Pipedrive from Premium |
-| Automated emails | Apollo, lemlist, Omniscient, Clay from Flex, and HubSpot from Professional |
-| Meeting notes | Fireflies, Gong, Omniscient, HubSpot from Starter, and Apollo within its minutes |
+| Automated emails | Apollo, lemlist, Omniscient, Salesloft, Clay from Flex, and HubSpot from Professional |
+| Meeting notes | Fireflies, Gong, Salesloft, Omniscient, HubSpot from Starter, and Apollo within its minutes |
 | Booking links | Calendly, HubSpot, Fireflies, and Pipedrive from Growth |
 | Calling | Aircall, HubSpot from Starter, Apollo from Basic, and lemlist's Multichannel plan |
 
@@ -607,7 +641,7 @@ It depends on what's holding your sales back today:
 - **You have a small business and no budget yet:** HubSpot Free, with PandaDoc Free for proposals, is a very good start.
 - **You have leads but lose track of them:** Pipedrive or HubSpot will show you what needs attention.
 - **You sell by phone:** Aircall Professional, connected to your CRM.
-- **You lead ten or more reps:** Ask for a Gong quote, and compare it with the call analysis in HubSpot Professional.
+- **You lead ten or more reps:** Ask for a Gong quote to help with coaching, or a Salesloft quote to get everyone following the same outreach steps. Compare both with HubSpot Professional.
 
 If you're not sure, choose one problem and one tool this week. Use it with real customers for two weeks, then decide on the next one. A small set of tools that everyone opens is a very good result.
 

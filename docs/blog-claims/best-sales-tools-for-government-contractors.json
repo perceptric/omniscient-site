@@ -1,0 +1,168 @@
+{
+  "evidence_scope": "Official US government sites and vendors' own sites read December 31, 2026, plus docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "One plan, $59 a seat a month billed yearly or $71 monthly; 500 verified contacts a seat a month; custom objects; notes from Meet, Zoom and Teams transcripts; one-page briefs; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-30)"
+    },
+    {
+      "id": "om-limits",
+      "claim": "No bid search, award data, proposal writing or compliance checks; no claim that it may hold CUI",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-math",
+      "claim": "Two people pay $118 a month; one seat is $708 a year; with HigherGov Starter that's $1,208",
+      "status": "math",
+      "evidence": "2 x $59 = $118; 12 x $59 = $708; $708 + $500 = $1,208"
+    },
+    {
+      "id": "sam",
+      "claim": "SAM.gov contract opportunities can be searched without an account; an account saves searches, follows changes and joins interested vendor lists; notices include pre-solicitation, solicitation, award and sole source",
+      "status": "supported",
+      "evidence": "https://sam.gov/opportunities"
+    },
+    {
+      "id": "sam-reg",
+      "claim": "A registration is needed to bid as a prime and gives a Unique Entity ID; a sub-awardee may only need the ID",
+      "status": "supported",
+      "evidence": "https://sam.gov/entity-registration"
+    },
+    {
+      "id": "sba-25k",
+      "claim": "Agencies must use SAM to advertise all contracts over $25,000",
+      "status": "supported",
+      "evidence": "https://www.sba.gov/counseling/how-to-win-contracts/"
+    },
+    {
+      "id": "sba-uei",
+      "claim": "The UEI is a unique 12-character value",
+      "status": "supported",
+      "evidence": "https://www.sba.gov/counseling/get-started/"
+    },
+    {
+      "id": "sba-sbs",
+      "claim": "SAM registration details populate Small Business Search, which primes use to find small businesses; some contracts to other than small businesses must contain a small business subcontracting plan; APEX Accelerators help with subcontracting",
+      "status": "supported",
+      "evidence": "https://www.sba.gov/counseling/prime-and-subcontracting/ and https://www.sba.gov/counseling/how-to-win-contracts/"
+    },
+    {
+      "id": "sba-help",
+      "claim": "SBA and partners offer free or low-cost counseling and training",
+      "status": "supported",
+      "evidence": "https://www.sba.gov/counseling/local-assistance/"
+    },
+    {
+      "id": "usa",
+      "claim": "USAspending.gov is the official open data source of federal spending, with contracts, grants and loans, filters and downloads, and first-tier sub-recipient reports",
+      "status": "supported",
+      "evidence": "https://www.usaspending.gov/ and https://www.usaspending.gov/about"
+    },
+    {
+      "id": "hg",
+      "claim": "HigherGov Starter $500 a year for 1 user, Standard $2,500 a year for up to 10; federal and state and local opportunities, unlimited searches, alerts and pipelines on every plan; vendor people database, labor pricing, eBuy and task order import from Standard; exports of 1,000 and 20,000 records; free trial; a product of Procurement Sciences",
+      "status": "supported",
+      "evidence": "https://www.highergov.com/pricing/ (page viewed in a browser to see which rows are greyed out)"
+    },
+    {
+      "id": "hg-10",
+      "claim": "Ten people on Standard pay $250 each a year",
+      "status": "math",
+      "evidence": "$2,500 / 10 = $250"
+    },
+    {
+      "id": "gt",
+      "claim": "GovTribe $1,900 a year for one seat, Pro $2,100, falling to $1,200 a seat for 6 or more; 7-day trial, no card; 5,000 or 10,000 AI credits a seat a year; eBuy on Pro; contacts, Zapier and Unanet on every plan; full training at 5+ seats",
+      "status": "supported",
+      "evidence": "https://govtribe.com/plans"
+    },
+    {
+      "id": "gt-ai",
+      "claim": "GovTribe AI writes bid/no-bid memos, compliance matrices and briefings, and connects to ChatGPT, Claude and Copilot",
+      "status": "supported",
+      "evidence": "https://govtribe.com/"
+    },
+    {
+      "id": "gt-math",
+      "claim": "GovTribe's one seat costs almost four times HigherGov Starter",
+      "status": "math",
+      "evidence": "$1,900 / $500 = 3.8"
+    },
+    {
+      "id": "gw",
+      "claim": "GovWin IQ small business options start at less than $400 a month; 150+ analysts (more than 150) speak with buyers in the U.S. and Canada; 63% of customers are small businesses; federal, SLED and Canada; Dela AI",
+      "status": "supported",
+      "evidence": "https://www.deltek.com/products/govwin/"
+    },
+    {
+      "id": "gw-more",
+      "claim": "GovWin IQ has Smart Fit Scores and teaming partner search",
+      "status": "supported",
+      "evidence": "https://www.deltek.com/products/govwin/ (docs/blog-claims/best-crm-for-government-contractors.json, read 2026-12-30)"
+    },
+    {
+      "id": "bn",
+      "claim": "BidNet Direct basic $0; one state $599 a year or $199 a month; three states $1,199; nationwide $1,999; federal bids add-on $149 a year; advertising profile $249 a year; daily summaries",
+      "status": "supported",
+      "evidence": "https://www.bidnetdirect.com/vendor-solutions"
+    },
+    {
+      "id": "bn-more",
+      "claim": "Agencies publish through regional purchasing groups; vendors get notices of solicitations, addenda and awards",
+      "status": "supported",
+      "evidence": "https://www.bidnetdirect.com/vendors"
+    },
+    {
+      "id": "gs",
+      "claim": "GovSpend covers bids, contracts, meetings and spending, territories by state, county, ZIP and K-12 enrollment, ranked opportunities and AI search; Fedmine is its federal platform; CRM integrations, API and Slack; no price shown",
+      "status": "supported",
+      "evidence": "https://govspend.com/govspend-platform/ and https://govspend.com/"
+    },
+    {
+      "id": "gy",
+      "claim": "Govly Free is for one user with federal bids from the past 30 days and recent awards, no card; Enterprise is a custom quote with orders from 40+ contract vehicles (more than 40), SLED options, alerts and shared workspaces",
+      "status": "supported",
+      "evidence": "https://www.govly.com/pricing/ and https://www.govly.com/"
+    },
+    {
+      "id": "gd",
+      "claim": "GovDash Starter begins with 1 full seat on an annual plan, Growth is 8+ full seats, unlimited Flex seats using team credits; seat prices through sales",
+      "status": "supported",
+      "evidence": "https://www.govdash.com/pricing"
+    },
+    {
+      "id": "gd-more",
+      "claim": "GovDash states it is validated for CUI under DFARS 7012 and CMMC Level 2; Discover, Capture, Pricer, Proposal and Contract modules; drafts in Word; Dash reviews pipeline and deadlines each morning",
+      "status": "supported",
+      "evidence": "https://www.govdash.com/"
+    },
+    {
+      "id": "un",
+      "claim": "Unanet CRM for GovCon has a pipeline, go/no-go forms and approvals, Outlook integration, document library, ProposalAI and an ERP connection; no price shown",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-for-government-contracting (and docs/blog-claims/best-crm-for-government-contractors.json, read 2026-12-30)"
+    },
+    {
+      "id": "teaming",
+      "claim": "A 25-person help desk firm finds 40 contracts ending in 12 to 24 months, 22 companies, 15 left, 30 names, five calls, one agreement; awards from the last five years; an 18-month recompete; a 24-hour service desk in the sample email",
+      "status": "example",
+      "evidence": "A sample company, worded as \"could\" and \"say\": 15 x 2 = 30"
+    },
+    {
+      "id": "advice",
+      "claim": "Search for three known contracts, three important buyers, five open pursuits, two bids a year",
+      "status": "example",
+      "evidence": "Our own suggestions"
+    },
+    {
+      "id": "count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "Counted"
+    }
+  ]
+}

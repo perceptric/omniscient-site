@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Nonprofits in 2027"
+title: "11 Best CRMs for Nonprofits in 2027"
 slug: best-crm-for-nonprofits
 target_keyword: "nonprofit crm"
-meta_description: "9 CRMs for charities and nonprofits. Compare free licenses, nonprofit discounts and tools for donors, partners and grants, plus what a team of four pays."
+meta_description: "11 CRMs for charities and nonprofits. Compare free licenses, nonprofit discounts and tools for donors, partners and grants, plus what a team of four pays."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for nonprofits, who offers free licenses or a discount, and what a team of four really pays."
+updated: 2026-12-31
+summary: "The 11 best CRMs for nonprofits, who offers free licenses or a discount, and what a team of four really pays."
 ---
 
-# 9 Best CRMs for Nonprofits in 2027
+# 11 Best CRMs for Nonprofits in 2027
 
 A nonprofit depends on relationships that often last longer than any one person's job. When a fundraiser retires, the history of a foundation that has supported you for eleven years can leave with them, including what you promised and when you last said thank you.
 
 A CRM keeps that history in one place, so the next person can pick up the conversation.
 
-Below are the 9 best CRMs for nonprofits. For each one, you'll see what it does, its pros and cons, and what a team of four would pay. You'll also see which vendors offer free licenses or a discount, with the conditions that decide whether you qualify.
+Below are the 11 best CRMs for nonprofits. For each one, you'll see what it does, its pros and cons, and what a team of four would pay. You'll also see which vendors offer free licenses or a discount, with the conditions that decide whether you qualify.
 
 ## Do you need a CRM or donor software?
 
@@ -26,7 +26,7 @@ Both are sold as a "nonprofit CRM", so it helps to know which one you're looking
 
 Your income is the best guide. If most of it comes from many small gifts, start with donor software. If it comes from 20 grants and a few generous companies, start with a CRM.
 
-Plenty of nonprofits end up with both. This list covers the second kind.
+Plenty of nonprofits end up with both. Most of this list covers the second kind. Little Green Light and Bloomerang are the two to read about if you need donor software, since each one also keeps the history of a relationship.
 
 ## What to look for in a CRM for nonprofits
 
@@ -38,15 +38,17 @@ Check these five things before you compare prices:
 - **How it handles contacts:** 1,300 donors is a small list for some tools and over the limit for others.
 - **Dates and reminders:** Applications, grant reports and thank-you calls all have deadlines, and the CRM should remind you of them.
 
-## 9 best CRMs for nonprofits in 2027
+## 11 best CRMs for nonprofits in 2027
 
-Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Brevo works differently, because it charges by emails sent:
+Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Three of them don't charge by the person. Brevo goes by emails sent, Little Green Light goes by supporters stored, and Bloomerang gives you unlimited users:
 
 ```tools
 Tool | Domain | Best for | Nonprofit offer | Price for 4 people
 Salesforce | salesforce.com | Nonprofits with someone technical | 10 free licenses | [$0, plus setup](https://www.salesforce.com/nonprofit/)
 HubSpot | hubspot.com | Stories and newsletters | 40% off the bigger plans | [$80/month on Starter](https://www.hubspot.com/nonprofits)
 Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$236/month](/pricing/)
+Little Green Light | littlegreenlight.com | Gifts, receipts and grants | Made for nonprofits | [$45/month for 2,500 supporters](https://www.littlegreenlight.com/pricing/)
+Bloomerang | bloomerang.com | Keeping donors | Made for nonprofits | [From $125/month](https://bloomerang.com/pricing)
 Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$56/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Teams that change a lot | Not listed | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | Grants with deadlines | 30% off | [$72/month before the discount](https://capsulecrm.com/pricing/)
@@ -180,7 +182,77 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. One seat costs $59 a month, and four cost $236. If most of your income is small donations, another option on this list will serve you better.
 
-### 4. Zoho CRM
+### 4. Little Green Light
+
+- **Best for:** Small charities that need gifts, receipts and grants in one database
+- **Pricing:** [$45 a month](https://www.littlegreenlight.com/pricing/) for up to 2,500 supporter records, with unlimited users. Paying yearly saves 10%
+
+Little Green Light is a donor management system for nonprofits. It records each gift against the person or company that gave it, produces the thank-you letter or receipt, and keeps their past mailings, emails and meetings on the same page.
+
+The price follows the number of supporters you store, which it calls constituents. Everyone in the office can have a login, including the treasurer who only needs a report twice a year. Up to 5,000 records costs $60 a month and up to 10,000 costs $75, so you can estimate next year's bill from your mailing list.
+
+It handles grants as well. Each request has its own set of tasks, from the first ask to the final step. Volunteers and members can be tracked in the same account.
+
+Here are Little Green Light's main features, all included in the one plan:
+
+- **Gift records and receipts:** log donations and thank people by post or email
+- **Online donation forms:** gifts go straight onto the donor's record
+- **Grant proposals:** track requests and the tasks attached to them
+- **Mail merge:** personalized letters, labels and envelopes
+- **Major gifts:** a series of tasks for each person you hope will give more
+- **Volunteers and members:** hours, interests, levels and renewal dates
+- **Reports:** ready-made, custom, or emailed on a schedule
+
+**Pros**
+
+- **Logins don't cost extra:** Adding a board member or a volunteer leaves the bill unchanged.
+- **Every feature from day one:** There aren't higher plans to compare, so the price only moves with your list.
+- **Easy to leave:** There's no contract, and you can export your data if you cancel.
+
+**Cons**
+
+- **Card fees on online gifts:** The payment processor charges from 2.2% plus $0.30 a gift, though Little Green Light adds nothing.
+- **Help is mainly by email:** Its support page describes email replies and live webinars on weekdays, and doesn't promise a phone line.
+- **A big list raises the bill:** 50,000 records cost $135 a month, even if most of those people gave once years ago.
+
+Little Green Light is a good place to begin if many people each give you a modest amount. A team of four with 2,500 supporters pays $45 a month, and the first 30 days are free. If your income comes from a few companies and you need to find more of them, a relationship CRM such as Omniscient or folk suits that work better.
+
+### 5. Bloomerang
+
+- **Best for:** Fundraising teams that want to keep more donors from year to year
+- **Pricing:** [Bloomerang CRM starts at $125 a month](https://bloomerang.com/pricing), billed yearly. Fundraising starts at $40 and Volunteer at $119, and a quote for all three comes from sales
+
+Bloomerang is a donor management platform and CRM for nonprofits. Each supporter has a timeline that shows their donations, emails and conversations in order, so you can see how the relationship has gone before you call.
+
+Its main strength is helping you decide who needs attention. It looks at how involved people are and how much they might be able to give, then groups them for you. You can set up a series of messages for each group, such as a welcome for first-time donors, with an AI assistant to help draft the emails.
+
+The product comes in three parts, and it's worth knowing which ones you need before you ask for a quote. The CRM holds the records and reports. Donation forms and events are in Fundraising, and scheduling is in Volunteer.
+
+Here are the main features of Bloomerang CRM:
+
+- **Donor timelines:** gifts, messages and meetings on one page
+- **Giving insights:** shows who's loyal and who may be ready to give more
+- **Donor groups:** update by themselves as people's activity changes
+- **Automatic outreach:** a series of messages, from the first gift onward
+- **Email campaigns:** templates and an AI writing assistant
+- **Address updates:** checks for people who've moved, every night, at no extra charge
+- **Reporting dashboards:** giving trends, campaign results and donor growth
+
+**Pros**
+
+- **Focused on keeping donors:** The reports and groups point you to people who might stop giving.
+- **Clean mailing lists:** Nightly address checks and duplicate prevention save postage on letters.
+- **No fee per person:** The price covers unlimited users.
+
+**Cons**
+
+- **Donation forms are a separate product:** You'd add Fundraising, or keep the form you use now.
+- **The final price takes a call:** The page gives starting prices only, and the full platform is quoted.
+- **Yearly billing:** The listed prices are for a year at a time, so arrange a demo before you commit.
+
+Bloomerang suits a nonprofit with a dedicated fundraiser and enough donors to make retention worth measuring. Four people pay from $125 a month for the CRM, or from $165 with Fundraising. A smaller office that mainly needs records and receipts can spend less on Little Green Light.
+
+### 6. Zoho CRM
 
 - **Best for:** Small offices that want most of their tools from one company
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40. Nonprofits can apply for $5,000 in credits
@@ -214,7 +286,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM offers very good value to a small team that's willing to spend a few afternoons on setup. Four people pay $56 a month on Standard before any credits. If volunteers will use the CRM only occasionally, a simpler screen will suit them better.
 
-### 5. Less Annoying CRM
+### 7. Less Annoying CRM
 
 - **Best for:** Teams where staff and volunteers change often
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
@@ -252,7 +324,7 @@ Here are Less Annoying CRM's main features:
 
 Less Annoying CRM is the easiest one here to hand over, and it suits an office where nobody wants to be the administrator. Four people pay $60 a month plus tax. If you need newsletters or detailed fundraising reports, look at HubSpot or Salesforce.
 
-### 6. Capsule
+### 8. Capsule
 
 - **Best for:** Nonprofits funded mainly by grants
 - **Pricing:** Free for two users, then [from $18 per user a month](https://capsulecrm.com/pricing/), with 30% off for nonprofits
@@ -290,7 +362,7 @@ Here are Capsule's main features:
 
 Capsule is the best match on this list for a small team with many deadlines. Because project boards start on Growth, price that plan as well: four people pay $144 a month before the discount and about $101 after it. Ask how to claim the 30% before you pay.
 
-### 7. Brevo
+### 9. Brevo
 
 - **Best for:** Writing to a large donor list on a small budget
 - **Pricing:** Free plan, then [Starter from $9 a month](https://www.brevo.com/pricing/)
@@ -322,7 +394,7 @@ Here are Brevo's main features:
 
 Brevo is a sensible choice for newsletters, and $9 a month is easy to fit into most budgets. For foundations and major donors, pair it with a CRM such as Capsule or Less Annoying CRM.
 
-### 8. folk
+### 10. folk
 
 - **Best for:** Campaigns that rely on personal outreach
 - **Pricing:** [Standard is $24 per user a month](https://www.folk.app/pricing), billed yearly
@@ -355,7 +427,7 @@ Here are folk's main features:
 
 folk is a good pick for community campaigns and press outreach. Four people pay $96 a month on Standard or $192 on Premium. For foundation relationships that go back many years, the limit of 30 interactions on Standard is a real drawback.
 
-### 9. Attio
+### 11. Attio
 
 - **Best for:** Nonprofits with someone who enjoys building systems
 - **Pricing:** Free for 3 seats. Four people pay [$145 a month on Plus](https://attio.com/pricing), billed yearly
@@ -434,6 +506,7 @@ If you have someone technical who plans to stay, the 10 free licenses from **Sal
 
 For everyone else, it depends on how you raise money:
 
+- For many small gifts and the receipts that go with them, start with **Little Green Light**, or **Bloomerang** if you have a fundraiser focused on keeping donors.
 - For the easiest handover between people, choose **Less Annoying CRM**.
 - For grants with deadlines and reports, choose **Capsule** and ask for the 30%.
 - For growth through stories and newsletters, look at **HubSpot** or **Brevo**.
@@ -449,7 +522,7 @@ A: Eligible nonprofits get 10 licenses for free. You may still pay for setup, fo
 Q: Does HubSpot have a nonprofit discount?
 A: Yes, it's 40% off list prices for eligible nonprofits. It's only for new customers on Professional or Enterprise with a one-year contract, so it doesn't cover the Starter plan.
 Q: What is the best CRM for a very small charity?
-A: Less Annoying CRM is the easiest to learn. If you need something free, HubSpot and Capsule cover two users and Zoho CRM covers three. Choose the one your next volunteer could learn without much help.
+A: Less Annoying CRM is the easiest to learn. If you need something free, HubSpot and Capsule cover two users and Zoho CRM covers three. If you mostly record gifts and send receipts, Little Green Light does that from $45 a month. Choose the one your next volunteer could learn without much help.
 ```
 
 ```cta

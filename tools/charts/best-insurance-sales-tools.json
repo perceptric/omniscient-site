@@ -1,0 +1,65 @@
+[
+ {
+  "file": "xdate-plan.svg",
+  "svgTitle": "A calendar that counts back from the renewal date",
+  "desc": "120 days before: research. 90 days: first contact. 75 days: collect the policy. 45 days: quote. 15 days: decision.",
+  "type": "flow",
+  "label": "Days before the policy ends",
+  "title": "Work backward from the x-date",
+  "prefix": "Step",
+  "items": [
+   {
+    "icon": "search",
+    "name": "120 days",
+    "text": "Choose the company and read its record"
+   },
+   {
+    "icon": "mail",
+    "name": "90 days",
+    "text": "First email, then a call"
+   },
+   {
+    "icon": "file",
+    "name": "75 days",
+    "text": "Collect the policy and claims history"
+   },
+   {
+    "icon": "users",
+    "name": "45 days",
+    "text": "Bring the quote and explain it"
+   },
+   {
+    "icon": "flag",
+    "name": "15 days",
+    "text": "Ask for a decision"
+   }
+  ]
+ },
+ {
+  "file": "account-value.svg",
+  "svgTitle": "Commission from one account over time",
+  "desc": "$1,680 after 1 year, $5,040 after 3 years, $10,080 after 6 years, on a $14,000 premium at 12%.",
+  "type": "bars",
+  "label": "$14,000 premium at 12% commission",
+  "title": "What one account earns while it stays",
+  "rows": [
+   {
+    "label": "After 1 year",
+    "value": 1680,
+    "display": "$1,680"
+   },
+   {
+    "label": "After 3 years",
+    "value": 5040,
+    "display": "$5,040"
+   },
+   {
+    "label": "After 6 years",
+    "value": 10080,
+    "display": "$10,080",
+    "hero": true
+   }
+  ],
+  "foot": "Example numbers. Commission rates vary by carrier and policy."
+ }
+]

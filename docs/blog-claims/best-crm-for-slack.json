@@ -112,7 +112,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 11 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -199,6 +199,36 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "streak",
+      "claim": "Streak: Pro $49 a user a month billed yearly, Pro+ $69; AI credits 20 a user a month on Pro and 150 on Pro+; automations and integrations from Pro+; mail merge with automatic follow-ups",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "streak-slack",
+      "claim": "Streak for Slack: free on all plans; posts stage changes, new deals, comments, call logs and upcoming tasks; /streak commands change stage, assignee, fields and follow-up date; saves a message as a comment or task; custom alerts need Pro+ or Enterprise; readers need no Streak account; no direct-message notifications",
+      "status": "supported",
+      "evidence": "https://www.streak.com/integrations/slack (read December 31, 2026)"
+    },
+    {
+      "id": "monday",
+      "claim": "monday CRM: Basic $12, Standard $17, Pro $28 a seat a month billed yearly; plans start from 3 users; 1,000, 10,000 and 100,000 contacts and deals; 250 automations a month on Standard and 25,000 on Pro; sequences and mass emails on Pro",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "monday-slack",
+      "claim": "monday.com for Slack creates items and adds updates from Slack; needs a paid plan from Standard; monday CRM sends updates and alerts to channels",
+      "status": "supported",
+      "evidence": "https://slack.com/marketplace/AABU499TM and https://monday.com/crm/overview/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "five-people-new",
+      "claim": "Five people a month: Streak Pro 5 x 49 = $245; monday CRM Standard 5 x 17 = $85",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing and https://mondaycrm.ai/pricing"
     }
   ]
 }

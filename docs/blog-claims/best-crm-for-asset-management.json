@@ -82,9 +82,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "The numbered reviews in the post: 9 + 2 = 11"
     },
     {
       "id": "names",
@@ -118,9 +118,9 @@
     },
     {
       "id": "specialists",
-      "claim": "DealCloud, Dynamo and Backstop are named as specialist systems for investment firms, unranked; their sites refused our reader (403)",
+      "claim": "Dynamo and Backstop are named as specialist systems for investment firms, unranked; Backstop is part of ION Analytics and covers investor relations, capital raising, client portal, research and portfolio management; no public price. Dynamo refused our reader (403)",
       "status": "supported",
-      "evidence": "https://www.intapp.com/dealcloud/, https://www.dynamosoftware.com/, https://www.backstopsolutions.com/ (tried December 30, 2026)"
+      "evidence": "https://ionanalytics.com/backstop/ and https://www.dynamosoftware.com/ (tried December 31, 2026)"
     },
     {
       "id": "facts-more",
@@ -205,6 +205,18 @@
       "claim": "Dynamics 365 Sales is Microsoft's CRM for managing leads, customers (accounts and contacts) and deals",
       "status": "supported",
       "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 31, 2026)"
+    },
+    {
+      "id": "satuit",
+      "claim": "Satuit: Essentials $150, Premium from $200, Enterprise from $300, minimum 3 users, unit and billing period not stated; portal and DocuSign on Enterprise; onboarding fees; startup pricing under 3 users; over 30 years; setup from a few days to a few weeks; cloud or on-premise; investor pipeline to funding, consultants, subscriptions, redemptions and share classes; Outlook and Gmail; audit trails; RFPs; travel planning; Addepar, Advent, Eagle PACE; AI assistant",
+      "status": "supported",
+      "evidence": "https://satuit.com/pricing/, https://satuit.com/features/, https://satuit.com/faq/, https://satuit.com/outlook-and-email-integration/, https://satuit.com/who-we-serve/institutional-asset-management-crm/, https://satuit.com/who-we-serve/hedge-fund-crm/ and https://satuit.com/features/mcp-ai-layer/ (read December 31, 2026)"
+    },
+    {
+      "id": "dealcloud",
+      "claim": "DealCloud: no public price; LP relationships, pipelines and capital activity; deal sourcing to exit; Outlook capture; relationship scores and maps; workflows; role-based permissions and audit trails; Preqin, PitchBook and FactSet; plain English questions",
+      "status": "supported",
+      "evidence": "https://www.intapp.com/dealcloud/ (read December 31, 2026)"
     }
   ]
 }

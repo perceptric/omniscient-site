@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Vendors' pricing and nonprofit pages, read December 27, 2026",
+  "evidence_scope": "Vendors' pricing and nonprofit pages, read December 27, 2026; Little Green Light and Bloomerang pricing and feature pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -85,12 +85,6 @@
       "claim": "The foundation of eleven years, the music program, 1,300 donors and 40 partners, 20 grants, the supporter who gives $50 a month for nine years, companies near Pittsburgh with 50 to 200 people, three weeks, two days, eleven months and 14 months are illustrations",
       "status": "example",
       "evidence": "In the text"
-    },
-    {
-      "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
     },
     {
       "id": "omniscient-full",
@@ -193,6 +187,42 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "$90 less 40% = $54; $100 less 40% = $60; 4 x $54 = $216; 4 x $60 = $240"
+    },
+    {
+      "id": "lgl-plans",
+      "claim": "Little Green Light costs $45 a month for up to 2,500 constituents, $60 up to 5,000, $75 up to 10,000 and $135 up to 50,000; annual prepay saves 10%; unlimited users; every feature in every account; no contract or cancellation fee, data export; first 30 days free with no card; online donations from 2.2% + $0.30 paid to the processor with no fee to LGL; email support Monday to Friday and live Q&A webinars twice weekly",
+      "status": "supported",
+      "evidence": "https://www.littlegreenlight.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "lgl-features",
+      "claim": "Little Green Light covers constituents, gifts, acknowledgments and receipts, online donation forms, grant proposals with tasks, mail merge, major gifts tasks, volunteer hours and interests, membership levels and renewals, built-in, custom and scheduled reports, tracked mailings, emails and meetings",
+      "status": "supported",
+      "evidence": "https://www.littlegreenlight.com/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "bloom-plans",
+      "claim": "Bloomerang CRM starts at $125 a month, Fundraising at $40 and Volunteer at $119, all billed annually; unlimited users; Giving Platform pricing by quote from sales; donation forms and event management are in Fundraising",
+      "status": "supported",
+      "evidence": "https://bloomerang.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "bloom-features",
+      "claim": "Bloomerang CRM has constituent timelines, giving insights that blend activity and giving potential, dynamic donor groups, automated outreach from first gift, AI-assisted email campaigns with templates, free nightly NCOA address updates, duplicate prevention, reporting dashboards",
+      "status": "supported",
+      "evidence": "https://bloomerang.com/crm (read December 31, 2026)"
+    },
+    {
+      "id": "bloom-sum",
+      "claim": "Bloomerang CRM with Fundraising starts at $165 a month",
+      "status": "math",
+      "evidence": "$125 + $40 = $165"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews and 11 rows in the tools table"
     }
   ]
 }

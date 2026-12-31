@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Pricing, product and help pages of the 13 vendors, read December 31, 2026; Pipedrive's pricing page blocks our reader, so its help center was read instead",
+  "evidence_scope": "Pricing, product and help pages of the 14 vendors, read December 31, 2026; Pipedrive's pricing page blocks our reader, so its help center was read instead",
   "checked": "2026-12-31",
   "claims": [
     {
@@ -253,6 +253,24 @@
       "claim": "One, five and twelve people with sample roles, a manager with 15 reps, a 30-minute intro call, about ten reps as a rough point to consider Gong, two weeks of testing",
       "status": "example",
       "evidence": "Sample teams and rules of thumb, worded as examples. The 24-person team is the example in the linked sales tech stack guide"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft: price by quote, per user, no platform fee, not based on credits or usage; the quote starts with a 15-minute call; Cadence, Rhythm and CRM sync in the sales execution package; Clari Forecast and Inspect in the package for sales leaders; Conversation Intelligence, CRM sync and Analytics in every package; Dialer & Messenger and Account Research Agent are per-seat add-ons",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesloft-merger",
+      "claim": "Clari and Salesloft completed their merger on December 3, 2025 and now operate under the Salesloft name",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/clari-salesloft-merger (read December 31, 2026, as logged for best-sales-engagement-platforms)"
+    },
+    {
+      "id": "salesloft-example",
+      "claim": "200 people at different stages is an illustration",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

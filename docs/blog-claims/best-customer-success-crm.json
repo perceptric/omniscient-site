@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026; Vitally, Planhat and Gainsight pricing and feature pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -73,12 +73,6 @@
       "claim": "Clarify sends deal alerts and agent summaries to Slack, including a morning message with the most important action for each deal",
       "status": "supported",
       "evidence": "https://www.clarify.ai/integrations/slack"
-    },
-    {
-      "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
     },
     {
       "id": "omniscient-full",
@@ -181,6 +175,48 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "3 x $90 = $270; 3 x $90 = $270 and 3 x $100 = $300"
+    },
+    {
+      "id": "vitally-plans",
+      "claim": "Vitally has three plans (Tech-Touch, Hybrid-Touch, High-Touch) with the same features, priced on request; unlimited automations, unlimited observer seats, unlimited docs and full integration library on every plan",
+      "status": "supported",
+      "evidence": "https://www.vitally.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "vitally-features",
+      "claim": "Vitally health scores are no-code, weighted, by segment or lifecycle stage, with a preview on real accounts, built from usage, engagement, support and traits, and can start Playbooks and tasks when they change; Quin AI assistant drafts emails and creates tasks; projects, collaborative docs, surveys; 30+ integrations including HubSpot (two-way), Intercom, Jira and Chargebee",
+      "status": "supported",
+      "evidence": "https://www.vitally.io/features/health-scores, https://www.vitally.io/ and https://www.vitally.io/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "planhat",
+      "claim": "Planhat shows no price and offers a demo; covers renewals, customer success, professional services and sales, calls itself a new generation of CRM; Pi agent reads conversations, tickets, usage, sales and revenue; replace the CRM or keep Salesforce or HubSpot with two-way sync",
+      "status": "supported",
+      "evidence": "https://www.planhat.com/ (read December 31, 2026); planhat.com/pricing redirects to the homepage"
+    },
+    {
+      "id": "planhat-features",
+      "claim": "Planhat features: Health Lab, Revenue, Portals, Project and Task Management, Timesheets, Automations, AI Workflows, NPS Surveys, Email and Call Intelligence",
+      "status": "supported",
+      "evidence": "https://www.planhat.com/features (read December 31, 2026)"
+    },
+    {
+      "id": "gainsight-plans",
+      "claim": "Gainsight Customer Success Essentials includes 10 full users and 100 customers per user, Enterprise 20 and 200; unlimited viewers; Customer 360, playbooks, success plans, scorecards, surveys, digital journeys and AI insights on both; renewal and expansion forecasting, organizational mapping and sponsor tracking on Enterprise; price on request",
+      "status": "supported",
+      "evidence": "https://www.gainsight.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "gainsight-agents",
+      "claim": "Gainsight has a Risk Analyst and a Handoff Analyst agent; models complex accounts, business units and separate renewals",
+      "status": "supported",
+      "evidence": "https://www.gainsight.com/customer-success/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews and 12 rows in the tools table"
     }
   ]
 }

@@ -1,21 +1,21 @@
 ---
-title: "8 Best AI Sales Intelligence Tools in 2027"
+title: "11 Best AI Sales Intelligence Tools in 2027"
 slug: best-sales-intelligence-tools
 target_keyword: "sales intelligence"
-meta_description: "Compare 8 AI sales intelligence tools. See which know who to call, which know when, which know what was said, and what each one costs a small sales team."
+meta_description: "Compare 11 AI sales intelligence tools. See which know who to call, which know when, which know what was said, and what each one costs a small sales team."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "8 sales intelligence tools, sorted by what they tell you: who to call, why now, or what was said last time. With prices and a test to run first."
+updated: 2026-12-31
+summary: "11 sales intelligence tools, sorted by what they tell you: who to call, why now, or what was said last time. With prices and a test to run first."
 ---
 
-# 8 Best AI Sales Intelligence Tools in 2027
+# 11 Best AI Sales Intelligence Tools in 2027
 
 A sales call goes better when you know something about the company before you dial. Sales intelligence is that knowledge: who works there, what's changing, and what they've already told your team.
 
 Say you rent out cold storage and you're about to call a frozen food company. If you know it's opening a second factory in Leeds and hiring a warehouse manager, you can ask where the stock will go until that person starts. That's a much easier conversation to begin than a general pitch.
 
-The tools in this guide collect those details for you. For each of the 8 best AI sales intelligence tools, you'll see what it knows, how it works, its main features, its pros and cons, and the price. There's also a one-hour test near the end that shows whether a tool's data is good in your market before you pay for it.
+The tools in this guide collect those details for you. For each of the 11 best AI sales intelligence tools, you'll see what it knows, how it works, its main features, its pros and cons, and the price. There's also a one-hour test near the end that shows whether a tool's data is good in your market before you pay for it.
 
 ## Which kind of sales intelligence do you need?
 
@@ -30,10 +30,13 @@ col: Who to call | [= Contact data]
 + Apollo
 + Cognism
 + Lusha
++ LeadIQ
++ SalesIntel
 + Omniscient
 col: Why to call now | [= Signals]
 + LinkedIn Sales Navigator
 + Clay
++ Common Room
 + ZoomInfo
 + Cognism
 col: What they said | [= Conversations]
@@ -49,13 +52,13 @@ Five things separate these tools in daily use:
 
 - **Coverage where you sell:** A database can be strong in Texas and thin in Portugal, so test it on the places your buyers are.
 - **How fresh the data is:** People change jobs often. Some tools show when a phone number was last checked, which tells you how far to trust it.
-- **What a credit buys:** Most of these tools charge in credits, and the rates vary. On one of them, a phone number costs five times as much as an email.
+- **What a credit buys:** Most of these tools charge in credits, and the rates vary. On Lusha, a phone number costs five times as much as an email, and on LeadIQ it's ten times.
 - **Where the facts end up:** If the details don't reach your CRM (the place where you keep your customers and deals), someone has to copy them across.
 - **Who will run it:** Some tools are ready in minutes. Others need a person with time to set them up and keep them tidy.
 
-## 8 best AI sales intelligence tools in 2027
+## 11 best AI sales intelligence tools in 2027
 
-Here's how the 8 tools compare, with the lowest starting price for each:
+Here's how the 11 tools compare, with the lowest starting price for each:
 
 ```tools
 Tool | Domain | What it tells you | Starting price | Best for
@@ -65,8 +68,11 @@ Apollo | apollo.io | Who | [$0](https://www.apollo.io/pricing) | Finding and ema
 Cognism | cognism.com | Who, and why now | [Ask for a quote](https://www.cognism.com/pricing) | Calling people in Europe
 LinkedIn Sales Navigator | sales.linkedin.com | Why now | [$119.99/month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Job changes
 Clay | clay.com | Why now | [$0](https://www.clay.com/pricing) | Custom research
+Common Room | commonroom.io | Why now | [$2,500/month](https://www.commonroom.io/pricing/) | Signals from many places
 Gong | gong.io | What they said | [Ask for a quote](https://www.gong.io/pricing) | Managers of big teams
 Lusha | lusha.com | Who | [$0](https://www.lusha.com/pricing/) | Quick phone numbers
+LeadIQ | leadiq.com | Who, and why now | [$0](https://leadiq.com/pricing) | Looking people up as you browse
+SalesIntel | salesintel.io | Who, and why now | [Ask for a quote](https://salesintel.io/pricing/) | Contacts checked by people
 ```
 
 ### 1. Omniscient
@@ -308,7 +314,43 @@ Here are Clay's main features:
 
 Clay suits a team with someone who enjoys working with data. Expect to pay $185 a month or more on Launch, or $495 if the results have to sync to your CRM. Try each new question on ten rows before you run the full list. If nobody has time to learn it, a ready-made database will be more useful.
 
-### 7. Gong
+### 7. Common Room
+
+- **Best for:** Software companies whose buyers leave signs of interest in many places
+- **Pricing:** Essential is $2,500 a month, billed annually, with 5 seats. Larger plans are by quote
+
+Common Room is a buyer intelligence platform that collects signs of interest from many sources and links them to one person. It can read your CRM, website visits and job changes, along with activity on LinkedIn, GitHub, Slack and Discord.
+
+The matching is the useful part. Suppose an operations manager visits your cold storage pricing page, changes jobs a week later and comments on a LinkedIn post about freezer capacity. Those are weak signs on their own. Seen together on one profile, they're a good reason to call.
+
+RoomieAI, its AI agent, ranks accounts and people, researches them and drafts messages for a rep to review. Reps can get a daily email with the ones to look at first, so they don't need to keep another app open.
+
+Here are Common Room's main features:
+
+- **Person360:** joins activity from different places into one profile
+- **Job change tracking:** on every plan
+- **Bombora intent topics:** 6 on Essential and 12 on Advanced
+- **Website visitors:** identifies up to 1,000 a month on Essential
+- **Prospector:** contact search, with 2,500 credits on Essential
+- **RoomieAI:** ranking, research and draft messages
+- **Alerts:** by Slack and email
+- **Connections:** your CRM, sales outreach tool and Slack, plus MCP for AI assistants, on every plan
+
+**Pros**
+
+- **Signals point to a person:** You find out who showed interest, where many tools only name the company.
+- **Uses what you already have:** Your own website and CRM activity count alongside outside data.
+- **Works where reps are:** Alerts arrive in Slack or email.
+
+**Cons**
+
+- **A big yearly cost:** Essential comes to $30,000 a year.
+- **Product activity is an add-on:** Signals from inside your own software cost extra below Enterprise.
+- **Needs enough activity:** A company with few website visitors and no online community won't have much to collect.
+
+Common Room is a good fit for a software company with a busy website, an active community and several reps. A cold storage firm with a short list of factories to call would get more for its money from Sales Navigator and a contact database.
+
+### 8. Gong
 
 - **Best for:** Sales managers whose teams have more calls than anyone could listen to
 - **Pricing:** Ask for a quote. You pay per user, plus a platform fee
@@ -344,7 +386,7 @@ Here are Gong's main features:
 
 Gong fits a large team where no single person can follow every conversation. Ask for the platform fee and the user price separately, so you can see how the bill changes as you hire. With four or five salespeople, a simpler call notes tool will cover most of what you need.
 
-### 8. Lusha
+### 9. Lusha
 
 - **Best for:** Getting a phone number or email quickly
 - **Pricing:** Free with 40 credits a month, then from $37.45 a month, billed yearly
@@ -381,6 +423,77 @@ Here are Lusha's main features:
 - **Big step to CRM sync:** The price goes from $52.45 a month on Pro to $299.95 on Premium.
 
 Lusha is a good fit if you already know who you want to reach and only need their details. One busy caller can start on Starter at $37.45 a month. A team that needs contacts to sync into a CRM automatically should compare Premium's price with a tool that includes it.
+
+### 10. LeadIQ
+
+- **Best for:** Reps who research on LinkedIn and company websites
+- **Pricing:** Free with 50 credits. Pro starts at $15 a month billed yearly, or $20 billed monthly, for 200 credits a month
+
+LeadIQ is a prospecting tool that finds a person's contact details while you browse and saves them to your CRM. You use it mainly through a Chrome extension, so it can sit beside the company page you're already reading.
+
+It also helps with timing. LeadIQ can track your champions, the people who liked working with you, and tell you when one of them moves to a new company. If a logistics manager who rented from you last year joins another food producer, that's a call worth making this week.
+
+Pro includes five users, which makes the starting price low for a small team. The credits are shared, though, and phone numbers use them quickly: an email costs 1 credit and a phone number costs 10.
+
+Here are LeadIQ's main features:
+
+- **Chrome extension:** look people up and save them as you browse
+- **Emails and mobile numbers:** paid for with shared credits
+- **Job change tracking:** for champions and past contacts
+- **Company signals:** including hiring, annual reports and podcast mentions
+- **AI message writer:** drafts a first email from what it knows
+- **CRM enrichment:** keeps Salesforce and HubSpot records filled in
+- **MCP:** ask for companies and contacts from Claude or ChatGPT
+
+**Pros**
+
+- **Low price for a team:** Five people can share a $15 plan if they don't need many contacts.
+- **Less copying:** People go to your CRM from the page where you found them.
+- **Past customers are tracked:** You hear about job moves without searching for them.
+
+**Cons**
+
+- **Phone numbers are expensive in credits:** 200 credits a month cover 20 numbers.
+- **Limited database search:** The full version is on Enterprise, so Free and Pro work best when you already know the company.
+- **Some CRM tools need Enterprise:** Checking for duplicates in Salesforce is one of them.
+
+LeadIQ suits a small team that finds companies itself and needs the details for each person. If you make a lot of calls, compare it with Lusha, where a phone number uses 5 credits. If you need long lists from a database search, Apollo is the better place to begin.
+
+### 11. SalesIntel
+
+- **Best for:** Teams selling to US companies that care more about accuracy than list size
+- **Pricing:** Ask for a quote. One plan covers unlimited users
+
+SalesIntel is a B2B data platform whose contact records are checked by people. The company says more than 2,000 researchers work on its data, which covers over 200 million contacts and 54 million verified mobile numbers.
+
+If the person you need isn't there, you can ask for them. This is called Research on Demand, and each user gets 10 requests a month. For the cold storage business, that could mean asking for the distribution manager at a factory where only the head office is listed.
+
+SalesIntel also covers timing. It shows companies that may be in the market, based on intent data and its own scoring, and you can add Bombora's intent topics.
+
+Here are SalesIntel's main features:
+
+- **Human-verified contacts:** direct dials, mobiles, emails and job titles
+- **Research on Demand:** 10 requests per user a month
+- **Company data:** revenue, headcount, industry and the technology in use
+- **In-market signals:** accounts that look ready to buy
+- **Lookalike companies:** firms similar to your best customers
+- **CRM links:** Salesforce, HubSpot, Dynamics and Zoho among them
+- **Website visitor tracking:** an add-on
+- **AI dialer:** in beta
+
+**Pros**
+
+- **A person checks the data:** That can save your reps from calling people who left long ago.
+- **No limit on users or exports:** You don't have to ration credits across the team.
+- **Missing contacts can be requested:** Most databases leave you to search elsewhere.
+
+**Cons**
+
+- **No public price:** You need a call before you can compare it.
+- **Useful parts are add-ons:** Bombora intent and visitor tracking aren't in the base plan.
+- **A lot of product for one need:** It now includes ads, forms and outreach, which may be more than you're looking for.
+
+Ask SalesIntel for a quote if wrong numbers cost your team hours every week. Run the ten-customer test below on its sample data first, and check each country you sell in. For a team in Europe, start with Cognism.
 
 ## Which buying signals are worth a call?
 
@@ -424,6 +537,9 @@ The right pick follows from the question you're trying to answer:
 - **You win deals through people you know:** LinkedIn Sales Navigator
 - **You have unusual research questions:** Clay
 - **You need a phone number now and then:** Lusha
+- **You research people one by one in your browser:** LeadIQ
+- **You want contacts that people have checked:** SalesIntel
+- **Your buyers are active on your site and online communities:** Common Room
 - **You manage dozens of salespeople:** Gong
 - **You want leads and customer history in one CRM:** Omniscient
 
@@ -436,7 +552,7 @@ Q: What is sales intelligence?
 A: It's information that helps you sell to a company, like who works there, what's changing, and what they've told you before. Sales intelligence tools collect it for you.
 
 Q: Is there a free sales intelligence tool?
-A: Yes. Apollo, Clay, and Lusha all have a free plan. They're big enough to test the data and look up a few people.
+A: Yes. Apollo, Clay, Lusha, and LeadIQ all have a free plan. They're big enough to test the data and look up a few people.
 
 Q: What's the difference between sales intelligence and a CRM?
 A: Sales intelligence tells you about companies you could sell to. A CRM keeps track of the ones you're already talking to. Some CRMs, including Omniscient, do a bit of both.
@@ -445,7 +561,7 @@ Q: Which sales intelligence tool is best for Europe?
 A: Cognism focuses on Europe and verifies mobile numbers by phone. Before you pay for any tool, look up ten people you already know in the countries you sell to.
 
 Q: How much does sales intelligence cost?
-A: You can start for $0 with Apollo, Clay, or Lusha. Lusha's paid plans start at $37.45 a month and Apollo's at $49 a seat, both billed yearly. ZoomInfo's packages start at $3,000 a year, and Cognism and Gong give you a quote.
+A: You can start for $0 with Apollo, Clay, Lusha, or LeadIQ. LeadIQ's paid plans start at $15 a month, Lusha's start at $37.45 a month and Apollo's at $49 a seat, all billed yearly. ZoomInfo's packages start at $3,000 a year, Common Room's at $2,500 a month, and Cognism, SalesIntel, and Gong give you a quote.
 ```
 
 ```cta

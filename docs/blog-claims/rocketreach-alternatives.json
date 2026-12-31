@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Pricing, product and terms pages of the tools named in the post, LinkedIn help, tryomniscient.com/pricing",
+  "evidence_scope": "Pricing, product and terms pages of the tools named in the post, LinkedIn help, tryomniscient.com/pricing; LeadIQ, UpLead and Kaspr, read December 31, 2026",
   "checked": "2026-12-31",
   "claims": [
     {
@@ -169,6 +169,42 @@
       "claim": "$49 / 3,000 = 1.6 cents, under 2 cents an email",
       "status": "math",
       "evidence": "from GetProspect prices"
+    },
+    {
+      "id": "leadiq",
+      "claim": "LeadIQ Free has 50 credits and 1 user; Pro is $20 a month for 200 credits and $30 for 500 on monthly billing, 5 users included, 25% off yearly; email 1 credit, phone 10; people and company search, Chrome extension, champion job change tracking, AI message writer, MCP; connects Salesforce, HubSpot, Outreach, Salesloft and Gong; one pool of credits across extension, CRM and assistant",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing (slider moved in a browser) and https://leadiq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "uplead",
+      "claim": "UpLead Essentials $99 a month with 170 credits and Plus $199 with 400, or $74 and $149 billed yearly, one user each; 1 credit is one contact with email and mobile; extra credits $0.60 and $0.50; 7-day trial with 5 credits; 200M+ contacts, 50+ filters, 95% accuracy guarantee, emails checked on export; enrichment, technographics and suppression lists from Plus; monthly plans have no contract, Professional is yearly",
+      "status": "supported",
+      "evidence": "https://www.uplead.com/pricing/ and https://www.uplead.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr",
+      "claim": "Kaspr Free 15 B2B emails, 5 phones, 5 direct emails a month; Starter $65 monthly or $49 yearly and Business $99 or $79 a user; unlimited B2B emails with a fair use limit; 100 and 200 phone credits a month; direct emails 5 and 200; Sales Navigator from Starter, Recruiter Lite from Business; European focus; the page shows euros in some regions",
+      "status": "supported",
+      "evidence": "https://www.kaspr.io/pricing and https://www.kaspr.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "kaspr-fine",
+      "claim": "The French data regulator fined Kaspr 240,000 euros in December 2024 for breaches including collecting contact details of people who limited their visibility, and ordered it to comply by June 18, 2025",
+      "status": "supported",
+      "evidence": "https://www.edpb.europa.eu/news/data-scraping-french-supervisory-authority-fined-kaspr-eu240-000_en (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "300 emails and 20 phones on LeadIQ use 500 credits; UpLead Essentials plus 130 extra credits is $177; three on Kaspr Starter monthly pay $195; 200 LeadIQ credits buy 20 numbers",
+      "status": "math",
+      "evidence": "300 + 20 x 10 = 500; $99 + 130 x $0.60 = $177; 3 x $65; 200 / 10"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews and 11 rows in the tools table"
     }
   ]
 }

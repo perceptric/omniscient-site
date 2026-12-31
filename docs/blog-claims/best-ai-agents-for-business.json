@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Pricing and product pages of the 10 vendors, read December 31, 2026; Omniscient from its site and docs/omniscient-description.md",
+  "evidence_scope": "Pricing and product pages of the 10 vendors, read December 31, 2026; Omniscient from its site and docs/omniscient-description.md; Dust pricing and product pages, read December 31, 2026",
   "checked": "2026-12-31",
   "claims": [
     {
@@ -133,6 +133,30 @@
       "claim": "Furniture rental company of 20 people; 10, 6, 3 and 3 hours; 20 test companies; research from 10 hours to three or nine; the same 20 questions; 15 people; hundreds of people; a workflow with 20 steps; range of $20 to $60 a person from the seat prices above",
       "status": "example",
       "evidence": "sample numbers worded with 'say', 'if' and 'example'"
+    },
+    {
+      "id": "dust",
+      "claim": "Dust Business, for teams up to 100 people: Free seat with 500 lifetime credits; Pro $24 a seat a month billed yearly or $30 monthly with 8,000 credits; Max $120 or $150 with 40,000; seats can be mixed; credits reset each billing period; Enterprise by quote, with audit logs and SCIM",
+      "status": "supported",
+      "evidence": "https://dust.tt/home/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "dust-features",
+      "claim": "Dust: custom agents with skills, knowledge and tools; multi-agent workflows on schedules and triggers; Slack, Notion, GitHub, Google Drive and MCP; 20+ models from OpenAI, Anthropic, Google and others, chosen per agent; shared workspaces called Pods; usage analytics by agent and model",
+      "status": "supported",
+      "evidence": "https://dust.tt/home/pricing and https://dust.tt/home/product (read December 31, 2026)"
+    },
+    {
+      "id": "dust-math",
+      "claim": "Ten Pro seats cost $240 a month; a company of 20 to 100 people is a sample size",
+      "status": "math",
+      "evidence": "10 x $24 = $240"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews and 11 rows in the tools table"
     }
   ]
 }

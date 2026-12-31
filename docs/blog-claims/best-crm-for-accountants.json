@@ -70,9 +70,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "9 + 2 = 11 numbered reviews in the post"
     },
     {
       "id": "monday-packs",
@@ -217,6 +217,24 @@
       "claim": "Six people a month: Standard 6 x $14 = $84; Professional 6 x $23 = $138",
       "status": "math",
       "evidence": "zoho-prices; seats x the seat price"
+    },
+    {
+      "id": "financial-cents",
+      "claim": "Financial Cents: billed yearly, Solo $19 a month for one user, Team $49 a user, Scale $69; every plan is a 12-month agreement; client CRM, portal, workflow, time tracking, invoicing, proposals, engagement letters, e-signatures and QuickBooks Online on every plan; integrated email from Team; automatic follow-ups for client tasks from Scale; password vault, client audit trail, passwordless portal, templates",
+      "status": "supported",
+      "evidence": "https://financial-cents.com/pricing/ and https://financial-cents.com/accounting-crm/ (read December 31, 2026)"
+    },
+    {
+      "id": "method",
+      "claim": "Method CRM: Quick Start $35, CRM Pro $59, CRM Enterprise $97 a user a month; 10% off annual prepay; plans can be mixed; pipeline not on Quick Start, partial on Pro, full on Enterprise; two-way sync of customers, invoices and payments with QuickBooks Online and Desktop; Xero version; convert leads to QuickBooks customers in one click; portal, email campaigns, Gmail and Outlook",
+      "status": "supported",
+      "evidence": "https://www.method.me/crm-quickbooks/pricing/ and https://www.method.me/crm-quickbooks/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Six people: Financial Cents Team 6 x $49 = $294, Scale 6 x $69 = $414; Method Quick Start 6 x $35 = $210, CRM Pro 6 x $59 = $354; $35 is almost twice Capsule Starter at $18",
+      "status": "math",
+      "evidence": "financial-cents, method and capsule claims"
     }
   ]
 }

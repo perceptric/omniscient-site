@@ -145,6 +145,42 @@
       "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "commonroom",
+      "claim": "Common Room: Essential $2,500 a month billed annually with 5 seats, 2,500 Prospector credits, 6 Bombora topics (12 on Advanced), 1,000 website identifications a month; job change tracking, Chrome extension, Slack and email alerts, CRM, outreach tool and Slack integrations and MCP on every plan; product signals an add-on until Enterprise; larger plans by quote",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "commonroom-features",
+      "claim": "Person360 joins signals to one person; GitHub, Slack, Discord and LinkedIn sources; RoomieAI ranks accounts and people, researches and drafts for review, with a daily email",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/, https://www.commonroom.io/integrations/ and https://www.commonroom.io/product/roomie-ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "leadiq",
+      "claim": "LeadIQ: Free 50 credits; Pro $15 a month yearly or $20 monthly for 200 credits a month, 5 users included; email 1 credit, phone 10; job change tracking, signals (10-K, podcast mentions, hiring), AI message writer, Chrome extension, Salesforce and HubSpot enrichment, MCP; database search limited on Free and Pro; Salesforce duplicate detection on Enterprise",
+      "status": "supported",
+      "evidence": "https://leadiq.com/pricing and https://leadiq.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesintel",
+      "claim": "SalesIntel: no public price, unlimited users and credits, 10 Research on Demand credits per user a month; 200M+ (200 million) contacts, 54M+ (54 million) verified mobiles, 2,000+ (2,000) researchers; human-verified; in-market signals, lookalikes, technographics; Bombora intent and visitor tracking add-ons; AI dialer in beta; Salesforce, HubSpot, Dynamics, Zoho",
+      "status": "supported",
+      "evidence": "https://salesintel.io/pricing/ and https://salesintel.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "12 x $2,500 = $30,000 a year; 200 credits / 10 = 20 phone numbers",
+      "status": "math",
+      "evidence": "commonroom and leadiq claims"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "8 + 3 = 11 numbered reviews in the post"
     }
   ]
 }

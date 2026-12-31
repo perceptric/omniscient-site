@@ -1,21 +1,21 @@
 ---
-title: "9 Best Customer Success CRMs in 2027"
+title: "12 Best Customer Success CRMs in 2027"
 slug: best-customer-success-crm
 target_keyword: "customer success crm"
-meta_description: "9 CRMs for customer success teams. See which ones track renewals, warn you when an account goes quiet and keep what sales promised, with prices for 2027."
+meta_description: "12 CRMs for customer success teams. See which ones track renewals, warn you when an account goes quiet and keep what sales promised, with prices for 2027."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best customer success CRMs, how each one helps you keep customers, what they cost, and a simple routine for renewals."
+updated: 2026-12-31
+summary: "The 12 best customer success CRMs, how each one helps you keep customers, what they cost, and a simple routine for renewals."
 ---
 
-# 9 Best Customer Success CRMs in 2027
+# 12 Best Customer Success CRMs in 2027
 
 When a customer decides not to renew, there were often signs earlier in the year. The person who bought your product left the company. Check-in emails stopped getting replies. A question that sounded routine was really a complaint.
 
 These signs are easy to miss when they're spread across inboxes, call notes and people's memories. A customer success CRM brings them together on one page, so you can act while there's still time to help.
 
-This guide compares the 9 best CRMs for customer success on how they track renewals, spot quiet accounts and keep a record of what sales promised. You'll also get a 90-day renewal routine and a simple health score that works in any of them.
+This guide compares the 12 best CRMs for customer success on how they track renewals, spot quiet accounts and keep a record of what sales promised. You'll also get a 90-day renewal routine and a simple health score that works in any of them.
 
 ## Do you need a CRM or a customer success platform?
 
@@ -25,7 +25,7 @@ If you have thousands of customers and a lot of usage data, look at those first.
 
 Many teams don't need that yet. Say three people look after 180 customers. The bigger need is one place where sales and customer success can both see the full history, so customers aren't asked the same question twice and problems come up well before month eleven.
 
-A CRM can do that, and those are the tools covered here.
+A CRM can do that, and most of the tools covered here are CRMs. Vitally, Planhat and Gainsight are included as well, so you can see what a dedicated platform would add before you decide.
 
 ## What to look for in a customer success CRM
 
@@ -42,7 +42,7 @@ check | One owner for each account | Everyone knows who's looking after them
 
 Check the pricing model as well. People in support and sales often need to look up an account, and a full seat for each of them gets expensive. Free viewers or unlimited seats can make a big difference.
 
-## 9 best customer success CRMs in 2027
+## 12 best customer success CRMs in 2027
 
 Here are the best CRMs for customer success:
 
@@ -50,8 +50,11 @@ Here are the best CRMs for customer success:
 Tool | Domain | Notices a quiet account | Health score | Starting price
 Omniscient | tryomniscient.com | Yes, from email and calls | Your own field | [$59/seat/month](/pricing/)
 HubSpot | hubspot.com | With rules you set | Yes, on Professional | [$20/seat/month](https://www.hubspot.com/products/service)
+Vitally | vitally.io | With score alerts | Yes, from usage and more | [Through sales](https://www.vitally.io/pricing)
 Attio | attio.com | With a workflow | You build it | [$0 for 3 seats](https://attio.com/pricing)
 Salesforce | salesforce.com | With automation | You build it | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+Planhat | planhat.com | With automation | Yes | [Through sales](https://www.planhat.com/)
+Gainsight | gainsight.com | Yes, with an AI agent | Yes | [Through sales](https://www.gainsight.com/pricing/)
 monday CRM | monday.com | With automation | A status column | [$36/month for 3 seats](https://monday.com/crm/pricing)
 Clarify | clarify.ai | Not listed | You build it | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Not listed | Not listed | [$60/agent/month](https://day.ai/pricing)
@@ -114,7 +117,7 @@ Here are Omniscient's main features:
 - **No support tickets:** Teams that handle support need another tool for that.
 - **Heavy use can cost extra:** Questions to Otto use AI credits. Each seat has 1,000 a month, and extra ones are 1 cent each.
 
-Omniscient fits teams whose renewals depend on relationships and conversations. Three seats cost $177 a month. If your work centers on support tickets, HubSpot is the better choice. If it depends on usage data, look at one of the dedicated platforms above.
+Omniscient fits teams whose renewals depend on relationships and conversations. Three seats cost $177 a month. If your work centers on support tickets, HubSpot is the better choice. If it depends on usage data, look at a dedicated platform such as Vitally.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-customer-success-crm&start=crm
@@ -156,7 +159,41 @@ Here are HubSpot's main features for customer success:
 
 HubSpot is the best starting point if support and customer success are one team at your company. Three people on Professional pay $270 to $300 a month, plus the onboarding fee. If you don't handle tickets, a simpler CRM will cost less.
 
-### 3. Attio
+### 3. Vitally
+
+- **Best for:** Software companies that want health scores based on product usage
+- **Pricing:** Custom pricing through sales. The [pricing page](https://www.vitally.io/pricing) lists three plans, Tech-Touch, Hybrid-Touch and High-Touch, with the same features in each
+
+Vitally is a customer success platform that combines product usage, emails, tickets and billing data for each account. It connects to more than 30 tools, including HubSpot, Intercom, Jira and Chargebee, so your team doesn't have to look a customer up in five places.
+
+Its health scores are the main reason to consider it. You choose what goes into the score, how much each part counts, and whether a new customer should be judged differently from one in their third year. You can see how the rules would affect real accounts before you switch them on.
+
+When a score drops, a Playbook can respond. That's a set of steps that run by themselves, such as giving the account manager a task and drafting a message. An AI assistant called Quin can also answer questions about an account, write emails and create tasks.
+
+Here are Vitally's main features, on every plan:
+
+- **Health scores:** several versions, for different customer groups or stages
+- **Playbooks:** unlimited automations for tasks, alerts and messages
+- **Projects:** track onboarding by milestone
+- **Shared docs:** success plans you can work on with the customer
+- **Surveys:** NPS and custom questions
+- **Observer seats:** unlimited, for colleagues who only need to look
+
+**Pros**
+
+- **Usage and conversations together:** A customer who still replies but has stopped logging in will show up.
+- **No code for the scores:** A success manager can change the rules without waiting for an engineer.
+- **Same features on each plan:** You choose by how you work with customers, so nothing important sits on a higher tier.
+
+**Cons**
+
+- **No public price:** You need a sales call before you can compare budgets.
+- **It works beside your sales CRM:** Your sales team would keep its own system, with accounts synced between the two.
+- **Your product data has to be ready:** Without it, the scores rely on emails, meetings and surveys.
+
+Vitally is a strong option for a software team that has outgrown a spreadsheet of accounts and can send usage data. If your customers don't log in to anything, a CRM such as Capsule or Omniscient will tell you just as much.
+
+### 4. Attio
 
 - **Best for:** Teams with someone who likes to build systems
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra, billed yearly
@@ -192,7 +229,7 @@ Here are Attio's main features:
 
 Attio is a great choice for a software startup with product data and time to set it up. Three people on Pro pay $258 a month. If you need health scores that work from the first day, HubSpot is a better option.
 
-### 4. Salesforce
+### 5. Salesforce
 
 - **Best for:** Companies where sales already uses it
 - **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
@@ -227,7 +264,77 @@ Here are Salesforce's main features:
 
 If your company already runs on Salesforce, stay with it and ask for a page designed for customer success. A team of three starting from zero would pay $300 a month on Pro Suite, and HubSpot Professional offers more for customer success at $270 to $300 plus onboarding.
 
-### 5. monday CRM
+### 6. Planhat
+
+- **Best for:** Companies that want sales, onboarding and renewals in one system
+- **Pricing:** Custom pricing through sales. [Planhat's site](https://www.planhat.com/) offers a demo and shows no figures
+
+Planhat is a customer platform that covers customer success, sales and professional services. Its site calls it a new generation of CRM, and it's one of the few dedicated platforms that could also be the place where your salespeople work.
+
+An AI agent named Pi is at the center of it. Pi reads conversations, tickets, usage and revenue for each customer. A colleague can ask it to check an account's usage and draft a proposal, then edit the result before it's sent.
+
+You can move everything over, or keep Salesforce or HubSpot and let the two sync in both directions. The second route is gentler if sales has no wish to change tools.
+
+Here are Planhat's main features:
+
+- **Health Lab:** customer health scores
+- **Revenue tracking:** renewals and expansion for each account
+- **Portals:** a shared space where a customer can follow the plan
+- **Projects and timesheets:** for paid onboarding or consulting work
+- **Automations and AI workflows:** for repeated steps
+- **NPS surveys:** results saved on the customer's record
+- **Email and call intelligence:** conversations captured on the account
+
+**Pros**
+
+- **The whole customer life in one record:** Usage, projects, conversations and contracts can be seen together.
+- **Customers can take part:** Portals let them see tasks and progress, which helps during a long setup.
+- **Works with your current CRM:** Two-way sync means you can start with one team.
+
+**Cons**
+
+- **No price on the site:** Ask for a quote early, before your team gets attached to it.
+- **A lot to configure:** Data, scores and workflows all need decisions, so choose someone to own the setup.
+- **More than a small team needs:** With 180 customers and simple contracts, most of it would go unused.
+
+Planhat suits a growing company with several customer-facing teams and complicated accounts. If you only want renewal dates and shared history, a general CRM such as HubSpot or Attio will get you there sooner.
+
+### 7. Gainsight
+
+- **Best for:** Large customer success teams with 100 or more accounts per person
+- **Pricing:** Custom pricing through sales. [Essentials](https://www.gainsight.com/pricing/) includes 10 full users and Enterprise includes 20, and both have unlimited viewers
+
+Gainsight is a customer success platform for larger companies. It keeps usage, health, goals and conversations for every customer in one view, and it can handle a customer with several divisions that each have their own contract and renewal date.
+
+It comes with specialized AI agents. The Risk Analyst looks for signs of trouble and explains what changed. The Handoff Analyst turns the conversations from the sale into goals and commitments for the onboarding team, so promises aren't lost when the deal closes.
+
+It also helps you serve customers who don't have a personal contact. Digital journeys send them guidance automatically, based on where they are.
+
+Here are Gainsight's main features:
+
+- **Customer 360 and health scorecards:** on Essentials and Enterprise
+- **Playbooks and success plans:** on both plans
+- **Digital journeys and surveys:** on both plans
+- **AI insights and automations:** on both plans
+- **Renewal and expansion forecasting:** on Enterprise
+- **Organization maps and sponsor tracking:** on Enterprise
+- **Accounts per user:** 100 on Essentials and 200 on Enterprise
+
+**Pros**
+
+- **Handles complex customers:** Each division or product can have its own score and renewal.
+- **Unlimited viewers:** Sales and support can look things up without a full license.
+- **Ready-made methods:** Health frameworks and workflows come with it, so you adapt them to your business.
+
+**Cons**
+
+- **Sized for bigger teams:** The smallest plan includes 10 full users, far more than a team of three needs.
+- **Forecasting needs Enterprise:** Essentials leaves out renewal forecasts and sponsor tracking.
+- **No listed price:** You request a quote for either plan.
+
+Gainsight makes sense when customer success has its own budget, managers and an operations person to run the system. A smaller software company should compare Vitally first, and a team that mostly needs shared history should stay with a CRM.
+
+### 8. monday CRM
 
 - **Best for:** Getting new customers up and running
 - **Pricing:** Basic is $12 per seat a month billed yearly, with at least three seats
@@ -261,7 +368,7 @@ Here are monday CRM's main features:
 
 monday CRM is a good fit if customers tend to get stuck during setup. Three seats on Standard cost $51 a month. For spotting an unhappy customer in the second year, choose a tool that reads your emails and calls.
 
-### 6. Clarify
+### 9. Clarify
 
 - **Best for:** Small teams that want everyone in the CRM
 - **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
@@ -296,7 +403,7 @@ Here are Clarify's main features:
 
 Clarify offers the best value here if many people need access and your budget is small. If you need automatic renewal reminders built on workflows, monday CRM or HubSpot will be more affordable.
 
-### 7. Day AI
+### 10. Day AI
 
 - **Best for:** Teams whose work is mostly calls and emails
 - **Pricing:** Professional is $60 a month per agent, billed yearly
@@ -332,7 +439,7 @@ Here are Day AI's main features:
 
 Day AI is worth considering if your team is comfortable working with AI agents. If you want a clear list of renewals sorted by date, HubSpot or Attio will suit you better.
 
-### 8. Capsule
+### 11. Capsule
 
 - **Best for:** Service businesses with a few hundred customers
 - **Pricing:** Free for two users, then from $18 per user a month
@@ -369,7 +476,7 @@ Here are Capsule's main features:
 
 Capsule is a nice option for a small service business. Three people on Growth pay $108 a month. Software companies with yearly contracts will probably want a tool with health scores, such as HubSpot.
 
-### 9. Copper
+### 12. Copper
 
 - **Best for:** Account managers who spend the day in Gmail
 - **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
@@ -444,6 +551,8 @@ You can store this as a number field in any CRM. If someone asks why an account 
 
 HubSpot Professional is the best choice if you handle support and customer success together. Attio is a good option if you have product data and someone to build with it, and Clarify gives a large team access on a small budget.
 
+For health scores built on product usage, start with Vitally. Planhat is worth a demo if several teams share each customer, and Gainsight is made for large success teams.
+
 If your renewals depend on conversations and you'd like earlier warning when one goes quiet, consider [Omniscient](/).
 
 You can start before you choose. Score your ten largest accounts with the three questions above, then call anyone with two points or fewer. Those calls may save a renewal this quarter, and they'll show you exactly what your next CRM needs to do.
@@ -458,7 +567,7 @@ For more help with your shortlist, see:
 Q: What is a customer success CRM?
 A: It's a CRM you use for the customers you already have. It shows the renewals, contacts and history of each account, so you know who needs your attention.
 Q: Do we need Gainsight or a normal CRM?
-A: If you have thousands of accounts and lots of product usage data, look at a dedicated platform. With a few hundred accounts, a CRM that you share with sales is often enough and easier to look after.
+A: If you have thousands of accounts and lots of product usage data, look at a dedicated platform. Gainsight's smallest plan includes 10 full users, so smaller software teams may find Vitally a closer match. With a few hundred accounts, a CRM that you share with sales is often enough and easier to look after.
 Q: How early should you start a renewal?
 A: Around 90 days before the date works well for yearly contracts. That gives you time to find the right person, fix any problems and agree on the price.
 Q: Should sales and customer success use the same CRM?

@@ -1,0 +1,65 @@
+[
+ {
+  "file": "project-stages.svg",
+  "svgTitle": "Which tool shows you a project at each stage",
+  "desc": "Land and zoning: Mercator.ai, Shovels. Design: Dodge, Mercator.ai. Permit: Shovels. Bidding: ConstructConnect, PlanHub, BuildingConnected, SAM.gov. After the bid: Followup CRM, Omniscient.",
+  "type": "flow",
+  "label": "Earliest to latest",
+  "title": "When each tool can show you a project",
+  "prefix": "Stage",
+  "items": [
+   {
+    "icon": "flag",
+    "name": "Land and zoning",
+    "text": "Mercator.ai, Shovels"
+   },
+   {
+    "icon": "pencil",
+    "name": "Design",
+    "text": "Dodge, Mercator.ai"
+   },
+   {
+    "icon": "file",
+    "name": "Permit",
+    "text": "Shovels"
+   },
+   {
+    "icon": "calendar",
+    "name": "Bidding",
+    "text": "ConstructConnect, PlanHub, BuildingConnected"
+   },
+   {
+    "icon": "phone",
+    "name": "Follow-up",
+    "text": "Followup CRM, Omniscient"
+   }
+  ]
+ },
+ {
+  "file": "cost-per-win.svg",
+  "svgTitle": "Estimating cost for each job won",
+  "desc": "At one win in ten bids, $7,200. One in six, $4,320. One in four, $2,880.",
+  "type": "bars",
+  "label": "12 hours a bid at $60 an hour",
+  "title": "What you spend on estimating for each job won",
+  "rows": [
+   {
+    "label": "1 win in 10 bids",
+    "value": 7200,
+    "display": "$7,200"
+   },
+   {
+    "label": "1 win in 6 bids",
+    "value": 4320,
+    "display": "$4,320"
+   },
+   {
+    "label": "1 win in 4 bids",
+    "value": 2880,
+    "display": "$2,880",
+    "hero": true
+   }
+  ],
+  "foot": "Example numbers. Use your own hours and hourly cost."
+ }
+]

@@ -94,9 +94,9 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 14 tools, five of them with an ATS",
       "status": "supported",
-      "evidence": "docs/blog-prices.md"
+      "evidence": "https://tryomniscient.com/pricing/ and the vendor pages in the claims above"
     },
     {
       "id": "omniscient-full",
@@ -205,6 +205,42 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "recruit-crm",
+      "claim": "Recruit CRM is an ATS and CRM for recruitment agencies and executive search firms; Business $135 a user a month billed annually or $159 monthly, 200 credits a user a month pooled; unlimited jobs and candidates, 100 hiring pipelines; deal pipelines; sequences of up to 500 prospects; hiring manager portal; job posting to 3,000+ boards at 25 credits a job; credits for enrichment, LinkedIn messaging and job change alerts; 30-day free trial; mailbox for Gmail, Outlook and IMAP; invoices from placements",
+      "status": "supported",
+      "evidence": "https://recruitcrm.io/pricing/ (yearly and monthly figures read in a browser) and https://recruitcrm.io/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "bullhorn",
+      "claim": "Bullhorn Starter $99 and Core $165 a user a month, Pro and Max by quote; client management from Starter; sales pipeline (Recruitment CRM) and AI search and match from Pro; custom fields, LinkedIn connections, email sidebar and marketplace of 300+ partners from Core; free implementation on Starter, Core and Pro; outreach and screening on Max; timesheets and invoicing on Bullhorn One for larger agencies",
+      "status": "supported",
+      "evidence": "https://www.bullhorn.com/pricing/ and https://www.bullhorn.com/products/applicant-tracking-crm/ (read December 31, 2026)"
+    },
+    {
+      "id": "manatal",
+      "claim": "Manatal Professional $15 a user a month billed yearly or $19 monthly, 15 jobs an account and 10,000 candidates; Enterprise $35 yearly, unlimited, with workflow automation; Enterprise Plus $55 yearly with ChatGPT and Claude connection; CRM included in every plan; LinkedIn extension on every plan; guest portal; unlimited hiring managers; contact finder is an add-on; revenue by client",
+      "status": "supported",
+      "evidence": "https://www.manatal.com/pricing and https://www.manatal.com/features/recruitment-crm (read December 31, 2026)"
+    },
+    {
+      "id": "recruiterflow",
+      "claim": "Recruiterflow Platform $119 a user a month billed annually or $149 monthly; AIRA plan has custom pricing with job change alerts, notetaker, task agent and LinkedIn sync; ATS and CRM, sequences, recruitment and sales automation, Chrome extension and API on Platform; deal pipeline; candidate pitching; no add-ons; self-serve import free, paid migration takes 6 to 8 weeks",
+      "status": "supported",
+      "evidence": "https://recruiterflow.com/pricing (yearly and monthly figures read in a browser) and https://recruiterflow.com/crm (read December 31, 2026)"
+    },
+    {
+      "id": "loxo",
+      "claim": "Loxo Core starts at $149 a user a month billed annually, paid up front; Professional priced in a demo, with Loxo Source on 850M+ profiles, Loxo Outreach and AI agents; ATS, CRM, AI search, email and calendar sync, Chrome extension and MCP on Core; free migration for 3+ seats; sales CRM with forecasts and invoices linked to jobs",
+      "status": "supported",
+      "evidence": "https://www.loxo.co/pricing and https://www.loxo.co/products/sales-crm (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Three people: Recruit CRM 3 x 135 = $405; Bullhorn Starter 3 x 99 = $297, Core 3 x 165 = $495; Manatal 3 x 15 = $45, Enterprise 3 x 35 = $105; Recruiterflow 3 x 119 = $357; Loxo 3 x 149 = $447, or 447 x 12 = $5,364 a year",
+      "status": "math",
+      "evidence": "From the five claims above"
     }
   ]
 }

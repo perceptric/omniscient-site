@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Vendors' own sites read December 31, 2026, plus docs/omniscient-description.md and the shared facts files",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "One plan, $59 a seat a month billed yearly or $71 monthly; 500 verified contacts a seat a month; email and LinkedIn outreach; website visitors; custom objects; notes from Meet, Zoom and Teams transcripts; Chrome extension saves up to 10 people at a time; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-30)"
+    },
+    {
+      "id": "om-limits",
+      "claim": "No ad spend data, inventory, insertion orders or invoicing",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-shots",
+      "claim": "The workflow screenshot waits 3 days after Proposal; the extension screenshot has nine of ten people ticked",
+      "status": "supported",
+      "evidence": "assets/blog/product/workflow.webp and extension-search-list.webp, described in docs/omniscient-description.md"
+    },
+    {
+      "id": "om-math",
+      "claim": "Two seats cost $118 a month; one seat costs $708 a year",
+      "status": "math",
+      "evidence": "2 x $59 = $118; 12 x $59 = $708"
+    },
+    {
+      "id": "winmo",
+      "claim": "Winmo sells custom-quoted packages with CRM connector, API and SSO as add-ons, and offers a self-guided tour",
+      "status": "supported",
+      "evidence": "https://www.winmo.com/packages/"
+    },
+    {
+      "id": "winmo-data",
+      "claim": "Winmo covers brands, agencies and their relationships, more than $100 billion in US media spend, planning and buying periods, and all media channels",
+      "status": "supported",
+      "evidence": "https://www.winmo.com/ and https://www.winmo.com/solutions/ad-spend-media-buying-insights/"
+    },
+    {
+      "id": "winmo-edge",
+      "claim": "Winmo's research team predicts agency reviews and campaigns 3 to 18 months ahead",
+      "status": "supported",
+      "evidence": "https://www.winmo.com/solutions/sales-leads-predictions/"
+    },
+    {
+      "id": "mr",
+      "claim": "MediaRadar tracks ads and spend in digital, TV, print, radio (825 stations in the top 45 markets), podcast and outdoor (200 US markets), CPM rates, and alerts for RFPs, peak months and advertiser activity; no price shown",
+      "status": "supported",
+      "evidence": "https://www.mediaradar.com/publishers"
+    },
+    {
+      "id": "admall",
+      "claim": "AdMall by SalesFuel has a 2-week (two-week) free trial, AudienceSCAN, Digital Audit in 60 seconds, a co-op database for thousands of vendor brands, and AI coach and idea tools; no price shown",
+      "status": "supported",
+      "evidence": "https://salesfuel.com/admall/"
+    },
+    {
+      "id": "su",
+      "claim": "SponsorUnited is a sponsorship intelligence platform with $45B+ ($45 billion) in verified deal data, a creative library, contacts, benchmarks and an AI proposal evaluator; no price shown",
+      "status": "supported",
+      "evidence": "https://www.sponsorunited.com/ and https://www.sponsorunited.com/solutions/media-companies"
+    },
+    {
+      "id": "mag",
+      "claim": "Magellan AI tracks podcast ads across thousands of shows, with spend trends, ad verification, attribution, country data for the US, Canada, UK, Ireland, Germany and Australia, and a free monthly top 15; demo only",
+      "status": "supported",
+      "evidence": "https://www.magellan.ai/solutions/publishers and https://www.magellan.ai/"
+    },
+    {
+      "id": "adbeat",
+      "claim": "Adbeat Basic is free; Standard $249 a month with 90 days of data and 35 countries combined; Advanced $399 with one year, country filter, alerts and Direct Buys; Enterprise by phone with ad spend and pre-roll video; 30-day satisfaction guarantee",
+      "status": "supported",
+      "evidence": "https://www.adbeat.com/pricing"
+    },
+    {
+      "id": "nav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly; more than 50 filters; CRM sync on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (shared facts, read 2026-12-31)"
+    },
+    {
+      "id": "li-rules",
+      "claim": "LinkedIn forbids unauthorized automation tools and can restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (shared facts, read 2026-12-31)"
+    },
+    {
+      "id": "orbit",
+      "claim": "Ad Orbit Standard starts at $76 a user a month with a 5 user minimum; Professional and Enterprise by request; all editions include media sales CRM, proposals, orders and e-signatures, inventory, advertiser portal, billing",
+      "status": "supported",
+      "evidence": "https://www.adorbit.com/pricing/"
+    },
+    {
+      "id": "orbit-more",
+      "claim": "Ad Orbit manages print, digital, newsletter, podcast and event inventory, with artwork reminders and payment reminders",
+      "status": "supported",
+      "evidence": "https://www.adorbit.com/ and https://www.adorbit.com/features/"
+    },
+    {
+      "id": "orbit-5",
+      "claim": "The smallest Ad Orbit bill is $380 a month",
+      "status": "math",
+      "evidence": "5 x $76 = $380"
+    },
+    {
+      "id": "mm",
+      "claim": "The Magazine Manager costs $92 a user a month for 3 to 5 users billed annually, falling to $66 for 51 or more; no feature-gated tiers; no published rate for 1 or 2 users; pipeline proposal, IO signed, ads scheduled, ran, invoiced, paid; QuickBooks and Xero; digital editions and tearsheets are add-ons",
+      "status": "supported",
+      "evidence": "https://magazinemanager.com/pricing"
+    },
+    {
+      "id": "mm-3",
+      "claim": "Three users pay $276 a month",
+      "status": "math",
+      "evidence": "3 x $92 = $276"
+    },
+    {
+      "id": "mm-50",
+      "claim": "A team of three gets the same features as a team of 50",
+      "status": "supported",
+      "evidence": "https://magazinemanager.com/pricing"
+    },
+    {
+      "id": "boostr",
+      "claim": "Boostr has a CRM, OMS and proposal tool; the company says teams save 12+ hours per IO with its Prisma integration; Gmail and Outlook sync; direct and programmatic revenue; no price page",
+      "status": "supported",
+      "evidence": "https://www.boostr.com/ and https://www.boostr.com/customer-relationship-management"
+    },
+    {
+      "id": "nxt",
+      "claim": "Marketron NXT combines radio and digital proposals, orders, reporting and invoicing; training academy; a new proposal builder is marked Coming 2027; no ad ops team required; no price shown",
+      "status": "supported",
+      "evidence": "https://www.marketron.com/marketronnxt/"
+    },
+    {
+      "id": "nxt-strat",
+      "claim": "A dedicated digital strategist, training and certification are included with NXT",
+      "status": "supported",
+      "evidence": "https://www.marketron.com/"
+    },
+    {
+      "id": "slots",
+      "claim": "52 issues x 2 slots = 104; 60 renew, 44 left; four slots a sponsor means 11 sponsors; one in five accepted means 55 proposals, about five a month; 44 x $900 = $39,600",
+      "status": "example",
+      "evidence": "A sample newsletter, worded as \"say\" and \"if\""
+    },
+    {
+      "id": "samples",
+      "claim": "Companies with 50 to 1,000 people, a town of 60,000, a 30-person sponsor, ten or five advertisers on a demo, a rep with 20 years of experience, 14,000 readers in the sample email, follow-ups after four days and a week",
+      "status": "example",
+      "evidence": "Sample searches, a sample email and our own suggestions"
+    },
+    {
+      "id": "count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "Counted"
+    }
+  ]
+}

@@ -187,6 +187,60 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "highlevel",
+      "claim": "HighLevel: Starter $97 a month for the business; one conversation stream for SMS, Messenger, Instagram and live chat; missed call text-back; calendars, forms, funnels, workflows, social planner; phone and email billed by use; WhatsApp add-on from $10 a month plus usage",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing (read December 27, 2026) and https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide (read December 30, 2026)"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin: Free for 1 user with 500 records; Express $7, Premier $12 and Bigin 360 $18 a user a month billed yearly; pipelines 1, 3, 5; automations 3, 30, 50; web forms, phone and booking page on every plan; Gmail, Outlook and WhatsApp from Express; sequences from Premier",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "kommo",
+      "claim": "Kommo: Base $25, Advanced $35, Pro $45 a user a month, minimum six months paid at once ($150 a user on Base); 2,500 active leads a user on Base; 1 WhatsApp number and 1 Instagram account on Base, 3 and 3 on Advanced; bots and automation from Advanced; 3 AI agents on Advanced, 50 on Pro; booking page on Pro; lead form ads; comment to DM; 14-day trial; Meta charges for some message types",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ , https://www.kommo.com/buy/tariff/ and https://www.kommo.com/whatsapp-pricing-calculator/ (read December 30, 2026)"
+    },
+    {
+      "id": "lacrm",
+      "claim": "Less Annoying CRM: one plan, $15 a user a month plus tax; unlimited pipelines and custom fields, email logging, permissions, mobile app; daily email with what is due; Google and Outlook sync; Zapier and Mailchimp; free phone and email support, also in the trial; no setup fee; hosted in North Virginia",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Salesforce: Free Suite for two users; Starter Suite $25 a user, monthly or yearly, with lead scoring, lead routing, email nurture campaigns, Slack, sync, mobile app and AI video call summaries; Pro Suite $100; Core $195; Flow Builder not on Starter, 5 flows on Pro Suite; quotes and forecasting from Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/small-business/starter/ (read December 30, 2026), and https://www.salesforce.com/small-business/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "keap",
+      "claim": "Keap: from $299 a month or $2,988 a year with two users, extra users $39 a month, required implementation package billed separately, $299 early termination fee; lead scoring, forms, landing pages, quotes, invoices, appointments, automation with AI help, text broadcasts US only; acquired by Thryv",
+      "status": "supported",
+      "evidence": "https://keap.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "four-new",
+      "claim": "Four people a month: Bigin Express 4 x $7 = $28, Premier 4 x $12 = $48; Less Annoying CRM 4 x $15 = $60; Salesforce Starter 4 x $25 = $100, Pro Suite 4 x $100 = $400; Kommo Base 4 x $25 = $100, or 4 x $150 = $600 for six months; Keap $2,988 / 12 + 2 x $39 = $327",
+      "status": "math",
+      "evidence": "the bigin, lacrm, salesforce, kommo and keap claims"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 14 tools",
+      "status": "math",
+      "evidence": "8 + 6 = 14 numbered reviews in the post"
+    },
+    {
+      "id": "example-new",
+      "claim": "A call due on the 14th, three opened emails and ten leads a month are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

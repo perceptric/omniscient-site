@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Pricing and product pages of all 12 tools, 29 CFR 785.38 and 16 CFR 310.6, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email with follow-ups that stop on a reply, custom fields, workflows, Chrome extension, notes from Google Meet, Zoom and Teams transcripts, MCP and API",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, quoting, e-signature or newsletters",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "cleanguru",
+      "claim": "CleanGuru: Starter $79 (one template, 5 users), Guru $129 (all eight templates, 10 users), Guru Plus $159; extra users $5; 14-day trial; lower price for the first two months; bid calculator, proposals with e-signature and follow-ups",
+      "status": "supported",
+      "evidence": "https://www.cleanguru.com/plans-pricing/, https://www.cleanguru.com/bidding/"
+    },
+    {
+      "id": "route",
+      "claim": "Route Exchange: Start $0 with 2 responses a month, Build $60 with 5, Grow $250 with 15, map and one post credit a month; $576 and $2,400 a year; verified with W-9 and insurance; BID app $129 a month",
+      "status": "supported",
+      "evidence": "https://exchange.getroute.com/pricing, https://www.getroute.com/faqs, https://www.getroute.com/tools/bid"
+    },
+    {
+      "id": "convex",
+      "claim": "Convex: facilities and janitorial edition, property map, contacts, signals, AI drafts, routes, boards, part of ServiceTitan; demo only",
+      "status": "supported",
+      "evidence": "https://www.convex.com/solutions-facilities-janitorial-industry"
+    },
+    {
+      "id": "google",
+      "claim": "Google Business Profile is free ($0); complete information, reviews and photos can help; nobody can pay for a better local ranking",
+      "status": "supported",
+      "evidence": "https://business.google.com/us/business-profile/, https://support.google.com/business/answer/7091"
+    },
+    {
+      "id": "openbids",
+      "claim": "DemandStar is now Euna OpenBids. Free ($0) for one agency, county from $60 a year, state $100 to $1,499, national $2,699; documents $5 each; free search of active and completed bids",
+      "status": "supported",
+      "evidence": "https://network.demandstar.com/pricing-suppliers/, https://network.demandstar.com/news/demandstar-is-now-euna-openbid/"
+    },
+    {
+      "id": "badger",
+      "claim": "Badger Maps: Business $58 yearly or $69 monthly, Enterprise $95 or $109; 14-day free plan; 120 stops; two-way CRM link from Business",
+      "status": "supported",
+      "evidence": "https://www.badgermapping.com/pricing, https://www.badgermapping.com/features/lead-generation/"
+    },
+    {
+      "id": "badger-3",
+      "claim": "Three Badger users cost $174 a month",
+      "status": "math",
+      "evidence": "3 x $58 = $174"
+    },
+    {
+      "id": "reonomy",
+      "claim": "Reonomy: 53M+ (53 million) US commercial properties, 200+ filters, monthly and annual plans bought online, 1,000 monthly exports on annual, free trial on request; figures not shown on the public page",
+      "status": "supported",
+      "evidence": "https://www.reonomy.com/pricing/, https://www.reonomy.com/"
+    },
+    {
+      "id": "aircall",
+      "claim": "Aircall: Essentials $30 and Professional $50 a license a month billed yearly, 3 licenses minimum",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "aircall-3",
+      "claim": "The least you can pay for Aircall is $90 a month",
+      "status": "math",
+      "evidence": "3 x $30"
+    },
+    {
+      "id": "calendly",
+      "claim": "Calendly: free ($0) with one event type; Standard $10 yearly or $12 monthly; Teams $16 yearly",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive: Lite, Growth, Premium and Ultimate; 14-day trial; email sync and scheduler from Growth",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/pricing, https://support.pipedrive.com/en/article/scheduler"
+    },
+    {
+      "id": "swept",
+      "claim": "Swept: Optimize $120 yearly or $150 monthly, Scale $180 or $225, for up to 15 locations; 150+ languages; portal and profit by location from Scale",
+      "status": "supported",
+      "evidence": "https://sweptworks.com/compare-plans"
+    },
+    {
+      "id": "travel",
+      "claim": "Travel from job site to job site during the workday must be counted as hours worked",
+      "status": "supported",
+      "evidence": "https://www.ecfr.gov/current/title-29/section-785.38"
+    },
+    {
+      "id": "supplies",
+      "claim": "The business-to-business exemption in the Telemarketing Sales Rule leaves out calls selling nondurable office or cleaning supplies",
+      "status": "supported",
+      "evidence": "https://www.ecfr.gov/current/title-16/section-310.6"
+    },
+    {
+      "id": "drive",
+      "claim": "Driving costs $73 a month at 5 minutes each way, $293 at 20 and $513 at 35, with 22 nights and $20 an hour",
+      "status": "math",
+      "evidence": "22 x 10/60 x 20 = 73.33; 22 x 40/60 x 20 = 293.33; 22 x 70/60 x 20 = 513.33; 513 / 1,800 = 28.5%"
+    },
+    {
+      "id": "year",
+      "claim": "Two contracts at $1,800 a month are $43,200 a year",
+      "status": "math",
+      "evidence": "2 x 1,800 x 12"
+    },
+    {
+      "id": "samples",
+      "claim": "40 buildings, ten a week, 20-minute radius or walk, a 40,000 square foot space, 50 to 300 employees, 30-minute walkthrough, about 20 open conversations, eight months left, 4120 Oak LLC",
+      "status": "example",
+      "evidence": "Sample sizes for illustration"
+    }
+  ]
+}

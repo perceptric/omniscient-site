@@ -187,6 +187,48 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "4 x $90 = $360; 4 x $100 = $400"
+    },
+    {
+      "id": "agencyzoom",
+      "claim": "AgencyZoom (Vertafore): Essential $149, Growth $199, Pro $349 a month for independent agencies, 20% off yearly ($119.20, $159.20, $279.20); all plans include up to 7 users; 14-day trial; renewal automation, 2-way email and texting and Google Reviews from Growth; click to call and service center on Pro; works beside an AMS and does not replace it; some AMS integrations cost extra; training and onboarding take 2-4 weeks on average",
+      "status": "supported",
+      "evidence": "https://www.agencyzoom.com/pricing and https://www.agencyzoom.com/info/info-engage (read December 31, 2026)"
+    },
+    {
+      "id": "momentum",
+      "claim": "Momentum AMP (formerly NowCerts): Core Stack $107 a month for 1 user billed yearly, $276 for 4 users billed yearly ($307 monthly); Growth Stack $456 for 4 users billed yearly; Automation Center from Growth Stack; IVANS downloads $35 a month on Core, included at 5 or more users; policy downloads from 300+ carriers; month to month on Core, Growth and Scale; typical full setup 3-4 weeks",
+      "status": "supported",
+      "evidence": "https://momentumamp.com/pricing, https://momentumamp.com/ams and https://momentumamp.com/ (read December 31, 2026); the old site https://www.nowcerts.com/pricing carries the logo \"momentum by NowCerts\""
+    },
+    {
+      "id": "betteragency",
+      "claim": "Better Agency: $149 a month for one person, $179 for two, $49 for each extra seat; every feature in both plans; 100+ automation campaigns; renewal campaigns at 90, 60 and 30 days; no contract or onboarding fee; works beside an AMS; a GloveBox company",
+      "status": "supported",
+      "evidence": "https://www.betteragency.io/pricing and https://www.betteragency.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "betteragency-four",
+      "claim": "Better Agency for four people",
+      "status": "supported",
+      "evidence": "$179 + 2 x $49 = $277, from https://www.betteragency.io/pricing"
+    },
+    {
+      "id": "hawksoft",
+      "claim": "HawkSoft: AMS for personal and commercial lines, since 1995, privately owned; no price on the site; no commitment beyond 30 days; uprate alerts, carrier downloads, lead capture, cross-sell reports, commission import; full version is a native Windows app with a browser version for many features; texting is listed at no extra cost on the tour page and at $20 a month on the texting page",
+      "status": "supported",
+      "evidence": "https://www.hawksoft.com/agency-management-system/, https://hawksoft.com/agency-management-system/tour/ and https://hawksoft.com/agency-management-system/tour/text-messaging/ (read December 31, 2026)"
+    },
+    {
+      "id": "medicarepro",
+      "claim": "MedicarePRO: Agent $45 a month (1 staff member), Agency $55 a month (3 staff members); 30-day trial, no card; since 2015; plan comparison, SunFire enrollment, aging-in tool, renewal calculator",
+      "status": "supported",
+      "evidence": "https://www.medicareproapp.com/site/siteController/pricing and https://www.medicareproapp.com/site/siteController/agents (read December 31, 2026)"
+    },
+    {
+      "id": "insureio",
+      "claim": "Insureio: Basic $25 a month, Marketing $50, Agency Management $50, both $75; 30-day trial; quotes from over 40 carriers; one-page application for 30+ carriers; Pinney Insurance handles applications and case management",
+      "status": "supported",
+      "evidence": "https://insureio.com/pricing/ and https://insureio.com/ (read December 31, 2026)"
     }
   ]
 }

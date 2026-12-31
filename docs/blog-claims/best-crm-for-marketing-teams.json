@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026; EngageBay and Keap pricing pages, read December 31, 2026",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -79,12 +79,6 @@
       "claim": "monday CRM: 3 seats x $12 = $36 a month",
       "status": "math",
       "evidence": "https://monday.com/crm/pricing"
-    },
-    {
-      "id": "count",
-      "claim": "The list covers 9 tools",
-      "status": "supported",
-      "evidence": "docs/blog-prices.md"
     },
     {
       "id": "omniscient-full",
@@ -181,6 +175,36 @@
       "claim": "Flow Builder isn't included on Starter Suite, and Pro Suite allows 5 flows per org",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "eb-plans",
+      "claim": "EngageBay All-in-One: Free with 250 contacts and 1,000 branded emails; Basic $13.79, Growth $59.79 and Pro $110.39 a user a month billed yearly; Basic 500 contacts, Growth 5,000, Pro 10,000; Free lists email marketing, broadcasts, sequences, landing pages, CRM, helpdesk and live chat; Basic adds lead scoring, landing page builder and SMS; Growth adds marketing automation, A/B testing, call records and proposals; Pro adds web analytics, custom reporting and phone support; free migration service",
+      "status": "supported",
+      "evidence": "https://www.engagebay.com/pricing (read December 31, 2026), yearly tab opened"
+    },
+    {
+      "id": "eb-sums",
+      "claim": "Three users pay about $41 a month on Basic or $179 on Growth; Growth is over four times Basic",
+      "status": "math",
+      "evidence": "3 x $13.79 = $41.37; 3 x $59.79 = $179.37; 59.79 / 13.79 = 4.3"
+    },
+    {
+      "id": "keap-plans",
+      "claim": "Keap starts at $299 a month billed monthly, for 2 users and 1,500 contacts; the price calculator shows $338 with 3 users; every feature included; required implementation services are sold as packages; US phone support, 24/7 chat and a dedicated Customer Success Manager; 500 text messages a month included, text broadcasts and automated texts US only",
+      "status": "supported",
+      "evidence": "https://keap.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "keap-features",
+      "claim": "Keap includes CRM, automation, AI content and automation assistants, forms, landing pages, multi-page funnels, pipeline automation, lead scoring, lead source tracking, appointments, quotes, invoices, payments, ROI reports; automation library has newsletter, one-time, on-demand and evergreen webinar flows",
+      "status": "supported",
+      "evidence": "https://keap.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews and 11 rows in the tools table"
     }
   ]
 }

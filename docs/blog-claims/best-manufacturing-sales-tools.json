@@ -1,0 +1,156 @@
+{
+  "evidence_scope": "Vendors' own sites read December 31, 2026, plus docs/omniscient-description.md and the shared facts files",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "One plan, $59 a seat a month billed yearly or $71 monthly; 500 verified contacts a seat; 2 lead agents a seat; unlimited outreach emails; 14-day trial without a card; hiring signals; LinkedIn steps automatic or by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-30)"
+    },
+    {
+      "id": "om-limits",
+      "claim": "No phone dialer, stock, production, invoicing or part estimating",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-shot",
+      "claim": "The screenshot shows 48 leads found and a button to save six; the extension lists people by department with emails",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and assets/blog/product/otto-find-leads.webp"
+    },
+    {
+      "id": "om-3",
+      "claim": "Three people pay $177 a month; one person pays $708 a year",
+      "status": "math",
+      "evidence": "3 x $59 = $177; 12 x $59 = $708"
+    },
+    {
+      "id": "is-data",
+      "claim": "IndustrySelect has nearly 350,000 US manufacturers, suppliers and industrial service companies and 850,000 executive contacts; up to 40 data points a profile; Customer Match, buyer intent data; Salesforce, HubSpot and Zapier",
+      "status": "supported",
+      "evidence": "https://www.industryselect.com/"
+    },
+    {
+      "id": "is-price",
+      "claim": "IndustrySelect yearly prices by state, single user, no credits and no automatic renewal: from $100 (Alaska, Basic); Ohio Basic $345, Basic+ $673, Pro $987, Pro+ $1,924. Direct emails, phones and LinkedIn profiles on Basic+ and Pro+; exports on Pro and Pro+",
+      "status": "supported",
+      "evidence": "https://www.industryselect.com/databases/"
+    },
+    {
+      "id": "is-mni",
+      "claim": "IndustrySelect is powered by MNI research since 1912, with direct outreach, email updates and postal checks",
+      "status": "supported",
+      "evidence": "https://www.industryselect.com/about/"
+    },
+    {
+      "id": "thomas",
+      "claim": "Thomas has a free company profile, sponsored listings, buyer insights, 2.2M+ (2.2 million) registered industrial buyers and a marketing agency; advertising through sales",
+      "status": "supported",
+      "evidence": "https://business.thomasnet.com/ and https://business.thomasnet.com/start-advertising"
+    },
+    {
+      "id": "mfg",
+      "claim": "MFG is an online manufacturing marketplace; free directory profile, pay per RFQ or unlimited access; preview RFQ files; not a brokerage; private RFQ form, Quote Assist, Hub",
+      "status": "supported",
+      "evidence": "https://www.mfg.com/marketplace-faqs/, https://www.mfg.com/product-features-access-more-work/, https://www.mfg.com/product-features-quote-assist/ and https://www.mfg.com/"
+    },
+    {
+      "id": "nav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly; more than 50 filters; InMail on every plan; CRM sync on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (shared facts, read 2026-12-31)"
+    },
+    {
+      "id": "li-rules",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (shared facts, read 2026-12-31)"
+    },
+    {
+      "id": "yeti",
+      "claim": "ImportYeti core is free with company search and US imports; paid plans add supplier and product search, US exports, Mexico data, customs clearance and downloads up to 25,000 rows; US imports are ocean shipments from public bills of lading; importers can request confidentiality; US records usually have no price; Salesforce and HubSpot integrations through support",
+      "status": "supported",
+      "evidence": "https://www.importyeti.com/faqs"
+    },
+    {
+      "id": "paper",
+      "claim": "Paperless Parts is quoting and estimating software; up to 95% less time to set up quotes based on its case studies; ITAR registered; AWS GovCloud; pricing on request",
+      "status": "supported",
+      "evidence": "https://www.paperlessparts.com/ and https://www.paperlessparts.com/pricing/"
+    },
+    {
+      "id": "paper-more",
+      "claim": "Paperless Parts takes forwarded RFQ emails, AI BOM builder, Smart RFQ Form, View History, online checkout; ERP links with JobBOSS2, Epicor, Global Shop Solutions, Infor",
+      "status": "supported",
+      "evidence": "https://www.paperlessparts.com/quote-workflow-management/, https://www.paperlessparts.com/buyers-experience/ and https://www.paperlessparts.com/integrations/"
+    },
+    {
+      "id": "digi",
+      "claim": "DigiFabster starts at $415 a month and Growth at $840, billed annually, plus processing fees of 4.99% on the first plan and 0.99% to 1.99% on Growth, plus banking fees; no limit on quotes; one technology on the first plan; ITAR storage on Enterprise or as an add-on",
+      "status": "supported",
+      "evidence": "https://digifabster.com/pricing/"
+    },
+    {
+      "id": "digi-more",
+      "claim": "DigiFabster gives instant quotes from CAD files on a website, checkout, customer pricing rules, AI email RFQs, QuickBooks and HubSpot",
+      "status": "supported",
+      "evidence": "https://digifabster.com/products/features/"
+    },
+    {
+      "id": "epicor",
+      "claim": "Epicor CPQ configures products in 2D, 3D and AR with a rules engine, dynamic pricing, Word and PDF quotes, CAD automation and bills of materials; Salesforce, Teamcenter, Magento, REST APIs; no price shown",
+      "status": "supported",
+      "evidence": "https://www.epicor.com/en-us/products/digital-commerce/cpq/"
+    },
+    {
+      "id": "badger",
+      "claim": "Badger Maps Business $58 a user a month yearly or $69 monthly, Enterprise $95 or $109; 14-day free plan; 90-day money-back guarantee for teams of 2 or more; routes of up to 120 stops; 20 leads at a time on Business and 60 on Enterprise; Badger Territories is an add-on or standalone",
+      "status": "supported",
+      "evidence": "https://www.badgermapping.com/pricing/"
+    },
+    {
+      "id": "badger-4",
+      "claim": "Four reps pay $232 a month",
+      "status": "math",
+      "evidence": "4 x $58 = $232"
+    },
+    {
+      "id": "method",
+      "claim": "Method CRM Quick Start $35 and CRM Pro $59 a user a month, 10% off for annual prepay; plans mixed per person; pipeline not on Quick Start, partial on Pro and full on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.method.me/crm-quickbooks/pricing/ (shared facts, read 2026-12-31)"
+    },
+    {
+      "id": "method-more",
+      "claim": "Method syncs with QuickBooks Online and Desktop; estimates become sales orders and invoices; customer portal; inventory with QuickBooks Online only",
+      "status": "supported",
+      "evidence": "https://www.method.me/industries/manufacturing-crm-software/ and https://www.method.me/crm-quickbooks/inventory-management-software/ (shared facts, read 2026-12-31)"
+    },
+    {
+      "id": "count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "Counted; \"tools 7 and 8\" are Paperless Parts and DigiFabster"
+    },
+    {
+      "id": "sizes",
+      "claim": "Searches with 100 to 500, 50 to 250 or 50 to 300 people; a 40-person fabricator; five to 30 people for Method; a dozen accounts; two or more days a week driving",
+      "status": "example",
+      "evidence": "Sample searches and our own suggestions on who a tool suits"
+    },
+    {
+      "id": "list",
+      "claim": "150 companies cut to 60 plants, 120 people, one plant in six replying gives 10 conversations, half send a drawing so five quotes, two wins; batches of 20 to 100 in the sample email; ten common questions",
+      "status": "example",
+      "evidence": "Worded as \"say\" and \"if\": 60 x 2 = 120; 60 / 6 = 10; 10 / 2 = 5"
+    },
+    {
+      "id": "nav-round",
+      "claim": "Sales Navigator Core is about $1,080 a year",
+      "status": "math",
+      "evidence": "$1,079.88 rounded for the chart"
+    }
+  ]
+}

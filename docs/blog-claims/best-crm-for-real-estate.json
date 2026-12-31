@@ -106,7 +106,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 12 tools, three of them made for real estate agents",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -211,6 +211,30 @@
       "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "fub-plans",
+      "claim": "Follow Up Boss Grow $58 a user a month billed yearly or $69 monthly plus tax, with calling at $33 a user yearly or $39 monthly; Pro $416 a month yearly with 10 users and calling included; Platform $833 with 30 users; imports from 200+ sources, round robin and first to claim distribution, Action Plans, Smart Lists, email and calendar sync, deal tracking, agent and lead source reports; 7-day-a-week phone and email support on every plan",
+      "status": "supported",
+      "evidence": "https://www.followupboss.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "wise-agent",
+      "claim": "Wise Agent CRM is $49 a month or $42 a month billed annually ($499 a year) for up to 5 team members on a shared login; extra logins $20 a month each; extra landing pages $5; WiseText 1,000 credits $11 a month plus $80 registration; 24/7 live support, onboarding and training free; drip campaigns, newsletter, content, transaction management and unlimited document storage included; 14-day trial, month to month; mobile web app",
+      "status": "supported",
+      "evidence": "https://wiseagent.com/pricing.asp and https://wiseagent.com/features.asp (read December 31, 2026)"
+    },
+    {
+      "id": "top-producer",
+      "claim": "Top Producer Pro $179 a user a month; Pro Teams 5 $399 a month for up to 5 users; Pro + Leads from $479; MLS integration with 320+ boards; Market Snapshot reports; automated SMS and email lead response; transaction management with commission tracking; unlimited SMS; Google, Microsoft and Apple sync; AI writing assistant; listing data where MLS data is available",
+      "status": "supported",
+      "evidence": "https://www.topproducer.com/pricing (read in a browser) and https://www.topproducer.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Five people: Follow Up Boss 5 x 58 = $290, and 58 + 33 = $91 with calling; Wise Agent $42 with a shared login, 42 + 4 x 20 = $122 with separate logins; Top Producer Pro Teams 5 $399, 399 / 5 = about $80 each",
+      "status": "math",
+      "evidence": "Plan prices in the claims above"
     }
   ]
 }

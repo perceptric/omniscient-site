@@ -1,0 +1,64 @@
+[
+ {
+  "file": "who-decides.svg",
+  "svgTitle": "Who hires the cleaner in four kinds of building",
+  "desc": "Single-company office: the office or operations manager. Multi-tenant building: the property manager. Medical or dental office: the practice manager. School or city building: the purchasing office.",
+  "type": "cards",
+  "label": "Ask for the right person",
+  "title": "Who hires the cleaner",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "briefcase",
+    "name": "One-company office",
+    "text": "Office or operations manager. Cares about reliability and few complaints.",
+    "tag": "Office manager"
+   },
+   {
+    "icon": "building",
+    "name": "Multi-tenant building",
+    "text": "Property manager. Often looks after several buildings at once.",
+    "tag": "Property manager"
+   },
+   {
+    "icon": "shield",
+    "name": "Medical or dental office",
+    "text": "Practice manager. Will ask how you handle clinical areas.",
+    "tag": "Practice manager"
+   },
+   {
+    "icon": "file",
+    "name": "School or city building",
+    "text": "Purchasing office. Buys through a public bid with a due date.",
+    "tag": "Purchasing"
+   }
+  ]
+ },
+ {
+  "file": "drive-cost.svg",
+  "svgTitle": "Monthly cost of driving to a new building",
+  "desc": "5 minutes each way costs $73 a month, 20 minutes costs $293 and 35 minutes costs $513, at 22 nights and $20 an hour.",
+  "type": "bars",
+  "label": "22 nights a month at $20 an hour",
+  "title": "What the drive to a new building costs each month",
+  "rows": [
+   {
+    "label": "5 minutes away",
+    "value": 73,
+    "display": "$73",
+    "hero": true
+   },
+   {
+    "label": "20 minutes away",
+    "value": 293,
+    "display": "$293"
+   },
+   {
+    "label": "35 minutes away",
+    "value": 513,
+    "display": "$513"
+   }
+  ],
+  "foot": "Counts the trip both ways. Example wages, so use your own."
+ }
+]

@@ -1,27 +1,27 @@
 ---
-title: "9 Best CRMs for Real Estate in 2027"
+title: "12 Best CRMs for Real Estate in 2027"
 slug: best-crm-for-real-estate
 target_keyword: "real estate crm"
-meta_description: "9 CRMs for real estate agents, brokers and property investors. Compare free plans, WhatsApp, calling and follow-up, plus what a team of five pays a month."
+meta_description: "12 CRMs for real estate agents, brokers and property investors. Compare free plans, WhatsApp, calling and follow-up, plus what a team of five pays a month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best general CRMs for real estate, what five people pay on each, and when a tool made for agents is the better buy."
+updated: 2026-12-31
+summary: "The 12 best CRMs for real estate, what five people pay on each, and when a tool made for agents is the better buy."
 ---
 
-# 9 Best CRMs for Real Estate in 2027
+# 12 Best CRMs for Real Estate in 2027
 
 Real estate asks two very different things of a CRM. It has to help you answer a new lead within minutes, and it has to help you stay in touch with a client for the ten years until they move again.
 
 The second part is easy to neglect. A happy past client may still list with someone else, simply because another agent contacted them that month.
 
-This guide will help you choose a CRM that handles both. It covers the 9 best CRMs for real estate, with the main features, pros and cons, and the monthly price for a team of five. You'll also find a first text for new leads and a simple plan for keeping in touch with past clients.
+This guide will help you choose a CRM that handles both. It covers the 12 best CRMs for real estate, with the main features, pros and cons, and the monthly price for a team of five. You'll also find a first text for new leads and a simple plan for keeping in touch with past clients.
 
 ## Should you get a CRM made for real estate agents?
 
 It's worth settling this before you compare anything, because the answer depends on where your leads come from.
 
-All nine CRMs on this list are general ones. They work for real estate, but they weren't built only for it. There are also tools made just for agents. Follow Up Boss is a well-known one, and its site says it connects to more than 250 lead sources, website providers, and other tools. It can also pass new leads out to the agents on your team.
+Three of the 12 CRMs on this list are made just for agents: Follow Up Boss, Wise Agent and Top Producer. They handle jobs such as sharing out new leads or tracking a sale through to closing. The other nine are general CRMs. They work for real estate, but they weren't built only for it.
 
 This comparison shows which type is likely to suit you:
 
@@ -38,11 +38,11 @@ col: A general CRM
 + You work with investors or develop property
 ```
 
-The MLS, or multiple listing service, is the shared database where agents list homes. HubSpot and Pipedrive both have a page about real estate, and neither one mentions connecting to it. If you need that connection, a tool made for agents is the safer choice.
+The MLS, or multiple listing service, is the shared database where agents list homes. HubSpot and Pipedrive both have a page about real estate, and neither one mentions connecting to it. If you need that connection, a tool made for agents is the safer choice. Top Producer lists more than 320 MLS boards.
 
 ## What to look for in a real estate CRM
 
-If a general CRM sounds right, look for these six things:
+Whichever type you choose, look for these six things:
 
 - **Fast responses:** A new lead has often contacted several agents, so replying first gives you a real advantage.
 - **Reminders that go years ahead:** You should be able to set a check-in for next spring and trust that it'll appear.
@@ -51,24 +51,61 @@ If a general CRM sounds right, look for these six things:
 - **Fields for personal details:** The CRM needs a place for requirements such as "no stairs" or "near the train".
 - **Clear ownership of contacts:** If your brokerage provides the CRM, ask what happens to your list if you leave.
 
-## 9 best CRMs for real estate in 2027
+## 12 best CRMs for real estate in 2027
 
 Here's the full list, with what a team of five would pay each month:
 
 ```tools
 Tool | Domain | Best for | Handy for real estate | Price for 5 people
+Follow Up Boss | followupboss.com | Leads from several websites | Shares new leads between agents | [$290/month](https://www.followupboss.com/pricing)
 HubSpot | hubspot.com | Agents with their own website | Forms and booking links | [$100/month](https://www.hubspot.com/products/sales)
-Pipedrive | pipedrive.com | Teams with lots of showings | A map of contacts near you | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Omniscient | tryomniscient.com | Commercial property and investors | Emails and WhatsApp in one place | [$295/month](/pricing/)
+Pipedrive | pipedrive.com | Teams with lots of showings | A map of contacts near you | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+Wise Agent | wiseagent.com | Small home sales teams | Closing checklists | [$42/month with a shared login](https://www.wiseagent.com/pricing)
 Close | close.com | Calling new leads right away | Calls and texts built in | [$175/month plus calls](https://www.close.com/pricing)
 Nutshell | nutshell.com | Catching website visitors | A landing page for each property | [$65/month](https://www.nutshell.com/pricing)
+Top Producer | topproducer.com | Agents who send market reports | A connection to your MLS | [$399/month](https://www.topproducer.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Solo agents | A daily list of who to call | [$75/month plus tax](https://www.lessannoyingcrm.com/pricing)
 Zoho CRM | zoho.com | People who drive all day | Route planning, as an extra | [$70/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Copper | copper.com | Teams that work in Gmail | Projects from offer to keys | [$295/month](https://www.copper.com/pricing)
 Salesforce | salesforce.com | Big brokerages | Room for hundreds of agents | [$125/month](https://www.salesforce.com/sales/pricing/)
 ```
 
-### 1. HubSpot
+### 1. Follow Up Boss
+
+- **Best for:** Agents and teams with leads from several websites
+- **Pricing:** [Grow is $58 per user a month](https://www.followupboss.com/pricing), billed yearly, or $69 billed monthly, plus tax where it applies. Calling is extra on Grow
+
+Follow Up Boss is a CRM made for real estate agents and teams. It collects leads from the places you advertise, shares them out and helps each agent keep up with calls, texts and emails. Its site says it connects to more than 250 lead sources, website providers and other tools, Zillow included.
+
+You decide how new leads are assigned. They can go to agents in turn, or to the first person who claims one. Automatic follow-ups, called Action Plans, then send messages and create tasks, so a lead that comes in during a showing still hears from you.
+
+Here are Follow Up Boss's main features:
+
+- **Lead collection:** imports leads from more than 200 sources
+- **Lead distribution:** in turn or first to claim
+- **Action Plans:** automatic follow-up emails, texts and tasks
+- **Smart Lists:** groups of people who are due for contact
+- **Calling and texting:** an add-on for Grow, at $33 a user billed yearly, and included with Pro
+- **Email and calendar sync:** on every plan
+- **Deal tracking:** on every plan
+- **Reports:** results by agent and by lead source
+
+**Pros**
+
+- **Made for shared leads:** Rules decide who gets each new inquiry, so two agents don't chase the same buyer.
+- **Support every day:** Phone and email help is available 7 days a week on every plan.
+- **Free choice of website:** You can connect the website and lead services you already use.
+
+**Cons**
+
+- **Calling raises the cost:** With the add-on, a Grow seat comes to $91 a month on yearly billing.
+- **A big step up to Pro:** It's $416 a month billed yearly and includes 10 users, so a team of five pays for seats it doesn't fill.
+- **You bring the leads:** It organizes them, and you'd still pay for advertising or portals separately.
+
+Follow Up Boss is the best fit here for home sales with a steady flow of online leads. Five people pay $290 a month on Grow. If nearly all your business comes from past clients, Less Annoying CRM does the reminders for much less.
+
+### 2. HubSpot
 
 - **Best for:** Agents who have their own website
 - **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/products/sales). New customers may pay less
@@ -100,40 +137,6 @@ Here are HubSpot's main features:
 - **Contact limit on Free:** It stops at 1,000 contacts, which an established agent may already have.
 
 HubSpot is the best place to start if you work alone or with one partner. Five people pay $100 a month on Starter. The step up to Professional is large, so check whether you'd need its automation before you build everything around it.
-
-### 2. Pipedrive
-
-- **Best for:** Teams that do a lot of showings
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
-
-Pipedrive is a visual sales CRM with a strong mobile app. If a showing is canceled and you have 40 minutes free, the app's Nearby feature shows your contacts around you on a map. You can use the time to visit a past client on the same street.
-
-Its real estate page suggests separate pipelines for properties, buyers and investors. That's good advice, because they move at different speeds. A buyer may decide within a week, while an investor could take a year.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Unlimited contacts:** no cap on any plan
-- **Email sync:** from Growth, with one account a user
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-
-**Pros**
-
-- **Useful between appointments:** The map helps you make use of gaps in the day.
-- **Flags quiet deals:** A card can turn red when nobody has worked on it for a while.
-- **No limit on contacts:** Ten years of past clients will fit on any plan.
-
-**Cons**
-
-- **Lite is limited:** Email sync and automations start on Growth.
-- **Few sequences on Growth:** The whole company shares five.
-- **No MLS connection mentioned:** Its real estate page doesn't list one, so ask about your area.
-
-Pipedrive is the strongest choice here for a busy team that's often on the road. Prices depend on your plan and region, so check its page. If you rarely have more than a few active deals, a simpler contact manager such as Less Annoying CRM may be enough.
 
 ### 3. Omniscient
 
@@ -182,16 +185,84 @@ Here are Omniscient's main features:
 
 - **Not made for home sales:** It doesn't list homes or help you run open houses.
 - **No phone dialer:** If you respond to leads by calling, Close is a better fit.
-- **A high price for a simple contact list:** Omniscient and Copper have the highest listed prices in the table, at $295 for five people.
+- **A high price for a simple contact list:** Five people pay $295 a month, and Less Annoying CRM does that job for $75 plus tax.
 - **Shorter track record:** It's newer than most CRMs on this list.
 
-Omniscient suits teams with a small number of large, slow deals. Five people pay $295 a month. If you sell family homes and most of your leads come from portals, a tool made for agents will serve you much better.
+Omniscient suits teams with a small number of large, slow deals. Five people pay $295 a month. If you sell family homes and most of your leads come from portals, a tool made for agents, such as Follow Up Boss, will serve you much better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-real-estate&start=crm
 ```
 
-### 4. Close
+### 4. Pipedrive
+
+- **Best for:** Teams that do a lot of showings
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
+
+Pipedrive is a visual sales CRM with a strong mobile app. If a showing is canceled and you have 40 minutes free, the app's Nearby feature shows your contacts around you on a map. You can use the time to visit a past client on the same street.
+
+Its real estate page suggests separate pipelines for properties, buyers and investors. That's good advice, because they move at different speeds. A buyer may decide within a week, while an investor could take a year.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+
+**Pros**
+
+- **Useful between appointments:** The map helps you make use of gaps in the day.
+- **Flags quiet deals:** A card can turn red when nobody has worked on it for a while.
+- **No limit on contacts:** Ten years of past clients will fit on any plan.
+
+**Cons**
+
+- **Lite is limited:** Email sync and automations start on Growth.
+- **Few sequences on Growth:** The whole company shares five.
+- **No MLS connection mentioned:** Its real estate page doesn't list one, so ask about your area.
+
+Pipedrive is the strongest choice here for a busy team that's often on the road. Prices depend on your plan and region, so check its page. If you rarely have more than a few active deals, a simpler contact manager such as Less Annoying CRM may be enough.
+
+### 5. Wise Agent
+
+- **Best for:** Small home sales teams that want one flat price
+- **Pricing:** [$49 a month](https://www.wiseagent.com/pricing), or $42 a month billed yearly, for up to five people who share a login
+
+Wise Agent is a real estate CRM that covers leads, client follow-up and the paperwork stage of a sale. The price is for the account, so a team of five can use it for $42 a month if everyone signs in with the same details.
+
+It follows a deal after the offer is accepted as well. Transaction checklists show what's left to do before closing. For keeping in touch, there are drip campaigns, which are series of emails sent over time, along with a monthly newsletter and ready-made real estate content.
+
+Here are Wise Agent's main features:
+
+- **Lead automation:** collects new inquiries and starts the follow-up
+- **Drip campaigns:** planned emails for buyers, sellers and past clients
+- **Transaction management:** tasks and deadlines from contract to closing
+- **Landing pages:** one page is included, and more cost $5 a month each
+- **Newsletter and content:** ready to send to your contacts
+- **Document storage:** no limit
+- **Reports:** results for agents and brokers
+- **Text messages:** an add-on, from $11 a month for 1,000 credits plus a one-time $80 registration
+
+**Pros**
+
+- **Low cost for a team:** Five people are covered by the basic price.
+- **Help at any hour:** Live support is open 24/7, and onboarding and training are free.
+- **No contract:** You can pay month to month after a 14-day trial.
+
+**Cons**
+
+- **The included login is shared:** Separate logins cost $20 a month each, and you'd want them to see who did what.
+- **Texting is extra:** Many agents rely on it, so add it to your budget.
+- **Phone access is through a web app:** Try it on your own phone during the trial.
+
+Wise Agent is good value for a small team that sells homes and wants help with the closing stage. With a separate login for all five people, the total is about $122 a month on yearly billing. Teams that need rules for sharing hundreds of leads should compare Follow Up Boss.
+
+### 6. Close
 
 - **Best for:** Calling new leads quickly
 - **Pricing:** [Essentials is $35 per user a month](https://www.close.com/pricing), billed yearly, plus calls and texts. A Solo plan is $9
@@ -225,7 +296,7 @@ Here are Close's main features:
 
 Close is the right pick if you win business by responding first. Five people pay $175 a month on Essentials, before usage. If most of your work comes from people who already know you, a simpler CRM will cost less and cover what you need.
 
-### 5. Nutshell
+### 7. Nutshell
 
 - **Best for:** Turning website visitors into leads
 - **Pricing:** [Foundation is $13 per user a month](https://www.nutshell.com/pricing), billed yearly
@@ -261,7 +332,41 @@ Here are Nutshell's main features:
 
 Nutshell offers a lot of lead capture for the price. Five people pay $65 a month on Foundation. It's a particularly good match if you run ads for your listings. If you want automated follow-ups, price Pro from the start.
 
-### 6. Less Annoying CRM
+### 8. Top Producer
+
+- **Best for:** Home sellers' agents who send market reports
+- **Pricing:** [Pro is $179 per user a month](https://www.topproducer.com/pricing). Pro Teams 5 is $399 a month for up to five users
+
+Top Producer is a real estate CRM that connects to the MLS, and its site says it works with more than 320 MLS boards. When you note that a buyer likes a property, the listing details and status are filled in for you where that data is available.
+
+The connection also feeds Market Snapshot, a report with your branding that shows clients the homes for sale and sold near them. This is useful for past clients, since many owners like to know what their neighbors' homes went for.
+
+Here are Top Producer's main features:
+
+- **MLS connection:** brings in listing data and updates
+- **Market Snapshot:** branded reports for clients
+- **Automatic replies:** a text or email goes to each new lead
+- **Transaction management:** steps, reminders and commission tracking
+- **Follow-up list:** shows who to contact next
+- **Text messages:** no limit
+- **Email and calendar sync:** with Google, Microsoft and Apple
+- **AI writing assistant:** drafts emails and texts from a prompt
+
+**Pros**
+
+- **Real listing data:** You can answer questions about a property from the client's record.
+- **A reason to write:** Market reports give past clients something useful to read.
+- **Better price for teams:** Five people on the team plan pay about $80 each.
+
+**Cons**
+
+- **Expensive for one agent:** $179 a month is far more than a general CRM.
+- **Lead packages cost more:** Pro with leads starts at $479 a month.
+- **Coverage depends on your area:** Check that your own MLS is supported before you sign up.
+
+Top Producer makes sense if you want MLS data inside your CRM and will send the reports. Five people pay $399 a month, the highest price in the table. If you don't need listing data, Wise Agent covers leads and transactions for much less.
+
+### 9. Less Annoying CRM
 
 - **Best for:** Solo agents with a long list of past clients
 - **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
@@ -295,9 +400,9 @@ Here are Less Annoying CRM's main features:
 - **Better for small teams:** There's a single plan with no larger one above it, so a growing brokerage has nothing to upgrade to. The company also suggests staying below 50,000 contacts and companies in total.
 - **Every login costs the same:** An assistant who needs occasional access is another $15 a month.
 
-Less Annoying CRM is the best option for an agent whose main goal is repeat and referral business. Five people pay $75 a month plus tax. If you handle many new online leads each week, choose HubSpot, Nutshell or a tool made for agents.
+Less Annoying CRM is the best option for an agent whose main goal is repeat and referral business. Five people pay $75 a month plus tax. If you handle many new online leads each week, choose HubSpot, Nutshell or Follow Up Boss.
 
-### 7. Zoho CRM
+### 10. Zoho CRM
 
 - **Best for:** People who spend the day driving between properties
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
@@ -331,7 +436,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is good value for property managers and anyone who covers a large area. Five people pay $70 a month on Standard, or $115 with RouteIQ. If your listings are all in one neighborhood, you can leave out the route planner.
 
-### 8. Copper
+### 11. Copper
 
 - **Best for:** Teams that work from Gmail
 - **Pricing:** [Professional is $59 per seat a month](https://www.copper.com/pricing), billed yearly. Basic is $23
@@ -363,9 +468,9 @@ Here are Copper's main features:
 - **Contact limit:** Professional stops at 15,000.
 - **Made for Google:** An office that uses Outlook would lose the main benefit.
 
-Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which ties with Omniscient for the highest of the prices listed here. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
+Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which is the same as Omniscient and close to Follow Up Boss. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
 
-### 9. Salesforce
+### 12. Salesforce
 
 - **Best for:** Large brokerages and property developers
 - **Pricing:** [Starter Suite is $25 per user a month](https://www.salesforce.com/sales/pricing/), and Pro Suite is $100, billed yearly
@@ -453,7 +558,7 @@ The third answer saves the most time, because it lets you skip showings that wer
 
 ## Which CRM is best for real estate?
 
-If most of your leads come from portals, choose a CRM made for agents. For a small team with its own website, HubSpot is a good first step because it's free for two. Teams that are always at showings should look at Pipedrive, and agents who depend on repeat business will get a lot from Less Annoying CRM.
+If most of your leads come from portals, choose Follow Up Boss. Wise Agent is a cheaper choice for a small home sales team, and Top Producer is the one to try if you need MLS data in your CRM. For a small team with its own website, HubSpot is a good first step because it's free for two. Teams that are always at showings should look at Pipedrive, and agents who depend on repeat business will get a lot from Less Annoying CRM.
 
 For commercial property and investors, give [Omniscient](/) a try.
 
@@ -471,7 +576,7 @@ A: It's software that keeps your buyers, sellers, landlords and investors in one
 Q: What is the best free CRM for real estate agents?
 A: HubSpot is free for two users and has a page about how agents can use it. Zoho CRM is free for three users, and Capsule is free for two.
 Q: Do real estate CRMs connect to the MLS?
-A: Some tools made for agents do. HubSpot's and Pipedrive's real estate pages don't mention it, so ask about your own area before you pay for anything.
+A: Some tools made for agents do. Top Producer says it connects to more than 320 MLS boards. HubSpot's and Pipedrive's real estate pages don't mention it, so ask about your own area before you pay for anything.
 Q: How often should agents contact past clients?
 A: Two or three times a year is plenty, as long as it's useful. The sale price of a home on their street, or the number of a good roofer, is a welcome reason to get in touch.
 ```

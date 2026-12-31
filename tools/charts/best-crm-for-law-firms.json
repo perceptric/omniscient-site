@@ -2,7 +2,7 @@
  {
   "file": "price-for-five.svg",
   "svgTitle": "What five people pay a month",
-  "desc": "HubSpot Starter from $100, Capsule Growth $180, Omniscient $295, PracticePanther Business $445 and MyCase Pro $500 a month for five people.",
+  "desc": "HubSpot Starter from $100, Capsule Growth $180, Omniscient $295, Lawcus Elite $395, PracticePanther Business $445, CosmoLex Core $495 and MyCase Pro $500 a month for five people.",
   "type": "bars",
   "label": "Price a month for five people",
   "title": "What a five-person firm pays each month",
@@ -10,10 +10,12 @@
    {"label": "HubSpot", "logo": "hubspot.com", "value": 100, "display": "$100+"},
    {"label": "Capsule", "logo": "capsulecrm.com", "value": 180, "display": "$180"},
    {"label": "Omniscient", "logo": "tryomniscient.com", "value": 295, "display": "$295", "hero": true},
+   {"label": "Lawcus", "value": 395, "display": "$395"},
    {"label": "PracticePanther", "value": 445, "display": "$445"},
+   {"label": "CosmoLex", "value": 495, "display": "$495"},
    {"label": "MyCase", "value": 500, "display": "$500"}
   ],
-  "foot": "HubSpot Starter, Capsule Growth, PracticePanther Business, MyCase Pro. HubSpot starts at $20 a seat; the rest are billed yearly."
+  "foot": "HubSpot Starter, Capsule Growth, Lawcus Elite, PracticePanther Business, CosmoLex Core, MyCase Pro. HubSpot starts at $20 a seat; the rest are billed yearly."
  },
  {
   "file": "intake-steps.svg",

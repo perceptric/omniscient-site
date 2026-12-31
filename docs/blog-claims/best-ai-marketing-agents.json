@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Product and pricing pages of HubSpot, Klaviyo, Brevo, ActiveCampaign, Salesforce Agentforce, Notion, Zapier and Omniscient, read December 27 and 30, 2026",
+  "evidence_scope": "Product and pricing pages of HubSpot, Klaviyo, Brevo, ActiveCampaign, Salesforce Agentforce, Notion, Zapier and Omniscient, read December 27 and 30, 2026; Jasper, Customer.io, Mailchimp and Blaze pricing and product pages, read December 31, 2026",
   "checked": "2026-12-30",
   "claims": [
     {
@@ -127,6 +127,66 @@
       "claim": "Klaviyo is an email and text (SMS) marketing platform for brands that sell to consumers (it calls itself a B2C CRM)",
       "status": "supported",
       "evidence": "https://www.klaviyo.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "jasper-plans",
+      "claim": "Jasper Pro costs $59 a seat a month billed yearly or $69 monthly, with 1 seat, 2 brand voices, 5 knowledge assets, 3 audiences, 100+ purpose-built marketing agents, image suite, browser extension, 30+ languages; Business is custom pricing through sales with unlimited voices, knowledge and audiences, custom agents, API, style guide, team logins, document sharing and team usage analytics; no free plan listed",
+      "status": "supported",
+      "evidence": "https://www.jasper.ai/pricing (read December 31, 2026), both billing tabs opened"
+    },
+    {
+      "id": "jasper-agents",
+      "claim": "Jasper is an AI marketing platform with 100+ pre-built agents; translation agent and GEO agent that monitors the brand in AI answers (complex agents on Business)",
+      "status": "supported",
+      "evidence": "https://www.jasper.ai/agents and https://www.jasper.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "cio-plans",
+      "claim": "Customer.io Flex is free to start then pay as you go: $0.55 per 1,000 emails, SMS at carrier rates, 250 active and 250 stored profiles included, $0.02 per extra active profile, stored packs from $30, 50 data-driven segments, unlimited seats, free in-app, push and Slack, first 100,000 agent credits free then $20 per 100,000; 1 weekly routine on Flex, 5 daily on Premium; Premium from $1,000 a month billed yearly with unlimited segments",
+      "status": "supported",
+      "evidence": "https://customer.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "cio-calc",
+      "claim": "Customer.io's calculator shows $163 a month on Flex for 5,000 active profiles, 50,000 emails, 10,000 webhooks, 20 inbox previews and 5,000 stored profiles",
+      "status": "supported",
+      "evidence": "https://customer.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "cio-agent",
+      "claim": "The AI Agent turns a prompt into an automation with triggers, content and timing, analyses campaigns, has persistent memory on every plan; MCP server for Claude and other tools; AI translation",
+      "status": "supported",
+      "evidence": "https://customer.io/, https://customer.io/ai and https://customer.io/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "mc-plans",
+      "claim": "Mailchimp is free under 250 contacts; Standard starts at $20 a month for up to 500 contacts after a 14-day trial; generative AI features on Standard and Premium, not on Essentials; up to 4 flow steps on Essentials and 200 flows on Standard; branded templates from Standard; SMS add-on in select countries; 300+ integrations; pre-built templates and forms on paid plans",
+      "status": "supported",
+      "evidence": "https://mailchimp.com/pricing/marketing/ and https://mailchimp.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "mc-ai",
+      "claim": "Analytics AI explains which campaigns move revenue and why, on Standard and Premium; acting on a suggestion inside Mailchimp is marked coming soon; MCP server free on every plan, with every change previewed and confirmed; store insights need a connected store; Intuit owns Mailchimp",
+      "status": "supported",
+      "evidence": "https://mailchimp.com/solutions/ai-tools/ (read December 31, 2026)"
+    },
+    {
+      "id": "blaze-plans",
+      "claim": "Blaze Free publishes up to 10 posts a month through MCP with 25 credits; Creator $49 and Growth $149 a month, or $39 and $99 on a 12-month term; Creator 600 credits and 1 user, Growth 2,000 credits and unlimited users; videos 70 credits each; Creator writes and publishes social posts, Brand Kit, campaigns, analytics; Growth adds site pages and blog posts, Google map pack and reviews, planning up to a year ahead",
+      "status": "supported",
+      "evidence": "https://www.blaze.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "blaze-what",
+      "claim": "Blaze is AI marketing software for teams of one; checks the site against 3 to 5 competitors, drafts replies to comments in one inbox, remembers edits, turns a social post that takes off into a page; MCP for Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.blaze.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews and 12 rows in the tools table"
     }
   ]
 }

@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Slack Users (2027)"
+title: "11 Best CRMs for Slack Users (2027)"
 slug: best-crm-for-slack
 target_keyword: "slack crm"
-meta_description: "Compare 9 CRMs for teams that work in Slack: which ones post alerts, which answer questions in a channel and which let you update a deal without leaving Slack."
+meta_description: "Compare 11 CRMs for teams that work in Slack: which ones post alerts, which answer questions in a channel and which let you update a deal without leaving Slack."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Slack, what each one can do from a channel, and what you'll pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Slack, what each one can do from a channel, and what you'll pay."
 ---
 
-# 9 Best CRMs for Slack Users (2027)
+# 11 Best CRMs for Slack Users (2027)
 
 If your team runs on Slack, customer questions get asked there first: "Does anyone know where we are with the Harborview deal?" The answer may already be in your CRM, but few people want to open another tool to find it.
 
 A CRM with a good Slack connection solves this by bringing the information into the channel. How much it can do varies widely. Some tools answer that question for you, some let you update the deal from a message, and others only post alerts.
 
-This guide compares the 9 best CRMs for Slack on what they can do from a channel, which plan you'd need and what a team of five would pay. It also covers how to set up alerts that people keep reading.
+This guide compares the 11 best CRMs for Slack on what they can do from a channel, which plan you'd need and what a team of five would pay. It also covers how to set up alerts that people keep reading.
 
 ## What can a CRM do in Slack?
 
@@ -38,7 +38,7 @@ col: It makes changes
 - It's easy to change something by accident
 ```
 
-All 9 CRMs on this list can post, although Capsule needs Zapier to do it. About half of them do more than that.
+All 11 CRMs on this list can post, although Capsule needs Zapier to do it. More than half of them can do more than that.
 
 ## What to look for in a CRM for Slack
 
@@ -50,7 +50,7 @@ These questions will help you narrow the list:
 - **Who has to install it?** Some apps need your Slack admin, so find out who that is before you start a trial.
 - **Where do the answers come from?** A CRM can only report what it knows. If calls and emails aren't captured, the answers in Slack will be incomplete too.
 
-## 9 best CRMs for Slack in 2027
+## 11 best CRMs for Slack in 2027
 
 These are the best CRMs that work with Slack:
 
@@ -60,7 +60,9 @@ Omniscient | tryomniscient.com | Yes, in any channel | In the app | [$59/seat/mo
 Attio | attio.com | Yes | Yes | [$0 for 3 seats](https://attio.com/pricing)
 HubSpot | hubspot.com | Thread summaries | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshell.com/pricing)
+Streak | streak.com | Not listed | Yes | [$49/user/month](https://www.streak.com/pricing)
 Salesforce | salesforce.com | Depends on the plan | Depends on the plan | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+monday CRM | monday.com | Not listed | Adds items and updates | [$17/seat/month on Standard](https://mondaycrm.ai/pricing)
 Clarify | clarify.ai | Sends summaries | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Pipedrive | pipedrive.com | Not listed | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Copper | copper.com | Not listed | Not listed | [$59/seat/month on Professional](https://www.copper.com/pricing)
@@ -242,7 +244,44 @@ Here are Nutshell's main features:
 
 Nutshell is the best value here for everyday updates. Five people pay $65 a month on Foundation. If your team wants to ask questions in plain language, look for a tool with an assistant in Slack, such as Attio.
 
-### 5. Salesforce
+### 5. Streak
+
+- **Best for:** Gmail teams that want to update deals from Slack
+- **Pricing:** Pro is $49 per user a month and Pro+ is $69, both billed yearly
+
+Streak is a CRM that works inside Gmail, so your deals sit next to your inbox. Its Slack app is free on every plan. Type "/streak search Harborview" in a channel, and you can change the deal's stage, the person in charge or the follow-up date.
+
+You can also turn a Slack message into a comment or a task on the deal. That helps when a teammate shares something useful in passing, such as "their finance lead is away until Monday".
+
+Teammates don't need a Streak account to read the updates in a channel. They'd only need one to search for deals or change them.
+
+Here are Streak's main features:
+
+- **Slack notifications:** new deals, stage changes, comments and upcoming tasks, on every plan
+- **Pipelines inside Gmail:** on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Email and link tracking:** see who opened and clicked
+- **Mail merge:** personal emails to a list, with automatic follow-ups
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+
+- **Automations:** including custom Slack alerts, from Pro+
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+
+**Pros**
+
+- **Real changes from a channel:** Stage, owner and follow-up date can all be updated after a quick search.
+- **Free for people who only read:** Your support or finance team can follow a pipeline without a paid seat.
+- **Alerts per pipeline:** You choose which kinds of updates each channel gets.
+
+**Cons**
+
+- **Made for Gmail:** A company on Outlook should pick another tool.
+- **Custom alerts cost more:** A message about a deal that's stopped moving needs an automation, which starts on Pro+.
+- **No private notifications:** Updates go to channels, so you can't have them sent to one person.
+
+Streak is a natural choice if your team works in Gmail and talks in Slack. Five people pay $245 a month on Pro. Nutshell also lets you update leads from Slack at a lower price, so compare the two if you don't need a CRM inside your inbox.
+
+### 6. Salesforce
 
 - **Best for:** Larger sales teams with an admin
 - **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
@@ -280,7 +319,40 @@ Here are Salesforce's main features:
 
 Salesforce is a good choice for a big team, or one that expects to be big soon. Five users pay $125 a month on Starter or $500 on Pro Suite. A small team will be up and running sooner with one of the lighter tools here.
 
-### 6. Clarify
+### 7. monday CRM
+
+- **Best for:** Teams that also run projects on monday.com
+- **Pricing:** Standard is $17 per seat a month, billed yearly, and that's the first plan with Slack
+
+monday CRM is a sales CRM built on monday.com's customizable boards. With its Slack app, you can create an item from a conversation or add an update to one that exists. An item can be a lead, a deal or a task, depending on how your board is set up.
+
+It can send news the other way too, with CRM alerts in the channels you choose. This works well when the people who sell and the people who deliver use the same boards. A won deal can be posted where the delivery team will see it.
+
+Here are monday CRM's main features:
+
+- **Slack app:** create items and post updates, from Standard
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **Free viewers:** as many read-only users as you want, on every plan
+
+**Pros**
+
+- **Requests don't get lost:** Someone's message can become an item with an owner.
+- **Sales and delivery together:** The work after a sale can stay in the same system.
+- **Easy to shape:** You can change columns and stages without technical help.
+
+**Cons**
+
+- **No Slack on Basic:** The $12 plan doesn't include it.
+- **250 automations go quickly:** If alerts use automations, a busy team could reach Standard's monthly limit.
+- **At least three seats:** Plans start from three users, so one or two people pay for more than they need.
+
+monday CRM makes sense if your company already uses monday.com and wants sales in the same place. Five people pay $85 a month on Standard. If you only need a CRM that works well with Slack, Attio and Streak let you do more from a message.
+
+### 8. Clarify
 
 - **Best for:** Teams that want daily guidance on each deal
 - **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly
@@ -316,7 +388,7 @@ Here are Clarify's main features:
 
 Clarify is excellent value for a team that wants thoughtful alerts at a fixed price. Five people pay the same $40 as one. Watch your credit use in the first month to see whether Starter is enough.
 
-### 7. Pipedrive
+### 9. Pipedrive
 
 - **Best for:** Sales teams that prefer a visual pipeline
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -352,7 +424,7 @@ Here are Pipedrive's main features:
 
 Choose Pipedrive for its pipeline, and treat Slack as a useful extra. If working from Slack is your main goal, Attio and Nutshell both do more there.
 
-### 8. Copper
+### 10. Copper
 
 - **Best for:** Teams that use Slack to talk and Gmail to work
 - **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59. Slack needs Professional
@@ -390,7 +462,7 @@ Here are Copper's main features:
 
 Copper is a good fit for a company that relies on Google Workspace. Five people on Professional pay $295 a month. For Slack alone, it's hard to justify, since Nutshell does more there for much less.
 
-### 9. Capsule
+### 11. Capsule
 
 - **Best for:** Very small teams that are comfortable with Zapier
 - **Pricing:** Free for two users, then from $18 per user a month
@@ -454,7 +526,7 @@ Then copy that line into the CRM. When the customer asks about the discount next
 
 ## Which CRM is best for Slack?
 
-If you want to ask questions and make changes from Slack, start with Attio, which is free for three people. Nutshell is the best value for simple updates. If you already use HubSpot, turn on its Slack app before you look at anything new.
+If you want to ask questions and make changes from Slack, start with Attio, which is free for three people. Nutshell is the best value for simple updates, and Streak suits teams that work in Gmail. If you already use HubSpot, turn on its Slack app before you look at anything new.
 
 For a team that mostly needs quick, reliable answers about customers, consider [Omniscient](/). It reads your emails and calls, so the answers reflect what was said.
 

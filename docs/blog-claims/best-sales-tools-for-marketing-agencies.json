@@ -1,0 +1,180 @@
+{
+  "evidence_scope": "Vendor pricing and product pages of the 11 tools, LinkedIn policy and 15 U.S.C. 7704, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat adds 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents each; 800 million+ professionals (808M in the table); unlimited emails and mailboxes; smart stop; sorted replies; email and LinkedIn in one workflow, with an option to keep a LinkedIn step to do by hand; Chrome extension for LinkedIn and Sales Navigator; pipeline board, custom fields, one timeline per customer; call notes, meeting briefs; email and calendar sync; answers show the email or call they came from; 14-day trial, no card; MCP",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "No free plan, no phone dialer, no call recording bot, no coaching view, no newsletters; unused contacts stay; notes from Google Meet, Zoom and Teams transcripts with no bot; about 100 apps including Slack; newer product than most big CRMs",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and docs/blog-prices.md (pricing page read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-more",
+      "claim": "Market Signals shows companies hiring for the roles you choose; save a search as an agent; website visitors; title changes noticed on LinkedIn; fit scores; custom fields, objects and pipelines; replies sorted; no ATS, timesheets, payroll, invoicing, quoting or project management",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (pricing page read 2026-12-30)"
+    },
+    {
+      "id": "sales-nav-prices",
+      "claim": "Core $119.99 a month or $1,079.88 a year; Advanced $159.99 a month or $1,799.88 a year; Advanced Plus by request; Core for individual sellers, Advanced adds seat management and centralized billing, Advanced Plus adds CRM integrations with Salesforce, HubSpot, Microsoft Dynamics and Oracle",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-features",
+      "claim": "50+ filters such as function, seniority and years at company; saved searches with alerts; job and role change alerts; adding leads to the CRM only on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator (read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-inmail",
+      "claim": "InMail messages on every plan; no email addresses or phone numbers listed among its features",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (plan table with InMail read 2026-12-30, docs/blog-claims/best-prospecting-tools.json)"
+    },
+    {
+      "id": "apollo-prices",
+      "claim": "Free $0; Basic $49 and Professional $79 a seat billed annually; $65 and $99 billed monthly; Free 900 credits a year (75 a month), Basic 30,000 a year (2,500 a month); email 1 credit, phone number 8; US dialer 1 credit per 30 seconds",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "2 sequences on Free, unlimited from Basic; advanced filters, 6 intent topics, email warm-up, CRM integrations, deal management and US dialer from Basic; call recording 150 minutes on Free and Basic, 4,000 on Professional; A/B testing and AI lead scoring on Professional; 250 daily emails on Free and Basic, unlimited on Professional; free plan has no time limit; credits pooled, reset each cycle including add-ons; one plan for the whole account; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-size",
+      "claim": "240 million+ contacts and 30M+ accounts",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "nav-month",
+      "claim": "$89.99 a month for Core on yearly billing",
+      "status": "math",
+      "evidence": "$1,079.88 / 12 = $89.99"
+    },
+    {
+      "id": "linkedin-policy",
+      "claim": "LinkedIn doesn't permit unauthorized third party software that copies data from or automates activity on its site; accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "omni-extension",
+      "claim": "Chrome extension saves companies and people from a website; 2 prospecting agents a seat; MCP",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing/ (read 2026-12-30)"
+    },
+    {
+      "id": "winmo",
+      "claim": "Custom quote; Commercial Essentials; CRM connector, API and SSO as add-ons; self-guided tour",
+      "status": "supported",
+      "evidence": "https://www.winmo.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "winmo-size",
+      "claim": "230k+ hand-verified decision makers (more than 230,000), 26k+ brand-agency relationships (over 26,000), ad spend, predictions 3 to 18 months out",
+      "status": "supported",
+      "evidence": "https://www.winmo.com/ and https://www.winmo.com/solutions/sales-leads-predictions/ (read 2026-12-31)"
+    },
+    {
+      "id": "insites-price",
+      "claim": "From $399 a month, annual contract, payable monthly, unlimited users, usage-based, no free tier or trial, sample audit",
+      "status": "supported",
+      "evidence": "https://insites.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "insites-features",
+      "claim": "Prospect Discovery with up to five keywords and five locations and filters on rating, reviews, unclaimed profile and search position; 70+ checks; white-label audits; audit form widget; AI email generator; Salesforce, HubSpot, Zapier",
+      "status": "supported",
+      "evidence": "https://insites.com/features/prospect-search/ and https://insites.com/ and https://insites.com/features/ai-email-generator/ (read 2026-12-31)"
+    },
+    {
+      "id": "builtwith",
+      "claim": "Basic $295, Pro $495, Team $995 a month; 2 months free per year; 2 technologies on Basic, unlimited on Pro; single lookups free; public contacts; Excel and CSV; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://builtwith.com/plans (read 2026-12-31)"
+    },
+    {
+      "id": "builtwith-leads",
+      "claim": "Lists by technology, missing technology and homepage keyword; filters for location, traffic, revenue and technology spend",
+      "status": "supported",
+      "evidence": "https://builtwith.com/lead-generation (read 2026-12-31)"
+    },
+    {
+      "id": "semrush",
+      "claim": "SEO $117.33 a month billed yearly or $139 monthly, Starter $165.17, Pro+ $248.17; 5 websites on the first two plans",
+      "status": "supported",
+      "evidence": "https://www.semrush.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "semrush-agencies",
+      "claim": "Competitor analysis, keyword gaps, white-label reports, 7-day trial; Site Audit ranks issues by severity",
+      "status": "supported",
+      "evidence": "https://www.semrush.com/solutions/agencies/ and https://www.semrush.com/features/site-audit/ (read 2026-12-31)"
+    },
+    {
+      "id": "sparktoro",
+      "claim": "Spark $150 (10 reports, 1 user), Torch $300 (25 reports, 10 users), Beacon $600 a month; yearly saves 25%; logo and MCP on every plan; free preview; podcasts, YouTube, websites, demographics, keywords",
+      "status": "supported",
+      "evidence": "https://sparktoro.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "loom",
+      "claim": "Starter free with 25 videos of 5 minutes, comments and viewer insights; Business $18 a user a month with unlimited videos and no Loom branding; Business + AI $24",
+      "status": "supported",
+      "evidence": "https://www.loom.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "betterproposals",
+      "claim": "Starter $13 a month for 1 user with 10 documents, Premium $21 a user with 50, Enterprise $42 a user unlimited and with approvals, billed yearly; 260+ templates; signatures, payments and open tracking on every plan; CRM and custom domain from Premium",
+      "status": "supported",
+      "evidence": "https://betterproposals.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "highlevel",
+      "claim": "Starter $97, Unlimited $297, Founder $497 a month; 14-day trial; unlimited contacts and users; white-label desktop app from Unlimited; SaaS mode on Founder; messaging, calls and some AI are usage based",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "can-spam",
+      "claim": "A commercial email needs a way to opt out and a valid physical postal address",
+      "status": "supported",
+      "evidence": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm (read 2026-12-31)"
+    },
+    {
+      "id": "client-worth",
+      "claim": "$3,000 a month for a year is $36,000",
+      "status": "example",
+      "evidence": "12 x 3,000 = 36,000"
+    },
+    {
+      "id": "samples",
+      "claim": "Worked example and rules of thumb: 100 brands, ten replies, five calls, two proposals, one client; 50 companies, 20 to 200 and 50 to 200 staff, best 40, 20 minutes a day, 40 minutes per audit, 3-minute video, nine seconds, 61 out of 100, 4 stars, four days, a week, $1,200 project, $1,500 website, a thousand copied messages",
+      "status": "example",
+      "evidence": "Figures in examples and suggested routines"
+    },
+    {
+      "id": "sums",
+      "claim": "$118; $42; $277.33; $177; $63; $639; $3,328 a year",
+      "status": "math",
+      "evidence": "2x59=118; 2x21=42; 118+117.33+42=277.33; 3x59=177; 3x21=63; 399+177+63=639; 277.33x12=3,327.96"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools in the list",
+      "status": "math",
+      "evidence": "Counted in the post"
+    }
+  ]
+}

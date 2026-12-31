@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Pricing and product pages of all 12 tools, SAM.gov and FAR 28.102-1, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email with follow-ups that stop on a reply, custom fields, workflows, Chrome extension, notes from Google Meet, Zoom and Teams transcripts, MCP and API",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, quoting, e-signature or newsletters",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "cc",
+      "claim": "ConstructConnect: Starter $129 monthly or $117 billed annually, per market and seat, no annual commitment; Professional from $199 a month on an annual contract with documents, plan holder lists, planning projects and export; Premium from $10,000 a year. A 10% holiday sale to January 3, 2027 is left out",
+      "status": "supported",
+      "evidence": "https://www.constructconnect.com/pricing, https://www.constructconnect.com"
+    },
+    {
+      "id": "planhub",
+      "claim": "PlanHub: subcontractor Premier $1,999 a year for 50 miles, $2,349 for 100, $3,299 for 200; free for GCs to post; trial without a card; unlimited bids to all GCs; prequalification badge; mobile apps",
+      "status": "supported",
+      "evidence": "https://planhub.com/pricing-subcontractors/, https://planhub.com/pricing-general-contractors/, https://planhub.com/subcontractors/"
+    },
+    {
+      "id": "dodge",
+      "claim": "Dodge: projects from planning, specs before bids, firm profiles, alerts, county-level forecasts, 700,000+ projects tracked, Salesforce and Dynamics; price only after a demo",
+      "status": "supported",
+      "evidence": "https://www.construction.com/, https://www.construction.com/find-projects-first/"
+    },
+    {
+      "id": "bc",
+      "claim": "BuildingConnected: Bid Board Pro for subs, BuildingConnected Pro for GCs, TradeTapp, more than 1,000,000 professionals, forwarded invites fill the board, win rates; price by quote",
+      "status": "supported",
+      "evidence": "https://construction.autodesk.com/products/buildingconnected/, https://construction.autodesk.com/pricing/"
+    },
+    {
+      "id": "mercator",
+      "claim": "Mercator.ai: 3-day trial, one metro $500 a month for 3 months then $1,000, unlimited seats, cancel any time, billing from day 4, 12 to 18 months ahead by its own account, metros in Texas, Florida and Indianapolis",
+      "status": "supported",
+      "evidence": "https://www.mercator.ai/pricing, https://www.mercator.ai/"
+    },
+    {
+      "id": "shovels",
+      "claim": "Shovels: Free ($0) 500 credits, one year of history, 1 seat; Basic $599, Pro $999; 221M+ (221 million) permits; 1 credit = 1 record; zoning decisions; API and CLI on every plan",
+      "status": "supported",
+      "evidence": "https://www.shovels.ai/pricing, https://www.shovels.ai/"
+    },
+    {
+      "id": "sam",
+      "claim": "SAM.gov: free ($0) search without an account; registration needed to bid as a prime and renewed every 365 days; award notices; APEX Accelerators",
+      "status": "supported",
+      "evidence": "https://sam.gov/opportunities, https://sam.gov/entity-registration"
+    },
+    {
+      "id": "bonds",
+      "claim": "Federal construction contracts exceeding $150,000 require performance and payment bonds, with exceptions",
+      "status": "supported",
+      "evidence": "https://www.acquisition.gov/far/28.102-1"
+    },
+    {
+      "id": "stack",
+      "claim": "STACK: Premium $299 and Pro $349 a user a month billed annually, 12-month terms; free version with 1 active project a month, 50 measurements per project, 7-day Pro trial; estimating and proposals on Pro",
+      "status": "supported",
+      "evidence": "https://www.stackct.com/takeoff-and-estimate-pricing/"
+    },
+    {
+      "id": "stack-year",
+      "claim": "STACK Pro is $4,188 a year",
+      "status": "math",
+      "evidence": "$349 x 12 = $4,188"
+    },
+    {
+      "id": "jobtread",
+      "claim": "JobTread: $199 a month plus $20 per internal user, or $159 a month billed annually; every feature; free implementation; 30-day money back on monthly; CRM, estimating, bid requests, e-signature, portals",
+      "status": "supported",
+      "evidence": "https://www.jobtread.com/pricing, https://www.jobtread.com/features/construction-crm"
+    },
+    {
+      "id": "followup",
+      "claim": "Followup CRM: free ($0) up to 3 users; Professional $99 yearly or $119 monthly with an annual agreement; $3,000 per office implementation; proposals and automations on Professional",
+      "status": "supported",
+      "evidence": "https://www.followupcrm.com/pricing"
+    },
+    {
+      "id": "companycam",
+      "claim": "CompanyCam: Core $63 with 1 user and a 2-user limit, Crew $119 and Scale $249 with 3 users, extra users $29, billed annually; proposals from Crew; agreements on Scale",
+      "status": "supported",
+      "evidence": "https://companycam.com/pricing"
+    },
+    {
+      "id": "bid-cost",
+      "claim": "12 hours at $60 is $720 a bid; $7,200 for 1 win in 10, $4,320 for 1 in 6, $2,880 for 1 in 4",
+      "status": "math",
+      "evidence": "12 x $60 = $720; x 10, x 6, x 4. The hours and wage are examples, worded as 'say'"
+    },
+    {
+      "id": "skip",
+      "claim": "Two skipped bids free 24 hours",
+      "status": "math",
+      "evidence": "2 x 12 = 24"
+    },
+    {
+      "id": "bids-month",
+      "claim": "One in six and two jobs a month is about 12 bids",
+      "status": "math",
+      "evidence": "2 x 6 = 12"
+    },
+    {
+      "id": "two-seats",
+      "claim": "Two Omniscient seats cost $118 a month",
+      "status": "math",
+      "evidence": "2 x $59"
+    },
+    {
+      "id": "samples",
+      "claim": "15 other names, ten or 20 GCs, 30 past bids, a 40-person crew, 50 to 500 employees",
+      "status": "example",
+      "evidence": "Sample sizes for illustration, and a sample email"
+    }
+  ]
+}

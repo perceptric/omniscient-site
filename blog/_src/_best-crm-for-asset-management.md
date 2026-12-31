@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Asset Management in 2027"
+title: "11 Best CRMs for Asset Management in 2027"
 slug: best-crm-for-asset-management
 target_keyword: "asset management crm"
-meta_description: "9 CRMs for asset managers, hedge funds and investor relations teams. Compare how each one tracks allocators, long decisions and meetings, and what it costs."
+meta_description: "11 CRMs for asset managers, hedge funds and investor relations teams. Compare how each one tracks allocators, long decisions and meetings, and what it costs."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for asset managers and investor relations teams, with what each one does well and what it costs for 11 people."
+updated: 2026-12-31
+summary: "The 11 best CRMs for asset managers and investor relations teams, with what each one does well and what it costs for 11 people."
 ---
 
-# 9 Best CRMs for Asset Management in 2027
+# 11 Best CRMs for Asset Management in 2027
 
 Raising money for a fund is slower than most kinds of sales. A decision can take years, the people involved change along the way, and a detail you mentioned in an early meeting can come up again just before the committee votes.
 
 That makes the choice of CRM important. You need one that keeps a long, accurate history of each relationship and can show how investors, consultants and funds are connected. Many CRMs are designed around deals that close within a few weeks, so they need some adjustment first.
 
-This guide compares the 9 best CRMs for asset management. For each one, you'll see how it tracks relationships, its main features, its pros and cons, and the cost for a firm of 11 people that talks to about 400 allocators. (An allocator is anyone who decides where a large pool of money is invested, such as a pension fund, an endowment or a family office.)
+This guide compares the 11 best CRMs for asset management. For each one, you'll see how it tracks relationships, its main features, its pros and cons, and the cost for a firm of 11 people that talks to about 400 allocators. (An allocator is anyone who decides where a large pool of money is invested, such as a pension fund, an endowment or a family office.)
 
 ## What to look for in an asset management CRM
 
@@ -32,10 +32,10 @@ The options fall into three groups, each with a clear trade-off:
 ```graphic
 kind: cols
 # Three kinds of CRM for asset managers
-col: Made for private capital
-+ Scores your relationships
-+ Built around investors and deals
-- Thousands per person, billed yearly
+col: Made for investment firms
++ Knows funds and investors already
++ Some score your relationships
+- Higher prices, sometimes by quote
 col: Large platforms
 + Detailed rules and permissions
 + Can be shaped to your firm
@@ -46,17 +46,19 @@ col: General CRMs
 - You add the fund terms yourself
 ```
 
-A regulated firm with offices in several countries will usually need the middle group. A smaller firm can do well with either of the others, depending on its budget.
+A regulated firm with offices in several countries will usually need the middle group, or a specialist such as DealCloud or Satuit. A smaller firm can do well with the first or the third, depending on its budget.
 
-## 9 best CRMs for asset management in 2027
+## 11 best CRMs for asset management in 2027
 
-Prices in this table are for 11 people on the plan that suits a fund best, billed yearly where that's offered:
+Prices in this table are for 11 people on the plan that suits a fund best, billed yearly where that's offered. Two vendors don't publish enough to work out a total for 11, so their rows say what they do list:
 
 ```tools
 Tool | Domain | Collects email and meetings | Fund structure | Price for 11 people
 Affinity | affinity.co | Yes | Made for it | [From $22,000/year](https://www.affinity.co/pricing)
 Omniscient | tryomniscient.com | Yes | You add it | [$649/month](/pricing/)
+Satuit | satuit.com | Yes, from Outlook and Gmail | Made for it | [Listed from $150, 3 users minimum](https://satuit.com/pricing/)
 Salesforce | salesforce.com | With setup | Anything, with an admin | [$1,100/month on Pro Suite](https://www.salesforce.com/sales/pricing/)
+DealCloud | intapp.com | Yes, from Outlook | Made for it | [Ask for a quote](https://www.intapp.com/dealcloud/)
 Dynamics 365 Sales | microsoft.com | Yes, from Outlook | With a partner | [$715/month on Professional](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Attio | attio.com | Yes | You design it | [$890/month on Pro](https://attio.com/pricing)
 folk | folk.app | Yes | Simple | [$528/month on Premium](https://www.folk.app/pricing)
@@ -163,7 +165,44 @@ Omniscient is a good fit for a small firm that wants its conversations organized
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asset-management&start=crm
 ```
 
-### 3. Salesforce
+### 3. Satuit
+
+- **Best for:** Managers who want investors, consultants and compliance records in one place
+- **Pricing:** Essentials is listed at $150, Premium from $200 and Enterprise from $300, with a minimum of 3 users. [The pricing page](https://satuit.com/pricing/) doesn't give the billing period, so ask about it
+
+Satuit is a CRM made for asset managers, hedge funds, private equity firms and family offices. It has served investment firms for more than 30 years, and the fields you'd have to add to a general CRM are already there.
+
+You can follow an institutional investor from the first request to the day the money arrives, and see the consultants who advise them on the way. For each fund, it can also keep details such as subscriptions, redemptions and share classes. That saves you from checking a second system before a call with an existing investor.
+
+The Outlook and Gmail integration lets you add emails and appointments from your inbox. Emails from people who aren't in the CRM yet are tracked too, which helps with the full record your compliance team may ask for.
+
+Here are Satuit's main features:
+
+- **Investor pipeline:** from first contact to funding
+- **Consultant and investor history:** calls, meetings and documents together
+- **Outlook and Gmail integration:** add emails, appointments and new contacts from your inbox
+- **Audit trails:** a record of changes, including ones made by AI
+- **RFP tracking:** follow the questionnaires investors send you
+- **Travel planning:** organize roadshows and the meetings around them
+- **Portfolio accounting links:** Addepar, Advent and Eagle PACE among them
+- **Investor portal:** a branded site for reports and documents, on Enterprise
+- **AI assistant:** look up and update records by asking
+
+**Pros**
+
+- **Uses your terms already:** Funds, consultants and share classes don't need to be invented.
+- **Reads portfolio data:** Your team can see what an investor holds beside the notes from the last call.
+- **Cloud or your own servers:** You can choose where the software runs.
+
+**Cons**
+
+- **The portal needs Enterprise:** DocuSign does too.
+- **Unclear price terms:** Ask whether each figure is per user and per month, and what onboarding costs.
+- **Three-user minimum:** Satuit does offer startup pricing for firms with fewer than 3 users.
+
+Satuit is a strong candidate for a manager with institutional clients and regular reporting. It says setup usually takes from a few days to a few weeks, so ask for a plan based on your own data. If you mainly need help finding introductions, Affinity's relationship scores will do more for you.
+
+### 4. Salesforce
 
 - **Best for:** Large firms with an admin
 - **Pricing:** Pro Suite is $100 per user a month and Core is $195, billed yearly
@@ -201,7 +240,42 @@ Here are Salesforce's main features:
 
 Salesforce makes sense when you have several teams, several funds and a person to manage it. Eleven people pay $1,100 a month on Pro Suite, with implementation on top. Without an admin, choose a tool that works well with its default setup.
 
-### 4. Dynamics 365 Sales
+### 5. DealCloud
+
+- **Best for:** Larger private capital firms that raise funds and do deals in the same system
+- **Pricing:** Custom pricing through sales. You [book a demo](https://www.intapp.com/dealcloud/) first
+
+DealCloud is a deal and relationship management platform from Intapp for private capital firms, investment banks and other advisers. Its private capital version covers fundraising and investor relations as well as finding, checking and closing deals.
+
+That's useful when the same people matter to both sides of the firm. An investor in your last fund might also introduce you to a company you want to buy. In DealCloud, both conversations are connected to that person.
+
+It records emails and meetings from Outlook, and scores the strength of each relationship. The structure and the steps can be changed to match how your firm works, so somebody has to decide what you need before the setup begins.
+
+Here are DealCloud's main features:
+
+- **Fundraising and investor relations:** investors, pipelines and capital activity
+- **Relationship scores and maps:** see who's connected and how strongly
+- **Outlook capture:** emails and meetings are logged for you
+- **Workflows:** tasks, approvals and reminders based on your rules
+- **Permissions and audit trails:** control who sees sensitive records
+- **Market data:** connections to Preqin, PitchBook and FactSet
+- **AI questions:** ask about your firm's data in plain English
+
+**Pros**
+
+- **Fundraising and deals together:** Two teams can work from one set of relationships.
+- **Built for regulated firms:** Permissions and a history of changes are part of the platform.
+- **Data can fill itself in:** Company and contact records are updated from outside sources.
+
+**Cons**
+
+- **No public price:** You need a sales call to learn whether it's in your range.
+- **A bigger project:** Agreeing on workflows and fields takes time from senior people.
+- **More than a small fund needs:** If you don't run deals, a large part of it won't be used.
+
+DealCloud belongs on the shortlist of a private equity, credit or multi-strategy firm with several teams. Ask for the full first-year cost, including setup. For a firm of 11 that only tracks investors, Satuit or Affinity is a closer match.
+
+### 6. Dynamics 365 Sales
 
 - **Best for:** Firms that run on Microsoft
 - **Pricing:** Professional is $65 per user a month and Enterprise is $105, paid yearly
@@ -239,7 +313,7 @@ Here are Dynamics 365's main features:
 
 Dynamics is a sensible choice for a firm that has standardized on Microsoft. Eleven people pay $715 a month on Professional or $1,155 on Enterprise, and Enterprise is the plan to price for investor relations. If your firm uses Google, choose something else.
 
-### 5. Attio
+### 7. Attio
 
 - **Best for:** Younger firms that want to design their own setup
 - **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
@@ -277,7 +351,7 @@ Here are Attio's main features:
 
 Attio is a very good option if you know what you want to track and have someone who enjoys building it. Eleven people pay $890 a month on Pro, or $1,220 with single sign-on and audit logs. If nobody has time to design it, a more fixed tool such as Affinity will give you better results.
 
-### 6. folk
+### 8. folk
 
 - **Best for:** Placement agents and very small investor relations teams
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
@@ -315,7 +389,7 @@ Here are folk's main features:
 
 folk is a good match for two or three people who raise money through personal relationships. Eleven people pay $528 a month on Premium. If you need to report across several funds, choose Attio or Affinity.
 
-### 7. HubSpot
+### 9. HubSpot
 
 - **Best for:** Firms that publish letters and run webinars
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -355,7 +429,7 @@ Here are HubSpot's main features:
 
 Choose HubSpot if your letters and webinars bring investors to you. If you raise money mainly through meetings and introductions, you'd be paying for marketing tools you won't use, and Affinity or folk will suit you better.
 
-### 8. Copper
+### 10. Copper
 
 - **Best for:** Small firms on Google Workspace
 - **Pricing:** Professional is $59 per seat a month, billed yearly
@@ -395,7 +469,7 @@ Here are Copper's main features:
 
 Copper is a simple, dependable choice for a small firm that uses Google for everything. Eleven people pay $649 a month on Professional. It has no features made for fund structures, so choose Attio if you need to model those.
 
-### 9. Pipedrive
+### 11. Pipedrive
 
 - **Best for:** First-time managers raising one fund
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
@@ -435,11 +509,11 @@ Here are Pipedrive's main features:
 
 Pipedrive works well for a single raise with a clear start and finish. Check the price of Growth, since that's the first plan with email sync and the forecast. For long-term investor relations, choose one of the relationship-focused tools above.
 
-## What about DealCloud, Dynamo, and Backstop?
+## What about Dynamo and Backstop?
 
-Other firms may recommend these names. They're specialist systems for investment companies. They aren't ranked here because their features and prices couldn't be confirmed from their public pages.
+Other firms may recommend these names. Both are specialist systems for investment companies. Backstop, now part of ION Analytics, covers investor relations, capital raising and a client portal, along with portfolio and research tools. They aren't ranked here because their public pages don't give enough detail to compare plans and prices.
 
-If you're a larger manager, book a demo of at least one before you settle on a general CRM. Ask how long setup takes, and what's involved when you want to change a field later.
+If you're a larger manager, book a demo of at least one specialist before you settle on a general CRM. Ask how long setup takes, and what's involved when you want to change a field later.
 
 ## How to set up a CRM around how allocators decide
 
@@ -473,7 +547,7 @@ Then send the answers to every vendor on your shortlist. You may be able to rule
 
 ## Which CRM is best for asset management?
 
-If you raise money through introductions and can spend $22,000 a year or more, choose Affinity. If you're a large, regulated firm, look at Dynamics when you already use Microsoft, and Salesforce when you need a more complex setup. Attio suits a team with someone who enjoys designing the system.
+If you raise money through introductions and can spend $22,000 a year or more, choose Affinity. If you want funds, consultants and share classes built in, look at Satuit, or DealCloud if you also run deals. If you're a large, regulated firm, look at Dynamics when you already use Microsoft, and Salesforce when you need a more complex setup. Attio suits a team with someone who enjoys designing the system.
 
 If you're closer to 11 people with 400 allocators, and most of what you know is in email, try [Omniscient](/). Connect one inbox, open an investor you know well, and check whether the history is right.
 
@@ -489,7 +563,7 @@ These guides cover some of the options in more detail:
 Q: What is an asset management CRM?
 A: It's where an investment firm keeps track of its investors and the people it hopes will invest. You can see who they are, who advises them, what you've told them and when they'll decide. It's different from software that tracks physical assets, like laptops or machines.
 Q: Which CRM do hedge funds use?
-A: It depends a lot on the size. A larger fund might use Salesforce, Dynamics or a specialist system. A smaller one can do well with Affinity, Attio or a general CRM with a few fields of its own.
+A: It depends a lot on the size. A larger fund might use Salesforce, Dynamics or a specialist system such as Satuit. A smaller one can do well with Affinity, Attio or a general CRM with a few fields of its own.
 Q: How is investor relations different from sales?
 A: It's much slower, more people have a say, and the relationship goes on after they invest. That's why a good history of each conversation matters more than a fast pipeline.
 Q: Can we use a normal CRM for fundraising?

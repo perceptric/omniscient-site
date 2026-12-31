@@ -1,19 +1,19 @@
 ---
-title: "9 Best AI Note Takers for Sales in 2027"
+title: "12 Best AI Note Takers for Sales in 2027"
 slug: best-ai-note-takers-for-sales
 target_keyword: "ai meeting assistant"
-meta_description: "Compare 9 AI note takers for sales calls on Zoom, Google Meet and Teams. See what each one saves to your CRM, what it costs and how to test two of them."
+meta_description: "Compare 12 AI note takers for sales calls on Zoom, Google Meet and Teams. See what each one saves to your CRM, what it costs and how to test two of them."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "9 AI meeting assistants compared for sales teams: what reaches your CRM after a call, what each plan costs, and a two-week test to choose one."
+summary: "12 AI meeting assistants compared for sales teams: what reaches your CRM after a call, what each plan costs, and a two-week test to choose one."
 ---
 
-# 9 Best AI Note Takers for Sales in 2027
+# 12 Best AI Note Takers for Sales in 2027
 
 It's hard to listen well while you type. You catch the budget, miss the name of the person who signs, and spend the evening piecing the call together. An AI note taker writes things down for you, so you can give the buyer your full attention.
 
-This guide compares the 9 best AI meeting assistants for salespeople. You'll see how each one captures a call, what it puts in your CRM afterwards, and what it costs. After the reviews there's a two-week test you can run with your own calls, because the notes that matter are the ones from your meetings.
+This guide compares the 12 best AI meeting assistants for salespeople. You'll see how each one captures a call, what it puts in your CRM afterwards, and what it costs. After the reviews there's a two-week test you can run with your own calls, because the notes that matter are the ones from your meetings.
 
 ## What makes a good AI note taker for sales?
 
@@ -33,14 +33,17 @@ Omniscient | tryomniscient.com | CRM that writes call notes and updates the deal
 Fathom | fathom.ai | Meeting recorder with a generous free plan | Free, then $16/mo billed yearly | One salesperson starting for free
 Fireflies | fireflies.ai | Note taker with many app connections | Free, then $10 a seat/mo billed yearly | Teams with lots of other tools
 Granola | granola.ai | Notepad that improves your own notes | Free, then $14 a user/mo | People who like to type a little
+Sybill | sybill.ai | Sales assistant that links calls, emails and deals | Free, then $30 a user/mo billed yearly | Long deals with many CRM fields
 tl;dv | tldv.io | Recorder with consent controls | Free, then $18 a seat/mo billed yearly | Teams selling in Europe
 Avoma | avoma.com | Meeting assistant with sales add-ons | $19 a seat/mo billed yearly | Teams that will add coaching later
+Grain | grain.com | Recorder made for clips and sharing | Free, then $15/mo billed yearly | Sharing what customers say
+Circleback | circleback.ai | Note taker with action items and automations | Free, then $15 a seat/mo billed yearly | Keeping track of promises
 Otter | otter.ai | Live transcription and chat | Free, then $8.33/mo billed yearly | Reading along during a call
 Read AI | read.ai | Notes plus search across your messages | Free, then $15/mo billed yearly | Finding things in email and chat too
 Fellow | fellow.ai | Agendas and notes for the whole company | Free, then $7 a user/mo billed yearly | Companies with many internal meetings
 ```
 
-## The 9 best AI note takers for sales
+## The 12 best AI note takers for sales
 
 ### 1. Omniscient
 
@@ -173,7 +176,41 @@ Here are Granola's main features:
 
 Pick Granola if you'd miss writing notes yourself. Managers who coach from recordings should look elsewhere.
 
-### 5. tl;dv
+### 5. Sybill
+
+- **Best for:** salespeople with long deals and a lot of CRM fields to fill in.
+- **Pricing:** Free. [Pro is $30 a user a month](https://www.sybill.ai/pricing) and Business $90, both billed yearly. Enterprise is custom.
+
+Sybill is an AI assistant for sales teams that takes notes on calls and links them to your emails and deals. It keeps adding to what it knows about each customer, so the notes from call five can mention a worry raised on call one.
+
+The free plan is a real trial of the idea, with unlimited recordings and 20 AI summaries a month for the team. Pro removes that cap and sends the summary to your CRM. To have separate fields filled in after a call, you need Business, which covers 10 fields.
+
+Sybill's recorder doesn't appear as a guest in the call. Your buyer won't see a sign that notes are being taken, so be sure to tell them yourself.
+
+Here are Sybill's main features:
+
+- **Unlimited recordings and transcripts** (Free)
+- **Follow-up emails and meeting briefs** (Free, with 20 meetings a month)
+- **Meeting capture on your phone** (Free)
+- **Unlimited summaries, sent to your CRM** (Pro)
+- **CRM Autofill for 10 fields and a page for each deal** (Business)
+- **Unlimited autofill and AI credits** (Enterprise)
+
+**Pros**
+
+- **Made for selling:** summaries can follow a method such as MEDDPICC, a checklist for large deals.
+- **Knows the wider story:** answers draw on calls and emails together.
+- **A free plan with sales features:** follow-up emails and briefs are included, so you can judge it on your own calls.
+
+**Cons**
+
+- **Field updates cost a lot more:** Business is three times the price of Pro.
+- **Weekly credits:** Free has 500 and Pro has 2,500. Summaries and follow-up emails don't use them, but research questions do.
+- **Too much for simple sales:** if you close in one call, you won't use most of it.
+
+Sybill is a strong choice for account executives who handle a few big deals at a time. A small team that only wants notes in the CRM will pay less with Avoma or tl;dv.
+
+### 6. tl;dv
 
 - **Best for:** teams with European customers who want consent handled carefully.
 - **Pricing:** Free. Pro is $18 a seat a month billed yearly, Business $29, and Enterprise is custom.
@@ -203,7 +240,7 @@ Here are tl;dv's main features:
 
 tl;dv is a kind choice for buyers who care about privacy. A US team with simple needs may be happy on Fathom's free plan.
 
-### 6. Avoma
+### 7. Avoma
 
 - **Best for:** a team that wants notes today and coaching or deal tracking next year.
 - **Pricing:** Startup is $19 a recorder seat a month billed yearly, Organization $29, and Enterprise $39. Conversation intelligence and revenue intelligence are $29 a seat each.
@@ -233,7 +270,73 @@ Here are Avoma's main features:
 
 Avoma is worth a look when you expect to hire a sales manager soon. One person working alone will use only a small part of it.
 
-### 7. Otter
+### 8. Grain
+
+- **Best for:** sharing short clips of customer calls with the rest of the company.
+- **Pricing:** Free. [Pro is $15 a month](https://grain.com/pricing) for one person billed yearly, and Business is $29 a seat with a two-seat minimum.
+
+Grain is an AI note taker that turns recorded meetings into notes, clips and short highlight reels. If a customer explains a problem better than you could, you can cut out those 40 seconds and send them to your product team.
+
+It records with a bot, or from the desktop app without one. You can also set rules for which meetings get captured, so an internal chat isn't recorded by accident.
+
+Here are Grain's main features:
+
+- **Unlimited meetings of up to 45 minutes, with AI notes** (Free)
+- **Meetings of up to 4 hours and unlimited history** (Pro)
+- **HubSpot and Salesforce sync** (Business)
+- **AI coaching, topic trackers and talk time** (Business)
+- **Clips, playlists and highlight reels** for sharing what customers say
+- **Claude and ChatGPT connection** (all plans)
+
+**Pros**
+
+- **Easy to share a moment:** a colleague can watch one minute and skip the hour.
+- **Unlimited AI notes for free:** the limits are on meeting length and history.
+- **Free Lite seats on Business:** people who only need access don't all have to be paid for.
+
+**Cons**
+
+- **The CRM needs Business:** with the two-seat minimum, that starts at $58 a month billed yearly.
+- **45 minutes on Free:** a full demo with questions can run past it.
+- **Two CRMs listed:** if yours isn't HubSpot or Salesforce, you'd connect it through Zapier.
+
+Grain is great when marketing and product want to hear customers in their own words. If you work alone and need CRM sync, Otter and Read AI include it for one person at a lower price.
+
+### 9. Circleback
+
+- **Best for:** people who forget the small promises they make on calls.
+- **Pricing:** Free with 30 days of history. [Pro is $15 a seat a month](https://circleback.ai/pricing), Business $25 and Enterprise $35, billed yearly.
+
+Circleback is an AI note taker that writes detailed notes and gives each action item an owner. If you told a buyer you'd send a case study by Thursday, it's on a list when the call ends.
+
+Its automations are the other reason to choose it. You can make a rule once, such as "after each customer call, post the notes to our sales channel and update HubSpot", and it runs every time.
+
+It works with a bot or from the desktop app without one. For a coffee meeting, there are phone and Apple Watch apps.
+
+Here are Circleback's main features:
+
+- **Notes, action items and transcripts with speaker names** (Free)
+- **Search across your past meetings** (Free, for 30 days of history)
+- **Automations with HubSpot, Salesforce, Attio, Notion and more** (Pro)
+- **Custom AI insights**, which pull out details you choose (Pro)
+- **Unlimited free viewers and roles** (Business)
+- **Support for more than 100 languages**
+
+**Pros**
+
+- **Follow-through:** action items are assigned, so it's clear who does what.
+- **CRM on the first paid plan:** $15 covers it.
+- **Good away from your desk:** in-person meetings are captured too.
+
+**Cons**
+
+- **Recordings aren't kept forever:** Pro stores them for a year and Business for two.
+- **Rules take some setting up:** the CRM updates depend on the automations you create.
+- **No sales coaching on the plan list:** managers won't find call scores here.
+
+Circleback is a good fit for founders and consultants who sell alongside other work. A sales manager who wants to score calls should compare Avoma and Grain.
+
+### 10. Otter
 
 - **Best for:** people who want to read the words during the call.
 - **Pricing:** Free. Pro is $8.33 a month billed yearly, Business $19.99, and Enterprise is custom.
@@ -262,7 +365,7 @@ Here are Otter's main features:
 
 Otter is lovely for reading along. If your main wish is an updated CRM, look at the tools above first.
 
-### 8. Read AI
+### 11. Read AI
 
 - **Best for:** people whose answers are spread across meetings, email and chat.
 - **Pricing:** Free for 5 meetings a month. Pro is $15 a month billed yearly, Enterprise $22.50 and Enterprise+ $29.75.
@@ -291,7 +394,7 @@ Here are Read AI's main features:
 
 Read AI suits a person who's always hunting for "that thing they said". A team that reviews recordings together should price the Enterprise plan.
 
-### 9. Fellow
+### 12. Fellow
 
 - **Best for:** companies where sales is one of several teams that need good meetings.
 - **Pricing:** Free for 5 AI notes per person. Team is $7 a user a month billed yearly, Business $15, and Enterprise $25 for 10 users or more.
@@ -342,6 +445,9 @@ Say you have six calls a week, and tidying up each one takes 15 minutes. That's 
 - **You enjoy writing your own notes:** Granola.
 - **Your buyers ask about consent and EU storage:** tl;dv.
 - **You'll add coaching soon:** Avoma.
+- **Your deals are long, with many CRM fields:** Sybill.
+- **You want to share clips of customers:** Grain.
+- **You need every promise on a list:** Circleback.
 - **You want live text on screen:** Otter.
 - **You search old emails as often as old calls:** Read AI.
 - **The whole company needs better meetings:** Fellow.
@@ -359,7 +465,7 @@ These guides can help with the next step:
 Q: What is the best AI meeting assistant for sales?
 A: Omniscient if you want call notes to update your deals and lead to a follow-up, since the CRM and outreach are in the same product. Fathom is a lovely free choice if you mainly need recordings and summaries. The right one depends on whether your slow part is the notes themselves or what comes after them.
 Q: Which AI meeting assistant works with Google Meet?
-A: All nine in this guide do. Omniscient reads the transcript Google Meet creates, while Fathom, Fireflies and tl;dv record the call themselves. Fireflies and tl;dv can also capture Meet without sending a bot.
+A: All 12 in this guide do. Omniscient reads the transcript Google Meet creates, while Fathom, Fireflies and tl;dv record the call themselves. Fireflies and tl;dv can also capture Meet without sending a bot.
 Q: Is there a good AI meeting assistant for Zoom that's free?
 A: Yes. Fathom's free plan has unlimited recordings and transcripts for Zoom, and tl;dv has the same with AI notes for 10 meetings. Zoom calls can also be summarized by Omniscient during its 14-day trial.
 Q: Do you have to tell people that AI is taking notes?

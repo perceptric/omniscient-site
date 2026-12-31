@@ -130,7 +130,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 14 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -259,6 +259,78 @@
       "claim": "Dynamics 365 Sales is Microsoft's CRM for managing leads, customers (accounts and contacts) and deals",
       "status": "supported",
       "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-teams",
+      "claim": "Zoho CRM shares records and dashboard charts to Teams users or channels, sends workflow notifications (up to five per condition) and gives access to CRM data in Teams; an administrator enables it; Microsoft work accounts only; one Teams account per user",
+      "status": "supported",
+      "evidence": "https://help.zoho.com/portal/en/kb/crm/integrations/microsoft/microsoft-teams-integration/articles/teams-integration (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-phone",
+      "claim": "Zoho CRM logs Teams Phone calls through a separate telephony connection that needs Azure Communication Services",
+      "status": "supported",
+      "evidence": "https://help.zoho.com/portal/en/kb/crm/connect-with-customers/telephony/articles/set-up-microsoft-teams-inside-crm-for-calls (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: free for 3 users with 5,000 records; Standard $14 and Professional $23 a user a month billed yearly; 100,000 records and 250 mass emails a day on Standard, 500 on Professional; workflows on every plan; cadences, forecasting and inbox from Standard; Blueprint and AI from Professional; territories from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (docs/blog-prices.md, docs/blog-tool-facts.md, read December 2026)"
+    },
+    {
+      "id": "bigin-teams",
+      "claim": "Bigin works as a personal or channel tab in Teams, where users create, edit and drag deals between stages, plus a messaging extension that shares pipelines, contacts and companies; each channel user needs an active Bigin account; the Teams admin controls permissions; the help page says all editions",
+      "status": "supported",
+      "evidence": "https://help.zoho.com/portal/en/kb/bigin/integration/articles/integrating-with-microsoft-teams and https://www.bigin.com/integrations/microsoft-teams.html (read December 31, 2026)"
+    },
+    {
+      "id": "bigin-plans",
+      "claim": "Bigin: Free for one user with 500 records, one pipeline and 3 automations; Express $7 a user a month billed yearly, 50,000 records, 3 pipelines, 30 automations, lists the Teams integration; Premier $12, 100,000 records, 5 pipelines, 50 automations",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-teams",
+      "claim": "The Teams app lets users mention contacts, leads, opportunities, accounts and cases, preview and edit them and pin records; available in Enterprise, Performance and Unlimited; the original app is Legacy and will be retired; new setups use Salesforce for Microsoft Teams (Beta), which also allows chat with Agentforce",
+      "status": "supported",
+      "evidence": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.teams_int_parent.htm&type=5 (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Salesforce Starter Suite $25, Pro Suite $100 with quotes, forecasting and 5 flows, Core $195 with deal scoring and call insights; Outlook integration on every plan; Agentforce is an add-on",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "monday-teams",
+      "claim": "monday.com boards open as Teams tabs, and the monday bot sends notifications and creates items from Teams",
+      "status": "supported",
+      "evidence": "https://monday.com/integrations/microsoft-teams (read December 31, 2026)"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "monday CRM Basic $12, Standard $17 a seat a month billed yearly, three seats minimum, sold in packs of 3, 5, 10, 15 and up; contacts and deals 1,000, 10,000 and 100,000; 250 automations on Standard and 25,000 on Pro; 6,000 one-time AI credits; free viewers; 24/7 support",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (docs/blog-tool-facts.md, read December 27, 2026)"
+    },
+    {
+      "id": "vtiger-teams",
+      "claim": "Vtiger shows deals, contacts, tasks, dashboards and reports in Teams channel and personal tabs, sends CRM alerts to the activity feed by rules set in the CRM and has a bot; the Teams mobile app only shows data for now",
+      "status": "supported",
+      "evidence": "https://marketplace.microsoft.com/en-us/product/wa200003089, Vtiger's own listing (read December 31, 2026)"
+    },
+    {
+      "id": "vtiger-plans",
+      "claim": "Vtiger One Pilot is free for up to 10 users and 3,000 records; One Growth $12 a user a month billed yearly, up to 15 users; One Professional $30, or $20 for a single-app user; help desk, projects, email sequences and Google and O365 add-ins on Pilot; invoicing and multiple pipelines from Growth; forecasting, quotas and process designer from Professional",
+      "status": "supported",
+      "evidence": "https://www.vtiger.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "math-new",
+      "claim": "Twelve people a month: Bigin Express 12 x 7 = $84; Vtiger One Growth 12 x 12 = $144; Zoho Standard 12 x 14 = $168; monday CRM Standard 15 x 17 = $255; Salesforce Core 12 x 195 = $2,340",
+      "status": "math",
+      "evidence": "Plan prices in the claims above"
     }
   ]
 }

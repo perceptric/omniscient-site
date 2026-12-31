@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "The vendors' own pricing and feature pages, opened December 31, 2026; HubSpot plan prices from the shared price sheet, read December 30, 2026",
+  "evidence_scope": "The vendors' own pricing and feature pages, opened December 31, 2026; HubSpot plan prices from the shared price sheet, read December 30, 2026; ProjectMark, JobTread and Builder Prime pages, read December 31, 2026",
   "checked": "2026-12-31",
   "claims": [
     {
@@ -157,6 +157,30 @@
       "claim": "Ten bid invitations a year from one GC, three GCs on one project, GCs in Texas with 50 to 500 employees, four current GCs, a 15-person trade contractor, two weeks and 20 results in the follow-up steps, four go/no-go questions, five real bids to test",
       "status": "example",
       "evidence": "Sample sizes and suggestions, worded as 'may', 'say' or advice"
+    },
+    {
+      "id": "projectmark",
+      "claim": "ProjectMark: a CRM for general contractors, specialty contractors, architects and engineers; prices on request; Starter up to 6 users, Scale up to 10, Enterprise 10+; mobile app, Outlook plugin, implementation, data cleaning, import, training and enrichment credits included; advanced analytics from Scale; Procore, Vista, BuildingConnected and InDesign integrations are paid add-ons; voice notes, card scanning, tap to dial; MCP with ChatGPT and Claude",
+      "status": "supported",
+      "evidence": "https://www.projectmark.com/plans, https://www.projectmark.com/ and https://www.projectmark.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "jobtread",
+      "claim": "JobTread: $199 a month for one internal user plus $20 for each extra one, or $159 a month billed yearly; five users $279 a month or $223 yearly; every feature, implementation, training and support included; no free trial; 30-day money back on monthly; unlimited customer and vendor portal users; web lead forms, Kanban lead boards, follow-up tasks, estimating, takeoff, cost catalog, bid requests from subs, job costing, AIA payment applications, workflows; for small to mid-sized commercial projects",
+      "status": "supported",
+      "evidence": "https://www.jobtread.com/pricing (price calculator used in a browser), https://www.jobtread.com/features/construction-crm and https://www.jobtread.com/features (read December 31, 2026)"
+    },
+    {
+      "id": "builderprime",
+      "claim": "Builder Prime: platform fee $300 a month ($249 billed yearly), core users $60 each, field users $10 each; 3 core users come to $480 a month or $398 billed yearly; SMS add-on $200 a month plus $0.03 a message; AI call answering is an add-on; lead sources, automated follow-up, call center, price book estimates, e-sign, commission tracking, work orders, scheduling, QuickBooks Online sync; for home improvement trades such as windows, fencing, flooring and one-day baths",
+      "status": "supported",
+      "evidence": "https://www.builderprime.com/pricing and https://www.builderprime.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 12 tools",
+      "status": "math",
+      "evidence": "12 numbered reviews and 12 rows in the tools table"
     }
   ]
 }

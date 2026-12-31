@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Wholesale Brands in 2027"
+title: "14 Best CRMs for Wholesale Brands in 2027"
 slug: best-crm-for-wholesale
 target_keyword: "wholesale crm"
-meta_description: "9 CRMs for brands that sell to shops and distributors. Keep every stockist, sample, reorder and trade show lead in one place, with 2027 prices to compare."
+meta_description: "14 CRMs for brands that sell to shops and distributors. Keep every stockist, sample, reorder and trade show lead in one place, with 2027 prices to compare."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for wholesale brands, with what each one is good at, what it costs and how to stop losing shops that go quiet."
+updated: 2026-12-31
+summary: "The 14 best CRMs for wholesale brands, with what each one is good at, what it costs and how to stop losing shops that go quiet."
 ---
 
-# 9 Best CRMs for Wholesale Brands in 2027
+# 14 Best CRMs for Wholesale Brands in 2027
 
 Selling wholesale means keeping up with a lot of small relationships at once. You need to know which shops have your samples, who placed a first order, and which regulars are due to order again.
 
 The follow-up is where sales are won or lost. Say you send samples to 30 shops in September and 11 of them order. The other 19 may still be interested, but only if someone remembers to ask. A CRM gives you that list, along with every conversation you've had with each buyer.
 
-This guide compares the 9 best CRMs for wholesale brands, with their main features, pros and cons, and prices. It also covers what to record for each shop and how to follow up after sending samples.
+This guide compares the 14 best CRMs for wholesale brands, with their main features, pros and cons, and prices. It also covers what to record for each shop and how to follow up after sending samples.
 
 ## What should a wholesale CRM do?
 
@@ -37,7 +37,7 @@ Check these practical points as well:
 - **Email history:** When a shop calls, you should be able to see what you agreed last time.
 - **A connection to your accounting tool:** Knowing whether a shop has paid is useful before you offer a discount.
 
-A CRM usually won't manage stock, order forms or shipping. Plan to keep a separate tool for those, and use the CRM for the people who decide what goes on the shelf.
+Most CRMs won't manage stock, order forms or shipping, so plan to keep a separate tool for those. A few products here do take orders: SimplyDepo, Prospect CRM, Method CRM and inSitu Sales are made for companies that sell goods.
 
 ## Which wholesale CRM should you try first?
 
@@ -49,29 +49,35 @@ What do you need the most?
   More shops: Omniscient
   To look after the shops you have: How do you work?
     From Gmail: Copper
-    On a simple board: Pipedrive, Nutshell, Capsule
+    On a simple board: Pipedrive, Nutshell, Capsule, Bigin
+    By visiting them in person: SimplyDepo, inSitu Sales
     With lots of events and launches: monday CRM
   More than a CRM: What else?
     Newsletters: Brevo, HubSpot
-    Stock and accounting: Zoho CRM
+    Stock and accounting: Zoho CRM, Prospect CRM, Method CRM
 ```
 
 The examples below use a brand that makes hot sauce, sells to 140 delis and gift shops, and has two people doing sales.
 
-## 9 best CRMs for wholesale brands in 2027
+## 14 best CRMs for wholesale brands in 2027
 
-Here's how the 9 compare. "Finds new shops" means the tool can search for businesses you don't know yet.
+Here's how the 14 compare. "Finds new shops" means the tool can search for businesses you don't know yet.
 
 ```tools
 Tool | Domain | Finds new shops | Best part for wholesale | Starting price
 Omniscient | tryomniscient.com | Yes, with buyer emails | Finds shops and spots the quiet ones | [$59/seat/month](/pricing/)
 Pipedrive | pipedrive.com | As an extra | Clear stages | [See Pipedrive](https://www.pipedrive.com/en/pricing)
+SimplyDepo | simplydepo.com | Yes, by area and type | Orders and visits in the shop | [$69/rep/month](https://simplydepo.com/pricing/)
 Capsule | capsulecrm.com | Not listed | Xero and QuickBooks | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Zoho CRM | zoho.com | Not listed | Stock and accounting from the same company | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
+Prospect CRM | prospectsoft.com | Not listed | Warns you about late reorders | [$482/month for 4 users](https://www.prospectsoft.com/en-us/pricing/)
 Brevo | brevo.com | Not listed | News to every stockist | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
+Bigin | bigin.com | Not listed | Card scanning at shows | [$0 for 1 user, then $7/user/month](https://www.bigin.com/pricing.html)
 monday CRM | monday.com | Not listed | Trade shows and launches | [$36/month for 3 seats](https://monday.com/crm/pricing)
 Copper | copper.com | Not listed | Inside Gmail | [$23/seat/month](https://www.copper.com/pricing)
+Method CRM | method.me | Not listed | Two-way QuickBooks sync | [$35/user/month](https://www.method.me/crm-quickbooks/pricing/)
 Nutshell | nutshell.com | As an extra | Stockist form on your site | [$13/user/month](https://www.nutshell.com/pricing)
+inSitu Sales | insitusales.com | Not listed | Van sales and deliveries | [$200/month for 3 users](https://www.insitusales.com/en/pricing/)
 HubSpot | hubspot.com | Not listed | Shops and shoppers together | [$0 for 2 users](https://www.hubspot.com/products/sales)
 ```
 
@@ -174,7 +180,43 @@ Here are Pipedrive's main features:
 
 Pipedrive is a great choice if your team visits shops, sends samples and wants to know what's next. Plan for at least Growth, so emails are saved automatically. Its prices aren't listed here, so check the vendor's page for two users.
 
-### 3. Capsule
+### 3. SimplyDepo
+
+- **Best for:** Food, drink and other consumer brands whose reps visit shops in person
+- **Pricing:** Listed at $69 per rep a month for teams of 1 to 5. The page offers monthly and yearly payment, so ask which one that rate is for
+
+SimplyDepo is a field sales platform for consumer brands and distributors, with a CRM, store visits, route planning and wholesale orders in one app. Reps carry it on their phone, and the office sees the same accounts on the web.
+
+Each shop's record holds its price list, payment terms and past orders. When a rep walks into a deli, they can see what it ordered last time, take the next order at that shop's own prices and photograph the shelf. Orders can be saved without a phone signal and sent later.
+
+It can help you add shops as well. You pick an area and a type of business, and it lists matches for a rep to work through.
+
+Here are SimplyDepo's main features:
+
+- **Account records:** price lists, credit limits, order history and notes for each shop
+- **Mobile ordering:** take an order in the shop, even offline
+- **Visit tracking:** check-ins by location, tasks and shelf photos
+- **Route planning:** put the day's visits in a sensible order
+- **Customer portal:** shops place their own orders online
+- **Prospect search:** find possible stockists by area and type
+- **Integrations:** QuickBooks, Shopify, HubSpot and Zapier are among them
+- **SimplyAI Assistant:** visit suggestions and performance notes, for an extra $19 a rep
+
+**Pros**
+
+- **Orders and accounts together:** You can see what a shop bought in the same record as your notes about it.
+- **Works for one or two reps:** There's no minimum number of users and no setup fee.
+- **A long trial:** You get 30 days, which is enough time for a few rounds of shop visits.
+
+**Cons**
+
+- **Made for visiting shops:** If you sell by email and phone, you'd pay for routes and check-ins you won't use.
+- **AI costs extra:** The assistant is an add-on on top of the rep price.
+- **You start with a demo:** The pricing page leads to a call, so allow time for that before you can compare it with other tools.
+
+Choose SimplyDepo if someone from your brand is in shops most weeks and writes orders there. Two reps come to $138 a month at the listed rate. If your buyers order by email and you rarely visit, Copper or Capsule suits you better.
+
+### 4. Capsule
 
 - **Best for:** Small brands that want a simple CRM linked to their invoices
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
@@ -213,7 +255,7 @@ Here are Capsule's main features:
 
 Capsule is a sensible first CRM for a small brand moving on from paper or a spreadsheet. Two people pay nothing on Free, $36 a month on Starter or $72 on Growth. If you need new stockists more than better records, start with Omniscient.
 
-### 4. Zoho CRM
+### 5. Zoho CRM
 
 - **Best for:** Brands that want sales, stock and accounting from one company
 - **Pricing:** Free for three users. [Paid plans](https://www.zoho.com/crm/zohocrm-pricing.html) are $14 per user a month for Standard, $23 for Professional and $40 for Enterprise, billed yearly
@@ -251,7 +293,42 @@ Here are Zoho CRM's main features:
 
 Choose Zoho if stock and orders cause you more trouble than finding customers. Two people can start for free, then pay $28 a month on Standard once they need email sync, or $46 on Professional for more custom fields. If a CRM is all you need, Capsule or Nutshell will take less time to set up.
 
-### 5. Brevo
+### 6. Prospect CRM
+
+- **Best for:** Wholesalers with a large catalog and customers who reorder often
+- **Pricing:** Professional is $482 a month with 4 users included, then $88 for each extra user, on a yearly contract
+
+Prospect CRM is a CRM for wholesalers, distributors and manufacturers that shows stock and product data beside each customer. It takes that data from the system you already use for inventory or accounting, such as Cin7 Core, Unleashed, Xero or QuickBooks Online.
+
+The feature to look at first is Missing Order Alerts. It learns what each customer normally buys and tells you when an expected order hasn't come in. For a brand with 140 shops, that does the weekly "who's gone quiet?" check for you.
+
+It also groups customers by how recently, how often and how much they buy. You can use those groups to decide who gets a visit and who gets an email.
+
+Here are Prospect CRM's main features:
+
+- **Stock beside the customer:** check availability while you're talking to a buyer
+- **Quotes and orders:** with special prices for each customer
+- **Missing Order Alerts:** a notice when a regular order is late
+- **Customer groups:** based on buying habits
+- **Cross-sell reports:** products a shop could take but doesn't yet
+- **Web enquiry forms:** turn requests from your site into leads
+- **B2B portal:** customers order online, sold as a separate eCommerce package
+
+**Pros**
+
+- **Built around repeat orders:** The alerts and customer groups support the part of wholesale that most sales tools leave to you.
+- **Uses your real stock figures:** Reps can avoid promising cases you don't have.
+- **Special prices are kept per customer:** Everyone on your team quotes the same terms.
+
+**Cons**
+
+- **Four users is the minimum on Professional:** Two people still pay $482 a month.
+- **A 12-month contract:** You pay monthly, but you commit for the year.
+- **Start-Up has conditions:** The $243 plan is fixed at four users and is for companies with yearly sales under £2 million.
+
+Prospect CRM makes sense once you have hundreds of accounts, a long product list and a stock system to connect. Try the 14-day trial with your own data. For two people selling a handful of sauces, the price is hard to justify, and Capsule with a "last order" field will do.
+
+### 7. Brevo
 
 - **Best for:** Sending news to all of your shops at once
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
@@ -282,7 +359,44 @@ Here are Brevo's main features:
 
 Brevo is a good fit if one well-timed email brings in most of your reorders. Expect to pay between $0 and $18 a month at this size. If you have long conversations with each buyer, keep those in a full CRM and use Brevo for newsletters.
 
-### 6. monday CRM
+### 8. Bigin
+
+- **Best for:** Very small brands that meet buyers at markets and trade shows
+- **Pricing:** Free for one user. Express is $7 per user a month and Premier is $12, billed yearly
+
+Bigin is Zoho's CRM for small businesses, built around simple pipelines. It's a separate and much lighter product than Zoho CRM, so there's less to configure before you can use it.
+
+Its phone app is handy at a show. You can scan a buyer's business card, add a note about what they tasted and drop them into a pipeline while you're still at the booth. On Express you can connect WhatsApp Business as well, which helps if your shops prefer a message to an email.
+
+Express also gives you three pipelines, enough for new shops, reorders and one seasonal launch.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express and five on Premier
+- **Records:** 500 on Free, 50,000 on Express and 100,000 on Premier
+- **Business card scanner:** on every plan
+- **Web forms:** a shop can ask to stock you from your website, on every plan
+- **Built-in phone:** make and record calls, on every plan
+- **Automations:** 3 on Free, 30 on Express and 50 on Premier
+- **Email and WhatsApp:** connect Gmail, Outlook or WhatsApp Business, from Express
+- **QuickBooks and payment links:** from Express
+- **Email sequences:** from Premier
+
+**Pros**
+
+- **Low cost for two people:** Express comes to $14 a month in total.
+- **Separate boards early on:** You get three pipelines at $7 a user, while Capsule has one until its $36 plan.
+- **Good for shows:** Card scanning means contacts are saved on the day.
+
+**Cons**
+
+- **Free is for one person:** A second seller means a paid plan.
+- **No email connection on Free:** It starts on Express.
+- **Stock lives elsewhere:** You'd need another tool for inventory, as you would with most CRMs here.
+
+Bigin is a sensible step up from a spreadsheet when money is tight. Start on Express so your emails and QuickBooks can be connected. If you expect to need quotes, sales orders or many custom fields soon, go to Zoho CRM directly.
+
+### 9. monday CRM
 
 - **Best for:** Brands with regular launches and trade shows
 - **Pricing:** Basic is $12 per seat a month, billed yearly, with three seats minimum
@@ -317,7 +431,7 @@ Here are monday CRM's main features:
 
 monday CRM is a good fit if events drive your year. Two people should budget $51 a month for three Standard seats, because email sync matters in wholesale. If you attend one show a year, a simpler CRM will cover it.
 
-### 7. Copper
+### 10. Copper
 
 - **Best for:** Brands that handle their orders and conversations in Gmail
 - **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
@@ -355,7 +469,41 @@ Here are Copper's main features:
 
 Copper is a good choice if your shops order by email and your business runs on Google. Two seats cost $46 a month on Basic or $118 on Professional, and most brands that want sales reports will need the second. If you use Outlook, look at another tool on this list.
 
-### 8. Nutshell
+### 11. Method CRM
+
+- **Best for:** Brands that run their books in QuickBooks
+- **Pricing:** Quick Start is $35, CRM Pro is $59 and CRM Enterprise is $97 per user a month, with 10% off if you prepay a year
+
+Method CRM is a CRM that syncs both ways with QuickBooks. A new shop you add in Method also appears in QuickBooks, and an invoice raised in QuickBooks shows on the shop's record in Method. There's a version for Xero too.
+
+This is useful when the person selling and the person sending invoices aren't the same. Your seller can check if the garden center paid for its summer order without having access to the accounts.
+
+You can also write an estimate for a first order and turn it into an invoice once the shop agrees. Shops can approve it and pay through an online portal.
+
+Here are Method CRM's main features:
+
+- **QuickBooks sync:** both ways, with QuickBooks Online and Desktop
+- **Estimates to invoices:** the details carry over, so nobody types them again
+- **Customer portal:** shops see estimates and invoices, and pay online
+- **Lead management:** on every plan
+- **Sales pipeline:** partly on CRM Pro and in full on CRM Enterprise
+- **Mixed plans:** each person can be on a different plan
+
+**Pros**
+
+- **Order value and payments are visible:** You can see what a shop has bought and whether it has paid.
+- **Fewer copying mistakes:** Customers and invoices match in both tools.
+- **Each person gets the plan they need:** Your bookkeeper could stay on Quick Start while your seller uses Pro.
+
+**Cons**
+
+- **The full pipeline is on the top plan:** CRM Pro has part of it, and Quick Start has none.
+- **More expensive than simple CRMs:** Two people on CRM Pro pay $118 a month.
+- **Little reason to choose it without QuickBooks or Xero:** The accounting sync is what you're paying for.
+
+Method is worth the price if you spend hours each week moving shop details between a spreadsheet and QuickBooks. If you only want to check whether an invoice is paid, Capsule's accounting connection costs much less.
+
+### 12. Nutshell
 
 - **Best for:** Small sales teams that want help getting started
 - **Pricing:** Starts at $13 per user a month, billed yearly
@@ -392,7 +540,42 @@ Here are Nutshell's main features:
 
 Nutshell suits a small team that values support. With 140 shops and new ones coming in, start with Growth at $25 a user, which is $50 a month for two. If you mainly want to send news to your stockists, Brevo costs less.
 
-### 9. HubSpot
+### 13. inSitu Sales
+
+- **Best for:** Brands that deliver their own orders
+- **Pricing:** From $200 a month with 3 users included, then $34.99 for each extra app user
+
+inSitu Sales is a mobile sales app for wholesale distributors that covers order taking, deliveries, invoices and online ordering. It includes customer records and visit history, and it belongs on this list for brands that act as their own distributor.
+
+Say you load a van on Tuesday and drop cases at 20 shops. Your driver can sell from the stock on board, print an invoice, collect payment and get a signature at each stop. The sale then syncs to your accounting tool.
+
+There are two starting plans at the same price. Starter App is for reps and drivers, and Starter B2B Ecommerce is an online portal where shops order for themselves. Pro has both for $329.
+
+Here are inSitu Sales' main features:
+
+- **Field sales app:** orders, invoices and payments on a phone, with offline use
+- **Customer pricing and history:** each shop's price list, balance and past orders
+- **Visits and routes:** plan territories and the order of stops
+- **Van stock:** track what's on board as you sell it
+- **B2B portal:** shops reorder online at their own prices, on Starter B2B Ecommerce and Pro
+- **Accounting links:** QuickBooks Online and Desktop, with Xero, Odoo and others
+- **Picking and driver apps:** on Enterprise, at $429 a month
+
+**Pros**
+
+- **Covers the sale and the delivery:** The order, invoice and payment can all happen at the shop.
+- **Three users are included:** A small team knows its monthly bill in advance.
+- **No yearly commitment on monthly plans:** You can start with the 14-day trial and no card.
+
+**Cons**
+
+- **Weak fit for finding new shops:** It's designed for accounts you already serve.
+- **A high starting price for two people:** You pay for three users from the first month.
+- **Extra fees to plan for:** Card payments cost 3.9% plus 30 cents each, and the AI Agents add-on is $159 a month.
+
+Choose inSitu Sales if you own the van and the deliveries. If a courier or distributor takes your boxes to the shops, you won't use most of it, and a CRM such as Pipedrive will be easier to live with.
+
+### 14. HubSpot
 
 - **Best for:** Brands that sell to both shops and shoppers
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -468,7 +651,7 @@ The email works because either answer helps you. If she says yes, you have a rea
 
 ## Which CRM is best for wholesale?
 
-For a short list of shops that you'd like to keep organized, choose Capsule, which may be free at your size. For a clear view of where each sample is, choose Pipedrive. If stock is your biggest problem, start with Zoho.
+For a short list of shops that you'd like to keep organized, choose Capsule, which may be free at your size. For a clear view of where each sample is, choose Pipedrive. If stock is your biggest problem, start with Zoho, or with Prospect CRM once you have a stock system and a team of four. If your reps write orders in the shop, look at SimplyDepo.
 
 If you want to be in many more shops this time next year, look at [Omniscient](/). It finds them, helps you write to them and flags regulars who go quiet.
 
@@ -484,9 +667,9 @@ You may also find these useful:
 Q: What is a wholesale CRM?
 A: It's a CRM you use to keep track of the shops, distributors and buyers you sell to. It holds your contacts, samples, conversations and reorder dates. Your orders and stock usually stay in another tool.
 Q: Can a CRM take wholesale orders?
-A: Most of them don't take orders on their own. You'd connect one to your online store, wholesale portal or accounting tool. Zoho is worth a look if you want all of that from one company.
+A: Most of them don't take orders on their own. You'd connect one to your online store, wholesale portal or accounting tool. SimplyDepo and inSitu Sales are exceptions, because reps can take orders in their apps and shops can order through a portal. Zoho is worth a look if you want separate apps for all of this from one company.
 Q: What is the best free CRM for a small wholesale brand?
-A: Capsule is free for two users and 250 contacts, and Zoho CRM is free for three users. If you mostly want to send email to your shops, Brevo is free for up to 300 emails a day.
+A: Capsule is free for two users and 250 contacts, and Zoho CRM is free for three users. Bigin is free for one person. If you mostly want to send email to your shops, Brevo is free for up to 300 emails a day.
 Q: What is the best way to find new shops?
 A: Look at your best shops and search for more like them. Trade shows, distributors, local searches and a lead database can all work. When you find a good one, offer to send a sample.
 ```

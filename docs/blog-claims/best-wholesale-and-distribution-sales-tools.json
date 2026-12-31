@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Vendors' own sites read December 31, 2026, plus docs/omniscient-description.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "One plan, $59 a seat a month billed yearly or $71 monthly; 500 verified contacts a seat a month; website visitors; custom fields; Zoom, Meet and Teams; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-30)"
+    },
+    {
+      "id": "om-limits",
+      "claim": "No orders, stock, price lists, route planning or reorder suggestions",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-math",
+      "claim": "Three reps pay $177 a month; with SparkLayer Starter one seat is $108",
+      "status": "math",
+      "evidence": "3 x $59 = $177; $59 + $49 = $108"
+    },
+    {
+      "id": "rm-price",
+      "claim": "Immediate Opportunities are available to all subscribers for $99 a year, with a response for every submission; The Fresh Market coffee campaign was open",
+      "status": "supported",
+      "evidence": "https://www.rangeme.com/immediate-opportunities"
+    },
+    {
+      "id": "rm",
+      "claim": "RangeMe connects suppliers with retail and foodservice buyers; retailer submissions, insights and Verified are Premium; Verified needs insurance and barcodes",
+      "status": "supported",
+      "evidence": "https://www.rangeme.com/suppliers"
+    },
+    {
+      "id": "os",
+      "claim": "Outscraper Google Maps lists: first 500 businesses free, then $3 per 1,000 up to 100,000; Emails & Contacts: 500 domains free, then $3 per 1,000; no monthly fee; CSV, Excel or JSON",
+      "status": "supported",
+      "evidence": "https://outscraper.com/pricing/"
+    },
+    {
+      "id": "os-math",
+      "claim": "5,000 shops cost about $13.50",
+      "status": "math",
+      "evidence": "(5,000 - 500) / 1,000 x $3 = $13.50"
+    },
+    {
+      "id": "bb",
+      "claim": "Brandboom Basic $50 and Startup $100 per user a month billed annually, Business $500 a month minimum for 12 months; 25, 150 and unlimited products; Basic has 50 active SKUs; Shopify product sync with inventory sync as an add-on; most brands live within a day; buyers order without an account",
+      "status": "supported",
+      "evidence": "https://www.brandboom.com/pricing"
+    },
+    {
+      "id": "bb-more",
+      "claim": "Brandboom line sheets by link or PDF, buyer activity, marketplace",
+      "status": "supported",
+      "evidence": "https://www.brandboom.com/"
+    },
+    {
+      "id": "sl",
+      "claim": "SparkLayer Basic is free on Shopify with up to 3 price lists and 5 B2B orders a month; Starter $49 (50 orders, 1 rep), Growth $149 (100 orders, 2 reps, invoices, recurring orders), Pro $299 (150 orders, 5 reps, quotes, Xero and QuickBooks), Enterprise from $499; Pulse on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.sparklayer.io/pricing/"
+    },
+    {
+      "id": "nu",
+      "claim": "NuORDER by Lightspeed: branded wholesale site, account pricing, assortments, over 3,000 brands (more than 3,000), 120+ integrations (more than 120); no price shown",
+      "status": "supported",
+      "evidence": "https://www.nuorder.com/"
+    },
+    {
+      "id": "mmc",
+      "claim": "Map My Customers starts at $99 a user a month paid annually, Enterprise at $139; Lead Finder 125 and 200 a user a month; two-way CRM sync; AI Field Agent on Enterprise",
+      "status": "supported",
+      "evidence": "https://mapmycustomers.com/pricing/"
+    },
+    {
+      "id": "mmc-lf",
+      "claim": "Lead Finder searches by industry code and location radius",
+      "status": "supported",
+      "evidence": "https://mapmycustomers.com/lead-finder/"
+    },
+    {
+      "id": "mmc-math",
+      "claim": "Eight reps come to $792 a month",
+      "status": "math",
+      "evidence": "8 x $99 = $792"
+    },
+    {
+      "id": "sk",
+      "claim": "Skynamo is for manufacturers, wholesalers and distributors; offline field app, customer portal, catalogue, Radar, ERP connections; price through sales",
+      "status": "supported",
+      "evidence": "https://skynamo.com/pricing/ and https://www.skynamo.com/"
+    },
+    {
+      "id": "pe",
+      "claim": "Pepperi, part of Advantive, covers B2B eCommerce, rep app, van sales, retail execution and promotions; 1,000 customers across more than 70 countries; no price shown",
+      "status": "supported",
+      "evidence": "https://www.pepperi.com/"
+    },
+    {
+      "id": "pr",
+      "claim": "Proton shows accounts due to reorder (a customer who buys wheels about every 30 days, at 45 days), reads emailed POs and drafts orders for approval, and is sold in modules; no price shown",
+      "status": "supported",
+      "evidence": "https://www.proton.ai/"
+    },
+    {
+      "id": "wc",
+      "claim": "White Cup charges one flat fee based on annual revenue, no per-seat charges, unlimited users, no extra fees for custom integrations; Nexus is a paid add-on",
+      "status": "supported",
+      "evidence": "https://whitecupsolutions.com/pricing/"
+    },
+    {
+      "id": "wc-more",
+      "claim": "White Cup shows open quotes, recent orders and overdue balances, and tracks repeat business and projects",
+      "status": "supported",
+      "evidence": "https://whitecupsolutions.com/"
+    },
+    {
+      "id": "goal",
+      "claim": "$64,000 / $1,600 = 40 shops; 40 x 8 = 320 to contact; 32 a month for ten months; with one more order each shop is worth $2,000 and 32 shops are needed",
+      "status": "math",
+      "evidence": "4 x $400 = $1,600; 320 / 10 = 32; 5 x $400 = $2,000; $64,000 / $2,000 = 32"
+    },
+    {
+      "id": "example",
+      "claim": "A tea company, a $400 opening order, swaps after 60 days, six tins, one in eight shops ordering",
+      "status": "example",
+      "evidence": "A sample company, worded as \"in the example below\" and \"if\""
+    },
+    {
+      "id": "advice",
+      "claim": "First 50 shops, 100 stores next month, start with 50 names, ten best accounts, three machine shops within five miles, ten stores a day",
+      "status": "example",
+      "evidence": "Our own suggestions"
+    },
+    {
+      "id": "count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "Counted"
+    }
+  ]
+}

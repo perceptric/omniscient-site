@@ -1,5 +1,5 @@
 {
- "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026",
+ "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026; Sybill, Grain and Circleback pricing pages and home pages, read December 31, 2026",
  "checked": "2026-12-31",
  "claims": [
   {
@@ -115,6 +115,42 @@
    "claim": "A buyer who says the budget meeting is on the 16th",
    "status": "example",
    "evidence": "Worded as 'if the buyer said'"
+  },
+  {
+   "id": "sybill",
+   "claim": "Sybill: Free with 500 credits a week, unlimited recordings and transcripts, 20 AI summaries and briefs a month per team, follow-up emails, mobile app with in-person capture; Pro $30 a user a month billed yearly with 2,500 credits a week, unlimited summaries, summaries pushed to the CRM; Business $90 with CRM Autofill for 10 fields and a deal workspace; Enterprise custom with unlimited autofill and credits; invisible recorder; MEDDPICC summaries; summaries, briefs, follow-up emails and CRM Autofill use no credits, Ask Sybill threads do",
+   "status": "supported",
+   "evidence": "https://www.sybill.ai/pricing and https://www.sybill.ai/ (read December 31, 2026)"
+  },
+  {
+   "id": "grain",
+   "claim": "Grain: Free with unlimited meetings up to 45 minutes, unlimited AI notes and 30-day history; Pro $15 a month billed yearly for individuals, 4 hours, unlimited history; Business $29 a seat billed yearly, 2-seat minimum, HubSpot and Salesforce, AI coaching, topic trackers, talk time, free Lite seats; bot or bot-free desktop; capture rules; clips, playlists and highlight reels; Zapier; Claude and ChatGPT on every plan",
+   "status": "supported",
+   "evidence": "https://grain.com/pricing and https://grain.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "circleback",
+   "claim": "Circleback: Free with 30-day history; Pro $15, Business $25 and Enterprise $35 a seat a month at the yearly rate; HubSpot, Salesforce, Attio and Notion automations and custom insights from Pro; 1 year of recording storage on Pro and 2 on Business; unlimited free viewers on Business; bot or bot-free desktop app; mobile and Apple Watch apps; 100+ languages",
+   "status": "supported",
+   "evidence": "https://circleback.ai/pricing and https://circleback.ai/ (read December 31, 2026)"
+  },
+  {
+   "id": "new-math",
+   "claim": "Grain Business starts at $58 a month for two seats; Sybill Business is three times the price of Pro",
+   "status": "math",
+   "evidence": "2 x $29 = $58; $90 / $30 = 3"
+  },
+  {
+   "id": "new-examples",
+   "claim": "A 40-second clip, call five and call one, a case study by Thursday",
+   "status": "example",
+   "evidence": "Invented examples to explain a feature"
+  },
+  {
+   "id": "count",
+   "claim": "The list covers 12 tools",
+   "status": "math",
+   "evidence": "12 numbered reviews and 12 rows in the tools table"
   }
  ]
 }

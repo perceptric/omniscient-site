@@ -1,0 +1,204 @@
+{
+  "evidence_scope": "Vendor pricing and product pages of the 11 tools, LinkedIn help and 15 U.S.C. 7704 on govinfo.gov, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat adds 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents each; 800 million+ professionals (808M in the table); unlimited emails and mailboxes; smart stop; sorted replies; email and LinkedIn in one workflow, with an option to keep a LinkedIn step to do by hand; Chrome extension for LinkedIn and Sales Navigator; pipeline board, custom fields, one timeline per customer; call notes, meeting briefs; email and calendar sync; answers show the email or call they came from; 14-day trial, no card; MCP",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "No free plan, no phone dialer, no call recording bot, no coaching view, no newsletters; unused contacts stay; notes from Google Meet, Zoom and Teams transcripts with no bot; about 100 apps including Slack; newer product than most big CRMs",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and docs/blog-prices.md (pricing page read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-more",
+      "claim": "Market Signals shows companies hiring for the roles you choose; save a search as an agent; website visitors; title changes noticed on LinkedIn; fit scores; custom fields, objects and pipelines; replies sorted; no ATS, timesheets, payroll, invoicing, quoting or project management",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (pricing page read 2026-12-30)"
+    },
+    {
+      "id": "sales-nav-prices",
+      "claim": "Core $119.99 a month or $1,079.88 a year; Advanced $159.99 a month or $1,799.88 a year; Advanced Plus by request; Core for individual sellers, Advanced adds seat management and centralized billing, Advanced Plus adds CRM integrations with Salesforce, HubSpot, Microsoft Dynamics and Oracle",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-features",
+      "claim": "50+ filters such as function, seniority and years at company; saved searches with alerts; job and role change alerts; adding leads to the CRM only on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator (read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-inmail",
+      "claim": "InMail messages on every plan; no email addresses or phone numbers listed among its features",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (plan table with InMail read 2026-12-30, docs/blog-claims/best-prospecting-tools.json)"
+    },
+    {
+      "id": "linkedin-policy",
+      "claim": "LinkedIn doesn't permit unauthorized third party software that copies data from or automates activity on its site; accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-prices",
+      "claim": "Free $0; Basic $49 and Professional $79 a seat billed annually; $65 and $99 billed monthly; Free 900 credits a year (75 a month), Basic 30,000 a year (2,500 a month); email 1 credit, phone number 8; US dialer 1 credit per 30 seconds",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "2 sequences on Free, unlimited from Basic; advanced filters, 6 intent topics, email warm-up, CRM integrations, deal management and US dialer from Basic; call recording 150 minutes on Free and Basic, 4,000 on Professional; A/B testing and AI lead scoring on Professional; 250 daily emails on Free and Basic, unlimited on Professional; free plan has no time limit; credits pooled, reset each cycle including add-ons; one plan for the whole account; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-size",
+      "claim": "240 million+ contacts and 30M+ accounts",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "calendly",
+      "claim": "Free with one event type and one calendar; Standard $10 a seat billed yearly or $12 monthly with unlimited event types, up to 6 calendars, reminders, HubSpot, Zapier; Teams $16 or $20 with round-robin, routing and Salesforce; Notetaker is an add-on to Standard or Teams",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "nav-month",
+      "claim": "$89.99 a month for Core on yearly billing",
+      "status": "math",
+      "evidence": "$1,079.88 / 12 = $89.99"
+    },
+    {
+      "id": "theirstack-price",
+      "claim": "Free 350 credits a month; $19 a month or one-time for 1,500 credits; $45 for 5,000; 1 credit a job; unlimited team members; webhooks and exports",
+      "status": "supported",
+      "evidence": "https://theirstack.com/en/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "theirstack-data",
+      "claim": "388k sources including career sites and job boards, deduplicated; filters for title, country, industry, size, date; direct employers only leaves out staffing agencies; jobs for a list of client domains; full job text with phrases such as immediate start",
+      "status": "supported",
+      "evidence": "https://theirstack.com/en/use-cases/your-business/recruitment-agencies and https://theirstack.com/en/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "loxo-price",
+      "claim": "Core starts at $149 a user a month billed annually, paid up front; Professional and Enterprise by quote; 2,500 credits a user a month on Professional; 7-day trial of Professional, no card; Loxo Source 850M+ people, Outreach and agents on Professional; unlimited jobs, candidates, companies and AI search from Core",
+      "status": "supported",
+      "evidence": "https://www.loxo.co/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "loxo-sales",
+      "claim": "Sales CRM with deals, job linked to a deal, invoices and payment tracking; Account-Based Prospecting with size, place, industry and hiring signals and verified work emails",
+      "status": "supported",
+      "evidence": "https://www.loxo.co/products/sales-crm and https://www.loxo.co/products/account-based-prospecting (read 2026-12-31)"
+    },
+    {
+      "id": "sourcewhale-price",
+      "claim": "$198 a recruiter a month paid annually, $220 monthly, 24-month contract; 12- and 36-month options at other prices; everything included except the native dialer and Data Refresh; 250 email and 250 phone lookups a recruiter a month; 10+ data providers; migration by its team; unlimited Agent; All-in-One runs SourceWhale as CRM and ATS",
+      "status": "supported",
+      "evidence": "https://sourcewhale.com/pricing-us/ (read 2026-12-31)"
+    },
+    {
+      "id": "sourcewhale-features",
+      "claim": "Email, SMS, WhatsApp and phone tasks in campaigns for candidates and clients; manual steps on a to-do list; describe a person to search your CRM and public profiles; Inbox Agent drafts",
+      "status": "supported",
+      "evidence": "https://sourcewhale.com/outreach/ and https://sourcewhale.com/sourcing/ (read 2026-12-31)"
+    },
+    {
+      "id": "bullhorn-price",
+      "claim": "Starter $99, Core $165 a user a month; Pro and Max by quote; larger-agency plans by quote; free implementation listed on all four small agency plans; resume parsing, client management, career portal from Starter; 300+ marketplace partners and custom fields from Core; Recruitment CRM (sales pipeline), AI match and call transcription from Pro; Bullhorn One adds timesheets, invoicing, pay and bill",
+      "status": "supported",
+      "evidence": "https://www.bullhorn.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "bullhorn-more",
+      "claim": "More than 10,000 companies; SourceBreaker gathers job opportunities from job boards to LinkedIn, get a demo, no price shown",
+      "status": "supported",
+      "evidence": "https://www.bullhorn.com/products/sourcebreaker/ (read 2026-12-31)"
+    },
+    {
+      "id": "paiger-price",
+      "claim": "From £250 a month with 1 creator and 1 brand, 12-month term, £500 onboarding; the pricing page lists content features",
+      "status": "supported",
+      "evidence": "https://paiger.co/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "paiger-recruit",
+      "claim": "Day Plan each morning, scored on target market and agency fit; funding, hires, decision-maker moves and vacancies; hiring manager named with a confidence rating; drafted email opened in Gmail or Outlook, nothing sent without you; CV formatting; posts approved by text or email; works inside Bullhorn",
+      "status": "supported",
+      "evidence": "https://paiger.co/recruitment-agencies (read 2026-12-31)"
+    },
+    {
+      "id": "contactout",
+      "claim": "Free 5 emails and 5 phones a day; Email $49 a month, 300 exports; Email + Phone $99, 600 exports; one user on these plans; team plan by quote with Salesforce and ATS integrations; Chrome extension, search portal, work and personal emails; made for recruiters and sales reps",
+      "status": "supported",
+      "evidence": "https://contactout.com/pricing and https://contactout.com/ (read 2026-12-31, docs in facts-rocketreach-alternatives.md and facts-best-email-finder-tools.md)"
+    },
+    {
+      "id": "quo",
+      "claim": "Starter $15, Business $23, Scale $35 a user a month billed yearly; $19, $33, $47 monthly; US and Canada calls and texts under fair use; one number per user, extra $5 a month; shared numbers up to 10 users on Starter; summaries, transcripts and recording from Business; Sona with 1,000 credits; $19.50 one-time carrier review and $1.50 to $3 a month; no power dialer listed",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "quo-name",
+      "claim": "Quo was formerly OpenPhone",
+      "status": "supported",
+      "evidence": "docs/blog-tool-definitions.md"
+    },
+    {
+      "id": "can-spam",
+      "claim": "US commercial email needs an opt-out and a valid physical postal address; no more messages after 10 business days from an opt-out request",
+      "status": "supported",
+      "evidence": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm (read 2026-12-31)"
+    },
+    {
+      "id": "fees",
+      "claim": "$95,000 role at 20% = $19,000; $34 bill, $24 pay, $3.50 costs = $6.50 an hour; five workers, 40 hours, 13 weeks = $16,900",
+      "status": "example",
+      "evidence": "95,000 x 0.2; 34 - 24 - 3.5 = 6.5; 6.5 x 5 x 40 x 13 = 16,900"
+    },
+    {
+      "id": "funnel",
+      "claim": "120 managers, 10 replies, 5 calls, 2 job orders, one filled; 20 companies, 30 minutes a day; three to six weeks open; 700-person company; 200 managers; five consultants; 20 people; three recruiters",
+      "status": "example",
+      "evidence": "Sample numbers and rules of thumb, worded with say and if"
+    },
+    {
+      "id": "message",
+      "claim": "Sample email: 600 people, nine states, three weeks, 20 minutes away, open since November",
+      "status": "example",
+      "evidence": "A sample message, introduced as one to adapt"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools in the list",
+      "status": "math",
+      "evidence": "Counted in the post"
+    },
+    {
+      "id": "picture",
+      "claim": "48 people found and six ready to save in the screenshot",
+      "status": "example",
+      "evidence": "assets/blog/product/otto-find-leads.webp, sample data in the product picture"
+    },
+    {
+      "id": "fig",
+      "claim": "388,000 sources; 850 million people",
+      "status": "supported",
+      "evidence": "https://theirstack.com/en/pricing and https://www.loxo.co/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "sums",
+      "claim": "Two seats of Omniscient $118; Loxo Core for four $596 a month and $7,152 a year; Paiger first year £3,500; Quo Business for four $92; Calendly Teams for four $64; stack $759; SourceWhale for four $792; solo $59",
+      "status": "math",
+      "evidence": "2x59=118; 4x149=596, x12=7,152; 250x12+500=3,500; 4x23=92; 4x16=64; 596+118+45=759; 4x198=792"
+    }
+  ]
+}

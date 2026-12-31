@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Pricing and product pages of all 12 tools, eCFR title 16 parts 310 and 314, Microsoft Lifecycle, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-price",
+      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+    },
+    {
+      "id": "om-contacts",
+      "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, unlimited outreach email with follow-ups that stop on a reply, custom fields, workflows, Chrome extension, notes from Google Meet, Zoom and Teams transcripts, MCP and API",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, quoting, e-signature or newsletters",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo: Free, Basic $49 and Professional $79 a seat yearly, $65 and $99 monthly; 75 credits a month on Free, 2,500 a seat on Basic; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; US dialer and CRM connections from Basic; unused credits expire",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (facts read December 31, 2026)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; more than 50 filters; CRM connection on Advanced Plus; no email addresses or phone numbers",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot: Free for up to 2 users, Starter $20 a seat, Professional from $90 plus $1,500 onboarding; 1 meeting link on Free and 1,000 from Starter; notetaker from Starter; sequences on Professional; more than 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "tsr",
+      "claim": "Most sales calls to businesses are exempt from the federal Telemarketing Sales Rule, apart from its bans on false statements and calls selling nondurable office or cleaning supplies",
+      "status": "supported",
+      "evidence": "https://www.ecfr.gov/current/title-16/section-310.6 (text read through the eCFR API, December 31, 2026)"
+    },
+    {
+      "id": "win10",
+      "claim": "Windows 10 reached end of support on October 14, 2025",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro"
+    },
+    {
+      "id": "safeguards",
+      "claim": "The FTC Safeguards Rule names mortgage brokers and tax preparation services as financial institutions (314.2), asks for annual penetration testing and vulnerability assessments every six months absent effective continuous monitoring (314.4), and excuses firms with information on fewer than 5,000 consumers from 314.4(d)(2) and others (314.6)",
+      "status": "supported",
+      "evidence": "https://www.ecfr.gov/current/title-16/section-314.4, /section-314.2, /section-314.6 (text read through the eCFR API)"
+    },
+    {
+      "id": "client-value",
+      "claim": "25 users at $125 is $3,125 a month and $37,500 a year",
+      "status": "math",
+      "evidence": "25 x $125 = $3,125; x 12 = $37,500. The $125 rate is an example, worded as 'say you charge'"
+    },
+    {
+      "id": "connectsecure",
+      "claim": "ConnectSecure: usage-based from $300 a month, Bronze and Silver, 14-day trial with full Silver access and no card; 100+ white-label reports; external scanning with no install; M365 and Google Workspace assessments on Silver",
+      "status": "supported",
+      "evidence": "https://connectsecure.com/pricing, https://connectsecure.com/for-msps"
+    },
+    {
+      "id": "quoter",
+      "claim": "Quoter: Standard $299 for 75 quotes, Pro $449 for 150, Enterprise $599 for 250, unlimited users, full features on every plan; 21M+ (21 million) SKUs; approvals, e-signature, payment, reminders; ConnectWise PSA, HaloPSA and HubSpot integrations",
+      "status": "supported",
+      "evidence": "https://www.scalepad.com/quoter/pricing, https://www.scalepad.com/quoter, https://www.scalepad.com/quoter/integrations"
+    },
+    {
+      "id": "quoter-each",
+      "claim": "Eight quotes on Standard cost about $37 each",
+      "status": "math",
+      "evidence": "$299 / 8 = $37.38"
+    },
+    {
+      "id": "zomentum",
+      "claim": "Zomentum: Expand $199 yearly or $249 monthly with 3 users, Growth $360 or $450 with 5; extra users $49 and $69; 5 PSAs; 4 distributors on Expand; 5 automations and 3 AI documents on Expand, 10 AI documents and 10 approval rules on Growth; SSO $20 add-on",
+      "status": "supported",
+      "evidence": "https://www.zomentum.com/pricing (both billing tabs opened)"
+    },
+    {
+      "id": "network-detective",
+      "claim": "Network Detective Pro: network, Microsoft 365, Azure and AWS assessments, audIT sales presentation for prospecting, cyberattack risk assessment, PSA and IT Glue links; price by quote",
+      "status": "supported",
+      "evidence": "https://www.rapidfiretools.com/products/network-assessment/"
+    },
+    {
+      "id": "builtwith",
+      "claim": "BuiltWith: Basic $295, Pro $495, Team $995 a month, 2 months free yearly; free single lookups; 2 technologies on Basic; cancel any time; CRM integrations; tracks email hosting providers",
+      "status": "supported",
+      "evidence": "https://builtwith.com/plans, https://trends.builtwith.com/mx"
+    },
+    {
+      "id": "phoneburner",
+      "claim": "PhoneBurner: Standard $140, Professional $165, Premium $183 yearly; $165, $195, $215 monthly; recording storage 30 and 90 days; softphone and coaching from Professional; transcription on Premium; ARMOR add-on; CRM included",
+      "status": "supported",
+      "evidence": "https://www.phoneburner.com/pricing, https://www.phoneburner.com/"
+    },
+    {
+      "id": "phoneburner-year",
+      "claim": "Standard is $1,680 a year",
+      "status": "math",
+      "evidence": "$140 x 12 = $1,680"
+    },
+    {
+      "id": "quotewerks",
+      "claim": "QuoteWerks: $49, $79 and $99 a month per concurrent user, no activation fee, 7 people can share 2 licenses, e-signature and view alerts from Balanced, distributor content on Pinnacle, accounting $20 a month, over 30 years old",
+      "status": "supported",
+      "evidence": "https://quotewerks.com/prices/, https://quotewerks.com/"
+    },
+    {
+      "id": "scalepad-cs",
+      "claim": "ScalePad CS: free for one client, from $250 a month priced per client, 12-month term, Playbooks $5 a client, two-way sync on paid",
+      "status": "supported",
+      "evidence": "https://www.scalepad.com/cs/pricing, https://www.scalepad.com/cs"
+    },
+    {
+      "id": "hubspot-three",
+      "claim": "Three HubSpot Professional seats cost $270 a month",
+      "status": "math",
+      "evidence": "3 x $90 = $270"
+    },
+    {
+      "id": "plan",
+      "claim": "Sample plan: 150 companies, ten a working day, 30 calls, nine conversations, four assessments, one agreement in 60 days",
+      "status": "example",
+      "evidence": "Planning numbers, worded as 'say' and 'if', with a note to replace them"
+    },
+    {
+      "id": "stack",
+      "claim": "Two Omniscient seats, ConnectSecure and two QuoteWerks Balanced licenses are $576 a month",
+      "status": "math",
+      "evidence": "2 x $59 = $118; + $300 + (2 x $79 = $158) = $576"
+    },
+    {
+      "id": "sizes",
+      "claim": "Company sizes of 20, 50, 75, 80, 100 and 200 people, 50 target companies, ten clients, 90 days and similar",
+      "status": "example",
+      "evidence": "$0 marks a free plan listed on that vendor's page. Sample targeting ranges and thresholds, given as suggestions"
+    }
+  ]
+}

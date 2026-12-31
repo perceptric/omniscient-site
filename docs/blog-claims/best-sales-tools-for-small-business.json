@@ -1,0 +1,168 @@
+{
+  "evidence_scope": "Vendor pricing and product pages of the 12 tools and Google review policy, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat adds 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents each; 800 million+ professionals (808M in the table); unlimited emails and mailboxes; smart stop; sorted replies; email and LinkedIn in one workflow, with an option to keep a LinkedIn step to do by hand; Chrome extension for LinkedIn and Sales Navigator; pipeline board, custom fields, one timeline per customer; call notes, meeting briefs; email and calendar sync; answers show the email or call they came from; 14-day trial, no card; MCP",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "No free plan, no phone dialer, no call recording bot, no coaching view, no newsletters; unused contacts stay; notes from Google Meet, Zoom and Teams transcripts with no bot; about 100 apps including Slack; newer product than most big CRMs",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and docs/blog-prices.md (pricing page read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-more",
+      "claim": "Market Signals shows companies hiring for the roles you choose; save a search as an agent; website visitors; title changes noticed on LinkedIn; fit scores; custom fields, objects and pipelines; replies sorted; no ATS, timesheets, payroll, invoicing, quoting or project management",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (pricing page read 2026-12-30)"
+    },
+    {
+      "id": "apollo-prices",
+      "claim": "Free $0; Basic $49 and Professional $79 a seat billed annually; $65 and $99 billed monthly; Free 900 credits a year (75 a month), Basic 30,000 a year (2,500 a month); email 1 credit, phone number 8; US dialer 1 credit per 30 seconds",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "2 sequences on Free, unlimited from Basic; advanced filters, 6 intent topics, email warm-up, CRM integrations, deal management and US dialer from Basic; call recording 150 minutes on Free and Basic, 4,000 on Professional; A/B testing and AI lead scoring on Professional; 250 daily emails on Free and Basic, unlimited on Professional; free plan has no time limit; credits pooled, reset each cycle including add-ons; one plan for the whole account; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-size",
+      "claim": "240 million+ contacts and 30M+ accounts",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "calendly",
+      "claim": "Free with one event type and one calendar; Standard $10 a seat billed yearly or $12 monthly with unlimited event types, up to 6 calendars, reminders, HubSpot, Zapier; Teams $16 or $20 with round-robin, routing and Salesforce; Notetaker is an add-on to Standard or Teams",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "Free $0 for up to 2 users; Starter $20 a seat, lower for new customers; Professional from $90 a seat plus a required one-time $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-features",
+      "claim": "Email templates 3 on Free and up to 10,000 from Starter; 1 meetings link on Free, 1,000 from Starter; notetaker from Starter; calling 500 minutes on Starter and 3,000 on Professional; sequences, conversation intelligence, forecasting and playbooks on Professional; 2,000+ integrations",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-free",
+      "claim": "Free CRM with no expiration date, contacts, deals, pipelines, forms and chat; more than 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (read 2026-12-31)"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "Free for 5 documents a month; Starter $19 a seat billed yearly or $35 monthly; Business $49 or $65; unlimited documents from Starter; templates up to 5 on Free and Starter, unlimited from Business; CRM integrations, content library, custom branding, approvals and up to 3 deal rooms on Business; Salesforce is a paid add-on; tracking and notifications, e-signatures and email and chat support day and night on every plan",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "omni-setup",
+      "claim": "Setup starts from a website address and Otto builds the CRM in about two minutes; address book of email and calendar history",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/ (read 2026-12-30)"
+    },
+    {
+      "id": "gbp",
+      "claim": "Free listing on Search and Maps: hours, photos, reviews and replies, posts, services, service area, booking, quote requests, works without a storefront",
+      "status": "supported",
+      "evidence": "https://business.google.com/us/business-profile/ (read 2026-12-31)"
+    },
+    {
+      "id": "gbp-reviews",
+      "claim": "Offering incentives such as discounts in exchange for reviews is prohibited",
+      "status": "supported",
+      "evidence": "https://support.google.com/business/answer/3474122 (read 2026-12-31)"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan, $15 a user a month plus tax; 30-day trial, no contract; pipelines; daily email; Google and Outlook sync; free phone and email support in the trial; no built-in AI; Mailchimp and Zapier",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/ (docs/blog-tool-facts.md, December 2026)"
+    },
+    {
+      "id": "quo",
+      "claim": "Starter $15 yearly or $19 monthly, Business $23 or $33; 7-day trial; US and Canada calls and texts; voicemail transcripts; 1,000 Sona credits, 1 call = 100; summaries, recording, phone menus and transfers from Business; new or ported number; shared numbers",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "quo-sona",
+      "claim": "Sona answers calls and takes messages",
+      "status": "supported",
+      "evidence": "https://www.quo.com/sona (read 2026-12-31)"
+    },
+    {
+      "id": "quo-calls",
+      "claim": "1,000 credits cover about 10 calls",
+      "status": "math",
+      "evidence": "1,000 / 100 = 10"
+    },
+    {
+      "id": "jobber",
+      "claim": "One user, yearly billing after the first-year promotion: Core $29, Connect $99, Grow $149; monthly $49, $139, $199; extra user $29; online booking, quotes, invoices and website on Core; quote and invoice follow-ups from Connect; two-way SMS and optional line items from Grow; trial without a card",
+      "status": "supported",
+      "evidence": "https://www.getjobber.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "mailchimp",
+      "claim": "Free under 250 contacts; Standard from $20 a month up to 500 contacts after a 14-day trial; generative AI on Standard and Premium; 300+ integrations",
+      "status": "supported",
+      "evidence": "https://mailchimp.com/pricing/marketing/ (read 2026-12-31)"
+    },
+    {
+      "id": "podium",
+      "claim": "Pricing through sales; AI Employee is an add-on; onboarding, phone and chat support on every plan",
+      "status": "supported",
+      "evidence": "https://www.podium.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "podium-inbox",
+      "claim": "One inbox for chats, texts, calls and social messages; templates, scheduled messages, review invites and reminders, mobile app",
+      "status": "supported",
+      "evidence": "https://www.podium.com/product/inbox and https://www.podium.com/product/reviews (read 2026-12-31)"
+    },
+    {
+      "id": "zapier",
+      "claim": "Free 100 tasks a month with two-step Zaps; Professional from $19.99 a month billed yearly with 750 tasks and multi-step Zaps; 10,000+ apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "followup",
+      "claim": "20 quotes at $850, two more wins is $1,700",
+      "status": "example",
+      "evidence": "2 x 850 = 1,700"
+    },
+    {
+      "id": "samples",
+      "claim": "Sample situations and routine: company of 50 to 300 staff, $2,400 fence, $6,000 proposal, 30 owners, 50 past customers, ten new people, three customers, 30, 45, 30 and 15 minutes (two hours), 9 p.m., two months, a month apart, three days",
+      "status": "example",
+      "evidence": "Sample figures and rules of thumb, worded as examples; 30+45+15+30 = 120 minutes"
+    },
+    {
+      "id": "sums",
+      "claim": "$45 for three on Less Annoying CRM; Omniscient $177; $44; $45; $222",
+      "status": "math",
+      "evidence": "3x15=45; 3x59=177; 15+29=44; 177+45+0=222"
+    },
+    {
+      "id": "count",
+      "claim": "12 tools in the list",
+      "status": "math",
+      "evidence": "Counted in the post"
+    }
+  ]
+}
