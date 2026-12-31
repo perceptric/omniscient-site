@@ -76,7 +76,7 @@ def page(path, source):
     globe = '<script src="/assets/web-globe.js" defer></script>\n' if 'id="horizon"' in body else ''
     globe += '<script src="/assets/web-cosmos.js" defer></script>\n' if 'id="brain"' in body else ''
     globe += '<script type="module" src="/assets/web-ext.js"></script>\n' if 'id="ext"' in body else ''
-    ext = '<link rel="stylesheet" href="/assets/web-ext.css">\n' if 'id="ext"' in body else ''
+    ext = '<link rel="stylesheet" href="/assets/web-ext.css">\n' if 'class="x-steps"' in body else ''
     return stamp(f'''<!doctype html>
 <html lang="en-US">
 <head>
