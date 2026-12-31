@@ -149,15 +149,15 @@ When a report shows an outdated figure, you can correct the deal from your brows
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
 Choose Omniscient if you want the reasons behind your pipeline numbers and will use enough of Pro to justify its price. It doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
 

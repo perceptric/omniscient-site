@@ -127,7 +127,7 @@ Pay particular attention to the first and third. Prices often depend on the plan
 
 [Omniscient](/) belongs in the third group. It puts emails and meetings on the right customer's record, and it suggests updates to your deals after a call. You can [ask it questions](/product/ask-ai/), such as Wednesday's one about the school, and see the quote behind the answer. It also finds new customers and handles follow-up emails.
 
-Plans start at [$39 per seat a month, billed yearly](/pricing/). That covers finding leads, email outreach and the pipeline board. Call notes, deal updates and asking questions about customers are on Pro, at $139 per seat a month, billed yearly. There's a 14-day free trial, which leaves enough time for the test week.
+Plans start at [$59 per seat a month, billed yearly](/pricing/). That covers finding leads, email outreach and the pipeline board. Call notes, deal updates and asking questions about customers are on Pro, at $139 per seat a month, billed yearly. There's a 14-day free trial, which leaves enough time for the test week.
 
 It's a good match if typing and missed follow-ups are high on your list. It has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record than the large platforms. If you need a complicated setup across several departments with its own administrator, one of those platforms will suit you better.
 

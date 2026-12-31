@@ -55,7 +55,7 @@ Attio | attio.com | Workflow step | Not listed | [$0 for 3 seats](https://attio.
 HubSpot | hubspot.com | Replaces it | Yes | [$20/seat/month](https://www.hubspot.com/products/marketing)
 Brevo | brevo.com | Replaces it | Yes | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
 ActiveCampaign | activecampaign.com | Replaces it | Yes | [$15/month for 1,000 contacts](https://www.activecampaign.com/pricing)
-Omniscient | tryomniscient.com | No, import a file | No | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No, import a file | No | [$59/seat/month](/pricing/)
 ```
 
 ### 1. Copper
@@ -370,7 +370,7 @@ Choose ActiveCampaign if email is your main sales channel and you want each read
 ### 9. Omniscient
 
 - **Best for:** Teams that want to contact their best readers one by one
-- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that finds buyers, emails them from your own mailbox and tracks the deals that follow. It doesn't send newsletters, and it doesn't sync with Mailchimp or beehiiv, so it's last on this list.
 
@@ -388,23 +388,23 @@ You can also find people outside your list. Say you post about night shifts on L
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 **Pros**
 

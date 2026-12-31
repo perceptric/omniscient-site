@@ -82,7 +82,7 @@ What do you want next?
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from building a lead list to closing the deal. You still work from a pipeline board much like Pipedrive's, and an AI agent called Otto handles research, follow-ups and record keeping around it.
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
 
 On Pro, Otto reads your call notes and suggests what to change on the deal. If a buyer says they need more seats, you see the new amount next to the sentence it came from:
 
@@ -121,7 +121,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
@@ -659,7 +659,7 @@ Here are all 13 side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds leads and keeps deals up to date | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finds leads and keeps deals up to date | [$59/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Zoho CRM | zoho.com | 4.3/5 | Blueprint keeps everyone on the same steps | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Agents with simulation mode | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)

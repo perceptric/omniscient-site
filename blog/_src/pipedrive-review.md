@@ -26,7 +26,7 @@ This table shows Pipedrive next to Omniscient, a CRM that focuses on those two a
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small sales teams that sell through clear stages
-Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers too
+Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers too
 ```
 
 This review is based on Pipedrive's website and help center, read in December 2026.
@@ -248,7 +248,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
@@ -262,7 +262,7 @@ Its strongest feature is [Omniscience](/product/omniscience/), a shared memory o
 
 The pipeline board works much like Pipedrive's:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
 
 Pipedrive is ahead in some areas. Omniscient has no phone dialer or newsletter tool, and its call notes and forecast need Pro, while Pipedrive's Nova sums up meetings on every plan. It's also a newer product.
 

@@ -33,7 +33,7 @@ Here's how they compare, including whether each one writes notes after a Google 
 
 ```tools
 Tool | Domain | Best for | Starting price | Notes after a Meet call
-Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$39/seat/month](/pricing/) | Yes, on Pro, no bot
+Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$59/seat/month](/pricing/) | Yes, on Pro, no bot
 Attio | attio.com | Importing your past meetings | [$0 for 3 seats](https://attio.com/pricing) | Yes, on Pro
 HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, from Starter
 Copper | copper.com | Working inside Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Not listed
@@ -63,23 +63,23 @@ The Chrome extension is useful if you check someone's LinkedIn profile before a 
 
 Here are Omniscient's main features:
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 **Pros**
 

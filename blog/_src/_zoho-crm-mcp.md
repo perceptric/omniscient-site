@@ -166,15 +166,15 @@ It also has a Chrome extension that shows past emails and meetings next to a per
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
 Omniscient doesn't do invoicing, stock or a help desk. The tile company in our example would still need another tool to track its inventory, and Zoho's range of apps is a real advantage there. It's also a newer product with a shorter track record than Zoho. Omniscient suits B2B teams that want lead finding, outreach and deals in one CRM with a simple AI connection.
 

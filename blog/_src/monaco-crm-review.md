@@ -28,7 +28,7 @@ If the idea appeals but the price doesn't, Omniscient covers some of the same gr
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI-native revenue platform with a target market, signals, sequences, agents and a forward-deployed sales expert | [$10,000 upfront commit in credits](https://www.monaco.com/pricing) | Venture-backed startups that want sales set up for them
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## What is Monaco?
@@ -213,7 +213,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file, on every plan
 - **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 

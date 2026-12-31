@@ -81,7 +81,7 @@ What's the next problem to solve?
 ## The 13 best folk alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Finding clients beyond your own network
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding clients beyond your own network
 Attio | attio.com | A CRM you shape yourself | [Free for 3, then from $40 a month](https://attio.com/pricing) | Growing out of folk without losing the polish
 Nimble | nimble.com | A relationship CRM with one plan | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | The nearest swap
 Capsule | capsulecrm.com | A small CRM with project boards | [Free for 2, then from $18 per user a month, billed yearly](https://capsulecrm.com/pricing/) | Client work after the signature

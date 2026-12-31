@@ -28,7 +28,7 @@ Tool | Domain | What it is | Starting price | Best for
 Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | Work that comes through relationships
 folk | folk.app | A light CRM for contacts and groups | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Relationship work with WhatsApp
 Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person keeping in touch
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Finding new buyers
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding new buyers
 ```
 
 ## What is Nimble?

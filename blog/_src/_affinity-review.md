@@ -28,7 +28,7 @@ Affinity | affinity.co | A CRM for investment firms that scores relationships | 
 Attio | attio.com | A flexible CRM filled in from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Small funds that like to build
 folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | People-heavy work on a budget
 Dex | getdex.com | A personal CRM with reminders | [from $12 a month, billed yearly](https://getdex.com/pricing) | One investor
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B sales teams
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales teams
 ```
 
 ## What is Affinity?
@@ -188,7 +188,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 

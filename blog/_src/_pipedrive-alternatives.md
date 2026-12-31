@@ -55,7 +55,7 @@ I'd compare one specific thing: follow-up emails that go out without anybody rem
 Two small print notes. monday CRM sells seats in steps, so eight people buy ten. And we left Pipedrive and Zoho off the chart, because we couldn't confirm their US prices. Put your last Pipedrive invoice next to it.
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Boards that need new deals
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Boards that need new deals
 Salesflare | salesflare.com | A B2B CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Reps who won't type
 Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Growing teams with lots of meetings
 Close | close.com | A CRM with the phone built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Selling by phone

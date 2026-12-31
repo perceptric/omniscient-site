@@ -168,7 +168,7 @@ Here are Omniscient's main features:
 - **Pipeline board:** drag deals from the first call to won, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
 It's a good fit if you want lead finding, outreach and deals in one place. There are a few reasons to choose something else. Omniscient has no built-in phone dialer, so Close suits teams that call all day. It doesn't send newsletters or other bulk marketing email, which HubSpot does. And because it isn't in Claude's directory, you add it with the server address above.

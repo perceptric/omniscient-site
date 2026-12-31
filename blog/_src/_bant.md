@@ -170,7 +170,7 @@ Here are Omniscient's main features:
 - **Pipeline board:** drag deals from the first call to won, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
 It's a good fit if you want your leads, outreach and deal notes in one system. It has no phone dialer, so if your team qualifies leads by phone all day, look for a CRM with built-in calling.

@@ -282,7 +282,7 @@ Now compare that with the ten hours a week. At $30 an hour, typing costs our doc
 
 ```tools
 Tool | Domain | Best at filling in | Still yours | Starting price
-Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from site visits | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from site visits | [$59/seat/month](/pricing/)
 Attio | attio.com | People and companies | Deal fields | [Free for 3 people](https://attio.com/pricing)
 Clarify | clarify.ai | Visits, from a phone | Checking its work | [Free with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Everything, by your rules | Writing the rules | [$60/agent/month](https://day.ai/pricing)

@@ -97,7 +97,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Multichannel: $79/month billed yearly, or $95 monthly, with 1,000 contacts and LinkedIn messages
 - Pro: $139/month billed yearly, or $167 monthly, with 1,500 contacts
 - Extra contacts: $0.04 each, or $0.03 on Pro
-- 14-day trial of Pro with 300 verified contacts, no card
+- 14-day trial of everything with 300 verified contacts, no card
 
 ### 2. HubSpot
 

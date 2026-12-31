@@ -66,7 +66,7 @@ Prices are from each company's own site in December 2026:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Meeting notes, deal updates and new leads | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Meeting notes, deal updates and new leads | [$59/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Free teammates | [$60/month for the first agent, billed annually](https://day.ai/pricing)
@@ -128,7 +128,7 @@ Like Lightfield, it also finds new leads and emails them, so you don't need a se
 Here are Omniscient's main features:
 
 - **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
 - **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails, on every plan
 - **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro and 5 on Enterprise

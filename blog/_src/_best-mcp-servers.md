@@ -70,7 +70,7 @@ Here's how they compare. The price is for the tool itself, since most don't char
 Tool | Domain | What your AI can see | Can it make changes? | Starting price
 HubSpot | hubspot.com | Contacts, deals, and activity | Yes, after you approve | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Zapier | zapier.com | 10,000+ apps | Yes, in the apps you pick | [$0 with 100 tasks](https://zapier.com/pricing)
-Omniscient | tryomniscient.com | Accounts, contacts, and deals | Yes, or read only | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Accounts, contacts, and deals | Yes, or read only | [$59/seat/month](/pricing/)
 Attio | attio.com | Records, notes, and calls | Yes, it asks first | [$0 for 3 seats](https://attio.com/pricing)
 Close | close.com | Leads, calls, emails, and texts | You choose how much | [$9/month for 1 user](https://www.close.com/pricing)
 Granola | granola.ai | Meeting notes | Yes, on Business | [$0 for 30 days of notes](https://www.granola.ai/pricing)
@@ -175,15 +175,15 @@ On LinkedIn, the Chrome extension shows what you already know about the person y
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 
 **Pros**
 

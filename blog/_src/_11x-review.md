@@ -28,7 +28,7 @@ It's harder to justify for a small team with a few dozen leads a month. The pric
 ```tools
 Tool | Domain | What it is | Starting price | Best for
 11x | 11x.ai | AI agents for outbound sales and inbound calls | [By quote](https://www.11x.ai/demo) | Larger teams with many leads
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Small B2B teams that want outbound and a CRM in one
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Small B2B teams that want outbound and a CRM in one
 Close | close.com | A CRM with built-in calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams whose reps make the calls
 ```
 

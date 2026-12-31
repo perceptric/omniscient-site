@@ -31,7 +31,7 @@ Two details affect the price, so check them before you sign up:
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
 ```
 
 ## What is Close?
@@ -242,7 +242,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 

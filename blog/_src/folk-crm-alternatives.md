@@ -77,7 +77,7 @@ Here are all 13 with their Capterra rating, where one was available, and their s
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds new people and tracks the deals | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finds new people and tracks the deals | [$59/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month for the first user, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Drag-and-drop pipeline | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -133,23 +133,23 @@ Emails and meetings are then saved to each person's record. On Pro, Otto uses th
 
 Here are Omniscient's main features:
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 - **[Skills](/product/skills/):** teach Otto how your team likes things done, on Pro
 
 **Pros**

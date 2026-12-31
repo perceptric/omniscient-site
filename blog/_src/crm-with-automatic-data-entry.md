@@ -51,7 +51,7 @@ Here's the full list, with the lowest paid price for each. Star ratings are from
 
 ```tools
 Tool | Domain | Rating | What it's best at | Starting price
-Omniscient | tryomniscient.com | Not rated | Contacts, emails, call notes, and deal updates | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Contacts, emails, call notes, and deal updates | [$59/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Logging email for contacts you already have | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | Syncing emails and events | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Company details on every plan | [$40/month with the first user, billed annually](https://attio.com/pricing)
@@ -134,7 +134,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 - **[Skills](/product/skills/):** teach Otto how your team does a job, on Pro

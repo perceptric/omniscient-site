@@ -78,7 +78,7 @@ These five solve the same problem in different ways. The right one depends mostl
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Emails and meetings saved on one timeline automatically | [$39/seat/month billed annually](/pricing/) | Small B2B teams that want less data entry
+Omniscient | tryomniscient.com | Emails and meetings saved on one timeline automatically | [$59/seat/month billed annually](/pricing/) | Small B2B teams that want less data entry
 HubSpot | hubspot.com | Mentions on any record, every plan | [Free plan](https://www.hubspot.com/pricing/sales) | Marketing, sales and service together
 Salesforce | salesforce.com | Slack working with the CRM | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies on Slack
 Streak | streak.com | Shared pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing) | Teams that work in Gmail

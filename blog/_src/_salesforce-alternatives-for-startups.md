@@ -77,7 +77,7 @@ This is where a startup really saves:
 ## The 13 tools
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Founders with no admin
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Founders with no admin
 Clarify | clarify.ai | An AI CRM with unlimited seats | [$0, then from $40 a month for everyone](https://www.clarify.ai/pricing) | Hiring quickly
 Salesflare | salesflare.com | A B2B CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Tidy records from email
 Attio | attio.com | A CRM you shape yourself | [Free for 3, then from $40 a month](https://attio.com/pricing) | Unusual products

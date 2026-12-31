@@ -406,7 +406,7 @@ Before your next call, the Chrome extension shows your past conversations beside
 Here are Omniscient's main features:
 
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
 - **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise

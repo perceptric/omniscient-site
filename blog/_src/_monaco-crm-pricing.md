@@ -30,7 +30,7 @@ Prices are from Monaco's site, read on December 27, 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI revenue platform with a done-for-you setup | [$10,000 upfront](https://www.monaco.com/pricing) | Funded startups that want outbound running fast
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want to start small and run it themselves
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want to start small and run it themselves
 ```
 
 ## What is Monaco?

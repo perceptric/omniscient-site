@@ -47,7 +47,7 @@ Here's how they compare. Prices are in US dollars and billed yearly, and the las
 
 ```tools
 Tool | Domain | How it works with Gmail | Starting price | First plan with email sync
-Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [$39/seat/month](/pricing/) | Email
+Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [$59/seat/month](/pricing/) | Email
 Streak | streak.com | Inside Gmail | [$49/user/month for the CRM](https://www.streak.com/pricing) | Pro
 Copper | copper.com | Inside Gmail and Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Basic
 HubSpot | hubspot.com | Connected inbox | [$0 for two users](https://www.hubspot.com/products/crm/gmail) | Free
@@ -90,18 +90,18 @@ Here are Omniscient's main features:
 - **Chrome extension:** see and save people from Gmail, LinkedIn, Sales Navigator, and company websites, on every plan
 - **Email templates:** your team's own messages, ready to use while you write in Gmail, on every plan
 - **Inbox privacy:** each person picks what the team can see, on every plan
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
 - **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Sorted replies:** interested, not interested, and out of office
+- **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs, not just contacts and deals, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **MCP and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Notion, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
 - **A/B/C testing, opens, and clicks:** from Multichannel
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast:** see what's likely to close, on Pro
 
 **Pros**

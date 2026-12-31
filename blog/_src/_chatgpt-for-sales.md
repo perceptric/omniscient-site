@@ -190,7 +190,7 @@ Here are Omniscient's main features:
 - **Pipeline board:** drag deals from the first call to won, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
 Call notes, drafted follow-ups and deal updates start on Pro, so check the price of that plan if those are your reason to switch. If you're happy with your CRM and it connects to ChatGPT, you may not need to change anything.

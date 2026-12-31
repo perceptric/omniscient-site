@@ -63,7 +63,7 @@ Here are the best CRMs. Prices are in US dollars, billed yearly, and were read o
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [$39/seat/month](/pricing/) | B2B teams that contact new customers
+Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [$59/seat/month](/pricing/) | B2B teams that contact new customers
 HubSpot | hubspot.com | Sales and marketing on one database | [$0 for two users](https://www.hubspot.com/products/sales) | Teams with many marketing leads
 Salesforce | salesforce.com | Can be shaped to almost any process | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies with an admin
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Works inside Outlook, Teams and Excel | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Companies on Microsoft 365
@@ -104,24 +104,24 @@ Once a conversation starts, emails and meetings are added to the right customer.
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence, or filter by title, industry, company size, revenue, and location, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
 - **Market Signals:** see which companies are hiring for what you sell, on every plan
 - **Chrome extension:** save people and companies, and see their record beside the page, on every plan
 - **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
 - **A/B/C testing, opens, and clicks:** from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won, or switch to a table, spreadsheet, calendar, or list, on every plan
 - **Custom objects and fields:** track whatever your business needs, with formulas and linked records, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Stripe, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 - **Permissions, SSO, and audit logs:** on Enterprise
 
 **Pros**

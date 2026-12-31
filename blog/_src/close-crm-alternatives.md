@@ -79,7 +79,7 @@ This table compares them side by side. Prices are in US dollars, billed yearly:
 
 ```tools
 Tool | Domain | Best for | Can you call from it? | Starting price
-Omniscient | tryomniscient.com | Selling over email and video calls | No, but it writes notes from video calls on Pro | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Selling over email and video calls | No, but it writes notes from video calls on Pro | [$59/seat/month](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Yes, from Starter | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | A clear pipeline board | Not the main focus | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Calls and emails in one routine | Yes, from Standard | [Free, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -154,7 +154,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 

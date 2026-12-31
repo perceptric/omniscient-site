@@ -45,7 +45,7 @@ Further down, you can also compare HubSpot's prices with a few other CRMs, inclu
 ```tools
 Name | Domain | What it is | Starting price | Best for
 HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## What are HubSpot's main features?
@@ -288,14 +288,14 @@ Here are Omniscient's main features:
 - **Custom objects and fields:** track whatever your business needs
 - **Chrome extension:** save people from LinkedIn and Sales Navigator
 - **MCP:** use your CRM from Claude, ChatGPT, or Cursor
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals
 - **Sales forecast:** see what's likely to close, on Pro
 
 On Pro, you can also see which companies are looking at your website, which gives you a list of likely buyers to contact:
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
 
 Pro also helps keep your deals up to date. After a call, Otto suggests what should change and shows you what the buyer said. The suggestions appear on the deal, where you approve or dismiss each one:
 

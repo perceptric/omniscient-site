@@ -289,7 +289,7 @@ Put that next to the $4,800 customer. The dearest bar is ours. Pro is where Otto
 
 ```tools
 Tool | Domain | Where usage comes from | Best SaaS trick | Starting price
-Omniscient | tryomniscient.com | Your API calls | Spots customers who went quiet | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Your API calls | Spots customers who went quiet | [$59/seat/month](/pricing/)
 Attio | attio.com | Segment, PostHog, sync tools, API | Records for users and workspaces | [Free for 3 people](https://attio.com/pricing)
 HubSpot | hubspot.com | Custom events, on Professional | Health scores | [Free for 2 people](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | PostHog, Amplitude, Segment | A login for everyone | [Free with 1,000 credits](https://www.clarify.ai/pricing)

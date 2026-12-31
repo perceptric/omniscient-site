@@ -230,7 +230,7 @@ Here are Omniscient's main features:
 - **Pipeline board:** drag deals from the first call to won, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
 There are trade-offs here too. Omniscient has about 100 apps against Attio's 346, it has no phone dialer, and it's a newer product with a shorter track record. Choose Attio if you depend on a specialist app from its marketplace, or if your process is built on Attio's own Stripe, Notion and Linear apps. Omniscient connects to Stripe and Notion too, so if you're comparing the two, check during a trial that each connection does what you need. Omniscient makes more sense if prospecting and deals are the parts you want in one place.

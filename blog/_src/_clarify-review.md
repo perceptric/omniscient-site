@@ -167,7 +167,7 @@ These three cover the most common reasons to look beyond Clarify:
 
 ```tools
 Clarify | clarify.ai | An AI CRM with unlimited seats, priced by credits | [Free, then $40 a month for the workspace, billed yearly](https://www.clarify.ai/pricing) | Small teams with many meetings
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Teams that want workflows from the first plan
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Teams that want workflows from the first plan
 Attio | attio.com | A flexible CRM built from your email | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Teams with unusual data
 Day AI | day.ai | AI agents at a flat price, with free teammates | [from $60 an agent a month, billed yearly](https://day.ai/pricing) | Teams that want a fixed AI cost
 ```
@@ -206,7 +206,7 @@ Here are Omniscient's main features:
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
